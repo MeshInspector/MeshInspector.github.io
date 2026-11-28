@@ -442,7 +442,7 @@ BadImageFormatException</h3>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md58"></a>
 A rebuilt local package is ignored</h3>
 <p>When installing from a local directory, NuGet extracts the package into its global cache and keeps serving the cached copy for the same version number, ignoring a rebuilt <span class="tt">.nupkg</span>. Delete the cached copy and restore again: </p><div class="fragment"><div class="line">rm -rf ~/.nuget/packages/meshlib</div>
-</div><!-- fragment --><p> On Windows, delete <span class="tt">USERPROFILE%\.nuget\packages\meshlib</span>.</p>
+</div><!-- fragment --><p> On Windows, delete <span class="tt">%USERPROFILE%\.nuget\packages\meshlib</span>.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md59"></a>
 Try MeshLib with C# Examples</h2>
 <p>MeshLib provides a collection of C# code samples to help you get started quickly with common mesh processing tasks. These are concise, self-contained examples — perfect for exploring how to use MeshLib’s API in your own projects:</p>

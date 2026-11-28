@@ -168,7 +168,7 @@ Prerequisites</h2>
 </ul>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md137"></a>
 Installation from Maven Central</h2>
-<p>The bindings are the artifact <span class="tt">com.meshinspector:meshlib</span>. On the first use they download the MeshLib libraries of the current platform (Windows, Linux or macOS; x86_64 or aarch64) from the <a href="https://github.com/MeshInspector/MeshLib/releases">GitHub release</a> of the same version, check them against the SHA-256 stored in the jar, and keep them in the user's cache directory (<span class="tt">LOCALAPPDATA%\meshlib</span>, <span class="tt">~/Library/Caches/meshlib</span> or <span class="tt">~/.cache/meshlib</span>), where later runs and the MeshLib Rust crate find them. Nothing else needs to be installed.</p>
+<p>The bindings are the artifact <span class="tt">com.meshinspector:meshlib</span>. On the first use they download the MeshLib libraries of the current platform (Windows, Linux or macOS; x86_64 or aarch64) from the <a href="https://github.com/MeshInspector/MeshLib/releases">GitHub release</a> of the same version, check them against the SHA-256 stored in the jar, and keep them in the user's cache directory (<span class="tt">%LOCALAPPDATA%\meshlib</span>, <span class="tt">~/Library/Caches/meshlib</span> or <span class="tt">~/.cache/meshlib</span>), where later runs and the MeshLib Rust crate find them. Nothing else needs to be installed.</p>
 <p><b>Gradle</b> (<span class="tt">build.gradle.kts</span>): </p><div class="fragment"><div class="line">dependencies {</div>
 <div class="line">    implementation(&quot;com.meshinspector:meshlib:1.2.3.4&quot;)</div>
 <div class="line">}</div>
