@@ -1,5 +1,8 @@
 var NAVTREEINDEX158 =
 {
+"classMR_1_1VertSetBitIterator.html#a57efb4982ba6800db563203ff24a10b8":[9,3,0,0,0,1969,6],
+"classMR_1_1VertSetBitIterator.html#a65cb270a9b0fb59d2741cfcc894948aa":[9,3,0,0,0,1969,2],
+"classMR_1_1VertSetBitIterator.html#a77918806d2fdc2b13b8825f97d9d2eff":[9,3,0,0,0,1969,3],
 "classMR_1_1VertSetBitIterator.html#a786355d8a9820468f96e4eabc3dbf741":[9,3,0,0,0,1969,4],
 "classMR_1_1VertSetBitIterator.html#a93fe6d3fb2a8e5de5d1b3615a0262493":[9,3,0,0,0,1969,1],
 "classMR_1_1VertSetBitIterator.html#abb4e6f9ea63a0592b849d8159a2e0627":[9,3,0,0,0,1969,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX158 =
 "classMR_1_1VoxelMetricParameters.html#a992674cb5a777678b13b932cea40603e":[9,3,0,0,0,1987,8],
 "classMR_1_1VoxelMetricParameters.html#a9cae0d5c1d0dc11ee35e8c152b8987dd":[9,3,0,0,0,1987,6],
 "classMR_1_1VoxelMetricParameters.html#aa28a32a546d1241bcc26cd93646d0bfe":[9,3,0,0,0,1987,1],
-"classMR_1_1VoxelMetricParameters.html#aaf7981485a2688b63b0e34b345637060":[9,3,0,0,0,1987,5],
-"classMR_1_1VoxelMetricParameters.html#ac5d6f12e9fef00f04b63dd55daab1187":[9,3,0,0,0,1987,2],
-"classMR_1_1VoxelMetricParameters.html#afb66cb572adba934723dec3add59a4d9":[9,3,0,0,0,1987,0],
-"classMR_1_1VoxelScalars.html":[9,3,0,0,0,1988]
+"classMR_1_1VoxelMetricParameters.html#aaf7981485a2688b63b0e34b345637060":[9,3,0,0,0,1987,5]
 };

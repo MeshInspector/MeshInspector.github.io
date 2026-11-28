@@ -1,5 +1,9 @@
 var NAVTREEINDEX132 =
 {
+"classmeshlib_1_1SomeLocalTriangulations.html#ad0ec58325ed31953e3c6e47c681585de":[9,6,0,0,0,972,4],
+"classmeshlib_1_1SomeLocalTriangulations.html#ad0ec58325ed31953e3c6e47c681585de":[9,6,1,0,0,972,4],
+"classmeshlib_1_1SomeLocalTriangulations.html#ad4169bb2dbadf263f2f369847e304c73":[9,6,0,0,0,972,6],
+"classmeshlib_1_1SomeLocalTriangulations.html#ad4169bb2dbadf263f2f369847e304c73":[9,6,1,0,0,972,6],
 "classmeshlib_1_1SortIntersectionsData.html":[9,6,0,0,0,973],
 "classmeshlib_1_1SortIntersectionsData.html":[9,6,1,0,0,973],
 "classmeshlib_1_1SortIntersectionsData.html#a11327c09b061ff03c606a50c09b700c4":[9,6,0,0,0,973,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX132 =
 "classmeshlib_1_1SphereObject.html#a3a7053ae5295207531bdb5f75691b0b8":[9,6,0,0,0,979,112],
 "classmeshlib_1_1SphereObject.html#a3a7053ae5295207531bdb5f75691b0b8":[9,6,1,0,0,979,112],
 "classmeshlib_1_1SphereObject.html#a3af537450ecaf61ee92936f340ac459d":[9,6,0,0,0,979,116],
-"classmeshlib_1_1SphereObject.html#a3af537450ecaf61ee92936f340ac459d":[9,6,1,0,0,979,116],
-"classmeshlib_1_1SphereObject.html#a3ba2db7cec72c56a785be9fc1e9b0aa8":[9,6,0,0,0,979,94],
-"classmeshlib_1_1SphereObject.html#a3ba2db7cec72c56a785be9fc1e9b0aa8":[9,6,1,0,0,979,94],
-"classmeshlib_1_1SphereObject.html#a3eea9ec786f30d53032a3a7839e2557e":[9,6,0,0,0,979,67],
-"classmeshlib_1_1SphereObject.html#a3eea9ec786f30d53032a3a7839e2557e":[9,6,1,0,0,979,67]
+"classmeshlib_1_1SphereObject.html#a3af537450ecaf61ee92936f340ac459d":[9,6,1,0,0,979,116]
 };

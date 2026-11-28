@@ -1,5 +1,11 @@
 var NAVTREEINDEX145 =
 {
+"structmeshlib_1_1UndirectedEdgeColors.html#a84b0ca6ee8418e1ba7eccdb37bd4ef0e":[9,5,0,0,0,1579,16],
+"structmeshlib_1_1UndirectedEdgeColors.html#a84b0ca6ee8418e1ba7eccdb37bd4ef0e":[9,5,1,0,0,1566,16],
+"structmeshlib_1_1UndirectedEdgeColors.html#a9b16f2434e7f96ff9615e37cd60b5fc8":[9,5,0,0,0,1579,18],
+"structmeshlib_1_1UndirectedEdgeColors.html#a9b16f2434e7f96ff9615e37cd60b5fc8":[9,5,1,0,0,1566,18],
+"structmeshlib_1_1UndirectedEdgeColors.html#a9b4c35cd524d9aaa62b4e6e556a1784d":[9,5,0,0,0,1579,36],
+"structmeshlib_1_1UndirectedEdgeColors.html#a9b4c35cd524d9aaa62b4e6e556a1784d":[9,5,1,0,0,1566,36],
 "structmeshlib_1_1UndirectedEdgeColors.html#a9d079b6ab3972bf11aa008c1eb9934f2":[9,5,0,0,0,1579,23],
 "structmeshlib_1_1UndirectedEdgeColors.html#a9d079b6ab3972bf11aa008c1eb9934f2":[9,5,1,0,0,1566,23],
 "structmeshlib_1_1UndirectedEdgeColors.html#aa012f5a088d041c95a1562191d0629e5":[9,5,0,0,0,1579,31],
@@ -243,11 +249,5 @@ var NAVTREEINDEX145 =
 "structmeshlib_1_1UndirectedEdgeSetBitIterator.html#ab57651800acc490ca5d4dede5155cef9":[9,5,0,0,0,1584,3],
 "structmeshlib_1_1UndirectedEdgeSetBitIterator.html#ab57651800acc490ca5d4dede5155cef9":[9,5,1,0,0,1571,3],
 "structmeshlib_1_1UndirectedEdgeUndirectedEdge.html":[9,5,0,0,0,1585],
-"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html":[9,5,1,0,0,1572],
-"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a1298baad04468681d4aefd5bb53e80e1":[9,5,0,0,0,1585,12],
-"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a1298baad04468681d4aefd5bb53e80e1":[9,5,1,0,0,1572,12],
-"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a19106614464bade9be718b20fb53c000":[9,5,0,0,0,1585,11],
-"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a19106614464bade9be718b20fb53c000":[9,5,1,0,0,1572,11],
-"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a2b529c100576bac2502a8dca3b756ccd":[9,5,0,0,0,1585,7],
-"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a2b529c100576bac2502a8dca3b756ccd":[9,5,1,0,0,1572,7]
+"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html":[9,5,1,0,0,1572]
 };

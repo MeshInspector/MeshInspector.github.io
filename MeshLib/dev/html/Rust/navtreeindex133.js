@@ -1,5 +1,11 @@
 var NAVTREEINDEX133 =
 {
+"structmeshlib_1_1SubdivideSettings.html#af24f2a75cef9d89bdb89d69850fb7e42":[9,5,0,0,0,1508,22],
+"structmeshlib_1_1SubdivideSettings.html#af24f2a75cef9d89bdb89d69850fb7e42":[9,5,1,0,0,1495,22],
+"structmeshlib_1_1SubdivideSettings.html#af3f4b2663257f3a833c52445e61d6d4a":[9,5,0,0,0,1508,36],
+"structmeshlib_1_1SubdivideSettings.html#af3f4b2663257f3a833c52445e61d6d4a":[9,5,1,0,0,1495,36],
+"structmeshlib_1_1SubdivideSettings.html#af94e0e5ad62909eda3c007923d86bbfe":[9,5,0,0,0,1508,5],
+"structmeshlib_1_1SubdivideSettings.html#af94e0e5ad62909eda3c007923d86bbfe":[9,5,1,0,0,1495,5],
 "structmeshlib_1_1SurfaceDistanceBuilder.html":[9,5,0,0,0,1509],
 "structmeshlib_1_1SurfaceDistanceBuilder.html":[9,5,1,0,0,1496],
 "structmeshlib_1_1SurfaceDistanceBuilder.html#a3f3a8824eca2020c5180f3571df4b9a2":[9,5,0,0,0,1509,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX133 =
 "structmeshlib_1_1SymMatrix3__unsigned__char.html#a08dd3368eea6abbcbc542ced34575b30":[9,5,0,0,0,1516,6],
 "structmeshlib_1_1SymMatrix3__unsigned__char.html#a08dd3368eea6abbcbc542ced34575b30":[9,5,1,0,0,1503,6],
 "structmeshlib_1_1SymMatrix3__unsigned__char.html#a3fdb340d68c8fc0deb71544e22bf5f1a":[9,5,0,0,0,1516,14],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a3fdb340d68c8fc0deb71544e22bf5f1a":[9,5,1,0,0,1503,14],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a4897a3f3f6551d4239e984e014bf619e":[9,5,0,0,0,1516,24],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a4897a3f3f6551d4239e984e014bf619e":[9,5,1,0,0,1503,24],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a494461ab84e92a76b398db1435c45abd":[9,5,0,0,0,1516,19],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a494461ab84e92a76b398db1435c45abd":[9,5,1,0,0,1503,19],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a50c555f93aa22dfc22849f661169f512":[9,5,0,0,0,1516,3],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a50c555f93aa22dfc22849f661169f512":[9,5,1,0,0,1503,3]
+"structmeshlib_1_1SymMatrix3__unsigned__char.html#a3fdb340d68c8fc0deb71544e22bf5f1a":[9,5,1,0,0,1503,14]
 };

@@ -4153,7 +4153,8 @@ var group__GeneralGroup =
       [ "texture", "group__GeneralGroup.html#ga0da01188c983c86875fdd5d0b6471fa5", null ],
       [ "triCornerUvCoords", "group__GeneralGroup.html#ga2e08ddf614c8b881ce551b6810228501", null ],
       [ "tris", "group__GeneralGroup.html#gab60b055cffae98b1ce1a1a4466cfe633", null ],
-      [ "uvCoords", "group__GeneralGroup.html#gad25eed18572d645b917be81829d73a71", null ]
+      [ "uvCoords", "group__GeneralGroup.html#gad25eed18572d645b917be81829d73a71", null ],
+      [ "xf", "group__GeneralGroup.html#gaf648c9278da35c2d440589b21209bad4", null ]
     ] ],
     [ "MR::DividePointCloudOptionalOutput", "structMR_1_1DividePointCloudOptionalOutput.html", [
       [ "otherOutVmap", "group__GeneralGroup.html#ga8b9684f693bcbb8c4f778a2250ab9b5a", null ],
@@ -19934,6 +19935,7 @@ var group__GeneralGroup =
     [ "MR::ModelPointsData::xf", "group__GeneralGroup.html#gaac320ceb1458d74eac62997c8d5d85d2", null ],
     [ "MR::Nesting::MeshXf::xf", "group__GeneralGroup.html#ga81c988c2fc329f7b750cd3754d482934", null ],
     [ "MR::Nesting::NestingResult::xf", "group__GeneralGroup.html#ga7137a970db478b455991a3a8419cbfd3", null ],
+    [ "MR::PlyLoadParams::xf", "group__GeneralGroup.html#gaf648c9278da35c2d440589b21209bad4", null ],
     [ "MR::SaveSettings::xf", "group__GeneralGroup.html#ga972e4972bf3626cb56f22c55b69cccc0", null ],
     [ "MR::TeethMaskToDirectionVolumeConvertor::ProcessResult::xf", "group__GeneralGroup.html#gad47933a9cf1030b769dce59bc9a3d1ab", null ],
     [ "MR::ToolPathParams::xf", "group__GeneralGroup.html#gaf3436d805511bd0d9d2382154e99f492", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX94 =
 {
+"classVector__int__MR__UndirectedEdgeId.html":[9,4,1,0,1487],
 "classVector__int__MR__UndirectedEdgeId.html#a04098ae97a5b56bd00f3a7b5feb23432":[9,4,1,0,1487,24],
 "classVector__int__MR__UndirectedEdgeId.html#a175dba66a566fab259dda34469d9674c":[9,4,1,0,1487,42],
 "classVector__int__MR__UndirectedEdgeId.html#a17750d7fd86a58349b8a76f954c1a714":[9,4,1,0,1487,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX94 =
 "classVector__std__filesystem__path__MR__TextureId.html#a0192b4462d5e44b38d95d0936e950e94":[9,4,1,0,1551,15],
 "classVector__std__filesystem__path__MR__TextureId.html#a06f8db04e407410558749bbb1cb6c767":[9,4,1,0,1551,2],
 "classVector__std__filesystem__path__MR__TextureId.html#a0d8dd6f4a80373f06d93a782e4af0068":[9,4,1,0,1551,44],
-"classVector__std__filesystem__path__MR__TextureId.html#a1f7b0c2e99375dfc974129803159c1fc":[9,4,1,0,1551,8],
-"classVector__std__filesystem__path__MR__TextureId.html#a20b5315d6db43621a147bf5c76a9c895":[9,4,1,0,1551,37]
+"classVector__std__filesystem__path__MR__TextureId.html#a1f7b0c2e99375dfc974129803159c1fc":[9,4,1,0,1551,8]
 };

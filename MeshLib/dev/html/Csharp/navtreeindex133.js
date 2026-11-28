@@ -1,5 +1,7 @@
 var NAVTREEINDEX133 =
 {
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a01f1a5dd40899e87ded15381e91d262a":[9,3,0,0,0,1612,3,4],
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a16ebb1492229ec90911370996d41cb3f":[9,3,0,0,0,1612,3,3],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a1ccd728403ab96d87a742f3da1dc5737":[9,3,0,0,0,1612,3,9],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a1df1893c8f49f881a27782e2ee650ab4":[9,3,0,0,0,1612,3,8],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a21f0397c8f70d2bf5809a73d51b6db2b":[9,3,0,0,0,1612,3,2],
@@ -177,9 +179,10 @@ var NAVTREEINDEX133 =
 "classMR_1_1PlyLoadParams.html#a804504cf8bd835c33150c3e30893d7ff":[9,3,0,0,0,1617,11],
 "classMR_1_1PlyLoadParams.html#a805e4f12f41cb08430a66ab6b059278f":[9,3,0,0,0,1617,7],
 "classMR_1_1PlyLoadParams.html#a85113be70f575948ee1e8c733070f18f":[9,3,0,0,0,1617,0],
+"classMR_1_1PlyLoadParams.html#aab1250d8605d3ce3d9766af593345b23":[9,3,0,0,0,1617,17],
+"classMR_1_1PlyLoadParams.html#ac06ac8474058f4dd5c486f60471ed635":[9,3,0,0,0,1617,1],
 "classMR_1_1PlyLoadParams.html#aed2575a087d605888acfeaea623485e6":[9,3,0,0,0,1617,8],
 "classMR_1_1PlyLoadParams.html#afb7d527d754c3e240238e7a0c9d3bf1c":[9,3,0,0,0,1617,12],
-"classMR_1_1PlyLoadParams.html#afbf4b92bd5f2279ee9ab92dd293e35d7":[9,3,0,0,0,1617,1],
 "classMR_1_1PointAccumulator.html":[9,3,0,0,0,1618],
 "classMR_1_1PointAccumulator.html#a180e1fff824b9e1bb0a4e8545de66d56":[9,3,0,0,0,1618,6],
 "classMR_1_1PointAccumulator.html#a2d4061cfc95ff5a9eb459cb722aab0b3":[9,3,0,0,0,1618,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX133 =
 "classMR_1_1PointCloudPart.html#a57d8c5f787ab40f3c8ebc4f4fa6c6977":[9,3,0,0,0,1623,1],
 "classMR_1_1PointCloudRelaxParams.html":[9,3,0,0,0,1624],
 "classMR_1_1PointCloudRelaxParams.html#a16f1be7dcfa33ab5cabcac9e580116a8":[9,3,0,0,0,1624,10],
-"classMR_1_1PointCloudRelaxParams.html#a175501ac00160f3e4e57f5d365feed0e":[9,3,0,0,0,1624,4],
-"classMR_1_1PointCloudRelaxParams.html#a3f8d8730b5e1552c1ef9600bb7f845b8":[9,3,0,0,0,1624,7],
-"classMR_1_1PointCloudRelaxParams.html#a54b485c440d7a4e469fd1571a87c2887":[9,3,0,0,0,1624,0],
-"classMR_1_1PointCloudRelaxParams.html#a70c3d79d96848834ba724591c0b65fc5":[9,3,0,0,0,1624,6]
+"classMR_1_1PointCloudRelaxParams.html#a175501ac00160f3e4e57f5d365feed0e":[9,3,0,0,0,1624,4]
 };

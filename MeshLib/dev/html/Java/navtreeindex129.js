@@ -1,5 +1,9 @@
 var NAVTREEINDEX129 =
 {
+"classmeshlib_1_1SharpOffsetParameters.html#a07127643c1f21b844b91eee72198ddce":[9,6,0,0,0,950,34],
+"classmeshlib_1_1SharpOffsetParameters.html#a07127643c1f21b844b91eee72198ddce":[9,6,1,0,0,950,34],
+"classmeshlib_1_1SharpOffsetParameters.html#a0fe7f42629e37e50d438932e28242ff9":[9,6,0,0,0,950,16],
+"classmeshlib_1_1SharpOffsetParameters.html#a0fe7f42629e37e50d438932e28242ff9":[9,6,1,0,0,950,16],
 "classmeshlib_1_1SharpOffsetParameters.html#a1683442dd240c94f3a62c78735499401":[9,6,0,0,0,950,18],
 "classmeshlib_1_1SharpOffsetParameters.html#a1683442dd240c94f3a62c78735499401":[9,6,1,0,0,950,18],
 "classmeshlib_1_1SharpOffsetParameters.html#a21c8376fe6446f8e498b2360702e1c89":[9,6,0,0,0,950,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX129 =
 "classmeshlib_1_1SignedDistanceToMeshOptions.html#a79a44bc58375287b02753054fef4461c":[9,6,0,0,0,956,11],
 "classmeshlib_1_1SignedDistanceToMeshOptions.html#a79a44bc58375287b02753054fef4461c":[9,6,1,0,0,956,11],
 "classmeshlib_1_1SignedDistanceToMeshOptions.html#a8d580c564482fc3f3f8f580be6bc8af4":[9,6,0,0,0,956,3],
-"classmeshlib_1_1SignedDistanceToMeshOptions.html#a8d580c564482fc3f3f8f580be6bc8af4":[9,6,1,0,0,956,3],
-"classmeshlib_1_1SignedDistanceToMeshOptions.html#aa0dc8abcdbe1781fed96489f08869bb7":[9,6,0,0,0,956,5],
-"classmeshlib_1_1SignedDistanceToMeshOptions.html#aa0dc8abcdbe1781fed96489f08869bb7":[9,6,1,0,0,956,5],
-"classmeshlib_1_1SignedDistanceToMeshOptions.html#aa1b930f9018235bbe715a1173d09b9e0":[9,6,0,0,0,956,14],
-"classmeshlib_1_1SignedDistanceToMeshOptions.html#aa1b930f9018235bbe715a1173d09b9e0":[9,6,1,0,0,956,14]
+"classmeshlib_1_1SignedDistanceToMeshOptions.html#a8d580c564482fc3f3f8f580be6bc8af4":[9,6,1,0,0,956,3]
 };

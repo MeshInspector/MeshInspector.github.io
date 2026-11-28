@@ -1,5 +1,11 @@
 var NAVTREEINDEX221 =
 {
+"classmrmeshpy_1_1VertNormalsMode.html#a1bd0a2a912b2a783b70d230825d54968":[9,1,1,0,1,2674,0],
+"classmrmeshpy_1_1VertNormalsMode.html#a3ad8fb936ebfabc86d87b37e1eec76b8":[9,1,0,0,2,2674,2],
+"classmrmeshpy_1_1VertNormalsMode.html#a3ad8fb936ebfabc86d87b37e1eec76b8":[9,1,1,0,1,2674,2],
+"classmrmeshpy_1_1VertNormalsMode.html#acb04555deb964130575761387f98a113":[9,1,0,0,2,2674,1],
+"classmrmeshpy_1_1VertNormalsMode.html#acb04555deb964130575761387f98a113":[9,1,1,0,1,2674,1],
+"classmrmeshpy_1_1VertPathInfo.html":[9,1,0,0,2,2675],
 "classmrmeshpy_1_1VertPathInfo.html":[9,1,1,0,1,2675],
 "classmrmeshpy_1_1VertPathInfo.html#a0010e41ad471b2283bb183b74cfd934d":[9,1,0,0,2,2675,6],
 "classmrmeshpy_1_1VertPathInfo.html#a0010e41ad471b2283bb183b74cfd934d":[9,1,1,0,1,2675,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX221 =
 "classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#adb7c512b2d0d71d9780e737f0bebe5fa":[9,1,1,0,1,2685,1],
 "classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#ae1b15c6b4219facd7a84ad805d1613f2":[9,1,0,0,2,2685,12],
 "classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#ae1b15c6b4219facd7a84ad805d1613f2":[9,1,1,0,1,2685,12],
-"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#aea49bbf2c01d69a223607222a3d59523":[9,1,0,0,2,2685,2],
-"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#aea49bbf2c01d69a223607222a3d59523":[9,1,1,0,1,2685,2],
-"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#af25b90093e53f67e7b0a37b569734423":[9,1,0,0,2,2685,8],
-"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#af25b90093e53f67e7b0a37b569734423":[9,1,1,0,1,2685,8],
-"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#af663a2e8cf34a850f88a0bb31e0ed85a":[9,1,0,0,2,2685,6],
-"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#af663a2e8cf34a850f88a0bb31e0ed85a":[9,1,1,0,1,2685,6],
-"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#afd12986d37ad2d9d96fe4fd2132e18fa":[9,1,0,0,2,2685,7]
+"classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html#aea49bbf2c01d69a223607222a3d59523":[9,1,0,0,2,2685,2]
 };

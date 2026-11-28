@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"group__SurfacePathGroup.html#gac69eac289f7c94aff94e7e9db7ed8a62":[9,0,0,19,4646],
 "group__SurfacePathGroup.html#gacb71fc9052e9e4c153a7016b45e70a83":[9,0,0,15,57],
 "group__SurfacePathGroup.html#gacb71fc9052e9e4c153a7016b45e70a83":[9,0,0,19,3623],
 "group__SurfacePathGroup.html#gacbfadb233d804c66b6968368fcca05f0":[9,0,0,15,43],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "namespaceImGui.html#a867aa01d47fba96fd27bffdb9ab8caef":[9,0,1,0,0,32],
 "namespaceImGui.html#a8a6605ae0f056ee5b375dbcaca407891":[9,0,1,0,0,6],
 "namespaceImGui.html#a8d53765e215d1ee45414ed921c6f093f":[9,0,1,0,0,43],
-"namespaceImGui.html#a8efd9ce0caa50817365088533014393a":[9,0,1,0,0,41],
-"namespaceImGui.html#a92b09b917f0685293d7605ed0b7986a8":[9,0,1,0,0,21]
+"namespaceImGui.html#a8efd9ce0caa50817365088533014393a":[9,0,1,0,0,41]
 };

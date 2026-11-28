@@ -1,5 +1,11 @@
 var NAVTREEINDEX146 =
 {
+"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a1298baad04468681d4aefd5bb53e80e1":[9,5,0,0,0,1585,12],
+"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a1298baad04468681d4aefd5bb53e80e1":[9,5,1,0,0,1572,12],
+"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a19106614464bade9be718b20fb53c000":[9,5,0,0,0,1585,11],
+"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a19106614464bade9be718b20fb53c000":[9,5,1,0,0,1572,11],
+"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a2b529c100576bac2502a8dca3b756ccd":[9,5,0,0,0,1585,7],
+"structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a2b529c100576bac2502a8dca3b756ccd":[9,5,1,0,0,1572,7],
 "structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a2b92cb1b3a8033625257e275434cbde0":[9,5,0,0,0,1585,1],
 "structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a2b92cb1b3a8033625257e275434cbde0":[9,5,1,0,0,1572,1],
 "structmeshlib_1_1UndirectedEdgeUndirectedEdge.html#a5f2e1fc4c555f9f4cc943c111880da79":[9,5,0,0,0,1585,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX146 =
 "structmeshlib_1_1UniteManyMeshesParams.html#ae06995521103166ce4e26ed14010e6fe":[9,5,0,0,0,1593,0],
 "structmeshlib_1_1UniteManyMeshesParams.html#ae06995521103166ce4e26ed14010e6fe":[9,5,1,0,0,1580,0],
 "structmeshlib_1_1UniteManyMeshesParams.html#ae6b80b77b9541076e6e71d3ff8d552c2":[9,5,0,0,0,1593,18],
-"structmeshlib_1_1UniteManyMeshesParams.html#ae6b80b77b9541076e6e71d3ff8d552c2":[9,5,1,0,0,1580,18],
-"structmeshlib_1_1UniteManyMeshesParams.html#aef9b356f702b6506b3581fbc9ba96448":[9,5,0,0,0,1593,28],
-"structmeshlib_1_1UniteManyMeshesParams.html#aef9b356f702b6506b3581fbc9ba96448":[9,5,1,0,0,1580,28],
-"structmeshlib_1_1UniteManyMeshesParams.html#afe294e6b904d229345bba7d2b72cc91d":[9,5,0,0,0,1593,10],
-"structmeshlib_1_1UniteManyMeshesParams.html#afe294e6b904d229345bba7d2b72cc91d":[9,5,1,0,0,1580,10],
-"structmeshlib_1_1UniteMeshNormalizationParams.html":[9,5,0,0,0,1594],
-"structmeshlib_1_1UniteMeshNormalizationParams.html":[9,5,1,0,0,1581]
+"structmeshlib_1_1UniteManyMeshesParams.html#ae6b80b77b9541076e6e71d3ff8d552c2":[9,5,1,0,0,1580,18]
 };

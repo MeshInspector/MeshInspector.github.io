@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"classSymMatrix3f.html":[9,4,1,0,1384],
 "classSymMatrix3f.html#a032f31ebcb81275d020591cd2dcec4e2":[9,4,1,0,1384,17],
 "classSymMatrix3f.html#a05586422c0de5d3d9eec78d061d5e248":[9,4,1,0,1384,10],
 "classSymMatrix3f.html#a09c5967533996f4fc59a0fd18e492e7b":[9,4,1,0,1384,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "classTerminalVertex.html#ae7c7474f7d05746851ede8c53148ae1b":[9,4,1,0,1397,2],
 "classTextMeshAlignParams.html":[9,4,1,0,1398],
 "classTextMeshAlignParams.html#a03e6b5a9355c3b2f4b6ce937e9bb2e7a":[9,4,1,0,1398,1],
-"classTextMeshAlignParams.html#a193418f6698c91242837805502dcf0c2":[9,4,1,0,1398,12],
-"classTextMeshAlignParams.html#a52cbe0ab65f00785cd93e13698454c44":[9,4,1,0,1398,10]
+"classTextMeshAlignParams.html#a193418f6698c91242837805502dcf0c2":[9,4,1,0,1398,12]
 };

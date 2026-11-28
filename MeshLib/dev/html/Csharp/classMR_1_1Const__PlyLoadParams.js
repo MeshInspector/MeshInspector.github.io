@@ -1,7 +1,7 @@
 var classMR_1_1Const__PlyLoadParams =
 [
     [ "Const_PlyLoadParams", "classMR_1_1Const__PlyLoadParams.html#ae9c479b8b0be67cba0d93043b8383907", null ],
-    [ "Const_PlyLoadParams", "classMR_1_1Const__PlyLoadParams.html#a3de10e22f73b71fed9773b666aa6d4ac", null ],
+    [ "Const_PlyLoadParams", "classMR_1_1Const__PlyLoadParams.html#aa14ef917f7d36244aa8e2760d593b586", null ],
     [ "Const_PlyLoadParams", "classMR_1_1Const__PlyLoadParams.html#aac7758f2d17c9b9ff1ccf59d97870847", null ],
     [ "Const_PlyLoadParams", "classMR_1_1Const__PlyLoadParams.html#a36835dfae4b1248e2effc9b8be8ff587", null ],
     [ "Const_PlyLoadParams", "classMR_1_1Const__PlyLoadParams.html#a0262ddc852396f612fad856ebd62965e", null ],
@@ -15,6 +15,7 @@ var classMR_1_1Const__PlyLoadParams =
     [ "__ptr_storage_triCornerUvCoords", "classMR_1_1Const__PlyLoadParams.html#a47e122964861176cad26d16f11678de6", null ],
     [ "__ptr_storage_tris", "classMR_1_1Const__PlyLoadParams.html#a58a04e84a1f8835927a6b08a6a0dac94", null ],
     [ "__ptr_storage_uvCoords", "classMR_1_1Const__PlyLoadParams.html#ab166398c468b837755dd05f05073fc61", null ],
+    [ "__ptr_storage_xf", "classMR_1_1Const__PlyLoadParams.html#ae0382dc3dea8b6ea4fa7db950a2cb6a4", null ],
     [ "__ref_storage_telemetrySignal", "classMR_1_1Const__PlyLoadParams.html#aad6792f7fe44e7ee6647658cab132395", null ],
     [ "callback", "classMR_1_1Const__PlyLoadParams.html#a74758ad92a3fa8d0045be042b15a0173", null ],
     [ "colors", "classMR_1_1Const__PlyLoadParams.html#a65e653eb1a80ff31f47127f4215fa88f", null ],
@@ -26,5 +27,6 @@ var classMR_1_1Const__PlyLoadParams =
     [ "texture", "classMR_1_1Const__PlyLoadParams.html#a0dfdae4067c3eb76c6e77065544a9d02", null ],
     [ "triCornerUvCoords", "classMR_1_1Const__PlyLoadParams.html#ae644f511e6447315ca4535f606336d77", null ],
     [ "tris", "classMR_1_1Const__PlyLoadParams.html#a99c606ddaa81dd5594061250a7b22272", null ],
-    [ "uvCoords", "classMR_1_1Const__PlyLoadParams.html#abfc0c648488af52117e5c90e9b2478f6", null ]
+    [ "uvCoords", "classMR_1_1Const__PlyLoadParams.html#abfc0c648488af52117e5c90e9b2478f6", null ],
+    [ "xf", "classMR_1_1Const__PlyLoadParams.html#a4238e5b971af3c7241dd95d46860ef11", null ]
 ];

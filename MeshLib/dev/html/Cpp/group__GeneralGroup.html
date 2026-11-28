@@ -13792,6 +13792,8 @@ Variables</h2></td></tr>
 <tr class="memdesc:ga128f81d674912484655b1bf2a62ae58f"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional load artifact: per-vertex normals  <br /></td></tr>
 <tr class="memitem:ga0da01188c983c86875fdd5d0b6471fa5" id="r_ga0da01188c983c86875fdd5d0b6471fa5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MeshTexture.html">MeshTexture</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0da01188c983c86875fdd5d0b6471fa5">MR::PlyLoadParams::texture</a> = nullptr</td></tr>
 <tr class="memdesc:ga0da01188c983c86875fdd5d0b6471fa5"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional load artifact: texture image  <br /></td></tr>
+<tr class="memitem:gaf648c9278da35c2d440589b21209bad4" id="r_gaf648c9278da35c2d440589b21209bad4"><td class="memItemLeft" align="right" valign="top">AffineXf3f *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf648c9278da35c2d440589b21209bad4">MR::PlyLoadParams::xf</a> = nullptr</td></tr>
+<tr class="memdesc:gaf648c9278da35c2d440589b21209bad4"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional output: transform for the loaded points to improve precision of their coordinates stored as doubles in the file  <br /></td></tr>
 <tr class="memitem:ga5084f3891463b6886fc10c57dbce63af" id="r_ga5084f3891463b6886fc10c57dbce63af"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5084f3891463b6886fc10c57dbce63af">MR::PlyLoadParams::dir</a></td></tr>
 <tr class="memdesc:ga5084f3891463b6886fc10c57dbce63af"><td class="mdescLeft">&#160;</td><td class="mdescRight">directory to load texture files from  <br /></td></tr>
 <tr class="memitem:gaf97e597d26a385d02c839501ae01a201" id="r_gaf97e597d26a385d02c839501ae01a201"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf97e597d26a385d02c839501ae01a201">MR::PlyLoadParams::callback</a></td></tr>
@@ -253275,7 +253277,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3d1a3266302b03fd65361e652890be0e" name="ga3d1a3266302b03fd65361e652890be0e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3d1a3266302b03fd65361e652890be0e">&#9670;&#160;</a></span>xf <span class="overload">[1/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3d1a3266302b03fd65361e652890be0e">&#9670;&#160;</a></span>xf <span class="overload">[1/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253291,7 +253293,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaa4caf12f413c9b3a6228a29e2c7addeb" name="gaa4caf12f413c9b3a6228a29e2c7addeb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa4caf12f413c9b3a6228a29e2c7addeb">&#9670;&#160;</a></span>xf <span class="overload">[2/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa4caf12f413c9b3a6228a29e2c7addeb">&#9670;&#160;</a></span>xf <span class="overload">[2/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253305,7 +253307,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gae3778a9ff6574570228d2a4ae6b546c0" name="gae3778a9ff6574570228d2a4ae6b546c0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae3778a9ff6574570228d2a4ae6b546c0">&#9670;&#160;</a></span>xf <span class="overload">[3/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae3778a9ff6574570228d2a4ae6b546c0">&#9670;&#160;</a></span>xf <span class="overload">[3/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253321,7 +253323,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafea52861c699700de59ff6307740c6b7" name="gafea52861c699700de59ff6307740c6b7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafea52861c699700de59ff6307740c6b7">&#9670;&#160;</a></span>xf <span class="overload">[4/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafea52861c699700de59ff6307740c6b7">&#9670;&#160;</a></span>xf <span class="overload">[4/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253335,7 +253337,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga7ce5f16c30935b50d1c953fc917000dc" name="ga7ce5f16c30935b50d1c953fc917000dc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7ce5f16c30935b50d1c953fc917000dc">&#9670;&#160;</a></span>xf <span class="overload">[5/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7ce5f16c30935b50d1c953fc917000dc">&#9670;&#160;</a></span>xf <span class="overload">[5/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253351,7 +253353,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaac320ceb1458d74eac62997c8d5d85d2" name="gaac320ceb1458d74eac62997c8d5d85d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaac320ceb1458d74eac62997c8d5d85d2">&#9670;&#160;</a></span>xf <span class="overload">[6/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaac320ceb1458d74eac62997c8d5d85d2">&#9670;&#160;</a></span>xf <span class="overload">[6/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253367,7 +253369,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga81c988c2fc329f7b750cd3754d482934" name="ga81c988c2fc329f7b750cd3754d482934"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga81c988c2fc329f7b750cd3754d482934">&#9670;&#160;</a></span>xf <span class="overload">[7/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga81c988c2fc329f7b750cd3754d482934">&#9670;&#160;</a></span>xf <span class="overload">[7/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253383,7 +253385,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga7137a970db478b455991a3a8419cbfd3" name="ga7137a970db478b455991a3a8419cbfd3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7137a970db478b455991a3a8419cbfd3">&#9670;&#160;</a></span>xf <span class="overload">[8/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7137a970db478b455991a3a8419cbfd3">&#9670;&#160;</a></span>xf <span class="overload">[8/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253398,8 +253400,24 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="gaf648c9278da35c2d440589b21209bad4" name="gaf648c9278da35c2d440589b21209bad4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf648c9278da35c2d440589b21209bad4">&#9670;&#160;</a></span>xf <span class="overload">[9/14]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">AffineXf3f* MR::PlyLoadParams::xf = nullptr</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>optional output: transform for the loaded points to improve precision of their coordinates stored as doubles in the file </p>
+
+</div>
+</div>
 <a id="ga972e4972bf3626cb56f22c55b69cccc0" name="ga972e4972bf3626cb56f22c55b69cccc0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga972e4972bf3626cb56f22c55b69cccc0">&#9670;&#160;</a></span>xf <span class="overload">[9/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga972e4972bf3626cb56f22c55b69cccc0">&#9670;&#160;</a></span>xf <span class="overload">[10/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253415,7 +253433,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad47933a9cf1030b769dce59bc9a3d1ab" name="gad47933a9cf1030b769dce59bc9a3d1ab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad47933a9cf1030b769dce59bc9a3d1ab">&#9670;&#160;</a></span>xf <span class="overload">[10/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad47933a9cf1030b769dce59bc9a3d1ab">&#9670;&#160;</a></span>xf <span class="overload">[11/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253429,7 +253447,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf3436d805511bd0d9d2382154e99f492" name="gaf3436d805511bd0d9d2382154e99f492"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf3436d805511bd0d9d2382154e99f492">&#9670;&#160;</a></span>xf <span class="overload">[11/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf3436d805511bd0d9d2382154e99f492">&#9670;&#160;</a></span>xf <span class="overload">[12/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253445,7 +253463,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga643b404d35e9496c6ee8d3382c80ee18" name="ga643b404d35e9496c6ee8d3382c80ee18"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga643b404d35e9496c6ee8d3382c80ee18">&#9670;&#160;</a></span>xf <span class="overload">[12/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga643b404d35e9496c6ee8d3382c80ee18">&#9670;&#160;</a></span>xf <span class="overload">[13/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253459,7 +253477,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5159934791ea7584f07b333cd28777b3" name="ga5159934791ea7584f07b333cd28777b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5159934791ea7584f07b333cd28777b3">&#9670;&#160;</a></span>xf <span class="overload">[13/13]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5159934791ea7584f07b333cd28777b3">&#9670;&#160;</a></span>xf <span class="overload">[14/14]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

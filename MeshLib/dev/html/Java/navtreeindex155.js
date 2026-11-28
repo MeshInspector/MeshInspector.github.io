@@ -1,5 +1,9 @@
 var NAVTREEINDEX155 =
 {
+"classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a6804f9f9b2805707c63442fa99873296":[9,6,0,0,0,1650,32],
+"classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a6804f9f9b2805707c63442fa99873296":[9,6,1,0,0,1650,32],
+"classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a6b27db3d667e5e99354536480b408149":[9,6,0,0,0,1650,28],
+"classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a6b27db3d667e5e99354536480b408149":[9,6,1,0,0,1650,28],
 "classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a6b6242576d4b00025451d006a7b379b5":[9,6,0,0,0,1650,5],
 "classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a6b6242576d4b00025451d006a7b379b5":[9,6,1,0,0,1650,5],
 "classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a6f9ca3267c0db5ec0f071bbb9f63dcfc":[9,6,0,0,0,1650,13],
@@ -245,9 +249,5 @@ var NAVTREEINDEX155 =
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a3fae242c26c3613937d4ab06d0c16b04":[9,6,0,0,0,1653,15],
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a3fae242c26c3613937d4ab06d0c16b04":[9,6,1,0,0,1653,15],
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,0,0,0,1653,12],
-"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,1,0,0,1653,12],
-"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a506a2d9da857f9e28aa63e164b1a4162":[9,6,0,0,0,1653,19],
-"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a506a2d9da857f9e28aa63e164b1a4162":[9,6,1,0,0,1653,19],
-"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a5150c1d6c295ebb10867e2ae444b318d":[9,6,0,0,0,1653,7],
-"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a5150c1d6c295ebb10867e2ae444b318d":[9,6,1,0,0,1653,7]
+"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,1,0,0,1653,12]
 };

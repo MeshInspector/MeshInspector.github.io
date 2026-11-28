@@ -10,5 +10,6 @@ var structMR_1_1PlyLoadParams =
     [ "texture", "group__GeneralGroup.html#ga0da01188c983c86875fdd5d0b6471fa5", null ],
     [ "triCornerUvCoords", "group__GeneralGroup.html#ga2e08ddf614c8b881ce551b6810228501", null ],
     [ "tris", "group__GeneralGroup.html#gab60b055cffae98b1ce1a1a4466cfe633", null ],
-    [ "uvCoords", "group__GeneralGroup.html#gad25eed18572d645b917be81829d73a71", null ]
+    [ "uvCoords", "group__GeneralGroup.html#gad25eed18572d645b917be81829d73a71", null ],
+    [ "xf", "group__GeneralGroup.html#gaf648c9278da35c2d440589b21209bad4", null ]
 ];

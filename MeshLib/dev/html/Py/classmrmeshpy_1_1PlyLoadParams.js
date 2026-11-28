@@ -2,7 +2,7 @@ var classmrmeshpy_1_1PlyLoadParams =
 [
     [ "__init__", "classmrmeshpy_1_1PlyLoadParams.html#ae4bea723a4b5e45c7bb94386ef62dfc0", null ],
     [ "__init__", "classmrmeshpy_1_1PlyLoadParams.html#afce1a911b38d640010d901af4458bb11", null ],
-    [ "__init__", "classmrmeshpy_1_1PlyLoadParams.html#a85166089320202e220ed64e21e7a736d", null ],
+    [ "__init__", "classmrmeshpy_1_1PlyLoadParams.html#a9fcba1225d89e9923e08245e1a17ecfd", null ],
     [ "assign", "classmrmeshpy_1_1PlyLoadParams.html#aab334115440a2fd88f4481616b17c6d9", null ],
     [ "callback", "classmrmeshpy_1_1PlyLoadParams.html#a740dcc8e3346dfd9d024cdfcdc7b9eee", null ],
     [ "callback", "classmrmeshpy_1_1PlyLoadParams.html#a74e2b02dc8dba0d7c033181f43c8522a", null ],
@@ -25,5 +25,7 @@ var classmrmeshpy_1_1PlyLoadParams =
     [ "tris", "classmrmeshpy_1_1PlyLoadParams.html#a56931a4658c307c940ad38b2ab558354", null ],
     [ "tris", "classmrmeshpy_1_1PlyLoadParams.html#a5983198b57adb77f712fd97d9e1505a7", null ],
     [ "uvCoords", "classmrmeshpy_1_1PlyLoadParams.html#ac7d6e201a789388b899fe9ee460e7900", null ],
-    [ "uvCoords", "classmrmeshpy_1_1PlyLoadParams.html#ab3f1f7755bea77c615a95144a663d0b2", null ]
+    [ "uvCoords", "classmrmeshpy_1_1PlyLoadParams.html#ab3f1f7755bea77c615a95144a663d0b2", null ],
+    [ "xf", "classmrmeshpy_1_1PlyLoadParams.html#a0b6584a7736fee92f1642d12ed3c1786", null ],
+    [ "xf", "classmrmeshpy_1_1PlyLoadParams.html#ae65fe0b5de8d3719f46903c61551e3a2", null ]
 ];

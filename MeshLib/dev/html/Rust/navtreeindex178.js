@@ -1,5 +1,11 @@
 var NAVTREEINDEX178 =
 {
+"structmeshlib_1_1VolumeSegmentationParameters.html#ae7642bd6cb46c72fbad3fcce1b03168d":[9,5,0,0,0,1729,1],
+"structmeshlib_1_1VolumeSegmentationParameters.html#ae7642bd6cb46c72fbad3fcce1b03168d":[9,5,1,0,0,1716,1],
+"structmeshlib_1_1VolumeSegmentationParameters.html#aeed1f04167dec585a153317366553e83":[9,5,0,0,0,1729,7],
+"structmeshlib_1_1VolumeSegmentationParameters.html#aeed1f04167dec585a153317366553e83":[9,5,1,0,0,1716,7],
+"structmeshlib_1_1VolumeSegmenter.html":[9,5,0,0,0,1730],
+"structmeshlib_1_1VolumeSegmenter.html":[9,5,1,0,0,1717],
 "structmeshlib_1_1VolumeSegmenter.html#a250d8c82bb9f8202e733c4363cbc6602":[9,5,0,0,0,1730,7],
 "structmeshlib_1_1VolumeSegmenter.html#a250d8c82bb9f8202e733c4363cbc6602":[9,5,1,0,0,1717,7],
 "structmeshlib_1_1VolumeSegmenter.html#a3435f696d7708124133efe05e41ab20a":[9,5,0,0,0,1730,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX178 =
 "structmeshlib_1_1VoxelMetricParameters.html#ad4f8912c6f4b63654a48c436e249e548":[9,5,0,0,0,1738,11],
 "structmeshlib_1_1VoxelMetricParameters.html#ad4f8912c6f4b63654a48c436e249e548":[9,5,1,0,0,1725,11],
 "structmeshlib_1_1VoxelMetricParameters.html#ad52f3c7b62d3b3aa19f5c221a8eb9f5b":[9,5,0,0,0,1738,12],
-"structmeshlib_1_1VoxelMetricParameters.html#ad52f3c7b62d3b3aa19f5c221a8eb9f5b":[9,5,1,0,0,1725,12],
-"structmeshlib_1_1VoxelScalars.html":[9,5,0,0,0,1739],
-"structmeshlib_1_1VoxelScalars.html":[9,5,1,0,0,1726],
-"structmeshlib_1_1VoxelScalars.html#a03d9d2d78965086b8bd8e0933a37ede1":[9,5,0,0,0,1739,15],
-"structmeshlib_1_1VoxelScalars.html#a03d9d2d78965086b8bd8e0933a37ede1":[9,5,1,0,0,1726,15],
-"structmeshlib_1_1VoxelScalars.html#a050c86e039af2089429ef7b471d92371":[9,5,0,0,0,1739,14],
-"structmeshlib_1_1VoxelScalars.html#a050c86e039af2089429ef7b471d92371":[9,5,1,0,0,1726,14]
+"structmeshlib_1_1VoxelMetricParameters.html#ad52f3c7b62d3b3aa19f5c221a8eb9f5b":[9,5,1,0,0,1725,12]
 };

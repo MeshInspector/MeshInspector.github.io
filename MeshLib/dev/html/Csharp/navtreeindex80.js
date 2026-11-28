@@ -1,5 +1,7 @@
 var NAVTREEINDEX80 =
 {
+"classMR_1_1Const__RegionBitSet.html#aad1e4bbbc4b905fd58c260676b48a3bd":[9,3,0,0,0,837,11],
+"classMR_1_1Const__RegionBitSet.html#ab19afb85d9c819c8a51c59b739a463d9":[9,3,0,0,0,837,21],
 "classMR_1_1Const__RegionBitSet.html#abc041d5dfe3650d21aedf3abcbdd9566":[9,3,0,0,0,837,13],
 "classMR_1_1Const__RegionBitSet.html#ac50164d7cc6a77189fff456cf416ee29":[9,3,0,0,0,837,48],
 "classMR_1_1Const__RegionBitSet.html#ac694e700dc527e23be96a6f10896cc15":[9,3,0,0,0,837,37],
@@ -247,7 +249,5 @@ var NAVTREEINDEX80 =
 "classMR_1_1Const__SaveSettings.html#afbd14e4ebbe98232e14e14c39b857c78":[9,3,0,0,0,849,19],
 "classMR_1_1Const__SceneColors.html":[9,3,0,0,0,850],
 "classMR_1_1Const__SceneColors.html#a47898d03f87d23d5ac50a9bc8f003352":[9,3,0,0,0,850,1],
-"classMR_1_1Const__SceneColors.html#a9e8ced06b99e59b9a94c19c94d9f2ea0":[9,3,0,0,0,850,2],
-"classMR_1_1Const__SceneColors.html#aaff6be28e5b89ff716071ca005bded72":[9,3,0,0,0,850,0],
-"classMR_1_1Const__SceneColors.html#aaff6be28e5b89ff716071ca005bded72a08c22b851e77f326668ddaa738b48310":[9,3,0,0,0,850,0,5]
+"classMR_1_1Const__SceneColors.html#a9e8ced06b99e59b9a94c19c94d9f2ea0":[9,3,0,0,0,850,2]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX190 =
 {
+"structmeshlib_1_1mesh__builder_1_1VertDuplication.html#abf327167ba508ed4512e95b1882e0a08":[9,5,0,0,0,15,5,2],
+"structmeshlib_1_1mesh__builder_1_1VertDuplication.html#abf327167ba508ed4512e95b1882e0a08":[9,5,1,0,0,4,5,2],
+"structmeshlib_1_1mesh__builder_1_1VertDuplication.html#ac1800f9d2178a18da5eec78a4c5a6ec4":[9,5,0,0,0,15,5,0],
+"structmeshlib_1_1mesh__builder_1_1VertDuplication.html#ac1800f9d2178a18da5eec78a4c5a6ec4":[9,5,1,0,0,4,5,0],
+"structmeshlib_1_1mesh__builder_1_1VertDuplication.html#acdbacf95365c5236167087f77c289ac0":[9,5,0,0,0,15,5,1],
+"structmeshlib_1_1mesh__builder_1_1VertDuplication.html#acdbacf95365c5236167087f77c289ac0":[9,5,1,0,0,4,5,1],
 "structmeshlib_1_1mesh__builder_1_1VertInfo.html":[9,5,0,0,0,15,7],
 "structmeshlib_1_1mesh__builder_1_1VertInfo.html":[9,5,1,0,0,4,7],
 "structmeshlib_1_1mesh__builder_1_1VertInfo.html#a172d8bdf1afe106adfd73d30fb3208c0":[9,5,0,0,0,15,7,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX190 =
 "structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#a7cf14d90733c5abbdaf164c3b8cddfce":[9,5,0,0,0,17,1,3],
 "structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#a7cf14d90733c5abbdaf164c3b8cddfce":[9,5,1,0,0,6,1,3],
 "structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#a8e1aa51f23ccc2a4d110c87b2d3a9032":[9,5,0,0,0,17,1,14],
-"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#a8e1aa51f23ccc2a4d110c87b2d3a9032":[9,5,1,0,0,6,1,14],
-"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#a948ab128c74efa6d85a2cd417142f48d":[9,5,0,0,0,17,1,15],
-"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#a948ab128c74efa6d85a2cd417142f48d":[9,5,1,0,0,6,1,15],
-"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#ab1cf713978f84136ec6374d4050d034e":[9,5,0,0,0,17,1,13],
-"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#ab1cf713978f84136ec6374d4050d034e":[9,5,1,0,0,6,1,13],
-"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#ab6c50934c63c798962623c232218f85f":[9,5,0,0,0,17,1,7],
-"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#ab6c50934c63c798962623c232218f85f":[9,5,1,0,0,6,1,7]
+"structmeshlib_1_1mesh__load_1_1ObjLoadSettings.html#a8e1aa51f23ccc2a4d110c87b2d3a9032":[9,5,1,0,0,6,1,14]
 };

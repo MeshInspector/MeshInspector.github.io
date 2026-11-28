@@ -1,5 +1,9 @@
 var NAVTREEINDEX286 =
 {
+"std__vector__MR__WeightedShell__ParametersRegions__Region_8java.html":[9,6,2,0,0,1,0,0,1468],
+"std__vector__MR__WeightedVertex_8java.html":[9,6,2,0,0,1,0,0,1469],
+"std__vector__char_8java.html":[9,6,2,0,0,1,0,0,1321],
+"std__vector__char__MR__Allocator__char_8java.html":[9,6,2,0,0,1,0,0,1322],
 "std__vector__const__MR__Mesh__ptr_8java.html":[9,6,2,0,0,1,0,0,1323],
 "std__vector__double_8java.html":[9,6,2,0,0,1,0,0,1324],
 "std__vector__double__MR__Allocator__double_8java.html":[9,6,2,0,0,1,0,0,1325],

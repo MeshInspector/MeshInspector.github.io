@@ -24,6 +24,7 @@ var structmeshlib_1_1PlyLoadParams =
     [ "set_tri_corner_uv_coords", "structmeshlib_1_1PlyLoadParams.html#a57cdd62041e1dc7aabc55e2439afdb16", null ],
     [ "set_tris", "structmeshlib_1_1PlyLoadParams.html#ac30579854898b457f47cf4df247eedee", null ],
     [ "set_uv_coords", "structmeshlib_1_1PlyLoadParams.html#adc795d27113c274bca3c745b9c0989b1", null ],
+    [ "set_xf", "structmeshlib_1_1PlyLoadParams.html#a014449d8004b150f1ab2a7c5b406cdc6", null ],
     [ "telemetry_signal", "structmeshlib_1_1PlyLoadParams.html#adec822db030308624036ba0143e6f96a", null ],
     [ "telemetry_signal_mut", "structmeshlib_1_1PlyLoadParams.html#a43b4fe690284aab0b9074777660398db", null ],
     [ "texture", "structmeshlib_1_1PlyLoadParams.html#aa0e91832d93a32a118e9bce106cce864", null ],
@@ -33,5 +34,7 @@ var structmeshlib_1_1PlyLoadParams =
     [ "tris", "structmeshlib_1_1PlyLoadParams.html#aefa9614d0463b98705b00c51ed2013d5", null ],
     [ "tris_mut", "structmeshlib_1_1PlyLoadParams.html#a4a84f24cb6b8a0c572d5a879e9acb53b", null ],
     [ "uv_coords", "structmeshlib_1_1PlyLoadParams.html#ad4e5bf77698e38d38b5b2b8cd7ed9c76", null ],
-    [ "uv_coords_mut", "structmeshlib_1_1PlyLoadParams.html#aa8743bece43c2233242af52678643160", null ]
+    [ "uv_coords_mut", "structmeshlib_1_1PlyLoadParams.html#aa8743bece43c2233242af52678643160", null ],
+    [ "xf", "structmeshlib_1_1PlyLoadParams.html#ad9a9b04643d92503ad6ca55523fb7f61", null ],
+    [ "xf_mut", "structmeshlib_1_1PlyLoadParams.html#a36fe09116eda0797b6866e76e50b6b65", null ]
 ];

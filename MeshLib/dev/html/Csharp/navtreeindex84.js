@@ -1,5 +1,7 @@
 var NAVTREEINDEX84 =
 {
+"classMR_1_1Const__SliceInfoBase.html#ac82f79ecc06d7e8f759de00a78ffb84e":[9,3,0,0,0,887,11],
+"classMR_1_1Const__SliceInfoBase.html#ad5ace6773cddcaec9decc8e5633b40f9":[9,3,0,0,0,887,1],
 "classMR_1_1Const__SliceInfoBase.html#adc17eeabbb4981d0a5be17ac9894d31b":[9,3,0,0,0,887,4],
 "classMR_1_1Const__SliceInfoBase.html#af116a345c847596e710745a369da6c2a":[9,3,0,0,0,887,10],
 "classMR_1_1Const__SliceInfoBase.html#af6c4e50093bd64d38e772125b8771506":[9,3,0,0,0,887,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX84 =
 "classMR_1_1Const__SphereObject.html#af9d9b0cc0198d438abeb6c8dd351a9e6":[9,3,0,0,0,897,72],
 "classMR_1_1Const__SphereObject.html#afe1b71d0339f26edfd849e6f1b75b8a4":[9,3,0,0,0,897,28],
 "classMR_1_1Const__SphereObject.html#afe97931a6f0e7cefa70ee838fcb41e37":[9,3,0,0,0,897,57],
-"classMR_1_1Const__SphereParams.html":[9,3,0,0,0,898],
-"classMR_1_1Const__SphereParams.html#a0e33c4121c85e05664103c085fff9f59":[9,3,0,0,0,898,6],
-"classMR_1_1Const__SphereParams.html#a2b7cfffc19bb8e3078d0e55cc9503052":[9,3,0,0,0,898,1]
+"classMR_1_1Const__SphereParams.html":[9,3,0,0,0,898]
 };

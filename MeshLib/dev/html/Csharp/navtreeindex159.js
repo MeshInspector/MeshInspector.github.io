@@ -1,5 +1,8 @@
 var NAVTREEINDEX159 =
 {
+"classMR_1_1VoxelMetricParameters.html#ac5d6f12e9fef00f04b63dd55daab1187":[9,3,0,0,0,1987,2],
+"classMR_1_1VoxelMetricParameters.html#afb66cb572adba934723dec3add59a4d9":[9,3,0,0,0,1987,0],
+"classMR_1_1VoxelScalars.html":[9,3,0,0,0,1988],
 "classMR_1_1VoxelScalars.html#a01a7658530ec5b5669194708823b0406":[9,3,0,0,0,1988,3],
 "classMR_1_1VoxelScalars.html#a220a5920c75417ca2029db9b0c6a8d70":[9,3,0,0,0,1988,23],
 "classMR_1_1VoxelScalars.html#a26b2e0142e459b804ca4ef76b423fa0a":[9,3,0,0,0,1988,26],
@@ -246,8 +249,5 @@ var NAVTREEINDEX159 =
 "classMR_1_1VoxelsSave_1_1Const__SavingSettings.html#a651a71ce25854f9e80e109fbe0ba7885":[9,3,0,0,0,1990,0,3],
 "classMR_1_1VoxelsSave_1_1Const__SavingSettings.html#a824fe6ab85cbde843941251053b81fc7":[9,3,0,0,0,1990,0,7],
 "classMR_1_1VoxelsSave_1_1Const__SavingSettings.html#a8859431a138d936c949c3e9b3cd9fe68":[9,3,0,0,0,1990,0,1],
-"classMR_1_1VoxelsSave_1_1Const__SavingSettings.html#a98dcff8892c12528a4e92c8943054f77":[9,3,0,0,0,1990,0,11],
-"classMR_1_1VoxelsSave_1_1SavingSettings.html":[9,3,0,0,0,1990,1],
-"classMR_1_1VoxelsSave_1_1SavingSettings.html#a1e6649cbaa8d84f2f6d2f3a822ed92c1":[9,3,0,0,0,1990,1,7],
-"classMR_1_1VoxelsSave_1_1SavingSettings.html#a423096d9510b557c8c2b6094f999fd5b":[9,3,0,0,0,1990,1,8]
+"classMR_1_1VoxelsSave_1_1Const__SavingSettings.html#a98dcff8892c12528a4e92c8943054f77":[9,3,0,0,0,1990,0,11]
 };

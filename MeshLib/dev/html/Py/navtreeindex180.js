@@ -1,5 +1,11 @@
 var NAVTREEINDEX180 =
 {
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a77c2636b21a009dc25c8d103a8763d6c":[9,1,1,0,1,2181,1,10],
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a7f59e857791e7b2e978f86d3313c4106":[9,1,0,0,2,2181,1,5],
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a7f59e857791e7b2e978f86d3313c4106":[9,1,1,0,1,2181,1,5],
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#aaa985ecd891f26687647b5a9efc6d45a":[9,1,0,0,2,2181,1,1],
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#aaa985ecd891f26687647b5a9efc6d45a":[9,1,1,0,1,2181,1,1],
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#ac0d663f108a4665ae9bd2927cd35abe2":[9,1,0,0,2,2181,1,17],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#ac0d663f108a4665ae9bd2927cd35abe2":[9,1,1,0,1,2181,1,17],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#ad9b7b2f93aeb6aa1a14b872e7142317b":[9,1,0,0,2,2181,1,16],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#ad9b7b2f93aeb6aa1a14b872e7142317b":[9,1,1,0,1,2181,1,16],
@@ -243,11 +249,5 @@ var NAVTREEINDEX180 =
 "classmrmeshpy_1_1SignDetectionModeShort.html#a33a1cde69a1b54a90b51329f1a24d03c":[9,1,1,0,1,2190,0],
 "classmrmeshpy_1_1SignedDistanceToMeshOptions.html":[9,1,0,0,2,2191],
 "classmrmeshpy_1_1SignedDistanceToMeshOptions.html":[9,1,1,0,1,2191],
-"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#aacf47fde33d824f7cf6c21936098780a":[9,1,0,0,2,2191,1],
-"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#aacf47fde33d824f7cf6c21936098780a":[9,1,1,0,1,2191,1],
-"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad0293ca5e704aa1400530075919d05c9":[9,1,0,0,2,2191,4],
-"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad0293ca5e704aa1400530075919d05c9":[9,1,1,0,1,2191,4],
-"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad51563ba7a4d8f4932a877c37f45324f":[9,1,0,0,2,2191,3],
-"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad51563ba7a4d8f4932a877c37f45324f":[9,1,1,0,1,2191,3],
-"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad55b383858a0417d2464b5c247b39436":[9,1,0,0,2,2191,0]
+"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#aacf47fde33d824f7cf6c21936098780a":[9,1,0,0,2,2191,1]
 };

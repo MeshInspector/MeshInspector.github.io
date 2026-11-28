@@ -1,5 +1,7 @@
 var NAVTREEINDEX81 =
 {
+"classMR_1_1Const__SceneColors.html#aaff6be28e5b89ff716071ca005bded72":[9,3,0,0,0,850,0],
+"classMR_1_1Const__SceneColors.html#aaff6be28e5b89ff716071ca005bded72a08c22b851e77f326668ddaa738b48310":[9,3,0,0,0,850,0,5],
 "classMR_1_1Const__SceneColors.html#aaff6be28e5b89ff716071ca005bded72a0c98b01e9116b07f07dd4a2a7b94a5be":[9,3,0,0,0,850,0,2],
 "classMR_1_1Const__SceneColors.html#aaff6be28e5b89ff716071ca005bded72a1c9d93e1cbbce4c170f4e9f503ebea5b":[9,3,0,0,0,850,0,34],
 "classMR_1_1Const__SceneColors.html#aaff6be28e5b89ff716071ca005bded72a21ce635f908c510ee396589983b0edf6":[9,3,0,0,0,850,0,24],
@@ -247,7 +249,5 @@ var NAVTREEINDEX81 =
 "classMR_1_1Const__SetBitIterator.html#a4c0b599cf93289f09476283c47ca5c75":[9,3,0,0,0,859,9],
 "classMR_1_1Const__SetBitIterator.html#a4f66883ab3d1461e8163cceb3f2d88ee":[9,3,0,0,0,859,3],
 "classMR_1_1Const__SetBitIterator.html#a55a8d756f257c7b7938a5b8c08f398e7":[9,3,0,0,0,859,10],
-"classMR_1_1Const__SetBitIterator.html#a64b9a4ce5d293ecd0fa639b246f8808e":[9,3,0,0,0,859,13],
-"classMR_1_1Const__SetBitIterator.html#a8a037e096a2ee87b8e4a479ca8187f12":[9,3,0,0,0,859,0],
-"classMR_1_1Const__SetBitIterator.html#ab1f4a603b9309cc275ea3be321868946":[9,3,0,0,0,859,5]
+"classMR_1_1Const__SetBitIterator.html#a64b9a4ce5d293ecd0fa639b246f8808e":[9,3,0,0,0,859,13]
 };

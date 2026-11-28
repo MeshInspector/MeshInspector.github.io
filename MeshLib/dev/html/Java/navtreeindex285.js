@@ -1,5 +1,9 @@
 var NAVTREEINDEX285 =
 {
+"std__shared__ptr__MR__ChangeFacesColorMapAction_8java.html":[9,6,2,0,0,1,0,0,1212],
+"std__shared__ptr__MR__ChangeGridAction_8java.html":[9,6,2,0,0,1,0,0,1213],
+"std__shared__ptr__MR__ChangeIsoAction_8java.html":[9,6,2,0,0,1,0,0,1214],
+"std__shared__ptr__MR__ChangeLabelAction_8java.html":[9,6,2,0,0,1,0,0,1215],
 "std__shared__ptr__MR__ChangeLinesColorMapAction_8java.html":[9,6,2,0,0,1,0,0,1216],
 "std__shared__ptr__MR__ChangeMeshAction_8java.html":[9,6,2,0,0,1,0,0,1217],
 "std__shared__ptr__MR__ChangeMeshCreasesAction_8java.html":[9,6,2,0,0,1,0,0,1218],
@@ -245,9 +249,5 @@ var NAVTREEINDEX285 =
 "std__vector__MR__VoxelId__MR__Allocator__MR__VoxelId_8java.html":[9,6,2,0,0,1,0,0,1464],
 "std__vector__MR__WatershedGraph__BasinInfo__MR__Allocator__MR__WatershedGraph__BasinInfo_8java.html":[9,6,2,0,0,1,0,0,1465],
 "std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8java.html":[9,6,2,0,0,1,0,0,1466],
-"std__vector__MR__WatershedGraph__OverflowPoint_8java.html":[9,6,2,0,0,1,0,0,1467],
-"std__vector__MR__WeightedShell__ParametersRegions__Region_8java.html":[9,6,2,0,0,1,0,0,1468],
-"std__vector__MR__WeightedVertex_8java.html":[9,6,2,0,0,1,0,0,1469],
-"std__vector__char_8java.html":[9,6,2,0,0,1,0,0,1321],
-"std__vector__char__MR__Allocator__char_8java.html":[9,6,2,0,0,1,0,0,1322]
+"std__vector__MR__WatershedGraph__OverflowPoint_8java.html":[9,6,2,0,0,1,0,0,1467]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX88 =
 {
+"classMR_1_1Const__TextureBitSet.html#a3a3582e342c65b7168c9e62860625760":[9,3,0,0,0,929,26],
+"classMR_1_1Const__TextureBitSet.html#a3d5755373c72b51726d617926d1e0f38":[9,3,0,0,0,929,18],
 "classMR_1_1Const__TextureBitSet.html#a446dfbcdb9c0d38bb5d8bcf79d2c10ed":[9,3,0,0,0,929,10],
 "classMR_1_1Const__TextureBitSet.html#a48154cd072810460adbd87ec00b22a1f":[9,3,0,0,0,929,8],
 "classMR_1_1Const__TextureBitSet.html#a4c147b2c0e5ba760c50edb46917e40bc":[9,3,0,0,0,929,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX88 =
 "classMR_1_1Const__TriCornerUVCoords.html#a42fe548834ccefb24dfc5dbdbc7ca82a":[9,3,0,0,0,945,14],
 "classMR_1_1Const__TriCornerUVCoords.html#a5b88ce7a3ebcc67c003b1e109c5b41b8":[9,3,0,0,0,945,24],
 "classMR_1_1Const__TriCornerUVCoords.html#a759ff63a7d9732f5096d88bf2046b963":[9,3,0,0,0,945,22],
-"classMR_1_1Const__TriCornerUVCoords.html#a7905a5a9ffc4173cb1ab1232897b5ff5":[9,3,0,0,0,945,25],
-"classMR_1_1Const__TriCornerUVCoords.html#a8a1fc592b4f7b52abcf2a693d1c1fd79":[9,3,0,0,0,945,18],
-"classMR_1_1Const__TriCornerUVCoords.html#a8a648ff1776725a8450b531a5734fe6c":[9,3,0,0,0,945,9]
+"classMR_1_1Const__TriCornerUVCoords.html#a7905a5a9ffc4173cb1ab1232897b5ff5":[9,3,0,0,0,945,25]
 };
