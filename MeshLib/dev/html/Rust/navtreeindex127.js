@@ -1,5 +1,8 @@
 var NAVTREEINDEX127 =
 {
+"structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#a602a42a85904deceb1e8bb062c0e1ed5":[9,5,1,0,0,919,0],
+"structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#a8d2c9dfb47921bd35f8e07a9758b94f2":[9,5,0,0,0,932,2],
+"structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#a8d2c9dfb47921bd35f8e07a9758b94f2":[9,5,1,0,0,919,2],
 "structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#abc95e227423a248442a36da843abc43c":[9,5,0,0,0,932,1],
 "structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#abc95e227423a248442a36da843abc43c":[9,5,1,0,0,919,1],
 "structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#ad222190d87752fed6895d5e5834980bd":[9,5,0,0,0,932,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX127 =
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af61ebdf59a0b58971e92dac9d7b643c7":[9,5,1,0,0,926,12],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af833ba130e647173db6ecac1035abf32":[9,5,0,0,0,939,10],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af833ba130e647173db6ecac1035abf32":[9,5,1,0,0,926,10],
-"structmeshlib_1_1ShellVertexInfo.html":[9,5,0,0,0,941],
-"structmeshlib_1_1ShellVertexInfo.html":[9,5,1,0,0,928],
-"structmeshlib_1_1ShellVertexInfo.html#a0d672303655dede531b090c8ba07579e":[9,5,0,0,0,941,10],
-"structmeshlib_1_1ShellVertexInfo.html#a0d672303655dede531b090c8ba07579e":[9,5,1,0,0,928,10]
+"structmeshlib_1_1ShellVertexInfo.html":[9,5,0,0,0,941]
 };

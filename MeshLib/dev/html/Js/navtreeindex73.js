@@ -1,5 +1,8 @@
 var NAVTREEINDEX73 =
 {
+"classSphereParams.html#a6b96339fc9781af314524f772e07429f":[9,4,1,0,847,5],
+"classSphereParams.html#a6c4b23ace38eff367e53eb92e5e1d943":[9,4,1,0,847,1],
+"classSphereParams.html#ab3d36739692d6e6ce87a06e6935a6003":[9,4,1,0,847,3],
 "classSplineSettings.html":[9,4,1,0,848],
 "classSplineSettings.html#a13a5a284e3a5331df5bfedfbf4b04d56":[9,4,1,0,848,5],
 "classSplineSettings.html#a37ef35cde587f12388ff0c6d43190efb":[9,4,1,0,848,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX73 =
 "classSymMatrix3d.html#adda097746b1803be7b0c90dd7a8dae0a":[9,4,1,0,1383,5],
 "classSymMatrix3d.html#aeca39bd6c400f9716c82e684a56b6c52":[9,4,1,0,1383,13],
 "classSymMatrix3d.html#aeca39d6745895529d03f7aa40e9cde88":[9,4,1,0,1383,22],
-"classSymMatrix3d.html#aef7c502ddf0037259ca58c281fc15c53":[9,4,1,0,1383,4],
-"classSymMatrix3d.html#af520a0de496980e67eddeb7dfbfb428c":[9,4,1,0,1383,9],
-"classSymMatrix3d.html#af876cf2320e8457d6ddd35ce947b229e":[9,4,1,0,1383,14],
-"classSymMatrix3d.html#afc32ba602c07b4edff83c454774273b5":[9,4,1,0,1383,6]
+"classSymMatrix3d.html#aef7c502ddf0037259ca58c281fc15c53":[9,4,1,0,1383,4]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX145 =
 {
+"classMR_1_1TriangulationHelpers.html#a38d9fe9cab08a9c8e0e2311f877e5589":[9,3,0,0,0,1813,14],
+"classMR_1_1TriangulationHelpers.html#a3a2042f3d750d5f0a95f39a2cbb4b4ef":[9,3,0,0,0,1813,7],
+"classMR_1_1TriangulationHelpers.html#a5dd8bba6647d4a34eb9e2448fdb32f65":[9,3,0,0,0,1813,12],
 "classMR_1_1TriangulationHelpers.html#abeb1c0c4cba3fe0b6e853c3f9544ca79":[9,3,0,0,0,1813,10],
 "classMR_1_1TriangulationHelpers.html#af106aeb5ff99e4e6d0e2b9a7051e9ae8":[9,3,0,0,0,1813,13],
 "classMR_1_1TriangulationHelpers.html#af72d4dfd9631e3e8fd9327658a253d0a":[9,3,0,0,0,1813,11],
@@ -246,8 +249,5 @@ var NAVTREEINDEX145 =
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#afcd06d10d290cc6d64de860e13f09d93":[9,3,0,0,0,1831,27],
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#aff792a47434b8943192e4ae696767244":[9,3,0,0,0,1831,26],
 "classMR_1_1UiRenderManager.html":[9,3,0,0,0,1832],
-"classMR_1_1UiRenderManager.html#a0cdd389be09e58c5d5068a1e2fbfb54c":[9,3,0,0,0,1832,4],
-"classMR_1_1UiRenderManager.html#a1950cb2e8b76cd2f258d768d5fa5ae75":[9,3,0,0,0,1832,3],
-"classMR_1_1UiRenderManager.html#a27071fd392f5b50c23f213920f541d4c":[9,3,0,0,0,1832,2],
-"classMR_1_1UiRenderManager.html#a3ba30e9cda56de739f8c57674fa50d3e":[9,3,0,0,0,1832,5]
+"classMR_1_1UiRenderManager.html#a0cdd389be09e58c5d5068a1e2fbfb54c":[9,3,0,0,0,1832,4]
 };

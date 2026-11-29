@@ -1,5 +1,8 @@
 var NAVTREEINDEX70 =
 {
+"classSceneLoad_1_1Settings.html":[9,4,0,0,30,1],
+"classSceneLoad_1_1Settings.html":[9,4,1,0,15,1],
+"classSceneLoad_1_1Settings.html#a02103f8db685cab218a72826cfada725":[9,4,0,0,30,1,5],
 "classSceneLoad_1_1Settings.html#a02103f8db685cab218a72826cfada725":[9,4,1,0,15,1,5],
 "classSceneLoad_1_1Settings.html#a1c83410c3e1a0990abc769dbd90a41d1":[9,4,0,0,30,1,6],
 "classSceneLoad_1_1Settings.html#a1c83410c3e1a0990abc769dbd90a41d1":[9,4,1,0,15,1,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX70 =
 "classSetBitIteratorT__MR__PixelBitSet.html#aaba9279c4742bc783f216a9407ffc862":[9,4,1,0,813,0],
 "classSetBitIteratorT__MR__PixelBitSet.html#ac02512fc9487e47fb0c934b44fd122fc":[9,4,1,0,813,5],
 "classSetBitIteratorT__MR__RegionBitSet.html":[9,4,1,0,814],
-"classSetBitIteratorT__MR__RegionBitSet.html#a248aa9713a5f79d53ac2af561060accd":[9,4,1,0,814,1],
-"classSetBitIteratorT__MR__RegionBitSet.html#a39f85a14c690ae354bf72d55498c37b1":[9,4,1,0,814,4],
-"classSetBitIteratorT__MR__RegionBitSet.html#a71d29c0188100dccb6332edd19bb60bb":[9,4,1,0,814,7],
-"classSetBitIteratorT__MR__RegionBitSet.html#a7b0ad29535c1b7c6620eec088207074b":[9,4,1,0,814,3]
+"classSetBitIteratorT__MR__RegionBitSet.html#a248aa9713a5f79d53ac2af561060accd":[9,4,1,0,814,1]
 };

@@ -1737,6 +1737,8 @@ Functions</h2></td></tr>
 <tr class="memitem:acde9ae067d8ce5ad52f37e16acc67d9c" id="r_acde9ae067d8ce5ad52f37e16acc67d9c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acde9ae067d8ce5ad52f37e16acc67d9c">removeSpikes</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classVertCoords.html">VertCoords</a> points, number maxIterations, number minSumAngle, <a class="el" href="classVertBitSet.html">VertBitSet</a> region)</td></tr>
 <tr class="memitem:a5be3036f3cb6ccd0020205f9fb2439ea" id="r_a5be3036f3cb6ccd0020205f9fb2439ea"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5be3036f3cb6ccd0020205f9fb2439ea">hardSmoothTetrahedrons</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classVertBitSet.html">VertBitSet</a> region)</td></tr>
 <tr class="memitem:a92891a97a777e78aaafa83f617d7d812" id="r_a92891a97a777e78aaafa83f617d7d812"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92891a97a777e78aaafa83f617d7d812">hardSmoothTetrahedrons</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classVertCoords.html">VertCoords</a> points, <a class="el" href="classVertBitSet.html">VertBitSet</a> region)</td></tr>
+<tr class="memitem:a1f3077a4ff8c86e933338eb8c1273224" id="r_a1f3077a4ff8c86e933338eb8c1273224"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f3077a4ff8c86e933338eb8c1273224">findSegmentBoundaries</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classFaceMap.html">FaceMap</a> segmentRoots)</td></tr>
+<tr class="memitem:a8727f013c411c43f7aaf6ad5fbf4ac2b" id="r_a8727f013c411c43f7aaf6ad5fbf4ac2b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8727f013c411c43f7aaf6ad5fbf4ac2b">findSegmentBoundaries</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__MR__FaceFace.html">std_vector_MR_FaceFace</a> groupOrder, number numSegments, <a class="el" href="classFaceColors.html">FaceColors</a> outFaceColors)</td></tr>
 <tr class="memitem:ac6564b4ef04d59850c845865144dad1f" id="r_ac6564b4ef04d59850c845865144dad1f"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6564b4ef04d59850c845865144dad1f">subdivideMesh</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classSubdivideSettings.html">SubdivideSettings</a> settings)</td></tr>
 <tr class="memitem:a9ba1ca47732c0585ca343ee0baff0925" id="r_a9ba1ca47732c0585ca343ee0baff0925"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ba1ca47732c0585ca343ee0baff0925">subdivideMesh</a> (<a class="el" href="classObjectMeshData.html">ObjectMeshData</a> data, <a class="el" href="classSubdivideSettings.html">SubdivideSettings</a> settings)</td></tr>
 <tr class="memitem:a043e4dac7f1c9d12d1e40863507e2bdf" id="r_a043e4dac7f1c9d12d1e40863507e2bdf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMeshIntersectionResult.html">MeshIntersectionResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a043e4dac7f1c9d12d1e40863507e2bdf">rayInsideIntersect</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classMeshPoint.html">MeshPoint</a> m, number rayEnd)</td></tr>
@@ -7480,7 +7482,7 @@ If meshes are not closed in intersecting zone some boolean operations are not al
   </dd>
 </dl>
 <p>Generated from function <span class="tt">MR::compressZip</span>.</p>
-<p>Calls <span class="tt">MR_compressZip_5()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">password</span> defaults to <span class="tt">nullptr</span>. <span class="tt">cb</span> defaults to <span class="tt">{}</span>. </p><dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000006">Deprecated</a></b></dt><dd>Use compressZip( zipFile, sourceFolder, settings ) </dd></dl>
+<p>Calls <span class="tt">MR_compressZip_5()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">password</span> defaults to <span class="tt">nullptr</span>. <span class="tt">cb</span> defaults to <span class="tt">{}</span>. </p><dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000007">Deprecated</a></b></dt><dd>Use compressZip( zipFile, sourceFolder, settings ) </dd></dl>
 
 </div>
 </div>
@@ -18144,6 +18146,62 @@ If meshes are not closed in intersecting zone some boolean operations are not al
 </div><div class="memdoc">
 <p>from local triangulations returns all oriented triangles with 3 or 2 repetitions each; if both outRep3 and outRep2 are necessary then it is faster to call this function than above one Generated from function <span class="tt">MR::findRepeatedOrientedTriangles</span>.</p>
 <p>Calls <span class="tt">MR_findRepeatedOrientedTriangles_3()</span>. </p>
+
+</div>
+</div>
+<a id="a1f3077a4ff8c86e933338eb8c1273224" name="a1f3077a4ff8c86e933338eb8c1273224"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f3077a4ff8c86e933338eb8c1273224">&#9670;&#160;</a></span>findSegmentBoundaries() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a> findSegmentBoundaries </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMeshTopology.html">MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classFaceMap.html">FaceMap</a></td>          <td class="paramname"><span class="paramname"><em>segmentRoots</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the boundary edges in between the segments, given for each face the root face of its segment, e.g. from findSegmentRoots Generated from function <span class="tt">MR::findSegmentBoundaries</span>.</p>
+<p>Calls <span class="tt">MR_findSegmentBoundaries_2()</span>. </p>
+
+</div>
+</div>
+<a id="a8727f013c411c43f7aaf6ad5fbf4ac2b" name="a8727f013c411c43f7aaf6ad5fbf4ac2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8727f013c411c43f7aaf6ad5fbf4ac2b">&#9670;&#160;</a></span>findSegmentBoundaries() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a> findSegmentBoundaries </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMeshTopology.html">MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__vector__MR__FaceFace.html">std_vector_MR_FaceFace</a></td>          <td class="paramname"><span class="paramname"><em>groupOrder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classFaceColors.html">FaceColors</a></td>          <td class="paramname"><span class="paramname"><em>outFaceColors</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments Generated from function <span class="tt">MR::findSegmentBoundaries</span>.</p>
+<p>Calls <span class="tt">MR_findSegmentBoundaries_4()</span>. <span class="tt">outFaceColors</span> defaults to <span class="tt">nullptr</span>. </p><dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000006">Deprecated</a></b></dt><dd>use findSegmentBoundaries( topology, findSegmentRoots( topology, groupOrder, numSegments ) ) and getSegmentColors </dd></dl>
 
 </div>
 </div>

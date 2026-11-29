@@ -11979,8 +11979,14 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:a2892a429fcca8d796d18aaa4487030c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">starting from individual faces, merge them in progressively larger segments until every connected component contains only 1 segment; merge order is guided by the preferences: 1) prefer merging smaller by area segments, 2) prefer merging two segment with long common boundary, 3) prefer merging two segments with low average value of the given curvMetric on the common boundary; take e.g. <a class="el" href="#ab2612dbe5b7b4f1fcf42e19352f5309b" title="this metric returns edge&#39;s dihedral angle computed by MR.dihedralAngle and post-processed based on th...">edgeDihedralAngleMetric()</a> as curvMetric Generated from function <span class="tt"><a class="el" href="#a2892a429fcca8d796d18aaa4487030c8" title="starting from individual faces, merge them in progressively larger segments until every connected com...">MR.segmentMesh</a></span>. Parameter <span class="tt">progress</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a059d96746ce3492ec25dd1a40e4416c1" id="r_a059d96746ce3492ec25dd1a40e4416c1"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a059d96746ce3492ec25dd1a40e4416c1">findLargestNarrowNeckSegment</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, MR.Std.Const_Function_Float_From_MREdgeId curvMetric, double maxNeckLength, MR.Std.Const_Function_Bool_From_Float? progress=null)</td></tr>
 <tr class="memdesc:a059d96746ce3492ec25dd1a40e4416c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">segments the mesh using MeshSegmenter with <a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result  <br /></td></tr>
+<tr class="memitem:a83c0acbd314ef1de968c1d9b6973ce50" id="r_a83c0acbd314ef1de968c1d9b6973ce50"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceMap.html">MR.FaceMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83c0acbd314ef1de968c1d9b6973ce50">findSegmentRoots</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, MR.Std.Const_Vector_MRFaceFace groupOrder, int numSegments)</td></tr>
+<tr class="memdesc:a83c0acbd314ef1de968c1d9b6973ce50"><td class="mdescLeft">&#160;</td><td class="mdescRight">executes grouping of segments till desired number of segments is reached, then returns for each face the root face of its segment (all faces of one segment share the same root); call getUniqueRootIds( roots, topology.getValidFaces() ) to convert it into <a class="el" href="classMR_1_1Face2RegionMap.html" title="Vector&lt;T&gt; is indexed by size_t Generated from class MR.Face2RegionMap. This is the non-const half of ...">Face2RegionMap</a> Generated from function <span class="tt"><a class="el" href="#a83c0acbd314ef1de968c1d9b6973ce50" title="executes grouping of segments till desired number of segments is reached, then returns for each face ...">MR.findSegmentRoots</a></span>.  <br /></td></tr>
+<tr class="memitem:aabda984c4b50423f3f5bedc86d222740" id="r_aabda984c4b50423f3f5bedc86d222740"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1UndirectedEdgeBitSet.html">MR.UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabda984c4b50423f3f5bedc86d222740">findSegmentBoundaries</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, <a class="el" href="classMR_1_1Const__FaceMap.html">MR.Const_FaceMap</a> segmentRoots)</td></tr>
+<tr class="memdesc:aabda984c4b50423f3f5bedc86d222740"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the boundary edges in between the segments, given for each face the root face of its segment, e.g. from findSegmentRoots Generated from function <span class="tt"><a class="el" href="#aabda984c4b50423f3f5bedc86d222740" title="returns the boundary edges in between the segments, given for each face the root face of its segment,...">MR.findSegmentBoundaries</a></span>.  <br /></td></tr>
 <tr class="memitem:a650432941efed7583f03292e595e1040" id="r_a650432941efed7583f03292e595e1040"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1UndirectedEdgeBitSet.html">MR.UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a650432941efed7583f03292e595e1040">findSegmentBoundaries</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, MR.Std.Const_Vector_MRFaceFace groupOrder, int numSegments, <a class="el" href="classMR_1_1FaceColors.html">MR.FaceColors</a>? outFaceColors=null)</td></tr>
-<tr class="memdesc:a650432941efed7583f03292e595e1040"><td class="mdescLeft">&#160;</td><td class="mdescRight">executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments Generated from function <span class="tt"><a class="el" href="#a650432941efed7583f03292e595e1040" title="executes grouping of segments till desired number of segments is reached, then returns the boundary e...">MR.findSegmentBoundaries</a></span>.  <br /></td></tr>
+<tr class="memdesc:a650432941efed7583f03292e595e1040"><td class="mdescLeft">&#160;</td><td class="mdescRight">executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments Generated from function <span class="tt"><a class="el" href="#aabda984c4b50423f3f5bedc86d222740" title="returns the boundary edges in between the segments, given for each face the root face of its segment,...">MR.findSegmentBoundaries</a></span>.  <br /></td></tr>
+<tr class="memitem:a147d1fa645af529de8a2bc0b8c35a223" id="r_a147d1fa645af529de8a2bc0b8c35a223"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceColors.html">MR.FaceColors</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a147d1fa645af529de8a2bc0b8c35a223">getSegmentColors</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, <a class="el" href="classMR_1_1Const__FaceMap.html">MR.Const_FaceMap</a> segmentRoots)</td></tr>
+<tr class="memdesc:a147d1fa645af529de8a2bc0b8c35a223"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns face coloring where all faces of one segment share the same color, given for each face the root face of its segment, e.g. from findSegmentRoots Generated from function <span class="tt"><a class="el" href="#a147d1fa645af529de8a2bc0b8c35a223" title="returns face coloring where all faces of one segment share the same color, given for each face the ro...">MR.getSegmentColors</a></span>.  <br /></td></tr>
 <tr class="memitem:ad02456448a04959c5b886d2dae32efad" id="r_ad02456448a04959c5b886d2dae32efad"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad02456448a04959c5b886d2dae32efad">serializeMesh</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, string path, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a>? selection=null, MR.Misc._InOpt&lt; byte &gt;? serializeFormat=null)</td></tr>
 <tr class="memdesc:ad02456448a04959c5b886d2dae32efad"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves mesh with optional selection to mru format; this is very convenient for saving intermediate states during algorithm debugging; &quot;.mrmesh&quot; save mesh format is not space efficient, but guaranties no changes in the topology after loading Generated from function <span class="tt"><a class="el" href="#ad02456448a04959c5b886d2dae32efad" title="saves mesh with optional selection to mru format; this is very convenient for saving intermediate sta...">MR.serializeMesh</a></span>. Parameter <span class="tt">serializeFormat</span> defaults to <span class="tt">&amp;quot;.mrmesh&amp;quot;</span>.  <br /></td></tr>
 <tr class="memitem:ab23f22a433e21b6db77c54416580f6d6" id="r_ab23f22a433e21b6db77c54416580f6d6"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab23f22a433e21b6db77c54416580f6d6">sharpenMarchingCubesMesh</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> ref_, <a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> vox, <a class="el" href="classMR_1_1Vector__MRVoxelId__MRFaceId.html">MR.Vector_MRVoxelId_MRFaceId</a> face2voxel, <a class="el" href="classMR_1_1Const__SharpenMarchingCubesMeshSettings.html">MR.Const_SharpenMarchingCubesMeshSettings</a> settings)</td></tr>
@@ -54349,8 +54355,39 @@ by creating one new vertex in the centroid of boundary vertices and connecting n
 
 </div>
 </div>
+<a id="aabda984c4b50423f3f5bedc86d222740" name="aabda984c4b50423f3f5bedc86d222740"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aabda984c4b50423f3f5bedc86d222740">&#9670;&#160;</a></span>findSegmentBoundaries() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1UndirectedEdgeBitSet.html">MR.UndirectedEdgeBitSet</a> MR.findSegmentBoundaries </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__FaceMap.html">MR.Const_FaceMap</a></td>          <td class="paramname"><span class="paramname"><em>segmentRoots</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns the boundary edges in between the segments, given for each face the root face of its segment, e.g. from findSegmentRoots Generated from function <span class="tt"><a class="el" href="#aabda984c4b50423f3f5bedc86d222740" title="returns the boundary edges in between the segments, given for each face the root face of its segment,...">MR.findSegmentBoundaries</a></span>. </p>
+
+</div>
+</div>
 <a id="a650432941efed7583f03292e595e1040" name="a650432941efed7583f03292e595e1040"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a650432941efed7583f03292e595e1040">&#9670;&#160;</a></span>findSegmentBoundaries()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a650432941efed7583f03292e595e1040">&#9670;&#160;</a></span>findSegmentBoundaries() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -54386,7 +54423,43 @@ by creating one new vertex in the centroid of boundary vertices and connecting n
 </table>
 </div><div class="memdoc">
 
-<p>executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments Generated from function <span class="tt"><a class="el" href="#a650432941efed7583f03292e595e1040" title="executes grouping of segments till desired number of segments is reached, then returns the boundary e...">MR.findSegmentBoundaries</a></span>. </p>
+<p>executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments Generated from function <span class="tt"><a class="el" href="#aabda984c4b50423f3f5bedc86d222740" title="returns the boundary edges in between the segments, given for each face the root face of its segment,...">MR.findSegmentBoundaries</a></span>. </p>
+
+</div>
+</div>
+<a id="a83c0acbd314ef1de968c1d9b6973ce50" name="a83c0acbd314ef1de968c1d9b6973ce50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a83c0acbd314ef1de968c1d9b6973ce50">&#9670;&#160;</a></span>findSegmentRoots()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1FaceMap.html">MR.FaceMap</a> MR.findSegmentRoots </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Vector_MRFaceFace</td>          <td class="paramname"><span class="paramname"><em>groupOrder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>executes grouping of segments till desired number of segments is reached, then returns for each face the root face of its segment (all faces of one segment share the same root); call getUniqueRootIds( roots, topology.getValidFaces() ) to convert it into <a class="el" href="classMR_1_1Face2RegionMap.html" title="Vector&lt;T&gt; is indexed by size_t Generated from class MR.Face2RegionMap. This is the non-const half of ...">Face2RegionMap</a> Generated from function <span class="tt"><a class="el" href="#a83c0acbd314ef1de968c1d9b6973ce50" title="executes grouping of segments till desired number of segments is reached, then returns for each face ...">MR.findSegmentRoots</a></span>. </p>
 
 </div>
 </div>
@@ -60623,6 +60696,37 @@ Simple metric minimizing edge length It is measured in length units. Generated f
 </div><div class="memdoc">
 
 <p>returns the size in bytes of a value of given type, or 0 for <a class="el" href="#a84b05c595bca2e76755d6b627c5b940ea88183b946cc5f0e8c96b2e66e1c74a7e">ScalarType.Unknown</a> Generated from function <span class="tt"><a class="el" href="#af2e2f921da07597ae62080f716f0a7d3" title="returns the size in bytes of a value of given type, or 0 for ScalarType.Unknown Generated from functi...">MR.getScalarTypeSize</a></span>. </p>
+
+</div>
+</div>
+<a id="a147d1fa645af529de8a2bc0b8c35a223" name="a147d1fa645af529de8a2bc0b8c35a223"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a147d1fa645af529de8a2bc0b8c35a223">&#9670;&#160;</a></span>getSegmentColors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1FaceColors.html">MR.FaceColors</a> MR.getSegmentColors </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__FaceMap.html">MR.Const_FaceMap</a></td>          <td class="paramname"><span class="paramname"><em>segmentRoots</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns face coloring where all faces of one segment share the same color, given for each face the root face of its segment, e.g. from findSegmentRoots Generated from function <span class="tt"><a class="el" href="#a147d1fa645af529de8a2bc0b8c35a223" title="returns face coloring where all faces of one segment share the same color, given for each face the ro...">MR.getSegmentColors</a></span>. </p>
 
 </div>
 </div>

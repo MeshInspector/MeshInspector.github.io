@@ -1,5 +1,8 @@
 var NAVTREEINDEX80 =
 {
+"classUniteMeshNormalizationParams.html#a761b5e39997a02088a5d430a93f8f6f4":[9,4,1,0,1454,6],
+"classUniteMeshNormalizationParams.html#aa2093e8d6f70a2ce9f9ff704a2613e4f":[9,4,1,0,1454,4],
+"classUniteMeshNormalizationParams.html#aad2c4ea08758afcfa93afd3321ad97be":[9,4,1,0,1454,0],
 "classUniteMeshNormalizationParams.html#acebd5768b70ce02d24256299831894e1":[9,4,1,0,1454,2],
 "classUnorientedTriangle.html":[9,4,1,0,1456],
 "classUnorientedTriangle.html#a0529f128583dd08cbc0e45d97aae5ab7":[9,4,1,0,1456,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX80 =
 "classVector4b.html#af490c1a54c445a766120087f1ec85ce7":[9,4,1,0,1473,3],
 "classVector4d.html":[9,4,1,0,1474],
 "classVector4d.html#a0f30dc04756a7af5e9ed086ea8c8523c":[9,4,1,0,1474,3],
-"classVector4d.html#a1c6195a5c3a9ac30b2d58316dc4f4e80":[9,4,1,0,1474,4],
-"classVector4d.html#a7e24d8de7f0590350e59cb3d31dff7f5":[9,4,1,0,1474,1],
-"classVector4d.html#a82d92cb6d56af6886078f6d73c17b567":[9,4,1,0,1474,10],
-"classVector4d.html#a8631b5bfe6718c2790aa2bf9c9c56002":[9,4,1,0,1474,0]
+"classVector4d.html#a1c6195a5c3a9ac30b2d58316dc4f4e80":[9,4,1,0,1474,4]
 };

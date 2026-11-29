@@ -1,5 +1,8 @@
 var NAVTREEINDEX77 =
 {
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a30394b4be1675fb752a94f35fde0255b":[9,4,1,0,18,0,9],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a3de4a2ea8027f0d401187894812ad66f":[9,4,0,0,33,0,1],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a3de4a2ea8027f0d401187894812ad66f":[9,4,1,0,18,0,1],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a477b54dfb00d09570d5661dcb713c459":[9,4,0,0,33,0,5],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a477b54dfb00d09570d5661dcb713c459":[9,4,1,0,18,0,5],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a58ea4d3eb75c9c6d3f76923471d953ed":[9,4,0,0,33,0,11],
@@ -246,8 +249,5 @@ var NAVTREEINDEX77 =
 "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a8e9bb3186103edfe007df4c8413ef5f1":[9,4,1,0,1432,40],
 "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a8f53ff60521da90da5473671731eb537":[9,4,1,0,1432,51],
 "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a92ce3ef383d27c359dccacd8e762e0d8":[9,4,1,0,1432,4],
-"classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a94a36d51a0a875522520ac5bbc88680d":[9,4,1,0,1432,66],
-"classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a99446b3803540e15c2ef51674a03d929":[9,4,1,0,1432,46],
-"classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a99e630d4856e3b462c12f02147f7b44e":[9,4,1,0,1432,80],
-"classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#aa30d23451ef5db86983016a043c707b2":[9,4,1,0,1432,36]
+"classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a94a36d51a0a875522520ac5bbc88680d":[9,4,1,0,1432,66]
 };

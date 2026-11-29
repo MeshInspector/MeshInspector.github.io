@@ -1,5 +1,8 @@
 var NAVTREEINDEX16 =
 {
+"namespacemeshlib_1_1voxels__load.html#a09258e46375c910944a5b9bb84860c69":[9,5,0,0,0,34,8],
+"namespacemeshlib_1_1voxels__load.html#a0ca6733d4bf96f0110b61c53f696145b":[9,5,0,0,0,34,26],
+"namespacemeshlib_1_1voxels__load.html#a2736115b544d15497070fcb524d775d3":[9,5,0,0,0,34,20],
 "namespacemeshlib_1_1voxels__load.html#a2f454618331789ce1deeb1b33ea15280":[9,5,0,0,0,34,23],
 "namespacemeshlib_1_1voxels__load.html#a371d82d976e9a9e8094a86c0c166b29a":[9,5,0,0,0,34,13],
 "namespacemeshlib_1_1voxels__load.html#a43435939ba6fcc2f6e2477909ea1cf96":[9,5,0,0,0,34,19],
@@ -246,8 +249,5 @@ var NAVTREEINDEX16 =
 "std__pair__MR__GraphEdgeId__float_8rs.html":[9,5,2,0,0,1,3,298],
 "std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8rs.html":[9,5,2,0,0,1,3,299],
 "std__pair__MR__Polyline2__MR__AffineXf3f_8rs.html":[9,5,2,0,0,1,3,300],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8rs.html":[9,5,2,0,0,1,3,301],
-"std__pair__MR__UndirectedEdgeId__bool_8rs.html":[9,5,2,0,0,1,3,302],
-"std__pair__MR__Vector3d__MR__TriPointd_8rs.html":[9,5,2,0,0,1,3,303],
-"std__pair__MR__Vector3d__MR__Vector3d_8rs.html":[9,5,2,0,0,1,3,304]
+"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8rs.html":[9,5,2,0,0,1,3,301]
 };

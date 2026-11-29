@@ -1,5 +1,8 @@
 var NAVTREEINDEX60 =
 {
+"structmeshlib_1_1FillHoleParams.html#a88435d02b5d06a2942f300be30f08e3f":[9,5,0,0,0,434,11],
+"structmeshlib_1_1FillHoleParams.html#a88435d02b5d06a2942f300be30f08e3f":[9,5,1,0,0,421,11],
+"structmeshlib_1_1FillHoleParams.html#a8ab4cb8cc0b544fdb0d41ca594db9613":[9,5,0,0,0,434,6],
 "structmeshlib_1_1FillHoleParams.html#a8ab4cb8cc0b544fdb0d41ca594db9613":[9,5,1,0,0,421,6],
 "structmeshlib_1_1FillHoleParams.html#a94f0ef26e2090c2aa5ae303a5c3f897a":[9,5,0,0,0,434,14],
 "structmeshlib_1_1FillHoleParams.html#a94f0ef26e2090c2aa5ae303a5c3f897a":[9,5,1,0,0,421,14],
@@ -246,8 +249,5 @@ var NAVTREEINDEX60 =
 "structmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#af975b624de9409994adcc3bb889f24b8":[9,5,0,0,0,444,8],
 "structmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#af975b624de9409994adcc3bb889f24b8":[9,5,1,0,0,431,8],
 "structmeshlib_1_1FittedBSplineSurface.html":[9,5,0,0,0,445],
-"structmeshlib_1_1FittedBSplineSurface.html":[9,5,1,0,0,432],
-"structmeshlib_1_1FittedBSplineSurface.html#a01a39d883d1b6c0d1dcb594ff389c6d4":[9,5,0,0,0,445,15],
-"structmeshlib_1_1FittedBSplineSurface.html#a01a39d883d1b6c0d1dcb594ff389c6d4":[9,5,1,0,0,432,15],
-"structmeshlib_1_1FittedBSplineSurface.html#a1011e8d89c7cedca654efb3878be015d":[9,5,0,0,0,445,14]
+"structmeshlib_1_1FittedBSplineSurface.html":[9,5,1,0,0,432]
 };

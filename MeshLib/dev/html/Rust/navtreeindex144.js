@@ -1,5 +1,8 @@
 var NAVTREEINDEX144 =
 {
+"structmeshlib_1_1UndirEdgeColorMapAggregator.html#ae949b0243aa7e51972fa77092891989b":[9,5,1,0,0,1573,3],
+"structmeshlib_1_1UndirectedEdge2RegionMap.html":[9,5,0,0,0,1576],
+"structmeshlib_1_1UndirectedEdge2RegionMap.html":[9,5,1,0,0,1563],
 "structmeshlib_1_1UndirectedEdge2RegionMap.html#a03c7ed0a40d91d64a967f1ac6a6ae5a9":[9,5,0,0,0,1576,26],
 "structmeshlib_1_1UndirectedEdge2RegionMap.html#a03c7ed0a40d91d64a967f1ac6a6ae5a9":[9,5,1,0,0,1563,26],
 "structmeshlib_1_1UndirectedEdge2RegionMap.html#a0846f1d4c4db71ff90f3470931023782":[9,5,0,0,0,1576,31],
@@ -246,8 +249,5 @@ var NAVTREEINDEX144 =
 "structmeshlib_1_1UndirectedEdgeColors.html#a73e7792710c78952fe8855193b75e04c":[9,5,1,0,0,1566,28],
 "structmeshlib_1_1UndirectedEdgeColors.html#a7a676d44c0807f7d67bcd40504b42e13":[9,5,0,0,0,1579,1],
 "structmeshlib_1_1UndirectedEdgeColors.html#a7a676d44c0807f7d67bcd40504b42e13":[9,5,1,0,0,1566,1],
-"structmeshlib_1_1UndirectedEdgeColors.html#a7b81e7325e713db04a0d8d33999401f1":[9,5,0,0,0,1579,20],
-"structmeshlib_1_1UndirectedEdgeColors.html#a7b81e7325e713db04a0d8d33999401f1":[9,5,1,0,0,1566,20],
-"structmeshlib_1_1UndirectedEdgeColors.html#a7fa35481f0f35368eb9c12cd90a85e82":[9,5,0,0,0,1579,4],
-"structmeshlib_1_1UndirectedEdgeColors.html#a7fa35481f0f35368eb9c12cd90a85e82":[9,5,1,0,0,1566,4]
+"structmeshlib_1_1UndirectedEdgeColors.html#a7b81e7325e713db04a0d8d33999401f1":[9,5,0,0,0,1579,20]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX114 =
 {
+"classMR_1_1FittedBSplineSurface.html#a9345d65b685d122e151a0eab4d9131bf":[9,3,0,0,0,1305,10],
+"classMR_1_1FittedBSplineSurface.html#a9503ed02a336e9f746ab323d28cd51b4":[9,3,0,0,0,1305,1],
+"classMR_1_1FittedBSplineSurface.html#a9926dd75be159a61fbe3fab2b1948302":[9,3,0,0,0,1305,9],
 "classMR_1_1FittedBSplineSurface.html#ad6dd9ef5b6cd153193a37e333118d7d1":[9,3,0,0,0,1305,8],
 "classMR_1_1FittedBSplineSurface.html#aebd89263b0b5d40aba009bfc935a71c2":[9,3,0,0,0,1305,2],
 "classMR_1_1FixCreasesParams.html":[9,3,0,0,0,1306],
@@ -246,8 +249,5 @@ var NAVTREEINDEX114 =
 "classMR_1_1GcodeSave.html#a925250ff01b98220f2dd389efa8d6ede":[9,3,0,0,0,1319,0],
 "classMR_1_1GcodeSave.html#af05a1d5ee7c8bf623d800745ffd05fe5":[9,3,0,0,0,1319,3],
 "classMR_1_1GeneralOffsetParameters.html":[9,3,0,0,0,1321],
-"classMR_1_1GeneralOffsetParameters.html#a0154fdb1b9e7c1acf552bc4a349d57d9":[9,3,0,0,0,1321,12],
-"classMR_1_1GeneralOffsetParameters.html#a074237cdad0689df36a2104165e6e7ef":[9,3,0,0,0,1321,2],
-"classMR_1_1GeneralOffsetParameters.html#a088b4a87c595fdf9cf7ed6867faa33be":[9,3,0,0,0,1321,24],
-"classMR_1_1GeneralOffsetParameters.html#a1c3f01d7d61cbf01a5d9669e634c6301":[9,3,0,0,0,1321,22]
+"classMR_1_1GeneralOffsetParameters.html#a0154fdb1b9e7c1acf552bc4a349d57d9":[9,3,0,0,0,1321,12]
 };

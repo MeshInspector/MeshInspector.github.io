@@ -1,5 +1,8 @@
 var NAVTREEINDEX133 =
 {
+"structmeshlib_1_1SubdivideSettings.html#aec1741bff355b1bc661a387554229cda":[9,5,1,0,0,1495,40],
+"structmeshlib_1_1SubdivideSettings.html#aefc9ac90f94a9dd1c229450c736b480a":[9,5,0,0,0,1508,33],
+"structmeshlib_1_1SubdivideSettings.html#aefc9ac90f94a9dd1c229450c736b480a":[9,5,1,0,0,1495,33],
 "structmeshlib_1_1SubdivideSettings.html#af24f2a75cef9d89bdb89d69850fb7e42":[9,5,0,0,0,1508,22],
 "structmeshlib_1_1SubdivideSettings.html#af24f2a75cef9d89bdb89d69850fb7e42":[9,5,1,0,0,1495,22],
 "structmeshlib_1_1SubdivideSettings.html#af3f4b2663257f3a833c52445e61d6d4a":[9,5,0,0,0,1508,36],
@@ -246,8 +249,5 @@ var NAVTREEINDEX133 =
 "structmeshlib_1_1SymMatrix2i64.html#af74434fd04f15fc053ed071b616f989f":[9,5,1,0,0,1502,11],
 "structmeshlib_1_1SymMatrix3__unsigned__char.html":[9,5,0,0,0,1516],
 "structmeshlib_1_1SymMatrix3__unsigned__char.html":[9,5,1,0,0,1503],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a08dd3368eea6abbcbc542ced34575b30":[9,5,0,0,0,1516,6],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a08dd3368eea6abbcbc542ced34575b30":[9,5,1,0,0,1503,6],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a3fdb340d68c8fc0deb71544e22bf5f1a":[9,5,0,0,0,1516,14],
-"structmeshlib_1_1SymMatrix3__unsigned__char.html#a3fdb340d68c8fc0deb71544e22bf5f1a":[9,5,1,0,0,1503,14]
+"structmeshlib_1_1SymMatrix3__unsigned__char.html#a08dd3368eea6abbcbc542ced34575b30":[9,5,0,0,0,1516,6]
 };

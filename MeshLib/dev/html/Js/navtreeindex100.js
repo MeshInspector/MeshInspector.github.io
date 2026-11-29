@@ -1,5 +1,8 @@
 var NAVTREEINDEX100 =
 {
+"classVoxelTraits__MR__VoxelBitSet.html#ac75e76a30befb208738bc6e8ea7fb4fa":[9,4,1,0,1602,1],
+"classVoxelTraits__MR__VoxelScalars.html":[9,4,1,0,1603],
+"classVoxelTraits__MR__VoxelScalars.html#a0af7976de8cb805ca449d0da51459dbc":[9,4,1,0,1603,1],
 "classVoxelTraits__MR__VoxelScalars.html#a4dfb3ad415302df779e19f45ad65f075":[9,4,1,0,1603,2],
 "classVoxelTraits__MR__VoxelScalars.html#aa5a4633402eb4ab582954c6fde5525e2":[9,4,1,0,1603,0],
 "classVoxelTraits__std__function__float__func__from__const__MR__Vector3i__ref.html":[9,4,1,0,1604],
@@ -246,8 +249,5 @@ var NAVTREEINDEX100 =
 "classWeightedShell_1_1ParametersBase.html#a5f829ebdb0f9a02ba3acacc035fd395c":[9,4,0,0,36,1,5],
 "classWeightedShell_1_1ParametersBase.html#a5f829ebdb0f9a02ba3acacc035fd395c":[9,4,1,0,21,1,5],
 "classWeightedShell_1_1ParametersBase.html#a7feec8047d06780ab15cbf85fa8c3dd7":[9,4,0,0,36,1,3],
-"classWeightedShell_1_1ParametersBase.html#a7feec8047d06780ab15cbf85fa8c3dd7":[9,4,1,0,21,1,3],
-"classWeightedShell_1_1ParametersBase.html#a93078c80952e692b23ab07b75d01e325":[9,4,0,0,36,1,7],
-"classWeightedShell_1_1ParametersBase.html#a93078c80952e692b23ab07b75d01e325":[9,4,1,0,21,1,7],
-"classWeightedShell_1_1ParametersBase.html#a94accff8d795fff49604d36c4be892f8":[9,4,0,0,36,1,4]
+"classWeightedShell_1_1ParametersBase.html#a7feec8047d06780ab15cbf85fa8c3dd7":[9,4,1,0,21,1,3]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX105 =
 {
+"classMR_1_1ConstantCuspParams.html#a9166ab47d4dce2c216000f74068e458c":[9,3,0,0,0,1125,20],
+"classMR_1_1ConstantCuspParams.html#aa3b56b3209ebf67a4d63361eede7674f":[9,3,0,0,0,1125,22],
+"classMR_1_1ConstantCuspParams.html#aa4586f1c5068c22ba07fea62ae8dcc47":[9,3,0,0,0,1125,1],
 "classMR_1_1ConstantCuspParams.html#aa8d8bc50fcccaf5a1ff01ca56e84369b":[9,3,0,0,0,1125,21],
 "classMR_1_1ConstantCuspParams.html#ac0f43100f6a4404b52e512250e6c1634":[9,3,0,0,0,1125,14],
 "classMR_1_1ConstantCuspParams.html#ac11f71a50bf31dcbd301d4b9dba56f3d":[9,3,0,0,0,1125,18],
@@ -246,8 +249,5 @@ var NAVTREEINDEX105 =
 "classMR_1_1Cuda_1_1FastWindingNumber.html#aad3be8d7e0ab43133c47dcca82caa987":[9,3,0,0,0,1203,9,2],
 "classMR_1_1Cuda_1_1FastWindingNumber.html#aafb2492118cac12871ac4de063b3b92f":[9,3,0,0,0,1203,9,12],
 "classMR_1_1Cuda_1_1FastWindingNumber.html#ab3f4bed59eca18e922092769bc817fc6":[9,3,0,0,0,1203,9,7],
-"classMR_1_1Cuda_1_1FastWindingNumber.html#ac301ca70f248d75615e7babb363ecea7":[9,3,0,0,0,1203,9,10],
-"classMR_1_1Cuda_1_1FastWindingNumber.html#acd2f61962da73d68f92625293dc6256d":[9,3,0,0,0,1203,9,0],
-"classMR_1_1Cuda_1_1FastWindingNumber.html#ad116968e77c88d443bd73b1692e83c51":[9,3,0,0,0,1203,9,5],
-"classMR_1_1Cuda_1_1FastWindingNumber.html#afdbe5d5d537d38c07ec4ffe7d7791bab":[9,3,0,0,0,1203,9,6]
+"classMR_1_1Cuda_1_1FastWindingNumber.html#ac301ca70f248d75615e7babb363ecea7":[9,3,0,0,0,1203,9,10]
 };

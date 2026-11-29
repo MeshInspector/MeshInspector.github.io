@@ -1,5 +1,8 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1SurfaceManipulationWidget_1_1PickedVertData.html":[9,0,0,19,794],
+"structMR_1_1SurfaceManipulationWidget_1_1Settings.html":[9,0,0,19,793],
+"structMR_1_1SurfacePointWidget_1_1Parameters.html":[9,0,0,19,796],
 "structMR_1_1SymMatrix2.html":[9,0,0,0,7,4],
 "structMR_1_1SymMatrix2.html":[9,0,0,19,545],
 "structMR_1_1SymMatrix3.html":[9,0,0,0,7,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1UiRenderManager.html":[9,0,0,19,332],
 "structMR_1_1UiRenderParams.html":[9,0,0,19,331],
 "structMR_1_1UndirectedEdgeUndirectedEdge.html":[9,0,0,1,17],
-"structMR_1_1UndirectedEdgeUndirectedEdge.html#a535f1290920a2d84945d8cc8989397c6":[9,0,0,1,17,4],
-"structMR_1_1UndirectedEdgeUndirectedEdge.html#a76340cad705f0262c4adba8d2e051524":[9,0,0,1,17,0],
-"structMR_1_1UndirectedEdgeUndirectedEdge.html#a86370e0ca44ce18760320f63faac8aa1":[9,0,0,1,17,2],
-"structMR_1_1UndirectedEdgeUndirectedEdge.html#aaf55dde37dfa59f981e1bc41ee3ac74a":[9,0,0,1,17,3]
+"structMR_1_1UndirectedEdgeUndirectedEdge.html#a535f1290920a2d84945d8cc8989397c6":[9,0,0,1,17,4]
 };

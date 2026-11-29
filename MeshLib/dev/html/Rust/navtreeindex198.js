@@ -1,5 +1,8 @@
 var NAVTREEINDEX198 =
 {
+"structmeshlib_1_1scene__load_1_1Settings.html#af302c5824a39589851cde79807513b08":[9,5,1,0,0,17,1,7],
+"structmeshlib_1_1scene__save_1_1Settings.html":[9,5,0,0,0,31,0],
+"structmeshlib_1_1scene__save_1_1Settings.html":[9,5,1,0,0,18,0],
 "structmeshlib_1_1scene__save_1_1Settings.html#a0d093cc383586d757d8f81a0a2457708":[9,5,0,0,0,31,0,3],
 "structmeshlib_1_1scene__save_1_1Settings.html#a0d093cc383586d757d8f81a0a2457708":[9,5,1,0,0,18,0,3],
 "structmeshlib_1_1scene__save_1_1Settings.html#a7dce48aff8cd135930b7e0355368cbe3":[9,5,0,0,0,31,0,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX198 =
 "structmeshlib_1_1std__array__MR__Vector2f__3.html#a5dbc27e190a159ee24b1c6b1919d0ac8":[9,5,1,0,0,974,0],
 "structmeshlib_1_1std__array__MR__Vector3d__3.html":[9,5,0,0,0,988],
 "structmeshlib_1_1std__array__MR__Vector3d__3.html":[9,5,1,0,0,975],
-"structmeshlib_1_1std__array__MR__Vector3d__3.html#acbf118cc4d0c85fe2da6c34f038150f7":[9,5,0,0,0,988,0],
-"structmeshlib_1_1std__array__MR__Vector3d__3.html#acbf118cc4d0c85fe2da6c34f038150f7":[9,5,1,0,0,975,0],
-"structmeshlib_1_1std__array__MR__Vector3f__3.html":[9,5,0,0,0,989],
-"structmeshlib_1_1std__array__MR__Vector3f__3.html":[9,5,1,0,0,976]
+"structmeshlib_1_1std__array__MR__Vector3d__3.html#acbf118cc4d0c85fe2da6c34f038150f7":[9,5,0,0,0,988,0]
 };

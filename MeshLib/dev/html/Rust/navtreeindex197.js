@@ -1,5 +1,8 @@
 var NAVTREEINDEX197 =
 {
+"structmeshlib_1_1points__load_1_1E57LoadSettings.html#abcaa4bcbecc5242c576c91fd1dcaf8b1":[9,5,1,0,0,13,0,7],
+"structmeshlib_1_1points__load_1_1E57LoadSettings.html#aefae132f0bd41d2fe3e89c6f8d780ee6":[9,5,0,0,0,25,0,3],
+"structmeshlib_1_1points__load_1_1E57LoadSettings.html#aefae132f0bd41d2fe3e89c6f8d780ee6":[9,5,1,0,0,13,0,3],
 "structmeshlib_1_1points__load_1_1MultiScanLoadSettings.html":[9,5,0,0,0,25,1],
 "structmeshlib_1_1points__load_1_1MultiScanLoadSettings.html":[9,5,1,0,0,13,1],
 "structmeshlib_1_1points__load_1_1MultiScanLoadSettings.html#a14663f5041549f9ae6bb51ea7981c97e":[9,5,0,0,0,25,1,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX197 =
 "structmeshlib_1_1scene__load_1_1Settings.html#aa24006de1b0a9f9e3a8ad4b8603d77de":[9,5,1,0,0,17,1,1],
 "structmeshlib_1_1scene__load_1_1Settings.html#ac85418d56a7c6e165f63da5e22adbb19":[9,5,0,0,0,30,1,0],
 "structmeshlib_1_1scene__load_1_1Settings.html#ac85418d56a7c6e165f63da5e22adbb19":[9,5,1,0,0,17,1,0],
-"structmeshlib_1_1scene__load_1_1Settings.html#af302c5824a39589851cde79807513b08":[9,5,0,0,0,30,1,7],
-"structmeshlib_1_1scene__load_1_1Settings.html#af302c5824a39589851cde79807513b08":[9,5,1,0,0,17,1,7],
-"structmeshlib_1_1scene__save_1_1Settings.html":[9,5,0,0,0,31,0],
-"structmeshlib_1_1scene__save_1_1Settings.html":[9,5,1,0,0,18,0]
+"structmeshlib_1_1scene__load_1_1Settings.html#af302c5824a39589851cde79807513b08":[9,5,0,0,0,30,1,7]
 };

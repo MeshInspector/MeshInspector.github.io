@@ -657,6 +657,8 @@ var index_8d_8mts =
     [ "findProjectionOnPolyline", "index_8d_8mts.html#a387158f53f99bf84fbbadeab92a6ddb9", null ],
     [ "findRepeatedOrientedTriangles", "index_8d_8mts.html#aba5c260aa61dd493de7a4cd1549822a9", null ],
     [ "findRepeatedOrientedTriangles", "index_8d_8mts.html#a9c8ea989b4e150cd39f2c7e7900eec13", null ],
+    [ "findSegmentBoundaries", "index_8d_8mts.html#a1f3077a4ff8c86e933338eb8c1273224", null ],
+    [ "findSegmentBoundaries", "index_8d_8mts.html#a8727f013c411c43f7aaf6ad5fbf4ac2b", null ],
     [ "findSegmentSegmentIntersectionPrecise", "index_8d_8mts.html#a5632501196f4710b5da2582491191d6f", null ],
     [ "findSegmentSegmentIntersectionPrecise", "index_8d_8mts.html#aa82daa2963c72f24b92734fa9382e91a", null ],
     [ "findSegmentSegmentIntersectionPrecise", "index_8d_8mts.html#a3f747c933fbb4cc30d2397ed17e6ff5d", null ],

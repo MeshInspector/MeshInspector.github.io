@@ -1,5 +1,8 @@
 var NAVTREEINDEX41 =
 {
+"classMR_1_1Const__Cone3ApproximationParams.html#ab66aad06cd66b3d3269e98aacc0b18f0":[9,3,0,0,0,380,9],
+"classMR_1_1Const__Cone3ApproximationParams.html#ab81287e4d0fee031c4df8f02077c3021":[9,3,0,0,0,380,5],
+"classMR_1_1Const__Cone3ApproximationParams.html#aba36f80609bfcae7cbdfaf955fac923e":[9,3,0,0,0,380,8],
 "classMR_1_1Const__Cone3ApproximationParams.html#ac5c025bffebfdc646cb83705a86b95a7":[9,3,0,0,0,380,10],
 "classMR_1_1Const__Cone3ApproximationParams.html#ac81d5a765cba1e8f34da1c9da0ab4e81":[9,3,0,0,0,380,11],
 "classMR_1_1Const__Cone3ApproximationParams.html#acb380d43252a166f86c752a268488ac5":[9,3,0,0,0,380,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX41 =
 "classMR_1_1Const__ContoursDistanceMapOffset.html#a8abbde783c7c1749c8fb30bd0b52a918":[9,3,0,0,0,386,1],
 "classMR_1_1Const__ContoursDistanceMapOffset.html#aafbf93c104cf7fffeb8e8df0cd69d64a":[9,3,0,0,0,386,5],
 "classMR_1_1Const__ContoursDistanceMapOffset.html#ad5b95d2d95c90e466d08db4f40029359":[9,3,0,0,0,386,7],
-"classMR_1_1Const__ContoursDistanceMapOffset.html#ad6a915b9d0bddf5e97e4461c704f9532":[9,3,0,0,0,386,3],
-"classMR_1_1Const__ContoursDistanceMapOptions.html":[9,3,0,0,0,387],
-"classMR_1_1Const__ContoursDistanceMapOptions.html#a060a825df101726093e46a3fe88711c5":[9,3,0,0,0,387,16],
-"classMR_1_1Const__ContoursDistanceMapOptions.html#a068f6489f491f7072b039a7a9ad2553b":[9,3,0,0,0,387,3]
+"classMR_1_1Const__ContoursDistanceMapOffset.html#ad6a915b9d0bddf5e97e4461c704f9532":[9,3,0,0,0,386,3]
 };

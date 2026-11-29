@@ -1,5 +1,8 @@
 var NAVTREEINDEX205 =
 {
+"structmeshlib_1_1std__optional__MR__Triangulation.html#a9663ee13aa5268168baeb020ae839630":[9,5,1,0,0,1102,0],
+"structmeshlib_1_1std__optional__MR__Triangulation.html#ae0b485abeb736f5e2c72f6dd4cc21f51":[9,5,0,0,0,1115,2],
+"structmeshlib_1_1std__optional__MR__Triangulation.html#ae0b485abeb736f5e2c72f6dd4cc21f51":[9,5,1,0,0,1102,2],
 "structmeshlib_1_1std__optional__MR__Vector2d.html":[9,5,0,0,0,1117],
 "structmeshlib_1_1std__optional__MR__Vector2d.html":[9,5,1,0,0,1104],
 "structmeshlib_1_1std__optional__MR__Vector2d.html#a33c23e72542e27c119b40eda2e580b99":[9,5,0,0,0,1117,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX205 =
 "structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html":[9,5,1,0,0,1152],
 "structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html#a36372adb523771792df52e0b52f75782":[9,5,0,0,0,1165,1],
 "structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html#a36372adb523771792df52e0b52f75782":[9,5,1,0,0,1152,1],
-"structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html#a7bf668aa1da0ee2fc4dd0250d75b6a7e":[9,5,0,0,0,1165,3],
-"structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html#a7bf668aa1da0ee2fc4dd0250d75b6a7e":[9,5,1,0,0,1152,3],
-"structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html#a9cc9a4d855f726b7e87bf131f0960ecb":[9,5,0,0,0,1165,0],
-"structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html#a9cc9a4d855f726b7e87bf131f0960ecb":[9,5,1,0,0,1152,0]
+"structmeshlib_1_1std__pair__MR__FaceBitSet__MR__FaceBitSet.html#a7bf668aa1da0ee2fc4dd0250d75b6a7e":[9,5,0,0,0,1165,3]
 };

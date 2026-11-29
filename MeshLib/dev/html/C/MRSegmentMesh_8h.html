@@ -131,11 +131,13 @@ $(function(){initNavTree('MRSegmentMesh_8h.html','',''); });
 
 <div class="header">
   <div class="summary">
-<a href="#func-members">Functions</a>  </div>
+<a href="#func-members">Functions</a> &#124;
+<a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">MRSegmentMesh.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="common_8h_source.html">MRCMisc/common.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
 </div>
 <p><a href="MRSegmentMesh_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -143,7 +145,16 @@ $(function(){initNavTree('MRSegmentMesh_8h.html','',''); });
 Functions</h2></td></tr>
 <tr class="memitem:aae4ade9cb537a5ce818b41e606f65cbb" id="r_aae4ade9cb537a5ce818b41e606f65cbb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRMeshCollide_8h.html#aba9a9797e256d419b82e9ab4886546fd">MR_expected_std_vector_MR_FaceFace_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae4ade9cb537a5ce818b41e606f65cbb">MR_segmentMesh</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MREdgeMetric_8h.html#abe08d8d5c70c2a7fb9600f5a1dfd1687">MR_std_function_float_from_MR_EdgeId</a> *curvMetric, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *progress)</td></tr>
 <tr class="memitem:af7bb32fdf07efe880ceb846922121ec7" id="r_af7bb32fdf07efe880ceb846922121ec7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContoursCut_8h.html#a6aeecd4fac2aea90513510421de3f37b">MR_expected_MR_FaceBitSet_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7bb32fdf07efe880ceb846922121ec7">MR_findLargestNarrowNeckSegment</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MREdgeMetric_8h.html#abe08d8d5c70c2a7fb9600f5a1dfd1687">MR_std_function_float_from_MR_EdgeId</a> *curvMetric, double maxNeckLength, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *progress)</td></tr>
-<tr class="memitem:a4e8765ad5eb7eb8f2dfa89456baf6d3c" id="r_a4e8765ad5eb7eb8f2dfa89456baf6d3c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e8765ad5eb7eb8f2dfa89456baf6d3c">MR_findSegmentBoundaries</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a> *groupOrder, int numSegments, <a class="el" href="MRCtm_8h.html#a88c7503c40b624a577fda0eab1faa5fa">MR_FaceColors</a> *outFaceColors)</td></tr>
+<tr class="memitem:ac9bf237418809bd27250bf58c81f9ed7" id="r_ac9bf237418809bd27250bf58c81f9ed7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#ab809347fd151b45341bc9e7828673eb5">MR_FaceMap</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9bf237418809bd27250bf58c81f9ed7">MR_findSegmentRoots</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a> *<a class="el" href="#a4fc22aeb6754ce9fa3e6c097ddf600f4">groupOrder</a>, int <a class="el" href="#a106fd324a16a149dec15936cc742e124">numSegments</a>)</td></tr>
+<tr class="memitem:a05e704ed1316d0a826571269c0910bad" id="r_a05e704ed1316d0a826571269c0910bad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05e704ed1316d0a826571269c0910bad">MR_findSegmentBoundaries_2</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRBitSet_8h.html#ab809347fd151b45341bc9e7828673eb5">MR_FaceMap</a> *segmentRoots)</td></tr>
+<tr class="memitem:ac4f634da6b46d71ea46349af7e08495e" id="r_ac4f634da6b46d71ea46349af7e08495e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4f634da6b46d71ea46349af7e08495e">MRC_DEPRECATED_REASON</a> (&quot;use findSegmentBoundaries( topology, findSegmentRoots( topology, <a class="el" href="#a4fc22aeb6754ce9fa3e6c097ddf600f4">groupOrder</a>, <a class="el" href="#a106fd324a16a149dec15936cc742e124">numSegments</a> ) ) and getSegmentColors&quot;) <a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *MR_findSegmentBoundaries_4(const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology</td></tr>
+<tr class="memitem:a35892b0451a65144a625ad8d7c0b5b0e" id="r_a35892b0451a65144a625ad8d7c0b5b0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a88c7503c40b624a577fda0eab1faa5fa">MR_FaceColors</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35892b0451a65144a625ad8d7c0b5b0e">MR_getSegmentColors</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRBitSet_8h.html#ab809347fd151b45341bc9e7828673eb5">MR_FaceMap</a> *segmentRoots)</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:a4fc22aeb6754ce9fa3e6c097ddf600f4" id="r_a4fc22aeb6754ce9fa3e6c097ddf600f4"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4fc22aeb6754ce9fa3e6c097ddf600f4">groupOrder</a></td></tr>
+<tr class="memitem:a106fd324a16a149dec15936cc742e124" id="r_a106fd324a16a149dec15936cc742e124"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a> int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a106fd324a16a149dec15936cc742e124">numSegments</a></td></tr>
+<tr class="memitem:aca112de5bde4867638b4a931ab84b583" id="r_aca112de5bde4867638b4a931ab84b583"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a> int <a class="el" href="MRCtm_8h.html#a88c7503c40b624a577fda0eab1faa5fa">MR_FaceColors</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca112de5bde4867638b4a931ab84b583">outFaceColors</a></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="af7bb32fdf07efe880ceb846922121ec7" name="af7bb32fdf07efe880ceb846922121ec7"></a>
@@ -183,14 +194,36 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a4e8765ad5eb7eb8f2dfa89456baf6d3c" name="a4e8765ad5eb7eb8f2dfa89456baf6d3c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4e8765ad5eb7eb8f2dfa89456baf6d3c">&#9670;&#160;</a></span>MR_findSegmentBoundaries()</h2>
+<a id="a05e704ed1316d0a826571269c0910bad" name="a05e704ed1316d0a826571269c0910bad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05e704ed1316d0a826571269c0910bad">&#9670;&#160;</a></span>MR_findSegmentBoundaries_2()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> * MR_findSegmentBoundaries </td>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> * MR_findSegmentBoundaries_2 </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *</td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRBitSet_8h.html#ab809347fd151b45341bc9e7828673eb5">MR_FaceMap</a> *</td>          <td class="paramname"><span class="paramname"><em>segmentRoots</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the boundary edges in between the segments, given for each face the root face of its segment, e.g. from findSegmentRoots Generated from function <span class="tt">MR::findSegmentBoundaries</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">segmentRoots</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRBitSet_8h.html#a5f5b1d2e5d4d71fe8be1eddbe649ca16" title="Destroys a heap-allocated instance of MR_UndirectedEdgeBitSet. Does nothing if the pointer is null.">MR_UndirectedEdgeBitSet_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="ac9bf237418809bd27250bf58c81f9ed7" name="ac9bf237418809bd27250bf58c81f9ed7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9bf237418809bd27250bf58c81f9ed7">&#9670;&#160;</a></span>MR_findSegmentRoots()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#ab809347fd151b45341bc9e7828673eb5">MR_FaceMap</a> * MR_findSegmentRoots </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *</td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
         </tr>
@@ -202,16 +235,33 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>, </td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>executes grouping of segments till desired number of segments is reached, then returns for each face the root face of its segment (all faces of one segment share the same root); call getUniqueRootIds( roots, topology.getValidFaces() ) to convert it into Face2RegionMap Generated from function <span class="tt">MR::findSegmentRoots</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">groupOrder</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRVector_8h.html#a6bf4cf04593568bce11cac2439ebe44d" title="Destroys a heap-allocated instance of MR_FaceMap. Does nothing if the pointer is null.">MR_FaceMap_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a35892b0451a65144a625ad8d7c0b5b0e" name="a35892b0451a65144a625ad8d7c0b5b0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35892b0451a65144a625ad8d7c0b5b0e">&#9670;&#160;</a></span>MR_getSegmentColors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a88c7503c40b624a577fda0eab1faa5fa">MR_FaceColors</a> * MR_getSegmentColors </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *</td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="MRCtm_8h.html#a88c7503c40b624a577fda0eab1faa5fa">MR_FaceColors</a> *</td>          <td class="paramname"><span class="paramname"><em>outFaceColors</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="MRBitSet_8h.html#ab809347fd151b45341bc9e7828673eb5">MR_FaceMap</a> *</td>          <td class="paramname"><span class="paramname"><em>segmentRoots</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments Generated from function <span class="tt">MR::findSegmentBoundaries</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">groupOrder</span> can not be null. It is a single object. Parameter <span class="tt">outFaceColors</span> defaults to a null pointer in C++. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRBitSet_8h.html#a5f5b1d2e5d4d71fe8be1eddbe649ca16" title="Destroys a heap-allocated instance of MR_UndirectedEdgeBitSet. Does nothing if the pointer is null.">MR_UndirectedEdgeBitSet_Destroy()</a></span> to free it when you're done using it. </p>
+<p>returns face coloring where all faces of one segment share the same color, given for each face the root face of its segment, e.g. from findSegmentRoots Generated from function <span class="tt">MR::getSegmentColors</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">segmentRoots</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRVector_8h.html#adb2898d9a5d4af8e30ad508e6eea22a6" title="Destroys a heap-allocated instance of MR_FaceColors. Does nothing if the pointer is null.">MR_FaceColors_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>
@@ -239,6 +289,67 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>starting from individual faces, merge them in progressively larger segments until every connected component contains only 1 segment; merge order is guided by the preferences: 1) prefer merging smaller by area segments, 2) prefer merging two segment with long common boundary, 3) prefer merging two segments with low average value of the given curvMetric on the common boundary; take e.g. edgeDihedralAngleMetric() as curvMetric Generated from function <span class="tt">MR::segmentMesh</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">curvMetric</span> can not be null. It is a single object. Parameter <span class="tt">progress</span> is a single object. Parameter <span class="tt">progress</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__std__vector__MR__FaceFace__std__string_8h.html#a27813681d05a3295929e623a5e489287" title="Destroys a heap-allocated instance of MR_expected_std_vector_MR_FaceFace_std_string....">MR_expected_std_vector_MR_FaceFace_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="ac4f634da6b46d71ea46349af7e08495e" name="ac4f634da6b46d71ea46349af7e08495e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4f634da6b46d71ea46349af7e08495e">&#9670;&#160;</a></span>MRC_DEPRECATED_REASON()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MRC_DEPRECATED_REASON </td>
+          <td>(</td>
+          <td class="paramtype">&quot;use findSegmentBoundaries( topology, findSegmentRoots( topology, <a class="el" href="#a4fc22aeb6754ce9fa3e6c097ddf600f4">groupOrder</a>, <a class="el" href="#a106fd324a16a149dec15936cc742e124">numSegments</a> ) ) and getSegmentColors&quot;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments Generated from function <span class="tt">MR::findSegmentBoundaries</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">groupOrder</span> can not be null. It is a single object. Parameter <span class="tt">outFaceColors</span> defaults to a null pointer in C++. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRBitSet_8h.html#a5f5b1d2e5d4d71fe8be1eddbe649ca16" title="Destroys a heap-allocated instance of MR_UndirectedEdgeBitSet. Does nothing if the pointer is null.">MR_UndirectedEdgeBitSet_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a name="doc-var-members" id="doc-var-members"></a><h2 id="header-doc-var-members" class="groupheader">Variable Documentation</h2>
+<a id="a4fc22aeb6754ce9fa3e6c097ddf600f4" name="a4fc22aeb6754ce9fa3e6c097ddf600f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fc22aeb6754ce9fa3e6c097ddf600f4">&#9670;&#160;</a></span>groupOrder</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a>* groupOrder</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a106fd324a16a149dec15936cc742e124" name="a106fd324a16a149dec15936cc742e124"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a106fd324a16a149dec15936cc742e124">&#9670;&#160;</a></span>numSegments</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a> int numSegments</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aca112de5bde4867638b4a931ab84b583" name="aca112de5bde4867638b4a931ab84b583"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca112de5bde4867638b4a931ab84b583">&#9670;&#160;</a></span>outFaceColors</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">const <a class="el" href="MRMeshCollide_8h.html#a43987a7ef95446878c91e59b0ef55b11">MR_std_vector_MR_FaceFace</a> int <a class="el" href="MRCtm_8h.html#a88c7503c40b624a577fda0eab1faa5fa">MR_FaceColors</a>* outFaceColors</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

@@ -1,5 +1,8 @@
 var NAVTREEINDEX17 =
 {
+"std__pair__MR__UndirectedEdgeId__bool_8rs.html":[9,5,2,0,0,1,3,302],
+"std__pair__MR__Vector3d__MR__TriPointd_8rs.html":[9,5,2,0,0,1,3,303],
+"std__pair__MR__Vector3d__MR__Vector3d_8rs.html":[9,5,2,0,0,1,3,304],
 "std__pair__MR__Vector3f__MR__TriPointf_8rs.html":[9,5,2,0,0,1,3,305],
 "std__pair__MR__Vector3f__MR__Vector3f_8rs.html":[9,5,2,0,0,1,3,306],
 "std__pair__MR__VertId__MR__FaceId_8rs.html":[9,5,2,0,0,1,3,308],
@@ -246,8 +249,5 @@ var NAVTREEINDEX17 =
 "std__vector__MR__OneMeshContour__MR__Allocator__MR__OneMeshContour_8rs.html":[9,5,2,0,0,1,3,528],
 "std__vector__MR__OneMeshIntersection__MR__Allocator__MR__OneMeshIntersection_8rs.html":[9,5,2,0,0,1,3,529],
 "std__vector__MR__OutEdge_8rs.html":[9,5,2,0,0,1,3,530],
-"std__vector__MR__Pdf__Cell_8rs.html":[9,5,2,0,0,1,3,531],
-"std__vector__MR__Pdf__PaletteRowStats_8rs.html":[9,5,2,0,0,1,3,532],
-"std__vector__MR__PixelId__MR__Allocator__MR__PixelId_8rs.html":[9,5,2,0,0,1,3,533],
-"std__vector__MR__PlanarTriangulation__IntersectionInfo_8rs.html":[9,5,2,0,0,1,3,534]
+"std__vector__MR__Pdf__Cell_8rs.html":[9,5,2,0,0,1,3,531]
 };

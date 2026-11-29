@@ -1,5 +1,8 @@
 var NAVTREEINDEX134 =
 {
+"classMR_1_1PointCloudRelaxParams.html":[9,3,0,0,0,1624],
+"classMR_1_1PointCloudRelaxParams.html#a16f1be7dcfa33ab5cabcac9e580116a8":[9,3,0,0,0,1624,10],
+"classMR_1_1PointCloudRelaxParams.html#a175501ac00160f3e4e57f5d365feed0e":[9,3,0,0,0,1624,4],
 "classMR_1_1PointCloudRelaxParams.html#a3f8d8730b5e1552c1ef9600bb7f845b8":[9,3,0,0,0,1624,7],
 "classMR_1_1PointCloudRelaxParams.html#a54b485c440d7a4e469fd1571a87c2887":[9,3,0,0,0,1624,0],
 "classMR_1_1PointCloudRelaxParams.html#a70c3d79d96848834ba724591c0b65fc5":[9,3,0,0,0,1624,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX134 =
 "classMR_1_1PointsLoadSettings.html#af9faf3d3e9830f4250cfbf51af566801":[9,3,0,0,0,1633,1],
 "classMR_1_1PointsLoad_1_1Const__E57LoadSettings.html":[9,3,0,0,0,1632,0],
 "classMR_1_1PointsLoad_1_1Const__E57LoadSettings.html#a05b60c0759a5edcdf91276af5ed0a073":[9,3,0,0,0,1632,0,0],
-"classMR_1_1PointsLoad_1_1Const__E57LoadSettings.html#a1b666dcfffdaee4e74acc46dbcfd70c4":[9,3,0,0,0,1632,0,6],
-"classMR_1_1PointsLoad_1_1Const__E57LoadSettings.html#a2535f30e369846ccae4a6a215f6e3944":[9,3,0,0,0,1632,0,3],
-"classMR_1_1PointsLoad_1_1Const__E57LoadSettings.html#a267e1fcdbba98dfcb664a3613e4432ec":[9,3,0,0,0,1632,0,7],
-"classMR_1_1PointsLoad_1_1Const__E57LoadSettings.html#a70b1e07eb4aeac715eb1d62158dfbe91":[9,3,0,0,0,1632,0,2]
+"classMR_1_1PointsLoad_1_1Const__E57LoadSettings.html#a1b666dcfffdaee4e74acc46dbcfd70c4":[9,3,0,0,0,1632,0,6]
 };

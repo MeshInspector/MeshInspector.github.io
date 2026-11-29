@@ -8023,8 +8023,11 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gaeeec7a68a9468bf16f9a6de3ab6566bf" id="r_gaeeec7a68a9468bf16f9a6de3ab6566bf"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaeeec7a68a9468bf16f9a6de3ab6566bf">MR::SceneSettings::setCNCMachineSettings</a> (const <a class="el" href="classMR_1_1CNCMachineSettings.html">CNCMachineSettings</a> &amp;settings)</td></tr>
 <tr class="memitem:gaabda96d9384f3d5e65c51a7147840ab1" id="r_gaabda96d9384f3d5e65c51a7147840ab1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaabda96d9384f3d5e65c51a7147840ab1">MR::segmentMesh</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;curvMetric, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
 <tr class="memitem:gaadad92953254c3303e9b0e68932419cf" id="r_gaadad92953254c3303e9b0e68932419cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaadad92953254c3303e9b0e68932419cf">MR::findLargestNarrowNeckSegment</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;curvMetric, double maxNeckLength, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
+<tr class="memitem:ga705b0d6e628972830ae6d1e5dd65f8e4" id="r_ga705b0d6e628972830ae6d1e5dd65f8e4"><td class="memItemLeft" align="right" valign="top">FaceMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga705b0d6e628972830ae6d1e5dd65f8e4">MR::findSegmentRoots</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &amp;groupOrder, int numSegments)</td></tr>
+<tr class="memitem:gac580b9d1848e2c9bfd901ec9190cbdd8" id="r_gac580b9d1848e2c9bfd901ec9190cbdd8"><td class="memItemLeft" align="right" valign="top">UndirectedEdgeBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac580b9d1848e2c9bfd901ec9190cbdd8">MR::findSegmentBoundaries</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const FaceMap &amp;segmentRoots)</td></tr>
 <tr class="memitem:gaeebd4bef93283f73be72ea619fe1eca3" id="r_gaeebd4bef93283f73be72ea619fe1eca3"><td class="memItemLeft" align="right" valign="top">UndirectedEdgeBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaeebd4bef93283f73be72ea619fe1eca3">MR::findSegmentBoundaries</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &amp;groupOrder, int numSegments, FaceColors *outFaceColors=nullptr)</td></tr>
 <tr class="memdesc:gaeebd4bef93283f73be72ea619fe1eca3"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional output face coloring where all faces of one segment share the same color  <br /></td></tr>
+<tr class="memitem:ga4b581f81b598e436a5a858f78a933a90" id="r_ga4b581f81b598e436a5a858f78a933a90"><td class="memItemLeft" align="right" valign="top">FaceColors&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4b581f81b598e436a5a858f78a933a90">MR::getSegmentColors</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const FaceMap &amp;segmentRoots)</td></tr>
 <tr class="memitem:gaa9b427c351c923636029040aa207f718" id="r_gaa9b427c351c923636029040aa207f718"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa9b427c351c923636029040aa207f718">MR::SegmPoint&lt; T &gt;::SegmPoint</a> ()=default</td></tr>
 <tr class="memitem:ga852616535cc51c188a52c77b3f324a6e" id="r_ga852616535cc51c188a52c77b3f324a6e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga852616535cc51c188a52c77b3f324a6e">MR::SegmPoint&lt; T &gt;::SegmPoint</a> (T <a class="el" href="#ga5473b25338c8b8b27c9d38f2b6bb8f89">a</a>)</td></tr>
 <tr class="memitem:ga87266fccf15374e6dc7587544c028d63" id="r_ga87266fccf15374e6dc7587544c028d63"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga87266fccf15374e6dc7587544c028d63">MR::SegmPoint&lt; T &gt;::operator T</a> () const</td></tr>
@@ -77923,8 +77926,40 @@ template&lt;typename I&gt; </div>
 
 </div>
 </div>
+<a id="gac580b9d1848e2c9bfd901ec9190cbdd8" name="gac580b9d1848e2c9bfd901ec9190cbdd8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac580b9d1848e2c9bfd901ec9190cbdd8">&#9670;&#160;</a></span>findSegmentBoundaries() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">UndirectedEdgeBitSet MR::findSegmentBoundaries </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FaceMap &amp;</td>          <td class="paramname"><span class="paramname"><em>segmentRoots</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSegmentMesh_8h.html">MRMesh/MRSegmentMesh.h</a>&gt;</code></p>
+<p>returns the boundary edges in between the segments, given for each face the root face of its segment, e.g. from findSegmentRoots </p>
+
+</div>
+</div>
 <a id="gaeebd4bef93283f73be72ea619fe1eca3" name="gaeebd4bef93283f73be72ea619fe1eca3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaeebd4bef93283f73be72ea619fe1eca3">&#9670;&#160;</a></span>findSegmentBoundaries()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeebd4bef93283f73be72ea619fe1eca3">&#9670;&#160;</a></span>findSegmentBoundaries() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -77964,6 +77999,43 @@ template&lt;typename I&gt; </div>
 
 <p>optional output face coloring where all faces of one segment share the same color </p>
 <p>executes grouping of segments till desired number of segments is reached, then returns the boundary edges in between the segments </p>
+
+</div>
+</div>
+<a id="ga705b0d6e628972830ae6d1e5dd65f8e4" name="ga705b0d6e628972830ae6d1e5dd65f8e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga705b0d6e628972830ae6d1e5dd65f8e4">&#9670;&#160;</a></span>findSegmentRoots()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FaceMap MR::findSegmentRoots </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>groupOrder</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>numSegments</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSegmentMesh_8h.html">MRMesh/MRSegmentMesh.h</a>&gt;</code></p>
+<p>executes grouping of segments till desired number of segments is reached, then returns for each face the root face of its segment (all faces of one segment share the same root); call getUniqueRootIds( roots, topology.getValidFaces() ) to convert it into Face2RegionMap </p>
 
 </div>
 </div>
@@ -100400,6 +100472,38 @@ template&lt;typename T&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRRibbonMenuSearch_8h.html">MRViewer/MRRibbonMenuSearch.h</a>&gt;</code></p>
 
 <p>get search string width (+ item spacing) </p>
+
+</div>
+</div>
+<a id="ga4b581f81b598e436a5a858f78a933a90" name="ga4b581f81b598e436a5a858f78a933a90"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4b581f81b598e436a5a858f78a933a90">&#9670;&#160;</a></span>getSegmentColors()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">FaceColors MR::getSegmentColors </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FaceMap &amp;</td>          <td class="paramname"><span class="paramname"><em>segmentRoots</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSegmentMesh_8h.html">MRMesh/MRSegmentMesh.h</a>&gt;</code></p>
+<p>returns face coloring where all faces of one segment share the same color, given for each face the root face of its segment, e.g. from findSegmentRoots </p>
 
 </div>
 </div>
