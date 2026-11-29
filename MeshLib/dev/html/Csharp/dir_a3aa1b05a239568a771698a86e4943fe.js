@@ -212,6 +212,7 @@ var dir_a3aa1b05a239568a771698a86e4943fe =
     [ "MRMeshReplicate.cs", "MRMeshReplicate_8cs.html", "MRMeshReplicate_8cs" ],
     [ "MRMeshSave.cs", "MRMeshSave_8cs.html", "MRMeshSave_8cs" ],
     [ "MRMeshSaveObj.cs", "MRMeshSaveObj_8cs.html", "MRMeshSaveObj_8cs" ],
+    [ "MRMeshSmoothSurfaces.cs", "MRMeshSmoothSurfaces_8cs.html", "MRMeshSmoothSurfaces_8cs" ],
     [ "MRMeshSubdivide.cs", "MRMeshSubdivide_8cs.html", "MRMeshSubdivide_8cs" ],
     [ "MRMeshSubdivideCallbacks.cs", "MRMeshSubdivideCallbacks_8cs.html", "MRMeshSubdivideCallbacks_8cs" ],
     [ "MRMeshTexture.cs", "MRMeshTexture_8cs.html", "MRMeshTexture_8cs" ],

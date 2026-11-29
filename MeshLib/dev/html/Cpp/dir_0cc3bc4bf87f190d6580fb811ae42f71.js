@@ -252,6 +252,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MRMeshSave.h", "MRMeshSave_8h.html", "MRMeshSave_8h" ],
     [ "MRMeshSaveObj.h", "MRMeshSaveObj_8h.html", "MRMeshSaveObj_8h" ],
     [ "MRMeshSegmenter.h", "MRMeshSegmenter_8h.html", null ],
+    [ "MRMeshSmoothSurfaces.h", "MRMeshSmoothSurfaces_8h.html", "MRMeshSmoothSurfaces_8h" ],
     [ "MRMeshSubdivide.h", "MRMeshSubdivide_8h.html", "MRMeshSubdivide_8h" ],
     [ "MRMeshSubdivideCallbacks.h", "MRMeshSubdivideCallbacks_8h.html", "MRMeshSubdivideCallbacks_8h" ],
     [ "MRMeshTexture.h", "MRMeshTexture_8h.html", null ],

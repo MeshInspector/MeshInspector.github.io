@@ -1,5 +1,8 @@
 var NAVTREEINDEX24 =
 {
+"classmeshlib_1_1Buffer__MR__VertId.html#aafdd9a816334ab6c32d8030e9f2f7870":[9,6,1,0,0,154,11],
+"classmeshlib_1_1Buffer__MR__VertId.html#ab15761d45abcb1ccd0a76ac144a7e37a":[9,6,0,0,0,154,2],
+"classmeshlib_1_1Buffer__MR__VertId.html#ab15761d45abcb1ccd0a76ac144a7e37a":[9,6,1,0,0,154,2],
 "classmeshlib_1_1Buffer__MR__VertId.html#ac589d8349b9dd3492df0b9c6fb2906b9":[9,6,0,0,0,154,14],
 "classmeshlib_1_1Buffer__MR__VertId.html#ac589d8349b9dd3492df0b9c6fb2906b9":[9,6,1,0,0,154,14],
 "classmeshlib_1_1Buffer__MR__VertId.html#aca0b8b60fa82385c6aa7194dd94414ee":[9,6,0,0,0,154,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX24 =
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a0b651ce948db2d6e44105f74a005780d":[9,6,1,0,0,211,2],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a209294f2e970ac071302757963ebf0eb":[9,6,0,0,0,211,0],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a209294f2e970ac071302757963ebf0eb":[9,6,1,0,0,211,0],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a2509c06da4fb802f1cbb7aae11fa2a45":[9,6,0,0,0,211,4],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a2509c06da4fb802f1cbb7aae11fa2a45":[9,6,1,0,0,211,4],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a5343c3981f74bb347cd6629396e72643":[9,6,0,0,0,211,3],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a5343c3981f74bb347cd6629396e72643":[9,6,1,0,0,211,3]
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a2509c06da4fb802f1cbb7aae11fa2a45":[9,6,0,0,0,211,4]
 };

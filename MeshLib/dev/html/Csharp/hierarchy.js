@@ -1019,8 +1019,14 @@ var hierarchy =
       [ "MR.Const_FitBSplineSurfaceToMeshSettings", "classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html", [
         [ "MR.FitBSplineSurfaceToMeshSettings", "classMR_1_1FitBSplineSurfaceToMeshSettings.html", null ]
       ] ],
+      [ "MR.Const_FitSmoothSurfacesSettings", "classMR_1_1Const__FitSmoothSurfacesSettings.html", [
+        [ "MR.FitSmoothSurfacesSettings", "classMR_1_1FitSmoothSurfacesSettings.html", null ]
+      ] ],
       [ "MR.Const_FittedBSplineSurface", "classMR_1_1Const__FittedBSplineSurface.html", [
         [ "MR.FittedBSplineSurface", "classMR_1_1FittedBSplineSurface.html", null ]
+      ] ],
+      [ "MR.Const_FittedSmoothSurface", "classMR_1_1Const__FittedSmoothSurface.html", [
+        [ "MR.FittedSmoothSurface", "classMR_1_1FittedSmoothSurface.html", null ]
       ] ],
       [ "MR.Const_FixCreasesParams", "classMR_1_1Const__FixCreasesParams.html", [
         [ "MR.FixCreasesParams", "classMR_1_1FixCreasesParams.html", null ]
@@ -2658,6 +2664,9 @@ var hierarchy =
       [ "MR.Const_Vector_MRFanRecord_MRVertId", "classMR_1_1Const__Vector__MRFanRecord__MRVertId.html", [
         [ "MR.Vector_MRFanRecord_MRVertId", "classMR_1_1Vector__MRFanRecord__MRVertId.html", null ]
       ] ],
+      [ "MR.Const_Vector_MRFittedSmoothSurface_MRRegionId", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html", [
+        [ "MR.Vector_MRFittedSmoothSurface_MRRegionId", "classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html", null ]
+      ] ],
       [ "MR.Const_Vector_MRGraphEdgeId_MRGraphEdgeId", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html", [
         [ "MR.Vector_MRGraphEdgeId_MRGraphEdgeId", "classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html", null ]
       ] ],
@@ -3410,6 +3419,7 @@ var hierarchy =
       [ "MR.Const_Vector_MREdgeId_MRVertId", "classMR_1_1Const__Vector__MREdgeId__MRVertId.html", null ],
       [ "MR.Const_Vector_MRFaceBitSet_MRGraphVertId", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html", null ],
       [ "MR.Const_Vector_MRFanRecord_MRVertId", "classMR_1_1Const__Vector__MRFanRecord__MRVertId.html", null ],
+      [ "MR.Const_Vector_MRFittedSmoothSurface_MRRegionId", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html", null ],
       [ "MR.Const_Vector_MRGraphEdgeId_MRGraphEdgeId", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html", null ],
       [ "MR.Const_Vector_MRGraphEndVertices_MRGraphEdgeId", "classMR_1_1Const__Vector__MRGraphEndVertices__MRGraphEdgeId.html", null ],
       [ "MR.Const_Vector_MRGraphVertId_MRGraphVertId", "classMR_1_1Const__Vector__MRGraphVertId__MRGraphVertId.html", null ],
@@ -3518,6 +3528,7 @@ var hierarchy =
       [ "MR.Vector_MREdgeId_MRVertId", "classMR_1_1Vector__MREdgeId__MRVertId.html", null ],
       [ "MR.Vector_MRFaceBitSet_MRGraphVertId", "classMR_1_1Vector__MRFaceBitSet__MRGraphVertId.html", null ],
       [ "MR.Vector_MRFanRecord_MRVertId", "classMR_1_1Vector__MRFanRecord__MRVertId.html", null ],
+      [ "MR.Vector_MRFittedSmoothSurface_MRRegionId", "classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html", null ],
       [ "MR.Vector_MRGraphEdgeId_MRGraphEdgeId", "classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html", null ],
       [ "MR.Vector_MRGraphEndVertices_MRGraphEdgeId", "classMR_1_1Vector__MRGraphEndVertices__MRGraphEdgeId.html", null ],
       [ "MR.Vector_MRGraphVertId_MRGraphVertId", "classMR_1_1Vector__MRGraphVertId__MRGraphVertId.html", null ],
@@ -3673,7 +3684,11 @@ var hierarchy =
       [ "MR.Const_BitSet", "classMR_1_1Const__BitSet.html", null ],
       [ "MR.Const_Box_UnsignedShort", "classMR_1_1Const__Box__UnsignedShort.html", null ],
       [ "MR.Const_ChunkIterator", "classMR_1_1Const__ChunkIterator.html", null ],
+      [ "MR.Const_Cone3d", "classMR_1_1Const__Cone3d.html", null ],
+      [ "MR.Const_Cone3f", "classMR_1_1Const__Cone3f.html", null ],
       [ "MR.Const_ConstChildren.Const_Iterator", "classMR_1_1Const__ConstChildren_1_1Const__Iterator.html", null ],
+      [ "MR.Const_Cylinder3d", "classMR_1_1Const__Cylinder3d.html", null ],
+      [ "MR.Const_Cylinder3f", "classMR_1_1Const__Cylinder3f.html", null ],
       [ "MR.Const_DentalId", "classMR_1_1Const__DentalId.html", null ],
       [ "MR.Const_EdgeColors", "classMR_1_1Const__EdgeColors.html", null ],
       [ "MR.Const_EdgeMap", "classMR_1_1Const__EdgeMap.html", null ],
@@ -3695,12 +3710,14 @@ var hierarchy =
       [ "MR.Const_FaceNormals", "classMR_1_1Const__FaceNormals.html", null ],
       [ "MR.Const_FaceScalars", "classMR_1_1Const__FaceScalars.html", null ],
       [ "MR.Const_FaceSetBitIterator", "classMR_1_1Const__FaceSetBitIterator.html", null ],
+      [ "MR.Const_FittedSmoothSurface", "classMR_1_1Const__FittedSmoothSurface.html", null ],
       [ "MR.Const_Graph.Const_EndVertices", "classMR_1_1Const__Graph_1_1Const__EndVertices.html", null ],
       [ "MR.Const_ICPPairData", "classMR_1_1Const__ICPPairData.html", null ],
       [ "MR.Const_IOFilter", "classMR_1_1Const__IOFilter.html", null ],
       [ "MR.Const_Id_MRICPElemtTag", "classMR_1_1Const__Id__MRICPElemtTag.html", null ],
       [ "MR.Const_Id_MRSurfaceDistanceStartTag", "classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html", null ],
       [ "MR.Const_Line3d", "classMR_1_1Const__Line3d.html", null ],
+      [ "MR.Const_Line3f", "classMR_1_1Const__Line3f.html", null ],
       [ "MR.Const_Matrix3_UnsignedChar", "classMR_1_1Const__Matrix3__UnsignedChar.html", null ],
       [ "MR.Const_Matrix4_UnsignedChar", "classMR_1_1Const__Matrix4__UnsignedChar.html", null ],
       [ "MR.Const_Mesh", "classMR_1_1Const__Mesh.html", null ],
@@ -3799,6 +3816,7 @@ var hierarchy =
       [ "MR.Const_Vector_MREdgeId_MRFaceId", "classMR_1_1Const__Vector__MREdgeId__MRFaceId.html", null ],
       [ "MR.Const_Vector_MREdgeId_MRVertId", "classMR_1_1Const__Vector__MREdgeId__MRVertId.html", null ],
       [ "MR.Const_Vector_MRFaceBitSet_MRGraphVertId", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html", null ],
+      [ "MR.Const_Vector_MRFittedSmoothSurface_MRRegionId", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html", null ],
       [ "MR.Const_Vector_MRGraphEdgeId_MRGraphEdgeId", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html", null ],
       [ "MR.Const_Vector_MRGraphEndVertices_MRGraphEdgeId", "classMR_1_1Const__Vector__MRGraphEndVertices__MRGraphEdgeId.html", null ],
       [ "MR.Const_Vector_MRGraphVertId_MRGraphVertId", "classMR_1_1Const__Vector__MRGraphVertId__MRGraphVertId.html", null ],
@@ -4259,7 +4277,9 @@ var hierarchy =
       [ "MR.Const_FindOverlappingSettings", "classMR_1_1Const__FindOverlappingSettings.html", null ],
       [ "MR.Const_FindProjectionOnPointsSettings", "classMR_1_1Const__FindProjectionOnPointsSettings.html", null ],
       [ "MR.Const_FitBSplineSurfaceToMeshSettings", "classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html", null ],
+      [ "MR.Const_FitSmoothSurfacesSettings", "classMR_1_1Const__FitSmoothSurfacesSettings.html", null ],
       [ "MR.Const_FittedBSplineSurface", "classMR_1_1Const__FittedBSplineSurface.html", null ],
+      [ "MR.Const_FittedSmoothSurface", "classMR_1_1Const__FittedSmoothSurface.html", null ],
       [ "MR.Const_FixCreasesParams", "classMR_1_1Const__FixCreasesParams.html", null ],
       [ "MR.Const_FixMeshDegeneraciesParams", "classMR_1_1Const__FixMeshDegeneraciesParams.html", null ],
       [ "MR.Const_FloatGrid", "classMR_1_1Const__FloatGrid.html", null ],
@@ -4812,6 +4832,7 @@ var hierarchy =
       [ "MR.Const_Vector_MREdgeId_MRVertId", "classMR_1_1Const__Vector__MREdgeId__MRVertId.html", null ],
       [ "MR.Const_Vector_MRFaceBitSet_MRGraphVertId", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html", null ],
       [ "MR.Const_Vector_MRFanRecord_MRVertId", "classMR_1_1Const__Vector__MRFanRecord__MRVertId.html", null ],
+      [ "MR.Const_Vector_MRFittedSmoothSurface_MRRegionId", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html", null ],
       [ "MR.Const_Vector_MRGraphEdgeId_MRGraphEdgeId", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html", null ],
       [ "MR.Const_Vector_MRGraphEndVertices_MRGraphEdgeId", "classMR_1_1Const__Vector__MRGraphEndVertices__MRGraphEdgeId.html", null ],
       [ "MR.Const_Vector_MRGraphVertId_MRGraphVertId", "classMR_1_1Const__Vector__MRGraphVertId__MRGraphVertId.html", null ],

@@ -1,14 +1,16 @@
 var NAVTREEINDEX14 =
 {
-"classMR_1_1VoxelsVolumeAccessor_3_01VdbVolume_01_4.html":[9,0,0,19,959],
-"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolumeMinMax_3_01Vector_3_01T_00_01VoxelId_01_4_01_4_01_4.html":[9,0,0,19,960],
-"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolume_3_01VoxelValueGetter_3_01T_01_4_01_4_01_4.html":[9,0,0,19,961],
-"classMR_1_1VoxelsVolumeCachingAccessor.html":[9,0,0,19,962],
-"classMR_1_1VoxelsVolumeInterpolatedAccessor.html":[9,0,0,19,947],
-"classMR_1_1WatershedGraph.html":[9,0,0,19,582],
-"classMR_1_1WebRequest.html":[9,0,0,19,887],
+"classMR_1_1VolumeSegmenter.html#ade8004df614ab047c4f52cee50426a7d":[9,0,0,16,2,1,1],
+"classMR_1_1VoxelsVolumeAccessor.html":[9,0,0,19,960],
+"classMR_1_1VoxelsVolumeAccessor_3_01VdbVolume_01_4.html":[9,0,0,19,961],
+"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolumeMinMax_3_01Vector_3_01T_00_01VoxelId_01_4_01_4_01_4.html":[9,0,0,19,962],
+"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolume_3_01VoxelValueGetter_3_01T_01_4_01_4_01_4.html":[9,0,0,19,963],
+"classMR_1_1VoxelsVolumeCachingAccessor.html":[9,0,0,19,964],
+"classMR_1_1VoxelsVolumeInterpolatedAccessor.html":[9,0,0,19,949],
+"classMR_1_1WatershedGraph.html":[9,0,0,19,584],
+"classMR_1_1WebRequest.html":[9,0,0,19,889],
 "classMR_1_1XfBasedCache.html":[9,0,0,11,14],
-"classMR_1_1XfBasedCache.html":[9,0,0,19,587],
+"classMR_1_1XfBasedCache.html":[9,0,0,19,589],
 "classMR_1_1detail_1_1FuncCallHelper.html":[9,0,1,0,1,3,2],
 "classMR_1_1detail_1_1FuncCallHelper.html":[9,0,2,0,1,1,2],
 "classMR_1_1detail_1_1FuncCallHelper.html#afe1dbda75ba4a449979c56513aa52ce4":[9,0,1,0,1,3,2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX14 =
 "group__AABBTreeGroup.html#ga41ef8f174984a0c0419f64ef57fcc591":[9,0,0,1,118],
 "group__AABBTreeGroup.html#ga4349e23b1c03bbeb120c81f3cbb8b615":[9,0,0,1,43],
 "group__AABBTreeGroup.html#ga435f633cd74c790a6f22a06436182137":[9,0,0,1,87],
-"group__AABBTreeGroup.html#ga44e5371600a6e5f45273476367a698c0":[9,0,0,1,123],
-"group__AABBTreeGroup.html#ga45e61b0f865d15d2172777953f29b4b1":[9,0,0,1,93],
-"group__AABBTreeGroup.html#ga50f776e1865fa559ee69ce66a23b1062":[9,0,0,1,101]
+"group__AABBTreeGroup.html#ga44e5371600a6e5f45273476367a698c0":[9,0,0,1,123]
 };

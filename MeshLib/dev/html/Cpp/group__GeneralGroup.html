@@ -673,6 +673,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">parameters for <a class="el" href="#ga9b3da08af6167e0e5b5f9d6b44329945" title="Find face regions that might create overhangs.">MR::findOverhangs</a>  <a href="structMR_1_1FindOverhangsSettings.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AMeshRegion_3C_20RegionTag_20_3E" id="r_MR_3A_3AMeshRegion_3C_20RegionTag_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MeshRegion.html">MR::MeshRegion&lt; RegionTag &gt;</a></td></tr>
 <tr class="memitem:MR_3A_3AMeshSegmenter_3C_20Policy_20_3E" id="r_MR_3A_3AMeshSegmenter_3C_20Policy_20_3E"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1MeshSegmenter.html">MR::MeshSegmenter&lt; Policy &gt;</a></td></tr>
+<tr class="memitem:MR_3A_3AFittedSmoothSurface" id="r_MR_3A_3AFittedSmoothSurface"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FittedSmoothSurface.html">MR::FittedSmoothSurface</a></td></tr>
+<tr class="memitem:MR_3A_3AFitSmoothSurfacesSettings" id="r_MR_3A_3AFitSmoothSurfacesSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">MR::FitSmoothSurfacesSettings</a></td></tr>
 <tr class="memitem:MR_3A_3AMeshPoint" id="r_MR_3A_3AMeshPoint"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MeshPoint.html">MR::MeshPoint</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">describes the point of measurement on mesh  <a href="structMR_1_1MeshPoint.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AInSphereSearchSettings" id="r_MR_3A_3AInSphereSearchSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1InSphereSearchSettings.html">MR::InSphereSearchSettings</a></td></tr>
@@ -1778,6 +1780,7 @@ Typedefs</h2></td></tr>
 <tr class="memdesc:ga51c5c9bdf012ab12e360b5e161bb378e"><td class="mdescLeft">&#160;</td><td class="mdescRight">to receive object id + projection result on it  <br /></td></tr>
 <tr class="memitem:ga6157c47e76c8b8f7e4d668dcd595bb7d" id="r_ga6157c47e76c8b8f7e4d668dcd595bb7d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6157c47e76c8b8f7e4d668dcd595bb7d">MR::MeshSegmenter&lt; Policy &gt;::SegmentData</a> = typename Policy::SegmentData</td></tr>
 <tr class="memitem:ga0b9724c22a293f5d879a6d6111fd7b4d" id="r_ga0b9724c22a293f5d879a6d6111fd7b4d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0b9724c22a293f5d879a6d6111fd7b4d">MR::MeshSegmenter&lt; Policy &gt;::SegmentBdData</a> = typename Policy::SegmentBdData</td></tr>
+<tr class="memitem:gabd81d3594a6e79809b13d3cc28550d0a" id="r_gabd81d3594a6e79809b13d3cc28550d0a"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">MR::SmoothSurface</a> = std::variant&lt;Plane3d, Cylinder3d, Cone3d, Sphere3d, Torus3d, std::shared_ptr&lt;const <a class="el" href="structMR_1_1FittedBSplineSurface.html">FittedBSplineSurface</a>&gt;&gt;</td></tr>
 <tr class="memitem:gacc39cd0582abbbb48612bd904fe74210" id="r_gacc39cd0582abbbb48612bd904fe74210"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacc39cd0582abbbb48612bd904fe74210">MR::ICPObjects</a> = <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt;<a class="el" href="structMR_1_1MeshOrPointsXf.html">MeshOrPointsXf</a>, ObjId&gt;</td></tr>
 <tr class="memitem:gadd4fa046bbf16a56e7eae86658185885" id="r_gadd4fa046bbf16a56e7eae86658185885"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadd4fa046bbf16a56e7eae86658185885">MR::ICPLayer</a> = int</td></tr>
 <tr class="memitem:gab448f2e256aabf3e97eaaef010380fb1" id="r_gab448f2e256aabf3e97eaaef010380fb1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab448f2e256aabf3e97eaaef010380fb1">MR::ICPElementId</a> = <a class="el" href="classMR_1_1Id.html">Id</a>&lt;ICPElemtTag&gt;</td></tr>
@@ -6226,6 +6229,10 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gadca0381ca92c2a01ec82ddc1dbd7647a" id="r_gadca0381ca92c2a01ec82ddc1dbd7647a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadca0381ca92c2a01ec82ddc1dbd7647a">MR::replicateZ</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;m, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;target)</td></tr>
 <tr class="memdesc:gadca0381ca92c2a01ec82ddc1dbd7647a"><td class="mdescLeft">&#160;</td><td class="mdescRight">adjusts z-coordinates of (m) vertices to make adjusted (m) similar to (target)  <br /></td></tr>
 <tr class="memitem:gad2affac1d929ebbf25791148ac21a2d4" id="r_gad2affac1d929ebbf25791148ac21a2d4"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad2affac1d929ebbf25791148ac21a2d4">MR::MeshSegmenter&lt; Policy &gt;::run</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const Policy &amp;policy, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
+<tr class="memitem:gaa0f165fb06826ea618b522703933c465" id="r_gaa0f165fb06826ea618b522703933c465"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a>, RegionId &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa0f165fb06826ea618b522703933c465">MR::fitSmoothSurfaces</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const Face2RegionMap &amp;face2region, const <a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">FitSmoothSurfacesSettings</a> &amp;settings={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
+<tr class="memitem:ga49669b84b259d27f65ede167f611ab20" id="r_ga49669b84b259d27f65ede167f611ab20"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga49669b84b259d27f65ede167f611ab20">MR::fitSmoothSurface</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">FitSmoothSurfacesSettings</a> &amp;settings={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
+<tr class="memitem:ga8f32a13f53dce0dbff0acffae2bcabfb" id="r_ga8f32a13f53dce0dbff0acffae2bcabfb"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8f32a13f53dce0dbff0acffae2bcabfb">MR::signedDistance</a> (const <a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> &amp;s, const Vector3d &amp;p)</td></tr>
+<tr class="memitem:ga6442657bcaf5c445fcb229d5122dd0fb" id="r_ga6442657bcaf5c445fcb229d5122dd0fb"><td class="memItemLeft" align="right" valign="top">Vector3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6442657bcaf5c445fcb229d5122dd0fb">MR::surfaceNormal</a> (const <a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> &amp;s, const Vector3d &amp;p)</td></tr>
 <tr class="memitem:ga834d4370af921a7bc3c36d95b47f25d5" id="r_ga834d4370af921a7bc3c36d95b47f25d5"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:ga834d4370af921a7bc3c36d95b47f25d5 template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga834d4370af921a7bc3c36d95b47f25d5">MR::onEdgeSplitVertAttribute</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; T, VertId &gt; &amp;data)</td></tr>
 <tr class="memitem:ga858bd56c47ccd2af4b01a5bfa189ff64" id="r_ga858bd56c47ccd2af4b01a5bfa189ff64"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
@@ -13437,6 +13444,18 @@ Variables</h2></td></tr>
 <tr class="memitem:ga0533f2a781c49812b0d5cbe4fbfbaa21" id="r_ga0533f2a781c49812b0d5cbe4fbfbaa21"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0533f2a781c49812b0d5cbe4fbfbaa21">MR::FindOverhangsSettings::progressCb</a></td></tr>
 <tr class="memitem:gad1bf8f740e649b73d3a93bd0eba5e609" id="r_gad1bf8f740e649b73d3a93bd0eba5e609"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad1bf8f740e649b73d3a93bd0eba5e609">MR::MeshRegion&lt; RegionTag &gt;::mesh</a></td></tr>
 <tr class="memitem:ga020e8c1bd5c2c3c5186ff4680d8004b0" id="r_ga020e8c1bd5c2c3c5186ff4680d8004b0"><td class="memItemLeft" align="right" valign="top">const TaggedBitSet&lt; RegionTag &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga020e8c1bd5c2c3c5186ff4680d8004b0">MR::MeshRegion&lt; RegionTag &gt;::region</a> = nullptr</td></tr>
+<tr class="memitem:gad990c64f949cc4ee742231793f8f1f8e" id="r_gad990c64f949cc4ee742231793f8f1f8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad990c64f949cc4ee742231793f8f1f8e">MR::FittedSmoothSurface::surface</a></td></tr>
+<tr class="memitem:gae1923bfb3099846650dcc30b7ea6fa7f" id="r_gae1923bfb3099846650dcc30b7ea6fa7f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae1923bfb3099846650dcc30b7ea6fa7f">MR::FittedSmoothSurface::rms</a> = 0</td></tr>
+<tr class="memdesc:gae1923bfb3099846650dcc30b7ea6fa7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">root-mean-square distance from the vertices of the region to the surface  <br /></td></tr>
+<tr class="memitem:ga241d72ebd6ae4d6011c94f398d919b0b" id="r_ga241d72ebd6ae4d6011c94f398d919b0b"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga241d72ebd6ae4d6011c94f398d919b0b">MR::FittedSmoothSurface::maxDist</a> = 0</td></tr>
+<tr class="memdesc:ga241d72ebd6ae4d6011c94f398d919b0b"><td class="mdescLeft">&#160;</td><td class="mdescRight">maximum distance from the vertices of the region to the surface  <br /></td></tr>
+<tr class="memitem:ga5706f09f821b32fb18bcb6c10d9ae2c1" id="r_ga5706f09f821b32fb18bcb6c10d9ae2c1"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5706f09f821b32fb18bcb6c10d9ae2c1">MR::FitSmoothSurfacesSettings::bsplineThreshold</a> = 0</td></tr>
+<tr class="memitem:ga40a9a68aeed615442dc1e015e5e83b1b" id="r_ga40a9a68aeed615442dc1e015e5e83b1b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga40a9a68aeed615442dc1e015e5e83b1b">MR::FitSmoothSurfacesSettings::allowBSplines</a> = true</td></tr>
+<tr class="memdesc:ga40a9a68aeed615442dc1e015e5e83b1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">if false, then only analytic surfaces are fitted  <br /></td></tr>
+<tr class="memitem:gacec902199b974390b5eb5d4fb0cde097" id="r_gacec902199b974390b5eb5d4fb0cde097"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacec902199b974390b5eb5d4fb0cde097">MR::FitSmoothSurfacesSettings::minRmsReduction</a> = 1.5f</td></tr>
+<tr class="memitem:ga30c7a48213f7f2388c14e329dc6280e3" id="r_ga30c7a48213f7f2388c14e329dc6280e3"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga30c7a48213f7f2388c14e329dc6280e3">MR::FitSmoothSurfacesSettings::maxDeviatedArea</a> = 0.2f</td></tr>
+<tr class="memitem:ga7fee8f888d7b5e0ea969b8149621ebe3" id="r_ga7fee8f888d7b5e0ea969b8149621ebe3"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7fee8f888d7b5e0ea969b8149621ebe3">MR::FitSmoothSurfacesSettings::maxNormalAngle</a> = PI_F / 4</td></tr>
+<tr class="memdesc:ga7fee8f888d7b5e0ea969b8149621ebe3"><td class="mdescLeft">&#160;</td><td class="mdescRight">see maxDeviatedArea, in radians  <br /></td></tr>
 <tr class="memitem:gaada8def241781f58cfc3cfe595c86622" id="r_gaada8def241781f58cfc3cfe595c86622"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga385347c747ccdacb9d225088205f6dab">MeshTriPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaada8def241781f58cfc3cfe595c86622">MR::MeshPoint::triPoint</a></td></tr>
 <tr class="memdesc:gaada8def241781f58cfc3cfe595c86622"><td class="mdescLeft">&#160;</td><td class="mdescRight">relative position on mesh  <br /></td></tr>
 <tr class="memitem:ga3a24b45014eebfd444ca4f0e15a72c3d" id="r_ga3a24b45014eebfd444ca4f0e15a72c3d"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3a24b45014eebfd444ca4f0e15a72c3d">MR::MeshPoint::pt</a></td></tr>
@@ -15931,6 +15950,9 @@ Friends</h2></td></tr>
 <tr class="memitem:ga0e8a0d24d793d8361f36b8732241f64c" id="r_ga0e8a0d24d793d8361f36b8732241f64c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0e8a0d24d793d8361f36b8732241f64c">MR::Buffer&lt; V, I &gt;::begin</a> (<a class="el" href="classMR_1_1Buffer.html">Buffer</a> &amp;a)</td></tr>
 <tr class="memitem:ga7b23195a6817f509adeba53011944bbc" id="r_ga7b23195a6817f509adeba53011944bbc"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7b23195a6817f509adeba53011944bbc">MR::Buffer&lt; V, I &gt;::end</a> (const <a class="el" href="classMR_1_1Buffer.html">Buffer</a> &amp;a)</td></tr>
 <tr class="memitem:gaafc760c21f8f2800875322be6ec79f12" id="r_gaafc760c21f8f2800875322be6ec79f12"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaafc760c21f8f2800875322be6ec79f12">MR::Buffer&lt; V, I &gt;::end</a> (<a class="el" href="classMR_1_1Buffer.html">Buffer</a> &amp;a)</td></tr>
+<tr class="memitem:gabb990a41d46ecc63172b97d3f64e168e" id="r_gabb990a41d46ecc63172b97d3f64e168e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabb990a41d46ecc63172b97d3f64e168e">MR::Cone3&lt; T &gt;::operator==</a> (const <a class="el" href="classMR_1_1Cone3.html">Cone3</a> &amp;a, const <a class="el" href="classMR_1_1Cone3.html">Cone3</a> &amp;b)=default</td></tr>
+<tr class="memdesc:gabb990a41d46ecc63172b97d3f64e168e"><td class="mdescLeft">&#160;</td><td class="mdescRight">cone height  <br /></td></tr>
+<tr class="memitem:ga2159571cfd82a0f3fbe14144222b3b3c" id="r_ga2159571cfd82a0f3fbe14144222b3b3c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2159571cfd82a0f3fbe14144222b3b3c">MR::Cylinder3&lt; T &gt;::operator==</a> (const <a class="el" href="classMR_1_1Cylinder3.html">Cylinder3</a> &amp;a, const <a class="el" href="classMR_1_1Cylinder3.html">Cylinder3</a> &amp;b)=default</td></tr>
 <tr class="memitem:ga6ab2361fd0da1dda8b47bbf7a0b5c5dc" id="r_ga6ab2361fd0da1dda8b47bbf7a0b5c5dc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DirectoryIterator.html">DirectoryIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6ab2361fd0da1dda8b47bbf7a0b5c5dc">MR::Directory::begin</a> (const <a class="el" href="structMR_1_1Directory.html">Directory</a> &amp;sd)</td></tr>
 <tr class="memitem:ga58ef3afa32fac9864ead9267f46a255d" id="r_ga58ef3afa32fac9864ead9267f46a255d"><td class="memItemLeft" align="right" valign="top">std::filesystem::directory_iterator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga58ef3afa32fac9864ead9267f46a255d">MR::Directory::end</a> (const <a class="el" href="structMR_1_1Directory.html">Directory</a> &amp;)</td></tr>
 <tr class="memitem:ga3208da396eae7727ebb85c7b57831d90" id="r_ga3208da396eae7727ebb85c7b57831d90"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DirectoryRecursiveIterator.html">DirectoryRecursiveIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3208da396eae7727ebb85c7b57831d90">MR::DirectoryRecursive::begin</a> (const <a class="el" href="structMR_1_1DirectoryRecursive.html">DirectoryRecursive</a> &amp;sd)</td></tr>
@@ -15999,6 +16021,7 @@ Friends</h2></td></tr>
 <tr class="memdesc:ga2fd123c699aacfa8e543247f070ae7d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">product of two matrices  <br /></td></tr>
 <tr class="memitem:gae2781b7e0b9f531f6814989f678d83f1" id="r_gae2781b7e0b9f531f6814989f678d83f1"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae2781b7e0b9f531f6814989f678d83f1">MR::Matrix4&lt; T &gt;::operator&lt;&lt;</a> (std::ostream &amp;s, const <a class="el" href="structMR_1_1Matrix4.html">Matrix4</a> &amp;mat)</td></tr>
 <tr class="memitem:gaf0e937b6beb9a2fe2e623155800c119e" id="r_gaf0e937b6beb9a2fe2e623155800c119e"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf0e937b6beb9a2fe2e623155800c119e">MR::Matrix4&lt; T &gt;::operator&gt;&gt;</a> (std::istream &amp;s, <a class="el" href="structMR_1_1Matrix4.html">Matrix4</a> &amp;mat)</td></tr>
+<tr class="memitem:ga0fcef02833041ef1ddc25c10057bc052" id="r_ga0fcef02833041ef1ddc25c10057bc052"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0fcef02833041ef1ddc25c10057bc052">MR::FittedSmoothSurface::operator==</a> (const <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a> &amp;a, const <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a> &amp;b)=default</td></tr>
 <tr class="memitem:ga660d42a0a09a1477d3fbb1ac428188e0" id="r_ga660d42a0a09a1477d3fbb1ac428188e0"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga660d42a0a09a1477d3fbb1ac428188e0">MR::Plane3&lt; T &gt;::operator&lt;&lt;</a> (std::ostream &amp;s, const <a class="el" href="structMR_1_1Plane3.html">Plane3</a> &amp;pl)</td></tr>
 <tr class="memitem:ga84c56d25f3536d14b427958fe273b1d9" id="r_ga84c56d25f3536d14b427958fe273b1d9"><td class="memItemLeft" align="right" valign="top">std::istream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga84c56d25f3536d14b427958fe273b1d9">MR::Plane3&lt; T &gt;::operator&gt;&gt;</a> (std::istream &amp;s, <a class="el" href="structMR_1_1Plane3.html">Plane3</a> &amp;pl)</td></tr>
 <tr class="memitem:gab65a772d8d2bb1503a998f41954188e4" id="r_gab65a772d8d2bb1503a998f41954188e4"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab65a772d8d2bb1503a998f41954188e4">MR::PointOnFace::operator&lt;&lt;</a> (std::ostream &amp;s, const <a class="el" href="structMR_1_1PointOnFace.html">PointOnFace</a> &amp;pof)</td></tr>
@@ -22456,6 +22479,29 @@ template&lt;typename V&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="gabd81d3594a6e79809b13d3cc28550d0a" name="gabd81d3594a6e79809b13d3cc28550d0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabd81d3594a6e79809b13d3cc28550d0a">&#9670;&#160;</a></span>SmoothSurface</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">MR::SmoothSurface</a> = std::variant&lt;Plane3d, Cylinder3d, Cone3d, Sphere3d, Torus3d, std::shared_ptr&lt;const <a class="el" href="structMR_1_1FittedBSplineSurface.html">FittedBSplineSurface</a>&gt;&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshSmoothSurfaces_8h.html">MRMesh/MRMeshSmoothSurfaces.h</a>&gt;</code></p>
+<p>a smooth surface fitted to a region of a mesh:</p><ul>
+<li>the plane has unit normal directed as the normals of the triangles of the region;</li>
+<li>the cylinder has unit direction, and its center and length span the vertices of the region along the axis;</li>
+<li>the cone has unit direction from its apex to the region, and its height spans the vertices of the region;</li>
+<li>the torus has unit axis, and can be a spindle torus (minor radius larger than major one), which is DEGENERATE_TOROIDAL_SURFACE in STEP;</li>
+<li>the B-spline surface is fitted to a region with one boundary loop not touching itself and at least 35 vertices, where analytic surfaces are far from the vertices </li>
+</ul>
 
 </div>
 </div>
@@ -80351,6 +80397,97 @@ template&lt;typename N&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRSceneControlMenuItems_8h.html">MRCommonPlugins/ViewerButtons/MRSceneControlMenuItems.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga49669b84b259d27f65ede167f611ab20" name="ga49669b84b259d27f65ede167f611ab20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga49669b84b259d27f65ede167f611ab20">&#9670;&#160;</a></span>fitSmoothSurface()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a> &gt; MR::fitSmoothSurface </td>
+          <td>(</td>
+          <td class="paramtype">const MeshPart &amp;</td>          <td class="paramname"><span class="paramname"><em>mp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">FitSmoothSurfacesSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>progress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshSmoothSurfaces_8h.html">MRMesh/MRMeshSmoothSurfaces.h</a>&gt;</code></p>
+<p>fits a surface to one region of the mesh in the same way as fitSmoothSurfaces; </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mp</td><td>the mesh and its region, the whole mesh if the region is null </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>an error if the region has no triangles or the mesh has zero size, or the operation is canceled </dd></dl>
+
+</div>
+</div>
+<a id="gaa0f165fb06826ea618b522703933c465" name="gaa0f165fb06826ea618b522703933c465"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa0f165fb06826ea618b522703933c465">&#9670;&#160;</a></span>fitSmoothSurfaces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a>, RegionId &gt; &gt; MR::fitSmoothSurfaces </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Face2RegionMap &amp;</td>          <td class="paramname"><span class="paramname"><em>face2region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">FitSmoothSurfacesSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>progress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshSmoothSurfaces_8h.html">MRMesh/MRMeshSmoothSurfaces.h</a>&gt;</code></p>
+<p>fits a surface to every region of the mesh: the simplest of plane, cylinder, cone, sphere and torus, which is not much farther from the vertices of the region than the closest of them (see <a class="el" href="#gacec902199b974390b5eb5d4fb0cde097">FitSmoothSurfacesSettings::minRmsReduction</a>); a curved type is fitted only to more vertices than its parameters (5 of cylinder, 6 of cone, 4 of sphere, 7 of torus), and to fewer than twice as many only if it passes through them within 1e-6 of the diagonal of the mesh (e.g. a coarse fillet of two rows of vertices); curved surfaces fitted to a different shape are rejected (if their normals deviate from the normals of the triangles, or if a surface of revolution is cut by the region only on one side, e.g. a cylinder fitted to a small bump, but a cone with its apex near a vertex of the region is kept); the regions far from all analytic surfaces get B-spline surfaces, if they have one boundary loop not touching itself and at least 35 vertices; the regions are given by the faces of the mesh, e.g. selected by the user or found by <a class="el" href="group__MeshComponentsGroup.html#ga2aab1963ab19bf9523812ac0264c0841">MeshComponents::getAllComponentsMap</a> with separating edges; </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">face2region</td><td>the region of every valid face of the mesh, the faces with invalid ids are ignored </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the surface of every region from 0 to the largest id of the regions of the valid faces (so the regions after it are missing), the regions without faces get planes with zero normals; or an error if the mesh has no triangles or zero size, or the operation is canceled; the cancellation is checked in the calling thread, so it can wait for the fitting of B-spline surfaces in other threads </dd></dl>
 
 </div>
 </div>
@@ -187527,6 +187664,38 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga8f32a13f53dce0dbff0acffae2bcabfb" name="ga8f32a13f53dce0dbff0acffae2bcabfb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8f32a13f53dce0dbff0acffae2bcabfb">&#9670;&#160;</a></span>signedDistance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double MR::signedDistance </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3d &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshSmoothSurfaces_8h.html">MRMesh/MRMeshSmoothSurfaces.h</a>&gt;</code></p>
+<p>signed distance from the point to the surface: positive outside of sphere, torus, cylinder and cone (away from the axis), and in the direction of the normal of plane and B-spline surface; cylinder and cone are infinite here, and the cone has one nappe: the distance from a point behind its apex is the distance to the apex; the distance to B-spline surface is to the point found by <a class="el" href="#ga75ea90d9ab05cfb231182a35c18cc6e2">FittedBSplineSurface::project</a>; the normal of plane, the axis of torus and the directions of cylinder and cone must be unit, as in fitted surfaces </p>
+
+</div>
+</div>
 <a id="ga653978c9d8cd70c6399ccb07f7191182" name="ga653978c9d8cd70c6399ccb07f7191182"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga653978c9d8cd70c6399ccb07f7191182">&#9670;&#160;</a></span>signOfProductsDiff()</h2>
 
@@ -193153,6 +193322,38 @@ template&lt;typename BaseObjectType, auto ... Properties&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRSurfaceManipulationWidget_8h.html">MRViewer/MRSurfaceManipulationWidget.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga6442657bcaf5c445fcb229d5122dd0fb" name="ga6442657bcaf5c445fcb229d5122dd0fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6442657bcaf5c445fcb229d5122dd0fb">&#9670;&#160;</a></span>surfaceNormal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3d MR::surfaceNormal </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3d &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshSmoothSurfaces_8h.html">MRMesh/MRMeshSmoothSurfaces.h</a>&gt;</code></p>
+<p>unit normal of the surface at its point closest to given one, directed as in signedDistance, with the same requirements; for a point on the axis of cylinder or cone some normal at the points closest to it, for a point behind the apex of cone the direction from the apex </p>
 
 </div>
 </div>
@@ -215069,6 +215270,22 @@ template&lt;class T&gt; </div>
 
 </div>
 </div>
+<a id="ga40a9a68aeed615442dc1e015e5e83b1b" name="ga40a9a68aeed615442dc1e015e5e83b1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga40a9a68aeed615442dc1e015e5e83b1b">&#9670;&#160;</a></span>allowBSplines</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::FitSmoothSurfacesSettings::allowBSplines = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if false, then only analytic surfaces are fitted </p>
+
+</div>
+</div>
 <a id="ga548d212115b7460a9bf8f321f79d7029" name="ga548d212115b7460a9bf8f321f79d7029"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga548d212115b7460a9bf8f321f79d7029">&#9670;&#160;</a></span>allowedTagMask</h2>
 
@@ -216937,6 +217154,21 @@ template&lt;class T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga5706f09f821b32fb18bcb6c10d9ae2c1" name="ga5706f09f821b32fb18bcb6c10d9ae2c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5706f09f821b32fb18bcb6c10d9ae2c1">&#9670;&#160;</a></span>bsplineThreshold</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::FitSmoothSurfacesSettings::bsplineThreshold = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if the root-mean-square distance from the vertices of a region to its selected analytic surface is above this value, then a B-spline surface is fitted to the region with 3 times this value as the maximum distance from the vertices (the maximum distance from noisy vertices is about 3 times the root-mean-square one), and the surface is selected again among the analytic ones and the B-spline one; if not positive, then 2.5 times the lower median of these distances over the regions with at least 14 vertices is taken, but not less than 1e-6 of the diagonal of the mesh: most regions are expected to be analytic, and then the distances are the noise of the mesh; fitSmoothSurface of a single region does not try B-spline surfaces if this value is not positive </p>
 
 </div>
 </div>
@@ -231625,8 +231857,23 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
+<a id="ga30c7a48213f7f2388c14e329dc6280e3" name="ga30c7a48213f7f2388c14e329dc6280e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga30c7a48213f7f2388c14e329dc6280e3">&#9670;&#160;</a></span>maxDeviatedArea</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::FitSmoothSurfacesSettings::maxDeviatedArea = 0.2f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a curved surface is rejected if the normals of more than this fraction of the area of the region deviate from the normals of the surface by more than maxNormalAngle, e.g. a thin cylinder fitted to a small bump </p>
+
+</div>
+</div>
 <a id="ga2ea8f49066513ec8895aadabd2bc8bd6" name="ga2ea8f49066513ec8895aadabd2bc8bd6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2ea8f49066513ec8895aadabd2bc8bd6">&#9670;&#160;</a></span>maxDist</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ea8f49066513ec8895aadabd2bc8bd6">&#9670;&#160;</a></span>maxDist <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -231638,6 +231885,22 @@ template&lt;typename V&gt; </div>
 </div><div class="memdoc">
 
 <p>optional output of the maximal distance to the most distant face </p>
+
+</div>
+</div>
+<a id="ga241d72ebd6ae4d6011c94f398d919b0b" name="ga241d72ebd6ae4d6011c94f398d919b0b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga241d72ebd6ae4d6011c94f398d919b0b">&#9670;&#160;</a></span>maxDist <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::FittedSmoothSurface::maxDist = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>maximum distance from the vertices of the region to the surface </p>
 
 </div>
 </div>
@@ -232116,6 +232379,22 @@ template&lt;typename V&gt; </div>
 </div><div class="memdoc">
 
 <p>maximal surface deviation to introduce new rank 3 vertex (on intersection of 3 planes), measured in voxelSize </p>
+
+</div>
+</div>
+<a id="ga7fee8f888d7b5e0ea969b8149621ebe3" name="ga7fee8f888d7b5e0ea969b8149621ebe3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7fee8f888d7b5e0ea969b8149621ebe3">&#9670;&#160;</a></span>maxNormalAngle</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::FitSmoothSurfacesSettings::maxNormalAngle = PI_F / 4</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>see maxDeviatedArea, in radians </p>
 
 </div>
 </div>
@@ -233538,6 +233817,21 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>if a sample represents less than this number of input points then such sample will be discarded; it can be used to remove outliers </p>
+
+</div>
+</div>
+<a id="gacec902199b974390b5eb5d4fb0cde097" name="gacec902199b974390b5eb5d4fb0cde097"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacec902199b974390b5eb5d4fb0cde097">&#9670;&#160;</a></span>minRmsReduction</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::FitSmoothSurfacesSettings::minRmsReduction = 1.5f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the simplest surface (plane, cylinder, cone, sphere, torus, B-spline) is taken, whose distance from the vertices of the region is at most this many times larger than the smallest distance of all surfaces, or at most 1e-6 of the diagonal of the mesh; the distance here is sqrt( sum of squared distances / ( n - k ) ) for n vertices and k parameters of the surface (the number of control points of B-spline surface), so that more complex surfaces are not favored for few vertices; the values below 1 are taken as 1 </p>
 
 </div>
 </div>
@@ -242874,6 +243168,22 @@ template&lt;typename RegionTag&gt; </div>
 
 </div>
 </div>
+<a id="gae1923bfb3099846650dcc30b7ea6fa7f" name="gae1923bfb3099846650dcc30b7ea6fa7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae1923bfb3099846650dcc30b7ea6fa7f">&#9670;&#160;</a></span>rms</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::FittedSmoothSurface::rms = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>root-mean-square distance from the vertices of the region to the surface </p>
+
+</div>
+</div>
 <a id="ga91ce578b57c3afcd001373ff561404a9" name="ga91ce578b57c3afcd001373ff561404a9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga91ce578b57c3afcd001373ff561404a9">&#9670;&#160;</a></span>root <span class="overload">[1/2]</span></h2>
 
@@ -246850,13 +247160,27 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad168b88cdab00c57da91d64f62d027e9" name="gad168b88cdab00c57da91d64f62d027e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad168b88cdab00c57da91d64f62d027e9">&#9670;&#160;</a></span>surface</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad168b88cdab00c57da91d64f62d027e9">&#9670;&#160;</a></span>surface <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="structMR_1_1BSplineSurface.html">BSplineSurface</a> MR::FittedBSplineSurface::surface</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="gad990c64f949cc4ee742231793f8f1f8e" name="gad990c64f949cc4ee742231793f8f1f8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad990c64f949cc4ee742231793f8f1f8e">&#9670;&#160;</a></span>surface <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> MR::FittedSmoothSurface::surface</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -257753,7 +258077,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga55d01857e172a9cbf746957013009926" name="ga55d01857e172a9cbf746957013009926"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga55d01857e172a9cbf746957013009926">&#9670;&#160;</a></span>operator== <span class="overload">[1/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga55d01857e172a9cbf746957013009926">&#9670;&#160;</a></span>operator== <span class="overload">[1/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257785,8 +258109,76 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
+<a id="gabb990a41d46ecc63172b97d3f64e168e" name="gabb990a41d46ecc63172b97d3f64e168e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb990a41d46ecc63172b97d3f64e168e">&#9670;&#160;</a></span>operator== <span class="overload">[2/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1Cone3.html">Cone3</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1Cone3.html">Cone3</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCone3_8h.html">MRMesh/MRCone3.h</a>&gt;</code></p>
+
+<p>cone height </p>
+
+</div>
+</div>
+<a id="ga2159571cfd82a0f3fbe14144222b3b3c" name="ga2159571cfd82a0f3fbe14144222b3b3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2159571cfd82a0f3fbe14144222b3b3c">&#9670;&#160;</a></span>operator== <span class="overload">[3/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1Cylinder3.html">Cylinder3</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1Cylinder3.html">Cylinder3</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCylinder3_8h.html">MRMesh/MRCylinder3.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga4e19fc09a8860bf90fa30b4ea879f65f" name="ga4e19fc09a8860bf90fa30b4ea879f65f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4e19fc09a8860bf90fa30b4ea879f65f">&#9670;&#160;</a></span>operator== <span class="overload">[2/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4e19fc09a8860bf90fa30b4ea879f65f">&#9670;&#160;</a></span>operator== <span class="overload">[4/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257819,7 +258211,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga0a599e730d0a62e6972fecbb9a4e13b1" name="ga0a599e730d0a62e6972fecbb9a4e13b1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0a599e730d0a62e6972fecbb9a4e13b1">&#9670;&#160;</a></span>operator== <span class="overload">[3/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0a599e730d0a62e6972fecbb9a4e13b1">&#9670;&#160;</a></span>operator== <span class="overload">[5/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257850,7 +258242,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga8ad7586da649f116dbeefd965f5ff897" name="ga8ad7586da649f116dbeefd965f5ff897"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8ad7586da649f116dbeefd965f5ff897">&#9670;&#160;</a></span>operator== <span class="overload">[4/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8ad7586da649f116dbeefd965f5ff897">&#9670;&#160;</a></span>operator== <span class="overload">[6/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257880,8 +258272,39 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga0fcef02833041ef1ddc25c10057bc052" name="ga0fcef02833041ef1ddc25c10057bc052"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0fcef02833041ef1ddc25c10057bc052">&#9670;&#160;</a></span>operator== <span class="overload">[7/21]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshSmoothSurfaces_8h.html">MRMesh/MRMeshSmoothSurfaces.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga0769d0c92668ab4c85a05584e5a73b24" name="ga0769d0c92668ab4c85a05584e5a73b24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0769d0c92668ab4c85a05584e5a73b24">&#9670;&#160;</a></span>operator== <span class="overload">[5/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0769d0c92668ab4c85a05584e5a73b24">&#9670;&#160;</a></span>operator== <span class="overload">[8/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257912,7 +258335,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga98cf431db6020f6d2758f7af02d503d5" name="ga98cf431db6020f6d2758f7af02d503d5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga98cf431db6020f6d2758f7af02d503d5">&#9670;&#160;</a></span>operator== <span class="overload">[6/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga98cf431db6020f6d2758f7af02d503d5">&#9670;&#160;</a></span>operator== <span class="overload">[9/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257945,7 +258368,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga9835a703d1c9d0326f8c0953cddbb558" name="ga9835a703d1c9d0326f8c0953cddbb558"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9835a703d1c9d0326f8c0953cddbb558">&#9670;&#160;</a></span>operator== <span class="overload">[7/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9835a703d1c9d0326f8c0953cddbb558">&#9670;&#160;</a></span>operator== <span class="overload">[10/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -257978,7 +258401,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gae657a1e89e13302d7d15a7d02d90a08e" name="gae657a1e89e13302d7d15a7d02d90a08e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae657a1e89e13302d7d15a7d02d90a08e">&#9670;&#160;</a></span>operator== <span class="overload">[8/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae657a1e89e13302d7d15a7d02d90a08e">&#9670;&#160;</a></span>operator== <span class="overload">[11/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258011,7 +258434,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga69bf7bb49f10948db5195d7629c572d5" name="ga69bf7bb49f10948db5195d7629c572d5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga69bf7bb49f10948db5195d7629c572d5">&#9670;&#160;</a></span>operator== <span class="overload">[9/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga69bf7bb49f10948db5195d7629c572d5">&#9670;&#160;</a></span>operator== <span class="overload">[12/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258042,7 +258465,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gadfb5d0c55b1f0308b2b0c4fbac1a6d6b" name="gadfb5d0c55b1f0308b2b0c4fbac1a6d6b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadfb5d0c55b1f0308b2b0c4fbac1a6d6b">&#9670;&#160;</a></span>operator== <span class="overload">[10/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gadfb5d0c55b1f0308b2b0c4fbac1a6d6b">&#9670;&#160;</a></span>operator== <span class="overload">[13/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258073,7 +258496,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5f761c6549a8d74c43a943993e9f7426" name="ga5f761c6549a8d74c43a943993e9f7426"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5f761c6549a8d74c43a943993e9f7426">&#9670;&#160;</a></span>operator== <span class="overload">[11/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5f761c6549a8d74c43a943993e9f7426">&#9670;&#160;</a></span>operator== <span class="overload">[14/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258104,7 +258527,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gae39ba74351f8aebd9c6861a4d5782a6c" name="gae39ba74351f8aebd9c6861a4d5782a6c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae39ba74351f8aebd9c6861a4d5782a6c">&#9670;&#160;</a></span>operator== <span class="overload">[12/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae39ba74351f8aebd9c6861a4d5782a6c">&#9670;&#160;</a></span>operator== <span class="overload">[15/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258137,7 +258560,7 @@ template&lt;typename N&gt; </div>
 </div>
 </div>
 <a id="ga0254f6c6d3b7fbc30e5cb028767d85cf" name="ga0254f6c6d3b7fbc30e5cb028767d85cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0254f6c6d3b7fbc30e5cb028767d85cf">&#9670;&#160;</a></span>operator== <span class="overload">[13/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0254f6c6d3b7fbc30e5cb028767d85cf">&#9670;&#160;</a></span>operator== <span class="overload">[16/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258170,7 +258593,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga0c85dfdc4899e19025336e46615fd382" name="ga0c85dfdc4899e19025336e46615fd382"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0c85dfdc4899e19025336e46615fd382">&#9670;&#160;</a></span>operator== <span class="overload">[14/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0c85dfdc4899e19025336e46615fd382">&#9670;&#160;</a></span>operator== <span class="overload">[17/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258203,7 +258626,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gae183c6cb52762dc16f91e61c2be6df24" name="gae183c6cb52762dc16f91e61c2be6df24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae183c6cb52762dc16f91e61c2be6df24">&#9670;&#160;</a></span>operator== <span class="overload">[15/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae183c6cb52762dc16f91e61c2be6df24">&#9670;&#160;</a></span>operator== <span class="overload">[18/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258238,7 +258661,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="ga612a5709db207a238542c54810f6af4c" name="ga612a5709db207a238542c54810f6af4c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga612a5709db207a238542c54810f6af4c">&#9670;&#160;</a></span>operator== <span class="overload">[16/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga612a5709db207a238542c54810f6af4c">&#9670;&#160;</a></span>operator== <span class="overload">[19/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258269,7 +258692,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="gaa313f8ba832a4b648631b27ecc640444" name="gaa313f8ba832a4b648631b27ecc640444"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa313f8ba832a4b648631b27ecc640444">&#9670;&#160;</a></span>operator== <span class="overload">[17/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa313f8ba832a4b648631b27ecc640444">&#9670;&#160;</a></span>operator== <span class="overload">[20/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -258302,7 +258725,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga9e71981dcf9a7450c7078d906aebfaf7" name="ga9e71981dcf9a7450c7078d906aebfaf7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9e71981dcf9a7450c7078d906aebfaf7">&#9670;&#160;</a></span>operator== <span class="overload">[18/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9e71981dcf9a7450c7078d906aebfaf7">&#9670;&#160;</a></span>operator== <span class="overload">[21/21]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

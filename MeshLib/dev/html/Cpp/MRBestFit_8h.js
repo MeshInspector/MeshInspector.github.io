@@ -13,7 +13,9 @@ var MRBestFit_8h =
     [ "MR::findBestSphere", "namespaceMR.html#a0d70627311b13bc093bdf511d1293453", null ],
     [ "MR::findBestTorusWithAxis", "namespaceMR.html#ad4dfa128e6464eb302c8d400b7e50ddb", null ],
     [ "MR::findRevolutionAxis", "namespaceMR.html#a22193b5d69e8355a5415e1b43b14a4b5", null ],
+    [ "MR::forEachSubsampledIndex", "namespaceMR.html#a6dcb6c52efe7aa34ee82c8927018562e", null ],
     [ "MR::refineCone", "namespaceMR.html#ae0e6ba64aaea3c4a2b73a38b4c29cd00", null ],
     [ "MR::refineCylinder", "namespaceMR.html#a1d72cbf6d06c8244e54e90eea6f775c8", null ],
+    [ "MR::refineSphere", "namespaceMR.html#a702ed9db8088a82e968a09513db67ae7", null ],
     [ "MR::refineTorus", "namespaceMR.html#a5cf66dec5d826d565c7fc66ea2bd01bb", null ]
 ];

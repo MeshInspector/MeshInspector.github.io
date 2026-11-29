@@ -16,5 +16,6 @@ var MRBestFit_8rs =
     [ "meshlib::find_revolution_axis", "namespacemeshlib.html#a87627769ff8bf37c4f67e67fbee13c39", null ],
     [ "meshlib::refine_cone", "namespacemeshlib.html#ae78470accda3f21a2a6b139d0ff22c7c", null ],
     [ "meshlib::refine_cylinder", "namespacemeshlib.html#ae1f316e3a5677fad235d13d3a1d2b948", null ],
+    [ "meshlib::refine_sphere", "namespacemeshlib.html#aad17e4972f05f0c5f3f6262821aa6a13", null ],
     [ "meshlib::refine_torus", "namespacemeshlib.html#a7744a34fc7603fe9f9c61c288e0be126", null ]
 ];

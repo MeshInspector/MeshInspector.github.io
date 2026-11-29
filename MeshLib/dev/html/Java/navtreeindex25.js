@@ -1,5 +1,8 @@
 var NAVTREEINDEX25 =
 {
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a2509c06da4fb802f1cbb7aae11fa2a45":[9,6,1,0,0,211,4],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a5343c3981f74bb347cd6629396e72643":[9,6,0,0,0,211,3],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a5343c3981f74bb347cd6629396e72643":[9,6,1,0,0,211,3],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#af013032800b7e96cb3e62c0e223a8205":[9,6,0,0,0,211,1],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#af013032800b7e96cb3e62c0e223a8205":[9,6,1,0,0,211,1],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html":[9,6,0,0,0,160],
@@ -246,8 +249,5 @@ var NAVTREEINDEX25 =
 "classmeshlib_1_1ChangeMeshDataAction.html#abcdbb8741f7e8e9a0331f3ca5a820d98":[9,6,1,0,0,171,2],
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html":[9,6,0,0,0,172],
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html":[9,6,1,0,0,172],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a295b5f31496becee3091c95a536e8b3e":[9,6,0,0,0,172,3],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a295b5f31496becee3091c95a536e8b3e":[9,6,1,0,0,172,3],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a3ceca50dd20302c10b1b32de922ceb68":[9,6,0,0,0,172,6],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a3ceca50dd20302c10b1b32de922ceb68":[9,6,1,0,0,172,6]
+"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a295b5f31496becee3091c95a536e8b3e":[9,6,0,0,0,172,3]
 };

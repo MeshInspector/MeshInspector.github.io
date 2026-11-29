@@ -50,5 +50,9 @@ var MRCone3_8h =
     [ "MR_Cone3f_projectPoint", "MRCone3_8h.html#aae1cd2b436bdfeb9d23a67d061d5c4d0", null ],
     [ "MR_Cone3f_Set_angle", "MRCone3_8h.html#aeaa9f3f49a1b88a604427b1206e618d1", null ],
     [ "MR_Cone3f_Set_axis", "MRCone3_8h.html#a11261e1aecc1106ad87aa83ca0827f60", null ],
-    [ "MR_Cone3f_Set_height", "MRCone3_8h.html#a2c8305591335f4ef98c45e5b4275533e", null ]
+    [ "MR_Cone3f_Set_height", "MRCone3_8h.html#a2c8305591335f4ef98c45e5b4275533e", null ],
+    [ "MR_equal_MR_Cone3d", "MRCone3_8h.html#ab2659eb260bc24dd7ce344dfc1ac0da9", null ],
+    [ "MR_equal_MR_Cone3f", "MRCone3_8h.html#a9f1b31c4e5f20adf4d446c80aebebc78", null ],
+    [ "MR_not_equal_MR_Cone3d", "MRCone3_8h.html#a0966f9a31d46e6a8667e9f35ac8d88b0", null ],
+    [ "MR_not_equal_MR_Cone3f", "MRCone3_8h.html#accc2afd01ff314095f44bacefb81b91b", null ]
 ];

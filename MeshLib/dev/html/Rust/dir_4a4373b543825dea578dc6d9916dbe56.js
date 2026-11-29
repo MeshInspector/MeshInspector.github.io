@@ -213,6 +213,7 @@ var dir_4a4373b543825dea578dc6d9916dbe56 =
     [ "MRMeshReplicate.rs", "MRMeshReplicate_8rs.html", "MRMeshReplicate_8rs" ],
     [ "MRMeshSave.rs", "MRMeshSave_8rs.html", "MRMeshSave_8rs" ],
     [ "MRMeshSaveObj.rs", "MRMeshSaveObj_8rs.html", "MRMeshSaveObj_8rs" ],
+    [ "MRMeshSmoothSurfaces.rs", "MRMeshSmoothSurfaces_8rs.html", "MRMeshSmoothSurfaces_8rs" ],
     [ "MRMeshSubdivide.rs", "MRMeshSubdivide_8rs.html", "MRMeshSubdivide_8rs" ],
     [ "MRMeshSubdivideCallbacks.rs", "MRMeshSubdivideCallbacks_8rs.html", "MRMeshSubdivideCallbacks_8rs" ],
     [ "MRMeshTexture.rs", "MRMeshTexture_8rs.html", "MRMeshTexture_8rs" ],

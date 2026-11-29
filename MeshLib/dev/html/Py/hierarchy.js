@@ -459,6 +459,9 @@ var hierarchy =
     [ "mrmeshpy.Const_std_variant_PdfBuildinFont_std_filesystem_path", "classmrmeshpy_1_1Const__std__variant__PdfBuildinFont__std__filesystem__path.html", [
       [ "mrmeshpy.std_variant_PdfBuildinFont_std_filesystem_path", "classmrmeshpy_1_1std__variant__PdfBuildinFont__std__filesystem__path.html", null ]
     ] ],
+    [ "mrmeshpy.Const_std_variant_Plane3_double_Cylinder3_double_Cone3_double_Sphere_Vector3_double_Torus3_double_std_shared_ptr_FittedBSplineSurface_const", "classmrmeshpy_1_1Const__std__variant__Plane3__double__Cylinder3__double__Cone3__double__Sphere__188ba82d2cddbb8c7a136e4ad7450c63.html", [
+      [ "mrmeshpy.std_variant_Plane3_double_Cylinder3_double_Cone3_double_Sphere_Vector3_double_Torus3_double_std_shared_ptr_FittedBSplineSurface_const", "classmrmeshpy_1_1std__variant__Plane3__double__Cylinder3__double__Cone3__double__Sphere__Vector350c36ac1da23833e414724193beb3f4f.html", null ]
+    ] ],
     [ "mrmeshpy.Const_std_variant_Polynomial_double_0ul_Polynomial_double_1ul_Polynomial_double_2ul_Polynomial_double_3ul_Polynomial_double_4ul_Polynomial_double_5ul_Polynomial_double_6ul", "classmrmeshpy_1_1Const__std__variant__Polynomial__double__0ul__Polynomial__double__1ul__Polynomiebc46ba5962d26febfe880ba2b571745.html", [
       [ "mrmeshpy.std_variant_Polynomial_double_0ul_Polynomial_double_1ul_Polynomial_double_2ul_Polynomial_double_3ul_Polynomial_double_4ul_Polynomial_double_5ul_Polynomial_double_6ul", "classmrmeshpy_1_1std__variant__Polynomial__double__0ul__Polynomial__double__1ul__Polynomial__dou2f412bbc4e3a625bf6802bb4d4c6097b.html", null ]
     ] ],
@@ -590,6 +593,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_std_vector_FillHoleItem", "classmrmeshpy_1_1Const__std__vector__FillHoleItem.html", [
       [ "mrmeshpy.std_vector_FillHoleItem", "classmrmeshpy_1_1std__vector__FillHoleItem.html", null ]
+    ] ],
+    [ "mrmeshpy.Const_std_vector_FittedSmoothSurface_Allocator_FittedSmoothSurface", "classmrmeshpy_1_1Const__std__vector__FittedSmoothSurface__Allocator__FittedSmoothSurface.html", [
+      [ "mrmeshpy.std_vector_FittedSmoothSurface_Allocator_FittedSmoothSurface", "classmrmeshpy_1_1std__vector__FittedSmoothSurface__Allocator__FittedSmoothSurface.html", null ]
     ] ],
     [ "mrmeshpy.Const_std_vector_float", "classmrmeshpy_1_1Const__std__vector__float.html", [
       [ "mrmeshpy.std_vector_float", "classmrmeshpy_1_1std__vector__float.html", null ]
@@ -2084,8 +2090,14 @@ var hierarchy =
     [ "mrmeshpy.ConstFitBSplineSurfaceToMeshSettings", "classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html", [
       [ "mrmeshpy.FitBSplineSurfaceToMeshSettings", "classmrmeshpy_1_1FitBSplineSurfaceToMeshSettings.html", null ]
     ] ],
+    [ "mrmeshpy.ConstFitSmoothSurfacesSettings", "classmrmeshpy_1_1ConstFitSmoothSurfacesSettings.html", [
+      [ "mrmeshpy.FitSmoothSurfacesSettings", "classmrmeshpy_1_1FitSmoothSurfacesSettings.html", null ]
+    ] ],
     [ "mrmeshpy.ConstFittedBSplineSurface", "classmrmeshpy_1_1ConstFittedBSplineSurface.html", [
       [ "mrmeshpy.FittedBSplineSurface", "classmrmeshpy_1_1FittedBSplineSurface.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstFittedSmoothSurface", "classmrmeshpy_1_1ConstFittedSmoothSurface.html", [
+      [ "mrmeshpy.FittedSmoothSurface", "classmrmeshpy_1_1FittedSmoothSurface.html", null ]
     ] ],
     [ "mrmeshpy.ConstFixCreasesParams", "classmrmeshpy_1_1ConstFixCreasesParams.html", [
       [ "mrmeshpy.FixCreasesParams", "classmrmeshpy_1_1FixCreasesParams.html", null ]
@@ -4298,6 +4310,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstVector_FanRecord_VertId", "classmrmeshpy_1_1ConstVector__FanRecord__VertId.html", [
       [ "mrmeshpy.Vector_FanRecord_VertId", "classmrmeshpy_1_1Vector__FanRecord__VertId.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstVector_FittedSmoothSurface_RegionId", "classmrmeshpy_1_1ConstVector__FittedSmoothSurface__RegionId.html", [
+      [ "mrmeshpy.Vector_FittedSmoothSurface_RegionId", "classmrmeshpy_1_1Vector__FittedSmoothSurface__RegionId.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_float_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstVector__float__Id__SurfaceDistanceStartTag.html", [
       [ "mrmeshpy.Vector_float_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Vector__float__Id__SurfaceDistanceStartTag.html", null ]

@@ -1,0 +1,4 @@
+var std__vector__MR__FittedSmoothSurface__MR__Allocator__MR__FittedSmoothSurface_8rs =
+[
+    [ "meshlib::std_vector_MR_FittedSmoothSurface_MR_Allocator_MR_FittedSmoothSurface", "structmeshlib_1_1std__vector__MR__FittedSmoothSurface__MR__Allocator__MR__FittedSmoothSurface.html", "structmeshlib_1_1std__vector__MR__FittedSmoothSurface__MR__Allocator__MR__FittedSmoothSurface" ]
+];

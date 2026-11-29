@@ -46,5 +46,9 @@ var MRCylinder3_8h =
     [ "MR_Cylinder3f_OffsetPtr", "MRCylinder3_8h.html#ab903a09bc51baf93a83c911b065ba1f6", null ],
     [ "MR_Cylinder3f_Set_length", "MRCylinder3_8h.html#a6042d6e78b1a5a8ac2235b314120b4ae", null ],
     [ "MR_Cylinder3f_Set_mainAxis", "MRCylinder3_8h.html#a7162ebec09fb9b5488bffd0b752c6682", null ],
-    [ "MR_Cylinder3f_Set_radius", "MRCylinder3_8h.html#aafb86f71c09763f9f0ce3d001895c000", null ]
+    [ "MR_Cylinder3f_Set_radius", "MRCylinder3_8h.html#aafb86f71c09763f9f0ce3d001895c000", null ],
+    [ "MR_equal_MR_Cylinder3d", "MRCylinder3_8h.html#add12e8a1ba5c1f89a1407bec698757ed", null ],
+    [ "MR_equal_MR_Cylinder3f", "MRCylinder3_8h.html#ad98d2e090e869ed23659bcb647c6fc28", null ],
+    [ "MR_not_equal_MR_Cylinder3d", "MRCylinder3_8h.html#af2cb30c2c2df67d641cf677b618fff64", null ],
+    [ "MR_not_equal_MR_Cylinder3f", "MRCylinder3_8h.html#a24a5dfc20f7e4b8aa4ebb7f655f12d6f", null ]
 ];

@@ -33,7 +33,8 @@ var searchData=
   ['rightside_30',['rightSide',['../classShellVertexInfo.html#adbd0feb04dc4ad458e13e407547cb375',1,'ShellVertexInfo']]],
   ['rigidb2a_31',['rigidB2A',['../classBooleanParameters.html#ac7f2d3132b8f8982684d9030f273e18c',1,'BooleanParameters::rigidB2A'],['../classBooleanPreCutResult.html#ad03972a76412d0bc3f28079e1e0bcf83',1,'BooleanPreCutResult::rigidB2A'],['../classSortIntersectionsData.html#a79eab32a247f37dde01718a37e4fb10a',1,'SortIntersectionsData::rigidB2A']]],
   ['rigidxfpoint_32',['rigidXfPoint',['../classMeshProjectionTransforms.html#a5cc031098bb6224d61600d345d7bb671',1,'MeshProjectionTransforms']]],
-  ['rot_33',['rot',['../classMultiwayAligningTransform__Stabilizer.html#a8dd9c797fdbe01b5e55154e5cc2e7311',1,'MultiwayAligningTransform_Stabilizer']]],
-  ['roundedges_34',['roundEdges',['../classDeloneFlipsCache.html#a5a5199a9e377f9e974a65ad941c7b9d7',1,'DeloneFlipsCache']]],
-  ['rr_35',['rr',['../classDipole.html#aa79208c8a09a3c4b139f09e5f8f4c266',1,'Dipole']]]
+  ['rms_33',['rms',['../classFittedSmoothSurface.html#ac81ad801746812594555f034699f6f95',1,'FittedSmoothSurface']]],
+  ['rot_34',['rot',['../classMultiwayAligningTransform__Stabilizer.html#a8dd9c797fdbe01b5e55154e5cc2e7311',1,'MultiwayAligningTransform_Stabilizer']]],
+  ['roundedges_35',['roundEdges',['../classDeloneFlipsCache.html#a5a5199a9e377f9e974a65ad941c7b9d7',1,'DeloneFlipsCache']]],
+  ['rr_36',['rr',['../classDipole.html#aa79208c8a09a3c4b139f09e5f8f4c266',1,'Dipole']]]
 ];

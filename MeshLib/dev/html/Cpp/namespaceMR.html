@@ -590,7 +590,9 @@ Structure has some options to control <a class="el" href="group__FillHoleGroup.h
 <tr class="memitem:FitDataParams" id="r_FitDataParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FitDataParams.html">FitDataParams</a></td></tr>
 <tr class="memitem:FitSelectedObjectsMenuItem" id="r_FitSelectedObjectsMenuItem"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1FitSelectedObjectsMenuItem.html">FitSelectedObjectsMenuItem</a></td></tr>
 <tr class="memitem:FitSelectedPrimitivesMenuItem" id="r_FitSelectedPrimitivesMenuItem"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1FitSelectedPrimitivesMenuItem.html">FitSelectedPrimitivesMenuItem</a></td></tr>
+<tr class="memitem:FitSmoothSurfacesSettings" id="r_FitSmoothSurfacesSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">FitSmoothSurfacesSettings</a></td></tr>
 <tr class="memitem:FittedBSplineSurface" id="r_FittedBSplineSurface"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FittedBSplineSurface.html">FittedBSplineSurface</a></td></tr>
+<tr class="memitem:FittedSmoothSurface" id="r_FittedSmoothSurface"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a></td></tr>
 <tr class="memitem:FixCreasesParams" id="r_FixCreasesParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FixCreasesParams.html">FixCreasesParams</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parameters structure for <span class="tt">fixMeshCreases</span> function.  <a href="structMR_1_1FixCreasesParams.html#details">More...</a><br /></td></tr>
 <tr class="memitem:FixMeshDegeneraciesParams" id="r_FixMeshDegeneraciesParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FixMeshDegeneraciesParams.html">FixMeshDegeneraciesParams</a></td></tr>
@@ -1701,6 +1703,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ga4349e23b1c03bbeb120c81f3cbb8b615" id="r_ga4349e23b1c03bbeb120c81f3cbb8b615"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__AABBTreeGroup.html#ga4349e23b1c03bbeb120c81f3cbb8b615">FoundBoxedTriCallback</a> = std::function&lt;<a class="el" href="group__GeneralGroup.html#gae9fc4543eb3302ae33b7843707485149">Processing</a>( FaceId found, Ball3f &amp; ball )&gt;</td></tr>
 <tr class="memitem:ga3fa10deed3f5f765a28d62f2a9667c0f" id="r_ga3fa10deed3f5f765a28d62f2a9667c0f"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__AABBTreeGroup.html#ga3fa10deed3f5f765a28d62f2a9667c0f">FoundTriCallback</a> = std::function&lt;<a class="el" href="group__GeneralGroup.html#gae9fc4543eb3302ae33b7843707485149">Processing</a>( const <a class="el" href="structMR_1_1MeshProjectionResult.html">MeshProjectionResult</a> &amp; found, Ball3f &amp; ball )&gt;</td></tr>
 <tr class="memdesc:ga3fa10deed3f5f765a28d62f2a9667c0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">this callback is invoked on every triangle at least partially in the ball, and allows changing (shrinking only) the ball  <br /></td></tr>
+<tr class="memitem:gabd81d3594a6e79809b13d3cc28550d0a" id="r_gabd81d3594a6e79809b13d3cc28550d0a"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> = std::variant&lt;Plane3d, Cylinder3d, Cone3d, Sphere3d, Torus3d, std::shared_ptr&lt;const <a class="el" href="structMR_1_1FittedBSplineSurface.html">FittedBSplineSurface</a>&gt;&gt;</td></tr>
 <tr class="memitem:gacc39cd0582abbbb48612bd904fe74210" id="r_gacc39cd0582abbbb48612bd904fe74210"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gacc39cd0582abbbb48612bd904fe74210">ICPObjects</a> = <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt;<a class="el" href="structMR_1_1MeshOrPointsXf.html">MeshOrPointsXf</a>, ObjId&gt;</td></tr>
 <tr class="memitem:gadd4fa046bbf16a56e7eae86658185885" id="r_gadd4fa046bbf16a56e7eae86658185885"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gadd4fa046bbf16a56e7eae86658185885">ICPLayer</a> = int</td></tr>
 <tr class="memitem:gab448f2e256aabf3e97eaaef010380fb1" id="r_gab448f2e256aabf3e97eaaef010380fb1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gab448f2e256aabf3e97eaaef010380fb1">ICPElementId</a> = <a class="el" href="classMR_1_1Id.html">Id</a>&lt;ICPElemtTag&gt;</td></tr>
@@ -2545,9 +2548,12 @@ Functions</h2></td></tr>
 <tr class="memitem:a2f3782f5ad36c40649b07a9ac1914cad" id="r_a2f3782f5ad36c40649b07a9ac1914cad"><td class="memItemLeft" align="right" valign="top">std::optional&lt; Cone3d &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f3782f5ad36c40649b07a9ac1914cad">findBestConeWithAxis</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;points, const Line3d &amp;axis)</td></tr>
 <tr class="memitem:abfcc71f6bb4d87d3836dcda7d9ba95f4" id="r_abfcc71f6bb4d87d3836dcda7d9ba95f4"><td class="memItemLeft" align="right" valign="top">std::optional&lt; Cone3d &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfcc71f6bb4d87d3836dcda7d9ba95f4">findBestConeByTangentPlanes</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;points, const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Plane3d &gt; &amp;tangentPlanes)</td></tr>
 <tr class="memitem:ad4dfa128e6464eb302c8d400b7e50ddb" id="r_ad4dfa128e6464eb302c8d400b7e50ddb"><td class="memItemLeft" align="right" valign="top">std::optional&lt; Torus3d &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad4dfa128e6464eb302c8d400b7e50ddb">findBestTorusWithAxis</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;points, const Line3d &amp;axis)</td></tr>
+<tr class="memitem:a702ed9db8088a82e968a09513db67ae7" id="r_a702ed9db8088a82e968a09513db67ae7"><td class="memItemLeft" align="right" valign="top">Sphere3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a702ed9db8088a82e968a09513db67ae7">refineSphere</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;points, const Sphere3d &amp;sphere, size_t maxPoints=10000)</td></tr>
 <tr class="memitem:a5cf66dec5d826d565c7fc66ea2bd01bb" id="r_a5cf66dec5d826d565c7fc66ea2bd01bb"><td class="memItemLeft" align="right" valign="top">Torus3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cf66dec5d826d565c7fc66ea2bd01bb">refineTorus</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;points, const Torus3d &amp;torus, size_t maxPoints=10000)</td></tr>
 <tr class="memitem:a1d72cbf6d06c8244e54e90eea6f775c8" id="r_a1d72cbf6d06c8244e54e90eea6f775c8"><td class="memItemLeft" align="right" valign="top">Cylinder3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d72cbf6d06c8244e54e90eea6f775c8">refineCylinder</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;points, const Cylinder3d &amp;cylinder, size_t maxPoints=10000)</td></tr>
 <tr class="memitem:ae0e6ba64aaea3c4a2b73a38b4c29cd00" id="r_ae0e6ba64aaea3c4a2b73a38b4c29cd00"><td class="memItemLeft" align="right" valign="top">Cone3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0e6ba64aaea3c4a2b73a38b4c29cd00">refineCone</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;points, const Cone3d &amp;cone, size_t maxPoints=10000)</td></tr>
+<tr class="memitem:a6dcb6c52efe7aa34ee82c8927018562e" id="r_a6dcb6c52efe7aa34ee82c8927018562e"><td class="memTemplParams" colspan="2">template&lt;typename F&gt; </td></tr>
+<tr class="memitem:a6dcb6c52efe7aa34ee82c8927018562e template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6dcb6c52efe7aa34ee82c8927018562e">forEachSubsampledIndex</a> (size_t <a class="el" href="group__GeneralGroup.html#ga306ff1f62992b3eb33c446913b64188a">size</a>, size_t maxNum, F &amp;&amp;f)</td></tr>
 <tr class="memitem:ga28db3c5e8ff0f5fe41f51c8376480d75" id="r_ga28db3c5e8ff0f5fe41f51c8376480d75"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga28db3c5e8ff0f5fe41f51c8376480d75">canSolvePolynomial</a> (auto degree)</td></tr>
 <tr class="memitem:ga074ffc418d95b187b57843611aef56d6" id="r_ga074ffc418d95b187b57843611aef56d6"><td class="memItemLeft" align="right" valign="top">constexpr bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga074ffc418d95b187b57843611aef56d6">canMinimizePolynomial</a> (auto degree)</td></tr>
 <tr class="memitem:gaba5467b93d277b487924275e34615eb3" id="r_gaba5467b93d277b487924275e34615eb3"><td class="memTemplParams" colspan="2">template&lt;typename To, typename From&gt; </td></tr>
@@ -3748,6 +3754,10 @@ requires <a class="el" href="namespaceMR_1_1detail.html#af6206848d5379160c8a8684
 <tr class="memitem:ga5334e44dde4cc350f4731fd75154f896" id="r_ga5334e44dde4cc350f4731fd75154f896"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__MeshRelaxGroup.html#ga5334e44dde4cc350f4731fd75154f896">hardSmoothTetrahedrons</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, VertCoords &amp;points, const VertBitSet *region=nullptr)</td></tr>
 <tr class="memitem:gadca0381ca92c2a01ec82ddc1dbd7647a" id="r_gadca0381ca92c2a01ec82ddc1dbd7647a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gadca0381ca92c2a01ec82ddc1dbd7647a">replicateZ</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;m, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;target)</td></tr>
 <tr class="memdesc:gadca0381ca92c2a01ec82ddc1dbd7647a"><td class="mdescLeft">&#160;</td><td class="mdescRight">adjusts z-coordinates of (m) vertices to make adjusted (m) similar to (target)  <br /></td></tr>
+<tr class="memitem:gaa0f165fb06826ea618b522703933c465" id="r_gaa0f165fb06826ea618b522703933c465"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a>, RegionId &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gaa0f165fb06826ea618b522703933c465">fitSmoothSurfaces</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const Face2RegionMap &amp;face2region, const <a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">FitSmoothSurfacesSettings</a> &amp;settings={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
+<tr class="memitem:ga49669b84b259d27f65ede167f611ab20" id="r_ga49669b84b259d27f65ede167f611ab20"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1FittedSmoothSurface.html">FittedSmoothSurface</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga49669b84b259d27f65ede167f611ab20">fitSmoothSurface</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1FitSmoothSurfacesSettings.html">FitSmoothSurfacesSettings</a> &amp;settings={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
+<tr class="memitem:ga8f32a13f53dce0dbff0acffae2bcabfb" id="r_ga8f32a13f53dce0dbff0acffae2bcabfb"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga8f32a13f53dce0dbff0acffae2bcabfb">signedDistance</a> (const <a class="el" href="group__GeneralGroup.html#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> &amp;s, const Vector3d &amp;p)</td></tr>
+<tr class="memitem:ga6442657bcaf5c445fcb229d5122dd0fb" id="r_ga6442657bcaf5c445fcb229d5122dd0fb"><td class="memItemLeft" align="right" valign="top">Vector3d&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga6442657bcaf5c445fcb229d5122dd0fb">surfaceNormal</a> (const <a class="el" href="group__GeneralGroup.html#gabd81d3594a6e79809b13d3cc28550d0a">SmoothSurface</a> &amp;s, const Vector3d &amp;p)</td></tr>
 <tr class="memitem:gad5fa6e7eb325d6fac5aae27909ce7d8d" id="r_gad5fa6e7eb325d6fac5aae27909ce7d8d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__MeshSubdivideGroup.html#gad5fa6e7eb325d6fac5aae27909ce7d8d">subdivideMesh</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1SubdivideSettings.html">SubdivideSettings</a> &amp;settings={})</td></tr>
 <tr class="memitem:gabf1a613bc25bff0bf7b492f3a1a36b1e" id="r_gabf1a613bc25bff0bf7b492f3a1a36b1e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__MeshSubdivideGroup.html#gabf1a613bc25bff0bf7b492f3a1a36b1e">subdivideMesh</a> (<a class="el" href="structMR_1_1ObjectMeshData.html">ObjectMeshData</a> &amp;data, const <a class="el" href="structMR_1_1SubdivideSettings.html">SubdivideSettings</a> &amp;settings)</td></tr>
 <tr class="memitem:ga2945f01bc7025b2ea3ee5ae3fdb9d369" id="r_ga2945f01bc7025b2ea3ee5ae3fdb9d369"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__MeshSubdivideGroup.html#ga2945f01bc7025b2ea3ee5ae3fdb9d369">copySubdividePackMesh</a> (const MeshPart &amp;mp, float voxelSize, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
@@ -6007,6 +6017,35 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a6dcb6c52efe7aa34ee82c8927018562e" name="a6dcb6c52efe7aa34ee82c8927018562e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6dcb6c52efe7aa34ee82c8927018562e">&#9670;&#160;</a></span>forEachSubsampledIndex()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename F&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::forEachSubsampledIndex </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxNum</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">F &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>f</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>calls f( i ) for one index i from each of maxNum equal ranges of [0, size) if size &gt; maxNum, otherwise for every index; the index in a range is pseudo-random, because indices with a constant step can take one row of a regular grid; the generator is the same on all platforms </p>
+
+</div>
+</div>
 <a id="af57a9e992da58c4255497330494f5790" name="af57a9e992da58c4255497330494f5790"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af57a9e992da58c4255497330494f5790">&#9670;&#160;</a></span>moveMeshToVoxelMaxDeriv&lt; FunctionVolume &gt;()</h2>
 
@@ -6221,6 +6260,41 @@ Variables</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>minimizes the sum of squared distances from the points to the infinite cylinder by Levenberg-Marquardt method starting from given cylinder; the result is never worse than given cylinder; the direction of the result is unit, and its center and length span the projections of the points on the axis; the radius can be very large if the points are nearly on a plane; given cylinder is returned as is (e.g. with not-unit direction) for fewer than 7 points, or if the minimization gives not finite values or zero axis; more than maxPoints points are treated as in refineTorus (the minimization has 7 parameters here) </p>
+
+</div>
+</div>
+<a id="a702ed9db8088a82e968a09513db67ae7" name="a702ed9db8088a82e968a09513db67ae7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a702ed9db8088a82e968a09513db67ae7">&#9670;&#160;</a></span>refineSphere()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Sphere3d MR::refineSphere </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3d &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>points</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Sphere3d &amp;</td>          <td class="paramname"><span class="paramname"><em>sphere</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>maxPoints</em></span><span class="paramdefsep"> = </span><span class="paramdefval">10000</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>minimizes the sum of squared distances from the points to the sphere by Levenberg-Marquardt method starting from given sphere, e.g. from the biased one of findBestSphere; the result is never worse than given sphere, which is returned for fewer than 5 points or if the minimization gives not finite values; more than maxPoints points are treated as in refineTorus (the minimization has 4 parameters here) </p>
 
 </div>
 </div>

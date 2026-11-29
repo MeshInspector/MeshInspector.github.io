@@ -116,7 +116,7 @@ var NAVTREEINDEX0 =
 "MRCCuda_2mod_8rs.html":[9,5,2,0,0,1,0,1],
 "MRCIOExtras_2mod_8rs.html":[9,5,2,0,0,1,1,0],
 "MRCMesh_2mod_8rs.html":[9,5,2,0,0,1,2,0],
-"MRCMisc_2mod_8rs.html":[9,5,2,0,0,1,3,81],
+"MRCMisc_2mod_8rs.html":[9,5,2,0,0,1,3,83],
 "MRCNCMachineSettings_8rs.html":[9,5,2,0,0,1,2,55],
 "MRCSymbolMesh_2mod_8rs.html":[9,5,2,0,0,1,4,0],
 "MRCVoxels_2mod_8rs.html":[9,5,2,0,0,1,5,0],

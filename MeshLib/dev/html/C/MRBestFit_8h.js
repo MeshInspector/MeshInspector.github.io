@@ -11,6 +11,7 @@ var MRBestFit_8h =
     [ "MR_PlaneAccumulator", "MRBestFit_8h.html#a64224d57768d3e9b43a6dd46c877d5c6", null ],
     [ "MR_PointAccumulator", "MRBestFit_8h.html#a03b62bf0a6e19ffeb615cf1a4d0f1132", null ],
     [ "MR_PointCloudPart", "MRBestFit_8h.html#ac5ebecc1cdf4196d4d2ddaeeb82a0771", null ],
+    [ "MR_Sphere3d", "MRBestFit_8h.html#acdea71651e5fc44f5d0901833dedfecd", null ],
     [ "MR_std_optional_MR_Cone3d", "MRBestFit_8h.html#a9fed62fe1eb9c20c8da77356f0e7b751", null ],
     [ "MR_std_optional_MR_Cylinder3d", "MRBestFit_8h.html#a5d3038ca4c7e65bab321ce8296d742a5", null ],
     [ "MR_std_optional_MR_Line3d", "MRBestFit_8h.html#a8d58fa13bb293aeb602db668c9b363b7", null ],
@@ -72,5 +73,6 @@ var MRBestFit_8h =
     [ "MR_PointAccumulator_valid", "MRBestFit_8h.html#a98cf86ec5d992347b4f5bc1ac6d6edf5", null ],
     [ "MR_refineCone", "MRBestFit_8h.html#a51988b270700c4ba65825c62de181a67", null ],
     [ "MR_refineCylinder", "MRBestFit_8h.html#a7858a9187081803b1758b27c498ce85c", null ],
+    [ "MR_refineSphere", "MRBestFit_8h.html#afc1480a114c9b3c7a5abe6c093865884", null ],
     [ "MR_refineTorus", "MRBestFit_8h.html#a7d1668789713f85542b05a91fc3fa0ab", null ]
 ];
