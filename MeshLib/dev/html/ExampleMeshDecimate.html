@@ -309,6 +309,10 @@ $(function(){initNavTree('ExampleMeshDecimate.html','',''); });
 <div class="line">{</div>
 <div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> Main(<span class="keywordtype">string</span>[] args)</div>
 <div class="line">    {</div>
+<div class="line">        <span class="comment">// This example needs an input mesh; create one if you do not have it already</span></div>
+<div class="line">        <span class="keywordflow">if</span> (!<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gae5ad252a0ab97ff1ee3a263e11199315">File</a>.Exists(<span class="stringliteral">&quot;mesh.stl&quot;</span>))</div>
+<div class="line">            <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.<a class="code hl_namespaceRef" href="./Cpp/namespaceMR_1_1MeshSave.html">MeshSave</a>.toAnySupportedFormat(<a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.makeUVSphere(1.0f, 64, 64), <span class="stringliteral">&quot;mesh.stl&quot;</span>);</div>
+<div class="line"> </div>
 <div class="line">        <span class="comment">// Load mesh</span></div>
 <div class="line">        var <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.<a class="code hl_namespaceRef" href="./Cpp/namespaceMR_1_1MeshLoad.html">MeshLoad</a>.fromAnySupportedFormat(<span class="stringliteral">&quot;mesh.stl&quot;</span>);</div>
 <div class="line"> </div>
@@ -334,6 +338,7 @@ $(function(){initNavTree('ExampleMeshDecimate.html','',''); });
 <div class="line">        <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.<a class="code hl_namespaceRef" href="./Cpp/namespaceMR_1_1MeshSave.html">MeshSave</a>.toAnySupportedFormat(<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a>, <span class="stringliteral">&quot;decimated_mesh.stl&quot;</span>);</div>
 <div class="line">    }</div>
 <div class="line">}</div>
+<div class="ttc" id="agroup__GeneralGroup_html_gae5ad252a0ab97ff1ee3a263e11199315"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gae5ad252a0ab97ff1ee3a263e11199315">File</a></div><div class="ttdeci">File()=default</div></div>
 <div class="ttc" id="anamespaceMR_1_1MeshLoad_html"><div class="ttname"><a href="./Cpp/namespaceMR_1_1MeshLoad.html">MR::MeshLoad</a></div></div>
 <div class="ttc" id="anamespaceMR_1_1MeshSave_html"><div class="ttname"><a href="./Cpp/namespaceMR_1_1MeshSave.html">MR::MeshSave</a></div></div>
 <div class="ttc" id="anamespaceMR_html"><div class="ttname"><a href="./Cpp/namespaceMR.html">MR</a></div></div>
