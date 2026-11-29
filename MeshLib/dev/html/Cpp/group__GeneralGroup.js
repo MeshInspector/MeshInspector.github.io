@@ -8769,7 +8769,8 @@ var group__GeneralGroup =
       [ "RotationCenterMode", "group__GeneralGroup.html#ga021c10bdda5a71cfdc88b0e7142e780b", [
         [ "Static", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba84a8921b25f505d0d2077aeb5db4bc16", null ],
         [ "DynamicStatic", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba5ca4f2430f49ee813f846bbcdc0e575e", null ],
-        [ "Dynamic", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba971fd8cc345d8bd9f92e9f7d88fdf20c", null ]
+        [ "Dynamic", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba971fd8cc345d8bd9f92e9f7d88fdf20c", null ],
+        [ "DynamicNearest", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba78031c352590e854298a695398564ffe", null ]
       ] ],
       [ "operator==", "group__GeneralGroup.html#gabe736bf771f335d8d782c1037715fd75", null ],
       [ "Auto", "group__GeneralGroup.html#gaa0449b17fbc4c4ecf681446e0fb638d6", null ],
@@ -8784,7 +8785,7 @@ var group__GeneralGroup =
       [ "clippingPlane", "group__GeneralGroup.html#ga784d7971f07e64aba46caec551eeae94", null ],
       [ "compensateRotation", "group__GeneralGroup.html#gad62b164cd614da4c2dcf2d2c45b82326", null ],
       [ "depthTest", "group__GeneralGroup.html#ga6f3e434ffe08b1fe1a3d982a052f7f21", null ],
-      [ "Dynamic", "group__GeneralGroup.html#gab86532888b668d97ffd4c158c84ad63d", null ],
+      [ "DynamicNearest", "group__GeneralGroup.html#ga466f6696141b428a81eecdf6f43ba96a", null ],
       [ "label", "group__GeneralGroup.html#ga79a816e2ea798ee49a1d02cd65fc53a9", null ],
       [ "lightPosition", "group__GeneralGroup.html#ga8f5b4aad145854c698416a4ac59ae0f1", null ],
       [ "objectScale", "group__GeneralGroup.html#gaf702c49c5d0e216669074795ef81a796", null ],
@@ -8821,7 +8822,6 @@ var group__GeneralGroup =
       [ "vId", "group__GeneralGroup.html#ga192c07449fb32e2b964cc6becc915dd4", null ]
     ] ],
     [ "MR::ViewportGL", "classMR_1_1ViewportGL.html", [
-      [ "BasePickResults", "group__GeneralGroup.html#ga28aa3f7360b6d73987f11ccc02b6a51e", null ],
       [ "GLfloat", "group__GeneralGroup.html#ga4324daf005894093aab00d0738fbd422", null ],
       [ "GLuint", "group__GeneralGroup.html#ga2a8a6c6953f39b7763a83def4e9f8ba5", null ],
       [ "PickResults", "group__GeneralGroup.html#ga79d22916ef4534d1503a4433e40d44c1", null ],
@@ -8855,7 +8855,7 @@ var group__GeneralGroup =
       [ "zBuffer", "group__GeneralGroup.html#ga5436a18c5ecc4c071070e0dabaa2ad8f", null ]
     ] ],
     [ "MR::ViewportGL::ScaledPickRes", "structMR_1_1ViewportGL_1_1ScaledPickRes.html", [
-      [ "pickRes", "group__GeneralGroup.html#ga0b94f9fe3c3d5cc43e530789bbc8a327", null ],
+      [ "pickRes", "group__GeneralGroup.html#ga974b512f802f945cc4557f456b3cc01d", null ],
       [ "updatedBox", "group__GeneralGroup.html#ga224b86e0fc476df4cd60410f71f7d516", null ]
     ] ],
     [ "MR::ViewportGlobalBasis", "classMR_1_1ViewportGlobalBasis.html", [
@@ -9551,7 +9551,6 @@ var group__GeneralGroup =
     [ "MR::GcodeProcessor::BaseAction2f", "group__GeneralGroup.html#ga02000ae4305a16e7aca1e6e09bb7e25a", null ],
     [ "MR::GcodeProcessor::BaseAction3f", "group__GeneralGroup.html#ga88ffeb0a2dcab67b585df870268d537d", null ],
     [ "MR::Viewport::BaseFitParams", "group__GeneralGroup.html#ga14d9ce8dba0a41d18ce159115c94cef4", null ],
-    [ "MR::ViewportGL::BasePickResults", "group__GeneralGroup.html#ga28aa3f7360b6d73987f11ccc02b6a51e", null ],
     [ "MR::VectorTraits::BaseType", "group__GeneralGroup.html#gadbadae2704ad269b8d78edbb0f2faa93", null ],
     [ "MR::VectorTraits< ImVec2 >::BaseType", "group__GeneralGroup.html#gaa6933497906e7baf8dd6f57ebded16c4", null ],
     [ "MR::VectorTraits< ImVec4 >::BaseType", "group__GeneralGroup.html#ga5d100100570da05384e44a635325aa79", null ],
@@ -10751,7 +10750,8 @@ var group__GeneralGroup =
     [ "MR::Viewport::Parameters::RotationCenterMode", "group__GeneralGroup.html#ga021c10bdda5a71cfdc88b0e7142e780b", [
       [ "MR::Viewport::Parameters::RotationCenterMode::Static", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba84a8921b25f505d0d2077aeb5db4bc16", null ],
       [ "MR::Viewport::Parameters::RotationCenterMode::DynamicStatic", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba5ca4f2430f49ee813f846bbcdc0e575e", null ],
-      [ "MR::Viewport::Parameters::RotationCenterMode::Dynamic", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba971fd8cc345d8bd9f92e9f7d88fdf20c", null ]
+      [ "MR::Viewport::Parameters::RotationCenterMode::Dynamic", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba971fd8cc345d8bd9f92e9f7d88fdf20c", null ],
+      [ "MR::Viewport::Parameters::RotationCenterMode::DynamicNearest", "group__GeneralGroup.html#gga021c10bdda5a71cfdc88b0e7142e780ba78031c352590e854298a695398564ffe", null ]
     ] ],
     [ "MR::ICPDialog::SampleTarget", "group__GeneralGroup.html#gafbf0467238d1d5d26f5dffdd42828480", [
       [ "MR::ICPDialog::SampleTarget::SampleBoth", "group__GeneralGroup.html#ggafbf0467238d1d5d26f5dffdd42828480a45d1ff215c988ed630c10721e491f14f", null ],
@@ -18159,7 +18159,7 @@ var group__GeneralGroup =
     [ "MR::MeshLoadSettings::duplicatedVertexCount", "group__GeneralGroup.html#ga1fdd9db8e441e5ff1bcee3e9d4b664a7", null ],
     [ "MR::MeshBuilder::UniteCloseParams::duplicateNonManifold", "group__GeneralGroup.html#ga6e04cfb485e0a54e7aaf0c75c8ad0eec", null ],
     [ "MR::MeshBuilder::VertDuplication::dupVert", "group__GeneralGroup.html#ga304fd55bb8ea2a456b8fdf00cce9e14c", null ],
-    [ "MR::Viewport::Parameters::Dynamic", "group__GeneralGroup.html#gab86532888b668d97ffd4c158c84ad63d", null ],
+    [ "MR::Viewport::Parameters::DynamicNearest", "group__GeneralGroup.html#ga466f6696141b428a81eecdf6f43ba96a", null ],
     [ "MR::InSphereTester< int >::E", "group__GeneralGroup.html#gaf4211bf2a5c2e08bb696d2813d96b69f", null ],
     [ "MR::EdgePointT::e", "group__GeneralGroup.html#ga23965c4e44a8127acd21535b70718c0c", null ],
     [ "MR::EdgeSegmentT::e", "group__GeneralGroup.html#ga0c12ac6523db53badc99794b5870cd65", null ],
@@ -19046,7 +19046,7 @@ var group__GeneralGroup =
     [ "MR::SurfacePointWidget::Parameters::pickInBackFaceObject", "group__GeneralGroup.html#ga38a5a4681452f28c8f94a4b8f3bf7685", null ],
     [ "MR::PickPointManager::Params::pickPredicate", "group__GeneralGroup.html#gacca15c3df6d4a2c610e3ecd95dbb1c71", null ],
     [ "MR::Viewport::PickRenderObjectParams::pickRadius", "group__GeneralGroup.html#ga0268e6c311706ff818e5710062d504fb", null ],
-    [ "MR::ViewportGL::ScaledPickRes::pickRes", "group__GeneralGroup.html#ga0b94f9fe3c3d5cc43e530789bbc8a327", null ],
+    [ "MR::ViewportGL::ScaledPickRes::pickRes", "group__GeneralGroup.html#ga974b512f802f945cc4557f456b3cc01d", null ],
     [ "MR::BendContoursAlongCurveParams::pivotBoxPoint", "group__GeneralGroup.html#gaa2f38f9d108b091730c6510d7dfdd082", null ],
     [ "MR::BendTextAlongCurveParams::pivotBoxPoint", "group__GeneralGroup.html#ga11ae334627b1839f30cdfb81d2eb2122", null ],
     [ "MR::BendContoursAlongCurveParams::pivotCurveTime", "group__GeneralGroup.html#gaf94f08b9029b46debd6c05b78ee3d395", null ],

@@ -2050,7 +2050,6 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ga2a8a6c6953f39b7763a83def4e9f8ba5" id="r_ga2a8a6c6953f39b7763a83def4e9f8ba5"><td class="memItemLeft" align="right" valign="top">typedef unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2a8a6c6953f39b7763a83def4e9f8ba5">MR::ViewportGL::GLuint</a></td></tr>
 <tr class="memitem:ga4324daf005894093aab00d0738fbd422" id="r_ga4324daf005894093aab00d0738fbd422"><td class="memItemLeft" align="right" valign="top">typedef float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4324daf005894093aab00d0738fbd422">MR::ViewportGL::GLfloat</a></td></tr>
 <tr class="memitem:ga79d22916ef4534d1503a4433e40d44c1" id="r_ga79d22916ef4534d1503a4433e40d44c1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga79d22916ef4534d1503a4433e40d44c1">MR::ViewportGL::PickResults</a> = std::vector&lt;<a class="el" href="structMR_1_1ViewportGL_1_1PickResult.html">PickResult</a>&gt;</td></tr>
-<tr class="memitem:ga28aa3f7360b6d73987f11ccc02b6a51e" id="r_ga28aa3f7360b6d73987f11ccc02b6a51e"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga28aa3f7360b6d73987f11ccc02b6a51e">MR::ViewportGL::BasePickResults</a> = std::vector&lt;<a class="el" href="structMR_1_1ViewportGL_1_1BasePickResult.html">BasePickResult</a>&gt;</td></tr>
 <tr class="memitem:ga26a56c4ab553b8e362db5721851b02bc" id="r_ga26a56c4ab553b8e362db5721851b02bc"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga26a56c4ab553b8e362db5721851b02bc">MR::WebRequest::ResponseCallback</a> = <a class="el" href="#gaa81b46bc5e733f50fb93fe00f095b2f8">MR::WebResponseCallback</a></td></tr>
 <tr class="memitem:gaa81b46bc5e733f50fb93fe00f095b2f8" id="r_gaa81b46bc5e733f50fb93fe00f095b2f8"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa81b46bc5e733f50fb93fe00f095b2f8">MR::WebResponseCallback</a> = std::function&lt;void( const Json::Value&amp; response )&gt;</td></tr>
 <tr class="memitem:gafb7dbf2667211aa9d31565ef2d4ad13d" id="r_gafb7dbf2667211aa9d31565ef2d4ad13d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafb7dbf2667211aa9d31565ef2d4ad13d">MR::FixUndercuts::UndercutMetric</a> = std::function&lt;double( const FaceBitSet&amp;, const <a class="el" href="structMR_1_1FixUndercuts_1_1FindParams.html">FindParams</a>&amp; params )&gt;</td></tr>
@@ -3264,6 +3263,7 @@ Enumerations</h2></td></tr>
 <tr class="memitem:ga021c10bdda5a71cfdc88b0e7142e780b" id="r_ga021c10bdda5a71cfdc88b0e7142e780b"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga021c10bdda5a71cfdc88b0e7142e780b">MR::Viewport::Parameters::RotationCenterMode</a> { <a class="el" href="#gga021c10bdda5a71cfdc88b0e7142e780ba84a8921b25f505d0d2077aeb5db4bc16">MR::Viewport::Parameters::RotationCenterMode::Static</a>
 , <a class="el" href="#gga021c10bdda5a71cfdc88b0e7142e780ba5ca4f2430f49ee813f846bbcdc0e575e">MR::Viewport::Parameters::RotationCenterMode::DynamicStatic</a>
 , <a class="el" href="#gga021c10bdda5a71cfdc88b0e7142e780ba971fd8cc345d8bd9f92e9f7d88fdf20c">MR::Viewport::Parameters::RotationCenterMode::Dynamic</a>
+, <a class="el" href="#gga021c10bdda5a71cfdc88b0e7142e780ba78031c352590e854298a695398564ffe">MR::Viewport::Parameters::RotationCenterMode::DynamicNearest</a>
  }</td></tr>
 <tr class="memitem:ga4e9eba769b3b13ad52c5ceac92e415f6" id="r_ga4e9eba769b3b13ad52c5ceac92e415f6"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4e9eba769b3b13ad52c5ceac92e415f6">MR::Viewport::BackgroundTexture::StretchMode</a> { <a class="el" href="#gga4e9eba769b3b13ad52c5ceac92e415f6a6adf97f83acf6453d4a6a4b1070f3754">MR::Viewport::BackgroundTexture::StretchMode::None</a>
 , <a class="el" href="#gga4e9eba769b3b13ad52c5ceac92e415f6afbb09a82eafab60150d0996e8fe46560">MR::Viewport::BackgroundTexture::StretchMode::Stretch</a>
@@ -15503,7 +15503,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ga5812db13d35cbe2ad6ad5bd87c2d30eb" id="r_ga5812db13d35cbe2ad6ad5bd87c2d30eb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Color.html">Color</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5812db13d35cbe2ad6ad5bd87c2d30eb">MR::Viewport::Parameters::borderColor</a></td></tr>
 <tr class="memitem:ga79a816e2ea798ee49a1d02cd65fc53a9" id="r_ga79a816e2ea798ee49a1d02cd65fc53a9"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga79a816e2ea798ee49a1d02cd65fc53a9">MR::Viewport::Parameters::label</a></td></tr>
 <tr class="memitem:ga784d7971f07e64aba46caec551eeae94" id="r_ga784d7971f07e64aba46caec551eeae94"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6b8606e6618471611100352ed5a178a7">Plane3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga784d7971f07e64aba46caec551eeae94">MR::Viewport::Parameters::clippingPlane</a> {Vector3f::plusX(), 0.0f}</td></tr>
-<tr class="memitem:gab86532888b668d97ffd4c158c84ad63d" id="r_gab86532888b668d97ffd4c158c84ad63d"><td class="memItemLeft" align="right" valign="top">enum <a class="el" href="#ga021c10bdda5a71cfdc88b0e7142e780b">MR::Viewport::Parameters::RotationCenterMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab86532888b668d97ffd4c158c84ad63d">MR::Viewport::Parameters::Dynamic</a></td></tr>
+<tr class="memitem:ga466f6696141b428a81eecdf6f43ba96a" id="r_ga466f6696141b428a81eecdf6f43ba96a"><td class="memItemLeft" align="right" valign="top">enum <a class="el" href="#ga021c10bdda5a71cfdc88b0e7142e780b">MR::Viewport::Parameters::RotationCenterMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga466f6696141b428a81eecdf6f43ba96a">MR::Viewport::Parameters::DynamicNearest</a></td></tr>
 <tr class="memitem:gaba40f3c99bf1294e53abdd88d21278e8" id="r_gaba40f3c99bf1294e53abdd88d21278e8"><td class="memItemLeft" align="right" valign="top">std::optional&lt; Vector3f &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaba40f3c99bf1294e53abdd88d21278e8">MR::Viewport::Parameters::staticRotationPivot</a></td></tr>
 <tr class="memitem:gad62b164cd614da4c2dcf2d2c45b82326" id="r_gad62b164cd614da4c2dcf2d2c45b82326"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad62b164cd614da4c2dcf2d2c45b82326">MR::Viewport::Parameters::compensateRotation</a> { true }</td></tr>
 <tr class="memitem:gab1f95c9313aac4dc9276cd0a0a4071d2" id="r_gab1f95c9313aac4dc9276cd0a0a4071d2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab1f95c9313aac4dc9276cd0a0a4071d2">MR::Viewport::Parameters::selectable</a> {true}</td></tr>
@@ -15536,7 +15536,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ga0dd6e10cd7b368dae3470cbdf00592ca" id="r_ga0dd6e10cd7b368dae3470cbdf00592ca"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0dd6e10cd7b368dae3470cbdf00592ca">MR::ViewportGL::BasePickResult::primId</a> { unsigned( -1 ) }</td></tr>
 <tr class="memdesc:ga0dd6e10cd7b368dae3470cbdf00592ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">id of picked object in <a class="el" href="#gaf8be4f6f84e2199df5ed9bc57686ccb8">PickParameters::renderVector</a> (-1 means invalid)  <br /></td></tr>
 <tr class="memitem:ga5436a18c5ecc4c071070e0dabaa2ad8f" id="r_ga5436a18c5ecc4c071070e0dabaa2ad8f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5436a18c5ecc4c071070e0dabaa2ad8f">MR::ViewportGL::PickResult::zBuffer</a> {1.0f}</td></tr>
-<tr class="memitem:ga0b94f9fe3c3d5cc43e530789bbc8a327" id="r_ga0b94f9fe3c3d5cc43e530789bbc8a327"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga28aa3f7360b6d73987f11ccc02b6a51e">BasePickResults</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0b94f9fe3c3d5cc43e530789bbc8a327">MR::ViewportGL::ScaledPickRes::pickRes</a></td></tr>
+<tr class="memitem:ga974b512f802f945cc4557f456b3cc01d" id="r_ga974b512f802f945cc4557f456b3cc01d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga79d22916ef4534d1503a4433e40d44c1">PickResults</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga974b512f802f945cc4557f456b3cc01d">MR::ViewportGL::ScaledPickRes::pickRes</a></td></tr>
 <tr class="memitem:ga224b86e0fc476df4cd60410f71f7d516" id="r_ga224b86e0fc476df4cd60410f71f7d516"><td class="memItemLeft" align="right" valign="top">Box2i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga224b86e0fc476df4cd60410f71f7d516">MR::ViewportGL::ScaledPickRes::updatedBox</a></td></tr>
 <tr class="memitem:gaa3b4158113bf9222c85c1bbe85c1433a" id="r_gaa3b4158113bf9222c85c1bbe85c1433a"><td class="memItemLeft" align="right" valign="top">unsigned&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa3b4158113bf9222c85c1bbe85c1433a">MR::ViewportGL::PickColor::color</a> [4]</td></tr>
 <tr class="memitem:ga040722e4a5ea73462bb03e8dc331a267" id="r_ga040722e4a5ea73462bb03e8dc331a267"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Color.html">Color</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga040722e4a5ea73462bb03e8dc331a267">MR::VisualObjectTag::selectedColor</a></td></tr>
@@ -17143,20 +17143,6 @@ template&lt;typename T&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname">using <a class="el" href="#ga14d9ce8dba0a41d18ce159115c94cef4">MR::Viewport::BaseFitParams</a> = <a class="el" href="structMR_1_1BaseFitParams.html">MR::BaseFitParams</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ga28aa3f7360b6d73987f11ccc02b6a51e" name="ga28aa3f7360b6d73987f11ccc02b6a51e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga28aa3f7360b6d73987f11ccc02b6a51e">&#9670;&#160;</a></span>BasePickResults</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">using <a class="el" href="#ga28aa3f7360b6d73987f11ccc02b6a51e">MR::ViewportGL::BasePickResults</a> = std::vector&lt;<a class="el" href="structMR_1_1ViewportGL_1_1BasePickResult.html">BasePickResult</a>&gt;</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -28401,7 +28387,9 @@ template&lt;typename Tag&gt; </div>
 <tr><td class="fieldname"><a id="gga021c10bdda5a71cfdc88b0e7142e780ba5ca4f2430f49ee813f846bbcdc0e575e" name="gga021c10bdda5a71cfdc88b0e7142e780ba5ca4f2430f49ee813f846bbcdc0e575e"></a>DynamicStatic&#160;</td><td class="fielddoc"><p>scene is always rotated around its center or another manually set point </p>
 </td></tr>
 <tr><td class="fieldname"><a id="gga021c10bdda5a71cfdc88b0e7142e780ba971fd8cc345d8bd9f92e9f7d88fdf20c" name="gga021c10bdda5a71cfdc88b0e7142e780ba971fd8cc345d8bd9f92e9f7d88fdf20c"></a>Dynamic&#160;</td><td class="fielddoc"><p>scene is rotated around picked point on object, or around center, if miss pick </p>
-<p>scene is rotated around picked point on object, or around last rotation pivot, if miss pick </p>
+</td></tr>
+<tr><td class="fieldname"><a id="gga021c10bdda5a71cfdc88b0e7142e780ba78031c352590e854298a695398564ffe" name="gga021c10bdda5a71cfdc88b0e7142e780ba78031c352590e854298a695398564ffe"></a>DynamicNearest&#160;</td><td class="fielddoc"><p>scene is rotated around picked point on object, or around last rotation pivot, if miss pick </p>
+<p>scene is rotated around picked point on object, or around visible point closest to the cursor on screen, if miss pick, or around last rotation pivot, if nothing is visible </p>
 </td></tr>
 </table>
 
@@ -223978,14 +223966,14 @@ template&lt;class T&gt; </div>
 
 </div>
 </div>
-<a id="gab86532888b668d97ffd4c158c84ad63d" name="gab86532888b668d97ffd4c158c84ad63d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab86532888b668d97ffd4c158c84ad63d">&#9670;&#160;</a></span>Dynamic</h2>
+<a id="ga466f6696141b428a81eecdf6f43ba96a" name="ga466f6696141b428a81eecdf6f43ba96a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga466f6696141b428a81eecdf6f43ba96a">&#9670;&#160;</a></span>DynamicNearest</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">enum <a class="el" href="#ga021c10bdda5a71cfdc88b0e7142e780b">MR::Viewport::Parameters::RotationCenterMode</a> MR::Viewport::Parameters::Dynamic</td>
+          <td class="memname">enum <a class="el" href="#ga021c10bdda5a71cfdc88b0e7142e780b">MR::Viewport::Parameters::RotationCenterMode</a> MR::Viewport::Parameters::DynamicNearest</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -238588,14 +238576,14 @@ template&lt;class MetricToPenalty&gt; </div>
 
 </div>
 </div>
-<a id="ga0b94f9fe3c3d5cc43e530789bbc8a327" name="ga0b94f9fe3c3d5cc43e530789bbc8a327"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0b94f9fe3c3d5cc43e530789bbc8a327">&#9670;&#160;</a></span>pickRes</h2>
+<a id="ga974b512f802f945cc4557f456b3cc01d" name="ga974b512f802f945cc4557f456b3cc01d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga974b512f802f945cc4557f456b3cc01d">&#9670;&#160;</a></span>pickRes</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#ga28aa3f7360b6d73987f11ccc02b6a51e">BasePickResults</a> MR::ViewportGL::ScaledPickRes::pickRes</td>
+          <td class="memname"><a class="el" href="#ga79d22916ef4534d1503a4433e40d44c1">PickResults</a> MR::ViewportGL::ScaledPickRes::pickRes</td>
         </tr>
       </table>
 </div><div class="memdoc">
