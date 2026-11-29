@@ -276,7 +276,7 @@ Bundlers</h3>
 <p>The options of <span class="tt"><a class="elRef" href="./Cpp/group__GeneralGroup.html#gaba382f76f34a17ef1f0536debd4b6683">init()</a></span> go to the Emscripten module factory (<span class="tt">locateFile</span>, <span class="tt">print</span>, <span class="tt">printErr</span>, <span class="tt">mainScriptUrlOrBlob</span>, ...).</p>
 <h3 class="doxsection"><a class="anchor" id="MeshLibJsPayloadSize"></a>
 Payload Size</h3>
-<p>MeshLib is a WebAssembly build of the full geometry library with its complete API exported, so a browser downloads several tens of megabytes of wasm (a fraction of that over the wire: the CDN serves it Brotli-compressed) before the first geometry call. <span class="tt">@meshinspector/meshlib-mt</span> is the same order of magnitude.</p>
+<p>MeshLib is a WebAssembly build of the full geometry library with its complete API exported, so a browser needs about 22 MB of wasm before the first geometry call: roughly 4 MB over the wire with Brotli (as the CDN serves it), 6 MB with gzip. <span class="tt">@meshinspector/meshlib-mt</span> is about the same size.</p>
 <p>Consequences for a browser application:</p>
 <ul>
 <li>The <span class="tt">.wasm</span> is a sidecar file fetched as a <b>second request</b>, separate from the <span class="tt">.mjs</span> modules. Serve it as <span class="tt">application/wasm</span> with compression enabled, or the download is several times larger than it needs to be.</li>
