@@ -405,9 +405,9 @@ Verify Your Installation</h2>
 </div><!-- fragment --><p>and a <span class="tt">cube.stl</span> of about 700 bytes appears in the working directory.</p>
 <h2 class="doxsection"><a class="anchor" id="MeshLibCSharpPackageSize"></a>
 Package Size and Native Runtimes</h2>
-<p>The NuGet package carries prebuilt native libraries for <b>all six</b> supported platforms, so it is large: 200+ MB Nuget download, 700+ MB copied to the build directory by default.</p>
+<p>The NuGet package carries prebuilt native libraries for <b>all six</b> supported platforms, so it is large: about 170 MB NuGet download, about 530 MB copied to the build directory by default (measured with MeshLib 3.2.0.75).</p>
 <p>For deployment, you might wish to publish for a single RID (single platform), which omits the unnecessary libraries for other platforms, e.g.: </p><div class="fragment"><div class="line">dotnet publish -r linux-x64 --self-contained false</div>
-</div><!-- fragment --><p>This copies only about 180 MB of libraries to the output directory, as opposed to 700+ MB.</p>
+</div><!-- fragment --><p>This copies only about 125 MB of libraries to the output directory (about 80 MB for <span class="tt">win-x64</span>), as opposed to 530 MB.</p>
 <p>Supported platform IDs are: <span class="tt">win-x64</span>, <span class="tt">win-arm64</span>, <span class="tt">linux-x64</span>, <span class="tt">linux-arm64</span>, <span class="tt">osx-x64</span>, <span class="tt">osx-arm64</span>.</p>
 <h2 class="doxsection"><a class="anchor" id="MeshLibCSharpUnity"></a>
 Using MeshLib with Unity</h2>
