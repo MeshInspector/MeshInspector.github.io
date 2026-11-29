@@ -181,9 +181,11 @@ Static Protected Attributes</h2></td></tr>
 
   All : bad faces are filled too, but their triangulation can be bad (may have self-intersections or tunnels)
 
-  SplitCrossings : as All, but with sortData the contours are first split where they cross in bad faces (see \\ref CutMeshResult::resultCut);
-where the split fails, as All: e.g. in a face where an open contour ends on a side of the face, or a contour segment ends
-at a mesh vertex that is not a corner of the triangle of the other mesh along the segment (unlike the fold vertices of selfBoolean)
+  SplitCrossings : as All, but the contours are first split where they cross in bad faces (see \\ref CutMeshResult::resultCut), found on the exact
+predicates consistent with the boolean with sortData, or on the float coordinates of the contours otherwise, whose rounding
+can miss or add a crossing near another point or edge; where the split fails, as All: e.g. in a face where an open contour ends on
+a side of the face, or, with sortData, a contour segment ends at a mesh vertex that is not a corner of the triangle
+of the other mesh along the segment (unlike the fold vertices of selfBoolean)
 </pre> </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a5843d371abd77664d59dd23925643410" name="a5843d371abd77664d59dd23925643410"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5843d371abd77664d59dd23925643410">&#9670;&#160;</a></span>__new__()</h2>

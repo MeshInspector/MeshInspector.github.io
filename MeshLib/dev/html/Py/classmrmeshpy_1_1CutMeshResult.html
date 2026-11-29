@@ -312,7 +312,10 @@ This structure contains result of MR::cutMesh function
 under force fill, also the triangles where two segments of the contours cross (segments that follow each other along a contour
 or have a common mesh vertex do not), even if their cut is valid; the triangles where that cannot be told may be reported too:
 where the exact predicates fail on the points of the contours that they compare (e.g. coincident contours of a double-sided sheet),
-or, without sortData, where the corners of the triangle are on one line and more than three points of the contours are inside it
+or, without sortData, where the corners of the triangle are on one line and more than three points of the contours are inside it;
+under \\ref CutMeshParameters::ForceFill::SplitCrossings, not the triangles where the crossings were split, unless their cut or fill
+is bad otherwise (as a hole that passes a crossing twice and cannot be split in monotone parts); without sortData, a crossing that
+the float rounding misses in a triangle where others are split is not reported either
 \\sa \\ref MR::CutMeshParameters
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstCutMeshResult.html#a6e43e36ae1e80b15db67ef034435acf3">mrmeshpy.ConstCutMeshResult</a>.</p>
@@ -341,7 +344,10 @@ or, without sortData, where the corners of the triangle are on one line and more
 under force fill, also the triangles where two segments of the contours cross (segments that follow each other along a contour
 or have a common mesh vertex do not), even if their cut is valid; the triangles where that cannot be told may be reported too:
 where the exact predicates fail on the points of the contours that they compare (e.g. coincident contours of a double-sided sheet),
-or, without sortData, where the corners of the triangle are on one line and more than three points of the contours are inside it
+or, without sortData, where the corners of the triangle are on one line and more than three points of the contours are inside it;
+under \\ref CutMeshParameters::ForceFill::SplitCrossings, not the triangles where the crossings were split, unless their cut or fill
+is bad otherwise (as a hole that passes a crossing twice and cannot be split in monotone parts); without sortData, a crossing that
+the float rounding misses in a triangle where others are split is not reported either
 \\sa \\ref MR::CutMeshParameters
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstCutMeshResult.html#a6e43e36ae1e80b15db67ef034435acf3">mrmeshpy.ConstCutMeshResult</a>.</p>
@@ -364,7 +370,7 @@ or, without sortData, where the corners of the triangle are on one line and more
 </div><div class="memdoc">
 <pre class="fragment">Paths of new edges on mesh, they represent same contours as input, but already cut;
 a contour going from a mesh vertex to a point and back has an edge followed by its sym there;
-with \\ref CutMeshParameters::ForceFill::SplitCrossings and sortData, a path also passes the vertices where its contour crosses others (or itself) in bad faces
+with \\ref CutMeshParameters::ForceFill::SplitCrossings, a path also passes the vertices where its contour crosses others (or itself) in bad faces
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstCutMeshResult.html#a6f107623b6215e32e9c001c7215a0f6b">mrmeshpy.ConstCutMeshResult</a>.</p>
 
@@ -390,7 +396,7 @@ with \\ref CutMeshParameters::ForceFill::SplitCrossings and sortData, a path als
 </div><div class="memdoc">
 <pre class="fragment">Paths of new edges on mesh, they represent same contours as input, but already cut;
 a contour going from a mesh vertex to a point and back has an edge followed by its sym there;
-with \\ref CutMeshParameters::ForceFill::SplitCrossings and sortData, a path also passes the vertices where its contour crosses others (or itself) in bad faces
+with \\ref CutMeshParameters::ForceFill::SplitCrossings, a path also passes the vertices where its contour crosses others (or itself) in bad faces
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstCutMeshResult.html#a6f107623b6215e32e9c001c7215a0f6b">mrmeshpy.ConstCutMeshResult</a>.</p>
 
