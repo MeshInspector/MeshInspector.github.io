@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1CameraPointsTriangulationSettings.html#a548df9569d26da197654d62c208f1ca9":[9,5,1,0,0,146,4],
 "structmeshlib_1_1CameraPointsTriangulationSettings.html#a64e0e9e0504d58e9b70112600f5ea894":[9,5,0,0,0,159,8],
 "structmeshlib_1_1CameraPointsTriangulationSettings.html#a64e0e9e0504d58e9b70112600f5ea894":[9,5,1,0,0,146,8],
 "structmeshlib_1_1CameraPointsTriangulationSettings.html#a66ad6a4b993a853b77af24b7fde9b5f9":[9,5,0,0,0,159,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeMeshUVCoordsAction.html#a5e748f7a2e68c0142030b2d0c63ef457":[9,5,1,0,0,163,4],
 "structmeshlib_1_1ChangeMeshUVCoordsAction.html#a6c6531bfd9a1b900a05741fe7ec92f0b":[9,5,0,0,0,176,3],
 "structmeshlib_1_1ChangeMeshUVCoordsAction.html#a6c6531bfd9a1b900a05741fe7ec92f0b":[9,5,1,0,0,163,3],
-"structmeshlib_1_1ChangeMeshUVCoordsAction.html#abd14e2eb830f63115b63afeca3b50994":[9,5,0,0,0,176,2],
-"structmeshlib_1_1ChangeMeshUVCoordsAction.html#abd14e2eb830f63115b63afeca3b50994":[9,5,1,0,0,163,2]
+"structmeshlib_1_1ChangeMeshUVCoordsAction.html#abd14e2eb830f63115b63afeca3b50994":[9,5,0,0,0,176,2]
 };

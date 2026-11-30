@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"classMR_1_1Const__VoxelTraits__MRVoxelBitSet.html#a3e5579ed2e9d7d043a1aed2f5650d672":[9,3,0,0,0,1113,3],
 "classMR_1_1Const__VoxelTraits__MRVoxelBitSet.html#aa70b078aa58d554aa5ad3e8c3410b82e":[9,3,0,0,0,1113,4],
 "classMR_1_1Const__VoxelTraits__MRVoxelBitSet.html#abc5986791ad5cfd7fb4ec8fd4542adbe":[9,3,0,0,0,1113,2],
 "classMR_1_1Const__VoxelTraits__MRVoxelBitSet.html#ac6489a27fab9f5c298c8b6fb1136e88d":[9,3,0,0,0,1113,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "classMR_1_1Const__WholeEdgeMap.html#a7dcf1f4502600bf784b52e6e067a4815":[9,3,0,0,0,1121,13],
 "classMR_1_1Const__WholeEdgeMap.html#a8c9074f1d5f2f2f22e86002be4d88c2b":[9,3,0,0,0,1121,25],
 "classMR_1_1Const__WholeEdgeMap.html#a93d0eeb0f9c23bf57324bba29f2fef0a":[9,3,0,0,0,1121,9],
-"classMR_1_1Const__WholeEdgeMap.html#a9cb7934a3f293fc9c90d78c146f24c4c":[9,3,0,0,0,1121,0],
-"classMR_1_1Const__WholeEdgeMap.html#a9d78b5c5f2432384f745b11e45bb4f6c":[9,3,0,0,0,1121,2]
+"classMR_1_1Const__WholeEdgeMap.html#a9cb7934a3f293fc9c90d78c146f24c4c":[9,3,0,0,0,1121,0]
 };

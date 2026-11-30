@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"classQuaterniond.html#a2a51be14d18c3f952f172a19b1cf85c8":[9,4,1,0,776,2],
 "classQuaterniond.html#a30f8624646d81388e657cb24370fd566":[9,4,1,0,776,22],
 "classQuaterniond.html#a3788f0034c012abc9c1b0b2f20746904":[9,4,1,0,776,24],
 "classQuaterniond.html#a4757b823f72563d2dc457fee37fe6e4e":[9,4,1,0,776,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "classRectIndexer.html#add812d288447b385b193438c73abd1a2":[9,4,1,0,784,20],
 "classRectIndexer.html#af8a08d3a6b0b647cea977b6f387292b4":[9,4,1,0,784,6],
 "classReduceTotalAngleParams.html":[9,4,1,0,785],
-"classReduceTotalAngleParams.html#a0304779a8fe536e1608d23658c8c04b0":[9,4,1,0,785,9],
-"classReduceTotalAngleParams.html#a1b9ba39677ffa871b172517439d29555":[9,4,1,0,785,5]
+"classReduceTotalAngleParams.html#a0304779a8fe536e1608d23658c8c04b0":[9,4,1,0,785,9]
 };

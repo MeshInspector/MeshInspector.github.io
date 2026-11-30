@@ -1,5 +1,6 @@
 var NAVTREEINDEX40 =
 {
+"classInSphere.html#a2afd56fd46a959ae52953ce6ec44a23d":[9,4,1,0,455,4],
 "classInSphere.html#a2e0534eea0e93417b4c48273b394aabb":[9,4,1,0,455,1],
 "classInSphere.html#a44620d5bfbef46c739271fec40f44f47":[9,4,1,0,455,6],
 "classInSphere.html#a49a3337e2611cee0218ee4aba674c42b":[9,4,1,0,455,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX40 =
 "classLine2f.html#ab31dbdde008e6e6c2f710aa35311d545":[9,4,1,0,491,6],
 "classLine2f.html#ac38d062e3b3717b44a4b1825edb37c87":[9,4,1,0,491,4],
 "classLine2f.html#acd943452f025ed8af801832a56a4490a":[9,4,1,0,491,11],
-"classLine3Mesh__double.html":[9,4,1,0,494],
-"classLine3Mesh__double.html#a00a68c6890442dbbe5a64f4c9d5ac7e0":[9,4,1,0,494,3]
+"classLine3Mesh__double.html":[9,4,1,0,494]
 };

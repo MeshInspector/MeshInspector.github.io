@@ -1,5 +1,6 @@
 var NAVTREEINDEX164 =
 {
+"std__optional__MR__PolylineIntersectionResult2_8h.html#a52f262fd29dc0b9767d61a0e45e61b5c":[9,2,2,0,0,0,0,2,244,2],
 "std__optional__MR__PolylineIntersectionResult2_8h.html#a623148d566ce9004ab903a3c58ca828e":[9,2,2,0,0,0,0,2,244,0],
 "std__optional__MR__PolylineIntersectionResult2_8h.html#a687ec6cfc6119bc6934b032c46581ee5":[9,2,2,0,0,0,0,2,244,6],
 "std__optional__MR__PolylineIntersectionResult2_8h.html#a6c2d4cc257a02e3dd4c1e170f18e2d3c":[9,2,2,0,0,0,0,2,244,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX164 =
 "std__optional__MR__VertScalars_8h.html":[9,2,2,0,0,0,0,2,261],
 "std__optional__MR__VertScalars_8h.html#a0c473fec32adad1a3afbaaf159952161":[9,2,2,0,0,0,0,2,261,11],
 "std__optional__MR__VertScalars_8h.html#a441f0c22057eeef87e3cf3c1560325d9":[9,2,2,0,0,0,0,2,261,6],
-"std__optional__MR__VertScalars_8h.html#a5b8a30a5be8696e54ce9b57f67b6bbdf":[9,2,2,0,0,0,0,2,261,8],
-"std__optional__MR__VertScalars_8h.html#a6cad6357986884be90a1a4f9c0669e8a":[9,2,2,0,0,0,0,2,261,9]
+"std__optional__MR__VertScalars_8h.html#a5b8a30a5be8696e54ce9b57f67b6bbdf":[9,2,2,0,0,0,0,2,261,8]
 };

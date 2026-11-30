@@ -1,5 +1,6 @@
 var NAVTREEINDEX16 =
 {
+"namespacemeshlib_1_1raster__load.html#ac4fabfa304acd44babdf0a703d281baf":[9,5,0,0,0,28,2],
 "namespacemeshlib_1_1raster__load.html#aeeeaf496c7da3402d4a7fa3c5717ba3b":[9,5,0,0,0,28,3],
 "namespacemeshlib_1_1raster__save.html":[9,5,0,0,0,29],
 "namespacemeshlib_1_1raster__save.html#a462a79c32b9ba067fe15c273b8094412":[9,5,0,0,0,29,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX16 =
 "std__optional__MR__TriIntersectResult_8rs.html":[9,5,2,0,0,1,3,250],
 "std__optional__MR__Triangulation_8rs.html":[9,5,2,0,0,1,3,249],
 "std__optional__MR__Vector2d_8rs.html":[9,5,2,0,0,1,3,251],
-"std__optional__MR__Vector2f_8rs.html":[9,5,2,0,0,1,3,252],
-"std__optional__MR__Vector3d_8rs.html":[9,5,2,0,0,1,3,253]
+"std__optional__MR__Vector2f_8rs.html":[9,5,2,0,0,1,3,252]
 };

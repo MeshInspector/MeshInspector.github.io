@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classMR_1_1Const__ReduceTotalAngleParams.html#a1733e11743aedc7fb3c2477914d2fcaa":[9,3,0,0,0,837,10],
 "classMR_1_1Const__ReduceTotalAngleParams.html#a2ef621fe754d9848548920066f30e2b5":[9,3,0,0,0,837,17],
 "classMR_1_1Const__ReduceTotalAngleParams.html#a469187699c8a3543e13819215e49eb0b":[9,3,0,0,0,837,3],
 "classMR_1_1Const__ReduceTotalAngleParams.html#a63fd151dcfd4fddc8d918a9002ef28b3":[9,3,0,0,0,837,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classMR_1_1Const__RigidXfRansacParams.html#accc3adb4fd0aad6ede3a34ecefb4cb55":[9,3,0,0,0,848,9],
 "classMR_1_1Const__RigidXfRansacParams.html#ad619843725b54658427ad9bb06a2d6b0":[9,3,0,0,0,848,22],
 "classMR_1_1Const__RigidXfRansacParams.html#adf67f6460db55d8fa169621fe4d4c6d2":[9,3,0,0,0,848,0],
-"classMR_1_1Const__RigidXfRansacParams.html#af84d1c3215de626c75df0eaa058ccb15":[9,3,0,0,0,848,2],
-"classMR_1_1Const__RigidXfRansacParams.html#af8869937266b5f1a93e0bad4d1348da0":[9,3,0,0,0,848,11]
+"classMR_1_1Const__RigidXfRansacParams.html#af84d1c3215de626c75df0eaa058ccb15":[9,3,0,0,0,848,2]
 };

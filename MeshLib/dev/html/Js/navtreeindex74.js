@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"classSymMatrix3b.html#a2668e3e2f54275f4e807fb7d716f88c0":[9,4,1,0,1390,13],
 "classSymMatrix3b.html#a297a23e7ce8850d88e20d39b036546ae":[9,4,1,0,1390,7],
 "classSymMatrix3b.html#a3bc383b13c9047aeab8b4837d163039b":[9,4,1,0,1390,8],
 "classSymMatrix3b.html#a5f6d89e511692deeb6886cecfc7e9b94":[9,4,1,0,1390,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "classSymMatrix4i64.html#af524b64d81cd3485b8f1177ab169a21b":[9,4,1,0,1400,2],
 "classSymMatrix4i64.html#afd07af3b90046aff52d644938716e887":[9,4,1,0,1400,19],
 "classSymbolMeshParams.html":[9,4,1,0,1383],
-"classSymbolMeshParams.html#a271107a046ab72d565737f63943d3d90":[9,4,1,0,1383,6],
-"classSymbolMeshParams.html#a2ef4824c9b10d84a5b118c83a00aaff4":[9,4,1,0,1383,1]
+"classSymbolMeshParams.html#a271107a046ab72d565737f63943d3d90":[9,4,1,0,1383,6]
 };

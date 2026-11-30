@@ -1,5 +1,6 @@
 var NAVTREEINDEX31 =
 {
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#ada68b581395a240fc30dca8dff5b06da":[9,4,1,0,265,1],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html":[9,4,1,0,266],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a1e160ff54f368f7e07ab47267e581e63":[9,4,1,0,266,3],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a2b7adad2a6668f64160efd642f95327c":[9,4,1,0,266,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX31 =
 "classEndMillTool.html#a87cd631917e82fbe6eedba082a36467c":[9,4,1,0,278,7],
 "classEndMillTool.html#a90d9d9b22cdf13d463d70fc7ab7c6346":[9,4,1,0,278,8],
 "classEndMillTool.html#ab6159e70537a0ca67f3919b2aad5a1d4":[9,4,1,0,278,1],
-"classEndMillTool.html#abd0a95e51be02aa9b0d15684dc0eadb0":[9,4,1,0,278,3],
-"classEnumNeihbourFaces.html":[9,4,1,0,279]
+"classEndMillTool.html#abd0a95e51be02aa9b0d15684dc0eadb0":[9,4,1,0,278,3]
 };

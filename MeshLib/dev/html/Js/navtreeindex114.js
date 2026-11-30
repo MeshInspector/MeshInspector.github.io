@@ -1,5 +1,6 @@
 var NAVTREEINDEX114 =
 {
+"classstd__optional__MR__Torus3d.html#a4afd9b16e73bf6b8adab80cf1d2e690b":[9,4,1,0,994,3],
 "classstd__optional__MR__Torus3d.html#a4d1f99e9298db550996e40835a7e3563":[9,4,1,0,994,5],
 "classstd__optional__MR__Torus3d.html#a4f32bfbca226f402196e4ddce7142de6":[9,4,1,0,994,0],
 "classstd__optional__MR__Torus3d.html#a963a934c7395586c6cdfed4d121a4f60":[9,4,1,0,994,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX114 =
 "classstd__pair__MR__Polyline2__MR__AffineXf3f.html#a479e525a282a54df09772afd160d01fe":[9,4,1,0,1048,6],
 "classstd__pair__MR__Polyline2__MR__AffineXf3f.html#a58e8e5d46db90694075213d7af8b834d":[9,4,1,0,1048,3],
 "classstd__pair__MR__Polyline2__MR__AffineXf3f.html#a7c34e9409e8deeb15a3ba22ca31acfff":[9,4,1,0,1048,1],
-"classstd__pair__MR__Polyline2__MR__AffineXf3f.html#ace4396a8e84e1a8cd2daad279bf36217":[9,4,1,0,1048,4],
-"classstd__pair__MR__Polyline2__MR__AffineXf3f.html#af3640d45d0f4577912c5f3ee021a7291":[9,4,1,0,1048,0]
+"classstd__pair__MR__Polyline2__MR__AffineXf3f.html#ace4396a8e84e1a8cd2daad279bf36217":[9,4,1,0,1048,4]
 };

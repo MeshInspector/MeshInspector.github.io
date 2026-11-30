@@ -1,5 +1,6 @@
 var NAVTREEINDEX242 =
 {
+"structmeshlib_1_1std__vector__MR__VertBitSet.html#a1a803f03b42cf358a989e8f5a19ca606":[9,5,0,0,0,1455,0],
 "structmeshlib_1_1std__vector__MR__VertBitSet.html#a1a803f03b42cf358a989e8f5a19ca606":[9,5,1,0,0,1442,0],
 "structmeshlib_1_1std__vector__MR__VertBitSet.html#a4d5a02a480af61693dd2002245e338e3":[9,5,0,0,0,1455,7],
 "structmeshlib_1_1std__vector__MR__VertBitSet.html#a4d5a02a480af61693dd2002245e338e3":[9,5,1,0,0,1442,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX242 =
 "structmeshlib_1_1std__vector__MR__VoxelBitSet.html#ad748422b448ce264800621ec71867205":[9,5,0,0,0,1460,11],
 "structmeshlib_1_1std__vector__MR__VoxelBitSet.html#ad748422b448ce264800621ec71867205":[9,5,1,0,0,1447,11],
 "structmeshlib_1_1std__vector__MR__VoxelBitSet.html#af4b575cb4c81a461565b7ad8d5187012":[9,5,0,0,0,1460,15],
-"structmeshlib_1_1std__vector__MR__VoxelBitSet.html#af4b575cb4c81a461565b7ad8d5187012":[9,5,1,0,0,1447,15],
-"structmeshlib_1_1std__vector__MR__VoxelBitSet.html#af7338741649e2e9705888eb78e66d40e":[9,5,0,0,0,1460,10]
+"structmeshlib_1_1std__vector__MR__VoxelBitSet.html#af4b575cb4c81a461565b7ad8d5187012":[9,5,1,0,0,1447,15]
 };

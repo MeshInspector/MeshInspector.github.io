@@ -1,5 +1,6 @@
 var NAVTREEINDEX108 =
 {
+"classMR_1_1DistanceFromWeightedPointsComputeParams.html#a50f91e19700795af23a70f942255b2e3":[9,3,0,0,0,1232,12],
 "classMR_1_1DistanceFromWeightedPointsComputeParams.html#a60321ae15ba2bca670f8ff81a5235c5f":[9,3,0,0,0,1232,11],
 "classMR_1_1DistanceFromWeightedPointsComputeParams.html#a702c49035bcabfe26e379f4a6c82fa14":[9,3,0,0,0,1232,0],
 "classMR_1_1DistanceFromWeightedPointsComputeParams.html#a8a08f8808b9a95862baba30e6580766d":[9,3,0,0,0,1232,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX108 =
 "classMR_1_1EdgeBMap.html#a82e7615ec6c35ef0b642aa5a70f6b155":[9,3,0,0,0,1249,1],
 "classMR_1_1EdgeBMap.html#abdde7071f6a05df9b79d8c3e39ef0670":[9,3,0,0,0,1249,0],
 "classMR_1_1EdgeBMap.html#ad40ca30c84901e3b0144008487a76b86":[9,3,0,0,0,1249,2],
-"classMR_1_1EdgeBMap.html#ad43401d8ef915291ada3d9058ea2663a":[9,3,0,0,0,1249,3],
-"classMR_1_1EdgeBMap.html#ad981781b1d104f4a4687234138a807be":[9,3,0,0,0,1249,5]
+"classMR_1_1EdgeBMap.html#ad43401d8ef915291ada3d9058ea2663a":[9,3,0,0,0,1249,3]
 };

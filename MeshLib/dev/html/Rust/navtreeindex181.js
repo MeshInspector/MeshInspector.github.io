@@ -1,5 +1,6 @@
 var NAVTREEINDEX181 =
 {
+"structmeshlib_1_1WeightedVertex.html#ad7e0f485488580e6cf314fabe856779f":[9,5,0,0,0,1767,5],
 "structmeshlib_1_1WeightedVertex.html#ad7e0f485488580e6cf314fabe856779f":[9,5,1,0,0,1754,5],
 "structmeshlib_1_1WeightedVertexd.html":[9,5,0,0,0,1768],
 "structmeshlib_1_1WeightedVertexd.html":[9,5,1,0,0,1755],
@@ -248,6 +249,5 @@ var NAVTREEINDEX181 =
 "structmeshlib_1_1cuda_1_1ComputeToolDistance.html#a8237bdc64d2d8016618c0a29ec8ddeff":[9,5,0,0,0,0,1,0],
 "structmeshlib_1_1cuda_1_1ComputeToolDistance.html#a8237bdc64d2d8016618c0a29ec8ddeff":[9,5,1,0,0,0,1,0],
 "structmeshlib_1_1cuda_1_1ComputeToolDistance.html#ac8af8c19f826598757741bea36092be1":[9,5,0,0,0,0,1,3],
-"structmeshlib_1_1cuda_1_1ComputeToolDistance.html#ac8af8c19f826598757741bea36092be1":[9,5,1,0,0,0,1,3],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html":[9,5,0,0,0,0,2]
+"structmeshlib_1_1cuda_1_1ComputeToolDistance.html#ac8af8c19f826598757741bea36092be1":[9,5,1,0,0,0,1,3]
 };

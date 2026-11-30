@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"classstd__optional__MR__Box1f.html":[9,4,1,0,964],
 "classstd__optional__MR__Box1f.html#a09f6e7502b97b57d4b92e88fce9de4d1":[9,4,1,0,964,1],
 "classstd__optional__MR__Box1f.html#a301a6697e794e191913e97f95cd59dff":[9,4,1,0,964,0],
 "classstd__optional__MR__Box1f.html#a9b9ef9cc86b2d7b6a670ecb39b55017a":[9,4,1,0,964,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "classstd__optional__MR__ThreeVertIds.html#a550b3f426562c985d1c7299f0d80835d":[9,4,1,0,993,1],
 "classstd__optional__MR__ThreeVertIds.html#acd18c14ec2e263d61b60abd479f2771e":[9,4,1,0,993,3],
 "classstd__optional__MR__ThreeVertIds.html#ae72425cb85a595ee465ec8c3eaac82c2":[9,4,1,0,993,7],
-"classstd__optional__MR__Torus3d.html":[9,4,1,0,994],
-"classstd__optional__MR__Torus3d.html#a4afd9b16e73bf6b8adab80cf1d2e690b":[9,4,1,0,994,3]
+"classstd__optional__MR__Torus3d.html":[9,4,1,0,994]
 };

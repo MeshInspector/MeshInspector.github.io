@@ -4286,6 +4286,7 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.findMaxDistanceSqOneWay", "namespacemrmeshpy.html#adb2e44de5da00b6dd5edc6d033d97555", null ],
     [ "mrmeshpy.findMaxProjectionOnPolyline", "namespacemrmeshpy.html#aa682b6508f45836fcf5053f02d57803d", null ],
     [ "mrmeshpy.findMeshEdgesInBall", "namespacemrmeshpy.html#aa7de6cf29a91bbb83a2877b43a3fe44c", null ],
+    [ "mrmeshpy.findMultiBoundaryNeighborhoodVerts", "namespacemrmeshpy.html#ad2c643d8d4886b7a72d09c20213c820c", null ],
     [ "mrmeshpy.findMultipleEdges", "namespacemrmeshpy.html#a6f6f93ad61149fb561acd4e3b2b322b1", null ],
     [ "mrmeshpy.findNClosestPointsPerPoint", "namespacemrmeshpy.html#a2dcd1550bfa7e7992ffd25d6be02e849", null ],
     [ "mrmeshpy.findNeighborVerts", "namespacemrmeshpy.html#a46b2739f8f5dd0592c41f11da9f76f03", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX45 =
 {
+"classMR_1_1Const__DistanceFromWeightedPointsParams.html#af72966d0c6fced746596a100d77710d1":[9,3,0,0,0,424,0],
 "classMR_1_1Const__DistanceMap.html":[9,3,0,0,0,425],
 "classMR_1_1Const__DistanceMap.html#a0022090ae901827b418951db2635d368":[9,3,0,0,0,425,11],
 "classMR_1_1Const__DistanceMap.html#a01589349b04d38942fea49f4090340b2":[9,3,0,0,0,425,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX45 =
 "classMR_1_1Const__DividePointCloudOptionalOutput.html#aa55aec30ec0d253adc3326533d47bc36":[9,3,0,0,0,433,6],
 "classMR_1_1Const__DividePointCloudOptionalOutput.html#aca18008c3b83f531fcb97b9eddef8c16":[9,3,0,0,0,433,10],
 "classMR_1_1Const__DividePolylineParameters.html":[9,3,0,0,0,434],
-"classMR_1_1Const__DividePolylineParameters.html#a05feec535a941e846bf18ad39f02debc":[9,3,0,0,0,434,19],
-"classMR_1_1Const__DividePolylineParameters.html#a1439847b2b6bd27f4702207c7c30ab6f":[9,3,0,0,0,434,18]
+"classMR_1_1Const__DividePolylineParameters.html#a05feec535a941e846bf18ad39f02debc":[9,3,0,0,0,434,19]
 };

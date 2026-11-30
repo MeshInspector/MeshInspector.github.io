@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"classUndirectedEdgeColors.html#a272f5f2bc8aa2f977ec4d9220b690957":[9,4,1,0,1446,35],
 "classUndirectedEdgeColors.html#a29012f0c5cdc64acc04bdbf3bd133c52":[9,4,1,0,1446,13],
 "classUndirectedEdgeColors.html#a29e4b8a74c3f9a7d606c552f8333968f":[9,4,1,0,1446,47],
 "classUndirectedEdgeColors.html#a315d846bf6aa287154397c70fcb0202c":[9,4,1,0,1446,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "classUniqueThreadSafeOwner__MR__AABBTree.html#a16923de1e888dc99c15e78792228648c":[9,4,1,0,1459,0],
 "classUniqueThreadSafeOwner__MR__AABBTree.html#a18c9fd69eb659db5efd08dbe117cb047":[9,4,1,0,1459,6],
 "classUniqueThreadSafeOwner__MR__AABBTree.html#a4bb6ee18b10381c0b16ec9a4c76efbb4":[9,4,1,0,1459,3],
-"classUniqueThreadSafeOwner__MR__AABBTree.html#a60ae82f3edb4f768baa59aaa05a5eb0c":[9,4,1,0,1459,2],
-"classUniqueThreadSafeOwner__MR__AABBTree.html#a72659a1ab93db7ed5a31b0ca7f789fd8":[9,4,1,0,1459,4]
+"classUniqueThreadSafeOwner__MR__AABBTree.html#a60ae82f3edb4f768baa59aaa05a5eb0c":[9,4,1,0,1459,2]
 };

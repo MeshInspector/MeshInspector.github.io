@@ -1,5 +1,6 @@
 var NAVTREEINDEX18 =
 {
+"std__vector__MR__Line3Mesh__float_8rs.html":[9,5,2,0,0,1,3,510],
 "std__vector__MR__Line3d__MR__Allocator__MR__Line3d_8rs.html":[9,5,2,0,0,1,3,508],
 "std__vector__MR__LineSegm3f_8rs.html":[9,5,2,0,0,1,3,511],
 "std__vector__MR__MeshBuilder__MeshPiece_8rs.html":[9,5,2,0,0,1,3,514],
@@ -248,6 +249,5 @@ var NAVTREEINDEX18 =
 "structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#ac96418df0bd5b435f80d603e9d58a7b8":[9,5,1,0,0,26,11],
 "structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#adf699e611cba7cc2c5a8bed921211aa5":[9,5,0,0,0,39,9],
 "structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#adf699e611cba7cc2c5a8bed921211aa5":[9,5,1,0,0,26,9],
-"structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#adfef965eec4c4514bf5d1b153d46aaf9":[9,5,0,0,0,39,6],
-"structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#adfef965eec4c4514bf5d1b153d46aaf9":[9,5,1,0,0,26,6]
+"structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#adfef965eec4c4514bf5d1b153d46aaf9":[9,5,0,0,0,39,6]
 };

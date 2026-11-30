@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PythonViewer_1_1UiEntry.html#a0856b9ecf8f43967f32f0d695423dfb1":[9,0,2,0,1,25,0,2],
 "structMR_1_1PythonViewer_1_1UiEntry.html#a3f4b7eb9704e290c241541daac6cfa85":[9,0,1,0,1,41,0,1],
 "structMR_1_1PythonViewer_1_1UiEntry.html#a3f4b7eb9704e290c241541daac6cfa85":[9,0,2,0,1,25,0,1],
 "structMR_1_1PythonViewer_1_1UiEntry.html#acb5378eb601a5a292c76294b1cc89de0":[9,0,1,0,1,41,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1StitchHolesParams.html":[9,0,0,9,3,1],
 "structMR_1_1StitchHolesParams.html#a472b65c8cadbd4c6cf5c2acbf4302f66":[9,0,0,9,3,1,1],
 "structMR_1_1StitchHolesParams.html#ac806ee8caa2479cc244851eaac1e7020":[9,0,0,9,3,1,0],
-"structMR_1_1StopOnTrueCombiner.html":[9,0,0,19,782],
-"structMR_1_1SubdivideFillingSettings.html":[9,0,0,19,275]
+"structMR_1_1StopOnTrueCombiner.html":[9,0,0,19,782]
 };

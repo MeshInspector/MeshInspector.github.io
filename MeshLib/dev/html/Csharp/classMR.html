@@ -12433,6 +12433,8 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:a38471281dabad7872a24e6e9eb6c75fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">gets rid of the tunnels in the given region of mesh (or whole mesh if region is nullptr) by 1) detecting tunnels, 2) calling patchMesh, which 2a) deletes tunnel faces, and 2b) fills holes appeared Generated from function <span class="tt"><a class="el" href="#a38471281dabad7872a24e6e9eb6c75fc" title="gets rid of the tunnels in the given region of mesh (or whole mesh if region is nullptr) by 1) detect...">MR.eliminateTunnels</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a151b746a2372daa742c6061b05054af7" id="r_a151b746a2372daa742c6061b05054af7"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a151b746a2372daa742c6061b05054af7">eliminateTunnels</a> (<a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> mesh, <a class="el" href="classMR_1_1Const__FillHoleNicelySettings.html">MR.Const_FillHoleNicelySettings</a> fillSettings, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a>? region=null, <a class="el" href="classMR_1_1Const__DetectTunnelSettings.html">MR.Const_DetectTunnelSettings</a>? detectSettings=null)</td></tr>
 <tr class="memdesc:a151b746a2372daa742c6061b05054af7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#a38471281dabad7872a24e6e9eb6c75fc" title="gets rid of the tunnels in the given region of mesh (or whole mesh if region is nullptr) by 1) detect...">MR.eliminateTunnels</a></span>. Parameter <span class="tt">detectSettings</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:a327b8f41e3018d13d51d84f9d586860e" id="r_a327b8f41e3018d13d51d84f9d586860e"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1VertBitSet.html">MR.VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a327b8f41e3018d13d51d84f9d586860e">findMultiBoundaryNeighborhoodVerts</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, float radius, MR.Std.Const_Function_Bool_From_Float? cb=null)</td></tr>
+<tr class="memdesc:a327b8f41e3018d13d51d84f9d586860e"><td class="mdescLeft">&#160;</td><td class="mdescRight">for each vertex v, considers the region of all triangles having all their vertices within given edge-path distance from v, and returns the vertices where that region has more than one boundary loop (e.g. it wraps around a thin handle or tunnel, or surrounds a mesh hole) Generated from function <span class="tt"><a class="el" href="#a327b8f41e3018d13d51d84f9d586860e" title="for each vertex v, considers the region of all triangles having all their vertices within given edge-...">MR.findMultiBoundaryNeighborhoodVerts</a></span>. Parameter <span class="tt">cb</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a0b9ac4317cf9636d119985beda098d55" id="r_a0b9ac4317cf9636d119985beda098d55"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1TwoLineSegmClosestPoints__Float.html">MR.TwoLineSegmClosestPoints_Float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b9ac4317cf9636d119985beda098d55">findTwoLineSegmClosestPoints</a> (<a class="el" href="classMR_1_1Const__LineSegm3f.html">MR.Const_LineSegm3f</a> a, <a class="el" href="classMR_1_1Const__LineSegm3f.html">MR.Const_LineSegm3f</a> b)</td></tr>
 <tr class="memdesc:a0b9ac4317cf9636d119985beda098d55"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the closest points on two line segments Generated from function <span class="tt"><a class="el" href="#a0b9ac4317cf9636d119985beda098d55" title="computes the closest points on two line segments Generated from function MR.findTwoLineSegmClosestPoi...">MR.findTwoLineSegmClosestPoints</a></span>.  <br /></td></tr>
 <tr class="memitem:a3f1e5567a27578661dbd4706b5cad24d" id="r_a3f1e5567a27578661dbd4706b5cad24d"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1TwoLineSegmClosestPoints__Double.html">MR.TwoLineSegmClosestPoints_Double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f1e5567a27578661dbd4706b5cad24d">findTwoLineSegmClosestPoints</a> (<a class="el" href="classMR_1_1Const__LineSegm3d.html">MR.Const_LineSegm3d</a> a, <a class="el" href="classMR_1_1Const__LineSegm3d.html">MR.Const_LineSegm3d</a> b)</td></tr>
@@ -52838,6 +52840,42 @@ by creating one new vertex in the centroid of boundary vertices and connecting n
 </div><div class="memdoc">
 
 <p>Finds all edges of given mesh edges (specified by the tree) that cross or touch given ball (center, radius) Generated from function <span class="tt"><a class="el" href="#a6e88564f5dac3769abbc55fe4dbe606d" title="Finds all edges of given mesh edges (specified by the tree) that cross or touch given ball (center,...">MR.findMeshEdgesInBall</a></span>. </p>
+
+</div>
+</div>
+<a id="a327b8f41e3018d13d51d84f9d586860e" name="a327b8f41e3018d13d51d84f9d586860e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a327b8f41e3018d13d51d84f9d586860e">&#9670;&#160;</a></span>findMultiBoundaryNeighborhoodVerts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1VertBitSet.html">MR.VertBitSet</a> MR.findMultiBoundaryNeighborhoodVerts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Function_Bool_From_Float?</td>          <td class="paramname"><span class="paramname"><em>cb</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>for each vertex v, considers the region of all triangles having all their vertices within given edge-path distance from v, and returns the vertices where that region has more than one boundary loop (e.g. it wraps around a thin handle or tunnel, or surrounds a mesh hole) Generated from function <span class="tt"><a class="el" href="#a327b8f41e3018d13d51d84f9d586860e" title="for each vertex v, considers the region of all triangles having all their vertices within given edge-...">MR.findMultiBoundaryNeighborhoodVerts</a></span>. Parameter <span class="tt">cb</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

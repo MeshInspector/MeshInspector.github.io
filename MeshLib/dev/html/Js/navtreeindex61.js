@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"classOffsetContoursOrigins.html#adbff4999dc741467f45f711661420bc0":[9,4,1,0,682,2],
 "classOffsetContoursParams.html":[9,4,1,0,683],
 "classOffsetContoursParams.html#a09eacdad36a25e7e1241112bdda7da6d":[9,4,1,0,683,7],
 "classOffsetContoursParams.html#a17f1839bc995346674b0524da301ab3e":[9,4,1,0,683,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "classPixelBitSet.html#a743eb8cac81324e2c411092cdd271477":[9,4,1,0,703,23],
 "classPixelBitSet.html#a75982fd135e79001167e94760575ea46":[9,4,1,0,703,42],
 "classPixelBitSet.html#a7def2dd726ca16891ff0830fe16e4b70":[9,4,1,0,703,44],
-"classPixelBitSet.html#a809451200126fc1022de948b890abc43":[9,4,1,0,703,36],
-"classPixelBitSet.html#a82c5f5928d8a510b827af6cf29045f88":[9,4,1,0,703,45]
+"classPixelBitSet.html#a809451200126fc1022de948b890abc43":[9,4,1,0,703,36]
 };

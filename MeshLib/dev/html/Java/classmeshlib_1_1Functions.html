@@ -2826,6 +2826,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ad2d9260962a9d8fe19cad4b4c4e14103" id="r_ad2d9260962a9d8fe19cad4b4c4e14103"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2d9260962a9d8fe19cad4b4c4e14103">detectTunnelFaces</a> (<a class="el" href="classmeshlib_1_1MeshPart.html">meshlib.MeshPart</a> mp, <a class="el" href="classmeshlib_1_1DetectTunnelSettings.html">meshlib.DetectTunnelSettings</a> settings)</td></tr>
 <tr class="memitem:a65301e293fbfa5955df7d45cccac9ba5" id="r_a65301e293fbfa5955df7d45cccac9ba5"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65301e293fbfa5955df7d45cccac9ba5">eliminateTunnels</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a> region, <a class="el" href="classmeshlib_1_1DetectTunnelSettings.html">meshlib.DetectTunnelSettings</a> settings)</td></tr>
 <tr class="memitem:a90cf8c80750d8cf62be4ae338d06bd75" id="r_a90cf8c80750d8cf62be4ae338d06bd75"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90cf8c80750d8cf62be4ae338d06bd75">eliminateTunnels</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1FillHoleNicelySettings.html">meshlib.FillHoleNicelySettings</a> fillSettings, <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a> region, <a class="el" href="classmeshlib_1_1DetectTunnelSettings.html">meshlib.DetectTunnelSettings</a> detectSettings)</td></tr>
+<tr class="memitem:acb2540dcb5876caac6c5a48f04c20dd6" id="r_acb2540dcb5876caac6c5a48f04c20dd6"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1VertBitSet.html">meshlib.VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb2540dcb5876caac6c5a48f04c20dd6">findMultiBoundaryNeighborhoodVerts</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, float radius, <a class="el" href="classmeshlib_1_1std__function__bool__from__float.html">meshlib.std_function_bool_from_float</a> cb)</td></tr>
 <tr class="memitem:aa03c750453d5130aecb0f86bc746c467" id="r_aa03c750453d5130aecb0f86bc746c467"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1TwoLineSegmClosestPoints__float.html">meshlib.TwoLineSegmClosestPoints_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa03c750453d5130aecb0f86bc746c467">findTwoLineSegmClosestPoints</a> (<a class="el" href="classmeshlib_1_1LineSegm3f.html">meshlib.LineSegm3f</a> a, <a class="el" href="classmeshlib_1_1LineSegm3f.html">meshlib.LineSegm3f</a> b)</td></tr>
 <tr class="memitem:a469f51284e5792738d1489feff8e48a5" id="r_a469f51284e5792738d1489feff8e48a5"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1TwoLineSegmClosestPoints__double.html">meshlib.TwoLineSegmClosestPoints_double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a469f51284e5792738d1489feff8e48a5">findTwoLineSegmClosestPoints</a> (<a class="el" href="classmeshlib_1_1LineSegm3d.html">meshlib.LineSegm3d</a> a, <a class="el" href="classmeshlib_1_1LineSegm3d.html">meshlib.LineSegm3d</a> b)</td></tr>
 <tr class="memitem:a165c116bf69957a00db2bb43ace568d8" id="r_a165c116bf69957a00db2bb43ace568d8"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1std__optional__MR__VertBitSet.html">meshlib.std_optional_MR_VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a165c116bf69957a00db2bb43ace568d8">pointUniformSampling</a> (<a class="el" href="classmeshlib_1_1PointCloud.html">meshlib.PointCloud</a> pointCloud, <a class="el" href="classmeshlib_1_1UniformSamplingSettings.html">meshlib.UniformSamplingSettings</a> settings)</td></tr>
@@ -39773,6 +39774,42 @@ Trivial fill with smooth</div></div>
 </div><div class="memdoc">
 <p>Finds all edges of given mesh edges (specified by the tree) that cross or touch given ball (center, radius) Generated from function <span class="tt">MR::findMeshEdgesInBall</span>.</p>
 <p>Calls <span class="tt">MR_findMeshEdgesInBall()</span>. </p>
+
+</div>
+</div>
+<a id="acb2540dcb5876caac6c5a48f04c20dd6" name="acb2540dcb5876caac6c5a48f04c20dd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb2540dcb5876caac6c5a48f04c20dd6">&#9670;&#160;</a></span>findMultiBoundaryNeighborhoodVerts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1VertBitSet.html">meshlib.VertBitSet</a> meshlib.Functions.findMultiBoundaryNeighborhoodVerts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1std__function__bool__from__float.html">meshlib.std_function_bool_from_float</a></td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>for each vertex v, considers the region of all triangles having all their vertices within given edge-path distance from v, and returns the vertices where that region has more than one boundary loop (e.g. it wraps around a thin handle or tunnel, or surrounds a mesh hole) Generated from function <span class="tt">MR::findMultiBoundaryNeighborhoodVerts</span>.</p>
+<p>Calls <span class="tt">MR_findMultiBoundaryNeighborhoodVerts()</span>. The C++ function returns <span class="tt">expected&lt;MR::VertBitSet, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"structmeshlib_1_1DracoSaveOptions.html#a74138485240ff96c95d9c17838858826":[9,5,1,0,0,281,5],
 "structmeshlib_1_1DracoSaveOptions.html#a74e60c942b7fa4c48d7428c97c670dc8":[9,5,0,0,0,294,20],
 "structmeshlib_1_1DracoSaveOptions.html#a74e60c942b7fa4c48d7428c97c670dc8":[9,5,1,0,0,281,20],
 "structmeshlib_1_1DracoSaveOptions.html#a756a9ac69233c3f882a38c6db5c2209c":[9,5,0,0,0,294,43],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "structmeshlib_1_1EdgeColors.html#a6b7a670b944cb1d8480eff5ed6580c62":[9,5,1,0,0,284,25],
 "structmeshlib_1_1EdgeColors.html#a82ac98ada7de01b9d1cbf6456ae22f2e":[9,5,0,0,0,297,0],
 "structmeshlib_1_1EdgeColors.html#a82ac98ada7de01b9d1cbf6456ae22f2e":[9,5,1,0,0,284,0],
-"structmeshlib_1_1EdgeColors.html#a8d476bf3a4048f2569fc491ca5d9aeae":[9,5,0,0,0,297,19],
-"structmeshlib_1_1EdgeColors.html#a8d476bf3a4048f2569fc491ca5d9aeae":[9,5,1,0,0,284,19]
+"structmeshlib_1_1EdgeColors.html#a8d476bf3a4048f2569fc491ca5d9aeae":[9,5,0,0,0,297,19]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"classVertMap.html#aed2f48f87e99c95bf1d1d0dd072aede6":[9,4,1,0,1577,14],
 "classVertMap.html#aef3e29f427272d6bd38dcb0d93e69c6e":[9,4,1,0,1577,9],
 "classVertMap.html#af133165c96b84b3ee5729bbcbde27549":[9,4,1,0,1577,18],
 "classVertMap.html#af536ffdf2b8f5bd00113d41e3e2b952d":[9,4,1,0,1577,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "classVisualObject.html#a0df2c92431ee48d8f1a7affe1a824013":[9,4,1,0,1591,79],
 "classVisualObject.html#a0ef3c48638473535ecf537502b4e1158":[9,4,1,0,1591,35],
 "classVisualObject.html#a0f3108b61f47271176e4cf9fea4a55fd":[9,4,1,0,1591,81],
-"classVisualObject.html#a11a4d8ce4b64ef555ab66321b49b3826":[9,4,1,0,1591,93],
-"classVisualObject.html#a12bc358d0f54802c46dafb40f1d326c2":[9,4,1,0,1591,106]
+"classVisualObject.html#a11a4d8ce4b64ef555ab66321b49b3826":[9,4,1,0,1591,93]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"structmeshlib_1_1Graph__EndVertices.html#a47a56a9a35759d69624b2aa884fd988d":[9,5,1,0,0,461,10],
 "structmeshlib_1_1Graph__EndVertices.html#a48ef1facfb8b6ee13e21060eb7a76ecc":[9,5,0,0,0,474,4],
 "structmeshlib_1_1Graph__EndVertices.html#a48ef1facfb8b6ee13e21060eb7a76ecc":[9,5,1,0,0,461,4],
 "structmeshlib_1_1Graph__EndVertices.html#a560a4811e443d95e58e8b0f371e32a62":[9,5,0,0,0,474,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structmeshlib_1_1HoleAwareSegmentData.html#ac7d4a4b4815fb6001d6e2f9921f1a8fd":[9,5,1,0,0,478,2],
 "structmeshlib_1_1HoleFillPlan.html":[9,5,0,0,0,492],
 "structmeshlib_1_1HoleFillPlan.html":[9,5,1,0,0,479],
-"structmeshlib_1_1HoleFillPlan.html#a29922078fe7c4b2d604fc8d084d6aa80":[9,5,0,0,0,492,4],
-"structmeshlib_1_1HoleFillPlan.html#a29922078fe7c4b2d604fc8d084d6aa80":[9,5,1,0,0,479,4]
+"structmeshlib_1_1HoleFillPlan.html#a29922078fe7c4b2d604fc8d084d6aa80":[9,5,0,0,0,492,4]
 };

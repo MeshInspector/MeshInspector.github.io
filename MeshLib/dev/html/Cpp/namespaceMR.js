@@ -2591,6 +2591,7 @@ var namespaceMR =
     [ "findMaxVectorDim", "group__AABBTreeGroup.html#ga562052fddd56327be07ffe8c0cc7f7af", null ],
     [ "findMaxVectorDim", "group__AABBTreeGroup.html#ga7fcb33a674ea8b57ac858e40d42e26e3", null ],
     [ "findMeshEdgesInBall", "group__AABBTreeGroup.html#ga9b1841d067ce666f118cf38820ca25d4", null ],
+    [ "findMultiBoundaryNeighborhoodVerts", "group__TunnelDetectorGroup.html#gae8df46db246a068ec0f20709e910b989", null ],
     [ "findMultipleEdges", "group__MeshFixerGroup.html#ga81e1fcab0f64d4bdb4ccf19d7e67bae1", null ],
     [ "findNClosestPointsPerPoint", "group__AABBTreeGroup.html#ga62582619bf0581f79f510b9d98928762", null ],
     [ "findNeighborVerts", "group__GeneralGroup.html#gae0cc9a186e07d77672ce8c5a7c20df51", null ],

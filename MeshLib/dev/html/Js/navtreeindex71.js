@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"classSetBitIteratorT__MR__GraphEdgeBitSet.html#ab03c7823566e605283f7de30ae9ff5c2":[9,4,1,0,813,4],
 "classSetBitIteratorT__MR__GraphEdgeBitSet.html#af6898951f4e8079c98f158fbee90eb5d":[9,4,1,0,813,6],
 "classSetBitIteratorT__MR__GraphVertBitSet.html":[9,4,1,0,814],
 "classSetBitIteratorT__MR__GraphVertBitSet.html#a0a6e59f02d0c1ed04ce318465b665204":[9,4,1,0,814,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "classSimpleVolumeMinMaxU16.html#a61d46054138465d8b6ddf678b2e93a56":[9,4,1,0,836,4],
 "classSimpleVolumeMinMaxU16.html#a714b41e9d04f595d19ec27e3783d7cf7":[9,4,1,0,836,19],
 "classSimpleVolumeMinMaxU16.html#a71bd5211873e62f525eddfbc9d4dd033":[9,4,1,0,836,22],
-"classSimpleVolumeMinMaxU16.html#a71cc59113faa5585b62be85e96e69aed":[9,4,1,0,836,20],
-"classSimpleVolumeMinMaxU16.html#a78d66bc0b84e9d0b2f5c8fa4cef8b800":[9,4,1,0,836,18]
+"classSimpleVolumeMinMaxU16.html#a71cc59113faa5585b62be85e96e69aed":[9,4,1,0,836,20]
 };

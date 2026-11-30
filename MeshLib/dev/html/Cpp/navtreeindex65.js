@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"structImGui_1_1CustomStatePluginWindowParameters.html#a22df65426ef651326ea22792fd010bd1":[9,0,1,0,0,0,4],
 "structImGui_1_1CustomStatePluginWindowParameters.html#a22df65426ef651326ea22792fd010bd1":[9,0,2,0,0,0,4],
 "structImGui_1_1CustomStatePluginWindowParameters.html#a5754729068dbf7969cf941f3c84abfe4":[9,0,1,0,0,0,5],
 "structImGui_1_1CustomStatePluginWindowParameters.html#a5754729068dbf7969cf941f3c84abfe4":[9,0,2,0,0,0,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structMR_1_1CompressZipSettings.html#a9796435e6a3ca7ed636ac9c0c3121a42":[9,0,0,2,18,0,0],
 "structMR_1_1ComputeSteepestDescentPathSettings.html":[9,0,0,15,3,1],
 "structMR_1_1ComputeSteepestDescentPathSettings.html#a133dd657607eb8f8e2745935031c0ed0":[9,0,0,15,3,1,1],
-"structMR_1_1ComputeSteepestDescentPathSettings.html#a9c5b63e96c36543a3af9203630d6325c":[9,0,0,15,3,1,0],
-"structMR_1_1ComputeSteepestDescentPathSettings.html#adb7629a9e4ce0c21efc00fd5f1b3932f":[9,0,0,15,3,1,2]
+"structMR_1_1ComputeSteepestDescentPathSettings.html#a9c5b63e96c36543a3af9203630d6325c":[9,0,0,15,3,1,0]
 };

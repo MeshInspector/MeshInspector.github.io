@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1detail_1_1PointDegree.html":[9,0,1,0,1,3,8],
 "structMR_1_1detail_1_1PointDegree.html":[9,0,2,0,1,1,8],
 "structMR_1_1detail_1_1PointDegree.html#a0d6f01d8e849c8dcca65b40bd058ea4b":[9,0,1,0,1,3,8,2],
 "structMR_1_1detail_1_1PointDegree.html#a0d6f01d8e849c8dcca65b40bd058ea4b":[9,0,2,0,1,1,8,2],

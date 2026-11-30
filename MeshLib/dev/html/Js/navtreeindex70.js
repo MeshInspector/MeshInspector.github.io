@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"classSaveSettings.html#a5cf7f4815c150fd7cda92563545b23c3":[9,4,1,0,800,2],
 "classSaveSettings.html#a5e9e1061dcaf58966ca73dc61acd150d":[9,4,1,0,800,9],
 "classSaveSettings.html#a68cf893237b5fb1c7d572b91d43ab88b":[9,4,1,0,800,11],
 "classSaveSettings.html#a831b104474c92ace23f657fa8d427f5d":[9,4,1,0,800,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "classSetBitIteratorT__MR__GraphEdgeBitSet.html#a78465851a1c1a9915f575dd942be71f1":[9,4,1,0,813,2],
 "classSetBitIteratorT__MR__GraphEdgeBitSet.html#a992ecf2c4c36dfed20d4d4d535fa4caf":[9,4,1,0,813,7],
 "classSetBitIteratorT__MR__GraphEdgeBitSet.html#aa63bce19bde80e08c3d86e84a9b75a27":[9,4,1,0,813,3],
-"classSetBitIteratorT__MR__GraphEdgeBitSet.html#aac98c78f630cb5e7fa99a43291e9815d":[9,4,1,0,813,5],
-"classSetBitIteratorT__MR__GraphEdgeBitSet.html#ab03c7823566e605283f7de30ae9ff5c2":[9,4,1,0,813,4]
+"classSetBitIteratorT__MR__GraphEdgeBitSet.html#aac98c78f630cb5e7fa99a43291e9815d":[9,4,1,0,813,5]
 };

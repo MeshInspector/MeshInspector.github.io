@@ -1,5 +1,6 @@
 var NAVTREEINDEX140 =
 {
+"classMR_1_1SegmPointd.html":[9,3,0,0,0,1727],
 "classMR_1_1SegmPointd.html#a0868b07ca7630846a450ed17fb40c65a":[9,3,0,0,0,1727,5],
 "classMR_1_1SegmPointd.html#a0d638be31f8a28d42b94ff8164da568a":[9,3,0,0,0,1727,3],
 "classMR_1_1SegmPointd.html#a12e177fb70fb3c2609bbba57db877ada":[9,3,0,0,0,1727,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX140 =
 "classMR_1_1SignedDistanceToMeshOptions.html#aec5eafe75e5cdd99c6cdc985243c1410":[9,3,0,0,0,1747,8],
 "classMR_1_1SignedDistanceToMeshOptions.html#afbb6ca22069c28e5a565c0887f4bf8fc":[9,3,0,0,0,1747,0],
 "classMR_1_1SignedDistanceToMeshResult.html":[9,3,0,0,0,1748],
-"classMR_1_1SignedDistanceToMeshResult.html#a415b41fda3e1bc40b38d77e78f5f997d":[9,3,0,0,0,1748,5],
-"classMR_1_1SignedDistanceToMeshResult.html#a83d62fb9d913612ba31a7ff6b88c7599":[9,3,0,0,0,1748,1]
+"classMR_1_1SignedDistanceToMeshResult.html#a415b41fda3e1bc40b38d77e78f5f997d":[9,3,0,0,0,1748,5]
 };

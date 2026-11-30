@@ -1,5 +1,6 @@
 var NAVTREEINDEX43 =
 {
+"classMR_1_1Const__Cylinder3d.html#aa3ae7af39b9fb24567315554bd7a50a3":[9,3,0,0,0,404,13],
 "classMR_1_1Const__Cylinder3d.html#adb6ed05f47c22245889a947272f570b5":[9,3,0,0,0,404,15],
 "classMR_1_1Const__Cylinder3d.html#ae9878085d7f10ebbac8c5f0841bd9778":[9,3,0,0,0,404,8],
 "classMR_1_1Const__Cylinder3f.html":[9,3,0,0,0,405],
@@ -248,6 +249,5 @@ var NAVTREEINDEX43 =
 "classMR_1_1Const__DecimateSettings.html#aa4e0cd109290eee59e9d8d9b865512db":[9,3,0,0,0,411,42],
 "classMR_1_1Const__DecimateSettings.html#aa88d919e73cd061d59f0e0ea5b7a23eb":[9,3,0,0,0,411,70],
 "classMR_1_1Const__DecimateSettings.html#aac0f567c9535e6a9427f5ded31933a16":[9,3,0,0,0,411,23],
-"classMR_1_1Const__DecimateSettings.html#aaf4db0e16102fcf5ad00e2a923619a9e":[9,3,0,0,0,411,44],
-"classMR_1_1Const__DecimateSettings.html#abb7c1b25ba001730fa98cbf1b7a3242c":[9,3,0,0,0,411,20]
+"classMR_1_1Const__DecimateSettings.html#aaf4db0e16102fcf5ad00e2a923619a9e":[9,3,0,0,0,411,44]
 };

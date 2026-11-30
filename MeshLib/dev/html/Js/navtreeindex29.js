@@ -1,5 +1,6 @@
 var NAVTREEINDEX29 =
 {
+"classDistanceMapToWorld.html#ab8c34187e7f6a5dddc57704045fe0b91":[9,4,1,0,246,11],
 "classDistanceMapToWorld.html#ac7385d02a65b89b34be3e0e29e46e056":[9,4,1,0,246,2],
 "classDistanceMapToWorld.html#af5ba34831bcfee4db57b6886917b4d54":[9,4,1,0,246,12],
 "classDistanceMapToWorld.html#af71493c150cf391f4f361154a6128429":[9,4,1,0,246,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX29 =
 "classEdgeBitSet.html#a445d14252d48e993276b4c56b812bddf":[9,4,1,0,256,28],
 "classEdgeBitSet.html#a4503e864669f5a4b43c36caf3394a5c2":[9,4,1,0,256,7],
 "classEdgeBitSet.html#a4d05ea511cfb48e9aed183cb25341344":[9,4,1,0,256,58],
-"classEdgeBitSet.html#a4de3eee38e9e8b4a55a33991d606c5bd":[9,4,1,0,256,9],
-"classEdgeBitSet.html#a4e55d5dd5664f3aa164701edca7b170e":[9,4,1,0,256,78]
+"classEdgeBitSet.html#a4de3eee38e9e8b4a55a33991d606c5bd":[9,4,1,0,256,9]
 };

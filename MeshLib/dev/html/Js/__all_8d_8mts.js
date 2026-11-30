@@ -3670,6 +3670,7 @@ var __all_8d_8mts =
     [ "findMaxDistanceSqOneWay_MR_PointCloud", "__all_8d_8mts.html#af98adf666ef25a0b8dd9b9d36838c90d", null ],
     [ "findMaxProjectionOnPolyline", "__all_8d_8mts.html#a9847059bb0704ad723df8b4f5104d2d3", null ],
     [ "findMeshEdgesInBall", "__all_8d_8mts.html#afc898606fb748f4b4647d80d981e7ae4", null ],
+    [ "findMultiBoundaryNeighborhoodVerts", "__all_8d_8mts.html#a12c49eb3c58545314806be4ac224bb9a", null ],
     [ "findMultipleEdges", "__all_8d_8mts.html#a000ccaf1d199fd65ff0c1d27ec3adef4", null ],
     [ "findNClosestPointsPerPoint", "__all_8d_8mts.html#ae5aad885dc4cd886a6dce6159e2a325d", null ],
     [ "TriangulationHelpers::findNeighborsInBall", "namespaceTriangulationHelpers.html#a154f1ce1529afbaf361a0c3e009b8791", null ],

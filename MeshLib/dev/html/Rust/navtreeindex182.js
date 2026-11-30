@@ -1,5 +1,6 @@
 var NAVTREEINDEX182 =
 {
+"structmeshlib_1_1cuda_1_1DeviceInfo.html":[9,5,0,0,0,0,2],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html":[9,5,1,0,0,0,2],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a0730c9eaf5b4fe497dc85871537f346e":[9,5,0,0,0,0,2,8],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a0730c9eaf5b4fe497dc85871537f346e":[9,5,1,0,0,0,2,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX182 =
 "structmeshlib_1_1expected__MR__FittedSmoothSurface__std__string.html#a989c5d07b5aeec1d6fb26c697eed0be8":[9,5,0,0,0,331,6],
 "structmeshlib_1_1expected__MR__FittedSmoothSurface__std__string.html#a989c5d07b5aeec1d6fb26c697eed0be8":[9,5,1,0,0,318,6],
 "structmeshlib_1_1expected__MR__FittedSmoothSurface__std__string.html#aa511c2f1725ccd688072a7b88d566e26":[9,5,0,0,0,331,2],
-"structmeshlib_1_1expected__MR__FittedSmoothSurface__std__string.html#aa511c2f1725ccd688072a7b88d566e26":[9,5,1,0,0,318,2],
-"structmeshlib_1_1expected__MR__FittedSmoothSurface__std__string.html#afd713e788ac346e99faf811b96393be2":[9,5,0,0,0,331,3]
+"structmeshlib_1_1expected__MR__FittedSmoothSurface__std__string.html#aa511c2f1725ccd688072a7b88d566e26":[9,5,1,0,0,318,2]
 };

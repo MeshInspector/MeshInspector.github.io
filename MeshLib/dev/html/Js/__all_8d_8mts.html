@@ -5066,6 +5066,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ad8455e52df27d3cd73d0d396564d1807" id="r_ad8455e52df27d3cd73d0d396564d1807"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8455e52df27d3cd73d0d396564d1807">detectTunnelFaces</a> (<a class="el" href="classMeshPart.html">MeshPart</a> mp, <a class="el" href="classDetectTunnelSettings.html">DetectTunnelSettings</a> settings)</td></tr>
 <tr class="memitem:a9910bb89f31d1edd6c4133db7927d6f6" id="r_a9910bb89f31d1edd6c4133db7927d6f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9910bb89f31d1edd6c4133db7927d6f6">eliminateTunnels_3</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> region, <a class="el" href="classDetectTunnelSettings.html">DetectTunnelSettings</a> settings)</td></tr>
 <tr class="memitem:a2c777b8e16576099f50e1efdd724839f" id="r_a2c777b8e16576099f50e1efdd724839f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c777b8e16576099f50e1efdd724839f">eliminateTunnels_4</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classFillHoleNicelySettings.html">FillHoleNicelySettings</a> fillSettings, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> region, <a class="el" href="classDetectTunnelSettings.html">DetectTunnelSettings</a> detectSettings)</td></tr>
+<tr class="memitem:a12c49eb3c58545314806be4ac224bb9a" id="r_a12c49eb3c58545314806be4ac224bb9a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVertBitSet.html">VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12c49eb3c58545314806be4ac224bb9a">findMultiBoundaryNeighborhoodVerts</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, number radius, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> cb)</td></tr>
 <tr class="memitem:ad4cba838a2d463e5903c88839f243e79" id="r_ad4cba838a2d463e5903c88839f243e79"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTwoLineSegmClosestPoints__float.html">TwoLineSegmClosestPoints_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad4cba838a2d463e5903c88839f243e79">findTwoLineSegmClosestPoints_MR_LineSegm3f</a> (<a class="el" href="classLineSegm3f.html">LineSegm3f</a> a, <a class="el" href="classLineSegm3f.html">LineSegm3f</a> b)</td></tr>
 <tr class="memitem:adc56d5d8ab492481f417e6d55a45b1fc" id="r_adc56d5d8ab492481f417e6d55a45b1fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTwoLineSegmClosestPoints__double.html">TwoLineSegmClosestPoints_double</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc56d5d8ab492481f417e6d55a45b1fc">findTwoLineSegmClosestPoints_MR_LineSegm3d</a> (<a class="el" href="classLineSegm3d.html">LineSegm3d</a> a, <a class="el" href="classLineSegm3d.html">LineSegm3d</a> b)</td></tr>
 <tr class="memitem:a7a9bf4b83f150a5861992f99b971ef72" id="r_a7a9bf4b83f150a5861992f99b971ef72"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__optional__MR__VertBitSet.html">std_optional_MR_VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a9bf4b83f150a5861992f99b971ef72">pointUniformSampling</a> (<a class="el" href="classPointCloud.html">PointCloud</a> pointCloud, <a class="el" href="classUniformSamplingSettings.html">UniformSamplingSettings</a> settings)</td></tr>
@@ -36539,6 +36540,34 @@ Trivial fill with smooth</div></div>
 </div><div class="memdoc">
 <p>Finds all edges of given mesh edges (specified by the tree) that cross or touch given ball (center, radius) Generated from function <span class="tt">MR::findMeshEdgesInBall</span>.</p>
 <p>Calls <span class="tt">MR_findMeshEdgesInBall()</span>. <span class="tt">xf</span> defaults to <span class="tt">nullptr</span>. </p>
+
+</div>
+</div>
+<a id="a12c49eb3c58545314806be4ac224bb9a" name="a12c49eb3c58545314806be4ac224bb9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a12c49eb3c58545314806be4ac224bb9a">&#9670;&#160;</a></span>findMultiBoundaryNeighborhoodVerts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classVertBitSet.html">VertBitSet</a> findMultiBoundaryNeighborhoodVerts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMesh.html">Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a></td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>for each vertex v, considers the region of all triangles having all their vertices within given edge-path distance from v, and returns the vertices where that region has more than one boundary loop (e.g. it wraps around a thin handle or tunnel, or surrounds a mesh hole) Generated from function <span class="tt">MR::findMultiBoundaryNeighborhoodVerts</span>.</p>
+<p>Calls <span class="tt">MR_findMultiBoundaryNeighborhoodVerts()</span>. The C++ function returns <span class="tt">expected&lt;MR::VertBitSet, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">cb</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX93 =
 {
+"structmeshlib_1_1ObjectComparableWithReference__ComparisonReferenceValue.html":[9,5,1,0,0,713],
 "structmeshlib_1_1ObjectComparableWithReference__ComparisonReferenceValue.html#a3fc3352c8cbe08a69427e9f421a83ba4":[9,5,0,0,0,726,2],
 "structmeshlib_1_1ObjectComparableWithReference__ComparisonReferenceValue.html#a3fc3352c8cbe08a69427e9f421a83ba4":[9,5,1,0,0,713,2],
 "structmeshlib_1_1ObjectComparableWithReference__ComparisonReferenceValue.html#a4d70726f5454d7f5dda05de802708ca5":[9,5,0,0,0,726,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX93 =
 "structmeshlib_1_1ObjectDistanceMap.html#a7f4c144df5e42fc005dd4233bdbd3269":[9,5,1,0,0,715,124],
 "structmeshlib_1_1ObjectDistanceMap.html#a7fc76efede11892a39ff1cccaafe3ee4":[9,5,0,0,0,728,151],
 "structmeshlib_1_1ObjectDistanceMap.html#a7fc76efede11892a39ff1cccaafe3ee4":[9,5,1,0,0,715,151],
-"structmeshlib_1_1ObjectDistanceMap.html#a7fe605ad0bf8a88015017c271225ee34":[9,5,0,0,0,728,6],
-"structmeshlib_1_1ObjectDistanceMap.html#a7fe605ad0bf8a88015017c271225ee34":[9,5,1,0,0,715,6]
+"structmeshlib_1_1ObjectDistanceMap.html#a7fe605ad0bf8a88015017c271225ee34":[9,5,0,0,0,728,6]
 };

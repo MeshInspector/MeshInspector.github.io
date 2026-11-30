@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"classNesting_1_1SequentialNester.html#af9af435576c49303a22e63322b77c8a7":[9,4,1,0,7,8,4],
 "classNesting_1_1TetrisDensifyOptions.html":[9,4,0,0,19,9],
 "classNesting_1_1TetrisDensifyOptions.html":[9,4,1,0,7,9],
 "classNesting_1_1TetrisDensifyOptions.html#a03e7180fd0362238351f4a88e6b38d51":[9,4,0,0,19,9,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "classNoDefInit__MR__ObjId.html#afd14fb79ca14eeb1253f68534dc06552":[9,4,1,0,632,13],
 "classNoDefInit__MR__PixelId.html":[9,4,1,0,633],
 "classNoDefInit__MR__PixelId.html#a025c61ab6f8dc7571113c17e5977fa57":[9,4,1,0,633,2],
-"classNoDefInit__MR__PixelId.html#a369787c548561280b7ed2de9e7a411d6":[9,4,1,0,633,10],
-"classNoDefInit__MR__PixelId.html#a3bda7b73873c70321fd900e5edee02d2":[9,4,1,0,633,9]
+"classNoDefInit__MR__PixelId.html#a369787c548561280b7ed2de9e7a411d6":[9,4,1,0,633,10]
 };

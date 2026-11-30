@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"classPolynomialWrapper__float.html":[9,4,1,0,762],
 "classPolynomialWrapper__float.html#a0f929f16d16268a1a04c297bb47f9f7a":[9,4,1,0,762,1],
 "classPolynomialWrapper__float.html#a2af2fa4b169e5de35307cc5681d8954c":[9,4,1,0,762,3],
 "classPolynomialWrapper__float.html#ab39b15a47489bcc5dd21f839a74bfc9f":[9,4,1,0,762,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "classQuaterniond.html#a051d88a1d813b5863df11484ac88b817":[9,4,1,0,776,12],
 "classQuaterniond.html#a0617ec786ccbf6a9eef789926cc15755":[9,4,1,0,776,6],
 "classQuaterniond.html#a13e23c742fcf05dde08533eee1e851a3":[9,4,1,0,776,0],
-"classQuaterniond.html#a1910c11a4a46c7a59e7f4308caad081b":[9,4,1,0,776,23],
-"classQuaterniond.html#a2a51be14d18c3f952f172a19b1cf85c8":[9,4,1,0,776,2]
+"classQuaterniond.html#a1910c11a4a46c7a59e7f4308caad081b":[9,4,1,0,776,23]
 };

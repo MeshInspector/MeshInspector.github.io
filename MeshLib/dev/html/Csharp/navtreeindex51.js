@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html#abaf4983b4d3ee7174fc5740dedb4cf27":[9,3,0,0,0,493,0],
 "classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html#ac03f3eb2fece7c99fedaa801a094bb59":[9,3,0,0,0,493,6],
 "classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html#adae031bbf35b3871bbd282bea5ce4756":[9,3,0,0,0,493,7],
 "classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html#af853306c642025c9ae9d52bbbf16c962":[9,3,0,0,0,493,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "classMR_1_1Const__GcodeProcessor_1_1BaseAction__MRVector2f.html#a92684efa02f790cdfea05628cfcf8794":[9,3,0,0,0,506,0,0],
 "classMR_1_1Const__GcodeProcessor_1_1BaseAction__MRVector2f.html#a997724042cb95952d28f6428583ddcb1":[9,3,0,0,0,506,0,2],
 "classMR_1_1Const__GcodeProcessor_1_1BaseAction__MRVector2f.html#ac49464df08899d257ffd3450452805b2":[9,3,0,0,0,506,0,3],
-"classMR_1_1Const__GcodeProcessor_1_1BaseAction__MRVector2f.html#acb7235a4868e5be8ac80177bc3e2bdf0":[9,3,0,0,0,506,0,5],
-"classMR_1_1Const__GcodeProcessor_1_1BaseAction__MRVector3f.html":[9,3,0,0,0,506,1]
+"classMR_1_1Const__GcodeProcessor_1_1BaseAction__MRVector2f.html#acb7235a4868e5be8ac80177bc3e2bdf0":[9,3,0,0,0,506,0,5]
 };
