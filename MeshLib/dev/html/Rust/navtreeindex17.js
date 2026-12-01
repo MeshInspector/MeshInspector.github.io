@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"std__optional__MR__Sphere3d_8rs.html":[9,5,2,0,0,1,3,246],
 "std__optional__MR__ThreeVertIds_8rs.html":[9,5,2,0,0,1,3,247],
 "std__optional__MR__Torus3d_8rs.html":[9,5,2,0,0,1,3,248],
 "std__optional__MR__TriIntersectResult_8rs.html":[9,5,2,0,0,1,3,250],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "std__vector__MR__Graph__EndVertices__MR__Allocator__MR__Graph__EndVertices_8rs.html":[9,5,2,0,0,1,3,495],
 "std__vector__MR__Heap__double__MR__GraphEdgeId__std__greater__double__Element_8rs.html":[9,5,2,0,0,1,3,499],
 "std__vector__MR__Heap__float__MR__GraphVertId__std__greater__float__Element_8rs.html":[9,5,2,0,0,1,3,500],
-"std__vector__MR__HoleFillPlan_8rs.html":[9,5,2,0,0,1,3,501],
-"std__vector__MR__ICPGroupPair_8rs.html":[9,5,2,0,0,1,3,502]
+"std__vector__MR__HoleFillPlan_8rs.html":[9,5,2,0,0,1,3,501]
 };

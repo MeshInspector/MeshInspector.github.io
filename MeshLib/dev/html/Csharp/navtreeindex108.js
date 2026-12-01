@@ -1,5 +1,6 @@
 var NAVTREEINDEX108 =
 {
+"classMR_1_1Dipoles.html#acd0b6e06eb782185d6bdafaf2f947032":[9,3,0,0,0,1231,22],
 "classMR_1_1Dipoles.html#af2c42fcb85f5f1954b960ff95d855284":[9,3,0,0,0,1231,0],
 "classMR_1_1Dipoles.html#af4e6c300917ef4c2b8caf473d10c7462":[9,3,0,0,0,1231,10],
 "classMR_1_1Dirty.html":[9,3,0,0,0,1232],
@@ -248,6 +249,5 @@ var NAVTREEINDEX108 =
 "classMR_1_1DracoSaveOptions.html#a6e61f804fead573508f475a100f91275":[9,3,0,0,0,1248,15],
 "classMR_1_1DracoSaveOptions.html#a7adf6e3c8dfa02e288ef0a8b1f2183b5":[9,3,0,0,0,1248,5],
 "classMR_1_1DracoSaveOptions.html#a8e0814dbaa75f4cdd056089dd3c44d06":[9,3,0,0,0,1248,22],
-"classMR_1_1DracoSaveOptions.html#a9bbbc3a9324662eecdcafcd088f548d6":[9,3,0,0,0,1248,11],
-"classMR_1_1DracoSaveOptions.html#a9d8ba5094cdb3a6fcb59260cf3252314":[9,3,0,0,0,1248,12]
+"classMR_1_1DracoSaveOptions.html#a9bbbc3a9324662eecdcafcd088f548d6":[9,3,0,0,0,1248,11]
 };

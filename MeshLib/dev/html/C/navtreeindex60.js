@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"MRMeshAttributesToUpdate_8h_source.html":[9,2,2,0,0,0,0,1,173],
 "MRMeshBooleanFacade_8h.html":[9,2,2,0,0,0,0,1,175],
 "MRMeshBooleanFacade_8h.html#a14df3cd42ad09abb7fd3c0c34f93a357":[9,2,2,0,0,0,0,1,175,19],
 "MRMeshBooleanFacade_8h.html#a15e72feaee46b3c62d9bd9f123f0601c":[9,2,2,0,0,0,0,1,175,27],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "MRMeshBuilder_8h.html#a5f95f672956b8966952e1dd87ed331fb":[9,2,2,0,0,0,0,1,177,0],
 "MRMeshBuilder_8h.html#a6089f3225a42aa8c5f2101aa13a2271a":[9,2,2,0,0,0,0,1,177,54],
 "MRMeshBuilder_8h.html#a61a3653195dc0b5f5f4284c051858cfa":[9,2,2,0,0,0,0,1,177,46],
-"MRMeshBuilder_8h.html#a69da619cdd84f9ed820f75db889d4eca":[9,2,2,0,0,0,0,1,177,55],
-"MRMeshBuilder_8h.html#a6fa1d1985c18080c2a32aae906595e37":[9,2,2,0,0,0,0,1,177,56]
+"MRMeshBuilder_8h.html#a69da619cdd84f9ed820f75db889d4eca":[9,2,2,0,0,0,0,1,177,55]
 };

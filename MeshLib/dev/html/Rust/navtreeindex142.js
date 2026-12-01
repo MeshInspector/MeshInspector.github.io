@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"structmeshlib_1_1TriTriDistanceResult__float.html#a61a357b3161fbdcf030f46bd32f32ba5":[9,5,1,0,0,1562,5],
 "structmeshlib_1_1TriTriDistanceResult__float.html#a6841131f82ad22836d3fb89056c4acf5":[9,5,0,0,0,1575,3],
 "structmeshlib_1_1TriTriDistanceResult__float.html#a6841131f82ad22836d3fb89056c4acf5":[9,5,1,0,0,1562,3],
 "structmeshlib_1_1TriTriDistanceResult__float.html#a837b7a0e58e4025402ef874707e111e1":[9,5,0,0,0,1575,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "structmeshlib_1_1TrimWithPlaneParams.html#afed23adf9f5d3111d62d8974efdf6f40":[9,5,1,0,0,1556,4],
 "structmeshlib_1_1TrimWithPlaneParams.html#aff892df81c8e8808fafd16db3266f6ad":[9,5,0,0,0,1569,2],
 "structmeshlib_1_1TrimWithPlaneParams.html#aff892df81c8e8808fafd16db3266f6ad":[9,5,1,0,0,1556,2],
-"structmeshlib_1_1TrivialMetricToPenalty.html":[9,5,0,0,0,1576],
-"structmeshlib_1_1TrivialMetricToPenalty.html":[9,5,1,0,0,1563]
+"structmeshlib_1_1TrivialMetricToPenalty.html":[9,5,0,0,0,1576]
 };

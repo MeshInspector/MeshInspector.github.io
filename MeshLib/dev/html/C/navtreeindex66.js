@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"MRMeshMath_8h.html#a0756a0527c6402a6d5fe2808f562f374":[9,2,2,0,0,0,0,1,198,47],
 "MRMeshMath_8h.html#a09338f6d1f2f826c22aed3ea5fbd39cd":[9,2,2,0,0,0,0,1,198,10],
 "MRMeshMath_8h.html#a09986180c9c8899f9ee22ef59be235b7":[9,2,2,0,0,0,0,1,198,24],
 "MRMeshMath_8h.html#a10cdf34ef5cd9bd230470b2d869ff299":[9,2,2,0,0,0,0,1,198,59],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "MRMeshOrPoints_8h.html#a4dc6c3a916ef0da4424100d298f21f2d":[9,2,2,0,0,0,0,1,202,4],
 "MRMeshOrPoints_8h.html#a52f428a070f1504870e85154ffba382e":[9,2,2,0,0,0,0,1,202,6],
 "MRMeshOrPoints_8h.html#a5555927c98148aeba038b13d40dc38d0":[9,2,2,0,0,0,0,1,202,16],
-"MRMeshOrPoints_8h.html#a569c2786189afb686b100439626a0434":[9,2,2,0,0,0,0,1,202,32],
-"MRMeshOrPoints_8h.html#a572972bf26c293b10cd6671449e603b5":[9,2,2,0,0,0,0,1,202,76]
+"MRMeshOrPoints_8h.html#a569c2786189afb686b100439626a0434":[9,2,2,0,0,0,0,1,202,32]
 };

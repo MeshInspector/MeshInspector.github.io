@@ -2623,6 +2623,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a2ee49441f6a3eabd41f64b466fa0d432"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills region located to the left from given contour, by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
 <tr class="memitem:ad48693058391a796bb4fb3a7801c180c" id="r_ad48693058391a796bb4fb3a7801c180c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad48693058391a796bb4fb3a7801c180c">fill_contour_left_by_graph_cut_std_vector_std_vector_mr_edge_id</a> (topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, contours:&amp;<a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a>, metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>, progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a> &gt;</td></tr>
 <tr class="memdesc:ad48693058391a796bb4fb3a7801c180c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills region located to the left from given contours, by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
+<tr class="memitem:a5c5537c529d7c512dfae61b225b127b7" id="r_a5c5537c529d7c512dfae61b225b127b7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5c5537c529d7c512dfae61b225b127b7">orient_contours_even_odd</a> (topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, contours:&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a>, metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>)</td></tr>
+<tr class="memdesc:a5c5537c529d7c512dfae61b225b127b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Directs the edges of given contours so that the inside by the even-odd rule is on their left, for fillContourLeftByGraphCut, where the left side is not defined, e.g. after cutMesh splits crossing contours at the crossings, or with nested loops of one direction.  <br /></td></tr>
 <tr class="memitem:af6dc624cf2946e8cca147b6e234dcc89" id="r_af6dc624cf2946e8cca147b6e234dcc89"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6dc624cf2946e8cca147b6e234dcc89">segment_by_graph_cut</a> (topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, source:&amp;<a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a>, sink:&amp;<a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a>, metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>, progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a> &gt;</td></tr>
 <tr class="memdesc:af6dc624cf2946e8cca147b6e234dcc89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds segment that divide mesh on source and sink (source included, sink excluded), by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
 <tr class="memitem:a51fa2c240142bcb54d634c920018ff91" id="r_a51fa2c240142bcb54d634c920018ff91"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51fa2c240142bcb54d634c920018ff91">fill_contours2_d</a> (mesh:&amp;mut <a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, holeRepresentativeEdges:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__EdgeId.html">meshlib::std_vector_MR_EdgeId</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
@@ -67168,6 +67170,44 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 <p>Precise orientation predicate for point D against the plane of triangle ABC (the general case of the 3-argument overload above, which tests the origin instead of D). Returns true iff dot( a - d, cross( b - d, c - d ) ) &gt; 0, i.e. the tetrahedron (d, a, b, c) has positive signed volume. Geometrically D then lies on the side that the right-hand normal cross( b - a, c - a ) of triangle ABC points away from (equivalently, seen from D the vertices A-&gt;B-&gt;C wind clockwise). Simulation-of-simplicity resolves the degenerate case (D exactly on plane ABC) deterministically, so the predicate is never "undefined". Generated from function <span class="tt">MR::orient3d</span>.</p>
 <p>Calls <span class="tt">MR_orient3d_4()</span>. </p>
+
+</div>
+</div>
+<a id="a5c5537c529d7c512dfae61b225b127b7" name="a5c5537c529d7c512dfae61b225b127b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5c5537c529d7c512dfae61b225b127b7">&#9670;&#160;</a></span>orient_contours_even_odd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::orient_contours_even_odd </td>
+          <td>(</td>
+          <td class="paramtype">topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">contours:&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Directs the edges of given contours so that the inside by the even-odd rule is on their left, for fillContourLeftByGraphCut, where the left side is not defined, e.g. after cutMesh splits crossing contours at the crossings, or with nested loops of one direction. </p>
+<ul>
+<li>The edges passed an even number of times are removed (a contour may become empty).</li>
+<li>The regions, the faces connected across the remaining edges, are inside and outside in turn across them, and the side beyond the mesh border is opposite to the face on the edge.</li>
+<li>In each connected set of regions, the side to the right of most of the contours' length there (by <code class="param">metric</code>, which must not be negative) is outside; on a tie, the region of the set met first along the contours (left of an edge before right) is inside. So holes drawn in the direction of their outer loop and longer than it in total are taken as the inside; draw holes the other way.</li>
+<li>An edge with one region on both sides (as a loop around a tunnel) or between two regions that cannot alternate keeps its direction and does not count, so the graph cut splits such a region; which link of an odd cycle of regions stops alternating depends on the order of the contours.</li>
+<li>Where the left side is defined (every region, after the removal, only to the left or only to the right of the contours), the contours stay as they are apart from the removed edges.</li>
+<li>One contour without repeated vertices or edges and with no edge on the mesh border is returned as is; otherwise the regions take a pass over all faces of the mesh, as the graph cut does. <dl class="section note"><dt>Note</dt><dd>the result contours are no longer continuous paths where edges turned or were removed, which the graph cut does not need</dd></dl>
+Generated from function <span class="tt">MR::orientContoursEvenOdd</span>.</li>
+</ul>
+<p>Calls <span class="tt">MR_orientContoursEvenOdd()</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX26 =
 {
+"structmeshlib_1_1BSplineCurve.html#adedce969cefe34c4b77e5b79ed85ed5a":[9,5,0,0,0,134,3],
 "structmeshlib_1_1BSplineCurve.html#adedce969cefe34c4b77e5b79ed85ed5a":[9,5,1,0,0,121,3],
 "structmeshlib_1_1BSplineSurface.html":[9,5,0,0,0,135],
 "structmeshlib_1_1BSplineSurface.html":[9,5,1,0,0,122],
@@ -248,6 +249,5 @@ var NAVTREEINDEX26 =
 "structmeshlib_1_1BaseUnionFind__MR__FaceId.html":[9,5,0,0,0,82],
 "structmeshlib_1_1BaseUnionFind__MR__FaceId.html":[9,5,1,0,0,69],
 "structmeshlib_1_1BaseUnionFind__MR__FaceId.html#a0eb31ea7a51b69006d723c6463eef289":[9,5,0,0,0,82,0],
-"structmeshlib_1_1BaseUnionFind__MR__FaceId.html#a0eb31ea7a51b69006d723c6463eef289":[9,5,1,0,0,69,0],
-"structmeshlib_1_1BaseUnionFind__MR__FaceId.html#a1a08a148cadfe48358a3f787a9ebf44e":[9,5,0,0,0,82,3]
+"structmeshlib_1_1BaseUnionFind__MR__FaceId.html#a0eb31ea7a51b69006d723c6463eef289":[9,5,1,0,0,69,0]
 };

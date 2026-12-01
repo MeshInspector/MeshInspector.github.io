@@ -1,5 +1,6 @@
 var NAVTREEINDEX120 =
 {
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aad5679ac31562035122634c85cd59b1f":[9,5,1,0,0,856,10],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#ab52a4f0d12e3f2c23113796f9dd7c28b":[9,5,0,0,0,869,9],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#ab52a4f0d12e3f2c23113796f9dd7c28b":[9,5,1,0,0,856,9],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#ab9d85dc299c58eb67316865a629aaba9":[9,5,0,0,0,869,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX120 =
 "structmeshlib_1_1QuadricApprox.html#a18625a4973fbaae595ade09b52ae286d":[9,5,1,0,0,870,0],
 "structmeshlib_1_1QuadricApprox.html#af7654ffcc313dc0202ecb0b62effdf58":[9,5,0,0,0,883,1],
 "structmeshlib_1_1QuadricApprox.html#af7654ffcc313dc0202ecb0b62effdf58":[9,5,1,0,0,870,1],
-"structmeshlib_1_1QuarterBit.html":[9,5,0,0,0,884],
-"structmeshlib_1_1QuarterBit.html":[9,5,1,0,0,871]
+"structmeshlib_1_1QuarterBit.html":[9,5,0,0,0,884]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX139 =
 {
+"structmeshlib_1_1TextureBitSet.html#ac0f8d514c7f4824848f171c4ee00e05c":[9,5,1,0,0,1532,6],
 "structmeshlib_1_1TextureBitSet.html#ac1ee2243352890ff16084c28a4627f56":[9,5,0,0,0,1545,14],
 "structmeshlib_1_1TextureBitSet.html#ac1ee2243352890ff16084c28a4627f56":[9,5,1,0,0,1532,14],
 "structmeshlib_1_1TextureBitSet.html#ac2018c0f30934ce03457d27d3188af0e":[9,5,0,0,0,1545,26],
@@ -248,6 +249,5 @@ var NAVTREEINDEX139 =
 "structmeshlib_1_1ToolPathParams.html#a3e393ac685394f0b8b84fbef6904adf0":[9,5,1,0,0,1540,57],
 "structmeshlib_1_1ToolPathParams.html#a424a9954dc3672747e1a701d46f4f723":[9,5,0,0,0,1553,55],
 "structmeshlib_1_1ToolPathParams.html#a424a9954dc3672747e1a701d46f4f723":[9,5,1,0,0,1540,55],
-"structmeshlib_1_1ToolPathParams.html#a480210297343fecd06cd5e5e999d6727":[9,5,0,0,0,1553,21],
-"structmeshlib_1_1ToolPathParams.html#a480210297343fecd06cd5e5e999d6727":[9,5,1,0,0,1540,21]
+"structmeshlib_1_1ToolPathParams.html#a480210297343fecd06cd5e5e999d6727":[9,5,0,0,0,1553,21]
 };

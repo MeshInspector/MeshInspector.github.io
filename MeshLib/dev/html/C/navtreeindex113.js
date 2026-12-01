@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"MRTriMath_8h.html#a202e0ba1c9832b49658d4b65311973db":[9,2,2,0,0,0,0,1,372,29],
 "MRTriMath_8h.html#a22eca8e0081749448d227b4cb186ba48":[9,2,2,0,0,0,0,1,372,20],
 "MRTriMath_8h.html#a276762bbbd1e31f3e2b7c5ea4db15a92":[9,2,2,0,0,0,0,1,372,8],
 "MRTriMath_8h.html#a277191c7d1212d98caacbb998450c587":[9,2,2,0,0,0,0,1,372,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "MRTunnelDetector_8h.html#aa4ca0acbed6521e4cdd14b607cbc64ee":[9,2,2,0,0,0,0,1,377,17],
 "MRTunnelDetector_8h.html#aa5f0b07706a15d0e84a13001d9c82cbb":[9,2,2,0,0,0,0,1,377,23],
 "MRTunnelDetector_8h.html#aa82e732a37a17383828171f4e14aff60":[9,2,2,0,0,0,0,1,377,12],
-"MRTunnelDetector_8h.html#aac5a4d8be3ed226e37cbbcd056d7df34":[9,2,2,0,0,0,0,1,377,5],
-"MRTunnelDetector_8h.html#aada4c4ac016514d8059d354613e8f610":[9,2,2,0,0,0,0,1,377,25]
+"MRTunnelDetector_8h.html#aac5a4d8be3ed226e37cbbcd056d7df34":[9,2,2,0,0,0,0,1,377,5]
 };

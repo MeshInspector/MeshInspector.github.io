@@ -3430,6 +3430,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ad48ad88ca10850f70979207bb05be6e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills region located to the left from given contour, by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
 <tr class="memitem:a7962700052c01970486bf5f0f9ae91a4" id="r_a7962700052c01970486bf5f0f9ae91a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7962700052c01970486bf5f0f9ae91a4">fillContourLeftByGraphCut_std_vector_std_vector_MR_EdgeId</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__std__vector__MR__EdgeId.html">std_vector_std_vector_MR_EdgeId</a> contours, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> metric, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
 <tr class="memdesc:a7962700052c01970486bf5f0f9ae91a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills region located to the left from given contours, by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
+<tr class="memitem:a6a58ffb4dd51fab95e481a6a5c66eead" id="r_a6a58ffb4dd51fab95e481a6a5c66eead"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a58ffb4dd51fab95e481a6a5c66eead">orientContoursEvenOdd</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__std__vector__MR__EdgeId.html">std_vector_std_vector_MR_EdgeId</a> contours, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> metric)</td></tr>
+<tr class="memdesc:a6a58ffb4dd51fab95e481a6a5c66eead"><td class="mdescLeft">&#160;</td><td class="mdescRight">Directs the edges of given contours so that the inside by the even-odd rule is on their left, for <a class="el" href="index_8d_8mts.html#ad07d9100c80cc4110f071967f293dc93">fillContourLeftByGraphCut</a>, where the left side is not defined, e.g. after <a class="el" href="#a12acc9cca325bd22c0eb3f01315c7403">cutMesh</a> splits crossing contours at the crossings, or with nested loops of one direction.  <br /></td></tr>
 <tr class="memitem:a26bcf3df99fd925837c9ab292d689b2d" id="r_a26bcf3df99fd925837c9ab292d689b2d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26bcf3df99fd925837c9ab292d689b2d">segmentByGraphCut</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> source, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> sink, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> metric, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
 <tr class="memdesc:a26bcf3df99fd925837c9ab292d689b2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds segment that divide mesh on source and sink (source included, sink excluded), by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
 <tr class="memitem:a57f192e4035618389562199b3a836049" id="r_a57f192e4035618389562199b3a836049"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57f192e4035618389562199b3a836049">fillContours2D</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classstd__vector__MR__EdgeId.html">std_vector_MR_EdgeId</a> holeRepresentativeEdges)</td></tr>
@@ -50446,9 +50448,9 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line">subs.onEdgeSplit = <a class="code hl_function" href="#a35af6f96f07c3354e127cd4ceb9494e8">meshOnEdgeSplitAttribute</a>( *obj_-&gt;varMesh(), meshParams );</div>
 <div class="line"><a class="code hl_function" href="index_8d_8mts.html#ac6564b4ef04d59850c845865144dad1f">subdivideMesh</a>( *obj_-&gt;varMesh(), subs );</div>
 <div class="ttc" id="a__all_8d_8mts_html_a35af6f96f07c3354e127cd4ceb9494e8"><div class="ttname"><a href="#a35af6f96f07c3354e127cd4ceb9494e8">meshOnEdgeSplitAttribute</a></div><div class="ttdeci">std_function_void_from_MR_EdgeId_MR_EdgeId meshOnEdgeSplitAttribute(Mesh mesh, MeshAttributesToUpdate params)</div></div>
-<div class="ttc" id="aclassMeshAttributesToUpdate_html"><div class="ttname"><a href="classMeshAttributesToUpdate.html">MeshAttributesToUpdate</a></div><div class="ttdef"><b>Definition</b> _all.d.mts:73243</div></div>
-<div class="ttc" id="aclassMeshAttributesToUpdate_html_a13f4d9446a69b57d7cd9ea9fa449a87c"><div class="ttname"><a href="classMeshAttributesToUpdate.html#a13f4d9446a69b57d7cd9ea9fa449a87c">MeshAttributesToUpdate::uvCoords</a></div><div class="ttdeci">number uvCoords</div><div class="ttdef"><b>Definition</b> _all.d.mts:73251</div></div>
-<div class="ttc" id="aclassMeshAttributesToUpdate_html_a82d92282ec9bd757852e6a0a654a40f9"><div class="ttname"><a href="classMeshAttributesToUpdate.html#a82d92282ec9bd757852e6a0a654a40f9">MeshAttributesToUpdate::texturePerFace</a></div><div class="ttdeci">number texturePerFace</div><div class="ttdef"><b>Definition</b> _all.d.mts:73265</div></div>
+<div class="ttc" id="aclassMeshAttributesToUpdate_html"><div class="ttname"><a href="classMeshAttributesToUpdate.html">MeshAttributesToUpdate</a></div><div class="ttdef"><b>Definition</b> _all.d.mts:73270</div></div>
+<div class="ttc" id="aclassMeshAttributesToUpdate_html_a13f4d9446a69b57d7cd9ea9fa449a87c"><div class="ttname"><a href="classMeshAttributesToUpdate.html#a13f4d9446a69b57d7cd9ea9fa449a87c">MeshAttributesToUpdate::uvCoords</a></div><div class="ttdeci">number uvCoords</div><div class="ttdef"><b>Definition</b> _all.d.mts:73278</div></div>
+<div class="ttc" id="aclassMeshAttributesToUpdate_html_a82d92282ec9bd757852e6a0a654a40f9"><div class="ttname"><a href="classMeshAttributesToUpdate.html#a82d92282ec9bd757852e6a0a654a40f9">MeshAttributesToUpdate::texturePerFace</a></div><div class="ttdeci">number texturePerFace</div><div class="ttdef"><b>Definition</b> _all.d.mts:73292</div></div>
 <div class="ttc" id="aindex_8d_8mts_html_ac6564b4ef04d59850c845865144dad1f"><div class="ttname"><a href="index_8d_8mts.html#ac6564b4ef04d59850c845865144dad1f">subdivideMesh</a></div><div class="ttdeci">number subdivideMesh(Mesh mesh, SubdivideSettings settings)</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshOnEdgeSplitAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshOnEdgeSplitAttribute()</span>. </p>
@@ -50576,8 +50578,8 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line"><a class="code hl_function" href="#a7fc924803a7fa5e632af4c75d5f268e7">decimateMesh</a>( mesh, <a class="code hl_class" href="classDecimateSettings.html">DecimateSettings</a>{ .preCollapse = preCollapse } );</div>
 <div class="ttc" id="a__all_8d_8mts_html_a7fc924803a7fa5e632af4c75d5f268e7"><div class="ttname"><a href="#a7fc924803a7fa5e632af4c75d5f268e7">decimateMesh</a></div><div class="ttdeci">DecimateResult decimateMesh(Mesh mesh, DecimateSettings settings)</div><div class="ttdoc">Performs mesh simplification in mesh region according to the settings.</div></div>
 <div class="ttc" id="a__all_8d_8mts_html_aee4901ffa3ecea6a43a640d8e9de923d"><div class="ttname"><a href="#aee4901ffa3ecea6a43a640d8e9de923d">meshPreCollapseVertAttribute</a></div><div class="ttdeci">std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref meshPreCollapseVertAttribute(Mesh mesh, MeshAttributesToUpdate params)</div></div>
-<div class="ttc" id="aclassDecimateSettings_html"><div class="ttname"><a href="classDecimateSettings.html">DecimateSettings</a></div><div class="ttdef"><b>Definition</b> _all.d.mts:75698</div></div>
-<div class="ttc" id="aclassMeshAttributesToUpdate_html_a53f0e8c1473a0a6ea88357e83e97d52d"><div class="ttname"><a href="classMeshAttributesToUpdate.html#a53f0e8c1473a0a6ea88357e83e97d52d">MeshAttributesToUpdate::colorMap</a></div><div class="ttdeci">number colorMap</div><div class="ttdef"><b>Definition</b> _all.d.mts:73258</div></div>
+<div class="ttc" id="aclassDecimateSettings_html"><div class="ttname"><a href="classDecimateSettings.html">DecimateSettings</a></div><div class="ttdef"><b>Definition</b> _all.d.mts:75725</div></div>
+<div class="ttc" id="aclassMeshAttributesToUpdate_html_a53f0e8c1473a0a6ea88357e83e97d52d"><div class="ttname"><a href="classMeshAttributesToUpdate.html#a53f0e8c1473a0a6ea88357e83e97d52d">MeshAttributesToUpdate::colorMap</a></div><div class="ttdeci">number colorMap</div><div class="ttdef"><b>Definition</b> _all.d.mts:73285</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshPreCollapseVertAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshPreCollapseVertAttribute()</span>. </p>
 
@@ -71180,6 +71182,44 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 <p>Precise orientation predicate for point D against the plane of triangle ABC (the general case of the 3-argument overload above, which tests the origin instead of D). Returns true iff dot( a - d, cross( b - d, c - d ) ) &gt; 0, i.e. the tetrahedron (d, a, b, c) has positive signed volume. Geometrically D then lies on the side that the right-hand normal cross( b - a, c - a ) of triangle ABC points away from (equivalently, seen from D the vertices A-&gt;B-&gt;C wind clockwise). Simulation-of-simplicity resolves the degenerate case (D exactly on plane ABC) deterministically, so the predicate is never "undefined". Generated from function <span class="tt">MR::orient3d</span>.</p>
 <p>Calls <span class="tt">MR_orient3d_4()</span>. </p>
+
+</div>
+</div>
+<a id="a6a58ffb4dd51fab95e481a6a5c66eead" name="a6a58ffb4dd51fab95e481a6a5c66eead"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a58ffb4dd51fab95e481a6a5c66eead">&#9670;&#160;</a></span>orientContoursEvenOdd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void orientContoursEvenOdd </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMeshTopology.html">MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__vector__std__vector__MR__EdgeId.html">std_vector_std_vector_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>contours</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>metric</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Directs the edges of given contours so that the inside by the even-odd rule is on their left, for <a class="el" href="index_8d_8mts.html#ad07d9100c80cc4110f071967f293dc93">fillContourLeftByGraphCut</a>, where the left side is not defined, e.g. after <a class="el" href="#a12acc9cca325bd22c0eb3f01315c7403">cutMesh</a> splits crossing contours at the crossings, or with nested loops of one direction. </p>
+<ul>
+<li>The edges passed an even number of times are removed (a contour may become empty).</li>
+<li>The regions, the faces connected across the remaining edges, are inside and outside in turn across them, and the side beyond the mesh border is opposite to the face on the edge.</li>
+<li>In each connected set of regions, the side to the right of most of the contours' length there (by <code class="param">metric</code>, which must not be negative) is outside; on a tie, the region of the set met first along the contours (left of an edge before right) is inside. So holes drawn in the direction of their outer loop and longer than it in total are taken as the inside; draw holes the other way.</li>
+<li>An edge with one region on both sides (as a loop around a tunnel) or between two regions that cannot alternate keeps its direction and does not count, so the graph cut splits such a region; which link of an odd cycle of regions stops alternating depends on the order of the contours.</li>
+<li>Where the left side is defined (every region, after the removal, only to the left or only to the right of the contours), the contours stay as they are apart from the removed edges.</li>
+<li>One contour without repeated vertices or edges and with no edge on the mesh border is returned as is; otherwise the regions take a pass over all faces of the mesh, as the graph cut does. <dl class="section note"><dt>Note</dt><dd>the result contours are no longer continuous paths where edges turned or were removed, which the graph cut does not need</dd></dl>
+Generated from function <span class="tt">MR::orientContoursEvenOdd</span>.</li>
+</ul>
+<p>Calls <span class="tt">MR_orientContoursEvenOdd()</span>. </p>
 
 </div>
 </div>

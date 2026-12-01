@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1NoDefInit.html":[9,0,0,19,371],
 "structMR_1_1NoInit.html":[9,0,0,19,370],
 "structMR_1_1NoModelCheck.html":[9,0,0,19,763],
 "structMR_1_1NoVisualRepresentationCheck.html":[9,0,0,19,762],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1PrecipitationSimulator_1_1SimulationStep.html":[9,0,0,19,502],
 "structMR_1_1PreciseCutPoint.html":[9,0,0,0,18],
 "structMR_1_1PreciseCutPoint.html#a00d67e208d245c5ddd9f144d0bd78590":[9,0,0,0,18,2],
-"structMR_1_1PreciseCutPoint.html#a11f572416abc57b91657513e1531cf49":[9,0,0,0,18,5],
-"structMR_1_1PreciseCutPoint.html#a38110f3393d6264ef6ef771ef5c9f01b":[9,0,0,0,18,1]
+"structMR_1_1PreciseCutPoint.html#a11f572416abc57b91657513e1531cf49":[9,0,0,0,18,5]
 };

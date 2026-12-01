@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"structmeshlib_1_1ObjectPointsHolder.html#a6449de1b03b7b1b9423b4965b948a651":[9,5,0,0,0,739,3],
 "structmeshlib_1_1ObjectPointsHolder.html#a6449de1b03b7b1b9423b4965b948a651":[9,5,1,0,0,726,3],
 "structmeshlib_1_1ObjectPointsHolder.html#a649c83bcf6f88a4ed33290655554e3e3":[9,5,0,0,0,739,129],
 "structmeshlib_1_1ObjectPointsHolder.html#a649c83bcf6f88a4ed33290655554e3e3":[9,5,1,0,0,726,129],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "structmeshlib_1_1ObjectVoxels.html#a285237f3448d8128f3e10250a1820224":[9,5,0,0,0,742,185],
 "structmeshlib_1_1ObjectVoxels.html#a285237f3448d8128f3e10250a1820224":[9,5,1,0,0,729,185],
 "structmeshlib_1_1ObjectVoxels.html#a2967b80954d18592db852c6e2725b4fe":[9,5,0,0,0,742,184],
-"structmeshlib_1_1ObjectVoxels.html#a2967b80954d18592db852c6e2725b4fe":[9,5,1,0,0,729,184],
-"structmeshlib_1_1ObjectVoxels.html#a2afef9838c51e46f0d5bf25684f4de96":[9,5,0,0,0,742,149]
+"structmeshlib_1_1ObjectVoxels.html#a2967b80954d18592db852c6e2725b4fe":[9,5,1,0,0,729,184]
 };

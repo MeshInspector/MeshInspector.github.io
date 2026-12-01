@@ -1,5 +1,6 @@
 var NAVTREEINDEX187 =
 {
+"structmeshlib_1_1expected__std__vector__MR__EdgeId__std__string.html#add64b7c050e2aa09365a385da89b63e6":[9,5,1,0,0,372,0],
 "structmeshlib_1_1expected__std__vector__MR__EdgeId__std__string.html#af2c674d19a68efcfc1b3579510cc08aa":[9,5,0,0,0,385,7],
 "structmeshlib_1_1expected__std__vector__MR__EdgeId__std__string.html#af2c674d19a68efcfc1b3579510cc08aa":[9,5,1,0,0,372,7],
 "structmeshlib_1_1expected__std__vector__MR__EdgePoint__MR__PathError.html":[9,5,0,0,0,386],
@@ -248,6 +249,5 @@ var NAVTREEINDEX187 =
 "structmeshlib_1_1expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string.html#ab65257601765812ebf7497eaec778b02":[9,5,1,0,0,385,5],
 "structmeshlib_1_1expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string.html#abec04207118d8c9fe4b155b72109ee4a":[9,5,0,0,0,398,2],
 "structmeshlib_1_1expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string.html#abec04207118d8c9fe4b155b72109ee4a":[9,5,1,0,0,385,2],
-"structmeshlib_1_1expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string.html#ad0bda258c6d1213354c66d0f80b71058":[9,5,0,0,0,398,3],
-"structmeshlib_1_1expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string.html#ad0bda258c6d1213354c66d0f80b71058":[9,5,1,0,0,385,3]
+"structmeshlib_1_1expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string.html#ad0bda258c6d1213354c66d0f80b71058":[9,5,0,0,0,398,3]
 };

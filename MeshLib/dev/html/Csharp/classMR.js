@@ -4261,6 +4261,7 @@ var classMR =
     [ "orient3d", "classMR.html#a0bc56325be5254395230a1a7bc6dee45", null ],
     [ "orient3d", "classMR.html#ac1c9e0c287f153d282e96258ce3dda64", null ],
     [ "orient3d", "classMR.html#ac3fb7fc4613b7fb43880558ce085f8ed", null ],
+    [ "orientContoursEvenOdd", "classMR.html#a87a24f4f5ae29f65562fa2167d4fbb89", null ],
     [ "orientLocalTriangulations", "classMR.html#ac62b2c2c34253ed653d788a56d2ca645", null ],
     [ "orientLocalTriangulations", "classMR.html#a85961e7c8a6d3e4a3b84e65811a1006d", null ],
     [ "orientNormals", "classMR.html#a728fe7d3530c6e7cf23615a1406997b2", null ],

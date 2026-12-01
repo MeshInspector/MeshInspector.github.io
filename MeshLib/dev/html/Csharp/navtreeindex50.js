@@ -1,5 +1,6 @@
 var NAVTREEINDEX50 =
 {
+"classMR_1_1Const__FeatureObject.html#a875a3e848c4ede5fca5ce95053c1d71a":[9,3,0,0,0,478,59],
 "classMR_1_1Const__FeatureObject.html#a89e76055acd799de5f81628b263c1b78":[9,3,0,0,0,478,33],
 "classMR_1_1Const__FeatureObject.html#a973d3060487676d7cbd64f3e73ef0f25":[9,3,0,0,0,478,19],
 "classMR_1_1Const__FeatureObject.html#a9bc6180199873f64957e9ea86b7c2b77":[9,3,0,0,0,478,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX50 =
 "classMR_1_1Const__FindProjectionOnPointsSettings.html#afbf445411a620cdfef7b9fdaa05b4d45":[9,3,0,0,0,492,4],
 "classMR_1_1Const__FindProjectionOnPointsSettings.html#aff776183d72b9d88c68e19503d882a86":[9,3,0,0,0,492,5],
 "classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html":[9,3,0,0,0,493],
-"classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html#a052fc3d4778717b02750e4934c5a06c1":[9,3,0,0,0,493,10],
-"classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html#a0ce5ba952713036f51390703fc334cc5":[9,3,0,0,0,493,8]
+"classMR_1_1Const__FitBSplineSurfaceToMeshSettings.html#a052fc3d4778717b02750e4934c5a06c1":[9,3,0,0,0,493,10]
 };

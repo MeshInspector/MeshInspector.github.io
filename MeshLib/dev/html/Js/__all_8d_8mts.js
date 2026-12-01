@@ -5296,6 +5296,7 @@ var __all_8d_8mts =
     [ "orient3d_1_std_array_MR_PreciseVertCoords_4", "__all_8d_8mts.html#a2f4c55769063433cd10aecc1ad1178ea", null ],
     [ "orient3d_3", "__all_8d_8mts.html#a243262f7e9bd09c2c5e537af1dd5c02e", null ],
     [ "orient3d_4", "__all_8d_8mts.html#aa43cf924098af60dc6ee5f6ccb8ad7f9", null ],
+    [ "orientContoursEvenOdd", "__all_8d_8mts.html#a6a58ffb4dd51fab95e481a6a5c66eead", null ],
     [ "orientLocalTriangulations_MR_VertCoords", "__all_8d_8mts.html#a9d4ebebc71c10bf222c1731243611cac", null ],
     [ "orientLocalTriangulations_std_function_MR_Vector3f_func_from_MR_VertId", "__all_8d_8mts.html#ae18d8b6404884c1f03052c5bbcd2a857", null ],
     [ "orientNormals_4_float", "__all_8d_8mts.html#ac611064a7fc15cfe0c055262d4d86f99", null ],

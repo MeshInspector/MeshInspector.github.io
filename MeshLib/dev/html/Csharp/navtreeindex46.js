@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"classMR_1_1Const__DividePointCloudOptionalOutput.html#a7fc43e2de30a983a093768d8a0651c21":[9,3,0,0,0,433,9],
 "classMR_1_1Const__DividePointCloudOptionalOutput.html#a8bf24a7d1113f862b5e8f5aaabc577f3":[9,3,0,0,0,433,5],
 "classMR_1_1Const__DividePointCloudOptionalOutput.html#aa460a9e7103e74cd84b8d534b67eac82":[9,3,0,0,0,433,1],
 "classMR_1_1Const__DividePointCloudOptionalOutput.html#aa55aec30ec0d253adc3326533d47bc36":[9,3,0,0,0,433,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a254d0dcbd42b61f3f1b98057c350b7b3":[9,3,0,0,0,443,5],
 "classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a50f437d6997e29556fdd38106ce08097":[9,3,0,0,0,443,9],
 "classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a54e02adb25d5c16698864f97b0f3c8bb":[9,3,0,0,0,443,11],
-"classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a79092debf6cc436bdf68cf3a9469515c":[9,3,0,0,0,443,13],
-"classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a81922472cd9225def2926ea9825d8868":[9,3,0,0,0,443,8]
+"classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a79092debf6cc436bdf68cf3a9469515c":[9,3,0,0,0,443,13]
 };

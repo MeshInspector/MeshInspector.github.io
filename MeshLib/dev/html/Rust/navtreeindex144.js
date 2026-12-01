@@ -1,5 +1,6 @@
 var NAVTREEINDEX144 =
 {
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6dabb1390d38d311ddf08fb526eb549b":[9,5,1,0,0,1569,19],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a7321569ef4ac300381187a25acc24b4d":[9,5,0,0,0,1582,47],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a7321569ef4ac300381187a25acc24b4d":[9,5,1,0,0,1569,47],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a7443f9445cd4f7fc9484c18ff98a7e2b":[9,5,0,0,0,1582,29],
@@ -248,6 +249,5 @@ var NAVTREEINDEX144 =
 "structmeshlib_1_1UndirectedEdgeBitSet.html#a6432145d9b0385421fa2e85870a0b82f":[9,5,1,0,0,1573,9],
 "structmeshlib_1_1UndirectedEdgeBitSet.html#a64c9886159e8ab679227a82f1037d2f5":[9,5,0,0,0,1586,37],
 "structmeshlib_1_1UndirectedEdgeBitSet.html#a64c9886159e8ab679227a82f1037d2f5":[9,5,1,0,0,1573,37],
-"structmeshlib_1_1UndirectedEdgeBitSet.html#a650480993153d3d1a00dc95c143ee65d":[9,5,0,0,0,1586,22],
-"structmeshlib_1_1UndirectedEdgeBitSet.html#a650480993153d3d1a00dc95c143ee65d":[9,5,1,0,0,1573,22]
+"structmeshlib_1_1UndirectedEdgeBitSet.html#a650480993153d3d1a00dc95c143ee65d":[9,5,0,0,0,1586,22]
 };

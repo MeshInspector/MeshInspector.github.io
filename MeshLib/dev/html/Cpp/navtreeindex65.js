@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"namespacespdlog.html#ace143432a1dd3e3ddde8949f014f90da":[9,0,1,0,2,1],
 "namespacespdlog_1_1sinks.html":[9,0,1,0,2,0],
 "pages.html":[],
 "structImGui_1_1CustomStatePluginWindowParameters.html":[9,0,1,0,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structMR_1_1Chunk.html":[9,0,0,19,179],
 "structMR_1_1ChunkIterator.html":[9,0,0,19,180],
 "structMR_1_1CloseToMeshVolumeParams.html":[9,0,0,19,904],
-"structMR_1_1CloudPartMapping.html":[9,0,0,19,185],
-"structMR_1_1CmpOld.html":[9,0,0,4,38]
+"structMR_1_1CloudPartMapping.html":[9,0,0,19,185]
 };

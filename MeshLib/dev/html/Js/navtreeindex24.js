@@ -1,5 +1,6 @@
 var NAVTREEINDEX24 =
 {
+"classChangePolylinePointsAction.html#a699d3ef80b423332fa0498ca2fdf839f":[9,4,1,0,166,2],
 "classChangePolylinePointsAction.html#a81a40213700c00fbf81de8f10b40c46e":[9,4,1,0,166,4],
 "classChangePolylinePointsAction.html#a936d04229b80549bf4b22af09b4afdf1":[9,4,1,0,166,6],
 "classChangePolylinePointsAction.html#ae99c3559eab6ba2fdd7f2c88373c0cab":[9,4,1,0,166,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX24 =
 "classCmpOld.html#aa4203ce43bcda84556cb598836a5d0dd":[9,4,1,0,182,2],
 "classColor.html":[9,4,1,0,184],
 "classColor.html#a0beb74989fcba22dfdb567f0a907d881":[9,4,1,0,184,18],
-"classColor.html#a12dbfc96803cb803d4fb20fc14e6cbb5":[9,4,1,0,184,3],
-"classColor.html#a3762b64bf6393fff189ff1f467347d05":[9,4,1,0,184,9]
+"classColor.html#a12dbfc96803cb803d4fb20fc14e6cbb5":[9,4,1,0,184,3]
 };

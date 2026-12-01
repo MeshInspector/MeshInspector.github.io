@@ -1,5 +1,6 @@
 var NAVTREEINDEX165 =
 {
+"std__optional__MR__VertCoords_8h.html#a88c7d4b5c4f41fcd1868caf761fb06a6":[9,2,2,0,0,0,0,2,258,6],
 "std__optional__MR__VertCoords_8h.html#a8dc1b7db70a5c5bd400c8710ef21fab0":[9,2,2,0,0,0,0,2,258,4],
 "std__optional__MR__VertCoords_8h.html#a8e99293900514281492610ba8d115a8b":[9,2,2,0,0,0,0,2,258,11],
 "std__optional__MR__VertCoords_8h.html#a97c900dd2b8ef348e136e6214cdc1099":[9,2,2,0,0,0,0,2,258,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX165 =
 "std__pair__MR__GraphEdgeId__float_8h.html#af19cfa7de9a78c1df58b0663e00d63df":[9,2,2,0,0,0,0,2,301,4],
 "std__pair__MR__GraphEdgeId__float_8h.html#af86ba6d10a7b74fddf0830466f5bb579":[9,2,2,0,0,0,0,2,301,10],
 "std__pair__MR__GraphEdgeId__float_8h_source.html":[9,2,2,0,0,0,0,2,301],
-"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html":[9,2,2,0,0,0,0,2,302],
-"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a10b8b7ecc32392506b68cc7cc280a6fc":[9,2,2,0,0,0,0,2,302,11]
+"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html":[9,2,2,0,0,0,0,2,302]
 };

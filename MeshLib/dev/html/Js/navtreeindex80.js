@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classUnionFind__MR__VertId.html#ae5abd0f4f28784df9322e35c842fcbb6":[9,4,1,0,1458,12],
 "classUnionFind__MR__VertId.html#af4ee60571fedce9b47d4998e46c3467e":[9,4,1,0,1458,16],
 "classUniqueTemporaryFolder.html":[9,4,1,0,1459],
 "classUniqueTemporaryFolder.html#a211f641bdba527e57f461259587c9232":[9,4,1,0,1459,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classVector3f.html#ab8e8f83aa8782ba648515e024dbf1580":[9,4,1,0,1478,12],
 "classVector3f.html#ad7e3ed7a56c4afd8c01abdac8b5cec9e":[9,4,1,0,1478,5],
 "classVector3f.html#ae3f250c4f05e4a30f2a25a40439de79b":[9,4,1,0,1478,15],
-"classVector3i.html":[9,4,1,0,1479],
-"classVector3i.html#a12ae2712e985d86b1ba3222290aea36e":[9,4,1,0,1479,3]
+"classVector3i.html":[9,4,1,0,1479]
 };

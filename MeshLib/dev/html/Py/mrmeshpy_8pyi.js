@@ -4883,6 +4883,7 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.orient3d", "namespacemrmeshpy.html#a20251fe05bcfdce1b521ce0a1a263512", null ],
     [ "mrmeshpy.orient3d", "namespacemrmeshpy.html#a3807395a7fb43b360f59055a2e18b928", null ],
     [ "mrmeshpy.orient3d", "namespacemrmeshpy.html#a21b66808d260cab9c862e4acb35931f7", null ],
+    [ "mrmeshpy.orientContoursEvenOdd", "namespacemrmeshpy.html#aecaea478567640b6dcf0acd367bb4b84", null ],
     [ "mrmeshpy.orientLocalTriangulations", "namespacemrmeshpy.html#ae7c0f07f0c85588c676a43eaa16db186", null ],
     [ "mrmeshpy.orientLocalTriangulations", "namespacemrmeshpy.html#a7f8c976a41b8cd71fa2b5f03eff5cf7b", null ],
     [ "mrmeshpy.orientNormals", "namespacemrmeshpy.html#a61cd984df27a357642a92878d0354b78", null ],

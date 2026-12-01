@@ -409,7 +409,7 @@ var NAVTREEINDEX =
 "namespacemrmeshpy.html#ac6deef5f6c408f14756f837e25ffb5d5",
 "namespacemrmeshpy.html#ad897aeeae83e157efb66951eac5e1a21",
 "namespacemrmeshpy.html#ae9cdcf2363ecee3fd2fb9c0cde8704f6",
-"namespacemrmeshpy.html#afc0376cd3182ea6b691e7a047d6e9b7e"
+"namespacemrmeshpy.html#afbf0f06a4cba00e9444d61d285419f39"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

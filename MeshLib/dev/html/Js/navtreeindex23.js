@@ -1,5 +1,6 @@
 var NAVTREEINDEX23 =
 {
+"classChangVoxelSelectionAction.html#a03d84a96ee427566fb6671a7a28daabe":[9,4,1,0,175,6],
 "classChangVoxelSelectionAction.html#a3c53f64f5dbe15540ca1a9594d317b21":[9,4,1,0,175,1],
 "classChangVoxelSelectionAction.html#a55efa3dfb2460b54ca63ab04a62abb25":[9,4,1,0,175,3],
 "classChangVoxelSelectionAction.html#ac6eed2f6b80973186573462a0b3e9b38":[9,4,1,0,175,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX23 =
 "classChangePolylinePointsAction.html":[9,4,1,0,166],
 "classChangePolylinePointsAction.html#a138095cc3e4f048e3e30569c43047db3":[9,4,1,0,166,0],
 "classChangePolylinePointsAction.html#a16be399c8fd3da8841945e69b74f7bb5":[9,4,1,0,166,5],
-"classChangePolylinePointsAction.html#a20aa1a0501ecae32c75b0ea0c30234a7":[9,4,1,0,166,3],
-"classChangePolylinePointsAction.html#a699d3ef80b423332fa0498ca2fdf839f":[9,4,1,0,166,2]
+"classChangePolylinePointsAction.html#a20aa1a0501ecae32c75b0ea0c30234a7":[9,4,1,0,166,3]
 };

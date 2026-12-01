@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1CmpOld.html":[9,0,0,4,38],
 "structMR_1_1Color.html":[9,0,0,19,187],
 "structMR_1_1ColorMapAggregator_1_1PartialColorMap.html":[9,0,0,19,189],
 "structMR_1_1CommandLoop_1_1StartTimeout.html":[9,0,0,19,619],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1Features_1_1Traits_1_1Binary.html":[9,0,0,19,263],
 "structMR_1_1Features_1_1Traits_1_1Binary_3_01Primitives_1_1ConeSegment_00_01Primitives_1_1ConeSegment_01_4.html":[9,0,0,19,267],
 "structMR_1_1Features_1_1Traits_1_1Binary_3_01Primitives_1_1ConeSegment_00_01Primitives_1_1Sphere_01_4.html":[9,0,0,19,265],
-"structMR_1_1Features_1_1Traits_1_1Binary_3_01Primitives_1_1Plane_00_01Primitives_1_1ConeSegment_01_4.html":[9,0,0,19,268],
-"structMR_1_1Features_1_1Traits_1_1Binary_3_01Primitives_1_1Plane_00_01Primitives_1_1Plane_01_4.html":[9,0,0,19,269]
+"structMR_1_1Features_1_1Traits_1_1Binary_3_01Primitives_1_1Plane_00_01Primitives_1_1ConeSegment_01_4.html":[9,0,0,19,268]
 };

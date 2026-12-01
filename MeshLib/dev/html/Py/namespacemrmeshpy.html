@@ -4583,6 +4583,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a21b66808d260cab9c862e4acb35931f7" id="r_a21b66808d260cab9c862e4acb35931f7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a21b66808d260cab9c862e4acb35931f7">orient3d</a> (<a class="el" href="classmrmeshpy_1_1ConstVector3i.html">ConstVector3i</a> a, <a class="el" href="classmrmeshpy_1_1ConstVector3i.html">ConstVector3i</a> b, <a class="el" href="classmrmeshpy_1_1ConstVector3i.html">ConstVector3i</a> c, <a class="el" href="classmrmeshpy_1_1ConstVector3i.html">ConstVector3i</a> d)</td></tr>
 <tr class="memitem:a20251fe05bcfdce1b521ce0a1a263512" id="r_a20251fe05bcfdce1b521ce0a1a263512"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20251fe05bcfdce1b521ce0a1a263512">orient3d</a> (<a class="el" href="classmrmeshpy_1_1ConstPreciseVertCoords.html">ConstPreciseVertCoords</a> vs)</td></tr>
 <tr class="memitem:a9b02e83402c374e3f083ca674a6e6777" id="r_a9b02e83402c374e3f083ca674a6e6777"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b02e83402c374e3f083ca674a6e6777">orient3d</a> (<a class="el" href="classmrmeshpy_1_1Const__std__array__PreciseVertCoords__4.html">Const_std_array_PreciseVertCoords_4</a> vs)</td></tr>
+<tr class="memitem:aecaea478567640b6dcf0acd367bb4b84" id="r_aecaea478567640b6dcf0acd367bb4b84"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aecaea478567640b6dcf0acd367bb4b84">orientContoursEvenOdd</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1std__vector__std__vector__Id__EdgeTag.html">std_vector_std_vector_Id_EdgeTag</a> contours, <a class="el" href="classmrmeshpy_1_1Const__func__float__from__Id__EdgeTag.html">Const_func_float_from_Id_EdgeTag</a> metric)</td></tr>
 <tr class="memitem:a7f8c976a41b8cd71fa2b5f03eff5cf7b" id="r_a7f8c976a41b8cd71fa2b5f03eff5cf7b"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f8c976a41b8cd71fa2b5f03eff5cf7b">orientLocalTriangulations</a> (<a class="el" href="classmrmeshpy_1_1AllLocalTriangulations.html">AllLocalTriangulations</a> triangs, <a class="el" href="classmrmeshpy_1_1ConstVertCoords.html">ConstVertCoords</a> coords, <a class="el" href="classmrmeshpy_1_1ConstVertBitSet.html">ConstVertBitSet</a> region, <a class="el" href="classmrmeshpy_1_1ConstVertCoords.html">ConstVertCoords</a> targetDir)</td></tr>
 <tr class="memitem:ae7c0f07f0c85588c676a43eaa16db186" id="r_ae7c0f07f0c85588c676a43eaa16db186"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7c0f07f0c85588c676a43eaa16db186">orientLocalTriangulations</a> (<a class="el" href="classmrmeshpy_1_1AllLocalTriangulations.html">AllLocalTriangulations</a> triangs, <a class="el" href="classmrmeshpy_1_1ConstVertCoords.html">ConstVertCoords</a> coords, <a class="el" href="classmrmeshpy_1_1ConstVertBitSet.html">ConstVertBitSet</a> region, <a class="el" href="classmrmeshpy_1_1Const__func__Vector3__float__from__Id__VertTag.html">Const_func_Vector3_float_from_Id_VertTag</a> targetDir)</td></tr>
 <tr class="memitem:aa293f98d1d95138eff7824f7e391a58d" id="r_aa293f98d1d95138eff7824f7e391a58d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa293f98d1d95138eff7824f7e391a58d">orientNormals</a> (<a class="el" href="classmrmeshpy_1_1ConstPointCloud.html">ConstPointCloud</a> pointCloud, <a class="el" href="classmrmeshpy_1_1VertCoords.html">VertCoords</a> normals, float radius, <a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a> progress='{}')</td></tr>
@@ -47494,6 +47495,47 @@ positive signed volume. Geometrically D then lies on the side that the right-han
 cross( b - a, c - a ) of triangle ABC points away from (equivalently, seen from D the vertices
 A-&gt;B-&gt;C wind clockwise). Simulation-of-simplicity resolves the degenerate case (D exactly on
 plane ABC) deterministically, so the predicate is never "undefined".
+</pre> 
+</div>
+</div>
+<a id="aecaea478567640b6dcf0acd367bb4b84" name="aecaea478567640b6dcf0acd367bb4b84"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecaea478567640b6dcf0acd367bb4b84">&#9670;&#160;</a></span>orientContoursEvenOdd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrmeshpy.orientContoursEvenOdd </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1std__vector__std__vector__Id__EdgeTag.html">std_vector_std_vector_Id_EdgeTag</a></td>          <td class="paramname"><span class="paramname"><em>contours</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1Const__func__float__from__Id__EdgeTag.html">Const_func_float_from_Id_EdgeTag</a></td>          <td class="paramname"><span class="paramname"><em>metric</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">\\brief Directs the edges of given contours so that the inside by the even-odd rule is on their left, for \\ref fillContourLeftByGraphCut,
+where the left side is not defined, e.g. after \\ref cutMesh splits crossing contours at the crossings, or with nested loops of one direction.
+- The edges passed an even number of times are removed (a contour may become empty).
+- The regions, the faces connected across the remaining edges, are inside and outside in turn across them,
+  and the side beyond the mesh border is opposite to the face on the edge.
+- In each connected set of regions, the side to the right of most of the contours' length there (by \\p metric, which must not be negative) is outside;
+  on a tie, the region of the set met first along the contours (left of an edge before right) is inside.
+  So holes drawn in the direction of their outer loop and longer than it in total are taken as the inside; draw holes the other way.
+- An edge with one region on both sides (as a loop around a tunnel) or between two regions that cannot alternate keeps its direction and does not count,
+  so the graph cut splits such a region; which link of an odd cycle of regions stops alternating depends on the order of the contours.
+- Where the left side is defined (every region, after the removal, only to the left or only to the right of the contours),
+  the contours stay as they are apart from the removed edges.
+- One contour without repeated vertices or edges and with no edge on the mesh border is returned as is;
+  otherwise the regions take a pass over all faces of the mesh, as the graph cut does.
+\\note the result contours are no longer continuous paths where edges turned or were removed, which the graph cut does not need
 </pre> 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX121 =
 {
+"classstd__shared__ptr__MR__ObjectLabel.html#a80e4ca4de02490751cd71c41457cbf96":[9,4,1,0,1143,4],
 "classstd__shared__ptr__MR__ObjectLabel.html#a87addc8ad438e1275f20b37ff64e32d0":[9,4,1,0,1143,14],
 "classstd__shared__ptr__MR__ObjectLabel.html#a97aa2c8a1ae7480f1c2db8d0605fbdec":[9,4,1,0,1143,6],
 "classstd__shared__ptr__MR__ObjectLabel.html#abbb1759744d642b37737889bad69c878":[9,4,1,0,1143,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX121 =
 "classstd__shared__ptr__MR__PointMeasurementObject.html#adba4e04438f1a6441d76227d2d91f758":[9,4,1,0,1158,9],
 "classstd__shared__ptr__MR__PointMeasurementObject.html#adf434116aeede889049b3ad7d76d6a01":[9,4,1,0,1158,2],
 "classstd__shared__ptr__MR__PointMeasurementObject.html#ae0c16f4edd8dd0cd13d85ea4843939b5":[9,4,1,0,1158,3],
-"classstd__shared__ptr__MR__PointObject.html":[9,4,1,0,1159],
-"classstd__shared__ptr__MR__PointObject.html#a03c2d1c55a65a926d66cdd06bd6d61ca":[9,4,1,0,1159,1]
+"classstd__shared__ptr__MR__PointObject.html":[9,4,1,0,1159]
 };

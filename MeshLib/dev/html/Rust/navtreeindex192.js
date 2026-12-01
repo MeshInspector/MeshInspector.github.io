@@ -1,5 +1,6 @@
 var NAVTREEINDEX192 =
 {
+"structmeshlib_1_1mesh__load_1_1StepLoadSettings.html#a1328b27e6a26155ab160b9ed41587e44":[9,5,1,0,0,6,2,4],
 "structmeshlib_1_1mesh__load_1_1StepLoadSettings.html#a231778d662a4e7ee9fc4a6e2990416a0":[9,5,0,0,0,17,2,2],
 "structmeshlib_1_1mesh__load_1_1StepLoadSettings.html#a231778d662a4e7ee9fc4a6e2990416a0":[9,5,1,0,0,6,2,2],
 "structmeshlib_1_1mesh__load_1_1StepLoadSettings.html#a2689fe7b825ef552f79a7a6d097160a1":[9,5,0,0,0,17,2,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX192 =
 "structmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae13a8377e7d5b4449b5869eaf3f359bb":[9,5,1,0,0,8,1,25],
 "structmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae61eb1b48464fb799ebca835af97b800":[9,5,0,0,0,19,1,28],
 "structmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae61eb1b48464fb799ebca835af97b800":[9,5,1,0,0,8,1,28],
-"structmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae8571e635c468e47a34ff71f9ab37f00":[9,5,0,0,0,19,1,21],
-"structmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae8571e635c468e47a34ff71f9ab37f00":[9,5,1,0,0,8,1,21]
+"structmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae8571e635c468e47a34ff71f9ab37f00":[9,5,0,0,0,19,1,21]
 };

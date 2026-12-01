@@ -1,5 +1,6 @@
 var NAVTREEINDEX39 =
 {
+"classHexPalette.html#a42ca8a6ebe87b6c43384cdc80b9d67aa":[9,4,1,0,432,0],
 "classHistogram.html":[9,4,1,0,433],
 "classHistogram.html#a0388920cbf1df9b5ee1d47df15e6fb47":[9,4,1,0,433,10],
 "classHistogram.html#a07cd746caff315f39b50c03b4d450356":[9,4,1,0,433,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX39 =
 "classImproveSamplingSettings.html#a4f479658a961c24c477c4f98d9951b4f":[9,4,1,0,453,3],
 "classImproveSamplingSettings.html#a94541c31024112206b98cb10d31d0273":[9,4,1,0,453,10],
 "classImproveSamplingSettings.html#aacd8b038e472a8ed06d2a54b08593af3":[9,4,1,0,453,0],
-"classImproveSamplingSettings.html#abed6c9a36fd5f02e952d82f0d383a658":[9,4,1,0,453,7],
-"classImproveSamplingSettings.html#ac39d3406d3db9d42c63ee46abf82a0e8":[9,4,1,0,453,1]
+"classImproveSamplingSettings.html#abed6c9a36fd5f02e952d82f0d383a658":[9,4,1,0,453,7]
 };

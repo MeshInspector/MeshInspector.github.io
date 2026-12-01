@@ -3410,6 +3410,7 @@ var namespaceMR =
     [ "orient3d", "group__MathGroup.html#gab50d60e9d4e42e53f0f0488142b74875", null ],
     [ "orient3d", "group__MathGroup.html#ga343b0de4b65432a92901c76af4024b57", null ],
     [ "orient3d", "group__MathGroup.html#ga24ef393e1380f77979d9cfa6f7e0e88e", null ],
+    [ "orientContoursEvenOdd", "group__MeshSegmentationGroup.html#ga16d8836f72b8e3e649a34a985dfce1c3", null ],
     [ "orientLocalTriangulations", "group__GeneralGroup.html#gacc338c7641717949b9a37b5aa886ced4", null ],
     [ "orientLocalTriangulations", "group__GeneralGroup.html#ga6d813adef70fb304fd4bdbffaf0410b1", null ],
     [ "orientNormals", "group__PointCloudGroup.html#ga543bf9d494b5f9966b03ac52df938eb7", null ],

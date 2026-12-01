@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structmeshlib_1_1FindProjectionOnPointsSettings.html#a9fb0aec75a2edab73b3c4c711614b65c":[9,5,0,0,0,445,13],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html#a9fb0aec75a2edab73b3c4c711614b65c":[9,5,1,0,0,432,13],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html#aa5bb84a72d54f85cf594212e49ade7c7":[9,5,0,0,0,445,3],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html#aa5bb84a72d54f85cf594212e49ade7c7":[9,5,1,0,0,432,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structmeshlib_1_1FlowAggregator.html#a7e47326e5f3629ea4264068a6a38ef1b":[9,5,0,0,0,455,6],
 "structmeshlib_1_1FlowAggregator.html#a7e47326e5f3629ea4264068a6a38ef1b":[9,5,1,0,0,442,6],
 "structmeshlib_1_1FlowAggregator.html#af14c32af759253c554504f033ac0d6c9":[9,5,0,0,0,455,0],
-"structmeshlib_1_1FlowAggregator.html#af14c32af759253c554504f033ac0d6c9":[9,5,1,0,0,442,0],
-"structmeshlib_1_1FlowAggregator__Flows.html":[9,5,0,0,0,456]
+"structmeshlib_1_1FlowAggregator.html#af14c32af759253c554504f033ac0d6c9":[9,5,1,0,0,442,0]
 };

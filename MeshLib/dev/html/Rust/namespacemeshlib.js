@@ -4398,6 +4398,7 @@ var namespacemeshlib =
     [ "orient3d_1_std_array_mr_precise_vert_coords_4", "namespacemeshlib.html#af8f0394f020e454ffd77cd9faf2c5bd7", null ],
     [ "orient3d_3", "namespacemeshlib.html#afa0986f3d674c7c58fbb70b1d49785ff", null ],
     [ "orient3d_4", "namespacemeshlib.html#acbec53298f26507ec137e602dcd011ab", null ],
+    [ "orient_contours_even_odd", "namespacemeshlib.html#a5c5537c529d7c512dfae61b225b127b7", null ],
     [ "orient_local_triangulations_mr_vert_coords", "namespacemeshlib.html#a6d11ba108bd9f3efa77900301130b369", null ],
     [ "orient_local_triangulations_std_function_mr_vector3f_func_from_mr_vert_id", "namespacemeshlib.html#a4185ac07147bebfe00db46d48bc7c575", null ],
     [ "orient_normals_4_float", "namespacemeshlib.html#a780a49b049b8141e35bda18d0ea9bfe3", null ],

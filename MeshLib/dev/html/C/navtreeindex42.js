@@ -226,8 +226,9 @@ var NAVTREEINDEX42 =
 "MRFewSmallest_8h.html#ae8e03535230da6354673f1026174e87e":[9,2,2,0,0,0,0,1,105,4],
 "MRFewSmallest_8h_source.html":[9,2,2,0,0,0,0,1,105],
 "MRFillContourByGraphCut_8h.html":[9,2,2,0,0,0,0,1,107],
-"MRFillContourByGraphCut_8h.html#a46e2412bf1c692791fec54590cb9c395":[9,2,2,0,0,0,0,1,107,2],
+"MRFillContourByGraphCut_8h.html#a46e2412bf1c692791fec54590cb9c395":[9,2,2,0,0,0,0,1,107,3],
 "MRFillContourByGraphCut_8h.html#a63f65f6797bc728de360a4cb968a7c67":[9,2,2,0,0,0,0,1,107,0],
+"MRFillContourByGraphCut_8h.html#ab668f40d99a7f0161cc7e04d71668f33":[9,2,2,0,0,0,0,1,107,2],
 "MRFillContourByGraphCut_8h.html#af209dacb6f32fc83671230193a2a342b":[9,2,2,0,0,0,0,1,107,1],
 "MRFillContourByGraphCut_8h_source.html":[9,2,2,0,0,0,0,1,107],
 "MRFillContour_8h.html":[9,2,2,0,0,0,0,1,106],
@@ -248,6 +249,5 @@ var NAVTREEINDEX42 =
 "MRFillContours2D_8h.html#af5aca5ec89044050bdb484a296ea0e37":[9,2,2,0,0,0,0,1,108,5],
 "MRFillContours2D_8h_source.html":[9,2,2,0,0,0,0,1,108],
 "MRFillHoleNicely_8h.html":[9,2,2,0,0,0,0,1,109],
-"MRFillHoleNicely_8h.html#a005d7e1761bc0d472c1fcbd10734b3a2":[9,2,2,0,0,0,0,1,109,36],
-"MRFillHoleNicely_8h.html#a080b211d162b0045a104f19e49212bcf":[9,2,2,0,0,0,0,1,109,23]
+"MRFillHoleNicely_8h.html#a005d7e1761bc0d472c1fcbd10734b3a2":[9,2,2,0,0,0,0,1,109,36]
 };

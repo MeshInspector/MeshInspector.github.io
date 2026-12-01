@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"classexpected__MR__VertColors__std__string.html#abbcbcc3a21fe5826db276f639948939b":[9,4,1,0,328,0],
 "classexpected__MR__VertColors__std__string.html#ac2cf32ad77b55070928f3c18e28bb870":[9,4,1,0,328,4],
 "classexpected__MR__VertColors__std__string.html#adbae26cf2d0740c15a5ab05ff451c279":[9,4,1,0,328,8],
 "classexpected__MR__VertCoords2__std__string.html":[9,4,1,0,329],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "classexpected__std__vector__MR__VertBitSet__std__string.html#a2579bfd8dd70eb0bda08793bb29fc1f7":[9,4,1,0,353,8],
 "classexpected__std__vector__MR__VertBitSet__std__string.html#a35345b96eca75004455acbec4f79f2c8":[9,4,1,0,353,3],
 "classexpected__std__vector__MR__VertBitSet__std__string.html#a3855101724dfaa373628c1f9de462d35":[9,4,1,0,353,0],
-"classexpected__std__vector__MR__VertBitSet__std__string.html#a45f28b33dc950fc49f88deec2aa45b9f":[9,4,1,0,353,1],
-"classexpected__std__vector__MR__VertBitSet__std__string.html#a8dda6a8b566755689811a77f330821ed":[9,4,1,0,353,7]
+"classexpected__std__vector__MR__VertBitSet__std__string.html#a45f28b33dc950fc49f88deec2aa45b9f":[9,4,1,0,353,1]
 };
