@@ -5490,7 +5490,6 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga3b4b14ed0aff6c8a322aa8c0b4741d96" id="r_ga3b4b14ed0aff6c8a322aa8c0b4741d96"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3b4b14ed0aff6c8a322aa8c0b4741d96">MR::removeLoneContours</a> (<a class="el" href="#ga05bcd6aa472ab350a182178672af1a01">ContinuousContours</a> &amp;contours, bool ignoreOpen=false)</td></tr>
 <tr class="memitem:gac58a900748c7113700c6e1aa36ecde61" id="r_gac58a900748c7113700c6e1aa36ecde61"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac58a900748c7113700c6e1aa36ecde61">MR::InTreePathBuilder::InTreePathBuilder</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const UndirectedEdgeBitSet &amp;treeEdges)</td></tr>
 <tr class="memitem:gad261927227d814e06646f6daba7b3fa0" id="r_gad261927227d814e06646f6daba7b3fa0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad261927227d814e06646f6daba7b3fa0">MR::InTreePathBuilder::build</a> (VertId start, VertId finish) const</td></tr>
-<tr class="memdesc:gad261927227d814e06646f6daba7b3fa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the path in tree from start vertex to finish vertex  <br /></td></tr>
 <tr class="memitem:gad1465ba94d7d78b1b6dbb1d92aa1b725" id="r_gad1465ba94d7d78b1b6dbb1d92aa1b725"><td class="memItemLeft" align="right" valign="top">std::vector&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad1465ba94d7d78b1b6dbb1d92aa1b725">MR::splitByLines</a> (const char *data, size_t <a class="el" href="#ga306ff1f62992b3eb33c446913b64188a">size</a>)</td></tr>
 <tr class="memdesc:gad1465ba94d7d78b1b6dbb1d92aa1b725"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns offsets for each new line in monolith char block  <br /></td></tr>
 <tr class="memitem:ga79e9e9b5f97348d75ff9a8a9c5befb90" id="r_ga79e9e9b5f97348d75ff9a8a9c5befb90"><td class="memItemLeft" align="right" valign="top">std::streamoff&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga79e9e9b5f97348d75ff9a8a9c5befb90">MR::getStreamSize</a> (std::istream &amp;in)</td></tr>
@@ -40753,8 +40752,7 @@ template&lt;typename V, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRInTreePathBuilder_8h.html">MRMesh/MRInTreePathBuilder.h</a>&gt;</code></p>
-
-<p>finds the path in tree from start vertex to finish vertex </p>
+<p>finds the path in tree from start vertex to finish vertex; returns empty path if start == finish or if they belong to different trees of the forest </p>
 
 </div>
 </div>
