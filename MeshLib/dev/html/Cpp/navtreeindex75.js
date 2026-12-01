@@ -1,5 +1,7 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1detail_1_1MakeScopeGuard.html":[9,0,2,0,1,1,4],
+"structMR_1_1detail_1_1MakeScopeGuard.html#a7d35fb7fc3a07cf2ff15168afa6381a0":[9,0,1,0,1,3,4,0],
 "structMR_1_1detail_1_1MakeScopeGuard.html#a7d35fb7fc3a07cf2ff15168afa6381a0":[9,0,2,0,1,1,4,0],
 "structMR_1_1detail_1_1NoInitIterator.html":[9,0,0,19,521],
 "structMR_1_1detail_1_1NoInitIterator_1_1Ref.html":[9,0,0,19,522],

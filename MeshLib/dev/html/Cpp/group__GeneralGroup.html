@@ -3732,9 +3732,13 @@ Functions</h2></td></tr>
 <tr class="memitem:ga670a4a3be38a53ff2d5cfb234592370d" id="r_ga670a4a3be38a53ff2d5cfb234592370d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga670a4a3be38a53ff2d5cfb234592370d">MR::PlanarTriangulation::triangulateDisjointContoursTopology</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>, WholeEdgeMap &amp;outPatchMap, <a class="el" href="classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html">ISweepLineCache</a> &amp;cache)</td></tr>
 <tr class="memitem:ga6bf92ff9850bc3bd73ec9926a31dcfed" id="r_ga6bf92ff9850bc3bd73ec9926a31dcfed"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6bf92ff9850bc3bd73ec9926a31dcfed">MR::PlanarTriangulation::getMonotonePlan</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>)</td></tr>
 <tr class="memdesc:ga6bf92ff9850bc3bd73ec9926a31dcfed"><td class="mdescLeft">&#160;</td><td class="mdescRight">splits the near-planar region bounded by <code class="param">loops</code> in monotone parts, without triangulating them this is the sweep-line triangulation stopped right after monotonation  <br /></td></tr>
+<tr class="memitem:ga2194b2290fdfdde2ae235951040fc371" id="r_ga2194b2290fdfdde2ae235951040fc371"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2194b2290fdfdde2ae235951040fc371">MR::PlanarTriangulation::getMonotonePlan</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>, const std::function&lt; Vector3d(VertId)&gt; &amp;pointOf)</td></tr>
+<tr class="memdesc:ga2194b2290fdfdde2ae235951040fc371"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as above with <code class="param">pointOf</code> the coordinates of the vertices of the loops for the predicates instead of the points of <code class="param">mesh</code>, if set  <br /></td></tr>
 <tr class="memitem:ga4e1ca29ea8784415b917d52fea22c44d" id="r_ga4e1ca29ea8784415b917d52fea22c44d"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4e1ca29ea8784415b917d52fea22c44d">MR::PlanarTriangulation::getMonotonePlan</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const std::array&lt; <a class="el" href="structMR_1_1PreciseVertCoords.html">PreciseVertCoords</a>, 3 &gt; &amp;tri, const std::function&lt; <a class="el" href="structMR_1_1PreciseCutPoint.html">PreciseCutPoint</a>(VertId)&gt; &amp;pointOf)</td></tr>
 <tr class="memitem:gaf4ebcc59118a772e43a75252ef34fa0c" id="r_gaf4ebcc59118a772e43a75252ef34fa0c"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="#gab355986e338097e97435c68b33987055">EdgePair</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf4ebcc59118a772e43a75252ef34fa0c">MR::PlanarTriangulation::findCrossings</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const std::array&lt; <a class="el" href="structMR_1_1PreciseVertCoords.html">PreciseVertCoords</a>, 3 &gt; &amp;tri, const std::function&lt; <a class="el" href="structMR_1_1PreciseCutPoint.html">PreciseCutPoint</a>(VertId)&gt; &amp;pointOf, const std::function&lt; std::array&lt; <a class="el" href="structMR_1_1PreciseVertCoords.html">PreciseVertCoords</a>, 3 &gt;(UndirectedEdgeId)&gt; &amp;cutOf)</td></tr>
-<tr class="memitem:ga8bc0152e5ced5f2f43ae9d9ab1f243e1" id="r_ga8bc0152e5ced5f2f43ae9d9ab1f243e1"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="#gab355986e338097e97435c68b33987055">EdgePair</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8bc0152e5ced5f2f43ae9d9ab1f243e1">MR::PlanarTriangulation::findCrossings</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>)</td></tr>
+<tr class="memitem:ga04bd0d46349578cd3771680db6c85a16" id="r_ga04bd0d46349578cd3771680db6c85a16"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="#gab355986e338097e97435c68b33987055">EdgePair</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga04bd0d46349578cd3771680db6c85a16">MR::PlanarTriangulation::findCrossings</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>, const std::function&lt; Vector3d(VertId)&gt; &amp;pointOf={})</td></tr>
+<tr class="memitem:ga576882cdb2df21cbe5b25096956daba9" id="r_ga576882cdb2df21cbe5b25096956daba9"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga576882cdb2df21cbe5b25096956daba9">MR::PlanarTriangulation::dominantAxis</a> (const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>)</td></tr>
+<tr class="memdesc:ga576882cdb2df21cbe5b25096956daba9"><td class="mdescLeft">&#160;</td><td class="mdescRight">the axis that the projection of the float predicates above drops: of the largest square of the components of <code class="param">normal</code>, the first of equal ones  <br /></td></tr>
 <tr class="memitem:ga5b85bd1b838abfda7bd38936039e6c3c" id="r_ga5b85bd1b838abfda7bd38936039e6c3c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5b85bd1b838abfda7bd38936039e6c3c">MR::PlanarTriangulation::hasCrossing</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="#ga18500a3df20aa256325c44e2c5b2b499">TwoVertIds</a> &gt; &amp;segments, const <a class="el" href="classMR_1_1CutTrianglePredicates.html">CutTrianglePredicates</a> &amp;preds, <a class="el" href="classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html">ISweepLineCache</a> *cache=nullptr)</td></tr>
 <tr class="memitem:ga6153a7ef1b8a82c3fb936a7ee38c5c39" id="r_ga6153a7ef1b8a82c3fb936a7ee38c5c39"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6153a7ef1b8a82c3fb936a7ee38c5c39">MR::PlanarTriangulation::hasCrossing</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="#ga18500a3df20aa256325c44e2c5b2b499">TwoVertIds</a> &gt; &amp;segments, const VertCoords &amp;points, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>, <a class="el" href="classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html">ISweepLineCache</a> *cache=nullptr)</td></tr>
 <tr class="memitem:ga58f8dd538965bde14c46c2ed60aac1f9" id="r_ga58f8dd538965bde14c46c2ed60aac1f9"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#ga7a0335fa16114969e7f5e031192bf45b">NodeVec</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga58f8dd538965bde14c46c2ed60aac1f9">MR::AABBTreeBase&lt; T &gt;::nodes</a> () const</td></tr>
@@ -63231,6 +63235,27 @@ template&lt;class T&gt; </div>
 
 </div>
 </div>
+<a id="ga576882cdb2df21cbe5b25096956daba9" name="ga576882cdb2df21cbe5b25096956daba9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga576882cdb2df21cbe5b25096956daba9">&#9670;&#160;</a></span>dominantAxis()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int MR::PlanarTriangulation::dominantAxis </td>
+          <td>(</td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>normal</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MR2DContoursTriangulation_8h.html">MRMesh/MR2DContoursTriangulation.h</a>&gt;</code></p>
+
+<p>the axis that the projection of the float predicates above drops: of the largest square of the components of <code class="param">normal</code>, the first of equal ones </p>
+
+</div>
+</div>
 <a id="ga336db542a3c1e1aafb7a7e132ee4a508" name="ga336db542a3c1e1aafb7a7e132ee4a508"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga336db542a3c1e1aafb7a7e132ee4a508">&#9670;&#160;</a></span>done()</h2>
 
@@ -75907,8 +75932,8 @@ template&lt;typename I&gt; </div>
 
 </div>
 </div>
-<a id="ga8bc0152e5ced5f2f43ae9d9ab1f243e1" name="ga8bc0152e5ced5f2f43ae9d9ab1f243e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8bc0152e5ced5f2f43ae9d9ab1f243e1">&#9670;&#160;</a></span>findCrossings() <span class="overload">[2/2]</span></h2>
+<a id="ga04bd0d46349578cd3771680db6c85a16" name="ga04bd0d46349578cd3771680db6c85a16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga04bd0d46349578cd3771680db6c85a16">&#9670;&#160;</a></span>findCrossings() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -75926,13 +75951,23 @@ template&lt;typename I&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>normal</em></span>&#160;)</td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>normal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; Vector3d(VertId)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pointOf</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MR2DContoursTriangulation_8h.html">MRMesh/MR2DContoursTriangulation.h</a>&gt;</code></p>
-<p>same as above on the float predicates of getMonotonePlan( mesh, loops, normal ), projected counterclockwise around <code class="param">normal</code> (oriented as the triangle), which sets the sweep and left and right; the rounding, also of the crossings, can add or remove one near another point or edge, and a side edge crossing another edge is a usual pair; std::nullopt on a multiple edge </p>
+<p>same as above on the float predicates of getMonotonePlan( mesh, loops, normal ), projected counterclockwise around <code class="param">normal</code> (oriented as the triangle), which sets the sweep and left and right; the rounding, also of the crossings, can add or remove one near another point or edge, and a side edge crossing another edge is a usual pair; std::nullopt on a multiple edge </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">pointOf</td><td>the coordinates of the vertices of the loops instead of the points of <code class="param">mesh</code>, if set </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -96356,7 +96391,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga4e1ca29ea8784415b917d52fea22c44d" name="ga4e1ca29ea8784415b917d52fea22c44d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4e1ca29ea8784415b917d52fea22c44d">&#9670;&#160;</a></span>getMonotonePlan() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4e1ca29ea8784415b917d52fea22c44d">&#9670;&#160;</a></span>getMonotonePlan() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -96397,7 +96432,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga6bf92ff9850bc3bd73ec9926a31dcfed" name="ga6bf92ff9850bc3bd73ec9926a31dcfed"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6bf92ff9850bc3bd73ec9926a31dcfed">&#9670;&#160;</a></span>getMonotonePlan() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6bf92ff9850bc3bd73ec9926a31dcfed">&#9670;&#160;</a></span>getMonotonePlan() <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -96431,6 +96466,41 @@ template&lt;typename T&gt; </div>
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>std::nullopt if the loops intersect or a chord would land in a face instead of a hole, so that the caller can fall back on filling every loop separately; otherwise a plan with numTris == 0 for <a class="el" href="group__FillHoleGroup.html#ga9c0d16866c22ddd9f9a804ceaafa6def">executeHoleFillPlan</a>, which then only adds edges (empty if already monotone, a no-op). Validate it with <a class="el" href="group__FillHoleGroup.html#ga4ac05f89e820abf374a81235ddda0750">isFillingMultipleEdgeFree</a>, since a chord may duplicate an off-loop mesh edge </dd></dl>
+
+</div>
+</div>
+<a id="ga2194b2290fdfdde2ae235951040fc371" name="ga2194b2290fdfdde2ae235951040fc371"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2194b2290fdfdde2ae235951040fc371">&#9670;&#160;</a></span>getMonotonePlan() <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt; MR::PlanarTriangulation::getMonotonePlan </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>loops</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>normal</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; Vector3d(VertId)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>pointOf</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MR2DContoursTriangulation_8h.html">MRMesh/MR2DContoursTriangulation.h</a>&gt;</code></p>
+
+<p>same as above with <code class="param">pointOf</code> the coordinates of the vertices of the loops for the predicates instead of the points of <code class="param">mesh</code>, if set </p>
 
 </div>
 </div>
@@ -226533,7 +226603,7 @@ template&lt;typename T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Bitset of bad triangles - triangles where input contours have intersections and cannot be cut and filled in a good way; under force fill, also the triangles where two segments of the contours cross (segments that follow each other along a contour or have a common mesh vertex do not), even if their cut is valid; the triangles where that cannot be told may be reported too: where the exact predicates fail on the points of the contours that they compare (e.g. coincident contours of a double-sided sheet), or, without sortData, where the corners of the triangle are on one line and more than three points of the contours are inside it; under <a class="el" href="#ggae51d141aa40e0f91506f4921b6797a33aa0f69e203700168beb250aa413e2b1ec">CutMeshParameters::ForceFill::SplitCrossings</a>, not the triangles where the crossings were split, unless their cut or fill is bad otherwise (as a hole that passes a crossing twice and cannot be split in monotone parts); without sortData, a crossing that the float rounding misses in a triangle where others are split is not reported either </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="structMR_1_1CutMeshParameters.html">MR::CutMeshParameters</a> </dd></dl>
+<p>Bitset of bad triangles - triangles where input contours have intersections and cannot be cut and filled in a good way; under force fill, also the triangles where two segments of the contours cross (segments that follow each other along a contour or have a common mesh vertex do not), even if their cut is valid; the triangles where that cannot be told may be reported too: where the exact predicates fail on the points of the contours that they compare (e.g. coincident contours of a double-sided sheet), or, without sortData, where the corners of the triangle are on one line and more than three points of the contours are inside it; under <a class="el" href="#ggae51d141aa40e0f91506f4921b6797a33aa0f69e203700168beb250aa413e2b1ec">CutMeshParameters::ForceFill::SplitCrossings</a>, not the triangles where the crossings were split, unless their cut or fill is bad otherwise (as a hole that passes a crossing twice and cannot be split in monotone parts); without sortData, a crossing that the float rounding misses in a triangle where others are split is not reported either, nor is a triangle with a contour point given in it but just outside it in floats (as one on a side), whose cut leaves a sliver of negative area there </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="structMR_1_1CutMeshParameters.html">MR::CutMeshParameters</a> </dd></dl>
 
 </div>
 </div>
