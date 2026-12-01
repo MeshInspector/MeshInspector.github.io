@@ -295,6 +295,7 @@ var dir_a3aa1b05a239568a771698a86e4943fe =
     [ "MRPolyline2Intersect.cs", "MRPolyline2Intersect_8cs.html", "MRPolyline2Intersect_8cs" ],
     [ "MRPolylineComponents.cs", "MRPolylineComponents_8cs.html", "MRPolylineComponents_8cs" ],
     [ "MRPolylineDecimate.cs", "MRPolylineDecimate_8cs.html", "MRPolylineDecimate_8cs" ],
+    [ "MRPolylineDistance.cs", "MRPolylineDistance_8cs.html", "MRPolylineDistance_8cs" ],
     [ "MRPolylineEdgeIterator.cs", "MRPolylineEdgeIterator_8cs.html", "MRPolylineEdgeIterator_8cs" ],
     [ "MRPolylineProject.cs", "MRPolylineProject_8cs.html", "MRPolylineProject_8cs" ],
     [ "MRPolylineSubdivide.cs", "MRPolylineSubdivide_8cs.html", "MRPolylineSubdivide_8cs" ],

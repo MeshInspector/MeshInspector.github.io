@@ -1,5 +1,9 @@
 var NAVTREEINDEX38 =
 {
+"classGraphEdgeBitSet.html#a6bc09f864dc8832711eb819043b02fcb":[9,4,1,0,422,22],
+"classGraphEdgeBitSet.html#a6cd8454e595051f501798d72ef1f5779":[9,4,1,0,422,28],
+"classGraphEdgeBitSet.html#a6f10979efdf74b0e6c845e7e58cf8aba":[9,4,1,0,422,7],
+"classGraphEdgeBitSet.html#a76c183fcd5f59630da3379465de1d7ac":[9,4,1,0,422,70],
 "classGraphEdgeBitSet.html#a7a080a59057f081b0e570956cf489a3d":[9,4,1,0,422,77],
 "classGraphEdgeBitSet.html#a80b77148328227ffe720b286117031e6":[9,4,1,0,422,64],
 "classGraphEdgeBitSet.html#a82ba359367361f94aa982d3e9f406587":[9,4,1,0,422,44],
@@ -245,9 +249,5 @@ var NAVTREEINDEX38 =
 "classHexPalette.html":[9,4,1,0,432],
 "classHexPalette.html#a1091a9f142e7dce3f39554c64c08727c":[9,4,1,0,432,1],
 "classHexPalette.html#a2b3640d1113d6086205e11cfa223215b":[9,4,1,0,432,2],
-"classHexPalette.html#a42ca8a6ebe87b6c43384cdc80b9d67aa":[9,4,1,0,432,0],
-"classHistogram.html":[9,4,1,0,433],
-"classHistogram.html#a0388920cbf1df9b5ee1d47df15e6fb47":[9,4,1,0,433,10],
-"classHistogram.html#a07cd746caff315f39b50c03b4d450356":[9,4,1,0,433,9],
-"classHistogram.html#a0bc32270dc1aa5de055995d8bdb7bec5":[9,4,1,0,433,7]
+"classHexPalette.html#a42ca8a6ebe87b6c43384cdc80b9d67aa":[9,4,1,0,432,0]
 };

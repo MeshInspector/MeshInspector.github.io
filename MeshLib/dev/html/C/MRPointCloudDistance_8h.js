@@ -1,5 +1,5 @@
 var MRPointCloudDistance_8h =
 [
-    [ "MR_findMaxDistanceSq_MR_PointCloud", "MRPointCloudDistance_8h.html#a7e1e1babba1059fee0782df15b913872", null ],
-    [ "MR_findMaxDistanceSqOneWay_MR_PointCloud", "MRPointCloudDistance_8h.html#a86fbb21df9b0f9749e6762b84991864f", null ]
+    [ "MR_findMaxDistanceSq_pointCloud", "MRPointCloudDistance_8h.html#a1dc8748186fe92f9bb565ab5d998ae7d", null ],
+    [ "MR_findMaxDistanceSqOneWay_pointCloud", "MRPointCloudDistance_8h.html#a96b64fe287ae326ef3a03ff645a9fe4b", null ]
 ];

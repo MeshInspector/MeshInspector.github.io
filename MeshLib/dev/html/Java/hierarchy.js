@@ -600,6 +600,7 @@ var hierarchy =
         [ "meshlib.Polyline3", "classmeshlib_1_1Polyline3.html", null ],
         [ "meshlib.PolylineIntersectionResult2", "classmeshlib_1_1PolylineIntersectionResult2.html", null ],
         [ "meshlib.PolylineMaker", "classmeshlib_1_1PolylineMaker.html", null ],
+        [ "meshlib.PolylinePolylineDistanceResult", "classmeshlib_1_1PolylinePolylineDistanceResult.html", null ],
         [ "meshlib.PolylineProjectionResult2", "classmeshlib_1_1PolylineProjectionResult2.html", null ],
         [ "meshlib.PolylineProjectionResult3", "classmeshlib_1_1PolylineProjectionResult3.html", null ],
         [ "meshlib.PolylineProjectionResult3Arg", "classmeshlib_1_1PolylineProjectionResult3Arg.html", null ],

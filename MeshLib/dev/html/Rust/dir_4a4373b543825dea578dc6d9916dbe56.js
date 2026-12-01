@@ -296,6 +296,7 @@ var dir_4a4373b543825dea578dc6d9916dbe56 =
     [ "MRPolyline2Intersect.rs", "MRPolyline2Intersect_8rs.html", "MRPolyline2Intersect_8rs" ],
     [ "MRPolylineComponents.rs", "MRPolylineComponents_8rs.html", "MRPolylineComponents_8rs" ],
     [ "MRPolylineDecimate.rs", "MRPolylineDecimate_8rs.html", "MRPolylineDecimate_8rs" ],
+    [ "MRPolylineDistance.rs", "MRPolylineDistance_8rs.html", "MRPolylineDistance_8rs" ],
     [ "MRPolylineEdgeIterator.rs", "MRPolylineEdgeIterator_8rs.html", "MRPolylineEdgeIterator_8rs" ],
     [ "MRPolylineProject.rs", "MRPolylineProject_8rs.html", "MRPolylineProject_8rs" ],
     [ "MRPolylineSubdivide.rs", "MRPolylineSubdivide_8rs.html", "MRPolylineSubdivide_8rs" ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a60d47299aba4ed7d66751fd1987026af":[9,6,0,0,0,265,21],
 "classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a60d47299aba4ed7d66751fd1987026af":[9,6,1,0,0,265,21],
 "classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a648d628cecea83c0fc418970a2912a7b":[9,6,0,0,0,265,20],
 "classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a648d628cecea83c0fc418970a2912a7b":[9,6,1,0,0,265,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classmeshlib_1_1DeloneFlipsCache.html#aca525cf2f1cddde6c1f3037a45db6769":[9,6,0,0,0,269,0],
 "classmeshlib_1_1DeloneFlipsCache.html#aca525cf2f1cddde6c1f3037a45db6769":[9,6,1,0,0,269,0],
 "classmeshlib_1_1DeloneFlipsCache.html#ad740dccaa307fb076f77747ef0e9f844":[9,6,0,0,0,269,13],
-"classmeshlib_1_1DeloneFlipsCache.html#ad740dccaa307fb076f77747ef0e9f844":[9,6,1,0,0,269,13],
-"classmeshlib_1_1DeloneFlipsCache.html#adcdbcadd1b674b2c54fc0cb4e7b3319b":[9,6,0,0,0,269,7]
+"classmeshlib_1_1DeloneFlipsCache.html#ad740dccaa307fb076f77747ef0e9f844":[9,6,1,0,0,269,13]
 };

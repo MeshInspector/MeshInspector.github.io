@@ -295,6 +295,7 @@ var dir_48a1ec47db35593d9d3f02b5df3192b0 =
     [ "MRPolyline2Intersect.h", "MRPolyline2Intersect_8h.html", "MRPolyline2Intersect_8h" ],
     [ "MRPolylineComponents.h", "MRPolylineComponents_8h.html", "MRPolylineComponents_8h" ],
     [ "MRPolylineDecimate.h", "MRPolylineDecimate_8h.html", "MRPolylineDecimate_8h" ],
+    [ "MRPolylineDistance.h", "MRPolylineDistance_8h.html", "MRPolylineDistance_8h" ],
     [ "MRPolylineEdgeIterator.h", "MRPolylineEdgeIterator_8h.html", "MRPolylineEdgeIterator_8h" ],
     [ "MRPolylineProject.h", "MRPolylineProject_8h.html", "MRPolylineProject_8h" ],
     [ "MRPolylineSubdivide.h", "MRPolylineSubdivide_8h.html", "MRPolylineSubdivide_8h" ],

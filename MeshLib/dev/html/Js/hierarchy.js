@@ -731,6 +731,7 @@ var hierarchy =
       [ "PolylineComponents::LargeByLengthComponentsSettings", "classPolylineComponents_1_1LargeByLengthComponentsSettings.html", null ],
       [ "PolylineIntersectionResult2", "classPolylineIntersectionResult2.html", null ],
       [ "PolylineMaker", "classPolylineMaker.html", null ],
+      [ "PolylinePolylineDistanceResult", "classPolylinePolylineDistanceResult.html", null ],
       [ "PolylineProjectionResult2", "classPolylineProjectionResult2.html", null ],
       [ "PolylineProjectionResult3", "classPolylineProjectionResult3.html", null ],
       [ "PolylineProjectionResult3Arg", "classPolylineProjectionResult3Arg.html", null ],

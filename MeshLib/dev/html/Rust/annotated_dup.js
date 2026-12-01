@@ -1011,6 +1011,7 @@ var annotated_dup =
       [ "Polyline3", "structmeshlib_1_1Polyline3.html", "structmeshlib_1_1Polyline3" ],
       [ "PolylineIntersectionResult2", "structmeshlib_1_1PolylineIntersectionResult2.html", "structmeshlib_1_1PolylineIntersectionResult2" ],
       [ "PolylineMaker", "structmeshlib_1_1PolylineMaker.html", "structmeshlib_1_1PolylineMaker" ],
+      [ "PolylinePolylineDistanceResult", "structmeshlib_1_1PolylinePolylineDistanceResult.html", "structmeshlib_1_1PolylinePolylineDistanceResult" ],
       [ "PolylineProjectionResult2", "structmeshlib_1_1PolylineProjectionResult2.html", "structmeshlib_1_1PolylineProjectionResult2" ],
       [ "PolylineProjectionResult3", "structmeshlib_1_1PolylineProjectionResult3.html", "structmeshlib_1_1PolylineProjectionResult3" ],
       [ "PolylineProjectionResult3Arg", "structmeshlib_1_1PolylineProjectionResult3Arg.html", "structmeshlib_1_1PolylineProjectionResult3Arg" ],

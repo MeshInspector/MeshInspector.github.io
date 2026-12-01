@@ -4312,6 +4312,11 @@ var group__GeneralGroup =
       [ "errorIntroduced", "group__GeneralGroup.html#ga5e4317d37968dd6016c8fc5826f9e8f5", null ],
       [ "vertsDeleted", "group__GeneralGroup.html#gaf042d52b52cb89cb1dbf4a779d82f3c6", null ]
     ] ],
+    [ "MR::PolylinePolylineDistanceResult", "structMR_1_1PolylinePolylineDistanceResult.html", [
+      [ "a", "group__GeneralGroup.html#ga887b263209faa376eef03872272ad1ed", null ],
+      [ "b", "group__GeneralGroup.html#ga6d6b5a21e8485ce424a25ed9263e43c2", null ],
+      [ "distSq", "group__GeneralGroup.html#ga4b95c863835fcc044c2aa2c29917bd5c", null ]
+    ] ],
     [ "MR::PolylineUndirectedEdgeIterator", "classMR_1_1PolylineUndirectedEdgeIterator.html", [
       [ "iterator_category", "group__GeneralGroup.html#gab5a25215895e3294bb18f87556136edc", null ],
       [ "value_type", "group__GeneralGroup.html#gae13501f43ea74a3e5ac234f3811e9241", null ],
@@ -12758,6 +12763,8 @@ var group__GeneralGroup =
     [ "MR::MeshTopology::findEdge", "group__GeneralGroup.html#ga8deb18a92f928471c361121712f0b12a", null ],
     [ "MR::PolylineTopology::findEdge", "group__GeneralGroup.html#ga09f30ce67ce18a19584069a213bb4bfc", null ],
     [ "MR::findHalfSpacePoints", "group__GeneralGroup.html#ga947a6bad93f0eb336d355ab0497b7dbd", null ],
+    [ "MR::findHausdorffDistance", "group__GeneralGroup.html#gabf39588fed726f6cb179aec67fe9f937", null ],
+    [ "MR::findHausdorffDistanceOneWay", "group__GeneralGroup.html#ga8c251b19f3a5c70e17ae27210e457d5c", null ],
     [ "MR::ShortcutManager::findHeldKey_", "group__GeneralGroup.html#ga41a4a80376fa59dec5b86d85456e9fdf", null ],
     [ "MR::MeshTopology::findHoleRepresentiveEdges", "group__GeneralGroup.html#ga3262bb44df785f646fa7a39b244388a8", null ],
     [ "MR::findIncidentFaces", "group__GeneralGroup.html#gac8a3360d0255d400d87d4dd71dbbbbe9", null ],
@@ -12773,6 +12780,8 @@ var group__GeneralGroup =
     [ "MR::findLeftBoundary", "group__GeneralGroup.html#ga5632a1601c5dbaebc60e64e6255e079c", null ],
     [ "MR::findLeftBoundaryInsideMesh", "group__GeneralGroup.html#ga25e4628987fb45fbedf8ebcb4327c4d2", null ],
     [ "MR::WatershedGraph::findLowestBd", "group__GeneralGroup.html#gabf123281495927e599e51b75d652c16c", null ],
+    [ "MR::findMaxDistance", "group__GeneralGroup.html#gaafa6445187b29008a6d485f22629f776", null ],
+    [ "MR::findMaxDistanceOneWay", "group__GeneralGroup.html#ga85c5080c0614160844abd89186cf53f3", null ],
     [ "MR::findMaxDistanceSq", "group__GeneralGroup.html#ga45ef807278427b9788f95a292ff236be", null ],
     [ "MR::findMaxDistanceSqOneWay", "group__GeneralGroup.html#ga36f44dae921b7f15780223db54e7801e", null ],
     [ "MR::findNeighborVerts", "group__GeneralGroup.html#gae0cc9a186e07d77672ce8c5a7c20df51", null ],
@@ -17619,6 +17628,7 @@ var group__GeneralGroup =
     [ "MR::InSphereTester< int >::a", "group__GeneralGroup.html#gad8082db96a699453e8d5686f29c7c235", null ],
     [ "MR::LineSegm::a", "group__GeneralGroup.html#ga5a416b6364f2ec163ab839380998b247", null ],
     [ "MR::Parabola::a", "group__GeneralGroup.html#ga34d2109107ef4c428253a8755305114b", null ],
+    [ "MR::PolylinePolylineDistanceResult::a", "group__GeneralGroup.html#ga887b263209faa376eef03872272ad1ed", null ],
     [ "MR::Polynomial::a", "group__GeneralGroup.html#gad1c492e9ade30990c714083f0317bdf6", null ],
     [ "MR::Quaternion::a", "group__GeneralGroup.html#ga99d6bff08a40df6a9873566e597b029e", null ],
     [ "MR::RigidScaleXf3::a", "group__GeneralGroup.html#gac7250fbdfd02baf9936e263ed527779e", null ],
@@ -17708,6 +17718,7 @@ var group__GeneralGroup =
     [ "MR::EdgeSegmentT::b", "group__GeneralGroup.html#gad0c89e3405412b9dea74a995aab95f38", null ],
     [ "MR::LineSegm::b", "group__GeneralGroup.html#gafcb4423f5becc13fff968c531455f4e8", null ],
     [ "MR::Parabola::b", "group__GeneralGroup.html#ga9753dfacf3e0613b37e554a7f4b63f8a", null ],
+    [ "MR::PolylinePolylineDistanceResult::b", "group__GeneralGroup.html#ga6d6b5a21e8485ce424a25ed9263e43c2", null ],
     [ "MR::Quaternion::b", "group__GeneralGroup.html#ga9c92b4bc72a2fd317f159c70c50e441c", null ],
     [ "MR::RigidScaleXf3::b", "group__GeneralGroup.html#gaab41cf4d5be1d1a224a24a5b484e3a1d", null ],
     [ "MR::RigidXf3::b", "group__GeneralGroup.html#ga1c18eb2cefaafa045ec3e26dc9948f71", null ],
@@ -18152,6 +18163,7 @@ var group__GeneralGroup =
     [ "MR::AlphaShapeNei::distSq", "group__GeneralGroup.html#ga2023bc52007c9cadd411bd5e573aae9e", null ],
     [ "MR::ICPPairData::distSq", "group__GeneralGroup.html#gafe05b997a712f074a3053f11dab0a7eb", null ],
     [ "MR::MeshOrPoints::ProjectionResult::distSq", "group__GeneralGroup.html#gab04e26fe4503fb08898aaeccad548f71", null ],
+    [ "MR::PolylinePolylineDistanceResult::distSq", "group__GeneralGroup.html#ga4b95c863835fcc044c2aa2c29917bd5c", null ],
     [ "MR::TriTriDistanceResult::distSq", "group__GeneralGroup.html#ga254fa3cf488a854853a6b959c1abb8e4", null ],
     [ "MR::ICPProperties::distThresholdSq", "group__GeneralGroup.html#ga43460c0d16c0f302226c8e09b6b98811", null ],
     [ "MR::SegmentSegmentIntersectResult::doIntersect", "group__GeneralGroup.html#gad55a194e9fc76257f3bb95f35d4495c5", null ],

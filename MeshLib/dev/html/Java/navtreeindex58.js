@@ -1,5 +1,6 @@
 var NAVTREEINDEX58 =
 {
+"classmeshlib_1_1GraphVertBitSet.html#a76314dc4b37970b7f21c4ab6fed58489":[9,6,0,0,0,484,31],
 "classmeshlib_1_1GraphVertBitSet.html#a76314dc4b37970b7f21c4ab6fed58489":[9,6,1,0,0,484,31],
 "classmeshlib_1_1GraphVertBitSet.html#a765097ca803761ede6cd3e0798761159":[9,6,0,0,0,484,32],
 "classmeshlib_1_1GraphVertBitSet.html#a765097ca803761ede6cd3e0798761159":[9,6,1,0,0,484,32],
@@ -248,6 +249,5 @@ var NAVTREEINDEX58 =
 "classmeshlib_1_1GridToMeshSettings.html#aebe9da9e2441ff16f997a93fadbf5819":[9,6,0,0,0,489,16],
 "classmeshlib_1_1GridToMeshSettings.html#aebe9da9e2441ff16f997a93fadbf5819":[9,6,1,0,0,489,16],
 "classmeshlib_1_1Heap__double__MR__GraphEdgeId__std__greater__double.html":[9,6,0,0,0,490],
-"classmeshlib_1_1Heap__double__MR__GraphEdgeId__std__greater__double.html":[9,6,1,0,0,490],
-"classmeshlib_1_1Heap__double__MR__GraphEdgeId__std__greater__double.html#a05736b1b2e9b5df2c78a33f7f36c093b":[9,6,0,0,0,490,15]
+"classmeshlib_1_1Heap__double__MR__GraphEdgeId__std__greater__double.html":[9,6,1,0,0,490]
 };

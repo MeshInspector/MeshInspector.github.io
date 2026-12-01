@@ -3473,6 +3473,9 @@ var hierarchy =
     [ "mrmeshpy.ConstPolylineMaker", "classmrmeshpy_1_1ConstPolylineMaker.html", [
       [ "mrmeshpy.PolylineMaker", "classmrmeshpy_1_1PolylineMaker.html", null ]
     ] ],
+    [ "mrmeshpy.ConstPolylinePolylineDistanceResult", "classmrmeshpy_1_1ConstPolylinePolylineDistanceResult.html", [
+      [ "mrmeshpy.PolylinePolylineDistanceResult", "classmrmeshpy_1_1PolylinePolylineDistanceResult.html", null ]
+    ] ],
     [ "mrmeshpy.ConstPolylineProjectionResult2", "classmrmeshpy_1_1ConstPolylineProjectionResult2.html", [
       [ "mrmeshpy.PolylineProjectionResult2", "classmrmeshpy_1_1PolylineProjectionResult2.html", null ]
     ] ],

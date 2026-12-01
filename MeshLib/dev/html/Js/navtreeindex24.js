@@ -1,5 +1,9 @@
 var NAVTREEINDEX24 =
 {
+"classChangePolylinePointsAction.html#a81a40213700c00fbf81de8f10b40c46e":[9,4,1,0,166,4],
+"classChangePolylinePointsAction.html#a936d04229b80549bf4b22af09b4afdf1":[9,4,1,0,166,6],
+"classChangePolylinePointsAction.html#ae99c3559eab6ba2fdd7f2c88373c0cab":[9,4,1,0,166,1],
+"classChangePolylineTopologyAction.html":[9,4,1,0,167],
 "classChangePolylineTopologyAction.html#a15ed967d4edcd8d1e5ee0c22f504d687":[9,4,1,0,167,4],
 "classChangePolylineTopologyAction.html#a177441f3c619653b44cab9e379e58335":[9,4,1,0,167,3],
 "classChangePolylineTopologyAction.html#a602b4308e6fd291f5ea7c48430aa7e31":[9,4,1,0,167,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX24 =
 "classColor.html":[9,4,1,0,184],
 "classColor.html#a0beb74989fcba22dfdb567f0a907d881":[9,4,1,0,184,18],
 "classColor.html#a12dbfc96803cb803d4fb20fc14e6cbb5":[9,4,1,0,184,3],
-"classColor.html#a3762b64bf6393fff189ff1f467347d05":[9,4,1,0,184,9],
-"classColor.html#a3fc2d58e4acbef303f02184e95a58148":[9,4,1,0,184,11],
-"classColor.html#a4b36c2b8e5724ee74501b7e2ac753b33":[9,4,1,0,184,2],
-"classColor.html#a607bd2e61589d852c78553555b753fc9":[9,4,1,0,184,17],
-"classColor.html#a650714317ac64b7e862698bbc3042c0c":[9,4,1,0,184,6]
+"classColor.html#a3762b64bf6393fff189ff1f467347d05":[9,4,1,0,184,9]
 };

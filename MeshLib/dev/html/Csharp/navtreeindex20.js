@@ -1,5 +1,10 @@
 var NAVTREEINDEX20 =
 {
+"classMR_1_1ChangeActiveBoxAction.html#a56b330568e0b5cb3eaf403e91e430dfb":[9,3,0,0,0,173,5],
+"classMR_1_1ChangeActiveBoxAction.html#aa2d06d9020a4467a04ed95baf68f887d":[9,3,0,0,0,173,3],
+"classMR_1_1ChangeActiveBoxAction.html#aa42ed921c92f6ee6d545be92ef1fd845":[9,3,0,0,0,173,2],
+"classMR_1_1ChangeActiveBoxAction.html#ab661a546d55282b44356824921716d19":[9,3,0,0,0,173,0],
+"classMR_1_1ChangeActiveBoxAction.html#abcd95104e36fd27bb6dda0d5d496d9a5":[9,3,0,0,0,173,4],
 "classMR_1_1ChangeColoringType.html":[9,3,0,0,0,174],
 "classMR_1_1ChangeColoringType.html#a441dd3921cf7fd0bbdc79f29ab37d119":[9,3,0,0,0,174,5],
 "classMR_1_1ChangeColoringType.html#a4ec72b7f00f5dfdbe9694b54ca57e7a0":[9,3,0,0,0,174,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX20 =
 "classMR_1_1ChangePointPointSelectionAction.html#a711b782118478924073acdeb5c5b5ee8":[9,3,0,0,0,201,6],
 "classMR_1_1ChangePointPointSelectionAction.html#a84d4c8a2f8d3878fcd88ce280badc358":[9,3,0,0,0,201,5],
 "classMR_1_1ChangePointPointSelectionAction.html#ab2aadf8a0d69727c40f4071d81bc1a58":[9,3,0,0,0,201,4],
-"classMR_1_1ChangePointPointSelectionAction.html#abae9fe805d3d68140d0d9ebafaf49573":[9,3,0,0,0,201,0],
-"classMR_1_1ChangePointPointSelectionAction.html#ac6213cfb91c60db7500639c5c77ca344":[9,3,0,0,0,201,3],
-"classMR_1_1ChangePolylineAction.html":[9,3,0,0,0,202],
-"classMR_1_1ChangePolylineAction.html#a20d71ff71e9e32532f2b4a6c1d6c90cb":[9,3,0,0,0,202,3],
-"classMR_1_1ChangePolylineAction.html#a2398f8f48ebed86b0c6341028a016a10":[9,3,0,0,0,202,0],
-"classMR_1_1ChangePolylineAction.html#a4fc23b5a59ee82aacf704a004cb09998":[9,3,0,0,0,202,2]
+"classMR_1_1ChangePointPointSelectionAction.html#abae9fe805d3d68140d0d9ebafaf49573":[9,3,0,0,0,201,0]
 };

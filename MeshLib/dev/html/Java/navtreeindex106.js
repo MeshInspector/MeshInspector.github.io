@@ -1,5 +1,6 @@
 var NAVTREEINDEX106 =
 {
+"classmeshlib_1_1OneMeshContour.html#a729d372f1efdbbac22ed6da1ad14c485":[9,6,0,0,0,777,1],
 "classmeshlib_1_1OneMeshContour.html#a729d372f1efdbbac22ed6da1ad14c485":[9,6,1,0,0,777,1],
 "classmeshlib_1_1OneMeshContour.html#a74d6bbd9c60678cf99083a9d13c7101d":[9,6,0,0,0,777,0],
 "classmeshlib_1_1OneMeshContour.html#a74d6bbd9c60678cf99083a9d13c7101d":[9,6,1,0,0,777,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX106 =
 "classmeshlib_1_1OutliersDetector.html#a7fbff0819db70fb7f00ac0a883c29227":[9,6,0,0,0,788,3],
 "classmeshlib_1_1OutliersDetector.html#a7fbff0819db70fb7f00ac0a883c29227":[9,6,1,0,0,788,3],
 "classmeshlib_1_1OutliersDetector.html#aa724c291204cbe4afc4758c9672fb788":[9,6,0,0,0,788,2],
-"classmeshlib_1_1OutliersDetector.html#aa724c291204cbe4afc4758c9672fb788":[9,6,1,0,0,788,2],
-"classmeshlib_1_1OutliersDetector.html#adf267d49e525a2b5683015127059ade7":[9,6,0,0,0,788,8]
+"classmeshlib_1_1OutliersDetector.html#aa724c291204cbe4afc4758c9672fb788":[9,6,1,0,0,788,2]
 };

@@ -849,6 +849,7 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "Polyline3.java", "Polyline3_8java.html", "Polyline3_8java" ],
     [ "PolylineIntersectionResult2.java", "PolylineIntersectionResult2_8java.html", "PolylineIntersectionResult2_8java" ],
     [ "PolylineMaker.java", "PolylineMaker_8java.html", "PolylineMaker_8java" ],
+    [ "PolylinePolylineDistanceResult.java", "PolylinePolylineDistanceResult_8java.html", "PolylinePolylineDistanceResult_8java" ],
     [ "PolylineProjectionResult2.java", "PolylineProjectionResult2_8java.html", "PolylineProjectionResult2_8java" ],
     [ "PolylineProjectionResult3.java", "PolylineProjectionResult3_8java.html", "PolylineProjectionResult3_8java" ],
     [ "PolylineProjectionResult3Arg.java", "PolylineProjectionResult3Arg_8java.html", "PolylineProjectionResult3Arg_8java" ],

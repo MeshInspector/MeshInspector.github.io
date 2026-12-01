@@ -898,6 +898,7 @@ var annotated_dup =
     [ "Polyline3", "classPolyline3.html", "classPolyline3" ],
     [ "PolylineIntersectionResult2", "classPolylineIntersectionResult2.html", "classPolylineIntersectionResult2" ],
     [ "PolylineMaker", "classPolylineMaker.html", "classPolylineMaker" ],
+    [ "PolylinePolylineDistanceResult", "classPolylinePolylineDistanceResult.html", "classPolylinePolylineDistanceResult" ],
     [ "PolylineProjectionResult2", "classPolylineProjectionResult2.html", "classPolylineProjectionResult2" ],
     [ "PolylineProjectionResult3", "classPolylineProjectionResult3.html", "classPolylineProjectionResult3" ],
     [ "PolylineProjectionResult3Arg", "classPolylineProjectionResult3Arg.html", "classPolylineProjectionResult3Arg" ],

@@ -1,5 +1,10 @@
 var NAVTREEINDEX54 =
 {
+"structmeshlib_1_1EdgeScalars.html#af2e22ad7addffcc5ecf9e0a7dfbc93a9":[9,5,1,0,0,297,2],
+"structmeshlib_1_1EdgeScalars.html#afaa9454caeb7b9bd20ff41b4b2c5d143":[9,5,0,0,0,310,19],
+"structmeshlib_1_1EdgeScalars.html#afaa9454caeb7b9bd20ff41b4b2c5d143":[9,5,1,0,0,297,19],
+"structmeshlib_1_1EdgeScalars.html#afbf4154f956aa57ecd671900288b8f87":[9,5,0,0,0,310,34],
+"structmeshlib_1_1EdgeScalars.html#afbf4154f956aa57ecd671900288b8f87":[9,5,1,0,0,297,34],
 "structmeshlib_1_1EdgeSegment.html":[9,5,0,0,0,311],
 "structmeshlib_1_1EdgeSegment.html":[9,5,1,0,0,298],
 "structmeshlib_1_1EdgeSegment.html#a082fff3f350592982ac9a4f04cbdfa02":[9,5,0,0,0,311,11],
@@ -244,10 +249,5 @@ var NAVTREEINDEX54 =
 "structmeshlib_1_1EndMillTool.html#aa5abd7054f7e66b4e32df4dc103f1d78":[9,5,1,0,0,306,10],
 "structmeshlib_1_1EndMillTool.html#ad2cb6a17142469369f8f66eed8ecae1a":[9,5,0,0,0,319,8],
 "structmeshlib_1_1EndMillTool.html#ad2cb6a17142469369f8f66eed8ecae1a":[9,5,1,0,0,306,8],
-"structmeshlib_1_1EndMillTool.html#ad4886b6b649cd2987d6b072e2d179aa5":[9,5,0,0,0,319,4],
-"structmeshlib_1_1EndMillTool.html#ad4886b6b649cd2987d6b072e2d179aa5":[9,5,1,0,0,306,4],
-"structmeshlib_1_1EndMillTool.html#ae0c95e4b40ce3e1220f1979b1b1df531":[9,5,0,0,0,319,3],
-"structmeshlib_1_1EndMillTool.html#ae0c95e4b40ce3e1220f1979b1b1df531":[9,5,1,0,0,306,3],
-"structmeshlib_1_1EndMillTool.html#ae4c5c655932c25c9139335e50d143801":[9,5,0,0,0,319,6],
-"structmeshlib_1_1EndMillTool.html#ae4c5c655932c25c9139335e50d143801":[9,5,1,0,0,306,6]
+"structmeshlib_1_1EndMillTool.html#ad4886b6b649cd2987d6b072e2d179aa5":[9,5,0,0,0,319,4]
 };

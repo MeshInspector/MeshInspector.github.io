@@ -2539,6 +2539,14 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a1017fbe9b568a9c136decb95d615b081" id="r_a1017fbe9b568a9c136decb95d615b081"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1DecimatePolylineResult.html">meshlib.DecimatePolylineResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1017fbe9b568a9c136decb95d615b081">decimateContour</a> (<a class="el" href="classmeshlib_1_1std__vector__MR__Vector2f.html">meshlib.std_vector_MR_Vector2f</a> contour, <a class="el" href="classmeshlib_1_1DecimatePolylineSettings__MR__Vector2f.html">meshlib.DecimatePolylineSettings_MR_Vector2f</a> settings)</td></tr>
 <tr class="memdesc:a1017fbe9b568a9c136decb95d615b081"><td class="mdescLeft">&#160;</td><td class="mdescRight">Collapse edges in the contour according to the settings.  <br /></td></tr>
 <tr class="memitem:abab8d601529b9228e2542c69bd661d1e" id="r_abab8d601529b9228e2542c69bd661d1e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1DecimatePolylineResult.html">meshlib.DecimatePolylineResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abab8d601529b9228e2542c69bd661d1e">decimateContour</a> (<a class="el" href="classmeshlib_1_1std__vector__MR__Vector3f.html">meshlib.std_vector_MR_Vector3f</a> contour, <a class="el" href="classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html">meshlib.DecimatePolylineSettings_MR_Vector3f</a> settings)</td></tr>
+<tr class="memitem:ae35ec2f92ec2ca4d413ed1d30c986a9b" id="r_ae35ec2f92ec2ca4d413ed1d30c986a9b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae35ec2f92ec2ca4d413ed1d30c986a9b">findMaxDistanceOneWay</a> (<a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> a, <a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> b, <a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> rigidB2A, java.lang.Float maxDistanceSq)</td></tr>
+<tr class="memdesc:ae35ec2f92ec2ca4d413ed1d30c986a9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the vertex of B-polyline most distant from A-polyline  <br /></td></tr>
+<tr class="memitem:a29711313a9656346b7557cbc1b783810" id="r_a29711313a9656346b7557cbc1b783810"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29711313a9656346b7557cbc1b783810">findMaxDistance</a> (<a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> a, <a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> b, <a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> rigidB2A, java.lang.Float maxDistanceSq)</td></tr>
+<tr class="memdesc:a29711313a9656346b7557cbc1b783810"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the vertex of one polyline most distant from the other polyline (in both directions), the distance to it is the Hausdorff distance between two polylines measured in their vertices  <br /></td></tr>
+<tr class="memitem:ae4c0f7ded79eb2cfaba261d65bf720ca" id="r_ae4c0f7ded79eb2cfaba261d65bf720ca"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4c0f7ded79eb2cfaba261d65bf720ca">findHausdorffDistanceOneWay</a> (<a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> a, <a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> b, float tolerance, <a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> rigidB2A, java.lang.Float maxDistanceSq)</td></tr>
+<tr class="memdesc:ae4c0f7ded79eb2cfaba261d65bf720ca"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the point of B-polyline (inside its segments as well, not only in vertices) most distant from A-polyline; the distance to it is the one-sided Hausdorff distance from B to A  <br /></td></tr>
+<tr class="memitem:afea96a467933cf55e6f8f13f74ec7dc0" id="r_afea96a467933cf55e6f8f13f74ec7dc0"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afea96a467933cf55e6f8f13f74ec7dc0">findHausdorffDistance</a> (<a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> a, <a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a> b, float tolerance, <a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> rigidB2A, java.lang.Float maxDistanceSq)</td></tr>
+<tr class="memdesc:afea96a467933cf55e6f8f13f74ec7dc0"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the point of one polyline (not only in vertices) most distant from the other polyline (in both directions); the distance to it is the Hausdorff distance between two polylines  <br /></td></tr>
 <tr class="memitem:a0a88fadeb8f430c60ec0db07da9a3ebc" id="r_a0a88fadeb8f430c60ec0db07da9a3ebc"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a88fadeb8f430c60ec0db07da9a3ebc">opNotEqual</a> (<a class="el" href="classmeshlib_1_1PolylineUndirectedEdgeIterator.html">meshlib.PolylineUndirectedEdgeIterator</a> a, <a class="el" href="classmeshlib_1_1PolylineUndirectedEdgeIterator.html">meshlib.PolylineUndirectedEdgeIterator</a> b)</td></tr>
 <tr class="memitem:a6d3db01ea875202dfc9cf95cfd987c55" id="r_a6d3db01ea875202dfc9cf95cfd987c55"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1IteratorRange__MR__PolylineUndirectedEdgeIterator.html">meshlib.IteratorRange_MR_PolylineUndirectedEdgeIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d3db01ea875202dfc9cf95cfd987c55">undirectedEdges</a> (<a class="el" href="classmeshlib_1_1PolylineTopology.html">meshlib.PolylineTopology</a> topology)</td></tr>
 <tr class="memitem:a2122c313b76d1fa4b54eebb393cde2d1" id="r_a2122c313b76d1fa4b54eebb393cde2d1"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2122c313b76d1fa4b54eebb393cde2d1">subdividePolyline</a> (<a class="el" href="classmeshlib_1_1Polyline2.html">meshlib.Polyline2</a> polyline, <a class="el" href="classmeshlib_1_1PolylineSubdivideSettings.html">meshlib.PolylineSubdivideSettings</a> settings)</td></tr>
@@ -38887,7 +38895,7 @@ Trivial fill with smooth</div></div>
 </div>
 </div>
 <a id="ab1a3565e4e3c61cfa073c877bd8dcd8c" name="ab1a3565e4e3c61cfa073c877bd8dcd8c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab1a3565e4e3c61cfa073c877bd8dcd8c">&#9670;&#160;</a></span>findHausdorffDistance()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1a3565e4e3c61cfa073c877bd8dcd8c">&#9670;&#160;</a></span>findHausdorffDistance() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -38943,8 +38951,65 @@ Trivial fill with smooth</div></div>
 
 </div>
 </div>
+<a id="afea96a467933cf55e6f8f13f74ec7dc0" name="afea96a467933cf55e6f8f13f74ec7dc0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afea96a467933cf55e6f8f13f74ec7dc0">&#9670;&#160;</a></span>findHausdorffDistance() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a> meshlib.Functions.findHausdorffDistance </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>tolerance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a></td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">java.lang.Float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>finds the point of one polyline (not only in vertices) most distant from the other polyline (in both directions); the distance to it is the Hausdorff distance between two polylines </p>
+<dl class="section return"><dt>Returns</dt><dd>the found point in a or in b, its projection on the other polyline in the remaining field, and the squared distance between them; if one polyline has no edges, while the other one has, then maxDistanceSq is returned with a valid point in the other polyline only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tolerance</td><td>positive value, the returned distance (not squared) is never above the exact one, and is below it by at most this value (both up to rounding errors in floats); the smaller the value, the longer the computation; if it is not positive then only the vertices are considered </td></tr>
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and one valid point only</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Generated from function <span class="tt">MR::findHausdorffDistance</span>.</p>
+<p>Calls <span class="tt">MR_findHausdorffDistance_polyline()</span>. </p>
+
+</div>
+</div>
 <a id="a615b5ffa20e94777bbf8226c7edd382d" name="a615b5ffa20e94777bbf8226c7edd382d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a615b5ffa20e94777bbf8226c7edd382d">&#9670;&#160;</a></span>findHausdorffDistanceOneWay()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a615b5ffa20e94777bbf8226c7edd382d">&#9670;&#160;</a></span>findHausdorffDistanceOneWay() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -38997,6 +39062,63 @@ Trivial fill with smooth</div></div>
 </dl>
 <p>Generated from function <span class="tt">MR::findHausdorffDistanceOneWay</span>.</p>
 <p>Calls <span class="tt">MR_findHausdorffDistanceOneWay()</span>. </p>
+
+</div>
+</div>
+<a id="ae4c0f7ded79eb2cfaba261d65bf720ca" name="ae4c0f7ded79eb2cfaba261d65bf720ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae4c0f7ded79eb2cfaba261d65bf720ca">&#9670;&#160;</a></span>findHausdorffDistanceOneWay() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a> meshlib.Functions.findHausdorffDistanceOneWay </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>tolerance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a></td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">java.lang.Float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>finds the point of B-polyline (inside its segments as well, not only in vertices) most distant from A-polyline; the distance to it is the one-sided Hausdorff distance from B to A </p>
+<p>the maximum can be reached inside a segment of B, where several segments of A are equally close, so the segments of B are halved there till the given tolerance is reached </p><dl class="section return"><dt>Returns</dt><dd>the found point in b, its projection on A-polyline in a, and the squared distance between them; if A-polyline has no edges, then maxDistanceSq is returned with a valid point in b only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tolerance</td><td>positive value, the returned distance (not squared) is never above the exact one, and is below it by at most this value (both up to rounding errors in floats); the smaller the value, the longer the computation; if it is not positive then only the vertices are considered </td></tr>
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and no valid point in a</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Generated from function <span class="tt">MR::findHausdorffDistanceOneWay</span>.</p>
+<p>Calls <span class="tt">MR_findHausdorffDistanceOneWay_polyline()</span>. </p>
 
 </div>
 </div>
@@ -39369,7 +39491,7 @@ Trivial fill with smooth</div></div>
 </div>
 </div>
 <a id="a0469e92ad901a9db602b367f68a68ec3" name="a0469e92ad901a9db602b367f68a68ec3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0469e92ad901a9db602b367f68a68ec3">&#9670;&#160;</a></span>findMaxDistance()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a0469e92ad901a9db602b367f68a68ec3">&#9670;&#160;</a></span>findMaxDistance() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -39419,8 +39541,59 @@ Trivial fill with smooth</div></div>
 
 </div>
 </div>
+<a id="a29711313a9656346b7557cbc1b783810" name="a29711313a9656346b7557cbc1b783810"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29711313a9656346b7557cbc1b783810">&#9670;&#160;</a></span>findMaxDistance() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a> meshlib.Functions.findMaxDistance </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a></td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">java.lang.Float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>finds the vertex of one polyline most distant from the other polyline (in both directions), the distance to it is the Hausdorff distance between two polylines measured in their vertices </p>
+<dl class="section return"><dt>Returns</dt><dd>the found vertex in a or in b, its projection on the other polyline in the remaining field, and the squared distance between them; if one polyline has no edges, while the other one has, then maxDistanceSq is returned with a valid point in the other polyline only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and one valid point only</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Generated from function <span class="tt">MR::findMaxDistance</span>.</p>
+<p>Calls <span class="tt">MR_findMaxDistance_polyline()</span>. </p>
+
+</div>
+</div>
 <a id="a03836ee45065a6932ccca6363b025f48" name="a03836ee45065a6932ccca6363b025f48"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a03836ee45065a6932ccca6363b025f48">&#9670;&#160;</a></span>findMaxDistanceOneWay()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a03836ee45065a6932ccca6363b025f48">&#9670;&#160;</a></span>findMaxDistanceOneWay() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -39467,6 +39640,57 @@ Trivial fill with smooth</div></div>
 </dl>
 <p>Generated from function <span class="tt">MR::findMaxDistanceOneWay</span>.</p>
 <p>Calls <span class="tt">MR_findMaxDistanceOneWay()</span>. </p>
+
+</div>
+</div>
+<a id="ae35ec2f92ec2ca4d413ed1d30c986a9b" name="ae35ec2f92ec2ca4d413ed1d30c986a9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae35ec2f92ec2ca4d413ed1d30c986a9b">&#9670;&#160;</a></span>findMaxDistanceOneWay() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1PolylinePolylineDistanceResult.html">meshlib.PolylinePolylineDistanceResult</a> meshlib.Functions.findMaxDistanceOneWay </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Polyline3.html">meshlib.Polyline3</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a></td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">java.lang.Float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>finds the vertex of B-polyline most distant from A-polyline </p>
+<dl class="section return"><dt>Returns</dt><dd>the found vertex in b, its projection on A-polyline in a, and the squared distance between them; if A-polyline has no edges, then maxDistanceSq is returned with a valid point in b only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and no valid point in a</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Generated from function <span class="tt">MR::findMaxDistanceOneWay</span>.</p>
+<p>Calls <span class="tt">MR_findMaxDistanceOneWay_polyline()</span>. </p>
 
 </div>
 </div>
@@ -39517,7 +39741,7 @@ Trivial fill with smooth</div></div>
 </dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a0469e92ad901a9db602b367f68a68ec3">findMaxDistance</a> returning the points as well</dd></dl>
 <p>Generated from function <span class="tt">MR::findMaxDistanceSq</span>.</p>
-<p>Calls <span class="tt">MR_findMaxDistanceSq_MR_MeshPart()</span>. </p>
+<p>Calls <span class="tt">MR_findMaxDistanceSq()</span>. </p>
 
 </div>
 </div>
@@ -39567,7 +39791,7 @@ Trivial fill with smooth</div></div>
   </dd>
 </dl>
 <p>Generated from function <span class="tt">MR::findMaxDistanceSq</span>.</p>
-<p>Calls <span class="tt">MR_findMaxDistanceSq_MR_PointCloud()</span>. </p>
+<p>Calls <span class="tt">MR_findMaxDistanceSq_pointCloud()</span>. </p>
 
 </div>
 </div>
@@ -39618,7 +39842,7 @@ Trivial fill with smooth</div></div>
 </dl>
 <dl class="section see"><dt>See also</dt><dd><a class="el" href="#a03836ee45065a6932ccca6363b025f48">findMaxDistanceOneWay</a> returning the points as well</dd></dl>
 <p>Generated from function <span class="tt">MR::findMaxDistanceSqOneWay</span>.</p>
-<p>Calls <span class="tt">MR_findMaxDistanceSqOneWay_MR_MeshPart()</span>. </p>
+<p>Calls <span class="tt">MR_findMaxDistanceSqOneWay()</span>. </p>
 
 </div>
 </div>
@@ -39668,7 +39892,7 @@ Trivial fill with smooth</div></div>
   </dd>
 </dl>
 <p>Generated from function <span class="tt">MR::findMaxDistanceSqOneWay</span>.</p>
-<p>Calls <span class="tt">MR_findMaxDistanceSqOneWay_MR_PointCloud()</span>. </p>
+<p>Calls <span class="tt">MR_findMaxDistanceSqOneWay_pointCloud()</span>. </p>
 
 </div>
 </div>

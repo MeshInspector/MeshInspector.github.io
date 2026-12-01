@@ -1976,6 +1976,9 @@ var hierarchy =
       [ "MR.Const_PolylineMaker", "classMR_1_1Const__PolylineMaker.html", [
         [ "MR.PolylineMaker", "classMR_1_1PolylineMaker.html", null ]
       ] ],
+      [ "MR.Const_PolylinePolylineDistanceResult", "classMR_1_1Const__PolylinePolylineDistanceResult.html", [
+        [ "MR.PolylinePolylineDistanceResult", "classMR_1_1PolylinePolylineDistanceResult.html", null ]
+      ] ],
       [ "MR.Const_PolylineProjectionResult2", "classMR_1_1Const__PolylineProjectionResult2.html", [
         [ "MR.PolylineProjectionResult2", "classMR_1_1PolylineProjectionResult2.html", null ]
       ] ],
@@ -4596,6 +4599,7 @@ var hierarchy =
       [ "MR.Const_Polyline3", "classMR_1_1Const__Polyline3.html", null ],
       [ "MR.Const_PolylineIntersectionResult2", "classMR_1_1Const__PolylineIntersectionResult2.html", null ],
       [ "MR.Const_PolylineMaker", "classMR_1_1Const__PolylineMaker.html", null ],
+      [ "MR.Const_PolylinePolylineDistanceResult", "classMR_1_1Const__PolylinePolylineDistanceResult.html", null ],
       [ "MR.Const_PolylineProjectionResult2", "classMR_1_1Const__PolylineProjectionResult2.html", null ],
       [ "MR.Const_PolylineProjectionResult3", "classMR_1_1Const__PolylineProjectionResult3.html", null ],
       [ "MR.Const_PolylineProjectionResult3Arg", "classMR_1_1Const__PolylineProjectionResult3Arg.html", null ],

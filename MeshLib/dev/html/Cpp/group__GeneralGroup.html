@@ -807,6 +807,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parameters structure for <a class="el" href="group__DecimateGroup.html#gaeafa3a500cea3d03dc8e011409571cac" title="Collapse edges in the polyline according to the settings.">MR::decimatePolyline</a>.  <a href="structMR_1_1DecimatePolylineSettings.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ADecimatePolylineResult" id="r_MR_3A_3ADecimatePolylineResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1DecimatePolylineResult.html">MR::DecimatePolylineResult</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Results of <a class="el" href="group__DecimateGroup.html#ga45b98526f41bd7599cee507344ad60a1" title="Collapse edges in the contour according to the settings.">MR::decimateContour</a>.  <a href="structMR_1_1DecimatePolylineResult.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MR_3A_3APolylinePolylineDistanceResult" id="r_MR_3A_3APolylinePolylineDistanceResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">MR::PolylinePolylineDistanceResult</a></td></tr>
 <tr class="memitem:MR_3A_3APolylineUndirectedEdgeIterator" id="r_MR_3A_3APolylineUndirectedEdgeIterator"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1PolylineUndirectedEdgeIterator.html">MR::PolylineUndirectedEdgeIterator</a></td></tr>
 <tr class="memitem:MR_3A_3APolylineTopology" id="r_MR_3A_3APolylineTopology"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1PolylineTopology.html">MR::PolylineTopology</a></td></tr>
 <tr class="memitem:MR_3A_3APolylineMaker" id="r_MR_3A_3APolylineMaker"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1PolylineMaker.html">MR::PolylineMaker</a></td></tr>
@@ -7526,6 +7527,14 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:gabec2d7d813f0159e3532c158410ca712"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the number of connected components in polyline  <br /></td></tr>
 <tr class="memitem:ga8184701aebff355e04a3f2f5e218a81f" id="r_ga8184701aebff355e04a3f2f5e218a81f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DecimatePolylineResult.html">DecimatePolylineResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8184701aebff355e04a3f2f5e218a81f">MR::decimatePolyline</a> (Polyline3 &amp;polyline, const <a class="el" href="#ga123fe754e35b341ca5ffe226b5eecc9a">DecimatePolylineSettings3</a> &amp;settings={})</td></tr>
 <tr class="memitem:gadcaf03fd3d33f91e795a0b37a7a48020" id="r_gadcaf03fd3d33f91e795a0b37a7a48020"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DecimatePolylineResult.html">DecimatePolylineResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadcaf03fd3d33f91e795a0b37a7a48020">MR::decimateContour</a> (<a class="el" href="#ga19c0568c2b8f7fe1df67adc9cf370bc0">Contour3f</a> &amp;contour, const <a class="el" href="#ga123fe754e35b341ca5ffe226b5eecc9a">DecimatePolylineSettings3</a> &amp;settings={})</td></tr>
+<tr class="memitem:ga85c5080c0614160844abd89186cf53f3" id="r_ga85c5080c0614160844abd89186cf53f3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga85c5080c0614160844abd89186cf53f3">MR::findMaxDistanceOneWay</a> (const Polyline3 &amp;a, const Polyline3 &amp;b, const AffineXf3f *rigidB2A=nullptr, float maxDistanceSq=FLT_MAX)</td></tr>
+<tr class="memdesc:ga85c5080c0614160844abd89186cf53f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the vertex of B-polyline most distant from A-polyline  <br /></td></tr>
+<tr class="memitem:gaafa6445187b29008a6d485f22629f776" id="r_gaafa6445187b29008a6d485f22629f776"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaafa6445187b29008a6d485f22629f776">MR::findMaxDistance</a> (const Polyline3 &amp;a, const Polyline3 &amp;b, const AffineXf3f *rigidB2A=nullptr, float maxDistanceSq=FLT_MAX)</td></tr>
+<tr class="memdesc:gaafa6445187b29008a6d485f22629f776"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the vertex of one polyline most distant from the other polyline (in both directions), the distance to it is the Hausdorff distance between two polylines measured in their vertices  <br /></td></tr>
+<tr class="memitem:ga8c251b19f3a5c70e17ae27210e457d5c" id="r_ga8c251b19f3a5c70e17ae27210e457d5c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8c251b19f3a5c70e17ae27210e457d5c">MR::findHausdorffDistanceOneWay</a> (const Polyline3 &amp;a, const Polyline3 &amp;b, float tolerance, const AffineXf3f *rigidB2A=nullptr, float maxDistanceSq=FLT_MAX)</td></tr>
+<tr class="memdesc:ga8c251b19f3a5c70e17ae27210e457d5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the point of B-polyline (inside its segments as well, not only in vertices) most distant from A-polyline; the distance to it is the one-sided Hausdorff distance from B to A  <br /></td></tr>
+<tr class="memitem:gabf39588fed726f6cb179aec67fe9f937" id="r_gabf39588fed726f6cb179aec67fe9f937"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabf39588fed726f6cb179aec67fe9f937">MR::findHausdorffDistance</a> (const Polyline3 &amp;a, const Polyline3 &amp;b, float tolerance, const AffineXf3f *rigidB2A=nullptr, float maxDistanceSq=FLT_MAX)</td></tr>
+<tr class="memdesc:gabf39588fed726f6cb179aec67fe9f937"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the point of one polyline (not only in vertices) most distant from the other polyline (in both directions); the distance to it is the Hausdorff distance between two polylines  <br /></td></tr>
 <tr class="memitem:ga96c120505ea08821c57b4ed64dee6cda" id="r_ga96c120505ea08821c57b4ed64dee6cda"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga96c120505ea08821c57b4ed64dee6cda">MR::PolylineUndirectedEdgeIterator::PolylineUndirectedEdgeIterator</a> (const <a class="el" href="classMR_1_1PolylineTopology.html">PolylineTopology</a> &amp;topology)</td></tr>
 <tr class="memdesc:ga96c120505ea08821c57b4ed64dee6cda"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates begin iterator  <br /></td></tr>
 <tr class="memitem:gaceb9e42371e4e109bae6cfd91baa5ec1" id="r_gaceb9e42371e4e109bae6cfd91baa5ec1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaceb9e42371e4e109bae6cfd91baa5ec1">MR::PolylineUndirectedEdgeIterator::PolylineUndirectedEdgeIterator</a> ()=default</td></tr>
@@ -13901,6 +13910,11 @@ Variables</h2></td></tr>
 <tr class="memdesc:gaf042d52b52cb89cb1dbf4a779d82f3c6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Number deleted verts. Same as the number of performed collapses.  <br /></td></tr>
 <tr class="memitem:ga5e4317d37968dd6016c8fc5826f9e8f5" id="r_ga5e4317d37968dd6016c8fc5826f9e8f5"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5e4317d37968dd6016c8fc5826f9e8f5">MR::DecimatePolylineResult::errorIntroduced</a> = 0</td></tr>
 <tr class="memdesc:ga5e4317d37968dd6016c8fc5826f9e8f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Max different (as distance) between original contour and result contour.  <br /></td></tr>
+<tr class="memitem:ga887b263209faa376eef03872272ad1ed" id="r_ga887b263209faa376eef03872272ad1ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga2184a4ebcef7a214ba981313f3637935">EdgePoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga887b263209faa376eef03872272ad1ed">MR::PolylinePolylineDistanceResult::a</a></td></tr>
+<tr class="memdesc:ga887b263209faa376eef03872272ad1ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">two points: from polylines A and B respectively, each relative to the topology of its own polyline  <br /></td></tr>
+<tr class="memitem:ga6d6b5a21e8485ce424a25ed9263e43c2" id="r_ga6d6b5a21e8485ce424a25ed9263e43c2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga2184a4ebcef7a214ba981313f3637935">EdgePoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6d6b5a21e8485ce424a25ed9263e43c2">MR::PolylinePolylineDistanceResult::b</a></td></tr>
+<tr class="memitem:ga4b95c863835fcc044c2aa2c29917bd5c" id="r_ga4b95c863835fcc044c2aa2c29917bd5c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4b95c863835fcc044c2aa2c29917bd5c">MR::PolylinePolylineDistanceResult::distSq</a> = 0</td></tr>
+<tr class="memdesc:ga4b95c863835fcc044c2aa2c29917bd5c"><td class="mdescLeft">&#160;</td><td class="mdescRight">squared distance between a and b  <br /></td></tr>
 <tr class="memitem:gab1ed86ede6d5b6c5be5ed47055c9ee11" id="r_gab1ed86ede6d5b6c5be5ed47055c9ee11"><td class="memItemLeft" align="right" valign="top">EdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab1ed86ede6d5b6c5be5ed47055c9ee11">MR::PolylineTopology::HalfEdgeRecord::next</a></td></tr>
 <tr class="memdesc:gab1ed86ede6d5b6c5be5ed47055c9ee11"><td class="mdescLeft">&#160;</td><td class="mdescRight">next counter clock wise half-edge in the origin ring  <br /></td></tr>
 <tr class="memitem:ga3cd5f11c0bc84108cea084772f379962" id="r_ga3cd5f11c0bc84108cea084772f379962"><td class="memItemLeft" align="right" valign="top">VertId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3cd5f11c0bc84108cea084772f379962">MR::PolylineTopology::HalfEdgeRecord::org</a></td></tr>
@@ -76565,6 +76579,120 @@ template&lt;typename I&gt; </div>
 
 </div>
 </div>
+<a id="gabf39588fed726f6cb179aec67fe9f937" name="gabf39588fed726f6cb179aec67fe9f937"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabf39588fed726f6cb179aec67fe9f937">&#9670;&#160;</a></span>findHausdorffDistance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a> MR::findHausdorffDistance </td>
+          <td>(</td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>tolerance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const AffineXf3f *</td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span><span class="paramdefsep"> = </span><span class="paramdefval">FLT_MAX</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPolylineDistance_8h.html">MRMesh/MRPolylineDistance.h</a>&gt;</code></p>
+
+<p>finds the point of one polyline (not only in vertices) most distant from the other polyline (in both directions); the distance to it is the Hausdorff distance between two polylines </p>
+<dl class="section return"><dt>Returns</dt><dd>the found point in a or in b, its projection on the other polyline in the remaining field, and the squared distance between them; if one polyline has no edges, while the other one has, then maxDistanceSq is returned with a valid point in the other polyline only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tolerance</td><td>positive value, the returned distance (not squared) is never above the exact one, and is below it by at most this value (both up to rounding errors in floats); the smaller the value, the longer the computation; if it is not positive then only the vertices are considered </td></tr>
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and one valid point only </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga8c251b19f3a5c70e17ae27210e457d5c" name="ga8c251b19f3a5c70e17ae27210e457d5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8c251b19f3a5c70e17ae27210e457d5c">&#9670;&#160;</a></span>findHausdorffDistanceOneWay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a> MR::findHausdorffDistanceOneWay </td>
+          <td>(</td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>tolerance</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const AffineXf3f *</td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span><span class="paramdefsep"> = </span><span class="paramdefval">FLT_MAX</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPolylineDistance_8h.html">MRMesh/MRPolylineDistance.h</a>&gt;</code></p>
+
+<p>finds the point of B-polyline (inside its segments as well, not only in vertices) most distant from A-polyline; the distance to it is the one-sided Hausdorff distance from B to A </p>
+<p>the maximum can be reached inside a segment of B, where several segments of A are equally close, so the segments of B are halved there till the given tolerance is reached </p><dl class="section return"><dt>Returns</dt><dd>the found point in b, its projection on A-polyline in a, and the squared distance between them; if A-polyline has no edges, then maxDistanceSq is returned with a valid point in b only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tolerance</td><td>positive value, the returned distance (not squared) is never above the exact one, and is below it by at most this value (both up to rounding errors in floats); the smaller the value, the longer the computation; if it is not positive then only the vertices are considered </td></tr>
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and no valid point in a </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="ga41a4a80376fa59dec5b86d85456e9fdf" name="ga41a4a80376fa59dec5b86d85456e9fdf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga41a4a80376fa59dec5b86d85456e9fdf">&#9670;&#160;</a></span>findHeldKey_()</h2>
 
@@ -77107,6 +77235,108 @@ template&lt;typename I&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRWatershedGraph_8h.html">MRMesh/MRWatershedGraph.h</a>&gt;</code></p>
 <p>finds the lowest boundary between basins and its height, which is defined as the minimal different between lowest boundary point and lowest point in a basin </p>
+
+</div>
+</div>
+<a id="gaafa6445187b29008a6d485f22629f776" name="gaafa6445187b29008a6d485f22629f776"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaafa6445187b29008a6d485f22629f776">&#9670;&#160;</a></span>findMaxDistance()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a> MR::findMaxDistance </td>
+          <td>(</td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const AffineXf3f *</td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span><span class="paramdefsep"> = </span><span class="paramdefval">FLT_MAX</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPolylineDistance_8h.html">MRMesh/MRPolylineDistance.h</a>&gt;</code></p>
+
+<p>finds the vertex of one polyline most distant from the other polyline (in both directions), the distance to it is the Hausdorff distance between two polylines measured in their vertices </p>
+<dl class="section return"><dt>Returns</dt><dd>the found vertex in a or in b, its projection on the other polyline in the remaining field, and the squared distance between them; if one polyline has no edges, while the other one has, then maxDistanceSq is returned with a valid point in the other polyline only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and one valid point only </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="ga85c5080c0614160844abd89186cf53f3" name="ga85c5080c0614160844abd89186cf53f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga85c5080c0614160844abd89186cf53f3">&#9670;&#160;</a></span>findMaxDistanceOneWay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1PolylinePolylineDistanceResult.html">PolylinePolylineDistanceResult</a> MR::findMaxDistanceOneWay </td>
+          <td>(</td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Polyline3 &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const AffineXf3f *</td>          <td class="paramname"><span class="paramname"><em>rigidB2A</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDistanceSq</em></span><span class="paramdefsep"> = </span><span class="paramdefval">FLT_MAX</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPolylineDistance_8h.html">MRMesh/MRPolylineDistance.h</a>&gt;</code></p>
+
+<p>finds the vertex of B-polyline most distant from A-polyline </p>
+<dl class="section return"><dt>Returns</dt><dd>the found vertex in b, its projection on A-polyline in a, and the squared distance between them; if A-polyline has no edges, then maxDistanceSq is returned with a valid point in b only </dd></dl>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">rigidB2A</td><td>rigid transformation from B-polyline space to A-polyline space, nullptr considered as identity transformation </td></tr>
+    <tr><td class="paramname">maxDistanceSq</td><td>upper limit on the positive distance in question, if the real distance is larger, then the function exits returning maxDistanceSq and no valid point in a </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -214452,7 +214682,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga21c5ef511dcf3b636ce3f8a5fd699874" name="ga21c5ef511dcf3b636ce3f8a5fd699874"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga21c5ef511dcf3b636ce3f8a5fd699874">&#9670;&#160;</a></span>a <span class="overload">[1/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga21c5ef511dcf3b636ce3f8a5fd699874">&#9670;&#160;</a></span>a <span class="overload">[1/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214466,7 +214696,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gaca69f5d63615624473f947bb8b68d739" name="gaca69f5d63615624473f947bb8b68d739"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaca69f5d63615624473f947bb8b68d739">&#9670;&#160;</a></span>a <span class="overload">[2/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaca69f5d63615624473f947bb8b68d739">&#9670;&#160;</a></span>a <span class="overload">[2/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214480,7 +214710,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga6f7984cdd308a0c9cfdfdab64c870c2f" name="ga6f7984cdd308a0c9cfdfdab64c870c2f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6f7984cdd308a0c9cfdfdab64c870c2f">&#9670;&#160;</a></span>a <span class="overload">[3/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6f7984cdd308a0c9cfdfdab64c870c2f">&#9670;&#160;</a></span>a <span class="overload">[3/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214498,7 +214728,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga87ce7cfc8aa4d50dc87c6ef7b7751cd9" name="ga87ce7cfc8aa4d50dc87c6ef7b7751cd9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga87ce7cfc8aa4d50dc87c6ef7b7751cd9">&#9670;&#160;</a></span>a <span class="overload">[4/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga87ce7cfc8aa4d50dc87c6ef7b7751cd9">&#9670;&#160;</a></span>a <span class="overload">[4/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214516,7 +214746,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad8082db96a699453e8d5686f29c7c235" name="gad8082db96a699453e8d5686f29c7c235"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad8082db96a699453e8d5686f29c7c235">&#9670;&#160;</a></span>a <span class="overload">[5/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad8082db96a699453e8d5686f29c7c235">&#9670;&#160;</a></span>a <span class="overload">[5/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214540,7 +214770,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5a416b6364f2ec163ab839380998b247" name="ga5a416b6364f2ec163ab839380998b247"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5a416b6364f2ec163ab839380998b247">&#9670;&#160;</a></span>a <span class="overload">[6/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5a416b6364f2ec163ab839380998b247">&#9670;&#160;</a></span>a <span class="overload">[6/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214556,7 +214786,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga34d2109107ef4c428253a8755305114b" name="ga34d2109107ef4c428253a8755305114b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga34d2109107ef4c428253a8755305114b">&#9670;&#160;</a></span>a <span class="overload">[7/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga34d2109107ef4c428253a8755305114b">&#9670;&#160;</a></span>a <span class="overload">[7/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214571,8 +214801,24 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga887b263209faa376eef03872272ad1ed" name="ga887b263209faa376eef03872272ad1ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga887b263209faa376eef03872272ad1ed">&#9670;&#160;</a></span>a <span class="overload">[8/19]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga2184a4ebcef7a214ba981313f3637935">EdgePoint</a> MR::PolylinePolylineDistanceResult::a</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>two points: from polylines A and B respectively, each relative to the topology of its own polyline </p>
+
+</div>
+</div>
 <a id="gad1c492e9ade30990c714083f0317bdf6" name="gad1c492e9ade30990c714083f0317bdf6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad1c492e9ade30990c714083f0317bdf6">&#9670;&#160;</a></span>a <span class="overload">[8/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad1c492e9ade30990c714083f0317bdf6">&#9670;&#160;</a></span>a <span class="overload">[9/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214590,7 +214836,7 @@ template&lt;typename T, size_t degree&gt; </div>
 </div>
 </div>
 <a id="ga99d6bff08a40df6a9873566e597b029e" name="ga99d6bff08a40df6a9873566e597b029e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga99d6bff08a40df6a9873566e597b029e">&#9670;&#160;</a></span>a <span class="overload">[9/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga99d6bff08a40df6a9873566e597b029e">&#9670;&#160;</a></span>a <span class="overload">[10/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214608,7 +214854,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gac7250fbdfd02baf9936e263ed527779e" name="gac7250fbdfd02baf9936e263ed527779e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac7250fbdfd02baf9936e263ed527779e">&#9670;&#160;</a></span>a <span class="overload">[10/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac7250fbdfd02baf9936e263ed527779e">&#9670;&#160;</a></span>a <span class="overload">[11/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214626,7 +214872,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad344bdee6f6f01c79ad1f21d6ee2e283" name="gad344bdee6f6f01c79ad1f21d6ee2e283"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad344bdee6f6f01c79ad1f21d6ee2e283">&#9670;&#160;</a></span>a <span class="overload">[11/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad344bdee6f6f01c79ad1f21d6ee2e283">&#9670;&#160;</a></span>a <span class="overload">[12/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214644,7 +214890,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga074d144106e966fd84ea6ac76b9a172b" name="ga074d144106e966fd84ea6ac76b9a172b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga074d144106e966fd84ea6ac76b9a172b">&#9670;&#160;</a></span>a <span class="overload">[12/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga074d144106e966fd84ea6ac76b9a172b">&#9670;&#160;</a></span>a <span class="overload">[13/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214658,7 +214904,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5473b25338c8b8b27c9d38f2b6bb8f89" name="ga5473b25338c8b8b27c9d38f2b6bb8f89"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5473b25338c8b8b27c9d38f2b6bb8f89">&#9670;&#160;</a></span>a <span class="overload">[13/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5473b25338c8b8b27c9d38f2b6bb8f89">&#9670;&#160;</a></span>a <span class="overload">[14/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214676,7 +214922,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaa21d306ff03b1835319727067eff1ccd" name="gaa21d306ff03b1835319727067eff1ccd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa21d306ff03b1835319727067eff1ccd">&#9670;&#160;</a></span>a <span class="overload">[14/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa21d306ff03b1835319727067eff1ccd">&#9670;&#160;</a></span>a <span class="overload">[15/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214692,7 +214938,7 @@ template&lt;typename A, typename B&gt; </div>
 </div>
 </div>
 <a id="ga8b3c5d2f52bedd379a12737883685b69" name="ga8b3c5d2f52bedd379a12737883685b69"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8b3c5d2f52bedd379a12737883685b69">&#9670;&#160;</a></span>a <span class="overload">[15/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8b3c5d2f52bedd379a12737883685b69">&#9670;&#160;</a></span>a <span class="overload">[16/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214711,7 +214957,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga26c9f09ce86daf06e28972f128bd268a" name="ga26c9f09ce86daf06e28972f128bd268a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga26c9f09ce86daf06e28972f128bd268a">&#9670;&#160;</a></span>a <span class="overload">[16/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga26c9f09ce86daf06e28972f128bd268a">&#9670;&#160;</a></span>a <span class="overload">[17/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214728,7 +214974,7 @@ template&lt;class T&gt; </div>
 </div>
 </div>
 <a id="ga42d3b98a66ca10b8a23f540ff55dee07" name="ga42d3b98a66ca10b8a23f540ff55dee07"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga42d3b98a66ca10b8a23f540ff55dee07">&#9670;&#160;</a></span>a <span class="overload">[17/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga42d3b98a66ca10b8a23f540ff55dee07">&#9670;&#160;</a></span>a <span class="overload">[18/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214746,7 +214992,7 @@ template&lt;class T&gt; </div>
 </div>
 </div>
 <a id="ga52ef91aaa0208aa1e90b238eef7bbee9" name="ga52ef91aaa0208aa1e90b238eef7bbee9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga52ef91aaa0208aa1e90b238eef7bbee9">&#9670;&#160;</a></span>a <span class="overload">[18/18]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga52ef91aaa0208aa1e90b238eef7bbee9">&#9670;&#160;</a></span>a <span class="overload">[19/19]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215925,7 +216171,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gabc589d85e328480de8c5972558bd7b3c" name="gabc589d85e328480de8c5972558bd7b3c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabc589d85e328480de8c5972558bd7b3c">&#9670;&#160;</a></span>b <span class="overload">[1/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabc589d85e328480de8c5972558bd7b3c">&#9670;&#160;</a></span>b <span class="overload">[1/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215941,7 +216187,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga092cf8a0fd74634e6e4d50b8cfc9956d" name="ga092cf8a0fd74634e6e4d50b8cfc9956d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga092cf8a0fd74634e6e4d50b8cfc9956d">&#9670;&#160;</a></span>b <span class="overload">[2/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga092cf8a0fd74634e6e4d50b8cfc9956d">&#9670;&#160;</a></span>b <span class="overload">[2/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215957,7 +216203,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gad69a83b856320cef2a9d1f2ef968dbfd" name="gad69a83b856320cef2a9d1f2ef968dbfd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad69a83b856320cef2a9d1f2ef968dbfd">&#9670;&#160;</a></span>b <span class="overload">[3/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad69a83b856320cef2a9d1f2ef968dbfd">&#9670;&#160;</a></span>b <span class="overload">[3/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215971,7 +216217,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gaaf405ad228844bff2d377328b8c2f73c" name="gaaf405ad228844bff2d377328b8c2f73c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaaf405ad228844bff2d377328b8c2f73c">&#9670;&#160;</a></span>b <span class="overload">[4/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaaf405ad228844bff2d377328b8c2f73c">&#9670;&#160;</a></span>b <span class="overload">[4/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -215985,7 +216231,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gad0c89e3405412b9dea74a995aab95f38" name="gad0c89e3405412b9dea74a995aab95f38"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad0c89e3405412b9dea74a995aab95f38">&#9670;&#160;</a></span>b <span class="overload">[5/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad0c89e3405412b9dea74a995aab95f38">&#9670;&#160;</a></span>b <span class="overload">[5/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216003,7 +216249,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafcb4423f5becc13fff968c531455f4e8" name="gafcb4423f5becc13fff968c531455f4e8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafcb4423f5becc13fff968c531455f4e8">&#9670;&#160;</a></span>b <span class="overload">[6/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafcb4423f5becc13fff968c531455f4e8">&#9670;&#160;</a></span>b <span class="overload">[6/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216019,7 +216265,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga9753dfacf3e0613b37e554a7f4b63f8a" name="ga9753dfacf3e0613b37e554a7f4b63f8a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9753dfacf3e0613b37e554a7f4b63f8a">&#9670;&#160;</a></span>b <span class="overload">[7/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9753dfacf3e0613b37e554a7f4b63f8a">&#9670;&#160;</a></span>b <span class="overload">[7/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216034,8 +216280,22 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga6d6b5a21e8485ce424a25ed9263e43c2" name="ga6d6b5a21e8485ce424a25ed9263e43c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6d6b5a21e8485ce424a25ed9263e43c2">&#9670;&#160;</a></span>b <span class="overload">[8/17]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga2184a4ebcef7a214ba981313f3637935">EdgePoint</a> MR::PolylinePolylineDistanceResult::b</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ga9c92b4bc72a2fd317f159c70c50e441c" name="ga9c92b4bc72a2fd317f159c70c50e441c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9c92b4bc72a2fd317f159c70c50e441c">&#9670;&#160;</a></span>b <span class="overload">[8/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9c92b4bc72a2fd317f159c70c50e441c">&#9670;&#160;</a></span>b <span class="overload">[9/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216051,7 +216311,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaab41cf4d5be1d1a224a24a5b484e3a1d" name="gaab41cf4d5be1d1a224a24a5b484e3a1d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaab41cf4d5be1d1a224a24a5b484e3a1d">&#9670;&#160;</a></span>b <span class="overload">[9/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaab41cf4d5be1d1a224a24a5b484e3a1d">&#9670;&#160;</a></span>b <span class="overload">[10/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216069,7 +216329,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1c18eb2cefaafa045ec3e26dc9948f71" name="ga1c18eb2cefaafa045ec3e26dc9948f71"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1c18eb2cefaafa045ec3e26dc9948f71">&#9670;&#160;</a></span>b <span class="overload">[10/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1c18eb2cefaafa045ec3e26dc9948f71">&#9670;&#160;</a></span>b <span class="overload">[11/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216087,7 +216347,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga34ba656028d463bdd70196ca015bdeab" name="ga34ba656028d463bdd70196ca015bdeab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga34ba656028d463bdd70196ca015bdeab">&#9670;&#160;</a></span>b <span class="overload">[11/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga34ba656028d463bdd70196ca015bdeab">&#9670;&#160;</a></span>b <span class="overload">[12/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216101,7 +216361,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga76de47a66aabde4757e7e6fae8895a59" name="ga76de47a66aabde4757e7e6fae8895a59"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga76de47a66aabde4757e7e6fae8895a59">&#9670;&#160;</a></span>b <span class="overload">[12/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga76de47a66aabde4757e7e6fae8895a59">&#9670;&#160;</a></span>b <span class="overload">[13/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216117,7 +216377,7 @@ template&lt;typename A, typename B&gt; </div>
 </div>
 </div>
 <a id="ga7ad9a3fd75d2c4414e75599a4eb0d497" name="ga7ad9a3fd75d2c4414e75599a4eb0d497"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7ad9a3fd75d2c4414e75599a4eb0d497">&#9670;&#160;</a></span>b <span class="overload">[13/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7ad9a3fd75d2c4414e75599a4eb0d497">&#9670;&#160;</a></span>b <span class="overload">[14/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216135,7 +216395,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2adde456867209868cd165e976db06d2" name="ga2adde456867209868cd165e976db06d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2adde456867209868cd165e976db06d2">&#9670;&#160;</a></span>b <span class="overload">[14/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2adde456867209868cd165e976db06d2">&#9670;&#160;</a></span>b <span class="overload">[15/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216151,7 +216411,7 @@ template&lt;class T&gt; </div>
 </div>
 </div>
 <a id="ga74973d963ba6b88826bc0f458b08e827" name="ga74973d963ba6b88826bc0f458b08e827"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga74973d963ba6b88826bc0f458b08e827">&#9670;&#160;</a></span>b <span class="overload">[15/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga74973d963ba6b88826bc0f458b08e827">&#9670;&#160;</a></span>b <span class="overload">[16/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -216167,7 +216427,7 @@ template&lt;class T&gt; </div>
 </div>
 </div>
 <a id="ga4bb6813b4c01f5510e20837676efa7ae" name="ga4bb6813b4c01f5510e20837676efa7ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4bb6813b4c01f5510e20837676efa7ae">&#9670;&#160;</a></span>b <span class="overload">[16/16]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4bb6813b4c01f5510e20837676efa7ae">&#9670;&#160;</a></span>b <span class="overload">[17/17]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223707,7 +223967,7 @@ template&lt;class T&gt; </div>
 </div>
 </div>
 <a id="ga2023bc52007c9cadd411bd5e573aae9e" name="ga2023bc52007c9cadd411bd5e573aae9e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2023bc52007c9cadd411bd5e573aae9e">&#9670;&#160;</a></span>distSq <span class="overload">[1/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2023bc52007c9cadd411bd5e573aae9e">&#9670;&#160;</a></span>distSq <span class="overload">[1/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223723,7 +223983,7 @@ template&lt;class T&gt; </div>
 </div>
 </div>
 <a id="gafe05b997a712f074a3053f11dab0a7eb" name="gafe05b997a712f074a3053f11dab0a7eb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafe05b997a712f074a3053f11dab0a7eb">&#9670;&#160;</a></span>distSq <span class="overload">[2/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafe05b997a712f074a3053f11dab0a7eb">&#9670;&#160;</a></span>distSq <span class="overload">[2/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223739,7 +223999,7 @@ template&lt;class T&gt; </div>
 </div>
 </div>
 <a id="gab04e26fe4503fb08898aaeccad548f71" name="gab04e26fe4503fb08898aaeccad548f71"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab04e26fe4503fb08898aaeccad548f71">&#9670;&#160;</a></span>distSq <span class="overload">[3/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab04e26fe4503fb08898aaeccad548f71">&#9670;&#160;</a></span>distSq <span class="overload">[3/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -223754,8 +224014,24 @@ template&lt;class T&gt; </div>
 
 </div>
 </div>
+<a id="ga4b95c863835fcc044c2aa2c29917bd5c" name="ga4b95c863835fcc044c2aa2c29917bd5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4b95c863835fcc044c2aa2c29917bd5c">&#9670;&#160;</a></span>distSq <span class="overload">[4/5]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::PolylinePolylineDistanceResult::distSq = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>squared distance between a and b </p>
+
+</div>
+</div>
 <a id="ga254fa3cf488a854853a6b959c1abb8e4" name="ga254fa3cf488a854853a6b959c1abb8e4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga254fa3cf488a854853a6b959c1abb8e4">&#9670;&#160;</a></span>distSq <span class="overload">[4/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga254fa3cf488a854853a6b959c1abb8e4">&#9670;&#160;</a></span>distSq <span class="overload">[5/5]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

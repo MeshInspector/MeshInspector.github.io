@@ -909,6 +909,7 @@ var annotated_dup =
       [ "Polyline", "structMR_1_1Polyline.html", "structMR_1_1Polyline" ],
       [ "PolylineIntersectionResult2", "structMR_1_1PolylineIntersectionResult2.html", "structMR_1_1PolylineIntersectionResult2" ],
       [ "PolylineMaker", "structMR_1_1PolylineMaker.html", "structMR_1_1PolylineMaker" ],
+      [ "PolylinePolylineDistanceResult", "structMR_1_1PolylinePolylineDistanceResult.html", "structMR_1_1PolylinePolylineDistanceResult" ],
       [ "PolylineProjectionResult", "structMR_1_1PolylineProjectionResult.html", "structMR_1_1PolylineProjectionResult" ],
       [ "PolylineProjectionResult3Arg", "structMR_1_1PolylineProjectionResult3Arg.html", "structMR_1_1PolylineProjectionResult3Arg" ],
       [ "PolylineProjectionWithOffsetResult", "structMR_1_1PolylineProjectionWithOffsetResult.html", "structMR_1_1PolylineProjectionWithOffsetResult" ],

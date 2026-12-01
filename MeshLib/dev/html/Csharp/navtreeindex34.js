@@ -1,5 +1,10 @@
 var NAVTREEINDEX34 =
 {
+"classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#a3abaabd7530d9ec0091c1f2ed7c7be22":[9,3,0,0,0,286,1],
+"classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#a4811f146e328179b96c0e0f3075d62eb":[9,3,0,0,0,286,0],
+"classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#a6ee9e295b9c53f647d0745f0c2ee57b8":[9,3,0,0,0,286,7],
+"classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#a70ac98fed9c3de29fc185e5bcec381ca":[9,3,0,0,0,286,5],
+"classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#a8ec5bbaece53dd244d9adbdce37bf9f4":[9,3,0,0,0,286,3],
 "classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#a91b8c2610c7c1cec82e09d4687ecd268":[9,3,0,0,0,286,2],
 "classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#abdf70b00a3ad38ad8b5723cd824a26f5":[9,3,0,0,0,286,4],
 "classMR_1_1Const__BMap__MRPixelId__MRPixelId.html#ac4ddc283d53b3e2080e6fe3ea9366a35":[9,3,0,0,0,286,6],
@@ -244,10 +249,5 @@ var NAVTREEINDEX34 =
 "classMR_1_1Const__BaseUnionFind__MRIdMRSurfaceDistanceStartTag.html#a926125a968baafc48869c63a827f6a22":[9,3,0,0,0,269,8],
 "classMR_1_1Const__BaseUnionFind__MRIdMRSurfaceDistanceStartTag.html#ae336abd0e283b201ce416244e4b3e98f":[9,3,0,0,0,269,4],
 "classMR_1_1Const__BaseUnionFind__MRIdMRSurfaceDistanceStartTag.html#aef3f216791a0145a8615ab7b47ab1ca9":[9,3,0,0,0,269,7],
-"classMR_1_1Const__BaseUnionFind__MRIdMRSurfaceDistanceStartTag.html#afd03270438bf2a95d83a3239d88b3816":[9,3,0,0,0,269,5],
-"classMR_1_1Const__BaseUnionFind__MRUndirectedEdgeId.html":[9,3,0,0,0,270],
-"classMR_1_1Const__BaseUnionFind__MRUndirectedEdgeId.html#a0d220ad63e25886d7b9a4e86b407e1c1":[9,3,0,0,0,270,9],
-"classMR_1_1Const__BaseUnionFind__MRUndirectedEdgeId.html#a2a481cc18bfd2c46265b5f905fa23035":[9,3,0,0,0,270,1],
-"classMR_1_1Const__BaseUnionFind__MRUndirectedEdgeId.html#a626612a36f6ae3e7777d4085204ce913":[9,3,0,0,0,270,0],
-"classMR_1_1Const__BaseUnionFind__MRUndirectedEdgeId.html#a7bd4093169cadb5d3df2aa8fe55c5e76":[9,3,0,0,0,270,7]
+"classMR_1_1Const__BaseUnionFind__MRIdMRSurfaceDistanceStartTag.html#afd03270438bf2a95d83a3239d88b3816":[9,3,0,0,0,269,5]
 };

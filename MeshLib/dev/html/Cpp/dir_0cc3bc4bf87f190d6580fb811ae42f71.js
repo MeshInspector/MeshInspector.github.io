@@ -343,6 +343,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MRPolyline2Project.h", "MRPolyline2Project_8h.html", null ],
     [ "MRPolylineComponents.h", "MRPolylineComponents_8h.html", "MRPolylineComponents_8h" ],
     [ "MRPolylineDecimate.h", "MRPolylineDecimate_8h.html", "MRPolylineDecimate_8h" ],
+    [ "MRPolylineDistance.h", "MRPolylineDistance_8h.html", "MRPolylineDistance_8h" ],
     [ "MRPolylineEdgeIterator.h", "MRPolylineEdgeIterator_8h.html", null ],
     [ "MRPolylineProject.h", "MRPolylineProject_8h.html", "MRPolylineProject_8h" ],
     [ "MRPolylineRelax.h", "MRPolylineRelax_8h.html", "MRPolylineRelax_8h" ],

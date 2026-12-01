@@ -219,10 +219,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:abee9d142c3e0884b7642a62ac6c6a142"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the vertex of B-mesh most distant from A-mesh  <br /></td></tr>
 <tr class="memitem:a959f02d6207556e3519c13cef9f8e607" id="r_a959f02d6207556e3519c13cef9f8e607"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#aaaef17266d43a3f23b258d9769d940f7">MR_MeshMeshDistanceResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a959f02d6207556e3519c13cef9f8e607">MR_findMaxDistance</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *a, const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *b, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *rigidB2A, const float *maxDistanceSq)</td></tr>
 <tr class="memdesc:a959f02d6207556e3519c13cef9f8e607"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the vertex of one mesh most distant from the other mesh (in both directions)  <br /></td></tr>
-<tr class="memitem:aa37f1c0b217c29426a2ec7de035b6d30" id="r_aa37f1c0b217c29426a2ec7de035b6d30"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa37f1c0b217c29426a2ec7de035b6d30">MR_findMaxDistanceSqOneWay_MR_MeshPart</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *a, const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *b, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *rigidB2A, const float *maxDistanceSq)</td></tr>
-<tr class="memdesc:aa37f1c0b217c29426a2ec7de035b6d30"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the maximum of the squared distances from each B-mesh vertex to A-mesh; please see findHausdorffDistanceOneWay, which considers all points of B-mesh and not only its vertices  <br /></td></tr>
-<tr class="memitem:aca0a1e41eae8e5341359074904b1d5d8" id="r_aca0a1e41eae8e5341359074904b1d5d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca0a1e41eae8e5341359074904b1d5d8">MR_findMaxDistanceSq_MR_MeshPart</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *a, const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *b, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *rigidB2A, const float *maxDistanceSq)</td></tr>
-<tr class="memdesc:aca0a1e41eae8e5341359074904b1d5d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the maximum of squared distances from each mesh vertex to the other mesh (in both directions); please see findHausdorffDistance, which considers all points of the meshes and not only their vertices  <br /></td></tr>
+<tr class="memitem:a77ffcad22f165ef9e86b8ab05d63b19e" id="r_a77ffcad22f165ef9e86b8ab05d63b19e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77ffcad22f165ef9e86b8ab05d63b19e">MR_findMaxDistanceSqOneWay</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *a, const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *b, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *rigidB2A, const float *maxDistanceSq)</td></tr>
+<tr class="memdesc:a77ffcad22f165ef9e86b8ab05d63b19e"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the maximum of the squared distances from each B-mesh vertex to A-mesh; please see findHausdorffDistanceOneWay, which considers all points of B-mesh and not only its vertices  <br /></td></tr>
+<tr class="memitem:a5cb11c4d64f4e0addeb7977fc07db52c" id="r_a5cb11c4d64f4e0addeb7977fc07db52c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cb11c4d64f4e0addeb7977fc07db52c">MR_findMaxDistanceSq</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *a, const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *b, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *rigidB2A, const float *maxDistanceSq)</td></tr>
+<tr class="memdesc:a5cb11c4d64f4e0addeb7977fc07db52c"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the maximum of squared distances from each mesh vertex to the other mesh (in both directions); please see findHausdorffDistance, which considers all points of the meshes and not only their vertices  <br /></td></tr>
 <tr class="memitem:a7c04b5936542c6d970efae86375a3ed7" id="r_a7c04b5936542c6d970efae86375a3ed7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#aaaef17266d43a3f23b258d9769d940f7">MR_MeshMeshDistanceResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c04b5936542c6d970efae86375a3ed7">MR_findHausdorffDistanceOneWay</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *a, const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *b, float tolerance, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *rigidB2A, const float *maxDistanceSq)</td></tr>
 <tr class="memdesc:a7c04b5936542c6d970efae86375a3ed7"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the point of B-mesh (inside its triangles as well, not only in vertices) most distant from A-mesh; the distance to it is the one-sided Hausdorff distance from B to A  <br /></td></tr>
 <tr class="memitem:a1a1f8bd7b36972a1be6d9d5e065ed4b5" id="r_a1a1f8bd7b36972a1be6d9d5e065ed4b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#aaaef17266d43a3f23b258d9769d940f7">MR_MeshMeshDistanceResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a1f8bd7b36972a1be6d9d5e065ed4b5">MR_findHausdorffDistance</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *a, const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *b, float tolerance, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *rigidB2A, const float *maxDistanceSq)</td></tr>
@@ -595,14 +595,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aca0a1e41eae8e5341359074904b1d5d8" name="aca0a1e41eae8e5341359074904b1d5d8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aca0a1e41eae8e5341359074904b1d5d8">&#9670;&#160;</a></span>MR_findMaxDistanceSq_MR_MeshPart()</h2>
+<a id="a5cb11c4d64f4e0addeb7977fc07db52c" name="a5cb11c4d64f4e0addeb7977fc07db52c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cb11c4d64f4e0addeb7977fc07db52c">&#9670;&#160;</a></span>MR_findMaxDistanceSq()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float MR_findMaxDistanceSq_MR_MeshPart </td>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float MR_findMaxDistanceSq </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
@@ -636,14 +636,14 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aa37f1c0b217c29426a2ec7de035b6d30" name="aa37f1c0b217c29426a2ec7de035b6d30"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa37f1c0b217c29426a2ec7de035b6d30">&#9670;&#160;</a></span>MR_findMaxDistanceSqOneWay_MR_MeshPart()</h2>
+<a id="a77ffcad22f165ef9e86b8ab05d63b19e" name="a77ffcad22f165ef9e86b8ab05d63b19e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77ffcad22f165ef9e86b8ab05d63b19e">&#9670;&#160;</a></span>MR_findMaxDistanceSqOneWay()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float MR_findMaxDistanceSqOneWay_MR_MeshPart </td>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float MR_findMaxDistanceSqOneWay </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>

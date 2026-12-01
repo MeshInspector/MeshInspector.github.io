@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"classmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#a0da0d7eb0bde312633f10e3977161ff6":[9,6,0,0,0,451,8],
 "classmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#a0da0d7eb0bde312633f10e3977161ff6":[9,6,1,0,0,451,8],
 "classmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#a10d79de4ca53e8be953d545e455b9d26":[9,6,0,0,0,451,1],
 "classmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#a10d79de4ca53e8be953d545e455b9d26":[9,6,1,0,0,451,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "classmeshlib_1_1FlowAggregator.html#a6145c97b9982dce6a0eccc2e04419990":[9,6,0,0,0,461,4],
 "classmeshlib_1_1FlowAggregator.html#a6145c97b9982dce6a0eccc2e04419990":[9,6,1,0,0,461,4],
 "classmeshlib_1_1FlowAggregator.html#a816a30f87f350d34743d1a199e51f5bf":[9,6,0,0,0,461,6],
-"classmeshlib_1_1FlowAggregator.html#a816a30f87f350d34743d1a199e51f5bf":[9,6,1,0,0,461,6],
-"classmeshlib_1_1FlowAggregator.html#a948b0c6a73890cc2ba58f626f985376f":[9,6,0,0,0,461,9]
+"classmeshlib_1_1FlowAggregator.html#a816a30f87f350d34743d1a199e51f5bf":[9,6,1,0,0,461,6]
 };

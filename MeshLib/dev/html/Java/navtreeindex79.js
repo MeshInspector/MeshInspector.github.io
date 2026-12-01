@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"classmeshlib_1_1MeshOrPointsXf.html#af3e304c1f44b617cb831ecdf7f8b2c50":[9,6,0,0,0,644,4],
 "classmeshlib_1_1MeshOrPointsXf.html#af3e304c1f44b617cb831ecdf7f8b2c50":[9,6,1,0,0,644,4],
 "classmeshlib_1_1MeshOrPointsXf.html#afc0f8002bc8be24b3d6570e85ddef6e0":[9,6,0,0,0,644,6],
 "classmeshlib_1_1MeshOrPointsXf.html#afc0f8002bc8be24b3d6570e85ddef6e0":[9,6,1,0,0,644,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "classmeshlib_1_1MeshRelaxParams.html#ac1fbc22c7076df5d15eb2cbeb97e5121":[9,6,0,0,0,651,8],
 "classmeshlib_1_1MeshRelaxParams.html#ac1fbc22c7076df5d15eb2cbeb97e5121":[9,6,1,0,0,651,8],
 "classmeshlib_1_1MeshRelaxParams.html#acf09a0b09031c6259c22dc23201922d4":[9,6,0,0,0,651,4],
-"classmeshlib_1_1MeshRelaxParams.html#acf09a0b09031c6259c22dc23201922d4":[9,6,1,0,0,651,4],
-"classmeshlib_1_1MeshRelaxParams.html#adf17b32f2cdd09aa4a8117b01d9f9f31":[9,6,0,0,0,651,20]
+"classmeshlib_1_1MeshRelaxParams.html#acf09a0b09031c6259c22dc23201922d4":[9,6,1,0,0,651,4]
 };

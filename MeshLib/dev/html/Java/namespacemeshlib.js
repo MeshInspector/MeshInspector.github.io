@@ -849,6 +849,7 @@ var namespacemeshlib =
     [ "Polyline3", "classmeshlib_1_1Polyline3.html", "classmeshlib_1_1Polyline3" ],
     [ "PolylineIntersectionResult2", "classmeshlib_1_1PolylineIntersectionResult2.html", "classmeshlib_1_1PolylineIntersectionResult2" ],
     [ "PolylineMaker", "classmeshlib_1_1PolylineMaker.html", "classmeshlib_1_1PolylineMaker" ],
+    [ "PolylinePolylineDistanceResult", "classmeshlib_1_1PolylinePolylineDistanceResult.html", "classmeshlib_1_1PolylinePolylineDistanceResult" ],
     [ "PolylineProjectionResult2", "classmeshlib_1_1PolylineProjectionResult2.html", "classmeshlib_1_1PolylineProjectionResult2" ],
     [ "PolylineProjectionResult3", "classmeshlib_1_1PolylineProjectionResult3.html", "classmeshlib_1_1PolylineProjectionResult3" ],
     [ "PolylineProjectionResult3Arg", "classmeshlib_1_1PolylineProjectionResult3Arg.html", "classmeshlib_1_1PolylineProjectionResult3Arg" ],

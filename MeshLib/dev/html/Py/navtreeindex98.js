@@ -1,5 +1,15 @@
 var NAVTREEINDEX98 =
 {
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#a97ef3a2a103b7cb411986cbd341c098b":[9,1,1,0,1,289,2],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#ab868ab4bd1d7ed80ca679d420b36b655":[9,1,0,0,2,289,5],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#ab868ab4bd1d7ed80ca679d420b36b655":[9,1,1,0,1,289,5],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#acdafcb7568df953b418a811982285dd6":[9,1,0,0,2,289,9],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#acdafcb7568df953b418a811982285dd6":[9,1,1,0,1,289,9],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#adc381a99265cfef419a2c9a8a7b00669":[9,1,0,0,2,289,1],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#adc381a99265cfef419a2c9a8a7b00669":[9,1,1,0,1,289,1],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#af7423ebac87a9ba5137fa6753c268176":[9,1,0,0,2,289,8],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap_470b3003f182c2e14af1c0fdd3f17a9f.html#af7423ebac87a9ba5137fa6753c268176":[9,1,1,0,1,289,8],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__std__filesystem__path__std__string__phmap__Hash_7b1452f90712c89d2f4a2e59d167369b.html":[9,1,0,0,2,290],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__std__filesystem__path__std__string__phmap__Hash_7b1452f90712c89d2f4a2e59d167369b.html":[9,1,1,0,1,290],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__std__filesystem__path__std__string__phmap__Hash_7b1452f90712c89d2f4a2e59d167369b.html#a1cc1770b8447bbc21a627500d8c2368a":[9,1,0,0,2,290,1],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__std__filesystem__path__std__string__phmap__Hash_7b1452f90712c89d2f4a2e59d167369b.html#a1cc1770b8447bbc21a627500d8c2368a":[9,1,1,0,1,290,1],
@@ -239,15 +249,5 @@ var NAVTREEINDEX98 =
 "classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a3d4a00473014bca32d8776f6a1412d8a":[9,1,1,0,1,313,1],
 "classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a57c8244057bdf153d151905a5d722f01":[9,1,0,0,2,313,4],
 "classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a57c8244057bdf153d151905a5d722f01":[9,1,1,0,1,313,4],
-"classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a5de67dc9755810969fae9c3f063c0b71":[9,1,0,0,2,313,3],
-"classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a5de67dc9755810969fae9c3f063c0b71":[9,1,1,0,1,313,3],
-"classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a9e56a8db9512a96d3d5fed6f86f75698":[9,1,0,0,2,313,2],
-"classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a9e56a8db9512a96d3d5fed6f86f75698":[9,1,1,0,1,313,2],
-"classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#abaee3a6da78a984a95080c07d8a40b73":[9,1,0,0,2,313,0],
-"classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#abaee3a6da78a984a95080c07d8a40b73":[9,1,1,0,1,313,0],
-"classmrmeshpy_1_1Const__std__array__WeightedVertexT__double__3.html":[9,1,0,0,2,314],
-"classmrmeshpy_1_1Const__std__array__WeightedVertexT__double__3.html":[9,1,1,0,1,314],
-"classmrmeshpy_1_1Const__std__array__WeightedVertexT__double__3.html#a12f9276726c1d274d483d9b20826f319":[9,1,0,0,2,314,0],
-"classmrmeshpy_1_1Const__std__array__WeightedVertexT__double__3.html#a12f9276726c1d274d483d9b20826f319":[9,1,1,0,1,314,0],
-"classmrmeshpy_1_1Const__std__array__WeightedVertexT__double__3.html#a6581a8ee1c458240de081e3da8cc4989":[9,1,0,0,2,314,1]
+"classmrmeshpy_1_1Const__std__array__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__3.html#a5de67dc9755810969fae9c3f063c0b71":[9,1,0,0,2,313,3]
 };

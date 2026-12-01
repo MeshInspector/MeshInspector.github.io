@@ -1116,6 +1116,7 @@ var hierarchy =
     [ "MR::Cuda::Polyline3DataHolder", "classMR_1_1Cuda_1_1Polyline3DataHolder.html", null ],
     [ "MR::PolylineIntersectionResult2", "structMR_1_1PolylineIntersectionResult2.html", null ],
     [ "MR::PolylineMaker", "structMR_1_1PolylineMaker.html", null ],
+    [ "MR::PolylinePolylineDistanceResult", "structMR_1_1PolylinePolylineDistanceResult.html", null ],
     [ "MR::PolylineProjectionResult< V >", "structMR_1_1PolylineProjectionResult.html", null ],
     [ "PolylineProjectionResult3", null, [
       [ "MR::PolylineProjectionResult3Arg", "structMR_1_1PolylineProjectionResult3Arg.html", null ]
