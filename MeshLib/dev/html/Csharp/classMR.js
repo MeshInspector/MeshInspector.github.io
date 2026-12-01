@@ -3677,7 +3677,7 @@ var classMR =
     [ "findMaxDistanceSqOneWay", "classMR.html#aee9c51ae109f9315624450df26808e81", null ],
     [ "findMaxProjectionOnPolyline", "classMR.html#a8eba0793e2b9e4ea2f5871cf456b770b", null ],
     [ "findMeshEdgesInBall", "classMR.html#a6e88564f5dac3769abbc55fe4dbe606d", null ],
-    [ "findMinimalSpanningTree", "classMR.html#a1d94dd55cb8a43913af3cc2fafbec439", null ],
+    [ "findMinimalSpanningTree", "classMR.html#af98cd38a6d396877478653134666a0e1", null ],
     [ "findMultiBoundaryNeighborhoodVerts", "classMR.html#a327b8f41e3018d13d51d84f9d586860e", null ],
     [ "findMultipleEdges", "classMR.html#a7f83ae4dbc26149e95490ea2cf809ea5", null ],
     [ "findNClosestPointsPerPoint", "classMR.html#a185020c82b0426d0ac69008669539403", null ],

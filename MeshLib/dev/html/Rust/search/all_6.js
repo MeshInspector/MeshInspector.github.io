@@ -261,7 +261,7 @@ var searchData=
   ['find_5fmax_5fdistance_5fsq_5fpoint_5fcloud_258',['find_max_distance_sq_point_cloud',['../namespacemeshlib.html#af37a1e8d0e1239a2953438daf8520bd2',1,'meshlib']]],
   ['find_5fmax_5fprojection_5fon_5fpolyline_259',['find_max_projection_on_polyline',['../namespacemeshlib.html#a4e665673f225309c8b62de632132c487',1,'meshlib']]],
   ['find_5fmesh_5fedges_5fin_5fball_260',['find_mesh_edges_in_ball',['../namespacemeshlib.html#adb469f29f2c481b47f8fc18788deec1b',1,'meshlib']]],
-  ['find_5fminimal_5fspanning_5ftree_261',['find_minimal_spanning_tree',['../namespacemeshlib.html#a1ccc258aa8bb8bfb471be861b7b2a9a8',1,'meshlib']]],
+  ['find_5fminimal_5fspanning_5ftree_261',['find_minimal_spanning_tree',['../namespacemeshlib.html#a4dcfaf1b44cfb0ed3c9dea08ab155b95',1,'meshlib']]],
   ['find_5fmulti_5fboundary_5fneighborhood_5fverts_262',['find_multi_boundary_neighborhood_verts',['../namespacemeshlib.html#a52d295397d9020c3fbbfce9bfe77ac24',1,'meshlib']]],
   ['find_5fmultiple_5fedges_263',['find_multiple_edges',['../namespacemeshlib.html#abe72caca31ee8d25067d5fd0c11afdc7',1,'meshlib']]],
   ['find_5fmut_264',['find_mut',['../structmeshlib_1_1Object.html#ab5f77e5925606c0480c4d997f514d844',1,'meshlib::Object']]],

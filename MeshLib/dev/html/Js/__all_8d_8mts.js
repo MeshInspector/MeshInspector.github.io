@@ -3675,7 +3675,7 @@ var __all_8d_8mts =
     [ "findMaxDistanceSqOneWay_pointCloud", "__all_8d_8mts.html#adebce29af7852a357fb4064cae5fcbbd", null ],
     [ "findMaxProjectionOnPolyline", "__all_8d_8mts.html#a9847059bb0704ad723df8b4f5104d2d3", null ],
     [ "findMeshEdgesInBall", "__all_8d_8mts.html#afc898606fb748f4b4647d80d981e7ae4", null ],
-    [ "findMinimalSpanningTree", "__all_8d_8mts.html#ac90f340a12296139c6e51074158dcc98", null ],
+    [ "findMinimalSpanningTree", "__all_8d_8mts.html#a52cba06c26b8dd2072033fc578694a13", null ],
     [ "findMultiBoundaryNeighborhoodVerts", "__all_8d_8mts.html#a12c49eb3c58545314806be4ac224bb9a", null ],
     [ "findMultipleEdges", "__all_8d_8mts.html#a000ccaf1d199fd65ff0c1d27ec3adef4", null ],
     [ "findNClosestPointsPerPoint", "__all_8d_8mts.html#ae5aad885dc4cd886a6dce6159e2a325d", null ],
