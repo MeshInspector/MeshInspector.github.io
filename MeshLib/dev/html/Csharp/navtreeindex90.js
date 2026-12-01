@@ -1,5 +1,6 @@
 var NAVTREEINDEX90 =
 {
+"classMR_1_1Const__TriangulateHolesParams.html#acb807f9c9cdce7fe8855b755490277de":[9,3,0,0,0,944,2],
 "classMR_1_1Const__TriangulateHolesParams.html#ad4d55cda7cb614bf949b8197891cac35":[9,3,0,0,0,944,3],
 "classMR_1_1Const__Triangulation.html":[9,3,0,0,0,945],
 "classMR_1_1Const__Triangulation.html#a0bc80d632dfc888b4b1cfb822ea07814":[9,3,0,0,0,945,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX90 =
 "classMR_1_1Const__UndirectedEdge2RegionMap.html":[9,3,0,0,0,966],
 "classMR_1_1Const__UndirectedEdge2RegionMap.html#a19cdc5c84068206acc9e1bc5a4e4b920":[9,3,0,0,0,966,16],
 "classMR_1_1Const__UndirectedEdge2RegionMap.html#a1c4d101323f95384cd0883f3ec560182":[9,3,0,0,0,966,9],
-"classMR_1_1Const__UndirectedEdge2RegionMap.html#a1d186c3b51b395dfc1b8e94df8b326c0":[9,3,0,0,0,966,24],
-"classMR_1_1Const__UndirectedEdge2RegionMap.html#a20583bfebad8fe64a7e450164bf1ce86":[9,3,0,0,0,966,10]
+"classMR_1_1Const__UndirectedEdge2RegionMap.html#a1d186c3b51b395dfc1b8e94df8b326c0":[9,3,0,0,0,966,24]
 };

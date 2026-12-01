@@ -1,5 +1,6 @@
 var NAVTREEINDEX222 =
 {
+"structmeshlib_1_1std__vector__MR__Box3f__MR__Allocator__MR__Box3f.html#afec5b97d04edd9fa569da731b44eb763":[9,5,1,0,0,1325,16],
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2d9bfbb3be8b9bf2e0abd511d172c2bb5.html":[9,5,0,0,0,1339],
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2d9bfbb3be8b9bf2e0abd511d172c2bb5.html":[9,5,1,0,0,1326],
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2d9bfbb3be8b9bf2e0abd511d172c2bb5.html#a000c8b756a2ee792224cdc80e64a934d":[9,5,0,0,0,1339,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX222 =
 "structmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#a984f8d19a0cba8927055dcc1a440b1e9":[9,5,1,0,0,1331,20],
 "structmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#aa42912329bee2f6b6afef2407c5deecc":[9,5,0,0,0,1344,8],
 "structmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#aa42912329bee2f6b6afef2407c5deecc":[9,5,1,0,0,1331,8],
-"structmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#aa971071c17526d258f60b272e323a622":[9,5,0,0,0,1344,5],
-"structmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#aa971071c17526d258f60b272e323a622":[9,5,1,0,0,1331,5]
+"structmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#aa971071c17526d258f60b272e323a622":[9,5,0,0,0,1344,5]
 };

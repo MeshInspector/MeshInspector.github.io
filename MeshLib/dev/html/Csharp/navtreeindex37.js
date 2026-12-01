@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classMR_1_1Const__Buffer__MRIdMRSurfaceDistanceStartTag__MRIdMRSurfaceDistanceStartTag.html#a5da648801acc1abf9469695cdc96125b":[9,3,0,0,0,313,3],
 "classMR_1_1Const__Buffer__MRIdMRSurfaceDistanceStartTag__MRIdMRSurfaceDistanceStartTag.html#a612823811a8722ea5dd8b7797c95297e":[9,3,0,0,0,313,5],
 "classMR_1_1Const__Buffer__MRIdMRSurfaceDistanceStartTag__MRIdMRSurfaceDistanceStartTag.html#a73e79507b70b247d480f09788eb66977":[9,3,0,0,0,313,9],
 "classMR_1_1Const__Buffer__MRIdMRSurfaceDistanceStartTag__MRIdMRSurfaceDistanceStartTag.html#a772c9e640b370a88b5ce1365ae756b48":[9,3,0,0,0,313,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classMR_1_1Const__ChangVoxelSelectionAction.html#a6532656c3c201c8c9044381a99664f52":[9,3,0,0,0,366,10],
 "classMR_1_1Const__ChangVoxelSelectionAction.html#a7fe7dcc7e5ab5eeb8ccfb6d4710ffd65":[9,3,0,0,0,366,7],
 "classMR_1_1Const__ChangVoxelSelectionAction.html#aa69297a48a9ca945c12f36b7667020e4":[9,3,0,0,0,366,2],
-"classMR_1_1Const__ChangVoxelSelectionAction.html#aa8ec18334f3f585b2144817f380e252f":[9,3,0,0,0,366,6],
-"classMR_1_1Const__ChangeActiveBoxAction.html":[9,3,0,0,0,327]
+"classMR_1_1Const__ChangVoxelSelectionAction.html#aa8ec18334f3f585b2144817f380e252f":[9,3,0,0,0,366,6]
 };

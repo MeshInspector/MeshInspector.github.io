@@ -1,5 +1,6 @@
 var NAVTREEINDEX149 =
 {
+"expected__MR__SimpleBinaryVolume__std__string_8h.html#af7e4c59f1c627a9eabb93174d4af264c":[9,2,2,0,0,0,0,2,32,9],
 "expected__MR__SimpleBinaryVolume__std__string_8h.html#afe8a224053e6ca5d82d1fd6204df0c2d":[9,2,2,0,0,0,0,2,32,8],
 "expected__MR__SimpleBinaryVolume__std__string_8h_source.html":[9,2,2,0,0,0,0,2,32],
 "expected__MR__SimpleVolumeMinMaxU16__std__string_8h.html":[9,2,2,0,0,0,0,2,35],
@@ -248,6 +249,5 @@ var NAVTREEINDEX149 =
 "expected__MR__VertBitSet__std__string_8h.html#a7b0186855c98be33baa3645d576d3c31":[9,2,2,0,0,0,0,2,48,9],
 "expected__MR__VertBitSet__std__string_8h.html#a941a6bd7dfd953d2c9bf16ebf9bf4d0a":[9,2,2,0,0,0,0,2,48,12],
 "expected__MR__VertBitSet__std__string_8h.html#a943193867b8a21401d45203000c77b7f":[9,2,2,0,0,0,0,2,48,10],
-"expected__MR__VertBitSet__std__string_8h.html#a9a3fa52ffc32f2b996ee4b81ad629268":[9,2,2,0,0,0,0,2,48,7],
-"expected__MR__VertBitSet__std__string_8h.html#aa32d9ab79c3bcb4672e41a0d012d748a":[9,2,2,0,0,0,0,2,48,2]
+"expected__MR__VertBitSet__std__string_8h.html#a9a3fa52ffc32f2b996ee4b81ad629268":[9,2,2,0,0,0,0,2,48,7]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX117 =
 {
+"classMR_1_1Image.html#a601f4b5c1a8b6cb4097f98bb8f91b0af":[9,3,0,0,0,1359,1],
 "classMR_1_1Image.html#a6fde70b541bd3844938e4009eb0f2a73":[9,3,0,0,0,1359,8],
 "classMR_1_1Image.html#a78bedaf6dd1508fecdeb392e45393c9b":[9,3,0,0,0,1359,4],
 "classMR_1_1Image.html#a883df314f57ad180b5cb8bb1180f9b63":[9,3,0,0,0,1359,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX117 =
 "classMR_1_1IteratorRange__MRRingIteratorMRNextEdgeSameOrigin.html#a68af47724bd99ec19dbe82dd51bee342":[9,3,0,0,0,1395,5],
 "classMR_1_1IteratorRange__MRRingIteratorMRNextEdgeSameOrigin.html#a92442fac5eda76a7e3e6cb64ac9ad8af":[9,3,0,0,0,1395,4],
 "classMR_1_1IteratorRange__MRRingIteratorMRNextEdgeSameOrigin.html#ac4a12f33e8cee330cf2bff7c574c7d0d":[9,3,0,0,0,1395,3],
-"classMR_1_1IteratorRange__MRRingIteratorMRNextEdgeSameOrigin.html#afaa1e7b1edbb4e03f3508eda4248f188":[9,3,0,0,0,1395,0],
-"classMR_1_1IteratorRange__MRUndirectedEdgeIterator.html":[9,3,0,0,0,1396]
+"classMR_1_1IteratorRange__MRRingIteratorMRNextEdgeSameOrigin.html#afaa1e7b1edbb4e03f3508eda4248f188":[9,3,0,0,0,1395,0]
 };

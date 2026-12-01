@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRSimpleVolumeMinMax.html#ac33e79c7ff4c860af0ee7b1f5ce1fed0":[9,3,0,0,0,628,23],
 "classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRSimpleVolumeMinMax.html#af240541f2ddb1c29561c99d4ffeea375":[9,3,0,0,0,628,4],
 "classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRSimpleVolumeMinMax.html#af29aac82d8581616bbe3bf7e5080e833":[9,3,0,0,0,628,22],
 "classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRVdbVolume.html":[9,3,0,0,0,629],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "classMR_1_1Const__MeshTexture.html#afb47a919577b95d858af349dba6424a3":[9,3,0,0,0,640,11],
 "classMR_1_1Const__MeshTexture.html#afdb67a81dbb3de2010f55208b4ce83db":[9,3,0,0,0,640,15],
 "classMR_1_1Const__MeshToDirectionVolumeParams.html":[9,3,0,0,0,641],
-"classMR_1_1Const__MeshToDirectionVolumeParams.html#a153c503470995615f9ecb3053e0786ae":[9,3,0,0,0,641,2],
-"classMR_1_1Const__MeshToDirectionVolumeParams.html#a210c934390d2f3bdef7aeb707baa6758":[9,3,0,0,0,641,7]
+"classMR_1_1Const__MeshToDirectionVolumeParams.html#a153c503470995615f9ecb3053e0786ae":[9,3,0,0,0,641,2]
 };

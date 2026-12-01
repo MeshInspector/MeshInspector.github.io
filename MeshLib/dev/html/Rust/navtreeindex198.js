@@ -1,5 +1,6 @@
 var NAVTREEINDEX198 =
 {
+"structmeshlib_1_1points__load_1_1NamedCloud.html#af61767aa08cdc58a91fa4711f91f4378":[9,5,1,0,0,13,2,0],
 "structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html":[9,5,0,0,0,26,0],
 "structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html":[9,5,1,0,0,14,0],
 "structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html#a039744db582a3408dc15feaabd363a06":[9,5,0,0,0,26,0,26],
@@ -248,6 +249,5 @@ var NAVTREEINDEX198 =
 "structmeshlib_1_1self__intersections_1_1Settings.html#a925f4cf7f57b6d83f32f360f0f684f03":[9,5,1,0,0,19,0,0],
 "structmeshlib_1_1self__intersections_1_1Settings.html#a9baed5b2531ea6da56ed45e05e21477b":[9,5,0,0,0,32,0,19],
 "structmeshlib_1_1self__intersections_1_1Settings.html#a9baed5b2531ea6da56ed45e05e21477b":[9,5,1,0,0,19,0,19],
-"structmeshlib_1_1self__intersections_1_1Settings.html#a9c3971b74cc1fac8ed7abfeaef913827":[9,5,0,0,0,32,0,7],
-"structmeshlib_1_1self__intersections_1_1Settings.html#a9c3971b74cc1fac8ed7abfeaef913827":[9,5,1,0,0,19,0,7]
+"structmeshlib_1_1self__intersections_1_1Settings.html#a9c3971b74cc1fac8ed7abfeaef913827":[9,5,0,0,0,32,0,7]
 };

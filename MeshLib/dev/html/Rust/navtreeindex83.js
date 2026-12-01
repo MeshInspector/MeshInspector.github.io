@@ -1,5 +1,6 @@
 var NAVTREEINDEX83 =
 {
+"structmeshlib_1_1MeshPointAndDistance.html#a4cb0a583a2bc02ea1ff2dee0bb5c76e7":[9,5,0,0,0,639,7],
 "structmeshlib_1_1MeshPointAndDistance.html#a4cb0a583a2bc02ea1ff2dee0bb5c76e7":[9,5,1,0,0,626,7],
 "structmeshlib_1_1MeshPointAndDistance.html#a58d11175b5efac14128c75aa444c82f2":[9,5,0,0,0,639,22],
 "structmeshlib_1_1MeshPointAndDistance.html#a58d11175b5efac14128c75aa444c82f2":[9,5,1,0,0,626,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "structmeshlib_1_1MeshToDistanceMapParams.html#a304505ef8ee7a8d724a6b00fb61f97c2":[9,5,0,0,0,646,27],
 "structmeshlib_1_1MeshToDistanceMapParams.html#a304505ef8ee7a8d724a6b00fb61f97c2":[9,5,1,0,0,633,27],
 "structmeshlib_1_1MeshToDistanceMapParams.html#a3c7d3345345f68e6b16559ad4df6ca84":[9,5,0,0,0,646,23],
-"structmeshlib_1_1MeshToDistanceMapParams.html#a3c7d3345345f68e6b16559ad4df6ca84":[9,5,1,0,0,633,23],
-"structmeshlib_1_1MeshToDistanceMapParams.html#a3e8bb2abf81e025c34471d4006bcde7d":[9,5,0,0,0,646,8]
+"structmeshlib_1_1MeshToDistanceMapParams.html#a3c7d3345345f68e6b16559ad4df6ca84":[9,5,1,0,0,633,23]
 };

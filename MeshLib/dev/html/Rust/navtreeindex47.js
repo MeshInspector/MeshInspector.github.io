@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"structmeshlib_1_1DenoiseWithCreasesSettings.html#af239f6d7ff12b50d2548de7ad47bb2d5":[9,5,0,0,0,269,4],
 "structmeshlib_1_1DenoiseWithCreasesSettings.html#af239f6d7ff12b50d2548de7ad47bb2d5":[9,5,1,0,0,256,4],
 "structmeshlib_1_1DenseBox.html":[9,5,0,0,0,270],
 "structmeshlib_1_1DenseBox.html":[9,5,1,0,0,257],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a76f0b8abff6363fb15e48352a7e9678d":[9,5,0,0,0,280,11],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a76f0b8abff6363fb15e48352a7e9678d":[9,5,1,0,0,267,11],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a90dc8f2b61f800fa5c1e868cb12c1c71":[9,5,0,0,0,280,21],
-"structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a90dc8f2b61f800fa5c1e868cb12c1c71":[9,5,1,0,0,267,21],
-"structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a984260191e28828a2774735a69ce03ce":[9,5,0,0,0,280,6]
+"structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a90dc8f2b61f800fa5c1e868cb12c1c71":[9,5,1,0,0,267,21]
 };

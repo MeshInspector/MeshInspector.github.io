@@ -1,5 +1,6 @@
 var NAVTREEINDEX180 =
 {
+"structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html":[9,5,1,0,0,1746],
 "structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html#a954c78acf1beab63bd5f2d72e4b1f5dc":[9,5,0,0,0,1759,0],
 "structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html#a954c78acf1beab63bd5f2d72e4b1f5dc":[9,5,1,0,0,1746,0],
 "structmeshlib_1_1VoxelTraits__MR__VoxelScalars.html":[9,5,0,0,0,1760],
@@ -248,6 +249,5 @@ var NAVTREEINDEX180 =
 "structmeshlib_1_1WeightedVertex.html#a85328529f695e635934c1e94a50a6a2e":[9,5,1,0,0,1754,1],
 "structmeshlib_1_1WeightedVertex.html#abc16de2e1e7046d123d463ad7bbeab1f":[9,5,0,0,0,1767,6],
 "structmeshlib_1_1WeightedVertex.html#abc16de2e1e7046d123d463ad7bbeab1f":[9,5,1,0,0,1754,6],
-"structmeshlib_1_1WeightedVertex.html#ad493eb651d4612d1e118301e92950cb5":[9,5,0,0,0,1767,2],
-"structmeshlib_1_1WeightedVertex.html#ad493eb651d4612d1e118301e92950cb5":[9,5,1,0,0,1754,2]
+"structmeshlib_1_1WeightedVertex.html#ad493eb651d4612d1e118301e92950cb5":[9,5,0,0,0,1767,2]
 };

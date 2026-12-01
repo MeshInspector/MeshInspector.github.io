@@ -218,20 +218,20 @@ var NAVTREEINDEX =
 "group__MathGroup.html#ga97b0c226492f4561c1a2c13831433bed",
 "group__MeshSaveGroup.html#gaa35cc232c4f90c198d7e92339daee858",
 "group__SurfacePathGroup.html#gaa54ee5037fb3fe5674b2ef9b1ccf084f",
-"namespaceImGui.html#a27ee05a9e60f4c26c369f0331134f682ab1c94ca2fbc3e78fc30069c8d0f01680",
-"namespaceMR_1_1McpGateway.html#a7a95f3dc050ff3960ed8ad8918399289",
-"namespaceMR_1_1UI_1_1TestEngine_1_1Control.html#ad456dfdc303cbbde03795fdc758349ea",
-"structImGui_1_1CustomStatePluginWindowParameters.html#a22df65426ef651326ea22792fd010bd1",
-"structMR_1_1ComputeSteepestDescentPathSettings.html#adb7629a9e4ce0c21efc00fd5f1b3932f",
-"structMR_1_1FillHoleMetric.html",
-"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a0a1278a05c920fa5388ad95ecba19945",
-"structMR_1_1IntrinsicDeloneSettings.html#a5985046a04f74cccc9f62e82968a5671",
-"structMR_1_1Mesh.html#a8c0879122a6abf7e015c89fdbd7dd584",
-"structMR_1_1ObjKindTraits_3_01FeaturesObjectKind_1_1Cone_01_4.html",
+"namespaceImGui.html#a27ee05a9e60f4c26c369f0331134f682aa3e8ae43188ae76d38f414b2bdb0077b",
+"namespaceMR_1_1McpGateway.html#a7233b4a48f42fac23e3288ae84c19ed8",
+"namespaceMR_1_1UI_1_1TestEngine_1_1Control.html#ac7d2dff4d7a1de92dc5a2bfe5fab872e",
+"structImGui_1_1CustomStatePluginWindowParameters.html#a1f70e63acc39d4e06bd02168e934b9d0",
+"structMR_1_1ComputeSteepestDescentPathSettings.html#a9c5b63e96c36543a3af9203630d6325c",
+"structMR_1_1FillHoleItemEdge.html",
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a07cda3bf338976041c1a33d4192edc2a",
+"structMR_1_1IntrinsicDeloneSettings.html",
+"structMR_1_1Mesh.html#a88f3660852b3da7957b674e29f125150",
+"structMR_1_1ObjKindTraits_3_01FeaturesObjectKind_1_1Circle_01_4.html",
 "structMR_1_1PythonViewer_1_1UiEntry.html#a0856b9ecf8f43967f32f0d695423dfb1",
-"structMR_1_1SubdivideFillingSettings.html",
+"structMR_1_1StopOnTrueCombiner.html",
 "structMR_1_1UI_1_1TestEngine_1_1ValueEntry_1_1Value_3_01T_01_4.html",
-"structMR_1_1detail_1_1PointDegree.html"
+"structMR_1_1detail_1_1NoRenumber.html#ad1ae4002e9a76578ce2020b2a38863eb"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

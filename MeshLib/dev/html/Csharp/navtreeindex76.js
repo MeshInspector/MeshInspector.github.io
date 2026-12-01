@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"classMR_1_1Const__PointToPlaneAligningTransform.html#a38f05e6c7e0a69bf355d11caf6c982d7":[9,3,0,0,0,782,6],
 "classMR_1_1Const__PointToPlaneAligningTransform.html#a3cd7609d8169547941d01135cae85c07":[9,3,0,0,0,782,12],
 "classMR_1_1Const__PointToPlaneAligningTransform.html#a3f6eef4bdf66580494a8109a29d85cd2":[9,3,0,0,0,782,3],
 "classMR_1_1Const__PointToPlaneAligningTransform.html#a492d61a05550238b58115dce97a615a5":[9,3,0,0,0,782,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "classMR_1_1Const__PolylineProjectionResult3.html#a23053265ac629f2cec6450a672663dcd":[9,3,0,0,0,790,0],
 "classMR_1_1Const__PolylineProjectionResult3.html#a29cf23719318c6cf3c033690c1f90ce0":[9,3,0,0,0,790,9],
 "classMR_1_1Const__PolylineProjectionResult3.html#a2b4705a1571ee94febf4fdfb380649ab":[9,3,0,0,0,790,8],
-"classMR_1_1Const__PolylineProjectionResult3.html#a4e0c712e55c9685d6968b1034ad4c560":[9,3,0,0,0,790,11],
-"classMR_1_1Const__PolylineProjectionResult3.html#a7e873f649a00fcecbe813d0221c12afa":[9,3,0,0,0,790,7]
+"classMR_1_1Const__PolylineProjectionResult3.html#a4e0c712e55c9685d6968b1034ad4c560":[9,3,0,0,0,790,11]
 };

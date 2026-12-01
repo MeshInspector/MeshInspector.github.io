@@ -1,5 +1,6 @@
 var NAVTREEINDEX22 =
 {
+"classBuffer__MR__ObjId__MR__ObjId.html#a6b5200da81e5aef77d3a071fa254087a":[9,4,1,0,124,14],
 "classBuffer__MR__ObjId__MR__ObjId.html#a6fdda47467f9fa6392c1eec4aa19f3b1":[9,4,1,0,124,9],
 "classBuffer__MR__ObjId__MR__ObjId.html#a70819b91bc94eef22f50a44ce5618ffd":[9,4,1,0,124,0],
 "classBuffer__MR__ObjId__MR__ObjId.html#a719d46943cb3f0b538479ea501d62682":[9,4,1,0,124,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX22 =
 "classChangVoxelSelectionAction.html#a3c53f64f5dbe15540ca1a9594d317b21":[9,4,1,0,175,1],
 "classChangVoxelSelectionAction.html#a55efa3dfb2460b54ca63ab04a62abb25":[9,4,1,0,175,3],
 "classChangVoxelSelectionAction.html#ac6eed2f6b80973186573462a0b3e9b38":[9,4,1,0,175,5],
-"classChangVoxelSelectionAction.html#acc85762ce759f53180d3b553fe68df04":[9,4,1,0,175,2],
-"classChangeActiveBoxAction.html":[9,4,1,0,136]
+"classChangVoxelSelectionAction.html#acc85762ce759f53180d3b553fe68df04":[9,4,1,0,175,2]
 };

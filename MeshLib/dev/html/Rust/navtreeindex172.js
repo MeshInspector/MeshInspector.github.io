@@ -1,5 +1,6 @@
 var NAVTREEINDEX172 =
 {
+"structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a2a2f5b423e573b6495802f72f8af50ac":[9,5,1,0,0,1689,2],
 "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a31cc852b4028ebdf709697b251b8df3a":[9,5,0,0,0,1702,8],
 "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a31cc852b4028ebdf709697b251b8df3a":[9,5,1,0,0,1689,8],
 "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a328e7e9d5cae0ad95f27b32b2eae678a":[9,5,0,0,0,1702,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX172 =
 "structmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a9010c8121f2eed1bc3673c99c5ceb53f":[9,5,1,0,0,1692,23],
 "structmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a9699ded3b34c46a4499c81581e0a1f43":[9,5,0,0,0,1705,25],
 "structmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a9699ded3b34c46a4499c81581e0a1f43":[9,5,1,0,0,1692,25],
-"structmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a97b5b8fda2df610c41e20da7bb571573":[9,5,0,0,0,1705,36],
-"structmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a97b5b8fda2df610c41e20da7bb571573":[9,5,1,0,0,1692,36]
+"structmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a97b5b8fda2df610c41e20da7bb571573":[9,5,0,0,0,1705,36]
 };

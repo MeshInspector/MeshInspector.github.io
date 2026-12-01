@@ -1,5 +1,6 @@
 var NAVTREEINDEX85 =
 {
+"structmeshlib_1_1MeshTopology.html#aaffa825cbc68de0ef972e61a00c2b990":[9,5,0,0,0,648,66],
 "structmeshlib_1_1MeshTopology.html#aaffa825cbc68de0ef972e61a00c2b990":[9,5,1,0,0,635,66],
 "structmeshlib_1_1MeshTopology.html#ab548eeb4f95389cb5b7a27df40059ca0":[9,5,0,0,0,648,9],
 "structmeshlib_1_1MeshTopology.html#ab548eeb4f95389cb5b7a27df40059ca0":[9,5,1,0,0,635,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX85 =
 "structmeshlib_1_1MetricToAStarPenalty.html":[9,5,0,0,0,657],
 "structmeshlib_1_1MetricToAStarPenalty.html":[9,5,1,0,0,644],
 "structmeshlib_1_1MetricToAStarPenalty.html#a29e56b6efdceb5b15f88bcc088681478":[9,5,0,0,0,657,4],
-"structmeshlib_1_1MetricToAStarPenalty.html#a29e56b6efdceb5b15f88bcc088681478":[9,5,1,0,0,644,4],
-"structmeshlib_1_1MetricToAStarPenalty.html#a3cafb7ce2359d1341c94864e4bd013b6":[9,5,0,0,0,657,0]
+"structmeshlib_1_1MetricToAStarPenalty.html#a29e56b6efdceb5b15f88bcc088681478":[9,5,1,0,0,644,4]
 };

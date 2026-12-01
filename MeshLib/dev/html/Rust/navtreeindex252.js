@@ -1,5 +1,6 @@
 var NAVTREEINDEX252 =
 {
+"structmeshlib_1_1std__vector__std__vector__MR__GraphEdgeId__MR__Allocator__std__vector__MR__GraphEdgeId.html":[9,5,1,0,0,1489],
 "structmeshlib_1_1std__vector__std__vector__MR__GraphEdgeId__MR__Allocator__std__vector__MR__GraphEdgeId.html#a29b00c6bda98511a954fc25572f0d3a7":[9,5,0,0,0,1502,11],
 "structmeshlib_1_1std__vector__std__vector__MR__GraphEdgeId__MR__Allocator__std__vector__MR__GraphEdgeId.html#a29b00c6bda98511a954fc25572f0d3a7":[9,5,1,0,0,1489,11],
 "structmeshlib_1_1std__vector__std__vector__MR__GraphEdgeId__MR__Allocator__std__vector__MR__GraphEdgeId.html#a2de1ef418b13e65f9d1ba98cc4ee779f":[9,5,0,0,0,1502,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX252 =
 "structmeshlib_1_1std__vector__std__vector__MR__Vector2f.html#ac5f1171797f104e57a74054af0a9f478":[9,5,1,0,0,1494,17],
 "structmeshlib_1_1std__vector__std__vector__MR__Vector2f.html#ad20f9616c7360e10db0c0b6452fe1f9d":[9,5,0,0,0,1507,5],
 "structmeshlib_1_1std__vector__std__vector__MR__Vector2f.html#ad20f9616c7360e10db0c0b6452fe1f9d":[9,5,1,0,0,1494,5],
-"structmeshlib_1_1std__vector__std__vector__MR__Vector2f.html#af0298cf4761b265e8c7e9327369ca413":[9,5,0,0,0,1507,8],
-"structmeshlib_1_1std__vector__std__vector__MR__Vector2f.html#af0298cf4761b265e8c7e9327369ca413":[9,5,1,0,0,1494,8]
+"structmeshlib_1_1std__vector__std__vector__MR__Vector2f.html#af0298cf4761b265e8c7e9327369ca413":[9,5,0,0,0,1507,8]
 };

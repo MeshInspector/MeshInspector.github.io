@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"classMR_1_1Const__Quaterniond.html#a3d750651fdfffe2e27b7bffbbf51451f":[9,3,0,0,0,828,6],
 "classMR_1_1Const__Quaterniond.html#a4623f61d29c24815020e45515f55188f":[9,3,0,0,0,828,21],
 "classMR_1_1Const__Quaterniond.html#a4aaa6135fdf9d94d70d2f5648416cd80":[9,3,0,0,0,828,24],
 "classMR_1_1Const__Quaterniond.html#a4c367ab10b2c544e52c3cf3c72f0db67":[9,3,0,0,0,828,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "classMR_1_1Const__RectIndexer.html#ad90b89acea7e050f9e4cbe596c6b5cf4":[9,3,0,0,0,836,0],
 "classMR_1_1Const__RectIndexer.html#ae647ed717117bb9380e31d68cddf5f43":[9,3,0,0,0,836,15],
 "classMR_1_1Const__RectIndexer.html#aed45be26daca21af98e411f6129d6f4d":[9,3,0,0,0,836,10],
-"classMR_1_1Const__ReduceTotalAngleParams.html":[9,3,0,0,0,837],
-"classMR_1_1Const__ReduceTotalAngleParams.html#a01e8b8a72f4a224f1f9713f14b466c50":[9,3,0,0,0,837,14]
+"classMR_1_1Const__ReduceTotalAngleParams.html":[9,3,0,0,0,837]
 };

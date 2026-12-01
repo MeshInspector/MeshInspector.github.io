@@ -1,5 +1,6 @@
 var NAVTREEINDEX157 =
 {
+"classMR_1_1Vector__StdPairMREdgeIdMREdgeId.html#af1640a3f2b591362090f0c21aa90bd65":[9,3,0,0,0,1955,26],
 "classMR_1_1Vector__StdVectorMREdgePoint__MRVertId.html":[9,3,0,0,0,1956],
 "classMR_1_1Vector__StdVectorMREdgePoint__MRVertId.html#a05e7cd8b78f71739d70a37ab68f2566c":[9,3,0,0,0,1956,11],
 "classMR_1_1Vector__StdVectorMREdgePoint__MRVertId.html#a13c5f85f62f9c749f81d1a684edf4e3d":[9,3,0,0,0,1956,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX157 =
 "classMR_1_1VertCoords.html#a06fbd4c0fbdac0e8a5ba29fbe3587bca":[9,3,0,0,0,1966,6],
 "classMR_1_1VertCoords.html#a071f4992f0b8f19e38ed4a84eddac978":[9,3,0,0,0,1966,11],
 "classMR_1_1VertCoords.html#a17d2cf5ae63b450645b98d17a8c6f587":[9,3,0,0,0,1966,0],
-"classMR_1_1VertCoords.html#a30f65da31f5a367ee9ee4a96bb51e342":[9,3,0,0,0,1966,18],
-"classMR_1_1VertCoords.html#a352232521d9a3adbcf2ed820a0110f72":[9,3,0,0,0,1966,17]
+"classMR_1_1VertCoords.html#a30f65da31f5a367ee9ee4a96bb51e342":[9,3,0,0,0,1966,18]
 };

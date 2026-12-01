@@ -1,5 +1,6 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1Features_1_1Const__AlignPair.html#a74dadbf5949c2362e377374f4f0ddeed":[9,3,0,0,0,1294,2,2],
 "classMR_1_1Features_1_1Const__AlignPair.html#a7d60002d7ac1bbb6ca3933220ec70c22":[9,3,0,0,0,1294,2,0],
 "classMR_1_1Features_1_1Const__AlignPair.html#a88a474ae09ec3d1d7c904b5ba6970abb":[9,3,0,0,0,1294,2,1],
 "classMR_1_1Features_1_1Const__AlignPair.html#a98d77ee70bfe2354bf2f2a8e48674697":[9,3,0,0,0,1294,2,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesConeSegment.html#a8a6e8193620e3b2b70c17afec83c762b":[9,3,0,0,0,1294,9,2,1],
 "classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesConeSegment.html#a9649661f8a3c48c21fd17c0574fbd4f3":[9,3,0,0,0,1294,9,2,2],
 "classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesConeSegment.html#add946893708c86625603900e790c748e":[9,3,0,0,0,1294,9,2,3],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesConeSegment.html#af586c11d5bf320436ef49a8388449429":[9,3,0,0,0,1294,9,2,0],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesPlane.html":[9,3,0,0,0,1294,9,3]
+"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesConeSegment.html#af586c11d5bf320436ef49a8388449429":[9,3,0,0,0,1294,9,2,0]
 };

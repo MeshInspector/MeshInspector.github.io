@@ -151,7 +151,8 @@ Enumerations</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:gad80f5e7adc96e38d732502162f37feb8" id="r_gad80f5e7adc96e38d732502162f37feb8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad80f5e7adc96e38d732502162f37feb8">MR::detectBasisTunnels</a> (const MeshPart &amp;mp, <a class="el" href="group__GeneralGroup.html#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> metric={}, <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> progressCallback={})</td></tr>
+<tr class="memitem:gafb4c42ebf6d277906ef03e604fb9cde4" id="r_gafb4c42ebf6d277906ef03e604fb9cde4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; UndirectedEdgeBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafb4c42ebf6d277906ef03e604fb9cde4">MR::findMinimalSpanningTree</a> (const MeshPart &amp;mp, const <a class="el" href="group__GeneralGroup.html#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;metric, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progressCallback={})</td></tr>
+<tr class="memitem:ga0421d5283cd927a7aa6b16eb6901082a" id="r_ga0421d5283cd927a7aa6b16eb6901082a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0421d5283cd927a7aa6b16eb6901082a">MR::detectBasisTunnels</a> (const MeshPart &amp;mp, <a class="el" href="group__GeneralGroup.html#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> metric={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progressCallback={})</td></tr>
 <tr class="memitem:ga135a3163af766566666c69ac52f98a9d" id="r_ga135a3163af766566666c69ac52f98a9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="group__GeneralGroup.html#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga135a3163af766566666c69ac52f98a9d">MR::findSmallestMetricCoLoop</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const <a class="el" href="group__GeneralGroup.html#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &amp;loop, const <a class="el" href="group__GeneralGroup.html#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;metric, const FaceBitSet *region=nullptr)</td></tr>
 <tr class="memitem:ga40474d64aa8fbdd33ab7ba70b9970bec" id="r_ga40474d64aa8fbdd33ab7ba70b9970bec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="group__GeneralGroup.html#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga40474d64aa8fbdd33ab7ba70b9970bec">MR::findShortestCoLoop</a> (const MeshPart &amp;mp, const <a class="el" href="group__GeneralGroup.html#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &amp;loop)</td></tr>
 <tr class="memdesc:ga40474d64aa8fbdd33ab7ba70b9970bec"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as <a class="el" href="#ga135a3163af766566666c69ac52f98a9d">findSmallestMetricCoLoop</a> with euclidean edge length metric  <br /></td></tr>
@@ -198,8 +199,8 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="gad80f5e7adc96e38d732502162f37feb8" name="gad80f5e7adc96e38d732502162f37feb8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad80f5e7adc96e38d732502162f37feb8">&#9670;&#160;</a></span>detectBasisTunnels()</h2>
+<a id="ga0421d5283cd927a7aa6b16eb6901082a" name="ga0421d5283cd927a7aa6b16eb6901082a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0421d5283cd927a7aa6b16eb6901082a">&#9670;&#160;</a></span>detectBasisTunnels()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -217,7 +218,7 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a></td>          <td class="paramname"><span class="paramname"><em>progressCallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>progressCallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -310,6 +311,43 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRTunnelDetector_8h.html">MRMesh/MRTunnelDetector.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="gafb4c42ebf6d277906ef03e604fb9cde4" name="gafb4c42ebf6d277906ef03e604fb9cde4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafb4c42ebf6d277906ef03e604fb9cde4">&#9670;&#160;</a></span>findMinimalSpanningTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; UndirectedEdgeBitSet &gt; MR::findMinimalSpanningTree </td>
+          <td>(</td>
+          <td class="paramtype">const MeshPart &amp;</td>          <td class="paramname"><span class="paramname"><em>mp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__GeneralGroup.html#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>progressCallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRTunnelDetector_8h.html">MRMesh/MRTunnelDetector.h</a>&gt;</code></p>
+<p>builds a spanning tree (or a forest, one tree per connected component) of the vertices of given mesh part using only the edges inner to the region (having region faces from both sides); among all such trees, the one with the minimal sum of the given metric for its edges is returned (Kruskal's algorithm); this is the primary tree used internally by <a class="el" href="#ga0421d5283cd927a7aa6b16eb6901082a">detectBasisTunnels</a> </p>
 
 </div>
 </div>

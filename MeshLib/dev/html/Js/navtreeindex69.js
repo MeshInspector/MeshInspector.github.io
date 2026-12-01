@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"classReduceTotalAngleParams.html#a0304779a8fe536e1608d23658c8c04b0":[9,4,1,0,785,9],
 "classReduceTotalAngleParams.html#a1b9ba39677ffa871b172517439d29555":[9,4,1,0,785,5],
 "classReduceTotalAngleParams.html#a3e90ac306059ac36faba086377e199e6":[9,4,1,0,785,0],
 "classReduceTotalAngleParams.html#a5498d7265e0918bdc13586c862db47e2":[9,4,1,0,785,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "classSaveSettings.html#a113aad4ac9ab2d3b93bd604dc299449f":[9,4,1,0,800,14],
 "classSaveSettings.html#a1e60dd19f26d6a9b9d14b9ac42c8b21e":[9,4,1,0,800,0],
 "classSaveSettings.html#a44a56032e8f6c77a5a28b7edd911845f":[9,4,1,0,800,6],
-"classSaveSettings.html#a5255b3db5bea619e1e27984833868ca0":[9,4,1,0,800,1],
-"classSaveSettings.html#a52db1e3eed6e1cdc35e07cc7129915c4":[9,4,1,0,800,15]
+"classSaveSettings.html#a5255b3db5bea619e1e27984833868ca0":[9,4,1,0,800,1]
 };

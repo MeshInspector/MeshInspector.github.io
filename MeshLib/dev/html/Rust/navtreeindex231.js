@@ -1,5 +1,6 @@
 var NAVTREEINDEX231 =
 {
+"structmeshlib_1_1std__vector__MR__MeshBuilder__VertDuplication.html#a928393358493e9f02a36ec2e26abf9a1":[9,5,1,0,0,1379,5],
 "structmeshlib_1_1std__vector__MR__MeshBuilder__VertDuplication.html#ab420365cf136cfa95542c71dbb3f9d9a":[9,5,0,0,0,1392,18],
 "structmeshlib_1_1std__vector__MR__MeshBuilder__VertDuplication.html#ab420365cf136cfa95542c71dbb3f9d9a":[9,5,1,0,0,1379,18],
 "structmeshlib_1_1std__vector__MR__MeshBuilder__VertDuplication.html#ab674d7b9198e92c157da6d9ddcbc62b0":[9,5,0,0,0,1392,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX231 =
 "structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html#aa4fd26caae40172c7b959de4e1f25a2b":[9,5,1,0,0,1385,2],
 "structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html#ab1acf6ea3ad32a0cb05eebbd5f389e23":[9,5,0,0,0,1398,11],
 "structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html#ab1acf6ea3ad32a0cb05eebbd5f389e23":[9,5,1,0,0,1385,11],
-"structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html#ab256c523bd6d45303dbb6ddddd635083":[9,5,0,0,0,1398,3],
-"structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html#ab256c523bd6d45303dbb6ddddd635083":[9,5,1,0,0,1385,3]
+"structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html#ab256c523bd6d45303dbb6ddddd635083":[9,5,0,0,0,1398,3]
 };

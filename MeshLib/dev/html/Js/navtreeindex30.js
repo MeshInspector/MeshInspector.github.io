@@ -1,5 +1,6 @@
 var NAVTREEINDEX30 =
 {
+"classEdgeBitSet.html#a4de3eee38e9e8b4a55a33991d606c5bd":[9,4,1,0,256,9],
 "classEdgeBitSet.html#a4e55d5dd5664f3aa164701edca7b170e":[9,4,1,0,256,78],
 "classEdgeBitSet.html#a4ef261b3e12d99ca4667879ef282e027":[9,4,1,0,256,10],
 "classEdgeBitSet.html#a4ff341ccca96775c3095a9f3f7e680d2":[9,4,1,0,256,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX30 =
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a7efd67df8d443d4c3c4e033ab035db42":[9,4,1,0,265,4],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a7ff8dfa46e45576a51ed73d3149f2030":[9,4,1,0,265,0],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a8cf60273b9d4339dead1e26ab142938b":[9,4,1,0,265,5],
-"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#abb2ddd9204a548692eb5a7012de630f0":[9,4,1,0,265,9],
-"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#ac54ba2f30c3632ff598f8315c0dd12d8":[9,4,1,0,265,3]
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#abb2ddd9204a548692eb5a7012de630f0":[9,4,1,0,265,9]
 };

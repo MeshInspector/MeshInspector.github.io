@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"classMR_1_1Const__ChangeActiveBoxAction.html":[9,3,0,0,0,327],
 "classMR_1_1Const__ChangeActiveBoxAction.html#a061ade8956cc972695b218b2a9b6c091":[9,3,0,0,0,327,6],
 "classMR_1_1Const__ChangeActiveBoxAction.html#a1d46fd4d6ddf6ad1957bc377ba27f2e4":[9,3,0,0,0,327,1],
 "classMR_1_1Const__ChangeActiveBoxAction.html#a2d2f8b43245131e33a80062ddbe2aee4":[9,3,0,0,0,327,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "classMR_1_1Const__ChangeObjectColorAction.html#a025794d6068be9cbf39b0e8dcdfae991":[9,3,0,0,0,346,0],
 "classMR_1_1Const__ChangeObjectColorAction.html#a025794d6068be9cbf39b0e8dcdfae991a0557fa923dcee4d0f86b1409f5c2167f":[9,3,0,0,0,346,0,2],
 "classMR_1_1Const__ChangeObjectColorAction.html#a025794d6068be9cbf39b0e8dcdfae991a810460332a38c9ade69a49b057494cad":[9,3,0,0,0,346,0,0],
-"classMR_1_1Const__ChangeObjectColorAction.html#a025794d6068be9cbf39b0e8dcdfae991a91b442d385b54e1418d81adc34871053":[9,3,0,0,0,346,0,1],
-"classMR_1_1Const__ChangeObjectColorAction.html#a0bbf84f135136054ff29ef3a65005be9":[9,3,0,0,0,346,3]
+"classMR_1_1Const__ChangeObjectColorAction.html#a025794d6068be9cbf39b0e8dcdfae991a91b442d385b54e1418d81adc34871053":[9,3,0,0,0,346,0,1]
 };

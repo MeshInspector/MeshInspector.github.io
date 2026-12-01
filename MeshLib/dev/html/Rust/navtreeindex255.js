@@ -1,5 +1,6 @@
 var NAVTREEINDEX255 =
 {
+"structmeshlib_1_1voxels__load_1_1RasterFolderLoadSettings.html#aa798479e7d12c24f1f8dd9e7d63e1f0d":[9,5,1,0,0,21,5,6],
 "structmeshlib_1_1voxels__load_1_1RasterFolderLoadSettings.html#aa8cbb4d603f935faf55436158700c06b":[9,5,0,0,0,34,5,9],
 "structmeshlib_1_1voxels__load_1_1RasterFolderLoadSettings.html#aa8cbb4d603f935faf55436158700c06b":[9,5,1,0,0,21,5,9],
 "structmeshlib_1_1voxels__load_1_1RawParameters.html":[9,5,0,0,0,34,6],

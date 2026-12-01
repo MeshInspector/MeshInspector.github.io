@@ -12415,8 +12415,10 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:a9105743182c6e89a227c1d986536cfc7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Given 3 spheres: 1) sphere with center at a and radius ra 2) sphere with center at b and radius rb 3) sphere with center at c and radius rc finds the plane touching all 3 spheres: dot(n,x) = d, such that cross( n, b-a, c-a ) &gt; 0 (to select one of two planes) returns found plane or std::nullopt if no touch plane exists Generated from function <span class="tt"><a class="el" href="#a01cafcc669024f121a2008d55c7739c1" title="Given 3 spheres: 1) sphere with center at a and radius ra 2) sphere with center at b and radius rb 3)...">MR.tangentPlaneToSpheres</a>&amp;lt;double&amp;gt;</span>.  <br /></td></tr>
 <tr class="memitem:ac8ceb31aa1d8d0852b04eb112f2c1e28" id="r_ac8ceb31aa1d8d0852b04eb112f2c1e28"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_MRFaceFaceFace&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8ceb31aa1d8d0852b04eb112f2c1e28">findTripleFaceIntersections</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, <a class="el" href="classMR_1_1Const__Vector__MRVectorMRVarEdgeTri.html">MR.Const_Vector_MRVectorMRVarEdgeTri</a> selfContours)</td></tr>
 <tr class="memdesc:ac8ceb31aa1d8d0852b04eb112f2c1e28"><td class="mdescLeft">&#160;</td><td class="mdescRight">given all self-intersection contours on a mesh, finds all intersecting triangle triples (every two triangles from a triple intersect); please note that not all such triples will have a common point Generated from function <span class="tt"><a class="el" href="#ac8ceb31aa1d8d0852b04eb112f2c1e28" title="given all self-intersection contours on a mesh, finds all intersecting triangle triples (every two tr...">MR.findTripleFaceIntersections</a></span>.  <br /></td></tr>
-<tr class="memitem:a18d7b8fcfd61ead39faf95fdf6cdae7f" id="r_a18d7b8fcfd61ead39faf95fdf6cdae7f"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_StdVectorMREdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18d7b8fcfd61ead39faf95fdf6cdae7f">detectBasisTunnels</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> mp, MR.Std._ByValue_Function_Float_From_MREdgeId? metric=null, MR.Std._ByValue_Function_Bool_From_Float? progressCallback=null)</td></tr>
-<tr class="memdesc:a18d7b8fcfd61ead39faf95fdf6cdae7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include in the loops the edges with the smallest metric; if no metric is given then discreteMinusAbsMeanCurvatureMetric will be used Generated from function <span class="tt"><a class="el" href="#a18d7b8fcfd61ead39faf95fdf6cdae7f" title="detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include ...">MR.detectBasisTunnels</a></span>. Parameter <span class="tt">metric</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">progressCallback</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:a1d94dd55cb8a43913af3cc2fafbec439" id="r_a1d94dd55cb8a43913af3cc2fafbec439"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1UndirectedEdgeBitSet.html">MR.UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d94dd55cb8a43913af3cc2fafbec439">findMinimalSpanningTree</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> mp, MR.Std.Const_Function_Float_From_MREdgeId metric, MR.Std.Const_Function_Bool_From_Float? progressCallback=null)</td></tr>
+<tr class="memdesc:a1d94dd55cb8a43913af3cc2fafbec439"><td class="mdescLeft">&#160;</td><td class="mdescRight">builds a spanning tree (or a forest, one tree per connected component) of the vertices of given mesh part using only the edges inner to the region (having region faces from both sides); among all such trees, the one with the minimal sum of the given metric for its edges is returned (Kruskal's algorithm); this is the primary tree used internally by <a class="el" href="#af40da8812a73a33df84603d36795074d">detectBasisTunnels</a> Generated from function <span class="tt"><a class="el" href="#a1d94dd55cb8a43913af3cc2fafbec439" title="builds a spanning tree (or a forest, one tree per connected component) of the vertices of given mesh ...">MR.findMinimalSpanningTree</a></span>. Parameter <span class="tt">progressCallback</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:af40da8812a73a33df84603d36795074d" id="r_af40da8812a73a33df84603d36795074d"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_StdVectorMREdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af40da8812a73a33df84603d36795074d">detectBasisTunnels</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> mp, MR.Std._ByValue_Function_Float_From_MREdgeId? metric=null, MR.Std.Const_Function_Bool_From_Float? progressCallback=null)</td></tr>
+<tr class="memdesc:af40da8812a73a33df84603d36795074d"><td class="mdescLeft">&#160;</td><td class="mdescRight">detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include in the loops the edges with the smallest metric; if no metric is given then discreteMinusAbsMeanCurvatureMetric will be used Generated from function <span class="tt"><a class="el" href="#af40da8812a73a33df84603d36795074d" title="detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include ...">MR.detectBasisTunnels</a></span>. Parameter <span class="tt">metric</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">progressCallback</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:ad4185304e302b4d6bf266499b177b2a6" id="r_ad4185304e302b4d6bf266499b177b2a6"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_MREdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad4185304e302b4d6bf266499b177b2a6">findSmallestMetricCoLoop</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, MR.Std.Const_Vector_MREdgeId loop, MR.Std.Const_Function_Float_From_MREdgeId metric, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a>? region=null)</td></tr>
 <tr class="memdesc:ad4185304e302b4d6bf266499b177b2a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">given not-separating loop on input, finds the loop (also not-separation) that 1) goes from left side of input loop 2) returns to the input loop from its right side 3) goes along the input loop to become closed such that the resulting loop has minimal sum of given metric for its edges; edges 1) and 2) can be only inner or boundary to the given region (they must have region from left or from right) Generated from function <span class="tt"><a class="el" href="#ad4185304e302b4d6bf266499b177b2a6" title="given not-separating loop on input, finds the loop (also not-separation) that 1) goes from left side ...">MR.findSmallestMetricCoLoop</a></span>.  <br /></td></tr>
 <tr class="memitem:ab18c3d680d5c9c23e988d7dead8b7c8a" id="r_ab18c3d680d5c9c23e988d7dead8b7c8a"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_MREdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab18c3d680d5c9c23e988d7dead8b7c8a">findShortestCoLoop</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> mp, MR.Std.Const_Vector_MREdgeId loop)</td></tr>
@@ -34692,8 +34694,8 @@ it might be useful to subdivide mesh before cut, to avoid issues related to lone
 
 </div>
 </div>
-<a id="a18d7b8fcfd61ead39faf95fdf6cdae7f" name="a18d7b8fcfd61ead39faf95fdf6cdae7f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a18d7b8fcfd61ead39faf95fdf6cdae7f">&#9670;&#160;</a></span>detectBasisTunnels()</h2>
+<a id="af40da8812a73a33df84603d36795074d" name="af40da8812a73a33df84603d36795074d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af40da8812a73a33df84603d36795074d">&#9670;&#160;</a></span>detectBasisTunnels()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -34714,7 +34716,7 @@ it might be useful to subdivide mesh before cut, to avoid issues related to lone
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">MR.Std._ByValue_Function_Bool_From_Float?</td>          <td class="paramname"><span class="paramname"><em>progressCallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+          <td class="paramtype">MR.Std.Const_Function_Bool_From_Float?</td>          <td class="paramname"><span class="paramname"><em>progressCallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -34724,7 +34726,7 @@ it might be useful to subdivide mesh before cut, to avoid issues related to lone
 </table>
 </div><div class="memdoc">
 
-<p>detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include in the loops the edges with the smallest metric; if no metric is given then discreteMinusAbsMeanCurvatureMetric will be used Generated from function <span class="tt"><a class="el" href="#a18d7b8fcfd61ead39faf95fdf6cdae7f" title="detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include ...">MR.detectBasisTunnels</a></span>. Parameter <span class="tt">metric</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">progressCallback</span> defaults to <span class="tt">{}</span>. </p>
+<p>detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include in the loops the edges with the smallest metric; if no metric is given then discreteMinusAbsMeanCurvatureMetric will be used Generated from function <span class="tt"><a class="el" href="#af40da8812a73a33df84603d36795074d" title="detects all not-contractible-in-point and not-equivalent tunnel loops on the mesh; trying to include ...">MR.detectBasisTunnels</a></span>. Parameter <span class="tt">metric</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">progressCallback</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>
@@ -52840,6 +52842,42 @@ by creating one new vertex in the centroid of boundary vertices and connecting n
 </div><div class="memdoc">
 
 <p>Finds all edges of given mesh edges (specified by the tree) that cross or touch given ball (center, radius) Generated from function <span class="tt"><a class="el" href="#a6e88564f5dac3769abbc55fe4dbe606d" title="Finds all edges of given mesh edges (specified by the tree) that cross or touch given ball (center,...">MR.findMeshEdgesInBall</a></span>. </p>
+
+</div>
+</div>
+<a id="a1d94dd55cb8a43913af3cc2fafbec439" name="a1d94dd55cb8a43913af3cc2fafbec439"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d94dd55cb8a43913af3cc2fafbec439">&#9670;&#160;</a></span>findMinimalSpanningTree()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1UndirectedEdgeBitSet.html">MR.UndirectedEdgeBitSet</a> MR.findMinimalSpanningTree </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a></td>          <td class="paramname"><span class="paramname"><em>mp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Function_Float_From_MREdgeId</td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Function_Bool_From_Float?</td>          <td class="paramname"><span class="paramname"><em>progressCallback</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>builds a spanning tree (or a forest, one tree per connected component) of the vertices of given mesh part using only the edges inner to the region (having region faces from both sides); among all such trees, the one with the minimal sum of the given metric for its edges is returned (Kruskal's algorithm); this is the primary tree used internally by <a class="el" href="#af40da8812a73a33df84603d36795074d">detectBasisTunnels</a> Generated from function <span class="tt"><a class="el" href="#a1d94dd55cb8a43913af3cc2fafbec439" title="builds a spanning tree (or a forest, one tree per connected component) of the vertices of given mesh ...">MR.findMinimalSpanningTree</a></span>. Parameter <span class="tt">progressCallback</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

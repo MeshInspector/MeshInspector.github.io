@@ -1,5 +1,6 @@
 var NAVTREEINDEX117 =
 {
+"classstd__shared__ptr__MR__ChangeFacesColorMapAction.html#aa834c50412cab129ee81211f6a16623c":[9,4,1,0,1079,2],
 "classstd__shared__ptr__MR__ChangeFacesColorMapAction.html#ac2d1b4f0161fd6d047486d26305d3cad":[9,4,1,0,1079,4],
 "classstd__shared__ptr__MR__ChangeFacesColorMapAction.html#ae6d883307618b1d3cce55b61d9f952c6":[9,4,1,0,1079,1],
 "classstd__shared__ptr__MR__ChangeFacesColorMapAction.html#af8a2f88b1deef541577a0f182b399fc4":[9,4,1,0,1079,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX117 =
 "classstd__shared__ptr__MR__ChangeObjectColorAction.html#a14eff291ee240d714885475599a3b6f4":[9,4,1,0,1095,11],
 "classstd__shared__ptr__MR__ChangeObjectColorAction.html#a3325d2ed8ea59507f2ee2015291ecb68":[9,4,1,0,1095,9],
 "classstd__shared__ptr__MR__ChangeObjectColorAction.html#a3a1d2c486cdaf97fe2aae55a2464b5e8":[9,4,1,0,1095,4],
-"classstd__shared__ptr__MR__ChangeObjectColorAction.html#a410efe1232c53a1cfde9fc0ac3953c53":[9,4,1,0,1095,13],
-"classstd__shared__ptr__MR__ChangeObjectColorAction.html#a70daa264dbb832581b8abd103f445e63":[9,4,1,0,1095,6]
+"classstd__shared__ptr__MR__ChangeObjectColorAction.html#a410efe1232c53a1cfde9fc0ac3953c53":[9,4,1,0,1095,13]
 };

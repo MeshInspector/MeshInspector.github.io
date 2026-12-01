@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1ComputeSteepestDescentPathSettings.html#a9c5b63e96c36543a3af9203630d6325c":[9,0,0,15,3,1,0],
 "structMR_1_1ComputeSteepestDescentPathSettings.html#adb7629a9e4ce0c21efc00fd5f1b3932f":[9,0,0,15,3,1,2],
 "structMR_1_1ComputeSweptVolumeParameters.html":[9,0,0,19,931],
 "structMR_1_1Cone3ApproximationParams.html":[9,0,0,19,192],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1FileDialog_1_1Parameters.html":[9,0,0,19,630],
 "structMR_1_1FileLoadOptions.html":[9,0,0,19,631],
 "structMR_1_1FileParameters.html":[9,0,0,19,629],
-"structMR_1_1FillHoleItem.html":[9,0,0,19,301],
-"structMR_1_1FillHoleItemEdge.html":[9,0,0,19,302]
+"structMR_1_1FillHoleItem.html":[9,0,0,19,301]
 };

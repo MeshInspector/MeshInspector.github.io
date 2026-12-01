@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"classstd__optional__MR__BSplineSurface.html#afccc1a68ad3596c25f01254b32cf36a9":[9,4,1,0,967,7],
 "classstd__optional__MR__Box1f.html":[9,4,1,0,964],
 "classstd__optional__MR__Box1f.html#a09f6e7502b97b57d4b92e88fce9de4d1":[9,4,1,0,964,1],
 "classstd__optional__MR__Box1f.html#a301a6697e794e191913e97f95cd59dff":[9,4,1,0,964,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "classstd__optional__MR__ThreeVertIds.html#a39046703dc42a0f5cc2ed7e20dfaab3f":[9,4,1,0,993,0],
 "classstd__optional__MR__ThreeVertIds.html#a550b3f426562c985d1c7299f0d80835d":[9,4,1,0,993,1],
 "classstd__optional__MR__ThreeVertIds.html#acd18c14ec2e263d61b60abd479f2771e":[9,4,1,0,993,3],
-"classstd__optional__MR__ThreeVertIds.html#ae72425cb85a595ee465ec8c3eaac82c2":[9,4,1,0,993,7],
-"classstd__optional__MR__Torus3d.html":[9,4,1,0,994]
+"classstd__optional__MR__ThreeVertIds.html#ae72425cb85a595ee465ec8c3eaac82c2":[9,4,1,0,993,7]
 };

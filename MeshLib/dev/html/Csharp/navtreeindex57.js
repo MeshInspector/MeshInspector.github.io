@@ -1,5 +1,6 @@
 var NAVTREEINDEX57 =
 {
+"classMR_1_1Const__LineObject.html#a772f530d16f0a44bcc116dfce4844926":[9,3,0,0,0,582,30],
 "classMR_1_1Const__LineObject.html#a7a829a200eb491c007f1ed41d3d40a61":[9,3,0,0,0,582,48],
 "classMR_1_1Const__LineObject.html#a7ea31641c38d4f358172b29d7fa64264":[9,3,0,0,0,582,82],
 "classMR_1_1Const__LineObject.html#a826df39f50ebc4300a31a290be42217e":[9,3,0,0,0,582,40],
@@ -248,6 +249,5 @@ var NAVTREEINDEX57 =
 "classMR_1_1Const__MakeSignedByWindingNumberSettings.html#a1b394f8f3299dd6a65ba41b0b13c46e8":[9,3,0,0,0,597,3],
 "classMR_1_1Const__MakeSignedByWindingNumberSettings.html#a1e15fcddbc6fb6c01aed32a0670e2590":[9,3,0,0,0,597,7],
 "classMR_1_1Const__MakeSignedByWindingNumberSettings.html#a281b516529036e240e806687b5fd874a":[9,3,0,0,0,597,4],
-"classMR_1_1Const__MakeSignedByWindingNumberSettings.html#a3a834f70f58e9f8ca3ca770f533ed40a":[9,3,0,0,0,597,1],
-"classMR_1_1Const__MakeSignedByWindingNumberSettings.html#a4585efd4f8d52327cea48d24b953f94f":[9,3,0,0,0,597,2]
+"classMR_1_1Const__MakeSignedByWindingNumberSettings.html#a3a834f70f58e9f8ca3ca770f533ed40a":[9,3,0,0,0,597,1]
 };

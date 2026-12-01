@@ -7,7 +7,7 @@ var MRTunnelDetector_8h =
       [ "MR_TunnelLoopType_Outer", "MRTunnelDetector_8h.html#ac6529c49736b80574e1fe579a1922eafaf7eb81e5330589afd57755b6afd360e3", null ],
       [ "MR_TunnelLoopType_Inner", "MRTunnelDetector_8h.html#ac6529c49736b80574e1fe579a1922eafada84d102b7814d703c29f3eb78b135f5", null ]
     ] ],
-    [ "MR_detectBasisTunnels", "MRTunnelDetector_8h.html#a3b79bba0199bbbcb1eb8ac8340e40d90", null ],
+    [ "MR_detectBasisTunnels", "MRTunnelDetector_8h.html#a15d9b1b822ba21c631767fbb1646f094", null ],
     [ "MR_detectTunnelFaces", "MRTunnelDetector_8h.html#a1ab3a3b417424770b909ef7ac3611c94", null ],
     [ "MR_DetectTunnelSettings_AssignFromAnother", "MRTunnelDetector_8h.html#aac5a4d8be3ed226e37cbbcd056d7df34", null ],
     [ "MR_DetectTunnelSettings_ConstructFrom", "MRTunnelDetector_8h.html#ab820599c59ae6291d2ba0f509a9f7e4b", null ],
@@ -41,6 +41,7 @@ var MRTunnelDetector_8h =
     [ "MR_DetectTunnelSettings_Set_progress", "MRTunnelDetector_8h.html#a0da7f2e8a48e5f00a4d90c982e7da6ec", null ],
     [ "MR_eliminateTunnels_3", "MRTunnelDetector_8h.html#abed5089f90d75e6eadb6c816b952a4f2", null ],
     [ "MR_eliminateTunnels_4", "MRTunnelDetector_8h.html#a87ee07077bf488adeea22a4f67593490", null ],
+    [ "MR_findMinimalSpanningTree", "MRTunnelDetector_8h.html#a7c917218e2d5af49c62c380970b56b45", null ],
     [ "MR_findMultiBoundaryNeighborhoodVerts", "MRTunnelDetector_8h.html#af72c7af6d5e23e5c5a67fff83799c4f8", null ],
     [ "MR_findShortestCoLoop", "MRTunnelDetector_8h.html#aa1eb7e94c86e5dd20f717918805ad185", null ],
     [ "MR_findShortestEquivalentLoops", "MRTunnelDetector_8h.html#a882085d7d896daf49a4f01589227bd1e", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"classAngleMeasurementObject.html#a10241b5475fedd1666b9e86f276d7eaa":[9,4,1,0,49,112],
 "classAngleMeasurementObject.html#a113ca0c1e557ad255340b54ffa017c75":[9,4,1,0,49,85],
 "classAngleMeasurementObject.html#a11550faf2b7c35688b1e87083444727f":[9,4,1,0,49,53],
 "classAngleMeasurementObject.html#a18e0af454f799cebefefba701a4f9142":[9,4,1,0,49,70],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "classBSplineSurfaceFitSettings.html#aff2572fd485cfe2c301f0ee04d40470f":[9,4,1,0,113,7],
 "classBall1d.html":[9,4,1,0,52],
 "classBall1d.html#a35a7ac04fa37254c29fa1466087da422":[9,4,1,0,52,3],
-"classBall1d.html#a3a713c94b56fb1c845de00e29647093b":[9,4,1,0,52,6],
-"classBall1d.html#a8d832720084d15c38d20f6acc59c64f3":[9,4,1,0,52,5]
+"classBall1d.html#a3a713c94b56fb1c845de00e29647093b":[9,4,1,0,52,6]
 };

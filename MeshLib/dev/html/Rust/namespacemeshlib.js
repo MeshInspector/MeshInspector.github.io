@@ -2998,6 +2998,7 @@ var namespacemeshlib =
     [ "find_max_distance_sq_one_way_mr_point_cloud", "namespacemeshlib.html#a0a268c4ed2daae25446ebd40198a3378", null ],
     [ "find_max_projection_on_polyline", "namespacemeshlib.html#a4e665673f225309c8b62de632132c487", null ],
     [ "find_mesh_edges_in_ball", "namespacemeshlib.html#adb469f29f2c481b47f8fc18788deec1b", null ],
+    [ "find_minimal_spanning_tree", "namespacemeshlib.html#a1ccc258aa8bb8bfb471be861b7b2a9a8", null ],
     [ "find_multi_boundary_neighborhood_verts", "namespacemeshlib.html#a52d295397d9020c3fbbfce9bfe77ac24", null ],
     [ "find_multiple_edges", "namespacemeshlib.html#abe72caca31ee8d25067d5fd0c11afdc7", null ],
     [ "find_n_closest_points_per_point", "namespacemeshlib.html#a54d6c7827dfa84e6e0163caedb83cb65", null ],
