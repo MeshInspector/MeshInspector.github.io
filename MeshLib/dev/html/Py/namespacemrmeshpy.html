@@ -18296,7 +18296,9 @@ so if you cannot guarantee contours without intersections better make copy of me
 \\param xf transformation from the CSYS of \\p contour to the CSYS of \\p mesh
 \\note \\p mesh is modified, see \\ref cutMesh for info
 \\note it might be useful to subdivide mesh before cut, to avoid issues related to lone contours
-\\return Faces to the left of the polyline
+\\note the contours are split where they cross (see \\ref CutMeshParameters::ForceFill::SplitCrossings), fails if a crossing cannot be split
+\\return Faces to the left of the polyline, or, where its left side is not defined, on the side by the even-odd rule
+that most of its length has on the left (see \\ref orientContoursEvenOdd)
 </pre> 
 </div>
 </div>
@@ -18325,7 +18327,8 @@ so if you cannot guarantee contours without intersections better make copy of me
 </div><div class="memdoc">
 <pre class="fragment">&lt;summary&gt;
 Performs orthographic projection with of given contours to mesh and cut result lines,
-fails if any point of contours has missed mesh on projection stage or cut contours contains self-intersections
+fails if any point of contours has missed mesh on projection stage or cut contours cross where the crossing cannot be split
+(see \\ref CutMeshParameters::ForceFill::SplitCrossings)
 \\note it might be useful to subdivide mesh before cut, to avoid issues related to lone contours
 &lt;/summary&gt;
 &lt;param name="mesh"&gt; for cutting, it will be changed&lt;/param&gt;
