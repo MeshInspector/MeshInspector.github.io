@@ -223,13 +223,10 @@ Supported platforms</h3>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Linux  </td><td class="markdownTableBodyNone">x64, Arm64  </td><td class="markdownTableBodyNone">glibc 2.28+ — e.g. Ubuntu 20.04+, Debian 10+, RHEL/Rocky/AlmaLinux 8+, Fedora 29+  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">macOS  </td><td class="markdownTableBodyNone">Arm64 (Apple silicon)  </td><td class="markdownTableBodyNone">macOS 14  </td></tr>
-<tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">macOS  </td><td class="markdownTableBodyNone">x64 (Intel)  </td><td class="markdownTableBodyNone">macOS 15  </td></tr>
+<td class="markdownTableBodyNone">macOS  </td><td class="markdownTableBodyNone">x64 (Intel), Arm64 (Apple silicon)  </td><td class="markdownTableBodyNone">macOS 12  </td></tr>
 </table>
 <dl class="section note"><dt>Note</dt><dd>On Windows on Arm, .NET 5 and newer resolve <span class="tt">win-arm64</span> by themselves. A <b>.NET Framework</b> project instead gets the runtime named by its <span class="tt">PlatformTarget</span>, so set <span class="tt">&lt;PlatformTarget&gt;ARM64&lt;/PlatformTarget&gt;</span> to run natively; any other value gives it the <span class="tt">win-x64</span> libraries and the x64 emulation. Native Arm64 .NET Framework requires 4.8.1, i.e. Windows 11.</dd></dl>
 <p>On <b>Linux</b> no extra system packages are required: beyond the C and C++ runtimes the libraries need only <span class="tt">libexpat1</span> and <span class="tt">zlib1g</span>, which a standard desktop or server install already provides. Every other dependency is bundled in the package.</p>
-<p>On <b>macOS</b> the floor differs by architecture: part of the file-format libraries in the x64 runtime are built against a newer SDK, so on an Intel Mac running macOS 14 the core API loads but the extra formats (E57, LAZ, CTM) fail.</p>
 <h3 class="doxsection"><a class="anchor" id="autotoc_md49"></a>
 .NET SDK</h3>
 <ul>
