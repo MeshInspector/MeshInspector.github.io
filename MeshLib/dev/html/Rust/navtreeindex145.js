@@ -1,5 +1,6 @@
 var NAVTREEINDEX145 =
 {
+"structmeshlib_1_1UndirectedEdgeBitSet.html#a650480993153d3d1a00dc95c143ee65d":[9,5,0,0,0,1586,22],
 "structmeshlib_1_1UndirectedEdgeBitSet.html#a650480993153d3d1a00dc95c143ee65d":[9,5,1,0,0,1573,22],
 "structmeshlib_1_1UndirectedEdgeBitSet.html#a6543058ebf7ecc88213c0cf9c1214488":[9,5,0,0,0,1586,35],
 "structmeshlib_1_1UndirectedEdgeBitSet.html#a6543058ebf7ecc88213c0cf9c1214488":[9,5,1,0,0,1573,35],
@@ -248,6 +249,5 @@ var NAVTREEINDEX145 =
 "structmeshlib_1_1UndirectedEdgeMap.html#ab722419f965f64649f990d0c2257a024":[9,5,0,0,0,1591,26],
 "structmeshlib_1_1UndirectedEdgeMap.html#ab722419f965f64649f990d0c2257a024":[9,5,1,0,0,1578,26],
 "structmeshlib_1_1UndirectedEdgeMap.html#ab9e51c95fbd6a9725d2960bf4b53b122":[9,5,0,0,0,1591,8],
-"structmeshlib_1_1UndirectedEdgeMap.html#ab9e51c95fbd6a9725d2960bf4b53b122":[9,5,1,0,0,1578,8],
-"structmeshlib_1_1UndirectedEdgeMap.html#ac08c444b99767e6d7a8e891ba8e985de":[9,5,0,0,0,1591,36]
+"structmeshlib_1_1UndirectedEdgeMap.html#ab9e51c95fbd6a9725d2960bf4b53b122":[9,5,1,0,0,1578,8]
 };

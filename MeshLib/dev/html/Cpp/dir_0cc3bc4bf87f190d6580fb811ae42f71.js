@@ -171,7 +171,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MRIntersectionContour.h", "MRIntersectionContour_8h.html", "MRIntersectionContour_8h" ],
     [ "MRIntersectionPrecomputes.h", "MRIntersectionPrecomputes_8h.html", "MRIntersectionPrecomputes_8h" ],
     [ "MRIntersectionPrecomputes2.h", "MRIntersectionPrecomputes2_8h.html", "MRIntersectionPrecomputes2_8h" ],
-    [ "MRInTreePathBuilder.h", "MRInTreePathBuilder_8h.html", null ],
+    [ "MRInTreePathBuilder.h", "MRInTreePathBuilder_8h.html", "MRInTreePathBuilder_8h" ],
     [ "MRIOFilters.h", "MRIOFilters_8h.html", "MRIOFilters_8h" ],
     [ "MRIOFormatsRegistry.h", "MRIOFormatsRegistry_8h.html", "MRIOFormatsRegistry_8h" ],
     [ "MRIOParsing.h", "MRIOParsing_8h.html", "MRIOParsing_8h" ],

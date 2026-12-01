@@ -11981,6 +11981,7 @@ var group__GeneralGroup =
     [ "MR::computeSweptVolumeWithMeshMovement", "group__GeneralGroup.html#gac72b9b05041cc9229cb46ef3216d254f", null ],
     [ "MR::computeThicknessAtVertices", "group__GeneralGroup.html#ga5e2827e893913cd78c58f7d5841bcf6e", null ],
     [ "MR::IComputeToolDistance::computeToolDistance", "group__GeneralGroup.html#ga7de3c227bc305585e2805adbafdf54a2", null ],
+    [ "MR::computeTreeLoopLeftAreas", "group__GeneralGroup.html#ga057a6b9ebd2b018c5b14181e28624df3", null ],
     [ "MR::computeTrianglesRepetitions", "group__GeneralGroup.html#ga877a9f90ad1efc5a87c776436e975765", null ],
     [ "MR::MeshBuilder::computeTrianglesRepetitions", "group__GeneralGroup.html#gaf14db16fd78b08d340b0a0aaa94907c9", null ],
     [ "MR::MeshTopology::computeValidsFromEdges", "group__GeneralGroup.html#ga2125e27e8dfe29a6b457ec6ed685539c", null ],

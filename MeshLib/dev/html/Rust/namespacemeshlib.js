@@ -2320,6 +2320,7 @@ var namespacemeshlib =
     [ "compute_swept_volume_with_custom_tool_distance", "namespacemeshlib.html#a34d1b092d720640ebb43cdc1fdfe0893", null ],
     [ "compute_swept_volume_with_distance_volume", "namespacemeshlib.html#a2f42d25298a8278ac8da385cfbd97d1d", null ],
     [ "compute_swept_volume_with_mesh_movement", "namespacemeshlib.html#a1071559057935d22e6c6ef49efbfe513", null ],
+    [ "compute_tree_loop_left_areas", "namespacemeshlib.html#a28d3783b050f810e5a01fde3ad176cf4", null ],
     [ "compute_triangles_repetitions", "namespacemeshlib.html#af73aef657a9f38c7fe6c5be3bbc84700", null ],
     [ "compute_work_area", "namespacemeshlib.html#a69ff4e962c061c29b0c226015d78dd09", null ],
     [ "constant_cusp_tool_path", "namespacemeshlib.html#aa56f790c616a9d672626954ce49c2c1e", null ],

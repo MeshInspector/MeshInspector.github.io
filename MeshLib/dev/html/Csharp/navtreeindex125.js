@@ -1,5 +1,6 @@
 var NAVTREEINDEX125 =
 {
+"classMR_1_1MeshTopology.html#af7dd1c5e200f8319a5fc146aafc37d4f":[9,3,0,0,0,1496,12],
 "classMR_1_1MeshTopology.html#afd15a9b543e4fd00dd0b86f60aa9116b":[9,3,0,0,0,1496,13],
 "classMR_1_1MeshTopology.html#afffc638bb6a10ad3c72e3e511954faa4":[9,3,0,0,0,1496,44],
 "classMR_1_1MeshTopologyDiff.html":[9,3,0,0,0,1497],
@@ -248,6 +249,5 @@ var NAVTREEINDEX125 =
 "classMR_1_1Nesting_1_1Const__BoxNestingCorner.html#adb0fe36f3d4ab8a45eae4c6c99fca559":[9,3,0,0,0,1517,3,4],
 "classMR_1_1Nesting_1_1Const__BoxNestingCorner.html#ae436155e551b683a93f4d79466a1abdc":[9,3,0,0,0,1517,3,0],
 "classMR_1_1Nesting_1_1Const__BoxNestingCorner.html#af7ca767fc80c1a1e4174c7ea7a0fb002":[9,3,0,0,0,1517,3,1],
-"classMR_1_1Nesting_1_1Const__BoxNestingOptions.html":[9,3,0,0,0,1517,4],
-"classMR_1_1Nesting_1_1Const__BoxNestingOptions.html#a0e69f15e14f2a64671ab71e509ee435a":[9,3,0,0,0,1517,4,16]
+"classMR_1_1Nesting_1_1Const__BoxNestingOptions.html":[9,3,0,0,0,1517,4]
 };

@@ -2994,6 +2994,7 @@ var classMR =
     [ "computeSweptVolumeWithCustomToolDistance", "classMR.html#ace79b64f5472c1fef1c74149c83f0bbb", null ],
     [ "computeSweptVolumeWithDistanceVolume", "classMR.html#a251dd7e25fb5f2d77377880c5cf36742", null ],
     [ "computeSweptVolumeWithMeshMovement", "classMR.html#a20ae4fbf8beabd84b04134301414aae2", null ],
+    [ "computeTreeLoopLeftAreas", "classMR.html#a9990ef5b411b6583254eae773c5a997a", null ],
     [ "computeTrianglesRepetitions", "classMR.html#a80f5528a582771b3255c1c46dbd02772", null ],
     [ "computeWorkArea", "classMR.html#a61c6f5e275e7637dfbccd1a7baa2bc15", null ],
     [ "constantCuspToolPath", "classMR.html#a238ead4bf748530795ea2db8abbebd5c", null ],

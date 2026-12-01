@@ -1,5 +1,6 @@
 var NAVTREEINDEX124 =
 {
+"classstd__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR_7c436a7d9d1d8cd49ca16ca6087df7f0.html#ad786eede38ee3ce8b1882cdecf607145":[9,4,1,0,1182,2],
 "classstd__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR_7c436a7d9d1d8cd49ca16ca6087df7f0.html#afa5f0e320f4fac3865f8e64cedce505c":[9,4,1,0,1182,9],
 "classstd__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__p4a6ec9ebdfb09290d025a66a1157fccc.html":[9,4,1,0,1183],
 "classstd__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__p4a6ec9ebdfb09290d025a66a1157fccc.html#a0584cc33cac889d55440dbd3f9693e41":[9,4,1,0,1183,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX124 =
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a4803149fcdbc59c045844061c15d2bdf":[9,4,1,0,1204,3],
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a4ea7c8618ce29f134d5b8aa3f3c0a555":[9,4,1,0,1204,13],
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a665d08cc504281e4506c57502a2104c1":[9,4,1,0,1204,6],
-"classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a6ba431327c29fed725ddb8160436ff61":[9,4,1,0,1204,18],
-"classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a765d444ee3374947835d060aeed86e86":[9,4,1,0,1204,2]
+"classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a6ba431327c29fed725ddb8160436ff61":[9,4,1,0,1204,18]
 };

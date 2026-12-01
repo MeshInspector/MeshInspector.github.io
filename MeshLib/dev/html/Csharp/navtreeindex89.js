@@ -1,5 +1,6 @@
 var NAVTREEINDEX89 =
 {
+"classMR_1_1Const__Torus3d.html#a646c23fa50eeda809e4adc92b3b22543":[9,3,0,0,0,939,11],
 "classMR_1_1Const__Torus3d.html#a7464dd797d8d0b92b29e2d96878ea080":[9,3,0,0,0,939,10],
 "classMR_1_1Const__Torus3d.html#a7df3a3cc409cc2e7dd84192352317e03":[9,3,0,0,0,939,6],
 "classMR_1_1Const__Torus3d.html#a87c5dc5c4ad9beaf8a0c6bae99e44baf":[9,3,0,0,0,939,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__TriTriDistanceResult__Float.html#af5719d254a2e37a9ac2fc1bc419cc0b1":[9,3,0,0,0,959,13],
 "classMR_1_1Const__TriTriDistanceResult__Float.html#afae4c7fcba7e9123a531799ed17e8de9":[9,3,0,0,0,959,18],
 "classMR_1_1Const__TriangleSegmentIntersectResult.html":[9,3,0,0,0,944],
-"classMR_1_1Const__TriangleSegmentIntersectResult.html#a0aed1e0449b095a396b016e9095802ca":[9,3,0,0,0,944,3],
-"classMR_1_1Const__TriangleSegmentIntersectResult.html#a0d8e48340252be543746b69430ff8fd9":[9,3,0,0,0,944,7]
+"classMR_1_1Const__TriangleSegmentIntersectResult.html#a0aed1e0449b095a396b016e9095802ca":[9,3,0,0,0,944,3]
 };

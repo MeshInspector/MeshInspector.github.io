@@ -145,6 +145,7 @@ $(function(){initNavTree('MRInTreePathBuilder_8h.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:a662f224b393aca434388b95812708076" id="r_a662f224b393aca434388b95812708076"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a662f224b393aca434388b95812708076">MR_EdgeScalars</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a662f224b393aca434388b95812708076">MR_EdgeScalars</a></td></tr>
 <tr class="memitem:a6e93071322f362e0b91110445fb894bf" id="r_a6e93071322f362e0b91110445fb894bf"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
@@ -158,8 +159,24 @@ Functions</h2></td></tr>
 <tr class="memitem:a98cbd63dc1ddae504ebd47b5f4288bc4" id="r_a98cbd63dc1ddae504ebd47b5f4288bc4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98cbd63dc1ddae504ebd47b5f4288bc4">MR_InTreePathBuilder_DestroyArray</a> (const <a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a> *_this)</td></tr>
 <tr class="memdesc:a98cbd63dc1ddae504ebd47b5f4288bc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:a5e305376971abce6006c30a8b6aeae90" id="r_a5e305376971abce6006c30a8b6aeae90"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e305376971abce6006c30a8b6aeae90">MR_InTreePathBuilder_build</a> (const <a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a> *_this, <a class="el" href="structMR__VertId.html">MR_VertId</a> start, <a class="el" href="structMR__VertId.html">MR_VertId</a> finish)</td></tr>
+<tr class="memitem:a3962423d43bd5f15cc68886850c20a51" id="r_a3962423d43bd5f15cc68886850c20a51"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a662f224b393aca434388b95812708076">MR_EdgeScalars</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3962423d43bd5f15cc68886850c20a51">MR_computeTreeLoopLeftAreas</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *treeEdges)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="a662f224b393aca434388b95812708076" name="a662f224b393aca434388b95812708076"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a662f224b393aca434388b95812708076">&#9670;&#160;</a></span>MR_EdgeScalars</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a662f224b393aca434388b95812708076">MR_EdgeScalars</a> <a class="el" href="#a662f224b393aca434388b95812708076">MR_EdgeScalars</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Vector&lt;T&gt; is indexed by size_t Generated from class <span class="tt">MR::EdgeScalars</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
 <a id="a6e93071322f362e0b91110445fb894bf" name="a6e93071322f362e0b91110445fb894bf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6e93071322f362e0b91110445fb894bf">&#9670;&#160;</a></span>MR_InTreePathBuilder</h2>
 
@@ -176,6 +193,28 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a3962423d43bd5f15cc68886850c20a51" name="a3962423d43bd5f15cc68886850c20a51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3962423d43bd5f15cc68886850c20a51">&#9670;&#160;</a></span>MR_computeTreeLoopLeftAreas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a662f224b393aca434388b95812708076">MR_EdgeScalars</a> * MR_computeTreeLoopLeftAreas </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>treeEdges</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>given a spanning tree of edges in the mesh (or forest in case of several connected components), e.g. from findMinimalSpanningTree, returns for every edge e the area of the mesh part to the left of the loop formed by e (from org to dest) and the path in the tree from dest(e) back to org(e) (as built by InTreePathBuilder); the areas are 0 for both directions of tree edges, and FLT_MAX if the loop does not separate the mesh with its holes filled in two parts or if the ends of e are not connected by the tree; other areas are found by propagation through the triangles (and the holes, considered as polygons of zero area) with all but one edge already known, so FLT_MAX is also returned for a separating loop if both parts have handles; a part of the mesh attached to the rest only at a vertex is counted on the side of the hole around that vertex; treeEdges must have no cycles, and the mesh must not have edges with holes on both sides (e.g. left by deleteFacesKeepEdges or makeBridgeEdge) Generated from function <span class="tt">MR::computeTreeLoopLeftAreas</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">treeEdges</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRVector_8h.html#af37b3be257890b4d03c160420ae7cb29" title="Destroys a heap-allocated instance of MR_EdgeScalars. Does nothing if the pointer is null.">MR_EdgeScalars_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
 <a id="a5e305376971abce6006c30a8b6aeae90" name="a5e305376971abce6006c30a8b6aeae90"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5e305376971abce6006c30a8b6aeae90">&#9670;&#160;</a></span>MR_InTreePathBuilder_build()</h2>
 

@@ -2973,6 +2973,7 @@ var __all_8d_8mts =
     [ "computeSweptVolumeWithCustomToolDistance", "__all_8d_8mts.html#ac63141d70c3c608fafa1c79edcb88a7b", null ],
     [ "computeSweptVolumeWithDistanceVolume", "__all_8d_8mts.html#a534a137a22031fb7c8a478e14ac86d7b", null ],
     [ "computeSweptVolumeWithMeshMovement", "__all_8d_8mts.html#a9c95287e55987c184ad99f943a015885", null ],
+    [ "computeTreeLoopLeftAreas", "__all_8d_8mts.html#ab41404491b413e639a89535f1ba0ceda", null ],
     [ "computeTrianglesRepetitions", "__all_8d_8mts.html#ae63c4fd06b4330303bddd2f4fbbd633d", null ],
     [ "MeshBuilder::computeTrianglesRepetitions", "namespaceMeshBuilder.html#af9ee25319341a047c3ccea59a324d078", null ],
     [ "computeWorkArea", "__all_8d_8mts.html#a6daff4a711377bef09498e5162b3c3ea", null ],

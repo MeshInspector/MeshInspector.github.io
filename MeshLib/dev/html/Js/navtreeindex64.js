@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"classPointMeasurementObject.html#a550b33350ba8c350a97c34da03ed6e18":[9,4,1,0,716,116],
 "classPointMeasurementObject.html#a5792cb7e03681b2af984a93bc7a68a12":[9,4,1,0,716,118],
 "classPointMeasurementObject.html#a57f9d032408fd723c581c3439dae8915":[9,4,1,0,716,111],
 "classPointMeasurementObject.html#a5818476af5d2ba0389f19122c104b35d":[9,4,1,0,716,96],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "classPointPair.html#a20c6cb8c702f583d8730d3295445f6d4":[9,4,1,0,721,6],
 "classPointPair.html#a4fc5b70c805eb1d24d1832aa2b0630fe":[9,4,1,0,721,0],
 "classPointPair.html#a56ca3f88eb17ebbfda298a43ab076cf0":[9,4,1,0,721,1],
-"classPointPair.html#a67caf869fd9b220be136ca577aab0689":[9,4,1,0,721,12],
-"classPointPair.html#a817c38381abb67a3014f3937cf464059":[9,4,1,0,721,5]
+"classPointPair.html#a67caf869fd9b220be136ca577aab0689":[9,4,1,0,721,12]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX82 =
 {
+"classMR_1_1Const__SegmPointd.html#ae78b796f4f1ebf9e7fba7e12363aef98":[9,3,0,0,0,859,4],
 "classMR_1_1Const__SegmPointd.html#aee361bb539f895df358f1ef39a41faa2":[9,3,0,0,0,859,19],
 "classMR_1_1Const__SegmPointd.html#af60cc426e89bb2ba42caaee5aea8e31e":[9,3,0,0,0,859,7],
 "classMR_1_1Const__SegmPointd.html#afcc315fb590bc7973f6749028c5984c8":[9,3,0,0,0,859,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX82 =
 "classMR_1_1Const__SetNew.html#afa65e7c89c1d1e1dde01e14e9b5fc578":[9,3,0,0,0,873,4],
 "classMR_1_1Const__SharpOffsetParameters.html":[9,3,0,0,0,875],
 "classMR_1_1Const__SharpOffsetParameters.html#a098cb63a43a18a0278fa1c001bfb6f3d":[9,3,0,0,0,875,37],
-"classMR_1_1Const__SharpOffsetParameters.html#a1cab7d03db26a250b63ec2c4dfcba1ee":[9,3,0,0,0,875,26],
-"classMR_1_1Const__SharpOffsetParameters.html#a2132b1bcfa6dfd467624681f21e87b65":[9,3,0,0,0,875,0]
+"classMR_1_1Const__SharpOffsetParameters.html#a1cab7d03db26a250b63ec2c4dfcba1ee":[9,3,0,0,0,875,26]
 };

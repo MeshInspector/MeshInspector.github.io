@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"classQuadraticForm3f.html#ad603e239ecbe275dd76c2708489e9253":[9,4,1,0,775,12],
 "classQuadraticForm3f.html#ad98302520566e6723fb6968cd41abe85":[9,4,1,0,775,5],
 "classQuadraticForm3f.html#af593e68069de9a1ad9eaf50aa9fbec02":[9,4,1,0,775,8],
 "classQuadraticForm3f.html#af88ccc6ebe6e319aecf5f9cb5aebcf3f":[9,4,1,0,775,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "classRectIndexer.html#a314c863772970e7998fa29552faccf3a":[9,4,1,0,785,16],
 "classRectIndexer.html#a3e25d4bb193ca22d4e42e5f89de271b9":[9,4,1,0,785,15],
 "classRectIndexer.html#a4328e1edf482daf31721b204744c0361":[9,4,1,0,785,14],
-"classRectIndexer.html#a4b3f77e87744bd033510e0d16361bee9":[9,4,1,0,785,10],
-"classRectIndexer.html#a6383dc9ac532a769995ffebb415bd289":[9,4,1,0,785,5]
+"classRectIndexer.html#a4b3f77e87744bd033510e0d16361bee9":[9,4,1,0,785,10]
 };

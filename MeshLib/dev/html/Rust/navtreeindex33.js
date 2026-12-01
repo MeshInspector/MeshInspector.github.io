@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"structmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a51b4b9a8be10beab35a69c729b01ab9e":[9,5,1,0,0,130,6],
 "structmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a5e966ba1087261891c9ca3e0ce0abb61":[9,5,0,0,0,143,3],
 "structmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a5e966ba1087261891c9ca3e0ce0abb61":[9,5,1,0,0,130,3],
 "structmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a75016a1803cbd7a9ca8172d39c48ddd2":[9,5,0,0,0,143,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX33 =
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a80393814630f4c290fb7ade72670b76d":[9,5,1,0,0,138,1],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a893c272f3ea9b0684a4022a203fd8afe":[9,5,0,0,0,151,8],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a893c272f3ea9b0684a4022a203fd8afe":[9,5,1,0,0,138,8],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#aa59f77fc867e921cfacb134fcdb50ead":[9,5,0,0,0,151,11],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#aa59f77fc867e921cfacb134fcdb50ead":[9,5,1,0,0,138,11]
+"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#aa59f77fc867e921cfacb134fcdb50ead":[9,5,0,0,0,151,11]
 };

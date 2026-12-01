@@ -2157,6 +2157,7 @@ var namespaceMR =
     [ "computeSweptVolumeWithDistanceVolume", "group__GeneralGroup.html#ga2f14cbbe32f9cd74502e01f1f2e40173", null ],
     [ "computeSweptVolumeWithMeshMovement", "group__GeneralGroup.html#gac72b9b05041cc9229cb46ef3216d254f", null ],
     [ "computeThicknessAtVertices", "group__GeneralGroup.html#ga5e2827e893913cd78c58f7d5841bcf6e", null ],
+    [ "computeTreeLoopLeftAreas", "group__GeneralGroup.html#ga057a6b9ebd2b018c5b14181e28624df3", null ],
     [ "computeTrianglesRepetitions", "group__GeneralGroup.html#ga877a9f90ad1efc5a87c776436e975765", null ],
     [ "computeWorkArea", "group__GeneralGroup.html#ga1df5256f57ba20b4fa8abc68edfd2021", null ],
     [ "Cone3< float >", "group__GeneralGroup.html#ga6736ce0969735f4c2ec22dfc6ab34e4e", null ],

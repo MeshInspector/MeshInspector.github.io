@@ -3185,6 +3185,7 @@ var namespacemrmeshpy =
     [ "computeSweptVolumeWithCustomToolDistance", "namespacemrmeshpy.html#af9c30152ffe2362f68f6319ed8c3f573", null ],
     [ "computeSweptVolumeWithDistanceVolume", "namespacemrmeshpy.html#a69bd3a6a8082a4d61df87f3375d55704", null ],
     [ "computeSweptVolumeWithMeshMovement", "namespacemrmeshpy.html#a6cb76d46a6a612b47a9e1775f6d8ee3d", null ],
+    [ "computeTreeLoopLeftAreas", "namespacemrmeshpy.html#a58c89b2d615b2019fe04aaa5d9c02bce", null ],
     [ "computeTrianglesRepetitions", "namespacemrmeshpy.html#a175e20515851c2c11e73fee9fc601998", null ],
     [ "computeWorkArea", "namespacemrmeshpy.html#ad5b09cd53c977ebc10b44e211fdeb6d6", null ],
     [ "constantCuspToolPath", "namespacemrmeshpy.html#a03694e2b9f5d2cdcbf9af995c7bb7d64", null ],

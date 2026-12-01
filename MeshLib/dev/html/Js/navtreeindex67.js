@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"classPolylineUndirectedEdgeIterator.html#a0d0fabb25047dcf991878a80d401dd75":[9,4,1,0,747,7],
 "classPolylineUndirectedEdgeIterator.html#a195d60b00a353d8502593a1a0b8045e2":[9,4,1,0,747,0],
 "classPolylineUndirectedEdgeIterator.html#a1c654cf19c97380d8ea254dd3af6c863":[9,4,1,0,747,4],
 "classPolylineUndirectedEdgeIterator.html#a44a39be6fa6a4970b55c4bda6e051e09":[9,4,1,0,747,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "classQuadraticForm3f.html#a979d943aa45f0a59541053732f773b92":[9,4,1,0,775,0],
 "classQuadraticForm3f.html#ab100f46fe55cd865eef60732f9e1a049":[9,4,1,0,775,14],
 "classQuadraticForm3f.html#ab6038340fdad1d84523c08cc06baf9e2":[9,4,1,0,775,2],
-"classQuadraticForm3f.html#ac56b693ccecc94075721eedab7a70309":[9,4,1,0,775,7],
-"classQuadraticForm3f.html#ad603e239ecbe275dd76c2708489e9253":[9,4,1,0,775,12]
+"classQuadraticForm3f.html#ac56b693ccecc94075721eedab7a70309":[9,4,1,0,775,7]
 };

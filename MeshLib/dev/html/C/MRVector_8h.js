@@ -1,7 +1,6 @@
 var MRVector_8h =
 [
     [ "MR_EdgeColors", "MRVector_8h.html#a934488b75d6eda920bafc3b517c9fcb7", null ],
-    [ "MR_EdgeScalars", "MRVector_8h.html#a662f224b393aca434388b95812708076", null ],
     [ "MR_FaceScalars", "MRVector_8h.html#a5cc8181c87b56f3562062034e813a3e8", null ],
     [ "MR_std_pair_MR_EdgeId_MR_EdgeId", "MRVector_8h.html#a7bd6f16b55bd1b03a20d98eaab8d46e6", null ],
     [ "MR_std_vector_char_MR_Allocator_char", "MRVector_8h.html#a76dc39fdd77f153a05f046e790d371a1", null ],

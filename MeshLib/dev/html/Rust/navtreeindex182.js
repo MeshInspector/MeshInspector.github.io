@@ -1,5 +1,6 @@
 var NAVTREEINDEX182 =
 {
+"structmeshlib_1_1cuda_1_1ComputePointsToDistanceVolume.html":[9,5,0,0,0,0,0],
 "structmeshlib_1_1cuda_1_1ComputePointsToDistanceVolume.html":[9,5,1,0,0,0,0],
 "structmeshlib_1_1cuda_1_1ComputePointsToDistanceVolume.html#a01bb0a0fe40c77571241fb59ed8131fb":[9,5,0,0,0,0,0,0],
 "structmeshlib_1_1cuda_1_1ComputePointsToDistanceVolume.html#a01bb0a0fe40c77571241fb59ed8131fb":[9,5,1,0,0,0,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX182 =
 "structmeshlib_1_1expected__MR__FittedBSplineSurface__std__string.html":[9,5,0,0,0,330],
 "structmeshlib_1_1expected__MR__FittedBSplineSurface__std__string.html":[9,5,1,0,0,317],
 "structmeshlib_1_1expected__MR__FittedBSplineSurface__std__string.html#a0ac7eaf250063323dec6e18a671e5353":[9,5,0,0,0,330,6],
-"structmeshlib_1_1expected__MR__FittedBSplineSurface__std__string.html#a0ac7eaf250063323dec6e18a671e5353":[9,5,1,0,0,317,6],
-"structmeshlib_1_1expected__MR__FittedBSplineSurface__std__string.html#a2c60d2f48de46875f63e5589a76244cc":[9,5,0,0,0,330,3]
+"structmeshlib_1_1expected__MR__FittedBSplineSurface__std__string.html#a0ac7eaf250063323dec6e18a671e5353":[9,5,1,0,0,317,6]
 };

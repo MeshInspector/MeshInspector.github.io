@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PreciseCutPoint.html#a11f572416abc57b91657513e1531cf49":[9,0,0,0,18,5],
 "structMR_1_1PreciseCutPoint.html#a38110f3393d6264ef6ef771ef5c9f01b":[9,0,0,0,18,1],
 "structMR_1_1PreciseCutPoint.html#a59bae2c82eba05713f1c6e0501eeaa63":[9,0,0,0,18,4],
 "structMR_1_1PreciseCutPoint.html#a8a92fbd8e3905e3e715622593fd712c9":[9,0,0,0,18,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1SpaceMouse_1_1Action.html#a9f738832ba0bcc3dc83935d0197ee0e9":[9,0,2,0,1,33,0,0],
 "structMR_1_1SpaceMouse_1_1Parameters.html":[9,0,1,0,1,51,5],
 "structMR_1_1SpaceMouse_1_1Parameters.html":[9,0,2,0,1,33,5],
-"structMR_1_1SpaceMouse_1_1Parameters.html#a95334988bb6abd60db066c5e281a594f":[9,0,1,0,1,51,5,1],
-"structMR_1_1SpaceMouse_1_1Parameters.html#a95334988bb6abd60db066c5e281a594f":[9,0,2,0,1,33,5,1]
+"structMR_1_1SpaceMouse_1_1Parameters.html#a95334988bb6abd60db066c5e281a594f":[9,0,1,0,1,51,5,1]
 };

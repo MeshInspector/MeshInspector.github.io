@@ -1,5 +1,6 @@
 var NAVTREEINDEX140 =
 {
+"classMR_1_1SceneSave_1_1Const__Settings.html":[9,3,0,0,0,1725,0],
 "classMR_1_1SceneSave_1_1Const__Settings.html#a00454425f0404bbb399d4ddc22cdbbc4":[9,3,0,0,0,1725,0,2],
 "classMR_1_1SceneSave_1_1Const__Settings.html#a03372cc0490014e78ce20fc56054c9ce":[9,3,0,0,0,1725,0,3],
 "classMR_1_1SceneSave_1_1Const__Settings.html#a15b094495502534de8a1ab9126e619a4":[9,3,0,0,0,1725,0,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX140 =
 "classMR_1_1ShellVertexInfo.html#a54791d3b610c18423ccdfc5cb8cdf01e":[9,3,0,0,0,1747,7],
 "classMR_1_1ShellVertexInfo.html#a5bc16f741e350ed1fcb2925ab0d68640":[9,3,0,0,0,1747,2],
 "classMR_1_1ShellVertexInfo.html#aca9cc2ddd7f032a8f961c23a63bcc9db":[9,3,0,0,0,1747,5],
-"classMR_1_1ShellVertexInfo.html#adb81a03e579833c96ec39a703b96e723":[9,3,0,0,0,1747,0],
-"classMR_1_1ShellVertexInfo.html#afb436060e4924e982bfa05d14b595141":[9,3,0,0,0,1747,1]
+"classMR_1_1ShellVertexInfo.html#adb81a03e579833c96ec39a703b96e723":[9,3,0,0,0,1747,0]
 };

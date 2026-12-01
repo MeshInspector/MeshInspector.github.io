@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"classSetBitIterator.html#a6f6c44118137a23620a1114d2cde46be":[9,4,1,0,813,1],
 "classSetBitIterator.html#a932c3ed0c4fb29f1da5fa70d4d5dbef3":[9,4,1,0,813,4],
 "classSetBitIterator.html#ac088a25f1cf48fe71cc0de9c4992da65":[9,4,1,0,813,6],
 "classSetBitIterator.html#acc1c4d37089cc43a56dc25ccef25accf":[9,4,1,0,813,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "classSimpleVolumeMinMax.html#ae93a5dcb1960f96fc23a887b90223ecd":[9,4,1,0,836,15],
 "classSimpleVolumeMinMax.html#af5161adec6424f440352e3c407a53d3b":[9,4,1,0,836,1],
 "classSimpleVolumeMinMax.html#afafec4b1bd84649036bdc6c711fe4c31":[9,4,1,0,836,14],
-"classSimpleVolumeMinMax.html#afbc23389db4676fdeb60bcb7cd288af6":[9,4,1,0,836,12],
-"classSimpleVolumeMinMaxU16.html":[9,4,1,0,837]
+"classSimpleVolumeMinMax.html#afbc23389db4676fdeb60bcb7cd288af6":[9,4,1,0,836,12]
 };

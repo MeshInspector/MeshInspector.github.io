@@ -10562,6 +10562,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a94369d1c21b56f0e71531aa3ef74bcc8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes contours with zero area (do not remove if contour is handle on topology) edgesTopology - topology on which contours are represented with edges faceContours - lone contours represented by faces (all intersections are in same mesh A face) edgeContours - lone contours represented by edges (all intersections are in mesh B edges, edgesTopology: meshB.topology) Generated from function <span class="tt"><a class="el" href="#a94369d1c21b56f0e71531aa3ef74bcc8" title="Removes contours with zero area (do not remove if contour is handle on topology) edgesTopology - topo...">MR.removeLoneDegeneratedContours</a></span>.  <br /></td></tr>
 <tr class="memitem:a54734da740c92e0c9cae7585d0a800c5" id="r_a54734da740c92e0c9cae7585d0a800c5"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54734da740c92e0c9cae7585d0a800c5">removeLoneContours</a> (<a class="el" href="classMR_1_1Vector__MRVectorMRVarEdgeTri.html">MR.Vector_MRVectorMRVarEdgeTri</a> contours, bool? ignoreOpen=null)</td></tr>
 <tr class="memdesc:a54734da740c92e0c9cae7585d0a800c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes contours that fully lay inside one triangle from the contours if <span class="tt">ignoreOpen</span> then do not consider non-closed contours as lone, even if they really are Generated from function <span class="tt"><a class="el" href="#a54734da740c92e0c9cae7585d0a800c5" title="Removes contours that fully lay inside one triangle from the contours if ignoreOpen then do not consi...">MR.removeLoneContours</a></span>. Parameter <span class="tt">ignoreOpen</span> defaults to <span class="tt">false</span>.  <br /></td></tr>
+<tr class="memitem:a9990ef5b411b6583254eae773c5a997a" id="r_a9990ef5b411b6583254eae773c5a997a"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1EdgeScalars.html">MR.EdgeScalars</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9990ef5b411b6583254eae773c5a997a">computeTreeLoopLeftAreas</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, <a class="el" href="classMR_1_1Const__UndirectedEdgeBitSet.html">MR.Const_UndirectedEdgeBitSet</a> treeEdges)</td></tr>
+<tr class="memdesc:a9990ef5b411b6583254eae773c5a997a"><td class="mdescLeft">&#160;</td><td class="mdescRight">given a spanning tree of edges in the mesh (or forest in case of several connected components), e.g. from findMinimalSpanningTree, returns for every edge e the area of the mesh part to the left of the loop formed by e (from org to dest) and the path in the tree from dest(e) back to org(e) (as built by <a class="el" href="classMR_1_1InTreePathBuilder.html" title="given a spanning tree of edges in the mesh (or forest in case of several connected components),...">InTreePathBuilder</a>); the areas are 0 for both directions of tree edges, and FLT_MAX if the loop does not separate the mesh with its holes filled in two parts or if the ends of e are not connected by the tree; other areas are found by propagation through the triangles (and the holes, considered as polygons of zero area) with all but one edge already known, so FLT_MAX is also returned for a separating loop if both parts have handles; a part of the mesh attached to the rest only at a vertex is counted on the side of the hole around that vertex; treeEdges must have no cycles, and the mesh must not have edges with holes on both sides (e.g. left by deleteFacesKeepEdges or makeBridgeEdge) Generated from function <span class="tt"><a class="el" href="#a9990ef5b411b6583254eae773c5a997a" title="given a spanning tree of edges in the mesh (or forest in case of several connected components),...">MR.computeTreeLoopLeftAreas</a></span>.  <br /></td></tr>
 <tr class="memitem:a5262d17d096102f5f297ab164a5bb838" id="r_a5262d17d096102f5f297ab164a5bb838"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Optional_MRIOFilter&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5262d17d096102f5f297ab164a5bb838">findFilter</a> (MR.Std.Const_Vector_MRIOFilter filters, string extension)</td></tr>
 <tr class="memdesc:a5262d17d096102f5f297ab164a5bb838"><td class="mdescLeft">&#160;</td><td class="mdescRight">find a corresponding filter for a given extension Generated from function <span class="tt"><a class="el" href="#a5262d17d096102f5f297ab164a5bb838" title="find a corresponding filter for a given extension Generated from function MR.findFilter.">MR.findFilter</a></span>.  <br /></td></tr>
 <tr class="memitem:ae0fc53f9f6a95005df0285cb5a0ef15d" id="r_ae0fc53f9f6a95005df0285cb5a0ef15d"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_SizeT&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0fc53f9f6a95005df0285cb5a0ef15d">splitByLines</a> (byte? data, nuint size)</td></tr>
@@ -30649,6 +30651,37 @@ If meshes are not closed in intersecting zone some boolean operations are not al
 </div><div class="memdoc">
 
 <p>Compute swept volume for given toolpath and tool Builds mesh for each tool movement and joins them using voxel boolean Generated from function <span class="tt"><a class="el" href="#a20ae4fbf8beabd84b04134301414aae2" title="Compute swept volume for given toolpath and tool Builds mesh for each tool movement and joins them us...">MR.computeSweptVolumeWithMeshMovement</a></span>. </p>
+
+</div>
+</div>
+<a id="a9990ef5b411b6583254eae773c5a997a" name="a9990ef5b411b6583254eae773c5a997a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9990ef5b411b6583254eae773c5a997a">&#9670;&#160;</a></span>computeTreeLoopLeftAreas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1EdgeScalars.html">MR.EdgeScalars</a> MR.computeTreeLoopLeftAreas </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__UndirectedEdgeBitSet.html">MR.Const_UndirectedEdgeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>treeEdges</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>given a spanning tree of edges in the mesh (or forest in case of several connected components), e.g. from findMinimalSpanningTree, returns for every edge e the area of the mesh part to the left of the loop formed by e (from org to dest) and the path in the tree from dest(e) back to org(e) (as built by <a class="el" href="classMR_1_1InTreePathBuilder.html" title="given a spanning tree of edges in the mesh (or forest in case of several connected components),...">InTreePathBuilder</a>); the areas are 0 for both directions of tree edges, and FLT_MAX if the loop does not separate the mesh with its holes filled in two parts or if the ends of e are not connected by the tree; other areas are found by propagation through the triangles (and the holes, considered as polygons of zero area) with all but one edge already known, so FLT_MAX is also returned for a separating loop if both parts have handles; a part of the mesh attached to the rest only at a vertex is counted on the side of the hole around that vertex; treeEdges must have no cycles, and the mesh must not have edges with holes on both sides (e.g. left by deleteFacesKeepEdges or makeBridgeEdge) Generated from function <span class="tt"><a class="el" href="#a9990ef5b411b6583254eae773c5a997a" title="given a spanning tree of edges in the mesh (or forest in case of several connected components),...">MR.computeTreeLoopLeftAreas</a></span>. </p>
 
 </div>
 </div>
@@ -85415,6 +85448,7 @@ default metric: ComplexStitchMetric. </p>
 <li><a class="el" href="MRInSphere_8cs.html">MRInSphere.cs</a></li>
 <li><a class="el" href="MRIntersection_8cs.html">MRIntersection.cs</a></li>
 <li><a class="el" href="MRIntersectionContour_8cs.html">MRIntersectionContour.cs</a></li>
+<li><a class="el" href="MRInTreePathBuilder_8cs.html">MRInTreePathBuilder.cs</a></li>
 <li><a class="el" href="MRIOFilters_8cs.html">MRIOFilters.cs</a></li>
 <li><a class="el" href="MRIOParsing_8cs.html">MRIOParsing.cs</a></li>
 <li><a class="el" href="MRIRenderObject_8cs.html">MRIRenderObject.cs</a></li>

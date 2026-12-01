@@ -2063,6 +2063,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a7ff94d2e872140da813bca3054eef7e1" id="r_a7ff94d2e872140da813bca3054eef7e1"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1InSphereResult.html">meshlib.InSphereResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ff94d2e872140da813bca3054eef7e1">inSphere</a> (<a class="el" href="classmeshlib_1_1std__array__MR__PreciseVertCoords__4.html">meshlib.std_array_MR_PreciseVertCoords_4</a> vs, long rSq)</td></tr>
 <tr class="memitem:a07d1b1824cc280006f626b47cf73c5b7" id="r_a07d1b1824cc280006f626b47cf73c5b7"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1InSphereResult.html">meshlib.InSphereResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07d1b1824cc280006f626b47cf73c5b7">inSphere</a> (<a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> a, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> b, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> c, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> d, float rSq)</td></tr>
 <tr class="memitem:a0c1ba2e687e11d00db594f96cb096897" id="r_a0c1ba2e687e11d00db594f96cb096897"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1InSphereResult.html">meshlib.InSphereResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c1ba2e687e11d00db594f96cb096897">inSphere</a> (<a class="el" href="classmeshlib_1_1Vector3d.html">meshlib.Vector3d</a> a, <a class="el" href="classmeshlib_1_1Vector3d.html">meshlib.Vector3d</a> b, <a class="el" href="classmeshlib_1_1Vector3d.html">meshlib.Vector3d</a> c, <a class="el" href="classmeshlib_1_1Vector3d.html">meshlib.Vector3d</a> d, double rSq)</td></tr>
+<tr class="memitem:a0692f248fb39252b0ee2dc1776507961" id="r_a0692f248fb39252b0ee2dc1776507961"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1EdgeScalars.html">meshlib.EdgeScalars</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0692f248fb39252b0ee2dc1776507961">computeTreeLoopLeftAreas</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1UndirectedEdgeBitSet.html">meshlib.UndirectedEdgeBitSet</a> treeEdges)</td></tr>
 <tr class="memitem:a910ac5eb2fc85c003bc4dfd70511389b" id="r_a910ac5eb2fc85c003bc4dfd70511389b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1ShellVertexInfo.html">meshlib.ShellVertexInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a910ac5eb2fc85c003bc4dfd70511389b">classifyShellVert</a> (<a class="el" href="classmeshlib_1_1MeshPart.html">meshlib.MeshPart</a> mp, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> shellPoint, <a class="el" href="classmeshlib_1_1FindInnerShellSettings.html">meshlib.FindInnerShellSettings</a> settings)</td></tr>
 <tr class="memitem:a7d29912bfae084c5009649a1a6381dcb" id="r_a7d29912bfae084c5009649a1a6381dcb"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1VertBitSet.html">meshlib.VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d29912bfae084c5009649a1a6381dcb">findInnerShellVerts</a> (<a class="el" href="classmeshlib_1_1MeshPart.html">meshlib.MeshPart</a> mp, <a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> shell, <a class="el" href="classmeshlib_1_1FindInnerShellSettings.html">meshlib.FindInnerShellSettings</a> settings)</td></tr>
 <tr class="memitem:ab0ab1f664ab0bfb511f8fc8cd0bce9c2" id="r_ab0ab1f664ab0bfb511f8fc8cd0bce9c2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0ab1f664ab0bfb511f8fc8cd0bce9c2">findInnerShellFacesWithSplits</a> (<a class="el" href="classmeshlib_1_1MeshPart.html">meshlib.MeshPart</a> mp, <a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> shell, <a class="el" href="classmeshlib_1_1FindInnerShellSettings.html">meshlib.FindInnerShellSettings</a> settings)</td></tr>
@@ -17526,6 +17527,37 @@ If meshes are not closed in intersecting zone some boolean operations are not al
 </div><div class="memdoc">
 <p>Compute swept volume for given toolpath and tool Builds mesh for each tool movement and joins them using voxel boolean Generated from function <span class="tt">MR::computeSweptVolumeWithMeshMovement</span>.</p>
 <p>Calls <span class="tt">MR_computeSweptVolumeWithMeshMovement()</span>. The C++ function returns <span class="tt">expected&lt;MR::Mesh, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
+
+</div>
+</div>
+<a id="a0692f248fb39252b0ee2dc1776507961" name="a0692f248fb39252b0ee2dc1776507961"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0692f248fb39252b0ee2dc1776507961">&#9670;&#160;</a></span>computeTreeLoopLeftAreas()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1EdgeScalars.html">meshlib.EdgeScalars</a> meshlib.Functions.computeTreeLoopLeftAreas </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1UndirectedEdgeBitSet.html">meshlib.UndirectedEdgeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>treeEdges</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>given a spanning tree of edges in the mesh (or forest in case of several connected components), e.g. from findMinimalSpanningTree, returns for every edge e the area of the mesh part to the left of the loop formed by e (from org to dest) and the path in the tree from dest(e) back to org(e) (as built by <a class="el" href="classmeshlib_1_1InTreePathBuilder.html">InTreePathBuilder</a>); the areas are 0 for both directions of tree edges, and FLT_MAX if the loop does not separate the mesh with its holes filled in two parts or if the ends of e are not connected by the tree; other areas are found by propagation through the triangles (and the holes, considered as polygons of zero area) with all but one edge already known, so FLT_MAX is also returned for a separating loop if both parts have handles; a part of the mesh attached to the rest only at a vertex is counted on the side of the hole around that vertex; treeEdges must have no cycles, and the mesh must not have edges with holes on both sides (e.g. left by deleteFacesKeepEdges or makeBridgeEdge) Generated from function <span class="tt">MR::computeTreeLoopLeftAreas</span>.</p>
+<p>Calls <span class="tt">MR_computeTreeLoopLeftAreas()</span>. </p>
 
 </div>
 </div>
@@ -57719,8 +57751,8 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line">    meshParams.texturePerFace = &amp;texturePerFace;</div>
 <div class="line">subs.onEdgeSplit = <a class="code hl_function" href="#aa382a636f7160ba96b64a8f8c637e570">meshOnEdgeSplitAttribute</a>( *obj_-&gt;varMesh(), meshParams );</div>
 <div class="line"><a class="code hl_function" href="#af5dddfa988210f3dc5340ef6cf87dad8">subdivideMesh</a>( *obj_-&gt;varMesh(), subs );</div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_aa382a636f7160ba96b64a8f8c637e570"><div class="ttname"><a href="#aa382a636f7160ba96b64a8f8c637e570">meshlib.Functions.meshOnEdgeSplitAttribute</a></div><div class="ttdeci">static meshlib.std_function_void_from_MR_EdgeId_MR_EdgeId meshOnEdgeSplitAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:53102</div></div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_af5dddfa988210f3dc5340ef6cf87dad8"><div class="ttname"><a href="#af5dddfa988210f3dc5340ef6cf87dad8">meshlib.Functions.subdivideMesh</a></div><div class="ttdeci">static int subdivideMesh(meshlib.Mesh mesh, meshlib.SubdivideSettings settings)</div><div class="ttdef"><b>Definition</b> Functions.java:52987</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_aa382a636f7160ba96b64a8f8c637e570"><div class="ttname"><a href="#aa382a636f7160ba96b64a8f8c637e570">meshlib.Functions.meshOnEdgeSplitAttribute</a></div><div class="ttdeci">static meshlib.std_function_void_from_MR_EdgeId_MR_EdgeId meshOnEdgeSplitAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:53135</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_af5dddfa988210f3dc5340ef6cf87dad8"><div class="ttname"><a href="#af5dddfa988210f3dc5340ef6cf87dad8">meshlib.Functions.subdivideMesh</a></div><div class="ttdeci">static int subdivideMesh(meshlib.Mesh mesh, meshlib.SubdivideSettings settings)</div><div class="ttdef"><b>Definition</b> Functions.java:53020</div></div>
 <div class="ttc" id="aclassmeshlib_1_1MeshAttributesToUpdate_html"><div class="ttname"><a href="classmeshlib_1_1MeshAttributesToUpdate.html">meshlib.MeshAttributesToUpdate</a></div><div class="ttdef"><b>Definition</b> MeshAttributesToUpdate.java:11</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshOnEdgeSplitAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshOnEdgeSplitAttribute()</span>. </p>
@@ -57887,8 +57919,8 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line">auto preCollapse = <a class="code hl_function" href="#a166299cba3c97de3a69adc7140487547">meshPreCollapseVertAttribute</a>( mesh, meshParams );</div>
 <div class="line"><a class="code hl_function" href="#a9376f6e96aa742bea4a4257595c70838">decimateMesh</a>( mesh, <a class="code hl_class" href="classmeshlib_1_1DecimateSettings.html">DecimateSettings</a>{ .preCollapse = preCollapse } );</div>
 <div class="ttc" id="aclassmeshlib_1_1DecimateSettings_html"><div class="ttname"><a href="classmeshlib_1_1DecimateSettings.html">meshlib.DecimateSettings</a></div><div class="ttdef"><b>Definition</b> DecimateSettings.java:17</div></div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_a166299cba3c97de3a69adc7140487547"><div class="ttname"><a href="#a166299cba3c97de3a69adc7140487547">meshlib.Functions.meshPreCollapseVertAttribute</a></div><div class="ttdeci">static meshlib.std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref meshPreCollapseVertAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:49436</div></div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_a9376f6e96aa742bea4a4257595c70838"><div class="ttname"><a href="#a9376f6e96aa742bea4a4257595c70838">meshlib.Functions.decimateMesh</a></div><div class="ttdeci">static meshlib.DecimateResult decimateMesh(meshlib.Mesh mesh, meshlib.DecimateSettings settings)</div><div class="ttdoc">Performs mesh simplification in mesh region according to the settings.</div><div class="ttdef"><b>Definition</b> Functions.java:49201</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_a166299cba3c97de3a69adc7140487547"><div class="ttname"><a href="#a166299cba3c97de3a69adc7140487547">meshlib.Functions.meshPreCollapseVertAttribute</a></div><div class="ttdeci">static meshlib.std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref meshPreCollapseVertAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:49469</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_a9376f6e96aa742bea4a4257595c70838"><div class="ttname"><a href="#a9376f6e96aa742bea4a4257595c70838">meshlib.Functions.decimateMesh</a></div><div class="ttdeci">static meshlib.DecimateResult decimateMesh(meshlib.Mesh mesh, meshlib.DecimateSettings settings)</div><div class="ttdoc">Performs mesh simplification in mesh region according to the settings.</div><div class="ttdef"><b>Definition</b> Functions.java:49234</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshPreCollapseVertAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshPreCollapseVertAttribute()</span>. </p>
 

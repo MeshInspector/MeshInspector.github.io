@@ -1,5 +1,6 @@
 var NAVTREEINDEX232 =
 {
+"structmeshlib_1_1std__vector__MR__MeshProjectionResult.html#af9464878a85af7a63fa55aff55240dee":[9,5,0,0,0,1398,12],
 "structmeshlib_1_1std__vector__MR__MeshProjectionResult.html#af9464878a85af7a63fa55aff55240dee":[9,5,1,0,0,1385,12],
 "structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html":[9,5,0,0,0,1399],
 "structmeshlib_1_1std__vector__MR__MeshSave__NamedXfMesh.html":[9,5,1,0,0,1386],
@@ -248,6 +249,5 @@ var NAVTREEINDEX232 =
 "structmeshlib_1_1std__vector__MR__Nesting__BoxNestingCorner.html#acfaa0ec5a9433fc22143d91be683e24f":[9,5,0,0,0,1403,2],
 "structmeshlib_1_1std__vector__MR__Nesting__BoxNestingCorner.html#acfaa0ec5a9433fc22143d91be683e24f":[9,5,1,0,0,1390,2],
 "structmeshlib_1_1std__vector__MR__Nesting__BoxNestingCorner.html#ad42061781b2f4350bdb93527b308eea9":[9,5,0,0,0,1403,11],
-"structmeshlib_1_1std__vector__MR__Nesting__BoxNestingCorner.html#ad42061781b2f4350bdb93527b308eea9":[9,5,1,0,0,1390,11],
-"structmeshlib_1_1std__vector__MR__Nesting__BoxNestingCorner.html#ad8d8cbf067a0d61c415a91721c3a4ee5":[9,5,0,0,0,1403,16]
+"structmeshlib_1_1std__vector__MR__Nesting__BoxNestingCorner.html#ad42061781b2f4350bdb93527b308eea9":[9,5,1,0,0,1390,11]
 };

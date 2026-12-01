@@ -1,5 +1,6 @@
 var NAVTREEINDEX204 =
 {
+"structMR__Box2i.html":[9,2,1,0,11],
 "structMR__Box2i.html#aaea1ac8add913d0cc061a52a26278b68":[9,2,1,0,11,1],
 "structMR__Box2i.html#ab1d9a27d3f96d258b9696b2694d82b31":[9,2,1,0,11,0],
 "structMR__Box2i64.html":[9,2,1,0,12],

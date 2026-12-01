@@ -1,5 +1,6 @@
 var NAVTREEINDEX88 =
 {
+"classMR_1_1Const__TeethMaskToDirectionVolumeConvertor.html":[9,3,0,0,0,929],
 "classMR_1_1Const__TeethMaskToDirectionVolumeConvertor.html#a0d0a9d375ec9c0c8c67407eb803fb0dd":[9,3,0,0,0,929,9],
 "classMR_1_1Const__TeethMaskToDirectionVolumeConvertor.html#a0ef3cf0a6f7269bb6eeee3636178dfb3":[9,3,0,0,0,929,7],
 "classMR_1_1Const__TeethMaskToDirectionVolumeConvertor.html#a14962a79ee62deae55cc6f5be15b23bd":[9,3,0,0,0,929,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX88 =
 "classMR_1_1Const__Torus3d.html#a40a98d52fa7eae03a5e05d67ba923a43":[9,3,0,0,0,939,16],
 "classMR_1_1Const__Torus3d.html#a56c9274bbe968782ada580ca37dced7c":[9,3,0,0,0,939,5],
 "classMR_1_1Const__Torus3d.html#a611b3482d9bb83313289c93f9f09864d":[9,3,0,0,0,939,20],
-"classMR_1_1Const__Torus3d.html#a61d3a15632e938e561f9d306587e739d":[9,3,0,0,0,939,2],
-"classMR_1_1Const__Torus3d.html#a646c23fa50eeda809e4adc92b3b22543":[9,3,0,0,0,939,11]
+"classMR_1_1Const__Torus3d.html#a61d3a15632e938e561f9d306587e739d":[9,3,0,0,0,939,2]
 };
