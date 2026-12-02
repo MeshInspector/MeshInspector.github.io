@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"classMR_1_1Const__ObjectMeshHolder.html#afd96dc7cd0a745dbccc10c6301c7b6b3":[9,3,0,0,0,718,40],
+"classMR_1_1Const__ObjectMeshMergeOptions.html":[9,3,0,0,0,719],
 "classMR_1_1Const__ObjectMeshMergeOptions.html#a21e799e81cb061f57c65ea45d28e828a":[9,3,0,0,0,719,7],
 "classMR_1_1Const__ObjectMeshMergeOptions.html#a6f5e5e5e21a4d60a972b31bda8ef3f32":[9,3,0,0,0,719,1],
 "classMR_1_1Const__ObjectMeshMergeOptions.html#a7a0c736408f6d0c6bea6ea9f13d67615":[9,3,0,0,0,719,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "classMR_1_1Const__ObjectVoxels.html#a534224879f4a8231a5a84d5da1013969":[9,3,0,0,0,723,29],
 "classMR_1_1Const__ObjectVoxels.html#a5526255cdab26ecec34904ee4bad01ca":[9,3,0,0,0,723,77],
 "classMR_1_1Const__ObjectVoxels.html#a58567d5005b954ea98faf2f83a4aae88":[9,3,0,0,0,723,90],
-"classMR_1_1Const__ObjectVoxels.html#a5a1222b617db2a7c14aac7ebfe559ff1":[9,3,0,0,0,723,129],
-"classMR_1_1Const__ObjectVoxels.html#a5a8085131f77464e6f309c90d6e877c5":[9,3,0,0,0,723,89],
-"classMR_1_1Const__ObjectVoxels.html#a5c2000ee3cfef71d7b3059d016133dd7":[9,3,0,0,0,723,126]
+"classMR_1_1Const__ObjectVoxels.html#a5a1222b617db2a7c14aac7ebfe559ff1":[9,3,0,0,0,723,129]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1NewEdgesMap.html":[9,0,0,8,2],
+"structMR_1_1NewEdgesMap.html":[9,0,0,19,198],
+"structMR_1_1NoCtor.html":[9,0,0,19,152],
 "structMR_1_1NoCtor_3_01T_01_4.html":[9,0,0,19,153],
 "structMR_1_1NoDefInit.html":[9,0,0,19,371],
 "structMR_1_1NoInit.html":[9,0,0,19,370],
@@ -246,8 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1PostRescaleListener.html":[9,0,0,19,849],
 "structMR_1_1PostResizeListener.html":[9,0,0,19,847],
 "structMR_1_1PreDrawListener.html":[9,0,0,19,841],
-"structMR_1_1PreSetupViewListener.html":[9,0,0,19,840],
-"structMR_1_1PrecipitationSimulator_1_1SimulationStep.html":[9,0,0,19,502],
-"structMR_1_1PreciseCutPoint.html":[9,0,0,0,18],
-"structMR_1_1PreciseCutPoint.html#a00d67e208d245c5ddd9f144d0bd78590":[9,0,0,0,18,2]
+"structMR_1_1PreSetupViewListener.html":[9,0,0,19,840]
 };

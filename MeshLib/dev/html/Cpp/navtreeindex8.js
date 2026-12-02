@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"classMR_1_1ChangePointCloudPointsAction.html":[9,0,0,19,169],
+"classMR_1_1ChangePointPointSelectionAction.html":[9,0,0,4,32],
 "classMR_1_1ChangePointPointSelectionAction.html#a3d3f98681572b719c29e2acd8ef99619":[9,0,0,4,32,6],
 "classMR_1_1ChangePointPointSelectionAction.html#a435399a73689e1363e7232f7feee3666":[9,0,0,4,32,2],
 "classMR_1_1ChangePointPointSelectionAction.html#a455a37f2beea261ea75c996d374fc0d9":[9,0,0,4,32,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "classMR_1_1FloatGrid.html#a0e54c4478471106137ae921ade6531a6":[9,0,0,17,5,7],
 "classMR_1_1FloatGrid.html#a1f104dd0b5e2dcc3b4e3afe32956f51c":[9,0,0,17,5,4],
 "classMR_1_1FloatGrid.html#a2fbf0ab68728e6c65eb7eba81214af57":[9,0,0,17,5,6],
-"classMR_1_1FloatGrid.html#a3aace27ab23b1742ad84b92fc42a4212":[9,0,0,17,5,2],
-"classMR_1_1FloatGrid.html#a53d10307e884f2a1d98fbb92e86d819c":[9,0,0,17,5,0],
-"classMR_1_1FloatGrid.html#a73a8d78bd5974d77513cecea0cf92ed1":[9,0,0,17,5,3]
+"classMR_1_1FloatGrid.html#a3aace27ab23b1742ad84b92fc42a4212":[9,0,0,17,5,2]
 };

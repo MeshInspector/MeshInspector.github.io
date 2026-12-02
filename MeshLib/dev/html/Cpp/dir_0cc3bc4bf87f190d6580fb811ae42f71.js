@@ -145,6 +145,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MRGcodeSave.h", "MRGcodeSave_8h.html", "MRGcodeSave_8h" ],
     [ "MRGlobalRegistration.h", "MRGlobalRegistration_8h.html", "MRGlobalRegistration_8h" ],
     [ "MRGraph.h", "MRGraph_8h.html", null ],
+    [ "MRGridPlate.h", "MRGridPlate_8h.html", "MRGridPlate_8h" ],
     [ "MRGridSampling.h", "MRGridSampling_8h.html", "MRGridSampling_8h" ],
     [ "MRGridSettings.h", "MRGridSettings_8h.html", null ],
     [ "MRHeap.h", "MRHeap_8h.html", "MRHeap_8h" ],

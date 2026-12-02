@@ -5198,6 +5198,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gaa99d400cb1ebbbc1ce019109ef916833" id="r_gaa99d400cb1ebbbc1ce019109ef916833"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa99d400cb1ebbbc1ce019109ef916833">MR::Graph::merge</a> (<a class="el" href="#gaeeffe9dd1229206b5db549f61cbad105">VertId</a> remnant, <a class="el" href="#gaeeffe9dd1229206b5db549f61cbad105">VertId</a> dead, std::function&lt; void(<a class="el" href="#gab7466409c32ef6a047fedfe19ed28c1b">EdgeId</a> remnant, <a class="el" href="#gab7466409c32ef6a047fedfe19ed28c1b">EdgeId</a> dead)&gt; onMergeEdges)</td></tr>
 <tr class="memitem:gab26fbb915c93b782e599cf1a768fab63" id="r_gab26fbb915c93b782e599cf1a768fab63"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab26fbb915c93b782e599cf1a768fab63">MR::Graph::checkValidity</a> () const</td></tr>
 <tr class="memdesc:gab26fbb915c93b782e599cf1a768fab63"><td class="mdescLeft">&#160;</td><td class="mdescRight">verifies that all internal data structures are valid  <br /></td></tr>
+<tr class="memitem:gabbc1bc52b8639400a8b5d130cfe21a3c" id="r_gabbc1bc52b8639400a8b5d130cfe21a3c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Mesh.html">Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabbc1bc52b8639400a8b5d130cfe21a3c">MR::makeGridPlate</a> (const Vector2f &amp;holeSize, const Vector2f &amp;wallThickness, float <a class="el" href="group__BoxGroup.html#ga61ed695588449d6c852c0bbe38b273ae">height</a>, const Vector2i &amp;numHoles)</td></tr>
 <tr class="memitem:ga1affac088ee75a400bd6599f10259644" id="r_ga1affac088ee75a400bd6599f10259644"><td class="memItemLeft" align="right" valign="top">std::optional&lt; VertBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1affac088ee75a400bd6599f10259644">MR::verticesGridSampling</a> (const MeshPart &amp;mp, float voxelSize, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memitem:ga8fd557ec370469d7e49dda43061bb485" id="r_ga8fd557ec370469d7e49dda43061bb485"><td class="memItemLeft" align="right" valign="top">std::optional&lt; VertBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8fd557ec370469d7e49dda43061bb485">MR::pointGridSampling</a> (const <a class="el" href="structMR_1_1PointCloudPart.html">PointCloudPart</a> &amp;pcp, float voxelSize, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memitem:gae26b8f62dca51a80c9ba270f309ca6d8" id="r_gae26b8f62dca51a80c9ba270f309ca6d8"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="#gaad6ac9cd0268793575ae31767169ad0e">MultiObjsSamples</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae26b8f62dca51a80c9ba270f309ca6d8">MR::multiModelGridSampling</a> (const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1ModelPointsData.html">ModelPointsData</a>, ObjId &gt; &amp;models, float voxelSize, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
@@ -125585,6 +125586,40 @@ template&lt;typename T&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRFreeFormDeformer_8h.html">MRMesh/MRFreeFormDeformer.h</a>&gt;</code></p>
 
 <p>Returns positions of grid points in given box with given resolution. </p>
+
+</div>
+</div>
+<a id="gabbc1bc52b8639400a8b5d130cfe21a3c" name="gabbc1bc52b8639400a8b5d130cfe21a3c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabbc1bc52b8639400a8b5d130cfe21a3c">&#9670;&#160;</a></span>makeGridPlate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1Mesh.html">Mesh</a> MR::makeGridPlate </td>
+          <td>(</td>
+          <td class="paramtype">const Vector2f &amp;</td>          <td class="paramname"><span class="paramname"><em>holeSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector2f &amp;</td>          <td class="paramname"><span class="paramname"><em>wallThickness</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>height</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector2i &amp;</td>          <td class="paramname"><span class="paramname"><em>numHoles</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRGridPlate_8h.html">MRMesh/MRGridPlate.h</a>&gt;</code></p>
+<p>creates a plate in XY-plane with numHoles.x * numHoles.y rectangular through holes, separated from each other and surrounded by walls of given thickness; the plate occupies [0, numHoles.x * (holeSize.x + wallThickness.x) + wallThickness.x] along X (same along Y) and [0, height] along Z </p>
 
 </div>
 </div>

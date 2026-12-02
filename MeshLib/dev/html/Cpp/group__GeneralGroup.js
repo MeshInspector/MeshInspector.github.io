@@ -14442,6 +14442,7 @@ var group__GeneralGroup =
     [ "MR::PolylineTopology::makeEdges", "group__GeneralGroup.html#ga8a4fbc8fedb7d97bff82911cce15609a", null ],
     [ "MR::makeFillContours2DPlanCache", "group__GeneralGroup.html#ga4b58b14fd18ff412914c444b5d647659", null ],
     [ "MR::makeFreeFormOriginGrid", "group__GeneralGroup.html#ga6c7c9b7158d19c16a538796d96742fe2", null ],
+    [ "MR::makeGridPlate", "group__GeneralGroup.html#gabbc1bc52b8639400a8b5d130cfe21a3c", null ],
     [ "MR::makeInsideMeshVolume", "group__GeneralGroup.html#gad2a0f095b14cd7fd73b9ab7667899bd7", null ],
     [ "MR::makeInsideMeshVolumeVdb", "group__GeneralGroup.html#ga23afae32b25cdee2c3bf2b6056f688e1", null ],
     [ "MR::makeLevelOfDetails", "group__GeneralGroup.html#ga642d8f58bfaf2bf579e6da003fcdc164", null ],

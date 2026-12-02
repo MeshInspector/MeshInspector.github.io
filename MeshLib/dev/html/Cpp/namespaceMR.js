@@ -3113,6 +3113,7 @@ var namespaceMR =
     [ "MakeFloatGrid", "group__BasicStructuresGroup.html#gaae99f46f1bc75b3a79c66f98743af704", null ],
     [ "MakeFloatGrid", "group__BasicStructuresGroup.html#gae84dac6352423cd123a4f2aba32c3250", null ],
     [ "makeFreeFormOriginGrid", "group__GeneralGroup.html#ga6c7c9b7158d19c16a538796d96742fe2", null ],
+    [ "makeGridPlate", "group__GeneralGroup.html#gabbc1bc52b8639400a8b5d130cfe21a3c", null ],
     [ "makeHashMapWithSeqNums", "group__BasicGroup.html#ga11d9716c4a58936253cf70cf7394f983", null ],
     [ "makeHashMapWithSeqNums", "group__BasicGroup.html#ga2637b6b01910fbe8294a9f26f472f35f", null ],
     [ "makeInsideMeshVolume", "group__GeneralGroup.html#gad2a0f095b14cd7fd73b9ab7667899bd7", null ],

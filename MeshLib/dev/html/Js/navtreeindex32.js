@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"classEndMillTool.html#a14c946873f91a1aceb9f309c924ffdad":[9,4,1,0,278,0],
 "classEndMillTool.html#a33d30d0e02202c679a74e9ef4265c0a4":[9,4,1,0,278,6],
 "classEndMillTool.html#a78a6f9c2d91deb34e49834a37b843ee6":[9,4,1,0,278,4],
 "classEndMillTool.html#a81186472f3baa239c85bf082c6d77df8":[9,4,1,0,278,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "classFaceFace.html#a6b7e5476fa74e3d5c8be54661a47abdc":[9,4,1,0,368,10],
 "classFaceFace.html#ab5e1ef669a9c6d5c9ab7bc4bb0a67879":[9,4,1,0,368,4],
 "classFaceFace.html#ac327bfba23f81b65ed466969e7fd95eb":[9,4,1,0,368,11],
-"classFaceFace.html#ad01c3f789ae44d6fbed327b0b1acdced":[9,4,1,0,368,0],
-"classFaceFace.html#aeb8fd960951a2e83c446b102a64dade2":[9,4,1,0,368,1]
+"classFaceFace.html#ad01c3f789ae44d6fbed327b0b1acdced":[9,4,1,0,368,0]
 };

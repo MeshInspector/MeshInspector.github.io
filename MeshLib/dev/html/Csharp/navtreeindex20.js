@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"classMR_1_1ChangVoxelSelectionAction.html#aa9634997ae77d0208ea81d116feef5d9":[9,3,0,0,0,212,1],
+"classMR_1_1ChangeActiveBoxAction.html":[9,3,0,0,0,173],
 "classMR_1_1ChangeActiveBoxAction.html#a28c1f719cee74a43d273dbe58f70ccbd":[9,3,0,0,0,173,1],
 "classMR_1_1ChangeActiveBoxAction.html#a2e3ba40f267d0d709e933ddb551bf5ae":[9,3,0,0,0,173,6],
 "classMR_1_1ChangeActiveBoxAction.html#a56b330568e0b5cb3eaf403e91e430dfb":[9,3,0,0,0,173,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "classMR_1_1ChangePointPointSelectionAction.html":[9,3,0,0,0,201],
 "classMR_1_1ChangePointPointSelectionAction.html#a0718ce9f5b94d452261563703efc9bf9":[9,3,0,0,0,201,2],
 "classMR_1_1ChangePointPointSelectionAction.html#a2fd167b7cb0dddf2c9b8fe2ccea8e720":[9,3,0,0,0,201,7],
-"classMR_1_1ChangePointPointSelectionAction.html#a6e1eb090c89cc58c840ff36bf2d5990f":[9,3,0,0,0,201,1],
-"classMR_1_1ChangePointPointSelectionAction.html#a711b782118478924073acdeb5c5b5ee8":[9,3,0,0,0,201,6],
-"classMR_1_1ChangePointPointSelectionAction.html#a84d4c8a2f8d3878fcd88ce280badc358":[9,3,0,0,0,201,5]
+"classMR_1_1ChangePointPointSelectionAction.html#a6e1eb090c89cc58c840ff36bf2d5990f":[9,3,0,0,0,201,1]
 };

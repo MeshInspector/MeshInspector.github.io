@@ -1,5 +1,7 @@
 var NAVTREEINDEX16 =
 {
+"namespacemeshlib_1_1polyline__components.html#a612e5b4b7028ed0dbf1a401a99f49348":[9,5,0,0,0,27,1],
+"namespacemeshlib_1_1polyline__components.html#a6d25987fe4ec9a809ccaf8b2196a7952":[9,5,0,0,0,27,4],
 "namespacemeshlib_1_1polyline__components.html#ab4ae19b616ea826c9d5a214e676060c3":[9,5,0,0,0,27,2],
 "namespacemeshlib_1_1polyline__components.html#ad30f53a290ca5eadd04e878cbaf2722d":[9,5,0,0,0,27,7],
 "namespacemeshlib_1_1polyline__components.html#af06000a717e8a0d4344833629b9dd72a":[9,5,0,0,0,27,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX16 =
 "std__optional__MR__ObjectMeshData_8rs.html":[9,5,2,0,0,1,3,239],
 "std__optional__MR__Plane3d_8rs.html":[9,5,2,0,0,1,3,240],
 "std__optional__MR__Plane3f_8rs.html":[9,5,2,0,0,1,3,241],
-"std__optional__MR__PointCloud_8rs.html":[9,5,2,0,0,1,3,242],
-"std__optional__MR__PolylineIntersectionResult2_8rs.html":[9,5,2,0,0,1,3,243],
-"std__optional__MR__SignedDistanceToMeshResult_8rs.html":[9,5,2,0,0,1,3,244]
+"std__optional__MR__PointCloud_8rs.html":[9,5,2,0,0,1,3,242]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX143 =
 {
+"structmeshlib_1_1TrimWithPlaneParams.html#aff892df81c8e8808fafd16db3266f6ad":[9,5,0,0,0,1569,2],
+"structmeshlib_1_1TrimWithPlaneParams.html#aff892df81c8e8808fafd16db3266f6ad":[9,5,1,0,0,1556,2],
 "structmeshlib_1_1TrivialMetricToPenalty.html":[9,5,0,0,0,1576],
 "structmeshlib_1_1TrivialMetricToPenalty.html":[9,5,1,0,0,1563],
 "structmeshlib_1_1TrivialMetricToPenalty.html#a1ba7ad2162e30aa98283c33cbe63c14b":[9,5,0,0,0,1576,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX143 =
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6bc88333b390a251979698b1cf4f6f6f":[9,5,0,0,0,1582,18],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6bc88333b390a251979698b1cf4f6f6f":[9,5,1,0,0,1569,18],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6bf2f8b6d501726cf86bbdaaa54af59f":[9,5,0,0,0,1582,37],
-"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6bf2f8b6d501726cf86bbdaaa54af59f":[9,5,1,0,0,1569,37],
-"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6d73aded50f4ba65f329556cce2b5cd7":[9,5,0,0,0,1582,7],
-"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6d73aded50f4ba65f329556cce2b5cd7":[9,5,1,0,0,1569,7]
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6bf2f8b6d501726cf86bbdaaa54af59f":[9,5,1,0,0,1569,37]
 };

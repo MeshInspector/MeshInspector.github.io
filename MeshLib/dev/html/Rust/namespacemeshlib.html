@@ -2643,6 +2643,7 @@ Functions</h2></td></tr>
 <tr class="memitem:acd64f0899f5244e1163786986d74497f" id="r_acd64f0899f5244e1163786986d74497f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd64f0899f5244e1163786986d74497f">find_best_freeform_deformation</a> (box:&amp;<a class="el" href="structmeshlib_1_1Box3f.html">meshlib::Box3f</a>, source:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__Vector3f.html">meshlib::std_vector_MR_Vector3f</a>, target:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__Vector3f.html">meshlib::std_vector_MR_Vector3f</a>, resolution:Option&lt;&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a> &gt;, samplesToBox:Option&lt;&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__vector__MR__Vector3f.html">meshlib::std_vector_MR_Vector3f</a> &gt;</td></tr>
 <tr class="memitem:acbf0632779610a416c40d83422ec560c" id="r_acbf0632779610a416c40d83422ec560c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acbf0632779610a416c40d83422ec560c">global_registration</a> (objects:&amp;<a class="el" href="structmeshlib_1_1Vector__MR__MeshOrPointsXf__MR__ObjId.html">meshlib::Vector_MR_MeshOrPointsXf_MR_ObjId</a>, params:Option&lt;&amp;<a class="el" href="structmeshlib_1_1GlobalRegistrationParams.html">meshlib::GlobalRegistrationParams</a> &gt;, progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__GlobalRegistrationResult__std__string.html">meshlib::expected_MR_GlobalRegistrationResult_std_string</a> &gt;</td></tr>
 <tr class="memdesc:acbf0632779610a416c40d83422ec560c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the transformations registering given objects (meshes or point clouds with normals) as one or several groups without any initial alignment: each pair of objects is aligned by matching FPFH descriptors of their samples (see computeFPFH), finding the rigid transformation by findRigidXfRansac with overlap scoring and refining it by <a class="el" href="structmeshlib_1_1ICP.html">ICP</a>; then the objects are linked by a spanning tree of the pairs with the largest overlap (at least params.minOverlap) Generated from function <span class="tt">MR::globalRegistration</span>.  <br /></td></tr>
+<tr class="memitem:acc00fe3161aea1c4108ac562deb61efd" id="r_acc00fe3161aea1c4108ac562deb61efd"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc00fe3161aea1c4108ac562deb61efd">make_grid_plate</a> (holeSize:&amp;<a class="el" href="structmeshlib_1_1Vector2f.html">meshlib::Vector2f</a>, wallThickness:&amp;<a class="el" href="structmeshlib_1_1Vector2f.html">meshlib::Vector2f</a>, height:f32, numHoles:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a> &gt;</td></tr>
 <tr class="memitem:a141b07aac72cbe9db3bac692b24e8028" id="r_a141b07aac72cbe9db3bac692b24e8028"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a141b07aac72cbe9db3bac692b24e8028">vertices_grid_sampling</a> (mp:&amp;<a class="el" href="structmeshlib_1_1MeshPart.html">meshlib::MeshPart</a>, voxelSize:f32, cb:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__optional__MR__VertBitSet.html">meshlib::std_optional_MR_VertBitSet</a> &gt;</td></tr>
 <tr class="memitem:a84e82c26c84acd778574129dd0a8e5f7" id="r_a84e82c26c84acd778574129dd0a8e5f7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84e82c26c84acd778574129dd0a8e5f7">point_grid_sampling</a> (pcp:&amp;<a class="el" href="structmeshlib_1_1PointCloudPart.html">meshlib::PointCloudPart</a>, voxelSize:f32, cb:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__optional__MR__VertBitSet.html">meshlib::std_optional_MR_VertBitSet</a> &gt;</td></tr>
 <tr class="memitem:a5e2c848ac708e3772d6e9c979b6a57b7" id="r_a5e2c848ac708e3772d6e9c979b6a57b7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e2c848ac708e3772d6e9c979b6a57b7">op_equal_mr_obj_vert_id</a> (_1:&amp;<a class="el" href="structmeshlib_1_1ObjVertId.html">meshlib::ObjVertId</a>, _2:&amp;<a class="el" href="structmeshlib_1_1ObjVertId.html">meshlib::ObjVertId</a>) -&gt; bool</td></tr>
@@ -44133,6 +44134,39 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 <p>Returns positions of grid points in given box with given resolution Generated from function <span class="tt">MR::makeFreeFormOriginGrid</span>.</p>
 <p>Calls <span class="tt">MR_makeFreeFormOriginGrid()</span>. </p>
+
+</div>
+</div>
+<a id="acc00fe3161aea1c4108ac562deb61efd" name="acc00fe3161aea1c4108ac562deb61efd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc00fe3161aea1c4108ac562deb61efd">&#9670;&#160;</a></span>make_grid_plate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::make_grid_plate </td>
+          <td>(</td>
+          <td class="paramtype">holeSize:&amp;<a class="el" href="structmeshlib_1_1Vector2f.html">meshlib::Vector2f</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">wallThickness:&amp;<a class="el" href="structmeshlib_1_1Vector2f.html">meshlib::Vector2f</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">height:f32</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">numHoles:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a> &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>creates a plate in XY-plane with numHoles.x * numHoles.y rectangular through holes, separated from each other and surrounded by walls of given thickness; the plate occupies [0, numHoles.x * (holeSize.x + wallThickness.x) + wallThickness.x] along X (same along Y) and [0, height] along Z Generated from function <span class="tt">MR::makeGridPlate</span>.</p>
+<p>Calls <span class="tt">MR_makeGridPlate()</span>. </p>
 
 </div>
 </div>

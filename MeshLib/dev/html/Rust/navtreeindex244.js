@@ -1,5 +1,7 @@
 var NAVTREEINDEX244 =
 {
+"structmeshlib_1_1std__vector__MR__WeightedVertex.html":[9,5,0,0,0,1467],
+"structmeshlib_1_1std__vector__MR__WeightedVertex.html":[9,5,1,0,0,1454],
 "structmeshlib_1_1std__vector__MR__WeightedVertex.html#a0c71e0f762cf403979f7ace2c2fe75d7":[9,5,0,0,0,1467,0],
 "structmeshlib_1_1std__vector__MR__WeightedVertex.html#a0c71e0f762cf403979f7ace2c2fe75d7":[9,5,1,0,0,1454,0],
 "structmeshlib_1_1std__vector__MR__WeightedVertex.html#a4bf475738ddf3fe2a90cc972c0d4c77c":[9,5,0,0,0,1467,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX244 =
 "structmeshlib_1_1std__vector__double__MR__Allocator__double.html#a7f4957ce229a0369fdfb195b9a041d3b":[9,5,0,0,0,1322,16],
 "structmeshlib_1_1std__vector__double__MR__Allocator__double.html#a7f4957ce229a0369fdfb195b9a041d3b":[9,5,1,0,0,1309,16],
 "structmeshlib_1_1std__vector__double__MR__Allocator__double.html#a85064c195e8cec87b0d61c341373b7e2":[9,5,0,0,0,1322,15],
-"structmeshlib_1_1std__vector__double__MR__Allocator__double.html#a85064c195e8cec87b0d61c341373b7e2":[9,5,1,0,0,1309,15],
-"structmeshlib_1_1std__vector__double__MR__Allocator__double.html#a95cbcee1b77b1098af055fee9681c691":[9,5,0,0,0,1322,5],
-"structmeshlib_1_1std__vector__double__MR__Allocator__double.html#a95cbcee1b77b1098af055fee9681c691":[9,5,1,0,0,1309,5]
+"structmeshlib_1_1std__vector__double__MR__Allocator__double.html#a85064c195e8cec87b0d61c341373b7e2":[9,5,1,0,0,1309,15]
 };

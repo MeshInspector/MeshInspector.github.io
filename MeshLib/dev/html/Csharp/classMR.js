@@ -4090,6 +4090,7 @@ var classMR =
     [ "makeDeloneOriginRing", "classMR.html#a772012c6f469a41be7f2987d59b2e2df", null ],
     [ "makeFillContours2DPlanCache", "classMR.html#a181ef1de3a3a5b9cb580e96e1f4e6675", null ],
     [ "makeFreeFormOriginGrid", "classMR.html#a0a66432b3b35d22d9df2f74ae081a52f", null ],
+    [ "makeGridPlate", "classMR.html#a1042a47662dc7f94d1f753db5e582a0a", null ],
     [ "makeHashMapWithSeqNums", "classMR.html#ad36c3e533480e3f92b77ebc9d380a4bb", null ],
     [ "makeInsideMeshVolume", "classMR.html#a3c33bca47f55cefbd720928ed0cb1242", null ],
     [ "makeInsideMeshVolumeVdb", "classMR.html#a7633af3a7e3b5f90ae1c564b6802d5cf", null ],

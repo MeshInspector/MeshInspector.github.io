@@ -1,5 +1,7 @@
 var NAVTREEINDEX21 =
 {
+"classMR_1_1ChangePointPointSelectionAction.html#a711b782118478924073acdeb5c5b5ee8":[9,3,0,0,0,201,6],
+"classMR_1_1ChangePointPointSelectionAction.html#a84d4c8a2f8d3878fcd88ce280badc358":[9,3,0,0,0,201,5],
 "classMR_1_1ChangePointPointSelectionAction.html#ab2aadf8a0d69727c40f4071d81bc1a58":[9,3,0,0,0,201,4],
 "classMR_1_1ChangePointPointSelectionAction.html#abae9fe805d3d68140d0d9ebafaf49573":[9,3,0,0,0,201,0],
 "classMR_1_1ChangePointPointSelectionAction.html#ac6213cfb91c60db7500639c5c77ca344":[9,3,0,0,0,201,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX21 =
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1PartialColorMap.html#a9a4240f443dfb2445fc2e8b4cb979a69":[9,3,0,0,0,222,1,7],
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1PartialColorMap.html#aea25a9fa68a01e0329905753e7bcc8de":[9,3,0,0,0,222,1,0],
 "classMR_1_1ColorMapAggregator__MRVertTag.html":[9,3,0,0,0,223],
-"classMR_1_1ColorMapAggregator__MRVertTag.html#a7845fa3cb26a19f858d7d78307774467":[9,3,0,0,0,223,2],
-"classMR_1_1ColorMapAggregator__MRVertTag.html#a7845fa3cb26a19f858d7d78307774467a6b551379c3c0b59326abdaf3b4395bd3":[9,3,0,0,0,223,2,0],
-"classMR_1_1ColorMapAggregator__MRVertTag.html#a7845fa3cb26a19f858d7d78307774467a84e358c0cfad27b29c41c888167828f3":[9,3,0,0,0,223,2,1]
+"classMR_1_1ColorMapAggregator__MRVertTag.html#a7845fa3cb26a19f858d7d78307774467":[9,3,0,0,0,223,2]
 };

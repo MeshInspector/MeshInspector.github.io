@@ -120,6 +120,7 @@ var dir_4a4373b543825dea578dc6d9916dbe56 =
     [ "MRGcodeSave.rs", "MRGcodeSave_8rs.html", "MRGcodeSave_8rs" ],
     [ "MRGlobalRegistration.rs", "MRGlobalRegistration_8rs.html", "MRGlobalRegistration_8rs" ],
     [ "MRGraph.rs", "MRGraph_8rs.html", "MRGraph_8rs" ],
+    [ "MRGridPlate.rs", "MRGridPlate_8rs.html", "MRGridPlate_8rs" ],
     [ "MRGridSampling.rs", "MRGridSampling_8rs.html", "MRGridSampling_8rs" ],
     [ "MRGridSettings.rs", "MRGridSettings_8rs.html", "MRGridSettings_8rs" ],
     [ "MRHeap.rs", "MRHeap_8rs.html", "MRHeap_8rs" ],

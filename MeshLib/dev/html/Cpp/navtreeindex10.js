@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"classMR_1_1MouseController.html":[9,0,0,19,657],
+"classMR_1_1MoveObjectByMouse.html":[9,0,0,19,56],
 "classMR_1_1MoveObjectByMouseImpl.html":[9,0,0,19,659],
 "classMR_1_1MultiwayAligningTransform.html":[9,0,0,0,8,0],
 "classMR_1_1MultiwayAligningTransform.html#a143920da717c5e1c0e592184293e62ce":[9,0,0,0,8,0,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "classMR_1_1PointToPlaneAligningTransform.html#ac063a17fa743ac58c5fbc9ad217c5198":[9,0,0,0,8,1,11],
 "classMR_1_1PointToPlaneAligningTransform.html#adbd14cc29a38750565424a2b6f985597":[9,0,0,0,8,1,5],
 "classMR_1_1PointToPlaneAligningTransform.html#aeefc37b3b3fdedb7a7cfa9c63d2e6712":[9,0,0,0,8,1,13],
-"classMR_1_1PointToPlaneAligningTransform.html#af0c4b1002192d03fcf79ae0df032d66e":[9,0,0,0,8,1,10],
-"classMR_1_1PointToPlaneAligningTransform.html#af8656bfbca5608611a5f78b10ce037b2":[9,0,0,0,8,1,7],
-"classMR_1_1PointToPointAligningTransform.html":[9,0,0,0,8,2]
+"classMR_1_1PointToPlaneAligningTransform.html#af0c4b1002192d03fcf79ae0df032d66e":[9,0,0,0,8,1,10]
 };

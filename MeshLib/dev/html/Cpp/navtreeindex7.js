@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"classMR_1_1AABBTreeObjects.html":[9,0,0,1,8],
+"classMR_1_1AABBTreeObjects.html":[9,0,0,19,119],
 "classMR_1_1AABBTreePoints.html":[9,0,0,1,9],
 "classMR_1_1AABBTreePoints.html#a0a3153bc33501dfaf6ae6f57573a703e":[9,0,0,1,9,4],
 "classMR_1_1AABBTreePoints.html#a0f0edac8d95fa30b01aeb66950911da9":[9,0,0,1,9,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "classMR_1_1ChangePointCloudAction.html":[9,0,0,19,168],
 "classMR_1_1ChangePointCloudNormalsAction.html":[9,0,0,4,20],
 "classMR_1_1ChangePointCloudNormalsAction.html":[9,0,0,19,171],
-"classMR_1_1ChangePointCloudPointsAction.html":[9,0,0,4,18],
-"classMR_1_1ChangePointCloudPointsAction.html":[9,0,0,19,169],
-"classMR_1_1ChangePointPointSelectionAction.html":[9,0,0,4,32]
+"classMR_1_1ChangePointCloudPointsAction.html":[9,0,0,4,18]
 };

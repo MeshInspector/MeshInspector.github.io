@@ -1,5 +1,7 @@
 var NAVTREEINDEX42 =
 {
+"structmeshlib_1_1ContourToDistanceMapParams.html#a510f228e801b6258de9728cdf15ae906":[9,5,1,0,0,224,8],
+"structmeshlib_1_1ContourToDistanceMapParams.html#a5948736f6ddac280c08bcbb781f88565":[9,5,0,0,0,237,2],
 "structmeshlib_1_1ContourToDistanceMapParams.html#a5948736f6ddac280c08bcbb781f88565":[9,5,1,0,0,224,2],
 "structmeshlib_1_1ContourToDistanceMapParams.html#a59a7b9b1c25e7a23a3db9e085fa1f334":[9,5,0,0,0,237,1],
 "structmeshlib_1_1ContourToDistanceMapParams.html#a59a7b9b1c25e7a23a3db9e085fa1f334":[9,5,1,0,0,224,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX42 =
 "structmeshlib_1_1CurvePoint.html#a032d4174e42cccaecda6b8a8b84017b0":[9,5,1,0,0,236,1],
 "structmeshlib_1_1CurvePoint.html#a0a6d596f42ce49ec4893b7f3cab54a7d":[9,5,0,0,0,249,4],
 "structmeshlib_1_1CurvePoint.html#a0a6d596f42ce49ec4893b7f3cab54a7d":[9,5,1,0,0,236,4],
-"structmeshlib_1_1CurvePoint.html#a30a8aa2ad0b1c6093f7c68e10bb75aa9":[9,5,0,0,0,249,5],
-"structmeshlib_1_1CurvePoint.html#a30a8aa2ad0b1c6093f7c68e10bb75aa9":[9,5,1,0,0,236,5],
-"structmeshlib_1_1CurvePoint.html#a4825925eded02f9c2a97138930c05d09":[9,5,0,0,0,249,9]
+"structmeshlib_1_1CurvePoint.html#a30a8aa2ad0b1c6093f7c68e10bb75aa9":[9,5,0,0,0,249,5]
 };

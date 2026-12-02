@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1Chunk.html":[9,0,0,19,179],
+"structMR_1_1ChunkIterator.html":[9,0,0,19,180],
+"structMR_1_1CloseToMeshVolumeParams.html":[9,0,0,19,904],
 "structMR_1_1CloudPartMapping.html":[9,0,0,19,185],
 "structMR_1_1CmpOld.html":[9,0,0,4,38],
 "structMR_1_1Color.html":[9,0,0,19,187],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1Features_1_1SubfeatureInfo.html#a541784a82382634e352793d6981d3214":[9,0,1,0,1,6,5,2],
 "structMR_1_1Features_1_1SubfeatureInfo.html#a541784a82382634e352793d6981d3214":[9,0,2,0,1,2,5,2],
 "structMR_1_1Features_1_1SubfeatureInfo.html#ae56a2191502d5ecf2fee0d83939a5013":[9,0,1,0,1,6,5,1],
-"structMR_1_1Features_1_1SubfeatureInfo.html#ae56a2191502d5ecf2fee0d83939a5013":[9,0,2,0,1,2,5,1],
-"structMR_1_1Features_1_1Traits_1_1Binary.html":[9,0,0,19,263],
-"structMR_1_1Features_1_1Traits_1_1Binary_3_01Primitives_1_1ConeSegment_00_01Primitives_1_1ConeSegment_01_4.html":[9,0,0,19,267],
-"structMR_1_1Features_1_1Traits_1_1Binary_3_01Primitives_1_1ConeSegment_00_01Primitives_1_1Sphere_01_4.html":[9,0,0,19,265]
+"structMR_1_1Features_1_1SubfeatureInfo.html#ae56a2191502d5ecf2fee0d83939a5013":[9,0,2,0,1,2,5,1]
 };

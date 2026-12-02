@@ -1,5 +1,8 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1Mesh.html#a6800ddc484384e7ced6d508567a2dd12":[9,0,0,7,1,52],
+"structMR_1_1Mesh.html#a6b2c210b6e877bde4c37fab15c077a91":[9,0,0,7,1,26],
+"structMR_1_1Mesh.html#a6b35787713d43cba7a9e486296170bd1":[9,0,0,7,1,48],
 "structMR_1_1Mesh.html#a6cd3981840651ddac27d427a965ce818":[9,0,0,7,1,82],
 "structMR_1_1Mesh.html#a6d5ecc32f9f154e338bcda8777c77259":[9,0,0,7,1,103],
 "structMR_1_1Mesh.html#a6e9aa843e541b5b9b371902f0e14810a":[9,0,0,7,1,90],
@@ -246,8 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1Nesting_1_1NestingBaseParams.html":[9,0,0,19,419],
 "structMR_1_1Nesting_1_1NestingResult.html":[9,0,0,19,417],
 "structMR_1_1Nesting_1_1TetrisDensifyOptions.html":[9,0,0,19,937],
-"structMR_1_1Nesting_1_1TetrisDensifyParams.html":[9,0,0,19,938],
-"structMR_1_1NewEdgesMap.html":[9,0,0,8,2],
-"structMR_1_1NewEdgesMap.html":[9,0,0,19,198],
-"structMR_1_1NoCtor.html":[9,0,0,19,152]
+"structMR_1_1Nesting_1_1TetrisDensifyParams.html":[9,0,0,19,938]
 };

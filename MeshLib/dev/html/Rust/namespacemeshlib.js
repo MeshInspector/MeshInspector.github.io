@@ -3424,6 +3424,7 @@ var namespacemeshlib =
     [ "make_delone_origin_ring_4", "namespacemeshlib.html#a1001f673fc9949a88406da94617f2bb0", null ],
     [ "make_fill_contours2_d_plan_cache", "namespacemeshlib.html#ae95a2d877ede6acd802abc834d6b37ad", null ],
     [ "make_free_form_origin_grid", "namespacemeshlib.html#a4fd51dafdcad8a5359c14cbcf7780895", null ],
+    [ "make_grid_plate", "namespacemeshlib.html#acc00fe3161aea1c4108ac562deb61efd", null ],
     [ "make_hash_map_with_seq_nums", "namespacemeshlib.html#a89e9f8b8a59437382ba59c487a118ce5", null ],
     [ "make_inside_mesh_volume", "namespacemeshlib.html#ae58f4d818dc7151b8d482e22d867a167", null ],
     [ "make_inside_mesh_volume_vdb", "namespacemeshlib.html#a8ea5f0d030294ff6bacf7184ad043d21", null ],

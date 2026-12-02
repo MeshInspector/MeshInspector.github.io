@@ -4725,6 +4725,7 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.makeDeloneOriginRing", "namespacemrmeshpy.html#a05ece355da4de35d91a26f2bc782ce9b", null ],
     [ "mrmeshpy.makeFillContours2DPlanCache", "namespacemrmeshpy.html#aca32a7c72fee5341574f8a663f4e0d49", null ],
     [ "mrmeshpy.makeFreeFormOriginGrid", "namespacemrmeshpy.html#aa2c9d39b59d6b29a871986b0647c1d23", null ],
+    [ "mrmeshpy.makeGridPlate", "namespacemrmeshpy.html#ad644638074c1b2b8ff623c2a3f10b470", null ],
     [ "mrmeshpy.makeHashMapWithSeqNums", "namespacemrmeshpy.html#acdd57f67327768a2afa60c5b46d86a9e", null ],
     [ "mrmeshpy.makeInsideMeshVolume", "namespacemrmeshpy.html#a47ddae8c1cf9df7699b7aa481f22be9e", null ],
     [ "mrmeshpy.makeInsideMeshVolumeVdb", "namespacemrmeshpy.html#abab42fda8f33281ec6224561bec6afd7", null ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX199 =
 {
+"structmeshlib_1_1self__intersections_1_1Settings.html#a28a5fd38e7f952c22e2a2bf968e122ee":[9,5,0,0,0,32,0,22],
+"structmeshlib_1_1self__intersections_1_1Settings.html#a28a5fd38e7f952c22e2a2bf968e122ee":[9,5,1,0,0,19,0,22],
 "structmeshlib_1_1self__intersections_1_1Settings.html#a36a78d0021df0bebcad973260560edda":[9,5,0,0,0,32,0,6],
 "structmeshlib_1_1self__intersections_1_1Settings.html#a36a78d0021df0bebcad973260560edda":[9,5,1,0,0,19,0,6],
 "structmeshlib_1_1self__intersections_1_1Settings.html#a3f2da4a9d29a9a3d82c0482cadd63c19":[9,5,0,0,0,32,0,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX199 =
 "structmeshlib_1_1std__array__MR__WeightedVertex__3.html#a010d9c2683e5254b5c78a7390cf6eb3d":[9,5,0,0,0,997,7],
 "structmeshlib_1_1std__array__MR__WeightedVertex__3.html#a010d9c2683e5254b5c78a7390cf6eb3d":[9,5,1,0,0,984,7],
 "structmeshlib_1_1std__array__MR__WeightedVertex__3.html#a5de9ef00eeedcb2c3a99940fafccedaa":[9,5,0,0,0,997,6],
-"structmeshlib_1_1std__array__MR__WeightedVertex__3.html#a5de9ef00eeedcb2c3a99940fafccedaa":[9,5,1,0,0,984,6],
-"structmeshlib_1_1std__array__MR__WeightedVertex__3.html#a6855575ea385ea017f4e4848437ac748":[9,5,0,0,0,997,8],
-"structmeshlib_1_1std__array__MR__WeightedVertex__3.html#a6855575ea385ea017f4e4848437ac748":[9,5,1,0,0,984,8]
+"structmeshlib_1_1std__array__MR__WeightedVertex__3.html#a5de9ef00eeedcb2c3a99940fafccedaa":[9,5,1,0,0,984,6]
 };

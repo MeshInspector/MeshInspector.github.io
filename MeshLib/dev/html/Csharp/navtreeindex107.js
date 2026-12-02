@@ -1,5 +1,7 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1CylinderObject.html#a7397a2a251e38ab52ba027bdfba2eb00":[9,3,0,0,0,1216,36],
+"classMR_1_1CylinderObject.html#a795fdf051e50cac561d8711563acf4cd":[9,3,0,0,0,1216,53],
 "classMR_1_1CylinderObject.html#a80286dc51daf576346dc31538afda2c8":[9,3,0,0,0,1216,17],
 "classMR_1_1CylinderObject.html#a80c4ab07c1078aa178af05b8d6210825":[9,3,0,0,0,1216,58],
 "classMR_1_1CylinderObject.html#a8229bfd12746eb7b8123d8bd5703ad0f":[9,3,0,0,0,1216,51],
@@ -247,7 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1Dipoles.html#aae4a4f0e4c74aa7fb0a151ce09b74fc4":[9,3,0,0,0,1231,11],
 "classMR_1_1Dipoles.html#aaeb72ff38a76bba93d857876a33cab25":[9,3,0,0,0,1231,16],
 "classMR_1_1Dipoles.html#ab377f6e1a237c0acdaaf59ec68d777a2":[9,3,0,0,0,1231,1],
-"classMR_1_1Dipoles.html#ab9fff43945dbf480b756218004ff2264":[9,3,0,0,0,1231,3],
-"classMR_1_1Dipoles.html#abf2a6245c94958b96c85a6ea614b9292":[9,3,0,0,0,1231,17],
-"classMR_1_1Dipoles.html#ac047d3c847f41ffea2a8a2546f1d4c8d":[9,3,0,0,0,1231,13]
+"classMR_1_1Dipoles.html#ab9fff43945dbf480b756218004ff2264":[9,3,0,0,0,1231,3]
 };

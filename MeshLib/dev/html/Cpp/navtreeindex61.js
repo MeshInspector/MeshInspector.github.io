@@ -1,5 +1,8 @@
 var NAVTREEINDEX61 =
 {
+"group__SurfacePathGroup.html#ga832a0b8b0a098d4124e935c859a5649f":[9,0,0,19,2780],
+"group__SurfacePathGroup.html#ga83d18b35a657e690d099626020c05e78":[9,0,0,15,35],
+"group__SurfacePathGroup.html#ga83d18b35a657e690d099626020c05e78":[9,0,0,19,2992],
 "group__SurfacePathGroup.html#ga84c9cd9d7243cae376c8758beb6c70dc":[9,0,0,15,28],
 "group__SurfacePathGroup.html#ga84c9cd9d7243cae376c8758beb6c70dc":[9,0,0,19,2756],
 "group__SurfacePathGroup.html#ga8f974309d2b6a5eb49d1c1d30ba97135":[9,0,0,15,31],
@@ -18,7 +21,7 @@ var NAVTREEINDEX61 =
 "group__SurfacePathGroup.html#gaa884a58991fce08349f987c0a54c5320":[9,0,0,15,24],
 "group__SurfacePathGroup.html#gaa884a58991fce08349f987c0a54c5320":[9,0,0,19,2751],
 "group__SurfacePathGroup.html#gaabc40dcee3ba22d445c0f838f170d549":[9,0,0,15,66],
-"group__SurfacePathGroup.html#gaabc40dcee3ba22d445c0f838f170d549":[9,0,0,19,7217],
+"group__SurfacePathGroup.html#gaabc40dcee3ba22d445c0f838f170d549":[9,0,0,19,7218],
 "group__SurfacePathGroup.html#gaae44493b7ad45bf11d4a455ce5694ecd":[9,0,0,15,49],
 "group__SurfacePathGroup.html#gaae44493b7ad45bf11d4a455ce5694ecd":[9,0,0,19,3104],
 "group__SurfacePathGroup.html#gab11dcd26158decf73bbbaafe28944456":[9,0,0,15,29],
@@ -32,7 +35,7 @@ var NAVTREEINDEX61 =
 "group__SurfacePathGroup.html#gac13992e29bf5dd0ada3fdd1fa5f12f18":[9,0,0,15,7],
 "group__SurfacePathGroup.html#gac13992e29bf5dd0ada3fdd1fa5f12f18":[9,0,0,19,2118],
 "group__SurfacePathGroup.html#gac4206d9b8cd70351f464480a31eb6991":[9,0,0,15,65],
-"group__SurfacePathGroup.html#gac4206d9b8cd70351f464480a31eb6991":[9,0,0,19,6425],
+"group__SurfacePathGroup.html#gac4206d9b8cd70351f464480a31eb6991":[9,0,0,19,6426],
 "group__SurfacePathGroup.html#gac69eac289f7c94aff94e7e9db7ed8a62":[9,0,0,15,62],
 "group__SurfacePathGroup.html#gac69eac289f7c94aff94e7e9db7ed8a62":[9,0,0,19,4661],
 "group__SurfacePathGroup.html#gacb71fc9052e9e4c153a7016b45e70a83":[9,0,0,15,57],
@@ -48,7 +51,7 @@ var NAVTREEINDEX61 =
 "group__SurfacePathGroup.html#gae15f3e648c515cf6d02ec75c41495027":[9,0,0,15,32],
 "group__SurfacePathGroup.html#gae15f3e648c515cf6d02ec75c41495027":[9,0,0,19,2787],
 "group__SurfacePathGroup.html#gae1c98eba979eff47ecbc85819055f406":[9,0,0,15,64],
-"group__SurfacePathGroup.html#gae1c98eba979eff47ecbc85819055f406":[9,0,0,19,6424],
+"group__SurfacePathGroup.html#gae1c98eba979eff47ecbc85819055f406":[9,0,0,19,6425],
 "group__SurfacePathGroup.html#gae474ab43755b30ced4f02ee56022a3eb":[9,0,0,15,16],
 "group__SurfacePathGroup.html#gae474ab43755b30ced4f02ee56022a3eb":[9,0,0,19,2127],
 "group__SurfacePathGroup.html#gae6fc4363ac2ee20b54f4f7f52d8a296c":[9,0,0,15,33],
@@ -246,8 +249,5 @@ var NAVTREEINDEX61 =
 "group__VoxelsLoadGroup.html#ga90e7a361537bcd60aa55bcec6cc4ffb1":[9,0,0,2,19,2],
 "group__VoxelsLoadGroup.html#gadc6c309b18d3d1c442591ea06f9cb26c":[9,0,0,2,19,1],
 "group__VoxelsSaveGroup.html":[9,0,0,2,20],
-"group__VoxelsSaveGroup.html#ga2c95017a0cb0c854829b6223518168eb":[9,0,0,2,20,1],
-"hierarchy.html":[9,0,2,2],
-"index.html":[],
-"namespaceImGui.html":[9,0,1,0,0]
+"group__VoxelsSaveGroup.html#ga2c95017a0cb0c854829b6223518168eb":[9,0,0,2,20,1]
 };

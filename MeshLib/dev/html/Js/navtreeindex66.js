@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"classPolyline2.html#aa37edce126b456be5a7aa82b03ac282f":[9,4,1,0,731,13],
 "classPolyline2.html#aace1f3eff299546ce9eceab9d5792b79":[9,4,1,0,731,15],
 "classPolyline2.html#aae01b0bf5419a9b4d703bc1b7835bd01":[9,4,1,0,731,22],
 "classPolyline2.html#ab2dd24edd026cef522c0d547903743d8":[9,4,1,0,731,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "classPolylineTraits__MR__Vector3f.html":[9,4,1,0,746],
 "classPolylineTraits__MR__Vector3f.html#a0265aed76c3c5a8f41e400ffc7ea7621":[9,4,1,0,746,0],
 "classPolylineTraits__MR__Vector3f.html#a5a7c4b24f231cd2f2f4d9f4ae4082a6f":[9,4,1,0,746,2],
-"classPolylineTraits__MR__Vector3f.html#ab935e4d39ecd182e9dba558f63e51f03":[9,4,1,0,746,1],
-"classPolylineUndirectedEdgeIterator.html":[9,4,1,0,747]
+"classPolylineTraits__MR__Vector3f.html#ab935e4d39ecd182e9dba558f63e51f03":[9,4,1,0,746,1]
 };

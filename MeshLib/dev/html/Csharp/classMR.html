@@ -10486,6 +10486,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a349c695b6ff571802027d1671ce96c54"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#a349c695b6ff571802027d1671ce96c54" title="Generated from function MR.findBestFreeformDeformation. Parameter resolution defaults to MR....">MR.findBestFreeformDeformation</a></span>. Parameter <span class="tt">resolution</span> defaults to <span class="tt">MR::Vector3&amp;lt;int&amp;gt;::diagonal(2)</span>.  <br /></td></tr>
 <tr class="memitem:ac897cf445e9ff72b6e4082bfff79c761" id="r_ac897cf445e9ff72b6e4082bfff79c761"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1GlobalRegistrationResult.html">MR.GlobalRegistrationResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac897cf445e9ff72b6e4082bfff79c761">globalRegistration</a> (<a class="el" href="classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html">MR.Const_Vector_MRMeshOrPointsXf_MRObjId</a> objects, <a class="el" href="classMR_1_1Const__GlobalRegistrationParams.html">MR.Const_GlobalRegistrationParams</a>? params_=null, MR.Std.Const_Function_Bool_From_Float? progress=null)</td></tr>
 <tr class="memdesc:ac897cf445e9ff72b6e4082bfff79c761"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the transformations registering given objects (meshes or point clouds with normals) as one or several groups without any initial alignment: each pair of objects is aligned by matching FPFH descriptors of their samples (see computeFPFH), finding the rigid transformation by findRigidXfRansac with overlap scoring and refining it by <a class="el" href="classMR_1_1ICP.html" title="This class allows you to register two object with similar shape using Iterative Closest Points (ICP) ...">ICP</a>; then the objects are linked by a spanning tree of the pairs with the largest overlap (at least params.minOverlap) Generated from function <span class="tt"><a class="el" href="#ac897cf445e9ff72b6e4082bfff79c761" title="Finds the transformations registering given objects (meshes or point clouds with normals) as one or s...">MR.globalRegistration</a></span>. Parameter <span class="tt">params_</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">progress</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:a1042a47662dc7f94d1f753db5e582a0a" id="r_a1042a47662dc7f94d1f753db5e582a0a"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1042a47662dc7f94d1f753db5e582a0a">makeGridPlate</a> (in <a class="el" href="structMR_1_1Vector2f.html">MR.Vector2f</a> holeSize, in <a class="el" href="structMR_1_1Vector2f.html">MR.Vector2f</a> wallThickness, float height, in <a class="el" href="structMR_1_1Vector2i.html">MR.Vector2i</a> numHoles)</td></tr>
+<tr class="memdesc:a1042a47662dc7f94d1f753db5e582a0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates a plate in XY-plane with numHoles.x * numHoles.y rectangular through holes, separated from each other and surrounded by walls of given thickness; the plate occupies [0, numHoles.x * (holeSize.x + wallThickness.x) + wallThickness.x] along X (same along Y) and [0, height] along Z Generated from function <span class="tt"><a class="el" href="#a1042a47662dc7f94d1f753db5e582a0a" title="creates a plate in XY-plane with numHoles.x * numHoles.y rectangular through holes,...">MR.makeGridPlate</a></span>.  <br /></td></tr>
 <tr class="memitem:a3a05fc3fdc22093975e8f613041012c9" id="r_a3a05fc3fdc22093975e8f613041012c9"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Optional_MRVertBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a05fc3fdc22093975e8f613041012c9">verticesGridSampling</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> mp, float voxelSize, MR.Std.Const_Function_Bool_From_Float? cb=null)</td></tr>
 <tr class="memdesc:a3a05fc3fdc22093975e8f613041012c9"><td class="mdescLeft">&#160;</td><td class="mdescRight">performs sampling of mesh vertices; subdivides mesh bounding box on voxels of approximately given size and returns at most one vertex per voxel; if voxelSize&lt;=0 then returns all region vertices as samples; returns std::nullopt if it was terminated by the callback Generated from function <span class="tt"><a class="el" href="#a3a05fc3fdc22093975e8f613041012c9" title="performs sampling of mesh vertices; subdivides mesh bounding box on voxels of approximately given siz...">MR.verticesGridSampling</a></span>. Parameter <span class="tt">cb</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a637555709fd1bc455566b864351bfef8" id="r_a637555709fd1bc455566b864351bfef8"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Optional_MRVertBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a637555709fd1bc455566b864351bfef8">pointGridSampling</a> (<a class="el" href="classMR_1_1Const__PointCloudPart.html">MR.Const_PointCloudPart</a> pcp, float voxelSize, MR.Std.Const_Function_Bool_From_Float? cb=null)</td></tr>
@@ -67678,6 +67680,47 @@ All new faces should be parallel to given direction It is measured in squared le
 
 </div>
 </div>
+<a id="a1042a47662dc7f94d1f753db5e582a0a" name="a1042a47662dc7f94d1f753db5e582a0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1042a47662dc7f94d1f753db5e582a0a">&#9670;&#160;</a></span>makeGridPlate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> MR.makeGridPlate </td>
+          <td>(</td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector2f.html">MR.Vector2f</a></td>          <td class="paramname"><span class="paramname"><em>holeSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector2f.html">MR.Vector2f</a></td>          <td class="paramname"><span class="paramname"><em>wallThickness</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>height</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector2i.html">MR.Vector2i</a></td>          <td class="paramname"><span class="paramname"><em>numHoles</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>creates a plate in XY-plane with numHoles.x * numHoles.y rectangular through holes, separated from each other and surrounded by walls of given thickness; the plate occupies [0, numHoles.x * (holeSize.x + wallThickness.x) + wallThickness.x] along X (same along Y) and [0, height] along Z Generated from function <span class="tt"><a class="el" href="#a1042a47662dc7f94d1f753db5e582a0a" title="creates a plate in XY-plane with numHoles.x * numHoles.y rectangular through holes,...">MR.makeGridPlate</a></span>. </p>
+
+</div>
+</div>
 <a id="ad36c3e533480e3f92b77ebc9d380a4bb" name="ad36c3e533480e3f92b77ebc9d380a4bb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ad36c3e533480e3f92b77ebc9d380a4bb">&#9670;&#160;</a></span>makeHashMapWithSeqNums()</h2>
 
@@ -85439,6 +85482,7 @@ default metric: ComplexStitchMetric. </p>
 <li><a class="el" href="MRFittedBSplineSurface_8cs.html">MRFittedBSplineSurface.cs</a></li>
 <li><a class="el" href="MRFreeFormDeformer_8cs.html">MRFreeFormDeformer.cs</a></li>
 <li><a class="el" href="MRGlobalRegistration_8cs.html">MRGlobalRegistration.cs</a></li>
+<li><a class="el" href="MRGridPlate_8cs.html">MRGridPlate.cs</a></li>
 <li><a class="el" href="MRGridSampling_8cs.html">MRGridSampling.cs</a></li>
 <li><a class="el" href="MRHeapBytes_8cs.html">MRHeapBytes.cs</a></li>
 <li><a class="el" href="MRHistoryAction_8cs.html">MRHistoryAction.cs</a></li>

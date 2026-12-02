@@ -1,5 +1,6 @@
 var NAVTREEINDEX114 =
 {
+"classstd__optional__MR__Sphere3d.html#a41a3776033b25bc758bb001d18f0a364":[9,4,1,0,993,1],
 "classstd__optional__MR__Sphere3d.html#a77c74a8f0094b585e9a4b3b0edc65c21":[9,4,1,0,993,3],
 "classstd__optional__MR__Sphere3d.html#a80ee0490364d3ba219ab068509c37aa1":[9,4,1,0,993,7],
 "classstd__optional__MR__Sphere3d.html#a8737b40d2405298888ba89d9d56721d3":[9,4,1,0,993,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX114 =
 "classstd__pair__MR__GraphEdgeId__float.html#abc138689e81bebf704d23aaab33fe2fe":[9,4,1,0,1047,5],
 "classstd__pair__MR__GraphEdgeId__float.html#aca696f8db168d28a6c746b94cb29b0a0":[9,4,1,0,1047,4],
 "classstd__pair__MR__GraphEdgeId__float.html#adc3cbdd35097bd1674196a1d3d7ed39a":[9,4,1,0,1047,0],
-"classstd__pair__MR__Id__MR__SurfaceDistanceStartTag__bool.html":[9,4,1,0,1048],
-"classstd__pair__MR__Id__MR__SurfaceDistanceStartTag__bool.html#a1a160e699c896da1182282260692680c":[9,4,1,0,1048,4]
+"classstd__pair__MR__Id__MR__SurfaceDistanceStartTag__bool.html":[9,4,1,0,1048]
 };

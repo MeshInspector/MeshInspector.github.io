@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"classMR_1_1RibbonIcons.html":[9,0,0,19,721],
+"classMR_1_1RibbonMenu.html":[9,0,0,19,723],
 "classMR_1_1RibbonMenuItem.html":[9,0,0,19,726],
 "classMR_1_1RibbonMenuItemAdder.html":[9,0,0,19,733],
 "classMR_1_1RibbonMenuItemAdderT.html":[9,0,0,19,734],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "classMR_1_1TypedBitSet.html#af731611c94c36dd23e44c15f8d81127b":[9,0,0,3,4,18],
 "classMR_1_1UI_1_1Disabler.html":[9,0,0,19,816],
 "classMR_1_1UI_1_1LabelRectAllocator.html":[9,0,1,0,1,54,9],
-"classMR_1_1UI_1_1LabelRectAllocator.html":[9,0,2,0,1,35,7],
-"classMR_1_1UI_1_1LabelRectAllocator.html#a7d54e243affc2287072f55466195684d":[9,0,1,0,1,54,9,0],
-"classMR_1_1UI_1_1LabelRectAllocator.html#a7d54e243affc2287072f55466195684d":[9,0,2,0,1,35,7,0]
+"classMR_1_1UI_1_1LabelRectAllocator.html":[9,0,2,0,1,35,7]
 };

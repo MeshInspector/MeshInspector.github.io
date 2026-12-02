@@ -1,5 +1,7 @@
 var NAVTREEINDEX34 =
 {
+"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a893c272f3ea9b0684a4022a203fd8afe":[9,5,1,0,0,138,8],
+"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#aa59f77fc867e921cfacb134fcdb50ead":[9,5,0,0,0,151,11],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#aa59f77fc867e921cfacb134fcdb50ead":[9,5,1,0,0,138,11],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#ab5d771930a80c8a948f5843e13d7eda7":[9,5,0,0,0,151,5],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#ab5d771930a80c8a948f5843e13d7eda7":[9,5,1,0,0,138,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX34 =
 "structmeshlib_1_1CNCMachineSettings.html#ae9c7ce74d693f565a0d778996b4b69b1":[9,5,1,0,0,195,10],
 "structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d":[9,5,0,0,0,208,8],
 "structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d":[9,5,1,0,0,195,8],
-"structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,0,0,0,209],
-"structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,1,0,0,196],
-"structmeshlib_1_1CameraPointsTriangulationSettings.html":[9,5,0,0,0,159]
+"structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,0,0,0,209]
 };

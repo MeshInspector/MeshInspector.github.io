@@ -4310,6 +4310,7 @@ var __all_8d_8mts =
     [ "makeDeloneOriginRing_4", "__all_8d_8mts.html#a42ad82e09bf9c169d2fd72049152715c", null ],
     [ "makeFillContours2DPlanCache", "__all_8d_8mts.html#a0f8eaec61494e8c70ff3eea2a0c5efad", null ],
     [ "makeFreeFormOriginGrid", "__all_8d_8mts.html#a5cb2efe6428bd0990c1c21accebbaba4", null ],
+    [ "makeGridPlate", "__all_8d_8mts.html#a3cab7cb39682c342fadc5f7b80606b8b", null ],
     [ "makeHashMapWithSeqNums", "__all_8d_8mts.html#ab2e50f850af450f46bf324c3cb86d9b0", null ],
     [ "makeInsideMeshVolume", "__all_8d_8mts.html#a21c1102650395a51c28982665ab3e5b1", null ],
     [ "makeInsideMeshVolumeVdb", "__all_8d_8mts.html#add802e4f72bbee8303ee50a559a982fc", null ],
