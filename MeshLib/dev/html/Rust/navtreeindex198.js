@@ -1,5 +1,6 @@
 var NAVTREEINDEX198 =
 {
+"structmeshlib_1_1points__load_1_1MultiScanLoadSettings.html#a68e40b0a03427741fe048d756fffb8ea":[9,5,1,0,0,13,1,2],
 "structmeshlib_1_1points__load_1_1MultiScanLoadSettings.html#a6f2d86d15c30b789b3f55117fddf7a87":[9,5,0,0,0,25,1,3],
 "structmeshlib_1_1points__load_1_1MultiScanLoadSettings.html#a6f2d86d15c30b789b3f55117fddf7a87":[9,5,1,0,0,13,1,3],
 "structmeshlib_1_1points__load_1_1MultiScanLoadSettings.html#a717dfacfaeea178502c7fb7ac38b2160":[9,5,0,0,0,25,1,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX198 =
 "structmeshlib_1_1scene__save_1_1Settings.html#ae523a5a219f167290213e44c9176f6ec":[9,5,1,0,0,18,0,5],
 "structmeshlib_1_1scene__save_1_1Settings.html#aedd42b2622710100dde39aa5c7792e7a":[9,5,0,0,0,31,0,2],
 "structmeshlib_1_1scene__save_1_1Settings.html#aedd42b2622710100dde39aa5c7792e7a":[9,5,1,0,0,18,0,2],
-"structmeshlib_1_1self__intersections_1_1Settings.html":[9,5,0,0,0,32,0],
-"structmeshlib_1_1self__intersections_1_1Settings.html":[9,5,1,0,0,19,0]
+"structmeshlib_1_1self__intersections_1_1Settings.html":[9,5,0,0,0,32,0]
 };

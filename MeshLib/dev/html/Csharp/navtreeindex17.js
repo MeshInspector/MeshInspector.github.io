@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"classMR_1_1Box__Matrix3i64.html#aeafd02fc9de8661dd1d338cb8f113501":[9,3,0,0,0,111,3],
 "classMR_1_1Box__Matrix4b.html":[9,3,0,0,0,112],
 "classMR_1_1Box__Matrix4b.html#a01df23a020655243735b61c65a11802b":[9,3,0,0,0,112,7],
 "classMR_1_1Box__Matrix4b.html#a0882d72cf87dd67bb08a8c89b06e98db":[9,3,0,0,0,112,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "classMR_1_1Box__Vector2d.html#af0095d5da8a600d02203656b118ea6d1":[9,3,0,0,0,128,10],
 "classMR_1_1Box__Vector2f.html":[9,3,0,0,0,129],
 "classMR_1_1Box__Vector2f.html#a45728b6f022b32aba8179ad42331e9df":[9,3,0,0,0,129,3],
-"classMR_1_1Box__Vector2f.html#a539e6eee18c577e8eebbf566219edd73":[9,3,0,0,0,129,12],
-"classMR_1_1Box__Vector2f.html#a6c1323f228639dcc25d3e37c9ba39ee8":[9,3,0,0,0,129,1]
+"classMR_1_1Box__Vector2f.html#a539e6eee18c577e8eebbf566219edd73":[9,3,0,0,0,129,12]
 };

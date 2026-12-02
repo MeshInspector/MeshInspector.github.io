@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"classThreeVertIds.html#af80e30b04d7b381d1f23c113a7f8ea9e":[9,4,1,0,1413,2],
 "classThreeVertIds.html#af8647238cecb561390062256bd0ac604":[9,4,1,0,1413,0],
 "classToolPathParams.html":[9,4,1,0,1414],
 "classToolPathParams.html#a08dda03ec6bbe01b8af089e40bfc6e2b":[9,4,1,0,1414,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "classTriangulateHolesParams.html#afb9aed678151257f9d35d833cd70f327":[9,4,1,0,1422,5],
 "classTriangulation.html":[9,4,1,0,1423],
 "classTriangulation.html#a0241fd00e8f7ee3edfa3b24090c6c5b8":[9,4,1,0,1423,27],
-"classTriangulation.html#a02783d91620c614f9125a6febde694fa":[9,4,1,0,1423,32],
-"classTriangulation.html#a096f5784dd852e3cede50afca8b514f5":[9,4,1,0,1423,30]
+"classTriangulation.html#a02783d91620c614f9125a6febde694fa":[9,4,1,0,1423,32]
 };

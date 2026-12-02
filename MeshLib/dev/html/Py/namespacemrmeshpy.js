@@ -3837,6 +3837,7 @@ var namespacemrmeshpy =
     [ "findInSphere", "namespacemrmeshpy.html#a48065562351b3246bbdf3fdb23fa3be6", null ],
     [ "findIntersectionContours", "namespacemrmeshpy.html#af0aa67b2ec648af51a9a2ad127ebb400", null ],
     [ "findLargestNarrowNeckSegment", "namespacemrmeshpy.html#a820f8eb835614c471a47b86a3457ddfd", null ],
+    [ "findLargestSegmentByNarrowLoops", "namespacemrmeshpy.html#a9ecfa07ac4ad1bbe90b0045977958257", null ],
     [ "findLeftBoundary", "namespacemrmeshpy.html#a145f64ca051d3707868ed3cefb71d092", null ],
     [ "findLeftBoundaryInsideMesh", "namespacemrmeshpy.html#a240418cfa98371ece21c5e227a21d17a", null ],
     [ "findMaxDistance", "namespacemrmeshpy.html#a6563da774ff030a7b0274f15dab028a9", null ],

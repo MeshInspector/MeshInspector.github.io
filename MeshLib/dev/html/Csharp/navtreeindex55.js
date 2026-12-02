@@ -1,5 +1,6 @@
 var NAVTREEINDEX55 =
 {
+"classMR_1_1Const__ImproveSamplingSettings.html#a85eacbc740e6b63503e475a6bc155127":[9,3,0,0,0,540,15],
 "classMR_1_1Const__ImproveSamplingSettings.html#ab5707cfdd893961c5e28550f1dba2459":[9,3,0,0,0,540,16],
 "classMR_1_1Const__ImproveSamplingSettings.html#ac2d3b32a8874cbdc88658fe074150ec1":[9,3,0,0,0,540,18],
 "classMR_1_1Const__ImproveSamplingSettings.html#ac4d2a7d9e075c8d2e1ee8c63120bf802":[9,3,0,0,0,540,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX55 =
 "classMR_1_1Const__IsVisualizeMaskEnum__MRPointMeasurementVisualizePropertyType.html#aa64ab34ff27f1f58b1eece7456e9b910":[9,3,0,0,0,566,4],
 "classMR_1_1Const__IsVisualizeMaskEnum__MRPointMeasurementVisualizePropertyType.html#aa71cf9b3b98833aa05f6e509bc495399":[9,3,0,0,0,566,2],
 "classMR_1_1Const__IsVisualizeMaskEnum__MRPointMeasurementVisualizePropertyType.html#ac8a637df771a95917a3694870bb18f13":[9,3,0,0,0,566,3],
-"classMR_1_1Const__IsVisualizeMaskEnum__MRPointsVisualizePropertyType.html":[9,3,0,0,0,567],
-"classMR_1_1Const__IsVisualizeMaskEnum__MRPointsVisualizePropertyType.html#a3f3c9f7a4721654483720f50e80ce6c9":[9,3,0,0,0,567,1]
+"classMR_1_1Const__IsVisualizeMaskEnum__MRPointsVisualizePropertyType.html":[9,3,0,0,0,567]
 };

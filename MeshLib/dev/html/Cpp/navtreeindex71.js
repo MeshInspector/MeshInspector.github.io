@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1Nesting_1_1Nesting3mfParams.html":[9,0,0,19,99],
 "structMR_1_1Nesting_1_1NestingBaseParams.html":[9,0,0,19,419],
 "structMR_1_1Nesting_1_1NestingResult.html":[9,0,0,19,417],
 "structMR_1_1Nesting_1_1TetrisDensifyOptions.html":[9,0,0,19,937],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1PolynomialWrapper.html":[9,0,0,19,140],
 "structMR_1_1PositionVertsSmoothlyParams.html":[9,0,0,19,497],
 "structMR_1_1PositionedText.html":[9,0,0,19,496],
-"structMR_1_1PostDrawListener.html":[9,0,0,19,843],
-"structMR_1_1PostFocusListener.html":[9,0,0,19,865]
+"structMR_1_1PostDrawListener.html":[9,0,0,19,843]
 };

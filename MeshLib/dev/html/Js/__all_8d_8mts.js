@@ -3664,6 +3664,7 @@ var __all_8d_8mts =
     [ "findInSphere_MR_VertId", "__all_8d_8mts.html#a3009bf12c5440b907e17cdf90bd8ea89", null ],
     [ "findIntersectionContours", "__all_8d_8mts.html#a8b010ad419588e774bc0a5be1ac24f94", null ],
     [ "findLargestNarrowNeckSegment", "__all_8d_8mts.html#a270d7ea7ec0ddb65027f33050408b5ca", null ],
+    [ "findLargestSegmentByNarrowLoops", "__all_8d_8mts.html#af8f6d94e896419329950daabdcf5f8ce", null ],
     [ "findLeftBoundary", "__all_8d_8mts.html#a20505baeea1226149994db18cde6d6e0", null ],
     [ "findLeftBoundaryInsideMesh", "__all_8d_8mts.html#afae89a14b0076a8599da95283736bdbe", null ],
     [ "findMaxDistance_2", "__all_8d_8mts.html#a92ffb0598cad2ca8581a1300ce075c9f", null ],

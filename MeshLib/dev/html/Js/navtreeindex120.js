@@ -1,5 +1,6 @@
 var NAVTREEINDEX120 =
 {
+"classstd__shared__ptr__MR__HistoryAction.html#a807d08bf8f2fb994cdbe870efbf80089":[9,4,1,0,1127,8],
 "classstd__shared__ptr__MR__HistoryAction.html#a9f2434d445e23b230dc48a02d07524c6":[9,4,1,0,1127,10],
 "classstd__shared__ptr__MR__HistoryAction.html#aa1f356f5037fdb2a7274551c08fd5b26":[9,4,1,0,1127,4],
 "classstd__shared__ptr__MR__HistoryAction.html#ad2561b43ae0b5f7443e2c4f3840c1f33":[9,4,1,0,1127,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX120 =
 "classstd__shared__ptr__MR__ObjectGcode.html#af3429117cc9fa34ba3d6e2de3eb76cf6":[9,4,1,0,1142,6],
 "classstd__shared__ptr__MR__ObjectLabel.html":[9,4,1,0,1143],
 "classstd__shared__ptr__MR__ObjectLabel.html#a0c679b8de246902e8c4cc9822c76416d":[9,4,1,0,1143,7],
-"classstd__shared__ptr__MR__ObjectLabel.html#a143077eed662b05c935c88b8de4835de":[9,4,1,0,1143,1],
-"classstd__shared__ptr__MR__ObjectLabel.html#a25b14ec57bc2116b9bb3e9f9ea011c70":[9,4,1,0,1143,0]
+"classstd__shared__ptr__MR__ObjectLabel.html#a143077eed662b05c935c88b8de4835de":[9,4,1,0,1143,1]
 };

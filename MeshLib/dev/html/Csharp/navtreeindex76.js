@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"classMR_1_1Const__PointPairs.html#aaecb1d9d8adfdae3e2248eb19dbeab0e":[9,3,0,0,0,775,10],
 "classMR_1_1Const__PointPairs.html#ac68abf9f6b6c53fcafa19569a89b0fd1":[9,3,0,0,0,775,7],
 "classMR_1_1Const__PointPairs.html#acdcd779ee703473f905340f11673fc31":[9,3,0,0,0,775,1],
 "classMR_1_1Const__PointPairs.html#ae94fa8147b2ca7fae5103f5651b113e4":[9,3,0,0,0,775,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "classMR_1_1Const__PolylinePolylineDistanceResult.html#a74f130c02c32e901154aaf20489c786f":[9,3,0,0,0,789,4],
 "classMR_1_1Const__PolylinePolylineDistanceResult.html#a77c40eec6342a98ee9cd384593809b84":[9,3,0,0,0,789,6],
 "classMR_1_1Const__PolylinePolylineDistanceResult.html#a8686f019b345e8cec20779abc67c3ce8":[9,3,0,0,0,789,2],
-"classMR_1_1Const__PolylinePolylineDistanceResult.html#ab6a47856f37c2efe74cc769292d04467":[9,3,0,0,0,789,9],
-"classMR_1_1Const__PolylinePolylineDistanceResult.html#aca758fc2890c9593cc3df9fd9d0cdb85":[9,3,0,0,0,789,5]
+"classMR_1_1Const__PolylinePolylineDistanceResult.html#ab6a47856f37c2efe74cc769292d04467":[9,3,0,0,0,789,9]
 };

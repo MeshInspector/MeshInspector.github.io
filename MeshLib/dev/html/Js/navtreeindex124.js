@@ -1,5 +1,6 @@
 var NAVTREEINDEX124 =
 {
+"classstd__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR_7c436a7d9d1d8cd49ca16ca6087df7f0.html#a96321d48e31ab6100c52f37fdd110ab4":[9,4,1,0,1182,7],
 "classstd__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR_7c436a7d9d1d8cd49ca16ca6087df7f0.html#ad29aa17d3717b8deee7886a7afac22d6":[9,4,1,0,1182,3],
 "classstd__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR_7c436a7d9d1d8cd49ca16ca6087df7f0.html#ad4bfe09da4e30c17e4b55bdecfccb563":[9,4,1,0,1182,11],
 "classstd__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR_7c436a7d9d1d8cd49ca16ca6087df7f0.html#ad786eede38ee3ce8b1882cdecf607145":[9,4,1,0,1182,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX124 =
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a225bddc46bbfcf427375f364004f9427":[9,4,1,0,1204,0],
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a2588842e5e9bd5c564b59a1612ee8f5e":[9,4,1,0,1204,20],
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a2f7abe4b1ea306faa19584f895938197":[9,4,1,0,1204,11],
-"classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a4803149fcdbc59c045844061c15d2bdf":[9,4,1,0,1204,3],
-"classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a4ea7c8618ce29f134d5b8aa3f3c0a555":[9,4,1,0,1204,13]
+"classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a4803149fcdbc59c045844061c15d2bdf":[9,4,1,0,1204,3]
 };

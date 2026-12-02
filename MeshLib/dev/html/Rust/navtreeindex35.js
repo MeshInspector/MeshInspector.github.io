@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,0,0,0,209],
 "structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,1,0,0,196],
 "structmeshlib_1_1CameraPointsTriangulationSettings.html":[9,5,0,0,0,159],
 "structmeshlib_1_1CameraPointsTriangulationSettings.html":[9,5,1,0,0,146],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeMeshTopologyAction.html#a78aa6260b817385b6533f208e7c839fe":[9,5,0,0,0,175,4],
 "structmeshlib_1_1ChangeMeshTopologyAction.html#a78aa6260b817385b6533f208e7c839fe":[9,5,1,0,0,162,4],
 "structmeshlib_1_1ChangeMeshTopologyAction.html#ae38c41b5636f5585703cd0cb9a792f44":[9,5,0,0,0,175,0],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#ae38c41b5636f5585703cd0cb9a792f44":[9,5,1,0,0,162,0],
-"structmeshlib_1_1ChangeMeshUVCoordsAction.html":[9,5,0,0,0,176]
+"structmeshlib_1_1ChangeMeshTopologyAction.html#ae38c41b5636f5585703cd0cb9a792f44":[9,5,1,0,0,162,0]
 };

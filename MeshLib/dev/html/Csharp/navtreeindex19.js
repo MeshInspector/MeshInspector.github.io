@@ -1,5 +1,6 @@
 var NAVTREEINDEX19 =
 {
+"classMR_1_1BoxedLeaf__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox3f.html#ae1856a94e01f8c1e188ef9d25cb1846b":[9,3,0,0,0,146,5],
 "classMR_1_1BoxedLeaf__MRObjTreeTraits.html":[9,3,0,0,0,147],
 "classMR_1_1BoxedLeaf__MRObjTreeTraits.html#a0d7238714b3d1dd5c9c48f1dfa2a6435":[9,3,0,0,0,147,5],
 "classMR_1_1BoxedLeaf__MRObjTreeTraits.html#a27a65c2bf1dd2083442373a3593e474a":[9,3,0,0,0,147,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "classMR_1_1ChangVoxelSelectionAction.html#a20eff995d8d74dfb6ad01d9b0aa118eb":[9,3,0,0,0,212,2],
 "classMR_1_1ChangVoxelSelectionAction.html#a6057cf602ef3a35238b374a070de3fde":[9,3,0,0,0,212,4],
 "classMR_1_1ChangVoxelSelectionAction.html#a7c97719d888ca0660e62cd6b8d7bddb3":[9,3,0,0,0,212,0],
-"classMR_1_1ChangVoxelSelectionAction.html#a8f405534dcab72dc38cebaca7f2ecfd7":[9,3,0,0,0,212,6],
-"classMR_1_1ChangVoxelSelectionAction.html#a97a67c67f038d7820b2fada16e598053":[9,3,0,0,0,212,3]
+"classMR_1_1ChangVoxelSelectionAction.html#a8f405534dcab72dc38cebaca7f2ecfd7":[9,3,0,0,0,212,6]
 };

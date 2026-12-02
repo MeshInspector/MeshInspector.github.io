@@ -1,5 +1,6 @@
 var NAVTREEINDEX94 =
 {
+"classVector__int__MR__GraphEdgeId.html#aed37cec6c010b822cd2729090ec2a6c6":[9,4,1,0,1493,1],
 "classVector__int__MR__GraphEdgeId.html#aef1f39eff0ca8be3ed7062414a932ebe":[9,4,1,0,1493,33],
 "classVector__int__MR__GraphEdgeId.html#aef4d5b6a7b5888edf63defd82a47b13c":[9,4,1,0,1493,19],
 "classVector__int__MR__GraphEdgeId.html#af2000142e0768c676a2e0d9a291b3f3b":[9,4,1,0,1493,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX94 =
 "classVector__std__array__MR__Vector3f__3__MR__FaceId.html#ac3467bc90963bc08c453f502355b4172":[9,4,1,0,1559,33],
 "classVector__std__array__MR__Vector3f__3__MR__FaceId.html#ae8edd4844b05d5e38a414a16bcb42569":[9,4,1,0,1559,41],
 "classVector__std__array__MR__Vector3f__3__MR__FaceId.html#aed6ffde2899a4ed87cd1278dc0942858":[9,4,1,0,1559,14],
-"classVector__std__array__MR__Vector3f__3__MR__FaceId.html#aeeb1c9db982067b71cee379d4359377b":[9,4,1,0,1559,29],
-"classVector__std__array__MR__Vector3f__3__MR__FaceId.html#af07e91ed2270696aa610c7d1756051c0":[9,4,1,0,1559,31]
+"classVector__std__array__MR__Vector3f__3__MR__FaceId.html#aeeb1c9db982067b71cee379d4359377b":[9,4,1,0,1559,29]
 };

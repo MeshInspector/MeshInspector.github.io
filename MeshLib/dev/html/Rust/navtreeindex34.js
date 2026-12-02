@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a893c272f3ea9b0684a4022a203fd8afe":[9,5,0,0,0,151,8],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a893c272f3ea9b0684a4022a203fd8afe":[9,5,1,0,0,138,8],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#aa59f77fc867e921cfacb134fcdb50ead":[9,5,0,0,0,151,11],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#aa59f77fc867e921cfacb134fcdb50ead":[9,5,1,0,0,138,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "structmeshlib_1_1CNCMachineSettings.html#ae9c7ce74d693f565a0d778996b4b69b1":[9,5,0,0,0,208,10],
 "structmeshlib_1_1CNCMachineSettings.html#ae9c7ce74d693f565a0d778996b4b69b1":[9,5,1,0,0,195,10],
 "structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d":[9,5,0,0,0,208,8],
-"structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d":[9,5,1,0,0,195,8],
-"structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,0,0,0,209]
+"structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d":[9,5,1,0,0,195,8]
 };

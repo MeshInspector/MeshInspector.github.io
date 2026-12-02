@@ -2582,6 +2582,7 @@ var namespaceMR =
     [ "findInSphere", "group__GeneralGroup.html#gab0c7ddb6812ef3a4def0bec679fb7e04", null ],
     [ "findIntersectionContours", "group__BooleanGroup.html#ga0b6ca259502ac9cd412a6d3b42249201", null ],
     [ "findLargestNarrowNeckSegment", "group__GeneralGroup.html#gaadad92953254c3303e9b0e68932419cf", null ],
+    [ "findLargestSegmentByNarrowLoops", "group__GeneralGroup.html#ga45cc13ae42d9ef903db618844e24c18f", null ],
     [ "findLeftBoundary", "group__GeneralGroup.html#ga68e9ffeb4e3f2f145a425ed80bb02ff3", null ],
     [ "findLeftBoundary", "group__GeneralGroup.html#ga5632a1601c5dbaebc60e64e6255e079c", null ],
     [ "findLeftBoundaryInsideMesh", "group__GeneralGroup.html#ga25e4628987fb45fbedf8ebcb4327c4d2", null ],

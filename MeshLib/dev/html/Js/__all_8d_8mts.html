@@ -4849,6 +4849,7 @@ Functions</h2></td></tr>
 <tr class="memitem:acb6e5672102a42be05bf3752634fcd33" id="r_acb6e5672102a42be05bf3752634fcd33"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__shared__ptr__MR__SceneRootObject.html">std_shared_ptr_MR_SceneRootObject</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb6e5672102a42be05bf3752634fcd33">createRootFormObject</a> (<a class="el" href="classstd__shared__ptr__MR__Object.html">std_shared_ptr_MR_Object</a> obj)</td></tr>
 <tr class="memitem:ae66bc1dbfdf8c20452e840ca344cc680" id="r_ae66bc1dbfdf8c20452e840ca344cc680"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__vector__MR__FaceFace.html">std_vector_MR_FaceFace</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae66bc1dbfdf8c20452e840ca344cc680">segmentMesh</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> curvMetric, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
 <tr class="memitem:a270d7ea7ec0ddb65027f33050408b5ca" id="r_a270d7ea7ec0ddb65027f33050408b5ca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a270d7ea7ec0ddb65027f33050408b5ca">findLargestNarrowNeckSegment</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> curvMetric, number maxNeckLength, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
+<tr class="memitem:af8f6d94e896419329950daabdcf5f8ce" id="r_af8f6d94e896419329950daabdcf5f8ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8f6d94e896419329950daabdcf5f8ce">findLargestSegmentByNarrowLoops</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> metric, number maxNeckLength, number minSideArea, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
 <tr class="memitem:a3af32273862741f218ca6da498d15ac0" id="r_a3af32273862741f218ca6da498d15ac0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceMap.html">FaceMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3af32273862741f218ca6da498d15ac0">findSegmentRoots</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__MR__FaceFace.html">std_vector_MR_FaceFace</a> groupOrder, number numSegments)</td></tr>
 <tr class="memitem:a1ec4903cef2971f289e7d12caa7d7aa0" id="r_a1ec4903cef2971f289e7d12caa7d7aa0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ec4903cef2971f289e7d12caa7d7aa0">findSegmentBoundaries_2</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classFaceMap.html">FaceMap</a> segmentRoots)</td></tr>
 <tr class="memitem:a18ce7a412dd4ca0df6b8969da470aecd" id="r_a18ce7a412dd4ca0df6b8969da470aecd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18ce7a412dd4ca0df6b8969da470aecd">findSegmentBoundaries_4</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__MR__FaceFace.html">std_vector_MR_FaceFace</a> groupOrder, number numSegments, <a class="el" href="classFaceColors.html">FaceColors</a> outFaceColors)</td></tr>
@@ -36273,13 +36274,51 @@ Trivial fill with smooth</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>segments the mesh using MeshSegmenter with <a class="el" href="classNarrowNeckSegmentPolicy.html">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result </p><dl class="params"><dt>Parameters</dt><dd>
+<p>segments the mesh using MeshSegmenter with <a class="el" href="classNarrowNeckSegmentPolicy.html">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result; segment boundaries tend to pass over the edges with HIGH values of curvMetric (e.g. sharp convex edges for edgeDihedralAngleMetric) </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">maxNeckLength</td><td>two segments are not merged if their common boundary (neck) is shorter than this value, and at least one of them has the boundary with mesh holes longer than the neck Generated from function <span class="tt">MR::findLargestNarrowNeckSegment</span>.</td></tr>
   </table>
   </dd>
 </dl>
 <p>Calls <span class="tt">MR_findLargestNarrowNeckSegment()</span>. The C++ function returns <span class="tt">expected&lt;MR::FaceBitSet, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">progress</span> defaults to <span class="tt">{}</span>. </p>
+
+</div>
+</div>
+<a id="af8f6d94e896419329950daabdcf5f8ce" name="af8f6d94e896419329950daabdcf5f8ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8f6d94e896419329950daabdcf5f8ce">&#9670;&#160;</a></span>findLargestSegmentByNarrowLoops()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classFaceBitSet.html">FaceBitSet</a> findLargestSegmentByNarrowLoops </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMesh.html">Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>maxNeckLength</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>minSideArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a></td>          <td class="paramname"><span class="paramname"><em>progress</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>finds narrow necks as loops in the mesh, and returns the faces of the largest by area component bounded by them: 1) builds the minimal spanning tree of the mesh vertices with given metric (e.g. edgeLengthMetric), 2) for every edge not from the tree, considers the loop formed by the edge and the path in the tree between its ends, 3) cuts the mesh along all loops with euclidean length at most maxNeckLength and the area of the mesh on each side at least minSideArea (the area is considered infinite if the loop does not separate the mesh or has handles on both sides, see computeTreeLoopLeftAreas, so e.g. a thin torus is cut into small pieces); only closed tube-like necks are found: a strip-like neck ending on mesh holes is not a loop, see findLargestNarrowNeckSegment for it; loops tend to pass over the edges with LOW values of the metric (opposite to curvMetric in findLargestNarrowNeckSegment) Generated from function <span class="tt">MR::findLargestSegmentByNarrowLoops</span>.</p>
+<p>Calls <span class="tt">MR_findLargestSegmentByNarrowLoops()</span>. The C++ function returns <span class="tt">expected&lt;MR::FaceBitSet, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">progress</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

@@ -12779,6 +12779,7 @@ var group__GeneralGroup =
     [ "MR::RibbonSchemaHolder::findItem", "group__GeneralGroup.html#ga370a840d099cc45ba90568d733f58245", null ],
     [ "MR::RibbonSchemaHolder::findItemTab", "group__GeneralGroup.html#gafa71f6751144e899c162ec0eaa802fd4", null ],
     [ "MR::findLargestNarrowNeckSegment", "group__GeneralGroup.html#gaadad92953254c3303e9b0e68932419cf", null ],
+    [ "MR::findLargestSegmentByNarrowLoops", "group__GeneralGroup.html#ga45cc13ae42d9ef903db618844e24c18f", null ],
     [ "MR::MeshTopology::findLeftBdEdges", "group__GeneralGroup.html#gaf33b53d0bb5c12cc483fe7d8cce466f3", null ],
     [ "MR::findLeftBoundary", "group__GeneralGroup.html#ga68e9ffeb4e3f2f145a425ed80bb02ff3", null ],
     [ "MR::findLeftBoundary", "group__GeneralGroup.html#ga5632a1601c5dbaebc60e64e6255e079c", null ],

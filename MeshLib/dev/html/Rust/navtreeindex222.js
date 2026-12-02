@@ -1,5 +1,6 @@
 var NAVTREEINDEX222 =
 {
+"structmeshlib_1_1std__vector__MR__Box3f__MR__Allocator__MR__Box3f.html#a23cc5f9c09c3b737196158724e838115":[9,5,1,0,0,1326,8],
 "structmeshlib_1_1std__vector__MR__Box3f__MR__Allocator__MR__Box3f.html#a264d81f9480e99f27900f766a36e9746":[9,5,0,0,0,1339,11],
 "structmeshlib_1_1std__vector__MR__Box3f__MR__Allocator__MR__Box3f.html#a264d81f9480e99f27900f766a36e9746":[9,5,1,0,0,1326,11],
 "structmeshlib_1_1std__vector__MR__Box3f__MR__Allocator__MR__Box3f.html#a5f157d2303f67851399468905fcd88f7":[9,5,0,0,0,1339,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX222 =
 "structmeshlib_1_1std__vector__MR__Color.html#ae5c56819e7a2edcaa816b03a350d4e31":[9,5,1,0,0,1331,12],
 "structmeshlib_1_1std__vector__MR__Color.html#aec0fd40fb7e397f1c5f2aa3954bf622a":[9,5,0,0,0,1344,11],
 "structmeshlib_1_1std__vector__MR__Color.html#aec0fd40fb7e397f1c5f2aa3954bf622a":[9,5,1,0,0,1331,11],
-"structmeshlib_1_1std__vector__MR__Color.html#af87d1018305f2b60af0265e228cf526b":[9,5,0,0,0,1344,5],
-"structmeshlib_1_1std__vector__MR__Color.html#af87d1018305f2b60af0265e228cf526b":[9,5,1,0,0,1331,5]
+"structmeshlib_1_1std__vector__MR__Color.html#af87d1018305f2b60af0265e228cf526b":[9,5,0,0,0,1344,5]
 };

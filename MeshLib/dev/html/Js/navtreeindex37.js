@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classFixUndercuts_1_1ImproveDirectionParameters.html#ad7c6114983cc754ca78f347bf149b969":[9,4,1,0,2,3,1],
 "classFloatGrid.html":[9,4,1,0,402],
 "classFloatGrid.html#a06e5be4884248a43520206b133e74720":[9,4,1,0,402,3],
 "classFloatGrid.html#a22a86d279a85e2d30f65299404e7430c":[9,4,1,0,402,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classGraphEdgeBitSet.html#a4ec808251a536e3c204ccffc88e3ef4f":[9,4,1,0,422,8],
 "classGraphEdgeBitSet.html#a5c921977d2b630243da062ab662e6bd7":[9,4,1,0,422,48],
 "classGraphEdgeBitSet.html#a5ef01174ae3bfcd867c019a8f409c7cf":[9,4,1,0,422,29],
-"classGraphEdgeBitSet.html#a60609cdf703efe8b5221dc6e7ffe55ae":[9,4,1,0,422,42],
-"classGraphEdgeBitSet.html#a618285293ea93010a7985efd044441a5":[9,4,1,0,422,53]
+"classGraphEdgeBitSet.html#a60609cdf703efe8b5221dc6e7ffe55ae":[9,4,1,0,422,42]
 };

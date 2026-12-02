@@ -2992,6 +2992,7 @@ var namespacemeshlib =
     [ "find_inner_verts_of_degree", "namespacemeshlib.html#ac5109588c08cf12b7d466c469d84675f", null ],
     [ "find_intersection_contours", "namespacemeshlib.html#a3c04ca4d22f1d91cf5fae3021e2b72f2", null ],
     [ "find_largest_narrow_neck_segment", "namespacemeshlib.html#a5727ef70ca3a711f2e12c3e8145133f8", null ],
+    [ "find_largest_segment_by_narrow_loops", "namespacemeshlib.html#a4eee76edded5b9de11e2b8ef829a57ef", null ],
     [ "find_left_boundary", "namespacemeshlib.html#a14aecf543701e5b35e5cb887541d821e", null ],
     [ "find_left_boundary_inside_mesh", "namespacemeshlib.html#ac9f4d8ed7b8b40f566361d0548a744ad", null ],
     [ "find_max_distance", "namespacemeshlib.html#a50ddcdcbd9e611d0e71f6d4e5f27ede9", null ],

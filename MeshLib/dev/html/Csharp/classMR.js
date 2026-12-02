@@ -3666,6 +3666,7 @@ var classMR =
     [ "findInSphere", "classMR.html#a315ecb2f225f55a3c049ecb61ad59d56", null ],
     [ "findIntersectionContours", "classMR.html#a5d2dd1a7f0b9d450f6da372ac294d92b", null ],
     [ "findLargestNarrowNeckSegment", "classMR.html#a059d96746ce3492ec25dd1a40e4416c1", null ],
+    [ "findLargestSegmentByNarrowLoops", "classMR.html#aa29667538fda094db185462cc37ca36c", null ],
     [ "findLeftBoundary", "classMR.html#a52f299aae0b2eb2301fbdd434fe335d5", null ],
     [ "findLeftBoundaryInsideMesh", "classMR.html#a2068f51f9c0f6ebdce2dab7be06193db", null ],
     [ "findMaxDistance", "classMR.html#a0539094eece5653fb0a4b19dec3649af", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX119 =
 {
+"structmeshlib_1_1PolylineTopology.html#ac1701edb08b66c23a873eee2e59cbdcf":[9,5,0,0,0,847,49],
 "structmeshlib_1_1PolylineTopology.html#ac1701edb08b66c23a873eee2e59cbdcf":[9,5,1,0,0,834,49],
 "structmeshlib_1_1PolylineTopology.html#ac386f166da89d5515e52d61b806b9d81":[9,5,0,0,0,847,24],
 "structmeshlib_1_1PolylineTopology.html#ac386f166da89d5515e52d61b806b9d81":[9,5,1,0,0,834,24],
@@ -37,7 +38,7 @@ var NAVTREEINDEX119 =
 "structmeshlib_1_1PolylineTraits__MR__Vector3f.html#a82f3502e3ef23bd87a7516d88a57ad84":[9,5,1,0,0,837,0],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html":[9,5,0,0,0,851],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html":[9,5,1,0,0,838],
-"structmeshlib_1_1PolylineUndirectedEdgeIterator.html#a051565ec6f85b8b1b8b0796637b71559":[9,5,0,0,0,3757],
+"structmeshlib_1_1PolylineUndirectedEdgeIterator.html#a051565ec6f85b8b1b8b0796637b71559":[9,5,0,0,0,3758],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#a051565ec6f85b8b1b8b0796637b71559":[9,5,0,0,0,851,3],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#a051565ec6f85b8b1b8b0796637b71559":[9,5,1,0,0,838,3],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#a524104fe078d3d9c604e42cb75065808":[9,5,0,0,0,851,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX119 =
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#a9d8ffaf63cc229aaa77a838bb841fefd":[9,5,1,0,0,856,12],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#aa18f5a086d7038d3d31f9a5d47753cbf":[9,5,0,0,0,869,15],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#aa18f5a086d7038d3d31f9a5d47753cbf":[9,5,1,0,0,856,15],
-"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa4a68898e74711fdd237a0585def6f15":[9,5,0,0,0,869,2],
-"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa4a68898e74711fdd237a0585def6f15":[9,5,1,0,0,856,2]
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa4a68898e74711fdd237a0585def6f15":[9,5,0,0,0,869,2]
 };

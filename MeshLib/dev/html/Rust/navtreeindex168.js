@@ -1,5 +1,6 @@
 var NAVTREEINDEX168 =
 {
+"structmeshlib_1_1Vector__char__MR__VertId.html#a8fe90667b3735d863637384e47ff86c6":[9,5,1,0,0,1616,9],
 "structmeshlib_1_1Vector__char__MR__VertId.html#a91d2cf948fb4b46cdf3c13b8c4307b82":[9,5,0,0,0,1629,2],
 "structmeshlib_1_1Vector__char__MR__VertId.html#a91d2cf948fb4b46cdf3c13b8c4307b82":[9,5,1,0,0,1616,2],
 "structmeshlib_1_1Vector__char__MR__VertId.html#a962ae523428f7d0ff3b272ebe928b4f9":[9,5,0,0,0,1629,34],
@@ -248,6 +249,5 @@ var NAVTREEINDEX168 =
 "structmeshlib_1_1Vector__float__MR__Id__MR__SurfaceDistanceStartTag.html#a9a89a45f110065b8b66c7b26e50fd018":[9,5,1,0,0,1619,26],
 "structmeshlib_1_1Vector__float__MR__Id__MR__SurfaceDistanceStartTag.html#aa3cf10d33f4be131982ac708853fb3d5":[9,5,0,0,0,1632,9],
 "structmeshlib_1_1Vector__float__MR__Id__MR__SurfaceDistanceStartTag.html#aa3cf10d33f4be131982ac708853fb3d5":[9,5,1,0,0,1619,9],
-"structmeshlib_1_1Vector__float__MR__Id__MR__SurfaceDistanceStartTag.html#ab09ab02ebbca394505f3d7c59e42a458":[9,5,0,0,0,1632,17],
-"structmeshlib_1_1Vector__float__MR__Id__MR__SurfaceDistanceStartTag.html#ab09ab02ebbca394505f3d7c59e42a458":[9,5,1,0,0,1619,17]
+"structmeshlib_1_1Vector__float__MR__Id__MR__SurfaceDistanceStartTag.html#ab09ab02ebbca394505f3d7c59e42a458":[9,5,0,0,0,1632,17]
 };

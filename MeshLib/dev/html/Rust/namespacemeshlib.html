@@ -3811,6 +3811,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a71d1d82edddf92e7c10bb9751b577d13" id="r_a71d1d82edddf92e7c10bb9751b577d13"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71d1d82edddf92e7c10bb9751b577d13">create_root_form_object</a> (obj:&amp;<a class="el" href="structmeshlib_1_1std__shared__ptr__MR__Object.html">meshlib::std_shared_ptr_MR_Object</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__shared__ptr__MR__SceneRootObject.html">meshlib::std_shared_ptr_MR_SceneRootObject</a> &gt;</td></tr>
 <tr class="memitem:a1fa4614b1e3ba793ee53e79f8021fd4d" id="r_a1fa4614b1e3ba793ee53e79f8021fd4d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1fa4614b1e3ba793ee53e79f8021fd4d">segment_mesh</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, curvMetric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>, progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__std__vector__MR__FaceFace__std__string.html">meshlib::expected_std_vector_MR_FaceFace_std_string</a> &gt;</td></tr>
 <tr class="memitem:a5727ef70ca3a711f2e12c3e8145133f8" id="r_a5727ef70ca3a711f2e12c3e8145133f8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5727ef70ca3a711f2e12c3e8145133f8">find_largest_narrow_neck_segment</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, curvMetric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>, maxNeckLength:f64, progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__FaceBitSet__std__string.html">meshlib::expected_MR_FaceBitSet_std_string</a> &gt;</td></tr>
+<tr class="memitem:a4eee76edded5b9de11e2b8ef829a57ef" id="r_a4eee76edded5b9de11e2b8ef829a57ef"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4eee76edded5b9de11e2b8ef829a57ef">find_largest_segment_by_narrow_loops</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>, maxNeckLength:f64, minSideArea:f64, progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__FaceBitSet__std__string.html">meshlib::expected_MR_FaceBitSet_std_string</a> &gt;</td></tr>
 <tr class="memitem:ad7d8a24b8fc7d102471d0e6c85180ccd" id="r_ad7d8a24b8fc7d102471d0e6c85180ccd"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad7d8a24b8fc7d102471d0e6c85180ccd">find_segment_roots</a> (topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, groupOrder:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__FaceFace.html">meshlib::std_vector_MR_FaceFace</a>, numSegments:core::ffi::c_int) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1FaceMap.html">meshlib::FaceMap</a> &gt;</td></tr>
 <tr class="memitem:a9716efdaab6ccb3d6f7ed015900a60f8" id="r_a9716efdaab6ccb3d6f7ed015900a60f8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9716efdaab6ccb3d6f7ed015900a60f8">find_segment_boundaries_2</a> (topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, segmentRoots:&amp;<a class="el" href="structmeshlib_1_1FaceMap.html">meshlib::FaceMap</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;</td></tr>
 <tr class="memitem:a86a01c1882e72bfea60a91419da805b5" id="r_a86a01c1882e72bfea60a91419da805b5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86a01c1882e72bfea60a91419da805b5">find_segment_boundaries_4</a> (topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, groupOrder:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__FaceFace.html">meshlib::std_vector_MR_FaceFace</a>, numSegments:core::ffi::c_int, outFaceColors:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1FaceColors.html">meshlib::FaceColors</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;</td></tr>
@@ -32267,13 +32268,51 @@ Trivial fill with smooth</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>segments the mesh using MeshSegmenter with <a class="el" href="structmeshlib_1_1NarrowNeckSegmentPolicy.html">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result </p><dl class="params"><dt>Parameters</dt><dd>
+<p>segments the mesh using MeshSegmenter with <a class="el" href="structmeshlib_1_1NarrowNeckSegmentPolicy.html">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result; segment boundaries tend to pass over the edges with HIGH values of curvMetric (e.g. sharp convex edges for edgeDihedralAngleMetric) </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">maxNeckLength</td><td>two segments are not merged if their common boundary (neck) is shorter than this value, and at least one of them has the boundary with mesh holes longer than the neck Generated from function <span class="tt">MR::findLargestNarrowNeckSegment</span>.</td></tr>
   </table>
   </dd>
 </dl>
 <p>Calls <span class="tt">MR_findLargestNarrowNeckSegment()</span>. </p>
+
+</div>
+</div>
+<a id="a4eee76edded5b9de11e2b8ef829a57ef" name="a4eee76edded5b9de11e2b8ef829a57ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4eee76edded5b9de11e2b8ef829a57ef">&#9670;&#160;</a></span>find_largest_segment_by_narrow_loops()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::find_largest_segment_by_narrow_loops </td>
+          <td>(</td>
+          <td class="paramtype">mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">maxNeckLength:f64</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">minSideArea:f64</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__FaceBitSet__std__string.html">meshlib::expected_MR_FaceBitSet_std_string</a> &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>finds narrow necks as loops in the mesh, and returns the faces of the largest by area component bounded by them: 1) builds the minimal spanning tree of the mesh vertices with given metric (e.g. edgeLengthMetric), 2) for every edge not from the tree, considers the loop formed by the edge and the path in the tree between its ends, 3) cuts the mesh along all loops with euclidean length at most maxNeckLength and the area of the mesh on each side at least minSideArea (the area is considered infinite if the loop does not separate the mesh or has handles on both sides, see computeTreeLoopLeftAreas, so e.g. a thin torus is cut into small pieces); only closed tube-like necks are found: a strip-like neck ending on mesh holes is not a loop, see findLargestNarrowNeckSegment for it; loops tend to pass over the edges with LOW values of the metric (opposite to curvMetric in findLargestNarrowNeckSegment) Generated from function <span class="tt">MR::findLargestSegmentByNarrowLoops</span>.</p>
+<p>Calls <span class="tt">MR_findLargestSegmentByNarrowLoops()</span>. </p>
 
 </div>
 </div>

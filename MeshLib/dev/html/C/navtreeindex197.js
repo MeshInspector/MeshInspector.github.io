@@ -1,5 +1,6 @@
 var NAVTREEINDEX197 =
 {
+"std__vector__MR__WeightedVertex_8h.html#af9547d40ec4228b8fd2095596622c10a":[9,2,2,0,0,0,0,2,590,14],
 "std__vector__MR__WeightedVertex_8h.html#afa5cff3f7a5c6368bbd55e2f80c4be67":[9,2,2,0,0,0,0,2,590,18],
 "std__vector__MR__WeightedVertex_8h.html#afcd19c0dbf3487f6d95fbc5cabf08a1d":[9,2,2,0,0,0,0,2,590,16],
 "std__vector__MR__WeightedVertex_8h.html#afdcb0c4d474b10b6e0d5348f4c830a04":[9,2,2,0,0,0,0,2,590,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX197 =
 "std__vector__float_8h.html#afd84d57a25b112b92b2897b762654cee":[9,2,2,0,0,0,0,2,448,10],
 "std__vector__float_8h.html#affb0d848caa491d74e26b4d7b37824cd":[9,2,2,0,0,0,0,2,448,19],
 "std__vector__float_8h_source.html":[9,2,2,0,0,0,0,2,448],
-"std__vector__float__MR__Allocator__float_8h.html":[9,2,2,0,0,0,0,2,449],
-"std__vector__float__MR__Allocator__float_8h.html#a00052e40b532cf20de1339e73e4619f9":[9,2,2,0,0,0,0,2,449,11]
+"std__vector__float__MR__Allocator__float_8h.html":[9,2,2,0,0,0,0,2,449]
 };

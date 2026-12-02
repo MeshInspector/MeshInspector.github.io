@@ -12038,7 +12038,9 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memitem:a2892a429fcca8d796d18aaa4487030c8" id="r_a2892a429fcca8d796d18aaa4487030c8"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_MRFaceFace&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2892a429fcca8d796d18aaa4487030c8">segmentMesh</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, MR.Std.Const_Function_Float_From_MREdgeId curvMetric, MR.Std.Const_Function_Bool_From_Float? progress=null)</td></tr>
 <tr class="memdesc:a2892a429fcca8d796d18aaa4487030c8"><td class="mdescLeft">&#160;</td><td class="mdescRight">starting from individual faces, merge them in progressively larger segments until every connected component contains only 1 segment; merge order is guided by the preferences: 1) prefer merging smaller by area segments, 2) prefer merging two segment with long common boundary, 3) prefer merging two segments with low average value of the given curvMetric on the common boundary; take e.g. <a class="el" href="#ab2612dbe5b7b4f1fcf42e19352f5309b" title="this metric returns edge&#39;s dihedral angle computed by MR.dihedralAngle and post-processed based on th...">edgeDihedralAngleMetric()</a> as curvMetric Generated from function <span class="tt"><a class="el" href="#a2892a429fcca8d796d18aaa4487030c8" title="starting from individual faces, merge them in progressively larger segments until every connected com...">MR.segmentMesh</a></span>. Parameter <span class="tt">progress</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a059d96746ce3492ec25dd1a40e4416c1" id="r_a059d96746ce3492ec25dd1a40e4416c1"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a059d96746ce3492ec25dd1a40e4416c1">findLargestNarrowNeckSegment</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, MR.Std.Const_Function_Float_From_MREdgeId curvMetric, double maxNeckLength, MR.Std.Const_Function_Bool_From_Float? progress=null)</td></tr>
-<tr class="memdesc:a059d96746ce3492ec25dd1a40e4416c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">segments the mesh using MeshSegmenter with <a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result  <br /></td></tr>
+<tr class="memdesc:a059d96746ce3492ec25dd1a40e4416c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">segments the mesh using MeshSegmenter with <a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result; segment boundaries tend to pass over the edges with HIGH values of curvMetric (e.g. sharp convex edges for edgeDihedralAngleMetric)  <br /></td></tr>
+<tr class="memitem:aa29667538fda094db185462cc37ca36c" id="r_aa29667538fda094db185462cc37ca36c"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa29667538fda094db185462cc37ca36c">findLargestSegmentByNarrowLoops</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, MR.Std.Const_Function_Float_From_MREdgeId metric, double maxNeckLength, double minSideArea, MR.Std.Const_Function_Bool_From_Float? progress=null)</td></tr>
+<tr class="memdesc:aa29667538fda094db185462cc37ca36c"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds narrow necks as loops in the mesh, and returns the faces of the largest by area component bounded by them: 1) builds the minimal spanning tree of the mesh vertices with given metric (e.g. edgeLengthMetric), 2) for every edge not from the tree, considers the loop formed by the edge and the path in the tree between its ends, 3) cuts the mesh along all loops with euclidean length at most maxNeckLength and the area of the mesh on each side at least minSideArea (the area is considered infinite if the loop does not separate the mesh or has handles on both sides, see computeTreeLoopLeftAreas, so e.g. a thin torus is cut into small pieces); only closed tube-like necks are found: a strip-like neck ending on mesh holes is not a loop, see findLargestNarrowNeckSegment for it; loops tend to pass over the edges with LOW values of the metric (opposite to curvMetric in findLargestNarrowNeckSegment) Generated from function <span class="tt"><a class="el" href="#aa29667538fda094db185462cc37ca36c" title="finds narrow necks as loops in the mesh, and returns the faces of the largest by area component bound...">MR.findLargestSegmentByNarrowLoops</a></span>. Parameter <span class="tt">progress</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a83c0acbd314ef1de968c1d9b6973ce50" id="r_a83c0acbd314ef1de968c1d9b6973ce50"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceMap.html">MR.FaceMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83c0acbd314ef1de968c1d9b6973ce50">findSegmentRoots</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, MR.Std.Const_Vector_MRFaceFace groupOrder, int numSegments)</td></tr>
 <tr class="memdesc:a83c0acbd314ef1de968c1d9b6973ce50"><td class="mdescLeft">&#160;</td><td class="mdescRight">executes grouping of segments till desired number of segments is reached, then returns for each face the root face of its segment (all faces of one segment share the same root); call getUniqueRootIds( roots, topology.getValidFaces() ) to convert it into <a class="el" href="classMR_1_1Face2RegionMap.html" title="Vector&lt;T&gt; is indexed by size_t Generated from class MR.Face2RegionMap. This is the non-const half of ...">Face2RegionMap</a> Generated from function <span class="tt"><a class="el" href="#a83c0acbd314ef1de968c1d9b6973ce50" title="executes grouping of segments till desired number of segments is reached, then returns for each face ...">MR.findSegmentRoots</a></span>.  <br /></td></tr>
 <tr class="memitem:aabda984c4b50423f3f5bedc86d222740" id="r_aabda984c4b50423f3f5bedc86d222740"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1UndirectedEdgeBitSet.html">MR.UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabda984c4b50423f3f5bedc86d222740">findSegmentBoundaries</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, <a class="el" href="classMR_1_1Const__FaceMap.html">MR.Const_FaceMap</a> segmentRoots)</td></tr>
@@ -52537,13 +52539,59 @@ by creating one new vertex in the centroid of boundary vertices and connecting n
 </table>
 </div><div class="memdoc">
 
-<p>segments the mesh using MeshSegmenter with <a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result </p>
+<p>segments the mesh using MeshSegmenter with <a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result; segment boundaries tend to pass over the edges with HIGH values of curvMetric (e.g. sharp convex edges for edgeDihedralAngleMetric) </p>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">maxNeckLength</td><td>two segments are not merged if their common boundary (neck) is shorter than this value, and at least one of them has the boundary with mesh holes longer than the neck Generated from function <span class="tt"><a class="el" href="#a059d96746ce3492ec25dd1a40e4416c1" title="segments the mesh using MeshSegmenter with NarrowNeckSegmentPolicy till no more merges are allowed,...">MR.findLargestNarrowNeckSegment</a></span>. Parameter <span class="tt">progress</span> defaults to <span class="tt">{}</span>. </td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="aa29667538fda094db185462cc37ca36c" name="aa29667538fda094db185462cc37ca36c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa29667538fda094db185462cc37ca36c">&#9670;&#160;</a></span>findLargestSegmentByNarrowLoops()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a> MR.findLargestSegmentByNarrowLoops </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Function_Float_From_MREdgeId</td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxNeckLength</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>minSideArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Function_Bool_From_Float?</td>          <td class="paramname"><span class="paramname"><em>progress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>finds narrow necks as loops in the mesh, and returns the faces of the largest by area component bounded by them: 1) builds the minimal spanning tree of the mesh vertices with given metric (e.g. edgeLengthMetric), 2) for every edge not from the tree, considers the loop formed by the edge and the path in the tree between its ends, 3) cuts the mesh along all loops with euclidean length at most maxNeckLength and the area of the mesh on each side at least minSideArea (the area is considered infinite if the loop does not separate the mesh or has handles on both sides, see computeTreeLoopLeftAreas, so e.g. a thin torus is cut into small pieces); only closed tube-like necks are found: a strip-like neck ending on mesh holes is not a loop, see findLargestNarrowNeckSegment for it; loops tend to pass over the edges with LOW values of the metric (opposite to curvMetric in findLargestNarrowNeckSegment) Generated from function <span class="tt"><a class="el" href="#aa29667538fda094db185462cc37ca36c" title="finds narrow necks as loops in the mesh, and returns the faces of the largest by area component bound...">MR.findLargestSegmentByNarrowLoops</a></span>. Parameter <span class="tt">progress</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX89 =
 {
+"classMR_1_1Const__Torus3d.html#a40a98d52fa7eae03a5e05d67ba923a43":[9,3,0,0,0,939,16],
 "classMR_1_1Const__Torus3d.html#a56c9274bbe968782ada580ca37dced7c":[9,3,0,0,0,939,5],
 "classMR_1_1Const__Torus3d.html#a611b3482d9bb83313289c93f9f09864d":[9,3,0,0,0,939,20],
 "classMR_1_1Const__Torus3d.html#a61d3a15632e938e561f9d306587e739d":[9,3,0,0,0,939,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__TriTriDistanceResult__Float.html#aa5fbc469f11145f4b2ba06a712d5f8e0":[9,3,0,0,0,959,9],
 "classMR_1_1Const__TriTriDistanceResult__Float.html#ab2804c272a98836cf73bff2193405ec8":[9,3,0,0,0,959,2],
 "classMR_1_1Const__TriTriDistanceResult__Float.html#ad40f2120d582f7fea4e5527f584750de":[9,3,0,0,0,959,3],
-"classMR_1_1Const__TriTriDistanceResult__Float.html#ad91e35dee629daee7d222fa398d2f021":[9,3,0,0,0,959,1],
-"classMR_1_1Const__TriTriDistanceResult__Float.html#af5719d254a2e37a9ac2fc1bc419cc0b1":[9,3,0,0,0,959,13]
+"classMR_1_1Const__TriTriDistanceResult__Float.html#ad91e35dee629daee7d222fa398d2f021":[9,3,0,0,0,959,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a254d0dcbd42b61f3f1b98057c350b7b3":[9,3,0,0,0,443,5],
 "classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a50f437d6997e29556fdd38106ce08097":[9,3,0,0,0,443,9],
 "classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a54e02adb25d5c16698864f97b0f3c8bb":[9,3,0,0,0,443,11],
 "classMR_1_1Const__EdgePathsBuilderT__MRMetricToAStarPenalty.html#a79092debf6cc436bdf68cf3a9469515c":[9,3,0,0,0,443,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "classMR_1_1Const__Edges.html#a66132a09adb7aad35b918362ea1f2e8b":[9,3,0,0,0,448,23],
 "classMR_1_1Const__Edges.html#a7d93377f328d8cd08ab187c6e90f2f11":[9,3,0,0,0,448,16],
 "classMR_1_1Const__Edges.html#a8421c36c16e18808ff7a9ef89274d862":[9,3,0,0,0,448,5],
-"classMR_1_1Const__Edges.html#a8b08b3cd59850ce77c24863b229983ca":[9,3,0,0,0,448,3],
-"classMR_1_1Const__Edges.html#a8bf01db75d41636e6a7882a321bdc069":[9,3,0,0,0,448,21]
+"classMR_1_1Const__Edges.html#a8b08b3cd59850ce77c24863b229983ca":[9,3,0,0,0,448,3]
 };

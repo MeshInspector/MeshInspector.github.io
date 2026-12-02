@@ -1,5 +1,6 @@
 var NAVTREEINDEX207 =
 {
+"structmeshlib_1_1std__pair__MR__FaceBitSet__int.html#ab519860037acd014c4f91fb1afd1c119":[9,5,1,0,0,1156,1],
 "structmeshlib_1_1std__pair__MR__FaceId__bool.html":[9,5,0,0,0,1171],
 "structmeshlib_1_1std__pair__MR__FaceId__bool.html":[9,5,1,0,0,1158],
 "structmeshlib_1_1std__pair__MR__FaceId__bool.html#a4259bde612f2bb58967e9923a81505b1":[9,5,0,0,0,1171,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX207 =
 "structmeshlib_1_1std__pair__const__MR__RegionId__MR__RegionId.html#a0cbd2a38d2ab0f07478a0073d0e70155":[9,5,1,0,0,1136,1],
 "structmeshlib_1_1std__pair__const__MR__RegionId__MR__RegionId.html#a626d0d9108f03094cef420b23b5ccea2":[9,5,0,0,0,1149,0],
 "structmeshlib_1_1std__pair__const__MR__RegionId__MR__RegionId.html#a626d0d9108f03094cef420b23b5ccea2":[9,5,1,0,0,1136,0],
-"structmeshlib_1_1std__pair__const__MR__TextureId__MR__TextureId.html":[9,5,0,0,0,1150],
-"structmeshlib_1_1std__pair__const__MR__TextureId__MR__TextureId.html":[9,5,1,0,0,1137]
+"structmeshlib_1_1std__pair__const__MR__TextureId__MR__TextureId.html":[9,5,0,0,0,1150]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX157 =
 {
+"classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#ab794659d185ea56e3efdfd93bed72b6a":[9,3,0,0,0,1956,0],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#ad5cf0c5856656cac54117f4eb3272b23":[9,3,0,0,0,1956,3],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#ad61d11cbd9bbc4bafda3461804e8b808":[9,3,0,0,0,1956,5],
 "classMR_1_1Vector__StdPairMREdgeIdMREdgeId.html":[9,3,0,0,0,1957],
@@ -248,6 +249,5 @@ var NAVTREEINDEX157 =
 "classMR_1_1VertColors.html":[9,3,0,0,0,1967],
 "classMR_1_1VertColors.html#a240defeb2305087b07a9f182e06b6634":[9,3,0,0,0,1967,4],
 "classMR_1_1VertColors.html#a35b33d3cf2fbded59d08824b41113328":[9,3,0,0,0,1967,5],
-"classMR_1_1VertColors.html#a3dbd6c93f004245ea822d2505905b49f":[9,3,0,0,0,1967,19],
-"classMR_1_1VertColors.html#a3fd4b75759e9535814f50af401073df4":[9,3,0,0,0,1967,16]
+"classMR_1_1VertColors.html#a3dbd6c93f004245ea822d2505905b49f":[9,3,0,0,0,1967,19]
 };

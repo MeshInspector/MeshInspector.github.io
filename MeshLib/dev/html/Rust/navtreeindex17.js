@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"std__optional__MR__PointCloud_8rs.html":[9,5,2,0,0,1,3,242],
 "std__optional__MR__PolylineIntersectionResult2_8rs.html":[9,5,2,0,0,1,3,243],
 "std__optional__MR__SignedDistanceToMeshResult_8rs.html":[9,5,2,0,0,1,3,244],
 "std__optional__MR__Sphere2d_8rs.html":[9,5,2,0,0,1,3,245],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "std__vector__MR__GcodeProcessor__MoveAction_8rs.html":[9,5,2,0,0,1,3,493],
 "std__vector__MR__GraphEdgeId_8rs.html":[9,5,2,0,0,1,3,496],
 "std__vector__MR__GraphEdgeId__MR__Allocator__MR__GraphEdgeId_8rs.html":[9,5,2,0,0,1,3,497],
-"std__vector__MR__GraphVertId__MR__Allocator__MR__GraphVertId_8rs.html":[9,5,2,0,0,1,3,498],
-"std__vector__MR__Graph__EndVertices__MR__Allocator__MR__Graph__EndVertices_8rs.html":[9,5,2,0,0,1,3,495]
+"std__vector__MR__GraphVertId__MR__Allocator__MR__GraphVertId_8rs.html":[9,5,2,0,0,1,3,498]
 };

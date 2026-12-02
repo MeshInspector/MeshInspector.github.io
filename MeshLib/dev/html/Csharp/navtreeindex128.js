@@ -1,5 +1,6 @@
 var NAVTREEINDEX128 =
 {
+"classMR_1_1NodeBitSet.html#ae6c4e85055549c5f412be8c400c63966":[9,3,0,0,0,1538,22],
 "classMR_1_1NodeBitSet.html#ae86e02e994855f7f2bb7fd849db26821":[9,3,0,0,0,1538,28],
 "classMR_1_1NodeBitSet.html#afc6c502a70bd05d4cd33e88843e79870":[9,3,0,0,0,1538,8],
 "classMR_1_1NodeBitSet.html#afe8972f4868aa4c05d60b02e554b8c3f":[9,3,0,0,0,1538,36],
@@ -248,6 +249,5 @@ var NAVTREEINDEX128 =
 "classMR_1_1ObjectDistanceMap.html#ab7aa1bf02edbf2c6abd7f6c3b471c85d":[9,3,0,0,0,1564,14],
 "classMR_1_1ObjectDistanceMap.html#abd4bf41a4fbfe3151e6037675261a2ff":[9,3,0,0,0,1564,47],
 "classMR_1_1ObjectDistanceMap.html#abd8134cabc58eb53f997e7fd20b24080":[9,3,0,0,0,1564,78],
-"classMR_1_1ObjectDistanceMap.html#abf7aa1dbf38884496702be974fed1d9e":[9,3,0,0,0,1564,5],
-"classMR_1_1ObjectDistanceMap.html#ac0c980ffaae06cd2bb69895180e4994c":[9,3,0,0,0,1564,86]
+"classMR_1_1ObjectDistanceMap.html#abf7aa1dbf38884496702be974fed1d9e":[9,3,0,0,0,1564,5]
 };

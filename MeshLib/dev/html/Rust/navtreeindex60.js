@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structmeshlib_1_1FillHoleNicelySettings.html#ab6b877544bd154058edd5449f396f33c":[9,5,0,0,0,435,16],
 "structmeshlib_1_1FillHoleNicelySettings.html#ab6b877544bd154058edd5449f396f33c":[9,5,1,0,0,422,16],
 "structmeshlib_1_1FillHoleNicelySettings.html#aba3d722100e62462dca5e92d66dd8ddf":[9,5,0,0,0,435,17],
 "structmeshlib_1_1FillHoleNicelySettings.html#aba3d722100e62462dca5e92d66dd8ddf":[9,5,1,0,0,422,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structmeshlib_1_1FindProjectionOnPointsSettings.html#a42108f269e76aec707b3d603e97da108":[9,5,0,0,0,445,10],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html#a42108f269e76aec707b3d603e97da108":[9,5,1,0,0,432,10],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html#a475f193589a0176514d45619c0eba826":[9,5,0,0,0,445,8],
-"structmeshlib_1_1FindProjectionOnPointsSettings.html#a475f193589a0176514d45619c0eba826":[9,5,1,0,0,432,8],
-"structmeshlib_1_1FindProjectionOnPointsSettings.html#a5dde8dbb83ba4e6b3560fec340669c7b":[9,5,0,0,0,445,5]
+"structmeshlib_1_1FindProjectionOnPointsSettings.html#a475f193589a0176514d45619c0eba826":[9,5,1,0,0,432,8]
 };

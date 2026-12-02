@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1Mesh.html#a5fab8c28312fa8c3ac69c2f63d345f20":[9,0,0,7,1,87],
 "structMR_1_1Mesh.html#a5fc4588bd1f8e778c3934885c793ffbb":[9,0,0,7,1,38],
 "structMR_1_1Mesh.html#a6241859f835aa7cd22f26c1e40b9791a":[9,0,0,7,1,23],
 "structMR_1_1Mesh.html#a63bb9b6214248707f092cca1db05afb2":[9,0,0,7,1,117],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1Nesting_1_1BoxNestingCorner.html":[9,0,0,19,144],
 "structMR_1_1Nesting_1_1BoxNestingOptions.html":[9,0,0,19,146],
 "structMR_1_1Nesting_1_1BoxNestingParams.html":[9,0,0,19,147],
-"structMR_1_1Nesting_1_1MeshXf.html":[9,0,0,19,418],
-"structMR_1_1Nesting_1_1Nesting3mfParams.html":[9,0,0,19,99]
+"structMR_1_1Nesting_1_1MeshXf.html":[9,0,0,19,418]
 };

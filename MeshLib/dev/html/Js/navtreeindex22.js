@@ -1,5 +1,6 @@
 var NAVTREEINDEX22 =
 {
+"classBuffer__MR__ObjId__MR__ObjId.html":[9,4,1,0,124],
 "classBuffer__MR__ObjId__MR__ObjId.html#a02a2e3253acfc910dd82c92c18a5ed00":[9,4,1,0,124,1],
 "classBuffer__MR__ObjId__MR__ObjId.html#a064949dfc504ca0eeb588eef36b32efa":[9,4,1,0,124,7],
 "classBuffer__MR__ObjId__MR__ObjId.html#a3074e925d0343541b98a59318aa1a3d6":[9,4,1,0,124,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX22 =
 "classCameraPointsTriangulationSettings.html#abaca19b367d6f9cf0df5f70f7b3894a4":[9,4,1,0,135,0],
 "classCameraPointsTriangulationSettings.html#ae28cb4eee58a3d77e5cdbb03e9ba5ecb":[9,4,1,0,135,1],
 "classCameraPointsTriangulationSettings.html#af447c776d7fb3e438c470d21c97d694d":[9,4,1,0,135,5],
-"classCameraPointsTriangulationSettings.html#af49f1555916a884b20ca161eb7df1dc5":[9,4,1,0,135,3],
-"classChangVoxelSelectionAction.html":[9,4,1,0,175]
+"classCameraPointsTriangulationSettings.html#af49f1555916a884b20ca161eb7df1dc5":[9,4,1,0,135,3]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX190 =
 {
+"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a119526ddcacaeefa67e17fc9a839d67e":[9,5,1,0,0,3,0,17],
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a1ef3320a554daa0f81488723d38ea1ab":[9,5,0,0,0,5,0,14],
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a1ef3320a554daa0f81488723d38ea1ab":[9,5,1,0,0,3,0,14],
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a3154e3b63113d00cf33cb6fb45d60d69":[9,5,0,0,0,5,0,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX190 =
 "structmeshlib_1_1mesh__builder_1_1VertInfo.html#a1ba13e46efd524dd1059067f3cfb67f7":[9,5,1,0,0,4,7,5],
 "structmeshlib_1_1mesh__builder_1_1VertInfo.html#a272e0a64efa62229b0424c5697fe3c23":[9,5,0,0,0,15,7,3],
 "structmeshlib_1_1mesh__builder_1_1VertInfo.html#a272e0a64efa62229b0424c5697fe3c23":[9,5,1,0,0,4,7,3],
-"structmeshlib_1_1mesh__builder_1_1VertInfo.html#a47b1b86abf6eed3edc8a117948504df8":[9,5,0,0,0,15,7,7],
-"structmeshlib_1_1mesh__builder_1_1VertInfo.html#a47b1b86abf6eed3edc8a117948504df8":[9,5,1,0,0,4,7,7]
+"structmeshlib_1_1mesh__builder_1_1VertInfo.html#a47b1b86abf6eed3edc8a117948504df8":[9,5,0,0,0,15,7,7]
 };

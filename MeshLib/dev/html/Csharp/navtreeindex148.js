@@ -1,5 +1,6 @@
 var NAVTREEINDEX148 =
 {
+"classMR_1_1VarEdgeTri.html#afa5ab5347dc38bbc21af8303e1d956e7":[9,3,0,0,0,1863,6],
 "classMR_1_1VdbVolume.html":[9,3,0,0,0,1864],
 "classMR_1_1VdbVolume.html#a0995f24406f533002ac34a7bf2b49d53":[9,3,0,0,0,1864,6],
 "classMR_1_1VdbVolume.html#a1f4759c23c33dfab74c6255a97da8894":[9,3,0,0,0,1864,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX148 =
 "classMR_1_1Vector__Int__MRGraphEdgeId.html#af4706648b54a93e58520ed86cef08675":[9,3,0,0,0,1888,26],
 "classMR_1_1Vector__Int__MRGraphEdgeId.html#af814e2959ca33527b5a7e8e6e97ada59":[9,3,0,0,0,1888,11],
 "classMR_1_1Vector__Int__MRGraphEdgeId.html#afaf3274bb0c1548b985eb6ab4f77af7b":[9,3,0,0,0,1888,3],
-"classMR_1_1Vector__Int__MRGraphVertId.html":[9,3,0,0,0,1889],
-"classMR_1_1Vector__Int__MRGraphVertId.html#a09363db051f4d6547b90d9e6f930c2ef":[9,3,0,0,0,1889,27]
+"classMR_1_1Vector__Int__MRGraphVertId.html":[9,3,0,0,0,1889]
 };

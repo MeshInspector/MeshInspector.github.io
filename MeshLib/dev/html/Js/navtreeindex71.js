@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"classSeparationPointStorage__Block.html#ab7c6c31c46ebba38126f0c9d78b49477":[9,4,1,0,812,7],
 "classSeparationPointStorage__Block.html#ad2e39862d517c94e014510d20bc55773":[9,4,1,0,812,1],
 "classSetBitIterator.html":[9,4,1,0,813],
 "classSetBitIterator.html#a6f6c44118137a23620a1114d2cde46be":[9,4,1,0,813,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "classSimpleVolumeMinMax.html#adb8ab03f24d371dd5f80f31c96293359":[9,4,1,0,836,11],
 "classSimpleVolumeMinMax.html#ae4175d4af8c24c364a93ad09883e6285":[9,4,1,0,836,22],
 "classSimpleVolumeMinMax.html#ae714703a75aa036de9792e30a28a4a81":[9,4,1,0,836,8],
-"classSimpleVolumeMinMax.html#ae93a5dcb1960f96fc23a887b90223ecd":[9,4,1,0,836,15],
-"classSimpleVolumeMinMax.html#af5161adec6424f440352e3c407a53d3b":[9,4,1,0,836,1]
+"classSimpleVolumeMinMax.html#ae93a5dcb1960f96fc23a887b90223ecd":[9,4,1,0,836,15]
 };
