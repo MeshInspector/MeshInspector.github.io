@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1BoxedLeaf.html#a7e9f371791aa795b1f0c9525f37e40e5":[9,0,0,1,4,2],
+"structMR_1_1BoxedLeaf.html#a94f8ddab16da6ccb873e9ef25f7b116d":[9,0,0,1,4,3],
+"structMR_1_1CameraPointsTriangulationSettings.html":[9,0,0,19,157],
 "structMR_1_1CharPressedListener.html":[9,0,0,19,836],
 "structMR_1_1Chunk.html":[9,0,0,19,179],
 "structMR_1_1ChunkIterator.html":[9,0,0,19,180],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,1,0,1,6,5],
 "structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,2,0,1,2,5],
 "structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,1,0,1,6,5,0],
-"structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,2,0,1,2,5,0],
-"structMR_1_1Features_1_1SubfeatureInfo.html#a541784a82382634e352793d6981d3214":[9,0,1,0,1,6,5,2],
-"structMR_1_1Features_1_1SubfeatureInfo.html#a541784a82382634e352793d6981d3214":[9,0,2,0,1,2,5,2],
-"structMR_1_1Features_1_1SubfeatureInfo.html#ae56a2191502d5ecf2fee0d83939a5013":[9,0,1,0,1,6,5,1]
+"structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,2,0,1,2,5,0]
 };

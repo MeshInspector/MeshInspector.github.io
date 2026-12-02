@@ -1,5 +1,8 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1ZeroOnMove.html":[9,0,0,19,151],
+"structMR_1_1ZlibCompressParams.html":[9,0,0,19,593],
+"structMR_1_1ZlibCompressStats.html":[9,0,0,19,592],
 "structMR_1_1ZlibParams.html":[9,0,0,19,591],
 "structMR_1_1detail_1_1AffineXf3f_1_1TypeOrPlaceholder.html":[9,0,0,19,375],
 "structMR_1_1detail_1_1AffineXf3f_1_1VectorElemType.html":[9,0,0,19,373],

@@ -1,5 +1,8 @@
 var NAVTREEINDEX65 =
 {
+"namespacemembers_v.html":[9,0,1,1,0,22],
+"namespacemembers_vars.html":[9,0,1,1,2],
+"namespacemembers_w.html":[9,0,1,1,0,23],
 "namespacemembers_x.html":[9,0,1,1,0,24],
 "namespacemembers_y.html":[9,0,1,1,0,25],
 "namespacemembers_z.html":[9,0,1,1,0,26],
@@ -246,8 +249,5 @@ var NAVTREEINDEX65 =
 "structMR_1_1Box.html#af93a3ccd5c9d9d678844e2578807089f":[9,0,0,0,2,0,26],
 "structMR_1_1BoxedLeaf.html":[9,0,0,1,4],
 "structMR_1_1BoxedLeaf.html#a0b4e56c5de1bf6b3fd5a6a6896e66d46":[9,0,0,1,4,0],
-"structMR_1_1BoxedLeaf.html#a20f98852bf25f7268e73b993bd26a8d7":[9,0,0,1,4,1],
-"structMR_1_1BoxedLeaf.html#a7e9f371791aa795b1f0c9525f37e40e5":[9,0,0,1,4,2],
-"structMR_1_1BoxedLeaf.html#a94f8ddab16da6ccb873e9ef25f7b116d":[9,0,0,1,4,3],
-"structMR_1_1CameraPointsTriangulationSettings.html":[9,0,0,19,157]
+"structMR_1_1BoxedLeaf.html#a20f98852bf25f7268e73b993bd26a8d7":[9,0,0,1,4,1]
 };
