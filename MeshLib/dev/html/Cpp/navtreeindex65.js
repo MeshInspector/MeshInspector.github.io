@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"namespacemembers_x.html":[9,0,1,1,0,24],
 "namespacemembers_y.html":[9,0,1,1,0,25],
 "namespacemembers_z.html":[9,0,1,1,0,26],
 "namespaces.html":[9,0,1,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structMR_1_1BoxedLeaf.html#a20f98852bf25f7268e73b993bd26a8d7":[9,0,0,1,4,1],
 "structMR_1_1BoxedLeaf.html#a7e9f371791aa795b1f0c9525f37e40e5":[9,0,0,1,4,2],
 "structMR_1_1BoxedLeaf.html#a94f8ddab16da6ccb873e9ef25f7b116d":[9,0,0,1,4,3],
-"structMR_1_1CameraPointsTriangulationSettings.html":[9,0,0,19,157],
-"structMR_1_1CharPressedListener.html":[9,0,0,19,836]
+"structMR_1_1CameraPointsTriangulationSettings.html":[9,0,0,19,157]
 };

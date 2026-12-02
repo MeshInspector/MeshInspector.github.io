@@ -5492,6 +5492,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga3b4b14ed0aff6c8a322aa8c0b4741d96" id="r_ga3b4b14ed0aff6c8a322aa8c0b4741d96"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3b4b14ed0aff6c8a322aa8c0b4741d96">MR::removeLoneContours</a> (<a class="el" href="#ga05bcd6aa472ab350a182178672af1a01">ContinuousContours</a> &amp;contours, bool ignoreOpen=false)</td></tr>
 <tr class="memitem:gac58a900748c7113700c6e1aa36ecde61" id="r_gac58a900748c7113700c6e1aa36ecde61"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac58a900748c7113700c6e1aa36ecde61">MR::InTreePathBuilder::InTreePathBuilder</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const UndirectedEdgeBitSet &amp;treeEdges)</td></tr>
 <tr class="memitem:gad261927227d814e06646f6daba7b3fa0" id="r_gad261927227d814e06646f6daba7b3fa0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad261927227d814e06646f6daba7b3fa0">MR::InTreePathBuilder::build</a> (VertId start, VertId finish) const</td></tr>
+<tr class="memitem:gaa66af383581f019a8f349eea77cee31e" id="r_gaa66af383581f019a8f349eea77cee31e"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa66af383581f019a8f349eea77cee31e">MR::InTreePathBuilder::calcPathMetric</a> (VertId start, VertId finish, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;metric, double maxPathMetric=DBL_MAX) const</td></tr>
 <tr class="memitem:ga057a6b9ebd2b018c5b14181e28624df3" id="r_ga057a6b9ebd2b018c5b14181e28624df3"><td class="memItemLeft" align="right" valign="top">EdgeScalars&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga057a6b9ebd2b018c5b14181e28624df3">MR::computeTreeLoopLeftAreas</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const UndirectedEdgeBitSet &amp;treeEdges)</td></tr>
 <tr class="memitem:gad1465ba94d7d78b1b6dbb1d92aa1b725" id="r_gad1465ba94d7d78b1b6dbb1d92aa1b725"><td class="memItemLeft" align="right" valign="top">std::vector&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad1465ba94d7d78b1b6dbb1d92aa1b725">MR::splitByLines</a> (const char *data, size_t <a class="el" href="#ga306ff1f62992b3eb33c446913b64188a">size</a>)</td></tr>
 <tr class="memdesc:gad1465ba94d7d78b1b6dbb1d92aa1b725"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns offsets for each new line in monolith char block  <br /></td></tr>
@@ -43212,7 +43213,7 @@ if all even edges are consistently oriented, then the output contours will be or
 </div>
 </div>
 <a id="gadfc4088a950f5dd961c5ba835c4b0689" name="gadfc4088a950f5dd961c5ba835c4b0689"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadfc4088a950f5dd961c5ba835c4b0689">&#9670;&#160;</a></span>calcPathMetric()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gadfc4088a950f5dd961c5ba835c4b0689">&#9670;&#160;</a></span>calcPathMetric() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -43241,6 +43242,48 @@ if all even edges are consistently oriented, then the output contours will be or
 <p><code>#include &lt;<a class="el" href="MREdgePaths_8h.html">MRMesh/MREdgePaths.h</a>&gt;</code></p>
 
 <p>computes summed metric of all edges in the path </p>
+
+</div>
+</div>
+<a id="gaa66af383581f019a8f349eea77cee31e" name="gaa66af383581f019a8f349eea77cee31e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa66af383581f019a8f349eea77cee31e">&#9670;&#160;</a></span>calcPathMetric() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double MR::InTreePathBuilder::calcPathMetric </td>
+          <td>(</td>
+          <td class="paramtype">VertId</td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">VertId</td>          <td class="paramname"><span class="paramname"><em>finish</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxPathMetric</em></span><span class="paramdefsep"> = </span><span class="paramdefval">DBL_MAX</span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRInTreePathBuilder_8h.html">MRMesh/MRInTreePathBuilder.h</a>&gt;</code></p>
+<p>returns the sum of given metric over the edges of the path in tree from start vertex to finish vertex (the same as calcPathMetric( build( start, finish ), metric ), but without building the path and any memory allocations); returns 0 if start == finish and DBL_MAX if they belong to different trees of the forest; for a non-negative metric, returns immediately as soon as the sum exceeds maxPathMetric (then the returned value is greater than maxPathMetric, but can be less than the full sum) </p>
 
 </div>
 </div>

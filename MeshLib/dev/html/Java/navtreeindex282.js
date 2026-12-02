@@ -1,5 +1,7 @@
 var NAVTREEINDEX282 =
 {
+"classmeshlib_1_1voxelsload_1_1GridType.html#ac9a04d0316bc5fb9ef4f0ba881e3c7c6":[9,6,0,0,0,34,5,4],
+"classmeshlib_1_1voxelsload_1_1GridType.html#ac9a04d0316bc5fb9ef4f0ba881e3c7c6":[9,6,1,0,0,34,5,4],
 "classmeshlib_1_1voxelsload_1_1GridType.html#aea46f1a86de736aef639706b5c5a85b4":[9,6,0,0,0,34,5,3],
 "classmeshlib_1_1voxelsload_1_1GridType.html#aea46f1a86de736aef639706b5c5a85b4":[9,6,1,0,0,34,5,3],
 "classmeshlib_1_1voxelsload_1_1RasterFolderLoadSettings.html":[9,6,0,0,0,34,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX282 =
 "dir_58e60be265923ef9953d20bfb509f0ed.html":[9,6,2,0,0,1,0,0,1],
 "dir_64c0aa5adf43ca33f6582405cc4759b6.html":[9,6,2,0,0,1,0,0,7],
 "dir_64f14fdad144c9b72830e7b80515922c.html":[9,6,2,0,0,1,0,0,4],
-"dir_72cd3c440e0825e0a92e3fbc91f072b4.html":[9,6,2,0,0,1,0,0,21],
-"dir_7640058e6d0825daca86ba6fd4410398.html":[9,6,2,0,0,1,0,0,29],
-"dir_799e1b49c3a70053bf746c509b5f58cb.html":[9,6,2,0,0,1,0,0,33]
+"dir_72cd3c440e0825e0a92e3fbc91f072b4.html":[9,6,2,0,0,1,0,0,21]
 };

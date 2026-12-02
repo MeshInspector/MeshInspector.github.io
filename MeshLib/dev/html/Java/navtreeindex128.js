@@ -1,5 +1,7 @@
 var NAVTREEINDEX128 =
 {
+"classmeshlib_1_1SegmPointf.html#a3514e4bc19585e8cca9691481020b999":[9,6,0,0,0,939,1],
+"classmeshlib_1_1SegmPointf.html#a3514e4bc19585e8cca9691481020b999":[9,6,1,0,0,939,1],
 "classmeshlib_1_1SegmPointf.html#a468cbe64944d41c81c6a1db998c59416":[9,6,0,0,0,939,10],
 "classmeshlib_1_1SegmPointf.html#a468cbe64944d41c81c6a1db998c59416":[9,6,1,0,0,939,10],
 "classmeshlib_1_1SegmPointf.html#a474f58c093dce7bdf5a18e5da39ab66b":[9,6,0,0,0,939,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX128 =
 "classmeshlib_1_1SetBitIteratorT__MR__TextureBitSet.html#a1f9ba9b1f3348e022e1864151f4692cb":[9,6,0,0,0,949,3],
 "classmeshlib_1_1SetBitIteratorT__MR__TextureBitSet.html#a1f9ba9b1f3348e022e1864151f4692cb":[9,6,1,0,0,949,3],
 "classmeshlib_1_1SetBitIteratorT__MR__TextureBitSet.html#a3130d4fa5453da2c946f00a004aef5fc":[9,6,0,0,0,949,6],
-"classmeshlib_1_1SetBitIteratorT__MR__TextureBitSet.html#a3130d4fa5453da2c946f00a004aef5fc":[9,6,1,0,0,949,6],
-"classmeshlib_1_1SetBitIteratorT__MR__TextureBitSet.html#a45e2dec87eedb8098c560f1b39d6b0d4":[9,6,0,0,0,949,1],
-"classmeshlib_1_1SetBitIteratorT__MR__TextureBitSet.html#a45e2dec87eedb8098c560f1b39d6b0d4":[9,6,1,0,0,949,1]
+"classmeshlib_1_1SetBitIteratorT__MR__TextureBitSet.html#a3130d4fa5453da2c946f00a004aef5fc":[9,6,1,0,0,949,6]
 };

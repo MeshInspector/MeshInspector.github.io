@@ -1,5 +1,7 @@
 var NAVTREEINDEX49 =
 {
+"classmrmeshpy_1_1ConstMeshTriPointd.html#aeea4907bf82e31ff98bc268215a41a3f":[9,1,1,0,1,1001,11],
+"classmrmeshpy_1_1ConstMeshTriPointd.html#af8a043f5f10010b9940c11dee98e09ab":[9,1,0,0,2,1001,3],
 "classmrmeshpy_1_1ConstMeshTriPointd.html#af8a043f5f10010b9940c11dee98e09ab":[9,1,1,0,1,1001,3],
 "classmrmeshpy_1_1ConstMeshVertPart.html":[9,1,0,0,2,1002],
 "classmrmeshpy_1_1ConstMeshVertPart.html":[9,1,1,0,1,1002],
@@ -247,7 +249,5 @@ var NAVTREEINDEX49 =
 "classmrmeshpy_1_1ConstNewEdgesMap.html#aa441b2b734c63edbb194dbb5c22e40bd":[9,1,1,0,1,1018,2],
 "classmrmeshpy_1_1ConstNewEdgesMap.html#aaf0fe6b6f151225c8c3ca5f2e97a52fa":[9,1,0,0,2,1018,0],
 "classmrmeshpy_1_1ConstNewEdgesMap.html#aaf0fe6b6f151225c8c3ca5f2e97a52fa":[9,1,1,0,1,1018,0],
-"classmrmeshpy_1_1ConstNextEdgeSameLeft.html":[9,1,0,0,2,1019],
-"classmrmeshpy_1_1ConstNextEdgeSameLeft.html":[9,1,1,0,1,1019],
-"classmrmeshpy_1_1ConstNextEdgeSameLeft.html#a39046981cfefa00173e1d1faff14ad46":[9,1,0,0,2,1019,0]
+"classmrmeshpy_1_1ConstNextEdgeSameLeft.html":[9,1,0,0,2,1019]
 };

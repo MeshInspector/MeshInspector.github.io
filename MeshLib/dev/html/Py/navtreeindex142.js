@@ -1,5 +1,7 @@
 var NAVTREEINDEX142 =
 {
+"classmrmeshpy_1_1InSphereSearchSettings.html#a6f8bb0eec3f2cfd8dd6d8070b69c7405":[9,1,1,0,1,1770,2],
+"classmrmeshpy_1_1InSphereSearchSettings.html#a72d462082b3107d22cf7e18b0aa33ade":[9,1,0,0,2,1770,6],
 "classmrmeshpy_1_1InSphereSearchSettings.html#a72d462082b3107d22cf7e18b0aa33ade":[9,1,1,0,1,1770,6],
 "classmrmeshpy_1_1InSphereSearchSettings.html#a79b87dbc090803245424d4d145a4650d":[9,1,0,0,2,1770,13],
 "classmrmeshpy_1_1InSphereSearchSettings.html#a79b87dbc090803245424d4d145a4650d":[9,1,1,0,1,1770,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX142 =
 "classmrmeshpy_1_1IntersectionPrecomputes__float.html#ae3f0e1e152380f24aeb9dcd568602910":[9,1,1,0,1,1780,5],
 "classmrmeshpy_1_1IntersectionPrecomputes__float.html#af910b3412f31aa18dc16c2cbb2601fa8":[9,1,0,0,2,1780,1],
 "classmrmeshpy_1_1IntersectionPrecomputes__float.html#af910b3412f31aa18dc16c2cbb2601fa8":[9,1,1,0,1,1780,1],
-"classmrmeshpy_1_1IntersectionPrecomputes__float.html#afa951665062c96e8198044faaffb6562":[9,1,0,0,2,1780,2],
-"classmrmeshpy_1_1IntersectionPrecomputes__float.html#afa951665062c96e8198044faaffb6562":[9,1,1,0,1,1780,2],
-"classmrmeshpy_1_1IntrinsicDeloneSettings.html":[9,1,0,0,2,1782]
+"classmrmeshpy_1_1IntersectionPrecomputes__float.html#afa951665062c96e8198044faaffb6562":[9,1,0,0,2,1780,2]
 };

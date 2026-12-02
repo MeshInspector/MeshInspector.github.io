@@ -1,5 +1,7 @@
 var NAVTREEINDEX123 =
 {
+"classmrmeshpy_1_1DenseBox.html#a492243349bae92ead83ad2c2ac95d6de":[9,1,1,0,1,1528,0],
+"classmrmeshpy_1_1DenseBox.html#a781ecf86252b5d3281b361ef45b4048b":[9,1,0,0,2,1528,4],
 "classmrmeshpy_1_1DenseBox.html#a781ecf86252b5d3281b361ef45b4048b":[9,1,1,0,1,1528,4],
 "classmrmeshpy_1_1DenseBox.html#a82202414ccae1af318a3007ddcf38853":[9,1,0,0,2,1528,1],
 "classmrmeshpy_1_1DenseBox.html#a82202414ccae1af318a3007ddcf38853":[9,1,1,0,1,1528,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX123 =
 "classmrmeshpy_1_1DistanceFromWeightedPointsParams.html#a62db96feccf111d2e7bfde89c080f43f":[9,1,1,0,1,1539,3],
 "classmrmeshpy_1_1DistanceFromWeightedPointsParams.html#a833b2f884745e0a0d7f5feea22e262a1":[9,1,0,0,2,1539,13],
 "classmrmeshpy_1_1DistanceFromWeightedPointsParams.html#a833b2f884745e0a0d7f5feea22e262a1":[9,1,1,0,1,1539,13],
-"classmrmeshpy_1_1DistanceFromWeightedPointsParams.html#a9610d76812b720cef09ac8c763ce0f76":[9,1,0,0,2,1539,4],
-"classmrmeshpy_1_1DistanceFromWeightedPointsParams.html#a9610d76812b720cef09ac8c763ce0f76":[9,1,1,0,1,1539,4],
-"classmrmeshpy_1_1DistanceFromWeightedPointsParams.html#aac12e9d05fb5856aa600b99aef7f342f":[9,1,0,0,2,1539,1]
+"classmrmeshpy_1_1DistanceFromWeightedPointsParams.html#a9610d76812b720cef09ac8c763ce0f76":[9,1,0,0,2,1539,4]
 };

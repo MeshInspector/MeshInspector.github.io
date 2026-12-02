@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"MRPositionedText_8h_source.html":[9,2,2,0,0,0,0,1,302],
 "MRPrecipitationSimulator_8h.html":[9,2,2,0,0,0,0,1,304],
 "MRPrecipitationSimulator_8h.html#a013432e489d4337bafdd4f2355f80558":[9,2,2,0,0,0,0,1,304,26],
 "MRPrecipitationSimulator_8h.html#a043f195d9bf418d57010ec3d5ef36ed3":[9,2,2,0,0,0,0,1,304,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "MRProgressCallback_8h_source.html":[9,2,2,0,0,0,0,1,309],
 "MRProgressReadWrite_8h.html":[9,2,2,0,0,0,0,1,310],
 "MRProgressReadWrite_8h.html#a1ab5eae8761c1779784b30413e8d69ec":[9,2,2,0,0,0,0,1,310,1],
-"MRProgressReadWrite_8h.html#a38388850c3793998345387f1e93f9832":[9,2,2,0,0,0,0,1,310,0],
-"MRProgressReadWrite_8h_source.html":[9,2,2,0,0,0,0,1,310]
+"MRProgressReadWrite_8h.html#a38388850c3793998345387f1e93f9832":[9,2,2,0,0,0,0,1,310,0]
 };

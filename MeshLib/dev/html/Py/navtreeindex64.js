@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"classmrmeshpy_1_1ConstSegmPointf.html#abbf1a2be3fb01785f1e3d73ec9538f4d":[9,1,1,0,1,1219,2],
+"classmrmeshpy_1_1ConstSegmPointf.html#ace58eaed9bcccc750e858608fdbae416":[9,1,0,0,2,1219,3],
 "classmrmeshpy_1_1ConstSegmPointf.html#ace58eaed9bcccc750e858608fdbae416":[9,1,1,0,1,1219,3],
 "classmrmeshpy_1_1ConstSegmPointf.html#ade84bc0bba4254466e2a07ff29a2682c":[9,1,0,0,2,1219,7],
 "classmrmeshpy_1_1ConstSegmPointf.html#ade84bc0bba4254466e2a07ff29a2682c":[9,1,1,0,1,1219,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "classmrmeshpy_1_1ConstSliceInfo.html#a1013460e351388f343cf04b818bacf92":[9,1,1,0,1,1237,1],
 "classmrmeshpy_1_1ConstSliceInfo.html#a802b9b6479fd106a16b4c45bc08746c7":[9,1,0,0,2,1237,0],
 "classmrmeshpy_1_1ConstSliceInfo.html#a802b9b6479fd106a16b4c45bc08746c7":[9,1,1,0,1,1237,0],
-"classmrmeshpy_1_1ConstSliceInfoBase.html":[9,1,0,0,2,1238],
-"classmrmeshpy_1_1ConstSliceInfoBase.html":[9,1,1,0,1,1238],
-"classmrmeshpy_1_1ConstSliceInfoBase.html#a695e1281304f7789420236fe764c4fb8":[9,1,0,0,2,1238,0]
+"classmrmeshpy_1_1ConstSliceInfoBase.html":[9,1,0,0,2,1238]
 };

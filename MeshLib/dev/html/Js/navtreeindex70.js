@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"classRingIterator__MR__NextEdgeSameOrigin.html":[9,4,1,0,800],
 "classRingIterator__MR__NextEdgeSameOrigin.html#a2cfddb320a1da04c5151a53ce68688d0":[9,4,1,0,800,6],
 "classRingIterator__MR__NextEdgeSameOrigin.html#ab68ec27d0575dbf6174956bf669628a7":[9,4,1,0,800,7],
 "classRingIterator__MR__NextEdgeSameOrigin.html#ab7ce873904588c8b9e2a89b7c6591e38":[9,4,1,0,800,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "classSeparationPointStorage__Block.html#a66856ad15fe0ecb5d2c1ddd173698ed8":[9,4,1,0,812,3],
 "classSeparationPointStorage__Block.html#a7de6e1eded740fbb935520e371f5c7dc":[9,4,1,0,812,5],
 "classSeparationPointStorage__Block.html#a93386f965a167017c721898a1089ed42":[9,4,1,0,812,4],
-"classSeparationPointStorage__Block.html#ab7c6c31c46ebba38126f0c9d78b49477":[9,4,1,0,812,7],
-"classSeparationPointStorage__Block.html#ad2e39862d517c94e014510d20bc55773":[9,4,1,0,812,1]
+"classSeparationPointStorage__Block.html#ab7c6c31c46ebba38126f0c9d78b49477":[9,4,1,0,812,7]
 };

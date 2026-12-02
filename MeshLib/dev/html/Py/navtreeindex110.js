@@ -1,5 +1,7 @@
 var NAVTREEINDEX110 =
 {
+"classmrmeshpy_1_1Const__std__vector__SliceInfo.html#a7bc6ad3a77d2d54a73449736f9c0eb6c":[9,1,1,0,1,459,2],
+"classmrmeshpy_1_1Const__std__vector__SliceInfo.html#a8815fc37ab2c2d9ebd692542b510bc19":[9,1,0,0,2,459,9],
 "classmrmeshpy_1_1Const__std__vector__SliceInfo.html#a8815fc37ab2c2d9ebd692542b510bc19":[9,1,1,0,1,459,9],
 "classmrmeshpy_1_1Const__std__vector__SliceInfo.html#ab2b1323f14b0c513e756e401d88d1c09":[9,1,0,0,2,459,4],
 "classmrmeshpy_1_1Const__std__vector__SliceInfo.html#ab2b1323f14b0c513e756e401d88d1c09":[9,1,1,0,1,459,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX110 =
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#aa68b7e65458ab67d45129c81d881f323":[9,1,1,0,1,513,4],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#aceb9d8cad81060c157307ee4ca792c93":[9,1,0,0,2,513,11],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#aceb9d8cad81060c157307ee4ca792c93":[9,1,1,0,1,513,11],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#ad2a3023bb69817a0563d35a440d0358b":[9,1,0,0,2,513,2],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#ad2a3023bb69817a0563d35a440d0358b":[9,1,1,0,1,513,2],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VoxelTag.html":[9,1,0,0,2,514]
+"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#ad2a3023bb69817a0563d35a440d0358b":[9,1,0,0,2,513,2]
 };

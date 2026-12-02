@@ -1,5 +1,7 @@
 var NAVTREEINDEX145 =
 {
+"classmrmeshpy_1_1LineSegm3d.html#a5a8823373563ec680e02b10a9e2cdebe":[9,1,1,0,1,1816,6],
+"classmrmeshpy_1_1LineSegm3d.html#a5cbffadc326ce25b0a740804dbab4c71":[9,1,0,0,2,1816,7],
 "classmrmeshpy_1_1LineSegm3d.html#a5cbffadc326ce25b0a740804dbab4c71":[9,1,1,0,1,1816,7],
 "classmrmeshpy_1_1LineSegm3d.html#aa8b180e2e1520736f0fa228bc8e1df4a":[9,1,0,0,2,1816,5],
 "classmrmeshpy_1_1LineSegm3d.html#aa8b180e2e1520736f0fa228bc8e1df4a":[9,1,1,0,1,1816,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX145 =
 "classmrmeshpy_1_1MakeDegenerateBandAroundRegionParams.html#a23cdc0487458aafb6c116e07a11369ad":[9,1,1,0,1,1832,0],
 "classmrmeshpy_1_1MakeDegenerateBandAroundRegionParams.html#a3901fe86021f82d9006a8e29105edad1":[9,1,0,0,2,1832,9],
 "classmrmeshpy_1_1MakeDegenerateBandAroundRegionParams.html#a3901fe86021f82d9006a8e29105edad1":[9,1,1,0,1,1832,9],
-"classmrmeshpy_1_1MakeDegenerateBandAroundRegionParams.html#a683b6de8618ab1c5b5c051b33f0fb733":[9,1,0,0,2,1832,8],
-"classmrmeshpy_1_1MakeDegenerateBandAroundRegionParams.html#a683b6de8618ab1c5b5c051b33f0fb733":[9,1,1,0,1,1832,8],
-"classmrmeshpy_1_1MakeDegenerateBandAroundRegionParams.html#a6d44ef07f3cad0af9544c28af323bb2c":[9,1,0,0,2,1832,11]
+"classmrmeshpy_1_1MakeDegenerateBandAroundRegionParams.html#a683b6de8618ab1c5b5c051b33f0fb733":[9,1,0,0,2,1832,8]
 };

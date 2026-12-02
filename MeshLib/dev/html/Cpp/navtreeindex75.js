@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1ZlibParams.html":[9,0,0,19,591],
 "structMR_1_1detail_1_1AffineXf3f_1_1TypeOrPlaceholder.html":[9,0,0,19,375],
 "structMR_1_1detail_1_1AffineXf3f_1_1VectorElemType.html":[9,0,0,19,373],
 "structMR_1_1detail_1_1AffineXf3f_1_1VectorElemType_3_01T_3_01U_01_4_01_4.html":[9,0,0,19,374],

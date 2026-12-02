@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"classmrmeshpy_1_1ConstResolveMeshDegenSettings.html#a19b2162ce676167d9453aa890cd37679":[9,1,1,0,1,1203,6],
+"classmrmeshpy_1_1ConstResolveMeshDegenSettings.html#a670f445695ee5d081156e48a2ee9715d":[9,1,0,0,2,1203,2],
 "classmrmeshpy_1_1ConstResolveMeshDegenSettings.html#a670f445695ee5d081156e48a2ee9715d":[9,1,1,0,1,1203,2],
 "classmrmeshpy_1_1ConstResolveMeshDegenSettings.html#a689e0a84701b58e58cb1c059aec19604":[9,1,0,0,2,1203,0],
 "classmrmeshpy_1_1ConstResolveMeshDegenSettings.html#a689e0a84701b58e58cb1c059aec19604":[9,1,1,0,1,1203,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "classmrmeshpy_1_1ConstSegmPointf.html#a81b58463f31ec31f648342358b1413a2":[9,1,1,0,1,1219,5],
 "classmrmeshpy_1_1ConstSegmPointf.html#a8fad10bb6546493c31cf7aa449c2f4c5":[9,1,0,0,2,1219,1],
 "classmrmeshpy_1_1ConstSegmPointf.html#a8fad10bb6546493c31cf7aa449c2f4c5":[9,1,1,0,1,1219,1],
-"classmrmeshpy_1_1ConstSegmPointf.html#abbf1a2be3fb01785f1e3d73ec9538f4d":[9,1,0,0,2,1219,2],
-"classmrmeshpy_1_1ConstSegmPointf.html#abbf1a2be3fb01785f1e3d73ec9538f4d":[9,1,1,0,1,1219,2],
-"classmrmeshpy_1_1ConstSegmPointf.html#ace58eaed9bcccc750e858608fdbae416":[9,1,0,0,2,1219,3]
+"classmrmeshpy_1_1ConstSegmPointf.html#abbf1a2be3fb01785f1e3d73ec9538f4d":[9,1,0,0,2,1219,2]
 };

@@ -152,6 +152,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7256d1fe224ad0870c077fe2b6f93fd5" id="r_a7256d1fe224ad0870c077fe2b6f93fd5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7256d1fe224ad0870c077fe2b6f93fd5">InTreePathBuilder</a> (<a class="el" href="classInTreePathBuilder.html">InTreePathBuilder</a> _other)</td></tr>
 <tr class="memitem:a196610793c8b20387bf1dbb2dc3c897d" id="r_a196610793c8b20387bf1dbb2dc3c897d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a196610793c8b20387bf1dbb2dc3c897d">InTreePathBuilder</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a> treeEdges)</td></tr>
 <tr class="memitem:a6567b1001e2f0bdd7f62207ed845a109" id="r_a6567b1001e2f0bdd7f62207ed845a109"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__vector__MR__EdgeId.html">std_vector_MR_EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6567b1001e2f0bdd7f62207ed845a109">build</a> (<a class="el" href="classVertId.html">VertId</a> start, <a class="el" href="classVertId.html">VertId</a> finish)</td></tr>
+<tr class="memitem:a3356872bfe26b7324072096e7f14c032" id="r_a3356872bfe26b7324072096e7f14c032"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3356872bfe26b7324072096e7f14c032">calcPathMetric</a> (<a class="el" href="classVertId.html">VertId</a> start, <a class="el" href="classVertId.html">VertId</a> finish, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> metric, number maxPathMetric)</td></tr>
 <tr class="inherit_header pub_methods_classCppObject"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classCppObject')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classCppObject.html">CppObject</a></td></tr>
 <tr class="memitem:a844238da7582c79edba29c4d3815e0a8 inherit pub_methods_classCppObject" id="r_a844238da7582c79edba29c4d3815e0a8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCppObject.html#a844238da7582c79edba29c4d3815e0a8">CppObject</a> (number ptr, function destroy, unknown owner)</td></tr>
 <tr class="memitem:a5d2f2ec68a560add80ca5cee6429537d inherit pub_methods_classCppObject" id="r_a5d2f2ec68a560add80ca5cee6429537d"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCppObject.html#a5d2f2ec68a560add80ca5cee6429537d">rawPointer</a> ()</td></tr>
@@ -226,6 +227,39 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>finds the path in tree from start vertex to finish vertex; returns empty path if start == finish or if they belong to different trees of the forest Generated from method <span class="tt">MR::InTreePathBuilder::build</span>.</p>
 <p>Calls <span class="tt">MR_InTreePathBuilder_build()</span>. </p>
+
+</div>
+</div>
+<a id="a3356872bfe26b7324072096e7f14c032" name="a3356872bfe26b7324072096e7f14c032"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3356872bfe26b7324072096e7f14c032">&#9670;&#160;</a></span>calcPathMetric()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number InTreePathBuilder::calcPathMetric </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classVertId.html">VertId</a></td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classVertId.html">VertId</a></td>          <td class="paramname"><span class="paramname"><em>finish</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>maxPathMetric</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the sum of given metric over the edges of the path in tree from start vertex to finish vertex (the same as calcPathMetric( build( start, finish ), metric ), but without building the path and any memory allocations); returns 0 if start == finish and DBL_MAX if they belong to different trees of the forest; for a non-negative metric, returns immediately as soon as the sum exceeds maxPathMetric (then the returned value is greater than maxPathMetric, but can be less than the full sum) Generated from method <span class="tt">MR::InTreePathBuilder::calcPathMetric</span>.</p>
+<p>Calls <span class="tt">MR_InTreePathBuilder_calcPathMetric()</span>. <span class="tt">maxPathMetric</span> defaults to <span class="tt">1.7976931348623157e308</span>. </p>
 
 </div>
 </div>

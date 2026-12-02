@@ -1,5 +1,6 @@
 var NAVTREEINDEX174 =
 {
+"structMR_1_1Vector3d.html#a18abb2abfef57608c45930a7dd722865":[9,3,0,0,0,1872,51],
 "structMR_1_1Vector3d.html#a1d442dc46b02291fe19bf09a09632a0e":[9,3,0,0,0,1872,47],
 "structMR_1_1Vector3d.html#a1d6b5fe0833268192d6b0fbe2fe0ca17":[9,3,0,0,0,1872,24],
 "structMR_1_1Vector3d.html#a2582b21b11dcaa7e90e1ec9cfea32edb":[9,3,0,0,0,1872,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX174 =
 "structMR_1_1Vector3i64.html#a930d8b9b142152c0a896e19866d80b3d":[9,3,0,0,0,1875,44],
 "structMR_1_1Vector3i64.html#a9734cbd95942be0345b4bb5c9914db29":[9,3,0,0,0,1875,7],
 "structMR_1_1Vector3i64.html#a9c73405ef90f46bc98e74b30f423db64":[9,3,0,0,0,1875,11],
-"structMR_1_1Vector3i64.html#a9ce2a9da327a518fd36e1794f4070917":[9,3,0,0,0,1875,39],
-"structMR_1_1Vector3i64.html#aa1b45ce58e6d4f869bd5c87bfc36b1a5":[9,3,0,0,0,1875,42]
+"structMR_1_1Vector3i64.html#a9ce2a9da327a518fd36e1794f4070917":[9,3,0,0,0,1875,39]
 };

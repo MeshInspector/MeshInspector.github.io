@@ -1,5 +1,7 @@
 var NAVTREEINDEX104 =
 {
+"classmeshlib_1_1ObjectVoxels.html#a9aaf5b36d1a484fc05e7c371416e9e11":[9,6,0,0,0,751,75],
+"classmeshlib_1_1ObjectVoxels.html#a9aaf5b36d1a484fc05e7c371416e9e11":[9,6,1,0,0,751,75],
 "classmeshlib_1_1ObjectVoxels.html#a9e2b5a4ab7cdd926fa072fcf80d1389a":[9,6,0,0,0,751,98],
 "classmeshlib_1_1ObjectVoxels.html#a9e2b5a4ab7cdd926fa072fcf80d1389a":[9,6,1,0,0,751,98],
 "classmeshlib_1_1ObjectVoxels.html#aa0f649108007c806637b44d664ce4b3e":[9,6,0,0,0,751,107],
@@ -247,7 +249,5 @@ var NAVTREEINDEX104 =
 "classmeshlib_1_1ObjectVoxels__VolumeRenderingParams.html#afd9d39b1920621b88e85cb44e517c657":[9,6,0,0,0,752,19],
 "classmeshlib_1_1ObjectVoxels__VolumeRenderingParams.html#afd9d39b1920621b88e85cb44e517c657":[9,6,1,0,0,752,19],
 "classmeshlib_1_1ObjectVoxels__VolumeRenderingParams__AlphaType.html":[9,6,0,0,0,753],
-"classmeshlib_1_1ObjectVoxels__VolumeRenderingParams__AlphaType.html":[9,6,1,0,0,753],
-"classmeshlib_1_1ObjectVoxels__VolumeRenderingParams__AlphaType.html#a04435f4452dae157bc789280bcfa87fd":[9,6,0,0,0,753,4],
-"classmeshlib_1_1ObjectVoxels__VolumeRenderingParams__AlphaType.html#a04435f4452dae157bc789280bcfa87fd":[9,6,1,0,0,753,4]
+"classmeshlib_1_1ObjectVoxels__VolumeRenderingParams__AlphaType.html":[9,6,1,0,0,753]
 };

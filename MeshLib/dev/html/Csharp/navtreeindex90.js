@@ -1,5 +1,6 @@
 var NAVTREEINDEX90 =
 {
+"classMR_1_1Const__TriTriDistanceResult__Float.html#afae4c7fcba7e9123a531799ed17e8de9":[9,3,0,0,0,959,18],
 "classMR_1_1Const__TriangleSegmentIntersectResult.html":[9,3,0,0,0,944],
 "classMR_1_1Const__TriangleSegmentIntersectResult.html#a0aed1e0449b095a396b016e9095802ca":[9,3,0,0,0,944,3],
 "classMR_1_1Const__TriangleSegmentIntersectResult.html#a0d8e48340252be543746b69430ff8fd9":[9,3,0,0,0,944,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX90 =
 "classMR_1_1Const__UiRenderParams.html#a15940bfa3a93e001a4045ec2306e7019":[9,3,0,0,0,966,13],
 "classMR_1_1Const__UiRenderParams.html#a2481420490df6c53a134efde9447cb72":[9,3,0,0,0,966,3],
 "classMR_1_1Const__UiRenderParams.html#a4603c6ee9130565c7e0194604d3ce3b4":[9,3,0,0,0,966,5],
-"classMR_1_1Const__UiRenderParams.html#a5baf41ff5ee3be903f6912c8d5a36923":[9,3,0,0,0,966,7],
-"classMR_1_1Const__UiRenderParams.html#a5d6950ea498f05862ccd9b6d0ef07699":[9,3,0,0,0,966,2]
+"classMR_1_1Const__UiRenderParams.html#a5baf41ff5ee3be903f6912c8d5a36923":[9,3,0,0,0,966,7]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX87 =
 {
+"classmrmeshpy_1_1ConstVector__std__vector__EdgePoint__VertId.html#a128f3e747ba0f941c13f045f5b45053c":[9,1,1,0,1,1413,11],
+"classmrmeshpy_1_1ConstVector__std__vector__EdgePoint__VertId.html#a14a5c22f70d10ccae223f026934cda32":[9,1,0,0,2,1413,3],
 "classmrmeshpy_1_1ConstVector__std__vector__EdgePoint__VertId.html#a14a5c22f70d10ccae223f026934cda32":[9,1,1,0,1,1413,3],
 "classmrmeshpy_1_1ConstVector__std__vector__EdgePoint__VertId.html#a152309da7932369619f14f17e70372d1":[9,1,0,0,2,1413,2],
 "classmrmeshpy_1_1ConstVector__std__vector__EdgePoint__VertId.html#a152309da7932369619f14f17e70372d1":[9,1,1,0,1,1413,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX87 =
 "classmrmeshpy_1_1ConstVertBitSet.html#ac497d57aed8abf34baae0e9687fbbdd1":[9,1,1,0,1,1439,9],
 "classmrmeshpy_1_1ConstVertBitSet.html#ad0d75a18a911bb5dcbc0f5a3c6568ce4":[9,1,0,0,2,1439,0],
 "classmrmeshpy_1_1ConstVertBitSet.html#ad0d75a18a911bb5dcbc0f5a3c6568ce4":[9,1,1,0,1,1439,0],
-"classmrmeshpy_1_1ConstVertBitSet.html#ae0936d12e11bf6d074f672d935a0dffd":[9,1,0,0,2,1439,4],
-"classmrmeshpy_1_1ConstVertBitSet.html#ae0936d12e11bf6d074f672d935a0dffd":[9,1,1,0,1,1439,4],
-"classmrmeshpy_1_1ConstVertBitSet.html#ae1746f25aa519dc94760ff14b0c71a6b":[9,1,0,0,2,1439,6]
+"classmrmeshpy_1_1ConstVertBitSet.html#ae0936d12e11bf6d074f672d935a0dffd":[9,1,0,0,2,1439,4]
 };

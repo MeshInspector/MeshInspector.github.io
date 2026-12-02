@@ -159,6 +159,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a98cbd63dc1ddae504ebd47b5f4288bc4" id="r_a98cbd63dc1ddae504ebd47b5f4288bc4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98cbd63dc1ddae504ebd47b5f4288bc4">MR_InTreePathBuilder_DestroyArray</a> (const <a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a> *_this)</td></tr>
 <tr class="memdesc:a98cbd63dc1ddae504ebd47b5f4288bc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:a5e305376971abce6006c30a8b6aeae90" id="r_a5e305376971abce6006c30a8b6aeae90"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e305376971abce6006c30a8b6aeae90">MR_InTreePathBuilder_build</a> (const <a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a> *_this, <a class="el" href="structMR__VertId.html">MR_VertId</a> start, <a class="el" href="structMR__VertId.html">MR_VertId</a> finish)</td></tr>
+<tr class="memitem:a81c89341e5a8014391498b524d36246a" id="r_a81c89341e5a8014391498b524d36246a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81c89341e5a8014391498b524d36246a">MR_InTreePathBuilder_calcPathMetric</a> (const <a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a> *_this, <a class="el" href="structMR__VertId.html">MR_VertId</a> start, <a class="el" href="structMR__VertId.html">MR_VertId</a> finish, const <a class="el" href="MREdgeMetric_8h.html#abe08d8d5c70c2a7fb9600f5a1dfd1687">MR_std_function_float_from_MR_EdgeId</a> *metric, const double *maxPathMetric)</td></tr>
 <tr class="memitem:a3962423d43bd5f15cc68886850c20a51" id="r_a3962423d43bd5f15cc68886850c20a51"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a662f224b393aca434388b95812708076">MR_EdgeScalars</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3962423d43bd5f15cc68886850c20a51">MR_computeTreeLoopLeftAreas</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *treeEdges)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
@@ -239,6 +240,43 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>finds the path in tree from start vertex to finish vertex; returns empty path if start == finish or if they belong to different trees of the forest Generated from method <span class="tt">MR::InTreePathBuilder::build</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="std__vector__MR__EdgeId_8h.html#aff32903925f94225f0f7bb9e860a3e5e" title="Destroys a heap-allocated instance of MR_std_vector_MR_EdgeId. Does nothing if the pointer is null.">MR_std_vector_MR_EdgeId_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a81c89341e5a8014391498b524d36246a" name="a81c89341e5a8014391498b524d36246a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a81c89341e5a8014391498b524d36246a">&#9670;&#160;</a></span>MR_InTreePathBuilder_calcPathMetric()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double MR_InTreePathBuilder_calcPathMetric </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6e93071322f362e0b91110445fb894bf">MR_InTreePathBuilder</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__VertId.html">MR_VertId</a></td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__VertId.html">MR_VertId</a></td>          <td class="paramname"><span class="paramname"><em>finish</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MREdgeMetric_8h.html#abe08d8d5c70c2a7fb9600f5a1dfd1687">MR_std_function_float_from_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const double *</td>          <td class="paramname"><span class="paramname"><em>maxPathMetric</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the sum of given metric over the edges of the path in tree from start vertex to finish vertex (the same as calcPathMetric( build( start, finish ), metric ), but without building the path and any memory allocations); returns 0 if start == finish and DBL_MAX if they belong to different trees of the forest; for a non-negative metric, returns immediately as soon as the sum exceeds maxPathMetric (then the returned value is greater than maxPathMetric, but can be less than the full sum) Generated from method <span class="tt">MR::InTreePathBuilder::calcPathMetric</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">metric</span> can not be null. It is a single object. Parameter <span class="tt">maxPathMetric</span> has a default argument: <span class="tt">1.7976931348623157e308</span>, pass a null pointer to use it. </p>
 
 </div>
 </div>

@@ -2368,7 +2368,7 @@ var searchData=
   ['calcorientedarea_20',['calcOrientedArea',['../group__ContourGroup.html#ga63c4064b2101e045fff282197ff239c3',1,'MR::calcOrientedArea(const Contour2&lt; T &gt; &amp;contour)'],['../group__ContourGroup.html#ga26c30f9854727f0939ed682d6715fb95',1,'MR::calcOrientedArea(const Contour3&lt; T &gt; &amp;contour)'],['../group__SurfacePathGroup.html#gaa0da41b632b9d216759f5517ea25fbd6',1,'MR::calcOrientedArea(const EdgeLoop &amp;loop, const Mesh &amp;mesh)']]],
   ['calcoriginanddimensions_21',['calcOriginAndDimensions',['../group__GeneralGroup.html#gaf1eec874d8d4e923bb36851ae2456eff',1,'MR']]],
   ['calcpathlength_22',['calcPathLength',['../group__SurfacePathGroup.html#ga1792643322d571922601c7286a802f51',1,'MR']]],
-  ['calcpathmetric_23',['calcPathMetric',['../group__SurfacePathGroup.html#gadfc4088a950f5dd961c5ba835c4b0689',1,'MR']]],
+  ['calcpathmetric_23',['calcPathMetric',['../group__GeneralGroup.html#gaa66af383581f019a8f349eea77cee31e',1,'MR::InTreePathBuilder::calcPathMetric()'],['../group__SurfacePathGroup.html#gadfc4088a950f5dd961c5ba835c4b0689',1,'MR::calcPathMetric()']]],
   ['calcprecisefitboxparameters_24',['calcPreciseFitBoxParameters',['../group__GeneralGroup.html#ga4b068217680d13f7b1c3869565b613a2',1,'MR::Viewport']]],
   ['calcprecisefitdataparameters_25',['calcPreciseFitDataParameters',['../group__GeneralGroup.html#gaf212e83323198e6a6486573cd14a62de',1,'MR::Viewport']]],
   ['calcselectedtypesmask_26',['calcSelectedTypesMask',['../group__GeneralGroup.html#gacf0c50c3142b19530e99510238d76d9c',1,'MR::ImGuiMenu']]],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX118 =
 {
+"classmeshlib_1_1PolylineProjectionWithOffsetResult3.html#accd96a649ce66afc6efb60f7b7822b4e":[9,6,0,0,0,853,6],
+"classmeshlib_1_1PolylineProjectionWithOffsetResult3.html#accd96a649ce66afc6efb60f7b7822b4e":[9,6,1,0,0,853,6],
 "classmeshlib_1_1PolylineProjectionWithOffsetResult3.html#af311b62132d4dd298e12c64bc0462dbd":[9,6,0,0,0,853,1],
 "classmeshlib_1_1PolylineProjectionWithOffsetResult3.html#af311b62132d4dd298e12c64bc0462dbd":[9,6,1,0,0,853,1],
 "classmeshlib_1_1PolylineSubdivideSettings.html":[9,6,0,0,0,854],
@@ -247,7 +249,5 @@ var NAVTREEINDEX118 =
 "classmeshlib_1_1PolylineUndirectedEdgeIterator.html#aaed9fb5d246b7e6cb9ce7588caed3e23":[9,6,0,0,0,860,6],
 "classmeshlib_1_1PolylineUndirectedEdgeIterator.html#aaed9fb5d246b7e6cb9ce7588caed3e23":[9,6,1,0,0,860,6],
 "classmeshlib_1_1PolylineUndirectedEdgeIterator.html#ab834b01da8f0df5a21ad5cc142a56e0c":[9,6,0,0,0,860,5],
-"classmeshlib_1_1PolylineUndirectedEdgeIterator.html#ab834b01da8f0df5a21ad5cc142a56e0c":[9,6,1,0,0,860,5],
-"classmeshlib_1_1PolylineUndirectedEdgeIterator.html#af4ce99b6db26bfc07867fad41429cdbe":[9,6,0,0,0,860,1],
-"classmeshlib_1_1PolylineUndirectedEdgeIterator.html#af4ce99b6db26bfc07867fad41429cdbe":[9,6,1,0,0,860,1]
+"classmeshlib_1_1PolylineUndirectedEdgeIterator.html#ab834b01da8f0df5a21ad5cc142a56e0c":[9,6,1,0,0,860,5]
 };

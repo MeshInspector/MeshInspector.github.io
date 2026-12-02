@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"classMR_1_1Const__MultiwayICPSamplingParameters.html#a91a3a21706f6e7d36877cae048cd57f4":[9,3,0,0,0,662,4],
 "classMR_1_1Const__MultiwayICPSamplingParameters.html#a9f9cc2590bb83694b4d8e7287a8b7a1a":[9,3,0,0,0,662,9],
 "classMR_1_1Const__MultiwayICPSamplingParameters.html#aa228dcfefdd697669166380ac8218651":[9,3,0,0,0,662,3],
 "classMR_1_1Const__MultiwayICPSamplingParameters.html#aa9c50fcbddd2a5f51a2f3dea175fa675":[9,3,0,0,0,662,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "classMR_1_1Const__NoDefInit__MRIdMRICPElemtTag.html#acf9aa6b1b67ac9d3b0a23aebabbaf47f":[9,3,0,0,0,690,9],
 "classMR_1_1Const__NoDefInit__MRIdMRICPElemtTag.html#ad850d1895c8361e3a0d8e5f49bfea447":[9,3,0,0,0,690,12],
 "classMR_1_1Const__NoDefInit__MRIdMRSurfaceDistanceStartTag.html":[9,3,0,0,0,691],
-"classMR_1_1Const__NoDefInit__MRIdMRSurfaceDistanceStartTag.html#a038e4df7631390a50073832609ecfea5":[9,3,0,0,0,691,2],
-"classMR_1_1Const__NoDefInit__MRIdMRSurfaceDistanceStartTag.html#a044e0e791c4d7f6800c8ec62ec95bddf":[9,3,0,0,0,691,8]
+"classMR_1_1Const__NoDefInit__MRIdMRSurfaceDistanceStartTag.html#a038e4df7631390a50073832609ecfea5":[9,3,0,0,0,691,2]
 };

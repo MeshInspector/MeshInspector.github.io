@@ -39,7 +39,7 @@ var searchData=
   ['calc_5foriented_5farea_5ffloat_5ffloat_5fstd_5fvector_5fmr_5fvector3f_36',['calc_oriented_area_float_float_std_vector_mr_vector3f',['../namespacemeshlib.html#ac3d4ce5617efdfc84f803b05da9b2e2e',1,'meshlib']]],
   ['calc_5forigin_5fand_5fdimensions_37',['calc_origin_and_dimensions',['../namespacemeshlib.html#a4c285027350a93328bc487064657e94d',1,'meshlib']]],
   ['calc_5fpath_5flength_38',['calc_path_length',['../namespacemeshlib.html#a53259d039cd07199d1dbb2b916761bfe',1,'meshlib']]],
-  ['calc_5fpath_5fmetric_39',['calc_path_metric',['../namespacemeshlib.html#a3a60d80ccad06931f2065054361f917a',1,'meshlib']]],
+  ['calc_5fpath_5fmetric_39',['calc_path_metric',['../structmeshlib_1_1InTreePathBuilder.html#a1625cde75fb22bda05f1bfc144003253',1,'meshlib::InTreePathBuilder::calc_path_metric()'],['../namespacemeshlib.html#a3a60d80ccad06931f2065054361f917a',1,'meshlib::calc_path_metric()']]],
   ['calc_5fself_5fintersections_40',['calc_self_intersections',['../structmeshlib_1_1cuda_1_1FastWindingNumber.html#a16494a11fed010cf9f73474abdb79da8',1,'meshlib::cuda::FastWindingNumber::calc_self_intersections()'],['../structmeshlib_1_1FastWindingNumber.html#a3c4bc3194c5baa1c1d33bcfbe3f7fe2c',1,'meshlib::FastWindingNumber::calc_self_intersections()'],['../structmeshlib_1_1IFastWindingNumber.html#a68b6d607c6605a2b18ad4a089ed2df27',1,'meshlib::IFastWindingNumber::calc_self_intersections()']]],
   ['calc_5fwith_5fdistances_41',['calc_with_distances',['../structmeshlib_1_1FastWindingNumber.html#aa4ef9c3e16641886f2129a339bae08be',1,'meshlib::FastWindingNumber']]],
   ['calculate_5famendment_42',['calculate_amendment',['../structmeshlib_1_1PointToPlaneAligningTransform.html#a6c179d68a7c98a992dbd4568b215ef3c',1,'meshlib::PointToPlaneAligningTransform']]],

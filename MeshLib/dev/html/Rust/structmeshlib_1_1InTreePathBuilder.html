@@ -153,6 +153,7 @@ $(function(){initNavTree('structmeshlib_1_1InTreePathBuilder.html','','structmes
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ac180a59d7249d274a46facaa774da2f9" id="r_ac180a59d7249d274a46facaa774da2f9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac180a59d7249d274a46facaa774da2f9">build</a> (start:meshlib::VertId, finish:meshlib::VertId) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__vector__MR__EdgeId.html">meshlib::std_vector_MR_EdgeId</a> &gt;</td></tr>
+<tr class="memitem:a1625cde75fb22bda05f1bfc144003253" id="r_a1625cde75fb22bda05f1bfc144003253"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1625cde75fb22bda05f1bfc144003253">calc_path_metric</a> (start:meshlib::VertId, finish:meshlib::VertId, metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>, maxPathMetric:Option&lt; f64 &gt;) const -&gt; f64</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -187,6 +188,39 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>finds the path in tree from start vertex to finish vertex; returns empty path if start == finish or if they belong to different trees of the forest Generated from method <span class="tt">MR::InTreePathBuilder::build</span>.</p>
 <p>Calls <span class="tt">MR_InTreePathBuilder_build()</span>. </p>
+
+</div>
+</div>
+<a id="a1625cde75fb22bda05f1bfc144003253" name="a1625cde75fb22bda05f1bfc144003253"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1625cde75fb22bda05f1bfc144003253">&#9670;&#160;</a></span>calc_path_metric()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::InTreePathBuilder::calc_path_metric </td>
+          <td>(</td>
+          <td class="paramtype">start:meshlib::VertId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">finish:meshlib::VertId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">maxPathMetric:Option&lt; f64 &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const -&gt;  f64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the sum of given metric over the edges of the path in tree from start vertex to finish vertex (the same as calcPathMetric( build( start, finish ), metric ), but without building the path and any memory allocations); returns 0 if start == finish and DBL_MAX if they belong to different trees of the forest; for a non-negative metric, returns immediately as soon as the sum exceeds maxPathMetric (then the returned value is greater than maxPathMetric, but can be less than the full sum) Generated from method <span class="tt">MR::InTreePathBuilder::calcPathMetric</span>.</p>
+<p>Calls <span class="tt">MR_InTreePathBuilder_calcPathMetric()</span>. </p>
 
 </div>
 </div>

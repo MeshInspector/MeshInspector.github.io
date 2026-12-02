@@ -1,5 +1,6 @@
 var NAVTREEINDEX62 =
 {
+"group__VoxelsSaveGroup.html#ga2c95017a0cb0c854829b6223518168eb":[9,0,0,2,20,1],
 "hierarchy.html":[9,0,2,2],
 "index.html":[],
 "namespaceImGui.html":[9,0,1,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX62 =
 "namespaceMR_1_1Locale.html#a7affefe5778dbb68b23731f72e7405c0":[9,0,1,0,1,22,9],
 "namespaceMR_1_1Locale.html#a88410b6d8ce80e2193cc71cb7bacaffb":[9,0,1,0,1,22,4],
 "namespaceMR_1_1Locale.html#a8d1947c7d967dbc42a857466e79550e7":[9,0,1,0,1,22,8],
-"namespaceMR_1_1Locale.html#a995808ce5bfad907a028c3f2505f76cc":[9,0,1,0,1,22,16],
-"namespaceMR_1_1Locale.html#a9a635779fb2e857a50dd1e60b10b6f52":[9,0,1,0,1,22,12]
+"namespaceMR_1_1Locale.html#a995808ce5bfad907a028c3f2505f76cc":[9,0,1,0,1,22,16]
 };

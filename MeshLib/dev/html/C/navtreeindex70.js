@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"MRMeshTopologyDiff_8h.html#afb771271bd7ea4404acabe3852d2a3c4":[9,2,2,0,0,0,0,1,220,0],
 "MRMeshTopologyDiff_8h_source.html":[9,2,2,0,0,0,0,1,220],
 "MRMeshTopology_8h.html":[9,2,2,0,0,0,0,1,219],
 "MRMeshTopology_8h.html#a031929a9f8a882cae4dabcad9624048e":[9,2,2,0,0,0,0,1,219,27],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "MRMeshTriPoint_8h.html#a70a170ceae79db23d8de83a1a321985e":[9,2,2,0,0,0,0,1,223,83],
 "MRMeshTriPoint_8h.html#a76c3d88f48d406f71395bbef5e8ca6f3":[9,2,2,0,0,0,0,1,223,62],
 "MRMeshTriPoint_8h.html#a7928cfdde04cad7d75798a1e6c38f958":[9,2,2,0,0,0,0,1,223,101],
-"MRMeshTriPoint_8h.html#a7c48ad11d1e8288c6df810b41823f17c":[9,2,2,0,0,0,0,1,223,51],
-"MRMeshTriPoint_8h.html#a7c586d447717f1fbe7c37a5dc39bec5a":[9,2,2,0,0,0,0,1,223,47]
+"MRMeshTriPoint_8h.html#a7c48ad11d1e8288c6df810b41823f17c":[9,2,2,0,0,0,0,1,223,51]
 };

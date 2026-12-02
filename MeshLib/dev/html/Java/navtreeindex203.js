@@ -1,5 +1,7 @@
 var NAVTREEINDEX203 =
 {
+"classmeshlib_1_1meshsave_1_1CtmSaveOptions__MeshCompression.html#ac7fc10ab03ea9029f500330ac9ace76d":[9,6,0,0,0,18,2,2],
+"classmeshlib_1_1meshsave_1_1CtmSaveOptions__MeshCompression.html#ac7fc10ab03ea9029f500330ac9ace76d":[9,6,1,0,0,18,2,2],
 "classmeshlib_1_1meshsave_1_1Functions.html":[9,6,0,0,0,18,3],
 "classmeshlib_1_1meshsave_1_1Functions.html":[9,6,1,0,0,18,3],
 "classmeshlib_1_1meshsave_1_1NamedXfMesh.html":[9,6,0,0,0,18,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX203 =
 "classmeshlib_1_1nesting_1_1TetrisDensifyOptions.html":[9,6,0,0,0,19,10],
 "classmeshlib_1_1nesting_1_1TetrisDensifyOptions.html":[9,6,1,0,0,19,10],
 "classmeshlib_1_1nesting_1_1TetrisDensifyOptions.html#a115bb6a724d578f7dfc30e9beef1f4ef":[9,6,0,0,0,19,10,13],
-"classmeshlib_1_1nesting_1_1TetrisDensifyOptions.html#a115bb6a724d578f7dfc30e9beef1f4ef":[9,6,1,0,0,19,10,13],
-"classmeshlib_1_1nesting_1_1TetrisDensifyOptions.html#a1b26424e7749e7da677b79bf73a656cf":[9,6,0,0,0,19,10,1],
-"classmeshlib_1_1nesting_1_1TetrisDensifyOptions.html#a1b26424e7749e7da677b79bf73a656cf":[9,6,1,0,0,19,10,1]
+"classmeshlib_1_1nesting_1_1TetrisDensifyOptions.html#a115bb6a724d578f7dfc30e9beef1f4ef":[9,6,1,0,0,19,10,13]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX119 =
 {
+"classmeshlib_1_1PolylineUndirectedEdgeIterator.html#af4ce99b6db26bfc07867fad41429cdbe":[9,6,0,0,0,860,1],
+"classmeshlib_1_1PolylineUndirectedEdgeIterator.html#af4ce99b6db26bfc07867fad41429cdbe":[9,6,1,0,0,860,1],
 "classmeshlib_1_1PolynomialWrapper__double.html":[9,6,0,0,0,875],
 "classmeshlib_1_1PolynomialWrapper__double.html":[9,6,1,0,0,875],
 "classmeshlib_1_1PolynomialWrapper__double.html#a1d8029dba7c0d4bf8e8db49a093ae911":[9,6,0,0,0,875,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX119 =
 "classmeshlib_1_1Polynomial__float__5.html#a2d555f97c6046ba0ede85e58844ebbf5":[9,6,0,0,0,873,5],
 "classmeshlib_1_1Polynomial__float__5.html#a2d555f97c6046ba0ede85e58844ebbf5":[9,6,1,0,0,873,5],
 "classmeshlib_1_1Polynomial__float__5.html#a60de9b53c0d75a3ef7fc8b072d950150":[9,6,0,0,0,873,3],
-"classmeshlib_1_1Polynomial__float__5.html#a60de9b53c0d75a3ef7fc8b072d950150":[9,6,1,0,0,873,3],
-"classmeshlib_1_1Polynomial__float__5.html#ab256ade43fc887fbf38399dee370de23":[9,6,0,0,0,873,2],
-"classmeshlib_1_1Polynomial__float__5.html#ab256ade43fc887fbf38399dee370de23":[9,6,1,0,0,873,2]
+"classmeshlib_1_1Polynomial__float__5.html#a60de9b53c0d75a3ef7fc8b072d950150":[9,6,1,0,0,873,3]
 };

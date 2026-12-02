@@ -1,5 +1,7 @@
 var NAVTREEINDEX245 =
 {
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits.html#a028c74b6d516d94ed3c24a26eaf5fd1d":[9,6,0,0,0,1353,21],
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits.html#a028c74b6d516d94ed3c24a26eaf5fd1d":[9,6,1,0,0,1353,21],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits.html#a18649ce7973bbdbf05eb735fb2cbee2b":[9,6,0,0,0,1353,3],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits.html#a18649ce7973bbdbf05eb735fb2cbee2b":[9,6,1,0,0,1353,3],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits.html#a18970e3a19dacd650651a022e9a3a2ee":[9,6,0,0,0,1353,19],
@@ -247,7 +249,5 @@ var NAVTREEINDEX245 =
 "classmeshlib_1_1std__vector__MR__CurvePoint.html#af98653751af7c40a7c318896b9e7744e":[9,6,0,0,0,1357,21],
 "classmeshlib_1_1std__vector__MR__CurvePoint.html#af98653751af7c40a7c318896b9e7744e":[9,6,1,0,0,1357,21],
 "classmeshlib_1_1std__vector__MR__CurvePoint.html#afc0fc362c9ff79633ce8e101d9d6a9e4":[9,6,0,0,0,1357,16],
-"classmeshlib_1_1std__vector__MR__CurvePoint.html#afc0fc362c9ff79633ce8e101d9d6a9e4":[9,6,1,0,0,1357,16],
-"classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html":[9,6,0,0,0,1358],
-"classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html":[9,6,1,0,0,1358]
+"classmeshlib_1_1std__vector__MR__CurvePoint.html#afc0fc362c9ff79633ce8e101d9d6a9e4":[9,6,1,0,0,1357,16]
 };

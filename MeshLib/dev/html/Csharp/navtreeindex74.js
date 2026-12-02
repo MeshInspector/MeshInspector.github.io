@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"classMR_1_1Const__Plane3f.html#acba8491aa0b76bf417ac8f5b868b5609":[9,3,0,0,0,759,9],
 "classMR_1_1Const__Plane3f.html#acf9b49d9ab29bca265ac20d844d026f3":[9,3,0,0,0,759,8],
 "classMR_1_1Const__Plane3f.html#ad386ba366d555812580a4fb00a3bc013":[9,3,0,0,0,759,4],
 "classMR_1_1Const__PlaneAccumulator.html":[9,3,0,0,0,760],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "classMR_1_1Const__PointMeasurementObject.html#a0144412625441d6f4e190ddd49331142":[9,3,0,0,0,769,44],
 "classMR_1_1Const__PointMeasurementObject.html#a0165507422dbd46f503be5a5c7d89618":[9,3,0,0,0,769,67],
 "classMR_1_1Const__PointMeasurementObject.html#a05c6860e3453a263d85015a21336489d":[9,3,0,0,0,769,46],
-"classMR_1_1Const__PointMeasurementObject.html#a08cbde8128ed9095443a99d01fe05a37":[9,3,0,0,0,769,74],
-"classMR_1_1Const__PointMeasurementObject.html#a0bbf9821d7181a7f9acfc1d21aba3f0d":[9,3,0,0,0,769,15]
+"classMR_1_1Const__PointMeasurementObject.html#a08cbde8128ed9095443a99d01fe05a37":[9,3,0,0,0,769,74]
 };

@@ -2308,7 +2308,8 @@ var group__GeneralGroup =
     ] ],
     [ "MR::InTreePathBuilder", "classMR_1_1InTreePathBuilder.html", [
       [ "InTreePathBuilder", "group__GeneralGroup.html#gac58a900748c7113700c6e1aa36ecde61", null ],
-      [ "build", "group__GeneralGroup.html#gad261927227d814e06646f6daba7b3fa0", null ]
+      [ "build", "group__GeneralGroup.html#gad261927227d814e06646f6daba7b3fa0", null ],
+      [ "calcPathMetric", "group__GeneralGroup.html#gaa66af383581f019a8f349eea77cee31e", null ]
     ] ],
     [ "MR::BaseRenderParams", "structMR_1_1BaseRenderParams.html", [
       [ "projMatrix", "group__GeneralGroup.html#gab108063540156c1b73540c07c48e6d01", null ],
@@ -11684,6 +11685,7 @@ var group__GeneralGroup =
     [ "MR::calcOriginAndDimensions", "group__GeneralGroup.html#gaf1eec874d8d4e923bb36851ae2456eff", null ],
     [ "MR::calcPathLength", "group__SurfacePathGroup.html#ga1792643322d571922601c7286a802f51", null ],
     [ "MR::calcPathMetric", "group__SurfacePathGroup.html#gadfc4088a950f5dd961c5ba835c4b0689", null ],
+    [ "MR::InTreePathBuilder::calcPathMetric", "group__GeneralGroup.html#gaa66af383581f019a8f349eea77cee31e", null ],
     [ "MR::Viewport::calcPreciseFitBoxParameters", "group__GeneralGroup.html#ga4b068217680d13f7b1c3869565b613a2", null ],
     [ "MR::Viewport::calcPreciseFitDataParameters", "group__GeneralGroup.html#gaf212e83323198e6a6486573cd14a62de", null ],
     [ "MR::ImGuiMenu::calcSelectedTypesMask", "group__GeneralGroup.html#gacf0c50c3142b19530e99510238d76d9c", null ],

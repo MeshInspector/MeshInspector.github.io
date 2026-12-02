@@ -1,5 +1,7 @@
 var NAVTREEINDEX286 =
 {
+"std__function__void__from__MR__EdgeId__MR__EdgeId__float_8java.html":[9,6,2,0,0,1,0,0,1080],
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8java.html":[9,6,2,0,0,1,0,0,1081],
 "std__function__void__from__MR__Mesh__ref_8java.html":[9,6,2,0,0,1,0,0,1082],
 "std__function__void__from__MR__Mesh__ref__const__MR__PartMapping__ref_8java.html":[9,6,2,0,0,1,0,0,1083],
 "std__function__void__from__MR__Mesh__ref__float__float_8java.html":[9,6,2,0,0,1,0,0,1084],
@@ -247,7 +249,5 @@ var NAVTREEINDEX286 =
 "std__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double__2__Mefafefc7b305576cea3cd3abc847680f.html":[9,6,2,0,0,1,0,0,1322],
 "std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__6d60ec95b8c273aae94001fb190c6453.html":[9,6,2,0,0,1,0,0,1323],
 "std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8java.html":[9,6,2,0,0,1,0,0,1324],
-"std__variant__MR__UndirectedEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__Undirecte238abea6f34b39298b76035c275c1cbb.html":[9,6,2,0,0,1,0,0,1325],
-"std__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR__Vert8bd37bb8463d32682a884a5fa32ed126.html":[9,6,2,0,0,1,0,0,1326],
-"std__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__phmap_cff4f36b07256ed7ad7aa59729bb3257.html":[9,6,2,0,0,1,0,0,1327]
+"std__variant__MR__UndirectedEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__Undirecte238abea6f34b39298b76035c275c1cbb.html":[9,6,2,0,0,1,0,0,1325]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX143 =
 {
+"classmrmeshpy_1_1IntersectionPrecomputes__float.html#afa951665062c96e8198044faaffb6562":[9,1,1,0,1,1780,2],
+"classmrmeshpy_1_1IntrinsicDeloneSettings.html":[9,1,0,0,2,1782],
 "classmrmeshpy_1_1IntrinsicDeloneSettings.html":[9,1,1,0,1,1782],
 "classmrmeshpy_1_1IntrinsicDeloneSettings.html#a3e8de5da8dc1b9c9c0d56e79200eb36e":[9,1,0,0,2,1782,4],
 "classmrmeshpy_1_1IntrinsicDeloneSettings.html#a3e8de5da8dc1b9c9c0d56e79200eb36e":[9,1,1,0,1,1782,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX143 =
 "classmrmeshpy_1_1Laplacian_1_1Attractor.html#a224de068d5fa81e706cfd6f1f071dac8":[9,1,1,0,1,1804,0,5],
 "classmrmeshpy_1_1Laplacian_1_1Attractor.html#a4752c309a23b4c66eceaa183935dee11":[9,1,0,0,2,1804,0,6],
 "classmrmeshpy_1_1Laplacian_1_1Attractor.html#a4752c309a23b4c66eceaa183935dee11":[9,1,1,0,1,1804,0,6],
-"classmrmeshpy_1_1Laplacian_1_1Attractor.html#a6475ec8d836e4fdfeee67f912d90d61f":[9,1,0,0,2,1804,0,1],
-"classmrmeshpy_1_1Laplacian_1_1Attractor.html#a6475ec8d836e4fdfeee67f912d90d61f":[9,1,1,0,1,1804,0,1],
-"classmrmeshpy_1_1Laplacian_1_1Attractor.html#a64b363d43a11885acca86c295bc28c74":[9,1,0,0,2,1804,0,7]
+"classmrmeshpy_1_1Laplacian_1_1Attractor.html#a6475ec8d836e4fdfeee67f912d90d61f":[9,1,0,0,2,1804,0,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"MRNormalsToPoints_8h.html#a0534196421128baab974ea260f5c8f49":[9,2,2,0,0,0,0,1,234,18],
 "MRNormalsToPoints_8h.html#a16aa7e3ef04d824e77e686cb49c3a5eb":[9,2,2,0,0,0,0,1,234,9],
 "MRNormalsToPoints_8h.html#a17acd1d4c7c1c3f8c722c22addf106e4":[9,2,2,0,0,0,0,1,234,15],
 "MRNormalsToPoints_8h.html#a18537c6ef0a934141053885702fbc405":[9,2,2,0,0,0,0,1,234,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "MRObjectDistanceMap_8h.html#a9d08a31f31f3af29dcc0ec0ef7cbb6b9":[9,2,2,0,0,0,0,1,238,190],
 "MRObjectDistanceMap_8h.html#a9d0ee17ce8bd78869283589f09773444":[9,2,2,0,0,0,0,1,238,170],
 "MRObjectDistanceMap_8h.html#a9efbe7c0a6d3daf08a3e7880edc13fde":[9,2,2,0,0,0,0,1,238,188],
-"MRObjectDistanceMap_8h.html#aa18c4fe2e9ee6f3b945556ded1f492fe":[9,2,2,0,0,0,0,1,238,29],
-"MRObjectDistanceMap_8h.html#aa190e448f849689f8ac5a85dd35db385":[9,2,2,0,0,0,0,1,238,66]
+"MRObjectDistanceMap_8h.html#aa18c4fe2e9ee6f3b945556ded1f492fe":[9,2,2,0,0,0,0,1,238,29]
 };

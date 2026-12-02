@@ -1,5 +1,7 @@
 var NAVTREEINDEX221 =
 {
+"classmeshlib_1_1std__optional__MR__SignedDistanceToMeshResult.html#a029a61d8f236e2e70e5cff3b42c76440":[9,6,0,0,0,1126,8],
+"classmeshlib_1_1std__optional__MR__SignedDistanceToMeshResult.html#a029a61d8f236e2e70e5cff3b42c76440":[9,6,1,0,0,1126,8],
 "classmeshlib_1_1std__optional__MR__SignedDistanceToMeshResult.html#a04ae371adf04d2e8fe4ca34b1546e0d1":[9,6,0,0,0,1126,3],
 "classmeshlib_1_1std__optional__MR__SignedDistanceToMeshResult.html#a04ae371adf04d2e8fe4ca34b1546e0d1":[9,6,1,0,0,1126,3],
 "classmeshlib_1_1std__optional__MR__SignedDistanceToMeshResult.html#a0933bd3175473c0b0751b690e0fea01b":[9,6,0,0,0,1126,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX221 =
 "classmeshlib_1_1std__optional__MR__VertBitSet.html#aaa3d746164e1c38f31d25f6ac7480e91":[9,6,0,0,0,1138,7],
 "classmeshlib_1_1std__optional__MR__VertBitSet.html#aaa3d746164e1c38f31d25f6ac7480e91":[9,6,1,0,0,1138,7],
 "classmeshlib_1_1std__optional__MR__VertBitSet.html#ab45523b94cd2dc63cf27b6938948d975":[9,6,0,0,0,1138,2],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#ab45523b94cd2dc63cf27b6938948d975":[9,6,1,0,0,1138,2],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#ac28224d0c89feadb57eaa1d2577802d7":[9,6,0,0,0,1138,6],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#ac28224d0c89feadb57eaa1d2577802d7":[9,6,1,0,0,1138,6]
+"classmeshlib_1_1std__optional__MR__VertBitSet.html#ab45523b94cd2dc63cf27b6938948d975":[9,6,1,0,0,1138,2]
 };

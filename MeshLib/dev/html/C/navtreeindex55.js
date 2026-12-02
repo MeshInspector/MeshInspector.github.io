@@ -1,5 +1,6 @@
 var NAVTREEINDEX55 =
 {
+"MRLocalTriangulations_8h.html#af924f45d3602419626e62bc51be3808a":[9,2,2,0,0,0,0,1,161,3],
 "MRLocalTriangulations_8h.html#afe201534da46cb9e1184ba1cb7e423e3":[9,2,2,0,0,0,0,1,161,74],
 "MRLocalTriangulations_8h_source.html":[9,2,2,0,0,0,0,1,161],
 "MRMakePlane_8h.html":[9,2,2,0,0,0,0,1,162],
@@ -248,6 +249,5 @@ var NAVTREEINDEX55 =
 "MRMarkedContour_8h.html#a0d2ab7dd43bdcf3ae43ba793d433095f":[9,2,2,0,0,0,0,1,167,41],
 "MRMarkedContour_8h.html#a0e605d3322e4c90480c8c5e81dd12fae":[9,2,2,0,0,0,0,1,167,12],
 "MRMarkedContour_8h.html#a11b9779c7fa678498988c5312e6ab63d":[9,2,2,0,0,0,0,1,167,25],
-"MRMarkedContour_8h.html#a11caaef5af8d0dadfddcdc87283d80c4":[9,2,2,0,0,0,0,1,167,24],
-"MRMarkedContour_8h.html#a17268fef2ae17d5abcd9252865195a22":[9,2,2,0,0,0,0,1,167,44]
+"MRMarkedContour_8h.html#a11caaef5af8d0dadfddcdc87283d80c4":[9,2,2,0,0,0,0,1,167,24]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX242 =
 {
+"classmrmeshpy_1_1std__vector__Pdf__PaletteRowStats.html#afd03d5f4841a31547905e5fb8b96736d":[9,1,1,0,1,2386,9],
+"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html":[9,1,0,0,2,2387],
 "classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html":[9,1,1,0,1,2387],
 "classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a07168cd3ded44717658ee698e82de036":[9,1,0,0,2,2387,3],
 "classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a07168cd3ded44717658ee698e82de036":[9,1,1,0,1,2387,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX242 =
 "classmrmeshpy_1_1std__vector__RigidXf3__double.html#ad0c8d09751252982aede1863614e1140":[9,1,1,0,1,2396,3],
 "classmrmeshpy_1_1std__vector__SkyPatch.html":[9,1,0,0,2,2397],
 "classmrmeshpy_1_1std__vector__SkyPatch.html":[9,1,1,0,1,2397],
-"classmrmeshpy_1_1std__vector__SkyPatch.html#a18389052899236e780b69fa4d801a110":[9,1,0,0,2,2397,9],
-"classmrmeshpy_1_1std__vector__SkyPatch.html#a18389052899236e780b69fa4d801a110":[9,1,1,0,1,2397,9],
-"classmrmeshpy_1_1std__vector__SkyPatch.html#a1b7a60d59e286532e67b196b21dc47d3":[9,1,0,0,2,2397,3]
+"classmrmeshpy_1_1std__vector__SkyPatch.html#a18389052899236e780b69fa4d801a110":[9,1,0,0,2,2397,9]
 };

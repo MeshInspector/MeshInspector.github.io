@@ -1,5 +1,7 @@
 var NAVTREEINDEX285 =
 {
+"interfacemeshlib_1_1std__function__void__from__MR__SignDetectionMode_1_1Fn.html":[9,6,1,0,0,1088,0],
+"interfacemeshlib_1_1std__function__void__from__MR__SignDetectionMode_1_1Fn.html#ae8844e9caad6ad8e19d5c308c32be611":[9,6,0,0,0,1088,0,0],
 "interfacemeshlib_1_1std__function__void__from__MR__SignDetectionMode_1_1Fn.html#ae8844e9caad6ad8e19d5c308c32be611":[9,6,1,0,0,1088,0,0],
 "interfacemeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float_1_1Fn.html":[9,6,0,0,0,1089,0],
 "interfacemeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float_1_1Fn.html":[9,6,1,0,0,1089,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX285 =
 "std__function__void_8java.html":[9,6,2,0,0,1,0,0,1070],
 "std__function__void__from__MR__AABBTreePoints__ref_8java.html":[9,6,2,0,0,1,0,0,1078],
 "std__function__void__from__MR__AABBTree__ref_8java.html":[9,6,2,0,0,1,0,0,1077],
-"std__function__void__from__MR__EdgeId__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1079],
-"std__function__void__from__MR__EdgeId__MR__EdgeId__float_8java.html":[9,6,2,0,0,1,0,0,1080],
-"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8java.html":[9,6,2,0,0,1,0,0,1081]
+"std__function__void__from__MR__EdgeId__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1079]
 };

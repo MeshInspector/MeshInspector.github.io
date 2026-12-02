@@ -1,5 +1,6 @@
 var NAVTREEINDEX125 =
 {
+"classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a665d08cc504281e4506c57502a2104c1":[9,4,1,0,1204,6],
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a6ba431327c29fed725ddb8160436ff61":[9,4,1,0,1204,18],
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a765d444ee3374947835d060aeed86e86":[9,4,1,0,1204,2],
 "classstd__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a7dbc44a05f432e09f5ca3cc9425553a6":[9,4,1,0,1204,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX125 =
 "classstd__vector__MR__CurvePoint.html#ae087020abeb006c57554d1ec0e8fbe73":[9,4,1,0,1213,20],
 "classstd__vector__MR__CurvePoint.html#aff70ff011d338a20c92fc8e6f7b71af7":[9,4,1,0,1213,5],
 "classstd__vector__MR__Dipole__MR__Allocator__MR__Dipole.html":[9,4,1,0,1214],
-"classstd__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a1c33b81f48b81a6026dce2815ace7e27":[9,4,1,0,1214,16],
-"classstd__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a475be9bd2eaf83f2f467a5da43e40c20":[9,4,1,0,1214,4]
+"classstd__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a1c33b81f48b81a6026dce2815ace7e27":[9,4,1,0,1214,16]
 };

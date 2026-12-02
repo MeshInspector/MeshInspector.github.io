@@ -1,5 +1,7 @@
 var NAVTREEINDEX142 =
 {
+"classmeshlib_1_1Torus3f.html":[9,6,0,0,0,1568],
+"classmeshlib_1_1Torus3f.html":[9,6,1,0,0,1568],
 "classmeshlib_1_1Torus3f.html#a06aa4f69e07d359cb297220bbb364722":[9,6,0,0,0,1568,9],
 "classmeshlib_1_1Torus3f.html#a06aa4f69e07d359cb297220bbb364722":[9,6,1,0,0,1568,9],
 "classmeshlib_1_1Torus3f.html#a1d10116474d5bee1e6910dfa74469d3c":[9,6,0,0,0,1568,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX142 =
 "classmeshlib_1_1TriPointd.html#a0c52dbd6a05d9fc7da7d4ba174e25e66":[9,6,0,0,0,1582,7],
 "classmeshlib_1_1TriPointd.html#a0c52dbd6a05d9fc7da7d4ba174e25e66":[9,6,1,0,0,1582,7],
 "classmeshlib_1_1TriPointd.html#a13d06a19be4ada7e75d64f12098010c2":[9,6,0,0,0,1582,11],
-"classmeshlib_1_1TriPointd.html#a13d06a19be4ada7e75d64f12098010c2":[9,6,1,0,0,1582,11],
-"classmeshlib_1_1TriPointd.html#a42c253b37cac24c27367d872e10e9281":[9,6,0,0,0,1582,13],
-"classmeshlib_1_1TriPointd.html#a42c253b37cac24c27367d872e10e9281":[9,6,1,0,0,1582,13]
+"classmeshlib_1_1TriPointd.html#a13d06a19be4ada7e75d64f12098010c2":[9,6,1,0,0,1582,11]
 };

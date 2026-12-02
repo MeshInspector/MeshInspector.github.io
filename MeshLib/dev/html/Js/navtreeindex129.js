@@ -1,5 +1,6 @@
 var NAVTREEINDEX129 =
 {
+"classstd__vector__MR__Heap__float__MR__GraphVertId__std__greater__float__Element.html#a164b360ce8d09c2e7f4b7d6e74f8ced8":[9,4,1,0,1245,0],
 "classstd__vector__MR__Heap__float__MR__GraphVertId__std__greater__float__Element.html#a1a99402708d7667a677b5aeaa179f7ac":[9,4,1,0,1245,1],
 "classstd__vector__MR__Heap__float__MR__GraphVertId__std__greater__float__Element.html#a1b6384b02a43c4001973e17726b47f35":[9,4,1,0,1245,12],
 "classstd__vector__MR__Heap__float__MR__GraphVertId__std__greater__float__Element.html#a251c2b47e8d304aa1ebbefab1db0d471":[9,4,1,0,1245,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX129 =
 "classstd__vector__MR__Line3d__MR__Allocator__MR__Line3d.html#ae92eb361c03ea206e430a157809884ad":[9,4,1,0,1253,5],
 "classstd__vector__MR__Line3d__MR__Allocator__MR__Line3d.html#afdcbca9ac4e43da1a675c03c17a4f846":[9,4,1,0,1253,14],
 "classstd__vector__MR__LineSegm3f.html":[9,4,1,0,1256],
-"classstd__vector__MR__LineSegm3f.html#a0068506a99c5130c1212c7f092759d72":[9,4,1,0,1256,14],
-"classstd__vector__MR__LineSegm3f.html#a07b61bc0adeb33ae03c4ef6e2d8845ea":[9,4,1,0,1256,0]
+"classstd__vector__MR__LineSegm3f.html#a0068506a99c5130c1212c7f092759d72":[9,4,1,0,1256,14]
 };

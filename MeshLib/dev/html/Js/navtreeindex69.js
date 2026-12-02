@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"classRectIndexer.html#a4328e1edf482daf31721b204744c0361":[9,4,1,0,785,14],
 "classRectIndexer.html#a4b3f77e87744bd033510e0d16361bee9":[9,4,1,0,785,10],
 "classRectIndexer.html#a6383dc9ac532a769995ffebb415bd289":[9,4,1,0,785,5],
 "classRectIndexer.html#a6b406759011bff0420de59eaa8d3d7be":[9,4,1,0,785,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "classRingIterator__MR__NextEdgeSameLeft.html#a70f4a80f88973d4abf7efd3740e169c7":[9,4,1,0,799,0],
 "classRingIterator__MR__NextEdgeSameLeft.html#a7ee54c45a202220e4a6b2204908c7b4a":[9,4,1,0,799,6],
 "classRingIterator__MR__NextEdgeSameLeft.html#aa9637b4159ba28fbb8a1287f3b4906d3":[9,4,1,0,799,5],
-"classRingIterator__MR__NextEdgeSameLeft.html#ad276009e0785d059ec948e594c8b1f2b":[9,4,1,0,799,7],
-"classRingIterator__MR__NextEdgeSameOrigin.html":[9,4,1,0,800]
+"classRingIterator__MR__NextEdgeSameLeft.html#ad276009e0785d059ec948e594c8b1f2b":[9,4,1,0,799,7]
 };

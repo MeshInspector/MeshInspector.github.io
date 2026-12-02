@@ -4,6 +4,7 @@ var MRInTreePathBuilder_8h =
     [ "MR_InTreePathBuilder", "MRInTreePathBuilder_8h.html#a6e93071322f362e0b91110445fb894bf", null ],
     [ "MR_computeTreeLoopLeftAreas", "MRInTreePathBuilder_8h.html#a3962423d43bd5f15cc68886850c20a51", null ],
     [ "MR_InTreePathBuilder_build", "MRInTreePathBuilder_8h.html#a5e305376971abce6006c30a8b6aeae90", null ],
+    [ "MR_InTreePathBuilder_calcPathMetric", "MRInTreePathBuilder_8h.html#a81c89341e5a8014391498b524d36246a", null ],
     [ "MR_InTreePathBuilder_Construct", "MRInTreePathBuilder_8h.html#a69905bf1e10864fa2019c804caa95c03", null ],
     [ "MR_InTreePathBuilder_ConstructFromAnother", "MRInTreePathBuilder_8h.html#ae44c803b1781e921aefc1ba8536c672f", null ],
     [ "MR_InTreePathBuilder_Destroy", "MRInTreePathBuilder_8h.html#a63c5ecf80e7646cecf8c92a1e43e6138", null ],

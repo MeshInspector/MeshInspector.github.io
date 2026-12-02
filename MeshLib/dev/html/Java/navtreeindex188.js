@@ -1,5 +1,7 @@
 var NAVTREEINDEX188 =
 {
+"classmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#a3e168acacb4e80470771ad77e25cad7f":[9,6,0,0,0,1763,2],
+"classmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#a3e168acacb4e80470771ad77e25cad7f":[9,6,1,0,0,1763,2],
 "classmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#a7740b489d31c4ae9375a2c76bdd8c2fc":[9,6,0,0,0,1763,8],
 "classmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#a7740b489d31c4ae9375a2c76bdd8c2fc":[9,6,1,0,0,1763,8],
 "classmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#a8ef658ab32350b840bfc48fe6a0b2692":[9,6,0,0,0,1763,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX188 =
 "classmeshlib_1_1WholeEdgeMap.html#a31c48e68e2a991f02a3c58f16e134236":[9,6,0,0,0,1784,37],
 "classmeshlib_1_1WholeEdgeMap.html#a31c48e68e2a991f02a3c58f16e134236":[9,6,1,0,0,1784,37],
 "classmeshlib_1_1WholeEdgeMap.html#a37bc884551bbcceae962cfdd2d96331e":[9,6,0,0,0,1784,22],
-"classmeshlib_1_1WholeEdgeMap.html#a37bc884551bbcceae962cfdd2d96331e":[9,6,1,0,0,1784,22],
-"classmeshlib_1_1WholeEdgeMap.html#a3a1039750f6584c3bc9c175785a9cc80":[9,6,0,0,0,1784,33],
-"classmeshlib_1_1WholeEdgeMap.html#a3a1039750f6584c3bc9c175785a9cc80":[9,6,1,0,0,1784,33]
+"classmeshlib_1_1WholeEdgeMap.html#a37bc884551bbcceae962cfdd2d96331e":[9,6,1,0,0,1784,22]
 };

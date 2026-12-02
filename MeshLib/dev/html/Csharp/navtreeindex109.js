@@ -1,5 +1,6 @@
 var NAVTREEINDEX109 =
 {
+"classMR_1_1DracoSaveOptions.html#a6e61f804fead573508f475a100f91275":[9,3,0,0,0,1248,15],
 "classMR_1_1DracoSaveOptions.html#a7adf6e3c8dfa02e288ef0a8b1f2183b5":[9,3,0,0,0,1248,5],
 "classMR_1_1DracoSaveOptions.html#a8e0814dbaa75f4cdd056089dd3c44d06":[9,3,0,0,0,1248,22],
 "classMR_1_1DracoSaveOptions.html#a9bbbc3a9324662eecdcafcd088f548d6":[9,3,0,0,0,1248,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX109 =
 "classMR_1_1EdgeSetBitIterator.html#a2158259ba9421f0cc9d9c15f272c64d0":[9,3,0,0,0,1265,0],
 "classMR_1_1EdgeSetBitIterator.html#a50107f33d4c5f3755071d7ebecca6f60":[9,3,0,0,0,1265,1],
 "classMR_1_1EdgeSetBitIterator.html#a591f7c4eea857c2203432299113e97fc":[9,3,0,0,0,1265,6],
-"classMR_1_1EdgeSetBitIterator.html#a61f495bace95a9596b9874acfa949226":[9,3,0,0,0,1265,4],
-"classMR_1_1EdgeSetBitIterator.html#a9dfb1dea9fe232e3070d81c01987ff55":[9,3,0,0,0,1265,5]
+"classMR_1_1EdgeSetBitIterator.html#a61f495bace95a9596b9874acfa949226":[9,3,0,0,0,1265,4]
 };

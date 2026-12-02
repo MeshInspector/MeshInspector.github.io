@@ -29,7 +29,7 @@ var searchData=
   ['calcorientedarea_5ffloat_5ffloat_5fstd_5fvector_5fmr_5fvector3f_26',['calcOrientedArea_float_float_std_vector_MR_Vector3f',['../__all_8d_8mts.html#a0ae1721b38619528d06fed97988fb150',1,'_all.d.mts']]],
   ['calcoriginanddimensions_27',['calcOriginAndDimensions',['../__all_8d_8mts.html#ad0bb07d3904faab6410633f33f7b96ca',1,'_all.d.mts']]],
   ['calcpathlength_28',['calcPathLength',['../__all_8d_8mts.html#ad751424f9b9ba2b6d81c5545dbb9d49c',1,'_all.d.mts']]],
-  ['calcpathmetric_29',['calcPathMetric',['../__all_8d_8mts.html#ad80bf64ab08db1b96fca68fbfa4e1223',1,'_all.d.mts']]],
+  ['calcpathmetric_29',['calcPathMetric',['../classInTreePathBuilder.html#a3356872bfe26b7324072096e7f14c032',1,'InTreePathBuilder::calcPathMetric()'],['../__all_8d_8mts.html#ad80bf64ab08db1b96fca68fbfa4e1223',1,'calcPathMetric():&#160;_all.d.mts']]],
   ['calcselfintersections_30',['calcSelfIntersections',['../classFastWindingNumber.html#abc10daa3595c661a1ab086729094a25e',1,'FastWindingNumber::calcSelfIntersections()'],['../classIFastWindingNumber.html#a4b0dfe89ee326aa9f5312ee9e61e3b7d',1,'IFastWindingNumber::calcSelfIntersections()']]],
   ['calculateamendment_31',['calculateAmendment',['../classPointToPlaneAligningTransform.html#a62c8bf8372b7853dcb15f1c3c7e00bc3',1,'PointToPlaneAligningTransform']]],
   ['calculateamendmentwithscale_32',['calculateAmendmentWithScale',['../classPointToPlaneAligningTransform.html#a452c90dccb1069807a53c125fbd206e0',1,'PointToPlaneAligningTransform']]],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX160 =
 {
+"classMR_1_1VoxelsLoad.html#a4877b5ea79a241234ef88b527edc08e6ab4080bdf74febf04d578ff105cce9d3f":[9,3,0,0,0,1997,10,2],
 "classMR_1_1VoxelsLoad.html#a55db8dbf3f895bcd3d0f2a23a5da1b38":[9,3,0,0,0,1997,31],
 "classMR_1_1VoxelsLoad.html#a67fa635f15742a7398b6fe4540753b58":[9,3,0,0,0,1997,15],
 "classMR_1_1VoxelsLoad.html#a71c827fae1a3126702677c63cc0e5db3":[9,3,0,0,0,1997,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX160 =
 "classMR_1_1WeightedShell_1_1Const__DistanceVolumeCreationParams.html#a4ffaba3d1a08405ce3e63e9de53c01db":[9,3,0,0,0,2014,0,3],
 "classMR_1_1WeightedShell_1_1Const__DistanceVolumeCreationParams.html#a6dd740c546f0dcba747686bb5d36f4db":[9,3,0,0,0,2014,0,2],
 "classMR_1_1WeightedShell_1_1Const__DistanceVolumeCreationParams.html#a81add6b663e23bc418a3ec1380fc4126":[9,3,0,0,0,2014,0,8],
-"classMR_1_1WeightedShell_1_1Const__DistanceVolumeCreationParams.html#aa8b304219f78858998d35909b09fc4ae":[9,3,0,0,0,2014,0,5],
-"classMR_1_1WeightedShell_1_1Const__DistanceVolumeCreationParams.html#ab29f88005f855d8e897ff4d2f1eb0180":[9,3,0,0,0,2014,0,7]
+"classMR_1_1WeightedShell_1_1Const__DistanceVolumeCreationParams.html#aa8b304219f78858998d35909b09fc4ae":[9,3,0,0,0,2014,0,5]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX287 =
 {
+"std__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR__Vert8bd37bb8463d32682a884a5fa32ed126.html":[9,6,2,0,0,1,0,0,1326],
+"std__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__phmap_cff4f36b07256ed7ad7aa59729bb3257.html":[9,6,2,0,0,1,0,0,1327],
 "std__variant__float__MR__Vector3f_8java.html":[9,6,2,0,0,1,0,0,1316],
 "std__variant__int__float__bool__std__string__MR__Pdf__Cell__Empty_8java.html":[9,6,2,0,0,1,0,0,1317],
 "std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId_8java.html":[9,6,2,0,0,1,0,0,1328],

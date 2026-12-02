@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1LineParams.html#a13bf25d17b0cd12e3c276a80d170fa5b":[9,0,1,0,1,18,5,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineParams.html#a13bf25d17b0cd12e3c276a80d170fa5b":[9,0,2,0,1,7,5,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineParams.html#a3e5d9aec94bcefc9114f7d79bb08f798":[9,0,1,0,1,18,5,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineParams.html#a3e5d9aec94bcefc9114f7d79bb08f798":[9,0,2,0,1,7,5,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1IntersectionPrecomputes.html#af95502c89221bba3187782d4ed18199b":[9,0,0,19,379,8],
 "structMR_1_1IntersectionPrecomputes.html#affa5bcb7a516c4dda421ace86e2597c2":[9,0,0,1,19,5],
 "structMR_1_1IntersectionPrecomputes.html#affa5bcb7a516c4dda421ace86e2597c2":[9,0,0,19,379,5],
-"structMR_1_1IntersectionPrecomputes2.html":[9,0,0,1,20],
-"structMR_1_1IntersectionPrecomputes2.html":[9,0,0,19,385]
+"structMR_1_1IntersectionPrecomputes2.html":[9,0,0,1,20]
 };

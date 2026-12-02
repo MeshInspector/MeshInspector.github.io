@@ -151,6 +151,7 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstInTreePathBuilder.html','','clas
 Public Member Functions</h2></td></tr>
 <tr class="memitem:af61099e7d7abbe948e9f4916cd84dddc" id="r_af61099e7d7abbe948e9f4916cd84dddc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af61099e7d7abbe948e9f4916cd84dddc">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a1a6c40297efb8431213c2c57a72304ab" id="r_a1a6c40297efb8431213c2c57a72304ab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1std__vector__Id__EdgeTag.html">std_vector_Id_EdgeTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a6c40297efb8431213c2c57a72304ab">build</a> (self, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> start, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> finish)</td></tr>
+<tr class="memitem:ac64c67bab4b9e5ff1883d0d1cb0bd141" id="r_ac64c67bab4b9e5ff1883d0d1cb0bd141"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac64c67bab4b9e5ff1883d0d1cb0bd141">calcPathMetric</a> (self, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> start, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> finish, <a class="el" href="classmrmeshpy_1_1Const__func__float__from__Id__EdgeTag.html">Const_func_float_from_Id_EdgeTag</a> metric, float maxPathMetric=1.7976931348623157e+308)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">Generated from:  MR::InTreePathBuilder
@@ -220,6 +221,46 @@ Implicit copy constructor.
 </div><div class="memdoc">
 <pre class="fragment">finds the path in tree from start vertex to finish vertex;
 returns empty path if start == finish or if they belong to different trees of the forest
+</pre> 
+</div>
+</div>
+<a id="ac64c67bab4b9e5ff1883d0d1cb0bd141" name="ac64c67bab4b9e5ff1883d0d1cb0bd141"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac64c67bab4b9e5ff1883d0d1cb0bd141">&#9670;&#160;</a></span>calcPathMetric()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> float mrmeshpy.ConstInTreePathBuilder.calcPathMetric </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a></td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a></td>          <td class="paramname"><span class="paramname"><em>finish</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1Const__func__float__from__Id__EdgeTag.html">Const_func_float_from_Id_EdgeTag</a></td>          <td class="paramname"><span class="paramname"><em>metric</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float </td>          <td class="paramname"><span class="paramname"><em>maxPathMetric</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1.7976931348623157e+308</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns the sum of given metric over the edges of the path in tree from start vertex to finish vertex
+(the same as calcPathMetric( build( start, finish ), metric ), but without building the path and any memory allocations);
+returns 0 if start == finish and DBL_MAX if they belong to different trees of the forest;
+for a non-negative metric, returns immediately as soon as the sum exceeds maxPathMetric (then the returned value is greater than maxPathMetric, but can be less than the full sum)
 </pre> 
 </div>
 </div>

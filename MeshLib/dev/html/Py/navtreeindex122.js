@@ -1,5 +1,7 @@
 var NAVTREEINDEX122 =
 {
+"classmrmeshpy_1_1DecimateSettings.html#a337a82787d60464dc85f5383d03f88b3":[9,1,1,0,1,1522,7],
+"classmrmeshpy_1_1DecimateSettings.html#a33ecd64ac77d29718cd98dcb9e4b5abf":[9,1,0,0,2,1522,51],
 "classmrmeshpy_1_1DecimateSettings.html#a33ecd64ac77d29718cd98dcb9e4b5abf":[9,1,1,0,1,1522,51],
 "classmrmeshpy_1_1DecimateSettings.html#a34000e8c744d1ed8b0f0c587345048fd":[9,1,0,0,2,1522,17],
 "classmrmeshpy_1_1DecimateSettings.html#a34000e8c744d1ed8b0f0c587345048fd":[9,1,1,0,1,1522,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX122 =
 "classmrmeshpy_1_1DenseBox.html":[9,1,1,0,1,1528],
 "classmrmeshpy_1_1DenseBox.html#a2aa50e7fbd372846c136776350f7bb5e":[9,1,0,0,2,1528,6],
 "classmrmeshpy_1_1DenseBox.html#a2aa50e7fbd372846c136776350f7bb5e":[9,1,1,0,1,1528,6],
-"classmrmeshpy_1_1DenseBox.html#a492243349bae92ead83ad2c2ac95d6de":[9,1,0,0,2,1528,0],
-"classmrmeshpy_1_1DenseBox.html#a492243349bae92ead83ad2c2ac95d6de":[9,1,1,0,1,1528,0],
-"classmrmeshpy_1_1DenseBox.html#a781ecf86252b5d3281b361ef45b4048b":[9,1,0,0,2,1528,4]
+"classmrmeshpy_1_1DenseBox.html#a492243349bae92ead83ad2c2ac95d6de":[9,1,0,0,2,1528,0]
 };

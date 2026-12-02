@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"MRMeshTriPoint_8h.html#a7c586d447717f1fbe7c37a5dc39bec5a":[9,2,2,0,0,0,0,1,223,47],
 "MRMeshTriPoint_8h.html#a7e805387b73f9b52afdd92f84cdbefb3":[9,2,2,0,0,0,0,1,223,19],
 "MRMeshTriPoint_8h.html#a7e83973f1415759e10ccea5a3b3b5cbc":[9,2,2,0,0,0,0,1,223,67],
 "MRMeshTriPoint_8h.html#a7f19a4c391678ec76b8b82df654c7ca7":[9,2,2,0,0,0,0,1,223,43],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "MRMesh_8h.html#ae80c51c24a00bfe4e14604a16da05b50":[9,2,2,0,0,0,0,1,173,35],
 "MRMesh_8h.html#ae969980d134dab37db041e67e8210e98":[9,2,2,0,0,0,0,1,173,60],
 "MRMesh_8h.html#aeaaaacfbe283dcc72b4d746621ecc651":[9,2,2,0,0,0,0,1,173,146],
-"MRMesh_8h.html#aeab3f199d5e9abce5de5777234cdada0":[9,2,2,0,0,0,0,1,173,132],
-"MRMesh_8h.html#aebe6e66e91a7ef13794b4a17830ba59e":[9,2,2,0,0,0,0,1,173,12]
+"MRMesh_8h.html#aeab3f199d5e9abce5de5777234cdada0":[9,2,2,0,0,0,0,1,173,132]
 };
