@@ -1,7 +1,7 @@
 var MRSegmentMesh_8h =
 [
     [ "MR::GroupOrder", "group__GeneralGroup.html#ga13c6625ef2ade2be056564a39a8474d2", null ],
-    [ "MR::findLargestNarrowNeckSegment", "group__GeneralGroup.html#gaadad92953254c3303e9b0e68932419cf", null ],
+    [ "MR::findLargestNarrowNeckSegment", "group__GeneralGroup.html#gad01ab1e334644f57e602ed620188dc6e", null ],
     [ "MR::findLargestSegmentByNarrowLoops", "group__GeneralGroup.html#ga45cc13ae42d9ef903db618844e24c18f", null ],
     [ "MR::findSegmentBoundaries", "group__GeneralGroup.html#gac580b9d1848e2c9bfd901ec9190cbdd8", null ],
     [ "MR::findSegmentBoundaries", "group__GeneralGroup.html#gaeebd4bef93283f73be72ea619fe1eca3", null ],

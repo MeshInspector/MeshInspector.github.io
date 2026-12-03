@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"classMR_1_1ChangVoxelSelectionAction.html#a1c6478bba64fd8e47256e3103d945106":[9,3,0,0,0,212,5],
 "classMR_1_1ChangVoxelSelectionAction.html#a20eff995d8d74dfb6ad01d9b0aa118eb":[9,3,0,0,0,212,2],
 "classMR_1_1ChangVoxelSelectionAction.html#a6057cf602ef3a35238b374a070de3fde":[9,3,0,0,0,212,4],
 "classMR_1_1ChangVoxelSelectionAction.html#a7c97719d888ca0660e62cd6b8d7bddb3":[9,3,0,0,0,212,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "classMR_1_1ChangePointCloudPointsAction.html#a548c82473836aba10424b7209bd3eb73":[9,3,0,0,0,200,1],
 "classMR_1_1ChangePointCloudPointsAction.html#a5e008b332b248ee55fa6843e93bb8771":[9,3,0,0,0,200,0],
 "classMR_1_1ChangePointCloudPointsAction.html#a787247bace822ebfd9e0f69722de95b1":[9,3,0,0,0,200,4],
-"classMR_1_1ChangePointCloudPointsAction.html#a8654d9d0db6f94a1645f02b10787f77b":[9,3,0,0,0,200,2],
-"classMR_1_1ChangePointCloudPointsAction.html#a99c78e51614ea1ec44c4c7748752ec57":[9,3,0,0,0,200,5]
+"classMR_1_1ChangePointCloudPointsAction.html#a8654d9d0db6f94a1645f02b10787f77b":[9,3,0,0,0,200,2]
 };

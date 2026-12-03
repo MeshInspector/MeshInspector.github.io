@@ -633,7 +633,6 @@ var annotated_dup =
       [ "Historian", "classMR_1_1Historian.html", "classMR_1_1Historian" ],
       [ "HistoryAction", "classMR_1_1HistoryAction.html", "classMR_1_1HistoryAction" ],
       [ "HistoryStore", "classMR_1_1HistoryStore.html", "classMR_1_1HistoryStore" ],
-      [ "HoleAwareSegmentData", "structMR_1_1HoleAwareSegmentData.html", "structMR_1_1HoleAwareSegmentData" ],
       [ "HoleEdgePoint", "structMR_1_1HoleEdgePoint.html", "structMR_1_1HoleEdgePoint" ],
       [ "HoleFillPlan", "structMR_1_1HoleFillPlan.html", "structMR_1_1HoleFillPlan" ],
       [ "IComputePointsToDistanceFunctionVolume", "classMR_1_1IComputePointsToDistanceFunctionVolume.html", "classMR_1_1IComputePointsToDistanceFunctionVolume" ],

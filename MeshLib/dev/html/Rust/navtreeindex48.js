@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html":[9,5,1,0,0,267],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a05ac3e02b66a73446c852fdb93d5d2e2":[9,5,0,0,0,280,8],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a05ac3e02b66a73446c852fdb93d5d2e2":[9,5,1,0,0,267,8],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a06fab0da26569992f0b01e0b9b5fd417":[9,5,0,0,0,280,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "structmeshlib_1_1DistanceMeasurementObject.html":[9,5,1,0,0,273],
 "structmeshlib_1_1DistanceMeasurementObject.html#a008af766e96ee9450e1150da70c737da":[9,5,0,0,0,286,33],
 "structmeshlib_1_1DistanceMeasurementObject.html#a008af766e96ee9450e1150da70c737da":[9,5,1,0,0,273,33],
-"structmeshlib_1_1DistanceMeasurementObject.html#a018cf674b1a22ed47e97cd32a4c8ce58":[9,5,0,0,0,286,61],
-"structmeshlib_1_1DistanceMeasurementObject.html#a018cf674b1a22ed47e97cd32a4c8ce58":[9,5,1,0,0,273,61]
+"structmeshlib_1_1DistanceMeasurementObject.html#a018cf674b1a22ed47e97cd32a4c8ce58":[9,5,0,0,0,286,61]
 };

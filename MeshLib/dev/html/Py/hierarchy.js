@@ -3815,12 +3815,7 @@ var hierarchy =
       [ "mrmeshpy.SimpleSegmentBdData", "classmrmeshpy_1_1SimpleSegmentBdData.html", null ]
     ] ],
     [ "mrmeshpy.ConstSimpleSegmentData", "classmrmeshpy_1_1ConstSimpleSegmentData.html", [
-      [ "mrmeshpy.ConstHoleAwareSegmentData", "classmrmeshpy_1_1ConstHoleAwareSegmentData.html", [
-        [ "mrmeshpy.HoleAwareSegmentData", "classmrmeshpy_1_1HoleAwareSegmentData.html", null ]
-      ] ],
-      [ "mrmeshpy.SimpleSegmentData", "classmrmeshpy_1_1SimpleSegmentData.html", [
-        [ "mrmeshpy.HoleAwareSegmentData", "classmrmeshpy_1_1HoleAwareSegmentData.html", null ]
-      ] ]
+      [ "mrmeshpy.SimpleSegmentData", "classmrmeshpy_1_1SimpleSegmentData.html", null ]
     ] ],
     [ "mrmeshpy.ConstSimpleSegmentPolicy", "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html", [
       [ "mrmeshpy.SimpleSegmentPolicy", "classmrmeshpy_1_1SimpleSegmentPolicy.html", null ]

@@ -597,7 +597,6 @@ var annotated_dup =
     [ "HexPalette", "classHexPalette.html", "classHexPalette" ],
     [ "Histogram", "classHistogram.html", "classHistogram" ],
     [ "HistoryAction", "classHistoryAction.html", "classHistoryAction" ],
-    [ "HoleAwareSegmentData", "classHoleAwareSegmentData.html", "classHoleAwareSegmentData" ],
     [ "HoleFillPlan", "classHoleFillPlan.html", "classHoleFillPlan" ],
     [ "IComputePointsToDistanceFunctionVolume", "classIComputePointsToDistanceFunctionVolume.html", "classIComputePointsToDistanceFunctionVolume" ],
     [ "IComputePointsToDistanceVolume", "classIComputePointsToDistanceVolume.html", "classIComputePointsToDistanceVolume" ],

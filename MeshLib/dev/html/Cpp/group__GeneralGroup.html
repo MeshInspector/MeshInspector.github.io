@@ -700,8 +700,6 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parameters that are used for sampling of the <a class="el" href="classMR_1_1MultiwayICP.html">MultiwayICP</a> objects.  <a href="structMR_1_1MultiwayICPSamplingParameters.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AMultiwayICP" id="r_MR_3A_3AMultiwayICP"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1MultiwayICP.html">MR::MultiwayICP</a></td></tr>
 <tr class="memitem:MR_3A_3AMutexOwner" id="r_MR_3A_3AMutexOwner"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MutexOwner.html">MR::MutexOwner</a></td></tr>
-<tr class="memitem:MR_3A_3AHoleAwareSegmentData" id="r_MR_3A_3AHoleAwareSegmentData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1HoleAwareSegmentData.html">MR::HoleAwareSegmentData</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">data of one segment for <a class="el" href="classMR_1_1MeshSegmenter.html">MeshSegmenter</a>: its area and the length of its boundary with mesh holes  <a href="structMR_1_1HoleAwareSegmentData.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ANarrowNeckSegmentPolicy" id="r_MR_3A_3ANarrowNeckSegmentPolicy"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1NarrowNeckSegmentPolicy.html">MR::NarrowNeckSegmentPolicy</a></td></tr>
 <tr class="memitem:MR_3A_3ANesting_3A_3ANestingResult" id="r_MR_3A_3ANesting_3A_3ANestingResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1Nesting_1_1NestingResult.html">MR::Nesting::NestingResult</a></td></tr>
 <tr class="memitem:MR_3A_3ANesting_3A_3AMeshXf" id="r_MR_3A_3ANesting_3A_3AMeshXf"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1Nesting_1_1MeshXf.html">MR::Nesting::MeshXf</a></td></tr>
@@ -1790,7 +1788,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ga331d6b27226046972c32b7d946f0624b" id="r_ga331d6b27226046972c32b7d946f0624b"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga331d6b27226046972c32b7d946f0624b">MR::ICPGroupProjector</a> = std::function&lt;void( const Vector3f&amp; p, <a class="el" href="structMR_1_1MeshOrPoints_1_1ProjectionResult.html">MeshOrPoints::ProjectionResult</a>&amp; res, ObjId&amp; resId )&gt;</td></tr>
 <tr class="memitem:ga3d0081672e0ccdc9545b8df2b84c3663" id="r_ga3d0081672e0ccdc9545b8df2b84c3663"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3d0081672e0ccdc9545b8df2b84c3663">MR::ICPPairsGrid</a> = <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt;<a class="el" href="classMR_1_1Vector.html">Vector</a>&lt;<a class="el" href="structMR_1_1ICPGroupPairs.html">ICPGroupPairs</a>, <a class="el" href="#gab448f2e256aabf3e97eaaef010380fb1">ICPElementId</a>&gt;, <a class="el" href="#gab448f2e256aabf3e97eaaef010380fb1">ICPElementId</a>&gt;</td></tr>
 <tr class="memitem:ga37a8e0d52c2729455ea42255f7d90942" id="r_ga37a8e0d52c2729455ea42255f7d90942"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga37a8e0d52c2729455ea42255f7d90942">MR::MultiwayICP::PairsPerLayer</a> = <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt;<a class="el" href="#ga3d0081672e0ccdc9545b8df2b84c3663">ICPPairsGrid</a>, <a class="el" href="#gadd4fa046bbf16a56e7eae86658185885">ICPLayer</a>&gt;</td></tr>
-<tr class="memitem:gaf6eb7e7b6ace94af407a1ef85f24d6ec" id="r_gaf6eb7e7b6ace94af407a1ef85f24d6ec"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">MR::NarrowNeckSegmentPolicy::SegmentData</a> = <a class="el" href="structMR_1_1HoleAwareSegmentData.html">HoleAwareSegmentData</a></td></tr>
+<tr class="memitem:gad6edbab070625737f35f0493963ec8a5" id="r_gad6edbab070625737f35f0493963ec8a5"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad6edbab070625737f35f0493963ec8a5">MR::NarrowNeckSegmentPolicy::SegmentData</a> = <a class="el" href="structMR_1_1SimpleSegmentData.html">SimpleSegmentData</a></td></tr>
 <tr class="memitem:ga5f7b09ab26e7f33175e583379ebd2b64" id="r_ga5f7b09ab26e7f33175e583379ebd2b64"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5f7b09ab26e7f33175e583379ebd2b64">MR::NarrowNeckSegmentPolicy::SegmentBdData</a> = <a class="el" href="structMR_1_1SimpleSegmentBdData.html">SimpleSegmentBdData</a></td></tr>
 <tr class="memitem:gab6bd7006ecd86f31248360a557a17d09" id="r_gab6bd7006ecd86f31248360a557a17d09"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab6bd7006ecd86f31248360a557a17d09">MR::ObjectComparableWithReference::ComparisonReferenceValue::Var</a> = std::variant&lt;float, Vector3f&gt;</td></tr>
 <tr class="memitem:gae2ed923e558fd3193c040fc672e7e537" id="r_gae2ed923e558fd3193c040fc672e7e537"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae2ed923e558fd3193c040fc672e7e537">MR::ObjectGcode::GcodeChangedSignal</a> = <a class="el" href="structMR_1_1Signal.html">Signal</a>&lt;void( uint32_t mask )&gt;</td></tr>
@@ -6634,10 +6632,9 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga8e3788887677b1c7381950a3aa7dcaac" id="r_ga8e3788887677b1c7381950a3aa7dcaac"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8e3788887677b1c7381950a3aa7dcaac">MR::MutexOwner::MutexOwner</a> (<a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;&amp;) noexcept</td></tr>
 <tr class="memitem:gabb7351b3a06553b474e90d20d68efc30" id="r_gabb7351b3a06553b474e90d20d68efc30"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabb7351b3a06553b474e90d20d68efc30">MR::MutexOwner::operator=</a> (const <a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;) noexcept</td></tr>
 <tr class="memitem:gaccbf59471a9ce12f038a0358ae18405b" id="r_gaccbf59471a9ce12f038a0358ae18405b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaccbf59471a9ce12f038a0358ae18405b">MR::MutexOwner::operator=</a> (<a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;&amp;) noexcept</td></tr>
-<tr class="memitem:gac8bc55af91198c44cd34f6b2bbc0e2a4" id="r_gac8bc55af91198c44cd34f6b2bbc0e2a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1HoleAwareSegmentData.html">HoleAwareSegmentData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac8bc55af91198c44cd34f6b2bbc0e2a4">MR::HoleAwareSegmentData::operator+=</a> (const <a class="el" href="structMR_1_1HoleAwareSegmentData.html">HoleAwareSegmentData</a> &amp;r)</td></tr>
-<tr class="memitem:ga4e721cfdc1c3174bc20ee223a78458e5" id="r_ga4e721cfdc1c3174bc20ee223a78458e5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">SegmentData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4e721cfdc1c3174bc20ee223a78458e5">MR::NarrowNeckSegmentPolicy::segmentFromTri</a> (FaceId f) const</td></tr>
+<tr class="memitem:ga4e721cfdc1c3174bc20ee223a78458e5" id="r_ga4e721cfdc1c3174bc20ee223a78458e5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4e721cfdc1c3174bc20ee223a78458e5">MR::NarrowNeckSegmentPolicy::segmentFromTri</a> (FaceId f) const</td></tr>
 <tr class="memitem:gaa266bd2c5df60509cdf75fe73f22efe9" id="r_gaa266bd2c5df60509cdf75fe73f22efe9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga5f7b09ab26e7f33175e583379ebd2b64">SegmentBdData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa266bd2c5df60509cdf75fe73f22efe9">MR::NarrowNeckSegmentPolicy::bdFromEdge</a> (UndirectedEdgeId ue) const</td></tr>
-<tr class="memitem:ga4132ae2330f1e5c181dd92627b4ba0a2" id="r_ga4132ae2330f1e5c181dd92627b4ba0a2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4132ae2330f1e5c181dd92627b4ba0a2">MR::NarrowNeckSegmentPolicy::mergePenalty</a> (const <a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">SegmentData</a> &amp;a, const <a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">SegmentData</a> &amp;b, const <a class="el" href="#ga5f7b09ab26e7f33175e583379ebd2b64">SegmentBdData</a> &amp;bd) const</td></tr>
+<tr class="memitem:ga4132ae2330f1e5c181dd92627b4ba0a2" id="r_ga4132ae2330f1e5c181dd92627b4ba0a2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4132ae2330f1e5c181dd92627b4ba0a2">MR::NarrowNeckSegmentPolicy::mergePenalty</a> (const <a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a> &amp;a, const <a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a> &amp;b, const <a class="el" href="#ga5f7b09ab26e7f33175e583379ebd2b64">SegmentBdData</a> &amp;bd) const</td></tr>
 <tr class="memitem:ga2c281ad2e2056d9b040ad3e365f4575a" id="r_ga2c281ad2e2056d9b040ad3e365f4575a"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:ga2c281ad2e2056d9b040ad3e365f4575a template"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2c281ad2e2056d9b040ad3e365f4575a">MR::detail::signStep</a> (T x)</td></tr>
 <tr class="memdesc:ga2c281ad2e2056d9b040ad3e365f4575a"><td class="mdescLeft">&#160;</td><td class="mdescRight">+1 for positive x and -1 (all bits set) for negative x, as an unsigned integer of the same size as x  <br /></td></tr>
@@ -8045,7 +8042,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gadb3726c677eae05ad9e1d00f757913c0" id="r_gadb3726c677eae05ad9e1d00f757913c0"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="classMR_1_1CNCMachineSettings.html">CNCMachineSettings</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadb3726c677eae05ad9e1d00f757913c0">MR::SceneSettings::getCNCMachineSettings</a> ()</td></tr>
 <tr class="memitem:gaeeec7a68a9468bf16f9a6de3ab6566bf" id="r_gaeeec7a68a9468bf16f9a6de3ab6566bf"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaeeec7a68a9468bf16f9a6de3ab6566bf">MR::SceneSettings::setCNCMachineSettings</a> (const <a class="el" href="classMR_1_1CNCMachineSettings.html">CNCMachineSettings</a> &amp;settings)</td></tr>
 <tr class="memitem:gaabda96d9384f3d5e65c51a7147840ab1" id="r_gaabda96d9384f3d5e65c51a7147840ab1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaabda96d9384f3d5e65c51a7147840ab1">MR::segmentMesh</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;curvMetric, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
-<tr class="memitem:gaadad92953254c3303e9b0e68932419cf" id="r_gaadad92953254c3303e9b0e68932419cf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaadad92953254c3303e9b0e68932419cf">MR::findLargestNarrowNeckSegment</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;curvMetric, double maxNeckLength, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
+<tr class="memitem:gad01ab1e334644f57e602ed620188dc6e" id="r_gad01ab1e334644f57e602ed620188dc6e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad01ab1e334644f57e602ed620188dc6e">MR::findLargestNarrowNeckSegment</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;curvMetric, double maxNeckLength, double minAreaFactor, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
 <tr class="memitem:ga45cc13ae42d9ef903db618844e24c18f" id="r_ga45cc13ae42d9ef903db618844e24c18f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga45cc13ae42d9ef903db618844e24c18f">MR::findLargestSegmentByNarrowLoops</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;metric, double maxNeckLength, double minSideArea, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
 <tr class="memitem:ga705b0d6e628972830ae6d1e5dd65f8e4" id="r_ga705b0d6e628972830ae6d1e5dd65f8e4"><td class="memItemLeft" align="right" valign="top">FaceMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga705b0d6e628972830ae6d1e5dd65f8e4">MR::findSegmentRoots</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &amp;groupOrder, int numSegments)</td></tr>
 <tr class="memitem:gac580b9d1848e2c9bfd901ec9190cbdd8" id="r_gac580b9d1848e2c9bfd901ec9190cbdd8"><td class="memItemLeft" align="right" valign="top">UndirectedEdgeBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac580b9d1848e2c9bfd901ec9190cbdd8">MR::findSegmentBoundaries</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const FaceMap &amp;segmentRoots)</td></tr>
@@ -13569,11 +13566,11 @@ Variables</h2></td></tr>
 <tr class="memitem:ga570e9c958781bc09007f518931ca7b74" id="r_ga570e9c958781bc09007f518931ca7b74"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga570e9c958781bc09007f518931ca7b74">MR::MultiwayICPSamplingParameters::cb</a></td></tr>
 <tr class="memdesc:ga570e9c958781bc09007f518931ca7b74"><td class="mdescLeft">&#160;</td><td class="mdescRight">callback for progress reports  <br /></td></tr>
 <tr class="memitem:gafe506db675110c0beedd8a6d3b8ab19e" id="r_gafe506db675110c0beedd8a6d3b8ab19e"><td class="memItemLeft" align="right" valign="top">std::mutex&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafe506db675110c0beedd8a6d3b8ab19e">MR::MutexOwner::m</a></td></tr>
-<tr class="memitem:gacfc373fb90fa96aaa6716059f3baff1f" id="r_gacfc373fb90fa96aaa6716059f3baff1f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacfc373fb90fa96aaa6716059f3baff1f">MR::HoleAwareSegmentData::holeBdLength</a> = 0</td></tr>
-<tr class="memdesc:gacfc373fb90fa96aaa6716059f3baff1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">the length of segment's boundary with mesh holes  <br /></td></tr>
 <tr class="memitem:gabe46259e5d12049617a46a17dbb8b0bd" id="r_gabe46259e5d12049617a46a17dbb8b0bd"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabe46259e5d12049617a46a17dbb8b0bd">MR::NarrowNeckSegmentPolicy::mesh</a></td></tr>
 <tr class="memitem:gaab148f56cfbe14b0b8bd6bb296c2b064" id="r_gaab148f56cfbe14b0b8bd6bb296c2b064"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaab148f56cfbe14b0b8bd6bb296c2b064">MR::NarrowNeckSegmentPolicy::curvMetric</a></td></tr>
 <tr class="memitem:ga1e8a96ea64247af305e31f3645aef7e1" id="r_ga1e8a96ea64247af305e31f3645aef7e1"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1e8a96ea64247af305e31f3645aef7e1">MR::NarrowNeckSegmentPolicy::maxNeckLength</a> = 0</td></tr>
+<tr class="memitem:ga8f1b58a662ae3758298250b7f268c2ac" id="r_ga8f1b58a662ae3758298250b7f268c2ac"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8f1b58a662ae3758298250b7f268c2ac">MR::NarrowNeckSegmentPolicy::minAreaFactor</a> = 0</td></tr>
+<tr class="memdesc:ga8f1b58a662ae3758298250b7f268c2ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">two segments are not merged over a narrow neck only if the area of each of them is larger than this factor multiplied by the square of the neck length  <br /></td></tr>
 <tr class="memitem:ga7137a970db478b455991a3a8419cbfd3" id="r_ga7137a970db478b455991a3a8419cbfd3"><td class="memItemLeft" align="right" valign="top">AffineXf3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7137a970db478b455991a3a8419cbfd3">MR::Nesting::NestingResult::xf</a></td></tr>
 <tr class="memdesc:ga7137a970db478b455991a3a8419cbfd3"><td class="mdescLeft">&#160;</td><td class="mdescRight">best found xf for this object (might be equal with input xf if no good nesting was found)  <br /></td></tr>
 <tr class="memitem:gad2ca6cbc05de79bee8739cc5d9c30c29" id="r_gad2ca6cbc05de79bee8739cc5d9c30c29"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad2ca6cbc05de79bee8739cc5d9c30c29">MR::Nesting::NestingResult::nested</a> { false }</td></tr>
@@ -22164,14 +22161,14 @@ template&lt;typename Policy&gt; </div>
 
 </div>
 </div>
-<a id="gaf6eb7e7b6ace94af407a1ef85f24d6ec" name="gaf6eb7e7b6ace94af407a1ef85f24d6ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">&#9670;&#160;</a></span>SegmentData <span class="overload">[2/3]</span></h2>
+<a id="gad6edbab070625737f35f0493963ec8a5" name="gad6edbab070625737f35f0493963ec8a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad6edbab070625737f35f0493963ec8a5">&#9670;&#160;</a></span>SegmentData <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">using <a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">MR::NarrowNeckSegmentPolicy::SegmentData</a> = <a class="el" href="structMR_1_1HoleAwareSegmentData.html">HoleAwareSegmentData</a></td>
+          <td class="memname">using <a class="el" href="#gad6edbab070625737f35f0493963ec8a5">MR::NarrowNeckSegmentPolicy::SegmentData</a> = <a class="el" href="structMR_1_1SimpleSegmentData.html">SimpleSegmentData</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -77176,8 +77173,8 @@ template&lt;typename I&gt; </div>
 
 </div>
 </div>
-<a id="gaadad92953254c3303e9b0e68932419cf" name="gaadad92953254c3303e9b0e68932419cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaadad92953254c3303e9b0e68932419cf">&#9670;&#160;</a></span>findLargestNarrowNeckSegment()</h2>
+<a id="gad01ab1e334644f57e602ed620188dc6e" name="gad01ab1e334644f57e602ed620188dc6e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad01ab1e334644f57e602ed620188dc6e">&#9670;&#160;</a></span>findLargestNarrowNeckSegment()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -77203,6 +77200,11 @@ template&lt;typename I&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>minAreaFactor</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>progress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
@@ -77216,7 +77218,8 @@ template&lt;typename I&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRSegmentMesh_8h.html">MRMesh/MRSegmentMesh.h</a>&gt;</code></p>
 <p>segments the mesh using <a class="el" href="classMR_1_1MeshSegmenter.html">MeshSegmenter</a> with <a class="el" href="structMR_1_1NarrowNeckSegmentPolicy.html">NarrowNeckSegmentPolicy</a> till no more merges are allowed, and returns the faces of the largest by area segment; the parts attached to it only by a narrow neck (e.g. scanning artifacts) are not included in the result; segment boundaries tend to pass over the edges with HIGH values of curvMetric (e.g. sharp convex edges for edgeDihedralAngleMetric) </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">maxNeckLength</td><td>two segments are not merged if their common boundary (neck) is shorter than this value, and at least one of them has the boundary with mesh holes longer than the neck </td></tr>
+    <tr><td class="paramname">maxNeckLength</td><td>two segments are not merged if their common boundary (neck) is shorter than this value, and the area of each of them is larger than minAreaFactor * sqr( neck length ) </td></tr>
+    <tr><td class="paramname">minAreaFactor</td><td>two segments are not merged over a narrow neck only if the area of each of them is larger than this factor multiplied by the square of the neck length </td></tr>
   </table>
   </dd>
 </dl>
@@ -129267,12 +129270,12 @@ template&lt;typename B&gt; </div>
         <tr>
           <td class="memname">double MR::NarrowNeckSegmentPolicy::mergePenalty </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">SegmentData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">SegmentData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+          <td class="paramtype">const <a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -145988,7 +145991,7 @@ template&lt;typename N&gt; </div>
 </div>
 </div>
 <a id="ga878fb317a1812fcecb1a38141767edce" name="ga878fb317a1812fcecb1a38141767edce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga878fb317a1812fcecb1a38141767edce">&#9670;&#160;</a></span>operator+=() <span class="overload">[1/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga878fb317a1812fcecb1a38141767edce">&#9670;&#160;</a></span>operator+=() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146015,7 +146018,7 @@ template&lt;typename N&gt; </div>
 </div>
 </div>
 <a id="ga91d690a2375168d047a346239b7c38b7" name="ga91d690a2375168d047a346239b7c38b7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga91d690a2375168d047a346239b7c38b7">&#9670;&#160;</a></span>operator+=() <span class="overload">[2/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga91d690a2375168d047a346239b7c38b7">&#9670;&#160;</a></span>operator+=() <span class="overload">[2/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146042,7 +146045,7 @@ template&lt;typename N&gt; </div>
 </div>
 </div>
 <a id="ga1548c8b49e2d0748f03f7ea76d82aab4" name="ga1548c8b49e2d0748f03f7ea76d82aab4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1548c8b49e2d0748f03f7ea76d82aab4">&#9670;&#160;</a></span>operator+=() <span class="overload">[3/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1548c8b49e2d0748f03f7ea76d82aab4">&#9670;&#160;</a></span>operator+=() <span class="overload">[3/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146070,35 +146073,8 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="gac8bc55af91198c44cd34f6b2bbc0e2a4" name="gac8bc55af91198c44cd34f6b2bbc0e2a4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac8bc55af91198c44cd34f6b2bbc0e2a4">&#9670;&#160;</a></span>operator+=() <span class="overload">[4/14]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="structMR_1_1HoleAwareSegmentData.html">HoleAwareSegmentData</a> &amp; MR::HoleAwareSegmentData::operator+= </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="structMR_1_1HoleAwareSegmentData.html">HoleAwareSegmentData</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRNarrowNeckSegmentPolicy_8h.html">MRMesh/MRNarrowNeckSegmentPolicy.h</a>&gt;</code></p>
-
-</div>
-</div>
 <a id="ga45a07dcbe1b8b9ac4949d19e26fecc99" name="ga45a07dcbe1b8b9ac4949d19e26fecc99"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga45a07dcbe1b8b9ac4949d19e26fecc99">&#9670;&#160;</a></span>operator+=() <span class="overload">[5/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga45a07dcbe1b8b9ac4949d19e26fecc99">&#9670;&#160;</a></span>operator+=() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146127,7 +146103,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga337b0c21aac551ab640f040502beb1e2" name="ga337b0c21aac551ab640f040502beb1e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga337b0c21aac551ab640f040502beb1e2">&#9670;&#160;</a></span>operator+=() <span class="overload">[6/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga337b0c21aac551ab640f040502beb1e2">&#9670;&#160;</a></span>operator+=() <span class="overload">[5/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146154,7 +146130,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gadb51a18dba8809f1bec78ac608393a68" name="gadb51a18dba8809f1bec78ac608393a68"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadb51a18dba8809f1bec78ac608393a68">&#9670;&#160;</a></span>operator+=() <span class="overload">[7/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gadb51a18dba8809f1bec78ac608393a68">&#9670;&#160;</a></span>operator+=() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146181,7 +146157,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf8035c21c5cd5903e8910e4bf376f47b" name="gaf8035c21c5cd5903e8910e4bf376f47b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf8035c21c5cd5903e8910e4bf376f47b">&#9670;&#160;</a></span>operator+=() <span class="overload">[8/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf8035c21c5cd5903e8910e4bf376f47b">&#9670;&#160;</a></span>operator+=() <span class="overload">[7/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146206,7 +146182,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad71ba39141760defa261f054c4546e35" name="gad71ba39141760defa261f054c4546e35"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad71ba39141760defa261f054c4546e35">&#9670;&#160;</a></span>operator+=() <span class="overload">[9/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad71ba39141760defa261f054c4546e35">&#9670;&#160;</a></span>operator+=() <span class="overload">[8/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146233,7 +146209,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga0c8bb5d9ff1315c4a73bd2d45eb7a4dc" name="ga0c8bb5d9ff1315c4a73bd2d45eb7a4dc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0c8bb5d9ff1315c4a73bd2d45eb7a4dc">&#9670;&#160;</a></span>operator+=() <span class="overload">[10/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0c8bb5d9ff1315c4a73bd2d45eb7a4dc">&#9670;&#160;</a></span>operator+=() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146260,7 +146236,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga7db8147e43ed44e6850f4f813a585247" name="ga7db8147e43ed44e6850f4f813a585247"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7db8147e43ed44e6850f4f813a585247">&#9670;&#160;</a></span>operator+=() <span class="overload">[11/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7db8147e43ed44e6850f4f813a585247">&#9670;&#160;</a></span>operator+=() <span class="overload">[10/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146281,7 +146257,7 @@ template&lt;typename C, typename D, D M&gt; </div>
 </div>
 </div>
 <a id="gaadb5fa684446a94e5c5b1148543e7761" name="gaadb5fa684446a94e5c5b1148543e7761"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaadb5fa684446a94e5c5b1148543e7761">&#9670;&#160;</a></span>operator+=() <span class="overload">[12/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaadb5fa684446a94e5c5b1148543e7761">&#9670;&#160;</a></span>operator+=() <span class="overload">[11/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146310,7 +146286,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga7ea2ac738a97ccd6c1480da40d655c52" name="ga7ea2ac738a97ccd6c1480da40d655c52"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7ea2ac738a97ccd6c1480da40d655c52">&#9670;&#160;</a></span>operator+=() <span class="overload">[13/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7ea2ac738a97ccd6c1480da40d655c52">&#9670;&#160;</a></span>operator+=() <span class="overload">[12/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -146339,7 +146315,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2d631de1df967d6ddca570a6e16d4938" name="ga2d631de1df967d6ddca570a6e16d4938"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2d631de1df967d6ddca570a6e16d4938">&#9670;&#160;</a></span>operator+=() <span class="overload">[14/14]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2d631de1df967d6ddca570a6e16d4938">&#9670;&#160;</a></span>operator+=() <span class="overload">[13/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -171718,7 +171694,7 @@ template&lt;typename ObjectT, bool visualRepresentationCheck, bool modelCheck&gt
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#gaf6eb7e7b6ace94af407a1ef85f24d6ec">SegmentData</a> MR::NarrowNeckSegmentPolicy::segmentFromTri </td>
+          <td class="memname"><a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a> MR::NarrowNeckSegmentPolicy::segmentFromTri </td>
           <td>(</td>
           <td class="paramtype">FaceId</td>          <td class="paramname"><span class="paramname"><em>f</em></span></td><td>)</td>
           <td> const</td>
@@ -228805,22 +228781,6 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="gacfc373fb90fa96aaa6716059f3baff1f" name="gacfc373fb90fa96aaa6716059f3baff1f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacfc373fb90fa96aaa6716059f3baff1f">&#9670;&#160;</a></span>holeBdLength</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">double MR::HoleAwareSegmentData::holeBdLength = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>the length of segment's boundary with mesh holes </p>
-
-</div>
-</div>
 <a id="ga540414cc7fb82e34d5a10d971449fc9d" name="ga540414cc7fb82e34d5a10d971449fc9d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga540414cc7fb82e34d5a10d971449fc9d">&#9670;&#160;</a></span>holeIdx</h2>
 
@@ -232935,7 +232895,7 @@ template&lt;typename V&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>two segments are not merged if their common boundary (neck) is shorter than this value, and at least one of them has the boundary with mesh holes longer than the neck </p>
+<p>two segments are not merged if their common boundary (neck) is shorter than this value, and the area of each of them is larger than minAreaFactor * sqr( neck length ) </p>
 
 </div>
 </div>
@@ -234200,6 +234160,22 @@ template&lt;typename T, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p>precision of round corners and ends </p>
+
+</div>
+</div>
+<a id="ga8f1b58a662ae3758298250b7f268c2ac" name="ga8f1b58a662ae3758298250b7f268c2ac"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8f1b58a662ae3758298250b7f268c2ac">&#9670;&#160;</a></span>minAreaFactor</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double MR::NarrowNeckSegmentPolicy::minAreaFactor = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>two segments are not merged over a narrow neck only if the area of each of them is larger than this factor multiplied by the square of the neck length </p>
 
 </div>
 </div>

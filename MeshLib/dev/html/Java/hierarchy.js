@@ -312,7 +312,6 @@ var hierarchy =
         [ "meshlib.HexPalette", "classmeshlib_1_1HexPalette.html", null ],
         [ "meshlib.Histogram", "classmeshlib_1_1Histogram.html", null ],
         [ "meshlib.HistoryAction", "classmeshlib_1_1HistoryAction.html", null ],
-        [ "meshlib.HoleAwareSegmentData", "classmeshlib_1_1HoleAwareSegmentData.html", null ],
         [ "meshlib.HoleFillPlan", "classmeshlib_1_1HoleFillPlan.html", null ],
         [ "meshlib.ICP", "classmeshlib_1_1ICP.html", null ],
         [ "meshlib.ICPGroupPair", "classmeshlib_1_1ICPGroupPair.html", null ],

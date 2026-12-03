@@ -1,6 +1,5 @@
 var NAVTREEINDEX36 =
 {
-"classmeshlib_1_1CylinderObject.html#a7271d79c9b76cd83b408dc8b6fe45eb3":[9,6,0,0,0,261,101],
 "classmeshlib_1_1CylinderObject.html#a7271d79c9b76cd83b408dc8b6fe45eb3":[9,6,1,0,0,261,101],
 "classmeshlib_1_1CylinderObject.html#a74cea0717a4f1988655608021a84f736":[9,6,0,0,0,261,107],
 "classmeshlib_1_1CylinderObject.html#a74cea0717a4f1988655608021a84f736":[9,6,1,0,0,261,107],
@@ -249,5 +248,6 @@ var NAVTREEINDEX36 =
 "classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html":[9,6,0,0,0,265],
 "classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html":[9,6,1,0,0,265],
 "classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a22678264867b9de14f3c4b1ff3568c30":[9,6,0,0,0,265,9],
-"classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a22678264867b9de14f3c4b1ff3568c30":[9,6,1,0,0,265,9]
+"classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a22678264867b9de14f3c4b1ff3568c30":[9,6,1,0,0,265,9],
+"classmeshlib_1_1DecimatePolylineSettings__MR__Vector3f.html#a270d6da597645def8a77603509308ea1":[9,6,0,0,0,265,19]
 };

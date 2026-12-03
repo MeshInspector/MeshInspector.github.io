@@ -141,7 +141,7 @@ $(function(){initNavTree('classMR_1_1Const__NarrowNeckSegmentPolicy.html','','cl
 </div><!--header-->
 <div class="contents">
 
-<p>policy for MeshSegmenter with the same preferences as in <a class="el" href="classMR_1_1SimpleSegmentPolicy.html" title="simple policy for MeshSegmenter, which prefers merging smaller by area segments, with long common bou...">SimpleSegmentPolicy</a>, which additionally prohibits merging of two segments over a narrow neck: a short common boundary, when one of the segments has longer boundary with mesh holes; it keeps the parts weakly attached to the main surface (e.g. scanning artifacts) as separate segments Generated from class <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">MR.NarrowNeckSegmentPolicy</a></span>. This is the const half of the class.  
+<p>policy for MeshSegmenter with the same preferences as in <a class="el" href="classMR_1_1SimpleSegmentPolicy.html" title="simple policy for MeshSegmenter, which prefers merging smaller by area segments, with long common bou...">SimpleSegmentPolicy</a>, which additionally prohibits merging of two segments over a narrow neck: a short common boundary, when both segments are large by area compared to the square of the neck length; it keeps the parts weakly attached to the main surface (e.g. scanning artifacts) as separate segments Generated from class <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">MR.NarrowNeckSegmentPolicy</a></span>. This is the const half of the class.  
  <a href="#details">More...</a></p>
 <div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Inheritance diagram for MR.Const_NarrowNeckSegmentPolicy:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -165,14 +165,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a109d398c05f5c49204d0d7c59705fa84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from constructor <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html#a6a620dc2b3c34160b9512f8599961420" title="Generated from constructor MR.NarrowNeckSegmentPolicy.NarrowNeckSegmentPolicy.">MR.NarrowNeckSegmentPolicy.NarrowNeckSegmentPolicy</a></span>.  <br /></td></tr>
 <tr class="memitem:ac0fe51a9dff05ad1dc040a47d5f4eebe" id="r_ac0fe51a9dff05ad1dc040a47d5f4eebe"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0fe51a9dff05ad1dc040a47d5f4eebe">Const_NarrowNeckSegmentPolicy</a> (<a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html">NarrowNeckSegmentPolicy</a> _other)</td></tr>
 <tr class="memdesc:ac0fe51a9dff05ad1dc040a47d5f4eebe"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from constructor <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html#a6a620dc2b3c34160b9512f8599961420" title="Generated from constructor MR.NarrowNeckSegmentPolicy.NarrowNeckSegmentPolicy.">MR.NarrowNeckSegmentPolicy.NarrowNeckSegmentPolicy</a></span>.  <br /></td></tr>
-<tr class="memitem:a93252a5bcca7349201c34f44600007e9" id="r_a93252a5bcca7349201c34f44600007e9"><td class="memItemLeft" align="right" valign="top">unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93252a5bcca7349201c34f44600007e9">Const_NarrowNeckSegmentPolicy</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> <a class="el" href="#a98573e57a19fee095d2599e888a1b049">mesh</a>, MR.Std.Const_Function_Float_From_MREdgeId <a class="el" href="#a06dafb9b86c3a4a32961177ff7902730">curvMetric</a>, double <a class="el" href="#afabeda64585ee645ee30e5ebf87433b4">maxNeckLength</a>)</td></tr>
-<tr class="memdesc:a93252a5bcca7349201c34f44600007e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">MR.NarrowNeckSegmentPolicy</a></span> elementwise.  <br /></td></tr>
-<tr class="memitem:a35ef38a7e38e6a1c6e858786230b3d86" id="r_a35ef38a7e38e6a1c6e858786230b3d86"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1HoleAwareSegmentData.html">MR.HoleAwareSegmentData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35ef38a7e38e6a1c6e858786230b3d86">segmentFromTri</a> (<a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a> f)</td></tr>
-<tr class="memdesc:a35ef38a7e38e6a1c6e858786230b3d86"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a35ef38a7e38e6a1c6e858786230b3d86" title="Generated from method MR.NarrowNeckSegmentPolicy.segmentFromTri.">MR.NarrowNeckSegmentPolicy.segmentFromTri</a></span>.  <br /></td></tr>
+<tr class="memitem:a2974134d8e0488bc720ae0cba67a4460" id="r_a2974134d8e0488bc720ae0cba67a4460"><td class="memItemLeft" align="right" valign="top">unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2974134d8e0488bc720ae0cba67a4460">Const_NarrowNeckSegmentPolicy</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> <a class="el" href="#a98573e57a19fee095d2599e888a1b049">mesh</a>, MR.Std.Const_Function_Float_From_MREdgeId <a class="el" href="#a06dafb9b86c3a4a32961177ff7902730">curvMetric</a>, double <a class="el" href="#afabeda64585ee645ee30e5ebf87433b4">maxNeckLength</a>, double <a class="el" href="#a8361c7e1686a3d82b13e5203aee30979">minAreaFactor</a>)</td></tr>
+<tr class="memdesc:a2974134d8e0488bc720ae0cba67a4460"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">MR.NarrowNeckSegmentPolicy</a></span> elementwise.  <br /></td></tr>
+<tr class="memitem:ae6413e118bb7af5cd3d6f1dc6947ef38" id="r_ae6413e118bb7af5cd3d6f1dc6947ef38"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SimpleSegmentData.html">MR.SimpleSegmentData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6413e118bb7af5cd3d6f1dc6947ef38">segmentFromTri</a> (<a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a> f)</td></tr>
+<tr class="memdesc:ae6413e118bb7af5cd3d6f1dc6947ef38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#ae6413e118bb7af5cd3d6f1dc6947ef38" title="Generated from method MR.NarrowNeckSegmentPolicy.segmentFromTri.">MR.NarrowNeckSegmentPolicy.segmentFromTri</a></span>.  <br /></td></tr>
 <tr class="memitem:acc5c2d0882ced1a21bb9e33069043087" id="r_acc5c2d0882ced1a21bb9e33069043087"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SimpleSegmentBdData.html">MR.SimpleSegmentBdData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc5c2d0882ced1a21bb9e33069043087">bdFromEdge</a> (<a class="el" href="structMR_1_1UndirectedEdgeId.html">MR.UndirectedEdgeId</a> ue)</td></tr>
 <tr class="memdesc:acc5c2d0882ced1a21bb9e33069043087"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#acc5c2d0882ced1a21bb9e33069043087" title="Generated from method MR.NarrowNeckSegmentPolicy.bdFromEdge.">MR.NarrowNeckSegmentPolicy.bdFromEdge</a></span>.  <br /></td></tr>
-<tr class="memitem:ad7f74c18cb3d54e9ee0f896e465af30e" id="r_ad7f74c18cb3d54e9ee0f896e465af30e"><td class="memItemLeft" align="right" valign="top">unsafe double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad7f74c18cb3d54e9ee0f896e465af30e">mergePenalty</a> (<a class="el" href="classMR_1_1Const__HoleAwareSegmentData.html">MR.Const_HoleAwareSegmentData</a> a, <a class="el" href="classMR_1_1Const__HoleAwareSegmentData.html">MR.Const_HoleAwareSegmentData</a> b, <a class="el" href="classMR_1_1Const__SimpleSegmentBdData.html">MR.Const_SimpleSegmentBdData</a> bd)</td></tr>
-<tr class="memdesc:ad7f74c18cb3d54e9ee0f896e465af30e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#ad7f74c18cb3d54e9ee0f896e465af30e" title="Generated from method MR.NarrowNeckSegmentPolicy.mergePenalty.">MR.NarrowNeckSegmentPolicy.mergePenalty</a></span>.  <br /></td></tr>
+<tr class="memitem:a8f11e9e313d19cc2ccf576ecf74a609f" id="r_a8f11e9e313d19cc2ccf576ecf74a609f"><td class="memItemLeft" align="right" valign="top">unsafe double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f11e9e313d19cc2ccf576ecf74a609f">mergePenalty</a> (<a class="el" href="classMR_1_1Const__SimpleSegmentData.html">MR.Const_SimpleSegmentData</a> a, <a class="el" href="classMR_1_1Const__SimpleSegmentData.html">MR.Const_SimpleSegmentData</a> b, <a class="el" href="classMR_1_1Const__SimpleSegmentBdData.html">MR.Const_SimpleSegmentBdData</a> bd)</td></tr>
+<tr class="memdesc:a8f11e9e313d19cc2ccf576ecf74a609f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a8f11e9e313d19cc2ccf576ecf74a609f" title="Generated from method MR.NarrowNeckSegmentPolicy.mergePenalty.">MR.NarrowNeckSegmentPolicy.mergePenalty</a></span>.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -181,16 +181,19 @@ Protected Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pro-attribs" class="groupheader"><a id="pro-attribs" name="pro-attribs"></a>
 Protected Attributes</h2></td></tr>
 <tr class="memitem:a020fabb6b3542a84ab15006fe788598c" id="r_a020fabb6b3542a84ab15006fe788598c"><td class="memItemLeft" align="right" valign="top">unsafe double *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a020fabb6b3542a84ab15006fe788598c">__ref_storage_maxNeckLength</a></td></tr>
+<tr class="memitem:a77632ee3e1bd405d4ee60b027a13385e" id="r_a77632ee3e1bd405d4ee60b027a13385e"><td class="memItemLeft" align="right" valign="top">unsafe double *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77632ee3e1bd405d4ee60b027a13385e">__ref_storage_minAreaFactor</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
 <tr class="memitem:a98573e57a19fee095d2599e888a1b049" id="r_a98573e57a19fee095d2599e888a1b049"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98573e57a19fee095d2599e888a1b049">mesh</a><code> [get, protected set]</code></td></tr>
 <tr class="memitem:a06dafb9b86c3a4a32961177ff7902730" id="r_a06dafb9b86c3a4a32961177ff7902730"><td class="memItemLeft" align="right" valign="top">unsafe MR.Std.Const_Function_Float_From_MREdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a06dafb9b86c3a4a32961177ff7902730">curvMetric</a><code> [get, protected set]</code></td></tr>
 <tr class="memitem:afabeda64585ee645ee30e5ebf87433b4" id="r_afabeda64585ee645ee30e5ebf87433b4"><td class="memItemLeft" align="right" valign="top">unsafe double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afabeda64585ee645ee30e5ebf87433b4">maxNeckLength</a><code> [get]</code></td></tr>
-<tr class="memdesc:afabeda64585ee645ee30e5ebf87433b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">two segments are not merged if their common boundary (neck) is shorter than this value, and at least one of them has the boundary with mesh holes longer than the neck  <br /></td></tr>
+<tr class="memdesc:afabeda64585ee645ee30e5ebf87433b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">two segments are not merged if their common boundary (neck) is shorter than this value, and the area of each of them is larger than minAreaFactor * sqr( neck length )  <br /></td></tr>
+<tr class="memitem:a8361c7e1686a3d82b13e5203aee30979" id="r_a8361c7e1686a3d82b13e5203aee30979"><td class="memItemLeft" align="right" valign="top">unsafe double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8361c7e1686a3d82b13e5203aee30979">minAreaFactor</a><code> [get]</code></td></tr>
+<tr class="memdesc:a8361c7e1686a3d82b13e5203aee30979"><td class="mdescLeft">&#160;</td><td class="mdescRight">two segments are not merged over a narrow neck only if the area of each of them is larger than this factor multiplied by the square of the neck length  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>policy for MeshSegmenter with the same preferences as in <a class="el" href="classMR_1_1SimpleSegmentPolicy.html" title="simple policy for MeshSegmenter, which prefers merging smaller by area segments, with long common bou...">SimpleSegmentPolicy</a>, which additionally prohibits merging of two segments over a narrow neck: a short common boundary, when one of the segments has longer boundary with mesh holes; it keeps the parts weakly attached to the main surface (e.g. scanning artifacts) as separate segments Generated from class <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">MR.NarrowNeckSegmentPolicy</a></span>. This is the const half of the class. </p>
+<div class="textblock"><p>policy for MeshSegmenter with the same preferences as in <a class="el" href="classMR_1_1SimpleSegmentPolicy.html" title="simple policy for MeshSegmenter, which prefers merging smaller by area segments, with long common bou...">SimpleSegmentPolicy</a>, which additionally prohibits merging of two segments over a narrow neck: a short common boundary, when both segments are large by area compared to the square of the neck length; it keeps the parts weakly attached to the main surface (e.g. scanning artifacts) as separate segments Generated from class <span class="tt"><a class="el" href="classMR_1_1NarrowNeckSegmentPolicy.html" title="policy for MeshSegmenter with the same preferences as in SimpleSegmentPolicy, which additionally proh...">MR.NarrowNeckSegmentPolicy</a></span>. This is the const half of the class. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a109d398c05f5c49204d0d7c59705fa84" name="a109d398c05f5c49204d0d7c59705fa84"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a109d398c05f5c49204d0d7c59705fa84">&#9670;&#160;</a></span>Const_NarrowNeckSegmentPolicy() <span class="overload">[1/3]</span></h2>
@@ -246,8 +249,8 @@ Properties</h2></td></tr>
 
 </div>
 </div>
-<a id="a93252a5bcca7349201c34f44600007e9" name="a93252a5bcca7349201c34f44600007e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a93252a5bcca7349201c34f44600007e9">&#9670;&#160;</a></span>Const_NarrowNeckSegmentPolicy() <span class="overload">[3/3]</span></h2>
+<a id="a2974134d8e0488bc720ae0cba67a4460" name="a2974134d8e0488bc720ae0cba67a4460"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2974134d8e0488bc720ae0cba67a4460">&#9670;&#160;</a></span>Const_NarrowNeckSegmentPolicy() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -268,7 +271,12 @@ Properties</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxNeckLength</em></span>&#160;)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxNeckLength</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>minAreaFactor</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -360,8 +368,8 @@ Properties</h2></td></tr>
 
 </div>
 </div>
-<a id="ad7f74c18cb3d54e9ee0f896e465af30e" name="ad7f74c18cb3d54e9ee0f896e465af30e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad7f74c18cb3d54e9ee0f896e465af30e">&#9670;&#160;</a></span>mergePenalty()</h2>
+<a id="a8f11e9e313d19cc2ccf576ecf74a609f" name="a8f11e9e313d19cc2ccf576ecf74a609f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f11e9e313d19cc2ccf576ecf74a609f">&#9670;&#160;</a></span>mergePenalty()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -372,12 +380,12 @@ Properties</h2></td></tr>
         <tr>
           <td class="memname">unsafe double MR.Const_NarrowNeckSegmentPolicy.mergePenalty </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__HoleAwareSegmentData.html">MR.Const_HoleAwareSegmentData</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SimpleSegmentData.html">MR.Const_SimpleSegmentData</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__HoleAwareSegmentData.html">MR.Const_HoleAwareSegmentData</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SimpleSegmentData.html">MR.Const_SimpleSegmentData</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -392,12 +400,12 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Generated from method <span class="tt"><a class="el" href="#ad7f74c18cb3d54e9ee0f896e465af30e" title="Generated from method MR.NarrowNeckSegmentPolicy.mergePenalty.">MR.NarrowNeckSegmentPolicy.mergePenalty</a></span>. </p>
+<p>Generated from method <span class="tt"><a class="el" href="#a8f11e9e313d19cc2ccf576ecf74a609f" title="Generated from method MR.NarrowNeckSegmentPolicy.mergePenalty.">MR.NarrowNeckSegmentPolicy.mergePenalty</a></span>. </p>
 
 </div>
 </div>
-<a id="a35ef38a7e38e6a1c6e858786230b3d86" name="a35ef38a7e38e6a1c6e858786230b3d86"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a35ef38a7e38e6a1c6e858786230b3d86">&#9670;&#160;</a></span>segmentFromTri()</h2>
+<a id="ae6413e118bb7af5cd3d6f1dc6947ef38" name="ae6413e118bb7af5cd3d6f1dc6947ef38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6413e118bb7af5cd3d6f1dc6947ef38">&#9670;&#160;</a></span>segmentFromTri()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -406,7 +414,7 @@ Properties</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">unsafe <a class="el" href="classMR_1_1HoleAwareSegmentData.html">MR.HoleAwareSegmentData</a> MR.Const_NarrowNeckSegmentPolicy.segmentFromTri </td>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1SimpleSegmentData.html">MR.SimpleSegmentData</a> MR.Const_NarrowNeckSegmentPolicy.segmentFromTri </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a></td>          <td class="paramname"><span class="paramname"><em>f</em></span></td><td>)</td>
           <td></td>
@@ -419,7 +427,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Generated from method <span class="tt"><a class="el" href="#a35ef38a7e38e6a1c6e858786230b3d86" title="Generated from method MR.NarrowNeckSegmentPolicy.segmentFromTri.">MR.NarrowNeckSegmentPolicy.segmentFromTri</a></span>. </p>
+<p>Generated from method <span class="tt"><a class="el" href="#ae6413e118bb7af5cd3d6f1dc6947ef38" title="Generated from method MR.NarrowNeckSegmentPolicy.segmentFromTri.">MR.NarrowNeckSegmentPolicy.segmentFromTri</a></span>. </p>
 
 </div>
 </div>
@@ -435,6 +443,28 @@ Properties</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">unsafe double* MR.Const_NarrowNeckSegmentPolicy.__ref_storage_maxNeckLength</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a77632ee3e1bd405d4ee60b027a13385e" name="a77632ee3e1bd405d4ee60b027a13385e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a77632ee3e1bd405d4ee60b027a13385e">&#9670;&#160;</a></span>__ref_storage_minAreaFactor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe double* MR.Const_NarrowNeckSegmentPolicy.__ref_storage_minAreaFactor</td>
         </tr>
       </table>
   </td>
@@ -489,7 +519,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>two segments are not merged if their common boundary (neck) is shorter than this value, and at least one of them has the boundary with mesh holes longer than the neck </p>
+<p>two segments are not merged if their common boundary (neck) is shorter than this value, and the area of each of them is larger than minAreaFactor * sqr( neck length ) </p>
 
 </div>
 </div>
@@ -512,6 +542,30 @@ Properties</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a8361c7e1686a3d82b13e5203aee30979" name="a8361c7e1686a3d82b13e5203aee30979"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8361c7e1686a3d82b13e5203aee30979">&#9670;&#160;</a></span>minAreaFactor</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe double MR.Const_NarrowNeckSegmentPolicy.minAreaFactor</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>two segments are not merged over a narrow neck only if the area of each of them is larger than this factor multiplied by the square of the neck length </p>
 
 </div>
 </div>

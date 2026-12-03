@@ -260,7 +260,7 @@ var searchData=
   ['findinsphere_5fmr_5fmeshpoint_257',['findInSphere_MR_MeshPoint',['../__all_8d_8mts.html#a8785b90eaa85cb2d1941b242c9ae9c01',1,'_all.d.mts']]],
   ['findinsphere_5fmr_5fvertid_258',['findInSphere_MR_VertId',['../__all_8d_8mts.html#a3009bf12c5440b907e17cdf90bd8ea89',1,'_all.d.mts']]],
   ['findintersectioncontours_259',['findIntersectionContours',['../__all_8d_8mts.html#a8b010ad419588e774bc0a5be1ac24f94',1,'_all.d.mts']]],
-  ['findlargestnarrownecksegment_260',['findLargestNarrowNeckSegment',['../__all_8d_8mts.html#a270d7ea7ec0ddb65027f33050408b5ca',1,'_all.d.mts']]],
+  ['findlargestnarrownecksegment_260',['findLargestNarrowNeckSegment',['../__all_8d_8mts.html#aa852f3e3af232d30ba76ed774c91ff82',1,'_all.d.mts']]],
   ['findlargestsegmentbynarrowloops_261',['findLargestSegmentByNarrowLoops',['../__all_8d_8mts.html#af8f6d94e896419329950daabdcf5f8ce',1,'_all.d.mts']]],
   ['findleftbdedges_262',['findLeftBdEdges',['../classMeshTopology.html#ab7b69a93943a4e0f78a0220c22e9eaf6',1,'MeshTopology']]],
   ['findleftboundary_263',['findLeftBoundary',['../__all_8d_8mts.html#a20505baeea1226149994db18cde6d6e0',1,'_all.d.mts']]],

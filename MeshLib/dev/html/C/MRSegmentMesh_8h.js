@@ -1,6 +1,6 @@
 var MRSegmentMesh_8h =
 [
-    [ "MR_findLargestNarrowNeckSegment", "MRSegmentMesh_8h.html#af7bb32fdf07efe880ceb846922121ec7", null ],
+    [ "MR_findLargestNarrowNeckSegment", "MRSegmentMesh_8h.html#a206e74f35c083a3f4e38957353f03ffd", null ],
     [ "MR_findLargestSegmentByNarrowLoops", "MRSegmentMesh_8h.html#a4fe9a718efeb1c0476e26dc074187b2e", null ],
     [ "MR_findSegmentBoundaries_2", "MRSegmentMesh_8h.html#a05e704ed1316d0a826571269c0910bad", null ],
     [ "MR_findSegmentRoots", "MRSegmentMesh_8h.html#ac9bf237418809bd27250bf58c81f9ed7", null ],

@@ -498,7 +498,6 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "Histogram.java", "Histogram_8java.html", "Histogram_8java" ],
     [ "HistoryAction.java", "HistoryAction_8java.html", "HistoryAction_8java" ],
     [ "HistoryAction_Type.java", "HistoryAction__Type_8java.html", "HistoryAction__Type_8java" ],
-    [ "HoleAwareSegmentData.java", "HoleAwareSegmentData_8java.html", "HoleAwareSegmentData_8java" ],
     [ "HoleFillPlan.java", "HoleFillPlan_8java.html", "HoleFillPlan_8java" ],
     [ "IComputePointsToDistanceFunctionVolume.java", "IComputePointsToDistanceFunctionVolume_8java.html", "IComputePointsToDistanceFunctionVolume_8java" ],
     [ "IComputePointsToDistanceVolume.java", "IComputePointsToDistanceVolume_8java.html", "IComputePointsToDistanceVolume_8java" ],

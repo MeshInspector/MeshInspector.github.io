@@ -153,6 +153,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a1157c654f574a800799ee08256c6013e" id="r_a1157c654f574a800799ee08256c6013e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1157c654f574a800799ee08256c6013e">MR_NoInit_DestroyArray</a> (const <a class="el" href="MRAABBTree_8h.html#a14f0f26a43ddb92c3fa3c2192008224c">MR_NoInit</a> *_this)</td></tr>
 <tr class="memdesc:a1157c654f574a800799ee08256c6013e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="MRAABBTree_8h.html#a14f0f26a43ddb92c3fa3c2192008224c">MR_NoInit</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:aeb3fe7be619b42ca3c0ec3ab42eaa3a0" id="r_aeb3fe7be619b42ca3c0ec3ab42eaa3a0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#a14f0f26a43ddb92c3fa3c2192008224c">MR_NoInit</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb3fe7be619b42ca3c0ec3ab42eaa3a0">MR_NoInit_AssignFromAnother</a> (<a class="el" href="MRAABBTree_8h.html#a14f0f26a43ddb92c3fa3c2192008224c">MR_NoInit</a> *_this, const <a class="el" href="MRAABBTree_8h.html#a14f0f26a43ddb92c3fa3c2192008224c">MR_NoInit</a> *_other)</td></tr>
+<tr class="memitem:a82cceadc8eea5f251b09bfbf37407d32" id="r_a82cceadc8eea5f251b09bfbf37407d32"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82cceadc8eea5f251b09bfbf37407d32">MR_sqr_double_double</a> (double x)</td></tr>
 <tr class="memitem:a8b5515509022588dbce8acbe7f66f4ec" id="r_a8b5515509022588dbce8acbe7f66f4ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b5515509022588dbce8acbe7f66f4ec">MR_Locale_translate_noop_1</a> (const char *str)</td></tr>
 <tr class="memitem:a1362e7187c8aab340f7b4343cc7f0086" id="r_a1362e7187c8aab340f7b4343cc7f0086"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1362e7187c8aab340f7b4343cc7f0086">MR_Locale_translate_noop_2</a> (const char *ctx, const char *str)</td></tr>
 <tr class="memdesc:a1362e7187c8aab340f7b4343cc7f0086"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::Locale::translate_noop</span>.  <br /></td></tr>
@@ -419,6 +420,24 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a82cceadc8eea5f251b09bfbf37407d32" name="a82cceadc8eea5f251b09bfbf37407d32"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82cceadc8eea5f251b09bfbf37407d32">&#9670;&#160;</a></span>MR_sqr_double_double()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double MR_sqr_double_double </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>squared value; the result type is the type of x*x, which is int for small integer types (char, short) Generated from function <span class="tt">MR::sqr&lt;double&gt;</span>. </p>
 
 </div>
 </div>

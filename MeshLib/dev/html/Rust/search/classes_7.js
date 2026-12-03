@@ -8,6 +8,5 @@ var searchData=
   ['histogram_5',['Histogram',['../structmeshlib_1_1Histogram.html',1,'meshlib']]],
   ['historyaction_6',['HistoryAction',['../structmeshlib_1_1HistoryAction.html',1,'meshlib']]],
   ['historyaction_5ftype_7',['HistoryAction_Type',['../structmeshlib_1_1HistoryAction__Type.html',1,'meshlib']]],
-  ['holeawaresegmentdata_8',['HoleAwareSegmentData',['../structmeshlib_1_1HoleAwareSegmentData.html',1,'meshlib']]],
-  ['holefillplan_9',['HoleFillPlan',['../structmeshlib_1_1HoleFillPlan.html',1,'meshlib']]]
+  ['holefillplan_8',['HoleFillPlan',['../structmeshlib_1_1HoleFillPlan.html',1,'meshlib']]]
 ];

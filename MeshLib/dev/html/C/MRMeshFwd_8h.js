@@ -11,5 +11,6 @@ var MRMeshFwd_8h =
     [ "MR_NoInit_Destroy", "MRMeshFwd_8h.html#a8dd46cf70788e0b3777b1eb18002e82a", null ],
     [ "MR_NoInit_DestroyArray", "MRMeshFwd_8h.html#a1157c654f574a800799ee08256c6013e", null ],
     [ "MR_NoInit_OffsetMutablePtr", "MRMeshFwd_8h.html#a6381a4ea42fd291227a6502cf0640ab0", null ],
-    [ "MR_NoInit_OffsetPtr", "MRMeshFwd_8h.html#a3830eea6d700c051bd1a135384c1e36e", null ]
+    [ "MR_NoInit_OffsetPtr", "MRMeshFwd_8h.html#a3830eea6d700c051bd1a135384c1e36e", null ],
+    [ "MR_sqr_double_double", "MRMeshFwd_8h.html#a82cceadc8eea5f251b09bfbf37407d32", null ]
 ];

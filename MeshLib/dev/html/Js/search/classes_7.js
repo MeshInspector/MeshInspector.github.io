@@ -7,6 +7,5 @@ var searchData=
   ['hexpalette_4',['HexPalette',['../classHexPalette.html',1,'']]],
   ['histogram_5',['Histogram',['../classHistogram.html',1,'']]],
   ['historyaction_6',['HistoryAction',['../classHistoryAction.html',1,'']]],
-  ['holeawaresegmentdata_7',['HoleAwareSegmentData',['../classHoleAwareSegmentData.html',1,'']]],
-  ['holefillplan_8',['HoleFillPlan',['../classHoleFillPlan.html',1,'']]]
+  ['holefillplan_7',['HoleFillPlan',['../classHoleFillPlan.html',1,'']]]
 ];

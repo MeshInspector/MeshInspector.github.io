@@ -52,14 +52,12 @@ var searchData=
   ['histogram_49',['histogram',['../classObjectVoxels.html#a5178c1b642d634f311e9e4d29bddf1e5',1,'ObjectVoxels']]],
   ['historyaction_50',['HistoryAction',['../classHistoryAction.html',1,'']]],
   ['historyaction_5ftype_51',['HistoryAction_Type',['../__all_8d_8mts.html#a1d179caace0f31ba283793590f6b23fe',1,'_all.d.mts']]],
-  ['holeawaresegmentdata_52',['HoleAwareSegmentData',['../classHoleAwareSegmentData.html',1,'HoleAwareSegmentData'],['../classHoleAwareSegmentData.html#a80401562678714442558fd2fd2be0d87',1,'HoleAwareSegmentData::HoleAwareSegmentData()'],['../classHoleAwareSegmentData.html#a41861039205e515026c55205fc5128f0',1,'HoleAwareSegmentData::HoleAwareSegmentData(HoleAwareSegmentData _other)']]],
-  ['holebdlength_53',['holeBdLength',['../classHoleAwareSegmentData.html#a3bf32707d520381a267016043c2b0023',1,'HoleAwareSegmentData']]],
-  ['holedirarea_54',['holeDirArea',['../classMesh.html#a55c9f23f6c63eb1fb07ddf503a5134c4',1,'Mesh::holeDirArea()'],['../__all_8d_8mts.html#afb49cd11ac6d3827f1612cca9a375d35',1,'holeDirArea(MeshTopology topology, VertCoords points, EdgeId e):&#160;_all.d.mts']]],
-  ['holefillplan_55',['HoleFillPlan',['../classHoleFillPlan.html',1,'HoleFillPlan'],['../classHoleFillPlan.html#abfd6b1613a6742c271061648ad8732ed',1,'HoleFillPlan::HoleFillPlan()'],['../classHoleFillPlan.html#a7a16b64be2612104d4ed670a23749734',1,'HoleFillPlan::HoleFillPlan(HoleFillPlan _other)'],['../classHoleFillPlan.html#a44276be0d8d7900da4b7d481e4cb261e',1,'HoleFillPlan::HoleFillPlan(std_vector_MR_FillHoleItem items, number numTris)']]],
-  ['holeperimeter_56',['holePerimeter',['../classMesh.html#a3e18b53840cec4140cffaa01752cd8da',1,'Mesh::holePerimeter()'],['../__all_8d_8mts.html#a1a16109a7a9131a214d1ab50bc9137ef',1,'holePerimeter(MeshTopology topology, VertCoords points, EdgeId e):&#160;_all.d.mts']]],
-  ['holewindingnumber_57',['HoleWindingNumber',['../__all_8d_8mts.html#af95caa3bca9572c609cf8d9ed1ff1c40a48944bade1be2201f56567e1cf863562',1,'_all.d.mts']]],
-  ['holewindingrule_58',['HoleWindingRule',['../__all_8d_8mts.html#a3a1c46c77f4561d4e907577f24e085aea831fd92e27f978a1573736876e7b0aa7',1,'_all.d.mts']]],
-  ['hollow_59',['hollow',['../classFeatures_1_1Primitives_1_1ConeSegment.html#a07d8e5d8af26db56c887aeda8ae12660',1,'Features::Primitives::ConeSegment']]],
-  ['hops_60',['hops',['../classFindOverhangsSettings.html#ae75330ed0c5c67af6dcb48e22aaaca43',1,'FindOverhangsSettings']]],
-  ['horizontal_61',['Horizontal',['../__all_8d_8mts.html#ae79f5065efe84c8fe7add9e9b952d0e3a7d5f78c516bedc0a066182a6fd606b8b',1,'_all.d.mts']]]
+  ['holedirarea_52',['holeDirArea',['../classMesh.html#a55c9f23f6c63eb1fb07ddf503a5134c4',1,'Mesh::holeDirArea()'],['../__all_8d_8mts.html#afb49cd11ac6d3827f1612cca9a375d35',1,'holeDirArea(MeshTopology topology, VertCoords points, EdgeId e):&#160;_all.d.mts']]],
+  ['holefillplan_53',['HoleFillPlan',['../classHoleFillPlan.html',1,'HoleFillPlan'],['../classHoleFillPlan.html#abfd6b1613a6742c271061648ad8732ed',1,'HoleFillPlan::HoleFillPlan()'],['../classHoleFillPlan.html#a7a16b64be2612104d4ed670a23749734',1,'HoleFillPlan::HoleFillPlan(HoleFillPlan _other)'],['../classHoleFillPlan.html#a44276be0d8d7900da4b7d481e4cb261e',1,'HoleFillPlan::HoleFillPlan(std_vector_MR_FillHoleItem items, number numTris)']]],
+  ['holeperimeter_54',['holePerimeter',['../classMesh.html#a3e18b53840cec4140cffaa01752cd8da',1,'Mesh::holePerimeter()'],['../__all_8d_8mts.html#a1a16109a7a9131a214d1ab50bc9137ef',1,'holePerimeter(MeshTopology topology, VertCoords points, EdgeId e):&#160;_all.d.mts']]],
+  ['holewindingnumber_55',['HoleWindingNumber',['../__all_8d_8mts.html#af95caa3bca9572c609cf8d9ed1ff1c40a48944bade1be2201f56567e1cf863562',1,'_all.d.mts']]],
+  ['holewindingrule_56',['HoleWindingRule',['../__all_8d_8mts.html#a3a1c46c77f4561d4e907577f24e085aea831fd92e27f978a1573736876e7b0aa7',1,'_all.d.mts']]],
+  ['hollow_57',['hollow',['../classFeatures_1_1Primitives_1_1ConeSegment.html#a07d8e5d8af26db56c887aeda8ae12660',1,'Features::Primitives::ConeSegment']]],
+  ['hops_58',['hops',['../classFindOverhangsSettings.html#ae75330ed0c5c67af6dcb48e22aaaca43',1,'FindOverhangsSettings']]],
+  ['horizontal_59',['Horizontal',['../__all_8d_8mts.html#ae79f5065efe84c8fe7add9e9b952d0e3a7d5f78c516bedc0a066182a6fd606b8b',1,'_all.d.mts']]]
 ];

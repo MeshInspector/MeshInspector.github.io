@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"classEndMillCutter.html#a087222bee0981eac3de297159d191651":[9,4,1,0,277,6],
 "classEndMillCutter.html#a182b09bee14e86446c5977c87ca37f02":[9,4,1,0,277,4],
 "classEndMillCutter.html#a22040ce1984ad494dec889b0c4b1d5f8":[9,4,1,0,277,3],
 "classEndMillCutter.html#a6e623866efa0da2644e3aea7597ec66f":[9,4,1,0,277,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "classFaceDistancesSettings.html#ad04f504fb68961fc358ebc7183e6cf9e":[9,4,1,0,367,0],
 "classFaceDistancesSettings.html#af8942e416c35afa78cc27a3ec3ff7448":[9,4,1,0,367,6],
 "classFaceFace.html":[9,4,1,0,368],
-"classFaceFace.html#a1f10e37ebcb57a043897a08f66b6e866":[9,4,1,0,368,2],
-"classFaceFace.html#a2e7d2483c23fb165aff01f960ff1e1ae":[9,4,1,0,368,3]
+"classFaceFace.html#a1f10e37ebcb57a043897a08f66b6e866":[9,4,1,0,368,2]
 };

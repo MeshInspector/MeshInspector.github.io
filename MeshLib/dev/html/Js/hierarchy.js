@@ -409,7 +409,6 @@ var hierarchy =
       [ "HexPalette", "classHexPalette.html", null ],
       [ "Histogram", "classHistogram.html", null ],
       [ "HistoryAction", "classHistoryAction.html", null ],
-      [ "HoleAwareSegmentData", "classHoleAwareSegmentData.html", null ],
       [ "HoleFillPlan", "classHoleFillPlan.html", null ],
       [ "ICP", "classICP.html", null ],
       [ "ICPGroupPair", "classICPGroupPair.html", null ],

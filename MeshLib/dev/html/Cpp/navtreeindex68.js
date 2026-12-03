@@ -1,7 +1,5 @@
 var NAVTREEINDEX68 =
 {
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#ac337c328d1e23a188ffa5660266acf20":[9,0,1,0,1,18,4,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#ac337c328d1e23a188ffa5660266acf20":[9,0,2,0,1,7,4,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#aea63e8c86e90a9f540bdce73fd2def7a":[9,0,1,0,1,18,4,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#aea63e8c86e90a9f540bdce73fd2def7a":[9,0,2,0,1,7,4,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineParams.html":[9,0,1,0,1,18,5],
@@ -222,17 +220,17 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#acd9bfcf665d2d28338f5b05410ff74ac":[9,0,2,0,1,7,10,2,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#afe94adb4124bcf030097542c1e07c91f":[9,0,1,0,1,18,10,2,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#afe94adb4124bcf030097542c1e07c91f":[9,0,2,0,1,7,10,2,1],
-"structMR_1_1ImGuiMenu_1_1LabelParams.html":[9,0,0,19,602],
-"structMR_1_1ImGuiMenu_1_1SelectionInformationStyle.html":[9,0,0,19,604],
-"structMR_1_1ImGuiMenu_1_1TagEditorState.html":[9,0,0,19,603],
+"structMR_1_1ImGuiMenu_1_1LabelParams.html":[9,0,0,19,601],
+"structMR_1_1ImGuiMenu_1_1SelectionInformationStyle.html":[9,0,0,19,603],
+"structMR_1_1ImGuiMenu_1_1TagEditorState.html":[9,0,0,19,602],
 "structMR_1_1Image.html":[9,0,0,17,1],
 "structMR_1_1Image.html":[9,0,0,19,318],
 "structMR_1_1ImproveSamplingSettings.html":[9,0,0,19,319],
 "structMR_1_1InSphere.html":[9,0,0,19,399],
 "structMR_1_1InSphereSearchSettings.html":[9,0,0,19,398],
-"structMR_1_1InflateSettings.html":[9,0,0,19,500],
-"structMR_1_1InterpolateScalarsParams.html":[9,0,0,19,498],
-"structMR_1_1InterruptCloseListener.html":[9,0,0,19,848],
+"structMR_1_1InflateSettings.html":[9,0,0,19,499],
+"structMR_1_1InterpolateScalarsParams.html":[9,0,0,19,497],
+"structMR_1_1InterruptCloseListener.html":[9,0,0,19,847],
 "structMR_1_1IntersectionPrecomputes.html":[9,0,0,1,19],
 "structMR_1_1IntersectionPrecomputes.html":[9,0,0,19,379],
 "structMR_1_1IntersectionPrecomputes.html#a1e89bb11cf7c4693e1c8839963994a08":[9,0,0,1,19,3],
@@ -249,5 +247,7 @@ var NAVTREEINDEX68 =
 "structMR_1_1IntersectionPrecomputes.html#a6159c869b0afc38ccf26091c1681194a":[9,0,0,19,379,9],
 "structMR_1_1IntersectionPrecomputes.html#a9984ed4cff38cd012243e835f02e0e92":[9,0,0,1,19,0],
 "structMR_1_1IntersectionPrecomputes.html#a9984ed4cff38cd012243e835f02e0e92":[9,0,0,19,379,0],
-"structMR_1_1IntersectionPrecomputes.html#ac2a5a2178c875139ca3e402c1a46324c":[9,0,0,1,19,1]
+"structMR_1_1IntersectionPrecomputes.html#ac2a5a2178c875139ca3e402c1a46324c":[9,0,0,1,19,1],
+"structMR_1_1IntersectionPrecomputes.html#ac2a5a2178c875139ca3e402c1a46324c":[9,0,0,19,379,1],
+"structMR_1_1IntersectionPrecomputes.html#af95502c89221bba3187782d4ed18199b":[9,0,0,1,19,8]
 };

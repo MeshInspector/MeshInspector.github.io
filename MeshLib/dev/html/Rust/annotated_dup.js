@@ -662,7 +662,6 @@ var annotated_dup =
       [ "Histogram", "structmeshlib_1_1Histogram.html", "structmeshlib_1_1Histogram" ],
       [ "HistoryAction", "structmeshlib_1_1HistoryAction.html", "structmeshlib_1_1HistoryAction" ],
       [ "HistoryAction_Type", "structmeshlib_1_1HistoryAction__Type.html", null ],
-      [ "HoleAwareSegmentData", "structmeshlib_1_1HoleAwareSegmentData.html", "structmeshlib_1_1HoleAwareSegmentData" ],
       [ "HoleFillPlan", "structmeshlib_1_1HoleFillPlan.html", "structmeshlib_1_1HoleFillPlan" ],
       [ "IComputePointsToDistanceFunctionVolume", "structmeshlib_1_1IComputePointsToDistanceFunctionVolume.html", "structmeshlib_1_1IComputePointsToDistanceFunctionVolume" ],
       [ "IComputePointsToDistanceVolume", "structmeshlib_1_1IComputePointsToDistanceVolume.html", "structmeshlib_1_1IComputePointsToDistanceVolume" ],

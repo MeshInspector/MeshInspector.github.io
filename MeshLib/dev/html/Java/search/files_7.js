@@ -8,6 +8,5 @@ var searchData=
   ['histogram_2ejava_5',['Histogram.java',['../Histogram_8java.html',1,'']]],
   ['historyaction_2ejava_6',['HistoryAction.java',['../HistoryAction_8java.html',1,'']]],
   ['historyaction_5ftype_2ejava_7',['HistoryAction_Type.java',['../HistoryAction__Type_8java.html',1,'']]],
-  ['holeawaresegmentdata_2ejava_8',['HoleAwareSegmentData.java',['../HoleAwareSegmentData_8java.html',1,'']]],
-  ['holefillplan_2ejava_9',['HoleFillPlan.java',['../HoleFillPlan_8java.html',1,'']]]
+  ['holefillplan_2ejava_8',['HoleFillPlan.java',['../HoleFillPlan_8java.html',1,'']]]
 ];

@@ -1308,9 +1308,7 @@ var hierarchy =
     ] ],
     [ "MR::SignedProduct< A, B >", "structMR_1_1SignedProduct.html", null ],
     [ "MR::SimpleSegmentBdData", "structMR_1_1SimpleSegmentBdData.html", null ],
-    [ "MR::SimpleSegmentData", "structMR_1_1SimpleSegmentData.html", [
-      [ "MR::HoleAwareSegmentData", "structMR_1_1HoleAwareSegmentData.html", null ]
-    ] ],
+    [ "MR::SimpleSegmentData", "structMR_1_1SimpleSegmentData.html", null ],
     [ "MR::SimpleSegmentPolicy", "structMR_1_1SimpleSegmentPolicy.html", null ],
     [ "MR::SimpleTimeRecord", "structMR_1_1SimpleTimeRecord.html", [
       [ "MR::TimeRecord", "structMR_1_1TimeRecord.html", [

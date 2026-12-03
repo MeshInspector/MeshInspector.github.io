@@ -1127,9 +1127,6 @@ var hierarchy =
       [ "MR.Const_HistoryAction", "classMR_1_1Const__HistoryAction.html", [
         [ "MR.HistoryAction", "classMR_1_1HistoryAction.html", null ]
       ] ],
-      [ "MR.Const_HoleAwareSegmentData", "classMR_1_1Const__HoleAwareSegmentData.html", [
-        [ "MR.HoleAwareSegmentData", "classMR_1_1HoleAwareSegmentData.html", null ]
-      ] ],
       [ "MR.Const_HoleFillPlan", "classMR_1_1Const__HoleFillPlan.html", [
         [ "MR.HoleFillPlan", "classMR_1_1HoleFillPlan.html", null ]
       ] ],
@@ -4316,7 +4313,6 @@ var hierarchy =
       [ "MR.Const_HexPalette", "classMR_1_1Const__HexPalette.html", null ],
       [ "MR.Const_Histogram", "classMR_1_1Const__Histogram.html", null ],
       [ "MR.Const_HistoryAction", "classMR_1_1Const__HistoryAction.html", null ],
-      [ "MR.Const_HoleAwareSegmentData", "classMR_1_1Const__HoleAwareSegmentData.html", null ],
       [ "MR.Const_HoleFillPlan", "classMR_1_1Const__HoleFillPlan.html", null ],
       [ "MR.Const_ICP", "classMR_1_1Const__ICP.html", null ],
       [ "MR.Const_ICPGroupPair", "classMR_1_1Const__ICPGroupPair.html", null ],

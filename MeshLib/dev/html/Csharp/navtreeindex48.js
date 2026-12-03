@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"classMR_1_1Const__Edges.html#a3c986da5c219505c6da342c2cb9c74d5":[9,3,0,0,0,448,12],
 "classMR_1_1Const__Edges.html#a53d34d5b7bec8d388d5afdc1b9286027":[9,3,0,0,0,448,4],
 "classMR_1_1Const__Edges.html#a5427d5e9d9836c35b161167761fe5e20":[9,3,0,0,0,448,22],
 "classMR_1_1Const__Edges.html#a66132a09adb7aad35b918362ea1f2e8b":[9,3,0,0,0,448,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "classMR_1_1Const__FaceDistancesSettings.html#a76a1799e30788c84097259fea63cbcf0":[9,3,0,0,0,466,10],
 "classMR_1_1Const__FaceDistancesSettings.html#a8272946337330fd90df98f729a3c88ae":[9,3,0,0,0,466,0],
 "classMR_1_1Const__FaceDistancesSettings.html#a8272946337330fd90df98f729a3c88aeaa32d7ae8d0ab848262ba158d90d97527":[9,3,0,0,0,466,0,1],
-"classMR_1_1Const__FaceDistancesSettings.html#a8272946337330fd90df98f729a3c88aeadcccbad6a160d87b883d166736919b6b":[9,3,0,0,0,466,0,0],
-"classMR_1_1Const__FaceDistancesSettings.html#a94ce7a480cb62317da10b3894325c9f5":[9,3,0,0,0,466,6]
+"classMR_1_1Const__FaceDistancesSettings.html#a8272946337330fd90df98f729a3c88aeadcccbad6a160d87b883d166736919b6b":[9,3,0,0,0,466,0,0]
 };

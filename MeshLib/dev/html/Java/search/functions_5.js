@@ -171,7 +171,7 @@ var searchData=
   ['findinnervertsofdegree_168',['findInnerVertsOfDegree',['../classmeshlib_1_1Functions.html#ab4cae7e8ef654ed678b26c13b4dc55e8',1,'meshlib::Functions']]],
   ['findinsphere_169',['findInSphere',['../classmeshlib_1_1Functions.html#ae716cc33523ca65f9c6b199d9752c3da',1,'meshlib.Functions.findInSphere(meshlib.Mesh mesh, meshlib.MeshPoint m, meshlib.InSphereSearchSettings settings)'],['../classmeshlib_1_1Functions.html#a090504f7a9204d1114599cbaaeb553af',1,'meshlib.Functions.findInSphere(meshlib.Mesh mesh, meshlib.VertId v, meshlib.InSphereSearchSettings settings)']]],
   ['findintersectioncontours_170',['findIntersectionContours',['../classmeshlib_1_1Functions.html#a39d43c0dd1f322cd84c44888e2c12d7b',1,'meshlib::Functions']]],
-  ['findlargestnarrownecksegment_171',['findLargestNarrowNeckSegment',['../classmeshlib_1_1Functions.html#aeb21111e2097974f5f2632ecf080eb4b',1,'meshlib::Functions']]],
+  ['findlargestnarrownecksegment_171',['findLargestNarrowNeckSegment',['../classmeshlib_1_1Functions.html#a0c55df83b0bb4ac29f8e37b6db0f3a2c',1,'meshlib::Functions']]],
   ['findlargestsegmentbynarrowloops_172',['findLargestSegmentByNarrowLoops',['../classmeshlib_1_1Functions.html#a0ac8e48527c31959d6b28b9d53818272',1,'meshlib::Functions']]],
   ['findleftbdedges_173',['findLeftBdEdges',['../classmeshlib_1_1MeshTopology.html#a0ee6f442a7c4903f93618cdfa14b4be4',1,'meshlib::MeshTopology']]],
   ['findleftboundary_174',['findLeftBoundary',['../classmeshlib_1_1Functions.html#abd946d89e69458852149cf0453ac1d15',1,'meshlib::Functions']]],

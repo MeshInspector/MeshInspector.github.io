@@ -3353,19 +3353,16 @@ var group__GeneralGroup =
       [ "operator=", "group__GeneralGroup.html#gaccbf59471a9ce12f038a0358ae18405b", null ],
       [ "m", "group__GeneralGroup.html#gafe506db675110c0beedd8a6d3b8ab19e", null ]
     ] ],
-    [ "MR::HoleAwareSegmentData", "structMR_1_1HoleAwareSegmentData.html", [
-      [ "operator+=", "group__GeneralGroup.html#gac8bc55af91198c44cd34f6b2bbc0e2a4", null ],
-      [ "holeBdLength", "group__GeneralGroup.html#gacfc373fb90fa96aaa6716059f3baff1f", null ]
-    ] ],
     [ "MR::NarrowNeckSegmentPolicy", "structMR_1_1NarrowNeckSegmentPolicy.html", [
       [ "SegmentBdData", "group__GeneralGroup.html#ga5f7b09ab26e7f33175e583379ebd2b64", null ],
-      [ "SegmentData", "group__GeneralGroup.html#gaf6eb7e7b6ace94af407a1ef85f24d6ec", null ],
+      [ "SegmentData", "group__GeneralGroup.html#gad6edbab070625737f35f0493963ec8a5", null ],
       [ "bdFromEdge", "group__GeneralGroup.html#gaa266bd2c5df60509cdf75fe73f22efe9", null ],
       [ "mergePenalty", "group__GeneralGroup.html#ga4132ae2330f1e5c181dd92627b4ba0a2", null ],
       [ "segmentFromTri", "group__GeneralGroup.html#ga4e721cfdc1c3174bc20ee223a78458e5", null ],
       [ "curvMetric", "group__GeneralGroup.html#gaab148f56cfbe14b0b8bd6bb296c2b064", null ],
       [ "maxNeckLength", "group__GeneralGroup.html#ga1e8a96ea64247af305e31f3645aef7e1", null ],
-      [ "mesh", "group__GeneralGroup.html#gabe46259e5d12049617a46a17dbb8b0bd", null ]
+      [ "mesh", "group__GeneralGroup.html#gabe46259e5d12049617a46a17dbb8b0bd", null ],
+      [ "minAreaFactor", "group__GeneralGroup.html#ga8f1b58a662ae3758298250b7f268c2ac", null ]
     ] ],
     [ "MR::Nesting::NestingResult", "structMR_1_1Nesting_1_1NestingResult.html", [
       [ "nested", "group__GeneralGroup.html#gad2ca6cbc05de79bee8739cc5d9c30c29", null ],
@@ -9884,7 +9881,7 @@ var group__GeneralGroup =
     [ "MR::NarrowNeckSegmentPolicy::SegmentBdData", "group__GeneralGroup.html#ga5f7b09ab26e7f33175e583379ebd2b64", null ],
     [ "MR::SimpleSegmentPolicy::SegmentBdData", "group__GeneralGroup.html#ga353a64daee39a6033d72c9a7c35d2e86", null ],
     [ "MR::MeshSegmenter::SegmentData", "group__GeneralGroup.html#ga6157c47e76c8b8f7e4d668dcd595bb7d", null ],
-    [ "MR::NarrowNeckSegmentPolicy::SegmentData", "group__GeneralGroup.html#gaf6eb7e7b6ace94af407a1ef85f24d6ec", null ],
+    [ "MR::NarrowNeckSegmentPolicy::SegmentData", "group__GeneralGroup.html#gad6edbab070625737f35f0493963ec8a5", null ],
     [ "MR::SimpleSegmentPolicy::SegmentData", "group__GeneralGroup.html#gafac7c6b9e688ab6b8b34745b79824093", null ],
     [ "MR::FileDialogSignals::SelectFileSignal", "group__GeneralGroup.html#gaf2edd6d3969959890c9d36abe0e8cfdf", null ],
     [ "MR::FileDialogSignals::SelectFilesSignal", "group__GeneralGroup.html#gae5d54be77bfb8a87ce567e148a75c449", null ],
@@ -12780,7 +12777,7 @@ var group__GeneralGroup =
     [ "MR::findInSphere", "group__GeneralGroup.html#gab0c7ddb6812ef3a4def0bec679fb7e04", null ],
     [ "MR::RibbonSchemaHolder::findItem", "group__GeneralGroup.html#ga370a840d099cc45ba90568d733f58245", null ],
     [ "MR::RibbonSchemaHolder::findItemTab", "group__GeneralGroup.html#gafa71f6751144e899c162ec0eaa802fd4", null ],
-    [ "MR::findLargestNarrowNeckSegment", "group__GeneralGroup.html#gaadad92953254c3303e9b0e68932419cf", null ],
+    [ "MR::findLargestNarrowNeckSegment", "group__GeneralGroup.html#gad01ab1e334644f57e602ed620188dc6e", null ],
     [ "MR::findLargestSegmentByNarrowLoops", "group__GeneralGroup.html#ga45cc13ae42d9ef903db618844e24c18f", null ],
     [ "MR::MeshTopology::findLeftBdEdges", "group__GeneralGroup.html#gaf33b53d0bb5c12cc483fe7d8cce466f3", null ],
     [ "MR::findLeftBoundary", "group__GeneralGroup.html#ga68e9ffeb4e3f2f145a425ed80bb02ff3", null ],
@@ -15182,7 +15179,6 @@ var group__GeneralGroup =
     [ "MR::AlphaShapeStats::operator+=", "group__GeneralGroup.html#ga878fb317a1812fcecb1a38141767edce", null ],
     [ "MR::Color::operator+=", "group__GeneralGroup.html#ga91d690a2375168d047a346239b7c38b7", null ],
     [ "MR::detail::NoInitIterator::operator+=", "group__GeneralGroup.html#ga1548c8b49e2d0748f03f7ea76d82aab4", null ],
-    [ "MR::HoleAwareSegmentData::operator+=", "group__GeneralGroup.html#gac8bc55af91198c44cd34f6b2bbc0e2a4", null ],
     [ "MR::Id::operator+=", "group__GeneralGroup.html#ga45a07dcbe1b8b9ac4949d19e26fecc99", null ],
     [ "MR::Id< EdgeTag >::operator+=", "group__GeneralGroup.html#ga337b0c21aac551ab640f040502beb1e2", null ],
     [ "MR::Id< VoxelTag >::operator+=", "group__GeneralGroup.html#gadb51a18dba8809f1bec78ac608393a68", null ],
@@ -18440,7 +18436,6 @@ var group__GeneralGroup =
     [ "MR::RibbonNotifier::DrawNotificationSettings::historyMode", "group__GeneralGroup.html#ga5ae772bef108f292b67ab9808e1f5f7b", null ],
     [ "MR::SceneReorder::historyName", "group__GeneralGroup.html#ga1c8fd0f37268e8e1bf9729aff0c21300", null ],
     [ "MR::PickPointManager::Params::historyNameSuffix", "group__GeneralGroup.html#gafe6cd509f46b4a6314633f8438729160", null ],
-    [ "MR::HoleAwareSegmentData::holeBdLength", "group__GeneralGroup.html#gacfc373fb90fa96aaa6716059f3baff1f", null ],
     [ "MR::HoleEdgePoint::holeIdx", "group__GeneralGroup.html#ga540414cc7fb82e34d5a10d971449fc9d", null ],
     [ "MR::Features::Primitives::ConeSegment::hollow", "group__GeneralGroup.html#gaed7a509cc23a908a6cf803007694eabf", null ],
     [ "MR::EmbeddedPython::Config::home", "group__GeneralGroup.html#ga172af80d129ecab54d4c310e812523a5", null ],
@@ -18769,6 +18764,7 @@ var group__GeneralGroup =
     [ "MR::InSphereSearchSettings::minAngleCos", "group__GeneralGroup.html#gac17cedea371781d54bc00fa84b7b0125", null ],
     [ "MR::EmbeddedStructureParameters::minAnglePrecision", "group__GeneralGroup.html#gaae10852bdbbce2035519d95bceadd171", null ],
     [ "MR::OffsetContoursParams::minAnglePrecision", "group__GeneralGroup.html#ga52ea8121bcdb1c1f7d2c638a77f9b9d9", null ],
+    [ "MR::NarrowNeckSegmentPolicy::minAreaFactor", "group__GeneralGroup.html#ga8f1b58a662ae3758298250b7f268c2ac", null ],
     [ "MR::FindOverlappingSettings::minAreaFraction", "group__GeneralGroup.html#ga2fb083294a0bd854f423edd314775ad7", null ],
     [ "MR::MinMaxArg::minArg", "group__GeneralGroup.html#gacac909c03fcaa40453454fb6397ebc68", null ],
     [ "MR::DistanceFromWeightedPointsComputeParams::minBidirDist", "group__GeneralGroup.html#gadddd26b61e807f48c6420f32cb322d21", null ],

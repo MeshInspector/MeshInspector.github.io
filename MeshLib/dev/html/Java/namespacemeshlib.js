@@ -498,7 +498,6 @@ var namespacemeshlib =
     [ "Histogram", "classmeshlib_1_1Histogram.html", "classmeshlib_1_1Histogram" ],
     [ "HistoryAction", "classmeshlib_1_1HistoryAction.html", "classmeshlib_1_1HistoryAction" ],
     [ "HistoryAction_Type", "classmeshlib_1_1HistoryAction__Type.html", "classmeshlib_1_1HistoryAction__Type" ],
-    [ "HoleAwareSegmentData", "classmeshlib_1_1HoleAwareSegmentData.html", "classmeshlib_1_1HoleAwareSegmentData" ],
     [ "HoleFillPlan", "classmeshlib_1_1HoleFillPlan.html", "classmeshlib_1_1HoleFillPlan" ],
     [ "IComputePointsToDistanceFunctionVolume", "classmeshlib_1_1IComputePointsToDistanceFunctionVolume.html", "classmeshlib_1_1IComputePointsToDistanceFunctionVolume" ],
     [ "IComputePointsToDistanceVolume", "classmeshlib_1_1IComputePointsToDistanceVolume.html", "classmeshlib_1_1IComputePointsToDistanceVolume" ],
