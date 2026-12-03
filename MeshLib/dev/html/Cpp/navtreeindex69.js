@@ -1,5 +1,15 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMenu_1_1LabelParams.html":[9,0,0,19,603],
+"structMR_1_1ImGuiMenu_1_1SelectionInformationStyle.html":[9,0,0,19,605],
+"structMR_1_1ImGuiMenu_1_1TagEditorState.html":[9,0,0,19,604],
+"structMR_1_1Image.html":[9,0,0,17,1],
+"structMR_1_1Image.html":[9,0,0,19,318],
+"structMR_1_1ImproveSamplingSettings.html":[9,0,0,19,319],
+"structMR_1_1InSphere.html":[9,0,0,19,399],
+"structMR_1_1InSphereSearchSettings.html":[9,0,0,19,398],
+"structMR_1_1InflateSettings.html":[9,0,0,19,499],
+"structMR_1_1InterpolateScalarsParams.html":[9,0,0,19,497],
 "structMR_1_1InterruptCloseListener.html":[9,0,0,19,849],
 "structMR_1_1IntersectionPrecomputes.html":[9,0,0,1,19],
 "structMR_1_1IntersectionPrecomputes.html":[9,0,0,19,379],
@@ -239,15 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1Mesh.html#a129593cd8a305c93e60d945df893d20a":[9,0,0,7,1,83],
 "structMR_1_1Mesh.html#a15fe46302ae352c7822987de4ab6d9e3":[9,0,0,7,1,27],
 "structMR_1_1Mesh.html#a18b304c7bb132b9149d1ba45884fe700":[9,0,0,7,1,104],
-"structMR_1_1Mesh.html#a18e24b802c039dde02eeb902045cdb20":[9,0,0,7,1,31],
-"structMR_1_1Mesh.html#a19223c76e1742c8cf6a56fd51b5c2c68":[9,0,0,7,1,43],
-"structMR_1_1Mesh.html#a195c509bc89bff7c15ae4f20a0659b36":[9,0,0,7,1,89],
-"structMR_1_1Mesh.html#a1a6420269a152e58f76f327bc6324f05":[9,0,0,7,1,10],
-"structMR_1_1Mesh.html#a1d9c349940bd023baeffad5dd6e503f5":[9,0,0,7,1,74],
-"structMR_1_1Mesh.html#a1e2a8eaf7d1882e02a3eea66d1d72349":[9,0,0,7,1,19],
-"structMR_1_1Mesh.html#a1eda7cca99d50abaa6f9c15d4edefabb":[9,0,0,7,1,49],
-"structMR_1_1Mesh.html#a270c420c13ec0ad3d41b3bee66a69fe7":[9,0,0,7,1,115],
-"structMR_1_1Mesh.html#a27a660c62e95948d2e77cd4e2681c0f4":[9,0,0,7,1,62],
-"structMR_1_1Mesh.html#a2ad2ec1a3eff2b13c34415c807db69ad":[9,0,0,7,1,61],
-"structMR_1_1Mesh.html#a30ffc7daf92144ac76a43684a5ca21b4":[9,0,0,7,1,50]
+"structMR_1_1Mesh.html#a18e24b802c039dde02eeb902045cdb20":[9,0,0,7,1,31]
 };

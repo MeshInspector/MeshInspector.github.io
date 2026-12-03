@@ -132,12 +132,14 @@ $(function(){initNavTree('MRLocale_8h.html','',''); });
 <div class="header">
   <div class="summary">
 <a href="#namespaces">Namespaces</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">MRLocale.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="MRViewer_2config_8h_source.html">config.h</a>&quot;</code><br />
 <code>#include &quot;exports.h&quot;</code><br />
+<code>#include &quot;<a class="el" href="MRFlagOperators_8h_source.html">MRMesh/MRFlagOperators.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MRMeshFwd_8h_source.html">MRMesh/MRMeshFwd.h</a>&quot;</code><br />
 <code>#include &lt;boost/signals2/connection.hpp&gt;</code><br />
 <code>#include &lt;filesystem&gt;</code><br />
@@ -150,6 +152,14 @@ Namespaces</h2></td></tr>
 <tr class="memitem:MR" id="r_MR"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR.html">MR</a></td></tr>
 <tr class="memdesc:namespaceMR"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only strictly necessary for the bindings (to make <span class="tt"><a class="el" href="structMR_1_1MeshIntersectionResult.html" title="the intersection point (proj stores intersected face and global coordinates) with its position on the...">MR::MeshIntersectionResult</a></span> a complete type). <br /></td></tr>
 <tr class="memitem:MR_3A_3ALocale" id="r_MR_3A_3ALocale"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html">MR::Locale</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a603c6312818e11696abc07ec59085827" id="r_a603c6312818e11696abc07ec59085827"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827">MR::Locale::FormatStrings</a> { <a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">MR::Locale::None</a> = 0
+, <a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827aa826704174f8948c63bb4ba55fcae65c">MR::Locale::Printf</a> = 1 &lt;&lt; 0
+, <a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a22071e3727d6ab368d1ab9ea4a125f7b">MR::Locale::Fmt</a> = 1 &lt;&lt; 1
+ }</td></tr>
+<tr class="memdesc:a603c6312818e11696abc07ec59085827"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kinds of format strings, whose translations can be checked.  <a href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -165,10 +175,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:a56715982039eac569ef53b82b086b1e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the list of the names of locales with available .mo files. "en" is always included as the default locale. The returned list is always sorted alphabetically.  <br /></td></tr>
 <tr class="memitem:a2b32ebd2b8467813962ef412cc56a1f3" id="r_a2b32ebd2b8467813962ef412cc56a1f3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a2b32ebd2b8467813962ef412cc56a1f3">MR::Locale::addCatalogPath</a> (const std::filesystem::path &amp;path)</td></tr>
 <tr class="memdesc:a2b32ebd2b8467813962ef412cc56a1f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a path to .mo files. The path is expected to have the following directory structure: <span class="tt">&lt;locale name&gt;/LC_MESSAGES/&lt;domain name&gt;.mo</span> The active locale is reloaded on every call.  <br /></td></tr>
-<tr class="memitem:a3e7da85aeeba196e0530b5014197fee8" id="r_a3e7da85aeeba196e0530b5014197fee8"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a3e7da85aeeba196e0530b5014197fee8">MR::Locale::addDomain</a> (const char *domainName, bool generic=false)</td></tr>
-<tr class="memdesc:a3e7da85aeeba196e0530b5014197fee8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
-<tr class="memitem:a1033b99691304b7bf5dbac4565186c0a" id="r_a1033b99691304b7bf5dbac4565186c0a"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a1033b99691304b7bf5dbac4565186c0a">MR::Locale::addDomain</a> (const std::string &amp;domainName, bool generic=false)</td></tr>
-<tr class="memdesc:a1033b99691304b7bf5dbac4565186c0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
+<tr class="memitem:a2cef959db07618747f2937731221e1dd" id="r_a2cef959db07618747f2937731221e1dd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a2cef959db07618747f2937731221e1dd">MR::Locale::removeCatalogPath</a> (const std::filesystem::path &amp;path)</td></tr>
+<tr class="memdesc:a2cef959db07618747f2937731221e1dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a path to .mo files added by <a class="el" href="namespaceMR_1_1Locale.html#a2b32ebd2b8467813962ef412cc56a1f3">addCatalogPath</a>. The active locale is reloaded if the path was added.  <br /></td></tr>
+<tr class="memitem:a788e8871362e1c4ea23af7461f78e6a6" id="r_a788e8871362e1c4ea23af7461f78e6a6"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a788e8871362e1c4ea23af7461f78e6a6">MR::Locale::addDomain</a> (const char *domainName, bool generic=false, <a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827">FormatStrings</a> validateFormatStrings=<a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">FormatStrings::None</a>)</td></tr>
+<tr class="memdesc:a788e8871362e1c4ea23af7461f78e6a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
+<tr class="memitem:a86fd83d27f5385f12d5db0cca0512e99" id="r_a86fd83d27f5385f12d5db0cca0512e99"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a86fd83d27f5385f12d5db0cca0512e99">MR::Locale::addDomain</a> (const std::string &amp;domainName, bool generic=false, <a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827">FormatStrings</a> validateFormatStrings=<a class="el" href="namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">FormatStrings::None</a>)</td></tr>
+<tr class="memdesc:a86fd83d27f5385f12d5db0cca0512e99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
 <tr class="memitem:a88410b6d8ce80e2193cc71cb7bacaffb" id="r_a88410b6d8ce80e2193cc71cb7bacaffb"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#a88410b6d8ce80e2193cc71cb7bacaffb">MR::Locale::findDomain</a> (const char *domainName)</td></tr>
 <tr class="memdesc:a88410b6d8ce80e2193cc71cb7bacaffb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find an id for the given domain that can be passed to the <span class="tt">translate</span> functions.  <br /></td></tr>
 <tr class="memitem:aa62b1ef17f1f450e22f59737f0c9beb4" id="r_aa62b1ef17f1f450e22f59737f0c9beb4"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale.html#aa62b1ef17f1f450e22f59737f0c9beb4">MR::Locale::findDomain</a> (const std::string &amp;domainName)</td></tr>

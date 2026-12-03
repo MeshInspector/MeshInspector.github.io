@@ -177,6 +177,7 @@ var searchData=
   ['fontfile_10',['FontFile',['../group__GeneralGroup.html#ga467cb9c5acd294f0d22ad2b2388f4ccb',1,'MR::RibbonFontManager']]],
   ['fonttype_11',['FontType',['../group__GeneralGroup.html#gaba42ec493818f2de36d60f069b34cee4',1,'MR::RibbonFontManager']]],
   ['forcefill_12',['ForceFill',['../group__GeneralGroup.html#gae51d141aa40e0f91506f4921b6797a33',1,'MR::CutMeshParameters']]],
+  ['formatstrings_13',['FormatStrings',['../namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827',1,'MR::Locale']]],
   ['nametagselectionmode_0',['NameTagSelectionMode',['../group__GeneralGroup.html#gacf12d9bbd08c5c2a1b528461e7294587',1,'MR::ImGuiMenu']]],
   ['neighbordir_1',['NeighborDir',['../group__GeneralGroup.html#ga280c060609c3f9f4b19b026220db29fe',1,'MR']]],
   ['nestedcomponenetsmode_2',['NestedComponenetsMode',['../group__GeneralGroup.html#ga58525252a9ee9abb57d352127584531f',1,'MR']]],

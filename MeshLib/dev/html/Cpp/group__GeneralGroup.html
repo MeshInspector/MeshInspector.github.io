@@ -8180,6 +8180,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:ga71227976536400c198b13a60878f53d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Print stacktrace on application crash.  <br /></td></tr>
 <tr class="memitem:gae7fa0d219828bbdd6d0def6e9f01ffbb" id="r_gae7fa0d219828bbdd6d0def6e9f01ffbb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae7fa0d219828bbdd6d0def6e9f01ffbb">MR::stitchOpenTwinEdges</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, float tolerance, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memdesc:gae7fa0d219828bbdd6d0def6e9f01ffbb"><td class="mdescLeft">&#160;</td><td class="mdescRight">stitches together open twin edges  <br /></td></tr>
+<tr class="memitem:gaf37d2961a101aeba903e2638c008e483" id="r_gaf37d2961a101aeba903e2638c008e483"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string_view &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf37d2961a101aeba903e2638c008e483">MR::split_view</a> (std::string_view string, std::string_view delimiter)</td></tr>
+<tr class="memdesc:gaf37d2961a101aeba903e2638c008e483"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as <span class="tt"><a class="el" href="group__BasicGroup.html#gabb251db9705506c0578f5d14e6f4b3a7">split()</a></span>, but returns the segments as views of the given string.  <br /></td></tr>
 <tr class="memitem:gaad02dff14ccec10b269b5073bb74ca63" id="r_gaad02dff14ccec10b269b5073bb74ca63"><td class="memTemplParams" colspan="2">template&lt;typename F&gt; </td></tr>
 <tr class="memitem:gaad02dff14ccec10b269b5073bb74ca63 template"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaad02dff14ccec10b269b5073bb74ca63">MR::split</a> (std::string_view str, std::string_view sep, F &amp;&amp;func)</td></tr>
 <tr class="memitem:ga93acb201982a2cf2cb5f7c0065f6f0da" id="r_ga93acb201982a2cf2cb5f7c0065f6f0da"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga93acb201982a2cf2cb5f7c0065f6f0da">MR::replace</a> (std::string target, std::string_view from, std::string_view to)</td></tr>
@@ -190742,6 +190744,39 @@ template&lt;typename F&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRString_8h.html">MRMesh/MRString.h</a>&gt;</code></p>
 <p>This version of <span class="tt"><a class="el" href="group__BasicGroup.html#gabb251db9705506c0578f5d14e6f4b3a7">split()</a></span> passes the segments to a callback, to avoid heap allocations. If the callback returns true, stops immediately and also returns true. </p>
+
+</div>
+</div>
+<a id="gaf37d2961a101aeba903e2638c008e483" name="gaf37d2961a101aeba903e2638c008e483"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf37d2961a101aeba903e2638c008e483">&#9670;&#160;</a></span>split_view()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; std::string_view &gt; MR::split_view </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>string</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>delimiter</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRString_8h.html">MRMesh/MRString.h</a>&gt;</code></p>
+
+<p>Same as <span class="tt"><a class="el" href="group__BasicGroup.html#gabb251db9705506c0578f5d14e6f4b3a7">split()</a></span>, but returns the segments as views of the given string. </p>
 
 </div>
 </div>

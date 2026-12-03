@@ -1,5 +1,7 @@
 var NAVTREEINDEX12 =
 {
+"classMR_1_1RestoringStreamsSink.html#a7c95c0761fc85fb5eebafa030b6e796e":[9,0,0,3,10,0],
+"classMR_1_1RestoringStreamsSink.html#ad868c0427905c094e662aec870e350d2":[9,0,0,3,10,1],
 "classMR_1_1RibbonButtonDrawer.html":[9,0,0,19,717],
 "classMR_1_1RibbonFontHolder.html":[9,0,0,19,719],
 "classMR_1_1RibbonFontManager.html":[9,0,0,19,720],
@@ -247,7 +249,5 @@ var NAVTREEINDEX12 =
 "classMR_1_1TypedBitSet.html#ae0cd24595367501d92c1d903b48d8719":[9,0,0,3,4,25],
 "classMR_1_1TypedBitSet.html#ae8d95e98e9c75e421fa7b11cac718833":[9,0,0,3,4,35],
 "classMR_1_1TypedBitSet.html#ae94c743dc8b5ce0898c5e3e4cbf884d6":[9,0,0,3,4,21],
-"classMR_1_1TypedBitSet.html#af128e7c662fdfb16768d3f19de265794":[9,0,0,3,4,29],
-"classMR_1_1TypedBitSet.html#af68ef102b7a101a12239b7dcaaad7bf9":[9,0,0,3,4,42],
-"classMR_1_1TypedBitSet.html#af731611c94c36dd23e44c15f8d81127b":[9,0,0,3,4,18]
+"classMR_1_1TypedBitSet.html#af128e7c662fdfb16768d3f19de265794":[9,0,0,3,4,29]
 };

@@ -1,5 +1,15 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#aa3013a0de4fe197926b96f4683065a23":[9,0,1,0,1,18,0,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#aa3013a0de4fe197926b96f4683065a23":[9,0,2,0,1,7,0,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#abac2cff41f1bc2c17f07184162976b9f":[9,0,1,0,1,18,0,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#abac2cff41f1bc2c17f07184162976b9f":[9,0,2,0,1,7,0,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html":[9,0,1,0,1,18,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html":[9,0,2,0,1,7,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#a3d5c40490eaf4234be2239ce7055eae5":[9,0,1,0,1,18,1,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#a3d5c40490eaf4234be2239ce7055eae5":[9,0,2,0,1,7,1,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#aa8200aa3ad605ff04ee257334721e45f":[9,0,1,0,1,18,1,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#aa8200aa3ad605ff04ee257334721e45f":[9,0,2,0,1,7,1,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html":[9,0,1,0,1,18,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html":[9,0,2,0,1,7,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1c78e55a9990e6cbd07c33abe73a74ea":[9,0,1,0,1,18,2,1],
@@ -239,15 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#acd9bfcf665d2d28338f5b05410ff74ac":[9,0,1,0,1,18,10,2,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#acd9bfcf665d2d28338f5b05410ff74ac":[9,0,2,0,1,7,10,2,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#afe94adb4124bcf030097542c1e07c91f":[9,0,1,0,1,18,10,2,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#afe94adb4124bcf030097542c1e07c91f":[9,0,2,0,1,7,10,2,1],
-"structMR_1_1ImGuiMenu_1_1LabelParams.html":[9,0,0,19,603],
-"structMR_1_1ImGuiMenu_1_1SelectionInformationStyle.html":[9,0,0,19,605],
-"structMR_1_1ImGuiMenu_1_1TagEditorState.html":[9,0,0,19,604],
-"structMR_1_1Image.html":[9,0,0,17,1],
-"structMR_1_1Image.html":[9,0,0,19,318],
-"structMR_1_1ImproveSamplingSettings.html":[9,0,0,19,319],
-"structMR_1_1InSphere.html":[9,0,0,19,399],
-"structMR_1_1InSphereSearchSettings.html":[9,0,0,19,398],
-"structMR_1_1InflateSettings.html":[9,0,0,19,499],
-"structMR_1_1InterpolateScalarsParams.html":[9,0,0,19,497]
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#afe94adb4124bcf030097542c1e07c91f":[9,0,2,0,1,7,10,2,1]
 };

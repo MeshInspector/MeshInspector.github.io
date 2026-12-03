@@ -348,11 +348,11 @@ Registering a custom domain</h2>
 <p>Call <span class="tt">addDomain()</span> once and use a returned value from <span class="tt">findDomain()</span>, before any translations from that domain are needed:</p>
 <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRLocale_8h.html">MRViewer/MRLocale.h</a>&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><a class="code hl_functionRef" href="./Cpp/namespaceMR_1_1Locale.html#a3e7da85aeeba196e0530b5014197fee8">MR::Locale::addDomain</a>( <span class="stringliteral">&quot;MyPlugin&quot;</span> );</div>
+<div class="line"><a class="code hl_functionRef" href="./Cpp/namespaceMR_1_1Locale.html#a788e8871362e1c4ea23af7461f78e6a6">MR::Locale::addDomain</a>( <span class="stringliteral">&quot;MyPlugin&quot;</span> );</div>
 <div class="line"> </div>
 <div class="line"><span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">int</span> kMyDomainId = <a class="code hl_functionRef" href="./Cpp/namespaceMR_1_1Locale.html#a88410b6d8ce80e2193cc71cb7bacaffb">MR::Locale::findDomain</a>( <span class="stringliteral">&quot;MyPlugin&quot;</span> );</div>
 <div class="ttc" id="aMRLocale_8h_html"><div class="ttname"><a href="./Cpp/MRLocale_8h.html">MRLocale.h</a></div></div>
-<div class="ttc" id="anamespaceMR_1_1Locale_html_a3e7da85aeeba196e0530b5014197fee8"><div class="ttname"><a href="./Cpp/namespaceMR_1_1Locale.html#a3e7da85aeeba196e0530b5014197fee8">MR::Locale::addDomain</a></div><div class="ttdeci">LocaleDomainId addDomain(const char *domainName, bool generic=false)</div></div>
+<div class="ttc" id="anamespaceMR_1_1Locale_html_a788e8871362e1c4ea23af7461f78e6a6"><div class="ttname"><a href="./Cpp/namespaceMR_1_1Locale.html#a788e8871362e1c4ea23af7461f78e6a6">MR::Locale::addDomain</a></div><div class="ttdeci">LocaleDomainId addDomain(const char *domainName, bool generic=false, FormatStrings validateFormatStrings=FormatStrings::None)</div></div>
 <div class="ttc" id="anamespaceMR_1_1Locale_html_a88410b6d8ce80e2193cc71cb7bacaffb"><div class="ttname"><a href="./Cpp/namespaceMR_1_1Locale.html#a88410b6d8ce80e2193cc71cb7bacaffb">MR::Locale::findDomain</a></div><div class="ttdeci">LocaleDomainId findDomain(const char *domainName)</div></div>
 </div><!-- fragment --><p>The returned integer is stable for the process lifetime. You can pass it to <span class="tt">translate()</span> via <span class="tt">MR::Locale::Domain{ kMyDomainId }</span>.</p>
 <h2 class="doxsection"><a class="anchor" id="autotoc_md122"></a>

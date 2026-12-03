@@ -16795,6 +16795,7 @@ var group__GeneralGroup =
     [ "MR::MeshTopology::splice", "group__GeneralGroup.html#ga4824014eac0fba7df3e488b510f2f219", null ],
     [ "MR::PolylineTopology::splice", "group__GeneralGroup.html#ga7acb3c46a1a58b055c55a899b43b428c", null ],
     [ "MR::split", "group__GeneralGroup.html#gaad02dff14ccec10b269b5073bb74ca63", null ],
+    [ "MR::split_view", "group__GeneralGroup.html#gaf37d2961a101aeba903e2638c008e483", null ],
     [ "MR::splitByChunks", "group__GeneralGroup.html#ga3d81205af33e9e335194c853e32478a1", null ],
     [ "MR::splitByLines", "group__GeneralGroup.html#gad1465ba94d7d78b1b6dbb1d92aa1b725", null ],
     [ "MR::MeshTopology::splitEdge", "group__GeneralGroup.html#ga0eade1b9b2b74f351beedb2162614ede", null ],

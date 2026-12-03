@@ -132,6 +132,7 @@ $(function(){initNavTree('namespaceMR_1_1Locale.html','',''); });
 <div class="header">
   <div class="summary">
 <a href="#namespaces">Namespaces</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">MR::Locale Namespace Reference<div class="ingroups"><a class="el" href="group__GeneralGroup.html">GeneralGroup</a></div></div></div>
@@ -141,6 +142,14 @@ $(function(){initNavTree('namespaceMR_1_1Locale.html','',''); });
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:detail" id="r_detail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1Locale_1_1detail.html">detail</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:a603c6312818e11696abc07ec59085827" id="r_a603c6312818e11696abc07ec59085827"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a603c6312818e11696abc07ec59085827">FormatStrings</a> { <a class="el" href="#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">None</a> = 0
+, <a class="el" href="#a603c6312818e11696abc07ec59085827aa826704174f8948c63bb4ba55fcae65c">Printf</a> = 1 &lt;&lt; 0
+, <a class="el" href="#a603c6312818e11696abc07ec59085827a22071e3727d6ab368d1ab9ea4a125f7b">Fmt</a> = 1 &lt;&lt; 1
+ }</td></tr>
+<tr class="memdesc:a603c6312818e11696abc07ec59085827"><td class="mdescLeft">&#160;</td><td class="mdescRight">Kinds of format strings, whose translations can be checked.  <a href="#a603c6312818e11696abc07ec59085827">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -173,10 +182,12 @@ Functions</h2></td></tr>
 <tr class="memdesc:a56715982039eac569ef53b82b086b1e3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns the list of the names of locales with available .mo files. "en" is always included as the default locale. The returned list is always sorted alphabetically.  <br /></td></tr>
 <tr class="memitem:a2b32ebd2b8467813962ef412cc56a1f3" id="r_a2b32ebd2b8467813962ef412cc56a1f3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b32ebd2b8467813962ef412cc56a1f3">addCatalogPath</a> (const std::filesystem::path &amp;path)</td></tr>
 <tr class="memdesc:a2b32ebd2b8467813962ef412cc56a1f3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a path to .mo files. The path is expected to have the following directory structure: <span class="tt">&lt;locale name&gt;/LC_MESSAGES/&lt;domain name&gt;.mo</span> The active locale is reloaded on every call.  <br /></td></tr>
-<tr class="memitem:a3e7da85aeeba196e0530b5014197fee8" id="r_a3e7da85aeeba196e0530b5014197fee8"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e7da85aeeba196e0530b5014197fee8">addDomain</a> (const char *domainName, bool generic=false)</td></tr>
-<tr class="memdesc:a3e7da85aeeba196e0530b5014197fee8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
-<tr class="memitem:a1033b99691304b7bf5dbac4565186c0a" id="r_a1033b99691304b7bf5dbac4565186c0a"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1033b99691304b7bf5dbac4565186c0a">addDomain</a> (const std::string &amp;domainName, bool generic=false)</td></tr>
-<tr class="memdesc:a1033b99691304b7bf5dbac4565186c0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
+<tr class="memitem:a2cef959db07618747f2937731221e1dd" id="r_a2cef959db07618747f2937731221e1dd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2cef959db07618747f2937731221e1dd">removeCatalogPath</a> (const std::filesystem::path &amp;path)</td></tr>
+<tr class="memdesc:a2cef959db07618747f2937731221e1dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Removes a path to .mo files added by <a class="el" href="#a2b32ebd2b8467813962ef412cc56a1f3">addCatalogPath</a>. The active locale is reloaded if the path was added.  <br /></td></tr>
+<tr class="memitem:a788e8871362e1c4ea23af7461f78e6a6" id="r_a788e8871362e1c4ea23af7461f78e6a6"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a788e8871362e1c4ea23af7461f78e6a6">addDomain</a> (const char *domainName, bool generic=false, <a class="el" href="#a603c6312818e11696abc07ec59085827">FormatStrings</a> validateFormatStrings=<a class="el" href="#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">FormatStrings::None</a>)</td></tr>
+<tr class="memdesc:a788e8871362e1c4ea23af7461f78e6a6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
+<tr class="memitem:a86fd83d27f5385f12d5db0cca0512e99" id="r_a86fd83d27f5385f12d5db0cca0512e99"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86fd83d27f5385f12d5db0cca0512e99">addDomain</a> (const std::string &amp;domainName, bool generic=false, <a class="el" href="#a603c6312818e11696abc07ec59085827">FormatStrings</a> validateFormatStrings=<a class="el" href="#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">FormatStrings::None</a>)</td></tr>
+<tr class="memdesc:a86fd83d27f5385f12d5db0cca0512e99"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds a new domain. The active locale is reloaded on every call.  <br /></td></tr>
 <tr class="memitem:a88410b6d8ce80e2193cc71cb7bacaffb" id="r_a88410b6d8ce80e2193cc71cb7bacaffb"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88410b6d8ce80e2193cc71cb7bacaffb">findDomain</a> (const char *domainName)</td></tr>
 <tr class="memdesc:a88410b6d8ce80e2193cc71cb7bacaffb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Find an id for the given domain that can be passed to the <span class="tt">translate</span> functions.  <br /></td></tr>
 <tr class="memitem:aa62b1ef17f1f450e22f59737f0c9beb4" id="r_aa62b1ef17f1f450e22f59737f0c9beb4"><td class="memItemLeft" align="right" valign="top">LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa62b1ef17f1f450e22f59737f0c9beb4">findDomain</a> (const std::string &amp;domainName)</td></tr>
@@ -189,6 +200,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:a1a90862fe2d6cda7d213d3683715e1cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Adds or updates a display name for the given locale.  <br /></td></tr>
 <tr class="memitem:af02f569db95efdd23e2994620a42b98c" id="r_af02f569db95efdd23e2994620a42b98c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af02f569db95efdd23e2994620a42b98c">getSystemLocales</a> ()</td></tr>
 <tr class="memdesc:af02f569db95efdd23e2994620a42b98c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns a list of system locales. The first one in the list is always the active system locale.  <br /></td></tr>
+<tr class="memitem:ab146c1ecda0598e114d18fcd0805fef2" id="r_ab146c1ecda0598e114d18fcd0805fef2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab146c1ecda0598e114d18fcd0805fef2">isFmtSafeTranslation</a> (std::string_view original, std::string_view translation, std::string_view plural={})</td></tr>
+<tr class="memdesc:ab146c1ecda0598e114d18fcd0805fef2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks that the translation can be passed to the same fmt::format call as the original string: it must have the same fields with the same format specs in any order. The original without braces or with wrong ones is not a format string, and any translation suits it; so a translation that adds fields to an original passed to fmt::format without arguments is not caught.  <br /></td></tr>
+<tr class="memitem:abc1b37a4ed0002160fda8e5fe580f19e" id="r_abc1b37a4ed0002160fda8e5fe580f19e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc1b37a4ed0002160fda8e5fe580f19e">isPrintfSafeTranslation</a> (std::string_view original, std::string_view translation, std::string_view plural={})</td></tr>
+<tr class="memdesc:abc1b37a4ed0002160fda8e5fe580f19e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks that the translation can be passed to the same printf-like call as the original string: it must have the same conversion specifications in the same order. The original without percent signs or with one that does not start a conversion specification is not a format string, and any translation suits it.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-var-members" class="groupheader"><a id="var-members" name="var-members"></a>
 Variables</h2></td></tr>
@@ -197,6 +212,38 @@ Variables</h2></td></tr>
 <tr class="memitem:a6d1d8a39e848466d43b87150df314423" id="r_a6d1d8a39e848466d43b87150df314423"><td class="memItemLeft" align="right" valign="top">constexpr LocaleDomainId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d1d8a39e848466d43b87150df314423">genericDomain</a> { -2 }</td></tr>
 <tr class="memdesc:a6d1d8a39e848466d43b87150df314423"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="namespaceMR_1_1Locale.html">Locale</a> domain internal identifier for cross-domain translations.  <br /></td></tr>
 </table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="a603c6312818e11696abc07ec59085827" name="a603c6312818e11696abc07ec59085827"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a603c6312818e11696abc07ec59085827">&#9670;&#160;</a></span>FormatStrings</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a603c6312818e11696abc07ec59085827">MR::Locale::FormatStrings</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Kinds of format strings, whose translations can be checked. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754" name="a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754"></a>None&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a603c6312818e11696abc07ec59085827aa826704174f8948c63bb4ba55fcae65c" name="a603c6312818e11696abc07ec59085827aa826704174f8948c63bb4ba55fcae65c"></a>Printf&#160;</td><td class="fielddoc"><p>of printf-like calls, <a class="el" href="#abc1b37a4ed0002160fda8e5fe580f19e">isPrintfSafeTranslation</a> </p>
+</td></tr>
+<tr><td class="fieldname"><a id="a603c6312818e11696abc07ec59085827a22071e3727d6ab368d1ab9ea4a125f7b" name="a603c6312818e11696abc07ec59085827a22071e3727d6ab368d1ab9ea4a125f7b"></a>Fmt&#160;</td><td class="fielddoc"><p>of fmt::format and std::format, <a class="el" href="#ab146c1ecda0598e114d18fcd0805fef2">isFmtSafeTranslation</a> </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a2b32ebd2b8467813962ef412cc56a1f3" name="a2b32ebd2b8467813962ef412cc56a1f3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a2b32ebd2b8467813962ef412cc56a1f3">&#9670;&#160;</a></span>addCatalogPath()</h2>
@@ -217,8 +264,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a3e7da85aeeba196e0530b5014197fee8" name="a3e7da85aeeba196e0530b5014197fee8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3e7da85aeeba196e0530b5014197fee8">&#9670;&#160;</a></span>addDomain() <span class="overload">[1/2]</span></h2>
+<a id="a788e8871362e1c4ea23af7461f78e6a6" name="a788e8871362e1c4ea23af7461f78e6a6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a788e8871362e1c4ea23af7461f78e6a6">&#9670;&#160;</a></span>addDomain() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -231,7 +278,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>generic</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>generic</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a603c6312818e11696abc07ec59085827">FormatStrings</a></td>          <td class="paramname"><span class="paramname"><em>validateFormatStrings</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">FormatStrings::None</a></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -241,6 +293,7 @@ Variables</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">generic</td><td>- whether the domain is generic, i.e. should be used for cross-domain translations (false by default). </td></tr>
+    <tr><td class="paramname">validateFormatStrings</td><td>- the kinds of format strings, whose translations in the domain are ignored if they cannot replace their originals; they are found when .mo files are loaded, the kinds from repeated calls are combined (none by default) </td></tr>
   </table>
   </dd>
 </dl>
@@ -248,8 +301,8 @@ Variables</h2></td></tr>
 
 </div>
 </div>
-<a id="a1033b99691304b7bf5dbac4565186c0a" name="a1033b99691304b7bf5dbac4565186c0a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1033b99691304b7bf5dbac4565186c0a">&#9670;&#160;</a></span>addDomain() <span class="overload">[2/2]</span></h2>
+<a id="a86fd83d27f5385f12d5db0cca0512e99" name="a86fd83d27f5385f12d5db0cca0512e99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a86fd83d27f5385f12d5db0cca0512e99">&#9670;&#160;</a></span>addDomain() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -262,7 +315,12 @@ Variables</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>generic</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>generic</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a603c6312818e11696abc07ec59085827">FormatStrings</a></td>          <td class="paramname"><span class="paramname"><em>validateFormatStrings</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754">FormatStrings::None</a></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -271,6 +329,7 @@ Variables</h2></td></tr>
 <dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">generic</td><td>- whether the domain is generic, i.e. should be used for cross-domain translations (false by default). </td></tr>
+    <tr><td class="paramname">validateFormatStrings</td><td>- the kinds of format strings, whose translations in the domain are ignored if they cannot replace their originals; they are found when .mo files are loaded, the kinds from repeated calls are combined (none by default) </td></tr>
   </table>
   </dd>
 </dl>
@@ -440,6 +499,90 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="ab146c1ecda0598e114d18fcd0805fef2" name="ab146c1ecda0598e114d18fcd0805fef2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab146c1ecda0598e114d18fcd0805fef2">&#9670;&#160;</a></span>isFmtSafeTranslation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::Locale::isFmtSafeTranslation </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>original</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>translation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>plural</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks that the translation can be passed to the same fmt::format call as the original string: it must have the same fields with the same format specs in any order. The original without braces or with wrong ones is not a format string, and any translation suits it; so a translation that adds fields to an original passed to fmt::format without arguments is not caught. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">plural</td><td>- the plural original, if the original is the singular one and the translation is one of the plural forms. Both originals are passed to the same call, so the form must have the fields of either of them, and the singular original is a format string if the plural one is: even without braces, and with wrong ones it matches no form. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="abc1b37a4ed0002160fda8e5fe580f19e" name="abc1b37a4ed0002160fda8e5fe580f19e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abc1b37a4ed0002160fda8e5fe580f19e">&#9670;&#160;</a></span>isPrintfSafeTranslation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::Locale::isPrintfSafeTranslation </td>
+          <td>(</td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>original</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>translation</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>plural</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Checks that the translation can be passed to the same printf-like call as the original string: it must have the same conversion specifications in the same order. The original without percent signs or with one that does not start a conversion specification is not a format string, and any translation suits it. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">plural</td><td>- the plural original, if the original is the singular one and the translation is one of the plural forms. Both originals are passed to the same call, so the form must have the conversion specifications of either of them, and the singular original is a format string if the plural one is: even without percent signs, and with a stray one it matches no form. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="a9a635779fb2e857a50dd1e60b10b6f52" name="a9a635779fb2e857a50dd1e60b10b6f52"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9a635779fb2e857a50dd1e60b10b6f52">&#9670;&#160;</a></span>onChanged()</h2>
 
@@ -456,6 +599,25 @@ Variables</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Connects to a signal emitted every time the active locale is changed. </p>
+
+</div>
+</div>
+<a id="a2cef959db07618747f2937731221e1dd" name="a2cef959db07618747f2937731221e1dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cef959db07618747f2937731221e1dd">&#9670;&#160;</a></span>removeCatalogPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::Locale::removeCatalogPath </td>
+          <td>(</td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Removes a path to .mo files added by <a class="el" href="#a2b32ebd2b8467813962ef412cc56a1f3">addCatalogPath</a>. The active locale is reloaded if the path was added. </p>
 
 </div>
 </div>

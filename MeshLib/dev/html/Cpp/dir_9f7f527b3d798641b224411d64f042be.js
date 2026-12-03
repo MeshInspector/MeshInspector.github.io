@@ -150,6 +150,7 @@ var dir_9f7f527b3d798641b224411d64f042be =
     [ "MRTouchpadController.h", "MRTouchpadController_8h.html", null ],
     [ "MRTouchpadParameters.h", "MRTouchpadParameters_8h.html", null ],
     [ "MRTouchpadWin32Handler.h", "MRTouchpadWin32Handler_8h.html", null ],
+    [ "MRTranslationFormat.h", "MRTranslationFormat_8h.html", "MRTranslationFormat_8h" ],
     [ "MRUINonOverlappingLabels.h", "MRUINonOverlappingLabels_8h.html", "MRUINonOverlappingLabels_8h" ],
     [ "MRUIQualityControl.h", "MRUIQualityControl_8h.html", "MRUIQualityControl_8h" ],
     [ "MRUIRectAllocator.h", "MRUIRectAllocator_8h.html", "MRUIRectAllocator_8h" ],

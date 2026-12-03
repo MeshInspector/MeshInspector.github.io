@@ -3741,6 +3741,7 @@ var namespaceMR =
     [ "Sphere< Vector3< float > >", "group__GeneralGroup.html#gadd75f9d441ee1aa1ab8b8fa299fdfcb8", null ],
     [ "split", "group__BasicGroup.html#gabb251db9705506c0578f5d14e6f4b3a7", null ],
     [ "split", "group__GeneralGroup.html#gaad02dff14ccec10b269b5073bb74ca63", null ],
+    [ "split_view", "group__GeneralGroup.html#gaf37d2961a101aeba903e2638c008e483", null ],
     [ "splitByChunks", "group__GeneralGroup.html#ga3d81205af33e9e335194c853e32478a1", null ],
     [ "splitByLines", "group__GeneralGroup.html#gad1465ba94d7d78b1b6dbb1d92aa1b725", null ],
     [ "splitOnSimpleLoops", "group__SurfacePathGroup.html#ga49b1ba597792f69ce9ff43247589abdc", null ],

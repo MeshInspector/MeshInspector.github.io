@@ -1,5 +1,15 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1EdgeTri.html#a75d3cbfc185bb135fa0ecacfa0eea64e":[9,0,0,1,21,2],
+"structMR_1_1EdgeTri.html#abc6f03d4ca7344789c80a99a10605739":[9,0,0,1,21,0],
+"structMR_1_1EdgeTri.html#ad73baa8260912b59b30536da0cb50318":[9,0,0,1,21,3],
+"structMR_1_1EmbeddedPython_1_1Config.html":[9,0,0,19,94],
+"structMR_1_1EmbeddedStructureParameters.html":[9,0,0,19,230],
+"structMR_1_1EndMillCutter.html":[9,0,0,19,231],
+"structMR_1_1EndMillTool.html":[9,0,0,19,232],
+"structMR_1_1FaceDistancesSettings.html":[9,0,0,19,235],
+"structMR_1_1FaceFace.html":[9,0,0,1,16],
+"structMR_1_1FaceFace.html#a8c0ae6c21ae275e2d6d66235d4aa4a3f":[9,0,0,1,16,2],
 "structMR_1_1FaceFace.html#a8e856ba4f380bb43a7a4efe0f1dc02bc":[9,0,0,1,16,1],
 "structMR_1_1FaceFace.html#ac3a31b47e7baa47611ea150254a49fe3":[9,0,0,1,16,0],
 "structMR_1_1FaceFace.html#aec8e3edd8159870a77814db603ba8c5d":[9,0,0,1,16,3],
@@ -239,15 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html":[9,0,1,0,1,18,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html":[9,0,2,0,1,7,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#a70593a72a82e65c0669e7eeaea91274e":[9,0,1,0,1,18,0,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#a70593a72a82e65c0669e7eeaea91274e":[9,0,2,0,1,7,0,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#aa3013a0de4fe197926b96f4683065a23":[9,0,1,0,1,18,0,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#aa3013a0de4fe197926b96f4683065a23":[9,0,2,0,1,7,0,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#abac2cff41f1bc2c17f07184162976b9f":[9,0,1,0,1,18,0,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#abac2cff41f1bc2c17f07184162976b9f":[9,0,2,0,1,7,0,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html":[9,0,1,0,1,18,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html":[9,0,2,0,1,7,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#a3d5c40490eaf4234be2239ce7055eae5":[9,0,1,0,1,18,1,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#a3d5c40490eaf4234be2239ce7055eae5":[9,0,2,0,1,7,1,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#aa8200aa3ad605ff04ee257334721e45f":[9,0,1,0,1,18,1,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#aa8200aa3ad605ff04ee257334721e45f":[9,0,2,0,1,7,1,1]
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#a70593a72a82e65c0669e7eeaea91274e":[9,0,2,0,1,7,0,0]
 };

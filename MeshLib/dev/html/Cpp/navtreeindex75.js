@@ -1,5 +1,15 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a767746c507a11feeea1dcaf6e35cb2e3":[9,0,1,0,1,59,0,0],
+"structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a767746c507a11feeea1dcaf6e35cb2e3":[9,0,2,0,1,38,0,0],
+"structMR_1_1WeightedShell_1_1ParametersBase.html":[9,0,1,0,1,59,1],
+"structMR_1_1WeightedShell_1_1ParametersBase.html":[9,0,2,0,1,38,1],
+"structMR_1_1WeightedShell_1_1ParametersBase.html#a349cbda27e2015a526f1b28c6b47d81d":[9,0,1,0,1,59,1,0],
+"structMR_1_1WeightedShell_1_1ParametersBase.html#a349cbda27e2015a526f1b28c6b47d81d":[9,0,2,0,1,38,1,0],
+"structMR_1_1WeightedShell_1_1ParametersBase.html#accba4965ab6c2a4b2f28903261bce706":[9,0,1,0,1,59,1,2],
+"structMR_1_1WeightedShell_1_1ParametersBase.html#accba4965ab6c2a4b2f28903261bce706":[9,0,2,0,1,38,1,2],
+"structMR_1_1WeightedShell_1_1ParametersBase.html#ae7fb4b6344a163878220ad932dc4dec8":[9,0,1,0,1,59,1,1],
+"structMR_1_1WeightedShell_1_1ParametersBase.html#ae7fb4b6344a163878220ad932dc4dec8":[9,0,2,0,1,38,1,1],
 "structMR_1_1WeightedShell_1_1ParametersBase.html#af8d85417b99b631e7f2c01ba2d039443":[9,0,1,0,1,59,1,3],
 "structMR_1_1WeightedShell_1_1ParametersBase.html#af8d85417b99b631e7f2c01ba2d039443":[9,0,2,0,1,38,1,3],
 "structMR_1_1WeightedShell_1_1ParametersMetric.html":[9,0,1,0,1,59,2],

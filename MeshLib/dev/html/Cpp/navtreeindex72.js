@@ -1,5 +1,15 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PolylineProjectionResult.html#a575d694a03d4903a8b460aeba47cfe1c":[9,0,0,1,37,3],
+"structMR_1_1PolylineProjectionResult.html#a65b3a379e994fdd5dd100ddb4cb1d02c":[9,0,0,1,37,0],
+"structMR_1_1PolylineProjectionResult.html#a7a353323e51db61fabf08080cbe55598":[9,0,0,1,37,1],
+"structMR_1_1PolylineProjectionResult.html#a81f4cd1607e7835a737edcf9011740d8":[9,0,0,1,37,2],
+"structMR_1_1PolylineProjectionResult.html#a954df3a650cf8eeea5e253acae8126bd":[9,0,0,1,37,4],
+"structMR_1_1PolylineProjectionResult3Arg.html":[9,0,0,1,38],
+"structMR_1_1PolylineProjectionResult3Arg.html#a2cf18e52c58f017c162f7f60ad2c514e":[9,0,0,1,38,0],
+"structMR_1_1PolylineProjectionWithOffsetResult.html":[9,0,0,1,39],
+"structMR_1_1PolylineProjectionWithOffsetResult.html#a11d0a9e4090b200e7152c1d2000db9c3":[9,0,0,1,39,1],
+"structMR_1_1PolylineProjectionWithOffsetResult.html#ac03c6975d60108034bbd6964a751d08d":[9,0,0,1,39,2],
 "structMR_1_1PolylineProjectionWithOffsetResult.html#af9b6fe85013195dcada09f829b2c552d":[9,0,0,1,39,0],
 "structMR_1_1PolylineSubdivideSettings.html":[9,0,0,14,0,0],
 "structMR_1_1PolylineSubdivideSettings.html#a41c3020ba21d66919d363b5e261b2666":[9,0,0,14,0,0,2],
@@ -239,15 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1ShellVertexInfo.html":[9,0,0,19,321],
 "structMR_1_1Shortcut.html":[9,0,0,19,780],
 "structMR_1_1ShortcutKey.html":[9,0,0,19,779],
-"structMR_1_1ShortcutManager_1_1ShortcutAction.html":[9,0,0,19,782],
-"structMR_1_1ShortcutManager_1_1ShortcutCommand.html":[9,0,0,19,783],
-"structMR_1_1ShrinkwrapParameters.html":[9,0,0,9,11],
-"structMR_1_1ShrinkwrapParameters.html#a183a87107e261430e1f648901026b0eb":[9,0,0,9,11,0],
-"structMR_1_1ShrinkwrapParameters.html#a6494558a624f34d76f7b2c33730173b6":[9,0,0,9,11,2],
-"structMR_1_1ShrinkwrapParameters.html#a7e99b9b0dac6abe3e30c3f2f95b2c5d4":[9,0,0,9,11,1],
-"structMR_1_1Signal.html":[9,0,0,19,538],
-"structMR_1_1SignedDistanceToMeshOptions.html":[9,0,0,19,216],
-"structMR_1_1SignedDistanceToMeshResult.html":[9,0,0,1,31],
-"structMR_1_1SignedDistanceToMeshResult.html#ab2ab2feebc81103d19915755ccb48d23":[9,0,0,1,31,0],
-"structMR_1_1SignedProduct.html":[9,0,0,19,544]
+"structMR_1_1ShortcutManager_1_1ShortcutAction.html":[9,0,0,19,782]
 };
