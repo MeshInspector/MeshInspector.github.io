@@ -1,5 +1,10 @@
 var NAVTREEINDEX48 =
 {
+"structmeshlib_1_1Dirty.html#aee33469cf3863f1113f08b5660a63525":[9,5,0,0,0,278,1],
+"structmeshlib_1_1Dirty.html#aee33469cf3863f1113f08b5660a63525":[9,5,1,0,0,265,1],
+"structmeshlib_1_1DirtyFlags.html":[9,5,0,0,0,279],
+"structmeshlib_1_1DirtyFlags.html":[9,5,1,0,0,266],
+"structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html":[9,5,0,0,0,280],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html":[9,5,1,0,0,267],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a05ac3e02b66a73446c852fdb93d5d2e2":[9,5,0,0,0,280,8],
 "structmeshlib_1_1DistanceFromWeightedPointsComputeParams.html#a05ac3e02b66a73446c852fdb93d5d2e2":[9,5,1,0,0,267,8],
@@ -244,10 +249,5 @@ var NAVTREEINDEX48 =
 "structmeshlib_1_1DistanceMapToWorld.html#aee3aa46108ae7416f858fb378e8b4f6e":[9,5,0,0,0,285,7],
 "structmeshlib_1_1DistanceMapToWorld.html#aee3aa46108ae7416f858fb378e8b4f6e":[9,5,1,0,0,272,7],
 "structmeshlib_1_1DistanceMapToWorld.html#af6c01b36be3c4f775984738fd44f84e6":[9,5,0,0,0,285,11],
-"structmeshlib_1_1DistanceMapToWorld.html#af6c01b36be3c4f775984738fd44f84e6":[9,5,1,0,0,272,11],
-"structmeshlib_1_1DistanceMeasurementObject.html":[9,5,0,0,0,286],
-"structmeshlib_1_1DistanceMeasurementObject.html":[9,5,1,0,0,273],
-"structmeshlib_1_1DistanceMeasurementObject.html#a008af766e96ee9450e1150da70c737da":[9,5,0,0,0,286,33],
-"structmeshlib_1_1DistanceMeasurementObject.html#a008af766e96ee9450e1150da70c737da":[9,5,1,0,0,273,33],
-"structmeshlib_1_1DistanceMeasurementObject.html#a018cf674b1a22ed47e97cd32a4c8ce58":[9,5,0,0,0,286,61]
+"structmeshlib_1_1DistanceMapToWorld.html#af6c01b36be3c4f775984738fd44f84e6":[9,5,1,0,0,272,11]
 };

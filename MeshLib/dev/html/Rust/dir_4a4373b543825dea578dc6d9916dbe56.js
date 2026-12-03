@@ -370,6 +370,7 @@ var dir_4a4373b543825dea578dc6d9916dbe56 =
     [ "MRTelemetry.rs", "MRTelemetry_8rs.html", "MRTelemetry_8rs" ],
     [ "MRTextureColors.rs", "MRTextureColors_8rs.html", "MRTextureColors_8rs" ],
     [ "MRTimer.rs", "MRTimer_8rs.html", "MRTimer_8rs" ],
+    [ "MRTopologyMetrics.rs", "MRTopologyMetrics_8rs.html", "MRTopologyMetrics_8rs" ],
     [ "MRTorus.rs", "MRTorus_8rs.html", "MRTorus_8rs" ],
     [ "MRTorus3.rs", "MRTorus3_8rs.html", "MRTorus3_8rs" ],
     [ "MRTriangleIntersection.rs", "MRTriangleIntersection_8rs.html", "MRTriangleIntersection_8rs" ],

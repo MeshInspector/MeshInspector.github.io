@@ -11,6 +11,7 @@ var classmeshlib_1_1ObjectDistanceMap =
     [ "applyScale", "classmeshlib_1_1ObjectDistanceMap.html#a7166a2de88a8cf0c82a2534d437c96ab", null ],
     [ "assignFromAnother", "classmeshlib_1_1ObjectDistanceMap.html#a481bbec218553f502781cd0e68cad9b8", null ],
     [ "avgEdgeLen", "classmeshlib_1_1ObjectDistanceMap.html#a8b498dfef1c97e1953fb4e57f353df20", null ],
+    [ "boundaryMetrics", "classmeshlib_1_1ObjectDistanceMap.html#a8be764affdfd548220f09bbac8689bbb", null ],
     [ "calculateMesh", "classmeshlib_1_1ObjectDistanceMap.html#aa1380fe517f72470ad56b8ccbaa25624", null ],
     [ "changeLengthUnits", "classmeshlib_1_1ObjectDistanceMap.html#a585b7d44ab5e1b42ab22fffde1a85453", null ],
     [ "className", "classmeshlib_1_1ObjectDistanceMap.html#a667213faa6e7298f396aa104b0458e83", null ],

@@ -8,6 +8,7 @@ var structmeshlib_1_1ObjectMesh =
     [ "apply_scale", "structmeshlib_1_1ObjectMesh.html#abc0b7f41878fa2096cd2c663c5c52f30", null ],
     [ "assign_from_another", "structmeshlib_1_1ObjectMesh.html#a2a39a24453aa805357043a9bfd7a0d9c", null ],
     [ "avg_edge_len", "structmeshlib_1_1ObjectMesh.html#a84ab2927a5ff2aadba48864460ae5f87", null ],
+    [ "boundary_metrics", "structmeshlib_1_1ObjectMesh.html#a5755f2a59392517dcb991831cbe0a08b", null ],
     [ "change_length_units", "structmeshlib_1_1ObjectMesh.html#a9ec9ac40ce183e2a746e89c858a86326", null ],
     [ "class_name", "structmeshlib_1_1ObjectMesh.html#a5dd5bfcc559a8f7231c09fff44647d6d", null ],
     [ "class_name_in_plural", "structmeshlib_1_1ObjectMesh.html#a3f6abbcb4ba356b2615d46262642bf91", null ],

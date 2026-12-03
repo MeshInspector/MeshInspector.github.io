@@ -4,6 +4,7 @@ var classMR_1_1Const__ObjectDistanceMap =
     [ "Const_ObjectDistanceMap", "classMR_1_1Const__ObjectDistanceMap.html#af6b674e6ba50e5b88f0aa270ccc4ea53", null ],
     [ "actualSerializeFormat", "classMR_1_1Const__ObjectDistanceMap.html#a137566ad0885a7094e82f33f9102ddab", null ],
     [ "avgEdgeLen", "classMR_1_1Const__ObjectDistanceMap.html#a5c59780f80dd63918d57a7f1c694b4d0", null ],
+    [ "boundaryMetrics", "classMR_1_1Const__ObjectDistanceMap.html#a3a2fbc713d573bfce28dc86f964158ec", null ],
     [ "calculateMesh", "classMR_1_1Const__ObjectDistanceMap.html#aa13cdae8ac9975b978f29dc8eeb9f569", null ],
     [ "className", "classMR_1_1Const__ObjectDistanceMap.html#a4ad17154e6b51707df4583a34a6a4943", null ],
     [ "classNameInPlural", "classMR_1_1Const__ObjectDistanceMap.html#a5e3d28235230d1b3d350d7302a72bf03", null ],

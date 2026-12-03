@@ -1,5 +1,6 @@
 var MRObjectDistanceMap_8h =
 [
+    [ "MR_MeshPartBoundaryMetrics", "MRObjectDistanceMap_8h.html#a515fde0e3b25745777218211875fce2e", null ],
     [ "MR_ObjectDistanceMap", "MRObjectDistanceMap_8h.html#ad6ad696793a6623bba06b95cbf9e7245", null ],
     [ "MR_ObjectMeshHolder", "MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934", null ],
     [ "MR_std_shared_ptr_MR_DistanceMap", "MRObjectDistanceMap_8h.html#a3b8d674f09ca07367dd436984548c268", null ],
@@ -11,6 +12,7 @@ var MRObjectDistanceMap_8h =
     [ "MR_ObjectDistanceMap_applyScale", "MRObjectDistanceMap_8h.html#a004b634bd2d3333119dd3fef7afcbde7", null ],
     [ "MR_ObjectDistanceMap_AssignFromAnother", "MRObjectDistanceMap_8h.html#a8c88a8affab43178f158f8b2bb9a6e93", null ],
     [ "MR_ObjectDistanceMap_avgEdgeLen", "MRObjectDistanceMap_8h.html#a44cc674bb08db9c7975e27d1a7395750", null ],
+    [ "MR_ObjectDistanceMap_boundaryMetrics", "MRObjectDistanceMap_8h.html#a20fa8cb9c1d2d4aa4ec9fe731eeb5aa2", null ],
     [ "MR_ObjectDistanceMap_calculateMesh", "MRObjectDistanceMap_8h.html#a4861abd7bcea4e77a05656987e960d37", null ],
     [ "MR_ObjectDistanceMap_changeLengthUnits", "MRObjectDistanceMap_8h.html#a15145ee744f659ab5223f0b82b72b8d9", null ],
     [ "MR_ObjectDistanceMap_className", "MRObjectDistanceMap_8h.html#affd3e5196aca7fa1c501643edb8bfe50", null ],

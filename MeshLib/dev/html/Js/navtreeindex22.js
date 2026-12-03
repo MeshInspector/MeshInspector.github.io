@@ -1,5 +1,9 @@
 var NAVTREEINDEX22 =
 {
+"classBuffer__MR__NodeId__MR__NodeId.html#a853e2252ec4d5ea97afbbc0ee98c8e7a":[9,4,1,0,123,4],
+"classBuffer__MR__NodeId__MR__NodeId.html#a8ca7df16b4313852d44c4aaf665af99b":[9,4,1,0,123,3],
+"classBuffer__MR__NodeId__MR__NodeId.html#a8d81c6123e638d3a7000cd7695b4343a":[9,4,1,0,123,1],
+"classBuffer__MR__NodeId__MR__NodeId.html#a90c63df57773e0b974eaf00e8b0f8812":[9,4,1,0,123,13],
 "classBuffer__MR__NodeId__MR__NodeId.html#a9a6bf0dedf03bc2214fbac0b817dc1d4":[9,4,1,0,123,11],
 "classBuffer__MR__NodeId__MR__NodeId.html#ab5773da7bfaf06ae2cafcc267d96906a":[9,4,1,0,123,0],
 "classBuffer__MR__NodeId__MR__NodeId.html#ac4227790fa2c03f52bd432731fbe27ad":[9,4,1,0,123,14],
@@ -245,9 +249,5 @@ var NAVTREEINDEX22 =
 "classCNCMachineSettings.html#abd5af07560bf35ff639dbeb412fb8bfa":[9,4,1,0,183,14],
 "classCNCMachineSettings.html#ad2ecb2e1aa19b8d9051e55a9e913616b":[9,4,1,0,183,1],
 "classCNCMachineSettings.html#ad800ba79e19e1f4a66d84e66eaded111":[9,4,1,0,183,10],
-"classCNCMachineSettings.html#ae2b8c6cc05a7e91e96d82bca47c160d5":[9,4,1,0,183,4],
-"classCameraPointsTriangulationSettings.html":[9,4,1,0,135],
-"classCameraPointsTriangulationSettings.html#a149827120bee1fac0273232d83ed52ea":[9,4,1,0,135,4],
-"classCameraPointsTriangulationSettings.html#a232a5bec92aa00be0f9ca1bec245435b":[9,4,1,0,135,6],
-"classCameraPointsTriangulationSettings.html#a80d8d0e6d5d89595ca4502b0e1be5a32":[9,4,1,0,135,7]
+"classCNCMachineSettings.html#ae2b8c6cc05a7e91e96d82bca47c160d5":[9,4,1,0,183,4]
 };

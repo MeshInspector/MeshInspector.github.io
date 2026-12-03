@@ -23,12 +23,13 @@ var searchData=
   ['errorstring_20',['errorString',['../classBooleanResult.html#a0fc922eebd12b27b467632c3b72f5162',1,'BooleanResult']]],
   ['errorsummary_21',['errorSummary',['../classSceneLoad_1_1Result.html#a1a1f29722977bad682590d8758dce78e',1,'SceneLoad::Result']]],
   ['eucledeandist_22',['eucledeanDist',['../classMeshPointAndDistance.html#a1bab17e80466b8c788ebe3522b845f2f',1,'MeshPointAndDistance']]],
-  ['event_23',['event',['../classPrecipitationSimulator__SimulationStep.html#a59f1b62148a143eb838dc5d870e06838',1,'PrecipitationSimulator_SimulationStep']]],
-  ['exactshadowtests_24',['exactShadowTests',['../classAlphaShapeStats.html#a0cb6a48a340b42db1df1dbc6303ed4ef',1,'AlphaShapeStats']]],
-  ['excludefiles_25',['excludeFiles',['../classCompressZipSettings.html#a411a1113ca57946d66032a69c8f71824',1,'CompressZipSettings']]],
-  ['exitval_26',['exitVal',['../classICPProperties.html#a30de3eb3d08b5b9e2c028dee33429148',1,'ICPProperties']]],
-  ['expansionfactor_27',['expansionFactor',['../classNesting_1_1BoxNestingOptions.html#a95a1edcf92fc383c7d1a492bc64bb54c',1,'Nesting::BoxNestingOptions']]],
-  ['expansionratio_28',['expansionRatio',['../classUniteMeshNormalizationParams.html#aa2093e8d6f70a2ce9f9ff704a2613e4f',1,'UniteMeshNormalizationParams']]],
-  ['extensions_29',['extensions',['../classIOFilter.html#a08b828e73954c9ebbd61bddbec6547e9',1,'IOFilter']]],
-  ['extrusion_30',['extrusion',['../classBendContoursAlongCurveParams.html#a3049717f57257f86e885cadecb264e46',1,'BendContoursAlongCurveParams::extrusion'],['../classContoursMeshAlignParams.html#a6d2ec21e50cb303e2ab77783918bea7f',1,'ContoursMeshAlignParams::extrusion']]]
+  ['eulercharacteristic_23',['eulerCharacteristic',['../classMeshPartTopologyMetrics.html#a5c5b9af71c9b0f6f2927388afa066385',1,'MeshPartTopologyMetrics']]],
+  ['event_24',['event',['../classPrecipitationSimulator__SimulationStep.html#a59f1b62148a143eb838dc5d870e06838',1,'PrecipitationSimulator_SimulationStep']]],
+  ['exactshadowtests_25',['exactShadowTests',['../classAlphaShapeStats.html#a0cb6a48a340b42db1df1dbc6303ed4ef',1,'AlphaShapeStats']]],
+  ['excludefiles_26',['excludeFiles',['../classCompressZipSettings.html#a411a1113ca57946d66032a69c8f71824',1,'CompressZipSettings']]],
+  ['exitval_27',['exitVal',['../classICPProperties.html#a30de3eb3d08b5b9e2c028dee33429148',1,'ICPProperties']]],
+  ['expansionfactor_28',['expansionFactor',['../classNesting_1_1BoxNestingOptions.html#a95a1edcf92fc383c7d1a492bc64bb54c',1,'Nesting::BoxNestingOptions']]],
+  ['expansionratio_29',['expansionRatio',['../classUniteMeshNormalizationParams.html#aa2093e8d6f70a2ce9f9ff704a2613e4f',1,'UniteMeshNormalizationParams']]],
+  ['extensions_30',['extensions',['../classIOFilter.html#a08b828e73954c9ebbd61bddbec6547e9',1,'IOFilter']]],
+  ['extrusion_31',['extrusion',['../classBendContoursAlongCurveParams.html#a3049717f57257f86e885cadecb264e46',1,'BendContoursAlongCurveParams::extrusion'],['../classContoursMeshAlignParams.html#a6d2ec21e50cb303e2ab77783918bea7f',1,'ContoursMeshAlignParams::extrusion']]]
 ];

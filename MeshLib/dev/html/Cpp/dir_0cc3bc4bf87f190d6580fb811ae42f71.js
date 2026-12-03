@@ -433,6 +433,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MRTimer.h", "MRTimer_8h.html", "MRTimer_8h" ],
     [ "MRTimeRecord.h", "MRTimeRecord_8h.html", "MRTimeRecord_8h" ],
     [ "MRToFromEigen.h", "MRToFromEigen_8h.html", "MRToFromEigen_8h" ],
+    [ "MRTopologyMetrics.h", "MRTopologyMetrics_8h.html", "MRTopologyMetrics_8h" ],
     [ "MRTorus.h", "MRTorus_8h.html", "MRTorus_8h" ],
     [ "MRTorus3.h", "MRTorus3_8h.html", null ],
     [ "MRTriangleIntersection.h", "MRTriangleIntersection_8h.html", "MRTriangleIntersection_8h" ],

@@ -4,6 +4,7 @@ var classMR_1_1Const__ObjectMeshHolder =
     [ "Const_ObjectMeshHolder", "classMR_1_1Const__ObjectMeshHolder.html#a9ab567d82d92938ae566eb42b5e0fa5f", null ],
     [ "actualSerializeFormat", "classMR_1_1Const__ObjectMeshHolder.html#a43c3df0b9457e7737b4e90ff39b95b46", null ],
     [ "avgEdgeLen", "classMR_1_1Const__ObjectMeshHolder.html#a593ea90c81f8c3040ef9b88835909a5d", null ],
+    [ "boundaryMetrics", "classMR_1_1Const__ObjectMeshHolder.html#a1350a00928719cd94e3482252e3f4f39", null ],
     [ "className", "classMR_1_1Const__ObjectMeshHolder.html#add0b6a902fe7bdee670aa8c22ba0ba38", null ],
     [ "classNameInPlural", "classMR_1_1Const__ObjectMeshHolder.html#a06374bce707629c7e29275247843dbdc", null ],
     [ "clone", "classMR_1_1Const__ObjectMeshHolder.html#ade418862b335dd00f35d9d01a05cd5d4", null ],

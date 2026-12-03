@@ -431,6 +431,8 @@ var hierarchy =
         [ "meshlib.MeshOrPointsXf", "classmeshlib_1_1MeshOrPointsXf.html", null ],
         [ "meshlib.MeshOrPoints_ProjectionResult", "classmeshlib_1_1MeshOrPoints__ProjectionResult.html", null ],
         [ "meshlib.MeshPart", "classmeshlib_1_1MeshPart.html", null ],
+        [ "meshlib.MeshPartBoundaryMetrics", "classmeshlib_1_1MeshPartBoundaryMetrics.html", null ],
+        [ "meshlib.MeshPartTopologyMetrics", "classmeshlib_1_1MeshPartTopologyMetrics.html", null ],
         [ "meshlib.MeshPoint", "classmeshlib_1_1MeshPoint.html", null ],
         [ "meshlib.MeshPointAndDistance", "classmeshlib_1_1MeshPointAndDistance.html", null ],
         [ "meshlib.MeshProjectionParameters", "classmeshlib_1_1MeshProjectionParameters.html", null ],

@@ -455,11 +455,13 @@ var searchData=
   ['mult_5fint_5fmr_5fvector2i_452',['mult_int_mr_vector2i',['../namespacemeshlib.html#a50066a905da4a6780f0d1559fc4d5a48',1,'meshlib']]],
   ['mult_5fint_5fmr_5fvector3i_453',['mult_int_mr_vector3i',['../namespacemeshlib.html#ab383898b39955cb65740efa0cf6747b1',1,'meshlib']]],
   ['mult_5fvertex_5fweight_454',['mult_vertex_weight',['../structmeshlib_1_1Laplacian.html#a6540b41065a158a36526c4cdd6b2d1fe',1,'meshlib::Laplacian']]],
-  ['multi_5fmodel_5fgrid_5fsampling_455',['multi_model_grid_sampling',['../namespacemeshlib.html#a1766bc61582cc4c3ba521a7c858f07f5',1,'meshlib']]],
-  ['multi_5fray_5fmesh_5fintersect_5f10_456',['multi_ray_mesh_intersect_10',['../namespacemeshlib.html#af0c5ba62d2e3fe9a63e1535ecd319adf',1,'meshlib']]],
-  ['multi_5fray_5fmesh_5fintersect_5f8_457',['multi_ray_mesh_intersect_8',['../namespacemeshlib.html#a69596986871501a877a1bdc3714bfc23',1,'meshlib']]],
-  ['multiple_5fedges_5fresolve_5fmode_458',['multiple_edges_resolve_mode',['../structmeshlib_1_1FillHoleParams.html#a6b3d87069a6ff5334256fdb4a70e55e4',1,'meshlib::FillHoleParams']]],
-  ['multiple_5fedges_5fresolve_5fmode_5fmut_459',['multiple_edges_resolve_mode_mut',['../structmeshlib_1_1FillHoleParams.html#a202d6f759f5f45b759e3d7c87cdcb29f',1,'meshlib::FillHoleParams']]],
-  ['mutual_5fclosest_460',['mutual_closest',['../structmeshlib_1_1ICPProperties.html#a487be24d40714d40d624fe1bb792c0b0',1,'meshlib::ICPProperties']]],
-  ['mutual_5fclosest_5fmut_461',['mutual_closest_mut',['../structmeshlib_1_1ICPProperties.html#afe6264268d3dec833d85dc0787a64a51',1,'meshlib::ICPProperties']]]
+  ['multi_5fhole_5fverts_455',['multi_hole_verts',['../structmeshlib_1_1MeshPartBoundaryMetrics.html#ae7a0990fbd15c66fa2b778b43470c49b',1,'meshlib::MeshPartBoundaryMetrics']]],
+  ['multi_5fhole_5fverts_5fmut_456',['multi_hole_verts_mut',['../structmeshlib_1_1MeshPartBoundaryMetrics.html#ab503e5318713b21c9365163d5e23276d',1,'meshlib::MeshPartBoundaryMetrics']]],
+  ['multi_5fmodel_5fgrid_5fsampling_457',['multi_model_grid_sampling',['../namespacemeshlib.html#a1766bc61582cc4c3ba521a7c858f07f5',1,'meshlib']]],
+  ['multi_5fray_5fmesh_5fintersect_5f10_458',['multi_ray_mesh_intersect_10',['../namespacemeshlib.html#af0c5ba62d2e3fe9a63e1535ecd319adf',1,'meshlib']]],
+  ['multi_5fray_5fmesh_5fintersect_5f8_459',['multi_ray_mesh_intersect_8',['../namespacemeshlib.html#a69596986871501a877a1bdc3714bfc23',1,'meshlib']]],
+  ['multiple_5fedges_5fresolve_5fmode_460',['multiple_edges_resolve_mode',['../structmeshlib_1_1FillHoleParams.html#a6b3d87069a6ff5334256fdb4a70e55e4',1,'meshlib::FillHoleParams']]],
+  ['multiple_5fedges_5fresolve_5fmode_5fmut_461',['multiple_edges_resolve_mode_mut',['../structmeshlib_1_1FillHoleParams.html#a202d6f759f5f45b759e3d7c87cdcb29f',1,'meshlib::FillHoleParams']]],
+  ['mutual_5fclosest_462',['mutual_closest',['../structmeshlib_1_1ICPProperties.html#a487be24d40714d40d624fe1bb792c0b0',1,'meshlib::ICPProperties']]],
+  ['mutual_5fclosest_5fmut_463',['mutual_closest_mut',['../structmeshlib_1_1ICPProperties.html#afe6264268d3dec833d85dc0787a64a51',1,'meshlib::ICPProperties']]]
 ];

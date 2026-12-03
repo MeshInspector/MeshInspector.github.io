@@ -2883,6 +2883,12 @@ var hierarchy =
     [ "mrmeshpy.ConstMeshPart", "classmrmeshpy_1_1ConstMeshPart.html", [
       [ "mrmeshpy.MeshPart", "classmrmeshpy_1_1MeshPart.html", null ]
     ] ],
+    [ "mrmeshpy.ConstMeshPartBoundaryMetrics", "classmrmeshpy_1_1ConstMeshPartBoundaryMetrics.html", [
+      [ "mrmeshpy.MeshPartBoundaryMetrics", "classmrmeshpy_1_1MeshPartBoundaryMetrics.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstMeshPartTopologyMetrics", "classmrmeshpy_1_1ConstMeshPartTopologyMetrics.html", [
+      [ "mrmeshpy.MeshPartTopologyMetrics", "classmrmeshpy_1_1MeshPartTopologyMetrics.html", null ]
+    ] ],
     [ "mrmeshpy.MeshBuilder.ConstMeshPiece", "classmrmeshpy_1_1MeshBuilder_1_1ConstMeshPiece.html", [
       [ "mrmeshpy.MeshBuilder.MeshPiece", "classmrmeshpy_1_1MeshBuilder_1_1MeshPiece.html", null ]
     ] ],

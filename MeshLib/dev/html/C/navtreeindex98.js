@@ -1,5 +1,9 @@
 var NAVTREEINDEX98 =
 {
+"MRPositionedText_8h.html#a12d5e8863b0d1274c5ab608ed244fd68":[9,2,2,0,0,0,0,1,302,7],
+"MRPositionedText_8h.html#a1df432f7e48de44cd2c2cf908393ad82":[9,2,2,0,0,0,0,1,302,16],
+"MRPositionedText_8h.html#a417aa0ad789c81256b27f90f56c74bef":[9,2,2,0,0,0,0,1,302,14],
+"MRPositionedText_8h.html#a41b330e5de25aa0ff8e399244eb9767d":[9,2,2,0,0,0,0,1,302,6],
 "MRPositionedText_8h.html#a4dc4a5c2b4c38df7ed2dfd431436b7d0":[9,2,2,0,0,0,0,1,302,5],
 "MRPositionedText_8h.html#a8b50062c206549ffc65893b91e962ebb":[9,2,2,0,0,0,0,1,302,11],
 "MRPositionedText_8h.html#a8fccfc2b61495ee3c85f0ca8c63c50d4":[9,2,2,0,0,0,0,1,302,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX98 =
 "MRPrimitiveMapsComposition_8h.html":[9,2,2,0,0,0,0,1,307],
 "MRPrimitiveMapsComposition_8h.html#a0ffd368e277f0a7ef5715feef4345b19":[9,2,2,0,0,0,0,1,307,2],
 "MRPrimitiveMapsComposition_8h.html#a5a8ef0ddc4db94ef7e57cf54af206700":[9,2,2,0,0,0,0,1,307,5],
-"MRPrimitiveMapsComposition_8h.html#a5bf320f354ce24153b8600a17810fc22":[9,2,2,0,0,0,0,1,307,3],
-"MRPrimitiveMapsComposition_8h.html#abc56daee01d3cdf7e24a56b8cb06acbe":[9,2,2,0,0,0,0,1,307,1],
-"MRPrimitiveMapsComposition_8h.html#ac60c29479af26f6a357c4a44fe86fc4a":[9,2,2,0,0,0,0,1,307,4],
-"MRPrimitiveMapsComposition_8h.html#ae313f7f1980caebbc86739865a368095":[9,2,2,0,0,0,0,1,307,0],
-"MRPrimitiveMapsComposition_8h_source.html":[9,2,2,0,0,0,0,1,307]
+"MRPrimitiveMapsComposition_8h.html#a5bf320f354ce24153b8600a17810fc22":[9,2,2,0,0,0,0,1,307,3]
 };

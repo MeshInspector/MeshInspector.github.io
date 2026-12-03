@@ -248,6 +248,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a84ab2927a5ff2aadba48864460ae5f87" id="r_a84ab2927a5ff2aadba48864460ae5f87"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84ab2927a5ff2aadba48864460ae5f87">avg_edge_len</a> () const -&gt; f32</td></tr>
 <tr class="memitem:a30c852afbc35e55c4dce852f303eea5d" id="r_a30c852afbc35e55c4dce852f303eea5d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30c852afbc35e55c4dce852f303eea5d">num_undirected_edges</a> () const -&gt; usize</td></tr>
 <tr class="memitem:aa6abfba30c26c3c7e5da6c1e5cae383a" id="r_aa6abfba30c26c3c7e5da6c1e5cae383a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6abfba30c26c3c7e5da6c1e5cae383a">num_holes</a> () const -&gt; usize</td></tr>
+<tr class="memitem:a5755f2a59392517dcb991831cbe0a08b" id="r_a5755f2a59392517dcb991831cbe0a08b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5755f2a59392517dcb991831cbe0a08b">boundary_metrics</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1MeshPartBoundaryMetrics.html">meshlib::MeshPartBoundaryMetrics</a></td></tr>
 <tr class="memitem:a3f13e32d352a36431cb24858cf9c8a4e" id="r_a3f13e32d352a36431cb24858cf9c8a4e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f13e32d352a36431cb24858cf9c8a4e">num_components</a> () const -&gt; usize</td></tr>
 <tr class="memitem:a265fb849d41e0cf6c9b913369cfa9ab1" id="r_a265fb849d41e0cf6c9b913369cfa9ab1"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a265fb849d41e0cf6c9b913369cfa9ab1">num_handles</a> () const -&gt; usize</td></tr>
 <tr class="memitem:a822f300343e04a2c4678b4d5371f17b3" id="r_a822f300343e04a2c4678b4d5371f17b3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a822f300343e04a2c4678b4d5371f17b3">heap_bytes</a> () const -&gt; usize</td></tr>
@@ -538,6 +539,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>returns cached average edge length Generated from method <span class="tt">MR::ObjectMesh::avgEdgeLen</span>.</p>
 <p>Calls <span class="tt">MR_ObjectMesh_avgEdgeLen()</span>. </p>
+
+</div>
+</div>
+<a id="a5755f2a59392517dcb991831cbe0a08b" name="a5755f2a59392517dcb991831cbe0a08b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5755f2a59392517dcb991831cbe0a08b">&#9670;&#160;</a></span>boundary_metrics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::ObjectMesh::boundary_metrics </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;<a class="el" href="structmeshlib_1_1MeshPartBoundaryMetrics.html">meshlib::MeshPartBoundaryMetrics</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns cached information about the boundary of the mesh: the number of boundary edges, holes and vertices with several holes around Generated from method <span class="tt">MR::ObjectMesh::boundaryMetrics</span>.</p>
+<p>Calls <span class="tt">MR_ObjectMesh_boundaryMetrics()</span>. </p>
 
 </div>
 </div>

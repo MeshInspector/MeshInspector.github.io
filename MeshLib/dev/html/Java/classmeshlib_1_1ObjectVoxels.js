@@ -12,6 +12,7 @@ var classmeshlib_1_1ObjectVoxels =
     [ "applyScale", "classmeshlib_1_1ObjectVoxels.html#ae3dae2d864c1a47e82868a01466c0356", null ],
     [ "assignFromAnother", "classmeshlib_1_1ObjectVoxels.html#a8e64b09cf5384b49441913b8430fd2f2", null ],
     [ "avgEdgeLen", "classmeshlib_1_1ObjectVoxels.html#a897d6c354812694c8c8b5932f7714a5d", null ],
+    [ "boundaryMetrics", "classmeshlib_1_1ObjectVoxels.html#a12ece80d5b7558cebb161670cba39495", null ],
     [ "changeLengthUnits", "classmeshlib_1_1ObjectVoxels.html#a735c06dd0a2ea425095d09ee9c62be7b", null ],
     [ "className", "classmeshlib_1_1ObjectVoxels.html#a1df679c758d60469b14ed8ec2666076f", null ],
     [ "classNameInPlural", "classmeshlib_1_1ObjectVoxels.html#ac464784551acc74b42b991e768f38bcf", null ],

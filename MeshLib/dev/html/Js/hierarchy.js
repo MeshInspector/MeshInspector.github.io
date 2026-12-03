@@ -543,6 +543,8 @@ var hierarchy =
       [ "MeshOrPointsXf", "classMeshOrPointsXf.html", null ],
       [ "MeshOrPoints_ProjectionResult", "classMeshOrPoints__ProjectionResult.html", null ],
       [ "MeshPart", "classMeshPart.html", null ],
+      [ "MeshPartBoundaryMetrics", "classMeshPartBoundaryMetrics.html", null ],
+      [ "MeshPartTopologyMetrics", "classMeshPartTopologyMetrics.html", null ],
       [ "MeshPoint", "classMeshPoint.html", null ],
       [ "MeshPointAndDistance", "classMeshPointAndDistance.html", null ],
       [ "MeshProjectionParameters", "classMeshProjectionParameters.html", null ],

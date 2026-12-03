@@ -13,6 +13,7 @@ var MRObjectMesh_8h =
     [ "MR_ObjectMesh_applyScale", "MRObjectMesh_8h.html#a91344c571fe4bd2a7fc7d243138fdc50", null ],
     [ "MR_ObjectMesh_AssignFromAnother", "MRObjectMesh_8h.html#a7f69dc87c3f342a26b357d0501169e48", null ],
     [ "MR_ObjectMesh_avgEdgeLen", "MRObjectMesh_8h.html#ae1d6090cc61dbdc343bb09ad4a7e6c96", null ],
+    [ "MR_ObjectMesh_boundaryMetrics", "MRObjectMesh_8h.html#ada49a4aa2d47957ee1584e8917e5ba59", null ],
     [ "MR_ObjectMesh_changeLengthUnits", "MRObjectMesh_8h.html#a34275f8c8311f4aa93529d806546888d", null ],
     [ "MR_ObjectMesh_className", "MRObjectMesh_8h.html#a0fbb05b1bc339bb205cff86d97e9473b", null ],
     [ "MR_ObjectMesh_classNameInPlural", "MRObjectMesh_8h.html#a88c04cf2bd4b1a5aa564348d42b574e8", null ],

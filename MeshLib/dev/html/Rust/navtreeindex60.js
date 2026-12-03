@@ -1,5 +1,10 @@
 var NAVTREEINDEX60 =
 {
+"structmeshlib_1_1FillHoleNicelySettings.html#a0ff9fce4cd2a8915c930459c3a69b06b":[9,5,0,0,0,435,4],
+"structmeshlib_1_1FillHoleNicelySettings.html#a0ff9fce4cd2a8915c930459c3a69b06b":[9,5,1,0,0,422,4],
+"structmeshlib_1_1FillHoleNicelySettings.html#a119f70c85bc039b43fb1a588a0356f96":[9,5,0,0,0,435,8],
+"structmeshlib_1_1FillHoleNicelySettings.html#a119f70c85bc039b43fb1a588a0356f96":[9,5,1,0,0,422,8],
+"structmeshlib_1_1FillHoleNicelySettings.html#a1cd8c1b365ebb1e3e627be33e773c06a":[9,5,0,0,0,435,9],
 "structmeshlib_1_1FillHoleNicelySettings.html#a1cd8c1b365ebb1e3e627be33e773c06a":[9,5,1,0,0,422,9],
 "structmeshlib_1_1FillHoleNicelySettings.html#a200b3d0d524dd510672da4dfe594c14a":[9,5,0,0,0,435,1],
 "structmeshlib_1_1FillHoleNicelySettings.html#a200b3d0d524dd510672da4dfe594c14a":[9,5,1,0,0,422,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX60 =
 "structmeshlib_1_1FindOverlappingSettings.html#af75bfe2125365caba046b131a345c3ad":[9,5,0,0,0,444,0],
 "structmeshlib_1_1FindOverlappingSettings.html#af75bfe2125365caba046b131a345c3ad":[9,5,1,0,0,431,0],
 "structmeshlib_1_1FindOverlappingSettings.html#aff37126dc497bc98956ac2f1624ac857":[9,5,0,0,0,444,1],
-"structmeshlib_1_1FindOverlappingSettings.html#aff37126dc497bc98956ac2f1624ac857":[9,5,1,0,0,431,1],
-"structmeshlib_1_1FindProjectionOnPointsSettings.html":[9,5,0,0,0,445],
-"structmeshlib_1_1FindProjectionOnPointsSettings.html":[9,5,1,0,0,432],
-"structmeshlib_1_1FindProjectionOnPointsSettings.html#a1251a117d6647c9818e5c0e276d09c0d":[9,5,0,0,0,445,14],
-"structmeshlib_1_1FindProjectionOnPointsSettings.html#a1251a117d6647c9818e5c0e276d09c0d":[9,5,1,0,0,432,14],
-"structmeshlib_1_1FindProjectionOnPointsSettings.html#a1b4379fe3b62c98a5fd4f2eb92604694":[9,5,0,0,0,445,7]
+"structmeshlib_1_1FindOverlappingSettings.html#aff37126dc497bc98956ac2f1624ac857":[9,5,1,0,0,431,1]
 };

@@ -141,6 +141,7 @@ var searchData=
   ['moving_138',['moving',['../classFeatures_1_1AlignPair.html#acb62b3c66d29ad8cfbc5f5f22aa5521b',1,'Features::AlignPair']]],
   ['mtlerrors_139',['mtlErrors',['../classMeshLoad_1_1ObjLoadSettings.html#a32437b447af1202a5f8aa74924c7543e',1,'MeshLoad::ObjLoadSettings']]],
   ['mtp_140',['mtp',['../classMeshPointAndDistance.html#a895664e0915dbfffd125cd7511560d9a',1,'MeshPointAndDistance']]],
-  ['multipleedgesresolvemode_141',['multipleEdgesResolveMode',['../classFillHoleParams.html#ac454888a72d2277838db1f4d626312ec',1,'FillHoleParams']]],
-  ['mutualclosest_142',['mutualClosest',['../classICPProperties.html#a6de5a245d12c271892b87380cbcb7804',1,'ICPProperties']]]
+  ['multiholeverts_141',['multiHoleVerts',['../classMeshPartBoundaryMetrics.html#a92b899b9e4e979f06fca767dcd4d40e8',1,'MeshPartBoundaryMetrics']]],
+  ['multipleedgesresolvemode_142',['multipleEdgesResolveMode',['../classFillHoleParams.html#ac454888a72d2277838db1f4d626312ec',1,'FillHoleParams']]],
+  ['mutualclosest_143',['mutualClosest',['../classICPProperties.html#a6de5a245d12c271892b87380cbcb7804',1,'ICPProperties']]]
 ];

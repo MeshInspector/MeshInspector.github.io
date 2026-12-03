@@ -645,6 +645,8 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "MeshOrPointsObject.java", "MeshOrPointsObject_8java.html", "MeshOrPointsObject_8java" ],
     [ "MeshOrPointsXf.java", "MeshOrPointsXf_8java.html", "MeshOrPointsXf_8java" ],
     [ "MeshPart.java", "MeshPart_8java.html", "MeshPart_8java" ],
+    [ "MeshPartBoundaryMetrics.java", "MeshPartBoundaryMetrics_8java.html", "MeshPartBoundaryMetrics_8java" ],
+    [ "MeshPartTopologyMetrics.java", "MeshPartTopologyMetrics_8java.html", "MeshPartTopologyMetrics_8java" ],
     [ "MeshPoint.java", "MeshPoint_8java.html", "MeshPoint_8java" ],
     [ "MeshPointAndDistance.java", "MeshPointAndDistance_8java.html", "MeshPointAndDistance_8java" ],
     [ "MeshProjectionParameters.java", "MeshProjectionParameters_8java.html", "MeshProjectionParameters_8java" ],

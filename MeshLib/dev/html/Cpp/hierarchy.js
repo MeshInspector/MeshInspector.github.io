@@ -884,6 +884,8 @@ var hierarchy =
     [ "MR::MeshOrPoints", "classMR_1_1MeshOrPoints.html", null ],
     [ "MR::MeshOrPointsObject", "classMR_1_1MeshOrPointsObject.html", null ],
     [ "MR::MeshOrPointsXf", "structMR_1_1MeshOrPointsXf.html", null ],
+    [ "MR::MeshPartBoundaryMetrics", "structMR_1_1MeshPartBoundaryMetrics.html", null ],
+    [ "MR::MeshPartTopologyMetrics", "structMR_1_1MeshPartTopologyMetrics.html", null ],
     [ "MR::MeshBuilder::MeshPiece", "structMR_1_1MeshBuilder_1_1MeshPiece.html", null ],
     [ "MR::MeshPoint", "structMR_1_1MeshPoint.html", null ],
     [ "MR::MeshPointAndDistance", "structMR_1_1MeshPointAndDistance.html", null ],

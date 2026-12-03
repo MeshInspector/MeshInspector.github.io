@@ -1,5 +1,10 @@
 var NAVTREEINDEX36 =
 {
+"structmeshlib_1_1ChangeMeshTexturePerFaceAction.html#acb723293c976a00c89c33204687881d0":[9,5,0,0,0,174,3],
+"structmeshlib_1_1ChangeMeshTexturePerFaceAction.html#acb723293c976a00c89c33204687881d0":[9,5,1,0,0,161,3],
+"structmeshlib_1_1ChangeMeshTopologyAction.html":[9,5,0,0,0,175],
+"structmeshlib_1_1ChangeMeshTopologyAction.html":[9,5,1,0,0,162],
+"structmeshlib_1_1ChangeMeshTopologyAction.html#a2abe975f722178024c33f1b9911e011d":[9,5,0,0,0,175,3],
 "structmeshlib_1_1ChangeMeshTopologyAction.html#a2abe975f722178024c33f1b9911e011d":[9,5,1,0,0,162,3],
 "structmeshlib_1_1ChangeMeshTopologyAction.html#a4888ec02abf640beb7e697fb70986e74":[9,5,0,0,0,175,1],
 "structmeshlib_1_1ChangeMeshTopologyAction.html#a4888ec02abf640beb7e697fb70986e74":[9,5,1,0,0,162,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX36 =
 "structmeshlib_1_1ChangeSceneObjectsOrder.html#af3a73a1907d4f689fcdc915d7d210ce2":[9,5,0,0,0,196,3],
 "structmeshlib_1_1ChangeSceneObjectsOrder.html#af3a73a1907d4f689fcdc915d7d210ce2":[9,5,1,0,0,183,3],
 "structmeshlib_1_1ChangeSurfaceAction.html":[9,5,0,0,0,197],
-"structmeshlib_1_1ChangeSurfaceAction.html":[9,5,1,0,0,184],
-"structmeshlib_1_1ChangeSurfaceAction.html#a0c0e5607f1ef6ba932dcbaeff4bad350":[9,5,0,0,0,197,3],
-"structmeshlib_1_1ChangeSurfaceAction.html#a0c0e5607f1ef6ba932dcbaeff4bad350":[9,5,1,0,0,184,3],
-"structmeshlib_1_1ChangeSurfaceAction.html#a16539bdf3db2d000472a7c56f85851f3":[9,5,0,0,0,197,4],
-"structmeshlib_1_1ChangeSurfaceAction.html#a16539bdf3db2d000472a7c56f85851f3":[9,5,1,0,0,184,4],
-"structmeshlib_1_1ChangeSurfaceAction.html#a3cd7707210b157dd593183fd50913058":[9,5,0,0,0,197,0]
+"structmeshlib_1_1ChangeSurfaceAction.html":[9,5,1,0,0,184]
 };

@@ -298,6 +298,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a7db4f048e560797bda991d362a0175a0" id="r_a7db4f048e560797bda991d362a0175a0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7db4f048e560797bda991d362a0175a0">MR_ObjectMeshHolder_avgEdgeLen</a> (const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *_this)</td></tr>
 <tr class="memitem:a144e205dbd1ce100765f3186868077f4" id="r_a144e205dbd1ce100765f3186868077f4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a144e205dbd1ce100765f3186868077f4">MR_ObjectMeshHolder_numUndirectedEdges</a> (const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *_this)</td></tr>
 <tr class="memitem:a514d54327aea2842b03cc0db40ebde84" id="r_a514d54327aea2842b03cc0db40ebde84"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a514d54327aea2842b03cc0db40ebde84">MR_ObjectMeshHolder_numHoles</a> (const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *_this)</td></tr>
+<tr class="memitem:ac9c412b38286acf323c948740a835816" id="r_ac9c412b38286acf323c948740a835816"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRObjectDistanceMap_8h.html#a515fde0e3b25745777218211875fce2e">MR_MeshPartBoundaryMetrics</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9c412b38286acf323c948740a835816">MR_ObjectMeshHolder_boundaryMetrics</a> (const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *_this)</td></tr>
 <tr class="memitem:a8d456df3b8871cd39d4e6c30770e926c" id="r_a8d456df3b8871cd39d4e6c30770e926c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d456df3b8871cd39d4e6c30770e926c">MR_ObjectMeshHolder_numComponents</a> (const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *_this)</td></tr>
 <tr class="memitem:a445e1f9bf3a9c13f9018e0499d6801e6" id="r_a445e1f9bf3a9c13f9018e0499d6801e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a445e1f9bf3a9c13f9018e0499d6801e6">MR_ObjectMeshHolder_numHandles</a> (const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *_this)</td></tr>
 <tr class="memitem:a42050bd01770614d94d353072ede68f1" id="r_a42050bd01770614d94d353072ede68f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42050bd01770614d94d353072ede68f1">MR_ObjectMeshHolder_heapBytes</a> (const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *_this)</td></tr>
@@ -648,6 +649,24 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>returns cached average edge length Generated from method <span class="tt">MR::ObjectMeshHolder::avgEdgeLen</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="ac9c412b38286acf323c948740a835816" name="ac9c412b38286acf323c948740a835816"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9c412b38286acf323c948740a835816">&#9670;&#160;</a></span>MR_ObjectMeshHolder_boundaryMetrics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRObjectDistanceMap_8h.html#a515fde0e3b25745777218211875fce2e">MR_MeshPartBoundaryMetrics</a> * MR_ObjectMeshHolder_boundaryMetrics </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRObjectDistanceMap_8h.html#a1c5e41e50d86c1613114a6f1296f0934">MR_ObjectMeshHolder</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns cached information about the boundary of the mesh: the number of boundary edges, holes and vertices with several holes around Generated from method <span class="tt">MR::ObjectMeshHolder::boundaryMetrics</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. </p>
 
 </div>
 </div>

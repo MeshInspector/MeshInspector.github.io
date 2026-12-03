@@ -9,6 +9,7 @@ var structmeshlib_1_1ObjectVoxels =
     [ "apply_scale", "structmeshlib_1_1ObjectVoxels.html#a0bcc4b3596b6fbd354b094bc75609b2d", null ],
     [ "assign_from_another", "structmeshlib_1_1ObjectVoxels.html#afea045357d11230bfdc3f58971e019ac", null ],
     [ "avg_edge_len", "structmeshlib_1_1ObjectVoxels.html#a71ce4359cc9054028eaba63cf1cd16af", null ],
+    [ "boundary_metrics", "structmeshlib_1_1ObjectVoxels.html#a53906a7e09eab6eb791a9c2d77ae2a59", null ],
     [ "change_length_units", "structmeshlib_1_1ObjectVoxels.html#af455e18f93714a1ff058959fa167763a", null ],
     [ "class_name", "structmeshlib_1_1ObjectVoxels.html#ab1e32da894c8d647bdc276e7dd472a75", null ],
     [ "class_name_in_plural", "structmeshlib_1_1ObjectVoxels.html#a15038b859cd38790e6a10ea7abf72510", null ],

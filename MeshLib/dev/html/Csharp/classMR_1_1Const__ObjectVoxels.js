@@ -7,6 +7,7 @@ var classMR_1_1Const__ObjectVoxels =
     [ "activeVoxels", "classMR_1_1Const__ObjectVoxels.html#ad31cff2f865afd1f2477b2fd94cc9832", null ],
     [ "actualSerializeFormat", "classMR_1_1Const__ObjectVoxels.html#a5d8f80437fb31de91405824f89ef9963", null ],
     [ "avgEdgeLen", "classMR_1_1Const__ObjectVoxels.html#a9a9af43e4c0c19bbb32fe07d02be91fd", null ],
+    [ "boundaryMetrics", "classMR_1_1Const__ObjectVoxels.html#af24f51911c922e1af1f4bcbc4a76eddd", null ],
     [ "className", "classMR_1_1Const__ObjectVoxels.html#a1a2102e6201060cdd5fca0d155f618b2", null ],
     [ "classNameInPlural", "classMR_1_1Const__ObjectVoxels.html#aff586b7d1c267e0655353821ed004a60", null ],
     [ "clone", "classMR_1_1Const__ObjectVoxels.html#a7fc656c4cdef627642bc8d1efe0c460d", null ],

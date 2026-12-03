@@ -1469,6 +1469,12 @@ var hierarchy =
       [ "MR.Const_MeshPart", "classMR_1_1Const__MeshPart.html", [
         [ "MR.MeshPart", "classMR_1_1MeshPart.html", null ]
       ] ],
+      [ "MR.Const_MeshPartBoundaryMetrics", "classMR_1_1Const__MeshPartBoundaryMetrics.html", [
+        [ "MR.MeshPartBoundaryMetrics", "classMR_1_1MeshPartBoundaryMetrics.html", null ]
+      ] ],
+      [ "MR.Const_MeshPartTopologyMetrics", "classMR_1_1Const__MeshPartTopologyMetrics.html", [
+        [ "MR.MeshPartTopologyMetrics", "classMR_1_1MeshPartTopologyMetrics.html", null ]
+      ] ],
       [ "MR.Const_MeshPoint", "classMR_1_1Const__MeshPoint.html", [
         [ "MR.MeshPoint", "classMR_1_1MeshPoint.html", null ]
       ] ],
@@ -4427,6 +4433,8 @@ var hierarchy =
       [ "MR.Const_MeshOrPointsObject", "classMR_1_1Const__MeshOrPointsObject.html", null ],
       [ "MR.Const_MeshOrPointsXf", "classMR_1_1Const__MeshOrPointsXf.html", null ],
       [ "MR.Const_MeshPart", "classMR_1_1Const__MeshPart.html", null ],
+      [ "MR.Const_MeshPartBoundaryMetrics", "classMR_1_1Const__MeshPartBoundaryMetrics.html", null ],
+      [ "MR.Const_MeshPartTopologyMetrics", "classMR_1_1Const__MeshPartTopologyMetrics.html", null ],
       [ "MR.Const_MeshPoint", "classMR_1_1Const__MeshPoint.html", null ],
       [ "MR.Const_MeshPointAndDistance", "classMR_1_1Const__MeshPointAndDistance.html", null ],
       [ "MR.Const_MeshProjectionParameters", "classMR_1_1Const__MeshProjectionParameters.html", null ],

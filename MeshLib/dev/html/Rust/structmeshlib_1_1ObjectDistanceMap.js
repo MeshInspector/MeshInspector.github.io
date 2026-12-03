@@ -8,6 +8,7 @@ var structmeshlib_1_1ObjectDistanceMap =
     [ "apply_scale", "structmeshlib_1_1ObjectDistanceMap.html#afd3c077145f74eee0a97b605e67fe51a", null ],
     [ "assign_from_another", "structmeshlib_1_1ObjectDistanceMap.html#a7fe605ad0bf8a88015017c271225ee34", null ],
     [ "avg_edge_len", "structmeshlib_1_1ObjectDistanceMap.html#ae14c48b9c128f9183d88eaaedfb6f69d", null ],
+    [ "boundary_metrics", "structmeshlib_1_1ObjectDistanceMap.html#acd65d504359b7deaae2661608179d2b6", null ],
     [ "calculate_mesh", "structmeshlib_1_1ObjectDistanceMap.html#a6affd0814fa05a49f89d93f805130ad6", null ],
     [ "change_length_units", "structmeshlib_1_1ObjectDistanceMap.html#a343072bfaf84884418d4e9ae48e93d4b", null ],
     [ "class_name", "structmeshlib_1_1ObjectDistanceMap.html#a5130b0aba84b52d5d5a296c0ae39d5f1", null ],

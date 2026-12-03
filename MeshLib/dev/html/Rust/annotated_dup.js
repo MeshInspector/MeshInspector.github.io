@@ -808,6 +808,8 @@ var annotated_dup =
       [ "MeshOrPointsObject", "structmeshlib_1_1MeshOrPointsObject.html", "structmeshlib_1_1MeshOrPointsObject" ],
       [ "MeshOrPointsXf", "structmeshlib_1_1MeshOrPointsXf.html", "structmeshlib_1_1MeshOrPointsXf" ],
       [ "MeshPart", "structmeshlib_1_1MeshPart.html", "structmeshlib_1_1MeshPart" ],
+      [ "MeshPartBoundaryMetrics", "structmeshlib_1_1MeshPartBoundaryMetrics.html", "structmeshlib_1_1MeshPartBoundaryMetrics" ],
+      [ "MeshPartTopologyMetrics", "structmeshlib_1_1MeshPartTopologyMetrics.html", "structmeshlib_1_1MeshPartTopologyMetrics" ],
       [ "MeshPoint", "structmeshlib_1_1MeshPoint.html", "structmeshlib_1_1MeshPoint" ],
       [ "MeshPointAndDistance", "structmeshlib_1_1MeshPointAndDistance.html", "structmeshlib_1_1MeshPointAndDistance" ],
       [ "MeshProjectionParameters", "structmeshlib_1_1MeshProjectionParameters.html", "structmeshlib_1_1MeshProjectionParameters" ],

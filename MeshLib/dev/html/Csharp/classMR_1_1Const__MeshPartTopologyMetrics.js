@@ -1,0 +1,27 @@
+var classMR_1_1Const__MeshPartTopologyMetrics =
+[
+    [ "Const_MeshPartTopologyMetrics", "classMR_1_1Const__MeshPartTopologyMetrics.html#a154ac8a900aa1da72232b236054089d1", null ],
+    [ "Const_MeshPartTopologyMetrics", "classMR_1_1Const__MeshPartTopologyMetrics.html#a9ef6969a112eda2a149da650f7c0e77f", null ],
+    [ "Const_MeshPartTopologyMetrics", "classMR_1_1Const__MeshPartTopologyMetrics.html#a7c3f0d9c03b720ab8a6d6678420e078d", null ],
+    [ "Const_MeshPartTopologyMetrics", "classMR_1_1Const__MeshPartTopologyMetrics.html#a0db57439d6d1ec4e8068457fcaf12518", null ],
+    [ "Dispose", "classMR_1_1Const__MeshPartTopologyMetrics.html#abe9b2d3aac2ac5fc03d11d80fa52b1be", null ],
+    [ "Dispose", "classMR_1_1Const__MeshPartTopologyMetrics.html#af1419439fb07487ad42db5a6959a516d", null ],
+    [ "__ref_storage_eulerCharacteristic", "classMR_1_1Const__MeshPartTopologyMetrics.html#a8762cb620fb1a35c779148a6a2c56ecc", null ],
+    [ "__ref_storage_numBdEdges", "classMR_1_1Const__MeshPartTopologyMetrics.html#ad7824f653846337f95d6becca2aedcbb", null ],
+    [ "__ref_storage_numComponents", "classMR_1_1Const__MeshPartTopologyMetrics.html#a9682c69e3d216becc82d3175c134c69a", null ],
+    [ "__ref_storage_numFaces", "classMR_1_1Const__MeshPartTopologyMetrics.html#ab7e71ce57af2591961cc3c18a4d8ef3a", null ],
+    [ "__ref_storage_numHandles", "classMR_1_1Const__MeshPartTopologyMetrics.html#a3cf37349b7fd16a41d2ea42426750341", null ],
+    [ "__ref_storage_numHoles", "classMR_1_1Const__MeshPartTopologyMetrics.html#a5a810a58e30342d1308368d0d14276bb", null ],
+    [ "__ref_storage_numMultiHoleVerts", "classMR_1_1Const__MeshPartTopologyMetrics.html#a2751de1a445e48105c7182be273b005b", null ],
+    [ "__ref_storage_numUndirectedEdges", "classMR_1_1Const__MeshPartTopologyMetrics.html#a01bad73602d05761ab5a92177247d78e", null ],
+    [ "__ref_storage_numVerts", "classMR_1_1Const__MeshPartTopologyMetrics.html#ac2861043c8cbe84ce1b0710e9e9ab316", null ],
+    [ "eulerCharacteristic", "classMR_1_1Const__MeshPartTopologyMetrics.html#afd7097ef3819ef5f0ddd0b5fa38caf51", null ],
+    [ "numBdEdges", "classMR_1_1Const__MeshPartTopologyMetrics.html#a0d45df8d8766c0e3321a80d732fc151c", null ],
+    [ "numComponents", "classMR_1_1Const__MeshPartTopologyMetrics.html#ab8ef3070acac5d7bda077b575d6e72e2", null ],
+    [ "numFaces", "classMR_1_1Const__MeshPartTopologyMetrics.html#a675fc73fb735a1e3f4772251ea3c6720", null ],
+    [ "numHandles", "classMR_1_1Const__MeshPartTopologyMetrics.html#ad364b8ff038d2fc8ac049f1414fd2210", null ],
+    [ "numHoles", "classMR_1_1Const__MeshPartTopologyMetrics.html#abe2293e5c545322b1c6521fd91b3fac8", null ],
+    [ "numMultiHoleVerts", "classMR_1_1Const__MeshPartTopologyMetrics.html#a90e7217753027abf4dfb104c33018d40", null ],
+    [ "numUndirectedEdges", "classMR_1_1Const__MeshPartTopologyMetrics.html#a824b9bc5b86451c9180e0c65e277a690", null ],
+    [ "numVerts", "classMR_1_1Const__MeshPartTopologyMetrics.html#a7e797bb0e269bd9829dabe68097e02d1", null ]
+];

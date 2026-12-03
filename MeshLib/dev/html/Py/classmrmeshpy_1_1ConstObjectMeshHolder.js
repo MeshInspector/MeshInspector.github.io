@@ -3,6 +3,7 @@ var classmrmeshpy_1_1ConstObjectMeshHolder =
     [ "__init__", "classmrmeshpy_1_1ConstObjectMeshHolder.html#a17856e1890e244e66ee31879cd9cc8df", null ],
     [ "actualSerializeFormat", "classmrmeshpy_1_1ConstObjectMeshHolder.html#a11fe2f0ca735533897201509bb597f2e", null ],
     [ "avgEdgeLen", "classmrmeshpy_1_1ConstObjectMeshHolder.html#a5c96a79d96c802f40440567ac32cd3a6", null ],
+    [ "boundaryMetrics", "classmrmeshpy_1_1ConstObjectMeshHolder.html#afba20464197ce4fbaab18cfcdbef2dd3", null ],
     [ "clone", "classmrmeshpy_1_1ConstObjectMeshHolder.html#a871e7f51f609884336ef043cb986c142", null ],
     [ "creases", "classmrmeshpy_1_1ConstObjectMeshHolder.html#a0c243a5b2440b66989c2506e864fd41b", null ],
     [ "data", "classmrmeshpy_1_1ConstObjectMeshHolder.html#a7965dd4357dba0d2ca2425c6db2480bf", null ],

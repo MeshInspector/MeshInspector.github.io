@@ -1,5 +1,9 @@
 var NAVTREEINDEX29 =
 {
+"classDistanceMapLoadSettings.html#a37e8e0e649d50b5e6150ab319a40ed20":[9,4,1,0,244,1],
+"classDistanceMapLoadSettings.html#a74f75016f489ed1c102a957112134679":[9,4,1,0,244,2],
+"classDistanceMapLoadSettings.html#a79d1d1946c1f8ac5960e19467cdeca5b":[9,4,1,0,244,0],
+"classDistanceMapLoadSettings.html#a9f5cd6cfe14bfe2e1da0a115535fab26":[9,4,1,0,244,4],
 "classDistanceMapLoadSettings.html#aef999374b1aa619b3a0700e85fc81606":[9,4,1,0,244,5],
 "classDistanceMapSaveSettings.html":[9,4,1,0,245],
 "classDistanceMapSaveSettings.html#a2f66e0428e9ec28de0f21a38dc5c0e25":[9,4,1,0,245,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX29 =
 "classEdgeBMap.html#a4e850a38837e4c3d68834ba34b29d2eb":[9,4,1,0,257,4],
 "classEdgeBMap.html#a6f841cd681e48a6b2740e632e2799e0a":[9,4,1,0,257,3],
 "classEdgeBMap.html#aa071b5bb2cc65f110ff0624ba9809480":[9,4,1,0,257,5],
-"classEdgeBMap.html#aa80e6346d46e793e15039c96070faa7b":[9,4,1,0,257,0],
-"classEdgeBitSet.html":[9,4,1,0,256],
-"classEdgeBitSet.html#a037d3086ac119f5bde0168aa56aef9f9":[9,4,1,0,256,13],
-"classEdgeBitSet.html#a0432cb369353bd3a2f30d90d953e648c":[9,4,1,0,256,30],
-"classEdgeBitSet.html#a107ceb0ef4604a1691552fcb8ad49427":[9,4,1,0,256,67]
+"classEdgeBMap.html#aa80e6346d46e793e15039c96070faa7b":[9,4,1,0,257,0]
 };

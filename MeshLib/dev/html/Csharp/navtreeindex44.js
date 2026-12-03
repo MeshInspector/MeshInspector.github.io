@@ -1,5 +1,10 @@
 var NAVTREEINDEX44 =
 {
+"classMR_1_1Const__DecimateSettings.html#a4746687f133a538ad8a2aa78e412a665":[9,3,0,0,0,411,55],
+"classMR_1_1Const__DecimateSettings.html#a476b386045686fc33af580f15bf4fd1c":[9,3,0,0,0,411,3],
+"classMR_1_1Const__DecimateSettings.html#a4bd8b6a391504fa3e28098d0ca899b04":[9,3,0,0,0,411,22],
+"classMR_1_1Const__DecimateSettings.html#a4df102049cb80543014f54f185b57a96":[9,3,0,0,0,411,59],
+"classMR_1_1Const__DecimateSettings.html#a50fb3d6707eee2ab4cf5889637fcb15b":[9,3,0,0,0,411,31],
 "classMR_1_1Const__DecimateSettings.html#a542d8ae23994679805cbba8e25f02c74":[9,3,0,0,0,411,13],
 "classMR_1_1Const__DecimateSettings.html#a5b44c6180de01bed11c517db1abbc1af":[9,3,0,0,0,411,14],
 "classMR_1_1Const__DecimateSettings.html#a5b98104d4d0ce4400db01ab16d5d758a":[9,3,0,0,0,411,38],
@@ -244,10 +249,5 @@ var NAVTREEINDEX44 =
 "classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a45fb06dc81c8c984c2bc0d5031fbd651":[9,3,0,0,0,423,10],
 "classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a5990271a4c0a677d5a5c3cc2aa581562":[9,3,0,0,0,423,18],
 "classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a6cd58e1f3503ddce248c6689c7cb1d1e":[9,3,0,0,0,423,14],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a72d509c4837f72433254aa8a911e5594":[9,3,0,0,0,423,2],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a836b52b5560febb1e2e534deae249e56":[9,3,0,0,0,423,5],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a862fca281f2a0963b0579396aef418ad":[9,3,0,0,0,423,12],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a97b960b084d36a377c5582692a7316a6":[9,3,0,0,0,423,1],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a9c633c154e4070a51acdd06fc81930c1":[9,3,0,0,0,423,17],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#aa458b84fc26ac41b58377376b623dff4":[9,3,0,0,0,423,19]
+"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a72d509c4837f72433254aa8a911e5594":[9,3,0,0,0,423,2]
 };
