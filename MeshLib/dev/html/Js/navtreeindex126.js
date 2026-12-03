@@ -1,5 +1,7 @@
 var NAVTREEINDEX126 =
 {
+"classstd__vector__MR__Color__MR__Allocator__MR__Color.html#afd5ed48be80f1630276fdc47cc9e42cf":[9,4,1,0,1211,15],
+"classstd__vector__MR__CurvePoint.html":[9,4,1,0,1212],
 "classstd__vector__MR__CurvePoint.html#a06c194ed29749324f2c384c72b1f6edd":[9,4,1,0,1212,18],
 "classstd__vector__MR__CurvePoint.html#a0b9a936cd9b7c29b565cb72366a7f5e8":[9,4,1,0,1212,10],
 "classstd__vector__MR__CurvePoint.html#a0d25798a1b7d05023b2a189070056156":[9,4,1,0,1212,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX126 =
 "classstd__vector__MR__FaceBitSet.html#a297de23f7c3590a1380816bc38dd3ade":[9,4,1,0,1222,16],
 "classstd__vector__MR__FaceBitSet.html#a405c530c2e2a7892eac0f3121743fca4":[9,4,1,0,1222,7],
 "classstd__vector__MR__FaceBitSet.html#a539abb69c86c534fdc9f5b1d3127f49d":[9,4,1,0,1222,11],
-"classstd__vector__MR__FaceBitSet.html#a6329fc4d2703ccdcb979015bbe8a1000":[9,4,1,0,1222,9],
-"classstd__vector__MR__FaceBitSet.html#a708f469263757f8ebe357d8e7d1a4b9c":[9,4,1,0,1222,5],
-"classstd__vector__MR__FaceBitSet.html#a79161081a0c79be924e2b737357a1c41":[9,4,1,0,1222,3]
+"classstd__vector__MR__FaceBitSet.html#a6329fc4d2703ccdcb979015bbe8a1000":[9,4,1,0,1222,9]
 };

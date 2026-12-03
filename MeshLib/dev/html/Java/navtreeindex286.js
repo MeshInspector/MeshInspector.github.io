@@ -1,5 +1,9 @@
 var NAVTREEINDEX286 =
 {
+"std__function__bool__from__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1018],
+"std__function__bool__from__MR__EdgeId__const__MR__Vector2f__ref_8java.html":[9,6,2,0,0,1,0,0,1019],
+"std__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref_8java.html":[9,6,2,0,0,1,0,0,1020],
+"std__function__bool__from__MR__FaceId_8java.html":[9,6,2,0,0,1,0,0,1021],
 "std__function__bool__from__MR__FaceId__MR__FaceId_8java.html":[9,6,2,0,0,1,0,0,1022],
 "std__function__bool__from__MR__VertId_8java.html":[9,6,2,0,0,1,0,0,1023],
 "std__function__bool__from__MR__VertId__MR__VertId__MR__VertId__MR__VertId__MR__VertId_8java.html":[9,6,2,0,0,1,0,0,1024],
@@ -245,9 +249,5 @@ var NAVTREEINDEX286 =
 "std__shared__ptr__MR__ObjectLabel_8java.html":[9,6,2,0,0,1,0,0,1284],
 "std__shared__ptr__MR__ObjectLinesHolder_8java.html":[9,6,2,0,0,1,0,0,1286],
 "std__shared__ptr__MR__ObjectLines_8java.html":[9,6,2,0,0,1,0,0,1285],
-"std__shared__ptr__MR__ObjectMeshHolder_8java.html":[9,6,2,0,0,1,0,0,1288],
-"std__shared__ptr__MR__ObjectMesh_8java.html":[9,6,2,0,0,1,0,0,1287],
-"std__shared__ptr__MR__ObjectPointsHolder_8java.html":[9,6,2,0,0,1,0,0,1290],
-"std__shared__ptr__MR__ObjectPoints_8java.html":[9,6,2,0,0,1,0,0,1289],
-"std__shared__ptr__MR__ObjectVoxels_8java.html":[9,6,2,0,0,1,0,0,1291]
+"std__shared__ptr__MR__ObjectMeshHolder_8java.html":[9,6,2,0,0,1,0,0,1288]
 };

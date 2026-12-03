@@ -1,8 +1,12 @@
 var NAVTREEINDEX211 =
 {
-"classmeshlib_1_1selfintersections_1_1Settings.html#ae2eccd4844d193b6a41e1d7f94464114":[9,6,1,0,0,32,1,12],
-"classmeshlib_1_1selfintersections_1_1Settings.html#afd647a7105407d1ca3aec393f52ec986":[9,6,0,0,0,32,1,18],
-"classmeshlib_1_1selfintersections_1_1Settings.html#afd647a7105407d1ca3aec393f52ec986":[9,6,1,0,0,32,1,18],
+"classmeshlib_1_1selfintersections_1_1Settings.html#ac77381013b7711cc9f1bf3b4e57704e0":[9,6,1,0,0,32,1,19],
+"classmeshlib_1_1selfintersections_1_1Settings.html#ac90d4ceb772398b09cdcae9263065949":[9,6,0,0,0,32,1,16],
+"classmeshlib_1_1selfintersections_1_1Settings.html#ac90d4ceb772398b09cdcae9263065949":[9,6,1,0,0,32,1,16],
+"classmeshlib_1_1selfintersections_1_1Settings.html#ae2eccd4844d193b6a41e1d7f94464114":[9,6,0,0,0,32,1,13],
+"classmeshlib_1_1selfintersections_1_1Settings.html#ae2eccd4844d193b6a41e1d7f94464114":[9,6,1,0,0,32,1,13],
+"classmeshlib_1_1selfintersections_1_1Settings.html#afd647a7105407d1ca3aec393f52ec986":[9,6,0,0,0,32,1,20],
+"classmeshlib_1_1selfintersections_1_1Settings.html#afd647a7105407d1ca3aec393f52ec986":[9,6,1,0,0,32,1,20],
 "classmeshlib_1_1selfintersections_1_1Settings__Method.html":[9,6,0,0,0,32,2],
 "classmeshlib_1_1selfintersections_1_1Settings__Method.html":[9,6,1,0,0,32,2],
 "classmeshlib_1_1selfintersections_1_1Settings__Method.html#a2b3f64235700887016c959c2b7d8aecc":[9,6,0,0,0,32,2,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX211 =
 "classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a22cac484cbe0bcf5d549814fe68b2ff5":[9,6,1,0,0,1001,9],
 "classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a287269f934ac34b2ef2c6374cf12cbcf":[9,6,0,0,0,1001,6],
 "classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a287269f934ac34b2ef2c6374cf12cbcf":[9,6,1,0,0,1001,6],
-"classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a28c015dfa3d329241eea21282b2f46bc":[9,6,0,0,0,1001,8],
-"classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a28c015dfa3d329241eea21282b2f46bc":[9,6,1,0,0,1001,8],
-"classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a2ebb78f4c080c4dea76feefb2ede03ca":[9,6,0,0,0,1001,4],
-"classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a2ebb78f4c080c4dea76feefb2ede03ca":[9,6,1,0,0,1001,4],
-"classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a30509c46b5293e5e36290f6883eea1a9":[9,6,0,0,0,1001,0]
+"classmeshlib_1_1std__array__MR__SimpleVolumeMinMax__3.html#a28c015dfa3d329241eea21282b2f46bc":[9,6,0,0,0,1001,8]
 };

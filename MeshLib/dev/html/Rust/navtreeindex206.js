@@ -1,5 +1,11 @@
 var NAVTREEINDEX206 =
 {
+"structmeshlib_1_1std__optional__MR__Torus3d.html#a0840959fb1e895c3a6ecfe13086aa23c":[9,5,0,0,0,1118,2],
+"structmeshlib_1_1std__optional__MR__Torus3d.html#a0840959fb1e895c3a6ecfe13086aa23c":[9,5,1,0,0,1105,2],
+"structmeshlib_1_1std__optional__MR__Torus3d.html#a1925706d93c3af248456a173c8c61725":[9,5,0,0,0,1118,0],
+"structmeshlib_1_1std__optional__MR__Torus3d.html#a1925706d93c3af248456a173c8c61725":[9,5,1,0,0,1105,0],
+"structmeshlib_1_1std__optional__MR__Torus3d.html#a1af8a63616a975e80ef407638af50177":[9,5,0,0,0,1118,1],
+"structmeshlib_1_1std__optional__MR__Torus3d.html#a1af8a63616a975e80ef407638af50177":[9,5,1,0,0,1105,1],
 "structmeshlib_1_1std__optional__MR__Torus3d.html#aa428688380c7db0798ac822976dfb7c3":[9,5,0,0,0,1118,3],
 "structmeshlib_1_1std__optional__MR__Torus3d.html#aa428688380c7db0798ac822976dfb7c3":[9,5,1,0,0,1105,3],
 "structmeshlib_1_1std__optional__MR__Torus3d.html#ab951c26f625461ba1b6b7f80e0f620f7":[9,5,0,0,0,1118,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX206 =
 "structmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#aa874dcee4a242b30998a4d14d3c60974":[9,5,0,0,0,1165,4],
 "structmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#aa874dcee4a242b30998a4d14d3c60974":[9,5,1,0,0,1152,4],
 "structmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#ab115b01a5e37767343e0646079ac1810":[9,5,0,0,0,1165,3],
-"structmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#ab115b01a5e37767343e0646079ac1810":[9,5,1,0,0,1152,3],
-"structmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#abb45f7194f19e95cf03a790759a88119":[9,5,0,0,0,1165,2],
-"structmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#abb45f7194f19e95cf03a790759a88119":[9,5,1,0,0,1152,2],
-"structmeshlib_1_1std__pair__MR__EdgeId__MR__EdgeId.html":[9,5,0,0,0,1166],
-"structmeshlib_1_1std__pair__MR__EdgeId__MR__EdgeId.html":[9,5,1,0,0,1153],
-"structmeshlib_1_1std__pair__MR__EdgeId__MR__EdgeId.html#a1d812f13e78231ca5dae3de76ddff82d":[9,5,0,0,0,1166,2],
-"structmeshlib_1_1std__pair__MR__EdgeId__MR__EdgeId.html#a1d812f13e78231ca5dae3de76ddff82d":[9,5,1,0,0,1153,2]
+"structmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#ab115b01a5e37767343e0646079ac1810":[9,5,1,0,0,1152,3]
 };

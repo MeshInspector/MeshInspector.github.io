@@ -1,5 +1,7 @@
 var NAVTREEINDEX84 =
 {
+"classVector__MR__FaceBitSet__MR__GraphVertId.html#a349c1b9b90e736d62dccb90294de01ee":[9,4,1,0,1510,5],
+"classVector__MR__FaceBitSet__MR__GraphVertId.html#a35a374b37d8cb675acb0899f97b4e0a6":[9,4,1,0,1510,23],
 "classVector__MR__FaceBitSet__MR__GraphVertId.html#a4441a2d0b8600a42eb4fe59ac05e1984":[9,4,1,0,1510,9],
 "classVector__MR__FaceBitSet__MR__GraphVertId.html#a4584952cb05030d90c1baddbec559e3f":[9,4,1,0,1510,12],
 "classVector__MR__FaceBitSet__MR__GraphVertId.html#a46600cdc1039370575ab1d184a81cf43":[9,4,1,0,1510,31],
@@ -247,7 +249,5 @@ var NAVTREEINDEX84 =
 "classVector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a7f7eaf5348ba51371151259d3434c581":[9,4,1,0,1513,31],
 "classVector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a8b60bc447c959c39d8ca11f6cb94379b":[9,4,1,0,1513,41],
 "classVector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a8ce1f7d2654e5b4597a6c8c972f66e9e":[9,4,1,0,1513,35],
-"classVector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a91a1c792fb4a68855b3c3deaaab0b31a":[9,4,1,0,1513,0],
-"classVector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a981597f360e9ab15aa61f26335c0871e":[9,4,1,0,1513,12],
-"classVector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a9aa291ddcb0c378006053941f0784910":[9,4,1,0,1513,11]
+"classVector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a91a1c792fb4a68855b3c3deaaab0b31a":[9,4,1,0,1513,0]
 };

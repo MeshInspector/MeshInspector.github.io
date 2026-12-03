@@ -1,5 +1,8 @@
 var NAVTREEINDEX157 =
 {
+"classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a430307bbbe9072a2cb76f594453c4573":[9,3,0,0,0,1954,20],
+"classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a4ed50166edb9e630183ca22664596fab":[9,3,0,0,0,1954,11],
+"classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a52697bdca87a383c2439ec4f0b9c89f0":[9,3,0,0,0,1954,14],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a548f2e4b08e9ad5390b220c1ca72bc8b":[9,3,0,0,0,1954,19],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a5da71d5bf50b60d590110ffb3cd5ce02":[9,3,0,0,0,1954,9],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a63cc0a90375dd531b37a95dac2679752":[9,3,0,0,0,1954,25],
@@ -246,8 +249,5 @@ var NAVTREEINDEX157 =
 "classMR_1_1VertColorMapAggregator.html#a2c23f5c3afb8e2fd5ca08474bb35ab9c":[9,3,0,0,0,1964,7],
 "classMR_1_1VertColorMapAggregator.html#a613707b4dfd8cb911957861f8184925b":[9,3,0,0,0,1964,11],
 "classMR_1_1VertColorMapAggregator.html#a674c9bca51f3b15790f8b0dfc318a4bb":[9,3,0,0,0,1964,12],
-"classMR_1_1VertColorMapAggregator.html#a67bffe0ab2ee44dbd7d3943559c4e554":[9,3,0,0,0,1964,3],
-"classMR_1_1VertColorMapAggregator.html#a7d5867ad680a643ff7ce78948538285b":[9,3,0,0,0,1964,8],
-"classMR_1_1VertColorMapAggregator.html#a8c989d3ea8d91eabe696cefe5d0d6430":[9,3,0,0,0,1964,9],
-"classMR_1_1VertColorMapAggregator.html#a9220e066e32296ab827c719ec2c6f283":[9,3,0,0,0,1964,10]
+"classMR_1_1VertColorMapAggregator.html#a67bffe0ab2ee44dbd7d3943559c4e554":[9,3,0,0,0,1964,3]
 };

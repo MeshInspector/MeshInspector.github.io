@@ -181,10 +181,11 @@ Static Protected Attributes</h2></td></tr>
 
   CutAndFill : Cut and re-fill regions around self-intersections (may fall back to `Relax`)
 
-  SelfBoolean : Cut the mesh along the exact contours of its self-intersections (see selfBoolean) and keep only the largest by area part
-of every connected component; colliding components get united, and the holes that the contours reach are closed for the cut.
+  SelfBoolean : Cut the mesh along the exact contours of its self-intersections (see selfBoolean) and keep only the part with the largest
+absolute volume of every connected component, or the largest by area if the component has holes not closed for the cut;
+colliding components get united (see `perComponent`), and the holes that the contours reach are closed for the cut.
 The cut is made once and can leave degenerate faces and tiny self-intersections: call fixMeshDegeneracies after it,
-and repeat both if needed. Of the other settings only `callback` and `new2Old` are used
+and repeat both if needed. Of the other settings only `callback`, `new2Old` and `perComponent` are used
 </pre> </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="aa68f80954577aa4145940a8c0071ba96" name="aa68f80954577aa4145940a8c0071ba96"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa68f80954577aa4145940a8c0071ba96">&#9670;&#160;</a></span>__new__()</h2>

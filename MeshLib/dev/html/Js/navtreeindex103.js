@@ -1,5 +1,7 @@
 var NAVTREEINDEX103 =
 {
+"classexpected__MR__ObjectDistanceMap__std__string.html#aab349a0c658a42d597e8510bd2202b54":[9,4,1,0,300,1],
+"classexpected__MR__ObjectDistanceMap__std__string.html#ad8fa88cc3f5df00ab391224f6f74b0fe":[9,4,1,0,300,2],
 "classexpected__MR__ObjectDistanceMap__std__string.html#af1232a71ffe7fa4a2c78be45f5a62a5b":[9,4,1,0,300,0],
 "classexpected__MR__ObjectGcode__std__string.html":[9,4,1,0,301],
 "classexpected__MR__ObjectGcode__std__string.html#a1232d8ae58b06ca735e658744f9038bb":[9,4,1,0,301,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX103 =
 "classexpected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string.html#a6cf4a56658ab0b8f02b346137c6ebda6":[9,4,1,0,325,3],
 "classexpected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string.html#a82bba1a4440b4904aae6941677753eaf":[9,4,1,0,325,8],
 "classexpected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string.html#a88bdf829b4338b9ebd3ffe33c2def750":[9,4,1,0,325,5],
-"classexpected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string.html#ac9506dba0531fbaa28cd62a73e58dfd8":[9,4,1,0,325,1],
-"classexpected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string.html#ade7b4d564d059f9da2635c78684b11f3":[9,4,1,0,325,7],
-"classexpected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string.html#aeb4fc5af52914b00d22ee37c31fbda20":[9,4,1,0,325,6]
+"classexpected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string.html#ac9506dba0531fbaa28cd62a73e58dfd8":[9,4,1,0,325,1]
 };

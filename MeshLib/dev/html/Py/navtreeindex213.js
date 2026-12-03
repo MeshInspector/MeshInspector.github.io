@@ -1,5 +1,11 @@
 var NAVTREEINDEX213 =
 {
+"classmrmeshpy_1_1Vector__VertId__EdgeId.html#a0469057993198d657cd312887c633146":[9,1,1,0,1,2665,3],
+"classmrmeshpy_1_1Vector__VertId__EdgeId.html#a146fa6f7446ebe9ee88bb6fa8bcea4a9":[9,1,0,0,2,2665,22],
+"classmrmeshpy_1_1Vector__VertId__EdgeId.html#a146fa6f7446ebe9ee88bb6fa8bcea4a9":[9,1,1,0,1,2665,22],
+"classmrmeshpy_1_1Vector__VertId__EdgeId.html#a24309a4c0884937acd6dab2e626447f5":[9,1,0,0,2,2665,4],
+"classmrmeshpy_1_1Vector__VertId__EdgeId.html#a24309a4c0884937acd6dab2e626447f5":[9,1,1,0,1,2665,4],
+"classmrmeshpy_1_1Vector__VertId__EdgeId.html#a3045053258881d5d1ca4559ca279ff48":[9,1,0,0,2,2665,32],
 "classmrmeshpy_1_1Vector__VertId__EdgeId.html#a3045053258881d5d1ca4559ca279ff48":[9,1,1,0,1,2665,32],
 "classmrmeshpy_1_1Vector__VertId__EdgeId.html#a34bb800d2c18ee9e10d7d6b3dc9c07d7":[9,1,0,0,2,2665,9],
 "classmrmeshpy_1_1Vector__VertId__EdgeId.html#a34bb800d2c18ee9e10d7d6b3dc9c07d7":[9,1,1,0,1,2665,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX213 =
 "classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a893fb243e892bde58b8d5c20b5d0a5cb":[9,1,1,0,1,2668,19],
 "classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a8bba3bd456293a34208a503f1c31b3a0":[9,1,0,0,2,2668,13],
 "classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a8bba3bd456293a34208a503f1c31b3a0":[9,1,1,0,1,2668,13],
-"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a91f95808a6280a2871e81336dea3421a":[9,1,0,0,2,2668,4],
-"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a91f95808a6280a2871e81336dea3421a":[9,1,1,0,1,2668,4],
-"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a94dab368ba580a19a6eeb7a359081ca6":[9,1,0,0,2,2668,27],
-"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a94dab368ba580a19a6eeb7a359081ca6":[9,1,1,0,1,2668,27],
-"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#aa90f720dfd9f371efdaeedf3728caea1":[9,1,0,0,2,2668,28],
-"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#aa90f720dfd9f371efdaeedf3728caea1":[9,1,1,0,1,2668,28],
-"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#ab591b8fbfec94ae4a01ddafa12dbd44d":[9,1,0,0,2,2668,18]
+"classmrmeshpy_1_1Vector__VoxelId__VoxelId.html#a91f95808a6280a2871e81336dea3421a":[9,1,0,0,2,2668,4]
 };

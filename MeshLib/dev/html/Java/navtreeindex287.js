@@ -1,5 +1,9 @@
 var NAVTREEINDEX287 =
 {
+"std__shared__ptr__MR__ObjectMesh_8java.html":[9,6,2,0,0,1,0,0,1287],
+"std__shared__ptr__MR__ObjectPointsHolder_8java.html":[9,6,2,0,0,1,0,0,1290],
+"std__shared__ptr__MR__ObjectPoints_8java.html":[9,6,2,0,0,1,0,0,1289],
+"std__shared__ptr__MR__ObjectVoxels_8java.html":[9,6,2,0,0,1,0,0,1291],
 "std__shared__ptr__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1279],
 "std__shared__ptr__MR__OpenVdbFloatGrid_8java.html":[9,6,2,0,0,1,0,0,1292],
 "std__shared__ptr__MR__PartialChangeMeshAction_8java.html":[9,6,2,0,0,1,0,0,1293],
@@ -245,6 +249,5 @@ var NAVTREEINDEX287 =
 "triangulationhelpers_2Functions_8java.html":[9,6,2,0,0,1,0,0,33,1],
 "triangulationhelpers_2Settings_8java.html":[9,6,2,0,0,1,0,0,33,2],
 "voxelsload_2Functions_8java.html":[9,6,2,0,0,1,0,0,34,4],
-"voxelssave_2Functions_8java.html":[9,6,2,0,0,1,0,0,35,0],
-"weightedshell_2Functions_8java.html":[9,6,2,0,0,1,0,0,36,1]
+"voxelssave_2Functions_8java.html":[9,6,2,0,0,1,0,0,35,0]
 };

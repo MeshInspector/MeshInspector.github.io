@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1Writer.html":[9,0,0,19,588],
 "structMR_1_1ZCompensateParams.html":[9,0,0,19,449],
 "structMR_1_1ZeroOnMove.html":[9,0,0,19,151],
 "structMR_1_1ZlibCompressParams.html":[9,0,0,19,592],

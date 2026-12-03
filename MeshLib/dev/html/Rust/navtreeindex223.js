@@ -1,5 +1,11 @@
 var NAVTREEINDEX223 =
 {
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#ad75e22aacba7e8fd52d9c6fc14d4301a":[9,5,0,0,0,1342,14],
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#ad75e22aacba7e8fd52d9c6fc14d4301a":[9,5,1,0,0,1329,14],
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#ae2b0df6fd2bf5cc326b0f4e65b1ab40a":[9,5,0,0,0,1342,1],
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#ae2b0df6fd2bf5cc326b0f4e65b1ab40a":[9,5,1,0,0,1329,1],
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#aeaf254f87f7d9e2e58d364bf2fac0002":[9,5,0,0,0,1342,7],
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#aeaf254f87f7d9e2e58d364bf2fac0002":[9,5,1,0,0,1329,7],
 "structmeshlib_1_1std__vector__MR__Color.html":[9,5,0,0,0,1343],
 "structmeshlib_1_1std__vector__MR__Color.html":[9,5,1,0,0,1330],
 "structmeshlib_1_1std__vector__MR__Color.html#a013fd3298b16a7d7a1e9b9de8d327a96":[9,5,0,0,0,1343,17],
@@ -243,11 +249,5 @@ var NAVTREEINDEX223 =
 "structmeshlib_1_1std__vector__MR__EdgeBitSet.html#aa7564c0aa717512f1e5ca09009c29718":[9,5,0,0,0,1348,3],
 "structmeshlib_1_1std__vector__MR__EdgeBitSet.html#aa7564c0aa717512f1e5ca09009c29718":[9,5,1,0,0,1335,3],
 "structmeshlib_1_1std__vector__MR__EdgeBitSet.html#ab0205c7864bb67c848f1b5917288e394":[9,5,0,0,0,1348,17],
-"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#ab0205c7864bb67c848f1b5917288e394":[9,5,1,0,0,1335,17],
-"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#abe2d3c885337c412abb65f44dcea1263":[9,5,0,0,0,1348,1],
-"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#abe2d3c885337c412abb65f44dcea1263":[9,5,1,0,0,1335,1],
-"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#acf6a2907fcfc72690935c23855770827":[9,5,0,0,0,1348,0],
-"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#acf6a2907fcfc72690935c23855770827":[9,5,1,0,0,1335,0],
-"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#adaa0c5dc42eeb6fe72647d0903699a8a":[9,5,0,0,0,1348,12],
-"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#adaa0c5dc42eeb6fe72647d0903699a8a":[9,5,1,0,0,1335,12]
+"structmeshlib_1_1std__vector__MR__EdgeBitSet.html#ab0205c7864bb67c848f1b5917288e394":[9,5,1,0,0,1335,17]
 };

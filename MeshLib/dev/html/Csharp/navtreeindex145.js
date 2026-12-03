@@ -1,5 +1,8 @@
 var NAVTREEINDEX145 =
 {
+"classMR_1_1TriCornerUVCoords.html#a13391c4416fac487ca4ef0bdc2c78535":[9,3,0,0,0,1820,20],
+"classMR_1_1TriCornerUVCoords.html#a1383c4d6342d8d156fdc2a511ed3948a":[9,3,0,0,0,1820,14],
+"classMR_1_1TriCornerUVCoords.html#a1938d28dd9c467a2367145b8d47f5e70":[9,3,0,0,0,1820,25],
 "classMR_1_1TriCornerUVCoords.html#a2a8dc265fea9c2e004ae053b8fb0107e":[9,3,0,0,0,1820,23],
 "classMR_1_1TriCornerUVCoords.html#a348ee133c4b9faea0a661fedb002e638":[9,3,0,0,0,1820,3],
 "classMR_1_1TriCornerUVCoords.html#a378f8f6366d84b90ac5219281b7c7400":[9,3,0,0,0,1820,22],
@@ -246,8 +249,5 @@ var NAVTREEINDEX145 =
 "classMR_1_1TriangulationHelpers_1_1Settings.html#a2be2b7cd6d9f14d8b74a765297bc5c96":[9,3,0,0,0,1818,4,3],
 "classMR_1_1TriangulationHelpers_1_1Settings.html#a2d94eeb30192add30f608bb2bb7cfe0d":[9,3,0,0,0,1818,4,7],
 "classMR_1_1TriangulationHelpers_1_1Settings.html#a3e31375c71dbf56971109212d58bd5dd":[9,3,0,0,0,1818,4,0],
-"classMR_1_1TriangulationHelpers_1_1Settings.html#a4a28c13edd719230af4d3fbd1c6b94a6":[9,3,0,0,0,1818,4,12],
-"classMR_1_1TriangulationHelpers_1_1Settings.html#a56ff67ae9ed65ba1032d5f2a21708bb2":[9,3,0,0,0,1818,4,4],
-"classMR_1_1TriangulationHelpers_1_1Settings.html#a5ebc0c4adf418130a3b1a04006e0de88":[9,3,0,0,0,1818,4,2],
-"classMR_1_1TriangulationHelpers_1_1Settings.html#a8027369cf42f96d2b3aada8202fe562c":[9,3,0,0,0,1818,4,10]
+"classMR_1_1TriangulationHelpers_1_1Settings.html#a4a28c13edd719230af4d3fbd1c6b94a6":[9,3,0,0,0,1818,4,12]
 };

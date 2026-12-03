@@ -1,5 +1,11 @@
 var NAVTREEINDEX204 =
 {
+"structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html#adef2a9577a046427c5b3b07931d324ec":[9,5,0,0,0,1079,4],
+"structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html#adef2a9577a046427c5b3b07931d324ec":[9,5,1,0,0,1066,4],
+"structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html#afeb035e0339eb0c26a136c3f2378f4f5":[9,5,0,0,0,1079,2],
+"structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html#afeb035e0339eb0c26a136c3f2378f4f5":[9,5,1,0,0,1066,2],
+"structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref.html":[9,5,0,0,0,1080],
+"structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref.html":[9,5,1,0,0,1067],
 "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref.html#a223404c6fe667e9551797ea0727903a8":[9,5,0,0,0,1080,1],
 "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref.html#a223404c6fe667e9551797ea0727903a8":[9,5,1,0,0,1067,1],
 "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref.html#a2e774febc3af523ddfc22fd35e6e42c4":[9,5,0,0,0,1080,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX204 =
 "structmeshlib_1_1std__optional__MR__Edges.html":[9,5,0,0,0,1097],
 "structmeshlib_1_1std__optional__MR__Edges.html":[9,5,1,0,0,1084],
 "structmeshlib_1_1std__optional__MR__Edges.html#a21cfa0ada82795faa3e2ebb18b959ec1":[9,5,0,0,0,1097,3],
-"structmeshlib_1_1std__optional__MR__Edges.html#a21cfa0ada82795faa3e2ebb18b959ec1":[9,5,1,0,0,1084,3],
-"structmeshlib_1_1std__optional__MR__Edges.html#a9014862871e73eb598e0b7b30f5ba63f":[9,5,0,0,0,1097,1],
-"structmeshlib_1_1std__optional__MR__Edges.html#a9014862871e73eb598e0b7b30f5ba63f":[9,5,1,0,0,1084,1],
-"structmeshlib_1_1std__optional__MR__Edges.html#aa1c0c48908ea01d63cf8bdbd24ddfeb1":[9,5,0,0,0,1097,4],
-"structmeshlib_1_1std__optional__MR__Edges.html#aa1c0c48908ea01d63cf8bdbd24ddfeb1":[9,5,1,0,0,1084,4],
-"structmeshlib_1_1std__optional__MR__Edges.html#ad846033fd886026ee8430154f343c4bb":[9,5,0,0,0,1097,0],
-"structmeshlib_1_1std__optional__MR__Edges.html#ad846033fd886026ee8430154f343c4bb":[9,5,1,0,0,1084,0]
+"structmeshlib_1_1std__optional__MR__Edges.html#a21cfa0ada82795faa3e2ebb18b959ec1":[9,5,1,0,0,1084,3]
 };

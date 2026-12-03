@@ -1,5 +1,7 @@
 var NAVTREEINDEX71 =
 {
+"classSelfIntersections_1_1Settings.html#ac4a43f391a38fcd8f917100f83103030":[9,4,0,0,32,0,3],
+"classSelfIntersections_1_1Settings.html#ac4a43f391a38fcd8f917100f83103030":[9,4,1,0,17,0,3],
 "classSelfIntersections_1_1Settings.html#af1b1c678bd0c31e26a5255332276e38e":[9,4,0,0,32,0,6],
 "classSelfIntersections_1_1Settings.html#af1b1c678bd0c31e26a5255332276e38e":[9,4,1,0,17,0,6],
 "classSeparationPointStorage.html":[9,4,1,0,810],
@@ -247,7 +249,5 @@ var NAVTREEINDEX71 =
 "classSimpleVolume.html#acde6c0f3af5373816b3da590313fe2fb":[9,4,1,0,834,1],
 "classSimpleVolume.html#adc8178b6c46afbd6679992d039ba9d17":[9,4,1,0,834,2],
 "classSimpleVolume.html#ae19003a9fcf47354c406497228c597c6":[9,4,1,0,834,0],
-"classSimpleVolumeMinMax.html":[9,4,1,0,835],
-"classSimpleVolumeMinMax.html#a0642c278f6f3a10543058a4ed0fdb30a":[9,4,1,0,835,6],
-"classSimpleVolumeMinMax.html#a092112e8db4733ade4f6ca25b60a549d":[9,4,1,0,835,17]
+"classSimpleVolumeMinMax.html":[9,4,1,0,835]
 };

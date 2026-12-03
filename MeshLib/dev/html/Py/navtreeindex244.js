@@ -1,5 +1,11 @@
 var NAVTREEINDEX244 =
 {
+"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html":[9,1,1,0,1,2450],
+"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a123be32a94f6e167ef77d9d29046c108":[9,1,0,0,2,2450,3],
+"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a123be32a94f6e167ef77d9d29046c108":[9,1,1,0,1,2450,3],
+"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a2825fe75a13ae2362d9dd91ef638b56a":[9,1,0,0,2,2450,10],
+"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a2825fe75a13ae2362d9dd91ef638b56a":[9,1,1,0,1,2450,10],
+"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a3a6808ed684c7853fc33506ba4852bcb":[9,1,0,0,2,2450,2],
 "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a3a6808ed684c7853fc33506ba4852bcb":[9,1,1,0,1,2450,2],
 "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a3e567f06008a196357af964529d556bb":[9,1,0,0,2,2450,7],
 "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html#a3e567f06008a196357af964529d556bb":[9,1,1,0,1,2450,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX244 =
 "classmrmeshpy_1_1std__vector__Vector3__double.html#aa4650ebefc69c6b78802ff9881df54b0":[9,1,1,0,1,2463,8],
 "classmrmeshpy_1_1std__vector__Vector3__double.html#ac295102a646f7edbd983484955d6eb4f":[9,1,0,0,2,2463,4],
 "classmrmeshpy_1_1std__vector__Vector3__double.html#ac295102a646f7edbd983484955d6eb4f":[9,1,1,0,1,2463,4],
-"classmrmeshpy_1_1std__vector__Vector3__double.html#ad1a89deafb37ae6729c3684d976e3994":[9,1,0,0,2,2463,0],
-"classmrmeshpy_1_1std__vector__Vector3__double.html#ad1a89deafb37ae6729c3684d976e3994":[9,1,1,0,1,2463,0],
-"classmrmeshpy_1_1std__vector__Vector3__double.html#ad887009c1a41f1d87a67639e80658712":[9,1,0,0,2,2463,2],
-"classmrmeshpy_1_1std__vector__Vector3__double.html#ad887009c1a41f1d87a67639e80658712":[9,1,1,0,1,2463,2],
-"classmrmeshpy_1_1std__vector__Vector3__double.html#ada0a438c78bfc700e2fea825492325a2":[9,1,0,0,2,2463,11],
-"classmrmeshpy_1_1std__vector__Vector3__double.html#ada0a438c78bfc700e2fea825492325a2":[9,1,1,0,1,2463,11],
-"classmrmeshpy_1_1std__vector__Vector3__double.html#ae5c9ba2ad43fe956fc0c94151b295f00":[9,1,0,0,2,2463,5]
+"classmrmeshpy_1_1std__vector__Vector3__double.html#ad1a89deafb37ae6729c3684d976e3994":[9,1,0,0,2,2463,0]
 };

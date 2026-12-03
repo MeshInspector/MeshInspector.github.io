@@ -13021,6 +13021,7 @@ Variables</h2></td></tr>
 <tr class="memitem:gae5606c4ebbd1f6f3acf27a76862219b0" id="r_gae5606c4ebbd1f6f3acf27a76862219b0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae5606c4ebbd1f6f3acf27a76862219b0">MR::SelfIntersections::Settings::touchIsIntersection</a> = true</td></tr>
 <tr class="memdesc:gae5606c4ebbd1f6f3acf27a76862219b0"><td class="mdescLeft">&#160;</td><td class="mdescRight">If true then count touching faces as self-intersections.  <br /></td></tr>
 <tr class="memitem:gaface1dd6cc60f50dd76186b73d130994" id="r_gaface1dd6cc60f50dd76186b73d130994"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga89959b4882d33598d9220db080145bc5">Method</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaface1dd6cc60f50dd76186b73d130994">MR::SelfIntersections::Settings::method</a> = <a class="el" href="#gga89959b4882d33598d9220db080145bc5af2901a893d204f609b9d6d6b11a481b4">Method::Relax</a></td></tr>
+<tr class="memitem:ga60b0bf6cca7bf3e14e569279961b0b86" id="r_ga60b0bf6cca7bf3e14e569279961b0b86"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga60b0bf6cca7bf3e14e569279961b0b86">MR::SelfIntersections::Settings::perComponent</a> = false</td></tr>
 <tr class="memitem:gaca7a5619c15bc97f529b69737ac12bb6" id="r_gaca7a5619c15bc97f529b69737ac12bb6"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaca7a5619c15bc97f529b69737ac12bb6">MR::SelfIntersections::Settings::relaxIterations</a> = 5</td></tr>
 <tr class="memdesc:gaca7a5619c15bc97f529b69737ac12bb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum relax iterations.  <br /></td></tr>
 <tr class="memitem:ga7798ca5ce166d10f94b4f994252918f8" id="r_ga7798ca5ce166d10f94b4f994252918f8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7798ca5ce166d10f94b4f994252918f8">MR::SelfIntersections::Settings::maxExpand</a> = 3</td></tr>
@@ -27052,7 +27053,7 @@ template&lt;typename Tag&gt; </div>
 </td></tr>
 <tr><td class="fieldname"><a id="gga89959b4882d33598d9220db080145bc5a1d46b2d08baa4710a1c2e888868287f7" name="gga89959b4882d33598d9220db080145bc5a1d46b2d08baa4710a1c2e888868287f7"></a>CutAndFill&#160;</td><td class="fielddoc"><p>Cut and re-fill regions around self-intersections (may fall back to <span class="tt">Relax</span>) </p>
 </td></tr>
-<tr><td class="fieldname"><a id="gga89959b4882d33598d9220db080145bc5a0c18fa34d12c5edabfd43e2380aa0f2b" name="gga89959b4882d33598d9220db080145bc5a0c18fa34d12c5edabfd43e2380aa0f2b"></a>SelfBoolean&#160;</td><td class="fielddoc"><p>Cut the mesh along the exact contours of its self-intersections (see selfBoolean) and keep only the largest by area part of every connected component; colliding components get united, and the holes that the contours reach are closed for the cut. The cut is made once and can leave degenerate faces and tiny self-intersections: call fixMeshDegeneracies after it, and repeat both if needed. Of the other settings only <span class="tt">callback</span> and <span class="tt">new2Old</span> are used </p>
+<tr><td class="fieldname"><a id="gga89959b4882d33598d9220db080145bc5a0c18fa34d12c5edabfd43e2380aa0f2b" name="gga89959b4882d33598d9220db080145bc5a0c18fa34d12c5edabfd43e2380aa0f2b"></a>SelfBoolean&#160;</td><td class="fielddoc"><p>Cut the mesh along the exact contours of its self-intersections (see selfBoolean) and keep only the part with the largest absolute volume of every connected component, or the largest by area if the component has holes not closed for the cut; colliding components get united (see <span class="tt">perComponent</span>), and the holes that the contours reach are closed for the cut. The cut is made once and can leave degenerate faces and tiny self-intersections: call fixMeshDegeneracies after it, and repeat both if needed. Of the other settings only <span class="tt">callback</span>, <span class="tt">new2Old</span> and <span class="tt">perComponent</span> are used </p>
 </td></tr>
 </table>
 
@@ -239392,6 +239393,21 @@ template&lt;class MetricToPenalty&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga60b0bf6cca7bf3e14e569279961b0b86" name="ga60b0bf6cca7bf3e14e569279961b0b86"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga60b0bf6cca7bf3e14e569279961b0b86">&#9670;&#160;</a></span>perComponent</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::SelfIntersections::Settings::perComponent = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>only for <span class="tt"><a class="el" href="#gga89959b4882d33598d9220db080145bc5a0c18fa34d12c5edabfd43e2380aa0f2b">Method::SelfBoolean</a></span>: cut every connected component alone, so the collisions between different components stay; the components without self-intersections keep their face and vertex ids and points, while the fixed ones are deleted, leaving gaps, and appended, or the mesh is built anew if every component is fixed (by default, the faces that are not cut keep their ids) </p>
 
 </div>
 </div>

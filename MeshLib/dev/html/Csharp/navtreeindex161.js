@@ -1,5 +1,8 @@
 var NAVTREEINDEX161 =
 {
+"classMR_1_1WatershedGraph.html#aba4bc53a0ef298617141d5668abd953c":[9,3,0,0,0,2011,1],
+"classMR_1_1WatershedGraph.html#aba8155ec71a26aeb3390e5f25c3f4a6c":[9,3,0,0,0,2011,6],
+"classMR_1_1WeightedShell.html":[9,3,0,0,0,2012],
 "classMR_1_1WeightedShell.html#a06e94717e57a00157fcde0c34721f6dc":[9,3,0,0,0,2012,10],
 "classMR_1_1WeightedShell.html#a763a6fe685b45f4558b004904cd284eb":[9,3,0,0,0,2012,8],
 "classMR_1_1WeightedShell.html#a8760db9d0c498327bdb200da4b78de33":[9,3,0,0,0,2012,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX161 =
 "dir_dde369ebb89469603743f5002eed69cd.html":[9,3,1,0,0],
 "expected__MR__Cuda__DeviceInfo__std__string_8cs.html":[9,3,1,0,0,0,0,0],
 "files.html":[9,3,1,0],
-"functions.html":[9,3,0,3,0],
-"functions.html":[9,3,0,3,0,0],
-"functions_a.html":[9,3,0,3,0,1],
-"functions_b.html":[9,3,0,3,0,2]
+"functions.html":[9,3,0,3,0]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX211 =
 {
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTexturePerFaceAction.html#ac1308244d6cce1acf31005498346d3e4":[9,5,0,0,0,1217,1],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTexturePerFaceAction.html#ac1308244d6cce1acf31005498346d3e4":[9,5,1,0,0,1204,1],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTexturePerFaceAction.html#acdfd7c488018c77976c7a7478c7793eb":[9,5,0,0,0,1217,4],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTexturePerFaceAction.html#acdfd7c488018c77976c7a7478c7793eb":[9,5,1,0,0,1204,4],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTopologyAction.html":[9,5,0,0,0,1218],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTopologyAction.html":[9,5,1,0,0,1205],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTopologyAction.html#a1c51454d910eb3389309243aeebdc510":[9,5,0,0,0,1218,6],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTopologyAction.html#a1c51454d910eb3389309243aeebdc510":[9,5,1,0,0,1205,6],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshTopologyAction.html#a2d45400fd42885fd4ad312cd06acda76":[9,5,0,0,0,1218,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX211 =
 "structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html":[9,5,0,0,0,1229],
 "structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html":[9,5,1,0,0,1216],
 "structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a06f7029ae0ee0f1186c419ae16738582":[9,5,0,0,0,1229,1],
-"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a06f7029ae0ee0f1186c419ae16738582":[9,5,1,0,0,1216,1],
-"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a0a8fe79597e41a6a744118f681813ed2":[9,5,0,0,0,1229,7],
-"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a0a8fe79597e41a6a744118f681813ed2":[9,5,1,0,0,1216,7],
-"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a0a90a5a003855c0d05381fd832880946":[9,5,0,0,0,1229,3],
-"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a0a90a5a003855c0d05381fd832880946":[9,5,1,0,0,1216,3],
-"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a1dfb0de87c9a80fd7546a939bc91ba4b":[9,5,0,0,0,1229,5],
-"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a1dfb0de87c9a80fd7546a939bc91ba4b":[9,5,1,0,0,1216,5]
+"structmeshlib_1_1std__shared__ptr__MR__ChangePointCloudNormalsAction.html#a06f7029ae0ee0f1186c419ae16738582":[9,5,1,0,0,1216,1]
 };

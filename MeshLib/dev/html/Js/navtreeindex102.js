@@ -1,5 +1,7 @@
 var NAVTREEINDEX102 =
 {
+"classWholeEdgeMap.html#ab98b72b5a956df8a842033c7bd42ad79":[9,4,1,0,1622,22],
+"classWholeEdgeMap.html#abcf16b4e53890fd33f4c4606cb9588a0":[9,4,1,0,1622,20],
 "classWholeEdgeMap.html#ac058f048c7f3976072bf5490427bbcd3":[9,4,1,0,1622,33],
 "classWholeEdgeMap.html#ac41c0bf3f8545ed5d56acda68eee3584":[9,4,1,0,1622,42],
 "classWholeEdgeMap.html#ac42c26bdab3615bf484ccfb3b120edac":[9,4,1,0,1622,16],
@@ -247,7 +249,5 @@ var NAVTREEINDEX102 =
 "classexpected__MR__ObjectDistanceMap__std__string.html#a36f47b03aaa863fdea336ffac28d20ff":[9,4,1,0,300,3],
 "classexpected__MR__ObjectDistanceMap__std__string.html#a57da4f8c3c63f4fc74c92552f55a8d1f":[9,4,1,0,300,8],
 "classexpected__MR__ObjectDistanceMap__std__string.html#aa4163894e1c0974d5ea1b821a77ae055":[9,4,1,0,300,4],
-"classexpected__MR__ObjectDistanceMap__std__string.html#aa834bc71ab3c8e7d32ebf08f8ef16cd1":[9,4,1,0,300,7],
-"classexpected__MR__ObjectDistanceMap__std__string.html#aab349a0c658a42d597e8510bd2202b54":[9,4,1,0,300,1],
-"classexpected__MR__ObjectDistanceMap__std__string.html#ad8fa88cc3f5df00ab391224f6f74b0fe":[9,4,1,0,300,2]
+"classexpected__MR__ObjectDistanceMap__std__string.html#aa834bc71ab3c8e7d32ebf08f8ef16cd1":[9,4,1,0,300,7]
 };

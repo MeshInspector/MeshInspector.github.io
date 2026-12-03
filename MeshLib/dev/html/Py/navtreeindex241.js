@@ -1,5 +1,11 @@
 var NAVTREEINDEX241 =
 {
+"classmrmeshpy_1_1std__vector__Nesting__BoxNestingCorner.html#ab3877e6102ae43d1a6356564914168f1":[9,1,1,0,1,2374,7],
+"classmrmeshpy_1_1std__vector__Nesting__BoxNestingCorner.html#ab9218dbe99b6e3dcf1682eae11557d7b":[9,1,0,0,2,2374,0],
+"classmrmeshpy_1_1std__vector__Nesting__BoxNestingCorner.html#ab9218dbe99b6e3dcf1682eae11557d7b":[9,1,1,0,1,2374,0],
+"classmrmeshpy_1_1std__vector__Nesting__BoxNestingCorner.html#abb458aad3fe12f539bd16cd0fc65da8a":[9,1,0,0,2,2374,2],
+"classmrmeshpy_1_1std__vector__Nesting__BoxNestingCorner.html#abb458aad3fe12f539bd16cd0fc65da8a":[9,1,1,0,1,2374,2],
+"classmrmeshpy_1_1std__vector__Nesting__MeshXf__Allocator__Nesting__MeshXf.html":[9,1,0,0,2,2375],
 "classmrmeshpy_1_1std__vector__Nesting__MeshXf__Allocator__Nesting__MeshXf.html":[9,1,1,0,1,2375],
 "classmrmeshpy_1_1std__vector__Nesting__MeshXf__Allocator__Nesting__MeshXf.html#a21ccb74939a514e387da39a2a444781f":[9,1,0,0,2,2375,6],
 "classmrmeshpy_1_1std__vector__Nesting__MeshXf__Allocator__Nesting__MeshXf.html#a21ccb74939a514e387da39a2a444781f":[9,1,1,0,1,2375,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX241 =
 "classmrmeshpy_1_1std__vector__Pdf__PaletteRowStats.html#afd03d5f4841a31547905e5fb8b96736d":[9,1,1,0,1,2384,9],
 "classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html":[9,1,0,0,2,2385],
 "classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html":[9,1,1,0,1,2385],
-"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a07168cd3ded44717658ee698e82de036":[9,1,0,0,2,2385,3],
-"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a07168cd3ded44717658ee698e82de036":[9,1,1,0,1,2385,3],
-"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a0e59ace87655846becce326af18913c7":[9,1,0,0,2,2385,9],
-"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a0e59ace87655846becce326af18913c7":[9,1,1,0,1,2385,9],
-"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a113d676251734a6d636f591de470e9c7":[9,1,0,0,2,2385,0],
-"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a113d676251734a6d636f591de470e9c7":[9,1,1,0,1,2385,0],
-"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a1d41fa3409b7f9e26f0d7c571e704414":[9,1,0,0,2,2385,7]
+"classmrmeshpy_1_1std__vector__PlanarTriangulation__IntersectionInfo.html#a07168cd3ded44717658ee698e82de036":[9,1,0,0,2,2385,3]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX245 =
 {
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a18cafbcb9df7bb5f30d7ad37a8740f27":[9,6,1,0,0,1351,18],
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a2240646da2cc1a835adf1239ef7841ce":[9,6,0,0,0,1351,8],
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a2240646da2cc1a835adf1239ef7841ce":[9,6,1,0,0,1351,8],
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a4d594d5b8cdb837de95b9f52136728f8":[9,6,0,0,0,1351,20],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a4d594d5b8cdb837de95b9f52136728f8":[9,6,1,0,0,1351,20],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a4eebd7550d0f00969151122a777c0193":[9,6,0,0,0,1351,6],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a4eebd7550d0f00969151122a777c0193":[9,6,1,0,0,1351,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX245 =
 "classmeshlib_1_1std__vector__MR__CurvePoint.html":[9,6,1,0,0,1356],
 "classmeshlib_1_1std__vector__MR__CurvePoint.html#a09b8f5b8baccdd8b58eec0d396f58de0":[9,6,0,0,0,1356,12],
 "classmeshlib_1_1std__vector__MR__CurvePoint.html#a09b8f5b8baccdd8b58eec0d396f58de0":[9,6,1,0,0,1356,12],
-"classmeshlib_1_1std__vector__MR__CurvePoint.html#a0ec4003294e9acc2537f95edc19fc7d7":[9,6,0,0,0,1356,7],
-"classmeshlib_1_1std__vector__MR__CurvePoint.html#a0ec4003294e9acc2537f95edc19fc7d7":[9,6,1,0,0,1356,7],
-"classmeshlib_1_1std__vector__MR__CurvePoint.html#a160cb222c18e2f95654379cce55f79fa":[9,6,0,0,0,1356,2],
-"classmeshlib_1_1std__vector__MR__CurvePoint.html#a160cb222c18e2f95654379cce55f79fa":[9,6,1,0,0,1356,2],
-"classmeshlib_1_1std__vector__MR__CurvePoint.html#a29411f73cec9ee2895e4cad1d0b0e132":[9,6,0,0,0,1356,6]
+"classmeshlib_1_1std__vector__MR__CurvePoint.html#a0ec4003294e9acc2537f95edc19fc7d7":[9,6,0,0,0,1356,7]
 };
