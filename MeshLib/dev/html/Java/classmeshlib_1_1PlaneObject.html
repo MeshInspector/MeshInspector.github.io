@@ -257,6 +257,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4914ae07e367019bc2a70b8321917d98" id="r_a4914ae07e367019bc2a70b8321917d98"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4914ae07e367019bc2a70b8321917d98">worldXf</a> (<a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id, <a class="el" href="classmeshlib_1_1bool__output.html">meshlib.bool_output</a> isDef)</td></tr>
 <tr class="memitem:a24432787b65e9baa68ce55bbeb8cf9c6" id="r_a24432787b65e9baa68ce55bbeb8cf9c6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24432787b65e9baa68ce55bbeb8cf9c6">setWorldXf</a> (<a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> <a class="el" href="#a4c758173cb10c7f58b0a0a7f87a764e6">xf</a>, <a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id)</td></tr>
 <tr class="memitem:a98b0df2326d2394989172458fc97b376" id="r_a98b0df2326d2394989172458fc97b376"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98b0df2326d2394989172458fc97b376">applyScale</a> (float scaleFactor)</td></tr>
+<tr class="memitem:a7dca4868c0636a38bc54156a5b732147" id="r_a7dca4868c0636a38bc54156a5b732147"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7dca4868c0636a38bc54156a5b732147">changeLengthUnits</a> (float scaleFactor)</td></tr>
 <tr class="memitem:a1608f48df78d6b2002cd2db0abcdbe0e" id="r_a1608f48df78d6b2002cd2db0abcdbe0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1608f48df78d6b2002cd2db0abcdbe0e">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:abf311bd57192b498e021bb72ea27d5f2" id="r_abf311bd57192b498e021bb72ea27d5f2"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf311bd57192b498e021bb72ea27d5f2">globalVisibility</a> (<a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a4fc4aaffd49b6dc08a50a4bbae6618bf" id="r_a4fc4aaffd49b6dc08a50a4bbae6618bf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4fc4aaffd49b6dc08a50a4bbae6618bf">setGlobalVisibility</a> (boolean on, <a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
@@ -534,6 +535,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>calculates normalized directions of X,Y axis of the plane and normal as Z Generated from method <span class="tt">MR::PlaneObject::calcLocalBasis</span>.</p>
 <p>Calls <span class="tt">MR_PlaneObject_calcLocalBasis()</span>. </p>
+
+</div>
+</div>
+<a id="a7dca4868c0636a38bc54156a5b732147" name="a7dca4868c0636a38bc54156a5b732147"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7dca4868c0636a38bc54156a5b732147">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.PlaneObject.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::PlaneObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_PlaneObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

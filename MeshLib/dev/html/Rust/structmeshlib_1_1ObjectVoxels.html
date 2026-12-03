@@ -155,6 +155,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab1e32da894c8d647bdc276e7dd472a75" id="r_ab1e32da894c8d647bdc276e7dd472a75"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1e32da894c8d647bdc276e7dd472a75">class_name</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__string.html">meshlib::std_string</a> &gt;</td></tr>
 <tr class="memitem:a15038b859cd38790e6a10ea7abf72510" id="r_a15038b859cd38790e6a10ea7abf72510"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a15038b859cd38790e6a10ea7abf72510">class_name_in_plural</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__string.html">meshlib::std_string</a> &gt;</td></tr>
 <tr class="memitem:a0bcc4b3596b6fbd354b094bc75609b2d" id="r_a0bcc4b3596b6fbd354b094bc75609b2d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bcc4b3596b6fbd354b094bc75609b2d">apply_scale</a> (scaleFactor:f32)</td></tr>
+<tr class="memitem:af455e18f93714a1ff058959fa167763a" id="r_af455e18f93714a1ff058959fa167763a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af455e18f93714a1ff058959fa167763a">change_length_units</a> (scaleFactor:f32)</td></tr>
 <tr class="memitem:ae570631db6331d63c251aa8d3cf53437" id="r_ae570631db6331d63c251aa8d3cf53437"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae570631db6331d63c251aa8d3cf53437">surface</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1std__shared__ptr__MR__Mesh.html">meshlib::std_shared_ptr_MR_Mesh</a></td></tr>
 <tr class="memitem:a2f23f1d8e4a547655d0e1de645552e07" id="r_a2f23f1d8e4a547655d0e1de645552e07"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f23f1d8e4a547655d0e1de645552e07">vdb_volume</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1VdbVolume.html">meshlib::VdbVolume</a></td></tr>
 <tr class="memitem:a095574e112e96d10537b4bacda27be69" id="r_a095574e112e96d10537b4bacda27be69"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a095574e112e96d10537b4bacda27be69">var_vdb_volume</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VdbVolume.html">meshlib::VdbVolume</a></td></tr>
@@ -595,6 +596,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>returns cached average edge length Generated from method <span class="tt">MR::ObjectVoxels::avgEdgeLen</span>.</p>
 <p>Calls <span class="tt">MR_ObjectVoxels_avgEdgeLen()</span>. </p>
+
+</div>
+</div>
+<a id="af455e18f93714a1ff058959fa167763a" name="af455e18f93714a1ff058959fa167763a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af455e18f93714a1ff058959fa167763a">&#9670;&#160;</a></span>change_length_units()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::ObjectVoxels::change_length_units </td>
+          <td>(</td>
+          <td class="paramtype">scaleFactor:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>rescales voxel size and translation, so the voxel size is in new units Generated from method <span class="tt">MR::ObjectVoxels::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectVoxels_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

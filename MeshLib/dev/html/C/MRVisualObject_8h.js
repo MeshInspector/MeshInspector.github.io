@@ -142,6 +142,7 @@ var MRVisualObject_8h =
     [ "MR_VisualObject_addTag", "MRVisualObject_8h.html#abcb74a3558ff4e8988caa59c4fb03175", null ],
     [ "MR_VisualObject_applyScale", "MRVisualObject_8h.html#ac171557f125c4ba40ff982432b8155b4", null ],
     [ "MR_VisualObject_AssignFromAnother", "MRVisualObject_8h.html#a91b3f84dd714c2762238ce89d0311c63", null ],
+    [ "MR_VisualObject_changeLengthUnits", "MRVisualObject_8h.html#a26c663ee00e2f442217b896e91fe0d51", null ],
     [ "MR_VisualObject_className", "MRVisualObject_8h.html#a89b80fa3afcea802ae4e3e5acdd29ef3", null ],
     [ "MR_VisualObject_classNameInPlural", "MRVisualObject_8h.html#ad5190e1e563987508c6ce73dc9dda46e", null ],
     [ "MR_VisualObject_clone", "MRVisualObject_8h.html#a508d9663202bb00d66e9caaa1f4862a5", null ],

@@ -1,5 +1,13 @@
 var NAVTREEINDEX32 =
 {
+"classEndMillCutter.html#a182b09bee14e86446c5977c87ca37f02":[9,4,1,0,277,4],
+"classEndMillCutter.html#a22040ce1984ad494dec889b0c4b1d5f8":[9,4,1,0,277,3],
+"classEndMillCutter.html#a6e623866efa0da2644e3aea7597ec66f":[9,4,1,0,277,2],
+"classEndMillCutter.html#a8394df1b51953e0bc43dfa13f0365a4b":[9,4,1,0,277,0],
+"classEndMillCutter.html#ab742db48e2e7c934fe1ae8c333bd95df":[9,4,1,0,277,7],
+"classEndMillCutter.html#ace05c01b4d3e4f302648f7fc45e017fd":[9,4,1,0,277,5],
+"classEndMillCutter.html#ae55f858cdbcd86b107f2bf121738b97d":[9,4,1,0,277,1],
+"classEndMillTool.html":[9,4,1,0,278],
 "classEndMillTool.html#a107a734b3a5d2d30a58b15473a5d79a6":[9,4,1,0,278,2],
 "classEndMillTool.html#a14c946873f91a1aceb9f309c924ffdad":[9,4,1,0,278,0],
 "classEndMillTool.html#a33d30d0e02202c679a74e9ef4265c0a4":[9,4,1,0,278,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX32 =
 "classFaceDistancesSettings.html#af8942e416c35afa78cc27a3ec3ff7448":[9,4,1,0,367,6],
 "classFaceFace.html":[9,4,1,0,368],
 "classFaceFace.html#a1f10e37ebcb57a043897a08f66b6e866":[9,4,1,0,368,2],
-"classFaceFace.html#a2e7d2483c23fb165aff01f960ff1e1ae":[9,4,1,0,368,3],
-"classFaceFace.html#a2f6eb8978623660720b100b99c36f2e9":[9,4,1,0,368,6],
-"classFaceFace.html#a3d15c5bae6b657784680614a9863b31e":[9,4,1,0,368,9],
-"classFaceFace.html#a42c1582881dd9f709f971f16e5c90d1f":[9,4,1,0,368,5],
-"classFaceFace.html#a482474681c37f87c697c736e5e6ab6f7":[9,4,1,0,368,12],
-"classFaceFace.html#a57617a41ed7b876195068a5c6362cc3f":[9,4,1,0,368,8],
-"classFaceFace.html#a6b7e5476fa74e3d5c8be54661a47abdc":[9,4,1,0,368,10],
-"classFaceFace.html#ab5e1ef669a9c6d5c9ab7bc4bb0a67879":[9,4,1,0,368,4],
-"classFaceFace.html#ac327bfba23f81b65ed466969e7fd95eb":[9,4,1,0,368,11]
+"classFaceFace.html#a2e7d2483c23fb165aff01f960ff1e1ae":[9,4,1,0,368,3]
 };

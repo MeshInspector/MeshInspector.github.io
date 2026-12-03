@@ -8,6 +8,7 @@ var classmeshlib_1_1RadiusMeasurementObject =
     [ "addTag", "classmeshlib_1_1RadiusMeasurementObject.html#aa8f2770aa680e5a51bf7388fbad0ffa1", null ],
     [ "applyScale", "classmeshlib_1_1RadiusMeasurementObject.html#ab9468c9a036c9f8e3be369d977b9331e", null ],
     [ "assignFromAnother", "classmeshlib_1_1RadiusMeasurementObject.html#a256071393bf4e46485b3d620de89a717", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1RadiusMeasurementObject.html#abe0501d66f25054324730097c9d4f288", null ],
     [ "className", "classmeshlib_1_1RadiusMeasurementObject.html#a7f374b03f75fcd74b236df42d4d8d3a7", null ],
     [ "classNameInPlural", "classmeshlib_1_1RadiusMeasurementObject.html#ad5f9e961c4ec7c7771c06f43ffd6af3e", null ],
     [ "clone_2", "classmeshlib_1_1RadiusMeasurementObject.html#a2b3f3cff173066502f5cb166df1e5980", null ],

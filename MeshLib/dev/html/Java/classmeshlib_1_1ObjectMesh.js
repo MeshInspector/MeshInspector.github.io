@@ -11,6 +11,7 @@ var classmeshlib_1_1ObjectMesh =
     [ "applyScale", "classmeshlib_1_1ObjectMesh.html#a2119b7511a46d6ec6f619c7219147f24", null ],
     [ "assignFromAnother", "classmeshlib_1_1ObjectMesh.html#a4815e87bb5adf8a898fdc1bd9dcdde7f", null ],
     [ "avgEdgeLen", "classmeshlib_1_1ObjectMesh.html#a24aed1f6cf48e2e84f723d27f3f45442", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1ObjectMesh.html#a43f2baa86ace3b3b1759384e54135a17", null ],
     [ "className", "classmeshlib_1_1ObjectMesh.html#ae6b06b75f4b6134f5d7c846f4da2c969", null ],
     [ "classNameInPlural", "classmeshlib_1_1ObjectMesh.html#ad4d922e9ef18c87eb89555786c42bf80", null ],
     [ "clearAncillaryTexture", "classmeshlib_1_1ObjectMesh.html#ab519fdc7af53e8fec95ce64a4291d836", null ],

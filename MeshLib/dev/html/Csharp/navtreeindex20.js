@@ -1,5 +1,9 @@
 var NAVTREEINDEX20 =
 {
+"classMR_1_1ChangVoxelSelectionAction.html#a20eff995d8d74dfb6ad01d9b0aa118eb":[9,3,0,0,0,212,2],
+"classMR_1_1ChangVoxelSelectionAction.html#a6057cf602ef3a35238b374a070de3fde":[9,3,0,0,0,212,4],
+"classMR_1_1ChangVoxelSelectionAction.html#a7c97719d888ca0660e62cd6b8d7bddb3":[9,3,0,0,0,212,0],
+"classMR_1_1ChangVoxelSelectionAction.html#a8f405534dcab72dc38cebaca7f2ecfd7":[9,3,0,0,0,212,6],
 "classMR_1_1ChangVoxelSelectionAction.html#a97a67c67f038d7820b2fada16e598053":[9,3,0,0,0,212,3],
 "classMR_1_1ChangVoxelSelectionAction.html#aa9634997ae77d0208ea81d116feef5d9":[9,3,0,0,0,212,1],
 "classMR_1_1ChangeActiveBoxAction.html":[9,3,0,0,0,173],
@@ -245,9 +249,5 @@ var NAVTREEINDEX20 =
 "classMR_1_1ChangePointCloudPointsAction.html#a5e008b332b248ee55fa6843e93bb8771":[9,3,0,0,0,200,0],
 "classMR_1_1ChangePointCloudPointsAction.html#a787247bace822ebfd9e0f69722de95b1":[9,3,0,0,0,200,4],
 "classMR_1_1ChangePointCloudPointsAction.html#a8654d9d0db6f94a1645f02b10787f77b":[9,3,0,0,0,200,2],
-"classMR_1_1ChangePointCloudPointsAction.html#a99c78e51614ea1ec44c4c7748752ec57":[9,3,0,0,0,200,5],
-"classMR_1_1ChangePointCloudPointsAction.html#adb0f8be110e1889775bfe343b6f3537d":[9,3,0,0,0,200,3],
-"classMR_1_1ChangePointPointSelectionAction.html":[9,3,0,0,0,201],
-"classMR_1_1ChangePointPointSelectionAction.html#a0718ce9f5b94d452261563703efc9bf9":[9,3,0,0,0,201,2],
-"classMR_1_1ChangePointPointSelectionAction.html#a2fd167b7cb0dddf2c9b8fe2ccea8e720":[9,3,0,0,0,201,7]
+"classMR_1_1ChangePointCloudPointsAction.html#a99c78e51614ea1ec44c4c7748752ec57":[9,3,0,0,0,200,5]
 };

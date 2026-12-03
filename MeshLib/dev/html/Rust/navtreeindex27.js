@@ -1,5 +1,13 @@
 var NAVTREEINDEX27 =
 {
+"structmeshlib_1_1BaseShellParameters.html#a97d91558d85e4e9b447967c4f47ea257":[9,5,0,0,0,81,2],
+"structmeshlib_1_1BaseShellParameters.html#a97d91558d85e4e9b447967c4f47ea257":[9,5,1,0,0,68,2],
+"structmeshlib_1_1BaseShellParameters.html#ab74bc2eb5f45af4b77c468a914b8b512":[9,5,0,0,0,81,1],
+"structmeshlib_1_1BaseShellParameters.html#ab74bc2eb5f45af4b77c468a914b8b512":[9,5,1,0,0,68,1],
+"structmeshlib_1_1BaseShellParameters.html#ad904a1e25d02f61f927fe89c6ac4c051":[9,5,0,0,0,81,6],
+"structmeshlib_1_1BaseShellParameters.html#ad904a1e25d02f61f927fe89c6ac4c051":[9,5,1,0,0,68,6],
+"structmeshlib_1_1BaseShellParameters.html#af04ed669ad4b4fce70eee603105b95aa":[9,5,0,0,0,81,5],
+"structmeshlib_1_1BaseShellParameters.html#af04ed669ad4b4fce70eee603105b95aa":[9,5,1,0,0,68,5],
 "structmeshlib_1_1BaseUnionFind__MR__FaceId.html":[9,5,0,0,0,82],
 "structmeshlib_1_1BaseUnionFind__MR__FaceId.html":[9,5,1,0,0,69],
 "structmeshlib_1_1BaseUnionFind__MR__FaceId.html#a0eb31ea7a51b69006d723c6463eef289":[9,5,0,0,0,82,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX27 =
 "structmeshlib_1_1BestFitParabolaf.html#a3f90ea262d49303d1190c079c78fcc58":[9,5,0,0,0,93,3],
 "structmeshlib_1_1BestFitParabolaf.html#a3f90ea262d49303d1190c079c78fcc58":[9,5,1,0,0,80,3],
 "structmeshlib_1_1BestFitParabolaf.html#a50ddc9d760768422771b4fafaa09db25":[9,5,0,0,0,93,2],
-"structmeshlib_1_1BestFitParabolaf.html#a50ddc9d760768422771b4fafaa09db25":[9,5,1,0,0,80,2],
-"structmeshlib_1_1BestFitParabolaf.html#ab2bbb483d824f65ed9d6dbd4f68d8814":[9,5,0,0,0,93,1],
-"structmeshlib_1_1BestFitParabolaf.html#ab2bbb483d824f65ed9d6dbd4f68d8814":[9,5,1,0,0,80,1],
-"structmeshlib_1_1BitSet.html":[9,5,0,0,0,94],
-"structmeshlib_1_1BitSet.html":[9,5,1,0,0,81],
-"structmeshlib_1_1BitSet.html#a0120f9552b6106cf0bf39ffaa5822b9e":[9,5,0,0,0,94,19],
-"structmeshlib_1_1BitSet.html#a0120f9552b6106cf0bf39ffaa5822b9e":[9,5,1,0,0,81,19],
-"structmeshlib_1_1BitSet.html#a02909f4d82d246a795d982d4f0eff24c":[9,5,0,0,0,94,33],
-"structmeshlib_1_1BitSet.html#a02909f4d82d246a795d982d4f0eff24c":[9,5,1,0,0,81,33]
+"structmeshlib_1_1BestFitParabolaf.html#a50ddc9d760768422771b4fafaa09db25":[9,5,1,0,0,80,2]
 };

@@ -8,6 +8,7 @@ var classCylinderObject =
     [ "addTag", "classCylinderObject.html#a03ed4169fab132c9a1a6b5c3049fbe1e", null ],
     [ "applyScale", "classCylinderObject.html#a6c9542ec5afe517a70a1c9dcb9b59486", null ],
     [ "assignFromAnother", "classCylinderObject.html#afefb9e34926803b71c30075d7d99952f", null ],
+    [ "changeLengthUnits", "classCylinderObject.html#a8231ec13327e286ee5241511b18b320f", null ],
     [ "className", "classCylinderObject.html#aa01a8adda9cd3826c9bc6022185f9e0f", null ],
     [ "classNameInPlural", "classCylinderObject.html#ac4965bf2227c045289d5c39bf863e570", null ],
     [ "clone", "classCylinderObject.html#acbff1b3c148dba05db3d5d95f8dad958", null ],

@@ -10,6 +10,7 @@ var classObjectMesh =
     [ "applyScale", "classObjectMesh.html#ad235e5d9057d88bec3fe7ed96d3e94a4", null ],
     [ "assignFromAnother", "classObjectMesh.html#a834a68bda4396e0d9416fc93148fae26", null ],
     [ "avgEdgeLen", "classObjectMesh.html#a01ca1ec589377f69b5aa282e2b2ebaed", null ],
+    [ "changeLengthUnits", "classObjectMesh.html#a6ffd4a7ff5731e0831f9679d3a27bc92", null ],
     [ "className", "classObjectMesh.html#a72d317c8973b9befde1f4b3f632889f3", null ],
     [ "classNameInPlural", "classObjectMesh.html#acbd19ed0a4aff2d1da343062de683283", null ],
     [ "clearAncillaryTexture", "classObjectMesh.html#aa14de8539086325e5c91b8598e31c19c", null ],

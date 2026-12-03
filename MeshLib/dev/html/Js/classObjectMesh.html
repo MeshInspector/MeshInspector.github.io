@@ -308,6 +308,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a63e7674e7417a17a655555405226b055" id="r_a63e7674e7417a17a655555405226b055"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63e7674e7417a17a655555405226b055">setXfsForAllViewports</a> (<a class="el" href="classViewportProperty__MR__AffineXf3f.html">ViewportProperty_MR_AffineXf3f</a> <a class="el" href="#a17141ae9362b3e4798c0d7c113e2c53f">xf</a>)</td></tr>
 <tr class="memitem:ab7cb29e109f14d45ccb6521d8f5e5833" id="r_ab7cb29e109f14d45ccb6521d8f5e5833"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7cb29e109f14d45ccb6521d8f5e5833">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:a5cb6de73de2991827a09098d4d9d401a" id="r_a5cb6de73de2991827a09098d4d9d401a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cb6de73de2991827a09098d4d9d401a">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#a17141ae9362b3e4798c0d7c113e2c53f">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
+<tr class="memitem:a6ffd4a7ff5731e0831f9679d3a27bc92" id="r_a6ffd4a7ff5731e0831f9679d3a27bc92"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ffd4a7ff5731e0831f9679d3a27bc92">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:a50d64093da4bf98df0d9aec6997653a6" id="r_a50d64093da4bf98df0d9aec6997653a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50d64093da4bf98df0d9aec6997653a6">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:aea48120f3827c0ab4fa3da83170b5d7d" id="r_aea48120f3827c0ab4fa3da83170b5d7d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea48120f3827c0ab4fa3da83170b5d7d">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:ada09e75917899d0dc9b0c41659a054dc" id="r_ada09e75917899d0dc9b0c41659a054dc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada09e75917899d0dc9b0c41659a054dc">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -569,6 +570,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>returns cached average edge length Generated from method <span class="tt">MR::ObjectMesh::avgEdgeLen</span>.</p>
 <p>Calls <span class="tt">MR_ObjectMesh_avgEdgeLen()</span>. </p>
+
+</div>
+</div>
+<a id="a6ffd4a7ff5731e0831f9679d3a27bc92" name="a6ffd4a7ff5731e0831f9679d3a27bc92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ffd4a7ff5731e0831f9679d3a27bc92">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ObjectMesh::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::ObjectMesh::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectMesh_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

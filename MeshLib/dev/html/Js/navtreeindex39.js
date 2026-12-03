@@ -1,5 +1,14 @@
 var NAVTREEINDEX39 =
 {
+"classHeap__float__MR__GraphVertId__std__greater__float.html#ac09fa1583c22812b8b05178f2795f8f7":[9,4,1,0,430,14],
+"classHeap__float__MR__GraphVertId__std__greater__float.html#ad31f330428fbbf04564ba97a2cf88ac3":[9,4,1,0,430,3],
+"classHeap__float__MR__GraphVertId__std__greater__float__Element.html":[9,4,1,0,431],
+"classHeap__float__MR__GraphVertId__std__greater__float__Element.html#a7ede9a7e98fd5a6679f010f85acf9e48":[9,4,1,0,431,3],
+"classHeap__float__MR__GraphVertId__std__greater__float__Element.html#a847b706a72253cfc371e6d3a9f1b34a9":[9,4,1,0,431,4],
+"classHeap__float__MR__GraphVertId__std__greater__float__Element.html#ab5d169256a25c72a7db045e7eba3ae82":[9,4,1,0,431,0],
+"classHeap__float__MR__GraphVertId__std__greater__float__Element.html#ac1fb1266e86d00d2b26801c12812244c":[9,4,1,0,431,2],
+"classHeap__float__MR__GraphVertId__std__greater__float__Element.html#af1d913d02ab0426d056032b0b2d0aca1":[9,4,1,0,431,5],
+"classHeap__float__MR__GraphVertId__std__greater__float__Element.html#af73bcb98dab56afca5de62769b6c499a":[9,4,1,0,431,1],
 "classHexPalette.html":[9,4,1,0,432],
 "classHexPalette.html#a1091a9f142e7dce3f39554c64c08727c":[9,4,1,0,432,1],
 "classHexPalette.html#a2b3640d1113d6086205e11cfa223215b":[9,4,1,0,432,2],
@@ -240,14 +249,5 @@ var NAVTREEINDEX39 =
 "classImage.html#a81220e74ee7770c64cd5e4de76ad8dea":[9,4,1,0,452,2],
 "classImage.html#a8700d74c1bd3f629f7b9785f0489fdb4":[9,4,1,0,452,1],
 "classImage.html#a8ad8e00aa8cf645af1b041dd4ef53359":[9,4,1,0,452,6],
-"classImage.html#a96423555b755e3b59bb06076e5ec317b":[9,4,1,0,452,9],
-"classImage.html#a99a21bb6e9d384593c173a0fae149ab9":[9,4,1,0,452,5],
-"classImage.html#abb258ba34ad7f4ab87c55c93e34a3c7b":[9,4,1,0,452,10],
-"classImage.html#ad1585df201f1bd8d30060ae807086fec":[9,4,1,0,452,11],
-"classImage.html#ae797840077672dead93a2888c2c0bd24":[9,4,1,0,452,3],
-"classImproveSamplingSettings.html":[9,4,1,0,453],
-"classImproveSamplingSettings.html#a2d5016a771cde089d85acb30138cee81":[9,4,1,0,453,8],
-"classImproveSamplingSettings.html#a49dec64efd34ccaefacdfeb06ea0a37c":[9,4,1,0,453,6],
-"classImproveSamplingSettings.html#a4f0b2a2556d861b45fd05a5537b1c9fa":[9,4,1,0,453,4],
-"classImproveSamplingSettings.html#a4f479658a961c24c477c4f98d9951b4f":[9,4,1,0,453,3]
+"classImage.html#a96423555b755e3b59bb06076e5ec317b":[9,4,1,0,452,9]
 };

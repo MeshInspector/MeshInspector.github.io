@@ -8,6 +8,7 @@ var classObjectLabel =
     [ "applyScale", "classObjectLabel.html#a8457c77a335dc63e1411e0eccd194b39", null ],
     [ "assignFromAnother", "classObjectLabel.html#a72d3afdca67b9efa94db5feee460cd8e", null ],
     [ "buildMeshFromText", "classObjectLabel.html#a35501295ac6bc0ed8176e750d7cf6687", null ],
+    [ "changeLengthUnits", "classObjectLabel.html#aef7a58796ba4a58e30e017f0e5b93877", null ],
     [ "className", "classObjectLabel.html#aaacef6d92ca387eb7457f3b580e9c49e", null ],
     [ "classNameInPlural", "classObjectLabel.html#a72d56b262e10f3f0a1bb284a82ac82ca", null ],
     [ "clone", "classObjectLabel.html#a39f4246f26b15516642835d1e8f473fc", null ],

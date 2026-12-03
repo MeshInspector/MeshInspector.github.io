@@ -8,6 +8,7 @@ var classmeshlib_1_1PointMeasurementObject =
     [ "addTag", "classmeshlib_1_1PointMeasurementObject.html#a17ab8f3eabba692a6db277d02213317f", null ],
     [ "applyScale", "classmeshlib_1_1PointMeasurementObject.html#a89a59c7cc4d8afcd2bb010af9859fc09", null ],
     [ "assignFromAnother", "classmeshlib_1_1PointMeasurementObject.html#aeff44beb0cac44679189d0dd7ef21e21", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1PointMeasurementObject.html#a36d850eba462536019c031fe25fd7775", null ],
     [ "className", "classmeshlib_1_1PointMeasurementObject.html#a7e9616b8985c20a1f7b8f0f3d91735ec", null ],
     [ "classNameInPlural", "classmeshlib_1_1PointMeasurementObject.html#a8a94b28f2b3fbe2a84feb58f9ac0026e", null ],
     [ "clone_2", "classmeshlib_1_1PointMeasurementObject.html#a2d27a976e0e14885d85ea8a573e321a1", null ],

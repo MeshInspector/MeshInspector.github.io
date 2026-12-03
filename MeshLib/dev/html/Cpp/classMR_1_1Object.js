@@ -13,6 +13,7 @@ var classMR_1_1Object =
     [ "applyScale", "classMR_1_1Object.html#a3a68f754bb677c34f6275a6fcbc332ee", null ],
     [ "asType", "classMR_1_1Object.html#a1f6de8e94b4cc46c3fd7ba2cb4e6cfb3", null ],
     [ "asType", "classMR_1_1Object.html#a64cc87b1de99f84bb49d9e0b0f24d9ea", null ],
+    [ "changeLengthUnits", "classMR_1_1Object.html#ad44d35f5247f476f9f10f0e462c30db2", null ],
     [ "children", "classMR_1_1Object.html#a918f27844d6d9aae269008f0036bc671", null ],
     [ "children", "classMR_1_1Object.html#a2f38b85c4109bb77ad1a49e42085b9fb", null ],
     [ "className", "classMR_1_1Object.html#affbcbbc7f5e086e26cdb5f7689557c74", null ],

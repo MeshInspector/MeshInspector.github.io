@@ -178,7 +178,7 @@ Protected Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
 <tr class="memitem:a7bd06decc10f9e142b521d8d4c952fb1" id="r_a7bd06decc10f9e142b521d8d4c952fb1"><td class="memItemLeft" align="right" valign="top">unsafe MR.Std.Const_Optional_MRLengthUnit&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7bd06decc10f9e142b521d8d4c952fb1">targetUnit</a><code> [get, protected set]</code></td></tr>
-<tr class="memdesc:a7bd06decc10f9e142b521d8d4c952fb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">if both targetUnit and loadedObject.lengthUnit are not nullopt, then adjusts transformations of the loaded objects to match target units  <br /></td></tr>
+<tr class="memdesc:a7bd06decc10f9e142b521d8d4c952fb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">if both targetUnit and loadedObject.lengthUnit are not nullopt, then converts the loaded objects to target units by <a class="el" href="classMR_1_1Object.html#a0d869c68835985daf6e104033344e81c" title="converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales...">Object.changeLengthUnits</a>  <br /></td></tr>
 <tr class="memitem:a9e33ea6b5e051d260ee1b5694d6f01e9" id="r_a9e33ea6b5e051d260ee1b5694d6f01e9"><td class="memItemLeft" align="right" valign="top">unsafe MR.Std.Const_Function_Bool_From_Float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e33ea6b5e051d260ee1b5694d6f01e9">progress</a><code> [get, protected set]</code></td></tr>
 <tr class="memdesc:a9e33ea6b5e051d260ee1b5694d6f01e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">to report loading progress and allow the user to cancel it  <br /></td></tr>
 <tr class="memitem:a9325085ccc7bf939aad2c62482319997" id="r_a9325085ccc7bf939aad2c62482319997"><td class="memItemLeft" align="right" valign="top">unsafe MR.Std.Const_Function_ExpectedMRLoadedObjectsStdString_From_ConstStdFilesystemPathRef_ConstStdFunctionBoolFromFloatRef&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9325085ccc7bf939aad2c62482319997">openFolder</a><code> [get, protected set]</code></td></tr>
@@ -448,7 +448,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then adjusts transformations of the loaded objects to match target units </p>
+<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then converts the loaded objects to target units by <a class="el" href="classMR_1_1Object.html#a0d869c68835985daf6e104033344e81c" title="converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales...">Object.changeLengthUnits</a> </p>
 
 </div>
 </div>

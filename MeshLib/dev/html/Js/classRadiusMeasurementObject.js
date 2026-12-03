@@ -7,6 +7,7 @@ var classRadiusMeasurementObject =
     [ "addTag", "classRadiusMeasurementObject.html#a5bcb37149dfff895519b73b5ad798ed5", null ],
     [ "applyScale", "classRadiusMeasurementObject.html#a0fa7cc513cc847b34f1acc5cc6633be5", null ],
     [ "assignFromAnother", "classRadiusMeasurementObject.html#aa144fcacb605b3d2a6e1dcada11730eb", null ],
+    [ "changeLengthUnits", "classRadiusMeasurementObject.html#ac6eb8cd92daf7be088652d4014ac108f", null ],
     [ "className", "classRadiusMeasurementObject.html#a9d9d251082647a38a0f60eeb1927b67d", null ],
     [ "classNameInPlural", "classRadiusMeasurementObject.html#a9443977c87f2ce8c307d3ba2d33b95ab", null ],
     [ "clone", "classRadiusMeasurementObject.html#a8c75c1c67701bfdeacd3678c2fc52269", null ],

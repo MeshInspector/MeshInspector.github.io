@@ -6,6 +6,7 @@ var MRRadiusMeasurementObject_8h =
     [ "MR_RadiusMeasurementObject_addTag", "MRRadiusMeasurementObject_8h.html#a77828320fce1054326fef1dd46430622", null ],
     [ "MR_RadiusMeasurementObject_applyScale", "MRRadiusMeasurementObject_8h.html#ab1994d9f54896ac160e2157e40903ca4", null ],
     [ "MR_RadiusMeasurementObject_AssignFromAnother", "MRRadiusMeasurementObject_8h.html#aa59669cacb9b88d2ea455c06c119c477", null ],
+    [ "MR_RadiusMeasurementObject_changeLengthUnits", "MRRadiusMeasurementObject_8h.html#a317ca439c5274e33a1058965898e48ca", null ],
     [ "MR_RadiusMeasurementObject_className", "MRRadiusMeasurementObject_8h.html#a0544dbb985896f2d68bf082a06d2cf8f", null ],
     [ "MR_RadiusMeasurementObject_classNameInPlural", "MRRadiusMeasurementObject_8h.html#a8466fb35055d3741978326817c15b151", null ],
     [ "MR_RadiusMeasurementObject_clone", "MRRadiusMeasurementObject_8h.html#a81efec91e59d5dde57163191978316ac", null ],

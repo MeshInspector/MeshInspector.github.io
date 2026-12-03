@@ -9,6 +9,7 @@ var classmeshlib_1_1CircleObject =
     [ "addTag", "classmeshlib_1_1CircleObject.html#aabb3640534733fc75887e0409a4c9fc7", null ],
     [ "applyScale", "classmeshlib_1_1CircleObject.html#a61972203099b13b610522b7531f1d8de", null ],
     [ "assignFromAnother", "classmeshlib_1_1CircleObject.html#a6ac39084fc6d9c22b3e3d11f5337bf08", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1CircleObject.html#a0be6db4f82794d7675ea1020d43dd55a", null ],
     [ "className", "classmeshlib_1_1CircleObject.html#adf0f3f83650c2ceff8bf75a7c7621892", null ],
     [ "classNameInPlural", "classmeshlib_1_1CircleObject.html#a0be4fd4eb2cfa6c18cb4031c1896ed94", null ],
     [ "clone_2", "classmeshlib_1_1CircleObject.html#a1fb989c11c4b37043a597c5497397c1c", null ],

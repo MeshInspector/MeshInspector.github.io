@@ -8,6 +8,7 @@ var classmeshlib_1_1DistanceMeasurementObject =
     [ "addTag", "classmeshlib_1_1DistanceMeasurementObject.html#ad8d25b330d2a13eef5bfcd41a37731c4", null ],
     [ "applyScale", "classmeshlib_1_1DistanceMeasurementObject.html#a3e9b2ff016a787c610d9c70fe60ffc99", null ],
     [ "assignFromAnother", "classmeshlib_1_1DistanceMeasurementObject.html#a0a9dbcff498bcb460774bf2665d56050", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1DistanceMeasurementObject.html#a5000e83521b838349f187fc27fa5809f", null ],
     [ "className", "classmeshlib_1_1DistanceMeasurementObject.html#a49fd6cd13c9d8ef84bad62592cc75fa5", null ],
     [ "classNameInPlural", "classmeshlib_1_1DistanceMeasurementObject.html#a1708ec1456711bcf5111907acee60252", null ],
     [ "clone_2", "classmeshlib_1_1DistanceMeasurementObject.html#aa16c96c04f7f7cb272d944186eba6638", null ],

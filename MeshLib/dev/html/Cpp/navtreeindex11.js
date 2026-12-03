@@ -1,5 +1,6 @@
 var NAVTREEINDEX11 =
 {
+"classMR_1_1PointToPlaneAligningTransform.html#af0c4b1002192d03fcf79ae0df032d66e":[9,0,0,0,8,1,10],
 "classMR_1_1PointToPlaneAligningTransform.html#af8656bfbca5608611a5f78b10ce037b2":[9,0,0,0,8,1,7],
 "classMR_1_1PointToPointAligningTransform.html":[9,0,0,0,8,2],
 "classMR_1_1PointToPointAligningTransform.html#a1aa61a6aa29e1ed1cc269c3e147ce9b0":[9,0,0,0,8,2,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX11 =
 "classMR_1_1RestoringStreamsSink.html#a7c95c0761fc85fb5eebafa030b6e796e":[9,0,0,3,10,0],
 "classMR_1_1RestoringStreamsSink.html#ad868c0427905c094e662aec870e350d2":[9,0,0,3,10,1],
 "classMR_1_1RibbonButtonDrawer.html":[9,0,0,19,716],
-"classMR_1_1RibbonFontHolder.html":[9,0,0,19,718],
-"classMR_1_1RibbonFontManager.html":[9,0,0,19,719]
+"classMR_1_1RibbonFontHolder.html":[9,0,0,19,718]
 };

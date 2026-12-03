@@ -7,6 +7,7 @@ var classMR_1_1AngleMeasurementObject =
     [ "addTag", "classMR_1_1AngleMeasurementObject.html#af1cd93c852b3368447dcb347887c144b", null ],
     [ "applyScale", "classMR_1_1AngleMeasurementObject.html#a63999afe893007dbf06fd12fd4f55bc2", null ],
     [ "assign", "classMR_1_1AngleMeasurementObject.html#a4274fd70736f6ad8fddabc96bf5df518", null ],
+    [ "changeLengthUnits", "classMR_1_1AngleMeasurementObject.html#a79e7ceca3d62f63eaa7ef1db674b6280", null ],
     [ "copyAllSolidColors", "classMR_1_1AngleMeasurementObject.html#addf8e8e93f39514238b0f08ffe117a1d", null ],
     [ "detachFromParent", "classMR_1_1AngleMeasurementObject.html#a3fbe4ac36f396c5ad6ae9a2b2ef053f2", null ],
     [ "operator AngleMeasurementObject?", "classMR_1_1AngleMeasurementObject.html#a5bde37f298be57b217a798fd76a18958", null ],

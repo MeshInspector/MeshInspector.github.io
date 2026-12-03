@@ -9,6 +9,7 @@ var classmeshlib_1_1SphereObject =
     [ "addTag", "classmeshlib_1_1SphereObject.html#a15d703b410ffee4101b6027eb8d5dde3", null ],
     [ "applyScale", "classmeshlib_1_1SphereObject.html#a18d53d52d63023c278aa9db1a85b33c7", null ],
     [ "assignFromAnother", "classmeshlib_1_1SphereObject.html#a9d856966b21682fd9bdf2186c441dc86", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1SphereObject.html#aec63c6c97363f1490c4bda405edad312", null ],
     [ "className", "classmeshlib_1_1SphereObject.html#a5dd8a8e4ee125866b824d2367f5c5015", null ],
     [ "classNameInPlural", "classmeshlib_1_1SphereObject.html#ade59b0bbed1c55f33d3a91390c693e97", null ],
     [ "clone_2", "classmeshlib_1_1SphereObject.html#aca6901045eafc49f719b0838e63bc725", null ],

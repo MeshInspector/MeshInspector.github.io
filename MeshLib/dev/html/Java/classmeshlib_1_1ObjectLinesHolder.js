@@ -9,6 +9,7 @@ var classmeshlib_1_1ObjectLinesHolder =
     [ "applyScale", "classmeshlib_1_1ObjectLinesHolder.html#a8ac7fab06dc59162ffee1f3ab4c299d2", null ],
     [ "assignFromAnother", "classmeshlib_1_1ObjectLinesHolder.html#a3abaef142a805c1243f8505d19d1803c", null ],
     [ "avgEdgeLen", "classmeshlib_1_1ObjectLinesHolder.html#a474a01f109c70cacb9b5f3aa48be100b", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1ObjectLinesHolder.html#a27649e7e1fba2cac5010fa84838398a5", null ],
     [ "className", "classmeshlib_1_1ObjectLinesHolder.html#a3e0e016783304531920f9320195864c5", null ],
     [ "classNameInPlural", "classmeshlib_1_1ObjectLinesHolder.html#ab1d0d3ff95946cfa9b022ffc4762fd42", null ],
     [ "clone_2", "classmeshlib_1_1ObjectLinesHolder.html#a2f4bf5501240e1b891df7ab0b6c86422", null ],

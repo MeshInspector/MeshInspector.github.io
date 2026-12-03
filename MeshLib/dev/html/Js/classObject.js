@@ -9,6 +9,7 @@ var classObject =
     [ "assignFromAnother", "classObject.html#a43c9a86793fdad1b5f10d43d14e3b68f", null ],
     [ "asType", "classObject.html#a7d3451ac9e7e4f740e807932eb356df0", null ],
     [ "asType_2", "classObject.html#a6a7ab3de78be630fbbb98c9cd44fa333", null ],
+    [ "changeLengthUnits", "classObject.html#aed0528af1dac66b937798eb4e8141706", null ],
     [ "children", "classObject.html#a4ce512901056ead0871d567d418103d7", null ],
     [ "children_2", "classObject.html#ac8e49e015e9021cf5459bc9ed0445ad0", null ],
     [ "className", "classObject.html#a4597cd313dc10980315cb049f8c448df", null ],

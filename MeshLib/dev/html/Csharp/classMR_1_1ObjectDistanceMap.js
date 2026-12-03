@@ -8,6 +8,7 @@ var classMR_1_1ObjectDistanceMap =
     [ "addTexture", "classMR_1_1ObjectDistanceMap.html#abf7aa1dbf38884496702be974fed1d9e", null ],
     [ "applyScale", "classMR_1_1ObjectDistanceMap.html#af977c7ed500f3a841d4ecd825480b088", null ],
     [ "assign", "classMR_1_1ObjectDistanceMap.html#a0a373a02011ff51cfb7c6887909f0ac1", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectDistanceMap.html#afb64d2a0f3f5b4484520168a51e9ad16", null ],
     [ "clearAncillaryTexture", "classMR_1_1ObjectDistanceMap.html#a543db60df579c3b66b760ba7961c41a6", null ],
     [ "copyAllSolidColors", "classMR_1_1ObjectDistanceMap.html#ae58484545a00c75793b27b3d475952d7", null ],
     [ "copyColors", "classMR_1_1ObjectDistanceMap.html#a17980b3a3efe5b76fcfadbd6f9f7401f", null ],

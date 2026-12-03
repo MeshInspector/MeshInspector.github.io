@@ -8,6 +8,7 @@ var classmeshlib_1_1VisualObject =
     [ "addTag", "classmeshlib_1_1VisualObject.html#add24f53298fa4d58bff5ab8d916aa4aa", null ],
     [ "applyScale", "classmeshlib_1_1VisualObject.html#a006fc729ac8e12db74f98edcac103dc0", null ],
     [ "assignFromAnother", "classmeshlib_1_1VisualObject.html#aa45f62c8dc321af14657c24203d717f5", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1VisualObject.html#a1e81b636347e2543db28d4171db946a1", null ],
     [ "className", "classmeshlib_1_1VisualObject.html#a209c09c325a881bc6dff1e08c9826513", null ],
     [ "classNameInPlural", "classmeshlib_1_1VisualObject.html#a7105a43585cd464fa59d06ac214176bc", null ],
     [ "clone_2", "classmeshlib_1_1VisualObject.html#a4d496649755cf361d830b38a9c7cf668", null ],

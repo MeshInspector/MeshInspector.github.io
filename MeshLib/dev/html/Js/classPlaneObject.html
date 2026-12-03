@@ -255,6 +255,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa77795cc443106e5a745f447c98abee0" id="r_aa77795cc443106e5a745f447c98abee0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa77795cc443106e5a745f447c98abee0">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:aaa482699e0b9d46ede84d0e0245b6ab2" id="r_aaa482699e0b9d46ede84d0e0245b6ab2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa482699e0b9d46ede84d0e0245b6ab2">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#afa4420d5fe783835766404343f123b48">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
 <tr class="memitem:acd3dda9ab59a81bb0820e6db612a3f15" id="r_acd3dda9ab59a81bb0820e6db612a3f15"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd3dda9ab59a81bb0820e6db612a3f15">applyScale</a> (number scaleFactor)</td></tr>
+<tr class="memitem:ad6b61f6fbe58dd9beb1e6068481bda04" id="r_ad6b61f6fbe58dd9beb1e6068481bda04"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6b61f6fbe58dd9beb1e6068481bda04">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:a498fadc0dab1943234a15992be5009ad" id="r_a498fadc0dab1943234a15992be5009ad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a498fadc0dab1943234a15992be5009ad">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a2cb0dfa133df703784b3bfa9412133f9" id="r_a2cb0dfa133df703784b3bfa9412133f9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2cb0dfa133df703784b3bfa9412133f9">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a102439c5bc431ad03503412ee0d5937d" id="r_a102439c5bc431ad03503412ee0d5937d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a102439c5bc431ad03503412ee0d5937d">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -501,6 +502,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>calculates normalized directions of X,Y axis of the plane and normal as Z Generated from method <span class="tt">MR::PlaneObject::calcLocalBasis</span>.</p>
 <p>Calls <span class="tt">MR_PlaneObject_calcLocalBasis()</span>. <span class="tt">id</span> defaults to <span class="tt">{}</span>. </p>
+
+</div>
+</div>
+<a id="ad6b61f6fbe58dd9beb1e6068481bda04" name="ad6b61f6fbe58dd9beb1e6068481bda04"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad6b61f6fbe58dd9beb1e6068481bda04">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void PlaneObject::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::PlaneObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_PlaneObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

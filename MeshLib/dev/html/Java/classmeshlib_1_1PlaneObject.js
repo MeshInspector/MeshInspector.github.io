@@ -10,6 +10,7 @@ var classmeshlib_1_1PlaneObject =
     [ "applyScale", "classmeshlib_1_1PlaneObject.html#a98b0df2326d2394989172458fc97b376", null ],
     [ "assignFromAnother", "classmeshlib_1_1PlaneObject.html#af0d01586bf7b167cd541730a303bfd05", null ],
     [ "calcLocalBasis", "classmeshlib_1_1PlaneObject.html#a6fc7ca8472e88c4080335fa9ae7370a4", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1PlaneObject.html#a7dca4868c0636a38bc54156a5b732147", null ],
     [ "className", "classmeshlib_1_1PlaneObject.html#ae7b55a227c51284445d18b865e9f65e1", null ],
     [ "classNameInPlural", "classmeshlib_1_1PlaneObject.html#a0acb6f12a485a98da0dbdb1b5519de27", null ],
     [ "clone_2", "classmeshlib_1_1PlaneObject.html#ab0ca38d6cc4d1f1a7a6c2ea86170b0e6", null ],

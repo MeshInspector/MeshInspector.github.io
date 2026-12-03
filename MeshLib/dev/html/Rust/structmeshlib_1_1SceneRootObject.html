@@ -168,6 +168,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af390a36bee6a5960c68eadb9d2642673" id="r_af390a36bee6a5960c68eadb9d2642673"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af390a36bee6a5960c68eadb9d2642673">world_xf</a> (id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;, isDef:Option&lt;&amp;mut bool &gt;) const -&gt; <a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a></td></tr>
 <tr class="memitem:a6ad40f15d3990fc3d6ee37fdc1f92304" id="r_a6ad40f15d3990fc3d6ee37fdc1f92304"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ad40f15d3990fc3d6ee37fdc1f92304">set_world_xf</a> (xf:&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a>, id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;)</td></tr>
 <tr class="memitem:afd2a93a193183352839e6beeeffe2ee7" id="r_afd2a93a193183352839e6beeeffe2ee7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afd2a93a193183352839e6beeeffe2ee7">apply_scale</a> (scaleFactor:f32)</td></tr>
+<tr class="memitem:ae940caafd637e35540fadd895ab698ea" id="r_ae940caafd637e35540fadd895ab698ea"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae940caafd637e35540fadd895ab698ea">change_length_units</a> (scaleFactor:f32)</td></tr>
 <tr class="memitem:a94e8b3710047948a7ad8a651f3c14e06" id="r_a94e8b3710047948a7ad8a651f3c14e06"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94e8b3710047948a7ad8a651f3c14e06">global_visibility_mask</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;</td></tr>
 <tr class="memitem:a3a645f1837f71d5e51431b97ef6d576c" id="r_a3a645f1837f71d5e51431b97ef6d576c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a645f1837f71d5e51431b97ef6d576c">global_visibility</a> (viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;) const -&gt; bool</td></tr>
 <tr class="memitem:a0e35518d935267b52b47ffeaef1ac59f" id="r_a0e35518d935267b52b47ffeaef1ac59f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e35518d935267b52b47ffeaef1ac59f">set_global_visibility</a> (on:bool, viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;)</td></tr>
@@ -338,6 +339,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SceneRootObject::operator=</span>.</p>
 <p>Calls <span class="tt">MR_SceneRootObject_AssignFromAnother()</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="ae940caafd637e35540fadd895ab698ea" name="ae940caafd637e35540fadd895ab698ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae940caafd637e35540fadd895ab698ea">&#9670;&#160;</a></span>change_length_units()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::SceneRootObject::change_length_units </td>
+          <td>(</td>
+          <td class="paramtype">scaleFactor:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::SceneRootObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_SceneRootObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

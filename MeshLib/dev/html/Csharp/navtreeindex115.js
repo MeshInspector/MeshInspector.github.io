@@ -1,5 +1,14 @@
 var NAVTREEINDEX115 =
 {
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#a889e89d726d00abf8a2e528f99523c0c":[9,3,0,0,0,1314,4,6],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#a90968b6cce2787deb262c275b0863674":[9,3,0,0,0,1314,4,0],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#aa2577f65a20ba338455cc45798be78c1":[9,3,0,0,0,1314,4,4],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#aa3d635d7bd6208b6a49b4514a75e1b52":[9,3,0,0,0,1314,4,9],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#ae57a5956bd4cf4499a486b53a563f4c6":[9,3,0,0,0,1314,4,7],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#aec0bf1b42d2e9fa0a2e9a1d74b0c3be6":[9,3,0,0,0,1314,4,2],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#aeee03bc81aead7275c81691046a470a0":[9,3,0,0,0,1314,4,1],
+"classMR_1_1FixUndercuts_1_1FindParams.html":[9,3,0,0,0,1314,5],
+"classMR_1_1FixUndercuts_1_1FindParams.html#a275bc3edf40daa8e01290f65fe6fd3d8":[9,3,0,0,0,1314,5,2],
 "classMR_1_1FixUndercuts_1_1FindParams.html#a2784d82fe08d93882f7b71dff687fb7e":[9,3,0,0,0,1314,5,6],
 "classMR_1_1FixUndercuts_1_1FindParams.html#a2fbc4b736abef8f7378ed9ad6a718fdd":[9,3,0,0,0,1314,5,5],
 "classMR_1_1FixUndercuts_1_1FindParams.html#a5954d007bbef6f0b4c3ac4df248feac9":[9,3,0,0,0,1314,5,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX115 =
 "classMR_1_1GraphVertBitSet.html":[9,3,0,0,0,1334],
 "classMR_1_1GraphVertBitSet.html#a09a0fad4ddad27702abbc7d5e5f34a42":[9,3,0,0,0,1334,23],
 "classMR_1_1GraphVertBitSet.html#a0e6319ff6938c481162a486c0a03533d":[9,3,0,0,0,1334,22],
-"classMR_1_1GraphVertBitSet.html#a10a701ac5d9f975216c1ea8dffe3c913":[9,3,0,0,0,1334,15],
-"classMR_1_1GraphVertBitSet.html#a1c27aee46b5b6a7f8b99eaef65abc443":[9,3,0,0,0,1334,0],
-"classMR_1_1GraphVertBitSet.html#a1e2feabcd0469bbde4409df30a591b97":[9,3,0,0,0,1334,12],
-"classMR_1_1GraphVertBitSet.html#a2660bb7d7059672659265c6b85c48943":[9,3,0,0,0,1334,4],
-"classMR_1_1GraphVertBitSet.html#a28093ce51fa51d117b15367612871085":[9,3,0,0,0,1334,5],
-"classMR_1_1GraphVertBitSet.html#a293e6391cfe842f3f6b34530dfb3b01e":[9,3,0,0,0,1334,28],
-"classMR_1_1GraphVertBitSet.html#a340b527ea4abbf4951921f9ac7f06fdc":[9,3,0,0,0,1334,1],
-"classMR_1_1GraphVertBitSet.html#a34259a85ecd45e7424bfe57f6c019f57":[9,3,0,0,0,1334,30],
-"classMR_1_1GraphVertBitSet.html#a37340bd572f1da41fa9a40bad60beb11":[9,3,0,0,0,1334,19],
-"classMR_1_1GraphVertBitSet.html#a45840a30155a1704e54fa082902e76a0":[9,3,0,0,0,1334,14]
+"classMR_1_1GraphVertBitSet.html#a10a701ac5d9f975216c1ea8dffe3c913":[9,3,0,0,0,1334,15]
 };

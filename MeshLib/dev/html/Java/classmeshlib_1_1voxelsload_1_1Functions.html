@@ -196,7 +196,7 @@ Static Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>converts <a class="el" href="classmeshlib_1_1voxelsload_1_1DicomVolumeAsVdb.html">DicomVolumeAsVdb</a> in <a class="el" href="classmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a> Generated from function <span class="tt">MR::VoxelsLoad::createObjectVoxels</span>.</p>
+<p>converts <a class="el" href="classmeshlib_1_1voxelsload_1_1DicomVolumeAsVdb.html">DicomVolumeAsVdb</a> in <a class="el" href="classmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a> with voxel size and position in meters Generated from function <span class="tt">MR::VoxelsLoad::createObjectVoxels</span>.</p>
 <p>Calls <span class="tt">MR_VoxelsLoad_createObjectVoxels()</span>. The C++ function returns <span class="tt">expected&lt;std::shared_ptr&lt;MR::ObjectVoxels&gt;, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
@@ -1047,7 +1047,7 @@ Static Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="classmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a> Generated from function <span class="tt">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</span>.</p>
+<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="classmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a>; voxel size and position are in meters, as <a class="el" href="classmeshlib_1_1LoadedObjects.html#af48a0e50a550918fa5f496425f5e4349">LoadedObjects.lengthUnit</a> says Generated from function <span class="tt">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</span>.</p>
 <p>Calls <span class="tt">MR_VoxelsLoad_makeObjectVoxelsFromDicomFolder()</span>. The C++ function returns <span class="tt">expected&lt;MR::LoadedObjects, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>

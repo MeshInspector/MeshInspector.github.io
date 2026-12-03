@@ -9,6 +9,7 @@ var classPlaneObject =
     [ "applyScale", "classPlaneObject.html#acd3dda9ab59a81bb0820e6db612a3f15", null ],
     [ "assignFromAnother", "classPlaneObject.html#ab229c13dff89f52a8d99258c186c331e", null ],
     [ "calcLocalBasis", "classPlaneObject.html#ab87fb17819068ec766862304c0116d74", null ],
+    [ "changeLengthUnits", "classPlaneObject.html#ad6b61f6fbe58dd9beb1e6068481bda04", null ],
     [ "className", "classPlaneObject.html#aac684efba2ea8fa22752bba955370bcc", null ],
     [ "classNameInPlural", "classPlaneObject.html#a3a642d9a20642ae534d062ded99baa67", null ],
     [ "clone", "classPlaneObject.html#a682a9fb6b48b8db98159f0a2a6c9e4ed", null ],

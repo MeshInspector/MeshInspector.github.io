@@ -224,6 +224,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:aad4ff3619ddf5b9a86e4b26faf067ef0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::ObjectVoxels::StaticClassNameInPlural</span>.  <br /></td></tr>
 <tr class="memitem:a89f0e4e0660424db5c44793c73a7d70e" id="r_a89f0e4e0660424db5c44793c73a7d70e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a69dc6868c10c92fb8b8a255b0130d289">MR_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89f0e4e0660424db5c44793c73a7d70e">MR_ObjectVoxels_classNameInPlural</a> (const <a class="el" href="std__shared__ptr__MR__ObjectVoxels_8h.html#a4b484d976d1077ae78acdc3b6ea174c0">MR_ObjectVoxels</a> *_this)</td></tr>
 <tr class="memitem:a2dc3f76d4042393dad23c9d2e3b8b175" id="r_a2dc3f76d4042393dad23c9d2e3b8b175"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2dc3f76d4042393dad23c9d2e3b8b175">MR_ObjectVoxels_applyScale</a> (<a class="el" href="std__shared__ptr__MR__ObjectVoxels_8h.html#a4b484d976d1077ae78acdc3b6ea174c0">MR_ObjectVoxels</a> *_this, float scaleFactor)</td></tr>
+<tr class="memitem:a7cc492d5da0ec759e924a9f800aa6fcf" id="r_a7cc492d5da0ec759e924a9f800aa6fcf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cc492d5da0ec759e924a9f800aa6fcf">MR_ObjectVoxels_changeLengthUnits</a> (<a class="el" href="std__shared__ptr__MR__ObjectVoxels_8h.html#a4b484d976d1077ae78acdc3b6ea174c0">MR_ObjectVoxels</a> *_this, float scaleFactor)</td></tr>
 <tr class="memitem:af9704195e33212789cc81a12edb71cf2" id="r_af9704195e33212789cc81a12edb71cf2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRChangeMeshAction_8h.html#a078d52fb855baae04a6dcdd71e46fbed">MR_std_shared_ptr_MR_Mesh</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9704195e33212789cc81a12edb71cf2">MR_ObjectVoxels_surface</a> (const <a class="el" href="std__shared__ptr__MR__ObjectVoxels_8h.html#a4b484d976d1077ae78acdc3b6ea174c0">MR_ObjectVoxels</a> *_this)</td></tr>
 <tr class="memitem:a10bbc927170d914be44e0fdbb2c3be78" id="r_a10bbc927170d914be44e0fdbb2c3be78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="expected__MR__VdbVolume__std__string_8h.html#a3d8aa59058b2516d2c9b34241f2c0441">MR_VdbVolume</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10bbc927170d914be44e0fdbb2c3be78">MR_ObjectVoxels_vdbVolume</a> (const <a class="el" href="std__shared__ptr__MR__ObjectVoxels_8h.html#a4b484d976d1077ae78acdc3b6ea174c0">MR_ObjectVoxels</a> *_this)</td></tr>
 <tr class="memitem:a3bf77feeaec988fa036d1336f359f00e" id="r_a3bf77feeaec988fa036d1336f359f00e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="expected__MR__VdbVolume__std__string_8h.html#a3d8aa59058b2516d2c9b34241f2c0441">MR_VdbVolume</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bf77feeaec988fa036d1336f359f00e">MR_ObjectVoxels_varVdbVolume</a> (<a class="el" href="std__shared__ptr__MR__ObjectVoxels_8h.html#a4b484d976d1077ae78acdc3b6ea174c0">MR_ObjectVoxels</a> *_this)</td></tr>
@@ -698,6 +699,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::ObjectVoxels::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved in the return value. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a7cc492d5da0ec759e924a9f800aa6fcf" name="a7cc492d5da0ec759e924a9f800aa6fcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cc492d5da0ec759e924a9f800aa6fcf">&#9670;&#160;</a></span>MR_ObjectVoxels_changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_ObjectVoxels_changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="std__shared__ptr__MR__ObjectVoxels_8h.html#a4b484d976d1077ae78acdc3b6ea174c0">MR_ObjectVoxels</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>rescales voxel size and translation, so the voxel size is in new units Generated from method <span class="tt">MR::ObjectVoxels::changeLengthUnits</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
 
 </div>
 </div>

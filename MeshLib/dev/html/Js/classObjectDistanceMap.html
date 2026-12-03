@@ -309,6 +309,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a03d25f4b7babf65796d2ff8508a66021" id="r_a03d25f4b7babf65796d2ff8508a66021"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03d25f4b7babf65796d2ff8508a66021">setXfsForAllViewports</a> (<a class="el" href="classViewportProperty__MR__AffineXf3f.html">ViewportProperty_MR_AffineXf3f</a> <a class="el" href="#abf1f54734f70f9468dda94d3e3b74e05">xf</a>)</td></tr>
 <tr class="memitem:a50acc57068efbc20f986fa5b96cc5216" id="r_a50acc57068efbc20f986fa5b96cc5216"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50acc57068efbc20f986fa5b96cc5216">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:a1b0414585d98683f31c06e34fae9148a" id="r_a1b0414585d98683f31c06e34fae9148a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b0414585d98683f31c06e34fae9148a">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#abf1f54734f70f9468dda94d3e3b74e05">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
+<tr class="memitem:a1f52515324e357ff5b36e0bb3a025d82" id="r_a1f52515324e357ff5b36e0bb3a025d82"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f52515324e357ff5b36e0bb3a025d82">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:ad5ef96c8db49252cb6475080f83143f4" id="r_ad5ef96c8db49252cb6475080f83143f4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5ef96c8db49252cb6475080f83143f4">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a2638b493789a48509098613b0ca25fca" id="r_a2638b493789a48509098613b0ca25fca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2638b493789a48509098613b0ca25fca">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a5825bb73dc3960a2a3c47141a139e418" id="r_a5825bb73dc3960a2a3c47141a139e418"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5825bb73dc3960a2a3c47141a139e418">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -589,6 +590,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>creates a grid for this object Generated from method <span class="tt">MR::ObjectDistanceMap::calculateMesh</span>.</p>
 <p>Calls <span class="tt">MR_ObjectDistanceMap_calculateMesh()</span>. <span class="tt">cb</span> defaults to <span class="tt">{}</span>. </p>
+
+</div>
+</div>
+<a id="a1f52515324e357ff5b36e0bb3a025d82" name="a1f52515324e357ff5b36e0bb3a025d82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f52515324e357ff5b36e0bb3a025d82">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ObjectDistanceMap::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::ObjectDistanceMap::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectDistanceMap_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

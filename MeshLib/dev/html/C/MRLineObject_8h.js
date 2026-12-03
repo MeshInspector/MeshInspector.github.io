@@ -6,6 +6,7 @@ var MRLineObject_8h =
     [ "MR_LineObject_addTag", "MRLineObject_8h.html#a62a01b80dfac50185be4e0af0baff6d9", null ],
     [ "MR_LineObject_applyScale", "MRLineObject_8h.html#a4787bf77719235b56fc97f94462cb0d1", null ],
     [ "MR_LineObject_AssignFromAnother", "MRLineObject_8h.html#a74c67d052d295f17967758fc0a30f5a7", null ],
+    [ "MR_LineObject_changeLengthUnits", "MRLineObject_8h.html#aa82a74307a0cc7a5e40d2824e12c76e3", null ],
     [ "MR_LineObject_className", "MRLineObject_8h.html#afa0ef6dcb1217db96cbbfe7283364e5d", null ],
     [ "MR_LineObject_classNameInPlural", "MRLineObject_8h.html#ae17b702c243c90c385015419cbcbf96c", null ],
     [ "MR_LineObject_clone", "MRLineObject_8h.html#a9cee8e4dfb781a57647115d10c8af826", null ],

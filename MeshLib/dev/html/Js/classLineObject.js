@@ -8,6 +8,7 @@ var classLineObject =
     [ "addTag", "classLineObject.html#aff13d213011f569ed7167fc1dcf85b62", null ],
     [ "applyScale", "classLineObject.html#ad594870db4415aba0cadd352971161ef", null ],
     [ "assignFromAnother", "classLineObject.html#a9d81daa0e3712fd9370a5f2b752ab5cb", null ],
+    [ "changeLengthUnits", "classLineObject.html#a96f052d10b97181a71ef8b751c5d2ad6", null ],
     [ "className", "classLineObject.html#abc9eb684efb50b83707f3dcf2bbc4979", null ],
     [ "classNameInPlural", "classLineObject.html#a8764835735472796931751d3f197c953", null ],
     [ "clone", "classLineObject.html#ad9987bc2263961ced74af4290b9155de", null ],

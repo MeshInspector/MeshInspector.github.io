@@ -6,6 +6,7 @@ var classMeasurementObject =
     [ "addTag", "classMeasurementObject.html#ae50d6e19dd922c5976978b889a68373a", null ],
     [ "applyScale", "classMeasurementObject.html#a3f25187b84383120d5949bb2f305ee12", null ],
     [ "assignFromAnother", "classMeasurementObject.html#affbce086869b02eec25f5e4caba466fb", null ],
+    [ "changeLengthUnits", "classMeasurementObject.html#a82d714c7f090b6e998e35c8eb618cff8", null ],
     [ "className", "classMeasurementObject.html#a545ec660269ce72ed69baf9474b23219", null ],
     [ "classNameInPlural", "classMeasurementObject.html#a65b36c28d5746da01b5e43da25f9e9b7", null ],
     [ "clone", "classMeasurementObject.html#af3d637b5e466d2de424212aa098682a6", null ],

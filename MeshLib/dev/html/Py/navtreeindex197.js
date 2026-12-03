@@ -1,5 +1,9 @@
 var NAVTREEINDEX197 =
 {
+"classmrmeshpy_1_1Vector3i64.html#ac09081daef9d1f2be848c5e7d1b6e181":[9,1,1,0,1,2586,2],
+"classmrmeshpy_1_1Vector3i64.html#ac71caa5eb2bcc9f05ec7f6b0f4c72d41":[9,1,0,0,2,2586,4],
+"classmrmeshpy_1_1Vector3i64.html#ac71caa5eb2bcc9f05ec7f6b0f4c72d41":[9,1,1,0,1,2586,4],
+"classmrmeshpy_1_1Vector3i64.html#aec181e8b025ef2d7687e72858e2a2412":[9,1,0,0,2,2586,8],
 "classmrmeshpy_1_1Vector3i64.html#aec181e8b025ef2d7687e72858e2a2412":[9,1,1,0,1,2586,8],
 "classmrmeshpy_1_1Vector3i64.html#aeee41e1922c63d947f466dba3cb3a352":[9,1,0,0,2,2586,1],
 "classmrmeshpy_1_1Vector3i64.html#aeee41e1922c63d947f466dba3cb3a352":[9,1,1,0,1,2586,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX197 =
 "classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a13609b0476f0b9a2d3ae3f9012a78842":[9,1,1,0,1,2594,11],
 "classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a1407fd81c6725fc1eec8f3c3108b8ef7":[9,1,0,0,2,2594,23],
 "classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a1407fd81c6725fc1eec8f3c3108b8ef7":[9,1,1,0,1,2594,23],
-"classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a1c975c25fbd79ee1e61eea4550733325":[9,1,0,0,2,2594,26],
-"classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a1c975c25fbd79ee1e61eea4550733325":[9,1,1,0,1,2594,26],
-"classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a1e24a572179164fdc7170abfa270300a":[9,1,0,0,2,2594,10],
-"classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a1e24a572179164fdc7170abfa270300a":[9,1,1,0,1,2594,10],
-"classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a21715a8666da0580c36479661b83000e":[9,1,0,0,2,2594,16]
+"classmrmeshpy_1_1Vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box3f__NodeId.html#a1c975c25fbd79ee1e61eea4550733325":[9,1,0,0,2,2594,26]
 };

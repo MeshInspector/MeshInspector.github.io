@@ -1,5 +1,9 @@
 var NAVTREEINDEX228 =
 {
+"classmrmeshpy_1_1ZlibCompressParams.html#a65c83b9fbbea035bfa8fb30ea4c9b051":[9,1,1,0,1,2738,1],
+"classmrmeshpy_1_1ZlibCompressParams.html#a8b12a780e17f9fa98987c9c9bfc2e3dd":[9,1,0,0,2,2738,4],
+"classmrmeshpy_1_1ZlibCompressParams.html#a8b12a780e17f9fa98987c9c9bfc2e3dd":[9,1,1,0,1,2738,4],
+"classmrmeshpy_1_1ZlibCompressParams.html#a9fa452d3a2e4c81799535455048d7ca3":[9,1,0,0,2,2738,3],
 "classmrmeshpy_1_1ZlibCompressParams.html#a9fa452d3a2e4c81799535455048d7ca3":[9,1,1,0,1,2738,3],
 "classmrmeshpy_1_1ZlibCompressStats.html":[9,1,0,0,2,2739],
 "classmrmeshpy_1_1ZlibCompressStats.html":[9,1,1,0,1,2739],
@@ -245,9 +249,5 @@ var NAVTREEINDEX228 =
 "classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag.html":[9,1,1,0,1,1655],
 "classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag.html#a9fa9c9b84a0ea1ff998be61082ae62a3":[9,1,0,0,2,1655,0],
 "classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag.html#a9fa9c9b84a0ea1ff998be61082ae62a3":[9,1,1,0,1,1655,0],
-"classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag__Id__VertTag.html":[9,1,0,0,2,1656],
-"classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag__Id__VertTag.html":[9,1,1,0,1,1656],
-"classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag__Id__VertTag.html#a6b0d8cb19273fd8d99c51ffaf79f0760":[9,1,0,0,2,1656,0],
-"classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag__Id__VertTag.html#a6b0d8cb19273fd8d99c51ffaf79f0760":[9,1,1,0,1,1656,0],
-"classmrmeshpy_1_1func__double__from__TypedBitSet__Id__FaceTag__FixUndercuts__FindParams.html":[9,1,0,0,2,1657]
+"classmrmeshpy_1_1func__double__from__Id__VertTag__Id__VertTag__Id__VertTag__Id__VertTag.html":[9,1,0,0,2,1656]
 };

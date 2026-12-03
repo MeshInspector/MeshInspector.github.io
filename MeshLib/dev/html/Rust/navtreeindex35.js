@@ -1,5 +1,13 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1CNCMachineSettings.html#aaaf3dbefe8171b7f68e0a2b92a6b3ae9":[9,5,0,0,0,208,0],
+"structmeshlib_1_1CNCMachineSettings.html#aaaf3dbefe8171b7f68e0a2b92a6b3ae9":[9,5,1,0,0,195,0],
+"structmeshlib_1_1CNCMachineSettings.html#ad72278d43ae6ffa7f4e50e252af882b6":[9,5,0,0,0,208,1],
+"structmeshlib_1_1CNCMachineSettings.html#ad72278d43ae6ffa7f4e50e252af882b6":[9,5,1,0,0,195,1],
+"structmeshlib_1_1CNCMachineSettings.html#ae9c7ce74d693f565a0d778996b4b69b1":[9,5,0,0,0,208,10],
+"structmeshlib_1_1CNCMachineSettings.html#ae9c7ce74d693f565a0d778996b4b69b1":[9,5,1,0,0,195,10],
+"structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d":[9,5,0,0,0,208,8],
+"structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d":[9,5,1,0,0,195,8],
 "structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,0,0,0,209],
 "structmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,5,1,0,0,196],
 "structmeshlib_1_1CameraPointsTriangulationSettings.html":[9,5,0,0,0,159],
@@ -241,13 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeMeshTopologyAction.html":[9,5,0,0,0,175],
 "structmeshlib_1_1ChangeMeshTopologyAction.html":[9,5,1,0,0,162],
 "structmeshlib_1_1ChangeMeshTopologyAction.html#a2abe975f722178024c33f1b9911e011d":[9,5,0,0,0,175,3],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#a2abe975f722178024c33f1b9911e011d":[9,5,1,0,0,162,3],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#a4888ec02abf640beb7e697fb70986e74":[9,5,0,0,0,175,1],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#a4888ec02abf640beb7e697fb70986e74":[9,5,1,0,0,162,1],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#a5af9d1fff1e4420d6e9976064c4dd516":[9,5,0,0,0,175,2],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#a5af9d1fff1e4420d6e9976064c4dd516":[9,5,1,0,0,162,2],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#a78aa6260b817385b6533f208e7c839fe":[9,5,0,0,0,175,4],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#a78aa6260b817385b6533f208e7c839fe":[9,5,1,0,0,162,4],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#ae38c41b5636f5585703cd0cb9a792f44":[9,5,0,0,0,175,0],
-"structmeshlib_1_1ChangeMeshTopologyAction.html#ae38c41b5636f5585703cd0cb9a792f44":[9,5,1,0,0,162,0]
+"structmeshlib_1_1ChangeMeshTopologyAction.html#a2abe975f722178024c33f1b9911e011d":[9,5,1,0,0,162,3]
 };

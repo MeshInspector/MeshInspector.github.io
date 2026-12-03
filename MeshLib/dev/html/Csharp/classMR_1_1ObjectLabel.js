@@ -7,6 +7,7 @@ var classMR_1_1ObjectLabel =
     [ "addTag", "classMR_1_1ObjectLabel.html#abe6c488d077d162361fa89fed9d76c1a", null ],
     [ "applyScale", "classMR_1_1ObjectLabel.html#a68c35f69a2ce722ef2741e075cdd6816", null ],
     [ "assign", "classMR_1_1ObjectLabel.html#a54ad7daebe6e226ede4e3ee0dd0da04b", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectLabel.html#aae8ea92e3bfbccad733d41a976205c8a", null ],
     [ "copyAllSolidColors", "classMR_1_1ObjectLabel.html#a382b66b928aa4133ee9c04d2f8d9a883", null ],
     [ "detachFromParent", "classMR_1_1ObjectLabel.html#ad161d3314956ac2ed44eea13f3fe714c", null ],
     [ "operator MR.Object", "classMR_1_1ObjectLabel.html#aeb75a9b970e92dc4b2e940811c35325e", null ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1Mesh.html#a5987866b04f9e182594595fadb7cc6e5":[9,0,0,7,1,73],
+"structMR_1_1Mesh.html#a5d8ec5f50ff1ff0e7434be26f918dca4":[9,0,0,7,1,47],
 "structMR_1_1Mesh.html#a5fab8c28312fa8c3ac69c2f63d345f20":[9,0,0,7,1,87],
 "structMR_1_1Mesh.html#a5fc4588bd1f8e778c3934885c793ffbb":[9,0,0,7,1,38],
 "structMR_1_1Mesh.html#a6241859f835aa7cd22f26c1e40b9791a":[9,0,0,7,1,23],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1NameTagClickListener.html":[9,0,0,19,643],
 "structMR_1_1NarrowNeckSegmentPolicy.html":[9,0,0,19,416],
 "structMR_1_1Nesting_1_1BoxNestingCorner.html":[9,0,0,19,144],
-"structMR_1_1Nesting_1_1BoxNestingOptions.html":[9,0,0,19,146],
-"structMR_1_1Nesting_1_1BoxNestingParams.html":[9,0,0,19,147],
-"structMR_1_1Nesting_1_1MeshXf.html":[9,0,0,19,418]
+"structMR_1_1Nesting_1_1BoxNestingOptions.html":[9,0,0,19,146]
 };

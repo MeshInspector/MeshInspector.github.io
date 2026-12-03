@@ -12,6 +12,7 @@ var MRObjectDistanceMap_8h =
     [ "MR_ObjectDistanceMap_AssignFromAnother", "MRObjectDistanceMap_8h.html#a8c88a8affab43178f158f8b2bb9a6e93", null ],
     [ "MR_ObjectDistanceMap_avgEdgeLen", "MRObjectDistanceMap_8h.html#a44cc674bb08db9c7975e27d1a7395750", null ],
     [ "MR_ObjectDistanceMap_calculateMesh", "MRObjectDistanceMap_8h.html#a4861abd7bcea4e77a05656987e960d37", null ],
+    [ "MR_ObjectDistanceMap_changeLengthUnits", "MRObjectDistanceMap_8h.html#a15145ee744f659ab5223f0b82b72b8d9", null ],
     [ "MR_ObjectDistanceMap_className", "MRObjectDistanceMap_8h.html#affd3e5196aca7fa1c501643edb8bfe50", null ],
     [ "MR_ObjectDistanceMap_classNameInPlural", "MRObjectDistanceMap_8h.html#ab76672dbe69975c0e69bfe1564d2cd2f", null ],
     [ "MR_ObjectDistanceMap_clearAncillaryTexture", "MRObjectDistanceMap_8h.html#a0b91311bce0351f33848d7b11a501ca9", null ],

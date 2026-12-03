@@ -183,6 +183,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a1db3f0240dda415f1f066fed72225e16" id="r_a1db3f0240dda415f1f066fed72225e16"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1db3f0240dda415f1f066fed72225e16">applyScale</a> (self, float scaleFactor)</td></tr>
 <tr class="memitem:a9aa14c586ef2b2e0996a8e5e8a0f26a6" id="r_a9aa14c586ef2b2e0996a8e5e8a0f26a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1VisualObject.html">VisualObject</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9aa14c586ef2b2e0996a8e5e8a0f26a6">asType</a> (self)</td></tr>
 <tr class="memitem:ac858e5ad11fbf0b1450672f4ae3effd2" id="r_ac858e5ad11fbf0b1450672f4ae3effd2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstVisualObject.html">ConstVisualObject</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac858e5ad11fbf0b1450672f4ae3effd2">asType</a> (<a class="el" href="classmrmeshpy_1_1ConstObject.html">ConstObject</a> self)</td></tr>
+<tr class="memitem:af286e6d7b3374d18f671c80f126cfa5c" id="r_af286e6d7b3374d18f671c80f126cfa5c"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af286e6d7b3374d18f671c80f126cfa5c">changeLengthUnits</a> (self, float scaleFactor)</td></tr>
 <tr class="memitem:a9c622c192abf0bfa5a632ce7e09edb9c" id="r_a9c622c192abf0bfa5a632ce7e09edb9c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Const__std__vector__std__shared__ptr__Object.html">Const_std_vector_std_shared_ptr_Object</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c622c192abf0bfa5a632ce7e09edb9c">children</a> (self)</td></tr>
 <tr class="memitem:a21e023e5fb2237e2fb72245ba2d359f8" id="r_a21e023e5fb2237e2fb72245ba2d359f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Const__std__vector__std__shared__ptr__Object__const.html">Const_std_vector_std_shared_ptr_Object_const</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a21e023e5fb2237e2fb72245ba2d359f8">children</a> (<a class="el" href="classmrmeshpy_1_1ConstObject.html">ConstObject</a> self)</td></tr>
 <tr class="memitem:a567315111aee91b3dd5bfef4188b23b7" id="r_a567315111aee91b3dd5bfef4188b23b7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a567315111aee91b3dd5bfef4188b23b7">detachFromParent</a> (self)</td></tr>
@@ -428,6 +429,31 @@ NOTE: tags starting with a dot are considered as service ones and might be hidde
 </div><div class="memdoc">
 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstObject.html#a44b25aec7762a4b691e7c2a4fa10da92">mrmeshpy.ConstObject</a>.</p>
+
+</div>
+</div>
+<a id="af286e6d7b3374d18f671c80f126cfa5c" name="af286e6d7b3374d18f671c80f126cfa5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af286e6d7b3374d18f671c80f126cfa5c">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrmeshpy.Object.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">converts the object into other length units, scaleFactor = (old unit) / (new unit);
+by default scales the transformation in the default viewport, keeping object data in the old units
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1ObjectVoxels.html#a15ba9016eb7f79832a0aab531a59924f">mrmeshpy.ObjectVoxels</a>.</p>
 
 </div>
 </div>

@@ -1,5 +1,13 @@
 var NAVTREEINDEX25 =
 {
+"classmeshlib_1_1CNCMachineSettings.html#ae8e0fa56bc5b707f53454a330f337626":[9,6,0,0,0,210,12],
+"classmeshlib_1_1CNCMachineSettings.html#ae8e0fa56bc5b707f53454a330f337626":[9,6,1,0,0,210,12],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,6,0,0,0,211],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,6,1,0,0,211],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a0b651ce948db2d6e44105f74a005780d":[9,6,0,0,0,211,2],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a0b651ce948db2d6e44105f74a005780d":[9,6,1,0,0,211,2],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a209294f2e970ac071302757963ebf0eb":[9,6,0,0,0,211,0],
+"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a209294f2e970ac071302757963ebf0eb":[9,6,1,0,0,211,0],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a2509c06da4fb802f1cbb7aae11fa2a45":[9,6,0,0,0,211,4],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a2509c06da4fb802f1cbb7aae11fa2a45":[9,6,1,0,0,211,4],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a5343c3981f74bb347cd6629396e72643":[9,6,0,0,0,211,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX25 =
 "classmeshlib_1_1ChangeMeshDataAction.html#aa5a05c006bae816ae9f81c4b33a6dd7b":[9,6,0,0,0,171,9],
 "classmeshlib_1_1ChangeMeshDataAction.html#aa5a05c006bae816ae9f81c4b33a6dd7b":[9,6,1,0,0,171,9],
 "classmeshlib_1_1ChangeMeshDataAction.html#aac38552d37899961789bbae70f099ac1":[9,6,0,0,0,171,6],
-"classmeshlib_1_1ChangeMeshDataAction.html#aac38552d37899961789bbae70f099ac1":[9,6,1,0,0,171,6],
-"classmeshlib_1_1ChangeMeshDataAction.html#aad9fe068d0d79491364fa2d82dbdbf22":[9,6,0,0,0,171,5],
-"classmeshlib_1_1ChangeMeshDataAction.html#aad9fe068d0d79491364fa2d82dbdbf22":[9,6,1,0,0,171,5],
-"classmeshlib_1_1ChangeMeshDataAction.html#ab81c239e11578534982e397d06bc2277":[9,6,0,0,0,171,7],
-"classmeshlib_1_1ChangeMeshDataAction.html#ab81c239e11578534982e397d06bc2277":[9,6,1,0,0,171,7],
-"classmeshlib_1_1ChangeMeshDataAction.html#abcdbb8741f7e8e9a0331f3ca5a820d98":[9,6,0,0,0,171,2],
-"classmeshlib_1_1ChangeMeshDataAction.html#abcdbb8741f7e8e9a0331f3ca5a820d98":[9,6,1,0,0,171,2],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html":[9,6,0,0,0,172],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html":[9,6,1,0,0,172]
+"classmeshlib_1_1ChangeMeshDataAction.html#aac38552d37899961789bbae70f099ac1":[9,6,1,0,0,171,6]
 };

@@ -7,6 +7,7 @@ var MRAngleMeasurementObject_8h =
     [ "MR_AngleMeasurementObject_addTag", "MRAngleMeasurementObject_8h.html#aec13294efec62872804c19bcc886d920", null ],
     [ "MR_AngleMeasurementObject_applyScale", "MRAngleMeasurementObject_8h.html#a24cdf5a4ea2bff7d3d6d6a3abc999244", null ],
     [ "MR_AngleMeasurementObject_AssignFromAnother", "MRAngleMeasurementObject_8h.html#a509776925986da2887e92dce587ecdc1", null ],
+    [ "MR_AngleMeasurementObject_changeLengthUnits", "MRAngleMeasurementObject_8h.html#aa2ce53396211fceb522f163d519318ec", null ],
     [ "MR_AngleMeasurementObject_className", "MRAngleMeasurementObject_8h.html#a50f0769849be7dafa54abb46f5bf88c6", null ],
     [ "MR_AngleMeasurementObject_classNameInPlural", "MRAngleMeasurementObject_8h.html#a1d0c373d15b2cf33a7e790a4e1f51b5c", null ],
     [ "MR_AngleMeasurementObject_clone", "MRAngleMeasurementObject_8h.html#a1155917e029f7630502a1237d1d643d6", null ],

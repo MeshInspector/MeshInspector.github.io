@@ -11,6 +11,7 @@ var classObjectDistanceMap =
     [ "assignFromAnother", "classObjectDistanceMap.html#abf51ea62e4e44a97e16e3dfbd278dd96", null ],
     [ "avgEdgeLen", "classObjectDistanceMap.html#a957f006c370d598efbf3c85aeea7bd4a", null ],
     [ "calculateMesh", "classObjectDistanceMap.html#ab0419783b8e5a5f5c96e799986a91980", null ],
+    [ "changeLengthUnits", "classObjectDistanceMap.html#a1f52515324e357ff5b36e0bb3a025d82", null ],
     [ "className", "classObjectDistanceMap.html#ae73d7b905551e273de8aa11281c25fd6", null ],
     [ "classNameInPlural", "classObjectDistanceMap.html#a5e7b0d36b536ed4f44fb80d48304d6f7", null ],
     [ "clearAncillaryTexture", "classObjectDistanceMap.html#aebf77b1739937fc29fc01b14bdb6e736", null ],

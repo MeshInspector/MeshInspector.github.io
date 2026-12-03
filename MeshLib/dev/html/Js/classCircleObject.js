@@ -8,6 +8,7 @@ var classCircleObject =
     [ "addTag", "classCircleObject.html#acd922e3f9828957785509acb43734d60", null ],
     [ "applyScale", "classCircleObject.html#a40a831b714cf5b4d949c7ee6be823504", null ],
     [ "assignFromAnother", "classCircleObject.html#a21088dec0e5513c058f6066057285c1a", null ],
+    [ "changeLengthUnits", "classCircleObject.html#a732c9d95205ace7b890aecbdfa4fa4f3", null ],
     [ "className", "classCircleObject.html#a9b2bd80634cb87cb8d08cdc0848b78f9", null ],
     [ "classNameInPlural", "classCircleObject.html#afee3092e49837ad165ae994ac7319956", null ],
     [ "clone", "classCircleObject.html#aabb5a0b4938f354be57d0ad4ca1be229", null ],

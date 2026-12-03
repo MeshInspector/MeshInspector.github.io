@@ -306,6 +306,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6b46725d1d123473bd81b9c0d6c5544d" id="r_a6b46725d1d123473bd81b9c0d6c5544d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b46725d1d123473bd81b9c0d6c5544d">set_xfs_for_all_viewports</a> (xf:&amp;<a class="el" href="structmeshlib_1_1ViewportProperty__MR__AffineXf3f.html">meshlib::ViewportProperty_MR_AffineXf3f</a>)</td></tr>
 <tr class="memitem:a42180aaf1815d705b9baa754c2dbe3de" id="r_a42180aaf1815d705b9baa754c2dbe3de"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42180aaf1815d705b9baa754c2dbe3de">world_xf</a> (id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;, isDef:Option&lt;&amp;mut bool &gt;) const -&gt; <a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a></td></tr>
 <tr class="memitem:ad2e344ce87f015b9219be7095a0e7cde" id="r_ad2e344ce87f015b9219be7095a0e7cde"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2e344ce87f015b9219be7095a0e7cde">set_world_xf</a> (xf:&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a>, id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;)</td></tr>
+<tr class="memitem:a9ec9ac40ce183e2a746e89c858a86326" id="r_a9ec9ac40ce183e2a746e89c858a86326"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ec9ac40ce183e2a746e89c858a86326">change_length_units</a> (scaleFactor:f32)</td></tr>
 <tr class="memitem:a6daec864a3564d6d71f00ab3855c2fac" id="r_a6daec864a3564d6d71f00ab3855c2fac"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6daec864a3564d6d71f00ab3855c2fac">global_visibility_mask</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;</td></tr>
 <tr class="memitem:a9d412a7876b2030e89920b345fe66b02" id="r_a9d412a7876b2030e89920b345fe66b02"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d412a7876b2030e89920b345fe66b02">global_visibility</a> (viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;) const -&gt; bool</td></tr>
 <tr class="memitem:a9624c69394ff4d70a4307601229d6b03" id="r_a9624c69394ff4d70a4307601229d6b03"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9624c69394ff4d70a4307601229d6b03">set_global_visibility</a> (on:bool, viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;)</td></tr>
@@ -537,6 +538,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>returns cached average edge length Generated from method <span class="tt">MR::ObjectMesh::avgEdgeLen</span>.</p>
 <p>Calls <span class="tt">MR_ObjectMesh_avgEdgeLen()</span>. </p>
+
+</div>
+</div>
+<a id="a9ec9ac40ce183e2a746e89c858a86326" name="a9ec9ac40ce183e2a746e89c858a86326"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ec9ac40ce183e2a746e89c858a86326">&#9670;&#160;</a></span>change_length_units()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::ObjectMesh::change_length_units </td>
+          <td>(</td>
+          <td class="paramtype">scaleFactor:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::ObjectMesh::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectMesh_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

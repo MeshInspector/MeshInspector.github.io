@@ -301,6 +301,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a96c21f5b55ef1f20b394d726428576ba" id="r_a96c21f5b55ef1f20b394d726428576ba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a96c21f5b55ef1f20b394d726428576ba">MR_PlaneObject_worldXf</a> (const <a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *_this, const <a class="el" href="structMR__ViewportId.html">MR_ViewportId</a> *id, bool *isDef)</td></tr>
 <tr class="memitem:afe0b3929d99bd8ec13d6a2c7b63c3b1b" id="r_afe0b3929d99bd8ec13d6a2c7b63c3b1b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe0b3929d99bd8ec13d6a2c7b63c3b1b">MR_PlaneObject_setWorldXf</a> (<a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *_this, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *xf, const <a class="el" href="structMR__ViewportId.html">MR_ViewportId</a> *id)</td></tr>
 <tr class="memitem:a788bbe2a54d963b42fcd4de85c5d9607" id="r_a788bbe2a54d963b42fcd4de85c5d9607"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a788bbe2a54d963b42fcd4de85c5d9607">MR_PlaneObject_applyScale</a> (<a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *_this, float scaleFactor)</td></tr>
+<tr class="memitem:ace6fa2338e5cd4829fc1fcba91415833" id="r_ace6fa2338e5cd4829fc1fcba91415833"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace6fa2338e5cd4829fc1fcba91415833">MR_PlaneObject_changeLengthUnits</a> (<a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *_this, float scaleFactor)</td></tr>
 <tr class="memitem:ae9fe346e3144b331d636bab7f3b185f0" id="r_ae9fe346e3144b331d636bab7f3b185f0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a85b2b5f875361920283d305645987092">MR_ViewportMask</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9fe346e3144b331d636bab7f3b185f0">MR_PlaneObject_globalVisibilityMask</a> (const <a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *_this)</td></tr>
 <tr class="memitem:a99ae2d12662a27306f7725e6e4e9aeb4" id="r_a99ae2d12662a27306f7725e6e4e9aeb4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99ae2d12662a27306f7725e6e4e9aeb4">MR_PlaneObject_globalVisibility</a> (const <a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *_this, const <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a85b2b5f875361920283d305645987092">MR_ViewportMask</a> *viewportMask)</td></tr>
 <tr class="memitem:a229cd5ce727678a7282e96dd90104339" id="r_a229cd5ce727678a7282e96dd90104339"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a229cd5ce727678a7282e96dd90104339">MR_PlaneObject_setGlobalVisibility</a> (<a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *_this, bool on, const <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a85b2b5f875361920283d305645987092">MR_ViewportMask</a> *viewportMask)</td></tr>
@@ -519,6 +520,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>calculates normalized directions of X,Y axis of the plane and normal as Z Generated from method <span class="tt">MR::PlaneObject::calcLocalBasis</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">id</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. </p>
+
+</div>
+</div>
+<a id="ace6fa2338e5cd4829fc1fcba91415833" name="ace6fa2338e5cd4829fc1fcba91415833"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ace6fa2338e5cd4829fc1fcba91415833">&#9670;&#160;</a></span>MR_PlaneObject_changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_PlaneObject_changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a9d9e851e595520f918a21aa5c106d6ce">MR_PlaneObject</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::PlaneObject::changeLengthUnits</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
 
 </div>
 </div>

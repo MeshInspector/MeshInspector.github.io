@@ -6,6 +6,7 @@ var structmeshlib_1_1PlaneObject =
     [ "apply_scale", "structmeshlib_1_1PlaneObject.html#acbac040ff1309c43d07665a2fb0408d8", null ],
     [ "assign_from_another", "structmeshlib_1_1PlaneObject.html#a8c910ffa49605770e24c57539a074a69", null ],
     [ "calc_local_basis", "structmeshlib_1_1PlaneObject.html#a1ae33b4df78034d9e4a1e4569e7cf83d", null ],
+    [ "change_length_units", "structmeshlib_1_1PlaneObject.html#a1a5cad7b079d7932df05ad38616422e9", null ],
     [ "class_name", "structmeshlib_1_1PlaneObject.html#aff90e87bc0c841defe72135283ced3f3", null ],
     [ "class_name_in_plural", "structmeshlib_1_1PlaneObject.html#ab23ba576f28c0f5c0df8037f75baf805", null ],
     [ "clone", "structmeshlib_1_1PlaneObject.html#aa9ee0df1543d40691bcffbf3e7b53f13", null ],

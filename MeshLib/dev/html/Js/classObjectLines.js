@@ -8,6 +8,7 @@ var classObjectLines =
     [ "applyScale", "classObjectLines.html#a021b5e479cdf70f1f9b10836a791892f", null ],
     [ "assignFromAnother", "classObjectLines.html#ac4dd628d45862861c1b7038f0a3e6c8f", null ],
     [ "avgEdgeLen", "classObjectLines.html#a46a543f822319004f8690df901127c05", null ],
+    [ "changeLengthUnits", "classObjectLines.html#aa986e4fe3a58fb729c970e5fcab40d85", null ],
     [ "className", "classObjectLines.html#adcd8f3f20abbacf47e461b8fa2fdc0ba", null ],
     [ "classNameInPlural", "classObjectLines.html#ae174b3f41cf285c476fadd0a81f3a2cc", null ],
     [ "clone", "classObjectLines.html#adbc57dfa081360fa7957561d710fe1ec", null ],

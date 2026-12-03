@@ -1,5 +1,13 @@
 var NAVTREEINDEX20 =
 {
+"classmeshlib_1_1Box2i64.html#ae47f006caf8fe2d6ed725496af23a152":[9,6,0,0,0,126,16],
+"classmeshlib_1_1Box2i64.html#ae47f006caf8fe2d6ed725496af23a152":[9,6,1,0,0,126,16],
+"classmeshlib_1_1Box2i64.html#af13c5117c783ac72d0ff22f42e29cbae":[9,6,0,0,0,126,27],
+"classmeshlib_1_1Box2i64.html#af13c5117c783ac72d0ff22f42e29cbae":[9,6,1,0,0,126,27],
+"classmeshlib_1_1Box2i64.html#af7c0c0f506c0b7a12743546db6dafa54":[9,6,0,0,0,126,30],
+"classmeshlib_1_1Box2i64.html#af7c0c0f506c0b7a12743546db6dafa54":[9,6,1,0,0,126,30],
+"classmeshlib_1_1Box2i64.html#aff75f2901efdebd9594a75a43bab496e":[9,6,0,0,0,126,24],
+"classmeshlib_1_1Box2i64.html#aff75f2901efdebd9594a75a43bab496e":[9,6,1,0,0,126,24],
 "classmeshlib_1_1Box3d.html":[9,6,0,0,0,127],
 "classmeshlib_1_1Box3d.html":[9,6,1,0,0,127],
 "classmeshlib_1_1Box3d.html#a0b31fcff06fd1458f4c8b8512771a415":[9,6,0,0,0,127,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX20 =
 "classmeshlib_1_1Box3i64.html#a8224fd1f69ce85af44b0a38a585900ab":[9,6,0,0,0,130,27],
 "classmeshlib_1_1Box3i64.html#a8224fd1f69ce85af44b0a38a585900ab":[9,6,1,0,0,130,27],
 "classmeshlib_1_1Box3i64.html#a862b6321fcab80c3b92f56e3f2a21da9":[9,6,0,0,0,130,15],
-"classmeshlib_1_1Box3i64.html#a862b6321fcab80c3b92f56e3f2a21da9":[9,6,1,0,0,130,15],
-"classmeshlib_1_1Box3i64.html#a87f95d1acd44ababe27355f8e78641b7":[9,6,0,0,0,130,20],
-"classmeshlib_1_1Box3i64.html#a87f95d1acd44ababe27355f8e78641b7":[9,6,1,0,0,130,20],
-"classmeshlib_1_1Box3i64.html#a997247ddcd863ad85425068baab1a90e":[9,6,0,0,0,130,24],
-"classmeshlib_1_1Box3i64.html#a997247ddcd863ad85425068baab1a90e":[9,6,1,0,0,130,24],
-"classmeshlib_1_1Box3i64.html#aa0069c65678d01f1018bce0676668c79":[9,6,0,0,0,130,32],
-"classmeshlib_1_1Box3i64.html#aa0069c65678d01f1018bce0676668c79":[9,6,1,0,0,130,32],
-"classmeshlib_1_1Box3i64.html#aa409cbcb36042faf32a4c1c8cf1b0605":[9,6,0,0,0,130,8],
-"classmeshlib_1_1Box3i64.html#aa409cbcb36042faf32a4c1c8cf1b0605":[9,6,1,0,0,130,8]
+"classmeshlib_1_1Box3i64.html#a862b6321fcab80c3b92f56e3f2a21da9":[9,6,1,0,0,130,15]
 };

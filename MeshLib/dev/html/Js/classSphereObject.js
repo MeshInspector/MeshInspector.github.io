@@ -8,6 +8,7 @@ var classSphereObject =
     [ "addTag", "classSphereObject.html#a066742104cd63106a33cd9e07e5bd14b", null ],
     [ "applyScale", "classSphereObject.html#aeeeb388a782d978d6f178314a7764cca", null ],
     [ "assignFromAnother", "classSphereObject.html#ab2f0f3cc4df6f3c54a9d2f1cc1600c43", null ],
+    [ "changeLengthUnits", "classSphereObject.html#ad10754bd2e68ccca3445b32cc623ae1d", null ],
     [ "className", "classSphereObject.html#afb3bac7cd350c253daca891dd7049206", null ],
     [ "classNameInPlural", "classSphereObject.html#a0c6190d9fec4e3bdc48344fadae4d1de", null ],
     [ "clone", "classSphereObject.html#a7b26b64d6e44bb4312ca757a852d7dc8", null ],

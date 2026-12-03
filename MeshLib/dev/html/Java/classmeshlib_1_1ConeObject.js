@@ -9,6 +9,7 @@ var classmeshlib_1_1ConeObject =
     [ "addTag", "classmeshlib_1_1ConeObject.html#a6e580a813ed1691df7607856880ffbc0", null ],
     [ "applyScale", "classmeshlib_1_1ConeObject.html#a3a6b114d9d89a52b47265d6c42552d76", null ],
     [ "assignFromAnother", "classmeshlib_1_1ConeObject.html#a0a7ab2d5fac6f3a5315446936cf0a767", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1ConeObject.html#ae4dbf53e8713deecd8d729ccae53d00c", null ],
     [ "className", "classmeshlib_1_1ConeObject.html#aac8b842824c2e1b1a6afdea542c0f926", null ],
     [ "classNameInPlural", "classmeshlib_1_1ConeObject.html#a27ca1bb08d5467dae0726fd7ff2b5ae7", null ],
     [ "clone_2", "classmeshlib_1_1ConeObject.html#a0523bf194a2c6e3e2b1d4a6a52986fb8", null ],

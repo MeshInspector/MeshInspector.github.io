@@ -6,6 +6,7 @@ var MRConeObject_8h =
     [ "MR_ConeObject_addTag", "MRConeObject_8h.html#a43ef2889bcfb2e67b3269d074ded4c89", null ],
     [ "MR_ConeObject_applyScale", "MRConeObject_8h.html#a2566af068e40f76354059a87133fb6a7", null ],
     [ "MR_ConeObject_AssignFromAnother", "MRConeObject_8h.html#aa2176f360cb8c69e8e1ed812ee31374f", null ],
+    [ "MR_ConeObject_changeLengthUnits", "MRConeObject_8h.html#ab8332ceab305eab2c4a8a7653576a8c8", null ],
     [ "MR_ConeObject_className", "MRConeObject_8h.html#acf5d4853b05d0c3eea4875febd0207dc", null ],
     [ "MR_ConeObject_classNameInPlural", "MRConeObject_8h.html#ac250d6a4d6b5455fc19dbbd83670f97f", null ],
     [ "MR_ConeObject_clone", "MRConeObject_8h.html#a89b8b4ce032d964cc1c8f14d50d1e76d", null ],

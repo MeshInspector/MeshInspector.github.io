@@ -1,5 +1,11 @@
 var NAVTREEINDEX38 =
 {
+"classMR_1_1Const__CameraPointsTriangulationSettings.html#adb2ed9c89de4a47a955489bb39a2e72f":[9,3,0,0,0,326,10],
+"classMR_1_1Const__CameraPointsTriangulationSettings.html#af4be8f11fab190107057c2e060345775":[9,3,0,0,0,326,5],
+"classMR_1_1Const__CameraPointsTriangulationSettings.html#af572e954a62d2099a006f3f2157dcc15":[9,3,0,0,0,326,13],
+"classMR_1_1Const__ChangVoxelSelectionAction.html":[9,3,0,0,0,366],
+"classMR_1_1Const__ChangVoxelSelectionAction.html#a0f7618865b7cad0346b62d6f708636b7":[9,3,0,0,0,366,0],
+"classMR_1_1Const__ChangVoxelSelectionAction.html#a17c6002ce157e121dbe48b159c851412":[9,3,0,0,0,366,4],
 "classMR_1_1Const__ChangVoxelSelectionAction.html#a187c1a9897cd18242db3f5c233bc6f3a":[9,3,0,0,0,366,11],
 "classMR_1_1Const__ChangVoxelSelectionAction.html#a2205cac0b620a1a8de20cb0137279006":[9,3,0,0,0,366,8],
 "classMR_1_1Const__ChangVoxelSelectionAction.html#a23efb972e04bda38b2381a2f4447d990":[9,3,0,0,0,366,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX38 =
 "classMR_1_1Const__ChangeNameAction.html#aa0b1840558cbf499da14f9af6c48e6b6":[9,3,0,0,0,344,8],
 "classMR_1_1Const__ChangeNameAction.html#aa7c57fef55663c47ca52d681be984ae6":[9,3,0,0,0,344,5],
 "classMR_1_1Const__ChangeNameAction.html#abeb45fdfced93008160c813ac74821d0":[9,3,0,0,0,344,1],
-"classMR_1_1Const__ChangeNameAction.html#ae449f3f0b3405ac3fb405d2a37c1c573":[9,3,0,0,0,344,0],
-"classMR_1_1Const__ChangeObjectAction.html":[9,3,0,0,0,345],
-"classMR_1_1Const__ChangeObjectAction.html#a1959140a09a61178ba3be5bbc15ff48c":[9,3,0,0,0,345,8],
-"classMR_1_1Const__ChangeObjectAction.html#a346cb32c8cacd88192e0fabfce87ed13":[9,3,0,0,0,345,5],
-"classMR_1_1Const__ChangeObjectAction.html#a744de3207bcc3354734bc0ddbbb9dd38":[9,3,0,0,0,345,3],
-"classMR_1_1Const__ChangeObjectAction.html#a81fa946236285f25028b998eb419e109":[9,3,0,0,0,345,9],
-"classMR_1_1Const__ChangeObjectAction.html#aa1f63bf4aa6f8b4af6b98938a801b793":[9,3,0,0,0,345,4]
+"classMR_1_1Const__ChangeNameAction.html#ae449f3f0b3405ac3fb405d2a37c1c573":[9,3,0,0,0,344,0]
 };

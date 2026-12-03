@@ -10,6 +10,7 @@ var MRObjectPoints_8h =
     [ "MR_ObjectPoints_addTag", "MRObjectPoints_8h.html#a9678f9a9e9abfdb1c4f7abb960b5660e", null ],
     [ "MR_ObjectPoints_applyScale", "MRObjectPoints_8h.html#adac16eb7783b64e6c0f618728deb2058", null ],
     [ "MR_ObjectPoints_AssignFromAnother", "MRObjectPoints_8h.html#a67d842caa5a000120ad3b7c4a35f0d33", null ],
+    [ "MR_ObjectPoints_changeLengthUnits", "MRObjectPoints_8h.html#a7b7b9ed281ddb1b66532ccb163a1a40a", null ],
     [ "MR_ObjectPoints_className", "MRObjectPoints_8h.html#a756f84c44a62a1d7ff51f928d6d045f0", null ],
     [ "MR_ObjectPoints_classNameInPlural", "MRObjectPoints_8h.html#a94f74e3d6862cfe45406ee6da856d8d9", null ],
     [ "MR_ObjectPoints_clone", "MRObjectPoints_8h.html#aa76ab3850e98cdf76b7a622aa6b7e976", null ],

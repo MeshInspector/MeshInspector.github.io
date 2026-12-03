@@ -9,6 +9,7 @@ var classObjectGcode =
     [ "applyScale", "classObjectGcode.html#a77f5f7d0d407d1ab223f9cbeca3f296c", null ],
     [ "assignFromAnother", "classObjectGcode.html#aed88ea5b5970dbe5ef9a23f9c8fe7fb6", null ],
     [ "avgEdgeLen", "classObjectGcode.html#a4810384ee5b141f8cbfb5512b307bb35", null ],
+    [ "changeLengthUnits", "classObjectGcode.html#a80bb1c3b853fda7062e1a23084452baa", null ],
     [ "className", "classObjectGcode.html#a38e0ab1244ce493122c9155d28b8dce7", null ],
     [ "classNameInPlural", "classObjectGcode.html#ae948f1450a5683564b6713258d7e4d61", null ],
     [ "clone", "classObjectGcode.html#abecc3c74a85d5fb3bb9b028d5d43f05b", null ],

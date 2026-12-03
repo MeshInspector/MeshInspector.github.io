@@ -7,6 +7,7 @@ var classMR_1_1DistanceMeasurementObject =
     [ "addTag", "classMR_1_1DistanceMeasurementObject.html#a11ca9ecae99c66f894f3b6d396f4174a", null ],
     [ "applyScale", "classMR_1_1DistanceMeasurementObject.html#ae20aab0d36828545f0306b2e131c0b31", null ],
     [ "assign", "classMR_1_1DistanceMeasurementObject.html#a7ab32c868a5111df007c954de9db6c11", null ],
+    [ "changeLengthUnits", "classMR_1_1DistanceMeasurementObject.html#a49341ad5e9b602d16c37723793f45186", null ],
     [ "copyAllSolidColors", "classMR_1_1DistanceMeasurementObject.html#a9450841f6fce04f54f10968b7f3dcbf3", null ],
     [ "detachFromParent", "classMR_1_1DistanceMeasurementObject.html#a090faaee115e2d22e4265e02af193bfa", null ],
     [ "operator DistanceMeasurementObject?", "classMR_1_1DistanceMeasurementObject.html#ac1cd1fcd209cef2ecd643c62608003dd", null ],

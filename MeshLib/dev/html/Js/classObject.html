@@ -172,6 +172,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3aebc741bc58d5a0d89ecc8ed9e22992" id="r_a3aebc741bc58d5a0d89ecc8ed9e22992"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3aebc741bc58d5a0d89ecc8ed9e22992">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:a747d8d738c89310182536122982347e6" id="r_a747d8d738c89310182536122982347e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a747d8d738c89310182536122982347e6">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#a9dadb9349dd9c3c11560b4a50a43297a">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
 <tr class="memitem:a9910dff05ebd1aa106bd29aad0d6f965" id="r_a9910dff05ebd1aa106bd29aad0d6f965"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9910dff05ebd1aa106bd29aad0d6f965">applyScale</a> (number scaleFactor)</td></tr>
+<tr class="memitem:aed0528af1dac66b937798eb4e8141706" id="r_aed0528af1dac66b937798eb4e8141706"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed0528af1dac66b937798eb4e8141706">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:a15325f914fcb18bbcb47dd0a76d1d0ca" id="r_a15325f914fcb18bbcb47dd0a76d1d0ca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a15325f914fcb18bbcb47dd0a76d1d0ca">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a85172cb8d3fe622195a3cfe9e1d463fa" id="r_a85172cb8d3fe622195a3cfe9e1d463fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a85172cb8d3fe622195a3cfe9e1d463fa">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a0084e0348bf6f85bc484571b5d89a12a" id="r_a0084e0348bf6f85bc484571b5d89a12a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0084e0348bf6f85bc484571b5d89a12a">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -423,6 +424,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::Object::asType&lt;MR::VisualObject&gt;</span>.</p>
 <p>Calls <span class="tt">MR_Object_asType()</span>. </p>
+
+</div>
+</div>
+<a id="aed0528af1dac66b937798eb4e8141706" name="aed0528af1dac66b937798eb4e8141706"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed0528af1dac66b937798eb4e8141706">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Object::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::Object::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_Object_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

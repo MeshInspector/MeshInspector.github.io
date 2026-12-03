@@ -7,6 +7,7 @@ var classObjectPointsHolder =
     [ "addTag", "classObjectPointsHolder.html#acee4384bd40a498f1d0a719c68ad7de7", null ],
     [ "applyScale", "classObjectPointsHolder.html#a311a75057d4913a2bb19b4d40a5a1649", null ],
     [ "assignFromAnother", "classObjectPointsHolder.html#ace45d42d1eefda97b2bfd1da137fc2cc", null ],
+    [ "changeLengthUnits", "classObjectPointsHolder.html#aaecef33cc9b4364182f8938d8f2f3dbd", null ],
     [ "className", "classObjectPointsHolder.html#a66472da64d22aa6eb9e6ce99fc8dd0d7", null ],
     [ "classNameInPlural", "classObjectPointsHolder.html#a021e6aa240c19d150e145ea22dd7f9ad", null ],
     [ "clone", "classObjectPointsHolder.html#ac585e8783bc9731dce534d66f6d96850", null ],

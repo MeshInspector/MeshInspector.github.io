@@ -248,6 +248,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9172b52d545f2328ab5820b95ee350f4" id="r_a9172b52d545f2328ab5820b95ee350f4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9172b52d545f2328ab5820b95ee350f4">setXfsForAllViewports</a> (<a class="el" href="classViewportProperty__MR__AffineXf3f.html">ViewportProperty_MR_AffineXf3f</a> <a class="el" href="#a20c364a99ad276a0afb7b4ce83319eb3">xf</a>)</td></tr>
 <tr class="memitem:a9e64642376a1f2febe6da1e596023ce3" id="r_a9e64642376a1f2febe6da1e596023ce3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e64642376a1f2febe6da1e596023ce3">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:a86bd1943dcf39ad8d56a8a6dc371d167" id="r_a86bd1943dcf39ad8d56a8a6dc371d167"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86bd1943dcf39ad8d56a8a6dc371d167">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#a20c364a99ad276a0afb7b4ce83319eb3">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
+<tr class="memitem:aef7a58796ba4a58e30e017f0e5b93877" id="r_aef7a58796ba4a58e30e017f0e5b93877"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef7a58796ba4a58e30e017f0e5b93877">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:ae8bb97851bc1fe0432e7cef4924fa02f" id="r_ae8bb97851bc1fe0432e7cef4924fa02f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8bb97851bc1fe0432e7cef4924fa02f">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a92ed00e7f147ffb3bc65319036ff51b7" id="r_a92ed00e7f147ffb3bc65319036ff51b7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92ed00e7f147ffb3bc65319036ff51b7">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a84de762251afed0aec37b05749caeacf" id="r_a84de762251afed0aec37b05749caeacf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84de762251afed0aec37b05749caeacf">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -472,6 +473,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Loads font, and converts the symbols of text into mesh; since this operation is time consuming, one can call this method in parallel for several ObjectLabels before rendering Generated from method <span class="tt">MR::ObjectLabel::buildMeshFromText</span>.</p>
 <p>Calls <span class="tt">MR_ObjectLabel_buildMeshFromText()</span>. </p>
+
+</div>
+</div>
+<a id="aef7a58796ba4a58e30e017f0e5b93877" name="aef7a58796ba4a58e30e017f0e5b93877"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef7a58796ba4a58e30e017f0e5b93877">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void ObjectLabel::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::ObjectLabel::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectLabel_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

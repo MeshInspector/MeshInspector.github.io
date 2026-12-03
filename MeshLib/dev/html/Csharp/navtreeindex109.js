@@ -1,5 +1,13 @@
 var NAVTREEINDEX109 =
 {
+"classMR_1_1DoubleOffsetSettings.html#ae98d1e82eb925021d2b35f64848c2d53":[9,3,0,0,0,1247,12],
+"classMR_1_1DracoSaveOptions.html":[9,3,0,0,0,1248],
+"classMR_1_1DracoSaveOptions.html#a04a829ee3c3b47ae696e610ea386f263":[9,3,0,0,0,1248,8],
+"classMR_1_1DracoSaveOptions.html#a366a1a886f247199ed7f0a565767077c":[9,3,0,0,0,1248,14],
+"classMR_1_1DracoSaveOptions.html#a3f8ac6a9c95bd025cb97103fb5465c99":[9,3,0,0,0,1248,20],
+"classMR_1_1DracoSaveOptions.html#a476701de0b3e21f67bf9555fe0ef3349":[9,3,0,0,0,1248,16],
+"classMR_1_1DracoSaveOptions.html#a4899dc079d8e34a32c761e0c9d764e62":[9,3,0,0,0,1248,4],
+"classMR_1_1DracoSaveOptions.html#a4c6ea9cfcb9ea1b04fedad71bca59072":[9,3,0,0,0,1248,10],
 "classMR_1_1DracoSaveOptions.html#a584345627717f488e4abae1e7c49306b":[9,3,0,0,0,1248,7],
 "classMR_1_1DracoSaveOptions.html#a6e61f804fead573508f475a100f91275":[9,3,0,0,0,1248,15],
 "classMR_1_1DracoSaveOptions.html#a7adf6e3c8dfa02e288ef0a8b1f2183b5":[9,3,0,0,0,1248,5],
@@ -241,13 +249,5 @@ var NAVTREEINDEX109 =
 "classMR_1_1EdgeSegmentd.html#a3733ca90883c6e1ecc16f4f1d4b77ec2":[9,3,0,0,0,1264,7],
 "classMR_1_1EdgeSegmentd.html#a4448c0c7c0e7adc04499c5bccb42b701":[9,3,0,0,0,1264,3],
 "classMR_1_1EdgeSegmentd.html#a5cfe65e4151cf2a9dd75e1e8bbbd448c":[9,3,0,0,0,1264,2],
-"classMR_1_1EdgeSegmentd.html#a6c3b3f820d759b029949fb6f8d063d50":[9,3,0,0,0,1264,6],
-"classMR_1_1EdgeSegmentd.html#a76ae902f62116bc9fd29085b96985a74":[9,3,0,0,0,1264,1],
-"classMR_1_1EdgeSegmentd.html#ac49c3800ae9e23f7161f24b02d203977":[9,3,0,0,0,1264,8],
-"classMR_1_1EdgeSegmentd.html#adb806a1d5810b661529fe24a36d2a118":[9,3,0,0,0,1264,0],
-"classMR_1_1EdgeSegmentd.html#aed385b420d39e148c6a194da19483cc5":[9,3,0,0,0,1264,5],
-"classMR_1_1EdgeSetBitIterator.html":[9,3,0,0,0,1265],
-"classMR_1_1EdgeSetBitIterator.html#a2158259ba9421f0cc9d9c15f272c64d0":[9,3,0,0,0,1265,0],
-"classMR_1_1EdgeSetBitIterator.html#a50107f33d4c5f3755071d7ebecca6f60":[9,3,0,0,0,1265,1],
-"classMR_1_1EdgeSetBitIterator.html#a591f7c4eea857c2203432299113e97fc":[9,3,0,0,0,1265,6]
+"classMR_1_1EdgeSegmentd.html#a6c3b3f820d759b029949fb6f8d063d50":[9,3,0,0,0,1264,6]
 };

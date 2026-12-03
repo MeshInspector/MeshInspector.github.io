@@ -9822,7 +9822,6 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga4db820bb720239af368c1f2e8afca2a3" id="r_ga4db820bb720239af368c1f2e8afca2a3"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4db820bb720239af368c1f2e8afca2a3">MR::ObjectTransformWidget::ChangeXfAction::heapBytes</a> () const override</td></tr>
 <tr class="memdesc:ga4db820bb720239af368c1f2e8afca2a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the amount of memory this object occupies on heap  <br /></td></tr>
 <tr class="memitem:ga9bea960815d11381a9019ca6425289c7" id="r_ga9bea960815d11381a9019ca6425289c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga817cc816192c1d84ef3abb186f9ea3a1">LoadedObject</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9bea960815d11381a9019ca6425289c7">MR::makeObjectTreeFromFolder</a> (const std::filesystem::path &amp;folder, bool dicomOnly, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;callback={})</td></tr>
-<tr class="memdesc:ga9bea960815d11381a9019ca6425289c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">load all supported files from given folder in new container object  <br /></td></tr>
 <tr class="memitem:gae65aa784516f490936d24988baa1ce22" id="r_gae65aa784516f490936d24988baa1ce22"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga817cc816192c1d84ef3abb186f9ea3a1">LoadedObject</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae65aa784516f490936d24988baa1ce22">MR::makeObjectTreeFromZip</a> (const std::filesystem::path &amp;zipPath, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;callback={})</td></tr>
 <tr class="memdesc:gae65aa784516f490936d24988baa1ce22"><td class="mdescLeft">&#160;</td><td class="mdescRight">load all supported files from given zip-archive in new container object  <br /></td></tr>
 <tr class="memitem:gac69f97944a537d356ce690f83e509f65" id="r_gac69f97944a537d356ce690f83e509f65"><td class="memItemLeft" align="right" valign="top">static const std::vector&lt; <a class="el" href="structMR_1_1Color.html">Color</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac69f97944a537d356ce690f83e509f65">MR::Palette::BlueGreenRedColors</a> ()</td></tr>
@@ -12052,9 +12051,8 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:ga3cce80232dfeab3ad6d3b2ca76c5d680" id="r_ga3cce80232dfeab3ad6d3b2ca76c5d680"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; DicomVolumeAsVdb &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3cce80232dfeab3ad6d3b2ca76c5d680">MR::VoxelsLoad::loadDicomsFolderTreeAsVdb</a> (const std::filesystem::path &amp;path, unsigned maxNumThreads=4, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memdesc:ga3cce80232dfeab3ad6d3b2ca76c5d680"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads every subfolder with DICOM volume as new object.  <br /></td></tr>
 <tr class="memitem:gafddc114cf5c8b41f89071599179b2567" id="r_gafddc114cf5c8b41f89071599179b2567"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::shared_ptr&lt; <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafddc114cf5c8b41f89071599179b2567">MR::VoxelsLoad::createObjectVoxels</a> (const DicomVolumeAsVdb &amp;dcm, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
-<tr class="memdesc:gafddc114cf5c8b41f89071599179b2567"><td class="mdescLeft">&#160;</td><td class="mdescRight">converts DicomVolumeAsVdb in <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a>  <br /></td></tr>
+<tr class="memdesc:gafddc114cf5c8b41f89071599179b2567"><td class="mdescLeft">&#160;</td><td class="mdescRight">converts DicomVolumeAsVdb in <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a> with voxel size and position in meters  <br /></td></tr>
 <tr class="memitem:gaad1f792247d40e8bff19146ed05c9acf" id="r_gaad1f792247d40e8bff19146ed05c9acf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1LoadedObjects.html">LoadedObjects</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaad1f792247d40e8bff19146ed05c9acf">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</a> (const std::filesystem::path &amp;folder, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;callback={})</td></tr>
-<tr class="memdesc:gaad1f792247d40e8bff19146ed05c9acf"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a>.  <br /></td></tr>
 <tr class="memitem:gaeaddd51312fec04fbd52fe20b7f6ad50" id="r_gaeaddd51312fec04fbd52fe20b7f6ad50"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaeaddd51312fec04fbd52fe20b7f6ad50">MR::VoxelsSave::toDicom</a> (const VdbVolume &amp;vdbVolume, const std::filesystem::path &amp;path, <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> cb={})</td></tr>
 <tr class="memdesc:gaeaddd51312fec04fbd52fe20b7f6ad50"><td class="mdescLeft">&#160;</td><td class="mdescRight">Save voxels object to a single 3d DICOM file.  <br /></td></tr>
 <tr class="memitem:ga63205d8fe6f992628c37a17d75f90eb8" id="r_ga63205d8fe6f992628c37a17d75f90eb8"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
@@ -12127,6 +12125,8 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:ga07a8d2c3383e05788beb2de69718b514" id="r_ga07a8d2c3383e05788beb2de69718b514"><td class="memItemLeft" align="right" valign="top">virtual std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga07a8d2c3383e05788beb2de69718b514">MR::ObjectVoxels::classNameInPlural</a> () const override</td></tr>
 <tr class="memitem:ga0e70ef55b8ceb030186bbb54665ac999" id="r_ga0e70ef55b8ceb030186bbb54665ac999"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0e70ef55b8ceb030186bbb54665ac999">MR::ObjectVoxels::applyScale</a> (float scaleFactor) override</td></tr>
 <tr class="memdesc:ga0e70ef55b8ceb030186bbb54665ac999"><td class="mdescLeft">&#160;</td><td class="mdescRight">scale object size (all point positions)  <br /></td></tr>
+<tr class="memitem:gab0e67e8bc59f634b50756b7e982ee90b" id="r_gab0e67e8bc59f634b50756b7e982ee90b"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab0e67e8bc59f634b50756b7e982ee90b">MR::ObjectVoxels::changeLengthUnits</a> (float scaleFactor) override</td></tr>
+<tr class="memdesc:gab0e67e8bc59f634b50756b7e982ee90b"><td class="mdescLeft">&#160;</td><td class="mdescRight">rescales voxel size and translation, so the voxel size is in new units  <br /></td></tr>
 <tr class="memitem:ga31a6e0940a4632729bd5bab336d3b99f" id="r_ga31a6e0940a4632729bd5bab336d3b99f"><td class="memItemLeft" align="right" valign="top">const std::shared_ptr&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga31a6e0940a4632729bd5bab336d3b99f">MR::ObjectVoxels::surface</a> () const</td></tr>
 <tr class="memdesc:ga31a6e0940a4632729bd5bab336d3b99f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns iso surface, empty if iso value is not set.  <br /></td></tr>
 <tr class="memitem:ga40a8a10a59c84f407f0b8cbdec7bedb1" id="r_ga40a8a10a59c84f407f0b8cbdec7bedb1"><td class="memItemLeft" align="right" valign="top">const VdbVolume &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga40a8a10a59c84f407f0b8cbdec7bedb1">MR::ObjectVoxels::vdbVolume</a> () const</td></tr>
@@ -15611,6 +15611,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ga9d975baef9f26c3a77c6769d4b760ac7" id="r_ga9d975baef9f26c3a77c6769d4b760ac7"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9d975baef9f26c3a77c6769d4b760ac7">MR::VoxelsLoad::DicomVolumeT&lt; T &gt;::vol</a></td></tr>
 <tr class="memitem:ga41a585b4f3781b67e22daa8ff5b9479d" id="r_ga41a585b4f3781b67e22daa8ff5b9479d"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga41a585b4f3781b67e22daa8ff5b9479d">MR::VoxelsLoad::DicomVolumeT&lt; T &gt;::name</a></td></tr>
 <tr class="memitem:ga5159934791ea7584f07b333cd28777b3" id="r_ga5159934791ea7584f07b333cd28777b3"><td class="memItemLeft" align="right" valign="top">AffineXf3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5159934791ea7584f07b333cd28777b3">MR::VoxelsLoad::DicomVolumeT&lt; T &gt;::xf</a></td></tr>
+<tr class="memdesc:ga5159934791ea7584f07b333cd28777b3"><td class="mdescLeft">&#160;</td><td class="mdescRight">the position in millimeters, unlike the voxel size in meters  <br /></td></tr>
 <tr class="memitem:ga57f0f5741fc414817c5c20a26970ec30" id="r_ga57f0f5741fc414817c5c20a26970ec30"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga57f0f5741fc414817c5c20a26970ec30">MR::DistanceVolumeParams::origin</a></td></tr>
 <tr class="memdesc:ga57f0f5741fc414817c5c20a26970ec30"><td class="mdescLeft">&#160;</td><td class="mdescRight">origin point of voxels box  <br /></td></tr>
 <tr class="memitem:ga920081c5dce988d2f087b470ea72803a" id="r_ga920081c5dce988d2f087b470ea72803a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga920081c5dce988d2f087b470ea72803a">MR::DistanceVolumeParams::cb</a></td></tr>
@@ -45177,6 +45178,37 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="gab0e67e8bc59f634b50756b7e982ee90b" name="gab0e67e8bc59f634b50756b7e982ee90b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab0e67e8bc59f634b50756b7e982ee90b">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual void MR::ObjectVoxels::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRObjectVoxels_8h.html">MRVoxels/MRObjectVoxels.h</a>&gt;</code></p>
+
+<p>rescales voxel size and translation, so the voxel size is in new units </p>
+
+<p>Reimplemented from <a class="el" href="classMR_1_1Object.html#ad44d35f5247f476f9f10f0e462c30db2">MR::Object</a>.</p>
+
+</div>
+</div>
 <a id="ga7806259621a23a6b67669e9b3be99e92" name="ga7806259621a23a6b67669e9b3be99e92"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga7806259621a23a6b67669e9b3be99e92">&#9670;&#160;</a></span>ChangeLinesColorMapAction() <span class="overload">[1/2]</span></h2>
 
@@ -56483,7 +56515,7 @@ template&lt;typename K, typename V&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRDicom_8h.html">MRVoxels/MRDicom.h</a>&gt;</code></p>
 
-<p>converts DicomVolumeAsVdb in <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a> </p>
+<p>converts DicomVolumeAsVdb in <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a> with voxel size and position in meters </p>
 
 </div>
 </div>
@@ -126139,8 +126171,7 @@ template&lt;typename ... P&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MROpenObjects_8h.html">MRViewer/MROpenObjects.h</a>&gt;</code></p>
-
-<p>load all supported files from given folder in new container object </p>
+<p>load all supported files from given folder in new container object; the loaded objects are converted to the model length units (<a class="el" href="namespaceMR_1_1UnitSettings.html#a1ba5ba0e90a17b0b4971b32b561eeaf4">UnitSettings::getActualModelLengthUnit</a>) </p>
 
 </div>
 </div>
@@ -126189,8 +126220,7 @@ template&lt;typename ... P&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRDicom_8h.html">MRVoxels/MRDicom.h</a>&gt;</code></p>
-
-<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a>. </p>
+<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="classMR_1_1ObjectVoxels.html">ObjectVoxels</a>; voxel size and position are in meters, as <a class="el" href="#ga8c9d69a8ab03118bdd2e9517708f3455" title="either empty or ends with &#39; &#39;">LoadedObjects::lengthUnit</a> says </p>
 
 </div>
 </div>
@@ -254510,6 +254540,8 @@ template&lt;typename T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>the position in millimeters, unlike the voxel size in meters </p>
 
 </div>
 </div>

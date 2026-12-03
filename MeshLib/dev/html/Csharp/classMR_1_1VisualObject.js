@@ -7,6 +7,7 @@ var classMR_1_1VisualObject =
     [ "addTag", "classMR_1_1VisualObject.html#a632589d5adf08d0bc341b2fe0d310330", null ],
     [ "applyScale", "classMR_1_1VisualObject.html#ac6d7e43baa084e95b3632dceedbc4908", null ],
     [ "assign", "classMR_1_1VisualObject.html#ab6e2de4c7c6dc32c1e400132f23a353c", null ],
+    [ "changeLengthUnits", "classMR_1_1VisualObject.html#a430bf3e9e8e175a4cc6c440d1ac9d49f", null ],
     [ "copyAllSolidColors", "classMR_1_1VisualObject.html#a7d860d71a5f1753ea1a38df4fd0abe3e", null ],
     [ "detachFromParent", "classMR_1_1VisualObject.html#a1e7be24c8364e73d554bb395f7f926dc", null ],
     [ "operator MR.Object", "classMR_1_1VisualObject.html#afb836970ba39ab6448100e8962bf1e86", null ],

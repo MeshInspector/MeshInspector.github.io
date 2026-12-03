@@ -24,6 +24,7 @@ var MRObjectMeshHolder_8h =
     [ "MR_ObjectMeshHolder_applyScale", "MRObjectMeshHolder_8h.html#a938d85e6ad008f131fb142057ccc0dca", null ],
     [ "MR_ObjectMeshHolder_AssignFromAnother", "MRObjectMeshHolder_8h.html#a5ef01001067e0cd77cd2aece3e8797f8", null ],
     [ "MR_ObjectMeshHolder_avgEdgeLen", "MRObjectMeshHolder_8h.html#a7db4f048e560797bda991d362a0175a0", null ],
+    [ "MR_ObjectMeshHolder_changeLengthUnits", "MRObjectMeshHolder_8h.html#a3df22c1d0acea8488935c9be8d1e6003", null ],
     [ "MR_ObjectMeshHolder_className", "MRObjectMeshHolder_8h.html#a3d5683b481c02962f6997e98ef9961c9", null ],
     [ "MR_ObjectMeshHolder_classNameInPlural", "MRObjectMeshHolder_8h.html#ae92680d70255bb97ad8bd082f341b987", null ],
     [ "MR_ObjectMeshHolder_clearAncillaryTexture", "MRObjectMeshHolder_8h.html#adc4fee7ad106b52292cbe75b747ba4d3", null ],

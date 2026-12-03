@@ -10,6 +10,7 @@ var classObjectMeshHolder =
     [ "applyScale", "classObjectMeshHolder.html#a91cee0771c87ff3393cfc846ef305413", null ],
     [ "assignFromAnother", "classObjectMeshHolder.html#afe5b97c74a2e113f9a7d0e6c14193cf9", null ],
     [ "avgEdgeLen", "classObjectMeshHolder.html#ac3d7e19bc1f3b312ac97fe0adb939705", null ],
+    [ "changeLengthUnits", "classObjectMeshHolder.html#aac92137b07ebfc40477b8972f0fbff96", null ],
     [ "className", "classObjectMeshHolder.html#a89de3777814b0a7f6fa01c5b6ea5a57b", null ],
     [ "classNameInPlural", "classObjectMeshHolder.html#aa9744693e43f53750631b0dfa1698c6e", null ],
     [ "clearAncillaryTexture", "classObjectMeshHolder.html#a4ebfaf5b2c428af8d0988bdf2b803a2e", null ],

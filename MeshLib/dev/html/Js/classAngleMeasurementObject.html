@@ -229,6 +229,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa27344a031fb10cf8b24987308928ba4" id="r_aa27344a031fb10cf8b24987308928ba4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa27344a031fb10cf8b24987308928ba4">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:a8412415eb05e0d8f812545c2c4763c37" id="r_a8412415eb05e0d8f812545c2c4763c37"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8412415eb05e0d8f812545c2c4763c37">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#a6b8f4cd35c9907a4448d7c84a2be8bb4">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
 <tr class="memitem:a0cdf8ee126d02916976161def992aac1" id="r_a0cdf8ee126d02916976161def992aac1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0cdf8ee126d02916976161def992aac1">applyScale</a> (number scaleFactor)</td></tr>
+<tr class="memitem:a94c901d713968787067584c3273574ef" id="r_a94c901d713968787067584c3273574ef"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94c901d713968787067584c3273574ef">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:a09131915f0c5264a46fb4ef0db57160d" id="r_a09131915f0c5264a46fb4ef0db57160d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09131915f0c5264a46fb4ef0db57160d">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a9b6cce4fa53c0b7984deecc8df34f891" id="r_a9b6cce4fa53c0b7984deecc8df34f891"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b6cce4fa53c0b7984deecc8df34f891">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:af691ecb3c5be1113da42b81b09c50fcc" id="r_af691ecb3c5be1113da42b81b09c50fcc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af691ecb3c5be1113da42b81b09c50fcc">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -437,6 +438,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::AngleMeasurementObject::operator=</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_AngleMeasurementObject_AssignFromAnother()</span>. </p>
+
+</div>
+</div>
+<a id="a94c901d713968787067584c3273574ef" name="a94c901d713968787067584c3273574ef"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94c901d713968787067584c3273574ef">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void AngleMeasurementObject::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::AngleMeasurementObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_AngleMeasurementObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

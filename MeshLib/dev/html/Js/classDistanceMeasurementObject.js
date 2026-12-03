@@ -7,6 +7,7 @@ var classDistanceMeasurementObject =
     [ "addTag", "classDistanceMeasurementObject.html#ab8b3959f768245c9e65deea44569344b", null ],
     [ "applyScale", "classDistanceMeasurementObject.html#aea4c79aa3367856fca94dfe64f275d64", null ],
     [ "assignFromAnother", "classDistanceMeasurementObject.html#a3400c4ca4f315da7aca571ae8f2f4dcd", null ],
+    [ "changeLengthUnits", "classDistanceMeasurementObject.html#a524f790d7403c3cc2adb5e9815357e52", null ],
     [ "className", "classDistanceMeasurementObject.html#ae842f9591b6e6e486603335cab149513", null ],
     [ "classNameInPlural", "classDistanceMeasurementObject.html#a20a3cd234e6d5c0dea850f9199e8fe66", null ],
     [ "clone", "classDistanceMeasurementObject.html#a8df7c24d6d91c4c624356c2f90991012", null ],

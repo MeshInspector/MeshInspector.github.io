@@ -4,6 +4,7 @@ var classFeatureObject =
     [ "addChildBefore", "classFeatureObject.html#a2845f2046192e5d2965eb333d12577cc", null ],
     [ "addTag", "classFeatureObject.html#ab9c40e7b7412d11b5616b29fe8ae0368", null ],
     [ "applyScale", "classFeatureObject.html#aa8a8a65bb95c2cddfdf20242b2017c99", null ],
+    [ "changeLengthUnits", "classFeatureObject.html#aa00b7cfff9167984e00314151c1df956", null ],
     [ "className", "classFeatureObject.html#a0e2115fb81d66f2d0d2179ccea9d009e", null ],
     [ "classNameInPlural", "classFeatureObject.html#a0e30e436c87179f0702eab4335ad752f", null ],
     [ "clone", "classFeatureObject.html#a536fe76388066f99cea80b73db6f16e2", null ],

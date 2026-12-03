@@ -7,6 +7,7 @@ var classmrmeshpy_1_1Object =
     [ "applyScale", "classmrmeshpy_1_1Object.html#a1db3f0240dda415f1f066fed72225e16", null ],
     [ "asType", "classmrmeshpy_1_1Object.html#ac858e5ad11fbf0b1450672f4ae3effd2", null ],
     [ "asType", "classmrmeshpy_1_1Object.html#a9aa14c586ef2b2e0996a8e5e8a0f26a6", null ],
+    [ "changeLengthUnits", "classmrmeshpy_1_1Object.html#af286e6d7b3374d18f671c80f126cfa5c", null ],
     [ "children", "classmrmeshpy_1_1Object.html#a21e023e5fb2237e2fb72245ba2d359f8", null ],
     [ "children", "classmrmeshpy_1_1Object.html#a9c622c192abf0bfa5a632ce7e09edb9c", null ],
     [ "detachFromParent", "classmrmeshpy_1_1Object.html#a567315111aee91b3dd5bfef4188b23b7", null ],

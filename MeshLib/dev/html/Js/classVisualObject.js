@@ -7,6 +7,7 @@ var classVisualObject =
     [ "addTag", "classVisualObject.html#a97f71b9f8f2f46fb5724d628aae43128", null ],
     [ "applyScale", "classVisualObject.html#abba9504ac3ae249be67564e4e924f766", null ],
     [ "assignFromAnother", "classVisualObject.html#a4834a4bc7f46e3a6dca20dbc53dd2566", null ],
+    [ "changeLengthUnits", "classVisualObject.html#ae37b12f8df907343821fa5268328d3d1", null ],
     [ "className", "classVisualObject.html#a392f011d5508b710f1fc9320e940e88e", null ],
     [ "classNameInPlural", "classVisualObject.html#af8fb25ba32aa6bd0142f16462691a674", null ],
     [ "clone", "classVisualObject.html#ade7870376c9a71443f0fbac96ee86724", null ],

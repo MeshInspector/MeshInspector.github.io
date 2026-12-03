@@ -5,6 +5,7 @@ var structmeshlib_1_1SceneRootObject =
     [ "add_tag", "structmeshlib_1_1SceneRootObject.html#a79c4dbbf1158c849dba8f241a5a2c52e", null ],
     [ "apply_scale", "structmeshlib_1_1SceneRootObject.html#afd2a93a193183352839e6beeeffe2ee7", null ],
     [ "assign_from_another", "structmeshlib_1_1SceneRootObject.html#a1ba23d6d54d2ddda6ac19af609a2f903", null ],
+    [ "change_length_units", "structmeshlib_1_1SceneRootObject.html#ae940caafd637e35540fadd895ab698ea", null ],
     [ "class_name", "structmeshlib_1_1SceneRootObject.html#a4591b66739187d721a34f8abfe1a4473", null ],
     [ "class_name_in_plural", "structmeshlib_1_1SceneRootObject.html#a3ef2d08a59f0ace1924491b400fca55f", null ],
     [ "clone", "structmeshlib_1_1SceneRootObject.html#a23dc946ed004683b6976cc86bd192bc7", null ],

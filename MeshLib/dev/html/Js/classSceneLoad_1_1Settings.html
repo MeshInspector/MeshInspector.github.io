@@ -301,7 +301,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then adjusts transformations of the loaded objects to match target units Returns a pointer to a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. The reference to this object might be preserved as the return value.</p>
+<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then converts the loaded objects to target units by <a class="el" href="classObject.html#aed0528af1dac66b937798eb4e8141706">Object::changeLengthUnits</a> Returns a pointer to a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_SceneLoad_Settings_Get_targetUnit()</span>. </p>
 
 </div>

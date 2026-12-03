@@ -9,6 +9,7 @@ var structmeshlib_1_1ObjectDistanceMap =
     [ "assign_from_another", "structmeshlib_1_1ObjectDistanceMap.html#a7fe605ad0bf8a88015017c271225ee34", null ],
     [ "avg_edge_len", "structmeshlib_1_1ObjectDistanceMap.html#ae14c48b9c128f9183d88eaaedfb6f69d", null ],
     [ "calculate_mesh", "structmeshlib_1_1ObjectDistanceMap.html#a6affd0814fa05a49f89d93f805130ad6", null ],
+    [ "change_length_units", "structmeshlib_1_1ObjectDistanceMap.html#a343072bfaf84884418d4e9ae48e93d4b", null ],
     [ "class_name", "structmeshlib_1_1ObjectDistanceMap.html#a5130b0aba84b52d5d5a296c0ae39d5f1", null ],
     [ "class_name_in_plural", "structmeshlib_1_1ObjectDistanceMap.html#a691044b14bb39941b656cad798ae282a", null ],
     [ "clear_ancillary_texture", "structmeshlib_1_1ObjectDistanceMap.html#a63e0ba6848667913974dac542433b160", null ],

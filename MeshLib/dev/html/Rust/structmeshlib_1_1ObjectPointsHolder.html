@@ -244,6 +244,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa3057e3a3650ddd8587f584356527a25" id="r_aa3057e3a3650ddd8587f584356527a25"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3057e3a3650ddd8587f584356527a25">set_xfs_for_all_viewports</a> (xf:&amp;<a class="el" href="structmeshlib_1_1ViewportProperty__MR__AffineXf3f.html">meshlib::ViewportProperty_MR_AffineXf3f</a>)</td></tr>
 <tr class="memitem:a17e6bc0f8e8d8ffbda154bbc690fc1c5" id="r_a17e6bc0f8e8d8ffbda154bbc690fc1c5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a17e6bc0f8e8d8ffbda154bbc690fc1c5">world_xf</a> (id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;, isDef:Option&lt;&amp;mut bool &gt;) const -&gt; <a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a></td></tr>
 <tr class="memitem:a23ca71d54ee9f2bf254e66296f821dbf" id="r_a23ca71d54ee9f2bf254e66296f821dbf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23ca71d54ee9f2bf254e66296f821dbf">set_world_xf</a> (xf:&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a>, id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;)</td></tr>
+<tr class="memitem:afd687f236b0cf788a804f6c0488e126f" id="r_afd687f236b0cf788a804f6c0488e126f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afd687f236b0cf788a804f6c0488e126f">change_length_units</a> (scaleFactor:f32)</td></tr>
 <tr class="memitem:a33a213128cbc0ddd3e022c3c920e953d" id="r_a33a213128cbc0ddd3e022c3c920e953d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33a213128cbc0ddd3e022c3c920e953d">global_visibility_mask</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;</td></tr>
 <tr class="memitem:a532ba88d5d094ca6c6638e2e3dbbf631" id="r_a532ba88d5d094ca6c6638e2e3dbbf631"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a532ba88d5d094ca6c6638e2e3dbbf631">global_visibility</a> (viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;) const -&gt; bool</td></tr>
 <tr class="memitem:a7d98d4eff3448ecf937606a5d27e6d7d" id="r_a7d98d4eff3448ecf937606a5d27e6d7d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d98d4eff3448ecf937606a5d27e6d7d">set_global_visibility</a> (on:bool, viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;)</td></tr>
@@ -416,6 +417,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::ObjectPointsHolder::operator=</span>.</p>
 <p>Calls <span class="tt">MR_ObjectPointsHolder_AssignFromAnother()</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="afd687f236b0cf788a804f6c0488e126f" name="afd687f236b0cf788a804f6c0488e126f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd687f236b0cf788a804f6c0488e126f">&#9670;&#160;</a></span>change_length_units()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::ObjectPointsHolder::change_length_units </td>
+          <td>(</td>
+          <td class="paramtype">scaleFactor:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::ObjectPointsHolder::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectPointsHolder_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

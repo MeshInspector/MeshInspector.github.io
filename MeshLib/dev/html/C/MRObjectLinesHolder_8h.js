@@ -13,6 +13,7 @@ var MRObjectLinesHolder_8h =
     [ "MR_ObjectLinesHolder_applyScale", "MRObjectLinesHolder_8h.html#a0d591392c714aed66bcec2bbca31b530", null ],
     [ "MR_ObjectLinesHolder_AssignFromAnother", "MRObjectLinesHolder_8h.html#ae7b3bb4186123fba9a43894a52f9db7a", null ],
     [ "MR_ObjectLinesHolder_avgEdgeLen", "MRObjectLinesHolder_8h.html#a20c81449783f5cc60ee00bbeb52bfb1a", null ],
+    [ "MR_ObjectLinesHolder_changeLengthUnits", "MRObjectLinesHolder_8h.html#a3a007b37ef310afd57352f64ce5f931f", null ],
     [ "MR_ObjectLinesHolder_className", "MRObjectLinesHolder_8h.html#a38c74671248ea69e2f7083ccebe01a5d", null ],
     [ "MR_ObjectLinesHolder_classNameInPlural", "MRObjectLinesHolder_8h.html#a8392df35986edcbdd90026e9bbb595d2", null ],
     [ "MR_ObjectLinesHolder_clone", "MRObjectLinesHolder_8h.html#a259482f805f4fc20aa39572233fb7467", null ],

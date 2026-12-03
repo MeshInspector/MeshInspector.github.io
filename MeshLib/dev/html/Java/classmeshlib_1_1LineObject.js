@@ -9,6 +9,7 @@ var classmeshlib_1_1LineObject =
     [ "addTag", "classmeshlib_1_1LineObject.html#a67c67e0af7755d1157317b84d46f270d", null ],
     [ "applyScale", "classmeshlib_1_1LineObject.html#afabfa69d59dc27f53b71b3d782fb811c", null ],
     [ "assignFromAnother", "classmeshlib_1_1LineObject.html#aabf490c57a1062dccf1751afaf62aeeb", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1LineObject.html#aef98408993ff6f40050fefd7b55e9eed", null ],
     [ "className", "classmeshlib_1_1LineObject.html#af029eb223478ef9414460d5a4f5bb600", null ],
     [ "classNameInPlural", "classmeshlib_1_1LineObject.html#ae1160130acf7e0d3955b5f49d9c9fb89", null ],
     [ "clone_2", "classmeshlib_1_1LineObject.html#acd7c8df12aca27b8baf1ba07c75757d0", null ],

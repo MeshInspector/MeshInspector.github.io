@@ -1,5 +1,9 @@
 var NAVTREEINDEX23 =
 {
+"classCameraPointsTriangulationSettings.html#abaca19b367d6f9cf0df5f70f7b3894a4":[9,4,1,0,135,0],
+"classCameraPointsTriangulationSettings.html#ae28cb4eee58a3d77e5cdbb03e9ba5ecb":[9,4,1,0,135,1],
+"classCameraPointsTriangulationSettings.html#af447c776d7fb3e438c470d21c97d694d":[9,4,1,0,135,5],
+"classCameraPointsTriangulationSettings.html#af49f1555916a884b20ca161eb7df1dc5":[9,4,1,0,135,3],
 "classChangVoxelSelectionAction.html":[9,4,1,0,175],
 "classChangVoxelSelectionAction.html#a00a8f82f8ea8deeb0e91831280fcfb42":[9,4,1,0,175,0],
 "classChangVoxelSelectionAction.html#a0134842e20df416a2a4b26f6576484e8":[9,4,1,0,175,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX23 =
 "classChangePolylineAction.html#a101bdd9a312a497cdbb6924a45bed42c":[9,4,1,0,165,4],
 "classChangePolylineAction.html#a10f0a29cf05ed87ab42910980c126015":[9,4,1,0,165,0],
 "classChangePolylineAction.html#a39f41bb4944862f047610490630d21fe":[9,4,1,0,165,3],
-"classChangePolylineAction.html#a79c36d8107094c33096aa6b787a754fc":[9,4,1,0,165,5],
-"classChangePolylineAction.html#a9a89583e1dd3d62dd3cb603f71c85a4c":[9,4,1,0,165,1],
-"classChangePolylineAction.html#aa677a93c5b6a59f6ed4749c36481a5aa":[9,4,1,0,165,2],
-"classChangePolylineAction.html#afb73518322eb99f64966a24756ec42e7":[9,4,1,0,165,6],
-"classChangePolylinePointsAction.html":[9,4,1,0,166]
+"classChangePolylineAction.html#a79c36d8107094c33096aa6b787a754fc":[9,4,1,0,165,5]
 };

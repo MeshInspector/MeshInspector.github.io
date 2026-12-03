@@ -1,5 +1,14 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1Features.html#a67ea8f5df4957a7e21b4b5a7379a2c30":[9,3,0,0,0,1295,20],
+"classMR_1_1Features.html#a82bd295d19eef434bd4348f0a29248fd":[9,3,0,0,0,1295,29],
+"classMR_1_1Features.html#a8dc3040ce1b6ac32579dd81134683d7d":[9,3,0,0,0,1295,16],
+"classMR_1_1Features.html#ab7e61a76b45f2db207fe10587a85cef6":[9,3,0,0,0,1295,30],
+"classMR_1_1Features.html#ac06224376bb2a03c01c7c45829eec78b":[9,3,0,0,0,1295,22],
+"classMR_1_1Features.html#ad485a26ea75e0dc5aba063db4babcc70":[9,3,0,0,0,1295,28],
+"classMR_1_1Features.html#ae0c4b0a33a2306988bed3afd7b6e6530":[9,3,0,0,0,1295,25],
+"classMR_1_1Features.html#ae6f2b52cd268f6acb93756796a552e52":[9,3,0,0,0,1295,24],
+"classMR_1_1Features_1_1AlignPair.html":[9,3,0,0,0,1295,0],
 "classMR_1_1Features_1_1AlignPair.html#a33208201d7e5945d5e1218ae5d316b84":[9,3,0,0,0,1295,0,6],
 "classMR_1_1Features_1_1AlignPair.html#a343fa7929759f77e0f850e9521af7e2f":[9,3,0,0,0,1295,0,2],
 "classMR_1_1Features_1_1AlignPair.html#a3d658a19de870cdd2736c797ffd96bbb":[9,3,0,0,0,1295,0,4],
@@ -240,14 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1Features_1_1Primitives_1_1Const__Plane.html#af6919e286dd5cda13ba8317cffb452d9":[9,3,0,0,0,1295,7,2,1],
 "classMR_1_1Features_1_1Primitives_1_1Plane.html":[9,3,0,0,0,1295,7,3],
 "classMR_1_1Features_1_1Primitives_1_1Plane.html#a128a0db81a1ab050949cff560b9b0dc3":[9,3,0,0,0,1295,7,3,3],
-"classMR_1_1Features_1_1Primitives_1_1Plane.html#a17e0c2236ba76028239be6629f375cf8":[9,3,0,0,0,1295,7,3,1],
-"classMR_1_1Features_1_1Primitives_1_1Plane.html#a82b234c50b36c5d8626a24737af4c885":[9,3,0,0,0,1295,7,3,4],
-"classMR_1_1Features_1_1Primitives_1_1Plane.html#a9c4115e549061af8be5bcaf700d05395":[9,3,0,0,0,1295,7,3,6],
-"classMR_1_1Features_1_1Primitives_1_1Plane.html#aca22bae46bce2f2b8ba1289e51768e49":[9,3,0,0,0,1295,7,3,2],
-"classMR_1_1Features_1_1Primitives_1_1Plane.html#ad50b6d44de919d8523077d1603d9dc16":[9,3,0,0,0,1295,7,3,5],
-"classMR_1_1Features_1_1Primitives_1_1Plane.html#ad78317ab165f6c9364d9067ca62b29c0":[9,3,0,0,0,1295,7,3,0],
-"classMR_1_1Features_1_1SubfeatureInfo.html":[9,3,0,0,0,1295,8],
-"classMR_1_1Features_1_1SubfeatureInfo.html#a2c1286115d395c8902bb18de5dd491d8":[9,3,0,0,0,1295,8,7],
-"classMR_1_1Features_1_1SubfeatureInfo.html#a33fcd27959d16fd3c7618e0578b26cf3":[9,3,0,0,0,1295,8,4],
-"classMR_1_1Features_1_1SubfeatureInfo.html#a453a8f0f99d2f24d5c64a562be626556":[9,3,0,0,0,1295,8,6]
+"classMR_1_1Features_1_1Primitives_1_1Plane.html#a17e0c2236ba76028239be6629f375cf8":[9,3,0,0,0,1295,7,3,1]
 };

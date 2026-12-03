@@ -176,6 +176,7 @@ Classes</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a88addf3f7eac5ac0fecfa218fa66c699" id="r_a88addf3f7eac5ac0fecfa218fa66c699"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88addf3f7eac5ac0fecfa218fa66c699">__init__</a> (self)</td></tr>
 <tr class="memitem:a0f2396ca6aa5443528ecc9dc38fa9461" id="r_a0f2396ca6aa5443528ecc9dc38fa9461"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f2396ca6aa5443528ecc9dc38fa9461">applyScale</a> (self, float scaleFactor)</td></tr>
+<tr class="memitem:a15ba9016eb7f79832a0aab531a59924f" id="r_a15ba9016eb7f79832a0aab531a59924f"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a15ba9016eb7f79832a0aab531a59924f">changeLengthUnits</a> (self, float scaleFactor)</td></tr>
 <tr class="memitem:a7bec4b8ecac3a630e5d2b99838dac609" id="r_a7bec4b8ecac3a630e5d2b99838dac609"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7bec4b8ecac3a630e5d2b99838dac609">construct</a> (self, <a class="el" href="classmrmeshpy_1_1ConstSimpleVolume.html">ConstSimpleVolume</a> simpleVolume, <a class="el" href="classmrmeshpy_1_1Const__std__optional__Vector2__float.html">Const_std_optional_Vector2_float</a> minmax=..., <a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a> cb='{}', bool normalPlusGrad=False)</td></tr>
 <tr class="memitem:afdee9228bf9eaa432d3b4f67fd6f6de5" id="r_afdee9228bf9eaa432d3b4f67fd6f6de5"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdee9228bf9eaa432d3b4f67fd6f6de5">construct</a> (self, <a class="el" href="classmrmeshpy_1_1ConstSimpleVolumeMinMax.html">ConstSimpleVolumeMinMax</a> simpleVolumeMinMax, <a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a> cb='{}', bool normalPlusGrad=False)</td></tr>
 <tr class="memitem:a94974e414470a02aa51086de668ea38d" id="r_a94974e414470a02aa51086de668ea38d"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94974e414470a02aa51086de668ea38d">construct</a> (self, <a class="el" href="classmrmeshpy_1_1ConstFloatGrid.html">ConstFloatGrid</a> <a class="el" href="classmrmeshpy_1_1ConstObjectVoxels.html#af8f07d41d1aa63d0eacc8987532695d7">grid</a>, <a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a> <a class="el" href="classmrmeshpy_1_1ConstObjectVoxels.html#a9bedfc625d74e5cbf100f25db962c7e2">voxelSize</a>, <a class="el" href="classmrmeshpy_1_1Const__std__optional__Vector2__float.html">Const_std_optional_Vector2_float</a> minmax=...)</td></tr>
@@ -494,6 +495,30 @@ This class stores information about voxels object
 <pre class="fragment">scale object size (all point positions)
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ObjectMeshHolder.html#a92dc288e43e0f78c3a665ca38c0a22a8">mrmeshpy.ObjectMeshHolder</a>.</p>
+
+</div>
+</div>
+<a id="a15ba9016eb7f79832a0aab531a59924f" name="a15ba9016eb7f79832a0aab531a59924f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15ba9016eb7f79832a0aab531a59924f">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrmeshpy.ObjectVoxels.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">rescales voxel size and translation, so the voxel size is in new units
+</pre> 
+<p>Reimplemented from <a class="el" href="classmrmeshpy_1_1Object.html#af286e6d7b3374d18f671c80f126cfa5c">mrmeshpy.Object</a>.</p>
 
 </div>
 </div>

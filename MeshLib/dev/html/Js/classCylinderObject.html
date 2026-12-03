@@ -253,6 +253,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a1d5a25a924dc7e148bd18c23e6cf6b4b" id="r_a1d5a25a924dc7e148bd18c23e6cf6b4b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d5a25a924dc7e148bd18c23e6cf6b4b">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:a8a4afbc32c05c652a203dc831c5b36c0" id="r_a8a4afbc32c05c652a203dc831c5b36c0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a4afbc32c05c652a203dc831c5b36c0">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#a7844acaa658ee76edbfbf1755f427464">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
 <tr class="memitem:a6c9542ec5afe517a70a1c9dcb9b59486" id="r_a6c9542ec5afe517a70a1c9dcb9b59486"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c9542ec5afe517a70a1c9dcb9b59486">applyScale</a> (number scaleFactor)</td></tr>
+<tr class="memitem:a8231ec13327e286ee5241511b18b320f" id="r_a8231ec13327e286ee5241511b18b320f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8231ec13327e286ee5241511b18b320f">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:a31eeb7a1219d7f037f9cfeca16d6fab5" id="r_a31eeb7a1219d7f037f9cfeca16d6fab5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a31eeb7a1219d7f037f9cfeca16d6fab5">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:ae6079571ee7be4f9b9f4a6abc6d38616" id="r_ae6079571ee7be4f9b9f4a6abc6d38616"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6079571ee7be4f9b9f4a6abc6d38616">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a89dd172f64a060ceb60ffb2a411a27bd" id="r_a89dd172f64a060ceb60ffb2a411a27bd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89dd172f64a060ceb60ffb2a411a27bd">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -483,6 +484,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::CylinderObject::operator=</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_CylinderObject_AssignFromAnother()</span>. </p>
+
+</div>
+</div>
+<a id="a8231ec13327e286ee5241511b18b320f" name="a8231ec13327e286ee5241511b18b320f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8231ec13327e286ee5241511b18b320f">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void CylinderObject::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::CylinderObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_CylinderObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

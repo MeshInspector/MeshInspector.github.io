@@ -7,6 +7,7 @@ var classPointMeasurementObject =
     [ "addTag", "classPointMeasurementObject.html#a595720a2f73fdd90dc3b149be7b34bd1", null ],
     [ "applyScale", "classPointMeasurementObject.html#a73d81a399e6c9f3589de2203a56641e3", null ],
     [ "assignFromAnother", "classPointMeasurementObject.html#a198d0734ad7a5298b5f33fbfeaa79736", null ],
+    [ "changeLengthUnits", "classPointMeasurementObject.html#adc0db18120638a3383b3f39f5647136c", null ],
     [ "className", "classPointMeasurementObject.html#a3baad749bb9dcaa91f965fd0d619d0c5", null ],
     [ "classNameInPlural", "classPointMeasurementObject.html#a3d00f3a2ec5f70508d39f8872b3da437", null ],
     [ "clone", "classPointMeasurementObject.html#aa634049bdd9c0b114024b5df8c649e1a", null ],

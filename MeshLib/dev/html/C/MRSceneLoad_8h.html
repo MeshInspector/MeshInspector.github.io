@@ -347,7 +347,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Load scene from file; if both targetUnit and loadedObject.lengthUnit are not nullopt, then adjusts transformations of the loaded objects Generated from function <span class="tt">MR::SceneLoad::fromAnySupportedFormat</span>. Parameter <span class="tt">files</span> can not be null. It is a single object. Parameter <span class="tt">settings</span> is a single object. Parameter <span class="tt">settings</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a51f419ab4a8ed27de7d3ac55828d5a3a" title="Destroys a heap-allocated instance of MR_SceneLoad_Result. Does nothing if the pointer is null.">MR_SceneLoad_Result_Destroy()</a></span> to free it when you're done using it. </p>
+<p>Load scene from file; if both targetUnit and loadedObject.lengthUnit are not nullopt, then converts the loaded objects to target units by Object::changeLengthUnits Generated from function <span class="tt">MR::SceneLoad::fromAnySupportedFormat</span>. Parameter <span class="tt">files</span> can not be null. It is a single object. Parameter <span class="tt">settings</span> is a single object. Parameter <span class="tt">settings</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a51f419ab4a8ed27de7d3ac55828d5a3a" title="Destroys a heap-allocated instance of MR_SceneLoad_Result. Does nothing if the pointer is null.">MR_SceneLoad_Result_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>
@@ -1107,7 +1107,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then adjusts transformations of the loaded objects to match target units Returns a pointer to a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then converts the loaded objects to target units by Object::changeLengthUnits Returns a pointer to a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1161,7 +1161,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then adjusts transformations of the loaded objects to match target units Returns a mutable pointer to a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then converts the loaded objects to target units by Object::changeLengthUnits Returns a mutable pointer to a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1281,7 +1281,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then adjusts transformations of the loaded objects to match target units Modifies a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">value</span> is optional. To keep it empty, pass a null pointer. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">targetUnit</span>. When this function is called, this object will drop object references it held previously in <span class="tt">targetUnit</span>. </p>
+<p>if both targetUnit and loadedObject.lengthUnit are not nullopt, then converts the loaded objects to target units by Object::changeLengthUnits Modifies a member variable of class <span class="tt">MR::SceneLoad::Settings</span> named <span class="tt">targetUnit</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">value</span> is optional. To keep it empty, pass a null pointer. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">targetUnit</span>. When this function is called, this object will drop object references it held previously in <span class="tt">targetUnit</span>. </p>
 
 </div>
 </div>

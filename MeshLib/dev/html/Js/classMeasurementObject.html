@@ -217,6 +217,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae3b7aafde3d1e971ba37835357f174c3" id="r_ae3b7aafde3d1e971ba37835357f174c3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3b7aafde3d1e971ba37835357f174c3">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:a998a9564ec254b6d7a21480cf8d06a31" id="r_a998a9564ec254b6d7a21480cf8d06a31"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a998a9564ec254b6d7a21480cf8d06a31">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#a357ed066a5566c73ca8202815411ac0c">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
 <tr class="memitem:a3f25187b84383120d5949bb2f305ee12" id="r_a3f25187b84383120d5949bb2f305ee12"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f25187b84383120d5949bb2f305ee12">applyScale</a> (number scaleFactor)</td></tr>
+<tr class="memitem:a82d714c7f090b6e998e35c8eb618cff8" id="r_a82d714c7f090b6e998e35c8eb618cff8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82d714c7f090b6e998e35c8eb618cff8">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:af7578a18408bf260f5477a2c6ac26365" id="r_af7578a18408bf260f5477a2c6ac26365"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7578a18408bf260f5477a2c6ac26365">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a1e5191a0f1a8a2cf1fd4e2336d644f65" id="r_a1e5191a0f1a8a2cf1fd4e2336d644f65"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e5191a0f1a8a2cf1fd4e2336d644f65">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a93985fdccf1bc3c1d67d8999f75b3788" id="r_a93985fdccf1bc3c1d67d8999f75b3788"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93985fdccf1bc3c1d67d8999f75b3788">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -403,6 +404,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::MeasurementObject::operator=</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object.</p>
 <p>Calls <span class="tt">MR_MeasurementObject_AssignFromAnother()</span>. </p>
+
+</div>
+</div>
+<a id="a82d714c7f090b6e998e35c8eb618cff8" name="a82d714c7f090b6e998e35c8eb618cff8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82d714c7f090b6e998e35c8eb618cff8">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MeasurementObject::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::MeasurementObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_MeasurementObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

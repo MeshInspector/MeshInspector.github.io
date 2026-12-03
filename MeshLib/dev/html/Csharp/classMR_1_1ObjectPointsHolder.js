@@ -7,6 +7,7 @@ var classMR_1_1ObjectPointsHolder =
     [ "addTag", "classMR_1_1ObjectPointsHolder.html#ad10d552d13c2bd2ca371ed14c2fcd5d2", null ],
     [ "applyScale", "classMR_1_1ObjectPointsHolder.html#a020549937de7904cbdba95b63fb17a11", null ],
     [ "assign", "classMR_1_1ObjectPointsHolder.html#ac38b2d99f99d4a28a0b456374bfe55bd", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectPointsHolder.html#a3a4c8487eaa35c41df0d5b81bfd6b10f", null ],
     [ "copyAllSolidColors", "classMR_1_1ObjectPointsHolder.html#aaef957897ec1be270d5b794b3f29851f", null ],
     [ "copyColors", "classMR_1_1ObjectPointsHolder.html#aa3732546b592a72405047b543f58b93b", null ],
     [ "detachFromParent", "classMR_1_1ObjectPointsHolder.html#ab2abe9dc421d647052b989d6f97b8a5c", null ],

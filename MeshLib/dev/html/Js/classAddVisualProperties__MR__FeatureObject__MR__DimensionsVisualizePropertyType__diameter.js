@@ -4,6 +4,7 @@ var classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizeProperty
     [ "addChildBefore", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aad6528e8f56007dde6ed6950d67276cd", null ],
     [ "addTag", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ad4dfb88ad98ea9f5185c6e470118c389", null ],
     [ "applyScale", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a75898a3a93c40336f9af5cd05f921c53", null ],
+    [ "changeLengthUnits", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a65e1c0d39081d31610c705a66b122ed0", null ],
     [ "className", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ab87b48bfdfd0a85ab7669f8e556c1f9b", null ],
     [ "classNameInPlural", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a4e546e1e722724d04e2145f691f92756", null ],
     [ "clone", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#afee4585bb5c9f6f0bd838545059579b0", null ],

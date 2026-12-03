@@ -7,6 +7,7 @@ var classSceneRootObject =
     [ "addTag", "classSceneRootObject.html#a2587c6837413cac67c9dfb82a24678d4", null ],
     [ "applyScale", "classSceneRootObject.html#a9eade946c06dd3768269ebd2e5413b0a", null ],
     [ "assignFromAnother", "classSceneRootObject.html#af049e22810ce0376a8f1bfcd7b8a4a0b", null ],
+    [ "changeLengthUnits", "classSceneRootObject.html#a6cb43d1848efb33249977976f13f0364", null ],
     [ "className", "classSceneRootObject.html#afafef5727f64131c012289646f375e51", null ],
     [ "classNameInPlural", "classSceneRootObject.html#a7fab7a76186e131effb9a8d165a7516b", null ],
     [ "clone", "classSceneRootObject.html#a1602d9285efd23e4847122686cc21099", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"classMR_1_1RibbonFontManager.html":[9,0,0,19,719],
 "classMR_1_1RibbonIcons.html":[9,0,0,19,721],
 "classMR_1_1RibbonMenu.html":[9,0,0,19,723],
 "classMR_1_1RibbonMenuItem.html":[9,0,0,19,726],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "classMR_1_1TypedBitSet.html#af68ef102b7a101a12239b7dcaaad7bf9":[9,0,0,3,4,42],
 "classMR_1_1TypedBitSet.html#af731611c94c36dd23e44c15f8d81127b":[9,0,0,3,4,18],
 "classMR_1_1UI_1_1Disabler.html":[9,0,0,19,816],
-"classMR_1_1UI_1_1LabelRectAllocator.html":[9,0,1,0,1,54,9],
-"classMR_1_1UI_1_1LabelRectAllocator.html":[9,0,2,0,1,35,7]
+"classMR_1_1UI_1_1LabelRectAllocator.html":[9,0,1,0,1,54,9]
 };

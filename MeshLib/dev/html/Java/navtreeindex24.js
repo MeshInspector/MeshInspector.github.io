@@ -1,5 +1,13 @@
 var NAVTREEINDEX24 =
 {
+"classmeshlib_1_1Buffer__MR__VertId.html#a868d677b05b7be4e1240e01ecf2f6864":[9,6,0,0,0,154,12],
+"classmeshlib_1_1Buffer__MR__VertId.html#a868d677b05b7be4e1240e01ecf2f6864":[9,6,1,0,0,154,12],
+"classmeshlib_1_1Buffer__MR__VertId.html#a9ce005a6973ebd89e8b94131dd2be4cc":[9,6,0,0,0,154,9],
+"classmeshlib_1_1Buffer__MR__VertId.html#a9ce005a6973ebd89e8b94131dd2be4cc":[9,6,1,0,0,154,9],
+"classmeshlib_1_1Buffer__MR__VertId.html#aa9d1c38075c4262c930a9b3e2cdcf48d":[9,6,0,0,0,154,4],
+"classmeshlib_1_1Buffer__MR__VertId.html#aa9d1c38075c4262c930a9b3e2cdcf48d":[9,6,1,0,0,154,4],
+"classmeshlib_1_1Buffer__MR__VertId.html#aaf1c758fa6d42b625d283a91d6696c20":[9,6,0,0,0,154,13],
+"classmeshlib_1_1Buffer__MR__VertId.html#aaf1c758fa6d42b625d283a91d6696c20":[9,6,1,0,0,154,13],
 "classmeshlib_1_1Buffer__MR__VertId.html#aafdd9a816334ab6c32d8030e9f2f7870":[9,6,0,0,0,154,11],
 "classmeshlib_1_1Buffer__MR__VertId.html#aafdd9a816334ab6c32d8030e9f2f7870":[9,6,1,0,0,154,11],
 "classmeshlib_1_1Buffer__MR__VertId.html#ab15761d45abcb1ccd0a76ac144a7e37a":[9,6,0,0,0,154,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX24 =
 "classmeshlib_1_1CNCMachineSettings.html#ad4da26d9ed0070520f03d4192cec8d58":[9,6,0,0,0,210,0],
 "classmeshlib_1_1CNCMachineSettings.html#ad4da26d9ed0070520f03d4192cec8d58":[9,6,1,0,0,210,0],
 "classmeshlib_1_1CNCMachineSettings.html#ada7ecebc266ecd4eef9cfd04ebf6286e":[9,6,0,0,0,210,11],
-"classmeshlib_1_1CNCMachineSettings.html#ada7ecebc266ecd4eef9cfd04ebf6286e":[9,6,1,0,0,210,11],
-"classmeshlib_1_1CNCMachineSettings.html#ae8e0fa56bc5b707f53454a330f337626":[9,6,0,0,0,210,12],
-"classmeshlib_1_1CNCMachineSettings.html#ae8e0fa56bc5b707f53454a330f337626":[9,6,1,0,0,210,12],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,6,0,0,0,211],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html":[9,6,1,0,0,211],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a0b651ce948db2d6e44105f74a005780d":[9,6,0,0,0,211,2],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a0b651ce948db2d6e44105f74a005780d":[9,6,1,0,0,211,2],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a209294f2e970ac071302757963ebf0eb":[9,6,0,0,0,211,0],
-"classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a209294f2e970ac071302757963ebf0eb":[9,6,1,0,0,211,0]
+"classmeshlib_1_1CNCMachineSettings.html#ada7ecebc266ecd4eef9cfd04ebf6286e":[9,6,1,0,0,210,11]
 };

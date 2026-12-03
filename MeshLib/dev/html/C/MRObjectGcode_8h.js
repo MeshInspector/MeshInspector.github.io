@@ -11,6 +11,7 @@ var MRObjectGcode_8h =
     [ "MR_ObjectGcode_applyScale", "MRObjectGcode_8h.html#a50f8c443723fbc0dffb633683d6d2add", null ],
     [ "MR_ObjectGcode_AssignFromAnother", "MRObjectGcode_8h.html#a9194442296b427e0f6e0ffe13502f0a9", null ],
     [ "MR_ObjectGcode_avgEdgeLen", "MRObjectGcode_8h.html#afc0429c627d6d03538a4ed6c16c6a97f", null ],
+    [ "MR_ObjectGcode_changeLengthUnits", "MRObjectGcode_8h.html#ac50f8939317d029c5fa66ff9092acb7e", null ],
     [ "MR_ObjectGcode_className", "MRObjectGcode_8h.html#aa5c0c6556bbe6e0d05158328f0ffcff7", null ],
     [ "MR_ObjectGcode_classNameInPlural", "MRObjectGcode_8h.html#ad206310778cd9c78857ccb711bcf0c1b", null ],
     [ "MR_ObjectGcode_clone", "MRObjectGcode_8h.html#a7cc17ced56653081d67111d29e7a6f2a", null ],

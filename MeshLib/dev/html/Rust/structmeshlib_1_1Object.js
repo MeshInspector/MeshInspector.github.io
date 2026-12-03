@@ -7,6 +7,7 @@ var structmeshlib_1_1Object =
     [ "as_type", "structmeshlib_1_1Object.html#a3c181eb5b495ca5406172dbd27c1acdd", null ],
     [ "as_type_mut", "structmeshlib_1_1Object.html#aceb3048cad2e0e9478a142b12ef7fdc9", null ],
     [ "assign_from_another", "structmeshlib_1_1Object.html#a6f83c71fe8f69b1ab299bde3a0bb30c4", null ],
+    [ "change_length_units", "structmeshlib_1_1Object.html#a874fcb8a1b7c6a495632012cd9b91a02", null ],
     [ "children", "structmeshlib_1_1Object.html#ab4efa0097cfb4c8154edf18b78829f51", null ],
     [ "children_mut", "structmeshlib_1_1Object.html#a8575f39c9a0439a5d7320f0f5313ab99", null ],
     [ "class_name", "structmeshlib_1_1Object.html#adf70e9df1da6b5d5129dcce46009995e", null ],

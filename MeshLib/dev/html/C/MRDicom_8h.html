@@ -361,7 +361,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>converts DicomVolumeAsVdb in ObjectVoxels Generated from function <span class="tt">MR::VoxelsLoad::createObjectVoxels</span>. Parameter <span class="tt">dcm</span> can not be null. It is a single object. Parameter <span class="tt">cb</span> is a single object. Parameter <span class="tt">cb</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#a3c99a3eb1664a9874539fc9a6d056ad8" title="Destroys a heap-allocated instance of MR_expected_std_shared_ptr_MR_ObjectVoxels_std_string....">MR_expected_std_shared_ptr_MR_ObjectVoxels_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+<p>converts DicomVolumeAsVdb in ObjectVoxels with voxel size and position in meters Generated from function <span class="tt">MR::VoxelsLoad::createObjectVoxels</span>. Parameter <span class="tt">dcm</span> can not be null. It is a single object. Parameter <span class="tt">cb</span> is a single object. Parameter <span class="tt">cb</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#a3c99a3eb1664a9874539fc9a6d056ad8" title="Destroys a heap-allocated instance of MR_expected_std_shared_ptr_MR_ObjectVoxels_std_string....">MR_expected_std_shared_ptr_MR_ObjectVoxels_std_string_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>
@@ -872,7 +872,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>the position in millimeters, unlike the voxel size in meters Modifies a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">xf</span>. When this function is called, this object will drop object references it held previously in <span class="tt">xf</span>. </p>
 
 </div>
 </div>
@@ -890,7 +890,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">name</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">name</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. the position in millimeters, unlike the voxel size in meters Returns a pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -926,7 +926,6 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1046,7 +1045,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Modifies a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">xf</span>. When this function is called, this object will drop object references it held previously in <span class="tt">xf</span>. </p>
+<p>the position in millimeters, unlike the voxel size in meters Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolume</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1260,7 +1259,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>the position in millimeters, unlike the voxel size in meters Modifies a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">xf</span>. When this function is called, this object will drop object references it held previously in <span class="tt">xf</span>. </p>
 
 </div>
 </div>
@@ -1278,7 +1277,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">name</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">name</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. the position in millimeters, unlike the voxel size in meters Returns a pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1314,7 +1313,6 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1434,7 +1432,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Modifies a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">xf</span>. When this function is called, this object will drop object references it held previously in <span class="tt">xf</span>. </p>
+<p>the position in millimeters, unlike the voxel size in meters Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelsLoad::DicomVolumeAsVdb</span> named <span class="tt">xf</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1757,7 +1755,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an ObjectVoxels Generated from function <span class="tt">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</span>. Parameter <span class="tt">folder</span> is a UTF-8 encoded filesystem path. Parameter <span class="tt">callback</span> is a single object. Parameter <span class="tt">callback</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__LoadedObjects__std__string_8h.html#a473289ce8f7d72bea2182cb2dba9257b" title="Destroys a heap-allocated instance of MR_expected_MR_LoadedObjects_std_string. Does nothing if the po...">MR_expected_MR_LoadedObjects_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an ObjectVoxels; voxel size and position are in meters, as LoadedObjects::lengthUnit says Generated from function <span class="tt">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</span>. Parameter <span class="tt">folder</span> is a UTF-8 encoded filesystem path. Parameter <span class="tt">callback</span> is a single object. Parameter <span class="tt">callback</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__LoadedObjects__std__string_8h.html#a473289ce8f7d72bea2182cb2dba9257b" title="Destroys a heap-allocated instance of MR_expected_MR_LoadedObjects_std_string. Does nothing if the po...">MR_expected_MR_LoadedObjects_std_string_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>

@@ -170,6 +170,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a794d062e25b105d6d5c216cf98e5d1f7" id="r_a794d062e25b105d6d5c216cf98e5d1f7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a794d062e25b105d6d5c216cf98e5d1f7">worldXf</a> (<a class="el" href="classViewportId.html">ViewportId</a> id, <a class="el" href="classbool__output.html">bool_output</a> isDef)</td></tr>
 <tr class="memitem:ad6ca09cc9b16f114bee4756903cc73c1" id="r_ad6ca09cc9b16f114bee4756903cc73c1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad6ca09cc9b16f114bee4756903cc73c1">setWorldXf</a> (<a class="el" href="classAffineXf3f.html">AffineXf3f</a> <a class="el" href="#a46972a11de74a90b30898a4ead0d38fe">xf</a>, <a class="el" href="classViewportId.html">ViewportId</a> id)</td></tr>
 <tr class="memitem:a9eade946c06dd3768269ebd2e5413b0a" id="r_a9eade946c06dd3768269ebd2e5413b0a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9eade946c06dd3768269ebd2e5413b0a">applyScale</a> (number scaleFactor)</td></tr>
+<tr class="memitem:a6cb43d1848efb33249977976f13f0364" id="r_a6cb43d1848efb33249977976f13f0364"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6cb43d1848efb33249977976f13f0364">changeLengthUnits</a> (number scaleFactor)</td></tr>
 <tr class="memitem:a0c849067ed9c81b69ec4fe820f1e935b" id="r_a0c849067ed9c81b69ec4fe820f1e935b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classViewportMask.html">ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c849067ed9c81b69ec4fe820f1e935b">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:acd158331c2b219d20742f0a8f2c93759" id="r_acd158331c2b219d20742f0a8f2c93759"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd158331c2b219d20742f0a8f2c93759">globalVisibility</a> (<a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a00f580f78b7bb18779511557ef6626bd" id="r_a00f580f78b7bb18779511557ef6626bd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00f580f78b7bb18779511557ef6626bd">setGlobalVisibility</a> (<a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> on, <a class="el" href="classViewportMask.html">ViewportMask</a> viewportMask)</td></tr>
@@ -376,6 +377,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SceneRootObject::operator=</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_SceneRootObject_AssignFromAnother()</span>. </p>
+
+</div>
+</div>
+<a id="a6cb43d1848efb33249977976f13f0364" name="a6cb43d1848efb33249977976f13f0364"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6cb43d1848efb33249977976f13f0364">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SceneRootObject::changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::SceneRootObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_SceneRootObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

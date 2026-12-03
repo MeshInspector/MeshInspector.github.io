@@ -8,6 +8,7 @@ var classMR_1_1ObjectMesh =
     [ "addTexture", "classMR_1_1ObjectMesh.html#abc0784abbfd32c707a5bbe2dd25bc530", null ],
     [ "applyScale", "classMR_1_1ObjectMesh.html#a2056fa80e298b8d348c9299cae84eb80", null ],
     [ "assign", "classMR_1_1ObjectMesh.html#a1d7dcb4830690c9cceea73430a5ba809", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectMesh.html#a02158a32748228cb4859dcbf89d6bcd7", null ],
     [ "clearAncillaryTexture", "classMR_1_1ObjectMesh.html#aff4717c840cbf77ae1e4ced7e54429a9", null ],
     [ "copyAllSolidColors", "classMR_1_1ObjectMesh.html#a54a5f6fea33926a368580969c1b65497", null ],
     [ "copyColors", "classMR_1_1ObjectMesh.html#acd3d20a89dacee6d577929d4fd4c9917", null ],

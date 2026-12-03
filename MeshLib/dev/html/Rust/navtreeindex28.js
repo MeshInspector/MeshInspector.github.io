@@ -1,5 +1,13 @@
 var NAVTREEINDEX28 =
 {
+"structmeshlib_1_1BestFitParabolaf.html#ab2bbb483d824f65ed9d6dbd4f68d8814":[9,5,0,0,0,93,1],
+"structmeshlib_1_1BestFitParabolaf.html#ab2bbb483d824f65ed9d6dbd4f68d8814":[9,5,1,0,0,80,1],
+"structmeshlib_1_1BitSet.html":[9,5,0,0,0,94],
+"structmeshlib_1_1BitSet.html":[9,5,1,0,0,81],
+"structmeshlib_1_1BitSet.html#a0120f9552b6106cf0bf39ffaa5822b9e":[9,5,0,0,0,94,19],
+"structmeshlib_1_1BitSet.html#a0120f9552b6106cf0bf39ffaa5822b9e":[9,5,1,0,0,81,19],
+"structmeshlib_1_1BitSet.html#a02909f4d82d246a795d982d4f0eff24c":[9,5,0,0,0,94,33],
+"structmeshlib_1_1BitSet.html#a02909f4d82d246a795d982d4f0eff24c":[9,5,1,0,0,81,33],
 "structmeshlib_1_1BitSet.html#a0748ec25581a8268f864ac786e231857":[9,5,0,0,0,94,16],
 "structmeshlib_1_1BitSet.html#a0748ec25581a8268f864ac786e231857":[9,5,1,0,0,81,16],
 "structmeshlib_1_1BitSet.html#a0bcc904309cd0b7d3a7417cf3e2bc020":[9,5,0,0,0,94,41],
@@ -241,13 +249,5 @@ var NAVTREEINDEX28 =
 "structmeshlib_1_1BooleanPreCutResult.html#a8150113988bae2a7d1f7948d6b0ebc1c":[9,5,0,0,0,112,7],
 "structmeshlib_1_1BooleanPreCutResult.html#a8150113988bae2a7d1f7948d6b0ebc1c":[9,5,1,0,0,99,7],
 "structmeshlib_1_1BooleanPreCutResult.html#a8b94a57d9d4aee0e517aac25d107b1ee":[9,5,0,0,0,112,6],
-"structmeshlib_1_1BooleanPreCutResult.html#a8b94a57d9d4aee0e517aac25d107b1ee":[9,5,1,0,0,99,6],
-"structmeshlib_1_1BooleanPreCutResult.html#a8dd7eb1ac730353b0bc6f2ccc046e69f":[9,5,0,0,0,112,0],
-"structmeshlib_1_1BooleanPreCutResult.html#a8dd7eb1ac730353b0bc6f2ccc046e69f":[9,5,1,0,0,99,0],
-"structmeshlib_1_1BooleanPreCutResult.html#a9922ccec163a6e9c3f4f246ae7219603":[9,5,0,0,0,112,14],
-"structmeshlib_1_1BooleanPreCutResult.html#a9922ccec163a6e9c3f4f246ae7219603":[9,5,1,0,0,99,14],
-"structmeshlib_1_1BooleanPreCutResult.html#ac39cbe2813fcf5865af716ea643cc3a0":[9,5,0,0,0,112,3],
-"structmeshlib_1_1BooleanPreCutResult.html#ac39cbe2813fcf5865af716ea643cc3a0":[9,5,1,0,0,99,3],
-"structmeshlib_1_1BooleanPreCutResult.html#ad1413150e025d7cabdbcf3f8cb28578d":[9,5,0,0,0,112,17],
-"structmeshlib_1_1BooleanPreCutResult.html#ad1413150e025d7cabdbcf3f8cb28578d":[9,5,1,0,0,99,17]
+"structmeshlib_1_1BooleanPreCutResult.html#a8b94a57d9d4aee0e517aac25d107b1ee":[9,5,1,0,0,99,6]
 };

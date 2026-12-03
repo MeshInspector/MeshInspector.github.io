@@ -4,6 +4,7 @@ var classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizeProperty
     [ "addChildBefore", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter__MR__39aa344e4d984b5e84a0ec28f85ea294.html#a197566fdc4dfe551fa949dbe8cf424ef", null ],
     [ "addTag", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter__MR__39aa344e4d984b5e84a0ec28f85ea294.html#ac691cbe6fff0209fedf8bba16ae9a53d", null ],
     [ "applyScale", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter__MR__39aa344e4d984b5e84a0ec28f85ea294.html#a526f4a116ed335006fae9b16d70a4aec", null ],
+    [ "changeLengthUnits", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter__MR__39aa344e4d984b5e84a0ec28f85ea294.html#a87c4ed63275ba8e5617fd32c1357ce59", null ],
     [ "className", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter__MR__39aa344e4d984b5e84a0ec28f85ea294.html#a1419d0d41daaf9b98f0cf8e6b4a91f9d", null ],
     [ "classNameInPlural", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter__MR__39aa344e4d984b5e84a0ec28f85ea294.html#ac76c6524c8538c6e58ef78b2319f9304", null ],
     [ "clone", "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter__MR__39aa344e4d984b5e84a0ec28f85ea294.html#a8f12d0b90034c13202cace71c098d4e6", null ],

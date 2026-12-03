@@ -8,6 +8,7 @@ var classmeshlib_1_1AngleMeasurementObject =
     [ "addTag", "classmeshlib_1_1AngleMeasurementObject.html#a24f1520438447e7042e9b24d6d95c615", null ],
     [ "applyScale", "classmeshlib_1_1AngleMeasurementObject.html#af7d7e45bf82b5a6b5f3ccffdb1634b18", null ],
     [ "assignFromAnother", "classmeshlib_1_1AngleMeasurementObject.html#a7dcc164fe5215c2eaed6235587f2fc22", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1AngleMeasurementObject.html#a1883180ef1a354fd0ecccdbc1cfc4025", null ],
     [ "className", "classmeshlib_1_1AngleMeasurementObject.html#a301e53ca4f78a7392d2d90c633bc9c1b", null ],
     [ "classNameInPlural", "classmeshlib_1_1AngleMeasurementObject.html#a324c533704f54bbc6f460633f4bcca89", null ],
     [ "clone_2", "classmeshlib_1_1AngleMeasurementObject.html#ab90a67e75cb0d92d94de6088d0af5653", null ],

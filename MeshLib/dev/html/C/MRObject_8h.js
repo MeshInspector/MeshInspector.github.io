@@ -8,6 +8,7 @@ var MRObject_8h =
     [ "MR_Object_AssignFromAnother", "MRObject_8h.html#a2f22be4cdc3453e92808dd9472a61b45", null ],
     [ "MR_Object_asType", "MRObject_8h.html#a816953a6ca0abdfe6b02ac245e5d1763", null ],
     [ "MR_Object_asType_mut", "MRObject_8h.html#a961db3cfd4f2fb373c8d4ef49bc165c7", null ],
+    [ "MR_Object_changeLengthUnits", "MRObject_8h.html#a07824ff1928cbcef25d721c04d243465", null ],
     [ "MR_Object_children", "MRObject_8h.html#ae09fdc8226bcbd2d669c798afc81e5e6", null ],
     [ "MR_Object_children_mut", "MRObject_8h.html#ae2223ea64a471d1d5d68f261ebb7a696", null ],
     [ "MR_Object_className", "MRObject_8h.html#ac7b3bc577f7c068e00befac0e1b23ea3", null ],

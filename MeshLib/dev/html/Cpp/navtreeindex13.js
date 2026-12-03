@@ -1,5 +1,6 @@
 var NAVTREEINDEX13 =
 {
+"classMR_1_1UI_1_1LabelRectAllocator.html":[9,0,2,0,1,35,7],
 "classMR_1_1UI_1_1LabelRectAllocator.html#a7d54e243affc2287072f55466195684d":[9,0,1,0,1,54,9,0],
 "classMR_1_1UI_1_1LabelRectAllocator.html#a7d54e243affc2287072f55466195684d":[9,0,2,0,1,35,7,0],
 "classMR_1_1UI_1_1LineAntialiasingDisabler.html":[9,0,0,19,817],
@@ -248,6 +249,5 @@ var NAVTREEINDEX13 =
 "classMR_1_1VolumeSegmenter.html#a6e57fe133f96284e9e9f833755d4df59":[9,0,0,16,2,1,7],
 "classMR_1_1VolumeSegmenter.html#a73e568152a3f71bb37706829671da1a6":[9,0,0,16,2,1,6],
 "classMR_1_1VolumeSegmenter.html#a78c98ea4f3c2413bb9570befc25f4ccf":[9,0,0,16,2,1,5],
-"classMR_1_1VolumeSegmenter.html#a892a75dc2e76c1953d6968a1cdefe8b5":[9,0,0,16,2,1,0],
-"classMR_1_1VolumeSegmenter.html#a892a75dc2e76c1953d6968a1cdefe8b5a21796cca7989a91c8335cd29c782f5be":[9,0,0,16,2,1,0,0]
+"classMR_1_1VolumeSegmenter.html#a892a75dc2e76c1953d6968a1cdefe8b5":[9,0,0,16,2,1,0]
 };

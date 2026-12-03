@@ -5,6 +5,7 @@ var structmeshlib_1_1ConeObject =
     [ "add_tag", "structmeshlib_1_1ConeObject.html#ab37d860720b419a98f6465722fd2fa16", null ],
     [ "apply_scale", "structmeshlib_1_1ConeObject.html#a0114d534b062bc3382cbeed784c7dabd", null ],
     [ "assign_from_another", "structmeshlib_1_1ConeObject.html#a1b9664c37319dd98df3d4b19f20592aa", null ],
+    [ "change_length_units", "structmeshlib_1_1ConeObject.html#aaace31b67f4ea201410d04708792cb07", null ],
     [ "class_name", "structmeshlib_1_1ConeObject.html#a387c17fdc29af75c0e2691e99b6f2417", null ],
     [ "class_name_in_plural", "structmeshlib_1_1ConeObject.html#a4c0290ac3682ca76b491c9385b181e29", null ],
     [ "clone", "structmeshlib_1_1ConeObject.html#a4511d1bc71f78081e682a597d0dbfdfb", null ],

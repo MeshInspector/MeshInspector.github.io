@@ -14,6 +14,7 @@ var MRObjectLabel_8h =
     [ "MR_ObjectLabel_applyScale", "MRObjectLabel_8h.html#a464d18abc72fbb96d6cc0ed13da11bbb", null ],
     [ "MR_ObjectLabel_AssignFromAnother", "MRObjectLabel_8h.html#ac0ede85d1b6acd8e8e52fbe402ee5afb", null ],
     [ "MR_ObjectLabel_buildMeshFromText", "MRObjectLabel_8h.html#af1ca2db28638ddb2d1e80971d632072e", null ],
+    [ "MR_ObjectLabel_changeLengthUnits", "MRObjectLabel_8h.html#ac438f314ad05f84aafefa9d3f8d9a5c9", null ],
     [ "MR_ObjectLabel_className", "MRObjectLabel_8h.html#a34ac66287dc3047dafd99d15fc754941", null ],
     [ "MR_ObjectLabel_classNameInPlural", "MRObjectLabel_8h.html#aa6bc74365bd75957a6b68cd32bfe7741", null ],
     [ "MR_ObjectLabel_clone", "MRObjectLabel_8h.html#a3810156218d3483152d0c41f8afd3ac2", null ],

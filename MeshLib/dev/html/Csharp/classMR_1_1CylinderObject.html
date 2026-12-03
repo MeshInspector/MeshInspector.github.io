@@ -243,6 +243,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5896ecc6143c300a1240491183fcb6ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a5896ecc6143c300a1240491183fcb6ab" title="Generated from method MR.CylinderObject.setWorldXf. Parameter id defaults to {}.">MR.CylinderObject.setWorldXf</a></span>. Parameter <span class="tt">id</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a6562e7506c9f1f65d793c07d31d9958e" id="r_a6562e7506c9f1f65d793c07d31d9958e"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6562e7506c9f1f65d793c07d31d9958e">applyScale</a> (float scaleFactor)</td></tr>
 <tr class="memdesc:a6562e7506c9f1f65d793c07d31d9958e"><td class="mdescLeft">&#160;</td><td class="mdescRight">scale object size (all point positions) Generated from method <span class="tt"><a class="el" href="#a6562e7506c9f1f65d793c07d31d9958e" title="scale object size (all point positions) Generated from method MR.CylinderObject.applyScale.">MR.CylinderObject.applyScale</a></span>.  <br /></td></tr>
+<tr class="memitem:afe0c594e7349d752404a762aeaa47c55" id="r_afe0c594e7349d752404a762aeaa47c55"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe0c594e7349d752404a762aeaa47c55">changeLengthUnits</a> (float scaleFactor)</td></tr>
+<tr class="memdesc:afe0c594e7349d752404a762aeaa47c55"><td class="mdescLeft">&#160;</td><td class="mdescRight">converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt"><a class="el" href="#afe0c594e7349d752404a762aeaa47c55" title="converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales...">MR.CylinderObject.changeLengthUnits</a></span>.  <br /></td></tr>
 <tr class="memitem:a354ef74224ce54d2ae3108e37ff1e3ed" id="r_a354ef74224ce54d2ae3108e37ff1e3ed"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a354ef74224ce54d2ae3108e37ff1e3ed">setGlobalVisibility</a> (bool on, <a class="el" href="classMR_1_1Const__ViewportMask.html">MR.Const_ViewportMask</a>? viewportMask=null)</td></tr>
 <tr class="memdesc:a354ef74224ce54d2ae3108e37ff1e3ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true sets all predecessors visible, otherwise sets this object invisible Generated from method <span class="tt"><a class="el" href="#a354ef74224ce54d2ae3108e37ff1e3ed" title="if true sets all predecessors visible, otherwise sets this object invisible Generated from method MR....">MR.CylinderObject.setGlobalVisibility</a></span>. Parameter <span class="tt">viewportMask</span> defaults to <span class="tt"><a class="el" href="classMR_1_1Const__ViewportMask.html#a537f113917bfc93fc31db3ff7d2b4331" title="Generated from method MR.ViewportMask.any.">MR.ViewportMask.any()</a></span>.  <br /></td></tr>
 <tr class="memitem:acced2c6399480df72f35e58ed323acba" id="r_acced2c6399480df72f35e58ed323acba"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acced2c6399480df72f35e58ed323acba">setLocked</a> (bool on)</td></tr>
@@ -708,6 +710,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Generated from method <span class="tt">MR::CylinderObject::operator=</span>. </p>
+
+</div>
+</div>
+<a id="afe0c594e7349d752404a762aeaa47c55" name="afe0c594e7349d752404a762aeaa47c55"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe0c594e7349d752404a762aeaa47c55">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe void MR.CylinderObject.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt"><a class="el" href="#afe0c594e7349d752404a762aeaa47c55" title="converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales...">MR.CylinderObject.changeLengthUnits</a></span>. </p>
 
 </div>
 </div>

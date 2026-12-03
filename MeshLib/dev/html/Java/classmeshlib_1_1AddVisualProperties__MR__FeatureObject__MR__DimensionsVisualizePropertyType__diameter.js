@@ -5,6 +5,7 @@ var classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisual
     [ "addChildBefore", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ab4db9126f2b2a24820a15828f21813e0", null ],
     [ "addTag", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a9fcf08b05604d19b9df3631bc8a8db5c", null ],
     [ "applyScale", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ab227d3b58bf2d7100b7a80276ce32ce9", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aee0096ca685c2384fc21b6c0840b3343", null ],
     [ "className", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a7d9e3379b0ae60cb3e970d1f754c90eb", null ],
     [ "classNameInPlural", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ada00acb090d7dfc589f3f23d79d35bf8", null ],
     [ "clone_2", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ae7881231d9fa53657c8cb011e905394d", null ],

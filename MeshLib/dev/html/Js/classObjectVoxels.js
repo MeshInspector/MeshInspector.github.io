@@ -11,6 +11,7 @@ var classObjectVoxels =
     [ "applyScale", "classObjectVoxels.html#a9e23d7bf1f431b19a5669dd126aa2665", null ],
     [ "assignFromAnother", "classObjectVoxels.html#a10e995456720fde685eed0e45d2ba4e2", null ],
     [ "avgEdgeLen", "classObjectVoxels.html#a75a38c6a141d443b1619aa90d4426414", null ],
+    [ "changeLengthUnits", "classObjectVoxels.html#ae691202af75d7eefc786accffbd44f8d", null ],
     [ "className", "classObjectVoxels.html#a935e95183a24b9b2d28ef8912e53383f", null ],
     [ "classNameInPlural", "classObjectVoxels.html#a492ec4922bc50ae755ea9aac32304af9", null ],
     [ "clearAncillaryTexture", "classObjectVoxels.html#aee4d7ea00c30f88aa8e320a37cd1a348", null ],
