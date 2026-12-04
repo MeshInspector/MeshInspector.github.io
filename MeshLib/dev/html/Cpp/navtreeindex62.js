@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"group__VoxelGroup.html#gaa1c0e0f0f1418ecbd002c094e0d42e13":[9,0,0,16,27],
+"group__VoxelGroup.html#gaa969e84361224c40ebdaea70a2942ea6":[9,0,0,16,29],
 "group__VoxelGroup.html#gacc3f28e9566b6b9fb9fe666e09034075":[9,0,0,16,12],
 "group__VoxelGroup.html#gad64c0feac5a4c85334c9de7dda628dfb":[9,0,0,16,26],
 "group__VoxelGroup.html#gad83baf7155c4c4be0ffa42c4de418e6b":[9,0,0,16,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#ada21c38059140ab54d2c729c198e39f4":[9,0,1,0,1,18,18],
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#ada21c38059140ab54d2c729c198e39f4a35f16dc084a53860f5cb3962107d5378":[9,0,1,0,1,18,18,0],
 "namespaceMR_1_1ImageLoad.html":[9,0,0,19,5],
-"namespaceMR_1_1ImageLoad.html#a13d83aa7ec99dc7a9ae166be69ecac53":[9,0,1,0,1,14,0],
-"namespaceMR_1_1ImageSave.html":[9,0,0,19,6],
-"namespaceMR_1_1ImageSave.html#af787ba09d658e9fdb5560be6d9d7f2eb":[9,0,1,0,1,15,0]
+"namespaceMR_1_1ImageLoad.html#a13d83aa7ec99dc7a9ae166be69ecac53":[9,0,1,0,1,14,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"classMR_1_1Const__PreciseVertCoords2.html#ac878eb26d99b589ffaf0e69bb4818747":[9,3,0,0,0,823,8],
 "classMR_1_1Const__PreciseVertCoords2.html#ae71ca9a17d433df8fd26c313f3171b41":[9,3,0,0,0,823,5],
 "classMR_1_1Const__ProjectAttributeParams.html":[9,3,0,0,0,824],
 "classMR_1_1Const__ProjectAttributeParams.html#a02284a2cba5bba8744adfe01f85f84e5":[9,3,0,0,0,824,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "classMR_1_1Const__RasterLoadSettings.html#a0821aaa16bf1f7a4a99ef3c105426456":[9,3,0,0,0,835,7],
 "classMR_1_1Const__RasterLoadSettings.html#a0c5beeb1c3f1f5e22a311e7d7f08aec0":[9,3,0,0,0,835,8],
 "classMR_1_1Const__RasterLoadSettings.html#a540e97149ec2e7feb64ca36350e8f47e":[9,3,0,0,0,835,6],
-"classMR_1_1Const__RasterLoadSettings.html#a7b17570279cf15429f2879573199c547":[9,3,0,0,0,835,2],
-"classMR_1_1Const__RasterLoadSettings.html#a8b542023637190efcb5c0eec9a68e5bd":[9,3,0,0,0,835,5]
+"classMR_1_1Const__RasterLoadSettings.html#a7b17570279cf15429f2879573199c547":[9,3,0,0,0,835,2]
 };

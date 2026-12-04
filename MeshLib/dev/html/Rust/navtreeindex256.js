@@ -1,5 +1,8 @@
 var NAVTREEINDEX256 =
 {
+"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#abd061ee1e0ad0d30f22376102d710314":[9,5,0,0,0,36,0,3],
+"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#abd061ee1e0ad0d30f22376102d710314":[9,5,1,0,0,23,0,3],
+"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#adb5b3993bf05ffa9cb2ebe1fc020224b":[9,5,0,0,0,36,0,1],
 "structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#adb5b3993bf05ffa9cb2ebe1fc020224b":[9,5,1,0,0,23,0,1],
 "structmeshlib_1_1weighted__shell_1_1ParametersBase.html":[9,5,0,0,0,36,1],
 "structmeshlib_1_1weighted__shell_1_1ParametersBase.html":[9,5,1,0,0,23,1],

@@ -1,5 +1,8 @@
 var NAVTREEINDEX61 =
 {
+"structmeshlib_1_1FindOverlappingSettings.html#af75bfe2125365caba046b131a345c3ad":[9,5,1,0,0,431,0],
+"structmeshlib_1_1FindOverlappingSettings.html#aff37126dc497bc98956ac2f1624ac857":[9,5,0,0,0,444,1],
+"structmeshlib_1_1FindOverlappingSettings.html#aff37126dc497bc98956ac2f1624ac857":[9,5,1,0,0,431,1],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html":[9,5,0,0,0,445],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html":[9,5,1,0,0,432],
 "structmeshlib_1_1FindProjectionOnPointsSettings.html#a1251a117d6647c9818e5c0e276d09c0d":[9,5,0,0,0,445,14],
@@ -246,8 +249,5 @@ var NAVTREEINDEX61 =
 "structmeshlib_1_1FlipEdge.html":[9,5,1,0,0,440],
 "structmeshlib_1_1FloatGrid.html":[9,5,0,0,0,454],
 "structmeshlib_1_1FloatGrid.html":[9,5,1,0,0,441],
-"structmeshlib_1_1FloatGrid.html#a11a51472b0a562930c1678e2a8de1a8f":[9,5,0,0,0,454,3],
-"structmeshlib_1_1FloatGrid.html#a11a51472b0a562930c1678e2a8de1a8f":[9,5,1,0,0,441,3],
-"structmeshlib_1_1FloatGrid.html#a137a20a9cbfa730d16c64d7e3c0a4d14":[9,5,0,0,0,454,0],
-"structmeshlib_1_1FloatGrid.html#a137a20a9cbfa730d16c64d7e3c0a4d14":[9,5,1,0,0,441,0]
+"structmeshlib_1_1FloatGrid.html#a11a51472b0a562930c1678e2a8de1a8f":[9,5,0,0,0,454,3]
 };

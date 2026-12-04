@@ -1,5 +1,9 @@
 var NAVTREEINDEX193 =
 {
+"std__vector__MR__SomeLocalTriangulations_8h.html#aba0d1c5a5ac33d580f5d2de699c42afb":[9,2,2,0,0,0,0,2,554,8],
+"std__vector__MR__SomeLocalTriangulations_8h.html#abbcd669ba30bd936db96a349c4de98d5":[9,2,2,0,0,0,0,2,554,20],
+"std__vector__MR__SomeLocalTriangulations_8h.html#abdc9fa1dcd94eb288271e5342164a995":[9,2,2,0,0,0,0,2,554,16],
+"std__vector__MR__SomeLocalTriangulations_8h.html#ad2e7af97c4666fd17c2effef81f270df":[9,2,2,0,0,0,0,2,554,14],
 "std__vector__MR__SomeLocalTriangulations_8h.html#ad8ebca47fd26557ac8682b752dc1535c":[9,2,2,0,0,0,0,2,554,10],
 "std__vector__MR__SomeLocalTriangulations_8h.html#ae01f0c75765e4095ba0f6b25d235fc2b":[9,2,2,0,0,0,0,2,554,2],
 "std__vector__MR__SomeLocalTriangulations_8h.html#ae1ea98d0c7383b6fd8199c9a89baf90e":[9,2,2,0,0,0,0,2,554,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX193 =
 "std__vector__MR__UnorientedTriangle_8h.html#affb0aef03ac72eaa4976e6bf2a5ae9e1":[9,2,2,0,0,0,0,2,562,24],
 "std__vector__MR__UnorientedTriangle_8h_source.html":[9,2,2,0,0,0,0,2,562],
 "std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri_8h.html":[9,2,2,0,0,0,0,2,563],
-"std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri_8h.html#a0254fba7eb6177782b1bfb05b4cd8d3e":[9,2,2,0,0,0,0,2,563,0],
-"std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri_8h.html#a0f3ca536942366094709403aa74c8dc4":[9,2,2,0,0,0,0,2,563,7],
-"std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri_8h.html#a2aa2129048c980510b5fcac98889f326":[9,2,2,0,0,0,0,2,563,19],
-"std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri_8h.html#a33dd824e98084e66f16067552900e3c0":[9,2,2,0,0,0,0,2,563,1],
-"std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri_8h.html#a47dd8ec8df28bfb0a0a47bfa45c4525c":[9,2,2,0,0,0,0,2,563,10]
+"std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri_8h.html#a0254fba7eb6177782b1bfb05b4cd8d3e":[9,2,2,0,0,0,0,2,563,0]
 };

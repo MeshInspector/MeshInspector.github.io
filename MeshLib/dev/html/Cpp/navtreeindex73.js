@@ -1,5 +1,9 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1ShellVertexInfo.html":[9,0,0,19,321],
+"structMR_1_1Shortcut.html":[9,0,0,19,780],
+"structMR_1_1ShortcutKey.html":[9,0,0,19,779],
+"structMR_1_1ShortcutManager_1_1ShortcutAction.html":[9,0,0,19,782],
 "structMR_1_1ShortcutManager_1_1ShortcutCommand.html":[9,0,0,19,783],
 "structMR_1_1ShrinkwrapParameters.html":[9,0,0,9,11],
 "structMR_1_1ShrinkwrapParameters.html#a183a87107e261430e1f648901026b0eb":[9,0,0,9,11,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html":[9,0,1,0,1,54,2,0,0],
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html":[9,0,2,0,1,35,0,0,0],
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#a4e3cc6eede4e75192082ff04395854a1":[9,0,1,0,1,54,2,0,0,0],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#a4e3cc6eede4e75192082ff04395854a1":[9,0,2,0,1,35,0,0,0,0],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#a527377df02e29b36c5f10ad87f1429f7":[9,0,1,0,1,54,2,0,0,1],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#a527377df02e29b36c5f10ad87f1429f7":[9,0,2,0,1,35,0,0,0,1],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#ad9e38d8846b1d30eae0a44704076f315":[9,0,1,0,1,54,2,0,0,2],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#ad9e38d8846b1d30eae0a44704076f315":[9,0,2,0,1,35,0,0,0,2]
+"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#a4e3cc6eede4e75192082ff04395854a1":[9,0,2,0,1,35,0,0,0,0]
 };

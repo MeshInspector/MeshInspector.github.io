@@ -1,6 +1,5 @@
 var NAVTREEINDEX97 =
 {
-"MRPolylineTrimWithPlane_8h.html#a5fac020a199f221f0090d2f53ba3bb70":[9,2,2,0,0,0,0,1,301,32],
 "MRPolylineTrimWithPlane_8h.html#a6d41648e26ee3e66d4821eab93f33d93":[9,2,2,0,0,0,0,1,301,26],
 "MRPolylineTrimWithPlane_8h.html#a6f78489592a49de44b734d5d1a48ba22":[9,2,2,0,0,0,0,1,301,8],
 "MRPolylineTrimWithPlane_8h.html#a7236ff4332a0a525fc7febf8a2a51449":[9,2,2,0,0,0,0,1,301,22],
@@ -249,5 +248,6 @@ var NAVTREEINDEX97 =
 "MRPositionVertsSmoothly_8h_source.html":[9,2,2,0,0,0,0,1,303],
 "MRPositionedText_8h.html":[9,2,2,0,0,0,0,1,302],
 "MRPositionedText_8h.html#a08c45ff754383f634f66f92b5497f5b1":[9,2,2,0,0,0,0,1,302,3],
-"MRPositionedText_8h.html#a0cb576f442bab8c65d22fe24ea32f31c":[9,2,2,0,0,0,0,1,302,2]
+"MRPositionedText_8h.html#a0cb576f442bab8c65d22fe24ea32f31c":[9,2,2,0,0,0,0,1,302,2],
+"MRPositionedText_8h.html#a12d5e8863b0d1274c5ab608ed244fd68":[9,2,2,0,0,0,0,1,302,7]
 };

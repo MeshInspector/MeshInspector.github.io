@@ -244,10 +244,10 @@ var NAVTREEINDEX1 =
 "MRSurfaceLineOffset_8rs.html":[9,5,2,0,0,1,2,359],
 "MRSurfacePath_8rs.html":[9,5,2,0,0,1,2,360],
 "MRSurroundingContour_8rs.html":[9,5,2,0,0,1,2,361],
+"MRSvgImage_8rs.html":[9,5,2,0,0,1,1,15],
 "MRSvg_8rs.html":[9,5,2,0,0,1,1,14],
 "MRSweptVolume_8rs.html":[9,5,2,0,0,1,5,24],
 "MRSymMatrix2_8rs.html":[9,5,2,0,0,1,2,362],
 "MRSymMatrix3_8rs.html":[9,5,2,0,0,1,2,363],
-"MRSymMatrix4_8rs.html":[9,5,2,0,0,1,2,364],
-"MRSymbolMesh_8rs.html":[9,5,2,0,0,1,4,4]
+"MRSymMatrix4_8rs.html":[9,5,2,0,0,1,2,364]
 };

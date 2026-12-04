@@ -1,6 +1,7 @@
 var NAVTREEINDEX2 =
 {
-"MRTiff_8cs.html":[9,3,1,0,0,0,1,14],
+"MRTextureColors_8cs.html":[9,3,1,0,0,0,2,367],
+"MRTiff_8cs.html":[9,3,1,0,0,0,1,15],
 "MRTimer_8cs.html":[9,3,1,0,0,0,2,368],
 "MRToolPath_8cs.html":[9,3,1,0,0,0,4,26],
 "MRTopologyMetrics_8cs.html":[9,3,1,0,0,0,2,369],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "classMR.html#a13bfa95a32135f88fd6c0fc9ab95c6ab":[9,3,0,0,0,2784],
 "classMR.html#a13cd01b7652031b5fec4f4b576edf388":[9,3,0,0,0,2226],
 "classMR.html#a13d46e0bb5fdef675f323832cb10f06f":[9,3,0,0,0,2393],
-"classMR.html#a13ded45da86c1db1fbefd08a0c519f6d":[9,3,0,0,0,2613],
-"classMR.html#a13f994de1f7ef1e718e4c51d8e3f383d":[9,3,0,0,0,3639]
+"classMR.html#a13ded45da86c1db1fbefd08a0c519f6d":[9,3,0,0,0,2613]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX180 =
 {
+"structmeshlib_1_1VoxelBitSet.html#af9850fbf28a1dc21c1fe91643a116e3d":[9,5,0,0,0,1745,7],
+"structmeshlib_1_1VoxelBitSet.html#af9850fbf28a1dc21c1fe91643a116e3d":[9,5,1,0,0,1732,7],
+"structmeshlib_1_1VoxelBitSet.html#afdbcf85a2a1d3d636305cfea722032dc":[9,5,0,0,0,1745,42],
 "structmeshlib_1_1VoxelBitSet.html#afdbcf85a2a1d3d636305cfea722032dc":[9,5,1,0,0,1732,42],
 "structmeshlib_1_1VoxelFilterType.html":[9,5,0,0,0,1746],
 "structmeshlib_1_1VoxelFilterType.html":[9,5,1,0,0,1733],
@@ -246,8 +249,5 @@ var NAVTREEINDEX180 =
 "structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#aa0c6cafd26379d3c75c368af490eb36e":[9,5,0,0,0,1751,7],
 "structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#aa0c6cafd26379d3c75c368af490eb36e":[9,5,1,0,0,1738,7],
 "structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#aa9631300634490624664810023743972":[9,5,0,0,0,1751,6],
-"structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#aa9631300634490624664810023743972":[9,5,1,0,0,1738,6],
-"structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#aafe42d41d789c8eb113897286c4aa3c0":[9,5,0,0,0,1751,3],
-"structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#aafe42d41d789c8eb113897286c4aa3c0":[9,5,1,0,0,1738,3],
-"structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#ac011c67eadce84ab1ecaa0ad6587cc9e":[9,5,0,0,0,1751,4]
+"structmeshlib_1_1VoxelsVolume__MR__FloatGrid.html#aa9631300634490624664810023743972":[9,5,1,0,0,1738,6]
 };

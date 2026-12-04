@@ -1,5 +1,8 @@
 var NAVTREEINDEX52 =
 {
+"structmeshlib_1_1EdgeColors.html#a06114d539614ff13a991e6d0a3632003":[9,5,1,0,0,284,17],
+"structmeshlib_1_1EdgeColors.html#a0e6c1183050d42648f347868f6c64b86":[9,5,0,0,0,297,10],
+"structmeshlib_1_1EdgeColors.html#a0e6c1183050d42648f347868f6c64b86":[9,5,1,0,0,284,10],
 "structmeshlib_1_1EdgeColors.html#a12ca4251d77333b085b9211f4be9180d":[9,5,0,0,0,297,35],
 "structmeshlib_1_1EdgeColors.html#a12ca4251d77333b085b9211f4be9180d":[9,5,1,0,0,284,35],
 "structmeshlib_1_1EdgeColors.html#a1587fadbc97281058a2f708e06f10f12":[9,5,0,0,0,297,14],
@@ -246,8 +249,5 @@ var NAVTREEINDEX52 =
 "structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a03cd75840137a5ed484d1f1db7c3ed85":[9,5,1,0,0,289,10],
 "structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a066bb29ae5de6805d62c12aedc7d3e88":[9,5,0,0,0,302,8],
 "structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a066bb29ae5de6805d62c12aedc7d3e88":[9,5,1,0,0,289,8],
-"structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a0dfe5d88779442f7d8a6d509682efcf0":[9,5,0,0,0,302,7],
-"structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a0dfe5d88779442f7d8a6d509682efcf0":[9,5,1,0,0,289,7],
-"structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a1d4a92ad2b0446d11363196b0b55de72":[9,5,0,0,0,302,2],
-"structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a1d4a92ad2b0446d11363196b0b55de72":[9,5,1,0,0,289,2]
+"structmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty.html#a0dfe5d88779442f7d8a6d509682efcf0":[9,5,0,0,0,302,7]
 };

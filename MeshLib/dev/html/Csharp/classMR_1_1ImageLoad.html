@@ -149,6 +149,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7cb8d2013ef28608cca6f70b1fd0f771"><td class="mdescLeft">&#160;</td><td class="mdescRight">loads from .png format Generated from function <span class="tt"><a class="el" href="#a7cb8d2013ef28608cca6f70b1fd0f771" title="loads from .png format Generated from function MR.ImageLoad.fromPng.">MR.ImageLoad.fromPng</a></span>.  <br /></td></tr>
 <tr class="memitem:a77661532c50b71c965e3bdf7960dce7b" id="r_a77661532c50b71c965e3bdf7960dce7b"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Image.html">MR.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77661532c50b71c965e3bdf7960dce7b">fromPng</a> (MR.Std.Istream in_)</td></tr>
 <tr class="memdesc:a77661532c50b71c965e3bdf7960dce7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#a7cb8d2013ef28608cca6f70b1fd0f771" title="loads from .png format Generated from function MR.ImageLoad.fromPng.">MR.ImageLoad.fromPng</a></span>.  <br /></td></tr>
+<tr class="memitem:acab3da718a8d66c757841f412c733119" id="r_acab3da718a8d66c757841f412c733119"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Image.html">MR.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acab3da718a8d66c757841f412c733119">fromSvg</a> (string file, in <a class="el" href="structMR_1_1Vector2i.html">MR.Vector2i</a> resolution)</td></tr>
+<tr class="memdesc:acab3da718a8d66c757841f412c733119"><td class="mdescLeft">&#160;</td><td class="mdescRight">rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension, fewer than 2^29 pixels in total), the SVG is scaled uniformly to fit the image and centered; unsupported SVG features are skipped, images are drawn only from data: URIs, and text is not drawn; the SVG must come from a trusted source, since some inputs take unbounded time or memory Generated from function <span class="tt"><a class="el" href="#acab3da718a8d66c757841f412c733119" title="rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension,...">MR.ImageLoad.fromSvg</a></span>.  <br /></td></tr>
+<tr class="memitem:a7d3440e78d68c20222bce0ffde34b208" id="r_a7d3440e78d68c20222bce0ffde34b208"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Image.html">MR.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d3440e78d68c20222bce0ffde34b208">fromSvg</a> (byte? data, nuint size, in <a class="el" href="structMR_1_1Vector2i.html">MR.Vector2i</a> resolution)</td></tr>
+<tr class="memdesc:a7d3440e78d68c20222bce0ffde34b208"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#acab3da718a8d66c757841f412c733119" title="rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension,...">MR.ImageLoad.fromSvg</a></span>.  <br /></td></tr>
 <tr class="memitem:a74c98160927bc8cc7f5d5b065db7b147" id="r_a74c98160927bc8cc7f5d5b065db7b147"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Image.html">MR.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74c98160927bc8cc7f5d5b065db7b147">fromTiff</a> (string path)</td></tr>
 <tr class="memdesc:a74c98160927bc8cc7f5d5b065db7b147"><td class="mdescLeft">&#160;</td><td class="mdescRight">loads the first image of a .tiff file: libtiff decodes the formats it supports, the others are loaded by <a class="el" href="classMR_1_1RasterLoad.html#a0ff5e685a72bcd36d617902b4002376c" title="loads the first image of a .tiff file as a raster with one layer:">RasterLoad.fromTiff</a> and converted by convertRasterToImage; the colors are not multiplied by alpha unless the file stores them so (associated alpha) Generated from function <span class="tt"><a class="el" href="#a74c98160927bc8cc7f5d5b065db7b147" title="loads the first image of a .tiff file: libtiff decodes the formats it supports, the others are loaded...">MR.ImageLoad.fromTiff</a></span>.  <br /></td></tr>
 <tr class="memitem:ad1494ca8b7d8a6d0c11896779b7b6bfa" id="r_ad1494ca8b7d8a6d0c11896779b7b6bfa"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Image.html">MR.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1494ca8b7d8a6d0c11896779b7b6bfa">fromAnySupportedFormat</a> (string path)</td></tr>
@@ -340,6 +344,73 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a7d3440e78d68c20222bce0ffde34b208" name="a7d3440e78d68c20222bce0ffde34b208"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7d3440e78d68c20222bce0ffde34b208">&#9670;&#160;</a></span>fromSvg() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1Image.html">MR.Image</a> MR.ImageLoad.fromSvg </td>
+          <td>(</td>
+          <td class="paramtype">byte?</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector2i.html">MR.Vector2i</a></td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from function <span class="tt"><a class="el" href="#acab3da718a8d66c757841f412c733119" title="rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension,...">MR.ImageLoad.fromSvg</a></span>. </p>
+
+</div>
+</div>
+<a id="acab3da718a8d66c757841f412c733119" name="acab3da718a8d66c757841f412c733119"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acab3da718a8d66c757841f412c733119">&#9670;&#160;</a></span>fromSvg() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1Image.html">MR.Image</a> MR.ImageLoad.fromSvg </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector2i.html">MR.Vector2i</a></td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension, fewer than 2^29 pixels in total), the SVG is scaled uniformly to fit the image and centered; unsupported SVG features are skipped, images are drawn only from data: URIs, and text is not drawn; the SVG must come from a trusted source, since some inputs take unbounded time or memory Generated from function <span class="tt"><a class="el" href="#acab3da718a8d66c757841f412c733119" title="rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension,...">MR.ImageLoad.fromSvg</a></span>. </p>
+
+</div>
+</div>
 <a id="a74c98160927bc8cc7f5d5b065db7b147" name="a74c98160927bc8cc7f5d5b065db7b147"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a74c98160927bc8cc7f5d5b065db7b147">&#9670;&#160;</a></span>fromTiff()</h2>
 
@@ -370,6 +441,7 @@ Static Public Member Functions</h2></td></tr>
 <hr/>The documentation for this class was generated from the following files:<ul>
 <li><a class="el" href="MRJpeg_8cs.html">MRJpeg.cs</a></li>
 <li><a class="el" href="MRPng_8cs.html">MRPng.cs</a></li>
+<li><a class="el" href="MRSvgImage_8cs.html">MRSvgImage.cs</a></li>
 <li><a class="el" href="MRTiff_8cs.html">MRTiff.cs</a></li>
 <li><a class="el" href="MRImageLoad_8cs.html">MRImageLoad.cs</a></li>
 </ul>

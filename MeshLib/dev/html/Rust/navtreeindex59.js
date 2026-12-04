@@ -1,5 +1,8 @@
 var NAVTREEINDEX59 =
 {
+"structmeshlib_1_1FeatureObject.html#a93a60a607d33e9fe6abff156672aff23":[9,5,1,0,0,412,30],
+"structmeshlib_1_1FeatureObject.html#a9405912ea1a2807ae06d5a38dc2c1200":[9,5,0,0,0,425,23],
+"structmeshlib_1_1FeatureObject.html#a9405912ea1a2807ae06d5a38dc2c1200":[9,5,1,0,0,412,23],
 "structmeshlib_1_1FeatureObject.html#a94e6a3c18a164a6976f643b5ad94a443":[9,5,0,0,0,425,110],
 "structmeshlib_1_1FeatureObject.html#a94e6a3c18a164a6976f643b5ad94a443":[9,5,1,0,0,412,110],
 "structmeshlib_1_1FeatureObject.html#a95201022d2cf93ff9f1126212d03efd6":[9,5,0,0,0,425,32],
@@ -246,8 +249,5 @@ var NAVTREEINDEX59 =
 "structmeshlib_1_1FillHoleMetric.html#aeae0297aac16fbfe453a58cc364a32f9":[9,5,1,0,0,421,1],
 "structmeshlib_1_1FillHoleNicelySettings.html":[9,5,0,0,0,435],
 "structmeshlib_1_1FillHoleNicelySettings.html":[9,5,1,0,0,422],
-"structmeshlib_1_1FillHoleNicelySettings.html#a02170065feec87e742ade7eb5093af30":[9,5,0,0,0,435,11],
-"structmeshlib_1_1FillHoleNicelySettings.html#a02170065feec87e742ade7eb5093af30":[9,5,1,0,0,422,11],
-"structmeshlib_1_1FillHoleNicelySettings.html#a0c9919dd220d95561beaa8fb630c632d":[9,5,0,0,0,435,0],
-"structmeshlib_1_1FillHoleNicelySettings.html#a0c9919dd220d95561beaa8fb630c632d":[9,5,1,0,0,422,0]
+"structmeshlib_1_1FillHoleNicelySettings.html#a02170065feec87e742ade7eb5093af30":[9,5,0,0,0,435,11]
 };
