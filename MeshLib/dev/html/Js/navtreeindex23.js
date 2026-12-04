@@ -1,5 +1,6 @@
 var NAVTREEINDEX23 =
 {
+"classCNCMachineSettings.html#ae2b8c6cc05a7e91e96d82bca47c160d5":[9,4,1,0,183,4],
 "classCameraPointsTriangulationSettings.html":[9,4,1,0,135],
 "classCameraPointsTriangulationSettings.html#a149827120bee1fac0273232d83ed52ea":[9,4,1,0,135,4],
 "classCameraPointsTriangulationSettings.html#a232a5bec92aa00be0f9ca1bec245435b":[9,4,1,0,135,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX23 =
 "classChangePointPointSelectionAction.html#a90948d6d252de1c31888e41651f06342":[9,4,1,0,164,6],
 "classChangePointPointSelectionAction.html#a9486f24ba770d04024ec5b93d90fc5c3":[9,4,1,0,164,0],
 "classChangePointPointSelectionAction.html#aa68604d76d9ca189f562a2afe475c15a":[9,4,1,0,164,7],
-"classChangePointPointSelectionAction.html#aba0010dc19f2596c2bf47675a5d0c0e6":[9,4,1,0,164,3],
-"classChangePointPointSelectionAction.html#adcbe4d90b7a419395fc3c695fa8dc3cf":[9,4,1,0,164,5]
+"classChangePointPointSelectionAction.html#aba0010dc19f2596c2bf47675a5d0c0e6":[9,4,1,0,164,3]
 };

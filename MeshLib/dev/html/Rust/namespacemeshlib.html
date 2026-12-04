@@ -1305,6 +1305,7 @@ Classes</h2></td></tr>
 <tr class="memitem:std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FPdf_5Fref" id="r_std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FPdf_5Fref"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1std__function__void__from__MR__Pdf__ref.html">std_function_void_from_MR_Pdf_ref</a></td></tr>
 <tr class="memitem:std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FSceneLoad_5FResult" id="r_std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FSceneLoad_5FResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1std__function__void__from__MR__SceneLoad__Result.html">std_function_void_from_MR_SceneLoad_Result</a></td></tr>
 <tr class="memitem:std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FSignDetectionMode" id="r_std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FSignDetectionMode"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1std__function__void__from__MR__SignDetectionMode.html">std_function_void_from_MR_SignDetectionMode</a></td></tr>
+<tr class="memitem:std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId" id="r_std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">std_function_void_from_MR_UndirectedEdgeId</a></td></tr>
 <tr class="memitem:std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId_5Fconst_5FMR_5FVector2f_5Fref_5Ffloat" id="r_std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId_5Fconst_5FMR_5FVector2f_5Fref_5Ffloat"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html">std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector2f_ref_float</a></td></tr>
 <tr class="memitem:std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId_5Fconst_5FMR_5FVector3f_5Fref_5Ffloat" id="r_std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId_5Fconst_5FMR_5FVector3f_5Fref_5Ffloat"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float.html">std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector3f_ref_float</a></td></tr>
 <tr class="memitem:std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId_5Ffloat_5Fref_5FMR_5FVector2f_5Fref" id="r_std_5Ffunction_5Fvoid_5Ffrom_5FMR_5FUndirectedEdgeId_5Ffloat_5Fref_5FMR_5FVector2f_5Fref"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html">std_function_void_from_MR_UndirectedEdgeId_float_ref_MR_Vector2f_ref</a></td></tr>
@@ -2628,6 +2629,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a5c5537c529d7c512dfae61b225b127b7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Directs the edges of given contours so that the inside by the even-odd rule is on their left, for fillContourLeftByGraphCut, where the left side is not defined, e.g. after cutMesh splits crossing contours at the crossings, or with nested loops of one direction.  <br /></td></tr>
 <tr class="memitem:af6dc624cf2946e8cca147b6e234dcc89" id="r_af6dc624cf2946e8cca147b6e234dcc89"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6dc624cf2946e8cca147b6e234dcc89">segment_by_graph_cut</a> (topology:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, source:&amp;<a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a>, sink:&amp;<a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a>, metric:&amp;<a class="el" href="structmeshlib_1_1std__function__float__from__MR__EdgeId.html">meshlib::std_function_float_from_MR_EdgeId</a>, progress:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a> &gt;</td></tr>
 <tr class="memdesc:af6dc624cf2946e8cca147b6e234dcc89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds segment that divide mesh on source and sink (source included, sink excluded), by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
+<tr class="memitem:acb7cfc8e14d98066a26dc58266aa920f" id="r_acb7cfc8e14d98066a26dc58266aa920f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb7cfc8e14d98066a26dc58266aa920f">find_min_cut_between_region_boundaries</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, region:&amp;<a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a>, onCutEdge:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a>) -&gt; bool</td></tr>
+<tr class="memdesc:acb7cfc8e14d98066a26dc58266aa920f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the edges of minimal total length separating two boundaries of given region.  <br /></td></tr>
 <tr class="memitem:a51fa2c240142bcb54d634c920018ff91" id="r_a51fa2c240142bcb54d634c920018ff91"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51fa2c240142bcb54d634c920018ff91">fill_contours2_d</a> (mesh:&amp;mut <a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, holeRepresentativeEdges:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__EdgeId.html">meshlib::std_vector_MR_EdgeId</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
 <tr class="memdesc:a51fa2c240142bcb54d634c920018ff91"><td class="mdescLeft">&#160;</td><td class="mdescRight">fill holes with border in same plane (i.e. after cut by plane)  <br /></td></tr>
 <tr class="memitem:ae95a2d877ede6acd802abc834d6b37ad" id="r_ae95a2d877ede6acd802abc834d6b37ad"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae95a2d877ede6acd802abc834d6b37ad">make_fill_contours2_d_plan_cache</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1IFillContours2DPlanCache.html">meshlib::IFillContours2DPlanCache</a> &gt;</td></tr>
@@ -32912,6 +32915,43 @@ Trivial fill with smooth</div></div>
 </div><div class="memdoc">
 <p>Finds all edges of given mesh edges (specified by the tree) that cross or touch given ball (center, radius) Generated from function <span class="tt">MR::findMeshEdgesInBall</span>.</p>
 <p>Calls <span class="tt">MR_findMeshEdgesInBall()</span>. </p>
+
+</div>
+</div>
+<a id="acb7cfc8e14d98066a26dc58266aa920f" name="acb7cfc8e14d98066a26dc58266aa920f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acb7cfc8e14d98066a26dc58266aa920f">&#9670;&#160;</a></span>find_min_cut_between_region_boundaries()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::find_min_cut_between_region_boundaries </td>
+          <td>(</td>
+          <td class="paramtype">mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">region:&amp;<a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">onCutEdge:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds the edges of minimal total length separating two boundaries of given region. </p>
+<p>A boundary is formed by the edges between region faces and not-region faces: a whole boundary loop if it has no hole edges, otherwise each path of the loop between hole edges. Source and sink are the region faces to the left of the first and of the second boundary; the graph cut runs with edgeLengthMetric on a copy of the region, which is faster for small regions. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">onCutEdge</td><td>on success, is called for every edge of the original mesh between region faces on different sides </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false if the region has not exactly two boundaries, or if a face is incident to both of them</dd></dl>
+<p>Generated from function <span class="tt">MR::findMinCutBetweenRegionBoundaries</span>.</p>
+<p>Calls <span class="tt">MR_findMinCutBetweenRegionBoundaries()</span>. </p>
 
 </div>
 </div>

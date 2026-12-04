@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"classPolylineTopology.html#a4b254e6ebc7f946de54479473ed7fe48":[9,4,1,0,744,47],
 "classPolylineTopology.html#a51914f9d7cbed17d3a9bb2efc05828c8":[9,4,1,0,744,55],
 "classPolylineTopology.html#a5266adb6743d51f246b3b42f72119008":[9,4,1,0,744,29],
 "classPolylineTopology.html#a534d0b4ac66a2d968edff52fcf5784b8":[9,4,1,0,744,37],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "classQuadraticForm2d.html#a69afa52172eeb1412b81d558dcc88cab":[9,4,1,0,773,13],
 "classQuadraticForm2d.html#a6d2e958db010954f06286c76db990943":[9,4,1,0,773,10],
 "classQuadraticForm2d.html#a75e848f2d00a7d1064136b78036bbbcf":[9,4,1,0,773,3],
-"classQuadraticForm2d.html#a9640686c9ab0955066f66be84a9931ec":[9,4,1,0,773,1],
-"classQuadraticForm2d.html#aa64f0b21c995bd7caf8c7d8a47682db9":[9,4,1,0,773,0]
+"classQuadraticForm2d.html#a9640686c9ab0955066f66be84a9931ec":[9,4,1,0,773,1]
 };

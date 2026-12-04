@@ -137,6 +137,7 @@ $(function(){initNavTree('MRFillContourByGraphCut_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="MREdgePaths_8h_source.html">MREdgePaths.h</a>&quot;</code><br />
+<code>#include &lt;functional&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="MRFillContourByGraphCut_8h_source.html">Go to the source code of this file.</a></p>
@@ -156,6 +157,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga16d8836f72b8e3e649a34a985dfce1c3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Directs the edges of given contours so that the inside by the even-odd rule is on their left, for <a class="el" href="group__MeshSegmentationGroup.html#gab3e1164ebf68822aab118be88463559f">fillContourLeftByGraphCut</a>, where the left side is not defined, e.g. after <a class="el" href="group__BooleanGroup.html#ga84b6da724860c1e5ac72574b7635c22c">cutMesh</a> splits crossing contours at the crossings, or with nested loops of one direction.  <br /></td></tr>
 <tr class="memitem:ga83df6392f2ec180519c0977c7c2a0db7" id="r_ga83df6392f2ec180519c0977c7c2a0db7"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__MeshSegmentationGroup.html#ga83df6392f2ec180519c0977c7c2a0db7">MR::segmentByGraphCut</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const FaceBitSet &amp;source, const FaceBitSet &amp;sink, const <a class="el" href="group__GeneralGroup.html#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;metric, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
 <tr class="memdesc:ga83df6392f2ec180519c0977c7c2a0db7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds segment that divide mesh on source and sink (source included, sink excluded), by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
+<tr class="memitem:ga6810a53caa720a366a46f652317a3101" id="r_ga6810a53caa720a366a46f652317a3101"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__MeshSegmentationGroup.html#ga6810a53caa720a366a46f652317a3101">MR::findMinCutBetweenRegionBoundaries</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const FaceBitSet &amp;region, const std::function&lt; void(UndirectedEdgeId)&gt; &amp;onCutEdge)</td></tr>
+<tr class="memdesc:ga6810a53caa720a366a46f652317a3101"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the edges of minimal total length separating two boundaries of given region.  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

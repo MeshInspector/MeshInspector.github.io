@@ -145,8 +145,6 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a8181584178875998477093182205f287" id="r_a8181584178875998477093182205f287"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8181584178875998477093182205f287">fromJpeg</a> (typing.Any in_, bool ignoreDecompressErrors=False)</td></tr>
 <tr class="memitem:a3133b1ee3733e87250adef6957c451cc" id="r_a3133b1ee3733e87250adef6957c451cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3133b1ee3733e87250adef6957c451cc">fromPng</a> (os.PathLike|str|bytes path)</td></tr>
 <tr class="memitem:af2b896167399a361569148ac4ca4823d" id="r_af2b896167399a361569148ac4ca4823d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2b896167399a361569148ac4ca4823d">fromPng</a> (typing.Any in_)</td></tr>
-<tr class="memitem:ab0eb510799a540c93a43cbe9bef19939" id="r_ab0eb510799a540c93a43cbe9bef19939"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0eb510799a540c93a43cbe9bef19939">fromSvg</a> (os.PathLike|str|bytes file, <a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a> resolution)</td></tr>
-<tr class="memitem:ac5c6e21c5eb545e16bcf96b8784e85a8" id="r_ac5c6e21c5eb545e16bcf96b8784e85a8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5c6e21c5eb545e16bcf96b8784e85a8">fromSvg</a> (str data, int size, <a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a> resolution)</td></tr>
 <tr class="memitem:a560338db41efa83ccc52a12ad3a1b7c5" id="r_a560338db41efa83ccc52a12ad3a1b7c5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a560338db41efa83ccc52a12ad3a1b7c5">fromTiff</a> (os.PathLike|str|bytes path)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -312,72 +310,6 @@ Static Public Member Functions</h2></td></tr>
           <td>(</td>
           <td class="paramtype">typing.Any</td>          <td class="paramname"><span class="paramname"><em>in_</em></span></td><td>)</td>
           <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="ab0eb510799a540c93a43cbe9bef19939" name="ab0eb510799a540c93a43cbe9bef19939"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab0eb510799a540c93a43cbe9bef19939">&#9670;&#160;</a></span>fromSvg() <span class="overload">[1/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"> <a class="el" href="classmrmeshpy_1_1Image.html">Image</a> mrmeshpy.ImageLoad.fromSvg </td>
-          <td>(</td>
-          <td class="paramtype">os.PathLike | str | bytes</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a></td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-<pre class="fragment">rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension, fewer than 2^29 pixels in total), the SVG is scaled uniformly to fit the image and centered;
-unsupported SVG features are skipped, images are drawn only from data: URIs, and text is not drawn;
-the SVG must come from a trusted source, since some inputs take unbounded time or memory
-</pre> 
-</div>
-</div>
-<a id="ac5c6e21c5eb545e16bcf96b8784e85a8" name="ac5c6e21c5eb545e16bcf96b8784e85a8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac5c6e21c5eb545e16bcf96b8784e85a8">&#9670;&#160;</a></span>fromSvg() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"> <a class="el" href="classmrmeshpy_1_1Image.html">Image</a> mrmeshpy.ImageLoad.fromSvg </td>
-          <td>(</td>
-          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a></td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
         </tr>
       </table>
   </td>

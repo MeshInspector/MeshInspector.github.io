@@ -1,7 +1,5 @@
 var NAVTREEINDEX160 =
 {
-"std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#aec8d58051ee27b9bc9acd39fb6fd1ec8":[9,2,2,0,0,0,0,2,156,5],
-"std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#afe6cc9b52bfc95ac337810da50c0ca64":[9,2,2,0,0,0,0,2,156,12],
 "std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h_source.html":[9,2,2,0,0,0,0,2,156],
 "std__function__expected__void__std__string__from__const__MR__SimpleVolumeMinMax__ref__int_8h.html":[9,2,2,0,0,0,0,2,154],
 "std__function__expected__void__std__string__from__const__MR__SimpleVolumeMinMax__ref__int_8h.html#a2558d1f8323761079bfe171c2d6b9c4b":[9,2,2,0,0,0,0,2,154,12],
@@ -249,5 +247,7 @@ var NAVTREEINDEX160 =
 "std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a06901d49790b70c590b26956c5d928e1":[9,2,2,0,0,0,0,2,187,14],
 "std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a0b44b5a89786841efb1b228eee5e7866":[9,2,2,0,0,0,0,2,187,5],
 "std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a13c183be8407c647c31b107461902388":[9,2,2,0,0,0,0,2,187,8],
-"std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a3e3c56ff5bea812c501fc6416b2ee6b9":[9,2,2,0,0,0,0,2,187,7]
+"std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a3e3c56ff5bea812c501fc6416b2ee6b9":[9,2,2,0,0,0,0,2,187,7],
+"std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a45d06de5e14d7bc60d8a52950fc61a27":[9,2,2,0,0,0,0,2,187,11],
+"std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a4d92a0c2c0495fa681aa511c324a0259":[9,2,2,0,0,0,0,2,187,6]
 };

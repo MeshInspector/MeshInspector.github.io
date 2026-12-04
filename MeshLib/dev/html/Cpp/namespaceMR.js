@@ -92,8 +92,6 @@ var namespaceMR =
       [ "fromJpeg", "group__GeneralGroup.html#ga0f43a454e97ee78fa473a9897582dbee", null ],
       [ "fromPng", "group__GeneralGroup.html#ga8d83024914b3d9f2528822db2991c69a", null ],
       [ "fromPng", "group__GeneralGroup.html#ga307c90c18a4c76238088f90d44fa96fd", null ],
-      [ "fromSvg", "namespaceMR_1_1ImageLoad.html#ac2551e24e63034acf91ce7ed97733ab4", null ],
-      [ "fromSvg", "namespaceMR_1_1ImageLoad.html#a5cf832d4aaee8b3d2f7383773f28697b", null ],
       [ "fromTiff", "group__GeneralGroup.html#ga7aa85481e130d6308bc8ddae1581f9c4", null ]
     ] ],
     [ "ImageSave", "namespaceMR_1_1ImageSave.html", [
@@ -2605,6 +2603,7 @@ var namespaceMR =
     [ "findMaxVectorDim", "group__AABBTreeGroup.html#ga562052fddd56327be07ffe8c0cc7f7af", null ],
     [ "findMaxVectorDim", "group__AABBTreeGroup.html#ga7fcb33a674ea8b57ac858e40d42e26e3", null ],
     [ "findMeshEdgesInBall", "group__AABBTreeGroup.html#ga9b1841d067ce666f118cf38820ca25d4", null ],
+    [ "findMinCutBetweenRegionBoundaries", "group__MeshSegmentationGroup.html#ga6810a53caa720a366a46f652317a3101", null ],
     [ "findMinimalSpanningTree", "group__TunnelDetectorGroup.html#gaac4cbc64c1b48568de5c3e6659d9852a", null ],
     [ "findMultiBoundaryNeighborhoodVerts", "group__TunnelDetectorGroup.html#gae8df46db246a068ec0f20709e910b989", null ],
     [ "findMultipleEdges", "group__MeshFixerGroup.html#ga81e1fcab0f64d4bdb4ccf19d7e67bae1", null ],

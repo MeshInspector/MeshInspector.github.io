@@ -1,7 +1,5 @@
 var NAVTREEINDEX134 =
 {
-"classMR_1_1PlanarTriangulation_1_1Const__TriangulationParameters.html#afd1e2d64d18177832e9c167cc7b218e7":[9,3,0,0,0,1620,6,6],
-"classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html":[9,3,0,0,0,1620,9],
 "classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html":[9,3,0,0,0,1620,7],
 "classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a18ee4f34334f3021a750a5931e9ef9df":[9,3,0,0,0,1620,7,8],
 "classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a1b4295b83947ce66acb52d8f4ebfddcb":[9,3,0,0,0,1620,7,2],
@@ -249,5 +247,7 @@ var NAVTREEINDEX134 =
 "classMR_1_1PointMeasurementObject.html#a4be3ac1ef6b47643505c1955b5229bd4":[9,3,0,0,0,1633,25],
 "classMR_1_1PointMeasurementObject.html#a4c0766b00af5568cc3cdf2d3078a9b90":[9,3,0,0,0,1633,55],
 "classMR_1_1PointMeasurementObject.html#a4c7441c1bcd7073b168cde02a2cebbd2":[9,3,0,0,0,1633,2],
-"classMR_1_1PointMeasurementObject.html#a4c7eeca60200c44d4987ef1082b39fae":[9,3,0,0,0,1633,59]
+"classMR_1_1PointMeasurementObject.html#a4c7eeca60200c44d4987ef1082b39fae":[9,3,0,0,0,1633,59],
+"classMR_1_1PointMeasurementObject.html#a523e9b93973c8dceaeec1650489c938f":[9,3,0,0,0,1633,14],
+"classMR_1_1PointMeasurementObject.html#a54fc9b516dbcbbde5f47c545e1521c84":[9,3,0,0,0,1633,1]
 };

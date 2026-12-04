@@ -1,7 +1,5 @@
 var NAVTREEINDEX121 =
 {
-"classMR_1_1Mesh.html#a466f6cad2b51436a361e61648f2fb865":[9,3,0,0,0,1460,4],
-"classMR_1_1Mesh.html#a504c6630e7c1492cbe741522640f0d95":[9,3,0,0,0,1460,33],
 "classMR_1_1Mesh.html#a57a1d23b8ef40eeaf0069cb2e09db3e6":[9,3,0,0,0,1460,22],
 "classMR_1_1Mesh.html#a6ea37e2c3415fdc14f7fdbc23ba80fd5":[9,3,0,0,0,1460,28],
 "classMR_1_1Mesh.html#a7cc16cd06f46f37d34711f74f5c249f1":[9,3,0,0,0,1460,6],
@@ -249,5 +247,7 @@ var NAVTREEINDEX121 =
 "classMR_1_1MeshBuilder_1_1UniteCloseParams.html#ac50ae0a8b87349abb1014331b4286a99":[9,3,0,0,0,1463,14,7],
 "classMR_1_1MeshBuilder_1_1UniteCloseParams.html#af450b903e2ec0b09d9e542d571a747b6":[9,3,0,0,0,1463,14,6],
 "classMR_1_1MeshBuilder_1_1VertDuplication.html":[9,3,0,0,0,1463,15],
-"classMR_1_1MeshBuilder_1_1VertDuplication.html#a1f5c612a3f4c91738389e921df16541c":[9,3,0,0,0,1463,15,0]
+"classMR_1_1MeshBuilder_1_1VertDuplication.html#a1f5c612a3f4c91738389e921df16541c":[9,3,0,0,0,1463,15,0],
+"classMR_1_1MeshBuilder_1_1VertDuplication.html#a24285012d758c5d9f22fb638dffd3f01":[9,3,0,0,0,1463,15,4],
+"classMR_1_1MeshBuilder_1_1VertDuplication.html#a30a09ee3b1ab07d852f581c8fbc29da5":[9,3,0,0,0,1463,15,5]
 };

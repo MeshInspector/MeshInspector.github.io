@@ -1,5 +1,6 @@
 var NAVTREEINDEX42 =
 {
+"MRFeatures_8h.html#a5cd671f3d90295fcd91bbae9719678df":[9,2,2,0,0,0,0,1,104,151],
 "MRFeatures_8h.html#a5d05749be54b0f360cc81299bfe6afa6":[9,2,2,0,0,0,0,1,104,101],
 "MRFeatures_8h.html#a5e35b1ec269b5f1732015f56522bcd5b":[9,2,2,0,0,0,0,1,104,284],
 "MRFeatures_8h.html#a5ef32f217af710f0376546a7784aaf68":[9,2,2,0,0,0,0,1,104,172],
@@ -234,10 +235,12 @@ var NAVTREEINDEX42 =
 "MRFewSmallest_8h.html#ae8e03535230da6354673f1026174e87e":[9,2,2,0,0,0,0,1,105,4],
 "MRFewSmallest_8h_source.html":[9,2,2,0,0,0,0,1,105],
 "MRFillContourByGraphCut_8h.html":[9,2,2,0,0,0,0,1,107],
-"MRFillContourByGraphCut_8h.html#a46e2412bf1c692791fec54590cb9c395":[9,2,2,0,0,0,0,1,107,3],
-"MRFillContourByGraphCut_8h.html#a63f65f6797bc728de360a4cb968a7c67":[9,2,2,0,0,0,0,1,107,0],
-"MRFillContourByGraphCut_8h.html#ab668f40d99a7f0161cc7e04d71668f33":[9,2,2,0,0,0,0,1,107,2],
-"MRFillContourByGraphCut_8h.html#af209dacb6f32fc83671230193a2a342b":[9,2,2,0,0,0,0,1,107,1],
+"MRFillContourByGraphCut_8h.html#a46e2412bf1c692791fec54590cb9c395":[9,2,2,0,0,0,0,1,107,5],
+"MRFillContourByGraphCut_8h.html#a63f65f6797bc728de360a4cb968a7c67":[9,2,2,0,0,0,0,1,107,1],
+"MRFillContourByGraphCut_8h.html#a6798336eb057ab34150b57958bf4e28f":[9,2,2,0,0,0,0,1,107,3],
+"MRFillContourByGraphCut_8h.html#ab668f40d99a7f0161cc7e04d71668f33":[9,2,2,0,0,0,0,1,107,4],
+"MRFillContourByGraphCut_8h.html#ac90f172cd2d45916973f64d39ca6b502":[9,2,2,0,0,0,0,1,107,0],
+"MRFillContourByGraphCut_8h.html#af209dacb6f32fc83671230193a2a342b":[9,2,2,0,0,0,0,1,107,2],
 "MRFillContourByGraphCut_8h_source.html":[9,2,2,0,0,0,0,1,107],
 "MRFillContour_8h.html":[9,2,2,0,0,0,0,1,106],
 "MRFillContour_8h.html#a7b0f6a976017544da34b674bbda4d275":[9,2,2,0,0,0,0,1,106,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX42 =
 "MRFillContours2D_8h.html":[9,2,2,0,0,0,0,1,108],
 "MRFillContours2D_8h.html#a01371398139dd10a836844dd22bb165f":[9,2,2,0,0,0,0,1,108,1],
 "MRFillContours2D_8h.html#a09b338703c75be097b80aba92c43f358":[9,2,2,0,0,0,0,1,108,6],
-"MRFillContours2D_8h.html#a1efe94587ba4de74264c44594b084e09":[9,2,2,0,0,0,0,1,108,8],
-"MRFillContours2D_8h.html#a37718075d8c6358dc186b8298e6c6d1e":[9,2,2,0,0,0,0,1,108,4],
-"MRFillContours2D_8h.html#a612f3e3283b2babd3ec5f73e29bfd93c":[9,2,2,0,0,0,0,1,108,3],
-"MRFillContours2D_8h.html#a858df18b99bad479b69025cb19a7ae98":[9,2,2,0,0,0,0,1,108,2]
+"MRFillContours2D_8h.html#a1efe94587ba4de74264c44594b084e09":[9,2,2,0,0,0,0,1,108,8]
 };

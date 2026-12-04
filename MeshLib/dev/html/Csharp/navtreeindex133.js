@@ -1,7 +1,5 @@
 var NAVTREEINDEX133 =
 {
-"classMR_1_1Parabolad.html#a5aef7b24b9d0acf8b3e35d3921fa4a3b":[9,3,0,0,0,1608,2],
-"classMR_1_1Parabolad.html#ac1f6304f9d5b441505bdf5b311beb5ce":[9,3,0,0,0,1608,5],
 "classMR_1_1Parabolad.html#ae47df485bf181903d7483840e7826bce":[9,3,0,0,0,1608,6],
 "classMR_1_1Parabolaf.html":[9,3,0,0,0,1609],
 "classMR_1_1Parabolaf.html#a08d5f99bbbde31da5f5799a817c1193a":[9,3,0,0,0,1609,3],
@@ -249,5 +247,7 @@ var NAVTREEINDEX133 =
 "classMR_1_1PlanarTriangulation_1_1Const__TriangulationParameters.html#ab18db8c33708b83facac33e28215c1d4":[9,3,0,0,0,1620,6,8],
 "classMR_1_1PlanarTriangulation_1_1Const__TriangulationParameters.html#ad573b835eea913689be9b667fff0f6d9":[9,3,0,0,0,1620,6,2],
 "classMR_1_1PlanarTriangulation_1_1Const__TriangulationParameters.html#ad5974f49076243f83789085572ac2230":[9,3,0,0,0,1620,6,1],
-"classMR_1_1PlanarTriangulation_1_1Const__TriangulationParameters.html#ad9f309ab141b9b70d58db561c2a21f47":[9,3,0,0,0,1620,6,0]
+"classMR_1_1PlanarTriangulation_1_1Const__TriangulationParameters.html#ad9f309ab141b9b70d58db561c2a21f47":[9,3,0,0,0,1620,6,0],
+"classMR_1_1PlanarTriangulation_1_1Const__TriangulationParameters.html#afd1e2d64d18177832e9c167cc7b218e7":[9,3,0,0,0,1620,6,6],
+"classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html":[9,3,0,0,0,1620,9]
 };

@@ -1,8 +1,5 @@
 var NAVTREEINDEX67 =
 {
-"structMR_1_1EdgePointT.html":[9,0,0,19,227],
-"structMR_1_1EdgeSegmentT.html":[9,0,0,19,229],
-"structMR_1_1EdgeTri.html":[9,0,0,1,21],
 "structMR_1_1EdgeTri.html#a45de5d714a586bda433f476169bb81ef":[9,0,0,1,21,1],
 "structMR_1_1EdgeTri.html#a75d3cbfc185bb135fa0ecacfa0eea64e":[9,0,0,1,21,2],
 "structMR_1_1EdgeTri.html#abc6f03d4ca7344789c80a99a10605739":[9,0,0,1,21,0],
@@ -249,5 +246,8 @@ var NAVTREEINDEX67 =
 "structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec2_01_4.html":[9,0,1,0,1,17,0,6],
 "structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec2_01_4.html":[9,0,2,0,1,6,0,6],
 "structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec4_01_4.html":[9,0,1,0,1,17,0,7],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec4_01_4.html":[9,0,2,0,1,6,0,7]
+"structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec4_01_4.html":[9,0,2,0,1,6,0,7],
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html":[9,0,1,0,1,18,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html":[9,0,2,0,1,7,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1CurveParams.html#a70593a72a82e65c0669e7eeaea91274e":[9,0,1,0,1,18,0,0]
 };

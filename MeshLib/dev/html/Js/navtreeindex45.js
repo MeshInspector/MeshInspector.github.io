@@ -1,5 +1,6 @@
 var NAVTREEINDEX45 =
 {
+"classMergeVolumePartSettings.html#ae23a4d97b81030c55e92f068116c9b8d":[9,4,1,0,547,8],
 "classMesh.html":[9,4,1,0,548],
 "classMesh.html#a0105505c0ada679097364e580dc5301e":[9,4,1,0,548,176],
 "classMesh.html#a062bed781844d1b2197dfec566407df4":[9,4,1,0,548,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX45 =
 "classMeshBuilder_1_1Triangle.html#a7aebb75d0ef326bdfc9865cdd35bdcbd":[9,4,0,0,15,3,0],
 "classMeshBuilder_1_1Triangle.html#a7aebb75d0ef326bdfc9865cdd35bdcbd":[9,4,1,0,3,3,0],
 "classMeshBuilder_1_1Triangle.html#aa5d28c472112f48ebbb790b0588b0995":[9,4,0,0,15,3,4],
-"classMeshBuilder_1_1Triangle.html#aa5d28c472112f48ebbb790b0588b0995":[9,4,1,0,3,3,4],
-"classMeshBuilder_1_1Triangle.html#aab96982cb415ef1c8bbdb7477686e8db":[9,4,0,0,15,3,2]
+"classMeshBuilder_1_1Triangle.html#aa5d28c472112f48ebbb790b0588b0995":[9,4,1,0,3,3,4]
 };

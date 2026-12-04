@@ -1,7 +1,5 @@
 var NAVTREEINDEX60 =
 {
-"group__MeshNormalsGroup.html#ga7b42ab138289c2be7e30986671f2a773":[9,0,0,9,5,7],
-"group__MeshNormalsGroup.html#ga825d07f824fb53d09c6b1bef59a494fa":[9,0,0,9,5,4],
 "group__MeshNormalsGroup.html#gaa5b7b1b62db0c38010925f94be955036":[9,0,0,9,5,6],
 "group__MeshNormalsGroup.html#gade8bb0a85e5a0e9f0038065ea5bcd9cf":[9,0,0,9,5,2],
 "group__MeshNormalsGroup.html#gae0d9f93e52c6de06a13b82bdcd6c69b5":[9,0,0,9,5,3],
@@ -60,11 +58,12 @@ var NAVTREEINDEX60 =
 "group__MeshSaveObjGroup.html#ga1a5490e813e3e91930caa8d81073f715":[9,0,0,2,14,1],
 "group__MeshSaveObjGroup.html#ga72979120d0709cf01e854d8d25814a5c":[9,0,0,2,14,2],
 "group__MeshSegmentationGroup.html":[9,0,0,6],
-"group__MeshSegmentationGroup.html#ga16d8836f72b8e3e649a34a985dfce1c3":[9,0,0,6,2],
-"group__MeshSegmentationGroup.html#ga46d905801bbc9f1713086eceb50f7799":[9,0,0,6,5],
-"group__MeshSegmentationGroup.html#ga523c39ef67221263d3946ae1621fa9e4":[9,0,0,6,4],
+"group__MeshSegmentationGroup.html#ga16d8836f72b8e3e649a34a985dfce1c3":[9,0,0,6,3],
+"group__MeshSegmentationGroup.html#ga46d905801bbc9f1713086eceb50f7799":[9,0,0,6,6],
+"group__MeshSegmentationGroup.html#ga523c39ef67221263d3946ae1621fa9e4":[9,0,0,6,5],
 "group__MeshSegmentationGroup.html#ga60ce8ecdf324e3ba1847b97a26909194":[9,0,0,6,1],
-"group__MeshSegmentationGroup.html#ga83df6392f2ec180519c0977c7c2a0db7":[9,0,0,6,3],
+"group__MeshSegmentationGroup.html#ga6810a53caa720a366a46f652317a3101":[9,0,0,6,2],
+"group__MeshSegmentationGroup.html#ga83df6392f2ec180519c0977c7c2a0db7":[9,0,0,6,4],
 "group__MeshSegmentationGroup.html#gab3e1164ebf68822aab118be88463559f":[9,0,0,6,0],
 "group__MeshSubdivideGroup.html":[9,0,0,9,7],
 "group__MeshSubdivideGroup.html#ga2945f01bc7025b2ea3ee5ae3fdb9d369":[9,0,0,9,7,1],
@@ -249,5 +248,6 @@ var NAVTREEINDEX60 =
 "group__SurfacePathGroup.html#ga2e859da5422bb433cd50959d4c1f5c3c":[9,0,0,19,2127],
 "group__SurfacePathGroup.html#ga2f7c1aea16986258c61ae83c1541d3f6":[9,0,0,15,48],
 "group__SurfacePathGroup.html#ga2f7c1aea16986258c61ae83c1541d3f6":[9,0,0,19,3111],
-"group__SurfacePathGroup.html#ga35d5a8577df4b958e7725f2b2406c9c1":[9,0,0,15,61]
+"group__SurfacePathGroup.html#ga35d5a8577df4b958e7725f2b2406c9c1":[9,0,0,15,61],
+"group__SurfacePathGroup.html#ga377401ceaf2122bc30a61a0eab94847d":[9,0,0,15,54]
 };

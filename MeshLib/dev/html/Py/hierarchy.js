@@ -210,6 +210,9 @@ var hierarchy =
     [ "mrmeshpy.Const_func_void_from_Id_ObjTag_MeshOrPoints_ProjectionResult", "classmrmeshpy_1_1Const__func__void__from__Id__ObjTag__MeshOrPoints__ProjectionResult.html", [
       [ "mrmeshpy.func_void_from_Id_ObjTag_MeshOrPoints_ProjectionResult", "classmrmeshpy_1_1func__void__from__Id__ObjTag__MeshOrPoints__ProjectionResult.html", null ]
     ] ],
+    [ "mrmeshpy.Const_func_void_from_Id_UndirectedEdgeTag", "classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag.html", [
+      [ "mrmeshpy.func_void_from_Id_UndirectedEdgeTag", "classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag.html", null ]
+    ] ],
     [ "mrmeshpy.Const_func_void_from_Id_UndirectedEdgeTag_float_Vector2_float", "classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html", [
       [ "mrmeshpy.func_void_from_Id_UndirectedEdgeTag_float_Vector2_float", "classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html", null ]
     ] ],

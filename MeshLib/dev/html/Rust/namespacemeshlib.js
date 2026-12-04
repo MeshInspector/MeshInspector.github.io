@@ -38,8 +38,6 @@ var namespacemeshlib =
       [ "from_jpeg_3", "namespacemeshlib_1_1image__load.html#af5fa31ca92900a803212805f128fc777", null ],
       [ "from_png_std_filesystem_path", "namespacemeshlib_1_1image__load.html#a12fc17742f81678171dbd2838c48cd02", null ],
       [ "from_png_std_istream", "namespacemeshlib_1_1image__load.html#a28e264ed399fc0a8c33221568a1e9dda", null ],
-      [ "from_svg_2", "namespacemeshlib_1_1image__load.html#ac84a5dd9f8c124338ed07080ce7b4d54", null ],
-      [ "from_svg_3", "namespacemeshlib_1_1image__load.html#af869e3546e70594d2eb4eee3e2cb447d", null ],
       [ "from_tiff", "namespacemeshlib_1_1image__load.html#a101f92eb708ea737bef78fce5798e416", null ]
     ] ],
     [ "image_save", "namespacemeshlib_1_1image__save.html", [
@@ -1160,6 +1158,7 @@ var namespacemeshlib =
     [ "std_function_void_from_MR_Pdf_ref", "structmeshlib_1_1std__function__void__from__MR__Pdf__ref.html", "structmeshlib_1_1std__function__void__from__MR__Pdf__ref" ],
     [ "std_function_void_from_MR_SceneLoad_Result", "structmeshlib_1_1std__function__void__from__MR__SceneLoad__Result.html", "structmeshlib_1_1std__function__void__from__MR__SceneLoad__Result" ],
     [ "std_function_void_from_MR_SignDetectionMode", "structmeshlib_1_1std__function__void__from__MR__SignDetectionMode.html", "structmeshlib_1_1std__function__void__from__MR__SignDetectionMode" ],
+    [ "std_function_void_from_MR_UndirectedEdgeId", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector2f_ref_float", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector3f_ref_float", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float.html", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_float_ref_MR_Vector2f_ref", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html", "structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref" ],
@@ -3012,6 +3011,7 @@ var namespacemeshlib =
     [ "find_max_distance_sq_point_cloud", "namespacemeshlib.html#af37a1e8d0e1239a2953438daf8520bd2", null ],
     [ "find_max_projection_on_polyline", "namespacemeshlib.html#a4e665673f225309c8b62de632132c487", null ],
     [ "find_mesh_edges_in_ball", "namespacemeshlib.html#adb469f29f2c481b47f8fc18788deec1b", null ],
+    [ "find_min_cut_between_region_boundaries", "namespacemeshlib.html#acb7cfc8e14d98066a26dc58266aa920f", null ],
     [ "find_minimal_spanning_tree", "namespacemeshlib.html#a4dcfaf1b44cfb0ed3c9dea08ab155b95", null ],
     [ "find_multi_boundary_neighborhood_verts", "namespacemeshlib.html#a52d295397d9020c3fbbfce9bfe77ac24", null ],
     [ "find_multiple_edges", "namespacemeshlib.html#abe72caca31ee8d25067d5fd0c11afdc7", null ],

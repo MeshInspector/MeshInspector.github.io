@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"classFaceDistancesSettings.html#a6befc459ef523747938c414d1126f531":[9,4,1,0,367,1],
 "classFaceDistancesSettings.html#ad04f504fb68961fc358ebc7183e6cf9e":[9,4,1,0,367,0],
 "classFaceDistancesSettings.html#af8942e416c35afa78cc27a3ec3ff7448":[9,4,1,0,367,6],
 "classFaceFace.html":[9,4,1,0,368],
@@ -248,6 +249,5 @@ var NAVTREEINDEX33 =
 "classFastWindingNumber.html#a25cdfbed00524d07e8971a2e2d63d756":[9,4,1,0,379,6],
 "classFastWindingNumber.html#a49f728981dfe3483d1a22c53f4635e6c":[9,4,1,0,379,4],
 "classFastWindingNumber.html#a62bbcef25ea0fb6adf1b01ac7d6ee356":[9,4,1,0,379,7],
-"classFastWindingNumber.html#a9729c4b2a61efe3ae41a6fcb4e91de71":[9,4,1,0,379,1],
-"classFastWindingNumber.html#abc10daa3595c661a1ab086729094a25e":[9,4,1,0,379,5]
+"classFastWindingNumber.html#a9729c4b2a61efe3ae41a6fcb4e91de71":[9,4,1,0,379,1]
 };

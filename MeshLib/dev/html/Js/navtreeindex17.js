@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"classAlphaShapeStats.html#aa5ba5c3caf7a3e0cb2740a8905d704cf":[9,4,1,0,48,1],
 "classAlphaShapeStats.html#aa628873a3f532600637823dc6341c6d4":[9,4,1,0,48,6],
 "classAlphaShapeStats.html#acd96c9c567ca0d8bb11e321ae65a26fc":[9,4,1,0,48,5],
 "classAlphaShapeStats.html#aed618c481b89b2a8b073d8011a476ede":[9,4,1,0,48,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "classBSplineSurface.html#a51c4ea48cbb4dbac910f4c353566b14e":[9,4,1,0,112,14],
 "classBSplineSurface.html#a5b58c7e6b7e81c93d9e16b7b5e5e354c":[9,4,1,0,112,10],
 "classBSplineSurface.html#a83f6a4238c04c6299dcb85307e7d7415":[9,4,1,0,112,9],
-"classBSplineSurface.html#a9f2429884a4f4af0822ee3fa461904c5":[9,4,1,0,112,8],
-"classBSplineSurface.html#aa7708ba3582098c3a7943987b199ce59":[9,4,1,0,112,7]
+"classBSplineSurface.html#a9f2429884a4f4af0822ee3fa461904c5":[9,4,1,0,112,8]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"classEmbeddedStructureParameters.html#a84b15cef724417fe8f09bc1c89510341":[9,4,1,0,276,4],
 "classEmbeddedStructureParameters.html#ab960f469a616d808febc571d17f4b7f0":[9,4,1,0,276,1],
 "classEmbeddedStructureParameters.html#abc5e2f490aecaa476d712f9296fd656b":[9,4,1,0,276,10],
 "classEmbeddedStructureParameters.html#af61309ceae57bca38b55b00fc739e7f9":[9,4,1,0,276,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "classFaceDistancesSettings.html#a056ce0d000a4515168befb406ad0bff8":[9,4,1,0,367,4],
 "classFaceDistancesSettings.html#a0b21dcc508f97d7166f25355bb5164a3":[9,4,1,0,367,3],
 "classFaceDistancesSettings.html#a21cd56cc855f5c00d21c287cedd34f56":[9,4,1,0,367,2],
-"classFaceDistancesSettings.html#a2bc55641952ade1608d8d4fbb1206df5":[9,4,1,0,367,5],
-"classFaceDistancesSettings.html#a6befc459ef523747938c414d1126f531":[9,4,1,0,367,1]
+"classFaceDistancesSettings.html#a2bc55641952ade1608d8d4fbb1206df5":[9,4,1,0,367,5]
 };

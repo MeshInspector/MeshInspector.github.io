@@ -1,7 +1,5 @@
 var NAVTREEINDEX11 =
 {
-"classMR_1_1PointToPlaneAligningTransform.html#a96303d3a4594c31c1b4db090f1d48043":[9,0,0,0,8,1,3],
-"classMR_1_1PointToPlaneAligningTransform.html#aa73beee9c704c6383e28a4f2ef68f1f9":[9,0,0,0,8,1,0],
 "classMR_1_1PointToPlaneAligningTransform.html#aaab037d0039ed961116c7af28bd59347":[9,0,0,0,8,1,6],
 "classMR_1_1PointToPlaneAligningTransform.html#ac063a17fa743ac58c5fbc9ad217c5198":[9,0,0,0,8,1,11],
 "classMR_1_1PointToPlaneAligningTransform.html#adbd14cc29a38750565424a2b6f985597":[9,0,0,0,8,1,5],
@@ -249,5 +247,7 @@ var NAVTREEINDEX11 =
 "classMR_1_1RenderWrapObject_1_1detail_1_1BasicWrapperTargetUntyped.html":[9,0,1,0,1,47,0,0],
 "classMR_1_1RenderWrapObject_1_1detail_1_1BasicWrapperTargetUntyped.html":[9,0,2,0,1,29,0,0],
 "classMR_1_1RenderWrapObject_1_1detail_1_1BasicWrapperTargetUntyped.html#accd812ab77a105a8bee866ccd51d0d9d":[9,0,1,0,1,47,0,0,0],
-"classMR_1_1RenderWrapObject_1_1detail_1_1BasicWrapperTargetUntyped.html#accd812ab77a105a8bee866ccd51d0d9d":[9,0,2,0,1,29,0,0,0]
+"classMR_1_1RenderWrapObject_1_1detail_1_1BasicWrapperTargetUntyped.html#accd812ab77a105a8bee866ccd51d0d9d":[9,0,2,0,1,29,0,0,0],
+"classMR_1_1ResetSceneMenuItem.html":[9,0,0,19,80],
+"classMR_1_1RestoringStreamsSink.html":[9,0,0,3,10]
 };

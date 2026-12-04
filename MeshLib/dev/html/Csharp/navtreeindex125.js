@@ -1,7 +1,5 @@
 var NAVTREEINDEX125 =
 {
-"classMR_1_1MeshToDistanceMapParams.html#abca3f546fc7c21b946acd4ec8dea92bf":[9,3,0,0,0,1496,2],
-"classMR_1_1MeshToDistanceMapParams.html#accebc8ada019cb41454f9283960b83e7":[9,3,0,0,0,1496,14],
 "classMR_1_1MeshToDistanceMapParams.html#ad1ea01a48ca8b6c857e656a802a220ae":[9,3,0,0,0,1496,11],
 "classMR_1_1MeshToDistanceMapParams.html#aea9f4d5ea1cc2dd37ed842f35ed65d71":[9,3,0,0,0,1496,10],
 "classMR_1_1MeshToDistanceMapParams.html#af0aaf53cecbd8b3866f1cfbafd27e379":[9,3,0,0,0,1496,0],
@@ -249,5 +247,7 @@ var NAVTREEINDEX125 =
 "classMR_1_1MultiwayICP.html#ad2f07dda4a5478ad6f85163e8e1b08d8":[9,3,0,0,0,1515,5],
 "classMR_1_1MultiwayICP.html#adc72d721bc443d2a5386600ac02245db":[9,3,0,0,0,1515,6],
 "classMR_1_1MultiwayICPSamplingParameters.html":[9,3,0,0,0,1516],
-"classMR_1_1MultiwayICPSamplingParameters.html#a1ca04452c7afca249c072c61522ae65d":[9,3,0,0,0,1516,0]
+"classMR_1_1MultiwayICPSamplingParameters.html#a1ca04452c7afca249c072c61522ae65d":[9,3,0,0,0,1516,0],
+"classMR_1_1MultiwayICPSamplingParameters.html#a37aebe208bd0e78a83602d5e998af924":[9,3,0,0,0,1516,4],
+"classMR_1_1MultiwayICPSamplingParameters.html#a48bd9dd98342105b5d0d51738cb27e80":[9,3,0,0,0,1516,9]
 };

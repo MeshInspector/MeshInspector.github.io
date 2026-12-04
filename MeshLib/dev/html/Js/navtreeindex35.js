@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"classFeatures_1_1MeasureResult__BasicPart.html#aa302f94342c4489066302faa1f5a0a04":[9,4,1,0,0,6,4],
 "classFeatures_1_1MeasureResult__Distance.html":[9,4,0,0,3,7],
 "classFeatures_1_1MeasureResult__Distance.html":[9,4,1,0,0,7],
 "classFeatures_1_1MeasureResult__Distance.html#a3872eadf801a5770d09efb94392b47e0":[9,4,0,0,3,7,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "classFillHoleNicelySettings.html#a8e61fc0f646687f61e11409adbab3f17":[9,4,1,0,387,8],
 "classFillHoleNicelySettings.html#ab0287c5009da8925cb780c68480f655e":[9,4,1,0,387,3],
 "classFillHoleNicelySettings.html#ab6d11e7923b2f4914ab2789bd37269b5":[9,4,1,0,387,0],
-"classFillHoleNicelySettings.html#ad66f986763d36157c40efe3e70499a2f":[9,4,1,0,387,1],
-"classFillHoleParams.html":[9,4,1,0,388]
+"classFillHoleNicelySettings.html#ad66f986763d36157c40efe3e70499a2f":[9,4,1,0,387,1]
 };

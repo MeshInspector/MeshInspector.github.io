@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"classRaster.html#ad39e894cfb2b60b6b7b3f6e396e36a5d":[9,4,1,0,781,5],
 "classRasterInfo.html":[9,4,1,0,782],
 "classRasterInfo.html#a24845ad8e4c73b6cc1a46598c97023b3":[9,4,1,0,782,1],
 "classRasterInfo.html#a6c5359acc4a07d7d85a1b8af8e775a9b":[9,4,1,0,782,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "classRigidScaleXf3d.html#a8831d0108b9294d0ebbaeec2ccbcfb66":[9,4,1,0,795,1],
 "classRigidScaleXf3d.html#a9b84202d42b29282bf127a02434f0f3b":[9,4,1,0,795,6],
 "classRigidScaleXf3d.html#a9ed01884cc925b34d74118a86fef7759":[9,4,1,0,795,8],
-"classRigidScaleXf3d.html#ab35b542b7347fbc41e7a22c8c2aaab17":[9,4,1,0,795,7],
-"classRigidScaleXf3d.html#ad060bb57f4cca56d47f0346d7eb7e75a":[9,4,1,0,795,5]
+"classRigidScaleXf3d.html#ab35b542b7347fbc41e7a22c8c2aaab17":[9,4,1,0,795,7]
 };

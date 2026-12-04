@@ -1,7 +1,5 @@
 var NAVTREEINDEX114 =
 {
-"MRTriPoint_8h.html#af8b810bce95ee4590b78cb1f7fdbb99c":[9,2,2,0,0,0,0,1,378,18],
-"MRTriPoint_8h.html#afe1bd20c92f3fbe6cf9bf1ff42c73939":[9,2,2,0,0,0,0,1,378,45],
 "MRTriPoint_8h_source.html":[9,2,2,0,0,0,0,1,378],
 "MRTriangleIntersection_8h.html":[9,2,2,0,0,0,0,1,372],
 "MRTriangleIntersection_8h.html#a15f8d5cb4f819286e054202b9fd03f4e":[9,2,2,0,0,0,0,1,372,16],
@@ -249,5 +247,7 @@ var NAVTREEINDEX114 =
 "MRUnionFind_8h.html#a6f6de9d2b4153747b09a72b82990d2ba":[9,2,2,0,0,0,0,1,382,131],
 "MRUnionFind_8h.html#a724844ab6106b33b1f83ad35609d4f28":[9,2,2,0,0,0,0,1,382,11],
 "MRUnionFind_8h.html#a75c1b95c89ae7cbeb4311a2d76d5a4f8":[9,2,2,0,0,0,0,1,382,71],
-"MRUnionFind_8h.html#a788ff31e8fbff7e83a6b265a8899b8d7":[9,2,2,0,0,0,0,1,382,74]
+"MRUnionFind_8h.html#a788ff31e8fbff7e83a6b265a8899b8d7":[9,2,2,0,0,0,0,1,382,74],
+"MRUnionFind_8h.html#a78a4ce78e8df7fef5f374ec2f2e7f367":[9,2,2,0,0,0,0,1,382,36],
+"MRUnionFind_8h.html#a7a1d49c2bb075ba9204916a120c00712":[9,2,2,0,0,0,0,1,382,72]
 };

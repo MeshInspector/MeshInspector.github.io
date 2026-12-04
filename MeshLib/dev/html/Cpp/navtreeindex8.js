@@ -1,7 +1,5 @@
 var NAVTREEINDEX8 =
 {
-"classMR_1_1ChangeOnePointInPolylineAction.html#aef7c7a81af0f8a8b89d020602c31298d":[9,0,0,4,25,0],
-"classMR_1_1ChangePointCloudAction.html":[9,0,0,4,17],
 "classMR_1_1ChangePointCloudAction.html":[9,0,0,19,168],
 "classMR_1_1ChangePointCloudNormalsAction.html":[9,0,0,4,20],
 "classMR_1_1ChangePointCloudNormalsAction.html":[9,0,0,19,171],
@@ -249,5 +247,7 @@ var NAVTREEINDEX8 =
 "classMR_1_1File.html":[9,0,0,19,273],
 "classMR_1_1FitDataMenuItem.html":[9,0,0,19,81],
 "classMR_1_1FitSelectedObjectsMenuItem.html":[9,0,0,19,82],
-"classMR_1_1FitSelectedPrimitivesMenuItem.html":[9,0,0,19,83]
+"classMR_1_1FitSelectedPrimitivesMenuItem.html":[9,0,0,19,83],
+"classMR_1_1FloatGrid.html":[9,0,0,17,5],
+"classMR_1_1FloatGrid.html#a055e210393ed898493cd27cafb5724aa":[9,0,0,17,5,5]
 };

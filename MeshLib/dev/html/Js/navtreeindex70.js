@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"classRigidScaleXf3d.html#ad060bb57f4cca56d47f0346d7eb7e75a":[9,4,1,0,795,5],
 "classRigidScaleXf3f.html":[9,4,1,0,796],
 "classRigidScaleXf3f.html#a02301611d0e180d79a541b281ae3d032":[9,4,1,0,796,8],
 "classRigidScaleXf3f.html#a17f6f18daae91b76597393acac5d8392":[9,4,1,0,796,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "classSegmPointf.html#ac5095ec8f8de253f748ed6825b8dfd59":[9,4,1,0,811,2],
 "classSegmPointf.html#ad4d64ee57876c52681598fc7579279f1":[9,4,1,0,811,5],
 "classSegmPointf.html#ad94368fec1a48c686bc06065314e7732":[9,4,1,0,811,15],
-"classSegmentSegmentIntersectResult.html":[9,4,1,0,809],
-"classSegmentSegmentIntersectResult.html#a0cf452caf6acb3e76b96581113ab08ce":[9,4,1,0,809,1]
+"classSegmentSegmentIntersectResult.html":[9,4,1,0,809]
 };

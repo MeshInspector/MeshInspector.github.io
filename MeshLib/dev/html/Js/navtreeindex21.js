@@ -1,5 +1,6 @@
 var NAVTREEINDEX21 =
 {
+"classBox3i.html#af6e3748648ba33a8ef8ee65418d642f0":[9,4,1,0,105,7],
 "classBox3i.html#af7b2a97d346ba0b7ad2e00ee3d25b1b7":[9,4,1,0,105,18],
 "classBox3i.html#af89d1f63471846b0fd6e0ced601e0de3":[9,4,1,0,105,23],
 "classBox3i.html#afd8b37c1036cb3079069c611c229569d":[9,4,1,0,105,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX21 =
 "classBuffer__MR__NodeId__MR__NodeId.html#a4fad68afe8e34f48a0c1b6fe8b48f7bc":[9,4,1,0,123,2],
 "classBuffer__MR__NodeId__MR__NodeId.html#a59c1dbaabc1c6c3af0f544fd071bc236":[9,4,1,0,123,6],
 "classBuffer__MR__NodeId__MR__NodeId.html#a5ad796382ec435446b26f08b38b633ba":[9,4,1,0,123,5],
-"classBuffer__MR__NodeId__MR__NodeId.html#a5ad949ecbf6682a7b0b2533b33d07d75":[9,4,1,0,123,7],
-"classBuffer__MR__NodeId__MR__NodeId.html#a811d5ae229db665ce9202382f7a53291":[9,4,1,0,123,16]
+"classBuffer__MR__NodeId__MR__NodeId.html#a5ad949ecbf6682a7b0b2533b33d07d75":[9,4,1,0,123,7]
 };

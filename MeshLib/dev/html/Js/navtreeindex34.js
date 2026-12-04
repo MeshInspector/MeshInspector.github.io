@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"classFastWindingNumber.html#abc10daa3595c661a1ab086729094a25e":[9,4,1,0,379,5],
 "classFastWindingNumber.html#adfca4889b9ba8f9f61b8322132d6c666":[9,4,1,0,379,0],
 "classFastWindingNumber.html#ae650a76f1615e4f40dbbb6c102d4a9cb":[9,4,1,0,379,3],
 "classFeatureObject.html":[9,4,1,0,380],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "classFeatures_1_1MeasureResult__BasicPart.html#a8bcfce4ab0d47d8042a6a20a450db399":[9,4,1,0,0,6,0],
 "classFeatures_1_1MeasureResult__BasicPart.html#a9b8178bcd3f999658da2c495c8d99c77":[9,4,0,0,3,6,3],
 "classFeatures_1_1MeasureResult__BasicPart.html#a9b8178bcd3f999658da2c495c8d99c77":[9,4,1,0,0,6,3],
-"classFeatures_1_1MeasureResult__BasicPart.html#aa302f94342c4489066302faa1f5a0a04":[9,4,0,0,3,6,4],
-"classFeatures_1_1MeasureResult__BasicPart.html#aa302f94342c4489066302faa1f5a0a04":[9,4,1,0,0,6,4]
+"classFeatures_1_1MeasureResult__BasicPart.html#aa302f94342c4489066302faa1f5a0a04":[9,4,0,0,3,6,4]
 };

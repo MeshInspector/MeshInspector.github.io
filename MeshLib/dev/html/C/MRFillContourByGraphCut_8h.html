@@ -131,14 +131,20 @@ $(function(){initNavTree('MRFillContourByGraphCut_8h.html','',''); });
 
 <div class="header">
   <div class="summary">
+<a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">MRFillContourByGraphCut.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
 </div>
 <p><a href="MRFillContourByGraphCut_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:ac90f172cd2d45916973f64d39ca6b502" id="r_ac90f172cd2d45916973f64d39ca6b502"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ac90f172cd2d45916973f64d39ca6b502">MR_std_function_void_from_MR_UndirectedEdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac90f172cd2d45916973f64d39ca6b502">MR_std_function_void_from_MR_UndirectedEdgeId</a></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a63f65f6797bc728de360a4cb968a7c67" id="r_a63f65f6797bc728de360a4cb968a7c67"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63f65f6797bc728de360a4cb968a7c67">MR_fillContourLeftByGraphCut_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *contour, const <a class="el" href="MREdgeMetric_8h.html#abe08d8d5c70c2a7fb9600f5a1dfd1687">MR_std_function_float_from_MR_EdgeId</a> *metric, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *progress)</td></tr>
@@ -149,7 +155,25 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab668f40d99a7f0161cc7e04d71668f33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Directs the edges of given contours so that the inside by the even-odd rule is on their left, for fillContourLeftByGraphCut, where the left side is not defined, e.g. after cutMesh splits crossing contours at the crossings, or with nested loops of one direction.  <br /></td></tr>
 <tr class="memitem:a46e2412bf1c692791fec54590cb9c395" id="r_a46e2412bf1c692791fec54590cb9c395"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46e2412bf1c692791fec54590cb9c395">MR_segmentByGraphCut</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *source, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *sink, const <a class="el" href="MREdgeMetric_8h.html#abe08d8d5c70c2a7fb9600f5a1dfd1687">MR_std_function_float_from_MR_EdgeId</a> *metric, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *progress)</td></tr>
 <tr class="memdesc:a46e2412bf1c692791fec54590cb9c395"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds segment that divide mesh on source and sink (source included, sink excluded), by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
+<tr class="memitem:a6798336eb057ab34150b57958bf4e28f" id="r_a6798336eb057ab34150b57958bf4e28f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6798336eb057ab34150b57958bf4e28f">MR_findMinCutBetweenRegionBoundaries</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const <a class="el" href="#ac90f172cd2d45916973f64d39ca6b502">MR_std_function_void_from_MR_UndirectedEdgeId</a> *onCutEdge)</td></tr>
+<tr class="memdesc:a6798336eb057ab34150b57958bf4e28f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the edges of minimal total length separating two boundaries of given region.  <br /></td></tr>
 </table>
+<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="ac90f172cd2d45916973f64d39ca6b502" name="ac90f172cd2d45916973f64d39ca6b502"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac90f172cd2d45916973f64d39ca6b502">&#9670;&#160;</a></span>MR_std_function_void_from_MR_UndirectedEdgeId</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#ac90f172cd2d45916973f64d39ca6b502">MR_std_function_void_from_MR_UndirectedEdgeId</a> <a class="el" href="#ac90f172cd2d45916973f64d39ca6b502">MR_std_function_void_from_MR_UndirectedEdgeId</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Stores a functor of type: <span class="tt">void(MR::UndirectedEdgeId)</span>. Possibly stateful. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a63f65f6797bc728de360a4cb968a7c67" name="a63f65f6797bc728de360a4cb968a7c67"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a63f65f6797bc728de360a4cb968a7c67">&#9670;&#160;</a></span>MR_fillContourLeftByGraphCut_std_vector_MR_EdgeId()</h2>
@@ -216,6 +240,41 @@ Functions</h2></td></tr>
 
 <p>Fills region located to the left from given contours, by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination. </p>
 <p>Generated from function <span class="tt">MR::fillContourLeftByGraphCut</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">contours</span> can not be null. It is a single object. Parameter <span class="tt">metric</span> can not be null. It is a single object. Parameter <span class="tt">progress</span> is a single object. Parameter <span class="tt">progress</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRBitSet_8h.html#a4ebdc52390d331e5313d029ce55682ab" title="Destroys a heap-allocated instance of MR_FaceBitSet. Does nothing if the pointer is null.">MR_FaceBitSet_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a6798336eb057ab34150b57958bf4e28f" name="a6798336eb057ab34150b57958bf4e28f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6798336eb057ab34150b57958bf4e28f">&#9670;&#160;</a></span>MR_findMinCutBetweenRegionBoundaries()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_findMinCutBetweenRegionBoundaries </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ac90f172cd2d45916973f64d39ca6b502">MR_std_function_void_from_MR_UndirectedEdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>onCutEdge</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Finds the edges of minimal total length separating two boundaries of given region. </p>
+<p>A boundary is formed by the edges between region faces and not-region faces: a whole boundary loop if it has no hole edges, otherwise each path of the loop between hole edges. Source and sink are the region faces to the left of the first and of the second boundary; the graph cut runs with edgeLengthMetric on a copy of the region, which is faster for small regions. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">onCutEdge</td><td>on success, is called for every edge of the original mesh between region faces on different sides </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>false if the region has not exactly two boundaries, or if a face is incident to both of them Generated from function <span class="tt">MR::findMinCutBetweenRegionBoundaries</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">region</span> can not be null. It is a single object. Parameter <span class="tt">onCutEdge</span> can not be null. It is a single object. </dd></dl>
 
 </div>
 </div>
