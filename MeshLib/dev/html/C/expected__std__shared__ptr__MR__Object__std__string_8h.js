@@ -8,6 +8,7 @@ var expected__std__shared__ptr__MR__Object__std__string_8h =
     [ "MR_expected_std_shared_ptr_MR_Object_std_string_DestroyArray", "expected__std__shared__ptr__MR__Object__std__string_8h.html#a5bc59e171b5dc82692efaee739bd0061", null ],
     [ "MR_expected_std_shared_ptr_MR_Object_std_string_error", "expected__std__shared__ptr__MR__Object__std__string_8h.html#ae06e94f08f52e171cc3d95d8717f87d1", null ],
     [ "MR_expected_std_shared_ptr_MR_Object_std_string_error_mut", "expected__std__shared__ptr__MR__Object__std__string_8h.html#aae50df719b8e3033713312300d03cec3", null ],
+    [ "MR_expected_std_shared_ptr_MR_Object_std_string_FromError", "expected__std__shared__ptr__MR__Object__std__string_8h.html#a21f7b1e185a75b8788590223628699ab", null ],
     [ "MR_expected_std_shared_ptr_MR_Object_std_string_OffsetMutablePtr", "expected__std__shared__ptr__MR__Object__std__string_8h.html#a4ae09a482322460a3af274ef37634168", null ],
     [ "MR_expected_std_shared_ptr_MR_Object_std_string_OffsetPtr", "expected__std__shared__ptr__MR__Object__std__string_8h.html#abea991532d6c032f2896582e3c3d2d9d", null ],
     [ "MR_expected_std_shared_ptr_MR_Object_std_string_success", "expected__std__shared__ptr__MR__Object__std__string_8h.html#adc6ecfa1a0469ad0bed28f058eadb67d", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1SmoothFillingSettings.html#a8691e5e74428c5cae071a0ce44499ece":[9,3,0,0,0,1765,6],
 "classMR_1_1SmoothFillingSettings.html#a9d4e3a5ee217b74205457ac6ba0c284c":[9,3,0,0,0,1765,2],
 "classMR_1_1SmoothFillingSettings.html#aafc1fdfb2ed97dab7d336839a1641cf8":[9,3,0,0,0,1765,1],
 "classMR_1_1SomeLocalTriangulations.html":[9,3,0,0,0,1766],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1Std_1_1SharedPtr__MRCudaPointsToMeshProjector.html#a62f5f27a233321add8e10d15d3c0665b":[9,3,0,0,0,1777,5,4],
 "classMR_1_1Std_1_1SharedPtr__MRCudaPointsToMeshProjector.html#a82f197797289587f2d43e45b21c70aed":[9,3,0,0,0,1777,5,3],
 "classMR_1_1Std_1_1SharedPtr__MRCudaPointsToMeshProjector.html#a8bfb519cb37c0c03c8fa0c1f061826bc":[9,3,0,0,0,1777,5,5],
-"classMR_1_1Std_1_1SharedPtr__MRCudaPointsToMeshProjector.html#a9d99178f4b634f382408b48553ff2689":[9,3,0,0,0,1777,5,8],
-"classMR_1_1Std_1_1SharedPtr__MRCudaPointsToMeshProjector.html#aa00aa4bf3e37df1838b955a8b8e26544":[9,3,0,0,0,1777,5,10]
+"classMR_1_1Std_1_1SharedPtr__MRCudaPointsToMeshProjector.html#a9d99178f4b634f382408b48553ff2689":[9,3,0,0,0,1777,5,8]
 };

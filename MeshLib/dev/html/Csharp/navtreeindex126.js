@@ -1,5 +1,6 @@
 var NAVTREEINDEX126 =
 {
+"classMR_1_1MultiwayICPSamplingParameters.html#a48bd9dd98342105b5d0d51738cb27e80":[9,3,0,0,0,1516,9],
 "classMR_1_1MultiwayICPSamplingParameters.html#a49805bb255897cc5f65261ee6da6de21":[9,3,0,0,0,1516,3],
 "classMR_1_1MultiwayICPSamplingParameters.html#aaa6b3bfb91590abdc4640493c6d0d5b7":[9,3,0,0,0,1516,1],
 "classMR_1_1MultiwayICPSamplingParameters.html#ab63c7f7a5e0e6569a14f1d5d2087cce1":[9,3,0,0,0,1516,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX126 =
 "classMR_1_1Nesting_1_1SequentialNester.html#a9a341c418a8991b706217ca8ccb11cb9":[9,3,0,0,0,1519,19,5],
 "classMR_1_1Nesting_1_1SequentialNester.html#abd24e42945b9278b28890d80f14704d6":[9,3,0,0,0,1519,19,3],
 "classMR_1_1Nesting_1_1SequentialNester.html#af915b6877e7c0cbc86a65d6ed438d93f":[9,3,0,0,0,1519,19,1],
-"classMR_1_1Nesting_1_1TetrisDensifyOptions.html":[9,3,0,0,0,1519,20],
-"classMR_1_1Nesting_1_1TetrisDensifyOptions.html#a25a9e17a2ee233926e30b0049397a201":[9,3,0,0,0,1519,20,8]
+"classMR_1_1Nesting_1_1TetrisDensifyOptions.html":[9,3,0,0,0,1519,20]
 };

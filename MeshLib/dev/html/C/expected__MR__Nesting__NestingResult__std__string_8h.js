@@ -9,6 +9,7 @@ var expected__MR__Nesting__NestingResult__std__string_8h =
     [ "MR_expected_MR_Nesting_NestingResult_std_string_DestroyArray", "expected__MR__Nesting__NestingResult__std__string_8h.html#a49c9a6d09446e34b667a0f9f842774b2", null ],
     [ "MR_expected_MR_Nesting_NestingResult_std_string_error", "expected__MR__Nesting__NestingResult__std__string_8h.html#ab8792b5c9f78bb417a9a46c97bd4ab5f", null ],
     [ "MR_expected_MR_Nesting_NestingResult_std_string_error_mut", "expected__MR__Nesting__NestingResult__std__string_8h.html#aa08b5f3492ca2385233ceb074ad60be2", null ],
+    [ "MR_expected_MR_Nesting_NestingResult_std_string_FromError", "expected__MR__Nesting__NestingResult__std__string_8h.html#aa1054f1377dd7017d2dafb76f19a7824", null ],
     [ "MR_expected_MR_Nesting_NestingResult_std_string_OffsetMutablePtr", "expected__MR__Nesting__NestingResult__std__string_8h.html#ab547bbc9db00603ed5407fec9d7ff195", null ],
     [ "MR_expected_MR_Nesting_NestingResult_std_string_OffsetPtr", "expected__MR__Nesting__NestingResult__std__string_8h.html#a5de3d713aab2e7db0adb0fe2c587bc1a", null ],
     [ "MR_expected_MR_Nesting_NestingResult_std_string_success", "expected__MR__Nesting__NestingResult__std__string_8h.html#ad2140cd926a5bd936b61623b36e6ddcd", null ],

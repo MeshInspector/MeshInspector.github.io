@@ -9,6 +9,7 @@ var expected__std__shared__ptr__MR__Mesh__std__string_8h =
     [ "MR_expected_std_shared_ptr_MR_Mesh_std_string_DestroyArray", "expected__std__shared__ptr__MR__Mesh__std__string_8h.html#a99253b80246596b4740e07923ba8a6d5", null ],
     [ "MR_expected_std_shared_ptr_MR_Mesh_std_string_error", "expected__std__shared__ptr__MR__Mesh__std__string_8h.html#ac8eb95a00d4f0c68083852ea4be87f19", null ],
     [ "MR_expected_std_shared_ptr_MR_Mesh_std_string_error_mut", "expected__std__shared__ptr__MR__Mesh__std__string_8h.html#a5fe094e0a5235cc0de7172f82cbd5961", null ],
+    [ "MR_expected_std_shared_ptr_MR_Mesh_std_string_FromError", "expected__std__shared__ptr__MR__Mesh__std__string_8h.html#a4ee0e4103c64b7e1ba2c1c9d4f729d20", null ],
     [ "MR_expected_std_shared_ptr_MR_Mesh_std_string_OffsetMutablePtr", "expected__std__shared__ptr__MR__Mesh__std__string_8h.html#ad241e1d7ac889d646c0f52d5b2666d9e", null ],
     [ "MR_expected_std_shared_ptr_MR_Mesh_std_string_OffsetPtr", "expected__std__shared__ptr__MR__Mesh__std__string_8h.html#ae3b43e2a2a818fc92ac0daeb4fcde548", null ],
     [ "MR_expected_std_shared_ptr_MR_Mesh_std_string_success", "expected__std__shared__ptr__MR__Mesh__std__string_8h.html#a590d29015dee5794c19b21be3bdd3937", null ],

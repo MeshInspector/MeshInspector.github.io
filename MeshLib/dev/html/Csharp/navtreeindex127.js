@@ -1,5 +1,6 @@
 var NAVTREEINDEX127 =
 {
+"classMR_1_1Nesting_1_1TetrisDensifyOptions.html#a25a9e17a2ee233926e30b0049397a201":[9,3,0,0,0,1519,20,8],
 "classMR_1_1Nesting_1_1TetrisDensifyOptions.html#a4c8f0a086d0290c5a3cc96c944309056":[9,3,0,0,0,1519,20,2],
 "classMR_1_1Nesting_1_1TetrisDensifyOptions.html#a6b4588887d6fe86b61183fbf92b9c79d":[9,3,0,0,0,1519,20,10],
 "classMR_1_1Nesting_1_1TetrisDensifyOptions.html#a8284d9b5def6c026987ea26eb0169c81":[9,3,0,0,0,1519,20,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX127 =
 "classMR_1_1NoDefInit__MRUndirectedEdgeId.html#affa062621810ed98d7c5174a7dc4b0b3":[9,3,0,0,0,1552,1],
 "classMR_1_1NoDefInit__MRVertId.html":[9,3,0,0,0,1553],
 "classMR_1_1NoDefInit__MRVertId.html#a04ed353d7a6229d667e680654071ffa3":[9,3,0,0,0,1553,2],
-"classMR_1_1NoDefInit__MRVertId.html#a15c509bb1fc84a7db9dfcbfe240f8827":[9,3,0,0,0,1553,0],
-"classMR_1_1NoDefInit__MRVertId.html#a229e2be335719d679bee5c19eadea1cc":[9,3,0,0,0,1553,7]
+"classMR_1_1NoDefInit__MRVertId.html#a15c509bb1fc84a7db9dfcbfe240f8827":[9,3,0,0,0,1553,0]
 };

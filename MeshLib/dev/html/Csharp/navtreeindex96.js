@@ -1,5 +1,6 @@
 var NAVTREEINDEX96 =
 {
+"classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a6b09c4e5d8911cbc7d70d307b63b1edc":[9,3,0,0,0,1019,17],
 "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a6d9c2f8b5d000c3acf0fcd5f23703b8f":[9,3,0,0,0,1019,5],
 "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a7908e70135c4e4e100eb9182fe9b1eae":[9,3,0,0,0,1019,22],
 "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a79a7a02ac2644da7de9759416a68ba1f":[9,3,0,0,0,1019,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX96 =
 "classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#af229f28e52554ebf0135323c3b6de286":[9,3,0,0,0,1028,0],
 "classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html":[9,3,0,0,0,1029],
 "classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html#a1d8ba1d3d29fa77eb1ecfcf9a71165a5":[9,3,0,0,0,1029,1],
-"classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html#a248f8d4085c5120072cb2f994ce5c2ea":[9,3,0,0,0,1029,15],
-"classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html#a3032dd928edf676245642ccee340d524":[9,3,0,0,0,1029,4]
+"classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html#a248f8d4085c5120072cb2f994ce5c2ea":[9,3,0,0,0,1029,15]
 };

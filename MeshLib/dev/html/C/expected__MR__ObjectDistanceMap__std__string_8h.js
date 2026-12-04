@@ -8,6 +8,7 @@ var expected__MR__ObjectDistanceMap__std__string_8h =
     [ "MR_expected_MR_ObjectDistanceMap_std_string_DestroyArray", "expected__MR__ObjectDistanceMap__std__string_8h.html#a228b79f2cbf565b097a60628e2a3fb32", null ],
     [ "MR_expected_MR_ObjectDistanceMap_std_string_error", "expected__MR__ObjectDistanceMap__std__string_8h.html#a17496b2406100eac9393ffed091877c5", null ],
     [ "MR_expected_MR_ObjectDistanceMap_std_string_error_mut", "expected__MR__ObjectDistanceMap__std__string_8h.html#a98af90d13bf19aedcfab61156be97eaa", null ],
+    [ "MR_expected_MR_ObjectDistanceMap_std_string_FromError", "expected__MR__ObjectDistanceMap__std__string_8h.html#a85dc69b02011023f0346be057655cd1d", null ],
     [ "MR_expected_MR_ObjectDistanceMap_std_string_OffsetMutablePtr", "expected__MR__ObjectDistanceMap__std__string_8h.html#ab6ac8e143e0e609bd1e6e1f5904e9297", null ],
     [ "MR_expected_MR_ObjectDistanceMap_std_string_OffsetPtr", "expected__MR__ObjectDistanceMap__std__string_8h.html#a1e908f9ac1e836b05ff9ebb886fea329", null ],
     [ "MR_expected_MR_ObjectDistanceMap_std_string_success", "expected__MR__ObjectDistanceMap__std__string_8h.html#a0e1354a8fc13ed03a58b3ca90f2cc44f", null ],

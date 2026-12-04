@@ -9,6 +9,7 @@ var expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h =
     [ "MR_expected_std_vector_MR_PointsLoad_NamedCloud_std_string_DestroyArray", "expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h.html#ad710e31187c7e3d8f7746e6ab70ee462", null ],
     [ "MR_expected_std_vector_MR_PointsLoad_NamedCloud_std_string_error", "expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h.html#a6598810794f753a4b5c0279af1f65188", null ],
     [ "MR_expected_std_vector_MR_PointsLoad_NamedCloud_std_string_error_mut", "expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h.html#a7efdad42c8918debb1aa2417bab2f24d", null ],
+    [ "MR_expected_std_vector_MR_PointsLoad_NamedCloud_std_string_FromError", "expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h.html#ac94252d3cd73ebc38b56aa19b0af0847", null ],
     [ "MR_expected_std_vector_MR_PointsLoad_NamedCloud_std_string_OffsetMutablePtr", "expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h.html#af2e114a098300909c94553201ecd5b62", null ],
     [ "MR_expected_std_vector_MR_PointsLoad_NamedCloud_std_string_OffsetPtr", "expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h.html#a6b48565c51e05ba19fdf02f00197fa57", null ],
     [ "MR_expected_std_vector_MR_PointsLoad_NamedCloud_std_string_success", "expected__std__vector__MR__PointsLoad__NamedCloud__std__string_8h.html#ac5a3ce327bbf3decaf5e4f1bbc16c702", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classMR_1_1Const__RasterLoadSettings.html#a7b17570279cf15429f2879573199c547":[9,3,0,0,0,835,2],
 "classMR_1_1Const__RasterLoadSettings.html#a8b542023637190efcb5c0eec9a68e5bd":[9,3,0,0,0,835,5],
 "classMR_1_1Const__RasterLoadSettings.html#aa31fb56d43db160f839e9f242c9f1e1c":[9,3,0,0,0,835,3],
 "classMR_1_1Const__RasterLoadSettings.html#aac97d2b83baa6b7aa360859c96064b85":[9,3,0,0,0,835,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classMR_1_1Const__RigidScaleXf3d.html#a682cc9cd8f3817d1930956fc4ebb5b23":[9,3,0,0,0,846,1],
 "classMR_1_1Const__RigidScaleXf3d.html#a75cadc390db81c32311fc934792a29de":[9,3,0,0,0,846,12],
 "classMR_1_1Const__RigidScaleXf3d.html#a7e8f3289ce93a3ec8201f04a8487bca0":[9,3,0,0,0,846,3],
-"classMR_1_1Const__RigidScaleXf3d.html#a805f38403f12672636bb8934fc633ad4":[9,3,0,0,0,846,9],
-"classMR_1_1Const__RigidScaleXf3d.html#a95507d43141ad65ce578921400ffd52b":[9,3,0,0,0,846,6]
+"classMR_1_1Const__RigidScaleXf3d.html#a805f38403f12672636bb8934fc633ad4":[9,3,0,0,0,846,9]
 };

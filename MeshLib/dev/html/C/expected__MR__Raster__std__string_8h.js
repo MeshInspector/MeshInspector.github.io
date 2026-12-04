@@ -8,6 +8,7 @@ var expected__MR__Raster__std__string_8h =
     [ "MR_expected_MR_Raster_std_string_DestroyArray", "expected__MR__Raster__std__string_8h.html#a3aa953c5a8f220eba25ea6013cf1629a", null ],
     [ "MR_expected_MR_Raster_std_string_error", "expected__MR__Raster__std__string_8h.html#a0789581565401950875ba93ba7be47c7", null ],
     [ "MR_expected_MR_Raster_std_string_error_mut", "expected__MR__Raster__std__string_8h.html#a70bb67e25a6a674dcb1cc0ba47f98d5a", null ],
+    [ "MR_expected_MR_Raster_std_string_FromError", "expected__MR__Raster__std__string_8h.html#a4a0ade1b0d72c237bcb9f1a4b090c8e1", null ],
     [ "MR_expected_MR_Raster_std_string_OffsetMutablePtr", "expected__MR__Raster__std__string_8h.html#a35e65fbce47b861b1b1f4a25089bbbab", null ],
     [ "MR_expected_MR_Raster_std_string_OffsetPtr", "expected__MR__Raster__std__string_8h.html#a50731374564521b1c2f1ad23c5bf74a9", null ],
     [ "MR_expected_MR_Raster_std_string_success", "expected__MR__Raster__std__string_8h.html#a034d5f3a8c690d3ebe190fce58f189ff", null ],

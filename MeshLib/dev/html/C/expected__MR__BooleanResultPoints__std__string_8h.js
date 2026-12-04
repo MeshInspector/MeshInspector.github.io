@@ -8,6 +8,7 @@ var expected__MR__BooleanResultPoints__std__string_8h =
     [ "MR_expected_MR_BooleanResultPoints_std_string_DestroyArray", "expected__MR__BooleanResultPoints__std__string_8h.html#ab14aa1d269464260dd1fd5056304b343", null ],
     [ "MR_expected_MR_BooleanResultPoints_std_string_error", "expected__MR__BooleanResultPoints__std__string_8h.html#a82c755493fa86c9d3a6058551fe79909", null ],
     [ "MR_expected_MR_BooleanResultPoints_std_string_error_mut", "expected__MR__BooleanResultPoints__std__string_8h.html#a7ee8d649250e8e70443fc88b6fa97d53", null ],
+    [ "MR_expected_MR_BooleanResultPoints_std_string_FromError", "expected__MR__BooleanResultPoints__std__string_8h.html#a7721796cdd25986816476c3a30c47fab", null ],
     [ "MR_expected_MR_BooleanResultPoints_std_string_OffsetMutablePtr", "expected__MR__BooleanResultPoints__std__string_8h.html#a24bd90224604e90f9b287f75db6c8205", null ],
     [ "MR_expected_MR_BooleanResultPoints_std_string_OffsetPtr", "expected__MR__BooleanResultPoints__std__string_8h.html#a00de09a11d5021185ec7cbacc6f40459", null ],
     [ "MR_expected_MR_BooleanResultPoints_std_string_success", "expected__MR__BooleanResultPoints__std__string_8h.html#a1fcdd6c2fcd969846aa0fef1796e9085", null ],

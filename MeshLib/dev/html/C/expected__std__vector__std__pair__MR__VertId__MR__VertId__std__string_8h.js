@@ -8,6 +8,7 @@ var expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h =
     [ "MR_expected_std_vector_std_pair_MR_VertId_MR_VertId_std_string_DestroyArray", "expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h.html#af6ba600ab2b524f21136bd84efae7cf1", null ],
     [ "MR_expected_std_vector_std_pair_MR_VertId_MR_VertId_std_string_error", "expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h.html#a8da8c5978e0f577d731cd4353d8e12e4", null ],
     [ "MR_expected_std_vector_std_pair_MR_VertId_MR_VertId_std_string_error_mut", "expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h.html#a5c5700df28f3c8caf756e30bd975ec24", null ],
+    [ "MR_expected_std_vector_std_pair_MR_VertId_MR_VertId_std_string_FromError", "expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h.html#aeeb91e9a3e5ce95a7949c83e49be1013", null ],
     [ "MR_expected_std_vector_std_pair_MR_VertId_MR_VertId_std_string_OffsetMutablePtr", "expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h.html#ac4b5b287448af9f33fbee33133bac7df", null ],
     [ "MR_expected_std_vector_std_pair_MR_VertId_MR_VertId_std_string_OffsetPtr", "expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h.html#a59ad16c3edce0c6258f3b8d3397b3d42", null ],
     [ "MR_expected_std_vector_std_pair_MR_VertId_MR_VertId_std_string_success", "expected__std__vector__std__pair__MR__VertId__MR__VertId__std__string_8h.html#aacda8d2f3797f324c9d74bc889efb94f", null ],

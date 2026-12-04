@@ -8,6 +8,7 @@ var expected__MR__UnionFind__MR__VertId__std__string_8h =
     [ "MR_expected_MR_UnionFind_MR_VertId_std_string_DestroyArray", "expected__MR__UnionFind__MR__VertId__std__string_8h.html#a4aa35afb5858abb6d51262070a675f09", null ],
     [ "MR_expected_MR_UnionFind_MR_VertId_std_string_error", "expected__MR__UnionFind__MR__VertId__std__string_8h.html#a6a90620e063c5efe7cbb76dfc8e2aac1", null ],
     [ "MR_expected_MR_UnionFind_MR_VertId_std_string_error_mut", "expected__MR__UnionFind__MR__VertId__std__string_8h.html#add03e97ad7f4160740454dd5f0e0b7fa", null ],
+    [ "MR_expected_MR_UnionFind_MR_VertId_std_string_FromError", "expected__MR__UnionFind__MR__VertId__std__string_8h.html#a963d96381feb5261af16a1975d0a0e5b", null ],
     [ "MR_expected_MR_UnionFind_MR_VertId_std_string_OffsetMutablePtr", "expected__MR__UnionFind__MR__VertId__std__string_8h.html#a489fc3b75a18b0edd3896160e8138bed", null ],
     [ "MR_expected_MR_UnionFind_MR_VertId_std_string_OffsetPtr", "expected__MR__UnionFind__MR__VertId__std__string_8h.html#a4734f6c1a67cae2e101e4b362c2587ac", null ],
     [ "MR_expected_MR_UnionFind_MR_VertId_std_string_success", "expected__MR__UnionFind__MR__VertId__std__string_8h.html#a5ce9be3582524e44748a050e4f8dc849", null ],

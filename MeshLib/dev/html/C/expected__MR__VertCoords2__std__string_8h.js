@@ -8,6 +8,7 @@ var expected__MR__VertCoords2__std__string_8h =
     [ "MR_expected_MR_VertCoords2_std_string_DestroyArray", "expected__MR__VertCoords2__std__string_8h.html#a2c4117a9d176f786a5e95d4cc3166bbc", null ],
     [ "MR_expected_MR_VertCoords2_std_string_error", "expected__MR__VertCoords2__std__string_8h.html#ae327c1602956298fea9120805f44154a", null ],
     [ "MR_expected_MR_VertCoords2_std_string_error_mut", "expected__MR__VertCoords2__std__string_8h.html#a0a004ff45c5e5d9fd4f76fc791b389b9", null ],
+    [ "MR_expected_MR_VertCoords2_std_string_FromError", "expected__MR__VertCoords2__std__string_8h.html#a3062f18e9a0038b1ba65e0175a0b1048", null ],
     [ "MR_expected_MR_VertCoords2_std_string_OffsetMutablePtr", "expected__MR__VertCoords2__std__string_8h.html#a843be8e3f65b023da52e7eb4d4bdeb00", null ],
     [ "MR_expected_MR_VertCoords2_std_string_OffsetPtr", "expected__MR__VertCoords2__std__string_8h.html#a19915cbe54659c4d8bd7828541fdef94", null ],
     [ "MR_expected_MR_VertCoords2_std_string_success", "expected__MR__VertCoords2__std__string_8h.html#a6906792d9c22a50c2e74221225b342f6", null ],

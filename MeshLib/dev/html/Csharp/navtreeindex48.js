@@ -107,11 +107,12 @@ var NAVTREEINDEX48 =
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a7a1da4999cbbf0e3a463261dcd58c4df":[9,3,0,0,0,459,1],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a7fe35da236c2b78ce1126b02c15547b1":[9,3,0,0,0,459,0],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a88d402df09c56ff60b70a8d4c1a50593":[9,3,0,0,0,459,3],
-"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a8dd90272d3ec3777515fe794c018d8eb":[9,3,0,0,0,459,7],
+"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a8dd90272d3ec3777515fe794c018d8eb":[9,3,0,0,0,459,8],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a96ba6a6d22bb8be8deba073931f63f16":[9,3,0,0,0,459,4],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ad595bc0f01a1582d9f62b18764e84d14":[9,3,0,0,0,459,2],
+"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ae15007d63f46f451fbd25040357fc546":[9,3,0,0,0,459,7],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#aed5ad9e6ed91110964645641c6f37f2f":[9,3,0,0,0,459,5],
-"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#afa34a236f805fcbb0aa8a8713210b162":[9,3,0,0,0,459,8],
+"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#afa34a236f805fcbb0aa8a8713210b162":[9,3,0,0,0,459,9],
 "classMR_1_1Const__ExtraFormatSettings.html":[9,3,0,0,0,460],
 "classMR_1_1Const__ExtraFormatSettings.html#a3a60fc41a3aa3363f27c0e510afd6346":[9,3,0,0,0,460,5],
 "classMR_1_1Const__ExtraFormatSettings.html#a3afa2cb986c3acce24878e1973c3e6af":[9,3,0,0,0,460,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "classMR_1_1Const__FaceColors.html#af200fdc2982fd5fe4a9a41444f9a3ac0":[9,3,0,0,0,465,22],
 "classMR_1_1Const__FaceDistancesSettings.html":[9,3,0,0,0,466],
 "classMR_1_1Const__FaceDistancesSettings.html#a184b436931b7fc781b33703ea8fa49d6":[9,3,0,0,0,466,4],
-"classMR_1_1Const__FaceDistancesSettings.html#a375ce8a740a5c4ff059400b994f33794":[9,3,0,0,0,466,11],
-"classMR_1_1Const__FaceDistancesSettings.html#a46466f10a622ef9b9bf95a8759687b3f":[9,3,0,0,0,466,8]
+"classMR_1_1Const__FaceDistancesSettings.html#a375ce8a740a5c4ff059400b994f33794":[9,3,0,0,0,466,11]
 };

@@ -10,6 +10,7 @@ var expected__MR__Cuda__DeviceInfo__std__string_8h =
     [ "MR_expected_MR_Cuda_DeviceInfo_std_string_DestroyArray", "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a07297aef4ed3bcb6b3402f7bfbb6e06d", null ],
     [ "MR_expected_MR_Cuda_DeviceInfo_std_string_error", "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a8746a6034e84bb6ec03a16fbd58521ff", null ],
     [ "MR_expected_MR_Cuda_DeviceInfo_std_string_error_mut", "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a80a3625bd64a00a7d9a4f869504877e8", null ],
+    [ "MR_expected_MR_Cuda_DeviceInfo_std_string_FromError", "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a6a1e731258976df8f9cf816a1063d81a", null ],
     [ "MR_expected_MR_Cuda_DeviceInfo_std_string_OffsetMutablePtr", "expected__MR__Cuda__DeviceInfo__std__string_8h.html#aaec39b0d9df1f3eb17e3409d46896c04", null ],
     [ "MR_expected_MR_Cuda_DeviceInfo_std_string_OffsetPtr", "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a9addbe8ad295167a0fa98f9b3f6fd89a", null ],
     [ "MR_expected_MR_Cuda_DeviceInfo_std_string_success", "expected__MR__Cuda__DeviceInfo__std__string_8h.html#aab960b9b07b4bc0eb72773afd223a52b", null ],

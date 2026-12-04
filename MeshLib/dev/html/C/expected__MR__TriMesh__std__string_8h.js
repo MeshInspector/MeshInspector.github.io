@@ -8,6 +8,7 @@ var expected__MR__TriMesh__std__string_8h =
     [ "MR_expected_MR_TriMesh_std_string_DestroyArray", "expected__MR__TriMesh__std__string_8h.html#a3715ab96f06e985bc4fc17cbce4be416", null ],
     [ "MR_expected_MR_TriMesh_std_string_error", "expected__MR__TriMesh__std__string_8h.html#acb914f20d3445080ab5c4df9f7769422", null ],
     [ "MR_expected_MR_TriMesh_std_string_error_mut", "expected__MR__TriMesh__std__string_8h.html#a751d4900320ac5565b7865a6261f2ad4", null ],
+    [ "MR_expected_MR_TriMesh_std_string_FromError", "expected__MR__TriMesh__std__string_8h.html#a36216fb9ab165e3b77e110e417b99d88", null ],
     [ "MR_expected_MR_TriMesh_std_string_OffsetMutablePtr", "expected__MR__TriMesh__std__string_8h.html#aa73372adccc944630b540bda4cfab223", null ],
     [ "MR_expected_MR_TriMesh_std_string_OffsetPtr", "expected__MR__TriMesh__std__string_8h.html#a0ba4a4d28b99d80fd380a836045d9cad", null ],
     [ "MR_expected_MR_TriMesh_std_string_success", "expected__MR__TriMesh__std__string_8h.html#a6f5a9a783bb5187626b0236020afd3f1", null ],

@@ -9,6 +9,7 @@ var expected__MR__VoxelBitSet__std__string_8h =
     [ "MR_expected_MR_VoxelBitSet_std_string_DestroyArray", "expected__MR__VoxelBitSet__std__string_8h.html#ab48eef664e914d8d9f1c5e80c2b6d085", null ],
     [ "MR_expected_MR_VoxelBitSet_std_string_error", "expected__MR__VoxelBitSet__std__string_8h.html#a53d8d39b83db27cb01bced41e3838c56", null ],
     [ "MR_expected_MR_VoxelBitSet_std_string_error_mut", "expected__MR__VoxelBitSet__std__string_8h.html#ab370ceeea2633676382508d864ab56df", null ],
+    [ "MR_expected_MR_VoxelBitSet_std_string_FromError", "expected__MR__VoxelBitSet__std__string_8h.html#a01ea11318485412a7b7d7a2f9089932f", null ],
     [ "MR_expected_MR_VoxelBitSet_std_string_OffsetMutablePtr", "expected__MR__VoxelBitSet__std__string_8h.html#aa88090e429ce8ec3bdc6bb23eb3325f1", null ],
     [ "MR_expected_MR_VoxelBitSet_std_string_OffsetPtr", "expected__MR__VoxelBitSet__std__string_8h.html#a9c606dcefb8d8bfd91ac80034a683e36", null ],
     [ "MR_expected_MR_VoxelBitSet_std_string_success", "expected__MR__VoxelBitSet__std__string_8h.html#a2dba3239747eaf8f66efc59f12576fd2", null ],

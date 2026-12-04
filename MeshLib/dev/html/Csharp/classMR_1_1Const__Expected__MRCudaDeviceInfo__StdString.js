@@ -7,6 +7,7 @@ var classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString =
     [ "Dispose", "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a96ba6a6d22bb8be8deba073931f63f16", null ],
     [ "Dispose", "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#aed5ad9e6ed91110964645641c6f37f2f", null ],
     [ "error", "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a15d1ac1d0efdcee2b671a21eab170dcb", null ],
+    [ "fromError", "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ae15007d63f46f451fbd25040357fc546", null ],
     [ "operator bool", "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a8dd90272d3ec3777515fe794c018d8eb", null ],
     [ "value", "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#afa34a236f805fcbb0aa8a8713210b162", null ]
 ];

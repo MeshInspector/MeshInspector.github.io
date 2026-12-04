@@ -8,6 +8,7 @@ var expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h =
     [ "MR_expected_MR_TeethMaskToDirectionVolumeConvertor_std_string_DestroyArray", "expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h.html#a213da532f32ccb8f8661cd4a7e7d9321", null ],
     [ "MR_expected_MR_TeethMaskToDirectionVolumeConvertor_std_string_error", "expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h.html#a01e4c05f75a2b3b3628d044d2f4a5a7c", null ],
     [ "MR_expected_MR_TeethMaskToDirectionVolumeConvertor_std_string_error_mut", "expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h.html#ae5f8dc4c6c9e6c8d3109485283b31cc8", null ],
+    [ "MR_expected_MR_TeethMaskToDirectionVolumeConvertor_std_string_FromError", "expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h.html#ac103a223805cb22ec5c71bdf0a5402c9", null ],
     [ "MR_expected_MR_TeethMaskToDirectionVolumeConvertor_std_string_OffsetMutablePtr", "expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h.html#a449e2c8748b928648902bd13df7243c6", null ],
     [ "MR_expected_MR_TeethMaskToDirectionVolumeConvertor_std_string_OffsetPtr", "expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h.html#aea654aac1a42437c6f1e0669f57be74d", null ],
     [ "MR_expected_MR_TeethMaskToDirectionVolumeConvertor_std_string_success", "expected__MR__TeethMaskToDirectionVolumeConvertor__std__string_8h.html#acd8302efedf348f865b7c4b4d6f6ccec", null ],

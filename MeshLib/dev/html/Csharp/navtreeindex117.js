@@ -1,5 +1,6 @@
 var NAVTREEINDEX117 =
 {
+"classMR_1_1IComputeToolDistance.html#acadec69c168d5639734d20cda090385e":[9,3,0,0,0,1348,1],
 "classMR_1_1IFastWindingNumber.html":[9,3,0,0,0,1356],
 "classMR_1_1IFastWindingNumber.html#a0d1ee05011bc2a1ad6fa021ff33b5ba3":[9,3,0,0,0,1356,1],
 "classMR_1_1IFastWindingNumber.html#a4be4494442bb65e1540bd88a91f552a7":[9,3,0,0,0,1356,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX117 =
 "classMR_1_1IsVisualizeMaskEnum__MRDimensionsVisualizePropertyType.html#a229d21f640fc065663424ac00f382d45":[9,3,0,0,0,1385,3],
 "classMR_1_1IsVisualizeMaskEnum__MRDimensionsVisualizePropertyType.html#a7172326f72468388c17f403a3c38b9ce":[9,3,0,0,0,1385,0],
 "classMR_1_1IsVisualizeMaskEnum__MRDimensionsVisualizePropertyType.html#a8da0babaf43284bd0b89a4f679fea4b1":[9,3,0,0,0,1385,2],
-"classMR_1_1IsVisualizeMaskEnum__MRDimensionsVisualizePropertyType.html#ac91debcd25a40a8006953115c4f467bb":[9,3,0,0,0,1385,1],
-"classMR_1_1IsVisualizeMaskEnum__MRFeatureVisualizePropertyType.html":[9,3,0,0,0,1386]
+"classMR_1_1IsVisualizeMaskEnum__MRDimensionsVisualizePropertyType.html#ac91debcd25a40a8006953115c4f467bb":[9,3,0,0,0,1385,1]
 };

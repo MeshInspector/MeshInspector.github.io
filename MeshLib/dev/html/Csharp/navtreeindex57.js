@@ -1,5 +1,6 @@
 var NAVTREEINDEX57 =
 {
+"classMR_1_1Const__LineObject.html#a55c1183a1d18030e23a4d9f0e2d49e85":[9,3,0,0,0,581,54],
 "classMR_1_1Const__LineObject.html#a5975a3c27cc1a20287329ecbe4be3af0":[9,3,0,0,0,581,85],
 "classMR_1_1Const__LineObject.html#a5aecbb7bc8c694cafeab3bf67f73b88d":[9,3,0,0,0,581,14],
 "classMR_1_1Const__LineObject.html#a5c4e540e38e39a9dc39fe435278a6b3d":[9,3,0,0,0,581,66],
@@ -248,6 +249,5 @@ var NAVTREEINDEX57 =
 "classMR_1_1Const__MakeDegenerateBandAroundRegionParams.html#a73506eea6e9ba47e299bc37cff1faa87":[9,3,0,0,0,595,6],
 "classMR_1_1Const__MakeDegenerateBandAroundRegionParams.html#a7e20a55d35031e437ab7dce1e3f23349":[9,3,0,0,0,595,5],
 "classMR_1_1Const__MakeDegenerateBandAroundRegionParams.html#a997bcc30b4aab03f3675634decdee4e1":[9,3,0,0,0,595,7],
-"classMR_1_1Const__MakeDegenerateBandAroundRegionParams.html#aa4961493487f18e362e6d15eb3e4c864":[9,3,0,0,0,595,0],
-"classMR_1_1Const__MakeDegenerateBandAroundRegionParams.html#aa97f6d48ceea097557c61270f2f63e31":[9,3,0,0,0,595,1]
+"classMR_1_1Const__MakeDegenerateBandAroundRegionParams.html#aa4961493487f18e362e6d15eb3e4c864":[9,3,0,0,0,595,0]
 };

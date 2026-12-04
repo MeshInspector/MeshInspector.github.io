@@ -8,6 +8,7 @@ var expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h 
     [ "MR_expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string_DestroyArray", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h.html#a4932fb619435f57f19318f01687f8d6b", null ],
     [ "MR_expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string_error", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h.html#ac961c93c5481d4b2605944f08a6c6689", null ],
     [ "MR_expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string_error_mut", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h.html#ad2457bae1ee25efa52aadd4278a2008a", null ],
+    [ "MR_expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string_FromError", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h.html#a7c0b736fb00b4c15a7b92ba46eadd636", null ],
     [ "MR_expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string_OffsetMutablePtr", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h.html#aa71f517a02dc1d7c19ab5d61ad6460ad", null ],
     [ "MR_expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string_OffsetPtr", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h.html#a7db071e59a4d900975cc028d81f18d1f", null ],
     [ "MR_expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string_success", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8h.html#ac47398c3fdeb6727cb3261f9ebcc4e60", null ],

@@ -10,6 +10,7 @@ var expected__MR__ToolPathResult__std__string_8h =
     [ "MR_expected_MR_ToolPathResult_std_string_DestroyArray", "expected__MR__ToolPathResult__std__string_8h.html#a86462645416b235cbc6bf2e5f4833cb1", null ],
     [ "MR_expected_MR_ToolPathResult_std_string_error", "expected__MR__ToolPathResult__std__string_8h.html#a01c070869eebab03df7de839d9ef8544", null ],
     [ "MR_expected_MR_ToolPathResult_std_string_error_mut", "expected__MR__ToolPathResult__std__string_8h.html#a8901f0d1783a3859c3572929935b816d", null ],
+    [ "MR_expected_MR_ToolPathResult_std_string_FromError", "expected__MR__ToolPathResult__std__string_8h.html#ac2a23df33dbd51f48190737599bbb317", null ],
     [ "MR_expected_MR_ToolPathResult_std_string_OffsetMutablePtr", "expected__MR__ToolPathResult__std__string_8h.html#a9ac697e672de1755fb8be16ba950f73b", null ],
     [ "MR_expected_MR_ToolPathResult_std_string_OffsetPtr", "expected__MR__ToolPathResult__std__string_8h.html#a4cbacbf5709cace629b628c0fa99e19b", null ],
     [ "MR_expected_MR_ToolPathResult_std_string_success", "expected__MR__ToolPathResult__std__string_8h.html#ad34ecae437688a89ccc4c02a40bf334f", null ],

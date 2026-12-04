@@ -10,6 +10,7 @@ var expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h =
     [ "MR_expected_MR_VoxelsLoad_DicomVolumeAsVdb_std_string_DestroyArray", "expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h.html#a0b89a79e64eaa9d4de12ac7d0553b1e6", null ],
     [ "MR_expected_MR_VoxelsLoad_DicomVolumeAsVdb_std_string_error", "expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h.html#a80db8a1eb7f7ba43e3f217fd159d036e", null ],
     [ "MR_expected_MR_VoxelsLoad_DicomVolumeAsVdb_std_string_error_mut", "expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h.html#ae928d1071b69a7835fa452b8cc20920f", null ],
+    [ "MR_expected_MR_VoxelsLoad_DicomVolumeAsVdb_std_string_FromError", "expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h.html#ad502cbae2566521a9da28d1e2b99bc70", null ],
     [ "MR_expected_MR_VoxelsLoad_DicomVolumeAsVdb_std_string_OffsetMutablePtr", "expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h.html#af1c71f7b7d9e00ee5d333d558c195ff0", null ],
     [ "MR_expected_MR_VoxelsLoad_DicomVolumeAsVdb_std_string_OffsetPtr", "expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h.html#a6e8fb5b1e1273a37a04211a00115abe3", null ],
     [ "MR_expected_MR_VoxelsLoad_DicomVolumeAsVdb_std_string_success", "expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string_8h.html#a12270e92b17c7ae1223af2342b1cc180", null ],
