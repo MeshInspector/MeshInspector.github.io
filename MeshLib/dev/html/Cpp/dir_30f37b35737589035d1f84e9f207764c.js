@@ -15,6 +15,7 @@ var dir_30f37b35737589035d1f84e9f207764c =
     [ "MRPng.h", "MRPng_8h.html", "MRPng_8h" ],
     [ "MRStep.h", "MRStep_8h.html", "MRStep_8h" ],
     [ "MRSvg.h", "MRSvg_8h.html", "MRSvg_8h" ],
+    [ "MRSvgImage.h", "MRSvgImage_8h.html", "MRSvgImage_8h" ],
     [ "MRTiff.h", "MRTiff_8h.html", "MRTiff_8h" ],
     [ "MRZlib.h", "MRIOExtras_2MRZlib_8h.html", null ]
 ];

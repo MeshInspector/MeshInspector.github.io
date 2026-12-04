@@ -1,5 +1,6 @@
 var NAVTREEINDEX108 =
 {
+"classMR_1_1DenseBox.html#a799cd412c65c1dfd178508920477a66e":[9,3,0,0,0,1228,2],
 "classMR_1_1DenseBox.html#a94c4d5d35c09fa7915bb32213e57ec37":[9,3,0,0,0,1228,8],
 "classMR_1_1DenseBox.html#a9dccf6744b59fa9f76480f7b31f01426":[9,3,0,0,0,1228,9],
 "classMR_1_1DenseBox.html#abf88ecc9f3cba7c421a52bef0088b5b9":[9,3,0,0,0,1228,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX108 =
 "classMR_1_1DistanceToMeshOptions.html#af4c45321804f7661c5bf87538c01d80c":[9,3,0,0,0,1244,7],
 "classMR_1_1DistanceVolumeParams.html":[9,3,0,0,0,1245],
 "classMR_1_1DistanceVolumeParams.html#a10faf60457b3bf97c6188d0132ad3a2b":[9,3,0,0,0,1245,1],
-"classMR_1_1DistanceVolumeParams.html#a12cc266a924daf30c948f7435bb04cb7":[9,3,0,0,0,1245,8],
-"classMR_1_1DistanceVolumeParams.html#a12e758d0b53a7d97f85df65283043c2d":[9,3,0,0,0,1245,3]
+"classMR_1_1DistanceVolumeParams.html#a12cc266a924daf30c948f7435bb04cb7":[9,3,0,0,0,1245,8]
 };

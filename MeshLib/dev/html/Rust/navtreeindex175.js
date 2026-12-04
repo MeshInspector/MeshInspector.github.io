@@ -1,5 +1,8 @@
 var NAVTREEINDEX175 =
 {
+"structmeshlib_1_1VertBitSet.html#a04bf26edb310caa477c0ee19a651ed98":[9,5,1,0,0,1701,16],
+"structmeshlib_1_1VertBitSet.html#a04cfc10b16b95c7d45486c37ebea0045":[9,5,0,0,0,1714,2],
+"structmeshlib_1_1VertBitSet.html#a04cfc10b16b95c7d45486c37ebea0045":[9,5,1,0,0,1701,2],
 "structmeshlib_1_1VertBitSet.html#a0632a450532715b2948124fd3fa9819a":[9,5,0,0,0,1714,5],
 "structmeshlib_1_1VertBitSet.html#a0632a450532715b2948124fd3fa9819a":[9,5,1,0,0,1701,5],
 "structmeshlib_1_1VertBitSet.html#a08cbba828452a245f24116d5a5e16734":[9,5,0,0,0,1714,27],
@@ -246,8 +249,5 @@ var NAVTREEINDEX175 =
 "structmeshlib_1_1VertCoords.html#a54f0f288978f0f2285fe5e4fb1a16d3f":[9,5,1,0,0,1705,35],
 "structmeshlib_1_1VertCoords.html#a575f8906d8cda2c87e416f6003f24740":[9,5,0,0,0,1718,24],
 "structmeshlib_1_1VertCoords.html#a575f8906d8cda2c87e416f6003f24740":[9,5,1,0,0,1705,24],
-"structmeshlib_1_1VertCoords.html#a57a6fbbfd71a11ee8c452a47f8c69b2b":[9,5,0,0,0,1718,37],
-"structmeshlib_1_1VertCoords.html#a57a6fbbfd71a11ee8c452a47f8c69b2b":[9,5,1,0,0,1705,37],
-"structmeshlib_1_1VertCoords.html#a5837badb609cbe119d1bebd415d084f0":[9,5,0,0,0,1718,21],
-"structmeshlib_1_1VertCoords.html#a5837badb609cbe119d1bebd415d084f0":[9,5,1,0,0,1705,21]
+"structmeshlib_1_1VertCoords.html#a57a6fbbfd71a11ee8c452a47f8c69b2b":[9,5,0,0,0,1718,37]
 };

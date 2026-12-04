@@ -1,5 +1,9 @@
 var NAVTREEINDEX166 =
 {
+"std__optional__MR__VertScalars_8h_source.html":[9,2,2,0,0,0,0,2,262],
+"std__optional__double_8h.html":[9,2,2,0,0,0,0,2,216],
+"std__optional__double_8h.html#a040a147bb286d9150ebe790e6a6c6c80":[9,2,2,0,0,0,0,2,216,1],
+"std__optional__double_8h.html#a0459c4450cd6cbd85bb1af0a9cd859e1":[9,2,2,0,0,0,0,2,216,6],
 "std__optional__double_8h.html#a3c98e22a3f579a685a677e5dc2f0d624":[9,2,2,0,0,0,0,2,216,9],
 "std__optional__double_8h.html#a50decd0bf20942c418cb1700ee3587a1":[9,2,2,0,0,0,0,2,216,8],
 "std__optional__double_8h.html#a5b445b54f303c58d7ff476759fb01c5c":[9,2,2,0,0,0,0,2,216,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX166 =
 "std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a68135dabc0de9350d630cd8665ba35b8":[9,2,2,0,0,0,0,2,305,8],
 "std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a75e15f0aac8f7efc2cb7994eb54c1f94":[9,2,2,0,0,0,0,2,305,11],
 "std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#aa777714f1b2bca8e621968410c2562bf":[9,2,2,0,0,0,0,2,305,10],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#aaf9eac10de0ad121c87de6ebfaf42816":[9,2,2,0,0,0,0,2,305,12],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#abc518ac37814978fef678a4f5ce67363":[9,2,2,0,0,0,0,2,305,6],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#ac433115c50ab48d98d1b1efb8f0caaf7":[9,2,2,0,0,0,0,2,305,3],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#ad2733202c990424cdfe7dffb73db9999":[9,2,2,0,0,0,0,2,305,0],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#ad2a620808d865f269d6a8a611f591498":[9,2,2,0,0,0,0,2,305,7]
+"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#aaf9eac10de0ad121c87de6ebfaf42816":[9,2,2,0,0,0,0,2,305,12]
 };

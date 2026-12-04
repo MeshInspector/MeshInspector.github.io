@@ -1,5 +1,7 @@
 var NAVTREEINDEX60 =
 {
+"group__MeshLoadObjGroup.html#gaeda2f2f6435f3ba3f78394fb87ed0b35":[9,0,0,2,12,6],
+"group__MeshLoadObjGroup.html#gafe70d87753142e4f6d767910ecdbdc80":[9,0,0,2,12,2],
 "group__MeshNormalsGroup.html":[9,0,0,9,5],
 "group__MeshNormalsGroup.html#ga22889800cd6e0b2ebbc550783da6eff7":[9,0,0,9,5,5],
 "group__MeshNormalsGroup.html#ga59217bfc441b57736e20fa4c8b136c1f":[9,0,0,9,5,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX60 =
 "group__SurfacePathGroup.html#ga219897fc7869629ce5165c35fd571aab":[9,0,0,15,13],
 "group__SurfacePathGroup.html#ga219897fc7869629ce5165c35fd571aab":[9,0,0,19,2127],
 "group__SurfacePathGroup.html#ga23b6b80a3a61d1f1c8bcfc3bb1693801":[9,0,0,15,52],
-"group__SurfacePathGroup.html#ga23b6b80a3a61d1f1c8bcfc3bb1693801":[9,0,0,19,3117],
-"group__SurfacePathGroup.html#ga26534842008bbd0a84eb6c37eac73ded":[9,0,0,15,50],
-"group__SurfacePathGroup.html#ga26534842008bbd0a84eb6c37eac73ded":[9,0,0,19,3114]
+"group__SurfacePathGroup.html#ga23b6b80a3a61d1f1c8bcfc3bb1693801":[9,0,0,19,3117]
 };
