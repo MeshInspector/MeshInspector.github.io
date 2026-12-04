@@ -919,6 +919,7 @@ var hierarchy =
     [ "MR::MoveMeshToVoxelMaxDerivSettings", "structMR_1_1MoveMeshToVoxelMaxDerivSettings.html", null ],
     [ "MR::MoveObjectByMouseImpl", "classMR_1_1MoveObjectByMouseImpl.html", null ],
     [ "MR::MruFormatParameters", "structMR_1_1MruFormatParameters.html", null ],
+    [ "MR::MultiBoundaryNeighborhoodsSettings", "structMR_1_1MultiBoundaryNeighborhoodsSettings.html", null ],
     [ "ImGui::MultiDragRes", "structImGui_1_1MultiDragRes.html", null ],
     [ "MR::MultiRayMeshIntersectResult", "structMR_1_1MultiRayMeshIntersectResult.html", null ],
     [ "MR::PointsLoad::MultiScanLoadSettings", "structMR_1_1PointsLoad_1_1MultiScanLoadSettings.html", null ],

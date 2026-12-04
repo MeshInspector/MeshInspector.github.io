@@ -3298,6 +3298,11 @@ var group__GeneralGroup =
       [ "startMeshFromBody", "group__GeneralGroup.html#ga89e79aa429b49bcb7680054b007b6245", null ],
       [ "trajectoryNormals", "group__GeneralGroup.html#ga29e6060a3bbb7c06686d9b3b174d9dfe", null ]
     ] ],
+    [ "MR::MultiBoundaryNeighborhoodsSettings", "structMR_1_1MultiBoundaryNeighborhoodsSettings.html", [
+      [ "ignoreHoleBoundaries", "group__GeneralGroup.html#ga486a6859e1af967db6acce29e1be8d9e", null ],
+      [ "minNeighborhoods", "group__GeneralGroup.html#gae70c65c4500b8929b70cae4dd27f199d", null ],
+      [ "radius", "group__GeneralGroup.html#ga4d9357e9583bab1cdf135bff5049f35f", null ]
+    ] ],
     [ "MR::ICPGroupPair", "structMR_1_1ICPGroupPair.html", [
       [ "srcId", "group__GeneralGroup.html#ga5babba9b5c191b1a0347070d83e2f6a3", null ],
       [ "tgtClosestId", "group__GeneralGroup.html#ga41888e51bf21ff362fa10a0d125eb3a6", null ]
@@ -12811,6 +12816,7 @@ var group__GeneralGroup =
     [ "MR::findMaxDistanceOneWay", "group__GeneralGroup.html#ga85c5080c0614160844abd89186cf53f3", null ],
     [ "MR::findMaxDistanceSq", "group__GeneralGroup.html#ga45ef807278427b9788f95a292ff236be", null ],
     [ "MR::findMaxDistanceSqOneWay", "group__GeneralGroup.html#ga36f44dae921b7f15780223db54e7801e", null ],
+    [ "MR::findMultiBoundaryNeighborhoods", "group__GeneralGroup.html#gaabb85d922ba93511bec1f83a1244d150", null ],
     [ "MR::findNeighborVerts", "group__GeneralGroup.html#gae0cc9a186e07d77672ce8c5a7c20df51", null ],
     [ "MR::SurfacePointWidget::findNormal", "group__GeneralGroup.html#ga0ebbe2422458ced3c507e3b1720682df", null ],
     [ "MR::MeshTopology::findNotLoneUndirectedEdges", "group__GeneralGroup.html#ga51f56f0ce535968af0bf62fc262c9e73", null ],
@@ -18487,6 +18493,7 @@ var group__GeneralGroup =
     [ "MR::Id< EdgeTag >", "group__GeneralGroup.html#ga122d682720853587aa9fb0a78c584425", null ],
     [ "MR::GcodeProcessor::MoveAction::idle", "group__GeneralGroup.html#ga31e8f3ca925b988d46df24c5b5bf8ddd", null ],
     [ "MR::ICPProperties::ignoreBdTgts", "group__GeneralGroup.html#ga8efa777933097be92b2e442ee0962d0c", null ],
+    [ "MR::MultiBoundaryNeighborhoodsSettings::ignoreHoleBoundaries", "group__GeneralGroup.html#ga486a6859e1af967db6acce29e1be8d9e", null ],
     [ "MR::TouchpadParameters::ignoreKineticMoves", "group__GeneralGroup.html#ga9ae8b021b03e91d547e512ba94391092", null ],
     [ "MR::SurfaceManipulationWidget::ignoreOcclusion_", "group__GeneralGroup.html#ga8c958ed29a4e3f960ce7aab676126adb", null ],
     [ "MR::Nesting::Nesting3mfParams::image", "group__GeneralGroup.html#ga179f55d3f02d33ecd0972fef9d8bad3b", null ],
@@ -18800,6 +18807,7 @@ var group__GeneralGroup =
     [ "MR::PolylineComponents::LargeByLengthComponentsSettings::minLength", "group__GeneralGroup.html#gabc19be05235214b2db88c9ce8fa747b0", null ],
     [ "MR::RibbonIcons::IconTypeData::minMaxSizes", "group__GeneralGroup.html#ga4731ad96d4ed20fddf9a1f57bdf7a532", null ],
     [ "MR::SurfaceManipulationWidget::PickedVertData::minMouseDistSq", "group__GeneralGroup.html#gaf5f398eb21b5c7e30480b4dbea5e0a51", null ],
+    [ "MR::MultiBoundaryNeighborhoodsSettings::minNeighborhoods", "group__GeneralGroup.html#gae70c65c4500b8929b70cae4dd27f199d", null ],
     [ "MR::SharpenMarchingCubesMeshSettings::minNewVertDev", "group__GeneralGroup.html#gac280940d9748f10a71a06ffc496d1802", null ],
     [ "MR::SharpOffsetParameters::minNewVertDev", "group__GeneralGroup.html#gaf01c8832be1a64bae952f261154116cf", null ],
     [ "MR::FindOverlappingSettings::minNormalDot", "group__GeneralGroup.html#ga8d368cfb9c1c74281a473cc74c506d2e", null ],
@@ -19298,6 +19306,7 @@ var group__GeneralGroup =
     [ "MR::Cylinder3::radius", "group__GeneralGroup.html#ga1badba33dd4c2e2d83af7d18fdb2e605", null ],
     [ "MR::FindOutliersParams::radius", "group__GeneralGroup.html#ga41cffc0d0bf42f1a2f3131c84385aac0", null ],
     [ "MR::InSphere::radius", "group__GeneralGroup.html#ga55fffe1bc5347e4a6ea79bc6e3479c1f", null ],
+    [ "MR::MultiBoundaryNeighborhoodsSettings::radius", "group__GeneralGroup.html#ga4d9357e9583bab1cdf135bff5049f35f", null ],
     [ "MR::Sphere::radius", "group__GeneralGroup.html#gac91793706fe6273028dbecc98e540b1b", null ],
     [ "MR::SphereParams::radius", "group__GeneralGroup.html#gaa39f9a9bdcc770f1cd4abffcf9594f51", null ],
     [ "MR::SurfaceManipulationWidget::Settings::radius", "group__GeneralGroup.html#ga39181874053a773d7db01166de8a0c7b", null ],

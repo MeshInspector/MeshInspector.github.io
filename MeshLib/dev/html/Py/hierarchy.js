@@ -2965,6 +2965,9 @@ var hierarchy =
     [ "mrmeshpy.ConstMoveMeshToVoxelMaxDerivSettings", "classmrmeshpy_1_1ConstMoveMeshToVoxelMaxDerivSettings.html", [
       [ "mrmeshpy.MoveMeshToVoxelMaxDerivSettings", "classmrmeshpy_1_1MoveMeshToVoxelMaxDerivSettings.html", null ]
     ] ],
+    [ "mrmeshpy.ConstMultiBoundaryNeighborhoodsSettings", "classmrmeshpy_1_1ConstMultiBoundaryNeighborhoodsSettings.html", [
+      [ "mrmeshpy.MultiBoundaryNeighborhoodsSettings", "classmrmeshpy_1_1MultiBoundaryNeighborhoodsSettings.html", null ]
+    ] ],
     [ "mrmeshpy.ConstMultiRayMeshIntersectResult", "classmrmeshpy_1_1ConstMultiRayMeshIntersectResult.html", [
       [ "mrmeshpy.MultiRayMeshIntersectResult", "classmrmeshpy_1_1MultiRayMeshIntersectResult.html", null ]
     ] ],

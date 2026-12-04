@@ -185,7 +185,7 @@ var searchData=
   ['findmeshedgesinball_182',['findMeshEdgesInBall',['../classmeshlib_1_1Functions.html#a16b7da701252b082ebcd2c59bb160687',1,'meshlib::Functions']]],
   ['findmincutbetweenregionboundaries_183',['findMinCutBetweenRegionBoundaries',['../classmeshlib_1_1Functions.html#a5713d2109085cfb8ffc284e676e4fb2d',1,'meshlib::Functions']]],
   ['findminimalspanningtree_184',['findMinimalSpanningTree',['../classmeshlib_1_1Functions.html#acbd0deca721df03376c6513efdeec1b9',1,'meshlib::Functions']]],
-  ['findmultiboundaryneighborhoodverts_185',['findMultiBoundaryNeighborhoodVerts',['../classmeshlib_1_1Functions.html#acb2540dcb5876caac6c5a48f04c20dd6',1,'meshlib::Functions']]],
+  ['findmultiboundaryneighborhoods_185',['findMultiBoundaryNeighborhoods',['../classmeshlib_1_1Functions.html#a415d7df51bcb5e3560118a1ffabda6ce',1,'meshlib::Functions']]],
   ['findmultipleedges_186',['findMultipleEdges',['../classmeshlib_1_1Functions.html#a0dffb9a31ca0975e7f4f69a1c31545a1',1,'meshlib::Functions']]],
   ['findnclosestpointsperpoint_187',['findNClosestPointsPerPoint',['../classmeshlib_1_1Functions.html#a5e62f74dfd87e353bc483cdc0a01f6fd',1,'meshlib::Functions']]],
   ['findneighborsinball_188',['findNeighborsInBall',['../classmeshlib_1_1triangulationhelpers_1_1Functions.html#a02130e57658ec6bb7cbb383b4595d055',1,'meshlib::triangulationhelpers::Functions']]],

@@ -2885,7 +2885,7 @@ var searchData=
   ['findmeshedgesinball_149',['findMeshEdgesInBall',['../group__AABBTreeGroup.html#ga9b1841d067ce666f118cf38820ca25d4',1,'MR']]],
   ['findmincutbetweenregionboundaries_150',['findMinCutBetweenRegionBoundaries',['../group__MeshSegmentationGroup.html#ga6810a53caa720a366a46f652317a3101',1,'MR']]],
   ['findminimalspanningtree_151',['findMinimalSpanningTree',['../group__TunnelDetectorGroup.html#gaac4cbc64c1b48568de5c3e6659d9852a',1,'MR']]],
-  ['findmultiboundaryneighborhoodverts_152',['findMultiBoundaryNeighborhoodVerts',['../group__TunnelDetectorGroup.html#gae8df46db246a068ec0f20709e910b989',1,'MR']]],
+  ['findmultiboundaryneighborhoods_152',['findMultiBoundaryNeighborhoods',['../group__GeneralGroup.html#gaabb85d922ba93511bec1f83a1244d150',1,'MR']]],
   ['findmultipleedges_153',['findMultipleEdges',['../group__MeshFixerGroup.html#ga81e1fcab0f64d4bdb4ccf19d7e67bae1',1,'MR']]],
   ['findnclosestpointsperpoint_154',['findNClosestPointsPerPoint',['../group__AABBTreeGroup.html#ga62582619bf0581f79f510b9d98928762',1,'MR']]],
   ['findneighborsinball_155',['findNeighborsInBall',['../group__TriangulationHelpersGroup.html#gab7b3e43bb16453b2202ab3e82d052488',1,'MR::TriangulationHelpers']]],

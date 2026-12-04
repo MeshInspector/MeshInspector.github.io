@@ -692,6 +692,7 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3AWeightedVertexT_3C_20T_20_3E" id="r_MR_3A_3AWeightedVertexT_3C_20T_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1WeightedVertexT.html">MR::WeightedVertexT&lt; T &gt;</a></td></tr>
 <tr class="memitem:MR_3A_3AMeshTriPointT_3C_20T_20_3E" id="r_MR_3A_3AMeshTriPointT_3C_20T_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MeshTriPointT.html">MR::MeshTriPointT&lt; T &gt;</a></td></tr>
 <tr class="memitem:MR_3A_3AMovementBuildBodyParams" id="r_MR_3A_3AMovementBuildBodyParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MovementBuildBodyParams.html">MR::MovementBuildBodyParams</a></td></tr>
+<tr class="memitem:MR_3A_3AMultiBoundaryNeighborhoodsSettings" id="r_MR_3A_3AMultiBoundaryNeighborhoodsSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MultiBoundaryNeighborhoodsSettings.html">MR::MultiBoundaryNeighborhoodsSettings</a></td></tr>
 <tr class="memitem:MR_3A_3AICPGroupPair" id="r_MR_3A_3AICPGroupPair"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1ICPGroupPair.html">MR::ICPGroupPair</a></td></tr>
 <tr class="memitem:MR_3A_3AICPGroupPairs" id="r_MR_3A_3AICPGroupPairs"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1ICPGroupPairs.html">MR::ICPGroupPairs</a></td></tr>
 <tr class="memitem:MR_3A_3AIICPTreeIndexer" id="r_MR_3A_3AIICPTreeIndexer"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1IICPTreeIndexer.html">MR::IICPTreeIndexer</a></td></tr>
@@ -6594,6 +6595,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga30b6953971670089a2d1157199a79791" id="r_ga30b6953971670089a2d1157199a79791"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga817cc816192c1d84ef3abb186f9ea3a1">LoadedObject</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga30b6953971670089a2d1157199a79791">MR::fromSceneMison</a> (const std::filesystem::path &amp;path, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;callback={})</td></tr>
 <tr class="memitem:ga5f0ca8541b5ef8b2d935b469d6d2fc95" id="r_ga5f0ca8541b5ef8b2d935b469d6d2fc95"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga817cc816192c1d84ef3abb186f9ea3a1">LoadedObject</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5f0ca8541b5ef8b2d935b469d6d2fc95">MR::fromSceneMison</a> (std::istream &amp;in, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;callback={})</td></tr>
 <tr class="memitem:ga7cceaa249191f3117f4443ce661e9c13" id="r_ga7cceaa249191f3117f4443ce661e9c13"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Mesh.html">Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7cceaa249191f3117f4443ce661e9c13">MR::makeMovementBuildBody</a> (const <a class="el" href="#ga4c444df98a6ef4e28be3eaab462d38a1">Contours3f</a> &amp;body, const <a class="el" href="#ga4c444df98a6ef4e28be3eaab462d38a1">Contours3f</a> &amp;trajectory, const <a class="el" href="structMR_1_1MovementBuildBodyParams.html">MovementBuildBodyParams</a> &amp;params={})</td></tr>
+<tr class="memitem:gaabb85d922ba93511bec1f83a1244d150" id="r_gaabb85d922ba93511bec1f83a1244d150"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaabb85d922ba93511bec1f83a1244d150">MR::findMultiBoundaryNeighborhoods</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1MultiBoundaryNeighborhoodsSettings.html">MultiBoundaryNeighborhoodsSettings</a> &amp;settings={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memitem:ga191ed6b48bd26dd077d33ea6eb50bd21" id="r_ga191ed6b48bd26dd077d33ea6eb50bd21"><td class="memItemLeft" align="right" valign="top">virtual const <a class="el" href="structMR_1_1ICPPairData.html">ICPPairData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga191ed6b48bd26dd077d33ea6eb50bd21">MR::ICPGroupPairs::operator[]</a> (size_t idx) const override</td></tr>
 <tr class="memitem:gaf65b16a9e3eb716ade27a46bde4dac29" id="r_gaf65b16a9e3eb716ade27a46bde4dac29"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="structMR_1_1ICPPairData.html">ICPPairData</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf65b16a9e3eb716ade27a46bde4dac29">MR::ICPGroupPairs::operator[]</a> (size_t idx) override</td></tr>
 <tr class="memitem:ga1e4223327adb1bcde9e327c4234ec950" id="r_ga1e4223327adb1bcde9e327c4234ec950"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1e4223327adb1bcde9e327c4234ec950">MR::ICPGroupPairs::size</a> () const override</td></tr>
@@ -13571,6 +13573,11 @@ Variables</h2></td></tr>
 <tr class="memdesc:gadcac10de1f9f5decb27a76bc24ea210d"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional transform body space to trajectory space  <br /></td></tr>
 <tr class="memitem:ga89e79aa429b49bcb7680054b007b6245" id="r_ga89e79aa429b49bcb7680054b007b6245"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga89e79aa429b49bcb7680054b007b6245">MR::MovementBuildBodyParams::startMeshFromBody</a> { false }</td></tr>
 <tr class="memdesc:ga89e79aa429b49bcb7680054b007b6245"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true, then body-contours will be located exactly on resulting mesh  <br /></td></tr>
+<tr class="memitem:ga4d9357e9583bab1cdf135bff5049f35f" id="r_ga4d9357e9583bab1cdf135bff5049f35f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4d9357e9583bab1cdf135bff5049f35f">MR::MultiBoundaryNeighborhoodsSettings::radius</a> = 0.5f</td></tr>
+<tr class="memdesc:ga4d9357e9583bab1cdf135bff5049f35f"><td class="mdescLeft">&#160;</td><td class="mdescRight">the neighborhood of a vertex v is the region of all triangles incident to the vertices within this edge-path distance from v  <br /></td></tr>
+<tr class="memitem:gae70c65c4500b8929b70cae4dd27f199d" id="r_gae70c65c4500b8929b70cae4dd27f199d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae70c65c4500b8929b70cae4dd27f199d">MR::MultiBoundaryNeighborhoodsSettings::minNeighborhoods</a> = 3</td></tr>
+<tr class="memdesc:gae70c65c4500b8929b70cae4dd27f199d"><td class="mdescLeft">&#160;</td><td class="mdescRight">a triangle is returned only if it belongs to at least this number of neighborhoods with several boundaries  <br /></td></tr>
+<tr class="memitem:ga486a6859e1af967db6acce29e1be8d9e" id="r_ga486a6859e1af967db6acce29e1be8d9e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga486a6859e1af967db6acce29e1be8d9e">MR::MultiBoundaryNeighborhoodsSettings::ignoreHoleBoundaries</a> = false</td></tr>
 <tr class="memitem:ga5babba9b5c191b1a0347070d83e2f6a3" id="r_ga5babba9b5c191b1a0347070d83e2f6a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1ObjVertId.html">ObjVertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5babba9b5c191b1a0347070d83e2f6a3">MR::ICPGroupPair::srcId</a></td></tr>
 <tr class="memitem:ga41888e51bf21ff362fa10a0d125eb3a6" id="r_ga41888e51bf21ff362fa10a0d125eb3a6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1ObjVertId.html">ObjVertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga41888e51bf21ff362fa10a0d125eb3a6">MR::ICPGroupPair::tgtClosestId</a></td></tr>
 <tr class="memitem:ga6d040d69ff557db2395159717b51b08d" id="r_ga6d040d69ff557db2395159717b51b08d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structMR_1_1ICPGroupPair.html">ICPGroupPair</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6d040d69ff557db2395159717b51b08d">MR::ICPGroupPairs::vec</a></td></tr>
@@ -77849,6 +77856,43 @@ template&lt;typename I&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="gaabb85d922ba93511bec1f83a1244d150" name="gaabb85d922ba93511bec1f83a1244d150"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaabb85d922ba93511bec1f83a1244d150">&#9670;&#160;</a></span>findMultiBoundaryNeighborhoods()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt; MR::findMultiBoundaryNeighborhoods </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1MultiBoundaryNeighborhoodsSettings.html">MultiBoundaryNeighborhoodsSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cb</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMultiBoundaryNeighborhoods_8h.html">MRMesh/MRMultiBoundaryNeighborhoods.h</a>&gt;</code></p>
+<p>returns the triangles belonging to at least settings.minNeighborhoods vertex neighborhoods having more than one boundary (e.g. wrapping around a thin handle or tunnel) </p>
 
 </div>
 </div>
@@ -229451,6 +229495,21 @@ template&lt;&gt; </div>
 
 </div>
 </div>
+<a id="ga486a6859e1af967db6acce29e1be8d9e" name="ga486a6859e1af967db6acce29e1be8d9e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga486a6859e1af967db6acce29e1be8d9e">&#9670;&#160;</a></span>ignoreHoleBoundaries</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::MultiBoundaryNeighborhoodsSettings::ignoreHoleBoundaries = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if false, every boundary loop of a neighborhood is counted, including the ones passing along mesh holes or surrounding them; if true, only the boundaries with not-neighborhood triangles are counted, so a neighborhood touching holes can have several boundary paths instead of loops </p>
+
+</div>
+</div>
 <a id="ga9ae8b021b03e91d547e512ba94391092" name="ga9ae8b021b03e91d547e512ba94391092"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga9ae8b021b03e91d547e512ba94391092">&#9670;&#160;</a></span>ignoreKineticMoves</h2>
 
@@ -234599,6 +234658,22 @@ template&lt;typename T, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p>attraction point </p>
+
+</div>
+</div>
+<a id="gae70c65c4500b8929b70cae4dd27f199d" name="gae70c65c4500b8929b70cae4dd27f199d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae70c65c4500b8929b70cae4dd27f199d">&#9670;&#160;</a></span>minNeighborhoods</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int MR::MultiBoundaryNeighborhoodsSettings::minNeighborhoods = 3</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a triangle is returned only if it belongs to at least this number of neighborhoods with several boundaries </p>
 
 </div>
 </div>
@@ -242755,7 +242830,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1badba33dd4c2e2d83af7d18fdb2e605" name="ga1badba33dd4c2e2d83af7d18fdb2e605"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1badba33dd4c2e2d83af7d18fdb2e605">&#9670;&#160;</a></span>radius <span class="overload">[1/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1badba33dd4c2e2d83af7d18fdb2e605">&#9670;&#160;</a></span>radius <span class="overload">[1/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242771,7 +242846,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga41cffc0d0bf42f1a2f3131c84385aac0" name="ga41cffc0d0bf42f1a2f3131c84385aac0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga41cffc0d0bf42f1a2f3131c84385aac0">&#9670;&#160;</a></span>radius <span class="overload">[2/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga41cffc0d0bf42f1a2f3131c84385aac0">&#9670;&#160;</a></span>radius <span class="overload">[2/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242787,7 +242862,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga55fffe1bc5347e4a6ea79bc6e3479c1f" name="ga55fffe1bc5347e4a6ea79bc6e3479c1f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga55fffe1bc5347e4a6ea79bc6e3479c1f">&#9670;&#160;</a></span>radius <span class="overload">[3/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga55fffe1bc5347e4a6ea79bc6e3479c1f">&#9670;&#160;</a></span>radius <span class="overload">[3/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242800,8 +242875,24 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga4d9357e9583bab1cdf135bff5049f35f" name="ga4d9357e9583bab1cdf135bff5049f35f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4d9357e9583bab1cdf135bff5049f35f">&#9670;&#160;</a></span>radius <span class="overload">[4/9]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::MultiBoundaryNeighborhoodsSettings::radius = 0.5f</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the neighborhood of a vertex v is the region of all triangles incident to the vertices within this edge-path distance from v </p>
+
+</div>
+</div>
 <a id="gac91793706fe6273028dbecc98e540b1b" name="gac91793706fe6273028dbecc98e540b1b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac91793706fe6273028dbecc98e540b1b">&#9670;&#160;</a></span>radius <span class="overload">[4/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac91793706fe6273028dbecc98e540b1b">&#9670;&#160;</a></span>radius <span class="overload">[5/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242817,7 +242908,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gaa39f9a9bdcc770f1cd4abffcf9594f51" name="gaa39f9a9bdcc770f1cd4abffcf9594f51"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa39f9a9bdcc770f1cd4abffcf9594f51">&#9670;&#160;</a></span>radius <span class="overload">[5/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa39f9a9bdcc770f1cd4abffcf9594f51">&#9670;&#160;</a></span>radius <span class="overload">[6/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242831,7 +242922,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga39181874053a773d7db01166de8a0c7b" name="ga39181874053a773d7db01166de8a0c7b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga39181874053a773d7db01166de8a0c7b">&#9670;&#160;</a></span>radius <span class="overload">[6/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga39181874053a773d7db01166de8a0c7b">&#9670;&#160;</a></span>radius <span class="overload">[7/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242847,7 +242938,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gac072b93be7d076a5ecab7a5447632d0b" name="gac072b93be7d076a5ecab7a5447632d0b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac072b93be7d076a5ecab7a5447632d0b">&#9670;&#160;</a></span>radius <span class="overload">[7/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac072b93be7d076a5ecab7a5447632d0b">&#9670;&#160;</a></span>radius <span class="overload">[8/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242862,7 +242953,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga1e0d693cf0129f26df13421c207495df" name="ga1e0d693cf0129f26df13421c207495df"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1e0d693cf0129f26df13421c207495df">&#9670;&#160;</a></span>radius <span class="overload">[8/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1e0d693cf0129f26df13421c207495df">&#9670;&#160;</a></span>radius <span class="overload">[9/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

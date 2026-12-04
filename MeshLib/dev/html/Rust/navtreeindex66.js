@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structmeshlib_1_1Histogram.html#ad1a681a597eb8f3cc1f6d4243aa2c1ad":[9,5,1,0,0,475,1],
 "structmeshlib_1_1Histogram.html#ae422d2bc2ce091014e0331e6d028d89b":[9,5,0,0,0,488,8],
 "structmeshlib_1_1Histogram.html#ae422d2bc2ce091014e0331e6d028d89b":[9,5,1,0,0,475,8],
 "structmeshlib_1_1HistoryAction.html":[9,5,0,0,0,489],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structmeshlib_1_1ICPProperties.html#a61ce7f836327c956fbd27ad3f8fad686":[9,5,1,0,0,490,0],
 "structmeshlib_1_1ICPProperties.html#a6240437bafc61891c225a72c5169a05a":[9,5,0,0,0,503,20],
 "structmeshlib_1_1ICPProperties.html#a6240437bafc61891c225a72c5169a05a":[9,5,1,0,0,490,20],
-"structmeshlib_1_1ICPProperties.html#a716ba83e616fb08728c9b42d12690fb6":[9,5,0,0,0,503,37],
-"structmeshlib_1_1ICPProperties.html#a716ba83e616fb08728c9b42d12690fb6":[9,5,1,0,0,490,37]
+"structmeshlib_1_1ICPProperties.html#a716ba83e616fb08728c9b42d12690fb6":[9,5,0,0,0,503,37]
 };

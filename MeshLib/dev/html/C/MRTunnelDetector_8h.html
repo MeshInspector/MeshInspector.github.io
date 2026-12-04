@@ -200,7 +200,6 @@ Functions</h2></td></tr>
 <tr class="memitem:a1ab3a3b417424770b909ef7ac3611c94" id="r_a1ab3a3b417424770b909ef7ac3611c94"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContoursCut_8h.html#a6aeecd4fac2aea90513510421de3f37b">MR_expected_MR_FaceBitSet_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ab3a3b417424770b909ef7ac3611c94">MR_detectTunnelFaces</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *mp, const <a class="el" href="#ac913b928f55547394d82cc3dfb02b594">MR_DetectTunnelSettings</a> *settings)</td></tr>
 <tr class="memitem:abed5089f90d75e6eadb6c816b952a4f2" id="r_abed5089f90d75e6eadb6c816b952a4f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abed5089f90d75e6eadb6c816b952a4f2">MR_eliminateTunnels_3</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const <a class="el" href="#ac913b928f55547394d82cc3dfb02b594">MR_DetectTunnelSettings</a> *settings)</td></tr>
 <tr class="memitem:a87ee07077bf488adeea22a4f67593490" id="r_a87ee07077bf488adeea22a4f67593490"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a87ee07077bf488adeea22a4f67593490">MR_eliminateTunnels_4</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRFillHoleNicely_8h.html#a6720c1f4bfb8b7b2de8f2278c5a22ca4">MR_FillHoleNicelySettings</a> *fillSettings, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const <a class="el" href="#ac913b928f55547394d82cc3dfb02b594">MR_DetectTunnelSettings</a> *detectSettings)</td></tr>
-<tr class="memitem:af72c7af6d5e23e5c5a67fff83799c4f8" id="r_af72c7af6d5e23e5c5a67fff83799c4f8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRMesh_8h.html#ad28f0eefdef309c3ac3580e15985c342">MR_expected_MR_VertBitSet_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af72c7af6d5e23e5c5a67fff83799c4f8">MR_findMultiBoundaryNeighborhoodVerts</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, float radius, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="ac913b928f55547394d82cc3dfb02b594" name="ac913b928f55547394d82cc3dfb02b594"></a>
@@ -1037,33 +1036,6 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>builds a spanning tree (or a forest, one tree per connected component) of the vertices of given mesh part; if includeBoundaryEdges is false, then only the edges inner to the region (having region faces from both sides) are used, and some boundary vertices (e.g. having only boundary edges) can remain outside of the tree; if includeBoundaryEdges is true, then also the boundary edges of the region (having a region face from one side) are used; among all such trees, the one with the minimal sum of the given metric for its edges is returned (Kruskal's algorithm); with includeBoundaryEdges = false, this is the primary tree used internally by detectBasisTunnels Generated from function <span class="tt">MR::findMinimalSpanningTree</span>. Parameter <span class="tt">mp</span> can not be null. It is a single object. Parameter <span class="tt">metric</span> can not be null. It is a single object. Parameter <span class="tt">progressCallback</span> is a single object. Parameter <span class="tt">progressCallback</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__UndirectedEdgeBitSet__std__string_8h.html#aa9498a3da05fd0e0ec04620aacc6cd10" title="Destroys a heap-allocated instance of MR_expected_MR_UndirectedEdgeBitSet_std_string....">MR_expected_MR_UndirectedEdgeBitSet_std_string_Destroy()</a></span> to free it when you're done using it. </p>
-
-</div>
-</div>
-<a id="af72c7af6d5e23e5c5a67fff83799c4f8" name="af72c7af6d5e23e5c5a67fff83799c4f8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af72c7af6d5e23e5c5a67fff83799c4f8">&#9670;&#160;</a></span>MR_findMultiBoundaryNeighborhoodVerts()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRMesh_8h.html#ad28f0eefdef309c3ac3580e15985c342">MR_expected_MR_VertBitSet_std_string</a> * MR_findMultiBoundaryNeighborhoodVerts </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *</td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>for each vertex v, considers the region of all triangles having all their vertices within given edge-path distance from v, and returns the vertices where that region has more than one boundary loop (e.g. it wraps around a thin handle or tunnel, or surrounds a mesh hole) Generated from function <span class="tt">MR::findMultiBoundaryNeighborhoodVerts</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">cb</span> is a single object. Parameter <span class="tt">cb</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__VertBitSet__std__string_8h.html#a4a84f59db0dc8928f0e7d694f796d982" title="Destroys a heap-allocated instance of MR_expected_MR_VertBitSet_std_string. Does nothing if the point...">MR_expected_MR_VertBitSet_std_string_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>

@@ -457,6 +457,7 @@ var hierarchy =
         [ "meshlib.ModelRenderParams", "classmeshlib_1_1ModelRenderParams.html", null ],
         [ "meshlib.MoveMeshToVoxelMaxDerivSettings", "classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings.html", null ],
         [ "meshlib.MovementBuildBodyParams", "classmeshlib_1_1MovementBuildBodyParams.html", null ],
+        [ "meshlib.MultiBoundaryNeighborhoodsSettings", "classmeshlib_1_1MultiBoundaryNeighborhoodsSettings.html", null ],
         [ "meshlib.MultiMeshIntersectionResult", "classmeshlib_1_1MultiMeshIntersectionResult.html", null ],
         [ "meshlib.MultiRayMeshIntersectResult", "classmeshlib_1_1MultiRayMeshIntersectResult.html", null ],
         [ "meshlib.MultiwayAligningTransform", "classmeshlib_1_1MultiwayAligningTransform.html", null ],

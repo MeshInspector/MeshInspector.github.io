@@ -572,6 +572,7 @@ var hierarchy =
       [ "ModelRenderParams", "classModelRenderParams.html", null ],
       [ "MoveMeshToVoxelMaxDerivSettings", "classMoveMeshToVoxelMaxDerivSettings.html", null ],
       [ "MovementBuildBodyParams", "classMovementBuildBodyParams.html", null ],
+      [ "MultiBoundaryNeighborhoodsSettings", "classMultiBoundaryNeighborhoodsSettings.html", null ],
       [ "MultiMeshIntersectionResult", "classMultiMeshIntersectionResult.html", null ],
       [ "MultiRayMeshIntersectResult", "classMultiRayMeshIntersectResult.html", null ],
       [ "MultiwayAligningTransform", "classMultiwayAligningTransform.html", null ],

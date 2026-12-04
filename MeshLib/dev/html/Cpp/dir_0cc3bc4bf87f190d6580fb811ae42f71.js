@@ -268,6 +268,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MRMinMaxArg.h", "MRMinMaxArg_8h.html", null ],
     [ "MRMisonLoad.h", "MRMisonLoad_8h.html", "MRMisonLoad_8h" ],
     [ "MRMovementBuildBody.h", "MRMovementBuildBody_8h.html", "MRMovementBuildBody_8h" ],
+    [ "MRMultiBoundaryNeighborhoods.h", "MRMultiBoundaryNeighborhoods_8h.html", "MRMultiBoundaryNeighborhoods_8h" ],
     [ "MRMultiScanLoad.h", "MRMultiScanLoad_8h.html", "MRMultiScanLoad_8h" ],
     [ "MRMultiwayAligningTransform.h", "MRMultiwayAligningTransform_8h.html", "MRMultiwayAligningTransform_8h" ],
     [ "MRMultiwayICP.h", "MRMultiwayICP_8h.html", "MRMultiwayICP_8h" ],

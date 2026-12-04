@@ -226,6 +226,7 @@ var dir_48a1ec47db35593d9d3f02b5df3192b0 =
     [ "MRMeshTriPoint.h", "MRMeshTriPoint_8h.html", "MRMeshTriPoint_8h" ],
     [ "MRMinMaxArg.h", "MRMinMaxArg_8h.html", "MRMinMaxArg_8h" ],
     [ "MRMovementBuildBody.h", "MRMovementBuildBody_8h.html", "MRMovementBuildBody_8h" ],
+    [ "MRMultiBoundaryNeighborhoods.h", "MRMultiBoundaryNeighborhoods_8h.html", "MRMultiBoundaryNeighborhoods_8h" ],
     [ "MRMultiScanLoad.h", "MRMultiScanLoad_8h.html", "MRMultiScanLoad_8h" ],
     [ "MRMultiwayAligningTransform.h", "MRMultiwayAligningTransform_8h.html", "MRMultiwayAligningTransform_8h" ],
     [ "MRMultiwayICP.h", "MRMultiwayICP_8h.html", "MRMultiwayICP_8h" ],

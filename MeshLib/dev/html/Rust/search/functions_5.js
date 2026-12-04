@@ -206,7 +206,7 @@ var searchData=
   ['find_5fmesh_5fedges_5fin_5fball_203',['find_mesh_edges_in_ball',['../namespacemeshlib.html#adb469f29f2c481b47f8fc18788deec1b',1,'meshlib']]],
   ['find_5fmin_5fcut_5fbetween_5fregion_5fboundaries_204',['find_min_cut_between_region_boundaries',['../namespacemeshlib.html#acb7cfc8e14d98066a26dc58266aa920f',1,'meshlib']]],
   ['find_5fminimal_5fspanning_5ftree_205',['find_minimal_spanning_tree',['../namespacemeshlib.html#a4dcfaf1b44cfb0ed3c9dea08ab155b95',1,'meshlib']]],
-  ['find_5fmulti_5fboundary_5fneighborhood_5fverts_206',['find_multi_boundary_neighborhood_verts',['../namespacemeshlib.html#a52d295397d9020c3fbbfce9bfe77ac24',1,'meshlib']]],
+  ['find_5fmulti_5fboundary_5fneighborhoods_206',['find_multi_boundary_neighborhoods',['../namespacemeshlib.html#a79524ed36c6470e1b4f22520a63e8622',1,'meshlib']]],
   ['find_5fmultiple_5fedges_207',['find_multiple_edges',['../namespacemeshlib.html#abe72caca31ee8d25067d5fd0c11afdc7',1,'meshlib']]],
   ['find_5fmut_208',['find_mut',['../structmeshlib_1_1Object.html#ab5f77e5925606c0480c4d997f514d844',1,'meshlib::Object']]],
   ['find_5fn_5fclosest_5fpoints_5fper_5fpoint_209',['find_n_closest_points_per_point',['../namespacemeshlib.html#a54d6c7827dfa84e6e0163caedb83cb65',1,'meshlib']]],

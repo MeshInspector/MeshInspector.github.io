@@ -217,7 +217,7 @@ var searchData=
   ['findmeshedgesinball_214',['findMeshEdgesInBall',['../__all_8d_8mts.html#afc898606fb748f4b4647d80d981e7ae4',1,'_all.d.mts']]],
   ['findmincutbetweenregionboundaries_215',['findMinCutBetweenRegionBoundaries',['../__all_8d_8mts.html#a342e0aac76b83559ab0399a0347724b3',1,'_all.d.mts']]],
   ['findminimalspanningtree_216',['findMinimalSpanningTree',['../__all_8d_8mts.html#a52cba06c26b8dd2072033fc578694a13',1,'_all.d.mts']]],
-  ['findmultiboundaryneighborhoodverts_217',['findMultiBoundaryNeighborhoodVerts',['../__all_8d_8mts.html#a12c49eb3c58545314806be4ac224bb9a',1,'_all.d.mts']]],
+  ['findmultiboundaryneighborhoods_217',['findMultiBoundaryNeighborhoods',['../__all_8d_8mts.html#a7a6ad2be7b18799f730b6abfdc275ce4',1,'_all.d.mts']]],
   ['findmultipleedges_218',['findMultipleEdges',['../__all_8d_8mts.html#a000ccaf1d199fd65ff0c1d27ec3adef4',1,'_all.d.mts']]],
   ['findnclosestpointsperpoint_219',['findNClosestPointsPerPoint',['../__all_8d_8mts.html#ae5aad885dc4cd886a6dce6159e2a325d',1,'_all.d.mts']]],
   ['findneighborsinball_220',['findNeighborsInBall',['../namespaceTriangulationHelpers.html#a154f1ce1529afbaf361a0c3e009b8791',1,'TriangulationHelpers']]],

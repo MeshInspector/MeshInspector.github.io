@@ -163,7 +163,6 @@ Functions</h2></td></tr>
 <tr class="memitem:ga9c2c318e4e6ea35933bf2653c0bdf2ae" id="r_ga9c2c318e4e6ea35933bf2653c0bdf2ae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9c2c318e4e6ea35933bf2653c0bdf2ae">MR::detectTunnelFaces</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1DetectTunnelSettings.html">DetectTunnelSettings</a> &amp;settings={})</td></tr>
 <tr class="memitem:ga80214bb4772aca4e0dc6687b96d56758" id="r_ga80214bb4772aca4e0dc6687b96d56758"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga80214bb4772aca4e0dc6687b96d56758">MR::eliminateTunnels</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const FaceBitSet *region={}, const <a class="el" href="structMR_1_1DetectTunnelSettings.html">DetectTunnelSettings</a> &amp;settings={})</td></tr>
 <tr class="memitem:ga7149b047e2243e29ce78bff353b75189" id="r_ga7149b047e2243e29ce78bff353b75189"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7149b047e2243e29ce78bff353b75189">MR::eliminateTunnels</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1FillHoleNicelySettings.html">FillHoleNicelySettings</a> &amp;fillSettings, const FaceBitSet *region={}, const <a class="el" href="structMR_1_1DetectTunnelSettings.html">DetectTunnelSettings</a> &amp;detectSettings={})</td></tr>
-<tr class="memitem:gae8df46db246a068ec0f20709e910b989" id="r_gae8df46db246a068ec0f20709e910b989"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; VertBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae8df46db246a068ec0f20709e910b989">MR::findMultiBoundaryNeighborhoodVerts</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, float radius, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
@@ -353,43 +352,6 @@ Functions</h2></td></tr>
 
 <p><code>#include &lt;<a class="el" href="MRTunnelDetector_8h.html">MRMesh/MRTunnelDetector.h</a>&gt;</code></p>
 <p>builds a spanning tree (or a forest, one tree per connected component) of the vertices of given mesh part; if includeBoundaryEdges is false, then only the edges inner to the region (having region faces from both sides) are used, and some boundary vertices (e.g. having only boundary edges) can remain outside of the tree; if includeBoundaryEdges is true, then also the boundary edges of the region (having a region face from one side) are used; among all such trees, the one with the minimal sum of the given metric for its edges is returned (Kruskal's algorithm); with includeBoundaryEdges = false, this is the primary tree used internally by <a class="el" href="#ga0421d5283cd927a7aa6b16eb6901082a">detectBasisTunnels</a> </p>
-
-</div>
-</div>
-<a id="gae8df46db246a068ec0f20709e910b989" name="gae8df46db246a068ec0f20709e910b989"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae8df46db246a068ec0f20709e910b989">&#9670;&#160;</a></span>findMultiBoundaryNeighborhoodVerts()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; VertBitSet &gt; MR::findMultiBoundaryNeighborhoodVerts </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cb</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRTunnelDetector_8h.html">MRMesh/MRTunnelDetector.h</a>&gt;</code></p>
-<p>for each vertex v, considers the region of all triangles having all their vertices within given edge-path distance from v, and returns the vertices where that region has more than one boundary loop (e.g. it wraps around a thin handle or tunnel, or surrounds a mesh hole) </p>
 
 </div>
 </div>

@@ -101,13 +101,14 @@ var searchData=
   ['movementspeedunit_98',['MovementSpeedUnit',['../classmeshlib_1_1MovementSpeedUnit.html',1,'meshlib']]],
   ['movemeshtovoxelmaxderivsettings_99',['MoveMeshToVoxelMaxDerivSettings',['../classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings.html',1,'meshlib']]],
   ['movetype_100',['MoveType',['../classmeshlib_1_1MoveType.html',1,'meshlib']]],
-  ['multimeshintersectionresult_101',['MultiMeshIntersectionResult',['../classmeshlib_1_1MultiMeshIntersectionResult.html',1,'meshlib']]],
-  ['multiraymeshintersectresult_102',['MultiRayMeshIntersectResult',['../classmeshlib_1_1MultiRayMeshIntersectResult.html',1,'meshlib']]],
-  ['multiscanloadsettings_103',['MultiScanLoadSettings',['../classmeshlib_1_1pointsload_1_1MultiScanLoadSettings.html',1,'meshlib::pointsload']]],
-  ['multiwayaligningtransform_104',['MultiwayAligningTransform',['../classmeshlib_1_1MultiwayAligningTransform.html',1,'meshlib']]],
-  ['multiwayaligningtransform_5fstabilizer_105',['MultiwayAligningTransform_Stabilizer',['../classmeshlib_1_1MultiwayAligningTransform__Stabilizer.html',1,'meshlib']]],
-  ['multiwayicp_106',['MultiwayICP',['../classmeshlib_1_1MultiwayICP.html',1,'meshlib']]],
-  ['multiwayicpsamplingparameters_107',['MultiwayICPSamplingParameters',['../classmeshlib_1_1MultiwayICPSamplingParameters.html',1,'meshlib']]],
-  ['multiwayicpsamplingparameters_5fcascademode_108',['MultiwayICPSamplingParameters_CascadeMode',['../classmeshlib_1_1MultiwayICPSamplingParameters__CascadeMode.html',1,'meshlib']]],
-  ['mutexowner_109',['MutexOwner',['../classmeshlib_1_1MutexOwner.html',1,'meshlib']]]
+  ['multiboundaryneighborhoodssettings_101',['MultiBoundaryNeighborhoodsSettings',['../classmeshlib_1_1MultiBoundaryNeighborhoodsSettings.html',1,'meshlib']]],
+  ['multimeshintersectionresult_102',['MultiMeshIntersectionResult',['../classmeshlib_1_1MultiMeshIntersectionResult.html',1,'meshlib']]],
+  ['multiraymeshintersectresult_103',['MultiRayMeshIntersectResult',['../classmeshlib_1_1MultiRayMeshIntersectResult.html',1,'meshlib']]],
+  ['multiscanloadsettings_104',['MultiScanLoadSettings',['../classmeshlib_1_1pointsload_1_1MultiScanLoadSettings.html',1,'meshlib::pointsload']]],
+  ['multiwayaligningtransform_105',['MultiwayAligningTransform',['../classmeshlib_1_1MultiwayAligningTransform.html',1,'meshlib']]],
+  ['multiwayaligningtransform_5fstabilizer_106',['MultiwayAligningTransform_Stabilizer',['../classmeshlib_1_1MultiwayAligningTransform__Stabilizer.html',1,'meshlib']]],
+  ['multiwayicp_107',['MultiwayICP',['../classmeshlib_1_1MultiwayICP.html',1,'meshlib']]],
+  ['multiwayicpsamplingparameters_108',['MultiwayICPSamplingParameters',['../classmeshlib_1_1MultiwayICPSamplingParameters.html',1,'meshlib']]],
+  ['multiwayicpsamplingparameters_5fcascademode_109',['MultiwayICPSamplingParameters_CascadeMode',['../classmeshlib_1_1MultiwayICPSamplingParameters__CascadeMode.html',1,'meshlib']]],
+  ['mutexowner_110',['MutexOwner',['../classmeshlib_1_1MutexOwner.html',1,'meshlib']]]
 ];

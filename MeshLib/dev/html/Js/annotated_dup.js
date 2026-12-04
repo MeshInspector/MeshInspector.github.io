@@ -759,6 +759,7 @@ var annotated_dup =
     [ "ModelRenderParams", "classModelRenderParams.html", "classModelRenderParams" ],
     [ "MovementBuildBodyParams", "classMovementBuildBodyParams.html", "classMovementBuildBodyParams" ],
     [ "MoveMeshToVoxelMaxDerivSettings", "classMoveMeshToVoxelMaxDerivSettings.html", "classMoveMeshToVoxelMaxDerivSettings" ],
+    [ "MultiBoundaryNeighborhoodsSettings", "classMultiBoundaryNeighborhoodsSettings.html", "classMultiBoundaryNeighborhoodsSettings" ],
     [ "MultiMeshIntersectionResult", "classMultiMeshIntersectionResult.html", "classMultiMeshIntersectionResult" ],
     [ "MultiRayMeshIntersectResult", "classMultiRayMeshIntersectResult.html", "classMultiRayMeshIntersectResult" ],
     [ "MultiwayAligningTransform", "classMultiwayAligningTransform.html", "classMultiwayAligningTransform" ],

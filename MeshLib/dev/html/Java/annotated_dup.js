@@ -909,6 +909,7 @@ var annotated_dup =
       [ "MovementSpeedUnit", "classmeshlib_1_1MovementSpeedUnit.html", "classmeshlib_1_1MovementSpeedUnit" ],
       [ "MoveMeshToVoxelMaxDerivSettings", "classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings.html", "classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings" ],
       [ "MoveType", "classmeshlib_1_1MoveType.html", "classmeshlib_1_1MoveType" ],
+      [ "MultiBoundaryNeighborhoodsSettings", "classmeshlib_1_1MultiBoundaryNeighborhoodsSettings.html", "classmeshlib_1_1MultiBoundaryNeighborhoodsSettings" ],
       [ "MultiMeshIntersectionResult", "classmeshlib_1_1MultiMeshIntersectionResult.html", "classmeshlib_1_1MultiMeshIntersectionResult" ],
       [ "MultiRayMeshIntersectResult", "classmeshlib_1_1MultiRayMeshIntersectResult.html", "classmeshlib_1_1MultiRayMeshIntersectResult" ],
       [ "MultiwayAligningTransform", "classmeshlib_1_1MultiwayAligningTransform.html", "classmeshlib_1_1MultiwayAligningTransform" ],

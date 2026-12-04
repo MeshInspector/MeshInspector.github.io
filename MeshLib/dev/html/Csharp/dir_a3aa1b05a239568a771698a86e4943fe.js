@@ -226,6 +226,7 @@ var dir_a3aa1b05a239568a771698a86e4943fe =
     [ "MRMeshTriPoint.cs", "MRMeshTriPoint_8cs.html", "MRMeshTriPoint_8cs" ],
     [ "MRMinMaxArg.cs", "MRMinMaxArg_8cs.html", "MRMinMaxArg_8cs" ],
     [ "MRMovementBuildBody.cs", "MRMovementBuildBody_8cs.html", "MRMovementBuildBody_8cs" ],
+    [ "MRMultiBoundaryNeighborhoods.cs", "MRMultiBoundaryNeighborhoods_8cs.html", "MRMultiBoundaryNeighborhoods_8cs" ],
     [ "MRMultiScanLoad.cs", "MRMultiScanLoad_8cs.html", "MRMultiScanLoad_8cs" ],
     [ "MRMultiwayAligningTransform.cs", "MRMultiwayAligningTransform_8cs.html", "MRMultiwayAligningTransform_8cs" ],
     [ "MRMultiwayICP.cs", "MRMultiwayICP_8cs.html", "MRMultiwayICP_8cs" ],

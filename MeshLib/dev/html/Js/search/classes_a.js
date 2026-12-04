@@ -94,12 +94,13 @@ var searchData=
   ['modelrenderparams_91',['ModelRenderParams',['../classModelRenderParams.html',1,'']]],
   ['movementbuildbodyparams_92',['MovementBuildBodyParams',['../classMovementBuildBodyParams.html',1,'']]],
   ['movemeshtovoxelmaxderivsettings_93',['MoveMeshToVoxelMaxDerivSettings',['../classMoveMeshToVoxelMaxDerivSettings.html',1,'']]],
-  ['multimeshintersectionresult_94',['MultiMeshIntersectionResult',['../classMultiMeshIntersectionResult.html',1,'']]],
-  ['multiraymeshintersectresult_95',['MultiRayMeshIntersectResult',['../classMultiRayMeshIntersectResult.html',1,'']]],
-  ['multiscanloadsettings_96',['MultiScanLoadSettings',['../classPointsLoad_1_1MultiScanLoadSettings.html',1,'PointsLoad']]],
-  ['multiwayaligningtransform_97',['MultiwayAligningTransform',['../classMultiwayAligningTransform.html',1,'']]],
-  ['multiwayaligningtransform_5fstabilizer_98',['MultiwayAligningTransform_Stabilizer',['../classMultiwayAligningTransform__Stabilizer.html',1,'']]],
-  ['multiwayicp_99',['MultiwayICP',['../classMultiwayICP.html',1,'']]],
-  ['multiwayicpsamplingparameters_100',['MultiwayICPSamplingParameters',['../classMultiwayICPSamplingParameters.html',1,'']]],
-  ['mutexowner_101',['MutexOwner',['../classMutexOwner.html',1,'']]]
+  ['multiboundaryneighborhoodssettings_94',['MultiBoundaryNeighborhoodsSettings',['../classMultiBoundaryNeighborhoodsSettings.html',1,'']]],
+  ['multimeshintersectionresult_95',['MultiMeshIntersectionResult',['../classMultiMeshIntersectionResult.html',1,'']]],
+  ['multiraymeshintersectresult_96',['MultiRayMeshIntersectResult',['../classMultiRayMeshIntersectResult.html',1,'']]],
+  ['multiscanloadsettings_97',['MultiScanLoadSettings',['../classPointsLoad_1_1MultiScanLoadSettings.html',1,'PointsLoad']]],
+  ['multiwayaligningtransform_98',['MultiwayAligningTransform',['../classMultiwayAligningTransform.html',1,'']]],
+  ['multiwayaligningtransform_5fstabilizer_99',['MultiwayAligningTransform_Stabilizer',['../classMultiwayAligningTransform__Stabilizer.html',1,'']]],
+  ['multiwayicp_100',['MultiwayICP',['../classMultiwayICP.html',1,'']]],
+  ['multiwayicpsamplingparameters_101',['MultiwayICPSamplingParameters',['../classMultiwayICPSamplingParameters.html',1,'']]],
+  ['mutexowner_102',['MutexOwner',['../classMutexOwner.html',1,'']]]
 ];

@@ -675,6 +675,7 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "MovementSpeedUnit.java", "MovementSpeedUnit_8java.html", "MovementSpeedUnit_8java" ],
     [ "MoveMeshToVoxelMaxDerivSettings.java", "MoveMeshToVoxelMaxDerivSettings_8java.html", "MoveMeshToVoxelMaxDerivSettings_8java" ],
     [ "MoveType.java", "MoveType_8java.html", "MoveType_8java" ],
+    [ "MultiBoundaryNeighborhoodsSettings.java", "MultiBoundaryNeighborhoodsSettings_8java.html", "MultiBoundaryNeighborhoodsSettings_8java" ],
     [ "MultiMeshIntersectionResult.java", "MultiMeshIntersectionResult_8java.html", "MultiMeshIntersectionResult_8java" ],
     [ "MultiRayMeshIntersectResult.java", "MultiRayMeshIntersectResult_8java.html", "MultiRayMeshIntersectResult_8java" ],
     [ "MultiwayAligningTransform.java", "MultiwayAligningTransform_8java.html", "MultiwayAligningTransform_8java" ],
