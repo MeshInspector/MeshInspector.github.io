@@ -1,8 +1,5 @@
 var NAVTREEINDEX132 =
 {
-"classMR_1_1ObjectSave_1_1Settings.html#a9e8b2f4002d49df14c9519be26c45c08":[9,3,0,0,0,1580,1,2],
-"classMR_1_1ObjectSave_1_1Settings.html#aa695f1790e95659a34f55a1b7fda5d7c":[9,3,0,0,0,1580,1,4],
-"classMR_1_1ObjectSave_1_1Settings.html#abe27a917bbed37b1d441e6b0880eb061":[9,3,0,0,0,1580,1,3],
 "classMR_1_1ObjectTagEventDispatcher.html":[9,3,0,0,0,1581],
 "classMR_1_1ObjectTagEventDispatcher.html#a5ef24b53a636ca4e4fce471ad55b0a89":[9,3,0,0,0,1581,1],
 "classMR_1_1ObjectTagEventDispatcher.html#a938b939a277c3ce06ed1537f664b5b11":[9,3,0,0,0,1581,0],
@@ -249,5 +246,8 @@ var NAVTREEINDEX132 =
 "classMR_1_1OutliersDetector.html#a683bd8730f7da6ff36bf9ce29918cb0c":[9,3,0,0,0,1607,4],
 "classMR_1_1OutliersDetector.html#a7b1516bdcd2f22b8e5cb1f5763e26ae5":[9,3,0,0,0,1607,0],
 "classMR_1_1OutliersDetector.html#a9174830be4e15881ddb56f9e2f55d334":[9,3,0,0,0,1607,7],
-"classMR_1_1OutliersDetector.html#a960eb85e083066512b08d597786867c7":[9,3,0,0,0,1607,2]
+"classMR_1_1OutliersDetector.html#a960eb85e083066512b08d597786867c7":[9,3,0,0,0,1607,2],
+"classMR_1_1OutliersDetector.html#a98023b9dafff467a5912f79a8343161f":[9,3,0,0,0,1607,5],
+"classMR_1_1OutliersDetector.html#affc27e0c1215212870e796c4790d7916":[9,3,0,0,0,1607,1],
+"classMR_1_1OutputFlows.html":[9,3,0,0,0,1608]
 };

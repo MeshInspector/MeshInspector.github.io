@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"MRNormalDenoising_8h.html#ac8c8fc30f2d9ee002c65054e14bfdeaa":[9,2,2,0,0,0,0,1,234,50],
 "MRNormalDenoising_8h.html#ad0fcfd3c4e6301ff1ac9f0bff2e0748e":[9,2,2,0,0,0,0,1,234,54],
 "MRNormalDenoising_8h.html#ad1d52f1a1f527c4e2c3bae4a9c07091a":[9,2,2,0,0,0,0,1,234,62],
 "MRNormalDenoising_8h.html#ad2a8374eaebe2a0e9a0afbc4ed0f21c2":[9,2,2,0,0,0,0,1,234,47],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "MRObjectDistanceMap_8h.html#a88c8cfd8f96b12591c9dc7fa3c6a9042":[9,2,2,0,0,0,0,1,239,143],
 "MRObjectDistanceMap_8h.html#a89a48d8e673025cbb21b4790a0541083":[9,2,2,0,0,0,0,1,239,184],
 "MRObjectDistanceMap_8h.html#a89ccd4e42cffe5d1110a8aba21c7c68a":[9,2,2,0,0,0,0,1,239,148],
-"MRObjectDistanceMap_8h.html#a8a4e9ed89d615ea7e6d89f99d7642498":[9,2,2,0,0,0,0,1,239,229],
-"MRObjectDistanceMap_8h.html#a8a7a29c9df1088018b8c635774642735":[9,2,2,0,0,0,0,1,239,110]
+"MRObjectDistanceMap_8h.html#a8a4e9ed89d615ea7e6d89f99d7642498":[9,2,2,0,0,0,0,1,239,229]
 };

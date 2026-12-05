@@ -1,9 +1,5 @@
 var NAVTREEINDEX147 =
 {
-"MRWeightedPointsShell_8h.html#ae64b7a39116329c0dc7f7dc11eb7b529":[9,2,2,0,0,0,0,4,40,87],
-"MRWeightedPointsShell_8h.html#ae9e615700c523e8eb8c22adde31304f9":[9,2,2,0,0,0,0,4,40,32],
-"MRWeightedPointsShell_8h.html#aea774e73576140e762a504876092362a":[9,2,2,0,0,0,0,4,40,76],
-"MRWeightedPointsShell_8h.html#aec764298293c5310720239815947b993":[9,2,2,0,0,0,0,4,40,55],
 "MRWeightedPointsShell_8h.html#aee7a8e33a8fdd151d9bafe6f6349160a":[9,2,2,0,0,0,0,4,40,116],
 "MRWeightedPointsShell_8h.html#afa0ec125048a2c496d40e2a5cae5c0e5":[9,2,2,0,0,0,0,4,40,8],
 "MRWeightedPointsShell_8h.html#afa48f38f4c78e4a5bbb2fd060782d0d9":[9,2,2,0,0,0,0,4,40,2],
@@ -249,5 +245,9 @@ var NAVTREEINDEX147 =
 "expected__MR__DistanceMap__std__string_8h.html#ad9b718b858ff6ed0e997f34ff4860c9a":[9,2,2,0,0,0,0,2,6,9],
 "expected__MR__DistanceMap__std__string_8h.html#add088183e1e7cd3fbb38948ae6f3d509":[9,2,2,0,0,0,0,2,6,8],
 "expected__MR__DistanceMap__std__string_8h.html#ae95c8047a14bee09d3608832578c6ce4":[9,2,2,0,0,0,0,2,6,6],
-"expected__MR__DistanceMap__std__string_8h.html#aed03377e223da8d1f608e354ea33b6fa":[9,2,2,0,0,0,0,2,6,11]
+"expected__MR__DistanceMap__std__string_8h.html#aed03377e223da8d1f608e354ea33b6fa":[9,2,2,0,0,0,0,2,6,11],
+"expected__MR__DistanceMap__std__string_8h_source.html":[9,2,2,0,0,0,0,2,6],
+"expected__MR__FaceBitSet__std__string_8h.html":[9,2,2,0,0,0,0,2,7],
+"expected__MR__FaceBitSet__std__string_8h.html#a10ba0c7f0c0627a8cc12f7fdce192730":[9,2,2,0,0,0,0,2,7,9],
+"expected__MR__FaceBitSet__std__string_8h.html#a2150170169a38cf4ba76e8ba93f41d00":[9,2,2,0,0,0,0,2,7,0]
 };

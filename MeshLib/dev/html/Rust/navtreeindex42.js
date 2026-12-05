@@ -1,8 +1,5 @@
 var NAVTREEINDEX42 =
 {
-"structmeshlib_1_1ConstantCuspParams.html#aeb37a1967b56b5721923db943ed9d675":[9,5,0,0,0,229,51],
-"structmeshlib_1_1ConstantCuspParams.html#aeb37a1967b56b5721923db943ed9d675":[9,5,1,0,0,216,51],
-"structmeshlib_1_1ConstantCuspParams.html#af5a6fe65c13803dc615686aed16291ed":[9,5,0,0,0,229,36],
 "structmeshlib_1_1ConstantCuspParams.html#af5a6fe65c13803dc615686aed16291ed":[9,5,1,0,0,216,36],
 "structmeshlib_1_1ConstantCuspParams.html#af66a5f8b1d3a8bd3c0a902e017d5c85a":[9,5,0,0,0,229,17],
 "structmeshlib_1_1ConstantCuspParams.html#af66a5f8b1d3a8bd3c0a902e017d5c85a":[9,5,1,0,0,216,17],
@@ -249,5 +246,8 @@ var NAVTREEINDEX42 =
 "structmeshlib_1_1CubicBezierCurve3f.html#a9019847f097cdfb911d431b7a02b3104":[9,5,0,0,0,247,2],
 "structmeshlib_1_1CubicBezierCurve3f.html#a9019847f097cdfb911d431b7a02b3104":[9,5,1,0,0,234,2],
 "structmeshlib_1_1CubicBezierCurve3f.html#a91c3e4c696382e3a156cabfb22488b03":[9,5,0,0,0,247,1],
-"structmeshlib_1_1CubicBezierCurve3f.html#a91c3e4c696382e3a156cabfb22488b03":[9,5,1,0,0,234,1]
+"structmeshlib_1_1CubicBezierCurve3f.html#a91c3e4c696382e3a156cabfb22488b03":[9,5,1,0,0,234,1],
+"structmeshlib_1_1CubicBezierCurve3f.html#ac94b85a362c29de0724d9f9af8e72b46":[9,5,0,0,0,247,0],
+"structmeshlib_1_1CubicBezierCurve3f.html#ac94b85a362c29de0724d9f9af8e72b46":[9,5,1,0,0,234,0],
+"structmeshlib_1_1CurveFunc.html":[9,5,0,0,0,248]
 };

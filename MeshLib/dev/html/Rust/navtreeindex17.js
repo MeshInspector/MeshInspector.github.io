@@ -1,8 +1,5 @@
 var NAVTREEINDEX17 =
 {
-"std__optional__MR__HoleFillPlan_8rs.html":[9,5,2,0,0,1,3,231],
-"std__optional__MR__IOFilter_8rs.html":[9,5,2,0,0,1,3,232],
-"std__optional__MR__LengthUnit_8rs.html":[9,5,2,0,0,1,3,233],
 "std__optional__MR__Line3d_8rs.html":[9,5,2,0,0,1,3,234],
 "std__optional__MR__MeshOrPointsXf_8rs.html":[9,5,2,0,0,1,3,237],
 "std__optional__MR__MeshOrPoints_8rs.html":[9,5,2,0,0,1,3,236],
@@ -249,5 +246,8 @@ var NAVTREEINDEX17 =
 "std__vector__MR__FaceId_8rs.html":[9,5,2,0,0,1,3,483],
 "std__vector__MR__FaceId__MR__Allocator__MR__FaceId_8rs.html":[9,5,2,0,0,1,3,484],
 "std__vector__MR__FanRecordWithCenter_8rs.html":[9,5,2,0,0,1,3,486],
-"std__vector__MR__FanRecord__MR__Allocator__MR__FanRecord_8rs.html":[9,5,2,0,0,1,3,485]
+"std__vector__MR__FanRecord__MR__Allocator__MR__FanRecord_8rs.html":[9,5,2,0,0,1,3,485],
+"std__vector__MR__FeatureObjectSharedProperty_8rs.html":[9,5,2,0,0,1,3,487],
+"std__vector__MR__Features__AlignPair_8rs.html":[9,5,2,0,0,1,3,488],
+"std__vector__MR__FillHoleItem_8rs.html":[9,5,2,0,0,1,3,489]
 };

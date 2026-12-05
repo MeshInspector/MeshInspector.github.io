@@ -1,8 +1,5 @@
 var NAVTREEINDEX146 =
 {
-"structmeshlib_1_1UndirectedEdgeBitSet.html#aff98596f322be9ca5bf212c90dae4175":[9,5,1,0,0,1576,36],
-"structmeshlib_1_1UndirectedEdgeColors.html":[9,5,0,0,0,1591],
-"structmeshlib_1_1UndirectedEdgeColors.html":[9,5,1,0,0,1578],
 "structmeshlib_1_1UndirectedEdgeColors.html#a0a9ba6ea3249f1911bd38ad1f2faa928":[9,5,0,0,0,1591,13],
 "structmeshlib_1_1UndirectedEdgeColors.html#a0a9ba6ea3249f1911bd38ad1f2faa928":[9,5,1,0,0,1578,13],
 "structmeshlib_1_1UndirectedEdgeColors.html#a14daf68baebb28a51702e5aff831a97c":[9,5,0,0,0,1591,10],
@@ -249,5 +246,8 @@ var NAVTREEINDEX146 =
 "structmeshlib_1_1UndirectedEdgeScalars.html#a9efe729314c384d517e8ffe1086ae56b":[9,5,1,0,0,1582,14],
 "structmeshlib_1_1UndirectedEdgeScalars.html#aa8367c961f6fcd3c7d8c94f7a3bb854c":[9,5,0,0,0,1595,17],
 "structmeshlib_1_1UndirectedEdgeScalars.html#aa8367c961f6fcd3c7d8c94f7a3bb854c":[9,5,1,0,0,1582,17],
-"structmeshlib_1_1UndirectedEdgeScalars.html#aaaa335d9c253208f9102552968adf40a":[9,5,0,0,0,1595,34]
+"structmeshlib_1_1UndirectedEdgeScalars.html#aaaa335d9c253208f9102552968adf40a":[9,5,0,0,0,1595,34],
+"structmeshlib_1_1UndirectedEdgeScalars.html#aaaa335d9c253208f9102552968adf40a":[9,5,1,0,0,1582,34],
+"structmeshlib_1_1UndirectedEdgeScalars.html#ab2089f3c37504c279c3a94c527346408":[9,5,0,0,0,1595,35],
+"structmeshlib_1_1UndirectedEdgeScalars.html#ab2089f3c37504c279c3a94c527346408":[9,5,1,0,0,1582,35]
 };

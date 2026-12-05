@@ -1,6 +1,5 @@
 var NAVTREEINDEX115 =
 {
-"classMR_1_1FixUndercuts_1_1Const__DistMapImproveDirectionParameters.html#aa43fc9ba3625c2fa90a6a32720c12cd5":[9,3,0,0,0,1316,0,5],
 "classMR_1_1FixUndercuts_1_1Const__DistMapImproveDirectionParameters.html#aa66f3fbb3b9e17987f5a0f147b00f8b5":[9,3,0,0,0,1316,0,10],
 "classMR_1_1FixUndercuts_1_1Const__DistMapImproveDirectionParameters.html#aab365887c4d5e2d1501219b08f3e6e57":[9,3,0,0,0,1316,0,9],
 "classMR_1_1FixUndercuts_1_1Const__DistMapImproveDirectionParameters.html#aada9c30855d9d9afe4285a43b82b3d4c":[9,3,0,0,0,1316,0,8],
@@ -249,5 +248,6 @@ var NAVTREEINDEX115 =
 "classMR_1_1GlobalRegistrationResult.html#a22572d360768d1ffe6469d13fae958d0":[9,3,0,0,0,1332,3],
 "classMR_1_1GlobalRegistrationResult.html#a411fd6b281e4f18567147ffd61264a30":[9,3,0,0,0,1332,4],
 "classMR_1_1GlobalRegistrationResult.html#a69dd2aac7ea791d528a7d49b20ef5e5b":[9,3,0,0,0,1332,7],
-"classMR_1_1GlobalRegistrationResult.html#a74d55c4683e813b94fa976aef1ac8ab3":[9,3,0,0,0,1332,0]
+"classMR_1_1GlobalRegistrationResult.html#a74d55c4683e813b94fa976aef1ac8ab3":[9,3,0,0,0,1332,0],
+"classMR_1_1GlobalRegistrationResult.html#a79360cd5932635432727654198ff3713":[9,3,0,0,0,1332,5]
 };

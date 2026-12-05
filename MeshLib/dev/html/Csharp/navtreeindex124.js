@@ -1,8 +1,5 @@
 var NAVTREEINDEX124 =
 {
-"classMR_1_1MeshPartBoundaryMetrics.html#ab38f74970f51438a745ba059ad0e91ad":[9,3,0,0,0,1486,7],
-"classMR_1_1MeshPartBoundaryMetrics.html#ab3cd7c105dd8cc89ff877406db029fca":[9,3,0,0,0,1486,4],
-"classMR_1_1MeshPartBoundaryMetrics.html#ac7672bb186120abec8ef60c19fc714b5":[9,3,0,0,0,1486,6],
 "classMR_1_1MeshPartTopologyMetrics.html":[9,3,0,0,0,1487],
 "classMR_1_1MeshPartTopologyMetrics.html#a08dbb78928567d15ff4cb8b674a9a5a0":[9,3,0,0,0,1487,5],
 "classMR_1_1MeshPartTopologyMetrics.html#a1de60d75d7f5c91b23fd5c3cc8940bb9":[9,3,0,0,0,1487,1],
@@ -249,5 +246,8 @@ var NAVTREEINDEX124 =
 "classMR_1_1MeshToDirectionVolumeParams.html#ab9c750d592a82ea8f9e4f47daa8535bd":[9,3,0,0,0,1496,6],
 "classMR_1_1MeshToDirectionVolumeParams.html#ac1046bba8f69f0b1a5a9452d9714b819":[9,3,0,0,0,1496,5],
 "classMR_1_1MeshToDirectionVolumeParams.html#af4b1b23c9b839d5f52665ad2bc59b92c":[9,3,0,0,0,1496,1],
-"classMR_1_1MeshToDirectionVolumeParams.html#afac6eec4115cbeca850ba001868b4b33":[9,3,0,0,0,1496,2]
+"classMR_1_1MeshToDirectionVolumeParams.html#afac6eec4115cbeca850ba001868b4b33":[9,3,0,0,0,1496,2],
+"classMR_1_1MeshToDistanceMapParams.html":[9,3,0,0,0,1497],
+"classMR_1_1MeshToDistanceMapParams.html#a396adcdb1016061e0dd4879729008236":[9,3,0,0,0,1497,8],
+"classMR_1_1MeshToDistanceMapParams.html#a39822d0d4e7f18a2f583a631010ccf00":[9,3,0,0,0,1497,13]
 };

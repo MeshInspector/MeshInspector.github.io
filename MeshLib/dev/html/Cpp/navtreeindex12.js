@@ -1,7 +1,5 @@
 var NAVTREEINDEX12 =
 {
-"classMR_1_1RenderWrapObject_1_1detail_1_1BasicWrapperTargetUntyped.html#accd812ab77a105a8bee866ccd51d0d9d":[9,0,1,0,1,47,0,0,0],
-"classMR_1_1RenderWrapObject_1_1detail_1_1BasicWrapperTargetUntyped.html#accd812ab77a105a8bee866ccd51d0d9d":[9,0,2,0,1,29,0,0,0],
 "classMR_1_1ResetSceneMenuItem.html":[9,0,0,19,80],
 "classMR_1_1RestoringStreamsSink.html":[9,0,0,3,10],
 "classMR_1_1RestoringStreamsSink.html#a7c95c0761fc85fb5eebafa030b6e796e":[9,0,0,3,10,0],
@@ -249,5 +247,7 @@ var NAVTREEINDEX12 =
 "classMR_1_1TypedBitSet.html#acea394abbd9a933a8c30dcff23618a19":[9,0,0,3,4,2],
 "classMR_1_1TypedBitSet.html#ad17fe6fa8abe77f9c8278efc75c45378":[9,0,0,3,4,38],
 "classMR_1_1TypedBitSet.html#ad7731eaac4fff5748f456c4f095b6225":[9,0,0,3,4,47],
-"classMR_1_1TypedBitSet.html#ad9dd330c61eb1ba1e9d9de2595f7553e":[9,0,0,3,4,41]
+"classMR_1_1TypedBitSet.html#ad9dd330c61eb1ba1e9d9de2595f7553e":[9,0,0,3,4,41],
+"classMR_1_1TypedBitSet.html#ae0cd24595367501d92c1d903b48d8719":[9,0,0,3,4,25],
+"classMR_1_1TypedBitSet.html#ae8d95e98e9c75e421fa7b11cac718833":[9,0,0,3,4,35]
 };

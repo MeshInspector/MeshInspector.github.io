@@ -1,8 +1,5 @@
 var NAVTREEINDEX87 =
 {
-"structmeshlib_1_1ModelRenderParams.html#a8dc8f2d548089c3c6de7ffcf798c270d":[9,5,0,0,0,662,2],
-"structmeshlib_1_1ModelRenderParams.html#a8dc8f2d548089c3c6de7ffcf798c270d":[9,5,1,0,0,649,2],
-"structmeshlib_1_1ModelRenderParams.html#a8fe4e073688e5b24572fcaac07537fab":[9,5,0,0,0,662,26],
 "structmeshlib_1_1ModelRenderParams.html#a8fe4e073688e5b24572fcaac07537fab":[9,5,1,0,0,649,26],
 "structmeshlib_1_1ModelRenderParams.html#a9242ebfa4f189d49d5a687e2b58a15e9":[9,5,0,0,0,662,11],
 "structmeshlib_1_1ModelRenderParams.html#a9242ebfa4f189d49d5a687e2b58a15e9":[9,5,1,0,0,649,11],
@@ -249,5 +246,8 @@ var NAVTREEINDEX87 =
 "structmeshlib_1_1MultiwayAligningTransform__Stabilizer.html#aad8086f4add5c4d6ae115d19b8cda3d8":[9,5,0,0,0,671,5],
 "structmeshlib_1_1MultiwayAligningTransform__Stabilizer.html#aad8086f4add5c4d6ae115d19b8cda3d8":[9,5,1,0,0,658,5],
 "structmeshlib_1_1MultiwayAligningTransform__Stabilizer.html#ab5f1712c070b94e0cb523bb48b9e910e":[9,5,0,0,0,671,0],
-"structmeshlib_1_1MultiwayAligningTransform__Stabilizer.html#ab5f1712c070b94e0cb523bb48b9e910e":[9,5,1,0,0,658,0]
+"structmeshlib_1_1MultiwayAligningTransform__Stabilizer.html#ab5f1712c070b94e0cb523bb48b9e910e":[9,5,1,0,0,658,0],
+"structmeshlib_1_1MultiwayICP.html":[9,5,0,0,0,672],
+"structmeshlib_1_1MultiwayICP.html":[9,5,1,0,0,659],
+"structmeshlib_1_1MultiwayICP.html#a21967df2fbe2366c29764bce572a7eae":[9,5,0,0,0,672,13]
 };
