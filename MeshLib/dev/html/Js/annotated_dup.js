@@ -363,6 +363,7 @@ var annotated_dup =
     [ "ConstantCuspParams", "classConstantCuspParams.html", "classConstantCuspParams" ],
     [ "ConstChildren", "classConstChildren.html", "classConstChildren" ],
     [ "ConstChildren_Iterator", "classConstChildren__Iterator.html", "classConstChildren__Iterator" ],
+    [ "ContourLeftFill", "classContourLeftFill.html", "classContourLeftFill" ],
     [ "ContoursDistanceMapOffset", "classContoursDistanceMapOffset.html", "classContoursDistanceMapOffset" ],
     [ "ContoursDistanceMapOptions", "classContoursDistanceMapOptions.html", "classContoursDistanceMapOptions" ],
     [ "ContoursMeshAlignParams", "classContoursMeshAlignParams.html", "classContoursMeshAlignParams" ],

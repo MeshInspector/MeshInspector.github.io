@@ -318,6 +318,7 @@ var hierarchy =
     ] ],
     [ "MR::ConstChildren", "classMR_1_1ConstChildren.html", null ],
     [ "MR::OneMeshContours::ConstIterator", "structMR_1_1OneMeshContours_1_1ConstIterator.html", null ],
+    [ "MR::ContourLeftFill", "structMR_1_1ContourLeftFill.html", null ],
     [ "MR::ContoursDistanceMapOffset", "structMR_1_1ContoursDistanceMapOffset.html", null ],
     [ "MR::ContoursDistanceMapOptions", "structMR_1_1ContoursDistanceMapOptions.html", null ],
     [ "MR::ContoursMeshAlignParams", "structMR_1_1ContoursMeshAlignParams.html", null ],
