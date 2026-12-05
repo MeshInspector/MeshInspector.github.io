@@ -1,8 +1,5 @@
 var NAVTREEINDEX126 =
 {
-"classMR_1_1MultiRayMeshIntersectResult.html#ad3aededb3b4c3cd291479bf165965b80":[9,3,0,0,0,1515,1],
-"classMR_1_1MultiwayAligningTransform.html":[9,3,0,0,0,1516],
-"classMR_1_1MultiwayAligningTransform.html#a04e34a18ec037af60d1289048c7b0b04":[9,3,0,0,0,1516,9],
 "classMR_1_1MultiwayAligningTransform.html#a5ba0d7c7748b3b4dc9b46c8dfb98044d":[9,3,0,0,0,1516,8],
 "classMR_1_1MultiwayAligningTransform.html#a724d243960a8c6a4c37c0b7a6f1a31f2":[9,3,0,0,0,1516,2],
 "classMR_1_1MultiwayAligningTransform.html#a7c5495d2131d1b7c4b39b1ff6e33b551":[9,3,0,0,0,1516,4],
@@ -249,5 +246,8 @@ var NAVTREEINDEX126 =
 "classMR_1_1Nesting_1_1Nesting3mfParams.html#aaab5b03dce25cf22d415f94630c23a12":[9,3,0,0,0,1521,16,8],
 "classMR_1_1Nesting_1_1Nesting3mfParams.html#ab8d8b2134a7a5e36ff599cfc9f193068":[9,3,0,0,0,1521,16,2],
 "classMR_1_1Nesting_1_1Nesting3mfParams.html#ad0ac7e2e5304078811b990bafd6c7796":[9,3,0,0,0,1521,16,0],
-"classMR_1_1Nesting_1_1Nesting3mfParams.html#ae46bbe4eaaf4ea6ac76cd1795a0c7ea8":[9,3,0,0,0,1521,16,9]
+"classMR_1_1Nesting_1_1Nesting3mfParams.html#ae46bbe4eaaf4ea6ac76cd1795a0c7ea8":[9,3,0,0,0,1521,16,9],
+"classMR_1_1Nesting_1_1Nesting3mfParams.html#aef9b626dfaa27d204bae7d89119e4dda":[9,3,0,0,0,1521,16,10],
+"classMR_1_1Nesting_1_1NestingBaseParams.html":[9,3,0,0,0,1521,17],
+"classMR_1_1Nesting_1_1NestingBaseParams.html#a17cc71d047255e07d4ce32fd0d5807bc":[9,3,0,0,0,1521,17,3]
 };

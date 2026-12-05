@@ -92,8 +92,6 @@ var namespaceMR =
       [ "fromJpeg", "group__GeneralGroup.html#ga0f43a454e97ee78fa473a9897582dbee", null ],
       [ "fromPng", "group__GeneralGroup.html#ga8d83024914b3d9f2528822db2991c69a", null ],
       [ "fromPng", "group__GeneralGroup.html#ga307c90c18a4c76238088f90d44fa96fd", null ],
-      [ "fromSvg", "namespaceMR_1_1ImageLoad.html#ac2551e24e63034acf91ce7ed97733ab4", null ],
-      [ "fromSvg", "namespaceMR_1_1ImageLoad.html#a5cf832d4aaee8b3d2f7383773f28697b", null ],
       [ "fromTiff", "group__GeneralGroup.html#ga7aa85481e130d6308bc8ddae1581f9c4", null ]
     ] ],
     [ "ImageSave", "namespaceMR_1_1ImageSave.html", [

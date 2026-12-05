@@ -1,7 +1,5 @@
 var NAVTREEINDEX61 =
 {
-"group__SurfacePathGroup.html#ga26534842008bbd0a84eb6c37eac73ded":[9,0,0,15,50],
-"group__SurfacePathGroup.html#ga26534842008bbd0a84eb6c37eac73ded":[9,0,0,19,3114],
 "group__SurfacePathGroup.html#ga2e859da5422bb433cd50959d4c1f5c3c":[9,0,0,15,14],
 "group__SurfacePathGroup.html#ga2e859da5422bb433cd50959d4c1f5c3c":[9,0,0,19,2128],
 "group__SurfacePathGroup.html#ga2f7c1aea16986258c61ae83c1541d3f6":[9,0,0,15,48],
@@ -249,5 +247,7 @@ var NAVTREEINDEX61 =
 "group__VoxelGroup.html#ga4640c0c164372ff567a458ce590c241b":[9,0,0,16,32],
 "group__VoxelGroup.html#ga568040796ed83557b8128ba94a11852e":[9,0,0,16,15],
 "group__VoxelGroup.html#ga5bad9caa6f1298325759d64a72cca3b9":[9,0,0,16,22],
-"group__VoxelGroup.html#ga6e3749e3a300fa4eda0a5dc1eb875a4a":[9,0,0,16,16]
+"group__VoxelGroup.html#ga6e3749e3a300fa4eda0a5dc1eb875a4a":[9,0,0,16,16],
+"group__VoxelGroup.html#ga70480624af713d6c33abe8a12d5fa6ef":[9,0,0,16,14],
+"group__VoxelGroup.html#ga71235d812cf6058d2da7c6930493a78f":[9,0,0,16,19]
 };

@@ -1,8 +1,5 @@
 var NAVTREEINDEX217 =
 {
-"structmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#aefd50d3b24793c807c21e56af55e008b":[9,5,1,0,0,1271,2],
-"structmeshlib_1_1std__shared__ptr__MR__OpenVdbFloatGrid.html":[9,5,0,0,0,1285],
-"structmeshlib_1_1std__shared__ptr__MR__OpenVdbFloatGrid.html":[9,5,1,0,0,1272],
 "structmeshlib_1_1std__shared__ptr__MR__OpenVdbFloatGrid.html#a5762c44d3767e592b57f91307eba17dd":[9,5,0,0,0,1285,3],
 "structmeshlib_1_1std__shared__ptr__MR__OpenVdbFloatGrid.html#a5762c44d3767e592b57f91307eba17dd":[9,5,1,0,0,1272,3],
 "structmeshlib_1_1std__shared__ptr__MR__OpenVdbFloatGrid.html#aa3a3161a1b36aab3deb2332b4711f3c8":[9,5,0,0,0,1285,9],
@@ -249,5 +246,8 @@ var NAVTREEINDEX217 =
 "structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a01104524cc7e19667262617d1980f9ef":[9,5,1,0,0,1283,6],
 "structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a254819852289d2dd2368116cabe2535a":[9,5,0,0,0,1296,3],
 "structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a254819852289d2dd2368116cabe2535a":[9,5,1,0,0,1283,3],
-"structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a3c8a631ff76b53ce577e35ed61255a30":[9,5,0,0,0,1296,5]
+"structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a3c8a631ff76b53ce577e35ed61255a30":[9,5,0,0,0,1296,5],
+"structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a3c8a631ff76b53ce577e35ed61255a30":[9,5,1,0,0,1283,5],
+"structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a626c1ec9118dd6d15d34823aab48ac37":[9,5,0,0,0,1296,9],
+"structmeshlib_1_1std__shared__ptr__MR__RadiusMeasurementObject.html#a626c1ec9118dd6d15d34823aab48ac37":[9,5,1,0,0,1283,9]
 };

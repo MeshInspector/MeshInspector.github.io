@@ -1,6 +1,5 @@
 var NAVTREEINDEX89 =
 {
-"classMR_1_1Const__TiffSaveSettings.html#af1a1fc137f089a456504bed875d2a527":[9,3,0,0,0,938,7],
 "classMR_1_1Const__TiffSaveSettings.html#af51d84ce87bf919ad346ca34fad6b181":[9,3,0,0,0,938,6],
 "classMR_1_1Const__ToolPathParams.html":[9,3,0,0,0,939],
 "classMR_1_1Const__ToolPathParams.html#a015f79182a2310ea720cb98e4e3792a3":[9,3,0,0,0,939,11],
@@ -249,5 +248,6 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__TriTriDistanceParams__Double.html":[9,3,0,0,0,958],
 "classMR_1_1Const__TriTriDistanceParams__Double.html#a0406ae7599b1c53ae1f8c36da82d1471":[9,3,0,0,0,958,1],
 "classMR_1_1Const__TriTriDistanceParams__Double.html#a179ae3c4c2130f7d0f82289e02d7f616":[9,3,0,0,0,958,8],
-"classMR_1_1Const__TriTriDistanceParams__Double.html#a1985751fcb570108174906c621822943":[9,3,0,0,0,958,0]
+"classMR_1_1Const__TriTriDistanceParams__Double.html#a1985751fcb570108174906c621822943":[9,3,0,0,0,958,0],
+"classMR_1_1Const__TriTriDistanceParams__Double.html#a4b96b7cbb25838aa4bb811af08fccf3a":[9,3,0,0,0,958,3]
 };

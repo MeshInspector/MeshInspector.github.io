@@ -1,8 +1,7 @@
 var NAVTREEINDEX2 =
 {
-"MRTetrisNesting_8cs.html":[9,3,1,0,0,0,4,25],
 "MRTextureColors_8cs.html":[9,3,1,0,0,0,2,368],
-"MRTiff_8cs.html":[9,3,1,0,0,0,1,15],
+"MRTiff_8cs.html":[9,3,1,0,0,0,1,14],
 "MRTimer_8cs.html":[9,3,1,0,0,0,2,369],
 "MRToolPath_8cs.html":[9,3,1,0,0,0,4,26],
 "MRTopologyMetrics_8cs.html":[9,3,1,0,0,0,2,370],
@@ -249,5 +248,6 @@ var NAVTREEINDEX2 =
 "classMR.html#a1385eececace344b1745aa8b77fa3f19":[9,3,0,0,0,2958],
 "classMR.html#a13bfa95a32135f88fd6c0fc9ab95c6ab":[9,3,0,0,0,2786],
 "classMR.html#a13cd01b7652031b5fec4f4b576edf388":[9,3,0,0,0,2228],
-"classMR.html#a13d46e0bb5fdef675f323832cb10f06f":[9,3,0,0,0,2395]
+"classMR.html#a13d46e0bb5fdef675f323832cb10f06f":[9,3,0,0,0,2395],
+"classMR.html#a13ded45da86c1db1fbefd08a0c519f6d":[9,3,0,0,0,2615]
 };

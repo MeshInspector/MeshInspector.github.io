@@ -1,8 +1,5 @@
 var NAVTREEINDEX82 =
 {
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__VdbVolume.html#a64d93564da7e28026d6569959242c38d":[9,5,0,0,0,631,12],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__VdbVolume.html#a64d93564da7e28026d6569959242c38d":[9,5,1,0,0,618,12],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__VdbVolume.html#a7d1ab49b771c00d6c726647b984aadf8":[9,5,0,0,0,631,3],
 "structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__VdbVolume.html#a7d1ab49b771c00d6c726647b984aadf8":[9,5,1,0,0,618,3],
 "structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__VdbVolume.html#a7f8b8f899a33faf129796a6cc225b368":[9,5,0,0,0,631,9],
 "structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__VdbVolume.html#a7f8b8f899a33faf129796a6cc225b368":[9,5,1,0,0,618,9],
@@ -249,5 +246,8 @@ var NAVTREEINDEX82 =
 "structmeshlib_1_1MeshPartBoundaryMetrics.html#ae7a0990fbd15c66fa2b778b43470c49b":[9,5,0,0,0,637,1],
 "structmeshlib_1_1MeshPartBoundaryMetrics.html#ae7a0990fbd15c66fa2b778b43470c49b":[9,5,1,0,0,624,1],
 "structmeshlib_1_1MeshPartTopologyMetrics.html":[9,5,0,0,0,638],
-"structmeshlib_1_1MeshPartTopologyMetrics.html":[9,5,1,0,0,625]
+"structmeshlib_1_1MeshPartTopologyMetrics.html":[9,5,1,0,0,625],
+"structmeshlib_1_1MeshPartTopologyMetrics.html#a01902f4e92554206b9937aefc14e4c1b":[9,5,0,0,0,638,17],
+"structmeshlib_1_1MeshPartTopologyMetrics.html#a01902f4e92554206b9937aefc14e4c1b":[9,5,1,0,0,625,17],
+"structmeshlib_1_1MeshPartTopologyMetrics.html#a1010257c0302e21654cfc307b697f6ab":[9,5,0,0,0,638,14]
 };

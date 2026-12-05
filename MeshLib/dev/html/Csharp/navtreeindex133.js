@@ -1,8 +1,5 @@
 var NAVTREEINDEX133 =
 {
-"classMR_1_1OutliersDetector.html#a98023b9dafff467a5912f79a8343161f":[9,3,0,0,0,1607,5],
-"classMR_1_1OutliersDetector.html#affc27e0c1215212870e796c4790d7916":[9,3,0,0,0,1607,1],
-"classMR_1_1OutputFlows.html":[9,3,0,0,0,1608],
 "classMR_1_1OutputFlows.html#a04bf6e3d051f5f3255b401362265bb9c":[9,3,0,0,0,1608,2],
 "classMR_1_1OutputFlows.html#a08ae2a9a8454057a58610986421de55d":[9,3,0,0,0,1608,4],
 "classMR_1_1OutputFlows.html#a14d9785a1a0bedfc6cb7f28951452946":[9,3,0,0,0,1608,5],
@@ -249,5 +246,8 @@ var NAVTREEINDEX133 =
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a16ebb1492229ec90911370996d41cb3f":[9,3,0,0,0,1622,3,3],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a1ccd728403ab96d87a742f3da1dc5737":[9,3,0,0,0,1622,3,9],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a1df1893c8f49f881a27782e2ee650ab4":[9,3,0,0,0,1622,3,8],
-"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a21f0397c8f70d2bf5809a73d51b6db2b":[9,3,0,0,0,1622,3,2]
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a21f0397c8f70d2bf5809a73d51b6db2b":[9,3,0,0,0,1622,3,2],
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a9005c3ad11daf882ca8e79ecdb33c616":[9,3,0,0,0,1622,3,7],
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a98d5f2969b404dfff7869913af08cc41":[9,3,0,0,0,1622,3,6],
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#aa9bec0037cbe596b86cee10ccb7c0080":[9,3,0,0,0,1622,3,0]
 };

@@ -143,8 +143,6 @@ Functions</h2></td></tr>
 <tr class="memitem:af5fa31ca92900a803212805f128fc777" id="r_af5fa31ca92900a803212805f128fc777"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5fa31ca92900a803212805f128fc777">from_jpeg_3</a> (data:Option&lt;&amp;core::ffi::c_char &gt;, size:usize, ignoreDecompressErrors:Option&lt; bool &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 <tr class="memitem:a12fc17742f81678171dbd2838c48cd02" id="r_a12fc17742f81678171dbd2838c48cd02"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12fc17742f81678171dbd2838c48cd02">from_png_std_filesystem_path</a> (path:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 <tr class="memitem:a28e264ed399fc0a8c33221568a1e9dda" id="r_a28e264ed399fc0a8c33221568a1e9dda"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28e264ed399fc0a8c33221568a1e9dda">from_png_std_istream</a> (in:&amp;mut <a class="el" href="structmeshlib_1_1std__istream.html">meshlib::std_istream</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
-<tr class="memitem:ac84a5dd9f8c124338ed07080ce7b4d54" id="r_ac84a5dd9f8c124338ed07080ce7b4d54"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac84a5dd9f8c124338ed07080ce7b4d54">from_svg_2</a> (file:&amp;str, resolution:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
-<tr class="memitem:af869e3546e70594d2eb4eee3e2cb447d" id="r_af869e3546e70594d2eb4eee3e2cb447d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af869e3546e70594d2eb4eee3e2cb447d">from_svg_3</a> (data:Option&lt;&amp;core::ffi::c_char &gt;, size:usize, resolution:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 <tr class="memitem:a101f92eb708ea737bef78fce5798e416" id="r_a101f92eb708ea737bef78fce5798e416"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a101f92eb708ea737bef78fce5798e416">from_tiff</a> (path:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 <tr class="memitem:a633a8962feb296a3b46a917291934a3d" id="r_a633a8962feb296a3b46a917291934a3d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a633a8962feb296a3b46a917291934a3d">from_any_supported_format</a> (path:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 </table>
@@ -282,57 +280,6 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from function <span class="tt">MR::ImageLoad::fromPng</span>.</p>
 <p>Calls <span class="tt">MR_ImageLoad_fromPng_std_istream()</span>. </p>
-
-</div>
-</div>
-<a id="ac84a5dd9f8c124338ed07080ce7b4d54" name="ac84a5dd9f8c124338ed07080ce7b4d54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac84a5dd9f8c124338ed07080ce7b4d54">&#9670;&#160;</a></span>from_svg_2()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::image_load::from_svg_2 </td>
-          <td>(</td>
-          <td class="paramtype">file:&amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">resolution:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension, fewer than 2^29 pixels in total), the SVG is scaled uniformly to fit the image and centered; unsupported SVG features are skipped, text is not drawn, and an image given by a file path is read from that path (relative to the current directory); the SVG must come from a trusted source, since some inputs take unbounded time or memory, or crash Generated from function <span class="tt">MR::ImageLoad::fromSvg</span>.</p>
-<p>Calls <span class="tt">MR_ImageLoad_fromSvg_2()</span>. </p>
-
-</div>
-</div>
-<a id="af869e3546e70594d2eb4eee3e2cb447d" name="af869e3546e70594d2eb4eee3e2cb447d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af869e3546e70594d2eb4eee3e2cb447d">&#9670;&#160;</a></span>from_svg_3()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::image_load::from_svg_3 </td>
-          <td>(</td>
-          <td class="paramtype">data:Option&lt;&amp;core::ffi::c_char &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">size:usize</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">resolution:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from function <span class="tt">MR::ImageLoad::fromSvg</span>.</p>
-<p>Calls <span class="tt">MR_ImageLoad_fromSvg_3()</span>. </p>
 
 </div>
 </div>

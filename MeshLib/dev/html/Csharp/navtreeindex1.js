@@ -239,7 +239,6 @@ var NAVTREEINDEX1 =
 "MRSurfaceLineOffset_8cs.html":[9,3,1,0,0,0,2,359],
 "MRSurfacePath_8cs.html":[9,3,1,0,0,0,2,360],
 "MRSurroundingContour_8cs.html":[9,3,1,0,0,0,2,361],
-"MRSvgImage_8cs.html":[9,3,1,0,0,0,1,14],
 "MRSvg_8cs.html":[9,3,1,0,0,0,1,13],
 "MRSweptVolume_8cs.html":[9,3,1,0,0,0,4,23],
 "MRSymMatrix2_8cs.html":[9,3,1,0,0,0,2,362],
@@ -249,5 +248,6 @@ var NAVTREEINDEX1 =
 "MRSystemPath_8cs.html":[9,3,1,0,0,0,2,366],
 "MRSystem_8cs.html":[9,3,1,0,0,0,2,365],
 "MRTeethMaskToDirectionVolume_8cs.html":[9,3,1,0,0,0,4,24],
-"MRTelemetry_8cs.html":[9,3,1,0,0,0,2,367]
+"MRTelemetry_8cs.html":[9,3,1,0,0,0,2,367],
+"MRTetrisNesting_8cs.html":[9,3,1,0,0,0,4,25]
 };

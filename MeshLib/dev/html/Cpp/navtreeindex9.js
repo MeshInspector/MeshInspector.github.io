@@ -1,7 +1,5 @@
 var NAVTREEINDEX9 =
 {
-"classMR_1_1FitSelectedObjectsMenuItem.html":[9,0,0,19,82],
-"classMR_1_1FitSelectedPrimitivesMenuItem.html":[9,0,0,19,83],
 "classMR_1_1FloatGrid.html":[9,0,0,17,5],
 "classMR_1_1FloatGrid.html#a055e210393ed898493cd27cafb5724aa":[9,0,0,17,5,5],
 "classMR_1_1FloatGrid.html#a0e54c4478471106137ae921ade6531a6":[9,0,0,17,5,7],
@@ -249,5 +247,7 @@ var NAVTREEINDEX9 =
 "classMR_1_1MeshSave_1_1BinaryStlSaver.html#a19ffef9e176e926a358e0913adc6949d":[9,0,0,2,13,0,2],
 "classMR_1_1MeshSave_1_1BinaryStlSaver.html#a20ed9bc2a6d528a67539a8c8e6b539cc":[9,0,0,2,13,0,3],
 "classMR_1_1MeshSave_1_1BinaryStlSaver.html#a2422df321dd6121589093b939d92a1ad":[9,0,0,2,13,0,5],
-"classMR_1_1MeshSave_1_1BinaryStlSaver.html#a859f9b2c3532df188432fec61a6a2b99":[9,0,0,2,13,0,0]
+"classMR_1_1MeshSave_1_1BinaryStlSaver.html#a859f9b2c3532df188432fec61a6a2b99":[9,0,0,2,13,0,0],
+"classMR_1_1MeshSave_1_1BinaryStlSaver.html#a9eeba76ad483b4f8c382f151a380d344":[9,0,0,2,13,0,1],
+"classMR_1_1MeshSave_1_1BinaryStlSaver.html#acd906c16c2c822c77b7415473be8e7c3":[9,0,0,2,13,0,4]
 };

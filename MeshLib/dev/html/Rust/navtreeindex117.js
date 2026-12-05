@@ -1,8 +1,5 @@
 var NAVTREEINDEX117 =
 {
-"structmeshlib_1_1PointsToDistanceVolumeParams.html#a1d7bf2458985ecc43e13438e66592d33":[9,5,0,0,0,831,6],
-"structmeshlib_1_1PointsToDistanceVolumeParams.html#a1d7bf2458985ecc43e13438e66592d33":[9,5,1,0,0,818,6],
-"structmeshlib_1_1PointsToDistanceVolumeParams.html#a21f24258a146aaba6cbde56c5784e7e2":[9,5,0,0,0,831,7],
 "structmeshlib_1_1PointsToDistanceVolumeParams.html#a21f24258a146aaba6cbde56c5784e7e2":[9,5,1,0,0,818,7],
 "structmeshlib_1_1PointsToDistanceVolumeParams.html#a2ca3e3d93659383df3e1d94045cbed25":[9,5,0,0,0,831,15],
 "structmeshlib_1_1PointsToDistanceVolumeParams.html#a2ca3e3d93659383df3e1d94045cbed25":[9,5,1,0,0,818,15],
@@ -249,5 +246,8 @@ var NAVTREEINDEX117 =
 "structmeshlib_1_1Polyline3.html#a39ee378f2b9d2d51bb3189090132a314":[9,5,0,0,0,839,1],
 "structmeshlib_1_1Polyline3.html#a39ee378f2b9d2d51bb3189090132a314":[9,5,1,0,0,826,1],
 "structmeshlib_1_1Polyline3.html#a3d4e061ccee68a1cd00a008b4ae8f8f3":[9,5,0,0,0,839,4],
-"structmeshlib_1_1Polyline3.html#a3d4e061ccee68a1cd00a008b4ae8f8f3":[9,5,1,0,0,826,4]
+"structmeshlib_1_1Polyline3.html#a3d4e061ccee68a1cd00a008b4ae8f8f3":[9,5,1,0,0,826,4],
+"structmeshlib_1_1Polyline3.html#a3fab6fa983860c485e88bf2cacf69dd8":[9,5,0,0,0,839,29],
+"structmeshlib_1_1Polyline3.html#a3fab6fa983860c485e88bf2cacf69dd8":[9,5,1,0,0,826,29],
+"structmeshlib_1_1Polyline3.html#a4f02d9be198b67c6ca57f9f4167a5756":[9,5,0,0,0,839,39]
 };

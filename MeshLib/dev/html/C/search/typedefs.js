@@ -1720,7 +1720,7 @@ var searchData=
   ['mr_5fvector2b_1717',['MR_Vector2b',['../MRVector2_8h.html#af547de8fe65c284871a6a4fdad0e219c',1,'MRVector2.h']]],
   ['mr_5fvector2d_1718',['MR_Vector2d',['../MRQuadraticForm_8h.html#a8fbfe75b70658eb6e5580c06bfa2176e',1,'MR_Vector2d:&#160;MRQuadraticForm.h'],['../MRVector2_8h.html#a8fbfe75b70658eb6e5580c06bfa2176e',1,'MR_Vector2d:&#160;MRVector2.h']]],
   ['mr_5fvector2f_1719',['MR_Vector2f',['../MRDirMax_8h.html#a72ab0be0b71b29e9f310e7526a8cc57b',1,'MR_Vector2f:&#160;MRDirMax.h'],['../MRVector2_8h.html#a72ab0be0b71b29e9f310e7526a8cc57b',1,'MR_Vector2f:&#160;MRVector2.h']]],
-  ['mr_5fvector2i_1720',['MR_Vector2i',['../MRSvgImage_8h.html#ac9edad53c37cc631c9de4431e0ca2907',1,'MR_Vector2i:&#160;MRSvgImage.h'],['../MRVector2_8h.html#ac9edad53c37cc631c9de4431e0ca2907',1,'MR_Vector2i:&#160;MRVector2.h']]],
+  ['mr_5fvector2i_1720',['MR_Vector2i',['../MRDistanceMap_8h.html#ac9edad53c37cc631c9de4431e0ca2907',1,'MR_Vector2i:&#160;MRDistanceMap.h'],['../MRVector2_8h.html#ac9edad53c37cc631c9de4431e0ca2907',1,'MR_Vector2i:&#160;MRVector2.h']]],
   ['mr_5fvector2i64_1721',['MR_Vector2i64',['../MRVector2_8h.html#a38c130076b029fa1fce0b3810faa7f1d',1,'MRVector2.h']]],
   ['mr_5fvector3_5funsigned_5fchar_1722',['MR_Vector3_unsigned_char',['../MRMatrix3_8h.html#aaaed28db9b98fcce268e87e2dab74ff9',1,'MRMatrix3.h']]],
   ['mr_5fvector3b_1723',['MR_Vector3b',['../MRDenseBox_8h.html#ad7deee09a7a88ab8ac0869e945083455',1,'MR_Vector3b:&#160;MRDenseBox.h'],['../MRVector3_8h.html#ad7deee09a7a88ab8ac0869e945083455',1,'MR_Vector3b:&#160;MRVector3.h']]],

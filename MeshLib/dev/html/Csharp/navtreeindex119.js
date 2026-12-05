@@ -1,8 +1,5 @@
 var NAVTREEINDEX119 =
 {
-"classMR_1_1LineSegm2f.html#ab73e31a1b8abffb5c3041a7479e7b8a7":[9,3,0,0,0,1409,0],
-"classMR_1_1LineSegm2f.html#acb8711a88735a6fa4f36778c0c3c3119":[9,3,0,0,0,1409,2],
-"classMR_1_1LineSegm2f.html#ae58593cdb3c6e380bdf27c13f2263ddd":[9,3,0,0,0,1409,5],
 "classMR_1_1LineSegm3d.html":[9,3,0,0,0,1410],
 "classMR_1_1LineSegm3d.html#a311a963c1084cf0410521e93b1e1a331":[9,3,0,0,0,1410,2],
 "classMR_1_1LineSegm3d.html#a58389a65aab89b447fdac7f030b011b5":[9,3,0,0,0,1410,3],
@@ -249,5 +246,8 @@ var NAVTREEINDEX119 =
 "classMR_1_1MarchingCubesByParts.html#a45c819adf6300026c35837c67bc7372c":[9,3,0,0,0,1432,1],
 "classMR_1_1MarchingCubesByParts.html#a7c69ed6465c11c8d303966db1fe8952b":[9,3,0,0,0,1432,3],
 "classMR_1_1MarchingCubesByParts.html#a8cfcd7c18166f2f8aedb84d88182a027":[9,3,0,0,0,1432,4],
-"classMR_1_1MarchingCubesByParts.html#aa5299e6762e6fd90d072b7d54e867f2a":[9,3,0,0,0,1432,2]
+"classMR_1_1MarchingCubesByParts.html#aa5299e6762e6fd90d072b7d54e867f2a":[9,3,0,0,0,1432,2],
+"classMR_1_1MarchingCubesByParts.html#adac6d7cfc97b0d20c65c2f5108c05124":[9,3,0,0,0,1432,0],
+"classMR_1_1MarchingCubesParams.html":[9,3,0,0,0,1433],
+"classMR_1_1MarchingCubesParams.html#a01f6d274d5f74943b287e9ac3621b438":[9,3,0,0,0,1433,15]
 };
