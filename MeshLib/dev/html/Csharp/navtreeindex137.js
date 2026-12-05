@@ -1,5 +1,8 @@
 var NAVTREEINDEX137 =
 {
+"classMR_1_1Polyline3.html#ab9c8721fc134266de8dcd0c9f4daeae6":[9,3,0,0,0,1654,19],
+"classMR_1_1Polyline3.html#ab9dee7c0b44ee980e07fe8ce2da4874e":[9,3,0,0,0,1654,5],
+"classMR_1_1Polyline3.html#ac4898ff65614b5fe4285952595eea15f":[9,3,0,0,0,1654,11],
 "classMR_1_1Polyline3.html#ad17adf9a4bc5cf5b9e4ec9aed35e672f":[9,3,0,0,0,1654,22],
 "classMR_1_1Polyline3.html#adcb44deb6ba9fa55ccf1273e017e3f96":[9,3,0,0,0,1654,12],
 "classMR_1_1Polyline3.html#ae8f835250006de376db81f4d1cb657cc":[9,3,0,0,0,1654,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX137 =
 "classMR_1_1Polynomial__Float__2.html#aa13597a63f23c4fe31407eeddaaf6789":[9,3,0,0,0,1679,2],
 "classMR_1_1Polynomial__Float__2.html#ad0e80d680c2f90dcd6f415b702a5ff72":[9,3,0,0,0,1679,0],
 "classMR_1_1Polynomial__Float__3.html":[9,3,0,0,0,1680],
-"classMR_1_1Polynomial__Float__3.html#a1d5c38f6bdfd4a61086a2d4b96f8655c":[9,3,0,0,0,1680,0],
-"classMR_1_1Polynomial__Float__3.html#a5faa0534866993bbf193739c9eb0ac99":[9,3,0,0,0,1680,3],
-"classMR_1_1Polynomial__Float__3.html#a6e37c618635db26839ff6ecbdfd47252":[9,3,0,0,0,1680,1],
-"classMR_1_1Polynomial__Float__3.html#a7d9bdc969e0f95b983a25e7a18a91320":[9,3,0,0,0,1680,2]
+"classMR_1_1Polynomial__Float__3.html#a1d5c38f6bdfd4a61086a2d4b96f8655c":[9,3,0,0,0,1680,0]
 };

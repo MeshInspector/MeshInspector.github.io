@@ -1,5 +1,6 @@
 var NAVTREEINDEX116 =
 {
+"classMR_1_1GlobalRegistrationResult.html#a79360cd5932635432727654198ff3713":[9,3,0,0,0,1332,5],
 "classMR_1_1GlobalRegistrationResult.html#aa6240bb92bebf2dd42df0791efe1e2a2":[9,3,0,0,0,1332,2],
 "classMR_1_1GlobalRegistrationResult.html#ae9baf6a8e250bcfdf8cf72c6ff5ab39b":[9,3,0,0,0,1332,6],
 "classMR_1_1GlobalRegistrationResult.html#aeb6897ccbcd83ad65f2f18670db86868":[9,3,0,0,0,1332,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX116 =
 "classMR_1_1ICPProperties.html#a80ae018573a665e36c2fbc8b3d96c73e":[9,3,0,0,0,1354,10],
 "classMR_1_1ICPProperties.html#a814efc2a3ee28aecd6bea2e17460be8b":[9,3,0,0,0,1354,9],
 "classMR_1_1ICPProperties.html#a85f42cecfad0e7d683171add941638a7":[9,3,0,0,0,1354,5],
-"classMR_1_1ICPProperties.html#aaafa6c6e368dc36ffd96236ba743c6c2":[9,3,0,0,0,1354,2],
-"classMR_1_1ICPProperties.html#aae817cef5a087c34a450a0052e650427":[9,3,0,0,0,1354,12]
+"classMR_1_1ICPProperties.html#aaafa6c6e368dc36ffd96236ba743c6c2":[9,3,0,0,0,1354,2]
 };

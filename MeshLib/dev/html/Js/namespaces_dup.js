@@ -50,7 +50,11 @@ var namespaces_dup =
       [ "fromPng", "namespaceImageLoad.html#a96c4ae9fe5e4d24fa1e5bce09b22bcbc", null ],
       [ "fromPng", "namespaceImageLoad.html#a9d898b413e2340fbc3ac21640861dda8", null ],
       [ "fromPng_std_filesystem_path", "namespaceImageLoad.html#aa6e5e4e64949081c3a7575daeb5e1932", null ],
-      [ "fromPng_std_istream", "namespaceImageLoad.html#aa93fe80d754e7620293a1e62f625316c", null ]
+      [ "fromPng_std_istream", "namespaceImageLoad.html#aa93fe80d754e7620293a1e62f625316c", null ],
+      [ "fromSvg", "namespaceImageLoad.html#ae3a3724f1491693b8f7b0f3ba380f025", null ],
+      [ "fromSvg", "namespaceImageLoad.html#ab6b7e30020e63fd1015defc7a1f895dd", null ],
+      [ "fromSvg_2", "namespaceImageLoad.html#a53d4a24cf844d76ec45c7182e3b90d16", null ],
+      [ "fromSvg_3", "namespaceImageLoad.html#a7ec0fdd4ecd3450bdba12268eeb605b1", null ]
     ] ],
     [ "ImageSave", "namespaceImageSave.html", [
       [ "toAnySupportedFormat", "namespaceImageSave.html#a16d7a8fe7a86089b3fb2a710bd676a5e", null ],

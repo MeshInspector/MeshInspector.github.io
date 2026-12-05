@@ -212,6 +212,8 @@ var NAVTREEINDEX5 =
 "MRSurfacePointPicker_8h_source.html":[9,0,3,0,11,141],
 "MRSurroundingContour_8h.html":[9,0,3,0,7,421],
 "MRSurroundingContour_8h_source.html":[9,0,3,0,7,421],
+"MRSvgImage_8h.html":[9,0,3,0,4,15],
+"MRSvgImage_8h_source.html":[9,0,3,0,4,15],
 "MRSvg_8h.html":[9,0,3,0,4,14],
 "MRSvg_8h_source.html":[9,0,3,0,4,14],
 "MRSwapRootAction_8h.html":[9,0,3,0,11,142],
@@ -246,8 +248,6 @@ var NAVTREEINDEX5 =
 "MRTetrisNesting_8h_source.html":[9,0,3,0,12,27],
 "MRTextureColors_8h.html":[9,0,3,0,7,430],
 "MRTextureColors_8h_source.html":[9,0,3,0,7,430],
-"MRTiff_8h.html":[9,0,3,0,4,15],
-"MRTiff_8h_source.html":[9,0,3,0,4,15],
-"MRTimeRecord_8h.html":[9,0,3,0,7,432],
-"MRTimeRecord_8h_source.html":[9,0,3,0,7,432]
+"MRTiff_8h.html":[9,0,3,0,4,16],
+"MRTiff_8h_source.html":[9,0,3,0,4,16]
 };

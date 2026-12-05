@@ -15,5 +15,6 @@ var dir_3ae384603226a459710e7b9fabef075f =
     [ "MRPng.rs", "MRPng_8rs.html", "MRPng_8rs" ],
     [ "MRStep.rs", "MRStep_8rs.html", "MRStep_8rs" ],
     [ "MRSvg.rs", "MRSvg_8rs.html", "MRSvg_8rs" ],
+    [ "MRSvgImage.rs", "MRSvgImage_8rs.html", "MRSvgImage_8rs" ],
     [ "MRTiff.rs", "MRTiff_8rs.html", "MRTiff_8rs" ]
 ];

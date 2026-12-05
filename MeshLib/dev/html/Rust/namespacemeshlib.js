@@ -38,6 +38,8 @@ var namespacemeshlib =
       [ "from_jpeg_3", "namespacemeshlib_1_1image__load.html#af5fa31ca92900a803212805f128fc777", null ],
       [ "from_png_std_filesystem_path", "namespacemeshlib_1_1image__load.html#a12fc17742f81678171dbd2838c48cd02", null ],
       [ "from_png_std_istream", "namespacemeshlib_1_1image__load.html#a28e264ed399fc0a8c33221568a1e9dda", null ],
+      [ "from_svg_2", "namespacemeshlib_1_1image__load.html#ac84a5dd9f8c124338ed07080ce7b4d54", null ],
+      [ "from_svg_3", "namespacemeshlib_1_1image__load.html#af869e3546e70594d2eb4eee3e2cb447d", null ],
       [ "from_tiff", "namespacemeshlib_1_1image__load.html#a101f92eb708ea737bef78fce5798e416", null ]
     ] ],
     [ "image_save", "namespacemeshlib_1_1image__save.html", [

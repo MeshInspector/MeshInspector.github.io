@@ -1,5 +1,6 @@
 var NAVTREEINDEX111 =
 {
+"classMR_1_1FaceColorMapAggregator.html#ac1dfd82fc409cec412c77c7913512f09":[9,3,0,0,0,1279,7],
 "classMR_1_1FaceColorMapAggregator.html#ad9d48ed850ecdf5d6982e3b1ec028576":[9,3,0,0,0,1279,6],
 "classMR_1_1FaceColorMapAggregator.html#ad9e73149c296d0312f7f1b76756b6942":[9,3,0,0,0,1279,3],
 "classMR_1_1FaceColorMapAggregator.html#adebc2e37fb41f2787c5151d50f211d26":[9,3,0,0,0,1279,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX111 =
 "classMR_1_1FeatureObject.html#aa113f1d11f580fc2266146cfa1e534be":[9,3,0,0,0,1294,30],
 "classMR_1_1FeatureObject.html#aa2ee81ec1c300300f882ae0e0ccde4ce":[9,3,0,0,0,1294,44],
 "classMR_1_1FeatureObject.html#aa39aa73f6c240eeb110ad7547920d198":[9,3,0,0,0,1294,54],
-"classMR_1_1FeatureObject.html#aa75d3b4d43e669c688fd5c6e04fa7ffb":[9,3,0,0,0,1294,14],
-"classMR_1_1FeatureObject.html#aa837a05d89d749e91cef1a8361ec9376":[9,3,0,0,0,1294,56]
+"classMR_1_1FeatureObject.html#aa75d3b4d43e669c688fd5c6e04fa7ffb":[9,3,0,0,0,1294,14]
 };
