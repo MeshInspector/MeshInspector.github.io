@@ -8107,8 +8107,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gad46cffad677b26b136b9c6fefc6049d8" id="r_gad46cffad677b26b136b9c6fefc6049d8"><td class="memItemLeft" align="right" valign="top">VertScalars&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad46cffad677b26b136b9c6fefc6049d8">MR::computeSkyViewFactor</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;terrain, const VertCoords &amp;samples, const VertBitSet &amp;validSamples, const std::vector&lt; <a class="el" href="structMR_1_1SkyPatch.html">SkyPatch</a> &gt; &amp;skyPatches, <a class="el" href="classMR_1_1BitSet.html">BitSet</a> *outSkyRays=nullptr, std::vector&lt; <a class="el" href="structMR_1_1MeshIntersectionResult.html">MeshIntersectionResult</a> &gt; *outIntersections=nullptr)</td></tr>
 <tr class="memitem:ga678b15ebf477018c8351e48b2ae9fcd6" id="r_ga678b15ebf477018c8351e48b2ae9fcd6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1BitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga678b15ebf477018c8351e48b2ae9fcd6">MR::findSkyRays</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;terrain, const VertCoords &amp;samples, const VertBitSet &amp;validSamples, const std::vector&lt; <a class="el" href="structMR_1_1SkyPatch.html">SkyPatch</a> &gt; &amp;skyPatches, std::vector&lt; <a class="el" href="structMR_1_1MeshIntersectionResult.html">MeshIntersectionResult</a> &gt; *outIntersections=nullptr)</td></tr>
 <tr class="memitem:gabbe6d9d5f0b3716ea3a9824b82181f26" id="r_gabbe6d9d5f0b3716ea3a9824b82181f26"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Mesh.html">Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabbe6d9d5f0b3716ea3a9824b82181f26">MR::makeSolidOfRevolution</a> (const <a class="el" href="#ga411f342f0faf2e8fd25230d9f676b5d9">Contour2f</a> &amp;profile, int resolution=16)</td></tr>
-<tr class="memitem:ga2a9110bdd2a450f4830e39f32ae6dcfc" id="r_ga2a9110bdd2a450f4830e39f32ae6dcfc"><td class="memTemplParams" colspan="2">template&lt;typename T, typename C, typename D, D M&gt; </td></tr>
-<tr class="memitem:ga2a9110bdd2a450f4830e39f32ae6dcfc template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaa4ca76b378d33a7868bd13efacf4daa0">SparsePolynomialProduct</a>&lt; T, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2a9110bdd2a450f4830e39f32ae6dcfc">MR::mulAs</a> (const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;a, const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;b)</td></tr>
+<tr class="memitem:ga7b26b3cd2369dfafabe1b7731b3c01de" id="r_ga7b26b3cd2369dfafabe1b7731b3c01de"><td class="memTemplParams" colspan="2">template&lt;typename T, typename C, typename D, D M, typename MaxDeg = std::integral_constant&lt;D, M&gt;&gt; </td></tr>
+<tr class="memitem:ga7b26b3cd2369dfafabe1b7731b3c01de template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaa4ca76b378d33a7868bd13efacf4daa0">SparsePolynomialProduct</a>&lt; T, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7b26b3cd2369dfafabe1b7731b3c01de">MR::mulAs</a> (const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;a, const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;b, MaxDeg maxDeg={})</td></tr>
 <tr class="memitem:ga39de2d02d74ee4158df88993a656c0d0" id="r_ga39de2d02d74ee4158df88993a656c0d0"><td class="memTemplParams" colspan="2">template&lt;typename C, typename D, D M&gt; </td></tr>
 <tr class="memitem:ga39de2d02d74ee4158df88993a656c0d0 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga39de2d02d74ee4158df88993a656c0d0">MR::operator*</a> (const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;a, const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;b)</td></tr>
 <tr class="memdesc:ga39de2d02d74ee4158df88993a656c0d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the product of two polynomials with the coefficients of the same type  <br /></td></tr>
@@ -16116,8 +16116,8 @@ Friends</h2></td></tr>
 <tr class="memitem:ga77a9c15fd7e493319cb7e3dbfaa8ff85" id="r_ga77a9c15fd7e493319cb7e3dbfaa8ff85"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga77a9c15fd7e493319cb7e3dbfaa8ff85">MR::RingIterator&lt; N &gt;::operator!=</a> (const <a class="el" href="classMR_1_1RingIterator.html">RingIterator</a> &amp;a, const <a class="el" href="classMR_1_1RingIterator.html">RingIterator</a> &amp;b)</td></tr>
 <tr class="memitem:ga844f65b0aad10ae232ab11237a790ae1" id="r_ga844f65b0aad10ae232ab11237a790ae1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga844f65b0aad10ae232ab11237a790ae1">MR::SparsePolynomial&lt; C, D, M &gt;::operator+</a> (<a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a> a, const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a> &amp;b)</td></tr>
 <tr class="memitem:ga869660408870e65bd32d5ea6df41edce" id="r_ga869660408870e65bd32d5ea6df41edce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga869660408870e65bd32d5ea6df41edce">MR::SparsePolynomial&lt; C, D, M &gt;::operator-</a> (<a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a> a, const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a> &amp;b)</td></tr>
-<tr class="memitem:ga63b86dd913cfa47171634ae6a4537fdb" id="r_ga63b86dd913cfa47171634ae6a4537fdb"><td class="memTemplParams" colspan="2">template&lt;typename T, typename C2, typename D2, D2 M2&gt; </td></tr>
-<tr class="memitem:ga63b86dd913cfa47171634ae6a4537fdb template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaa4ca76b378d33a7868bd13efacf4daa0">SparsePolynomialProduct</a>&lt; T, D2, M2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga63b86dd913cfa47171634ae6a4537fdb">MR::SparsePolynomial&lt; C, D, M &gt;::mulAs</a> (const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C2, D2, M2 &gt; &amp;a, const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C2, D2, M2 &gt; &amp;b)</td></tr>
+<tr class="memitem:gaf8417a3c396ca4ce7c0efc72e11bb6b2" id="r_gaf8417a3c396ca4ce7c0efc72e11bb6b2"><td class="memTemplParams" colspan="2">template&lt;typename T, typename C2, typename D2, D2 M2, typename MaxDeg&gt; </td></tr>
+<tr class="memitem:gaf8417a3c396ca4ce7c0efc72e11bb6b2 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaa4ca76b378d33a7868bd13efacf4daa0">SparsePolynomialProduct</a>&lt; T, D2, M2 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf8417a3c396ca4ce7c0efc72e11bb6b2">MR::SparsePolynomial&lt; C, D, M &gt;::mulAs</a> (const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C2, D2, M2 &gt; &amp;a, const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C2, D2, M2 &gt; &amp;b, MaxDeg maxDeg)</td></tr>
 <tr class="memitem:ga0254f6c6d3b7fbc30e5cb028767d85cf" id="r_ga0254f6c6d3b7fbc30e5cb028767d85cf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0254f6c6d3b7fbc30e5cb028767d85cf">MR::Sphere&lt; V &gt;::operator==</a> (const <a class="el" href="structMR_1_1Sphere.html">Sphere</a> &amp;a, const <a class="el" href="structMR_1_1Sphere.html">Sphere</a> &amp;b)=default</td></tr>
 <tr class="memitem:ga0c85dfdc4899e19025336e46615fd382" id="r_ga0c85dfdc4899e19025336e46615fd382"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0c85dfdc4899e19025336e46615fd382">MR::Torus3&lt; T &gt;::operator==</a> (const <a class="el" href="structMR_1_1Torus3.html">Torus3</a> &amp;a, const <a class="el" href="structMR_1_1Torus3.html">Torus3</a> &amp;b)=default</td></tr>
 <tr class="memitem:ga49b96d931ecbe6f88e3b838a6347d14e" id="r_ga49b96d931ecbe6f88e3b838a6347d14e"><td class="memItemLeft" align="right" valign="top">std::ostream &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga49b96d931ecbe6f88e3b838a6347d14e">MR::TriPoint&lt; T &gt;::operator&lt;&lt;</a> (std::ostream &amp;s, const <a class="el" href="structMR_1_1TriPoint.html">TriPoint</a> &amp;tp)</td></tr>
@@ -133772,13 +133772,13 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="ga2a9110bdd2a450f4830e39f32ae6dcfc" name="ga2a9110bdd2a450f4830e39f32ae6dcfc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2a9110bdd2a450f4830e39f32ae6dcfc">&#9670;&#160;</a></span>mulAs()</h2>
+<a id="ga7b26b3cd2369dfafabe1b7731b3c01de" name="ga7b26b3cd2369dfafabe1b7731b3c01de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7b26b3cd2369dfafabe1b7731b3c01de">&#9670;&#160;</a></span>mulAs()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename T, typename C, typename D, D M&gt; </div>
+template&lt;typename T, typename C, typename D, D M, typename MaxDeg = std::integral_constant&lt;D, M&gt;&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -133791,7 +133791,12 @@ template&lt;typename T, typename C, typename D, D M&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C, D, <a class="el" href="MRScalarConvert_8h.html#ae65bae37c04df532c86990892b7a43b9">M</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MaxDeg</td>          <td class="paramname"><span class="paramname"><em>maxDeg</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -133802,7 +133807,9 @@ template&lt;typename T, typename C, typename D, D M&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRSparsePolynomial_8h.html">MRMesh/MRSparsePolynomial.h</a>&gt;</code></p>
-<p>computes the product of two polynomials, converting every coefficient into type T before multiplication; e.g. T=<a class="el" href="classMR_1_1Int128Mul256.html">Int128Mul256</a> multiplies <a class="el" href="namespaceMR.html#a626821a3551ab1b67dc553a092bd0a2f">FastInt128</a> coefficients without overflow into a polynomial with <a class="el" href="group__HighPrecisionGroup.html#ga03afccb56b1bcb89b74a55f6cac19618">FastInt256</a> coefficients </p>
+<p>computes the product of two polynomials, converting every coefficient into type T before multiplication; e.g. T=<a class="el" href="classMR_1_1Int128Mul256.html">Int128Mul256</a> multiplies <a class="el" href="namespaceMR.html#a626821a3551ab1b67dc553a092bd0a2f">FastInt128</a> coefficients without overflow into a polynomial with <a class="el" href="group__HighPrecisionGroup.html#ga03afccb56b1bcb89b74a55f6cac19618">FastInt256</a> coefficients; an integer maxDeg drops the terms of larger degrees too, while by default only M bounds the degrees, at compile time </p>
+<p>a cap at run time may keep few of all the products, which are not reserved then</p>
+<p>M is the only cap at compile time</p>
 <p>no conversion (and no copy of a big integer) if the coefficients have type T already</p>
 
 </div>
@@ -256536,15 +256543,15 @@ template&lt;typename Pred&gt; </div>
 
 </div>
 </div>
-<a id="ga63b86dd913cfa47171634ae6a4537fdb" name="ga63b86dd913cfa47171634ae6a4537fdb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga63b86dd913cfa47171634ae6a4537fdb">&#9670;&#160;</a></span>mulAs</h2>
+<a id="gaf8417a3c396ca4ce7c0efc72e11bb6b2" name="gaf8417a3c396ca4ce7c0efc72e11bb6b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf8417a3c396ca4ce7c0efc72e11bb6b2">&#9670;&#160;</a></span>mulAs</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
 template&lt;typename C, typename D, D M&gt; </div>
 <div class="memtemplate">
-template&lt;typename T, typename C2, typename D2, D2 M2&gt; </div>
+template&lt;typename T, typename C2, typename D2, D2 M2, typename MaxDeg&gt; </div>
 <table class="mlabels">
   <tr>
   <td class="mlabels-left">
@@ -256557,7 +256564,12 @@ template&lt;typename T, typename C2, typename D2, D2 M2&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C2, D2, M2 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1SparsePolynomial.html">SparsePolynomial</a>&lt; C2, D2, M2 &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MaxDeg</td>          <td class="paramname"><span class="paramname"><em>maxDeg</em></span>&#160;)</td>
         </tr>
       </table>
   </td>

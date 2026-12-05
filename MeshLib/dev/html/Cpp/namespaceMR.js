@@ -3301,7 +3301,7 @@ var namespaceMR =
     [ "MR_BIND_TEMPLATE", "group__GeneralGroup.html#ga0a24e798a815764a1cf25f24578fd258", null ],
     [ "MR_BIND_TEMPLATE", "group__GeneralGroup.html#ga0854a14162f975ebde756fa21aa5487f", null ],
     [ "MR_BIND_TEMPLATE", "group__GeneralGroup.html#ga7738888f33fbd27e1f9457e6ec55b574", null ],
-    [ "mulAs", "group__GeneralGroup.html#ga2a9110bdd2a450f4830e39f32ae6dcfc", null ],
+    [ "mulAs", "group__GeneralGroup.html#ga7b26b3cd2369dfafabe1b7731b3c01de", null ],
     [ "mult", "structMR_1_1Vector2.html#aaf1c84a8ba1493b479c774db9477d5e6", null ],
     [ "mult", "group__GeneralGroup.html#gae2acb767e75d8fddbe60a26218e7635a", null ],
     [ "mult", "group__GeneralGroup.html#ga792b605255e8f3f5d4fc544964d5bfed", null ],
