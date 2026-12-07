@@ -1,6 +1,7 @@
 var MRNarrowConnections_8h =
 [
     [ "MR_NarrowConnectionsSettings", "MRNarrowConnections_8h.html#a858ff4a94769b756784c2c76f75f1b22", null ],
+    [ "MR_findNarrowConnectedArtifacts", "MRNarrowConnections_8h.html#a725251b7b3e164cbba4575ad53d66242", null ],
     [ "MR_findNarrowConnections", "MRNarrowConnections_8h.html#a1c6390f559fe0f702ca5fa02d337f4b9", null ],
     [ "MR_NarrowConnectionsSettings_AssignFromAnother", "MRNarrowConnections_8h.html#afdab7dc85fe4e06898c4feae2cb78803", null ],
     [ "MR_NarrowConnectionsSettings_ConstructFrom", "MRNarrowConnections_8h.html#ae349561069cf4fb450634a6abb291929", null ],

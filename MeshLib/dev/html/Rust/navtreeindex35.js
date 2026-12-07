@@ -1,6 +1,5 @@
 var NAVTREEINDEX35 =
 {
-"structmeshlib_1_1CNCMachineSettings.html#a5021e87532e369a295bb8f42ce3cc74f":[9,5,1,0,0,195,3],
 "structmeshlib_1_1CNCMachineSettings.html#a52fc1a322ed682fd8edaf5336be6210e":[9,5,0,0,0,208,2],
 "structmeshlib_1_1CNCMachineSettings.html#a52fc1a322ed682fd8edaf5336be6210e":[9,5,1,0,0,195,2],
 "structmeshlib_1_1CNCMachineSettings.html#a97e86603ba4e335f18650f12b8cf9aa8":[9,5,0,0,0,208,4],
@@ -249,5 +248,6 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeMeshTexturePerFaceAction.html":[9,5,1,0,0,161],
 "structmeshlib_1_1ChangeMeshTexturePerFaceAction.html#a05054ba1f2c384e33044e134de6f90c1":[9,5,0,0,0,174,0],
 "structmeshlib_1_1ChangeMeshTexturePerFaceAction.html#a05054ba1f2c384e33044e134de6f90c1":[9,5,1,0,0,161,0],
-"structmeshlib_1_1ChangeMeshTexturePerFaceAction.html#a51d271a2b4d7db347e96faa97c3db38f":[9,5,0,0,0,174,2]
+"structmeshlib_1_1ChangeMeshTexturePerFaceAction.html#a51d271a2b4d7db347e96faa97c3db38f":[9,5,0,0,0,174,2],
+"structmeshlib_1_1ChangeMeshTexturePerFaceAction.html#a51d271a2b4d7db347e96faa97c3db38f":[9,5,1,0,0,161,2]
 };

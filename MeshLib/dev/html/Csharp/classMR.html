@@ -10482,8 +10482,6 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a87a24f4f5ae29f65562fa2167d4fbb89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Directs the edges of given contours so that the inside by the even-odd rule is on their left, for <a class="el" href="#abf8a72f9a9947fb60609ea99a1d4f611">fillContourLeftByGraphCut</a>, where the left side is not defined, e.g. after <a class="el" href="#a162913dcfc5decd93e13eeb7f49cb4c2">cutMesh</a> splits crossing contours at the crossings, or with nested loops of one direction.  <br /></td></tr>
 <tr class="memitem:a8c87e6cc97c23cccbec5782dcef91840" id="r_a8c87e6cc97c23cccbec5782dcef91840"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c87e6cc97c23cccbec5782dcef91840">segmentByGraphCut</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a> source, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a> sink, MR.Std.Const_Function_Float_From_MREdgeId metric, MR.Std.Const_Function_Bool_From_Float? progress=null)</td></tr>
 <tr class="memdesc:a8c87e6cc97c23cccbec5782dcef91840"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds segment that divide mesh on source and sink (source included, sink excluded), by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination Generated from function <span class="tt"><a class="el" href="#a8c87e6cc97c23cccbec5782dcef91840" title="Finds segment that divide mesh on source and sink (source included, sink excluded),...">MR.segmentByGraphCut</a></span>. Parameter <span class="tt">progress</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
-<tr class="memitem:ad44e3389e0569c52614c4fe5f3b10217" id="r_ad44e3389e0569c52614c4fe5f3b10217"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad44e3389e0569c52614c4fe5f3b10217">findMinCutBetweenRegionBoundaries</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a> region, MR.Std.Const_Function_Void_From_MRUndirectedEdgeId onCutEdge)</td></tr>
-<tr class="memdesc:ad44e3389e0569c52614c4fe5f3b10217"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds the edges of minimal total length separating two boundaries of given region.  <br /></td></tr>
 <tr class="memitem:ae37b9b104c301a064d75b73094c0f563" id="r_ae37b9b104c301a064d75b73094c0f563"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae37b9b104c301a064d75b73094c0f563">fillContours2D</a> (<a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> mesh, MR.Std.Const_Vector_MREdgeId holeRepresentativeEdges)</td></tr>
 <tr class="memdesc:ae37b9b104c301a064d75b73094c0f563"><td class="mdescLeft">&#160;</td><td class="mdescRight">fill holes with border in same plane (i.e. after cut by plane)  <br /></td></tr>
 <tr class="memitem:a181ef1de3a3a5b9cb580e96e1f4e6675" id="r_a181ef1de3a3a5b9cb580e96e1f4e6675"><td class="memItemLeft" align="right" valign="top">static unsafe void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a181ef1de3a3a5b9cb580e96e1f4e6675">makeFillContours2DPlanCache</a> ()</td></tr>
@@ -11376,6 +11374,8 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:a6027b8b74f4ebeecd72a953db5f82337"><td class="mdescLeft">&#160;</td><td class="mdescRight">in each pair updates the target data and performs basic filtering (activation) Generated from function <span class="tt"><a class="el" href="#a6027b8b74f4ebeecd72a953db5f82337" title="in each pair updates the target data and performs basic filtering (activation) Generated from functio...">MR.updateGroupPairs</a></span>.  <br /></td></tr>
 <tr class="memitem:af81f336a77640072a4379c59f6e4dc06" id="r_af81f336a77640072a4379c59f6e4dc06"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af81f336a77640072a4379c59f6e4dc06">findNarrowConnections</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, <a class="el" href="classMR_1_1Const__NarrowConnectionsSettings.html">MR.Const_NarrowConnectionsSettings</a>? settings=null, MR.Std.Const_Function_Bool_From_Float? cb=null)</td></tr>
 <tr class="memdesc:af81f336a77640072a4379c59f6e4dc06"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the triangles of narrow mesh parts connecting larger parts of the mesh: the triangles of the vertex neighborhoods having more than one boundary with enough area behind it; only the neighborhoods of the vertices uniformly sampled with the Euclidean distance d = sampleDistanceFactor * radius between them are checked: a larger factor makes the search faster, but the wider narrow parts can be missed, and a narrow part may be missed if it lies within d from another part of the mesh (e.g. touching or not welded components) Generated from function <span class="tt"><a class="el" href="#af81f336a77640072a4379c59f6e4dc06" title="returns the triangles of narrow mesh parts connecting larger parts of the mesh: the triangles of the ...">MR.findNarrowConnections</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">cb</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:a10fdde314eb8c33a8d27d0f3e2d881bd" id="r_a10fdde314eb8c33a8d27d0f3e2d881bd"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10fdde314eb8c33a8d27d0f3e2d881bd">findNarrowConnectedArtifacts</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, <a class="el" href="classMR_1_1Const__NarrowConnectionsSettings.html">MR.Const_NarrowConnectionsSettings</a>? settings=null, MR.Std.Const_Function_Bool_From_Float? cb=null)</td></tr>
+<tr class="memdesc:a10fdde314eb8c33a8d27d0f3e2d881bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the triangles of the mesh parts connected to the largest part only by narrow connections (e.g. a blob on a thin handle), together with the part of those connections cut along with them: the narrow connections are found by <a class="el" href="#af81f336a77640072a4379c59f6e4dc06">findNarrowConnections</a>, the largest by area connected component of the other triangles is the sink, all the other triangles not in the narrow connections are the source, and the result is <a class="el" href="#a8c87e6cc97c23cccbec5782dcef91840">segmentByGraphCut</a> between them with <a class="el" href="#a837011012aa7d9c63983d2c363a5be9e">edgeLengthMetric</a>, so the cut goes along the shortest boundary inside the narrow connections Generated from function <span class="tt"><a class="el" href="#a10fdde314eb8c33a8d27d0f3e2d881bd" title="returns the triangles of the mesh parts connected to the largest part only by narrow connections (e....">MR.findNarrowConnectedArtifacts</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">cb</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:aabb6371f54ab1cc58ea3aee61bc483fc" id="r_aabb6371f54ab1cc58ea3aee61bc483fc"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabb6371f54ab1cc58ea3aee61bc483fc">denoiseNormals</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, <a class="el" href="classMR_1_1FaceNormals.html">MR.FaceNormals</a> normals, <a class="el" href="classMR_1_1Const__UndirectedEdgeScalars.html">MR.Const_UndirectedEdgeScalars</a> v, float gamma, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a>? region=null)</td></tr>
 <tr class="memdesc:aabb6371f54ab1cc58ea3aee61bc483fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Smooth face normals, given.  <br /></td></tr>
 <tr class="memitem:aaf732fe674409a0caa16d6cd019471f0" id="r_aaf732fe674409a0caa16d6cd019471f0"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf732fe674409a0caa16d6cd019471f0">denoiseNormals</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, <a class="el" href="classMR_1_1Const__VertCoords.html">MR.Const_VertCoords</a> points, <a class="el" href="classMR_1_1FaceNormals.html">MR.FaceNormals</a> normals, <a class="el" href="classMR_1_1Const__UndirectedEdgeScalars.html">MR.Const_UndirectedEdgeScalars</a> v, float gamma, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a>? region=null)</td></tr>
@@ -53433,49 +53433,6 @@ by creating one new vertex in the centroid of boundary vertices and connecting n
 
 </div>
 </div>
-<a id="ad44e3389e0569c52614c4fe5f3b10217" name="ad44e3389e0569c52614c4fe5f3b10217"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad44e3389e0569c52614c4fe5f3b10217">&#9670;&#160;</a></span>findMinCutBetweenRegionBoundaries()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">unsafe bool MR.findMinCutBetweenRegionBoundaries </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a></td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">MR.Std.Const_Function_Void_From_MRUndirectedEdgeId</td>          <td class="paramname"><span class="paramname"><em>onCutEdge</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Finds the edges of minimal total length separating two boundaries of given region. </p>
-<p>A boundary is formed by the edges between region faces and not-region faces: a whole boundary loop if it has no hole edges, otherwise each path of the loop between hole edges. Source and sink are the region faces to the left of the first and of the second boundary; the graph cut runs with <a class="el" href="#a837011012aa7d9c63983d2c363a5be9e">edgeLengthMetric</a> on a copy of the region, which is faster for small regions. </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">onCutEdge</td><td>on success, is called for every edge of the original mesh between region faces on different sides </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="section return"><dt>Returns</dt><dd>false if the region has not exactly two boundaries, or if a face is incident to both of them Generated from function <span class="tt"><a class="el" href="#ad44e3389e0569c52614c4fe5f3b10217" title="Finds the edges of minimal total length separating two boundaries of given region.">MR.findMinCutBetweenRegionBoundaries</a></span>. </dd></dl>
-
-</div>
-</div>
 <a id="af98cd38a6d396877478653134666a0e1" name="af98cd38a6d396877478653134666a0e1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af98cd38a6d396877478653134666a0e1">&#9670;&#160;</a></span>findMinimalSpanningTree()</h2>
 
@@ -53545,6 +53502,42 @@ by creating one new vertex in the centroid of boundary vertices and connecting n
 </div><div class="memdoc">
 
 <p>Generated from function <span class="tt"><a class="el" href="#a7f83ae4dbc26149e95490ea2cf809ea5" title="Generated from function MR.findMultipleEdges. Parameter cb defaults to {}.">MR.findMultipleEdges</a></span>. Parameter <span class="tt">cb</span> defaults to <span class="tt">{}</span>. </p>
+
+</div>
+</div>
+<a id="a10fdde314eb8c33a8d27d0f3e2d881bd" name="a10fdde314eb8c33a8d27d0f3e2d881bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10fdde314eb8c33a8d27d0f3e2d881bd">&#9670;&#160;</a></span>findNarrowConnectedArtifacts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a> MR.findNarrowConnectedArtifacts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__NarrowConnectionsSettings.html">MR.Const_NarrowConnectionsSettings</a>?</td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Function_Bool_From_Float?</td>          <td class="paramname"><span class="paramname"><em>cb</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns the triangles of the mesh parts connected to the largest part only by narrow connections (e.g. a blob on a thin handle), together with the part of those connections cut along with them: the narrow connections are found by <a class="el" href="#af81f336a77640072a4379c59f6e4dc06">findNarrowConnections</a>, the largest by area connected component of the other triangles is the sink, all the other triangles not in the narrow connections are the source, and the result is <a class="el" href="#a8c87e6cc97c23cccbec5782dcef91840">segmentByGraphCut</a> between them with <a class="el" href="#a837011012aa7d9c63983d2c363a5be9e">edgeLengthMetric</a>, so the cut goes along the shortest boundary inside the narrow connections Generated from function <span class="tt"><a class="el" href="#a10fdde314eb8c33a8d27d0f3e2d881bd" title="returns the triangles of the mesh parts connected to the largest part only by narrow connections (e....">MR.findNarrowConnectedArtifacts</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>. Parameter <span class="tt">cb</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

@@ -1118,7 +1118,6 @@ var annotated_dup =
     [ "std_function_void_from_MR_ObjId_MR_MeshOrPoints_ProjectionResult", "classstd__function__void__from__MR__ObjId__MR__MeshOrPoints__ProjectionResult.html", "classstd__function__void__from__MR__ObjId__MR__MeshOrPoints__ProjectionResult" ],
     [ "std_function_void_from_MR_SceneLoad_Result", "classstd__function__void__from__MR__SceneLoad__Result.html", "classstd__function__void__from__MR__SceneLoad__Result" ],
     [ "std_function_void_from_MR_SignDetectionMode", "classstd__function__void__from__MR__SignDetectionMode.html", "classstd__function__void__from__MR__SignDetectionMode" ],
-    [ "std_function_void_from_MR_UndirectedEdgeId", "classstd__function__void__from__MR__UndirectedEdgeId.html", "classstd__function__void__from__MR__UndirectedEdgeId" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector2f_ref_float", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector3f_ref_float", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float.html", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_float_ref_MR_Vector2f_ref", "classstd__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html", "classstd__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref" ],

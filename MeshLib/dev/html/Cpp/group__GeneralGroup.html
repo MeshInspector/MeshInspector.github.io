@@ -6640,6 +6640,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gabb7351b3a06553b474e90d20d68efc30" id="r_gabb7351b3a06553b474e90d20d68efc30"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabb7351b3a06553b474e90d20d68efc30">MR::MutexOwner::operator=</a> (const <a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;) noexcept</td></tr>
 <tr class="memitem:gaccbf59471a9ce12f038a0358ae18405b" id="r_gaccbf59471a9ce12f038a0358ae18405b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaccbf59471a9ce12f038a0358ae18405b">MR::MutexOwner::operator=</a> (<a class="el" href="structMR_1_1MutexOwner.html">MutexOwner</a> &amp;&amp;) noexcept</td></tr>
 <tr class="memitem:ga02d7078aefbdf261ec0267af6f5ac908" id="r_ga02d7078aefbdf261ec0267af6f5ac908"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga02d7078aefbdf261ec0267af6f5ac908">MR::findNarrowConnections</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1NarrowConnectionsSettings.html">NarrowConnectionsSettings</a> &amp;settings={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
+<tr class="memitem:ga5fef8a9282aea0416ef68b16d1ab8f68" id="r_ga5fef8a9282aea0416ef68b16d1ab8f68"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5fef8a9282aea0416ef68b16d1ab8f68">MR::findNarrowConnectedArtifacts</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1NarrowConnectionsSettings.html">NarrowConnectionsSettings</a> &amp;settings={}, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memitem:ga4e721cfdc1c3174bc20ee223a78458e5" id="r_ga4e721cfdc1c3174bc20ee223a78458e5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4e721cfdc1c3174bc20ee223a78458e5">MR::NarrowNeckSegmentPolicy::segmentFromTri</a> (FaceId f) const</td></tr>
 <tr class="memitem:gaa266bd2c5df60509cdf75fe73f22efe9" id="r_gaa266bd2c5df60509cdf75fe73f22efe9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga5f7b09ab26e7f33175e583379ebd2b64">SegmentBdData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa266bd2c5df60509cdf75fe73f22efe9">MR::NarrowNeckSegmentPolicy::bdFromEdge</a> (UndirectedEdgeId ue) const</td></tr>
 <tr class="memitem:ga4132ae2330f1e5c181dd92627b4ba0a2" id="r_ga4132ae2330f1e5c181dd92627b4ba0a2"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4132ae2330f1e5c181dd92627b4ba0a2">MR::NarrowNeckSegmentPolicy::mergePenalty</a> (const <a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a> &amp;a, const <a class="el" href="#gad6edbab070625737f35f0493963ec8a5">SegmentData</a> &amp;b, const <a class="el" href="#ga5f7b09ab26e7f33175e583379ebd2b64">SegmentBdData</a> &amp;bd) const</td></tr>
@@ -77964,6 +77965,43 @@ template&lt;typename I&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="ga5fef8a9282aea0416ef68b16d1ab8f68" name="ga5fef8a9282aea0416ef68b16d1ab8f68"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5fef8a9282aea0416ef68b16d1ab8f68">&#9670;&#160;</a></span>findNarrowConnectedArtifacts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt; MR::findNarrowConnectedArtifacts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1NarrowConnectionsSettings.html">NarrowConnectionsSettings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cb</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRNarrowConnections_8h.html">MRMesh/MRNarrowConnections.h</a>&gt;</code></p>
+<p>returns the triangles of the mesh parts connected to the largest part only by narrow connections (e.g. a blob on a thin handle), together with the part of those connections cut along with them: the narrow connections are found by <a class="el" href="#ga02d7078aefbdf261ec0267af6f5ac908">findNarrowConnections</a>, the largest by area connected component of the other triangles is the sink, all the other triangles not in the narrow connections are the source, and the result is <a class="el" href="group__MeshSegmentationGroup.html#ga83df6392f2ec180519c0977c7c2a0db7">segmentByGraphCut</a> between them with <a class="el" href="group__SurfacePathGroup.html#gaf83c9126c3fe5eb80121ed4fb5bbdcbf">edgeLengthMetric</a>, so the cut goes along the shortest boundary inside the narrow connections </p>
 
 </div>
 </div>

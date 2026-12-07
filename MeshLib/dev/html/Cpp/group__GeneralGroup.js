@@ -12821,6 +12821,7 @@ var group__GeneralGroup =
     [ "MR::findMaxDistanceOneWay", "group__GeneralGroup.html#ga85c5080c0614160844abd89186cf53f3", null ],
     [ "MR::findMaxDistanceSq", "group__GeneralGroup.html#ga45ef807278427b9788f95a292ff236be", null ],
     [ "MR::findMaxDistanceSqOneWay", "group__GeneralGroup.html#ga36f44dae921b7f15780223db54e7801e", null ],
+    [ "MR::findNarrowConnectedArtifacts", "group__GeneralGroup.html#ga5fef8a9282aea0416ef68b16d1ab8f68", null ],
     [ "MR::findNarrowConnections", "group__GeneralGroup.html#ga02d7078aefbdf261ec0267af6f5ac908", null ],
     [ "MR::findNeighborVerts", "group__GeneralGroup.html#gae0cc9a186e07d77672ce8c5a7c20df51", null ],
     [ "MR::SurfacePointWidget::findNormal", "group__GeneralGroup.html#ga0ebbe2422458ced3c507e3b1720682df", null ],

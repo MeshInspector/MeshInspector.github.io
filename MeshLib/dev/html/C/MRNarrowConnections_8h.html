@@ -172,6 +172,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:ac6c1f138aea53d54b8519dbfce03e16c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a858ff4a94769b756784c2c76f75f1b22">MR_NarrowConnectionsSettings</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:afdab7dc85fe4e06898c4feae2cb78803" id="r_afdab7dc85fe4e06898c4feae2cb78803"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a858ff4a94769b756784c2c76f75f1b22">MR_NarrowConnectionsSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdab7dc85fe4e06898c4feae2cb78803">MR_NarrowConnectionsSettings_AssignFromAnother</a> (<a class="el" href="#a858ff4a94769b756784c2c76f75f1b22">MR_NarrowConnectionsSettings</a> *_this, const <a class="el" href="#a858ff4a94769b756784c2c76f75f1b22">MR_NarrowConnectionsSettings</a> *_other)</td></tr>
 <tr class="memitem:a1c6390f559fe0f702ca5fa02d337f4b9" id="r_a1c6390f559fe0f702ca5fa02d337f4b9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContoursCut_8h.html#a6aeecd4fac2aea90513510421de3f37b">MR_expected_MR_FaceBitSet_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c6390f559fe0f702ca5fa02d337f4b9">MR_findNarrowConnections</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="#a858ff4a94769b756784c2c76f75f1b22">MR_NarrowConnectionsSettings</a> *settings, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
+<tr class="memitem:a725251b7b3e164cbba4575ad53d66242" id="r_a725251b7b3e164cbba4575ad53d66242"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContoursCut_8h.html#a6aeecd4fac2aea90513510421de3f37b">MR_expected_MR_FaceBitSet_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a725251b7b3e164cbba4575ad53d66242">MR_findNarrowConnectedArtifacts</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="#a858ff4a94769b756784c2c76f75f1b22">MR_NarrowConnectionsSettings</a> *settings, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a858ff4a94769b756784c2c76f75f1b22" name="a858ff4a94769b756784c2c76f75f1b22"></a>
@@ -190,6 +191,33 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a725251b7b3e164cbba4575ad53d66242" name="a725251b7b3e164cbba4575ad53d66242"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a725251b7b3e164cbba4575ad53d66242">&#9670;&#160;</a></span>MR_findNarrowConnectedArtifacts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContoursCut_8h.html#a6aeecd4fac2aea90513510421de3f37b">MR_expected_MR_FaceBitSet_std_string</a> * MR_findNarrowConnectedArtifacts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a858ff4a94769b756784c2c76f75f1b22">MR_NarrowConnectionsSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *</td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the triangles of the mesh parts connected to the largest part only by narrow connections (e.g. a blob on a thin handle), together with the part of those connections cut along with them: the narrow connections are found by findNarrowConnections, the largest by area connected component of the other triangles is the sink, all the other triangles not in the narrow connections are the source, and the result is segmentByGraphCut between them with edgeLengthMetric, so the cut goes along the shortest boundary inside the narrow connections Generated from function <span class="tt">MR::findNarrowConnectedArtifacts</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">settings</span> is a single object. Parameter <span class="tt">settings</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Parameter <span class="tt">cb</span> is a single object. Parameter <span class="tt">cb</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__FaceBitSet__std__string_8h.html#a49f25f78be01bd3b7e077cd474bb21d5" title="Destroys a heap-allocated instance of MR_expected_MR_FaceBitSet_std_string. Does nothing if the point...">MR_expected_MR_FaceBitSet_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
 <a id="a1c6390f559fe0f702ca5fa02d337f4b9" name="a1c6390f559fe0f702ca5fa02d337f4b9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1c6390f559fe0f702ca5fa02d337f4b9">&#9670;&#160;</a></span>MR_findNarrowConnections()</h2>
 

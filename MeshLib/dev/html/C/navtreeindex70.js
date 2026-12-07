@@ -1,7 +1,5 @@
 var NAVTREEINDEX70 =
 {
-"MRMeshToDistanceVolume_8h_source.html":[9,2,2,0,0,0,0,4,12],
-"MRMeshToPointCloud_8h.html":[9,2,2,0,0,0,0,1,218],
 "MRMeshToPointCloud_8h.html#a1a92549d4dd94c29b30e9a537a4ff245":[9,2,2,0,0,0,0,1,218,0],
 "MRMeshToPointCloud_8h.html#aa27de8d8b93ea473dd03c1f7a453f502":[9,2,2,0,0,0,0,1,218,2],
 "MRMeshToPointCloud_8h.html#ae63c479177201e03c445da1ab33f6ee8":[9,2,2,0,0,0,0,1,218,1],
@@ -249,5 +247,7 @@ var NAVTREEINDEX70 =
 "MRMeshTriPoint_8h.html#a322af104bd3582365bf1afced7369f55":[9,2,2,0,0,0,0,1,223,42],
 "MRMeshTriPoint_8h.html#a3793cc0cf67941a1091f5a03b41a4d53":[9,2,2,0,0,0,0,1,223,81],
 "MRMeshTriPoint_8h.html#a3cd1bc4bf2d8b0b58f70b2ebd46c52a1":[9,2,2,0,0,0,0,1,223,41],
-"MRMeshTriPoint_8h.html#a4241bfa24f25dd8a4e1e1291877e879c":[9,2,2,0,0,0,0,1,223,60]
+"MRMeshTriPoint_8h.html#a4241bfa24f25dd8a4e1e1291877e879c":[9,2,2,0,0,0,0,1,223,60],
+"MRMeshTriPoint_8h.html#a45e02119b6962526a7e238f611aed9ac":[9,2,2,0,0,0,0,1,223,40],
+"MRMeshTriPoint_8h.html#a46dca6362cc0a0131368b66ed9b71e50":[9,2,2,0,0,0,0,1,223,38]
 };

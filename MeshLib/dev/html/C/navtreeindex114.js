@@ -1,6 +1,5 @@
 var NAVTREEINDEX114 =
 {
-"MRTriPoint_8h.html#a665100ccb49f45473f6b17c649f0ffdd":[9,2,2,0,0,0,0,1,379,3],
 "MRTriPoint_8h.html#a6a829920cc66de4a1e76d28546f6d751":[9,2,2,0,0,0,0,1,379,16],
 "MRTriPoint_8h.html#a6e7acf5f073dba09485255ac0069976b":[9,2,2,0,0,0,0,1,379,41],
 "MRTriPoint_8h.html#a75f108a44387e649c82ccceb30d45c40":[9,2,2,0,0,0,0,1,379,44],
@@ -249,5 +248,6 @@ var NAVTREEINDEX114 =
 "MRUnionFind_8h.html#a3b2ed33d638e135cc2653ac1690fc442":[9,2,2,0,0,0,0,1,383,9],
 "MRUnionFind_8h.html#a3b801b4679b4b81d57a49a52a1acfc6b":[9,2,2,0,0,0,0,1,383,30],
 "MRUnionFind_8h.html#a41d4a0d1ef116ed8a78365c37abd2198":[9,2,2,0,0,0,0,1,383,101],
-"MRUnionFind_8h.html#a41e3c983ece9c0acc963ddaf69b7a1d9":[9,2,2,0,0,0,0,1,383,5]
+"MRUnionFind_8h.html#a41e3c983ece9c0acc963ddaf69b7a1d9":[9,2,2,0,0,0,0,1,383,5],
+"MRUnionFind_8h.html#a424422ed1a5ab1c68f92d7efae99a704":[9,2,2,0,0,0,0,1,383,69]
 };

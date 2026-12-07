@@ -1,6 +1,5 @@
 var NAVTREEINDEX183 =
 {
-"structmeshlib_1_1cuda_1_1FastWindingNumber.html#a2e14e00035afb64fc18aa588165b836b":[9,5,0,0,0,0,3,6],
 "structmeshlib_1_1cuda_1_1FastWindingNumber.html#a2e14e00035afb64fc18aa588165b836b":[9,5,1,0,0,0,3,6],
 "structmeshlib_1_1cuda_1_1FastWindingNumber.html#a38cb84342d5830365303dddbaa6881a3":[9,5,0,0,0,0,3,3],
 "structmeshlib_1_1cuda_1_1FastWindingNumber.html#a38cb84342d5830365303dddbaa6881a3":[9,5,1,0,0,0,3,3],
@@ -249,5 +248,6 @@ var NAVTREEINDEX183 =
 "structmeshlib_1_1expected__MR__GlobalRegistrationResult__std__string.html#a0bff77318c0a6bf2332e3059807cbf9d":[9,5,0,0,0,334,7],
 "structmeshlib_1_1expected__MR__GlobalRegistrationResult__std__string.html#a0bff77318c0a6bf2332e3059807cbf9d":[9,5,1,0,0,321,7],
 "structmeshlib_1_1expected__MR__GlobalRegistrationResult__std__string.html#a173823bc08688885915640850d0d6f2a":[9,5,0,0,0,334,6],
-"structmeshlib_1_1expected__MR__GlobalRegistrationResult__std__string.html#a173823bc08688885915640850d0d6f2a":[9,5,1,0,0,321,6]
+"structmeshlib_1_1expected__MR__GlobalRegistrationResult__std__string.html#a173823bc08688885915640850d0d6f2a":[9,5,1,0,0,321,6],
+"structmeshlib_1_1expected__MR__GlobalRegistrationResult__std__string.html#a2ce31c854d9cabc2763dbce3a7502095":[9,5,0,0,0,334,0]
 };

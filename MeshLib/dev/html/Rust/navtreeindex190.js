@@ -1,6 +1,5 @@
 var NAVTREEINDEX190 =
 {
-"structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#a4cad85dee4161815305fa55f2a51b893":[9,5,0,0,0,3,0,0,14],
 "structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#a4cad85dee4161815305fa55f2a51b893":[9,5,1,0,0,1,0,0,14],
 "structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#a53ff920d6b020e54cd4b9956aae7eacc":[9,5,0,0,0,3,0,0,28],
 "structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#a53ff920d6b020e54cd4b9956aae7eacc":[9,5,1,0,0,1,0,0,28],
@@ -249,5 +248,6 @@ var NAVTREEINDEX190 =
 "structmeshlib_1_1fix__undercuts_1_1FixParams.html#aed25b07d70c3c8aceabe710c95c9a58b":[9,5,0,0,0,5,2,2],
 "structmeshlib_1_1fix__undercuts_1_1FixParams.html#aed25b07d70c3c8aceabe710c95c9a58b":[9,5,1,0,0,3,2,2],
 "structmeshlib_1_1fix__undercuts_1_1FixParams.html#afea1015bb05f86415d6d8a03be2367e3":[9,5,0,0,0,5,2,9],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html#afea1015bb05f86415d6d8a03be2367e3":[9,5,1,0,0,3,2,9]
+"structmeshlib_1_1fix__undercuts_1_1FixParams.html#afea1015bb05f86415d6d8a03be2367e3":[9,5,1,0,0,3,2,9],
+"structmeshlib_1_1fix__undercuts_1_1ImproveDirectionParameters.html":[9,5,0,0,0,5,3]
 };

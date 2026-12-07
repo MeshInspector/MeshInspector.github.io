@@ -1,6 +1,5 @@
 var NAVTREEINDEX93 =
 {
-"MRPointObject_8h.html#ac3aaa8d7e7c1a27e3f5324a876b5e214":[9,2,2,0,0,0,0,1,279,63],
 "MRPointObject_8h.html#ac3f251662a9a385df0ac38b33fbe278f":[9,2,2,0,0,0,0,1,279,162],
 "MRPointObject_8h.html#ac4750109720793162e52f8d986e032d4":[9,2,2,0,0,0,0,1,279,53],
 "MRPointObject_8h.html#ac675d608be25ad4789e48073add04b12":[9,2,2,0,0,0,0,1,279,51],
@@ -249,5 +248,6 @@ var NAVTREEINDEX93 =
 "MRPointsProject_8h.html#a5447661885a3ef11810cc3876bf1a3b2":[9,2,2,0,0,0,0,1,287,75],
 "MRPointsProject_8h.html#a54c5e6e8afca66920b4302211b14fc6e":[9,2,2,0,0,0,0,1,287,20],
 "MRPointsProject_8h.html#a56f8f47b07d31b294fc73bcd4ed65066":[9,2,2,0,0,0,0,1,287,31],
-"MRPointsProject_8h.html#a5f1b493a255dd22c7cbfb956072a4e3a":[9,2,2,0,0,0,0,1,287,22]
+"MRPointsProject_8h.html#a5f1b493a255dd22c7cbfb956072a4e3a":[9,2,2,0,0,0,0,1,287,22],
+"MRPointsProject_8h.html#a5f2331c8c3e4ae1a74dee22fc2cbcebe":[9,2,2,0,0,0,0,1,287,48]
 };
