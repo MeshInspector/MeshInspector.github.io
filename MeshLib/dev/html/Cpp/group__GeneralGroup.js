@@ -13333,6 +13333,7 @@ var group__GeneralGroup =
     [ "MR::ImGuiImage::getImageHeight", "group__GeneralGroup.html#gaab2666c326947c96b079e4a96251593a", null ],
     [ "MR::ImGuiImage::getImageWidth", "group__GeneralGroup.html#ga0c6de551a06595b9dc35a13abda19ac2", null ],
     [ "MR::UI::getImGuiModPrimaryCtrl", "group__GeneralGroup.html#gacbeee4f5a5992d28dd9afdac0c247ed0", null ],
+    [ "MR::UI::getImGuiModPrimarySuper", "group__GeneralGroup.html#gaf3d9e7838e39171f92a82e125e669712", null ],
     [ "MR::UI::getImGuiPrimaryCtrlName", "group__GeneralGroup.html#ga04c5021b765196b5c08680395c8b43b9", null ],
     [ "MR::ImGuiImage::getImTextureId", "group__GeneralGroup.html#ga8a0fd221ff69ddb4e271b936b8c03902", null ],
     [ "MR::getIncidentEdges", "group__GeneralGroup.html#ga7c62678a98f7bc518805bd7a677d6674", null ],

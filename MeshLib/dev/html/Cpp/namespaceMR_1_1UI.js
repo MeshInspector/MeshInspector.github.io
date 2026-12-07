@@ -73,6 +73,7 @@ var namespaceMR_1_1UI =
     [ "getDefaultStep", "group__GeneralGroup.html#ga34c3f1871780efe66e47bcc052cefd3d", null ],
     [ "getDefaultWindowRectAllocator", "namespaceMR_1_1UI.html#a1b2da483d87fc6d65243ab1e365a1a89", null ],
     [ "getImGuiModPrimaryCtrl", "group__GeneralGroup.html#gacbeee4f5a5992d28dd9afdac0c247ed0", null ],
+    [ "getImGuiModPrimarySuper", "group__GeneralGroup.html#gaf3d9e7838e39171f92a82e125e669712", null ],
     [ "getImGuiPrimaryCtrlName", "group__GeneralGroup.html#ga04c5021b765196b5c08680395c8b43b9", null ],
     [ "getTexture", "group__GeneralGroup.html#ga5f60f09ca0ec1e1fdc5b3e18a48df65a", null ],
     [ "highlightWindowArea", "group__GeneralGroup.html#ga637238a58e24b49026d735227b16bad9", null ],

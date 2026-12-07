@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a74d0cc8d7c6f77b21299297bf1209a48":[9,0,1,0,1,51,9,31],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a7d68c8f781e3418af969004dbd04dda9":[9,0,1,0,1,51,9,6],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a7fb2e55ac07a2151186d49e1b6401351":[9,0,1,0,1,51,9,10],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a88f9dcd7f9fe8a417497034094a74268":[9,0,1,0,1,51,9,13],
@@ -33,7 +34,7 @@ var NAVTREEINDEX64 =
 "namespaceMR_1_1UI.html":[9,0,0,19,34],
 "namespaceMR_1_1UI.html#a152d0b2c8b5f2ed42476ab4ffeccdb44":[9,0,1,0,1,54,58],
 "namespaceMR_1_1UI.html#a1b2da483d87fc6d65243ab1e365a1a89":[9,0,1,0,1,54,60],
-"namespaceMR_1_1UI.html#a62974a19abd9783255dced3579c49e5e":[9,0,1,0,1,54,80],
+"namespaceMR_1_1UI.html#a62974a19abd9783255dced3579c49e5e":[9,0,1,0,1,54,81],
 "namespaceMR_1_1UI_1_1StateStorage.html":[9,0,0,19,36],
 "namespaceMR_1_1UI_1_1TestEngine.html":[9,0,1,0,1,54,2],
 "namespaceMR_1_1UI_1_1TestEngine.html#a0b6a21c2491075e840bb5fa053992dc9":[9,0,1,0,1,54,2,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "namespacemembers_func_p.html":[9,0,1,1,1,15],
 "namespacemembers_func_q.html":[9,0,1,1,1,16],
 "namespacemembers_func_r.html":[9,0,1,1,1,17],
-"namespacemembers_func_s.html":[9,0,1,1,1,18],
-"namespacemembers_func_t.html":[9,0,1,1,1,19]
+"namespacemembers_func_s.html":[9,0,1,1,1,18]
 };

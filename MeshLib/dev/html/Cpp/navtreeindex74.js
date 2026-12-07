@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,2,0,1,35,0,2],
 "structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a09f3fe261438edd0071ac8dd34a503a1":[9,0,1,0,1,54,2,2,1],
 "structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a09f3fe261438edd0071ac8dd34a503a1":[9,0,2,0,1,35,0,2,1],
 "structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#ae0e6dd790b8725ec765ff66f969fef75":[9,0,1,0,1,54,2,2,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1VoxelsSave_1_1SavingSettings.html#a8194c36117ac4d7ace9f1070ce398953":[9,0,1,0,1,58,0,3],
 "structMR_1_1VoxelsSave_1_1SavingSettings.html#a8194c36117ac4d7ace9f1070ce398953":[9,0,2,0,1,37,0,3],
 "structMR_1_1VoxelsSave_1_1SavingSettings.html#a8415f6dc84ccf8061fd256e2420cd4fd":[9,0,1,0,1,58,0,2],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html#a8415f6dc84ccf8061fd256e2420cd4fd":[9,0,2,0,1,37,0,2],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html#abc7da521abdd392c79be9602cde3dc64":[9,0,1,0,1,58,0,1]
+"structMR_1_1VoxelsSave_1_1SavingSettings.html#a8415f6dc84ccf8061fd256e2420cd4fd":[9,0,2,0,1,37,0,2]
 };

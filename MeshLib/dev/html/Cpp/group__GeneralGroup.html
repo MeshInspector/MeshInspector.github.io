@@ -11105,6 +11105,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:gae19a547457c762941f3c9373c493b328"><td class="mdescLeft">&#160;</td><td class="mdescRight">init internal parameters  <br /></td></tr>
 <tr class="memitem:gacbeee4f5a5992d28dd9afdac0c247ed0" id="r_gacbeee4f5a5992d28dd9afdac0c247ed0"><td class="memItemLeft" align="right" valign="top">ImGuiKey&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacbeee4f5a5992d28dd9afdac0c247ed0">MR::UI::getImGuiModPrimaryCtrl</a> ()</td></tr>
 <tr class="memdesc:gacbeee4f5a5992d28dd9afdac0c247ed0"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns imgui modifier <a class="el" href="classMR_1_1Id.html" title="stores index of some element, it is made as template class to avoid mixing faces, edges and vertices">Id</a> based on current environment  <br /></td></tr>
+<tr class="memitem:gaf3d9e7838e39171f92a82e125e669712" id="r_gaf3d9e7838e39171f92a82e125e669712"><td class="memItemLeft" align="right" valign="top">ImGuiKey&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf3d9e7838e39171f92a82e125e669712">MR::UI::getImGuiModPrimarySuper</a> ()</td></tr>
+<tr class="memdesc:gaf3d9e7838e39171f92a82e125e669712"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the other one of ImGuiMod_Ctrl and ImGuiMod_Super than <a class="el" href="#gacbeee4f5a5992d28dd9afdac0c247ed0" title="returns imgui modifier Id based on current environment">getImGuiModPrimaryCtrl()</a>  <br /></td></tr>
 <tr class="memitem:ga04c5021b765196b5c08680395c8b43b9" id="r_ga04c5021b765196b5c08680395c8b43b9"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga04c5021b765196b5c08680395c8b43b9">MR::UI::getImGuiPrimaryCtrlName</a> ()</td></tr>
 <tr class="memdesc:ga04c5021b765196b5c08680395c8b43b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns "Ctrl" by default or "Command" if <a class="el" href="namespaceImGui.html">ImGui</a> has changed it internally for macos  <br /></td></tr>
 <tr class="memitem:gac0e975d98d60a5816f4b591ae33998cb" id="r_gac0e975d98d60a5816f4b591ae33998cb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac0e975d98d60a5816f4b591ae33998cb">MR::UI::checkKey</a> (ImGuiKey passedKey)</td></tr>
@@ -92984,6 +92986,27 @@ template&lt;typename K, typename V&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRUIStyle_8h.html">MRViewer/MRUIStyle.h</a>&gt;</code></p>
 
 <p>returns imgui modifier <a class="el" href="classMR_1_1Id.html" title="stores index of some element, it is made as template class to avoid mixing faces, edges and vertices">Id</a> based on current environment </p>
+
+</div>
+</div>
+<a id="gaf3d9e7838e39171f92a82e125e669712" name="gaf3d9e7838e39171f92a82e125e669712"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf3d9e7838e39171f92a82e125e669712">&#9670;&#160;</a></span>getImGuiModPrimarySuper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">ImGuiKey MR::UI::getImGuiModPrimarySuper </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRUIStyle_8h.html">MRViewer/MRUIStyle.h</a>&gt;</code></p>
+
+<p>returns the other one of ImGuiMod_Ctrl and ImGuiMod_Super than <a class="el" href="#gacbeee4f5a5992d28dd9afdac0c247ed0" title="returns imgui modifier Id based on current environment">getImGuiModPrimaryCtrl()</a> </p>
 
 </div>
 </div>

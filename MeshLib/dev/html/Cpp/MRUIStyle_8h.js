@@ -52,6 +52,7 @@ var MRUIStyle_8h =
     [ "MR::UI::getDefaultDragSpeed", "group__GeneralGroup.html#ga73b24c79591c799e7d48900fbeb29f28", null ],
     [ "MR::UI::getDefaultStep", "group__GeneralGroup.html#ga34c3f1871780efe66e47bcc052cefd3d", null ],
     [ "MR::UI::getImGuiModPrimaryCtrl", "group__GeneralGroup.html#gacbeee4f5a5992d28dd9afdac0c247ed0", null ],
+    [ "MR::UI::getImGuiModPrimarySuper", "group__GeneralGroup.html#gaf3d9e7838e39171f92a82e125e669712", null ],
     [ "MR::UI::getImGuiPrimaryCtrlName", "group__GeneralGroup.html#ga04c5021b765196b5c08680395c8b43b9", null ],
     [ "MR::UI::getTexture", "group__GeneralGroup.html#ga5f60f09ca0ec1e1fdc5b3e18a48df65a", null ],
     [ "MR::UI::highlightWindowArea", "group__GeneralGroup.html#ga637238a58e24b49026d735227b16bad9", null ],
