@@ -403,7 +403,6 @@ var annotated_dup =
       [ "ConstantCuspParams", "structmeshlib_1_1ConstantCuspParams.html", "structmeshlib_1_1ConstantCuspParams" ],
       [ "ConstChildren", "structmeshlib_1_1ConstChildren.html", "structmeshlib_1_1ConstChildren" ],
       [ "ConstChildren_Iterator", "structmeshlib_1_1ConstChildren__Iterator.html", "structmeshlib_1_1ConstChildren__Iterator" ],
-      [ "ContourLeftFill", "structmeshlib_1_1ContourLeftFill.html", "structmeshlib_1_1ContourLeftFill" ],
       [ "ContoursDistanceMapOffset", "structmeshlib_1_1ContoursDistanceMapOffset.html", "structmeshlib_1_1ContoursDistanceMapOffset" ],
       [ "ContoursDistanceMapOffset_OffsetType", "structmeshlib_1_1ContoursDistanceMapOffset__OffsetType.html", null ],
       [ "ContoursDistanceMapOptions", "structmeshlib_1_1ContoursDistanceMapOptions.html", "structmeshlib_1_1ContoursDistanceMapOptions" ],

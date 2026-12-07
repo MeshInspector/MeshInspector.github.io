@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"classMR_1_1Const__CameraPointsTriangulationSettings.html#a0a377ba24f0c1b643898d57ce0f0fc14":[9,3,0,0,0,326,12],
 "classMR_1_1Const__CameraPointsTriangulationSettings.html#a0b81644a972d0296cb7055b65bcbd7bd":[9,3,0,0,0,326,7],
 "classMR_1_1Const__CameraPointsTriangulationSettings.html#a0e407c36fa78469fe1ca7aa78250aec3":[9,3,0,0,0,326,4],
 "classMR_1_1Const__CameraPointsTriangulationSettings.html#a0edf56608235ceb82c7d6d7ac0d2a847":[9,3,0,0,0,326,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "classMR_1_1Const__ChangeMeshUVCoordsAction.html#acb7d56ecf60e6ee88177361a7b282ff7":[9,3,0,0,0,343,7],
 "classMR_1_1Const__ChangeMeshUVCoordsAction.html#adde5b5866b19437f50678e9890139f7b":[9,3,0,0,0,343,5],
 "classMR_1_1Const__ChangeMeshUVCoordsAction.html#ae0a585b8276783a977211d9564550761":[9,3,0,0,0,343,1],
-"classMR_1_1Const__ChangeNameAction.html":[9,3,0,0,0,344],
-"classMR_1_1Const__ChangeNameAction.html#a0ad1ac2006da4ad52808bfc0dc24c18c":[9,3,0,0,0,344,7]
+"classMR_1_1Const__ChangeNameAction.html":[9,3,0,0,0,344]
 };

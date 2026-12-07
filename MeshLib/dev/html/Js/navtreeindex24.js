@@ -1,5 +1,6 @@
 var NAVTREEINDEX24 =
 {
+"classChangePointPointSelectionAction.html#aa68604d76d9ca189f562a2afe475c15a":[9,4,1,0,164,7],
 "classChangePointPointSelectionAction.html#aba0010dc19f2596c2bf47675a5d0c0e6":[9,4,1,0,164,3],
 "classChangePointPointSelectionAction.html#adcbe4d90b7a419395fc3c695fa8dc3cf":[9,4,1,0,164,5],
 "classChangePolylineAction.html":[9,4,1,0,165],
@@ -248,6 +249,5 @@ var NAVTREEINDEX24 =
 "classCloseToMeshVolumeParams.html#a07ae6527c07582b7ce82141c329ca8b8":[9,4,1,0,180,5],
 "classCloseToMeshVolumeParams.html#a0e4f6fe3b6f40126e9b164b6b49cc91b":[9,4,1,0,180,4],
 "classCloseToMeshVolumeParams.html#a337847ca492bbc384c6ad3056ba37f89":[9,4,1,0,180,3],
-"classCloseToMeshVolumeParams.html#a8db4b5534c412f36c32a6d1b4f0456af":[9,4,1,0,180,6],
-"classCloseToMeshVolumeParams.html#abf0c89d3dc8f8a0b4cb8dd14d7830ddf":[9,4,1,0,180,1]
+"classCloseToMeshVolumeParams.html#a8db4b5534c412f36c32a6d1b4f0456af":[9,4,1,0,180,6]
 };

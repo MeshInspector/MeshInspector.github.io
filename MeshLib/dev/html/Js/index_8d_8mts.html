@@ -1609,6 +1609,8 @@ Functions</h2></td></tr>
 <tr class="memitem:af1d5f6c1ff3495af8ca743f8dc7cc35c" id="r_af1d5f6c1ff3495af8ca743f8dc7cc35c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAffineXf3f.html">AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1d5f6c1ff3495af8ca743f8dc7cc35c">refineFeatureObject</a> (<a class="el" href="classFeatureObject.html">FeatureObject</a> featObj, <a class="el" href="classPointCloud.html">PointCloud</a> pointCloud, <a class="el" href="classRefineParameters.html">RefineParameters</a> params)</td></tr>
 <tr class="memitem:a3e871a387bfd27636f237821825c9a64" id="r_a3e871a387bfd27636f237821825c9a64"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e871a387bfd27636f237821825c9a64">fillContourLeft</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__MR__EdgeId.html">std_vector_MR_EdgeId</a> contour)</td></tr>
 <tr class="memitem:a2b5dbe892cb9a9500eeff44918f006a5" id="r_a2b5dbe892cb9a9500eeff44918f006a5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b5dbe892cb9a9500eeff44918f006a5">fillContourLeft</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__std__vector__MR__EdgeId.html">std_vector_std_vector_MR_EdgeId</a> contours)</td></tr>
+<tr class="memitem:a2f8a922360e661572a1a0fbcd2c60f7e" id="r_a2f8a922360e661572a1a0fbcd2c60f7e"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f8a922360e661572a1a0fbcd2c60f7e">fillContourLeftUpToArea</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classstd__vector__MR__EdgeId.html">std_vector_MR_EdgeId</a> contour, number maxArea, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> region, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> ignoredFaces)</td></tr>
+<tr class="memitem:a774f6c95365ef648fc7c9d074e775461" id="r_a774f6c95365ef648fc7c9d074e775461"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a774f6c95365ef648fc7c9d074e775461">fillContourLeftUpToArea</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classstd__vector__std__vector__MR__EdgeId.html">std_vector_std_vector_MR_EdgeId</a> contours, number maxArea, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> region, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> ignoredFaces)</td></tr>
 <tr class="memitem:ad07d9100c80cc4110f071967f293dc93" id="r_ad07d9100c80cc4110f071967f293dc93"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad07d9100c80cc4110f071967f293dc93">fillContourLeftByGraphCut</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__MR__EdgeId.html">std_vector_MR_EdgeId</a> contour, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> metric, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
 <tr class="memdesc:ad07d9100c80cc4110f071967f293dc93"><td class="mdescLeft">&#160;</td><td class="mdescRight">Fills region located to the left from given contour, by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination.  <br /></td></tr>
 <tr class="memitem:a8d585b6e70dd86591bb7c40b030d669e" id="r_a8d585b6e70dd86591bb7c40b030d669e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d585b6e70dd86591bb7c40b030d669e">fillContourLeftByGraphCut</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classstd__vector__std__vector__MR__EdgeId.html">std_vector_std_vector_MR_EdgeId</a> contours, <a class="el" href="classstd__function__float__from__MR__EdgeId.html">std_function_float_from_MR_EdgeId</a> metric, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
@@ -15960,6 +15962,89 @@ If meshes are not closed in intersecting zone some boolean operations are not al
 <p>Fills region located to the left from given contours, by minimizing the sum of metric over the boundary If the computations are terminated by <code class="param">progress</code>, then returns the best approximation found by the moment of termination. </p>
 <p>Generated from function <span class="tt">MR::fillContourLeftByGraphCut</span>.</p>
 <p>Calls <span class="tt">MR_fillContourLeftByGraphCut_std_vector_std_vector_MR_EdgeId()</span>. <span class="tt">progress</span> defaults to <span class="tt">{}</span>. </p>
+
+</div>
+</div>
+<a id="a2f8a922360e661572a1a0fbcd2c60f7e" name="a2f8a922360e661572a1a0fbcd2c60f7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2f8a922360e661572a1a0fbcd2c60f7e">&#9670;&#160;</a></span>fillContourLeftUpToArea() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number fillContourLeftUpToArea </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMesh.html">Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__vector__MR__EdgeId.html">std_vector_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>contour</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>maxArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classFaceBitSet.html">FaceBitSet</a></td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classFaceBitSet.html">FaceBitSet</a></td>          <td class="paramname"><span class="paramname"><em>ignoredFaces</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same as <a class="el" href="#a3e871a387bfd27636f237821825c9a64">fillContourLeft</a>, but stops filling as soon as the area of filled faces exceeds <code class="param">maxArea</code>; </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">region</td><td>receives the filled faces: all faces to the left from the contour(s) if the returned area is not larger than <code class="param">maxArea</code>, otherwise a part of them (possibly all); its previous content is discarded, but its memory is reused </td></tr>
+    <tr><td class="paramname">ignoredFaces</td><td>are never filled, and the filling does not pass through them </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the total area of the faces in <code class="param">region</code> Generated from function <span class="tt">MR::fillContourLeftUpToArea</span>.</dd></dl>
+<p>Calls <span class="tt">MR_fillContourLeftUpToArea_std_vector_MR_EdgeId()</span>. <span class="tt">ignoredFaces</span> defaults to <span class="tt">nullptr</span>. </p>
+
+</div>
+</div>
+<a id="a774f6c95365ef648fc7c9d074e775461" name="a774f6c95365ef648fc7c9d074e775461"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a774f6c95365ef648fc7c9d074e775461">&#9670;&#160;</a></span>fillContourLeftUpToArea() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number fillContourLeftUpToArea </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMesh.html">Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classstd__vector__std__vector__MR__EdgeId.html">std_vector_std_vector_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>contours</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>maxArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classFaceBitSet.html">FaceBitSet</a></td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classFaceBitSet.html">FaceBitSet</a></td>          <td class="paramname"><span class="paramname"><em>ignoredFaces</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::fillContourLeftUpToArea</span>.</p>
+<p>Calls <span class="tt">MR_fillContourLeftUpToArea_std_vector_std_vector_MR_EdgeId()</span>. <span class="tt">ignoredFaces</span> defaults to <span class="tt">nullptr</span>. </p>
 
 </div>
 </div>

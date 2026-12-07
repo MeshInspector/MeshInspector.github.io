@@ -234,7 +234,6 @@ var namespacemeshlib =
     [ "ConstantCuspParams", "classmeshlib_1_1ConstantCuspParams.html", "classmeshlib_1_1ConstantCuspParams" ],
     [ "ConstChildren", "classmeshlib_1_1ConstChildren.html", "classmeshlib_1_1ConstChildren" ],
     [ "ConstChildren_Iterator", "classmeshlib_1_1ConstChildren__Iterator.html", "classmeshlib_1_1ConstChildren__Iterator" ],
-    [ "ContourLeftFill", "classmeshlib_1_1ContourLeftFill.html", "classmeshlib_1_1ContourLeftFill" ],
     [ "ContoursDistanceMapOffset", "classmeshlib_1_1ContoursDistanceMapOffset.html", "classmeshlib_1_1ContoursDistanceMapOffset" ],
     [ "ContoursDistanceMapOffset_OffsetType", "classmeshlib_1_1ContoursDistanceMapOffset__OffsetType.html", "classmeshlib_1_1ContoursDistanceMapOffset__OffsetType" ],
     [ "ContoursDistanceMapOptions", "classmeshlib_1_1ContoursDistanceMapOptions.html", "classmeshlib_1_1ContoursDistanceMapOptions" ],

@@ -1,15 +1,5 @@
 var NAVTREEINDEX111 =
 {
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#ace54951ed28acdfe1784be475f47e744":[9,1,1,0,1,512,9],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#ae8f66caf5bd81a588b89bb78f3ee91be":[9,1,0,0,2,512,8],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#ae8f66caf5bd81a588b89bb78f3ee91be":[9,1,1,0,1,512,8],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#aeb9ef9d6201ba4373e72c88b9f65e900":[9,1,0,0,2,512,5],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#aeb9ef9d6201ba4373e72c88b9f65e900":[9,1,1,0,1,512,5],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#af6d7a17cd8ef9bb8dcea90043a954ff7":[9,1,0,0,2,512,10],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#af6d7a17cd8ef9bb8dcea90043a954ff7":[9,1,1,0,1,512,10],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag.html":[9,1,0,0,2,513],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag.html":[9,1,1,0,1,513],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag.html#a20c086d6d8aaf52a630cdb5a45990dce":[9,1,0,0,2,513,7],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag.html#a20c086d6d8aaf52a630cdb5a45990dce":[9,1,1,0,1,513,7],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag.html#a393bda915f95df42d1c57f6465aafac0":[9,1,0,0,2,513,5],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag.html#a393bda915f95df42d1c57f6465aafac0":[9,1,1,0,1,513,5],
@@ -249,5 +239,15 @@ var NAVTREEINDEX111 =
 "classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ad16ab78e8443a4799cedb76966378104":[9,1,1,0,1,525,7],
 "classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ae05dabaf39e8f9764ca1fd18fcbf89c2":[9,1,0,0,2,525,4],
 "classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ae05dabaf39e8f9764ca1fd18fcbf89c2":[9,1,1,0,1,525,4],
-"classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ae4de614ab0838e2f76ed2b2762f0f63c":[9,1,0,0,2,525,10]
+"classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ae4de614ab0838e2f76ed2b2762f0f63c":[9,1,0,0,2,525,10],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ae4de614ab0838e2f76ed2b2762f0f63c":[9,1,1,0,1,525,10],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ae67d80554657e74ec3a94ab441df4c4c":[9,1,0,0,2,525,0],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float.html#ae67d80554657e74ec3a94ab441df4c4c":[9,1,1,0,1,525,0],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float__Allocator__Vector2__float.html":[9,1,0,0,2,526],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float__Allocator__Vector2__float.html":[9,1,1,0,1,526],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float__Allocator__Vector2__float.html#a1eee43158e22e79a727049e83dccadf8":[9,1,0,0,2,526,1],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float__Allocator__Vector2__float.html#a1eee43158e22e79a727049e83dccadf8":[9,1,1,0,1,526,1],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float__Allocator__Vector2__float.html#a252bbb201aeca57ece01f47a4ffdde37":[9,1,0,0,2,526,7],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float__Allocator__Vector2__float.html#a252bbb201aeca57ece01f47a4ffdde37":[9,1,1,0,1,526,7],
+"classmrmeshpy_1_1Const__std__vector__Vector2__float__Allocator__Vector2__float.html#a4504a2af26f161ea1c1f02f2f09038f3":[9,1,0,0,2,526,3]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"classMR_1_1Const__ComputePointsToDistanceVolume.html#a9609ab14ce114454ec392be25998025b":[9,3,0,0,0,377,12],
 "classMR_1_1Const__ComputePointsToDistanceVolume.html#ad0c57c2d5edcebdb8e8af26c27d74193":[9,3,0,0,0,377,10],
 "classMR_1_1Const__ComputePointsToDistanceVolume.html#aedb7b31627b60e645c5cae3ca25594ff":[9,3,0,0,0,377,8],
 "classMR_1_1Const__ComputeSteepestDescentPathSettings.html":[9,3,0,0,0,378],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "classMR_1_1Const__ConstantCuspParams.html#a901906584eef77adec3fd1ac85980e98":[9,3,0,0,0,384,21],
 "classMR_1_1Const__ConstantCuspParams.html#a91f2db8919afe1e568334cad56152704":[9,3,0,0,0,384,7],
 "classMR_1_1Const__ConstantCuspParams.html#aa3c3e860c3c90ea40ce08aa15a9ea800":[9,3,0,0,0,384,42],
-"classMR_1_1Const__ConstantCuspParams.html#abd0ca2a5cc8b0d8b5d711aa509153940":[9,3,0,0,0,384,34],
-"classMR_1_1Const__ConstantCuspParams.html#abe6b159de71ec86184082f51aae5b5a5":[9,3,0,0,0,384,45]
+"classMR_1_1Const__ConstantCuspParams.html#abd0ca2a5cc8b0d8b5d711aa509153940":[9,3,0,0,0,384,34]
 };

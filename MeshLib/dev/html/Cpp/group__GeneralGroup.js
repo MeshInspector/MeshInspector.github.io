@@ -1814,11 +1814,6 @@ var group__GeneralGroup =
       [ "operator=", "group__GeneralGroup.html#ga0e75b59b59d0598284793e8509995bfe", null ],
       [ "operator=", "group__GeneralGroup.html#ga9ca34a6881807130cc132c87a37daf12", null ]
     ] ],
-    [ "MR::ContourLeftFill", "structMR_1_1ContourLeftFill.html", [
-      [ "area", "group__GeneralGroup.html#gaaa86c63a09dd9cd42296b8acb91cfa32", null ],
-      [ "exceeded", "group__GeneralGroup.html#gaad9c8f5dedd0d16f4fc81f41bc64e0da", null ],
-      [ "region", "group__GeneralGroup.html#gab226172448c40f6dffbe1bb68f81b5cf", null ]
-    ] ],
     [ "MR::IFillContours2DPlanCache", "classMR_1_1IFillContours2DPlanCache.html", [
       [ "IFillContours2DPlanCache", "group__GeneralGroup.html#gac986694dc0a1be93cbbe72137afb0c01", null ],
       [ "IFillContours2DPlanCache", "group__GeneralGroup.html#gac27fc96190e0e87e2ae498b3e7958c6a", null ],
@@ -12723,7 +12718,8 @@ var group__GeneralGroup =
     [ "MR::File::File", "group__GeneralGroup.html#gafa9f220f484070486fb77824fd5ec1e5", null ],
     [ "MR::fillContourLeft", "group__GeneralGroup.html#ga6c8e79658ff0e0bfd4896980aaca5880", null ],
     [ "MR::fillContourLeft", "group__GeneralGroup.html#ga38f79649d26337fa1b8345a42f09bc6a", null ],
-    [ "MR::fillContourLeftUpToArea", "group__GeneralGroup.html#gabc723aea6d565ae995f66543a4bd2d0a", null ],
+    [ "MR::fillContourLeftUpToArea", "group__GeneralGroup.html#gaab42bd703b0b2e343a1cefa02188d05f", null ],
+    [ "MR::fillContourLeftUpToArea", "group__GeneralGroup.html#gae5d229c000edadcec5698d70ba161ecb", null ],
     [ "MR::fillContours2D", "group__GeneralGroup.html#gae5df64d06977ab4f0e99d701b9e08047", null ],
     [ "MR::fillContours2DPlan", "group__GeneralGroup.html#ga88978dc2a299b9b88ea0033da1865186", null ],
     [ "MR::fillHoleNicely", "group__GeneralGroup.html#gab840077428711c450df977dffcef0380", null ],
@@ -17737,7 +17733,6 @@ var group__GeneralGroup =
     [ "MR::ViewerTitle::appName_", "group__GeneralGroup.html#gafbaa3821e3b91c3e3250736005a7e6d4", null ],
     [ "MR::GCommand::arcCenter", "group__GeneralGroup.html#gacaf374ee91304204bb3990d59a7d32fc", null ],
     [ "MR::GCommand::arcPlane", "group__GeneralGroup.html#ga46bdc412f995f806c9a1cbb17969eb3a", null ],
-    [ "MR::ContourLeftFill::area", "group__GeneralGroup.html#gaaa86c63a09dd9cd42296b8acb91cfa32", null ],
     [ "MR::Dipole::area", "group__GeneralGroup.html#gaae5226baaa9fd2fef60b3940f4d0951f", null ],
     [ "MR::SimpleSegmentData::area", "group__GeneralGroup.html#ga2347a81ec1f5f88e0312ee4fd2542bcf", null ],
     [ "MR::WatershedGraph::BasinInfo::area", "group__GeneralGroup.html#ga890dc5714dfd53c95b4678e7afd830d0", null ],
@@ -18313,7 +18308,6 @@ var group__GeneralGroup =
     [ "MR::PrecipitationSimulator::SimulationStep::event", "group__GeneralGroup.html#ga2898fdfcc0ded74f09a2807b6b6fef31", null ],
     [ "MR::Viewport::PickRenderObjectParams::exactPickFirst", "group__GeneralGroup.html#ga0c05a407695c3bccd5b990b26ecdde96", null ],
     [ "MR::AlphaShapeStats::exactShadowTests", "group__GeneralGroup.html#gaf7c3951e4621995b94f9b9312232a674", null ],
-    [ "MR::ContourLeftFill::exceeded", "group__GeneralGroup.html#gaad9c8f5dedd0d16f4fc81f41bc64e0da", null ],
     [ "MR::StyleConsts::Modal::exitBtnSize", "group__GeneralGroup.html#ga51cfb3dcff864fa88a1ef99e05376ebe", null ],
     [ "MR::Viewer::StopEventLoopRequest::exitCode", "group__GeneralGroup.html#ga1e6fa64d641164be82d693f6782292ba", null ],
     [ "MR::ICPProperties::exitVal", "group__GeneralGroup.html#gafe075e9e4944999f30c142f357d071d7", null ],
@@ -19347,7 +19341,6 @@ var group__GeneralGroup =
     [ "MR::BindVertexAttribArraySettings::refresh", "group__GeneralGroup.html#gac5fc320edee1d79c0c459926f8a80fef", null ],
     [ "MR::MeshProjectionParameters::refXf", "group__GeneralGroup.html#ga758389fe44297258e47fdd1ef104916b", null ],
     [ "MR::CompensateRadiusParams::region", "group__GeneralGroup.html#ga79fd0b044bab7c845859903f9e5da95b", null ],
-    [ "MR::ContourLeftFill::region", "group__GeneralGroup.html#gab226172448c40f6dffbe1bb68f81b5cf", null ],
     [ "MR::DecimatePolylineSettings::region", "group__GeneralGroup.html#gadce38a07b8b04db0fe998e792e4a6e34", null ],
     [ "MR::DenoiseViaNormalsSettings::region", "group__GeneralGroup.html#ga234cc7724ee82658a6f22257b3400e39", null ],
     [ "MR::DenoiseWithCreasesSettings::region", "group__GeneralGroup.html#ga01cc187a8d8ec7455eecf739bcc7248f", null ],

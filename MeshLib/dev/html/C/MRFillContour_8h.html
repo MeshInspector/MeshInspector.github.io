@@ -131,443 +131,22 @@ $(function(){initNavTree('MRFillContour_8h.html','',''); });
 
 <div class="header">
   <div class="summary">
-<a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">MRFillContour.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &lt;<a class="el" href="common_8h_source.html">MRCMisc/common.h</a>&gt;</code><br />
-<code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
-<code>#include &lt;stdbool.h&gt;</code><br />
-<code>#include &lt;stddef.h&gt;</code><br />
+<div class="textblock"><code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
 </div>
 <p><a href="MRFillContour_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
-Typedefs</h2></td></tr>
-<tr class="memitem:ad11a958e6df58f8d958298addc08da49" id="r_ad11a958e6df58f8d958298addc08da49"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a></td></tr>
-</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:a7b0f6a976017544da34b674bbda4d275" id="r_a7b0f6a976017544da34b674bbda4d275"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b0f6a976017544da34b674bbda4d275">MR_fillContourLeft_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *contour)</td></tr>
 <tr class="memitem:acc97cd125683225b3e6ff60720102cba" id="r_acc97cd125683225b3e6ff60720102cba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc97cd125683225b3e6ff60720102cba">MR_fillContourLeft_std_vector_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *contours)</td></tr>
-<tr class="memitem:aa5b8aec30b8f1be405d3ef46d9accde2" id="r_aa5b8aec30b8f1be405d3ef46d9accde2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5b8aec30b8f1be405d3ef46d9accde2">MR_ContourLeftFill_Get_region</a> (const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memitem:aa3745231533699b550bd20c9410c424d" id="r_aa3745231533699b550bd20c9410c424d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3745231533699b550bd20c9410c424d">MR_ContourLeftFill_Set_region</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *value)</td></tr>
-<tr class="memitem:adcbbdd1e8d3421511c4728ad8eacdbe0" id="r_adcbbdd1e8d3421511c4728ad8eacdbe0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcbbdd1e8d3421511c4728ad8eacdbe0">MR_ContourLeftFill_GetMutable_region</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memitem:ad2c6edd37aa940509b1f8b1811c86ffd" id="r_ad2c6edd37aa940509b1f8b1811c86ffd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const double *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2c6edd37aa940509b1f8b1811c86ffd">MR_ContourLeftFill_Get_area</a> (const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memitem:a80e8a053eaa0df07b95d1e84dddda217" id="r_a80e8a053eaa0df07b95d1e84dddda217"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80e8a053eaa0df07b95d1e84dddda217">MR_ContourLeftFill_Set_area</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this, double value)</td></tr>
-<tr class="memitem:ae9dfc10f0a35ee490ea10f9391e5b391" id="r_ae9dfc10f0a35ee490ea10f9391e5b391"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9dfc10f0a35ee490ea10f9391e5b391">MR_ContourLeftFill_GetMutable_area</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memitem:a12dc1a195e7b195a7fd271804c121961" id="r_a12dc1a195e7b195a7fd271804c121961"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const bool *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12dc1a195e7b195a7fd271804c121961">MR_ContourLeftFill_Get_exceeded</a> (const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memitem:a83eae6a13289c9c6a52794f0305bf265" id="r_a83eae6a13289c9c6a52794f0305bf265"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83eae6a13289c9c6a52794f0305bf265">MR_ContourLeftFill_Set_exceeded</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this, bool value)</td></tr>
-<tr class="memitem:a0cf32adef3bdf3266d82fc1c974a308c" id="r_a0cf32adef3bdf3266d82fc1c974a308c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0cf32adef3bdf3266d82fc1c974a308c">MR_ContourLeftFill_GetMutable_exceeded</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memitem:a4bdcb7989e0534bf1429175fe4c4c623" id="r_a4bdcb7989e0534bf1429175fe4c4c623"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bdcb7989e0534bf1429175fe4c4c623">MR_ContourLeftFill_DefaultConstruct</a> (void)</td></tr>
-<tr class="memitem:a20529938f8660722b5911c0e92c34988" id="r_a20529938f8660722b5911c0e92c34988"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20529938f8660722b5911c0e92c34988">MR_ContourLeftFill_DefaultConstructArray</a> (size_t num_elems)</td></tr>
-<tr class="memitem:ae0cce3e55782e1d17d57a652c5f6abe9" id="r_ae0cce3e55782e1d17d57a652c5f6abe9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0cce3e55782e1d17d57a652c5f6abe9">MR_ContourLeftFill_ConstructFrom</a> (<a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> region_pass_by, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, double area, bool exceeded)</td></tr>
-<tr class="memitem:a77f9e251466c209e2fc147f5a1621d1d" id="r_a77f9e251466c209e2fc147f5a1621d1d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77f9e251466c209e2fc147f5a1621d1d">MR_ContourLeftFill_OffsetPtr</a> (const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *ptr, ptrdiff_t i)</td></tr>
-<tr class="memitem:a73d0932774e3b90da0112596eb3b6a5b" id="r_a73d0932774e3b90da0112596eb3b6a5b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73d0932774e3b90da0112596eb3b6a5b">MR_ContourLeftFill_OffsetMutablePtr</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *ptr, ptrdiff_t i)</td></tr>
-<tr class="memitem:a185a8f6a6a259857b6ff27306cdb1d18" id="r_a185a8f6a6a259857b6ff27306cdb1d18"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a185a8f6a6a259857b6ff27306cdb1d18">MR_ContourLeftFill_ConstructFromAnother</a> (<a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_other)</td></tr>
-<tr class="memitem:ae58751b51465f3c431f2aa5865ac2f90" id="r_ae58751b51465f3c431f2aa5865ac2f90"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae58751b51465f3c431f2aa5865ac2f90">MR_ContourLeftFill_Destroy</a> (const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memdesc:ae58751b51465f3c431f2aa5865ac2f90"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
-<tr class="memitem:ab3e05cd2fb284e1226d0c60246e2ab91" id="r_ab3e05cd2fb284e1226d0c60246e2ab91"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3e05cd2fb284e1226d0c60246e2ab91">MR_ContourLeftFill_DestroyArray</a> (const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this)</td></tr>
-<tr class="memdesc:ab3e05cd2fb284e1226d0c60246e2ab91"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
-<tr class="memitem:a9063dbb7c0b78c46232308b555cd879c" id="r_a9063dbb7c0b78c46232308b555cd879c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9063dbb7c0b78c46232308b555cd879c">MR_ContourLeftFill_AssignFromAnother</a> (<a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *_other)</td></tr>
-<tr class="memitem:aca05a3072c951e1103c6b2289ec0d256" id="r_aca05a3072c951e1103c6b2289ec0d256"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca05a3072c951e1103c6b2289ec0d256">MR_fillContourLeftUpToArea</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *contours, double maxArea)</td></tr>
+<tr class="memitem:a3e59e1d9a23df50c91cb6dbd70a7c987" id="r_a3e59e1d9a23df50c91cb6dbd70a7c987"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e59e1d9a23df50c91cb6dbd70a7c987">MR_fillContourLeftUpToArea_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *contour, double maxArea, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *ignoredFaces)</td></tr>
+<tr class="memitem:a397dc79b6af721cf99e1637dba0d6b82" id="r_a397dc79b6af721cf99e1637dba0d6b82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a397dc79b6af721cf99e1637dba0d6b82">MR_fillContourLeftUpToArea_std_vector_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *contours, double maxArea, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *ignoredFaces)</td></tr>
 </table>
-<a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
-<a id="ad11a958e6df58f8d958298addc08da49" name="ad11a958e6df58f8d958298addc08da49"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad11a958e6df58f8d958298addc08da49">&#9670;&#160;</a></span>MR_ContourLeftFill</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">typedef struct <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>the faces to the left from contour(s), filled until their area exceeded the limit Generated from class <span class="tt">MR::ContourLeftFill</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
-
-</div>
-</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
-<a id="a9063dbb7c0b78c46232308b555cd879c" name="a9063dbb7c0b78c46232308b555cd879c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9063dbb7c0b78c46232308b555cd879c">&#9670;&#160;</a></span>MR_ContourLeftFill_AssignFromAnother()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_ContourLeftFill_AssignFromAnother </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::ContourLeftFill::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
-
-</div>
-</div>
-<a id="ae0cce3e55782e1d17d57a652c5f6abe9" name="ae0cce3e55782e1d17d57a652c5f6abe9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae0cce3e55782e1d17d57a652c5f6abe9">&#9670;&#160;</a></span>MR_ContourLeftFill_ConstructFrom()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_ContourLeftFill_ConstructFrom </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>region_pass_by</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>area</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>exceeded</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Constructs <span class="tt">MR::ContourLeftFill</span> elementwise. The reference to the parameter <span class="tt">region</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ae58751b51465f3c431f2aa5865ac2f90" title="Destroys a heap-allocated instance of MR_ContourLeftFill. Does nothing if the pointer is null.">MR_ContourLeftFill_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
-
-</div>
-</div>
-<a id="a185a8f6a6a259857b6ff27306cdb1d18" name="a185a8f6a6a259857b6ff27306cdb1d18"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a185a8f6a6a259857b6ff27306cdb1d18">&#9670;&#160;</a></span>MR_ContourLeftFill_ConstructFromAnother()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_ContourLeftFill_ConstructFromAnother </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from constructor <span class="tt">MR::ContourLeftFill::ContourLeftFill</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ae58751b51465f3c431f2aa5865ac2f90" title="Destroys a heap-allocated instance of MR_ContourLeftFill. Does nothing if the pointer is null.">MR_ContourLeftFill_Destroy()</a></span> to free it when you're done using it. </p>
-
-</div>
-</div>
-<a id="a4bdcb7989e0534bf1429175fe4c4c623" name="a4bdcb7989e0534bf1429175fe4c4c623"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4bdcb7989e0534bf1429175fe4c4c623">&#9670;&#160;</a></span>MR_ContourLeftFill_DefaultConstruct()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_ContourLeftFill_DefaultConstruct </td>
-          <td>(</td>
-          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ae58751b51465f3c431f2aa5865ac2f90" title="Destroys a heap-allocated instance of MR_ContourLeftFill. Does nothing if the pointer is null.">MR_ContourLeftFill_Destroy()</a></span> to free it when you're done using it. </p>
-
-</div>
-</div>
-<a id="a20529938f8660722b5911c0e92c34988" name="a20529938f8660722b5911c0e92c34988"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a20529938f8660722b5911c0e92c34988">&#9670;&#160;</a></span>MR_ContourLeftFill_DefaultConstructArray()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_ContourLeftFill_DefaultConstructArray </td>
-          <td>(</td>
-          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#ab3e05cd2fb284e1226d0c60246e2ab91" title="Destroys a heap-allocated array of MR_ContourLeftFill. Does nothing if the pointer is null.">MR_ContourLeftFill_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#a73d0932774e3b90da0112596eb3b6a5b">MR_ContourLeftFill_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#a77f9e251466c209e2fc147f5a1621d1d">MR_ContourLeftFill_OffsetPtr()</a></span> to access the array elements. </p>
-
-</div>
-</div>
-<a id="ae58751b51465f3c431f2aa5865ac2f90" name="ae58751b51465f3c431f2aa5865ac2f90"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae58751b51465f3c431f2aa5865ac2f90">&#9670;&#160;</a></span>MR_ContourLeftFill_Destroy()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_ContourLeftFill_Destroy </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a></span>. Does nothing if the pointer is null. </p>
-
-</div>
-</div>
-<a id="ab3e05cd2fb284e1226d0c60246e2ab91" name="ab3e05cd2fb284e1226d0c60246e2ab91"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab3e05cd2fb284e1226d0c60246e2ab91">&#9670;&#160;</a></span>MR_ContourLeftFill_DestroyArray()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_ContourLeftFill_DestroyArray </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a></span>. Does nothing if the pointer is null. </p>
-
-</div>
-</div>
-<a id="ad2c6edd37aa940509b1f8b1811c86ffd" name="ad2c6edd37aa940509b1f8b1811c86ffd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad2c6edd37aa940509b1f8b1811c86ffd">&#9670;&#160;</a></span>MR_ContourLeftFill_Get_area()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const double * MR_ContourLeftFill_Get_area </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>total area of the faces in region Returns a pointer to a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">area</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
-<a id="a12dc1a195e7b195a7fd271804c121961" name="a12dc1a195e7b195a7fd271804c121961"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a12dc1a195e7b195a7fd271804c121961">&#9670;&#160;</a></span>MR_ContourLeftFill_Get_exceeded()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const bool * MR_ContourLeftFill_Get_exceeded </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>the filling was stopped because the area of filled faces became larger than the limit Returns a pointer to a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">exceeded</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
-<a id="aa5b8aec30b8f1be405d3ef46d9accde2" name="aa5b8aec30b8f1be405d3ef46d9accde2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa5b8aec30b8f1be405d3ef46d9accde2">&#9670;&#160;</a></span>MR_ContourLeftFill_Get_region()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> * MR_ContourLeftFill_Get_region </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>all faces to the left from the contour(s) if !exceeded, otherwise a part of them (possibly all) Returns a pointer to a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">region</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
-<a id="ae9dfc10f0a35ee490ea10f9391e5b391" name="ae9dfc10f0a35ee490ea10f9391e5b391"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9dfc10f0a35ee490ea10f9391e5b391">&#9670;&#160;</a></span>MR_ContourLeftFill_GetMutable_area()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double * MR_ContourLeftFill_GetMutable_area </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>total area of the faces in region Returns a mutable pointer to a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">area</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
-<a id="a0cf32adef3bdf3266d82fc1c974a308c" name="a0cf32adef3bdf3266d82fc1c974a308c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a0cf32adef3bdf3266d82fc1c974a308c">&#9670;&#160;</a></span>MR_ContourLeftFill_GetMutable_exceeded()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool * MR_ContourLeftFill_GetMutable_exceeded </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>the filling was stopped because the area of filled faces became larger than the limit Returns a mutable pointer to a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">exceeded</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
-<a id="adcbbdd1e8d3421511c4728ad8eacdbe0" name="adcbbdd1e8d3421511c4728ad8eacdbe0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adcbbdd1e8d3421511c4728ad8eacdbe0">&#9670;&#160;</a></span>MR_ContourLeftFill_GetMutable_region()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> * MR_ContourLeftFill_GetMutable_region </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>all faces to the left from the contour(s) if !exceeded, otherwise a part of them (possibly all) Returns a mutable pointer to a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">region</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
-<a id="a73d0932774e3b90da0112596eb3b6a5b" name="a73d0932774e3b90da0112596eb3b6a5b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a73d0932774e3b90da0112596eb3b6a5b">&#9670;&#160;</a></span>MR_ContourLeftFill_OffsetMutablePtr()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_ContourLeftFill_OffsetMutablePtr </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
-
-</div>
-</div>
-<a id="a77f9e251466c209e2fc147f5a1621d1d" name="a77f9e251466c209e2fc147f5a1621d1d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a77f9e251466c209e2fc147f5a1621d1d">&#9670;&#160;</a></span>MR_ContourLeftFill_OffsetPtr()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_ContourLeftFill_OffsetPtr </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
-
-</div>
-</div>
-<a id="a80e8a053eaa0df07b95d1e84dddda217" name="a80e8a053eaa0df07b95d1e84dddda217"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a80e8a053eaa0df07b95d1e84dddda217">&#9670;&#160;</a></span>MR_ContourLeftFill_Set_area()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_ContourLeftFill_Set_area </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>total area of the faces in region Modifies a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">area</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">area</span>. </p>
-
-</div>
-</div>
-<a id="a83eae6a13289c9c6a52794f0305bf265" name="a83eae6a13289c9c6a52794f0305bf265"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a83eae6a13289c9c6a52794f0305bf265">&#9670;&#160;</a></span>MR_ContourLeftFill_Set_exceeded()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_ContourLeftFill_Set_exceeded </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>the filling was stopped because the area of filled faces became larger than the limit Modifies a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">exceeded</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">exceeded</span>. </p>
-
-</div>
-</div>
-<a id="aa3745231533699b550bd20c9410c424d" name="aa3745231533699b550bd20c9410c424d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa3745231533699b550bd20c9410c424d">&#9670;&#160;</a></span>MR_ContourLeftFill_Set_region()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_ContourLeftFill_Set_region </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>all faces to the left from the contour(s) if !exceeded, otherwise a part of them (possibly all) Modifies a member variable of class <span class="tt">MR::ContourLeftFill</span> named <span class="tt">region</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">region</span>. When this function is called, this object will drop object references it held previously in <span class="tt">region</span>. </p>
-
-</div>
-</div>
 <a id="a7b0f6a976017544da34b674bbda4d275" name="a7b0f6a976017544da34b674bbda4d275"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7b0f6a976017544da34b674bbda4d275">&#9670;&#160;</a></span>MR_fillContourLeft_std_vector_MR_EdgeId()</h2>
 
@@ -612,14 +191,58 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aca05a3072c951e1103c6b2289ec0d256" name="aca05a3072c951e1103c6b2289ec0d256"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aca05a3072c951e1103c6b2289ec0d256">&#9670;&#160;</a></span>MR_fillContourLeftUpToArea()</h2>
+<a id="a3e59e1d9a23df50c91cb6dbd70a7c987" name="a3e59e1d9a23df50c91cb6dbd70a7c987"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e59e1d9a23df50c91cb6dbd70a7c987">&#9670;&#160;</a></span>MR_fillContourLeftUpToArea_std_vector_MR_EdgeId()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ad11a958e6df58f8d958298addc08da49">MR_ContourLeftFill</a> * MR_fillContourLeftUpToArea </td>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double MR_fillContourLeftUpToArea_std_vector_MR_EdgeId </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>contour</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>ignoredFaces</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same as fillContourLeft, but stops filling as soon as the area of filled faces exceeds <code class="param">maxArea</code>; </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">region</td><td>receives the filled faces: all faces to the left from the contour(s) if the returned area is not larger than <code class="param">maxArea</code>, otherwise a part of them (possibly all); its previous content is discarded, but its memory is reused </td></tr>
+    <tr><td class="paramname">ignoredFaces</td><td>are never filled, and the filling does not pass through them </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the total area of the faces in <code class="param">region</code> Generated from function <span class="tt">MR::fillContourLeftUpToArea</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">contour</span> can not be null. It is a single object. Parameter <span class="tt">region</span> can not be null. It is a single object. Parameter <span class="tt">ignoredFaces</span> defaults to a null pointer in C++. </dd></dl>
+
+</div>
+</div>
+<a id="a397dc79b6af721cf99e1637dba0d6b82" name="a397dc79b6af721cf99e1637dba0d6b82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a397dc79b6af721cf99e1637dba0d6b82">&#9670;&#160;</a></span>MR_fillContourLeftUpToArea_std_vector_std_vector_MR_EdgeId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double MR_fillContourLeftUpToArea_std_vector_std_vector_MR_EdgeId </td>
           <td>(</td>
           <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
         </tr>
@@ -631,11 +254,21 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxArea</em></span>&#160;)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>ignoredFaces</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>same as fillContourLeft, but stops filling as soon as the area of filled faces exceeds <code class="param">maxArea</code> Generated from function <span class="tt">MR::fillContourLeftUpToArea</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">contours</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ae58751b51465f3c431f2aa5865ac2f90" title="Destroys a heap-allocated instance of MR_ContourLeftFill. Does nothing if the pointer is null.">MR_ContourLeftFill_Destroy()</a></span> to free it when you're done using it. </p>
+<p>Generated from function <span class="tt">MR::fillContourLeftUpToArea</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">contours</span> can not be null. It is a single object. Parameter <span class="tt">region</span> can not be null. It is a single object. Parameter <span class="tt">ignoredFaces</span> defaults to a null pointer in C++. </p>
 
 </div>
 </div>

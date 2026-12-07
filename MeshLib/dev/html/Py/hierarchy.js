@@ -1717,9 +1717,6 @@ var hierarchy =
     [ "mrmeshpy.ConstConstChildren", "classmrmeshpy_1_1ConstConstChildren.html", [
       [ "mrmeshpy.ConstChildren", "classmrmeshpy_1_1ConstChildren.html", null ]
     ] ],
-    [ "mrmeshpy.ConstContourLeftFill", "classmrmeshpy_1_1ConstContourLeftFill.html", [
-      [ "mrmeshpy.ContourLeftFill", "classmrmeshpy_1_1ContourLeftFill.html", null ]
-    ] ],
     [ "mrmeshpy.ConstContoursDistanceMapOffset", "classmrmeshpy_1_1ConstContoursDistanceMapOffset.html", [
       [ "mrmeshpy.ContoursDistanceMapOffset", "classmrmeshpy_1_1ContoursDistanceMapOffset.html", null ]
     ] ],

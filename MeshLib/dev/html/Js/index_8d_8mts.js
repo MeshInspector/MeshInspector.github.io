@@ -595,6 +595,8 @@ var index_8d_8mts =
     [ "fillContourLeft", "index_8d_8mts.html#a2b5dbe892cb9a9500eeff44918f006a5", null ],
     [ "fillContourLeftByGraphCut", "index_8d_8mts.html#ad07d9100c80cc4110f071967f293dc93", null ],
     [ "fillContourLeftByGraphCut", "index_8d_8mts.html#a8d585b6e70dd86591bb7c40b030d669e", null ],
+    [ "fillContourLeftUpToArea", "index_8d_8mts.html#a2f8a922360e661572a1a0fbcd2c60f7e", null ],
+    [ "fillContourLeftUpToArea", "index_8d_8mts.html#a774f6c95365ef648fc7c9d074e775461", null ],
     [ "findAlphaShape", "index_8d_8mts.html#a29c5ca3d447781d0c4fda048cf0ae52d", null ],
     [ "findAlphaShape", "index_8d_8mts.html#aabd6d0e9ce1482850f7d3497836f9579", null ],
     [ "findAlphaShapeAllTriangles", "index_8d_8mts.html#ac343d4b904be052c7eaf77b183bede92", null ],

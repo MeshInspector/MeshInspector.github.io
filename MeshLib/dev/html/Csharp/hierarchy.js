@@ -691,9 +691,6 @@ var hierarchy =
       [ "MR.Const_ConstantCuspParams", "classMR_1_1Const__ConstantCuspParams.html", [
         [ "MR.ConstantCuspParams", "classMR_1_1ConstantCuspParams.html", null ]
       ] ],
-      [ "MR.Const_ContourLeftFill", "classMR_1_1Const__ContourLeftFill.html", [
-        [ "MR.ContourLeftFill", "classMR_1_1ContourLeftFill.html", null ]
-      ] ],
       [ "MR.Const_ContourToDistanceMapParams", "classMR_1_1Const__ContourToDistanceMapParams.html", [
         [ "MR.ContourToDistanceMapParams", "classMR_1_1ContourToDistanceMapParams.html", null ]
       ] ],
@@ -4179,7 +4176,6 @@ var hierarchy =
       [ "MR.Const_ConstChildren", "classMR_1_1Const__ConstChildren.html", null ],
       [ "MR.Const_ConstChildren.Const_Iterator", "classMR_1_1Const__ConstChildren_1_1Const__Iterator.html", null ],
       [ "MR.Const_ConstantCuspParams", "classMR_1_1Const__ConstantCuspParams.html", null ],
-      [ "MR.Const_ContourLeftFill", "classMR_1_1Const__ContourLeftFill.html", null ],
       [ "MR.Const_ContourToDistanceMapParams", "classMR_1_1Const__ContourToDistanceMapParams.html", null ],
       [ "MR.Const_ContoursDistanceMapOffset", "classMR_1_1Const__ContoursDistanceMapOffset.html", null ],
       [ "MR.Const_ContoursDistanceMapOptions", "classMR_1_1Const__ContoursDistanceMapOptions.html", null ],

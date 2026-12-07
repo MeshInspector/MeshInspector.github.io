@@ -167,7 +167,6 @@ var hierarchy =
         [ "meshlib.ConstChildren", "classmeshlib_1_1ConstChildren.html", null ],
         [ "meshlib.ConstChildren_Iterator", "classmeshlib_1_1ConstChildren__Iterator.html", null ],
         [ "meshlib.ConstantCuspParams", "classmeshlib_1_1ConstantCuspParams.html", null ],
-        [ "meshlib.ContourLeftFill", "classmeshlib_1_1ContourLeftFill.html", null ],
         [ "meshlib.ContourToDistanceMapParams", "classmeshlib_1_1ContourToDistanceMapParams.html", null ],
         [ "meshlib.ContoursDistanceMapOffset", "classmeshlib_1_1ContoursDistanceMapOffset.html", null ],
         [ "meshlib.ContoursDistanceMapOptions", "classmeshlib_1_1ContoursDistanceMapOptions.html", null ],
