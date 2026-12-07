@@ -162,7 +162,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8ac1e905740b138eb0ea9644d11c6ad9"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes bounding box and returns its center  <br /></td></tr>
 <tr class="memitem:a050308043ec1ab0b5b1170e045463514" id="r_a050308043ec1ab0b5b1170e045463514"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a050308043ec1ab0b5b1170e045463514">transform</a> (const AffineXf3f &amp;xf, const VertBitSet *region=nullptr)</td></tr>
 <tr class="memitem:ab63b94ac2b31f8c2e5b7ee94bcfa2471" id="r_ab63b94ac2b31f8c2e5b7ee94bcfa2471"><td class="memItemLeft" align="right" valign="top">std::vector&lt; VertId &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab63b94ac2b31f8c2e5b7ee94bcfa2471">getLexicographicalOrder</a> () const</td></tr>
-<tr class="memdesc:ab63b94ac2b31f8c2e5b7ee94bcfa2471"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling)  <br /></td></tr>
 <tr class="memitem:a461af7799e74931eb23168bd86111217" id="r_a461af7799e74931eb23168bd86111217"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a461af7799e74931eb23168bd86111217">addPartByMask</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;from, const VertBitSet &amp;fromVerts, const <a class="el" href="structMR_1_1CloudPartMapping.html">CloudPartMapping</a> &amp;outMap={}, const VertNormals *extNormals=nullptr)</td></tr>
 <tr class="memitem:a7e507a7cdba55a1c26aa3a073cf2d315" id="r_a7e507a7cdba55a1c26aa3a073cf2d315"><td class="memItemLeft" align="right" valign="top">VertId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e507a7cdba55a1c26aa3a073cf2d315">addPoint</a> (const Vector3f &amp;point)</td></tr>
 <tr class="memdesc:a7e507a7cdba55a1c26aa3a073cf2d315"><td class="mdescLeft">&#160;</td><td class="mdescRight">appends a point and returns its VertId  <br /></td></tr>
@@ -520,8 +519,7 @@ Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-
-<p>returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling) </p>
+<p>returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling); the points with equal coordinates are ordered by their ids, so the result does not depend on the number of threads </p>
 
 </div>
 </div>
