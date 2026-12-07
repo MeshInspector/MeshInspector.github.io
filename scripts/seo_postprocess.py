@@ -6,19 +6,21 @@ Three things, each for a reason Search Console showed on meshlib.io/documentatio
 * doxygen_crawl.html gets a robots meta. Doxygen writes these link lists without
   html_header.html, so they miss the noindex every other page carries and end up
   in search results as pages of their own. Crawlers may still follow their links.
-* Indexable pages (the whitelist, see remove_noindex.sh) get a meta description:
-  the one listed in descriptions.txt, otherwise the page's first paragraph. Doxygen
-  writes none, so search engines guessed a snippet for every guide.
-* sitemap.xml in the html root lists exactly the indexable pages, so they no longer
-  depend on being found through links.
+* Indexable pages get a meta description: the one listed in descriptions.txt,
+  otherwise the page's first paragraph. Doxygen writes none, so search engines
+  guessed a snippet for every guide.
+* Sitemaps list exactly the indexable pages, so they no longer depend on being found
+  through links: sitemap-main.xml for the pages of the html root, MODULE/sitemap.xml
+  for each module directory, and sitemap.xml in the html root as the index of them.
+  Search Console reports coverage per child sitemap, that is per module.
 
-The whitelist is matched by file name anywhere under the html root, exactly as
-remove_noindex.sh does, and a page counts as indexable only if no noindex is left
-in it. Running the script twice gives the same result.
+A page is indexable if no noindex is left in it (see remove_noindex.sh): the page
+itself decides, so the sitemaps cannot diverge from what is open for indexing.
+Running the script twice gives the same result.
 
 Usage:
   seo_postprocess.py HTML_DIR --crawl-robots "noindex, follow"
-      [--whitelist whitelist.txt --descriptions descriptions.txt --url-prefix URL]
+      [--descriptions descriptions.txt --url-prefix URL]
 """
 import argparse
 import html
@@ -101,12 +103,8 @@ def set_description(page, text):
     return re.sub(r'<title>', lambda _: f'{tag}\n<title>', page, count=1)
 
 
-def indexable_pages(html_dir, whitelist):
-    names = set(read_list(whitelist))
-    pages = []
-    for path in html_files(html_dir):
-        if os.path.basename(path) in names and not NOINDEX.search(read(path)):
-            pages.append(path)
+def indexable_pages(html_dir):
+    pages = [path for path in html_files(html_dir) if not NOINDEX.search(read(path))]
     return sorted(pages, key=lambda path: (rel(html_dir, path) != 'index.html', rel(html_dir, path)))
 
 
@@ -134,19 +132,33 @@ def add_descriptions(html_dir, pages, descriptions):
     print(f'[seo] descriptions: {listed} from descriptions.txt, {fallback} from the first paragraph, {missing} missing')
 
 
-def write_sitemap(html_dir, pages, url_prefix):
-    urls = ''.join(f'<url><loc>{html.escape(url_prefix.rstrip("/") + "/" + rel(html_dir, path))}</loc></url>\n' for path in pages)
+SITEMAP_NS = 'xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+
+
+def write_sitemaps(html_dir, pages, url_prefix):
+    """A sitemap per module (a directory of the html root, or the root itself) and their index."""
+    prefix = url_prefix.rstrip('/') + '/'
+    modules = {}
+    for path in pages:
+        module, sep, _ = rel(html_dir, path).partition('/')
+        modules.setdefault(module if sep else '', []).append(path)
+    index = ''
+    for module in sorted(modules):
+        sitemap = f'{module}/sitemap.xml' if module else 'sitemap-main.xml'
+        urls = ''.join(f'<url><loc>{html.escape(prefix + rel(html_dir, path))}</loc></url>\n' for path in modules[module])
+        write(os.path.join(html_dir, sitemap),
+              f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset {SITEMAP_NS}>\n{urls}</urlset>\n')
+        index += f'<sitemap><loc>{html.escape(prefix + sitemap)}</loc></sitemap>\n'
+        print(f'[seo] {sitemap}: {len(modules[module])} page(s)')
     write(os.path.join(html_dir, 'sitemap.xml'),
-          '<?xml version="1.0" encoding="UTF-8"?>\n'
-          '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls + '</urlset>\n')
-    print(f'[seo] sitemap.xml: {len(pages)} page(s)')
+          f'<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex {SITEMAP_NS}>\n{index}</sitemapindex>\n')
+    print(f'[seo] sitemap.xml: index of {len(modules)} sitemap(s)')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split('\n\n', 1)[0])
     parser.add_argument('html_dir')
     parser.add_argument('--crawl-robots', required=True, help='robots content for doxygen_crawl.html')
-    parser.add_argument('--whitelist')
     parser.add_argument('--descriptions')
     parser.add_argument('--url-prefix')
     args = parser.parse_args()
@@ -154,12 +166,12 @@ def main():
         sys.exit(f'[seo] error: {args.html_dir} is not a directory')
 
     add_crawl_robots(args.html_dir, args.crawl_robots)
-    if args.whitelist:
+    if args.descriptions or args.url_prefix:
         if not (args.descriptions and args.url_prefix):
-            sys.exit('[seo] error: --whitelist needs --descriptions and --url-prefix')
-        pages = indexable_pages(args.html_dir, args.whitelist)
+            sys.exit('[seo] error: --descriptions and --url-prefix go together')
+        pages = indexable_pages(args.html_dir)
         add_descriptions(args.html_dir, pages, read_descriptions(args.descriptions))
-        write_sitemap(args.html_dir, pages, args.url_prefix)
+        write_sitemaps(args.html_dir, pages, args.url_prefix)
 
 
 if __name__ == '__main__':

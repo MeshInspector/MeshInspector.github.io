@@ -1,6 +1,6 @@
 // Checks the search-engine side of the generated documentation (scripts/seo_postprocess.py):
 // no page loads a tag manager, crawler link lists are kept out of the index, every
-// indexable page has a description, and sitemap.xml lists exactly the indexable pages.
+// indexable page has a description, and the sitemaps list exactly the indexable pages.
 // Run against a built tree: HTML_DIR and URL_PREFIX in .env, as for canonicalLink.test.js.
 const fs = require('fs');
 const path = require('path');
@@ -23,10 +23,8 @@ function htmlFiles(dir) {
 
 const relative = (file) => path.relative(htmlDir, file).split(path.sep).join('/');
 const files = htmlFiles(htmlDir);
-const whitelist = new Set(fs.readFileSync(path.join(__dirname, '..', 'whitelist.txt'), 'utf8')
-  .split('\n').map((line) => line.trim()).filter(Boolean));
 const noindex = /<meta name="(?:googlebot|robots)" content="[^"]*noindex/i;
-const indexable = files.filter((file) => whitelist.has(path.basename(file)) && !noindex.test(fs.readFileSync(file, 'utf8')));
+const indexable = files.filter((file) => !noindex.test(fs.readFileSync(file, 'utf8')));
 
 describe('documentation SEO', () => {
   it('loads no tag manager or analytics without consent', () => {
@@ -63,10 +61,21 @@ describe('documentation SEO', () => {
     expect(problems).toEqual([]);
   });
 
-  it('lists exactly the indexable pages in sitemap.xml', () => {
-    const sitemap = fs.readFileSync(path.join(htmlDir, 'sitemap.xml'), 'utf8');
-    const listed = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]).sort();
-    const expected = indexable.map((file) => `${urlPrefix.replace(/\/$/, '')}/${relative(file)}`).sort();
-    expect(listed).toEqual(expected);
+  it('lists exactly the indexable pages in the sitemaps of the index sitemap.xml, one per module', () => {
+    const prefix = `${urlPrefix.replace(/\/$/, '')}/`;
+    const locs = (file) => [...fs.readFileSync(path.join(htmlDir, file), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
+    expect(fs.readFileSync(path.join(htmlDir, 'sitemap.xml'), 'utf8')).toContain('<sitemapindex ');
+    const sitemaps = locs('sitemap.xml');
+    const modules = [...new Set(indexable.map((file) => path.dirname(relative(file)).split('/')[0]))];
+    const expectedSitemaps = modules.map((module) => prefix + (module === '.' ? 'sitemap-main.xml' : `${module}/sitemap.xml`));
+    expect([...sitemaps].sort()).toEqual(expectedSitemaps.sort());
+    const listed = sitemaps.flatMap((sitemap) => {
+      const pages = locs(sitemap.slice(prefix.length));
+      // a module sitemap lists only the pages of its own directory
+      const scope = sitemap.endsWith('/sitemap.xml') ? sitemap.slice(0, -'sitemap.xml'.length) : prefix;
+      expect(pages.filter((page) => !page.startsWith(scope))).toEqual([]);
+      return pages;
+    });
+    expect(listed.sort()).toEqual(indexable.map((file) => prefix + relative(file)).sort());
   });
 });
