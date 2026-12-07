@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"classmrmeshpy_1_1ConstRemeshSettings.html":[9,1,1,0,1,1205],
+"classmrmeshpy_1_1ConstRemeshSettings.html#a2b98a2e4545d91291b8948b35e6d4f14":[9,1,0,0,2,1205,8],
 "classmrmeshpy_1_1ConstRemeshSettings.html#a2b98a2e4545d91291b8948b35e6d4f14":[9,1,1,0,1,1205,8],
 "classmrmeshpy_1_1ConstRemeshSettings.html#a3801a5db663d41bfe2af2aab3d582420":[9,1,0,0,2,1205,5],
 "classmrmeshpy_1_1ConstRemeshSettings.html#a3801a5db663d41bfe2af2aab3d582420":[9,1,1,0,1,1205,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#ad7ab55f1c7c7293fd3a46a9df04582df":[9,1,1,0,1,1218,3,1],
 "classmrmeshpy_1_1ConstSearchPathSettings.html":[9,1,0,0,2,1219],
 "classmrmeshpy_1_1ConstSearchPathSettings.html":[9,1,1,0,1,1219],
-"classmrmeshpy_1_1ConstSearchPathSettings.html#a34548e14252b25ade666af117a8fa7f7":[9,1,0,0,2,1219,0],
-"classmrmeshpy_1_1ConstSearchPathSettings.html#a34548e14252b25ade666af117a8fa7f7":[9,1,1,0,1,1219,0],
-"classmrmeshpy_1_1ConstSearchPathSettings.html#a9a9d0babf130ed64d3a343c771a1d088":[9,1,0,0,2,1219,1]
+"classmrmeshpy_1_1ConstSearchPathSettings.html#a34548e14252b25ade666af117a8fa7f7":[9,1,0,0,2,1219,0]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX195 =
 {
+"classmrmeshpy_1_1UndirectedEdgeScalars.html#a7699014db182a7a535e174673f98d00f":[9,1,1,0,1,2564,0],
+"classmrmeshpy_1_1UndirectedEdgeScalars.html#a795663338b5bb35d824f9481cbc3de67":[9,1,0,0,2,2564,26],
+"classmrmeshpy_1_1UndirectedEdgeScalars.html#a795663338b5bb35d824f9481cbc3de67":[9,1,1,0,1,2564,26],
+"classmrmeshpy_1_1UndirectedEdgeScalars.html#a81630a66ba468f6da054d6ec9ae15685":[9,1,0,0,2,2564,11],
+"classmrmeshpy_1_1UndirectedEdgeScalars.html#a81630a66ba468f6da054d6ec9ae15685":[9,1,1,0,1,2564,11],
+"classmrmeshpy_1_1UndirectedEdgeScalars.html#a86ba6639a289c6dc5020e0b93729f2c9":[9,1,0,0,2,2564,14],
 "classmrmeshpy_1_1UndirectedEdgeScalars.html#a86ba6639a289c6dc5020e0b93729f2c9":[9,1,1,0,1,2564,14],
 "classmrmeshpy_1_1UndirectedEdgeScalars.html#a883acbf7a02e2e1fc9437340922b962f":[9,1,0,0,2,2564,9],
 "classmrmeshpy_1_1UndirectedEdgeScalars.html#a883acbf7a02e2e1fc9437340922b962f":[9,1,1,0,1,2564,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX195 =
 "classmrmeshpy_1_1UniteMeshNormalizationParams.html#a958b572f7ea7f34c3f47015e2a6b8e85":[9,1,1,0,1,2574,8],
 "classmrmeshpy_1_1UniteMeshNormalizationParams.html#ad098a02e17b248e8ca62fdf9fe8f79bc":[9,1,0,0,2,2574,4],
 "classmrmeshpy_1_1UniteMeshNormalizationParams.html#ad098a02e17b248e8ca62fdf9fe8f79bc":[9,1,1,0,1,2574,4],
-"classmrmeshpy_1_1UniteMeshNormalizationParams.html#aef34005796a24170c13309204c18fb32":[9,1,0,0,2,2574,5],
-"classmrmeshpy_1_1UniteMeshNormalizationParams.html#aef34005796a24170c13309204c18fb32":[9,1,1,0,1,2574,5],
-"classmrmeshpy_1_1UniteMeshNormalizationParams.html#af1fb66381524c4a8fcc7b3d709c57431":[9,1,0,0,2,2574,9],
-"classmrmeshpy_1_1UniteMeshNormalizationParams.html#af1fb66381524c4a8fcc7b3d709c57431":[9,1,1,0,1,2574,9],
-"classmrmeshpy_1_1UnorientedTriangle.html":[9,1,0,0,2,2576],
-"classmrmeshpy_1_1UnorientedTriangle.html":[9,1,1,0,1,2576],
-"classmrmeshpy_1_1UnorientedTriangle.html#a1e6cbb88257c9cb100aa7b64c815a100":[9,1,0,0,2,2576,4]
+"classmrmeshpy_1_1UniteMeshNormalizationParams.html#aef34005796a24170c13309204c18fb32":[9,1,0,0,2,2574,5]
 };

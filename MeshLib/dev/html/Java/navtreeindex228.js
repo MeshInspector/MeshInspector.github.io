@@ -1,5 +1,9 @@
 var NAVTREEINDEX228 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__AngleMeasurementObject.html#af03503325816a7ed56bc00884b1b57bc":[9,6,0,0,0,1216,10],
+"classmeshlib_1_1std__shared__ptr__MR__AngleMeasurementObject.html#af03503325816a7ed56bc00884b1b57bc":[9,6,1,0,0,1216,10],
+"classmeshlib_1_1std__shared__ptr__MR__AngleMeasurementObject.html#afc2ed97a427306b58e8014dd3194f269":[9,6,0,0,0,1216,4],
+"classmeshlib_1_1std__shared__ptr__MR__AngleMeasurementObject.html#afc2ed97a427306b58e8014dd3194f269":[9,6,1,0,0,1216,4],
 "classmeshlib_1_1std__shared__ptr__MR__BasicUiRenderTask.html":[9,6,0,0,0,1217],
 "classmeshlib_1_1std__shared__ptr__MR__BasicUiRenderTask.html":[9,6,1,0,0,1217],
 "classmeshlib_1_1std__shared__ptr__MR__BasicUiRenderTask.html#a0ecacf5d34060cc34df662596ea3e742":[9,6,0,0,0,1217,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX228 =
 "classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a0e70f1357b6c4a47c815a179b4abbba6":[9,6,0,0,0,1224,12],
 "classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a0e70f1357b6c4a47c815a179b4abbba6":[9,6,1,0,0,1224,12],
 "classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a12eb6769ce9e4e10375993e30fc73c2e":[9,6,0,0,0,1224,1],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a12eb6769ce9e4e10375993e30fc73c2e":[9,6,1,0,0,1224,1],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a1353dc780af3d506dee7d9b5299c4d5f":[9,6,0,0,0,1224,5],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a1353dc780af3d506dee7d9b5299c4d5f":[9,6,1,0,0,1224,5],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a142236ddf6836be9b8c58667ff73eed8":[9,6,0,0,0,1224,3],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a142236ddf6836be9b8c58667ff73eed8":[9,6,1,0,0,1224,3]
+"classmeshlib_1_1std__shared__ptr__MR__ChangeLabelAction.html#a12eb6769ce9e4e10375993e30fc73c2e":[9,6,1,0,0,1224,1]
 };

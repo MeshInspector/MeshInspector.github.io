@@ -1,5 +1,8 @@
 var NAVTREEINDEX166 =
 {
+"std__optional__MR__VertScalars_8h.html#af59d21bfd44bdf61bf9786e0fbe2b1f3":[9,2,2,0,0,0,0,2,262,5],
+"std__optional__MR__VertScalars_8h_source.html":[9,2,2,0,0,0,0,2,262],
+"std__optional__double_8h.html":[9,2,2,0,0,0,0,2,216],
 "std__optional__double_8h.html#a040a147bb286d9150ebe790e6a6c6c80":[9,2,2,0,0,0,0,2,216,1],
 "std__optional__double_8h.html#a0459c4450cd6cbd85bb1af0a9cd859e1":[9,2,2,0,0,0,0,2,216,6],
 "std__optional__double_8h.html#a3c98e22a3f579a685a677e5dc2f0d624":[9,2,2,0,0,0,0,2,216,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX166 =
 "std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a47c4b734351b10d7bb5c09f5d87d8274":[9,2,2,0,0,0,0,2,305,5],
 "std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a68135dabc0de9350d630cd8665ba35b8":[9,2,2,0,0,0,0,2,305,8],
 "std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a75e15f0aac8f7efc2cb7994eb54c1f94":[9,2,2,0,0,0,0,2,305,11],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#aa777714f1b2bca8e621968410c2562bf":[9,2,2,0,0,0,0,2,305,10],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#aaf9eac10de0ad121c87de6ebfaf42816":[9,2,2,0,0,0,0,2,305,12],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#abc518ac37814978fef678a4f5ce67363":[9,2,2,0,0,0,0,2,305,6],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#ac433115c50ab48d98d1b1efb8f0caaf7":[9,2,2,0,0,0,0,2,305,3]
+"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#aa777714f1b2bca8e621968410c2562bf":[9,2,2,0,0,0,0,2,305,10]
 };

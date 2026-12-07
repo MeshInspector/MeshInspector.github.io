@@ -1,5 +1,11 @@
 var NAVTREEINDEX184 =
 {
+"classmrmeshpy_1_1SphereObject.html#aaf02f7d1b6182f887248f9444d29a148":[9,1,1,0,1,2229,0],
+"classmrmeshpy_1_1SphereObject.html#abefb167157a696085188d4f4382862a9":[9,1,0,0,2,2229,1],
+"classmrmeshpy_1_1SphereObject.html#abefb167157a696085188d4f4382862a9":[9,1,1,0,1,2229,1],
+"classmrmeshpy_1_1SphereParams.html":[9,1,0,0,2,2230],
+"classmrmeshpy_1_1SphereParams.html":[9,1,1,0,1,2230],
+"classmrmeshpy_1_1SphereParams.html#a067b5a19676ff45407f993601f874c84":[9,1,0,0,2,2230,2],
 "classmrmeshpy_1_1SphereParams.html#a067b5a19676ff45407f993601f874c84":[9,1,1,0,1,2230,2],
 "classmrmeshpy_1_1SphereParams.html#ad544ff7cf49b6cf3a166aa6a701a0a69":[9,1,0,0,2,2230,0],
 "classmrmeshpy_1_1SphereParams.html#ad544ff7cf49b6cf3a166aa6a701a0a69":[9,1,1,0,1,2230,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX184 =
 "classmrmeshpy_1_1SurfaceDistanceBuilder.html#a9f780d6e17e3a0d66f91240a222b86a5":[9,1,1,0,1,2492,1],
 "classmrmeshpy_1_1SurfaceDistanceBuilder.html#adb8fc078cb01996eb9d5e55793ddf5ae":[9,1,0,0,2,2492,3],
 "classmrmeshpy_1_1SurfaceDistanceBuilder.html#adb8fc078cb01996eb9d5e55793ddf5ae":[9,1,1,0,1,2492,3],
-"classmrmeshpy_1_1SurfaceDistanceBuilder.html#adcd4f838e34e12d021539e19a0c595d2":[9,1,0,0,2,2492,0],
-"classmrmeshpy_1_1SurfaceDistanceBuilder.html#adcd4f838e34e12d021539e19a0c595d2":[9,1,1,0,1,2492,0],
-"classmrmeshpy_1_1SymMatrix2b.html":[9,1,0,0,2,2494],
-"classmrmeshpy_1_1SymMatrix2b.html":[9,1,1,0,1,2494],
-"classmrmeshpy_1_1SymMatrix2b.html#a1b220523ff7a62fc3ae94712e7e87d3b":[9,1,0,0,2,2494,8],
-"classmrmeshpy_1_1SymMatrix2b.html#a1b220523ff7a62fc3ae94712e7e87d3b":[9,1,1,0,1,2494,8],
-"classmrmeshpy_1_1SymMatrix2b.html#a30b763f0fd874f3f48660fc64f2fce97":[9,1,0,0,2,2494,12]
+"classmrmeshpy_1_1SurfaceDistanceBuilder.html#adcd4f838e34e12d021539e19a0c595d2":[9,1,0,0,2,2492,0]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX242 =
 {
+"classmeshlib_1_1std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial144e477f944c7027e8cef28cf0d801cf.html#a6568ab75857080dca1b5362b73eee2a0":[9,6,0,0,0,1326,0],
+"classmeshlib_1_1std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial144e477f944c7027e8cef28cf0d801cf.html#a6568ab75857080dca1b5362b73eee2a0":[9,6,1,0,0,1326,0],
+"classmeshlib_1_1std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial144e477f944c7027e8cef28cf0d801cf.html#a68c49e3c8fd5fc4aa8a406edc093481a":[9,6,0,0,0,1326,24],
+"classmeshlib_1_1std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial144e477f944c7027e8cef28cf0d801cf.html#a68c49e3c8fd5fc4aa8a406edc093481a":[9,6,1,0,0,1326,24],
 "classmeshlib_1_1std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial144e477f944c7027e8cef28cf0d801cf.html#a6a56f11368a351635da07606feb09277":[9,6,0,0,0,1326,21],
 "classmeshlib_1_1std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial144e477f944c7027e8cef28cf0d801cf.html#a6a56f11368a351635da07606feb09277":[9,6,1,0,0,1326,21],
 "classmeshlib_1_1std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial144e477f944c7027e8cef28cf0d801cf.html#a76e87fa742f6d4f74f83936f294a3055":[9,6,0,0,0,1326,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX242 =
 "classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a082d929ea58a7b55bf1efbab14427ba3":[9,6,0,0,0,1331,16],
 "classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a082d929ea58a7b55bf1efbab14427ba3":[9,6,1,0,0,1331,16],
 "classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a089a42df6de2573080cd873f755b004b":[9,6,0,0,0,1331,12],
-"classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a089a42df6de2573080cd873f755b004b":[9,6,1,0,0,1331,12],
-"classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a0f44716d1e50a8d2d890ec1bbc4e99f1":[9,6,0,0,0,1331,8],
-"classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a0f44716d1e50a8d2d890ec1bbc4e99f1":[9,6,1,0,0,1331,8],
-"classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a14f34a30ef3aef84f18e65f3f8461c73":[9,6,0,0,0,1331,3],
-"classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a14f34a30ef3aef84f18e65f3f8461c73":[9,6,1,0,0,1331,3]
+"classmeshlib_1_1std__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a089a42df6de2573080cd873f755b004b":[9,6,1,0,0,1331,12]
 };

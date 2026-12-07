@@ -1,5 +1,9 @@
 var NAVTREEINDEX187 =
 {
+"classmeshlib_1_1VoxelBitSet.html#aa55a8a67d74a1dafd3c3360c007de012":[9,6,0,0,0,1760,8],
+"classmeshlib_1_1VoxelBitSet.html#aa55a8a67d74a1dafd3c3360c007de012":[9,6,1,0,0,1760,8],
+"classmeshlib_1_1VoxelBitSet.html#aa6c184e167cf975d3145e7f85ffd7472":[9,6,0,0,0,1760,6],
+"classmeshlib_1_1VoxelBitSet.html#aa6c184e167cf975d3145e7f85ffd7472":[9,6,1,0,0,1760,6],
 "classmeshlib_1_1VoxelBitSet.html#aab16efd142e522b0fb63174b53277240":[9,6,0,0,0,1760,52],
 "classmeshlib_1_1VoxelBitSet.html#aab16efd142e522b0fb63174b53277240":[9,6,1,0,0,1760,52],
 "classmeshlib_1_1VoxelBitSet.html#aad36459d7f9cd27aaa677a6dd11f9e5f":[9,6,0,0,0,1760,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX187 =
 "classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#a0e23244bfefda57d1f47b60210957020":[9,6,0,0,0,1774,2],
 "classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#a0e23244bfefda57d1f47b60210957020":[9,6,1,0,0,1774,2],
 "classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#a4519067c173fded05e8a492836b190ab":[9,6,0,0,0,1774,0],
-"classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#a4519067c173fded05e8a492836b190ab":[9,6,1,0,0,1774,0],
-"classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#a5bea566f152ac95c812d3e33526719c8":[9,6,0,0,0,1774,3],
-"classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#a5bea566f152ac95c812d3e33526719c8":[9,6,1,0,0,1774,3],
-"classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#ae5a754a265d661233ca44a39e8935e27":[9,6,0,0,0,1774,1],
-"classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#ae5a754a265d661233ca44a39e8935e27":[9,6,1,0,0,1774,1]
+"classmeshlib_1_1VoxelTraits__MR__FloatGrid.html#a4519067c173fded05e8a492836b190ab":[9,6,1,0,0,1774,0]
 };

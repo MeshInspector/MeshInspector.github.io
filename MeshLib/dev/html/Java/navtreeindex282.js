@@ -1,5 +1,9 @@
 var NAVTREEINDEX282 =
 {
+"classmeshlib_1_1triangulationhelpers_1_1Settings.html#a113f6e6dc69eeb5d9453ee1e7fef4017":[9,6,0,0,0,33,2,24],
+"classmeshlib_1_1triangulationhelpers_1_1Settings.html#a113f6e6dc69eeb5d9453ee1e7fef4017":[9,6,1,0,0,33,2,24],
+"classmeshlib_1_1triangulationhelpers_1_1Settings.html#a1c0f582b88e98d14c3fe92cdb51fe421":[9,6,0,0,0,33,2,5],
+"classmeshlib_1_1triangulationhelpers_1_1Settings.html#a1c0f582b88e98d14c3fe92cdb51fe421":[9,6,1,0,0,33,2,5],
 "classmeshlib_1_1triangulationhelpers_1_1Settings.html#a3b59f3040cee7f6755cf70950cef38ee":[9,6,0,0,0,33,2,15],
 "classmeshlib_1_1triangulationhelpers_1_1Settings.html#a3b59f3040cee7f6755cf70950cef38ee":[9,6,1,0,0,33,2,15],
 "classmeshlib_1_1triangulationhelpers_1_1Settings.html#a59ca2a0af7fee6ef8e32d083cdb0298b":[9,6,0,0,0,33,2,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX282 =
 "classmeshlib_1_1voxelssave_1_1SavingSettings.html#a8fbe60f9b7bac2d55bb43138ce5bfc05":[9,6,0,0,0,35,1,3],
 "classmeshlib_1_1voxelssave_1_1SavingSettings.html#a8fbe60f9b7bac2d55bb43138ce5bfc05":[9,6,1,0,0,35,1,3],
 "classmeshlib_1_1voxelssave_1_1SavingSettings.html#ab02c3666e14e955332c4d09a1a07e05a":[9,6,0,0,0,35,1,12],
-"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ab02c3666e14e955332c4d09a1a07e05a":[9,6,1,0,0,35,1,12],
-"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad186ccaa4f124445caa3f2508920e19a":[9,6,0,0,0,35,1,1],
-"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad186ccaa4f124445caa3f2508920e19a":[9,6,1,0,0,35,1,1],
-"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad312dec7095a268c622b4a9ee6a3263f":[9,6,0,0,0,35,1,8],
-"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad312dec7095a268c622b4a9ee6a3263f":[9,6,1,0,0,35,1,8]
+"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ab02c3666e14e955332c4d09a1a07e05a":[9,6,1,0,0,35,1,12]
 };

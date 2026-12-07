@@ -1,5 +1,8 @@
 var NAVTREEINDEX164 =
 {
+"std__optional__MR__Edges_8h.html#a28d46b5c8978cd24ce478353f6fc1ebb":[9,2,2,0,0,0,0,2,229,9],
+"std__optional__MR__Edges_8h.html#a38eca7c0c8f4287dc0c6e7c4617bbc04":[9,2,2,0,0,0,0,2,229,12],
+"std__optional__MR__Edges_8h.html#a48fc421e66e7a246a9e7d13561c2a45f":[9,2,2,0,0,0,0,2,229,10],
 "std__optional__MR__Edges_8h.html#a91b5c041c64670c2d3e14201a1d65442":[9,2,2,0,0,0,0,2,229,7],
 "std__optional__MR__Edges_8h.html#a955836d785e012c25547ac7cab821b65":[9,2,2,0,0,0,0,2,229,0],
 "std__optional__MR__Edges_8h.html#aa15bfbe01e51479f701084bb3b64944c":[9,2,2,0,0,0,0,2,229,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX164 =
 "std__optional__MR__PolylineIntersectionResult2_8h.html#aab8ca47902d7c4c1ac19071c75ac56d3":[9,2,2,0,0,0,0,2,245,4],
 "std__optional__MR__PolylineIntersectionResult2_8h.html#ad3264ceeed199d92fdebc3fa148a4cc7":[9,2,2,0,0,0,0,2,245,1],
 "std__optional__MR__PolylineIntersectionResult2_8h_source.html":[9,2,2,0,0,0,0,2,245],
-"std__optional__MR__SignedDistanceToMeshResult_8h.html":[9,2,2,0,0,0,0,2,246],
-"std__optional__MR__SignedDistanceToMeshResult_8h.html#a161d8e449886927b2605d802e650e616":[9,2,2,0,0,0,0,2,246,4],
-"std__optional__MR__SignedDistanceToMeshResult_8h.html#a2fe07979d378f2957cd1e14dedb59b8e":[9,2,2,0,0,0,0,2,246,12],
-"std__optional__MR__SignedDistanceToMeshResult_8h.html#a31751180fa24dc5f4eacbc3737c93080":[9,2,2,0,0,0,0,2,246,0]
+"std__optional__MR__SignedDistanceToMeshResult_8h.html":[9,2,2,0,0,0,0,2,246]
 };

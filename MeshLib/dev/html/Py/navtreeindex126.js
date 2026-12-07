@@ -1,5 +1,7 @@
 var NAVTREEINDEX126 =
 {
+"classmrmeshpy_1_1EdgeColors.html#a28eb61b3ad621ff66299df01e3a40fc8":[9,1,1,0,1,1560,1],
+"classmrmeshpy_1_1EdgeColors.html#a33fa0d520e27774fc2ef9e7d894a7312":[9,1,0,0,2,1560,16],
 "classmrmeshpy_1_1EdgeColors.html#a33fa0d520e27774fc2ef9e7d894a7312":[9,1,1,0,1,1560,16],
 "classmrmeshpy_1_1EdgeColors.html#a3b4061f9cce30334cad52e7a400e3cd9":[9,1,0,0,2,1560,34],
 "classmrmeshpy_1_1EdgeColors.html#a3b4061f9cce30334cad52e7a400e3cd9":[9,1,1,0,1,1560,34],
@@ -247,7 +249,5 @@ var NAVTREEINDEX126 =
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#aefe82a14b4403cc78140c03d2709a494":[9,1,1,0,1,1566,2],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#af621f97d579fbb26fcc7cd05769efafa":[9,1,0,0,2,1566,9],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#af621f97d579fbb26fcc7cd05769efafa":[9,1,1,0,1,1566,9],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty_1_1ConstReachedVert.html":[9,1,0,0,2,1566,0],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty_1_1ConstReachedVert.html":[9,1,1,0,1,1566,0],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty_1_1ConstReachedVert.html#a13137f473359f07bd18cea06a23d6694":[9,1,0,0,2,1566,0,3]
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty_1_1ConstReachedVert.html":[9,1,0,0,2,1566,0]
 };

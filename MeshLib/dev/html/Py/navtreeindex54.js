@@ -1,5 +1,7 @@
 var NAVTREEINDEX54 =
 {
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#a1d596a54d75840dfc4109c1976984041":[9,1,1,0,1,1078,10],
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#a217aceb0970ad5a60c53a99e739628b0":[9,1,0,0,2,1078,5],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#a217aceb0970ad5a60c53a99e739628b0":[9,1,1,0,1,1078,5],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#a295cd400209d2a58287dcd8eefcef91e":[9,1,0,0,2,1078,8],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#a295cd400209d2a58287dcd8eefcef91e":[9,1,1,0,1,1078,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX54 =
 "classmrmeshpy_1_1ConstOffsetContoursOrigins.html#a502c950f4593f871a46ea50028339bc0":[9,1,1,0,1,1094,4],
 "classmrmeshpy_1_1ConstOffsetContoursOrigins.html#a531a4ccd299d481fc33cf30942de0c81":[9,1,0,0,2,1094,6],
 "classmrmeshpy_1_1ConstOffsetContoursOrigins.html#a531a4ccd299d481fc33cf30942de0c81":[9,1,1,0,1,1094,6],
-"classmrmeshpy_1_1ConstOffsetContoursOrigins.html#a958b45acb22f3fe91835d73d34a5aae3":[9,1,0,0,2,1094,7],
-"classmrmeshpy_1_1ConstOffsetContoursOrigins.html#a958b45acb22f3fe91835d73d34a5aae3":[9,1,1,0,1,1094,7],
-"classmrmeshpy_1_1ConstOffsetContoursOrigins.html#abbdd764551acd9635ce0983ddd34b518":[9,1,0,0,2,1094,3]
+"classmrmeshpy_1_1ConstOffsetContoursOrigins.html#a958b45acb22f3fe91835d73d34a5aae3":[9,1,0,0,2,1094,7]
 };

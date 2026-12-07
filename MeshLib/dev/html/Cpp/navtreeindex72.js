@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1Polyline.html#aeaa90b34cd74ab76a35694d438baaf65":[9,0,0,14,1,29],
 "structMR_1_1Polyline.html#aee0339a19861aa52dd86eceea3e805b8":[9,0,0,14,1,32],
 "structMR_1_1Polyline.html#af24fd643f0d6cd970d26dccd51949a93":[9,0,0,14,1,31],
 "structMR_1_1PolylineComponents_1_1LargeByLengthComponentsSettings.html":[9,0,0,19,488],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1SegmEndColors.html":[9,0,0,19,874],
 "structMR_1_1SegmPoint.html":[9,0,0,0,28],
 "structMR_1_1SegmPoint.html":[9,0,0,19,535],
-"structMR_1_1SegmentSegmentIntersectResult.html":[9,0,0,19,505],
-"structMR_1_1SelfIntersections_1_1Settings.html":[9,0,0,19,282]
+"structMR_1_1SegmentSegmentIntersectResult.html":[9,0,0,19,505]
 };

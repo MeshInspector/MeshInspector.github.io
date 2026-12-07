@@ -1,5 +1,7 @@
 var NAVTREEINDEX102 =
 {
+"classmrmeshpy_1_1Const__std__vector__CNCMachineSettings__RotationAxisName.html#a0277e7d3d32da75df23bc6cd99ef64e2":[9,1,1,0,1,363,7],
+"classmrmeshpy_1_1Const__std__vector__CNCMachineSettings__RotationAxisName.html#a30c18ba38aca868c3d116fa251b8765d":[9,1,0,0,2,363,10],
 "classmrmeshpy_1_1Const__std__vector__CNCMachineSettings__RotationAxisName.html#a30c18ba38aca868c3d116fa251b8765d":[9,1,1,0,1,363,10],
 "classmrmeshpy_1_1Const__std__vector__CNCMachineSettings__RotationAxisName.html#a4fc8668114db0b1e811990682e3a86fd":[9,1,0,0,2,363,0],
 "classmrmeshpy_1_1Const__std__vector__CNCMachineSettings__RotationAxisName.html#a4fc8668114db0b1e811990682e3a86fd":[9,1,1,0,1,363,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX102 =
 "classmrmeshpy_1_1Const__std__vector__FaceFace.html#a32f257961f802ae33cf25abbd8371f28":[9,1,1,0,1,375,5],
 "classmrmeshpy_1_1Const__std__vector__FaceFace.html#a50b91b5d13710949aa7a7b66d96d8ed2":[9,1,0,0,2,375,3],
 "classmrmeshpy_1_1Const__std__vector__FaceFace.html#a50b91b5d13710949aa7a7b66d96d8ed2":[9,1,1,0,1,375,3],
-"classmrmeshpy_1_1Const__std__vector__FaceFace.html#a5cb80c1f59151a191d961dbaa9bbab58":[9,1,0,0,2,375,0],
-"classmrmeshpy_1_1Const__std__vector__FaceFace.html#a5cb80c1f59151a191d961dbaa9bbab58":[9,1,1,0,1,375,0],
-"classmrmeshpy_1_1Const__std__vector__FaceFace.html#a72bfdfac97ffe29dc65a6a9e67b6df41":[9,1,0,0,2,375,6]
+"classmrmeshpy_1_1Const__std__vector__FaceFace.html#a5cb80c1f59151a191d961dbaa9bbab58":[9,1,0,0,2,375,0]
 };

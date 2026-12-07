@@ -1,5 +1,7 @@
 var NAVTREEINDEX55 =
 {
+"classmrmeshpy_1_1ConstOffsetContoursOrigins.html#a958b45acb22f3fe91835d73d34a5aae3":[9,1,1,0,1,1094,7],
+"classmrmeshpy_1_1ConstOffsetContoursOrigins.html#abbdd764551acd9635ce0983ddd34b518":[9,1,0,0,2,1094,3],
 "classmrmeshpy_1_1ConstOffsetContoursOrigins.html#abbdd764551acd9635ce0983ddd34b518":[9,1,1,0,1,1094,3],
 "classmrmeshpy_1_1ConstOffsetContoursParams.html":[9,1,0,0,2,1095],
 "classmrmeshpy_1_1ConstOffsetContoursParams.html":[9,1,1,0,1,1095],
@@ -247,7 +249,5 @@ var NAVTREEINDEX55 =
 "classmrmeshpy_1_1ConstPartialChangeMeshDataAction.html#ac13ec7f17d70eb6f83fdf01bc0ed7f9e":[9,1,1,0,1,1111,1],
 "classmrmeshpy_1_1ConstPartialChangeMeshDataAction.html#aef5a06f3059c14f1b5ff4bdb929533c1":[9,1,0,0,2,1111,0],
 "classmrmeshpy_1_1ConstPartialChangeMeshDataAction.html#aef5a06f3059c14f1b5ff4bdb929533c1":[9,1,1,0,1,1111,0],
-"classmrmeshpy_1_1ConstPartialChangeMeshPointsAction.html":[9,1,0,0,2,1112],
-"classmrmeshpy_1_1ConstPartialChangeMeshPointsAction.html":[9,1,1,0,1,1112],
-"classmrmeshpy_1_1ConstPartialChangeMeshPointsAction.html#a18e8134b0e776526e7f33d050b212e58":[9,1,0,0,2,1112,2]
+"classmrmeshpy_1_1ConstPartialChangeMeshPointsAction.html":[9,1,0,0,2,1112]
 };

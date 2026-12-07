@@ -1,5 +1,8 @@
 var NAVTREEINDEX161 =
 {
+"classMR_1_1VoxelsLoad_1_1RawParameters.html":[9,3,0,0,0,2001,9],
+"classMR_1_1VoxelsLoad_1_1RawParameters.html#a2b4d7f21a3f4c1b9ac6c1e0387fec668":[9,3,0,0,0,2001,9,5],
+"classMR_1_1VoxelsLoad_1_1RawParameters.html#a37cf4ee6cb2c27cad9681a696cad8773":[9,3,0,0,0,2001,9,3],
 "classMR_1_1VoxelsLoad_1_1RawParameters.html#a3f1d91f9ad394baeb077d4cd628166c3":[9,3,0,0,0,2001,9,0],
 "classMR_1_1VoxelsLoad_1_1RawParameters.html#a49eb1823e120a7ced25208994cf115b8":[9,3,0,0,0,2001,9,2],
 "classMR_1_1VoxelsLoad_1_1RawParameters.html#a8f1bfe9e25a971d65fc4e867455056ca":[9,3,0,0,0,2001,9,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX161 =
 "classMR_1_1WeightedVertex.html#af33a56c635ecca5917e6df42542cca0d":[9,3,0,0,0,2019,6],
 "classMR_1_1WeightedVertexd.html":[9,3,0,0,0,2020],
 "classMR_1_1WeightedVertexd.html#a11c7921342a8b5d255d7e08188d7d289":[9,3,0,0,0,2020,0],
-"classMR_1_1WeightedVertexd.html#a1bd8705749131c302b6dad25ae3a5a58":[9,3,0,0,0,2020,5],
-"classMR_1_1WeightedVertexd.html#a6a738221621f32e66f13a8bf637e96a6":[9,3,0,0,0,2020,2],
-"classMR_1_1WeightedVertexd.html#a6eb3667cc7cdb1926aec25610d9a8e15":[9,3,0,0,0,2020,6],
-"classMR_1_1WeightedVertexd.html#aa6085973c18336b4963f77fad5508338":[9,3,0,0,0,2020,3]
+"classMR_1_1WeightedVertexd.html#a1bd8705749131c302b6dad25ae3a5a58":[9,3,0,0,0,2020,5]
 };

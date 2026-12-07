@@ -1,0 +1,26 @@
+var MRNarrowConnections_8h =
+[
+    [ "MR_NarrowConnectionsSettings", "MRNarrowConnections_8h.html#a858ff4a94769b756784c2c76f75f1b22", null ],
+    [ "MR_findNarrowConnections", "MRNarrowConnections_8h.html#a1c6390f559fe0f702ca5fa02d337f4b9", null ],
+    [ "MR_NarrowConnectionsSettings_AssignFromAnother", "MRNarrowConnections_8h.html#afdab7dc85fe4e06898c4feae2cb78803", null ],
+    [ "MR_NarrowConnectionsSettings_ConstructFrom", "MRNarrowConnections_8h.html#ae349561069cf4fb450634a6abb291929", null ],
+    [ "MR_NarrowConnectionsSettings_ConstructFromAnother", "MRNarrowConnections_8h.html#a81cbb27555704cf4e42da121f98ab2d2", null ],
+    [ "MR_NarrowConnectionsSettings_DefaultConstruct", "MRNarrowConnections_8h.html#a380de705b38d2ee4c0ba768f050bf5e9", null ],
+    [ "MR_NarrowConnectionsSettings_DefaultConstructArray", "MRNarrowConnections_8h.html#a16d44a9e580ef73044f7ed76a129e296", null ],
+    [ "MR_NarrowConnectionsSettings_Destroy", "MRNarrowConnections_8h.html#a4fe5bb2d0629049a6903150588cacd7b", null ],
+    [ "MR_NarrowConnectionsSettings_DestroyArray", "MRNarrowConnections_8h.html#ac6c1f138aea53d54b8519dbfce03e16c", null ],
+    [ "MR_NarrowConnectionsSettings_Get_findBetweenHoles", "MRNarrowConnections_8h.html#a090c07c95387d83b8a49af51fcb8fbbd", null ],
+    [ "MR_NarrowConnectionsSettings_Get_minAreaBehindFactor", "MRNarrowConnections_8h.html#a0942a5fbf8338ef35e2fbcb0f46c258c", null ],
+    [ "MR_NarrowConnectionsSettings_Get_radius", "MRNarrowConnections_8h.html#a95dfc14f7d494da747e1583e301034dd", null ],
+    [ "MR_NarrowConnectionsSettings_Get_sampleDistanceFactor", "MRNarrowConnections_8h.html#a71d65322e55328928a3a9489645a1679", null ],
+    [ "MR_NarrowConnectionsSettings_GetMutable_findBetweenHoles", "MRNarrowConnections_8h.html#a58a45161c27375d481e0368cf495533a", null ],
+    [ "MR_NarrowConnectionsSettings_GetMutable_minAreaBehindFactor", "MRNarrowConnections_8h.html#ab1d6e312d69a69768a31bc6da6158591", null ],
+    [ "MR_NarrowConnectionsSettings_GetMutable_radius", "MRNarrowConnections_8h.html#a454f2d9a2e556d0e4bc35759b113268f", null ],
+    [ "MR_NarrowConnectionsSettings_GetMutable_sampleDistanceFactor", "MRNarrowConnections_8h.html#ac26017ca0ed86d8d81822a43542d2ec7", null ],
+    [ "MR_NarrowConnectionsSettings_OffsetMutablePtr", "MRNarrowConnections_8h.html#a005948463caeac19f4e3bc9f11e070dc", null ],
+    [ "MR_NarrowConnectionsSettings_OffsetPtr", "MRNarrowConnections_8h.html#a18ad7b02b5a75901096c21b85186cff2", null ],
+    [ "MR_NarrowConnectionsSettings_Set_findBetweenHoles", "MRNarrowConnections_8h.html#ae4adf435727f6829890087437102a2eb", null ],
+    [ "MR_NarrowConnectionsSettings_Set_minAreaBehindFactor", "MRNarrowConnections_8h.html#acc75aff14be63b3c3a773d4a0f61a703", null ],
+    [ "MR_NarrowConnectionsSettings_Set_radius", "MRNarrowConnections_8h.html#a3f95700f5f04c76a81839b34344f7a69", null ],
+    [ "MR_NarrowConnectionsSettings_Set_sampleDistanceFactor", "MRNarrowConnections_8h.html#a78768eb939ff416538d356f52b0d2543", null ]
+];

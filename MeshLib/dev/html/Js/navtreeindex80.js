@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classUndirectedEdgeSetBitIterator.html#a3b33af0c5d7b84043a63b0fdd41c85d7":[9,4,1,0,1455,2],
 "classUndirectedEdgeSetBitIterator.html#a6839af9422e4a3d02f91c1599f456f94":[9,4,1,0,1455,5],
 "classUndirectedEdgeSetBitIterator.html#a7ddc8625fc7c1e2824341b8f9e16c656":[9,4,1,0,1455,0],
 "classUndirectedEdgeSetBitIterator.html#a82d0088069544e66563b04ad809ac1ad":[9,4,1,0,1455,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classVector2i64.html#a3051db6b1afbf9b11f4cb1ecfd4643ec":[9,4,1,0,1477,8],
 "classVector2i64.html#a49b1845427d049c0ffe5360b487fc2d7":[9,4,1,0,1477,4],
 "classVector2i64.html#a5c0582c63b8b8d77c7de8a5242cfde23":[9,4,1,0,1477,10],
-"classVector2i64.html#a72dc0570f8e85e4ce68a1676cc031d84":[9,4,1,0,1477,2],
-"classVector2i64.html#a794da626adfea299f72147b0a627896c":[9,4,1,0,1477,9]
+"classVector2i64.html#a72dc0570f8e85e4ce68a1676cc031d84":[9,4,1,0,1477,2]
 };

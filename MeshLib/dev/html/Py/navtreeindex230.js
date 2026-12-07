@@ -1,5 +1,11 @@
 var NAVTREEINDEX230 =
 {
+"classmrmeshpy_1_1func__void__from__Id__EdgeTag__Id__EdgeTag.html#a6ef2dd7a43bb7e902800383d679839cf":[9,1,1,0,1,1700,0],
+"classmrmeshpy_1_1func__void__from__Id__EdgeTag__Id__EdgeTag__float.html":[9,1,0,0,2,1701],
+"classmrmeshpy_1_1func__void__from__Id__EdgeTag__Id__EdgeTag__float.html":[9,1,1,0,1,1701],
+"classmrmeshpy_1_1func__void__from__Id__EdgeTag__Id__EdgeTag__float.html#a59f57d8f5ec34a1865ebecf6b1b520e0":[9,1,0,0,2,1701,0],
+"classmrmeshpy_1_1func__void__from__Id__EdgeTag__Id__EdgeTag__float.html#a59f57d8f5ec34a1865ebecf6b1b520e0":[9,1,1,0,1,1701,0],
+"classmrmeshpy_1_1func__void__from__Id__GraphEdgeTag__Id__GraphEdgeTag.html":[9,1,0,0,2,1702],
 "classmrmeshpy_1_1func__void__from__Id__GraphEdgeTag__Id__GraphEdgeTag.html":[9,1,1,0,1,1702],
 "classmrmeshpy_1_1func__void__from__Id__GraphEdgeTag__Id__GraphEdgeTag.html#a4dad692ec0305bcf32351d45a9fbc319":[9,1,0,0,2,1702,0],
 "classmrmeshpy_1_1func__void__from__Id__GraphEdgeTag__Id__GraphEdgeTag.html#a4dad692ec0305bcf32351d45a9fbc319":[9,1,1,0,1,1702,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX230 =
 "classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__Id__VertTag__phmap__Hash__Id__VertTag__phm00f40942631704a5358ceae733fe21e3.html#ae575d3df47bf7462fb3a67a071e4c93c":[9,1,1,0,1,2061,1],
 "classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__Id__VertTag__phmap__Hash__Id__VertTag__phm00f40942631704a5358ceae733fe21e3.html#ae650d99515bc6231a8a802d960e48504":[9,1,0,0,2,2061,2],
 "classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__Id__VertTag__phmap__Hash__Id__VertTag__phm00f40942631704a5358ceae733fe21e3.html#ae650d99515bc6231a8a802d960e48504":[9,1,1,0,1,2061,2],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html":[9,1,0,0,2,2062],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html":[9,1,1,0,1,2062],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html#a5d1ccd50d4d2156521f18c1089b31e9d":[9,1,0,0,2,2062,2],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html#a5d1ccd50d4d2156521f18c1089b31e9d":[9,1,1,0,1,2062,2],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html#a7be552231656953cfe806568df767032":[9,1,0,0,2,2062,0],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html#a7be552231656953cfe806568df767032":[9,1,1,0,1,2062,0],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html#a8bde3e564cc5832220b9a00f7c206204":[9,1,0,0,2,2062,1]
+"classmrmeshpy_1_1phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__VertTag__ph0b68f7f3ae05fe3937b15a76ead045ca.html":[9,1,0,0,2,2062]
 };

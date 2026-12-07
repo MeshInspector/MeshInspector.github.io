@@ -1,5 +1,6 @@
 var NAVTREEINDEX101 =
 {
+"classVoxelsLoad_1_1RasterFolderLoadSettings.html#af7ce6f80d2424cf80a08b6990f5e444a":[9,4,0,0,34,3,1],
 "classVoxelsLoad_1_1RasterFolderLoadSettings.html#af7ce6f80d2424cf80a08b6990f5e444a":[9,4,1,0,19,3,1],
 "classVoxelsLoad_1_1RawParameters.html":[9,4,0,0,34,4],
 "classVoxelsLoad_1_1RawParameters.html":[9,4,1,0,19,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX101 =
 "classWeightedVertexd.html#a616bac2127abe91173db909e75e3dc5f":[9,4,1,0,1624,1],
 "classWeightedVertexd.html#a74c7dc19600985ade316181ca90c2360":[9,4,1,0,1624,3],
 "classWeightedVertexd.html#a7d1162b10798cabcbe803523994d2149":[9,4,1,0,1624,2],
-"classWeightedVertexd.html#abbf79e9a904d9497f2494b2b0c4fcf03":[9,4,1,0,1624,4],
-"classWeightedVertexd.html#ac3c48e541698af93459fe25cb9538c7e":[9,4,1,0,1624,5]
+"classWeightedVertexd.html#abbf79e9a904d9497f2494b2b0c4fcf03":[9,4,1,0,1624,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"classUndirectedEdgeBitSet.html#a1fee155bf2be110a1de531898856ac41":[9,4,1,0,1448,30],
 "classUndirectedEdgeBitSet.html#a22c89fa4182f397f945b4e7757f9f365":[9,4,1,0,1448,60],
 "classUndirectedEdgeBitSet.html#a2415e2d9976dea8f6eb600940e19de60":[9,4,1,0,1448,20],
 "classUndirectedEdgeBitSet.html#a247309db1d4b4a9d80214f2cdf45a5b2":[9,4,1,0,1448,56],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "classUndirectedEdgeScalars.html#af5a9f89ec74cee84ab098fbb1455eac7":[9,4,1,0,1454,13],
 "classUndirectedEdgeScalars.html#afebd69d6b1ee78cd802f5e0742dffddd":[9,4,1,0,1454,39],
 "classUndirectedEdgeSetBitIterator.html":[9,4,1,0,1455],
-"classUndirectedEdgeSetBitIterator.html#a0c6acd70b1038c02cd98a53bcb76f5b5":[9,4,1,0,1455,4],
-"classUndirectedEdgeSetBitIterator.html#a3b33af0c5d7b84043a63b0fdd41c85d7":[9,4,1,0,1455,2]
+"classUndirectedEdgeSetBitIterator.html#a0c6acd70b1038c02cd98a53bcb76f5b5":[9,4,1,0,1455,4]
 };

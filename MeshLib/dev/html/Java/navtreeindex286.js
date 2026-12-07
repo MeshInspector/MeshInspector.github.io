@@ -1,5 +1,9 @@
 var NAVTREEINDEX286 =
 {
+"namespacemeshlib_1_1imagetransform.html":[9,6,0,0,0,11],
+"namespacemeshlib_1_1linesload.html":[9,6,0,0,0,12],
+"namespacemeshlib_1_1linessave.html":[9,6,0,0,0,13],
+"namespacemeshlib_1_1locale.html":[9,6,0,0,0,14],
 "namespacemeshlib_1_1meshbuilder.html":[9,6,0,0,0,15],
 "namespacemeshlib_1_1meshcomponents.html":[9,6,0,0,0,16],
 "namespacemeshlib_1_1meshload.html":[9,6,0,0,0,17],
@@ -245,9 +249,5 @@ var NAVTREEINDEX286 =
 "std__optional__std__string_8java.html":[9,6,2,0,0,1,0,0,1146],
 "std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8java.html":[9,6,2,0,0,1,0,0,1147],
 "std__optional__std__vector__MR__ObjVertId_8java.html":[9,6,2,0,0,1,0,0,1148],
-"std__optional__std__vector__MR__SomeLocalTriangulations_8java.html":[9,6,2,0,0,1,0,0,1149],
-"std__optional__std__vector__std__string_8java.html":[9,6,2,0,0,1,0,0,1150],
-"std__ostream_8java.html":[9,6,2,0,0,1,0,0,1151],
-"std__pair__MR__DistanceMap__MR__DistanceMap_8java.html":[9,6,2,0,0,1,0,0,1180],
-"std__pair__MR__EdgeId__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1181]
+"std__optional__std__vector__MR__SomeLocalTriangulations_8java.html":[9,6,2,0,0,1,0,0,1149]
 };

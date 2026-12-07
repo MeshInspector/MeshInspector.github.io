@@ -1,5 +1,7 @@
 var NAVTREEINDEX136 =
 {
+"classmrmeshpy_1_1FitBSplineSurfaceToMeshSettings.html#a76f48a1631ca5395e57137fd62908767":[9,1,1,0,1,1623,2],
+"classmrmeshpy_1_1FitBSplineSurfaceToMeshSettings.html#a87516314aa168761daeba7416ae50ebd":[9,1,0,0,2,1623,3],
 "classmrmeshpy_1_1FitBSplineSurfaceToMeshSettings.html#a87516314aa168761daeba7416ae50ebd":[9,1,1,0,1,1623,3],
 "classmrmeshpy_1_1FitBSplineSurfaceToMeshSettings.html#aa1b275e42598056e6e576c882a13cc3b":[9,1,0,0,2,1623,5],
 "classmrmeshpy_1_1FitBSplineSurfaceToMeshSettings.html#aa1b275e42598056e6e576c882a13cc3b":[9,1,1,0,1,1623,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX136 =
 "classmrmeshpy_1_1FixUndercuts_1_1FixParams.html#a6a391378d9c66ef152a9feecfd0f4705":[9,1,1,0,1,1629,6,14],
 "classmrmeshpy_1_1FixUndercuts_1_1FixParams.html#a6de6384dd4ce68168bd45a01c66e7bb5":[9,1,0,0,2,1629,6,0],
 "classmrmeshpy_1_1FixUndercuts_1_1FixParams.html#a6de6384dd4ce68168bd45a01c66e7bb5":[9,1,1,0,1,1629,6,0],
-"classmrmeshpy_1_1FixUndercuts_1_1FixParams.html#a758e94204097a6687e5ff5c37cd525ca":[9,1,0,0,2,1629,6,8],
-"classmrmeshpy_1_1FixUndercuts_1_1FixParams.html#a758e94204097a6687e5ff5c37cd525ca":[9,1,1,0,1,1629,6,8],
-"classmrmeshpy_1_1FixUndercuts_1_1FixParams.html#a9ec687ac194321ebcadb06578cdfe401":[9,1,0,0,2,1629,6,5]
+"classmrmeshpy_1_1FixUndercuts_1_1FixParams.html#a758e94204097a6687e5ff5c37cd525ca":[9,1,0,0,2,1629,6,8]
 };

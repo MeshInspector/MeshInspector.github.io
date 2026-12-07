@@ -95,7 +95,7 @@ var NAVTREEINDEX9 =
 "classMR_1_1IFastWindingNumber.html":[9,0,0,19,237],
 "classMR_1_1IFastWindingNumberByParts.html":[9,0,0,19,239],
 "classMR_1_1IFillContours2DPlanCache.html":[9,0,0,19,274],
-"classMR_1_1IICPTreeIndexer.html":[9,0,0,19,412],
+"classMR_1_1IICPTreeIndexer.html":[9,0,0,19,411],
 "classMR_1_1IPluginUpdate.html":[9,0,0,19,790],
 "classMR_1_1IPointsProjector.html":[9,0,0,1,34],
 "classMR_1_1IPointsProjector.html#a29ce251481d5cecc23a88a19a389df7b":[9,0,0,1,34,6],

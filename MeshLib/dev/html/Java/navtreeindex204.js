@@ -1,5 +1,9 @@
 var NAVTREEINDEX204 =
 {
+"classmeshlib_1_1nesting_1_1BoxNestingParams.html":[9,6,0,0,0,19,2],
+"classmeshlib_1_1nesting_1_1BoxNestingParams.html":[9,6,1,0,0,19,2],
+"classmeshlib_1_1nesting_1_1BoxNestingParams.html#a37b1f0f251eb9afe7ab2ee470d2d1699":[9,6,0,0,0,19,2,6],
+"classmeshlib_1_1nesting_1_1BoxNestingParams.html#a37b1f0f251eb9afe7ab2ee470d2d1699":[9,6,1,0,0,19,2,6],
 "classmeshlib_1_1nesting_1_1BoxNestingParams.html#a459955c6b94df129245f7345e9959699":[9,6,0,0,0,19,2,5],
 "classmeshlib_1_1nesting_1_1BoxNestingParams.html#a459955c6b94df129245f7345e9959699":[9,6,1,0,0,19,2,5],
 "classmeshlib_1_1nesting_1_1BoxNestingParams.html#a63aa2bdd9a721bf822a715e710b5cf53":[9,6,0,0,0,19,2,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX204 =
 "classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html":[9,6,0,0,0,22,3],
 "classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html":[9,6,1,0,0,22,3],
 "classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html#a31549b169d9fd09dfb4747fd41b69f8e":[9,6,0,0,0,22,3,7],
-"classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html#a31549b169d9fd09dfb4747fd41b69f8e":[9,6,1,0,0,22,3,7],
-"classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html#a5f5c40888e0f806b10cdc41bad98a2e8":[9,6,0,0,0,22,3,5],
-"classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html#a5f5c40888e0f806b10cdc41bad98a2e8":[9,6,1,0,0,22,3,5],
-"classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html#a8c67f556fb053249f91684ac323aadc7":[9,6,0,0,0,22,3,2],
-"classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html#a8c67f556fb053249f91684ac323aadc7":[9,6,1,0,0,22,3,2]
+"classmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__EdgeId__MR__EdgeId__phmap__Hash__MR__EdgeId5a52e938ba12b789188bf2fe2efa7bf9.html#a31549b169d9fd09dfb4747fd41b69f8e":[9,6,1,0,0,22,3,7]
 };

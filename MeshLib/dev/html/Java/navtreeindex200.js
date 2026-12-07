@@ -1,5 +1,9 @@
 var NAVTREEINDEX200 =
 {
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#aed811ac6e9df91500bd01a5002628f27":[9,6,0,0,0,3,1,7,3],
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#aed811ac6e9df91500bd01a5002628f27":[9,6,1,0,0,3,1,7,3],
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html":[9,6,0,0,0,3,1,8],
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html":[9,6,1,0,0,3,1,8],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a53bac78552ebf863cfb65c2ec26101e9":[9,6,0,0,0,3,1,8,0],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a53bac78552ebf863cfb65c2ec26101e9":[9,6,1,0,0,3,1,8,0],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a67a3e7cba2089f5de5785b6e2737c792":[9,6,0,0,0,3,1,8,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX200 =
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#a644d216f89872adc2e7351ceb48e1e9d":[9,6,0,0,0,5,4,4],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#a644d216f89872adc2e7351ceb48e1e9d":[9,6,1,0,0,5,4,4],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ab173af5356ceaaaed2e6069099292c3f":[9,6,0,0,0,5,4,0],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ab173af5356ceaaaed2e6069099292c3f":[9,6,1,0,0,5,4,0],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac2a0cddfad0111f76d156c32d6b347c2":[9,6,0,0,0,5,4,9],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac2a0cddfad0111f76d156c32d6b347c2":[9,6,1,0,0,5,4,9],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac7742ddd0e66871d1ce583f900461f09":[9,6,0,0,0,5,4,12],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac7742ddd0e66871d1ce583f900461f09":[9,6,1,0,0,5,4,12]
+"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ab173af5356ceaaaed2e6069099292c3f":[9,6,1,0,0,5,4,0]
 };

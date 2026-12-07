@@ -1,5 +1,6 @@
 var NAVTREEINDEX116 =
 {
+"classstd__pair__const__MR__RegionId__MR__RegionId.html#a7e2088cf090650206fff03f8449f8682":[9,4,1,0,1027,1],
 "classstd__pair__const__MR__RegionId__MR__RegionId.html#a9ab4c4fe66804289b2a85804f8b0a579":[9,4,1,0,1027,0],
 "classstd__pair__const__MR__RegionId__MR__RegionId.html#ab20cabd682bd4e20e38a69ce0cfa8185":[9,4,1,0,1027,4],
 "classstd__pair__const__MR__RegionId__MR__RegionId.html#ad136abdf24d5939b00071632991c29d7":[9,4,1,0,1027,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX116 =
 "classstd__shared__ptr__MR__AngleMeasurementObject.html#ad00572af54720b55b83108bcfc9f5801":[9,4,1,0,1078,0],
 "classstd__shared__ptr__MR__AngleMeasurementObject.html#ae4f30217cd74072ddba79508958decaf":[9,4,1,0,1078,5],
 "classstd__shared__ptr__MR__AngleMeasurementObject.html#ae565170dac5084d950529e316be6fc66":[9,4,1,0,1078,4],
-"classstd__shared__ptr__MR__AngleMeasurementObject.html#aeb9f43d7867ea020ee24c526c405eda6":[9,4,1,0,1078,7],
-"classstd__shared__ptr__MR__BasicUiRenderTask.html":[9,4,1,0,1079]
+"classstd__shared__ptr__MR__AngleMeasurementObject.html#aeb9f43d7867ea020ee24c526c405eda6":[9,4,1,0,1078,7]
 };

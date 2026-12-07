@@ -1,5 +1,9 @@
 var NAVTREEINDEX276 =
 {
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#af49df092b04b491e40e17abd3586813f":[9,6,0,0,0,1499,1],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#af49df092b04b491e40e17abd3586813f":[9,6,1,0,0,1499,1],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__HistoryAction.html":[9,6,0,0,0,1500],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__HistoryAction.html":[9,6,1,0,0,1500],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__HistoryAction.html#a0d7ba802fc62cff990e3a9fd3aba2645":[9,6,0,0,0,1500,2],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__HistoryAction.html#a0d7ba802fc62cff990e3a9fd3aba2645":[9,6,1,0,0,1500,2],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__HistoryAction.html#a13bbb1f36240facef08c5ac21b1b39df":[9,6,0,0,0,1500,16],
@@ -245,9 +249,5 @@ var NAVTREEINDEX276 =
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a229d635e4c6a323e675d1b40cb0f6ed3":[9,6,0,0,0,1505,11],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a229d635e4c6a323e675d1b40cb0f6ed3":[9,6,1,0,0,1505,11],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a2c23ca9acdae0781857a5d6a3ed2c177":[9,6,0,0,0,1505,4],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a2c23ca9acdae0781857a5d6a3ed2c177":[9,6,1,0,0,1505,4],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a30adb85637c52382fb4480c417ea4060":[9,6,0,0,0,1505,12],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a30adb85637c52382fb4480c417ea4060":[9,6,1,0,0,1505,12],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a47361ccdb842ff18230c98d6b5667dd4":[9,6,0,0,0,1505,16],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a47361ccdb842ff18230c98d6b5667dd4":[9,6,1,0,0,1505,16]
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a2c23ca9acdae0781857a5d6a3ed2c177":[9,6,1,0,0,1505,4]
 };

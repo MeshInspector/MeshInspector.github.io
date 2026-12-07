@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"classstd__optional__std__vector__MR__ObjVertId.html#abc12ccc81b8297296d1c34ed681200c9":[9,4,1,0,1013,4],
 "classstd__optional__std__vector__MR__ObjVertId.html#ac72d463d6dc85f4971ac9cbb7db1186d":[9,4,1,0,1013,2],
 "classstd__optional__std__vector__MR__ObjVertId.html#affb6379c36e5ee234bc75d74780ba335":[9,4,1,0,1013,7],
 "classstd__optional__std__vector__MR__SomeLocalTriangulations.html":[9,4,1,0,1014],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "classstd__pair__const__MR__PixelId__MR__PixelId.html#aeadb3f86723aef48a65f51bf3671e5d6":[9,4,1,0,1026,3],
 "classstd__pair__const__MR__RegionId__MR__RegionId.html":[9,4,1,0,1027],
 "classstd__pair__const__MR__RegionId__MR__RegionId.html#a276fbd6a72ec49ea9473fa4674f7fe75":[9,4,1,0,1027,3],
-"classstd__pair__const__MR__RegionId__MR__RegionId.html#a73b59f735db713dccf5339e23f865526":[9,4,1,0,1027,2],
-"classstd__pair__const__MR__RegionId__MR__RegionId.html#a7e2088cf090650206fff03f8449f8682":[9,4,1,0,1027,1]
+"classstd__pair__const__MR__RegionId__MR__RegionId.html#a73b59f735db713dccf5339e23f865526":[9,4,1,0,1027,2]
 };

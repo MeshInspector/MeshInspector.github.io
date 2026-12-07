@@ -2965,9 +2965,6 @@ var hierarchy =
     [ "mrmeshpy.ConstMoveMeshToVoxelMaxDerivSettings", "classmrmeshpy_1_1ConstMoveMeshToVoxelMaxDerivSettings.html", [
       [ "mrmeshpy.MoveMeshToVoxelMaxDerivSettings", "classmrmeshpy_1_1MoveMeshToVoxelMaxDerivSettings.html", null ]
     ] ],
-    [ "mrmeshpy.ConstMultiBoundaryNeighborhoodsSettings", "classmrmeshpy_1_1ConstMultiBoundaryNeighborhoodsSettings.html", [
-      [ "mrmeshpy.MultiBoundaryNeighborhoodsSettings", "classmrmeshpy_1_1MultiBoundaryNeighborhoodsSettings.html", null ]
-    ] ],
     [ "mrmeshpy.ConstMultiRayMeshIntersectResult", "classmrmeshpy_1_1ConstMultiRayMeshIntersectResult.html", [
       [ "mrmeshpy.MultiRayMeshIntersectResult", "classmrmeshpy_1_1MultiRayMeshIntersectResult.html", null ]
     ] ],
@@ -2994,6 +2991,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.MeshSave.ConstNamedXfMesh", "classmrmeshpy_1_1MeshSave_1_1ConstNamedXfMesh.html", [
       [ "mrmeshpy.MeshSave.NamedXfMesh", "classmrmeshpy_1_1MeshSave_1_1NamedXfMesh.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstNarrowConnectionsSettings", "classmrmeshpy_1_1ConstNarrowConnectionsSettings.html", [
+      [ "mrmeshpy.NarrowConnectionsSettings", "classmrmeshpy_1_1NarrowConnectionsSettings.html", null ]
     ] ],
     [ "mrmeshpy.ConstNarrowNeckSegmentPolicy", "classmrmeshpy_1_1ConstNarrowNeckSegmentPolicy.html", [
       [ "mrmeshpy.NarrowNeckSegmentPolicy", "classmrmeshpy_1_1NarrowNeckSegmentPolicy.html", null ]

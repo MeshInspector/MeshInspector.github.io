@@ -1,5 +1,6 @@
 var NAVTREEINDEX141 =
 {
+"classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#af96ad94817f7d64d3568c653508b5749":[9,4,1,0,1356,1],
 "classstd__vector__std__shared__ptr__MR__ObjectLines.html":[9,4,1,0,1357],
 "classstd__vector__std__shared__ptr__MR__ObjectLines.html#a0817b93270078d87b2ce3707bd1d5785":[9,4,1,0,1357,9],
 "classstd__vector__std__shared__ptr__MR__ObjectLines.html#a10aa6d37a861ae8040ece77cbf22bde7":[9,4,1,0,1357,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX141 =
 "classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a91fcd471891c3ab2d5987acadbd9c532":[9,4,1,0,1366,16],
 "classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#aa780dc041ad2db278e0e4589694f1394":[9,4,1,0,1366,1],
 "classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#aac487c5677648da74cf5d328c8562385":[9,4,1,0,1366,13],
-"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#ac0aa65f1d30786b7e5bccdec1fcaf4a2":[9,4,1,0,1366,18],
-"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#aca9e6f185dbfdeb9a1f55f4d07efabb3":[9,4,1,0,1366,14]
+"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#ac0aa65f1d30786b7e5bccdec1fcaf4a2":[9,4,1,0,1366,18]
 };

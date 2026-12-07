@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1ImGuiMath_1_1detail_1_1VecSize.html":[9,0,2,0,1,6,0,5],
 "structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec2_01_4.html":[9,0,1,0,1,17,0,6],
 "structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec2_01_4.html":[9,0,2,0,1,6,0,6],
 "structMR_1_1ImGuiMath_1_1detail_1_1VecSize_3_01ImVec4_01_4.html":[9,0,1,0,1,17,0,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#ad87040dbc57933ec415d89e0feff15be":[9,0,2,0,1,7,10,1,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html":[9,0,1,0,1,18,10,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html":[9,0,2,0,1,7,10,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#a1f9b56c3c57b99d7ca83ffa11d48d205":[9,0,1,0,1,18,10,2,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#a1f9b56c3c57b99d7ca83ffa11d48d205":[9,0,2,0,1,7,10,2,2]
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#a1f9b56c3c57b99d7ca83ffa11d48d205":[9,0,1,0,1,18,10,2,2]
 };

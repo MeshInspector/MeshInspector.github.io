@@ -1,5 +1,6 @@
 var NAVTREEINDEX102 =
 {
+"classWeightedVertexd.html#ac3c48e541698af93459fe25cb9538c7e":[9,4,1,0,1624,5],
 "classWholeEdgeBMap.html":[9,4,1,0,1625],
 "classWholeEdgeBMap.html#a1a380e0ce1a944d523f4c656a61207e6":[9,4,1,0,1625,1],
 "classWholeEdgeBMap.html#a329c1733fac49ff1966ad7300ccce784":[9,4,1,0,1625,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX102 =
 "classexpected__MR__LoadedObjectT__std__string.html#a6d4be49e63478215db5acaef9a778ec7":[9,4,1,0,297,6],
 "classexpected__MR__LoadedObjectT__std__string.html#a7aa43719bee75055669a9145ab69874e":[9,4,1,0,297,4],
 "classexpected__MR__LoadedObjectT__std__string.html#a80db75e30860a76f35fd05799ae032e2":[9,4,1,0,297,5],
-"classexpected__MR__LoadedObjectT__std__string.html#a8b892956f8bbb25d8536f9252c9ad304":[9,4,1,0,297,3],
-"classexpected__MR__LoadedObjectT__std__string.html#ab42cc5ebc4e3ee1305fd2c02eed23c4f":[9,4,1,0,297,1]
+"classexpected__MR__LoadedObjectT__std__string.html#a8b892956f8bbb25d8536f9252c9ad304":[9,4,1,0,297,3]
 };

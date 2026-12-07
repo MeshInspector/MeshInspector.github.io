@@ -1,5 +1,8 @@
 var NAVTREEINDEX180 =
 {
+"std__unordered__set__std__string_8h.html#a250d13d757e62004e7547e4941c436b0":[9,2,2,0,0,0,0,2,428,14],
+"std__unordered__set__std__string_8h.html#a296bd7c7dd5618706790ae110dc1ecf5":[9,2,2,0,0,0,0,2,428,27],
+"std__unordered__set__std__string_8h.html#a3a3745a10088f464f8cb596a1edfe129":[9,2,2,0,0,0,0,2,428,24],
 "std__unordered__set__std__string_8h.html#a3ba3928767e13c5cf8fd065f36a1f1fe":[9,2,2,0,0,0,0,2,428,9],
 "std__unordered__set__std__string_8h.html#a3e9aee36227a428ede40321e37e275c5":[9,2,2,0,0,0,0,2,428,15],
 "std__unordered__set__std__string_8h.html#a6bafba2544bca5f38b269e58be25ae13":[9,2,2,0,0,0,0,2,428,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX180 =
 "std__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR__VertId__phmap__Eq____57aa_8h.html#af4f208d24150e4b70fdd7f4570e45a75":[9,2,2,0,0,0,0,2,439,9],
 "std__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR__VertId__phmap__Eq____57aa_8h.html#aff6a69a88a196548705ed186d2b7766f":[9,2,2,0,0,0,0,2,439,11],
 "std__variant__MR__VertMap__phmap__flat__hash__map__MR__VertId__MR__VertId__phmap__Hash__MR__VertId__phmap__Eq____57aa_8h_source.html":[9,2,2,0,0,0,0,2,439],
-"std__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__phmap__Hash__MR______d306_8h.html":[9,2,2,0,0,0,0,2,440],
-"std__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__phmap__Hash__MR______d306_8h.html#a3d4a7389482ba409d896cf81fe07639d":[9,2,2,0,0,0,0,2,440,10],
-"std__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__phmap__Hash__MR______d306_8h.html#a3f67c938ffd70ba9a31a25c9b53c1a38":[9,2,2,0,0,0,0,2,440,9],
-"std__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__phmap__Hash__MR______d306_8h.html#a454c31ed94e2fa1a301394ba1551caf0":[9,2,2,0,0,0,0,2,440,14]
+"std__variant__MR__WholeEdgeMap__phmap__flat__hash__map__MR__UndirectedEdgeId__MR__EdgeId__phmap__Hash__MR______d306_8h.html":[9,2,2,0,0,0,0,2,440]
 };

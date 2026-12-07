@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"classPointsToDistanceVolumeParams.html#a326508bce0c706525fcc742ed827553d":[9,4,1,0,728,0],
 "classPointsToDistanceVolumeParams.html#a52e83b7b4d0d9e21346fe8d5f0f033f2":[9,4,1,0,728,9],
 "classPointsToDistanceVolumeParams.html#a5fd51ccaff289dfa19d90ecffce1631e":[9,4,1,0,728,11],
 "classPointsToDistanceVolumeParams.html#a74f8bc46a6a31f90f0685e4955af9d1a":[9,4,1,0,728,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "classPolylineTopology.html":[9,4,1,0,745],
 "classPolylineTopology.html#a00bc11818c563333669f6ab1710eb59a":[9,4,1,0,745,21],
 "classPolylineTopology.html#a060b0dadae4c70b7aef52c27cfc73674":[9,4,1,0,745,8],
-"classPolylineTopology.html#a064dce9f5313ca26b3afea6db20e3ffc":[9,4,1,0,745,18],
-"classPolylineTopology.html#a17321c729d90f1607b1b4c09773283cd":[9,4,1,0,745,24]
+"classPolylineTopology.html#a064dce9f5313ca26b3afea6db20e3ffc":[9,4,1,0,745,18]
 };

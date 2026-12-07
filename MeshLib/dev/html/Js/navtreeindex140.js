@@ -1,5 +1,6 @@
 var NAVTREEINDEX140 =
 {
+"classstd__vector__std__pair__MR__EdgeId__MR__EdgeId.html#a0c82c55343afd87d4cee049c37b77933":[9,4,1,0,1346,18],
 "classstd__vector__std__pair__MR__EdgeId__MR__EdgeId.html#a172e21d51b42febc1a98ef0002665e24":[9,4,1,0,1346,9],
 "classstd__vector__std__pair__MR__EdgeId__MR__EdgeId.html#a223f3b66608e7d28ab20bd9da7cc6322":[9,4,1,0,1346,6],
 "classstd__vector__std__pair__MR__EdgeId__MR__EdgeId.html#a3209f9f9d11614e5fb26f37120402508":[9,4,1,0,1346,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX140 =
 "classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ad1db13d01f8676ce1052cb2673def9f7":[9,4,1,0,1356,21],
 "classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ad47d7d5d24d202689581693b6eb2d722":[9,4,1,0,1356,18],
 "classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ad63aa770d14419c328e7b4412c6a4505":[9,4,1,0,1356,7],
-"classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#adcc6740f187353cb822b5d7a5b64d4c3":[9,4,1,0,1356,20],
-"classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#af96ad94817f7d64d3568c653508b5749":[9,4,1,0,1356,1]
+"classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#adcc6740f187353cb822b5d7a5b64d4c3":[9,4,1,0,1356,20]
 };

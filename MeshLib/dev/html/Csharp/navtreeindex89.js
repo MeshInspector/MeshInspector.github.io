@@ -1,5 +1,7 @@
 var NAVTREEINDEX89 =
 {
+"classMR_1_1Const__TiffSaveSettings.html#ad3c9ce147235f3433cc50a2e0c362772":[9,3,0,0,0,938,3],
+"classMR_1_1Const__TiffSaveSettings.html#adbf56b977e0174e0a0777f686f280226":[9,3,0,0,0,938,1],
 "classMR_1_1Const__TiffSaveSettings.html#af088e543025509d4a42586fc1698387b":[9,3,0,0,0,938,2],
 "classMR_1_1Const__TiffSaveSettings.html#af1a1fc137f089a456504bed875d2a527":[9,3,0,0,0,938,7],
 "classMR_1_1Const__TiffSaveSettings.html#af51d84ce87bf919ad346ca34fad6b181":[9,3,0,0,0,938,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__TriPointf.html#afb0da3c003a029bc30297ec9dfced5d3":[9,3,0,0,0,957,18],
 "classMR_1_1Const__TriPointf.html#affbe4f931725b12811f79c2ab86cc8d7":[9,3,0,0,0,957,8],
 "classMR_1_1Const__TriPointf.html#affc75d2221ab5fa03d85526a8ba91f76":[9,3,0,0,0,957,15],
-"classMR_1_1Const__TriTriDistanceParams__Double.html":[9,3,0,0,0,958],
-"classMR_1_1Const__TriTriDistanceParams__Double.html#a0406ae7599b1c53ae1f8c36da82d1471":[9,3,0,0,0,958,1],
-"classMR_1_1Const__TriTriDistanceParams__Double.html#a179ae3c4c2130f7d0f82289e02d7f616":[9,3,0,0,0,958,8]
+"classMR_1_1Const__TriTriDistanceParams__Double.html":[9,3,0,0,0,958]
 };

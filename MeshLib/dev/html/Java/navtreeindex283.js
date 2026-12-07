@@ -1,5 +1,9 @@
 var NAVTREEINDEX283 =
 {
+"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad186ccaa4f124445caa3f2508920e19a":[9,6,0,0,0,35,1,1],
+"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad186ccaa4f124445caa3f2508920e19a":[9,6,1,0,0,35,1,1],
+"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad312dec7095a268c622b4a9ee6a3263f":[9,6,0,0,0,35,1,8],
+"classmeshlib_1_1voxelssave_1_1SavingSettings.html#ad312dec7095a268c622b4a9ee6a3263f":[9,6,1,0,0,35,1,8],
 "classmeshlib_1_1voxelssave_1_1SavingSettings.html#ae2f6a4466be2b777057f036c6a5c90fd":[9,6,0,0,0,35,1,7],
 "classmeshlib_1_1voxelssave_1_1SavingSettings.html#ae2f6a4466be2b777057f036c6a5c90fd":[9,6,1,0,0,35,1,7],
 "classmeshlib_1_1voxelssave_1_1SavingSettings.html#ae44766106b093c6269a2553460dddbb8":[9,6,0,0,0,35,1,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX283 =
 "expected__MR__TriMesh__std__string_8java.html":[9,6,2,0,0,1,0,0,364],
 "expected__MR__UndirectedEdgeBitSet__std__string_8java.html":[9,6,2,0,0,1,0,0,365],
 "expected__MR__UnionFind__MR__VertId__std__string_8java.html":[9,6,2,0,0,1,0,0,366],
-"expected__MR__VdbVolume__std__string_8java.html":[9,6,2,0,0,1,0,0,367],
-"expected__MR__Vector3i__std__string_8java.html":[9,6,2,0,0,1,0,0,368],
-"expected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string_8java.html":[9,6,2,0,0,1,0,0,369],
-"expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8java.html":[9,6,2,0,0,1,0,0,370],
-"expected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string_8java.html":[9,6,2,0,0,1,0,0,371]
+"expected__MR__VdbVolume__std__string_8java.html":[9,6,2,0,0,1,0,0,367]
 };

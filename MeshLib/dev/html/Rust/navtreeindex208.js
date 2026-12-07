@@ -1,5 +1,11 @@
 var NAVTREEINDEX208 =
 {
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#a2d18caba8d85a9f3deda22dd73eb952f":[9,5,0,0,0,1179,0],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#a2d18caba8d85a9f3deda22dd73eb952f":[9,5,1,0,0,1166,0],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#a90f69c21aa6f8e85ef0d2609d426a87e":[9,5,0,0,0,1179,1],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#a90f69c21aa6f8e85ef0d2609d426a87e":[9,5,1,0,0,1166,1],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#aaf45c0f18c717cacfb8fbce7270a8bf7":[9,5,0,0,0,1179,4],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#aaf45c0f18c717cacfb8fbce7270a8bf7":[9,5,1,0,0,1166,4],
 "structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#ac00569694dbce86a9b3d01be22c241af":[9,5,0,0,0,1179,3],
 "structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#ac00569694dbce86a9b3d01be22c241af":[9,5,1,0,0,1166,3],
 "structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html#ae5c8209c5a7f67169be7fb329e04b425":[9,5,0,0,0,1179,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX208 =
 "structmeshlib_1_1std__pair__const__MR__VertId__float.html#a6cb51fbd1c2750419b675e3a2a359622":[9,5,0,0,0,1157,2],
 "structmeshlib_1_1std__pair__const__MR__VertId__float.html#a6cb51fbd1c2750419b675e3a2a359622":[9,5,1,0,0,1144,2],
 "structmeshlib_1_1std__pair__const__MR__VertId__float.html#a7dd5a8c761c46f0b825b39267c1a5c12":[9,5,0,0,0,1157,1],
-"structmeshlib_1_1std__pair__const__MR__VertId__float.html#a7dd5a8c761c46f0b825b39267c1a5c12":[9,5,1,0,0,1144,1],
-"structmeshlib_1_1std__pair__const__MR__VoxelId__MR__VoxelId.html":[9,5,0,0,0,1161],
-"structmeshlib_1_1std__pair__const__MR__VoxelId__MR__VoxelId.html":[9,5,1,0,0,1148],
-"structmeshlib_1_1std__pair__const__MR__VoxelId__MR__VoxelId.html#a3998396c7b929ab8d03d668eb7f46e7e":[9,5,0,0,0,1161,2],
-"structmeshlib_1_1std__pair__const__MR__VoxelId__MR__VoxelId.html#a3998396c7b929ab8d03d668eb7f46e7e":[9,5,1,0,0,1148,2],
-"structmeshlib_1_1std__pair__const__MR__VoxelId__MR__VoxelId.html#a7caf0f6dd18ee500d66bedcd3215dfdf":[9,5,0,0,0,1161,1],
-"structmeshlib_1_1std__pair__const__MR__VoxelId__MR__VoxelId.html#a7caf0f6dd18ee500d66bedcd3215dfdf":[9,5,1,0,0,1148,1]
+"structmeshlib_1_1std__pair__const__MR__VertId__float.html#a7dd5a8c761c46f0b825b39267c1a5c12":[9,5,1,0,0,1144,1]
 };

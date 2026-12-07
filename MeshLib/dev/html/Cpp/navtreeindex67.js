@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DrawSceneUiListener.html":[9,0,0,19,646],
 "structMR_1_1EdgeLengthMesh.html":[9,0,0,7,0],
 "structMR_1_1EdgeLengthMesh.html":[9,0,0,19,218],
 "structMR_1_1EdgePathsBuilderT_1_1ReachedVert.html":[9,0,0,19,223],
@@ -193,8 +194,8 @@ var NAVTREEINDEX67 =
 "structMR_1_1HexPalette.html":[9,0,0,19,298],
 "structMR_1_1HoleEdgePoint.html":[9,0,0,19,674],
 "structMR_1_1HoleFillPlan.html":[9,0,0,19,303],
-"structMR_1_1ICPGroupPair.html":[9,0,0,19,410],
-"structMR_1_1ICPGroupPairs.html":[9,0,0,19,411],
+"structMR_1_1ICPGroupPair.html":[9,0,0,19,409],
+"structMR_1_1ICPGroupPairs.html":[9,0,0,19,410],
 "structMR_1_1ICPPairData.html":[9,0,0,19,304],
 "structMR_1_1ICPProperties.html":[9,0,0,19,309],
 "structMR_1_1IConnectable.html":[9,0,0,19,827],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_014_01_4.html":[9,0,2,0,1,6,0,4],
 "structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_014_01_4.html#adfc0ecae222770b0db30cfc9c46495ca":[9,0,1,0,1,17,0,4,0],
 "structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_014_01_4.html#adfc0ecae222770b0db30cfc9c46495ca":[9,0,2,0,1,6,0,4,0],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecSize.html":[9,0,1,0,1,17,0,5],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecSize.html":[9,0,2,0,1,6,0,5]
+"structMR_1_1ImGuiMath_1_1detail_1_1VecSize.html":[9,0,1,0,1,17,0,5]
 };

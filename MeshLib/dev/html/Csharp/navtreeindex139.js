@@ -1,5 +1,8 @@
 var NAVTREEINDEX139 =
 {
+"classMR_1_1RasterInfo.html#abd694d41e92ddf57c5d75523315e503a":[9,3,0,0,0,1702,0],
+"classMR_1_1RasterInfo.html#addaf64ab9546ef54e1b3e1604f2f5c66":[9,3,0,0,0,1702,2],
+"classMR_1_1RasterInfo.html#aec3801d57b55ce3ff92b63b44449076d":[9,3,0,0,0,1702,4],
 "classMR_1_1RasterLoad.html":[9,3,0,0,0,1703],
 "classMR_1_1RasterLoad.html#a0d7f9a0a540662f6edbcda4c5630cbcb":[9,3,0,0,0,1703,5],
 "classMR_1_1RasterLoad.html#a0ff5e685a72bcd36d617902b4002376c":[9,3,0,0,0,1703,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX139 =
 "classMR_1_1RingIterator__MRNextEdgeSameLeft.html#a52162cb83ff6dbc36867fe908b395e71":[9,3,0,0,0,1722,1],
 "classMR_1_1RingIterator__MRNextEdgeSameLeft.html#a911a32456b2233ff9eef353741724118":[9,3,0,0,0,1722,0],
 "classMR_1_1RingIterator__MRNextEdgeSameLeft.html#a9bafc467c0c98fd3a782a97fac937b71":[9,3,0,0,0,1722,4],
-"classMR_1_1RingIterator__MRNextEdgeSameLeft.html#aafbf5c9d22cd444baf860cea8f67a6c8":[9,3,0,0,0,1722,2],
-"classMR_1_1RingIterator__MRNextEdgeSameLeft.html#aba8c28ef75f1e2fc3dfe61bffae7fe77":[9,3,0,0,0,1722,3],
-"classMR_1_1RingIterator__MRNextEdgeSameLeft.html#af03db6ae8bb39817b6151302b516541f":[9,3,0,0,0,1722,5],
-"classMR_1_1RingIterator__MRNextEdgeSameOrigin.html":[9,3,0,0,0,1723]
+"classMR_1_1RingIterator__MRNextEdgeSameLeft.html#aafbf5c9d22cd444baf860cea8f67a6c8":[9,3,0,0,0,1722,2]
 };

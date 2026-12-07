@@ -1,5 +1,9 @@
 var NAVTREEINDEX234 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__DistanceMap.html#add5dc0d5023a24f102ad24629da2ffbe":[9,6,0,0,0,1266,4],
+"classmeshlib_1_1std__shared__ptr__MR__DistanceMap.html#add5dc0d5023a24f102ad24629da2ffbe":[9,6,1,0,0,1266,4],
+"classmeshlib_1_1std__shared__ptr__MR__DistanceMap.html#af1a7f4ded9e2258d8825dc3341593e23":[9,6,0,0,0,1266,3],
+"classmeshlib_1_1std__shared__ptr__MR__DistanceMap.html#af1a7f4ded9e2258d8825dc3341593e23":[9,6,1,0,0,1266,3],
 "classmeshlib_1_1std__shared__ptr__MR__DistanceMeasurementObject.html":[9,6,0,0,0,1267],
 "classmeshlib_1_1std__shared__ptr__MR__DistanceMeasurementObject.html":[9,6,1,0,0,1267],
 "classmeshlib_1_1std__shared__ptr__MR__DistanceMeasurementObject.html#a2821d0a87b3fc49696b55ebe34cd0d2c":[9,6,0,0,0,1267,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX234 =
 "classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a003b329b78760990da7b8f7477315092":[9,6,0,0,0,1275,13],
 "classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a003b329b78760990da7b8f7477315092":[9,6,1,0,0,1275,13],
 "classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a015d5110791d2a28ae9c5300d02433b7":[9,6,0,0,0,1275,1],
-"classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a015d5110791d2a28ae9c5300d02433b7":[9,6,1,0,0,1275,1],
-"classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a2225b40c21494ceb53333c634e61126f":[9,6,0,0,0,1275,10],
-"classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a2225b40c21494ceb53333c634e61126f":[9,6,1,0,0,1275,10],
-"classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a2b95fab058048161f39ac05bf1f16741":[9,6,0,0,0,1275,9],
-"classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a2b95fab058048161f39ac05bf1f16741":[9,6,1,0,0,1275,9]
+"classmeshlib_1_1std__shared__ptr__MR__IFastWindingNumber.html#a015d5110791d2a28ae9c5300d02433b7":[9,6,1,0,0,1275,1]
 };

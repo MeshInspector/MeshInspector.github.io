@@ -1,5 +1,7 @@
 var NAVTREEINDEX142 =
 {
+"classmrmeshpy_1_1ImproveSamplingSettings.html#afc8e3a0c5b18a966b060ffeb0b2f8ced":[9,1,1,0,1,1768,0],
+"classmrmeshpy_1_1InSphere.html":[9,1,0,0,2,1771],
 "classmrmeshpy_1_1InSphere.html":[9,1,1,0,1,1771],
 "classmrmeshpy_1_1InSphere.html#a0396f17c689c3c7a26e5f95af0e1e473":[9,1,0,0,2,1771,0],
 "classmrmeshpy_1_1InSphere.html#a0396f17c689c3c7a26e5f95af0e1e473":[9,1,1,0,1,1771,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX142 =
 "classmrmeshpy_1_1IntersectionPrecomputes__double.html#a3a33352626bc7e30af70c43202d56824":[9,1,1,0,1,1782,9],
 "classmrmeshpy_1_1IntersectionPrecomputes__double.html#a738a69e97c292226705aca25b48ea6f4":[9,1,0,0,2,1782,4],
 "classmrmeshpy_1_1IntersectionPrecomputes__double.html#a738a69e97c292226705aca25b48ea6f4":[9,1,1,0,1,1782,4],
-"classmrmeshpy_1_1IntersectionPrecomputes__double.html#a77f312c312487b8202be613cfa6a953f":[9,1,0,0,2,1782,0],
-"classmrmeshpy_1_1IntersectionPrecomputes__double.html#a77f312c312487b8202be613cfa6a953f":[9,1,1,0,1,1782,0],
-"classmrmeshpy_1_1IntersectionPrecomputes__double.html#a85338a4a9b616cc5ee22cdf67d5acd93":[9,1,0,0,2,1782,5]
+"classmrmeshpy_1_1IntersectionPrecomputes__double.html#a77f312c312487b8202be613cfa6a953f":[9,1,0,0,2,1782,0]
 };

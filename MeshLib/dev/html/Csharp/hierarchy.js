@@ -1547,9 +1547,6 @@ var hierarchy =
       [ "MR.Const_MovementBuildBodyParams", "classMR_1_1Const__MovementBuildBodyParams.html", [
         [ "MR.MovementBuildBodyParams", "classMR_1_1MovementBuildBodyParams.html", null ]
       ] ],
-      [ "MR.Const_MultiBoundaryNeighborhoodsSettings", "classMR_1_1Const__MultiBoundaryNeighborhoodsSettings.html", [
-        [ "MR.MultiBoundaryNeighborhoodsSettings", "classMR_1_1MultiBoundaryNeighborhoodsSettings.html", null ]
-      ] ],
       [ "MR.Const_MultiMeshIntersectionResult", "classMR_1_1Const__MultiMeshIntersectionResult.html", [
         [ "MR.MultiMeshIntersectionResult", "classMR_1_1MultiMeshIntersectionResult.html", null ]
       ] ],
@@ -1570,6 +1567,9 @@ var hierarchy =
       ] ],
       [ "MR.Const_MutexOwner", "classMR_1_1Const__MutexOwner.html", [
         [ "MR.MutexOwner", "classMR_1_1MutexOwner.html", null ]
+      ] ],
+      [ "MR.Const_NarrowConnectionsSettings", "classMR_1_1Const__NarrowConnectionsSettings.html", [
+        [ "MR.NarrowConnectionsSettings", "classMR_1_1NarrowConnectionsSettings.html", null ]
       ] ],
       [ "MR.Const_NarrowNeckSegmentPolicy", "classMR_1_1Const__NarrowNeckSegmentPolicy.html", [
         [ "MR.NarrowNeckSegmentPolicy", "classMR_1_1NarrowNeckSegmentPolicy.html", null ]
@@ -4462,7 +4462,6 @@ var hierarchy =
       [ "MR.Const_ModelRenderParams", "classMR_1_1Const__ModelRenderParams.html", null ],
       [ "MR.Const_MoveMeshToVoxelMaxDerivSettings", "classMR_1_1Const__MoveMeshToVoxelMaxDerivSettings.html", null ],
       [ "MR.Const_MovementBuildBodyParams", "classMR_1_1Const__MovementBuildBodyParams.html", null ],
-      [ "MR.Const_MultiBoundaryNeighborhoodsSettings", "classMR_1_1Const__MultiBoundaryNeighborhoodsSettings.html", null ],
       [ "MR.Const_MultiMeshIntersectionResult", "classMR_1_1Const__MultiMeshIntersectionResult.html", null ],
       [ "MR.Const_MultiRayMeshIntersectResult", "classMR_1_1Const__MultiRayMeshIntersectResult.html", null ],
       [ "MR.Const_MultiwayAligningTransform", "classMR_1_1Const__MultiwayAligningTransform.html", null ],
@@ -4470,6 +4469,7 @@ var hierarchy =
       [ "MR.Const_MultiwayICP", "classMR_1_1Const__MultiwayICP.html", null ],
       [ "MR.Const_MultiwayICPSamplingParameters", "classMR_1_1Const__MultiwayICPSamplingParameters.html", null ],
       [ "MR.Const_MutexOwner", "classMR_1_1Const__MutexOwner.html", null ],
+      [ "MR.Const_NarrowConnectionsSettings", "classMR_1_1Const__NarrowConnectionsSettings.html", null ],
       [ "MR.Const_NarrowNeckSegmentPolicy", "classMR_1_1Const__NarrowNeckSegmentPolicy.html", null ],
       [ "MR.Const_NewEdgesMap", "classMR_1_1Const__NewEdgesMap.html", null ],
       [ "MR.Const_NextEdgeSameLeft", "classMR_1_1Const__NextEdgeSameLeft.html", null ],

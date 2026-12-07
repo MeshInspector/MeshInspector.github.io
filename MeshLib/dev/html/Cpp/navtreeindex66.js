@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1BoundarySelectionWidget_1_1BoundarySelectionWidgetParams.html":[9,0,0,19,654],
 "structMR_1_1Box.html":[9,0,0,0,2,0],
 "structMR_1_1Box.html#a047eb0e28cab517e74255789df872504":[9,0,0,0,2,0,32],
 "structMR_1_1Box.html#a0b1e0b6b95e8b735eda8de2bb06fd987":[9,0,0,0,2,0,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1DragOverListener.html":[9,0,0,19,848],
 "structMR_1_1DragStartListener.html":[9,0,0,19,835],
 "structMR_1_1DrawButtonParams.html":[9,0,0,19,716],
-"structMR_1_1DrawListener.html":[9,0,0,19,844],
-"structMR_1_1DrawSceneUiListener.html":[9,0,0,19,646]
+"structMR_1_1DrawListener.html":[9,0,0,19,844]
 };

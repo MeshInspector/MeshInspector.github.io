@@ -1,5 +1,6 @@
 var NAVTREEINDEX91 =
 {
+"classVector__MR__Vector__MR__VarEdgeTri.html#aac7379b458e397e42ced087a48665663":[9,4,1,0,1550,19],
 "classVector__MR__Vector__MR__VarEdgeTri.html#aae9cc98d6e87f779d088a79c7f53b9db":[9,4,1,0,1550,25],
 "classVector__MR__Vector__MR__VarEdgeTri.html#ab33d5d0ef571dc3049c2bed2a987652e":[9,4,1,0,1550,33],
 "classVector__MR__Vector__MR__VarEdgeTri.html#accc01b7a76f767cd1d82d9bb0e563f95":[9,4,1,0,1550,44],
@@ -248,6 +249,5 @@ var NAVTREEINDEX91 =
 "classVector__MR__VertId__MR__Id__MR__SurfaceDistanceStartTag.html#a0f20bda622e6627362feca246096d72f":[9,4,1,0,1556,20],
 "classVector__MR__VertId__MR__Id__MR__SurfaceDistanceStartTag.html#a10944dda4f72b454ca018860bcd7265b":[9,4,1,0,1556,37],
 "classVector__MR__VertId__MR__Id__MR__SurfaceDistanceStartTag.html#a16da1fb14cdacf53c312c8714c981e9d":[9,4,1,0,1556,5],
-"classVector__MR__VertId__MR__Id__MR__SurfaceDistanceStartTag.html#a282169600e5262559a614802ad4633f8":[9,4,1,0,1556,48],
-"classVector__MR__VertId__MR__Id__MR__SurfaceDistanceStartTag.html#a2d14e8669f8e131b34fec31e7a6182ac":[9,4,1,0,1556,13]
+"classVector__MR__VertId__MR__Id__MR__SurfaceDistanceStartTag.html#a282169600e5262559a614802ad4633f8":[9,4,1,0,1556,48]
 };

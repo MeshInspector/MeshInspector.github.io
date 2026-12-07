@@ -1,5 +1,6 @@
 var NAVTREEINDEX81 =
 {
+"classVector2i64.html#a794da626adfea299f72147b0a627896c":[9,4,1,0,1477,9],
 "classVector2i64.html#a96d633bbc0f16b21247df96550b65516":[9,4,1,0,1477,7],
 "classVector2i64.html#ac83dc9526e2c33ea74ff61519d4cd949":[9,4,1,0,1477,3],
 "classVector2i64.html#ad6110e3e2b38f55bdfd99d30ab7da4ad":[9,4,1,0,1477,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX81 =
 "classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a7c892626f04ce818280014ee77cf3ab2":[9,4,1,0,1502,11],
 "classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a7f16eed02c0a095c6427d0fceae7b668":[9,4,1,0,1502,21],
 "classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a82a3994c6b6b8bc91ddbba9cfe85df97":[9,4,1,0,1502,3],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a8db635925aa3659f8d5ea02d9e0ea4ff":[9,4,1,0,1502,16],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a9747c03ee05a789d546a76ea76ad8284":[9,4,1,0,1502,7]
+"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a8db635925aa3659f8d5ea02d9e0ea4ff":[9,4,1,0,1502,16]
 };

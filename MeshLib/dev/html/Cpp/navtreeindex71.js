@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1MinArg.html":[9,0,0,19,376],
 "structMR_1_1MinMaxArg.html":[9,0,0,19,378],
 "structMR_1_1ModalDialogSettings.html":[9,0,0,19,657],
 "structMR_1_1ModelBaseRenderParams.html":[9,0,0,19,327],
@@ -20,7 +21,6 @@ var NAVTREEINDEX71 =
 "structMR_1_1MoveMeshToVoxelMaxDerivSettings.html#ad4bdf9eb1e55187c89fd477134219680":[9,0,0,16,1,0,0],
 "structMR_1_1MovementBuildBodyParams.html":[9,0,0,19,408],
 "structMR_1_1MruFormatParameters.html":[9,0,0,19,662],
-"structMR_1_1MultiBoundaryNeighborhoodsSettings.html":[9,0,0,19,409],
 "structMR_1_1MultiListener.html":[9,0,0,19,829],
 "structMR_1_1MultiMeshIntersectionResult.html":[9,0,0,1,25],
 "structMR_1_1MultiMeshIntersectionResult.html#af09308818e602f745c2bfb1144b73980":[9,0,0,1,25,0],
@@ -33,9 +33,10 @@ var NAVTREEINDEX71 =
 "structMR_1_1MultiwayAligningTransform_1_1Stabilizer.html":[9,0,0,0,8,0,0],
 "structMR_1_1MultiwayAligningTransform_1_1Stabilizer.html#a7145307fcfb6ab1a4ad9426e6d2ac36b":[9,0,0,0,8,0,0,1],
 "structMR_1_1MultiwayAligningTransform_1_1Stabilizer.html#ad0025a9806d714127a0820f48a343136":[9,0,0,0,8,0,0,0],
-"structMR_1_1MultiwayICPSamplingParameters.html":[9,0,0,19,413],
-"structMR_1_1MutexOwner.html":[9,0,0,19,415],
+"structMR_1_1MultiwayICPSamplingParameters.html":[9,0,0,19,412],
+"structMR_1_1MutexOwner.html":[9,0,0,19,414],
 "structMR_1_1NameTagClickListener.html":[9,0,0,19,645],
+"structMR_1_1NarrowConnectionsSettings.html":[9,0,0,19,415],
 "structMR_1_1NarrowNeckSegmentPolicy.html":[9,0,0,19,416],
 "structMR_1_1Nesting_1_1BoxNestingCorner.html":[9,0,0,19,144],
 "structMR_1_1Nesting_1_1BoxNestingOptions.html":[9,0,0,19,146],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1Polyline.html#adcd14ead7b771006dcdc733950976288":[9,0,0,14,1,35],
 "structMR_1_1Polyline.html#ae04ad0d4adb7dd9912ec74fd39fcbad8":[9,0,0,14,1,23],
 "structMR_1_1Polyline.html#ae20e023266eab775d1ee6a336c27d7cd":[9,0,0,14,1,26],
-"structMR_1_1Polyline.html#ae6187af336b61283c5118d9aca6f0a12":[9,0,0,14,1,20],
-"structMR_1_1Polyline.html#aeaa90b34cd74ab76a35694d438baaf65":[9,0,0,14,1,29]
+"structMR_1_1Polyline.html#ae6187af336b61283c5118d9aca6f0a12":[9,0,0,14,1,20]
 };

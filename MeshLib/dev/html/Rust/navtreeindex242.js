@@ -1,5 +1,11 @@
 var NAVTREEINDEX242 =
 {
+"structmeshlib_1_1std__vector__MR__Vector3i.html#aef3a528d159bff954e5d589c48626e0a":[9,5,0,0,0,1453,21],
+"structmeshlib_1_1std__vector__MR__Vector3i.html#aef3a528d159bff954e5d589c48626e0a":[9,5,1,0,0,1440,21],
+"structmeshlib_1_1std__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html":[9,5,0,0,0,1454],
+"structmeshlib_1_1std__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html":[9,5,1,0,0,1441],
+"structmeshlib_1_1std__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a039053b2f6288f1e61d5a54a898b56ec":[9,5,0,0,0,1454,18],
+"structmeshlib_1_1std__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a039053b2f6288f1e61d5a54a898b56ec":[9,5,1,0,0,1441,18],
 "structmeshlib_1_1std__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a0d068b1b848addaabe21d34d5d6bc42c":[9,5,0,0,0,1454,7],
 "structmeshlib_1_1std__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a0d068b1b848addaabe21d34d5d6bc42c":[9,5,1,0,0,1441,7],
 "structmeshlib_1_1std__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a1229d349d95410c7aa38b9de4089b5a0":[9,5,0,0,0,1454,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX242 =
 "structmeshlib_1_1std__vector__MR__VertBitSet.html#ac2731cddc0058b1dd86e3624eb7bacd6":[9,5,0,0,0,1459,14],
 "structmeshlib_1_1std__vector__MR__VertBitSet.html#ac2731cddc0058b1dd86e3624eb7bacd6":[9,5,1,0,0,1446,14],
 "structmeshlib_1_1std__vector__MR__VertBitSet.html#ac5b6bde7400517b18e93d0e965720f3f":[9,5,0,0,0,1459,10],
-"structmeshlib_1_1std__vector__MR__VertBitSet.html#ac5b6bde7400517b18e93d0e965720f3f":[9,5,1,0,0,1446,10],
-"structmeshlib_1_1std__vector__MR__VertBitSet.html#acaaa0ea60dc0520b484e2ef80f137d3b":[9,5,0,0,0,1459,6],
-"structmeshlib_1_1std__vector__MR__VertBitSet.html#acaaa0ea60dc0520b484e2ef80f137d3b":[9,5,1,0,0,1446,6],
-"structmeshlib_1_1std__vector__MR__VertBitSet.html#af8e205570a22bfe18ead3cab8ff389ce":[9,5,0,0,0,1459,11],
-"structmeshlib_1_1std__vector__MR__VertBitSet.html#af8e205570a22bfe18ead3cab8ff389ce":[9,5,1,0,0,1446,11],
-"structmeshlib_1_1std__vector__MR__VertBitSet.html#afbf823fc058d29abbd5b5a44bb798c82":[9,5,0,0,0,1459,5],
-"structmeshlib_1_1std__vector__MR__VertBitSet.html#afbf823fc058d29abbd5b5a44bb798c82":[9,5,1,0,0,1446,5]
+"structmeshlib_1_1std__vector__MR__VertBitSet.html#ac5b6bde7400517b18e93d0e965720f3f":[9,5,1,0,0,1446,10]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX284 =
 {
+"expected__MR__Vector3i__std__string_8java.html":[9,6,2,0,0,1,0,0,368],
+"expected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string_8java.html":[9,6,2,0,0,1,0,0,369],
+"expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8java.html":[9,6,2,0,0,1,0,0,370],
+"expected__MR__Vector__MR__Nesting__NestingResult__MR__ObjId__std__string_8java.html":[9,6,2,0,0,1,0,0,371],
 "expected__MR__Vector__std__array__float__33__MR__VertId__std__string_8java.html":[9,6,2,0,0,1,0,0,372],
 "expected__MR__VertBitSet__std__string_8java.html":[9,6,2,0,0,1,0,0,373],
 "expected__MR__VertColors__std__string_8java.html":[9,6,2,0,0,1,0,0,374],
@@ -245,9 +249,5 @@ var NAVTREEINDEX284 =
 "interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref_1_1Fn.html":[9,6,1,0,0,1014,0],
 "interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref_1_1Fn.html#a96f790757ea93079eaa3c5357cf3e748":[9,6,0,0,0,1014,0,0],
 "interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref_1_1Fn.html#a96f790757ea93079eaa3c5357cf3e748":[9,6,1,0,0,1014,0,0],
-"interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_1_1Fn.html":[9,6,0,0,0,1015,0],
-"interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_1_1Fn.html":[9,6,1,0,0,1015,0],
-"interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_1_1Fn.html#a186fd0243ae88141de36c44b68aca8b1":[9,6,0,0,0,1015,0,0],
-"interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_1_1Fn.html#a186fd0243ae88141de36c44b68aca8b1":[9,6,1,0,0,1015,0,0],
-"interfacemeshlib_1_1std__function__bool__from__const__MR__MeshProjectionResult__ref_1_1Fn.html":[9,6,0,0,0,1016,0]
+"interfacemeshlib_1_1std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_1_1Fn.html":[9,6,0,0,0,1015,0]
 };

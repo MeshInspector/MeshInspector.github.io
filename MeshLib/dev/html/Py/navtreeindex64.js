@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"classmrmeshpy_1_1ConstSearchPathSettings.html#a34548e14252b25ade666af117a8fa7f7":[9,1,1,0,1,1219,0],
+"classmrmeshpy_1_1ConstSearchPathSettings.html#a9a9d0babf130ed64d3a343c771a1d088":[9,1,0,0,2,1219,1],
 "classmrmeshpy_1_1ConstSearchPathSettings.html#a9a9d0babf130ed64d3a343c771a1d088":[9,1,1,0,1,1219,1],
 "classmrmeshpy_1_1ConstSearchPathSettings.html#ae60d447aea774939d26de4085dbc4c57":[9,1,0,0,2,1219,2],
 "classmrmeshpy_1_1ConstSearchPathSettings.html#ae60d447aea774939d26de4085dbc4c57":[9,1,1,0,1,1219,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "classmrmeshpy_1_1ConstSimpleVolume.html#a9f4c574fe5f330173596d169f12421b2":[9,1,1,0,1,1235,4],
 "classmrmeshpy_1_1ConstSimpleVolume.html#aaaac309aa84eaa5829fea8ad42b0c6b2":[9,1,0,0,2,1235,0],
 "classmrmeshpy_1_1ConstSimpleVolume.html#aaaac309aa84eaa5829fea8ad42b0c6b2":[9,1,1,0,1,1235,0],
-"classmrmeshpy_1_1ConstSimpleVolumeMinMax.html":[9,1,0,0,2,1236],
-"classmrmeshpy_1_1ConstSimpleVolumeMinMax.html":[9,1,1,0,1,1236],
-"classmrmeshpy_1_1ConstSimpleVolumeMinMax.html#a483c7aa534e68fca09848b172400cd18":[9,1,0,0,2,1236,1]
+"classmrmeshpy_1_1ConstSimpleVolumeMinMax.html":[9,1,0,0,2,1236]
 };

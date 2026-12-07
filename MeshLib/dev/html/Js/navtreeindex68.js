@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"classQuadraticForm2d.html":[9,4,1,0,774],
 "classQuadraticForm2d.html#a0d97684b96ba391c7fd4112fb44a445c":[9,4,1,0,774,7],
 "classQuadraticForm2d.html#a425b1d725ebfbc03665d00a564d88f64":[9,4,1,0,774,2],
 "classQuadraticForm2d.html#a44550793d58cab65206681391f7f00a9":[9,4,1,0,774,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "classRadiusMeasurementObject.html#af31429f36bbd120986ef17d60c698c2b":[9,4,1,0,781,35],
 "classRadiusMeasurementObject.html#af5921f79d8d930e5ffcac4dd0c357154":[9,4,1,0,781,56],
 "classRadiusMeasurementObject.html#af67edae902226d2a3c829209f8bc9c73":[9,4,1,0,781,21],
-"classRadiusMeasurementObject.html#af8ae7a8b27ab172d3fcd3da6bf823538":[9,4,1,0,781,0],
-"classRadiusMeasurementObject.html#afa7ad1679ae188096c98963aa4afe8e3":[9,4,1,0,781,59]
+"classRadiusMeasurementObject.html#af8ae7a8b27ab172d3fcd3da6bf823538":[9,4,1,0,781,0]
 };
