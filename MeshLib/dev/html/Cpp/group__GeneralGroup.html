@@ -15006,6 +15006,10 @@ Variables</h2></td></tr>
 <tr class="memdesc:gae6822db982eca1e5929cebbf20f784a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">if false - hides search bar at the header panel of ribbon  <br /></td></tr>
 <tr class="memitem:ga03e35b23d40e46fa4358fad1f6745421" id="r_ga03e35b23d40e46fa4358fad1f6745421"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga03e35b23d40e46fa4358fad1f6745421">MR::RibbonMenuUIConfig::helpLink</a> = &quot;https://meshinspector.com/inapphelp/&quot;</td></tr>
 <tr class="memdesc:ga03e35b23d40e46fa4358fad1f6745421"><td class="mdescLeft">&#160;</td><td class="mdescRight">help btn leads to this page, if empty - no help btn is drawn  <br /></td></tr>
+<tr class="memitem:ga65c90202ee4079d7fb5cf481b5c38f37" id="r_ga65c90202ee4079d7fb5cf481b5c38f37"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga65c90202ee4079d7fb5cf481b5c38f37">MR::RibbonMenuUIConfig::alwaysDrawModalMessages</a> { false }</td></tr>
+<tr class="memdesc:ga65c90202ee4079d7fb5cf481b5c38f37"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true - error, warning and info messages are drawn even if both the top panel and the scene panel are hidden  <br /></td></tr>
+<tr class="memitem:gaccb7d86aee1fe08fdc47335f019e0d15" id="r_gaccb7d86aee1fe08fdc47335f019e0d15"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaccb7d86aee1fe08fdc47335f019e0d15">MR::RibbonMenuUIConfig::alwaysDrawProgressBar</a> { true }</td></tr>
+<tr class="memdesc:gaccb7d86aee1fe08fdc47335f019e0d15"><td class="mdescLeft">&#160;</td><td class="mdescRight">if false - progress bar is drawn only with the top panel, and operations with progress bar finish only after the top panel is shown  <br /></td></tr>
 <tr class="memitem:ga40618c97689369cde22e2db71719697e" id="r_ga40618c97689369cde22e2db71719697e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga22ab6a5e3459fed757c4443f8d3ad51a">OnButtonClick</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga40618c97689369cde22e2db71719697e">MR::RibbonNotification::onButtonClick</a></td></tr>
 <tr class="memitem:ga156a1963010372c4c838def5344897ab" id="r_ga156a1963010372c4c838def5344897ab"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga156a1963010372c4c838def5344897ab">MR::RibbonNotification::buttonName</a> = &quot;OK&quot;</td></tr>
 <tr class="memdesc:ga156a1963010372c4c838def5344897ab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Name of button that will be drawn if callback is enabled.  <br /></td></tr>
@@ -216374,6 +216378,38 @@ template&lt;class T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga65c90202ee4079d7fb5cf481b5c38f37" name="ga65c90202ee4079d7fb5cf481b5c38f37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga65c90202ee4079d7fb5cf481b5c38f37">&#9670;&#160;</a></span>alwaysDrawModalMessages</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::RibbonMenuUIConfig::alwaysDrawModalMessages { false }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if true - error, warning and info messages are drawn even if both the top panel and the scene panel are hidden </p>
+
+</div>
+</div>
+<a id="gaccb7d86aee1fe08fdc47335f019e0d15" name="gaccb7d86aee1fe08fdc47335f019e0d15"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaccb7d86aee1fe08fdc47335f019e0d15">&#9670;&#160;</a></span>alwaysDrawProgressBar</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::RibbonMenuUIConfig::alwaysDrawProgressBar { true }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if false - progress bar is drawn only with the top panel, and operations with progress bar finish only after the top panel is shown </p>
 
 </div>
 </div>

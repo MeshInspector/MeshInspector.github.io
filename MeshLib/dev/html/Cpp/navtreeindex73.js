@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1SegmPoint.html":[9,0,0,19,535],
+"structMR_1_1SegmentSegmentIntersectResult.html":[9,0,0,19,505],
 "structMR_1_1SelfIntersections_1_1Settings.html":[9,0,0,19,282],
 "structMR_1_1SeparationPointStorage_1_1Block.html":[9,0,0,19,537],
 "structMR_1_1SetNew.html":[9,0,0,4,39],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1UI_1_1SaveChangesPopupSettings.html":[9,0,0,19,809],
 "structMR_1_1UI_1_1SeparatorParams.html":[9,0,0,19,816],
 "structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,1,0,1,54,2,2],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,2,0,1,35,0,2],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a09f3fe261438edd0071ac8dd34a503a1":[9,0,1,0,1,54,2,2,1],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a09f3fe261438edd0071ac8dd34a503a1":[9,0,2,0,1,35,0,2,1]
+"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,2,0,1,35,0,2]
 };

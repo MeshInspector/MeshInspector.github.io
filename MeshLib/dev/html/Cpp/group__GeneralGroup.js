@@ -7219,6 +7219,8 @@ var group__GeneralGroup =
     ] ],
     [ "MR::RibbonMenuUIConfig", "structMR_1_1RibbonMenuUIConfig.html", [
       [ "operator==", "group__GeneralGroup.html#gab79facceed1e2c0b1f3a9daddcb6548e", null ],
+      [ "alwaysDrawModalMessages", "group__GeneralGroup.html#ga65c90202ee4079d7fb5cf481b5c38f37", null ],
+      [ "alwaysDrawProgressBar", "group__GeneralGroup.html#gaccb7d86aee1fe08fdc47335f019e0d15", null ],
       [ "centerRibbonItems", "group__GeneralGroup.html#ga859a05b1d76e85de81ee694b3b0dd341", null ],
       [ "drawNotifications", "group__GeneralGroup.html#ga6ef8462bce49279a9ec938eb5cc74d8e", null ],
       [ "drawScenePanel", "group__GeneralGroup.html#gada3dc6fefe89d1d4909cbf31a7aae2ce", null ],
@@ -17721,6 +17723,8 @@ var group__GeneralGroup =
     [ "MR::MovementBuildBodyParams::allowRotation", "group__GeneralGroup.html#ga0d83dd8285f144d9b53b12fbb7e2a0bc", null ],
     [ "MR::Nesting::BoxNestingOptions::allowRotation", "group__GeneralGroup.html#ga15826c82baad35c27a5ddbfd2c3b2efa", null ],
     [ "MR::ObjectVoxels::VolumeRenderingParams::alphaLimit", "group__GeneralGroup.html#ga3020a0b0e97313d239308d5d16c7f9f3", null ],
+    [ "MR::RibbonMenuUIConfig::alwaysDrawModalMessages", "group__GeneralGroup.html#ga65c90202ee4079d7fb5cf481b5c38f37", null ],
+    [ "MR::RibbonMenuUIConfig::alwaysDrawProgressBar", "group__GeneralGroup.html#gaccb7d86aee1fe08fdc47335f019e0d15", null ],
     [ "MR::FlowOrigin::amount", "group__GeneralGroup.html#ga640532564293308f481aa69ef1b94062", null ],
     [ "MR::PrecipitationSimulator::SimulationStep::amount", "group__GeneralGroup.html#gaa7801a4298a5f8c755d78b98c5bb77be", null ],
     [ "MR::OutputFlows::amountGreaterThan", "group__GeneralGroup.html#ga269ce938dc53ce1c582db0ce91e12693", null ],
