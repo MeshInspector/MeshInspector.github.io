@@ -15830,7 +15830,7 @@ var group__GeneralGroup =
     [ "MR::ImGuiMenu::reload_font", "group__GeneralGroup.html#gaa9df52e10a99b7892ef0d0e36b86aef9", null ],
     [ "MR::ImGuiMenu::reloadFonts", "group__GeneralGroup.html#ga3609f3d347ee824caa8c8d626e3a3299", null ],
     [ "MR::Laplacian::removeAllAttractors", "group__GeneralGroup.html#gac82a9081ff051fecccad5bd85d17e14b", null ],
-    [ "MR::CommandLoop::removeCommands", "group__GeneralGroup.html#gaf136777f46bf36d97d449cd471709f41", null ],
+    [ "MR::CommandLoop::removeCommands", "group__GeneralGroup.html#ga105c0bb5eb872efb9c1bd8815766ee79", null ],
     [ "MR::SurfaceManipulationWidget::removeLastStableObjMesh_", "group__GeneralGroup.html#ga8b49dc6133efe789f4fa17bb75f3641c", null ],
     [ "MR::removeLoneContours", "group__GeneralGroup.html#ga3b4b14ed0aff6c8a322aa8c0b4741d96", null ],
     [ "MR::removeLoneDegeneratedContours", "group__GeneralGroup.html#ga8c3b5f550ca42c127bd13cffb6993d49", null ],

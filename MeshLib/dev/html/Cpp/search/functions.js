@@ -4872,7 +4872,7 @@ var searchData=
   ['removeallchildren_77',['removeAllChildren',['../classMR_1_1Object.html#a7a29a352087add682135f1b2e1c8030e',1,'MR::Object']]],
   ['removecatalogpath_78',['removeCatalogPath',['../namespaceMR_1_1Locale.html#a2cef959db07618747f2937731221e1dd',1,'MR::Locale']]],
   ['removechild_79',['removeChild',['../classMR_1_1Object.html#aa988bb552650c9d30e888e456f458d46',1,'MR::Object::removeChild(const std::shared_ptr&lt; Object &gt; &amp;child)'],['../classMR_1_1Object.html#a47b1fa919826f583d492e9c5c12b448f',1,'MR::Object::removeChild(Object *child)']]],
-  ['removecommands_80',['removeCommands',['../group__GeneralGroup.html#gaf136777f46bf36d97d449cd471709f41',1,'MR::CommandLoop']]],
+  ['removecommands_80',['removeCommands',['../group__GeneralGroup.html#ga105c0bb5eb872efb9c1bd8815766ee79',1,'MR::CommandLoop']]],
   ['removelaststableobjmesh_5f_81',['removeLastStableObjMesh_',['../group__GeneralGroup.html#ga8b49dc6133efe789f4fa17bb75f3641c',1,'MR::SurfaceManipulationWidget']]],
   ['removelonecontours_82',['removeLoneContours',['../group__GeneralGroup.html#ga3b4b14ed0aff6c8a322aa8c0b4741d96',1,'MR']]],
   ['removelonedegeneratedcontours_83',['removeLoneDegeneratedContours',['../group__GeneralGroup.html#ga8c3b5f550ca42c127bd13cffb6993d49',1,'MR']]],

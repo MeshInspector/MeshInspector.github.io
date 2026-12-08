@@ -9339,7 +9339,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gabec31583bb5d143380b58dd16e6c0f70" id="r_gabec31583bb5d143380b58dd16e6c0f70"><td class="memItemLeft" align="right" valign="top">static std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabec31583bb5d143380b58dd16e6c0f70">MR::CommandLoop::lastProcessTime</a> ()</td></tr>
 <tr class="memitem:ga42865b58d6d71d73a87b0633e0b623f2" id="r_ga42865b58d6d71d73a87b0633e0b623f2"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga42865b58d6d71d73a87b0633e0b623f2">MR::CommandLoop::empty</a> ()</td></tr>
 <tr class="memdesc:ga42865b58d6d71d73a87b0633e0b623f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return true if loop is empty.  <br /></td></tr>
-<tr class="memitem:gaf136777f46bf36d97d449cd471709f41" id="r_gaf136777f46bf36d97d449cd471709f41"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf136777f46bf36d97d449cd471709f41">MR::CommandLoop::removeCommands</a> (bool closeLoop)</td></tr>
+<tr class="memitem:ga105c0bb5eb872efb9c1bd8815766ee79" id="r_ga105c0bb5eb872efb9c1bd8815766ee79"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga105c0bb5eb872efb9c1bd8815766ee79">MR::CommandLoop::removeCommands</a> (bool closeLoop, std::string closeReason={})</td></tr>
 <tr class="memitem:ga62fb75743666477382adbc8efccf76b9" id="r_ga62fb75743666477382adbc8efccf76b9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga62fb75743666477382adbc8efccf76b9">MR::skipFramesAfterInput</a> ()</td></tr>
 <tr class="memitem:ga64cf6b9277515ab399a88caf26a922bd" id="r_ga64cf6b9277515ab399a88caf26a922bd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga64cf6b9277515ab399a88caf26a922bd">MR::createShader</a> (const std::string &amp;shader_name, const std::string &amp;vert_source, const std::string &amp;frag_source, GLuint &amp;prog_id, const <a class="el" href="#gaf32258fa43e72bfbd6c42df4283b25db">DisabledWarnings</a> &amp;suppressedWarns={})</td></tr>
 <tr class="memdesc:ga64cf6b9277515ab399a88caf26a922bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function creates shader and logs output.  <br /></td></tr>
@@ -164144,8 +164144,8 @@ template&lt;typename T, typename I&gt; </div>
 
 </div>
 </div>
-<a id="gaf136777f46bf36d97d449cd471709f41" name="gaf136777f46bf36d97d449cd471709f41"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf136777f46bf36d97d449cd471709f41">&#9670;&#160;</a></span>removeCommands()</h2>
+<a id="ga105c0bb5eb872efb9c1bd8815766ee79" name="ga105c0bb5eb872efb9c1bd8815766ee79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga105c0bb5eb872efb9c1bd8815766ee79">&#9670;&#160;</a></span>removeCommands()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -164156,8 +164156,12 @@ template&lt;typename T, typename I&gt; </div>
         <tr>
           <td class="memname">void MR::CommandLoop::removeCommands </td>
           <td>(</td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>closeLoop</em></span></td><td>)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>closeLoop</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>closeReason</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -164168,7 +164172,7 @@ template&lt;typename T, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRCommandLoop_8h.html">MRViewer/MRCommandLoop.h</a>&gt;</code></p>
-<p>Clears the queue without executing the commands if closeLoop is true, does not accept any new commands </p>
+<p>Clears the queue without executing the commands if closeLoop is true, does not accept any new commands; closeReason, if given, is added to the error that the blocked and the later callers of runCommandFromGUIThread get, until the loop is reopened with closeLoop = false </p>
 
 </div>
 </div>
