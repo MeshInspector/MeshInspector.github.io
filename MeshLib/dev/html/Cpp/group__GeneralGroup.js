@@ -7261,7 +7261,9 @@ var group__GeneralGroup =
       [ "defaultNotificationLifeTimeSeconds", "group__GeneralGroup.html#gab63838c73f526f97b5d11fd8d3c7237d", null ]
     ] ],
     [ "MR::RibbonMenuItemAdder", "classMR_1_1RibbonMenuItemAdder.html", [
+      [ "Factory", "group__GeneralGroup.html#ga0d1b3648fc992ec4f89cc645948e273a", null ],
       [ "RibbonMenuItemAdder", "group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429", null ],
+      [ "RibbonMenuItemAdder", "group__GeneralGroup.html#ga7529bdc4ff7130cbf8d0acd799f02ea4", null ],
       [ "~RibbonMenuItemAdder", "group__GeneralGroup.html#ga5872417a2f5daee6807b75ee247c9531", null ]
     ] ],
     [ "MR::RibbonMenuItemAdderT< T >", "classMR_1_1RibbonMenuItemAdderT.html", [
@@ -7292,6 +7294,7 @@ var group__GeneralGroup =
       [ "getCaption", "group__GeneralGroup.html#ga803bb16ee34f64fc4ccd1b50d7e78535", null ],
       [ "caption", "group__GeneralGroup.html#ga1a97de0241883ed6ff2ee906e70519b4", null ],
       [ "captionSize", "group__GeneralGroup.html#gae677c83b3387bfadf5f8bdd53f77ab9f", null ],
+      [ "factory", "group__GeneralGroup.html#ga8be9386b02a1ddacc61c441effa9bf79", null ],
       [ "helpLink", "group__GeneralGroup.html#ga4a18cee73e324a82d8e83c0849ee1c16", null ],
       [ "icon", "group__GeneralGroup.html#ga7ae92cc9abaa72fdd49fb11994a79ecb", null ],
       [ "item", "group__GeneralGroup.html#ga926a6449190c31f77c5b88b8c236958e", null ],
@@ -7302,6 +7305,7 @@ var group__GeneralGroup =
     [ "MR::RibbonSchemaLoadListener", "classMR_1_1RibbonSchemaLoadListener.html", [
       [ "~RibbonSchemaLoadListener", "group__GeneralGroup.html#gad5aac79f51a7cd04adfe98f468a0fbea", null ],
       [ "onRibbonSchemaLoad_", "group__GeneralGroup.html#ga76315b1d51caa43fb0c118321f6f3ce8", null ],
+      [ "RibbonSchemaHolder", "group__GeneralGroup.html#ga2e06a8dabde41cd227fe443a16e0fd2f", null ],
       [ "RibbonSchemaLoader", "group__GeneralGroup.html#ga246ba9e59dd5b36be0e8b8144ff30b86", null ]
     ] ],
     [ "MR::RibbonTab", "structMR_1_1RibbonTab.html", [
@@ -9701,6 +9705,7 @@ var group__GeneralGroup =
     [ "MR::FaceMetric", "group__GeneralGroup.html#ga964a181b4bf9b03b222d6e2ad3529487", null ],
     [ "MR::FacePair", "group__GeneralGroup.html#gaaa1b9cb8e04334b38aa70434301df035", null ],
     [ "MR::FacePredicate", "group__GeneralGroup.html#ga2b15c0d875f91b8c0da03e651251832b", null ],
+    [ "MR::RibbonMenuItemAdder::Factory", "group__GeneralGroup.html#ga0d1b3648fc992ec4f89cc645948e273a", null ],
     [ "MR::FeaturesPropertyTypesVariant", "group__GeneralGroup.html#ga45cb1332fad43a5a921294d643411ba0", null ],
     [ "MR::FileNamesStack", "group__GeneralGroup.html#gabf9e7451b5087b4485b6207161438dc3", null ],
     [ "MR::FilesLoadedCallback", "group__GeneralGroup.html#ga23cad89260f563924fc2715e193959c5", null ],
@@ -11377,7 +11382,7 @@ var group__GeneralGroup =
     [ "MR::Dipole::addIfGoodApprox", "group__GeneralGroup.html#ga94e65877ccc74f50e4cf0028f9ae95ae", null ],
     [ "MR::Pdf::addImage", "group__GeneralGroup.html#ga9b68670f477fee6b3fbf360235f0359a", null ],
     [ "MR::Pdf::addImageFromFile", "group__GeneralGroup.html#ga9faa835647e6c612ecee586a242bedc7", null ],
-    [ "MR::RibbonSchemaHolder::addItem", "group__GeneralGroup.html#ga82af1242f60099dd9d8f408686e20153", null ],
+    [ "MR::RibbonSchemaHolder::addItem", "group__GeneralGroup.html#ga491e8581f21922ee290c001066597755", null ],
     [ "MR::addLeftBand", "group__SurfacePathGroup.html#ga76647b99785eef207f1f05c7dc568e35", null ],
     [ "MR::Nesting::IBoxNestingPriority::addNested", "group__GeneralGroup.html#gade02b304d212d0b796e804a9ebe361c7", null ],
     [ "MR::addNoise", "group__GeneralGroup.html#gacd4364d821d22b26a1ca1f4b1b3a7d00", null ],
@@ -15946,6 +15951,7 @@ var group__GeneralGroup =
     [ "MR::ObjectPointsHolder::resetFrontColor", "group__GeneralGroup.html#gac3f94542020ba9232a4bc392538d461b", null ],
     [ "MR::ObjectVoxels::resetFrontColor", "group__GeneralGroup.html#gafeeac41257b653790782ef921fc2ef85", null ],
     [ "MR::ColorTheme::resetImGuiStyle", "group__GeneralGroup.html#ga8d26a34d686ae70da87085abed3b58eb", null ],
+    [ "MR::RibbonSchemaHolder::resetItem", "group__GeneralGroup.html#gaac766e55864ae36fe78aa9ed3c919a3a", null ],
     [ "MR::Toolbar::resetItemsList", "group__GeneralGroup.html#ga86d9368ac4e4e30c338e5b4cb33f6a3c", null ],
     [ "MR::Palette::resetLabels", "group__GeneralGroup.html#gae9d8b5b7f307b39ba21ea22bba1149c8", null ],
     [ "MR::AncillaryImGuiLabel::resetOverrideParams", "group__GeneralGroup.html#gaba29277412a92c7cdbff01b81a66fd95", null ],
@@ -15986,6 +15992,7 @@ var group__GeneralGroup =
     [ "MR::RibbonFontManager::RibbonFontManager", "group__GeneralGroup.html#ga23e99a477eb55ac16456207f0a8ec124", null ],
     [ "MR::RibbonMenu::RibbonMenu", "group__GeneralGroup.html#gaba75111f3f3b4597e8c77bc7ccd0a660", null ],
     [ "MR::RibbonMenuItem::RibbonMenuItem", "group__GeneralGroup.html#ga45939d4c50c20e1fe0bbfdb77d397ae1", null ],
+    [ "MR::RibbonMenuItemAdder::RibbonMenuItemAdder", "group__GeneralGroup.html#ga7529bdc4ff7130cbf8d0acd799f02ea4", null ],
     [ "MR::RibbonMenuItemAdder::RibbonMenuItemAdder", "group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429", null ],
     [ "MR::RibbonMenuItemAdderT::RibbonMenuItemAdderT", "group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124", null ],
     [ "MR::RibbonMenuItemCall::RibbonMenuItemCall", "group__GeneralGroup.html#ga8b802da7db541f512179ff3c432ac662", null ],
@@ -18352,6 +18359,7 @@ var group__GeneralGroup =
     [ "MR::RenderMeshObject::facesNormalsTex_", "group__GeneralGroup.html#ga5931d691ce4183252190a5357ead412a", null ],
     [ "MR::BaseFitParams::factor", "group__GeneralGroup.html#gae74aad8ea3ab5114c97b3b5cf02a6cd6", null ],
     [ "MR::ReduceTotalAngleParams::factorDelone", "group__GeneralGroup.html#ga05e31fe898e5fd6f6d42d952fbc3991b", null ],
+    [ "MR::MenuItemInfo::factory", "group__GeneralGroup.html#ga8be9386b02a1ddacc61c441effa9bf79", null ],
     [ "MR::ModelPointsData::fakeObjId", "group__GeneralGroup.html#gab1ca6825ddb7fe9e1937c74d1bed6625", null ],
     [ "MR::AllLocalTriangulations::fanRecords", "group__GeneralGroup.html#ga63033f3b2a1d4be33d6fc4e3d709a2cf", null ],
     [ "MR::SomeLocalTriangulations::fanRecords", "group__GeneralGroup.html#ga26d4e93a4bff3856092a522b80bd422e", null ],
@@ -20228,6 +20236,7 @@ var group__GeneralGroup =
     [ "MR::TriPoint::operator>>", "group__GeneralGroup.html#gaae0ca13e381c0da0a32ffd38d5f8c346", null ],
     [ "MR::Vector3::operator>>", "group__GeneralGroup.html#ga64b84f75251bb43ebfc98d129d849ab9", null ],
     [ "MR::Vector4::operator>>", "group__GeneralGroup.html#ga27e081f75b4813615258a92cc851597b", null ],
+    [ "MR::RibbonSchemaLoadListener::RibbonSchemaHolder", "group__GeneralGroup.html#ga2e06a8dabde41cd227fe443a16e0fd2f", null ],
     [ "MR::RibbonSchemaLoadListener::RibbonSchemaLoader", "group__GeneralGroup.html#ga246ba9e59dd5b36be0e8b8144ff30b86", null ],
     [ "MR::TbbThreadMutex::LockGuard::TbbThreadMutex", "group__GeneralGroup.html#ga8c6392ce214f3ae75940276985adb46a", null ]
 ];

@@ -1,5 +1,10 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a2a82331b336fe5a2fc8e7f5a209c07e1":[9,0,2,0,1,7,10,1,6],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a30668d188aa89e39c19a9360ebcb62f1":[9,0,1,0,1,18,10,1,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a30668d188aa89e39c19a9360ebcb62f1":[9,0,2,0,1,7,10,1,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#abfeb6efd5bdf621269261c95bde32f02":[9,0,1,0,1,18,10,1,4],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#abfeb6efd5bdf621269261c95bde32f02":[9,0,2,0,1,7,10,1,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#ad87040dbc57933ec415d89e0feff15be":[9,0,1,0,1,18,10,1,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#ad87040dbc57933ec415d89e0feff15be":[9,0,2,0,1,7,10,1,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html":[9,0,1,0,1,18,10,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1MenuItemInfo.html":[9,0,0,19,740],
 "structMR_1_1MenuItemShortcut.html":[9,0,0,19,739],
 "structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4],
-"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,954],
-"structMR_1_1Mesh.html":[9,0,0,7,1],
-"structMR_1_1Mesh.html#a017bf9ba11329c4596f14d33cbc8a654":[9,0,0,7,1,97],
-"structMR_1_1Mesh.html#a029d8d453e90f13a14ae22b25a71db47":[9,0,0,7,1,28],
-"structMR_1_1Mesh.html#a0362095ba2aeef52de9f42ffa78756a0":[9,0,0,7,1,100],
-"structMR_1_1Mesh.html#a03632276528ce953490a2111a5280c7c":[9,0,0,7,1,9]
+"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,954]
 };

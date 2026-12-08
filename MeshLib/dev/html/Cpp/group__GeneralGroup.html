@@ -1971,6 +1971,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ga4799011be3410f46444164d6d00b966e" id="r_ga4799011be3410f46444164d6d00b966e"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4799011be3410f46444164d6d00b966e">MR::RibbonMenuItem::DropItemsList</a> = std::vector&lt;std::shared_ptr&lt;<a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a>&gt;&gt;</td></tr>
 <tr class="memitem:ga6c80d0a515c43e830301ff170377a44e" id="r_ga6c80d0a515c43e830301ff170377a44e"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6c80d0a515c43e830301ff170377a44e">MR::NotificationTagMask</a> = unsigned</td></tr>
 <tr class="memitem:ga22ab6a5e3459fed757c4443f8d3ad51a" id="r_ga22ab6a5e3459fed757c4443f8d3ad51a"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga22ab6a5e3459fed757c4443f8d3ad51a">MR::RibbonNotification::OnButtonClick</a> = std::function&lt;void()&gt;</td></tr>
+<tr class="memitem:ga0d1b3648fc992ec4f89cc645948e273a" id="r_ga0d1b3648fc992ec4f89cc645948e273a"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0d1b3648fc992ec4f89cc645948e273a">MR::RibbonMenuItemAdder::Factory</a> = std::function&lt;std::shared_ptr&lt;<a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a>&gt;()&gt;</td></tr>
 <tr class="memitem:ga0e680eaecc957a0d3cf6c72cc1acbc87" id="r_ga0e680eaecc957a0d3cf6c72cc1acbc87"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0e680eaecc957a0d3cf6c72cc1acbc87">MR::SplitCaptionInfo</a> = std::vector&lt;std::pair&lt;size_t, float&gt;&gt;</td></tr>
 <tr class="memdesc:ga0e680eaecc957a0d3cf6c72cc1acbc87"><td class="mdescLeft">&#160;</td><td class="mdescRight">needed for big buttons text aligning  <br /></td></tr>
 <tr class="memitem:ga55efef56c0d2d0a5eabf81b134ec39c9" id="r_ga55efef56c0d2d0a5eabf81b134ec39c9"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga55efef56c0d2d0a5eabf81b134ec39c9">MR::ItemMap</a> = <a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt;std::string, <a class="el" href="structMR_1_1MenuItemInfo.html">MenuItemInfo</a>&gt;</td></tr>
@@ -10486,7 +10487,9 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga258468ab86c4cbba6b6a4eb4d3e85511" id="r_ga258468ab86c4cbba6b6a4eb4d3e85511"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga258468ab86c4cbba6b6a4eb4d3e85511">MR::RibbonNotifier::draw</a> (const Box2i &amp;limitFramebuffer)</td></tr>
 <tr class="memitem:ga577dade9529b6825ba25bc2d044a6d4b" id="r_ga577dade9529b6825ba25bc2d044a6d4b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga577dade9529b6825ba25bc2d044a6d4b">MR::RibbonNotifier::setHitoryButtonMaxLifeTime</a> (float histBtnMaxLifeTime)</td></tr>
 <tr class="memitem:gacd9920b09051de30b4d2220619652429" id="r_gacd9920b09051de30b4d2220619652429"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacd9920b09051de30b4d2220619652429">MR::RibbonMenuItemAdder::RibbonMenuItemAdder</a> (std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt; item)</td></tr>
-<tr class="memdesc:gacd9920b09051de30b4d2220619652429"><td class="mdescLeft">&#160;</td><td class="mdescRight">calls <a class="el" href="#ga82af1242f60099dd9d8f408686e20153">RibbonSchemaHolder::addItem</a>( item_ = item );  <br /></td></tr>
+<tr class="memdesc:gacd9920b09051de30b4d2220619652429"><td class="mdescLeft">&#160;</td><td class="mdescRight">calls <a class="el" href="#ga491e8581f21922ee290c001066597755">RibbonSchemaHolder::addItem</a>( item_ = item );  <br /></td></tr>
+<tr class="memitem:ga7529bdc4ff7130cbf8d0acd799f02ea4" id="r_ga7529bdc4ff7130cbf8d0acd799f02ea4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7529bdc4ff7130cbf8d0acd799f02ea4">MR::RibbonMenuItemAdder::RibbonMenuItemAdder</a> (<a class="el" href="#ga0d1b3648fc992ec4f89cc645948e273a">Factory</a> factory)</td></tr>
+<tr class="memdesc:ga7529bdc4ff7130cbf8d0acd799f02ea4"><td class="mdescLeft">&#160;</td><td class="mdescRight">calls <a class="el" href="#ga491e8581f21922ee290c001066597755">RibbonSchemaHolder::addItem</a>( item_ = factory(), ... ), and keeps the factory for <a class="el" href="#gaac766e55864ae36fe78aa9ed3c919a3a">RibbonSchemaHolder::resetItem</a>  <br /></td></tr>
 <tr class="memitem:ga5872417a2f5daee6807b75ee247c9531" id="r_ga5872417a2f5daee6807b75ee247c9531"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5872417a2f5daee6807b75ee247c9531">MR::RibbonMenuItemAdder::~RibbonMenuItemAdder</a> ()</td></tr>
 <tr class="memdesc:ga5872417a2f5daee6807b75ee247c9531"><td class="mdescLeft">&#160;</td><td class="mdescRight">calls RibbonSchemaHolder::delItem( item_ );  <br /></td></tr>
 <tr class="memitem:gaa36f28686fe351fe8a9522c754c08124" id="r_gaa36f28686fe351fe8a9522c754c08124"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
@@ -10517,10 +10520,11 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga8af5edf8dcfc7e614da42890828f9e3e" id="r_ga8af5edf8dcfc7e614da42890828f9e3e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8af5edf8dcfc7e614da42890828f9e3e">MR::RibbonSchema::updateCaptions</a> ()</td></tr>
 <tr class="memdesc:ga8af5edf8dcfc7e614da42890828f9e3e"><td class="mdescLeft">&#160;</td><td class="mdescRight">updates inner caption for all StateBasePlugins in schema  <br /></td></tr>
 <tr class="memitem:gabc6d8d3352a89e99333f31d8cf3618e9" id="r_gabc6d8d3352a89e99333f31d8cf3618e9"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structMR_1_1RibbonSchema.html">RibbonSchema</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabc6d8d3352a89e99333f31d8cf3618e9">MR::RibbonSchemaHolder::schema</a> ()</td></tr>
-<tr class="memitem:ga82af1242f60099dd9d8f408686e20153" id="r_ga82af1242f60099dd9d8f408686e20153"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga82af1242f60099dd9d8f408686e20153">MR::RibbonSchemaHolder::addItem</a> (const std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt; &amp;item)</td></tr>
+<tr class="memitem:ga491e8581f21922ee290c001066597755" id="r_ga491e8581f21922ee290c001066597755"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga491e8581f21922ee290c001066597755">MR::RibbonSchemaHolder::addItem</a> (const std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt; &amp;item, std::function&lt; std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt;()&gt; factory={})</td></tr>
 <tr class="memitem:gaec21b4b9459943a6f732a10e1dfecd2a" id="r_gaec21b4b9459943a6f732a10e1dfecd2a"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaec21b4b9459943a6f732a10e1dfecd2a">MR::RibbonSchemaHolder::delItem</a> (const std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt; &amp;item)</td></tr>
 <tr class="memitem:ga370a840d099cc45ba90568d733f58245" id="r_ga370a840d099cc45ba90568d733f58245"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structMR_1_1MenuItemInfo.html">MenuItemInfo</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga370a840d099cc45ba90568d733f58245">MR::RibbonSchemaHolder::findItem</a> (const std::string &amp;name)</td></tr>
 <tr class="memdesc:ga370a840d099cc45ba90568d733f58245"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the information about the item with given name, or nullptr if there is no such item  <br /></td></tr>
+<tr class="memitem:gaac766e55864ae36fe78aa9ed3c919a3a" id="r_gaac766e55864ae36fe78aa9ed3c919a3a"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaac766e55864ae36fe78aa9ed3c919a3a">MR::RibbonSchemaHolder::resetItem</a> (const std::string &amp;name)</td></tr>
 <tr class="memitem:ga74f7c61963448011e7709e384024bf84" id="r_ga74f7c61963448011e7709e384024bf84"><td class="memItemLeft" align="right" valign="top">static std::vector&lt; <a class="el" href="structMR_1_1RibbonSchemaHolder_1_1SearchResult.html">SearchResult</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga74f7c61963448011e7709e384024bf84">MR::RibbonSchemaHolder::search</a> (const std::string &amp;searchStr, const <a class="el" href="structMR_1_1RibbonSchemaHolder_1_1SearchParams.html">SearchParams</a> &amp;params)</td></tr>
 <tr class="memdesc:ga74f7c61963448011e7709e384024bf84"><td class="mdescLeft">&#160;</td><td class="mdescRight">searches for tools with the most appropriate names (captions) or tooltips  <br /></td></tr>
 <tr class="memitem:gafa71f6751144e899c162ec0eaa802fd4" id="r_gafa71f6751144e899c162ec0eaa802fd4"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafa71f6751144e899c162ec0eaa802fd4">MR::RibbonSchemaHolder::findItemTab</a> (const std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt; &amp;item)</td></tr>
@@ -15047,7 +15051,9 @@ Variables</h2></td></tr>
 <tr class="memitem:gade3e140b2234bafdf313414032d44590" id="r_gade3e140b2234bafdf313414032d44590"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Shortcut.html">Shortcut</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gade3e140b2234bafdf313414032d44590">MR::MenuItemShortcut::shortcut</a></td></tr>
 <tr class="memitem:ga4a903fea5b8d05e0afd7b22f36da80b3" id="r_ga4a903fea5b8d05e0afd7b22f36da80b3"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4a903fea5b8d05e0afd7b22f36da80b3">MR::MenuItemShortcut::tags</a></td></tr>
 <tr class="memitem:ga926a6449190c31f77c5b88b8c236958e" id="r_ga926a6449190c31f77c5b88b8c236958e"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga926a6449190c31f77c5b88b8c236958e">MR::MenuItemInfo::item</a></td></tr>
+<tr class="memitem:ga8be9386b02a1ddacc61c441effa9bf79" id="r_ga8be9386b02a1ddacc61c441effa9bf79"><td class="memItemLeft" align="right" valign="top">std::function&lt; std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt;()&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8be9386b02a1ddacc61c441effa9bf79">MR::MenuItemInfo::factory</a></td></tr>
 <tr class="memitem:ga1a97de0241883ed6ff2ee906e70519b4" id="r_ga1a97de0241883ed6ff2ee906e70519b4"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1a97de0241883ed6ff2ee906e70519b4">MR::MenuItemInfo::caption</a></td></tr>
+<tr class="memdesc:ga1a97de0241883ed6ff2ee906e70519b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes a new instance of the item, if set; see <a class="el" href="#gaac766e55864ae36fe78aa9ed3c919a3a">RibbonSchemaHolder::resetItem</a>  <br /></td></tr>
 <tr class="memitem:ga9a40f27aa0f9195b23043223e671187f" id="r_ga9a40f27aa0f9195b23043223e671187f"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9a40f27aa0f9195b23043223e671187f">MR::MenuItemInfo::tooltip</a></td></tr>
 <tr class="memitem:ga7ae92cc9abaa72fdd49fb11994a79ecb" id="r_ga7ae92cc9abaa72fdd49fb11994a79ecb"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7ae92cc9abaa72fdd49fb11994a79ecb">MR::MenuItemInfo::icon</a></td></tr>
 <tr class="memitem:gae677c83b3387bfadf5f8bdd53f77ab9f" id="r_gae677c83b3387bfadf5f8bdd53f77ab9f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MenuItemCaptionSize.html">MenuItemCaptionSize</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae677c83b3387bfadf5f8bdd53f77ab9f">MR::MenuItemInfo::captionSize</a></td></tr>
@@ -16020,6 +16026,7 @@ Friends</h2></td></tr>
 <tr class="memitem:ga8c6392ce214f3ae75940276985adb46a" id="r_ga8c6392ce214f3ae75940276985adb46a"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8c6392ce214f3ae75940276985adb46a">MR::TbbThreadMutex::LockGuard::TbbThreadMutex</a></td></tr>
 <tr class="memitem:ga14ed83528f3fdbb996f9d5cf5d86fa55" id="r_ga14ed83528f3fdbb996f9d5cf5d86fa55"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga14ed83528f3fdbb996f9d5cf5d86fa55">MR::BoundarySelectionWidget::ChangeBoundarySelectionHistoryAction</a></td></tr>
 <tr class="memitem:ga246ba9e59dd5b36be0e8b8144ff30b86" id="r_ga246ba9e59dd5b36be0e8b8144ff30b86"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga246ba9e59dd5b36be0e8b8144ff30b86">MR::RibbonSchemaLoadListener::RibbonSchemaLoader</a></td></tr>
+<tr class="memitem:ga2e06a8dabde41cd227fe443a16e0fd2f" id="r_ga2e06a8dabde41cd227fe443a16e0fd2f"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2e06a8dabde41cd227fe443a16e0fd2f">MR::RibbonSchemaLoadListener::RibbonSchemaHolder</a></td></tr>
 <tr class="memitem:gaf89fd7ea192a6532169e2880f9c945f3" id="r_gaf89fd7ea192a6532169e2880f9c945f3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1AffineXf.html">AffineXf</a>&lt; V &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf89fd7ea192a6532169e2880f9c945f3">MR::AffineXf&lt; V &gt;::operator*</a> (const <a class="el" href="structMR_1_1AffineXf.html">AffineXf</a>&lt; V &gt; &amp;u, const <a class="el" href="structMR_1_1AffineXf.html">AffineXf</a>&lt; V &gt; &amp;v)</td></tr>
 <tr class="memitem:ga55d01857e172a9cbf746957013009926" id="r_ga55d01857e172a9cbf746957013009926"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga55d01857e172a9cbf746957013009926">MR::AffineXf&lt; V &gt;::operator==</a> (const <a class="el" href="structMR_1_1AffineXf.html">AffineXf</a>&lt; V &gt; &amp;a, const <a class="el" href="structMR_1_1AffineXf.html">AffineXf</a>&lt; V &gt; &amp;<a class="el" href="#gabc589d85e328480de8c5972558bd7b3c">b</a>)</td></tr>
 <tr class="memitem:ga186afe85bf17b3cb6a52b55f5af080bc" id="r_ga186afe85bf17b3cb6a52b55f5af080bc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga186afe85bf17b3cb6a52b55f5af080bc">MR::AffineXf&lt; V &gt;::operator!=</a> (const <a class="el" href="structMR_1_1AffineXf.html">AffineXf</a>&lt; V &gt; &amp;a, const <a class="el" href="structMR_1_1AffineXf.html">AffineXf</a>&lt; V &gt; &amp;<a class="el" href="#gabc589d85e328480de8c5972558bd7b3c">b</a>)</td></tr>
@@ -16695,7 +16702,7 @@ Friends</h2></td></tr>
 
 <p><code>#include &lt;<a class="el" href="MRRibbonRegisterItem_8h.html">MRViewer/MRRibbonRegisterItem.h</a>&gt;</code></p>
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keyword">static</span> <a class="code hl_class" href="classMR_1_1RibbonMenuItemAdderT.html">MR::RibbonMenuItemAdderT&lt;pluginType&gt;</a> ribbonMenuItemAdder##pluginType##_;</div>
-<div class="ttc" id="aclassMR_1_1RibbonMenuItemAdderT_html"><div class="ttname"><a href="classMR_1_1RibbonMenuItemAdderT.html">MR::RibbonMenuItemAdderT</a></div><div class="ttdef"><b>Definition</b> MRRibbonRegisterItem.h:28</div></div>
+<div class="ttc" id="aclassMR_1_1RibbonMenuItemAdderT_html"><div class="ttname"><a href="classMR_1_1RibbonMenuItemAdderT.html">MR::RibbonMenuItemAdderT</a></div><div class="ttdef"><b>Definition</b> MRRibbonRegisterItem.h:34</div></div>
 </div><!-- fragment -->
 <p>registers plugin on module loading, and unregister plugin on module unloading </p>
 
@@ -16750,7 +16757,7 @@ Friends</h2></td></tr>
 
 <p><code>#include &lt;<a class="el" href="MRRibbonSchema_8h.html">MRViewer/MRRibbonSchema.h</a>&gt;</code></p>
 <b>Value:</b><div class="fragment"><div class="line">    <span class="keyword">static</span> <a class="code hl_class" href="classMR_1_1RibbonMenuItemCall.html">MR::RibbonMenuItemCall&lt;pluginType&gt;</a> ribbonMenuItemCall##func##pluginType##_( f, g );</div>
-<div class="ttc" id="aclassMR_1_1RibbonMenuItemCall_html"><div class="ttname"><a href="classMR_1_1RibbonMenuItemCall.html">MR::RibbonMenuItemCall</a></div><div class="ttdef"><b>Definition</b> MRRibbonSchema.h:186</div></div>
+<div class="ttc" id="aclassMR_1_1RibbonMenuItemCall_html"><div class="ttname"><a href="classMR_1_1RibbonMenuItemCall.html">MR::RibbonMenuItemCall</a></div><div class="ttdef"><b>Definition</b> MRRibbonSchema.h:196</div></div>
 </div><!-- fragment -->
 <p>calls f(const std::shared_ptr&lt;plugin&gt; &amp;) on module loading, and calls g(const std::shared_ptr&lt;plugin&gt; &amp;) on module unloading </p>
 
@@ -18955,6 +18962,20 @@ template&lt;class T, class E = std::string&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMeshFwd_8h.html">MRMesh/MRMeshFwd.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga0d1b3648fc992ec4f89cc645948e273a" name="ga0d1b3648fc992ec4f89cc645948e273a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0d1b3648fc992ec4f89cc645948e273a">&#9670;&#160;</a></span>Factory</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga0d1b3648fc992ec4f89cc645948e273a">MR::RibbonMenuItemAdder::Factory</a> = std::function&lt;std::shared_ptr&lt;<a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a>&gt;()&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -32998,8 +33019,8 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
-<a id="ga82af1242f60099dd9d8f408686e20153" name="ga82af1242f60099dd9d8f408686e20153"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga82af1242f60099dd9d8f408686e20153">&#9670;&#160;</a></span>addItem()</h2>
+<a id="ga491e8581f21922ee290c001066597755" name="ga491e8581f21922ee290c001066597755"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga491e8581f21922ee290c001066597755">&#9670;&#160;</a></span>addItem()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -33010,8 +33031,12 @@ template&lt;typename V&gt; </div>
         <tr>
           <td class="memname">bool MR::RibbonSchemaHolder::addItem </td>
           <td>(</td>
-          <td class="paramtype">const std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>item</em></span></td><td>)</td>
+          <td class="paramtype">const std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>item</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">std::function&lt; std::shared_ptr&lt; <a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a> &gt;()&gt;</td>          <td class="paramname"><span class="paramname"><em>factory</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -33022,7 +33047,12 @@ template&lt;typename V&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRibbonSchema_8h.html">MRViewer/MRRibbonSchema.h</a>&gt;</code></p>
-<p>adds item to static holder (needed to be independent of construction time) returns false if item with such name is already present </p>
+<p>adds item to static holder (needed to be independent of construction time) returns false if item with such name is already present </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">factory</td><td>if given, makes a new instance of the item for resetItem </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -167574,6 +167604,34 @@ template&lt;class T&gt; </div>
 
 </div>
 </div>
+<a id="gaac766e55864ae36fe78aa9ed3c919a3a" name="gaac766e55864ae36fe78aa9ed3c919a3a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaac766e55864ae36fe78aa9ed3c919a3a">&#9670;&#160;</a></span>resetItem()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::RibbonSchemaHolder::resetItem </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>name</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRRibbonSchema_8h.html">MRViewer/MRRibbonSchema.h</a>&gt;</code></p>
+<p>replaces the state plugin with given name by its new instance, so that all its settings return to their defaults: closes the plugin if it is open, and forgets which sections of its dialog were expanded; the settings that the plugin keeps outside of itself (e.g. in the config file) are not reset </p>
+
+</div>
+</div>
 <a id="ga86d9368ac4e4e30c338e5b4cb33f6a3c" name="ga86d9368ac4e4e30c338e5b4cb33f6a3c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga86d9368ac4e4e30c338e5b4cb33f6a3c">&#9670;&#160;</a></span>resetItemsList()</h2>
 
@@ -168550,8 +168608,29 @@ template&lt;typename T, typename I&gt; </div>
 
 </div>
 </div>
+<a id="ga7529bdc4ff7130cbf8d0acd799f02ea4" name="ga7529bdc4ff7130cbf8d0acd799f02ea4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7529bdc4ff7130cbf8d0acd799f02ea4">&#9670;&#160;</a></span>RibbonMenuItemAdder() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">MR::RibbonMenuItemAdder::RibbonMenuItemAdder </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga0d1b3648fc992ec4f89cc645948e273a">Factory</a></td>          <td class="paramname"><span class="paramname"><em>factory</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRRibbonRegisterItem_8h.html">MRViewer/MRRibbonRegisterItem.h</a>&gt;</code></p>
+
+<p>calls <a class="el" href="#ga491e8581f21922ee290c001066597755">RibbonSchemaHolder::addItem</a>( item_ = factory(), ... ), and keeps the factory for <a class="el" href="#gaac766e55864ae36fe78aa9ed3c919a3a">RibbonSchemaHolder::resetItem</a> </p>
+
+</div>
+</div>
 <a id="gacd9920b09051de30b4d2220619652429" name="gacd9920b09051de30b4d2220619652429"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacd9920b09051de30b4d2220619652429">&#9670;&#160;</a></span>RibbonMenuItemAdder()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gacd9920b09051de30b4d2220619652429">&#9670;&#160;</a></span>RibbonMenuItemAdder() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -168567,7 +168646,7 @@ template&lt;typename T, typename I&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRRibbonRegisterItem_8h.html">MRViewer/MRRibbonRegisterItem.h</a>&gt;</code></p>
 
-<p>calls <a class="el" href="#ga82af1242f60099dd9d8f408686e20153">RibbonSchemaHolder::addItem</a>( item_ = item ); </p>
+<p>calls <a class="el" href="#ga491e8581f21922ee290c001066597755">RibbonSchemaHolder::addItem</a>( item_ = item ); </p>
 
 </div>
 </div>
@@ -219032,6 +219111,8 @@ template&lt;typename T, typename = void&gt; </div>
       </table>
 </div><div class="memdoc">
 
+<p>makes a new instance of the item, if set; see <a class="el" href="#gaac766e55864ae36fe78aa9ed3c919a3a">RibbonSchemaHolder::resetItem</a> </p>
+
 </div>
 </div>
 <a id="ga014a28da293c9397a11d389e7e6659f0" name="ga014a28da293c9397a11d389e7e6659f0"></a>
@@ -227329,6 +227410,20 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>This value must be in [0,1] range; factorDelone = 0 means that only dihedral angles are minimized, ignoring Delaunay criterion; factorDelone = 1 means that only Delaunay criterion is optimized ignoring dihedral angles; other values mean that a mixture of both criteria will be optimized </p>
+
+</div>
+</div>
+<a id="ga8be9386b02a1ddacc61c441effa9bf79" name="ga8be9386b02a1ddacc61c441effa9bf79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8be9386b02a1ddacc61c441effa9bf79">&#9670;&#160;</a></span>factory</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;std::shared_ptr&lt;<a class="el" href="classMR_1_1RibbonMenuItem.html">RibbonMenuItem</a>&gt;()&gt; MR::MenuItemInfo::factory</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -260481,6 +260576,28 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRVector4_8h.html">MRMesh/MRVector4.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga2e06a8dabde41cd227fe443a16e0fd2f" name="ga2e06a8dabde41cd227fe443a16e0fd2f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2e06a8dabde41cd227fe443a16e0fd2f">&#9670;&#160;</a></span>RibbonSchemaHolder</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">friend class <a class="el" href="classMR_1_1RibbonSchemaHolder.html">RibbonSchemaHolder</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>

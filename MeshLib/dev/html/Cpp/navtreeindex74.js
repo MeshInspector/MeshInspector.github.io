@@ -1,5 +1,10 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a7bad8f2ab7400f08c728b644d1b1033e":[9,0,1,0,1,54,14,0,1],
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a7bad8f2ab7400f08c728b644d1b1033e":[9,0,2,0,1,35,12,0,1],
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a97ed99b906b672210756ad692b5a3a2a":[9,0,1,0,1,54,14,0,2],
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a97ed99b906b672210756ad692b5a3a2a":[9,0,2,0,1,35,12,0,2],
+"structMR_1_1UI_1_1SaveChangesPopupSettings.html":[9,0,0,19,809],
 "structMR_1_1UI_1_1SeparatorParams.html":[9,0,0,19,816],
 "structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,1,0,1,54,2,2],
 "structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,2,0,1,35,0,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1VoxelsLoad_1_1RawParameters.html#ab1db96ec60477ec788bfe5aeb3596da2":[9,0,2,0,1,36,3,0],
 "structMR_1_1VoxelsLoad_1_1RawParameters.html#afd3e66a2e50b601320d9254e884691dd":[9,0,1,0,1,57,3,3],
 "structMR_1_1VoxelsLoad_1_1RawParameters.html#afd3e66a2e50b601320d9254e884691dd":[9,0,2,0,1,36,3,3],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html":[9,0,1,0,1,58,0],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html":[9,0,2,0,1,37,0],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html#a61495391ee95acbc5462893baceab323":[9,0,1,0,1,58,0,0],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html#a61495391ee95acbc5462893baceab323":[9,0,2,0,1,37,0,0],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html#a8194c36117ac4d7ace9f1070ce398953":[9,0,1,0,1,58,0,3],
-"structMR_1_1VoxelsSave_1_1SavingSettings.html#a8194c36117ac4d7ace9f1070ce398953":[9,0,2,0,1,37,0,3]
+"structMR_1_1VoxelsSave_1_1SavingSettings.html":[9,0,1,0,1,58,0]
 };

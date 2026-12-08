@@ -1,5 +1,10 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,950],
+"structMR_1_1DracoSaveOptions.html":[9,0,0,19,97],
+"structMR_1_1DragDropListener.html":[9,0,0,19,846],
+"structMR_1_1DragEndListener.html":[9,0,0,19,836],
+"structMR_1_1DragEntranceListener.html":[9,0,0,19,847],
 "structMR_1_1DragListener.html":[9,0,0,19,837],
 "structMR_1_1DragOverListener.html":[9,0,0,19,848],
 "structMR_1_1DragStartListener.html":[9,0,0,19,835],
@@ -244,10 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize.html":[9,0,2,0,1,6,0,0],
 "structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize_3_01T_00_01P_8_8_8_01_4.html":[9,0,1,0,1,17,0,1],
 "structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize_3_01T_00_01P_8_8_8_01_4.html":[9,0,2,0,1,6,0,1],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize.html":[9,0,1,0,1,17,0,2],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize.html":[9,0,2,0,1,6,0,2],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_012_01_4.html":[9,0,1,0,1,17,0,3],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_012_01_4.html":[9,0,2,0,1,6,0,3],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_012_01_4.html#a27c3f4fb399c5305651f2dd9386238c3":[9,0,1,0,1,17,0,3,0],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_012_01_4.html#a27c3f4fb399c5305651f2dd9386238c3":[9,0,2,0,1,6,0,3,0]
+"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize.html":[9,0,1,0,1,17,0,2]
 };

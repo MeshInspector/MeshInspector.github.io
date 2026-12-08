@@ -1,5 +1,10 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1MeshToDistanceVolumeParams.html":[9,0,0,19,905],
+"structMR_1_1MeshToVolumeParams.html":[9,0,0,19,947],
+"structMR_1_1MeshTriPointT.html":[9,0,0,7,3],
+"structMR_1_1MeshTriPointT.html":[9,0,0,19,407],
+"structMR_1_1MeshVoxelsConverter.html":[9,0,0,19,894],
 "structMR_1_1Meta_1_1SharedPtrTraits.html":[9,0,1,0,1,30,0],
 "structMR_1_1Meta_1_1SharedPtrTraits.html":[9,0,2,0,1,17,0],
 "structMR_1_1Meta_1_1SharedPtrTraits.html#a47fdaa7dfd2dfb549cbc8209d27ec617":[9,0,1,0,1,30,0,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1Polyline.html#ab39f63a5f068099aaa0ec1c5e025103e":[9,0,0,14,1,2],
 "structMR_1_1Polyline.html#ab3de745fc249ab0b56e00796cf740f97":[9,0,0,14,1,17],
 "structMR_1_1Polyline.html#ab5049b91b498ff6a3932bb2ee20cf2bf":[9,0,0,14,1,3],
-"structMR_1_1Polyline.html#ab5969e3da3e8deb772958e4855dc5b9c":[9,0,0,14,1,22],
-"structMR_1_1Polyline.html#ab9e9cb920eced56be83119d6d268691f":[9,0,0,14,1,21],
-"structMR_1_1Polyline.html#abaaaf2e622a7df2fb5ef5492721109be":[9,0,0,14,1,13],
-"structMR_1_1Polyline.html#abe0cb6a927b49d813ccebab2cc70d7a7":[9,0,0,14,1,25],
-"structMR_1_1Polyline.html#acddfc9fe7193026b7c731a688f1dc478":[9,0,0,14,1,34],
-"structMR_1_1Polyline.html#ad1f0b9ea32808bf20f7aa8c85eb62641":[9,0,0,14,1,15]
+"structMR_1_1Polyline.html#ab5969e3da3e8deb772958e4855dc5b9c":[9,0,0,14,1,22]
 };
