@@ -1,5 +1,7 @@
 var NAVTREEINDEX32 =
 {
+"classEmbeddedStructureParameters.html#a56f0f87631d63f30c52423de377ba8dc":[9,4,1,0,276,7],
+"classEmbeddedStructureParameters.html#a58332fda739072463f75ee3de5e383ee":[9,4,1,0,276,2],
 "classEmbeddedStructureParameters.html#a59f8fe2a1c7300bfeb5822f6ec93b672":[9,4,1,0,276,8],
 "classEmbeddedStructureParameters.html#a687a64a021d6924bba87ba3cb311c671":[9,4,1,0,276,9],
 "classEmbeddedStructureParameters.html#a84b15cef724417fe8f09bc1c89510341":[9,4,1,0,276,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX32 =
 "classFaceColors.html#af8ff5609de9cd8d6890feb3d1716cbb5":[9,4,1,0,366,35],
 "classFaceColors.html#af928c583476483479421d2af878dee8b":[9,4,1,0,366,2],
 "classFaceColors.html#afd704dc73812fa7de6905b80e929070b":[9,4,1,0,366,1],
-"classFaceDistancesSettings.html":[9,4,1,0,367],
-"classFaceDistancesSettings.html#a056ce0d000a4515168befb406ad0bff8":[9,4,1,0,367,4],
-"classFaceDistancesSettings.html#a0b21dcc508f97d7166f25355bb5164a3":[9,4,1,0,367,3]
+"classFaceDistancesSettings.html":[9,4,1,0,367]
 };

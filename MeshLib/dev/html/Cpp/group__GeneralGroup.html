@@ -825,6 +825,8 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3ASegmentSegmentIntersectResult" id="r_MR_3A_3ASegmentSegmentIntersectResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SegmentSegmentIntersectResult.html">MR::SegmentSegmentIntersectResult</a></td></tr>
 <tr class="memitem:MR_3A_3ACoordinateConverters2" id="r_MR_3A_3ACoordinateConverters2"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1CoordinateConverters2.html">MR::CoordinateConverters2</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">this struct contains coordinate converters float-int-float  <a href="structMR_1_1CoordinateConverters2.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MR_3A_3APreciseSweepPoint2" id="r_MR_3A_3APreciseSweepPoint2"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1PreciseSweepPoint2.html">MR::PreciseSweepPoint2</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">a point of a planar sweep: an input vertex, or the crossing of two input segments  <a href="structMR_1_1PreciseSweepPoint2.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3APreciseVertCoords" id="r_MR_3A_3APreciseVertCoords"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1PreciseVertCoords.html">MR::PreciseVertCoords</a></td></tr>
 <tr class="memitem:MR_3A_3ATriangleSegmentIntersectResult" id="r_MR_3A_3ATriangleSegmentIntersectResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1TriangleSegmentIntersectResult.html">MR::TriangleSegmentIntersectResult</a></td></tr>
 <tr class="memitem:MR_3A_3AConvertToIntVector" id="r_MR_3A_3AConvertToIntVector"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1ConvertToIntVector.html">MR::ConvertToIntVector</a></td></tr>
@@ -7697,6 +7699,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga0166c65bc017f235deff3ba32b0bdae4" id="r_ga0166c65bc017f235deff3ba32b0bdae4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1PrecipitationSimulator_1_1SimulationStep.html">SimulationStep</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0166c65bc017f235deff3ba32b0bdae4">MR::PrecipitationSimulator::simulateOne</a> ()</td></tr>
 <tr class="memdesc:ga0166c65bc017f235deff3ba32b0bdae4"><td class="mdescLeft">&#160;</td><td class="mdescRight">processes the next event happened with the terrain basins  <br /></td></tr>
 <tr class="memitem:ga80259f73338ce5812b3cd0466379f9b6" id="r_ga80259f73338ce5812b3cd0466379f9b6"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga80259f73338ce5812b3cd0466379f9b6">MR::SegmentSegmentIntersectResult::operator bool</a> () const</td></tr>
+<tr class="memitem:ga6ed93a007ae343c05c62e08e59b05e81" id="r_ga6ed93a007ae343c05c62e08e59b05e81"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6ed93a007ae343c05c62e08e59b05e81">MR::PreciseSweepPoint2::isCrossing</a> () const</td></tr>
 <tr class="memitem:ga44ebc6eac0ba7a7421c713970a69f480" id="r_ga44ebc6eac0ba7a7421c713970a69f480"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga44ebc6eac0ba7a7421c713970a69f480">MR::TriangleSegmentIntersectResult::operator bool</a> () const</td></tr>
 <tr class="memitem:ga302937794bba230f16ea82f89f30fe3d" id="r_ga302937794bba230f16ea82f89f30fe3d"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga302937794bba230f16ea82f89f30fe3d">MR::ConvertToIntVector::scaleOnly</a> (double v) const</td></tr>
 <tr class="memdesc:ga302937794bba230f16ea82f89f30fe3d"><td class="mdescLeft">&#160;</td><td class="mdescRight">applies scaling only (without translation) with the following rounding to the nearest int  <br /></td></tr>
@@ -14031,6 +14034,7 @@ Variables</h2></td></tr>
 <tr class="memdesc:gad789dc6d1f5c42fae9b48164fcf8e824"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether the directed line AB has C point at the left  <br /></td></tr>
 <tr class="memitem:gaec74867bf6fa21b7d48dfabf36194f8c" id="r_gaec74867bf6fa21b7d48dfabf36194f8c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9966302a175074e0eccc6f6af09819e3">ConvertToIntVector2</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaec74867bf6fa21b7d48dfabf36194f8c">MR::CoordinateConverters2::toInt</a> {}</td></tr>
 <tr class="memitem:ga7914d773b759411e23efd36b3c2fcc46" id="r_ga7914d773b759411e23efd36b3c2fcc46"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga99bc296c2e6fee9ad9798298d3e942ab">ConvertToFloatVector2</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7914d773b759411e23efd36b3c2fcc46">MR::CoordinateConverters2::toFloat</a> {}</td></tr>
+<tr class="memitem:ga652ff3a56fc0c247cfc99b4860563159" id="r_ga652ff3a56fc0c247cfc99b4860563159"><td class="memItemLeft" align="right" valign="top">std::array&lt; <a class="el" href="structMR_1_1PreciseVertCoords2.html">PreciseVertCoords2</a>, 4 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga652ff3a56fc0c247cfc99b4860563159">MR::PreciseSweepPoint2::vs</a></td></tr>
 <tr class="memitem:gaee4e7653cf187ba47b0eceff8088e6a5" id="r_gaee4e7653cf187ba47b0eceff8088e6a5"><td class="memItemLeft" align="right" valign="top">VertId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaee4e7653cf187ba47b0eceff8088e6a5">MR::PreciseVertCoords::id</a></td></tr>
 <tr class="memdesc:gaee4e7653cf187ba47b0eceff8088e6a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">unique id of the vertex (in both meshes)  <br /></td></tr>
 <tr class="memitem:ga0c89d0a0e8bdc63b8bd4559e3761df3c" id="r_ga0c89d0a0e8bdc63b8bd4559e3761df3c"><td class="memItemLeft" align="right" valign="top">Vector3i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0c89d0a0e8bdc63b8bd4559e3761df3c">MR::PreciseVertCoords::pt</a></td></tr>
@@ -16236,6 +16240,8 @@ Friends</h2></td></tr>
 <tr class="memitem:gad4c5145fee372c8a8f457e7bbd246a34" id="r_gad4c5145fee372c8a8f457e7bbd246a34"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad4c5145fee372c8a8f457e7bbd246a34">MR::inCircle</a> (const <a class="el" href="structMR_1_1PreciseVertCoords2.html">PreciseVertCoords2</a> *vs)</td></tr>
 <tr class="memitem:ga602409f55231f953fa2202ec4e12d91b" id="r_ga602409f55231f953fa2202ec4e12d91b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1SegmentSegmentIntersectResult.html">SegmentSegmentIntersectResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga602409f55231f953fa2202ec4e12d91b">MR::doSegmentSegmentIntersect</a> (const std::array&lt; <a class="el" href="structMR_1_1PreciseVertCoords2.html">PreciseVertCoords2</a>, 4 &gt; &amp;vs)</td></tr>
 <tr class="memitem:gacbfda6745992ad158fa79952f3f9ba55" id="r_gacbfda6745992ad158fa79952f3f9ba55"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacbfda6745992ad158fa79952f3f9ba55">MR::segmentIntersectionOrder</a> (const std::array&lt; <a class="el" href="structMR_1_1PreciseVertCoords2.html">PreciseVertCoords2</a>, 6 &gt; &amp;vs)</td></tr>
+<tr class="memitem:gaf995f83055c9df40ad3d868f1b2856b2" id="r_gaf995f83055c9df40ad3d868f1b2856b2"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf995f83055c9df40ad3d868f1b2856b2">MR::smallerX</a> (const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;l, const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;r)</td></tr>
+<tr class="memitem:ga2bdc155f1d889551ed3b88394f956c82" id="r_ga2bdc155f1d889551ed3b88394f956c82"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2bdc155f1d889551ed3b88394f956c82">MR::ccwWithCrossings</a> (const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;a, const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;b, const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;c)</td></tr>
 <tr class="memitem:ga77c53fa57be3188038506af24b3f752a" id="r_ga77c53fa57be3188038506af24b3f752a"><td class="memItemLeft" align="right" valign="top">Vector2i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga77c53fa57be3188038506af24b3f752a">MR::findSegmentSegmentIntersectionPrecise</a> (const Vector2i &amp;a, const Vector2i &amp;b, const Vector2i &amp;c, const Vector2i &amp;d)</td></tr>
 <tr class="memitem:ga3e2091f496f4b822c308240ef55105ac" id="r_ga3e2091f496f4b822c308240ef55105ac"><td class="memItemLeft" align="right" valign="top">Vector2i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3e2091f496f4b822c308240ef55105ac">MR::findSegmentSegmentIntersectionPrecise</a> (const std::array&lt; <a class="el" href="structMR_1_1PreciseVertCoords2.html">PreciseVertCoords2</a>, 4 &gt; &amp;vs)</td></tr>
 <tr class="memitem:ga217c93ac0b5b2271f3387a858b87d734" id="r_ga217c93ac0b5b2271f3387a858b87d734"><td class="memItemLeft" align="right" valign="top">Vector2f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga217c93ac0b5b2271f3387a858b87d734">MR::findSegmentSegmentIntersectionPrecise</a> (const Vector2f &amp;a, const Vector2f &amp;b, const Vector2f &amp;c, const Vector2f &amp;d, <a class="el" href="structMR_1_1CoordinateConverters2.html">CoordinateConverters2</a> converters)</td></tr>
@@ -44766,6 +44772,43 @@ template&lt;typename T, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRPrecisePredicates3_8h.html">MRMesh/MRPrecisePredicates3.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga2bdc155f1d889551ed3b88394f956c82" name="ga2bdc155f1d889551ed3b88394f956c82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2bdc155f1d889551ed3b88394f956c82">&#9670;&#160;</a></span>ccwWithCrossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::ccwWithCrossings </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPrecisePredicates2_8h.html">MRMesh/MRPrecisePredicates2.h</a>&gt;</code></p>
+<p>given three different points a, b, c, returns whether triangle abc is counterclockwise after the perturbation of ccw; three points of one segment stay on one line after it, and they are taken as bulging a little to the left of the segment in the order of smallerX along it </p>
 
 </div>
 </div>
@@ -118212,6 +118255,33 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga6ed93a007ae343c05c62e08e59b05e81" name="ga6ed93a007ae343c05c62e08e59b05e81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6ed93a007ae343c05c62e08e59b05e81">&#9670;&#160;</a></span>isCrossing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::PreciseSweepPoint2::isCrossing </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPrecisePredicates2_8h.html">MRMesh/MRPrecisePredicates2.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga3414267c01342f05f390d109293f3adc" name="ga3414267c01342f05f390d109293f3adc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga3414267c01342f05f390d109293f3adc">&#9670;&#160;</a></span>isCudaAvailable() <span class="overload">[1/2]</span></h2>
 
@@ -189830,6 +189900,38 @@ template&lt;UnitEnum E, detail::VectorOrScalar T, detail::ValidBoundForTargetTyp
 
 </div>
 </div>
+<a id="gaf995f83055c9df40ad3d868f1b2856b2" name="gaf995f83055c9df40ad3d868f1b2856b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf995f83055c9df40ad3d868f1b2856b2">&#9670;&#160;</a></span>smallerX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::smallerX </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PreciseSweepPoint2.html">PreciseSweepPoint2</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPrecisePredicates2_8h.html">MRMesh/MRPrecisePredicates2.h</a>&gt;</code></p>
+<p>given two different points l and r, returns whether l has smaller x than r after the perturbation of simulation-of-simplicity that ccw uses, which orders two vertices the same as smaller </p>
+
+</div>
+</div>
 <a id="ga34d32643257635827068c2097df7017e" name="ga34d32643257635827068c2097df7017e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga34d32643257635827068c2097df7017e">&#9670;&#160;</a></span>smoothCameraMeshDepth() <span class="overload">[1/2]</span></h2>
 
@@ -254125,6 +254227,21 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRVoxelsFwd_8h.html">MRVoxels/MRVoxelsFwd.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga652ff3a56fc0c247cfc99b4860563159" name="ga652ff3a56fc0c247cfc99b4860563159"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga652ff3a56fc0c247cfc99b4860563159">&#9670;&#160;</a></span>vs</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;<a class="el" href="structMR_1_1PreciseVertCoords2.html">PreciseVertCoords2</a>, 4&gt; MR::PreciseSweepPoint2::vs</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the vertex vs[0] if vs[1].id is invalid, otherwise the crossing of the segments vs[0]vs[1] and vs[2]vs[3] found by doSegmentSegmentIntersect; the ids of a crossing are distinct, and all coordinates are within +-0.99*2^30, as getToIntConverter makes them, which the widths of the exact integers in smallerX and ccwWithCrossings rely on </p>
 
 </div>
 </div>

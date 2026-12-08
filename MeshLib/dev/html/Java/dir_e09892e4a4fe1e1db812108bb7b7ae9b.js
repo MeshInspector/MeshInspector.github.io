@@ -884,6 +884,7 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "PrecipitationSimulator.java", "PrecipitationSimulator_8java.html", "PrecipitationSimulator_8java" ],
     [ "PrecipitationSimulator_Event.java", "PrecipitationSimulator__Event_8java.html", "PrecipitationSimulator__Event_8java" ],
     [ "PrecipitationSimulator_SimulationStep.java", "PrecipitationSimulator__SimulationStep_8java.html", "PrecipitationSimulator__SimulationStep_8java" ],
+    [ "PreciseSweepPoint2.java", "PreciseSweepPoint2_8java.html", "PreciseSweepPoint2_8java" ],
     [ "PreciseVertCoord.java", "PreciseVertCoord_8java.html", "PreciseVertCoord_8java" ],
     [ "PreciseVertCoords.java", "PreciseVertCoords_8java.html", "PreciseVertCoords_8java" ],
     [ "PreciseVertCoords2.java", "PreciseVertCoords2_8java.html", "PreciseVertCoords2_8java" ],

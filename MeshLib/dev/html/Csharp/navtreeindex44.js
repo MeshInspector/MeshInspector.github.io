@@ -1,5 +1,7 @@
 var NAVTREEINDEX44 =
 {
+"classMR_1_1Const__DecimateSettings.html#a3a3dde2ea4cfeb3893a023c4ad3769fa":[9,3,0,0,0,411,0],
+"classMR_1_1Const__DecimateSettings.html#a3e442e0e6b96b9c62c50ddcb526ead72":[9,3,0,0,0,411,11],
 "classMR_1_1Const__DecimateSettings.html#a416cbe92341394d850efa8a7306a0d67":[9,3,0,0,0,411,2],
 "classMR_1_1Const__DecimateSettings.html#a4262acc14cc4287434d8729514d1a1e4":[9,3,0,0,0,411,8],
 "classMR_1_1Const__DecimateSettings.html#a43d76c8e4f07fc8906f12742ece66ccd":[9,3,0,0,0,411,35],
@@ -247,7 +249,5 @@ var NAVTREEINDEX44 =
 "classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a35471abdb46329fad5ad29dd56bdd123":[9,3,0,0,0,423,3],
 "classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a3aef63ab7d21822ed81ff642cc810a91":[9,3,0,0,0,423,4],
 "classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a3b8808a81dd3c54328eb9c0dedfb3d74":[9,3,0,0,0,423,8],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a414868c0c1d77634ee8a9afaa791f3c4":[9,3,0,0,0,423,13],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a41806ca6bf76b6b95c02869349014d94":[9,3,0,0,0,423,0],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a42aa6a577f3163667914a6577348742d":[9,3,0,0,0,423,15]
+"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a414868c0c1d77634ee8a9afaa791f3c4":[9,3,0,0,0,423,13]
 };

@@ -884,6 +884,7 @@ var namespacemeshlib =
     [ "PrecipitationSimulator", "classmeshlib_1_1PrecipitationSimulator.html", "classmeshlib_1_1PrecipitationSimulator" ],
     [ "PrecipitationSimulator_Event", "classmeshlib_1_1PrecipitationSimulator__Event.html", "classmeshlib_1_1PrecipitationSimulator__Event" ],
     [ "PrecipitationSimulator_SimulationStep", "classmeshlib_1_1PrecipitationSimulator__SimulationStep.html", "classmeshlib_1_1PrecipitationSimulator__SimulationStep" ],
+    [ "PreciseSweepPoint2", "classmeshlib_1_1PreciseSweepPoint2.html", "classmeshlib_1_1PreciseSweepPoint2" ],
     [ "PreciseVertCoord", "classmeshlib_1_1PreciseVertCoord.html", "classmeshlib_1_1PreciseVertCoord" ],
     [ "PreciseVertCoords", "classmeshlib_1_1PreciseVertCoords.html", "classmeshlib_1_1PreciseVertCoords" ],
     [ "PreciseVertCoords2", "classmeshlib_1_1PreciseVertCoords2.html", "classmeshlib_1_1PreciseVertCoords2" ],

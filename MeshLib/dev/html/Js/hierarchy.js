@@ -765,6 +765,7 @@ var hierarchy =
       [ "PositionedText", "classPositionedText.html", null ],
       [ "PrecipitationSimulator", "classPrecipitationSimulator.html", null ],
       [ "PrecipitationSimulator_SimulationStep", "classPrecipitationSimulator__SimulationStep.html", null ],
+      [ "PreciseSweepPoint2", "classPreciseSweepPoint2.html", null ],
       [ "PreciseVertCoord", "classPreciseVertCoord.html", null ],
       [ "PreciseVertCoords", "classPreciseVertCoords.html", null ],
       [ "PreciseVertCoords2", "classPreciseVertCoords2.html", null ],

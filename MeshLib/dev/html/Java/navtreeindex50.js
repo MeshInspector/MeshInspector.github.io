@@ -1,5 +1,6 @@
 var NAVTREEINDEX50 =
 {
+"classmeshlib_1_1FaceNormals.html#a5d5bba7c3da140d27810cb83d4acb819":[9,6,1,0,0,421,22],
 "classmeshlib_1_1FaceNormals.html#a657976dfcb7068017fa8424775219b08":[9,6,0,0,0,421,4],
 "classmeshlib_1_1FaceNormals.html#a657976dfcb7068017fa8424775219b08":[9,6,1,0,0,421,4],
 "classmeshlib_1_1FaceNormals.html#a66d1ba715ce54dd21151063a29670b7d":[9,6,0,0,0,421,24],
@@ -248,6 +249,5 @@ var NAVTREEINDEX50 =
 "classmeshlib_1_1FastInSphereTesterSoS.html#af790a090fd844ac3f12cbd40b4c666d0":[9,6,1,0,0,427,2],
 "classmeshlib_1_1FastWindingNumber.html":[9,6,0,0,0,428],
 "classmeshlib_1_1FastWindingNumber.html":[9,6,1,0,0,428],
-"classmeshlib_1_1FastWindingNumber.html#a06ddd94da150587befe955e7327cc77c":[9,6,0,0,0,428,8],
-"classmeshlib_1_1FastWindingNumber.html#a06ddd94da150587befe955e7327cc77c":[9,6,1,0,0,428,8]
+"classmeshlib_1_1FastWindingNumber.html#a06ddd94da150587befe955e7327cc77c":[9,6,0,0,0,428,8]
 };

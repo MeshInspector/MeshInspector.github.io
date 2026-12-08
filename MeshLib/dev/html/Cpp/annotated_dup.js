@@ -933,6 +933,7 @@ var annotated_dup =
       [ "PostResizeListener", "structMR_1_1PostResizeListener.html", "structMR_1_1PostResizeListener" ],
       [ "PrecipitationSimulator", "classMR_1_1PrecipitationSimulator.html", "classMR_1_1PrecipitationSimulator" ],
       [ "PreciseCutPoint", "structMR_1_1PreciseCutPoint.html", "structMR_1_1PreciseCutPoint" ],
+      [ "PreciseSweepPoint2", "structMR_1_1PreciseSweepPoint2.html", "structMR_1_1PreciseSweepPoint2" ],
       [ "PreciseVertCoord", "structMR_1_1PreciseVertCoord.html", "structMR_1_1PreciseVertCoord" ],
       [ "PreciseVertCoords", "structMR_1_1PreciseVertCoords.html", "structMR_1_1PreciseVertCoords" ],
       [ "PreciseVertCoords2", "structMR_1_1PreciseVertCoords2.html", "structMR_1_1PreciseVertCoords2" ],

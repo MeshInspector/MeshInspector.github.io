@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"classmeshlib_1_1Mesh.html#ab3d11fd18106f35eec6e32b1965bf2ad":[9,6,1,0,0,621,14],
 "classmeshlib_1_1Mesh.html#ab6e352dfa8352f90f80005105f70b369":[9,6,0,0,0,621,53],
 "classmeshlib_1_1Mesh.html#ab6e352dfa8352f90f80005105f70b369":[9,6,1,0,0,621,53],
 "classmeshlib_1_1Mesh.html#ab86b3d8029ab22fa88c6632caafd63ee":[9,6,0,0,0,621,37],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "classmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a93ed3ea0fc379bfbb2524c3fe132fbee":[9,6,1,0,0,626,0],
 "classmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a97af1cc36da89365eb584ba247617aaf":[9,6,0,0,0,626,6],
 "classmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a97af1cc36da89365eb584ba247617aaf":[9,6,1,0,0,626,6],
-"classmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a9ddf9fbac02c3d5fd2d36d4beef13701":[9,6,0,0,0,626,2],
-"classmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a9ddf9fbac02c3d5fd2d36d4beef13701":[9,6,1,0,0,626,2]
+"classmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a9ddf9fbac02c3d5fd2d36d4beef13701":[9,6,0,0,0,626,2]
 };

@@ -932,6 +932,7 @@ var annotated_dup =
     [ "PositionVertsSmoothlyParams", "classPositionVertsSmoothlyParams.html", "classPositionVertsSmoothlyParams" ],
     [ "PrecipitationSimulator", "classPrecipitationSimulator.html", "classPrecipitationSimulator" ],
     [ "PrecipitationSimulator_SimulationStep", "classPrecipitationSimulator__SimulationStep.html", "classPrecipitationSimulator__SimulationStep" ],
+    [ "PreciseSweepPoint2", "classPreciseSweepPoint2.html", "classPreciseSweepPoint2" ],
     [ "PreciseVertCoord", "classPreciseVertCoord.html", "classPreciseVertCoord" ],
     [ "PreciseVertCoords", "classPreciseVertCoords.html", "classPreciseVertCoords" ],
     [ "PreciseVertCoords2", "classPreciseVertCoords2.html", "classPreciseVertCoords2" ],

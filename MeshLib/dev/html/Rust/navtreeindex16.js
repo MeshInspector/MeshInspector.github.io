@@ -1,5 +1,7 @@
 var NAVTREEINDEX16 =
 {
+"namespacemeshlib_1_1points__save.html#a7347bbe755132d0441367c91e165906a":[9,5,0,0,0,26,3],
+"namespacemeshlib_1_1points__save.html#a7e67ec493c80ae4013ac45bc88dfbf87":[9,5,0,0,0,26,15],
 "namespacemeshlib_1_1points__save.html#a8a929f7952b776bee9ac50f75282c5f0":[9,5,0,0,0,26,4],
 "namespacemeshlib_1_1points__save.html#aaa40a2a01743fef85234939eb621a0fb":[9,5,0,0,0,26,19],
 "namespacemeshlib_1_1points__save.html#ab14f34d5cc2643bade5e96ecfb6aefc4":[9,5,0,0,0,26,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX16 =
 "std__optional__MR__Cylinder3d_8rs.html":[9,5,2,0,0,1,3,224],
 "std__optional__MR__DentalId_8rs.html":[9,5,2,0,0,1,3,225],
 "std__optional__MR__DimensionsVisualizePropertyType_8rs.html":[9,5,2,0,0,1,3,226],
-"std__optional__MR__Edges_8rs.html":[9,5,2,0,0,1,3,227],
-"std__optional__MR__FaceScalars_8rs.html":[9,5,2,0,0,1,3,228],
-"std__optional__MR__Features__AlignPair_8rs.html":[9,5,2,0,0,1,3,229]
+"std__optional__MR__Edges_8rs.html":[9,5,2,0,0,1,3,227]
 };

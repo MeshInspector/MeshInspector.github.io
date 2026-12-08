@@ -1,5 +1,7 @@
 var NAVTREEINDEX19 =
 {
+"classMR_1_1Box__VoxelId.html#adbf59443606bbda4dd7f8bb81756f9e8":[9,3,0,0,0,144,10],
+"classMR_1_1BoxedLeaf__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html":[9,3,0,0,0,145],
 "classMR_1_1BoxedLeaf__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a56b071cd459c3728a09c0268fd8870e6":[9,3,0,0,0,145,0],
 "classMR_1_1BoxedLeaf__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a5de7774a62aca752aa019f126d4b2a28":[9,3,0,0,0,145,5],
 "classMR_1_1BoxedLeaf__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a699d720dc9c99a2481311be0b4726675":[9,3,0,0,0,145,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX19 =
 "classMR_1_1CNCMachineSettings.html#aa751b0b116d67b9cb83085125cb1efd2":[9,3,0,0,0,219,11],
 "classMR_1_1CNCMachineSettings.html#ab3f97403c8937617189408cad25573d3":[9,3,0,0,0,219,0],
 "classMR_1_1CNCMachineSettings.html#ad9107ddb6c62812ccad2bb4b16018c59":[9,3,0,0,0,219,7],
-"classMR_1_1CNCMachineSettings.html#aecded64948d296460945405eb18b1f9e":[9,3,0,0,0,219,12],
-"classMR_1_1CameraPointsTriangulationSettings.html":[9,3,0,0,0,172],
-"classMR_1_1CameraPointsTriangulationSettings.html#a0dabb28e3ed5af796b5b1a4eecde58bf":[9,3,0,0,0,172,8]
+"classMR_1_1CNCMachineSettings.html#aecded64948d296460945405eb18b1f9e":[9,3,0,0,0,219,12]
 };

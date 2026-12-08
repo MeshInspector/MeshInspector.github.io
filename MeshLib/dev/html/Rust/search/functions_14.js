@@ -106,5 +106,7 @@ var searchData=
   ['voxels_5fexpansion_103',['voxels_expansion',['../structmeshlib_1_1VolumeSegmentationParameters.html#a2a13d882325897a5f51b26376f63dfe4',1,'meshlib::VolumeSegmentationParameters']]],
   ['voxels_5fexpansion_5fmut_104',['voxels_expansion_mut',['../structmeshlib_1_1VolumeSegmentationParameters.html#a71b369fb625149f798eeb096f40ff144',1,'meshlib::VolumeSegmentationParameters']]],
   ['voxels_5fexponent_5fmetric_105',['voxels_exponent_metric',['../namespacemeshlib.html#ac33fba511fd3baa7d51e57467bafa2af',1,'meshlib']]],
-  ['voxels_5fsum_5fdiffs_5fmetric_106',['voxels_sum_diffs_metric',['../namespacemeshlib.html#ac2a278f938e6cdf65d1d0b9a1e4a57e3',1,'meshlib']]]
+  ['voxels_5fsum_5fdiffs_5fmetric_106',['voxels_sum_diffs_metric',['../namespacemeshlib.html#ac2a278f938e6cdf65d1d0b9a1e4a57e3',1,'meshlib']]],
+  ['vs_107',['vs',['../structmeshlib_1_1PreciseSweepPoint2.html#aef212af44eb8c1d7ea0d2cefd9ff1b22',1,'meshlib::PreciseSweepPoint2']]],
+  ['vs_5fmut_108',['vs_mut',['../structmeshlib_1_1PreciseSweepPoint2.html#a5b0234ff59cfe4b6fc2b8efcd285f7ff',1,'meshlib::PreciseSweepPoint2']]]
 ];

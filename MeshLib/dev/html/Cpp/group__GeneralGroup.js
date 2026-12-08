@@ -4474,6 +4474,10 @@ var group__GeneralGroup =
       [ "toFloat", "group__GeneralGroup.html#ga7914d773b759411e23efd36b3c2fcc46", null ],
       [ "toInt", "group__GeneralGroup.html#gaec74867bf6fa21b7d48dfabf36194f8c", null ]
     ] ],
+    [ "MR::PreciseSweepPoint2", "structMR_1_1PreciseSweepPoint2.html", [
+      [ "isCrossing", "group__GeneralGroup.html#ga6ed93a007ae343c05c62e08e59b05e81", null ],
+      [ "vs", "group__GeneralGroup.html#ga652ff3a56fc0c247cfc99b4860563159", null ]
+    ] ],
     [ "MR::PreciseVertCoords", "structMR_1_1PreciseVertCoords.html", [
       [ "id", "group__GeneralGroup.html#gaee4e7653cf187ba47b0eceff8088e6a5", null ],
       [ "pt", "group__GeneralGroup.html#ga0c89d0a0e8bdc63b8bd4559e3761df3c", null ]
@@ -11764,6 +11768,7 @@ var group__GeneralGroup =
     [ "MR::ccw", "group__GeneralGroup.html#ga748634eee611373365c3a338f0259d7e", null ],
     [ "MR::ccwAroundLine", "group__MathGroup.html#gaa25e42c5c1a4ba6b998eb518b9dacafe", null ],
     [ "MR::ccwAroundLine", "group__MathGroup.html#ga55fa84104f9667699a40034291a40723", null ],
+    [ "MR::ccwWithCrossings", "group__GeneralGroup.html#ga2bdc155f1d889551ed3b88394f956c82", null ],
     [ "MR::Pdf::Cell::Cell", "group__GeneralGroup.html#ga77c0ec7f4b0ac8b4b7d7bf1cc40fca07", null ],
     [ "MR::Pdf::Cell::Cell", "group__GeneralGroup.html#ga245d62df8e188f91420e92890664e866", null ],
     [ "MR::Vector::cend", "group__GeneralGroup.html#gaa52642dad3b52020714e9b542094d6a0", null ],
@@ -14206,6 +14211,7 @@ var group__GeneralGroup =
     [ "MR::PickPointManager::isClosedContour", "group__GeneralGroup.html#gafbb7fc2ffb2d06b33f917b3b7648ae17", null ],
     [ "MR::isConsistentlyOriented", "group__GeneralGroup.html#gad593983d3666838a510cad90f2fcda9f", null ],
     [ "MR::PolylineTopology::isConsistentlyOriented", "group__GeneralGroup.html#ga96c2c24ecc0e7c11f5acc74aaedfa10b", null ],
+    [ "MR::PreciseSweepPoint2::isCrossing", "group__GeneralGroup.html#ga6ed93a007ae343c05c62e08e59b05e81", null ],
     [ "MR::Cuda::isCudaAvailable", "group__GeneralGroup.html#ga3414267c01342f05f390d109293f3adc", null ],
     [ "MR::CudaAccessor::isCudaAvailable", "group__GeneralGroup.html#ga1e1a116ba946f8c03a9d5921847b0a10", null ],
     [ "MR::CudaAccessor::isCudaSupportedByPlarform", "group__GeneralGroup.html#ga18e4dd8df9ae57ff46b02500ff1ab77b", null ],
@@ -16770,6 +16776,7 @@ var group__GeneralGroup =
     [ "MR::UI::slider", "group__GeneralGroup.html#ga7ede0f8f76cc959c7be6cb81ee9174f8", null ],
     [ "MR::smaller", "group__GeneralGroup.html#gab32707ab055efa8d14815955fdfbcadd", null ],
     [ "MR::smaller2", "group__GeneralGroup.html#gac3755fe16cbdff13422789f6a4e3fad7", null ],
+    [ "MR::smallerX", "group__GeneralGroup.html#gaf995f83055c9df40ad3d868f1b2856b2", null ],
     [ "MR::smoothCameraMeshDepth", "group__GeneralGroup.html#ga34d32643257635827068c2097df7017e", null ],
     [ "MR::smoothCameraMeshDepth", "group__GeneralGroup.html#gad9eab2e80534607365923e07f1afc24a", null ],
     [ "MR::smoothSelection", "group__GeneralGroup.html#ga2e5a76df228902b02d151b1955e2ed3b", null ],
@@ -19977,6 +19984,7 @@ var group__GeneralGroup =
     [ "MR::VoxelsVolume::voxelSize", "group__GeneralGroup.html#ga3d40ff5d6e909a58566b67d177842ba0", null ],
     [ "MR::VoxelsVolume", "group__GeneralGroup.html#ga1834d3d4dfa6cd80ae640a82252b0551", null ],
     [ "MR::VoxelsVolumeMinMax", "group__GeneralGroup.html#ga7b27205efa8daab2e2e209e0637c3a9d", null ],
+    [ "MR::PreciseSweepPoint2::vs", "group__GeneralGroup.html#ga652ff3a56fc0c247cfc99b4860563159", null ],
     [ "MR::Cylinder3Approximation::BestHemisphereStoredData::W", "group__GeneralGroup.html#ga98201fd01ab50cfce70b9e8940f49e16", null ],
     [ "MR::InSphereTester< int >::W", "group__GeneralGroup.html#gac945a9a1abf785178b298dca0f36ab33", null ],
     [ "MR::InSphereTester< int >::w", "group__GeneralGroup.html#ga2f9e8634a42274ff26bd5a8f8bf2458e", null ],

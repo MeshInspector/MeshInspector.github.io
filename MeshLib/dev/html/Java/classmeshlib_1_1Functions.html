@@ -2580,6 +2580,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ae34616e4d6b2b927500369cc3180afe1" id="r_ae34616e4d6b2b927500369cc3180afe1"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae34616e4d6b2b927500369cc3180afe1">inCircle</a> (<a class="el" href="classmeshlib_1_1PreciseVertCoords2.html">meshlib.PreciseVertCoords2</a> vs)</td></tr>
 <tr class="memitem:a92afd489bd5fba0621c69abca532a276" id="r_a92afd489bd5fba0621c69abca532a276"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1SegmentSegmentIntersectResult.html">meshlib.SegmentSegmentIntersectResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92afd489bd5fba0621c69abca532a276">doSegmentSegmentIntersect</a> (<a class="el" href="classmeshlib_1_1std__array__MR__PreciseVertCoords2__4.html">meshlib.std_array_MR_PreciseVertCoords2_4</a> vs)</td></tr>
 <tr class="memitem:ab4dff11e3ce508a04637dc62a4823942" id="r_ab4dff11e3ce508a04637dc62a4823942"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4dff11e3ce508a04637dc62a4823942">segmentIntersectionOrder</a> (<a class="el" href="classmeshlib_1_1std__array__MR__PreciseVertCoords2__6.html">meshlib.std_array_MR_PreciseVertCoords2_6</a> vs)</td></tr>
+<tr class="memitem:a70241c48ad956d578638c8341fbd41c9" id="r_a70241c48ad956d578638c8341fbd41c9"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70241c48ad956d578638c8341fbd41c9">smallerX</a> (<a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a> l, <a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a> r)</td></tr>
+<tr class="memitem:ae63ccde83d50add2fdf3977eb16a0cb0" id="r_ae63ccde83d50add2fdf3977eb16a0cb0"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae63ccde83d50add2fdf3977eb16a0cb0">ccwWithCrossings</a> (<a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a> a, <a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a> b, <a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a> c)</td></tr>
 <tr class="memitem:a80ed3b4ab148d326452df10e2984599d" id="r_a80ed3b4ab148d326452df10e2984599d"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80ed3b4ab148d326452df10e2984599d">findSegmentSegmentIntersectionPrecise</a> (<a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a> a, <a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a> b, <a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a> c, <a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a> d)</td></tr>
 <tr class="memitem:a29b2db71638059fd71a21e34a064e1b9" id="r_a29b2db71638059fd71a21e34a064e1b9"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29b2db71638059fd71a21e34a064e1b9">findSegmentSegmentIntersectionPrecise</a> (<a class="el" href="classmeshlib_1_1std__array__MR__PreciseVertCoords2__4.html">meshlib.std_array_MR_PreciseVertCoords2_4</a> vs)</td></tr>
 <tr class="memitem:ad551fc2c7372caa504c4fd34e5442e4b" id="r_ad551fc2c7372caa504c4fd34e5442e4b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Vector2f.html">meshlib.Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad551fc2c7372caa504c4fd34e5442e4b">findSegmentSegmentIntersectionPrecise</a> (<a class="el" href="classmeshlib_1_1Vector2f.html">meshlib.Vector2f</a> a, <a class="el" href="classmeshlib_1_1Vector2f.html">meshlib.Vector2f</a> b, <a class="el" href="classmeshlib_1_1Vector2f.html">meshlib.Vector2f</a> c, <a class="el" href="classmeshlib_1_1Vector2f.html">meshlib.Vector2f</a> d, <a class="el" href="classmeshlib_1_1CoordinateConverters2.html">meshlib.CoordinateConverters2</a> converters)</td></tr>
@@ -14686,6 +14688,42 @@ If meshes are not closed in intersecting zone some boolean operations are not al
 </div><div class="memdoc">
 <p>Generated from function <span class="tt">MR::ccwAroundLine</span>.</p>
 <p>Calls <span class="tt">MR_ccwAroundLine_std_array_MR_PreciseVertCoords_5()</span>. </p>
+
+</div>
+</div>
+<a id="ae63ccde83d50add2fdf3977eb16a0cb0" name="ae63ccde83d50add2fdf3977eb16a0cb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae63ccde83d50add2fdf3977eb16a0cb0">&#9670;&#160;</a></span>ccwWithCrossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean meshlib.Functions.ccwWithCrossings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a></td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>given three different points a, b, c, returns whether triangle abc is counterclockwise after the perturbation of ccw; three points of one segment stay on one line after it, and they are taken as bulging a little to the left of the segment in the order of smallerX along it Generated from function <span class="tt">MR::ccwWithCrossings</span>.</p>
+<p>Calls <span class="tt">MR_ccwWithCrossings()</span>. </p>
 
 </div>
 </div>
@@ -92631,6 +92669,37 @@ do not really keeps volume but tries hard </p><dl class="section return"><dt>Ret
 </div><div class="memdoc">
 <p>given the line passing via points vs[0] and vs[1], which defines linear signed scalar distance field: zero on the line, positive for x where ccw(vs[0], vs[1], x) == true, and negative for x where ccw(vs[0], vs[1], x) == false finds whether sdistance(vs[2]) &lt; sdistance(vs[3]); avoids equality of signed distances using simulation-of-simplicity approach (assuming larger perturbations of points with smaller id) Generated from function <span class="tt">MR::smaller2</span>.</p>
 <p>Calls <span class="tt">MR_smaller2()</span>. </p>
+
+</div>
+</div>
+<a id="a70241c48ad956d578638c8341fbd41c9" name="a70241c48ad956d578638c8341fbd41c9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70241c48ad956d578638c8341fbd41c9">&#9670;&#160;</a></span>smallerX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean meshlib.Functions.smallerX </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a></td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1PreciseSweepPoint2.html">meshlib.PreciseSweepPoint2</a></td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>given two different points l and r, returns whether l has smaller x than r after the perturbation of simulation-of-simplicity that ccw uses, which orders two vertices the same as smaller Generated from function <span class="tt">MR::smallerX</span>.</p>
+<p>Calls <span class="tt">MR_smallerX()</span>. </p>
 
 </div>
 </div>

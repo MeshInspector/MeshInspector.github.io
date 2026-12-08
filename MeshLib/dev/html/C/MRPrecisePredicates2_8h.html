@@ -156,6 +156,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:a7f08740567645d626828a48dafb9f103" id="r_a7f08740567645d626828a48dafb9f103"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a7f08740567645d626828a48dafb9f103">MR_PreciseVertCoords2</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f08740567645d626828a48dafb9f103">MR_PreciseVertCoords2</a></td></tr>
 <tr class="memitem:aa14a93fd28ed5a76cd067e26194b2c5e" id="r_aa14a93fd28ed5a76cd067e26194b2c5e"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#aa14a93fd28ed5a76cd067e26194b2c5e">MR_SegmentSegmentIntersectResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa14a93fd28ed5a76cd067e26194b2c5e">MR_SegmentSegmentIntersectResult</a></td></tr>
 <tr class="memitem:aba207e8e2df9b894c2e8e525351c3e57" id="r_aba207e8e2df9b894c2e8e525351c3e57"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#aba207e8e2df9b894c2e8e525351c3e57">MR_CoordinateConverters2</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba207e8e2df9b894c2e8e525351c3e57">MR_CoordinateConverters2</a></td></tr>
+<tr class="memitem:a3100535ec5dc668f3a7d8c6ee4c8138c" id="r_a3100535ec5dc668f3a7d8c6ee4c8138c"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -242,6 +243,23 @@ Functions</h2></td></tr>
 <tr class="memdesc:a830fb81002fe3935c0c2748caf54f689"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#aba207e8e2df9b894c2e8e525351c3e57">MR_CoordinateConverters2</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:a37656167872aec2b5107bb0d0556a9f2" id="r_a37656167872aec2b5107bb0d0556a9f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#aba207e8e2df9b894c2e8e525351c3e57">MR_CoordinateConverters2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37656167872aec2b5107bb0d0556a9f2">MR_CoordinateConverters2_AssignFromAnother</a> (<a class="el" href="#aba207e8e2df9b894c2e8e525351c3e57">MR_CoordinateConverters2</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#aba207e8e2df9b894c2e8e525351c3e57">MR_CoordinateConverters2</a> *_other)</td></tr>
 <tr class="memitem:a3a40d0c48faea9f89774b44cecc8fd35" id="r_a3a40d0c48faea9f89774b44cecc8fd35"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a40d0c48faea9f89774b44cecc8fd35">MR_segmentIntersectionOrder_std_array_MR_PreciseVertCoords2_6</a> (const <a class="el" href="#a7c2b13479ae5b53dde72a33126c51725">MR_std_array_MR_PreciseVertCoords2_6</a> *vs)</td></tr>
+<tr class="memitem:abb3844f92e1135ff8a933cee9fcfbd8f" id="r_abb3844f92e1135ff8a933cee9fcfbd8f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb3844f92e1135ff8a933cee9fcfbd8f">MR_PreciseSweepPoint2_Get_vs</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_this)</td></tr>
+<tr class="memitem:adc69b051e54722540ca70a43b415e3d4" id="r_adc69b051e54722540ca70a43b415e3d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc69b051e54722540ca70a43b415e3d4">MR_PreciseSweepPoint2_Set_vs</a> (<a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_this, const <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> *value)</td></tr>
+<tr class="memitem:a4b6d98a77f4b994ea570beea44738f1d" id="r_a4b6d98a77f4b994ea570beea44738f1d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b6d98a77f4b994ea570beea44738f1d">MR_PreciseSweepPoint2_GetMutable_vs</a> (<a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_this)</td></tr>
+<tr class="memitem:a3260694d92e0d034d5988526e7bbc544" id="r_a3260694d92e0d034d5988526e7bbc544"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3260694d92e0d034d5988526e7bbc544">MR_PreciseSweepPoint2_DefaultConstruct</a> (void)</td></tr>
+<tr class="memitem:a5d126b00bdb67f35abc6876b5c014028" id="r_a5d126b00bdb67f35abc6876b5c014028"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d126b00bdb67f35abc6876b5c014028">MR_PreciseSweepPoint2_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memitem:a48835aa50fb6aa8e0e7d33c2f745b7c1" id="r_a48835aa50fb6aa8e0e7d33c2f745b7c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48835aa50fb6aa8e0e7d33c2f745b7c1">MR_PreciseSweepPoint2_ConstructFrom</a> (const <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> *vs)</td></tr>
+<tr class="memitem:ab1e0171dac1eedd6344d09d076c9a43e" id="r_ab1e0171dac1eedd6344d09d076c9a43e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab1e0171dac1eedd6344d09d076c9a43e">MR_PreciseSweepPoint2_OffsetPtr</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:ae92ee0fcd771bba33db41bd010e3edf3" id="r_ae92ee0fcd771bba33db41bd010e3edf3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae92ee0fcd771bba33db41bd010e3edf3">MR_PreciseSweepPoint2_OffsetMutablePtr</a> (<a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a52e00bf52c8271dd7c939bad7995764b" id="r_a52e00bf52c8271dd7c939bad7995764b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52e00bf52c8271dd7c939bad7995764b">MR_PreciseSweepPoint2_ConstructFromAnother</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_other)</td></tr>
+<tr class="memitem:aa4353f918bff779d38832ef34d88b76c" id="r_aa4353f918bff779d38832ef34d88b76c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4353f918bff779d38832ef34d88b76c">MR_PreciseSweepPoint2_Destroy</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_this)</td></tr>
+<tr class="memdesc:aa4353f918bff779d38832ef34d88b76c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a6307df9fb1783804b2ee344a8928db96" id="r_a6307df9fb1783804b2ee344a8928db96"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6307df9fb1783804b2ee344a8928db96">MR_PreciseSweepPoint2_DestroyArray</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_this)</td></tr>
+<tr class="memdesc:a6307df9fb1783804b2ee344a8928db96"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:afd00d0988a922f3afdf87918920972e8" id="r_afd00d0988a922f3afdf87918920972e8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afd00d0988a922f3afdf87918920972e8">MR_PreciseSweepPoint2_AssignFromAnother</a> (<a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_this, const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_other)</td></tr>
+<tr class="memitem:a4a22d73078b5ca20dc8a8a99a85f7146" id="r_a4a22d73078b5ca20dc8a8a99a85f7146"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a22d73078b5ca20dc8a8a99a85f7146">MR_PreciseSweepPoint2_isCrossing</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *_this)</td></tr>
+<tr class="memitem:a2050c1ddef8591ac1517cfd9892c3fbd" id="r_a2050c1ddef8591ac1517cfd9892c3fbd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2050c1ddef8591ac1517cfd9892c3fbd">MR_smallerX</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *l, const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *r)</td></tr>
+<tr class="memitem:a6d25da23d463b055a7551614996ce061" id="r_a6d25da23d463b055a7551614996ce061"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d25da23d463b055a7551614996ce061">MR_ccwWithCrossings</a> (const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *a, const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *b, const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *c)</td></tr>
 <tr class="memitem:ae2eb79545a6d5eda704625198cce3861" id="r_ae2eb79545a6d5eda704625198cce3861"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2eb79545a6d5eda704625198cce3861">MR_findSegmentSegmentIntersectionPrecise_4</a> (const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *a, const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *b, const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *c, const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *d)</td></tr>
 <tr class="memitem:a80a3c6174dff997a2d71a6bfb334a5c8" id="r_a80a3c6174dff997a2d71a6bfb334a5c8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80a3c6174dff997a2d71a6bfb334a5c8">MR_findSegmentSegmentIntersectionPrecise_1</a> (const <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> *vs)</td></tr>
 <tr class="memitem:a0a878a2db00266f18b7b718667440828" id="r_a0a878a2db00266f18b7b718667440828"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector2f.html">MR_Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0a878a2db00266f18b7b718667440828">MR_findSegmentSegmentIntersectionPrecise_5</a> (const <a class="el" href="structMR__Vector2f.html">MR_Vector2f</a> *a, const <a class="el" href="structMR__Vector2f.html">MR_Vector2f</a> *b, const <a class="el" href="structMR__Vector2f.html">MR_Vector2f</a> *c, const <a class="el" href="structMR__Vector2f.html">MR_Vector2f</a> *d, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> converters_pass_by, <a class="el" href="#aba207e8e2df9b894c2e8e525351c3e57">MR_CoordinateConverters2</a> *converters)</td></tr>
@@ -258,7 +276,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>this struct contains coordinate converters float-int-float Generated from class <span class="tt">MR::CoordinateConverters2</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). unique id of the vertex (in both contours) Returns a pointer to a member variable of class <span class="tt">MR::PreciseVertCoord</span> named <span class="tt">id</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>this struct contains coordinate converters float-int-float Generated from class <span class="tt">MR::CoordinateConverters2</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
+<a id="a3100535ec5dc668f3a7d8c6ee4c8138c" name="a3100535ec5dc668f3a7d8c6ee4c8138c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3100535ec5dc668f3a7d8c6ee4c8138c">&#9670;&#160;</a></span>MR_PreciseSweepPoint2</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a point of a planar sweep: an input vertex, or the crossing of two input segments Generated from class <span class="tt">MR::PreciseSweepPoint2</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). unique id of the vertex (in both contours) Returns a pointer to a member variable of class <span class="tt">MR::PreciseVertCoord</span> named <span class="tt">id</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -466,6 +499,33 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>return true if the smallest rotation from vector (a-c) to vector (b-c) is in counter-clock-wise direction; uses simulation-of-simplicity (assuming perturbations a &gt;&gt; b &gt;&gt; c) to avoid "vectors are collinear" Generated from function <span class="tt">MR::ccw</span>. Parameter <span class="tt">a</span> can not be null. It is a single object. Parameter <span class="tt">b</span> can not be null. It is a single object. Parameter <span class="tt">c</span> can not be null. It is a single object. unique id of the vertex (in both contours) Returns a pointer to a member variable of class <span class="tt">MR::PreciseVertCoords2</span> named <span class="tt">id</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a6d25da23d463b055a7551614996ce061" name="a6d25da23d463b055a7551614996ce061"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d25da23d463b055a7551614996ce061">&#9670;&#160;</a></span>MR_ccwWithCrossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_ccwWithCrossings </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>c</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>given three different points a, b, c, returns whether triangle abc is counterclockwise after the perturbation of ccw; three points of one segment stay on one line after it, and they are taken as bulging a little to the left of the segment in the order of smallerX along it Generated from function <span class="tt">MR::ccwWithCrossings</span>. Parameter <span class="tt">a</span> can not be null. It is a single object. Parameter <span class="tt">b</span> can not be null. It is a single object. Parameter <span class="tt">c</span> can not be null. It is a single object. </p>
 
 </div>
 </div>
@@ -998,6 +1058,258 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Generated from function <span class="tt">MR::orientParaboloid3d</span>. Parameter <span class="tt">a</span> can not be null. It is a single object. Parameter <span class="tt">b</span> can not be null. It is a single object. Parameter <span class="tt">c</span> can not be null. It is a single object. Parameter <span class="tt">d</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="afd00d0988a922f3afdf87918920972e8" name="afd00d0988a922f3afdf87918920972e8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd00d0988a922f3afdf87918920972e8">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> * MR_PreciseSweepPoint2_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PreciseSweepPoint2::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a48835aa50fb6aa8e0e7d33c2f745b7c1" name="a48835aa50fb6aa8e0e7d33c2f745b7c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48835aa50fb6aa8e0e7d33c2f745b7c1">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_ConstructFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> * MR_PreciseSweepPoint2_ConstructFrom </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> *</td>          <td class="paramname"><span class="paramname"><em>vs</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs <span class="tt">MR::PreciseSweepPoint2</span> elementwise. Parameter <span class="tt">vs</span> can not be null. It is a single object. The reference to the parameter <span class="tt">vs</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#aa4353f918bff779d38832ef34d88b76c" title="Destroys a heap-allocated instance of MR_PreciseSweepPoint2. Does nothing if the pointer is null.">MR_PreciseSweepPoint2_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a52e00bf52c8271dd7c939bad7995764b" name="a52e00bf52c8271dd7c939bad7995764b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52e00bf52c8271dd7c939bad7995764b">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> * MR_PreciseSweepPoint2_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::PreciseSweepPoint2::PreciseSweepPoint2</span>. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#aa4353f918bff779d38832ef34d88b76c" title="Destroys a heap-allocated instance of MR_PreciseSweepPoint2. Does nothing if the pointer is null.">MR_PreciseSweepPoint2_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a3260694d92e0d034d5988526e7bbc544" name="a3260694d92e0d034d5988526e7bbc544"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3260694d92e0d034d5988526e7bbc544">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> * MR_PreciseSweepPoint2_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#aa4353f918bff779d38832ef34d88b76c" title="Destroys a heap-allocated instance of MR_PreciseSweepPoint2. Does nothing if the pointer is null.">MR_PreciseSweepPoint2_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a5d126b00bdb67f35abc6876b5c014028" name="a5d126b00bdb67f35abc6876b5c014028"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d126b00bdb67f35abc6876b5c014028">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> * MR_PreciseSweepPoint2_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#a6307df9fb1783804b2ee344a8928db96" title="Destroys a heap-allocated array of MR_PreciseSweepPoint2. Does nothing if the pointer is null.">MR_PreciseSweepPoint2_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#ae92ee0fcd771bba33db41bd010e3edf3">MR_PreciseSweepPoint2_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#ab1e0171dac1eedd6344d09d076c9a43e">MR_PreciseSweepPoint2_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="aa4353f918bff779d38832ef34d88b76c" name="aa4353f918bff779d38832ef34d88b76c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4353f918bff779d38832ef34d88b76c">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_PreciseSweepPoint2_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a6307df9fb1783804b2ee344a8928db96" name="a6307df9fb1783804b2ee344a8928db96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6307df9fb1783804b2ee344a8928db96">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_PreciseSweepPoint2_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="abb3844f92e1135ff8a933cee9fcfbd8f" name="abb3844f92e1135ff8a933cee9fcfbd8f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb3844f92e1135ff8a933cee9fcfbd8f">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_Get_vs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> * MR_PreciseSweepPoint2_Get_vs </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the vertex vs[0] if vs[1].id is invalid, otherwise the crossing of the segments vs[0]vs[1] and vs[2]vs[3] found by doSegmentSegmentIntersect; the ids of a crossing are distinct, and all coordinates are within +-0.99*2^30, as getToIntConverter makes them, which the widths of the exact integers in smallerX and ccwWithCrossings rely on Returns a pointer to a member variable of class <span class="tt">MR::PreciseSweepPoint2</span> named <span class="tt">vs</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a4b6d98a77f4b994ea570beea44738f1d" name="a4b6d98a77f4b994ea570beea44738f1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b6d98a77f4b994ea570beea44738f1d">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_GetMutable_vs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> * MR_PreciseSweepPoint2_GetMutable_vs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the vertex vs[0] if vs[1].id is invalid, otherwise the crossing of the segments vs[0]vs[1] and vs[2]vs[3] found by doSegmentSegmentIntersect; the ids of a crossing are distinct, and all coordinates are within +-0.99*2^30, as getToIntConverter makes them, which the widths of the exact integers in smallerX and ccwWithCrossings rely on Returns a mutable pointer to a member variable of class <span class="tt">MR::PreciseSweepPoint2</span> named <span class="tt">vs</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a4a22d73078b5ca20dc8a8a99a85f7146" name="a4a22d73078b5ca20dc8a8a99a85f7146"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a22d73078b5ca20dc8a8a99a85f7146">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_isCrossing()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_PreciseSweepPoint2_isCrossing </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PreciseSweepPoint2::isCrossing</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="ae92ee0fcd771bba33db41bd010e3edf3" name="ae92ee0fcd771bba33db41bd010e3edf3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae92ee0fcd771bba33db41bd010e3edf3">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> * MR_PreciseSweepPoint2_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="ab1e0171dac1eedd6344d09d076c9a43e" name="ab1e0171dac1eedd6344d09d076c9a43e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab1e0171dac1eedd6344d09d076c9a43e">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> * MR_PreciseSweepPoint2_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="adc69b051e54722540ca70a43b415e3d4" name="adc69b051e54722540ca70a43b415e3d4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adc69b051e54722540ca70a43b415e3d4">&#9670;&#160;</a></span>MR_PreciseSweepPoint2_Set_vs()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_PreciseSweepPoint2_Set_vs </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a920bc185898f6b065bfcbacfce0245fb">MR_std_array_MR_PreciseVertCoords2_4</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the vertex vs[0] if vs[1].id is invalid, otherwise the crossing of the segments vs[0]vs[1] and vs[2]vs[3] found by doSegmentSegmentIntersect; the ids of a crossing are distinct, and all coordinates are within +-0.99*2^30, as getToIntConverter makes them, which the widths of the exact integers in smallerX and ccwWithCrossings rely on Modifies a member variable of class <span class="tt">MR::PreciseSweepPoint2</span> named <span class="tt">vs</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">value</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">vs</span>. When this function is called, this object will drop object references it held previously in <span class="tt">vs</span>. </p>
 
 </div>
 </div>
@@ -1959,6 +2271,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>given the line passing via points vs[0] and vs[1], which defines linear signed scalar distance field: zero on the line, positive for x where ccw(vs[0], vs[1], x) == true, and negative for x where ccw(vs[0], vs[1], x) == false finds whether sdistance(vs[2]) &lt; sdistance(vs[3]); avoids equality of signed distances using simulation-of-simplicity approach (assuming larger perturbations of points with smaller id) Generated from function <span class="tt">MR::smaller2</span>. Parameter <span class="tt">vs</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="a2050c1ddef8591ac1517cfd9892c3fbd" name="a2050c1ddef8591ac1517cfd9892c3fbd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2050c1ddef8591ac1517cfd9892c3fbd">&#9670;&#160;</a></span>MR_smallerX()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_smallerX </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>l</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a3100535ec5dc668f3a7d8c6ee4c8138c">MR_PreciseSweepPoint2</a> *</td>          <td class="paramname"><span class="paramname"><em>r</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>given two different points l and r, returns whether l has smaller x than r after the perturbation of simulation-of-simplicity that ccw uses, which orders two vertices the same as smaller Generated from function <span class="tt">MR::smallerX</span>. Parameter <span class="tt">l</span> can not be null. It is a single object. Parameter <span class="tt">r</span> can not be null. It is a single object. </p>
 
 </div>
 </div>

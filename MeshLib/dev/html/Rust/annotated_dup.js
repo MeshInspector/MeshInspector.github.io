@@ -1046,6 +1046,7 @@ var annotated_dup =
       [ "PrecipitationSimulator", "structmeshlib_1_1PrecipitationSimulator.html", "structmeshlib_1_1PrecipitationSimulator" ],
       [ "PrecipitationSimulator_Event", "structmeshlib_1_1PrecipitationSimulator__Event.html", null ],
       [ "PrecipitationSimulator_SimulationStep", "structmeshlib_1_1PrecipitationSimulator__SimulationStep.html", "structmeshlib_1_1PrecipitationSimulator__SimulationStep" ],
+      [ "PreciseSweepPoint2", "structmeshlib_1_1PreciseSweepPoint2.html", "structmeshlib_1_1PreciseSweepPoint2" ],
       [ "PreciseVertCoord", "structmeshlib_1_1PreciseVertCoord.html", "structmeshlib_1_1PreciseVertCoord" ],
       [ "PreciseVertCoords", "structmeshlib_1_1PreciseVertCoords.html", "structmeshlib_1_1PreciseVertCoords" ],
       [ "PreciseVertCoords2", "structmeshlib_1_1PreciseVertCoords2.html", "structmeshlib_1_1PreciseVertCoords2" ],

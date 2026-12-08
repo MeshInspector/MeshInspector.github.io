@@ -1,5 +1,7 @@
 var NAVTREEINDEX26 =
 {
+"structmeshlib_1_1BMap__MR__VoxelId__MR__VoxelId.html#acf90e7e369f70dfc28009b57845aac07":[9,5,0,0,0,108,5],
+"structmeshlib_1_1BMap__MR__VoxelId__MR__VoxelId.html#acf90e7e369f70dfc28009b57845aac07":[9,5,1,0,0,95,5],
 "structmeshlib_1_1BSplineCurve.html":[9,5,0,0,0,134],
 "structmeshlib_1_1BSplineCurve.html":[9,5,1,0,0,121],
 "structmeshlib_1_1BSplineCurve.html#a02671f79b3002e06d5045f02b4398bb5":[9,5,0,0,0,134,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX26 =
 "structmeshlib_1_1BaseRenderParams.html#aa37286e2492553484f2c9ecd1bbaf9ff":[9,5,0,0,0,80,7],
 "structmeshlib_1_1BaseRenderParams.html#aa37286e2492553484f2c9ecd1bbaf9ff":[9,5,1,0,0,67,7],
 "structmeshlib_1_1BaseRenderParams.html#aa5073f68782d214887a68a490ba3f937":[9,5,0,0,0,80,4],
-"structmeshlib_1_1BaseRenderParams.html#aa5073f68782d214887a68a490ba3f937":[9,5,1,0,0,67,4],
-"structmeshlib_1_1BaseRenderParams.html#ad0b47810a926228c33bf6795a315f335":[9,5,0,0,0,80,1],
-"structmeshlib_1_1BaseRenderParams.html#ad0b47810a926228c33bf6795a315f335":[9,5,1,0,0,67,1]
+"structmeshlib_1_1BaseRenderParams.html#aa5073f68782d214887a68a490ba3f937":[9,5,1,0,0,67,4]
 };

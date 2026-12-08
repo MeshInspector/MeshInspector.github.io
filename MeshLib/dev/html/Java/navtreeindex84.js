@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"classmeshlib_1_1MovementBuildBodyParams.html#ae853b3efc861e30bc7e6018d6f7af5a0":[9,6,1,0,0,671,3],
 "classmeshlib_1_1MovementBuildBodyParams.html#ae8767e3e8547ce37bb1681f19045b865":[9,6,0,0,0,671,18],
 "classmeshlib_1_1MovementBuildBodyParams.html#ae8767e3e8547ce37bb1681f19045b865":[9,6,1,0,0,671,18],
 "classmeshlib_1_1MovementBuildBodyParams.html#af390435df3235c54ad4e35151edbe20b":[9,6,0,0,0,671,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "classmeshlib_1_1NarrowConnectionsSettings.html#aab7f74cd2bb37984f4dddbf7220b8461":[9,6,1,0,0,683,1],
 "classmeshlib_1_1NarrowConnectionsSettings.html#ab7ea818510e05bf002caa53cc0e82f1e":[9,6,0,0,0,683,11],
 "classmeshlib_1_1NarrowConnectionsSettings.html#ab7ea818510e05bf002caa53cc0e82f1e":[9,6,1,0,0,683,11],
-"classmeshlib_1_1NarrowConnectionsSettings.html#ad5c311ebc41d2a2faed5cd38c7278193":[9,6,0,0,0,683,9],
-"classmeshlib_1_1NarrowConnectionsSettings.html#ad5c311ebc41d2a2faed5cd38c7278193":[9,6,1,0,0,683,9]
+"classmeshlib_1_1NarrowConnectionsSettings.html#ad5c311ebc41d2a2faed5cd38c7278193":[9,6,0,0,0,683,9]
 };

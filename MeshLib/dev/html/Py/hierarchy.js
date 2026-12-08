@@ -3577,6 +3577,9 @@ var hierarchy =
     [ "mrmeshpy.ConstPrecipitationSimulator", "classmrmeshpy_1_1ConstPrecipitationSimulator.html", [
       [ "mrmeshpy.PrecipitationSimulator", "classmrmeshpy_1_1PrecipitationSimulator.html", null ]
     ] ],
+    [ "mrmeshpy.ConstPreciseSweepPoint2", "classmrmeshpy_1_1ConstPreciseSweepPoint2.html", [
+      [ "mrmeshpy.PreciseSweepPoint2", "classmrmeshpy_1_1PreciseSweepPoint2.html", null ]
+    ] ],
     [ "mrmeshpy.ConstPreciseVertCoord", "classmrmeshpy_1_1ConstPreciseVertCoord.html", [
       [ "mrmeshpy.PreciseVertCoord", "classmrmeshpy_1_1PreciseVertCoord.html", null ]
     ] ],

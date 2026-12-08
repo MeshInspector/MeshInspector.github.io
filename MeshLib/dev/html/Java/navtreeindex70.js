@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"classmeshlib_1_1MarchingCubesParams.html#af53b62205d228efab8377e8d04c09eb5":[9,6,1,0,0,591,2],
 "classmeshlib_1_1MarchingCubesParams.html#af87e71a6a22749b38266c388012816ad":[9,6,0,0,0,591,3],
 "classmeshlib_1_1MarchingCubesParams.html#af87e71a6a22749b38266c388012816ad":[9,6,1,0,0,591,3],
 "classmeshlib_1_1MarchingCubesParams.html#afd255a34b58d688242a3c18e28b2c55b":[9,6,0,0,0,591,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "classmeshlib_1_1Matrix3__double__QR.html#a884ed9ddd71ab124b243bc2f545567b7":[9,6,1,0,0,600,2],
 "classmeshlib_1_1Matrix3__double__QR.html#a94ddaccc6bf3dc2dc14eaf446e395e6a":[9,6,0,0,0,600,0],
 "classmeshlib_1_1Matrix3__double__QR.html#a94ddaccc6bf3dc2dc14eaf446e395e6a":[9,6,1,0,0,600,0],
-"classmeshlib_1_1Matrix3__double__QR.html#aacca73f1692c72f19db55e43c95debff":[9,6,0,0,0,600,8],
-"classmeshlib_1_1Matrix3__double__QR.html#aacca73f1692c72f19db55e43c95debff":[9,6,1,0,0,600,8]
+"classmeshlib_1_1Matrix3__double__QR.html#aacca73f1692c72f19db55e43c95debff":[9,6,0,0,0,600,8]
 };

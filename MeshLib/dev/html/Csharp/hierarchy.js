@@ -2078,6 +2078,9 @@ var hierarchy =
       [ "MR.Const_PrecipitationSimulator.Const_SimulationStep", "classMR_1_1Const__PrecipitationSimulator_1_1Const__SimulationStep.html", [
         [ "MR.Const_PrecipitationSimulator.SimulationStep", "classMR_1_1Const__PrecipitationSimulator_1_1SimulationStep.html", null ]
       ] ],
+      [ "MR.Const_PreciseSweepPoint2", "classMR_1_1Const__PreciseSweepPoint2.html", [
+        [ "MR.PreciseSweepPoint2", "classMR_1_1PreciseSweepPoint2.html", null ]
+      ] ],
       [ "MR.Const_PreciseVertCoord", "classMR_1_1Const__PreciseVertCoord.html", [
         [ "MR.PreciseVertCoord", "classMR_1_1PreciseVertCoord.html", null ]
       ] ],
@@ -4639,6 +4642,7 @@ var hierarchy =
       [ "MR.Const_PositionedText", "classMR_1_1Const__PositionedText.html", null ],
       [ "MR.Const_PrecipitationSimulator", "classMR_1_1Const__PrecipitationSimulator.html", null ],
       [ "MR.Const_PrecipitationSimulator.Const_SimulationStep", "classMR_1_1Const__PrecipitationSimulator_1_1Const__SimulationStep.html", null ],
+      [ "MR.Const_PreciseSweepPoint2", "classMR_1_1Const__PreciseSweepPoint2.html", null ],
       [ "MR.Const_PreciseVertCoord", "classMR_1_1Const__PreciseVertCoord.html", null ],
       [ "MR.Const_PreciseVertCoords", "classMR_1_1Const__PreciseVertCoords.html", null ],
       [ "MR.Const_PreciseVertCoords2", "classMR_1_1Const__PreciseVertCoords2.html", null ],

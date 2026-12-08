@@ -1,5 +1,7 @@
 var NAVTREEINDEX33 =
 {
+"classFaceDistancesSettings.html#a056ce0d000a4515168befb406ad0bff8":[9,4,1,0,367,4],
+"classFaceDistancesSettings.html#a0b21dcc508f97d7166f25355bb5164a3":[9,4,1,0,367,3],
 "classFaceDistancesSettings.html#a21cd56cc855f5c00d21c287cedd34f56":[9,4,1,0,367,2],
 "classFaceDistancesSettings.html#a2bc55641952ade1608d8d4fbb1206df5":[9,4,1,0,367,5],
 "classFaceDistancesSettings.html#a6befc459ef523747938c414d1126f531":[9,4,1,0,367,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX33 =
 "classFastInSphereTesterSoS.html#ae68d0a849d3dade410c348d6540850b3":[9,4,1,0,378,9],
 "classFastInSphereTesterSoS.html#aea7a0bb734334b20434f3b4deee7da0d":[9,4,1,0,378,0],
 "classFastWindingNumber.html":[9,4,1,0,379],
-"classFastWindingNumber.html#a0be01dbb2df4aa5cdcce58787e428408":[9,4,1,0,379,2],
-"classFastWindingNumber.html#a25cdfbed00524d07e8971a2e2d63d756":[9,4,1,0,379,6],
-"classFastWindingNumber.html#a49f728981dfe3483d1a22c53f4635e6c":[9,4,1,0,379,4]
+"classFastWindingNumber.html#a0be01dbb2df4aa5cdcce58787e428408":[9,4,1,0,379,2]
 };

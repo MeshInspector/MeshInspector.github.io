@@ -1,5 +1,7 @@
 var NAVTREEINDEX116 =
 {
+"structmeshlib_1_1PointOnFaceBary.html#af7d150ead00580baa381249ea93e49e4":[9,5,0,0,0,824,6],
+"structmeshlib_1_1PointOnFaceBary.html#af7d150ead00580baa381249ea93e49e4":[9,5,1,0,0,811,6],
 "structmeshlib_1_1PointOnFaceBary.html#afba42c2416157ce5afd500fe8c92700a":[9,5,0,0,0,824,0],
 "structmeshlib_1_1PointOnFaceBary.html#afba42c2416157ce5afd500fe8c92700a":[9,5,1,0,0,811,0],
 "structmeshlib_1_1PointOnObject.html":[9,5,0,0,0,825],
@@ -247,7 +249,5 @@ var NAVTREEINDEX116 =
 "structmeshlib_1_1PointsProjector.html#abaaefae877ebbe578744fdc4831defa6":[9,5,0,0,0,830,1],
 "structmeshlib_1_1PointsProjector.html#abaaefae877ebbe578744fdc4831defa6":[9,5,1,0,0,817,1],
 "structmeshlib_1_1PointsProjector.html#afe073238fafaed28cccc697b452f0c08":[9,5,0,0,0,830,5],
-"structmeshlib_1_1PointsProjector.html#afe073238fafaed28cccc697b452f0c08":[9,5,1,0,0,817,5],
-"structmeshlib_1_1PointsToDistanceVolumeParams.html":[9,5,0,0,0,831],
-"structmeshlib_1_1PointsToDistanceVolumeParams.html":[9,5,1,0,0,818]
+"structmeshlib_1_1PointsProjector.html#afe073238fafaed28cccc697b452f0c08":[9,5,1,0,0,817,5]
 };

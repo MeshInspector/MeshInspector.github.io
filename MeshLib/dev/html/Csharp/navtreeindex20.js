@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"classMR_1_1CameraPointsTriangulationSettings.html":[9,3,0,0,0,172],
+"classMR_1_1CameraPointsTriangulationSettings.html#a0dabb28e3ed5af796b5b1a4eecde58bf":[9,3,0,0,0,172,8],
 "classMR_1_1CameraPointsTriangulationSettings.html#a47a81cede1fdd4902fe097eed17851e1":[9,3,0,0,0,172,0],
 "classMR_1_1CameraPointsTriangulationSettings.html#a5db609413c9dce21ca03c86856e39554":[9,3,0,0,0,172,7],
 "classMR_1_1CameraPointsTriangulationSettings.html#a897da607fd0647d5deca4d0137ed6d28":[9,3,0,0,0,172,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "classMR_1_1ChangePointCloudNormalsAction.html#a08af33fc4b4f274834c17a5c0ae26b3e":[9,3,0,0,0,199,1],
 "classMR_1_1ChangePointCloudNormalsAction.html#a2d4823b41076ecdf85fcc75bd24d664c":[9,3,0,0,0,199,4],
 "classMR_1_1ChangePointCloudNormalsAction.html#a99fb827c41967277937cf7fe6808d2e5":[9,3,0,0,0,199,2],
-"classMR_1_1ChangePointCloudNormalsAction.html#aa2251976886e04940bc79fbf6860e9e4":[9,3,0,0,0,199,5],
-"classMR_1_1ChangePointCloudNormalsAction.html#aa7a2aeacaca06768fcba73c554ba8531":[9,3,0,0,0,199,0],
-"classMR_1_1ChangePointCloudNormalsAction.html#ab92d18db62085ec9f6b768b3eabb4d19":[9,3,0,0,0,199,3]
+"classMR_1_1ChangePointCloudNormalsAction.html#aa2251976886e04940bc79fbf6860e9e4":[9,3,0,0,0,199,5]
 };

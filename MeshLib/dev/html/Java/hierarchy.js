@@ -634,6 +634,7 @@ var hierarchy =
         [ "meshlib.PositionedText", "classmeshlib_1_1PositionedText.html", null ],
         [ "meshlib.PrecipitationSimulator", "classmeshlib_1_1PrecipitationSimulator.html", null ],
         [ "meshlib.PrecipitationSimulator_SimulationStep", "classmeshlib_1_1PrecipitationSimulator__SimulationStep.html", null ],
+        [ "meshlib.PreciseSweepPoint2", "classmeshlib_1_1PreciseSweepPoint2.html", null ],
         [ "meshlib.PreciseVertCoord", "classmeshlib_1_1PreciseVertCoord.html", null ],
         [ "meshlib.PreciseVertCoords", "classmeshlib_1_1PreciseVertCoords.html", null ],
         [ "meshlib.PreciseVertCoords2", "classmeshlib_1_1PreciseVertCoords2.html", null ],

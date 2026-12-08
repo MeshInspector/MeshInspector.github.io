@@ -277,5 +277,7 @@ var searchData=
   ['voxeltraits_5fmr_5fvoxelbitset_274',['VoxelTraits_MR_VoxelBitSet',['../structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html',1,'meshlib']]],
   ['voxeltraits_5fmr_5fvoxelscalars_275',['VoxelTraits_MR_VoxelScalars',['../structmeshlib_1_1VoxelTraits__MR__VoxelScalars.html',1,'meshlib']]],
   ['voxeltraits_5fstd_5ffunction_5ffloat_5ffunc_5ffrom_5fconst_5fmr_5fvector3i_5fref_276',['VoxelTraits_std_function_float_func_from_const_MR_Vector3i_ref',['../structmeshlib_1_1VoxelTraits__std__function__float__func__from__const__MR__Vector3i__ref.html',1,'meshlib']]],
-  ['voxeltraits_5fstd_5ffunction_5funsigned_5fchar_5ffunc_5ffrom_5fconst_5fmr_5fvector3i_5fref_277',['VoxelTraits_std_function_unsigned_char_func_from_const_MR_Vector3i_ref',['../structmeshlib_1_1VoxelTraits__std__function__unsigned__char__func__from__const__MR__Vector3i__ref.html',1,'meshlib']]]
+  ['voxeltraits_5fstd_5ffunction_5funsigned_5fchar_5ffunc_5ffrom_5fconst_5fmr_5fvector3i_5fref_277',['VoxelTraits_std_function_unsigned_char_func_from_const_MR_Vector3i_ref',['../structmeshlib_1_1VoxelTraits__std__function__unsigned__char__func__from__const__MR__Vector3i__ref.html',1,'meshlib']]],
+  ['vs_278',['vs',['../structmeshlib_1_1PreciseSweepPoint2.html#aef212af44eb8c1d7ea0d2cefd9ff1b22',1,'meshlib::PreciseSweepPoint2']]],
+  ['vs_5fmut_279',['vs_mut',['../structmeshlib_1_1PreciseSweepPoint2.html#a5b0234ff59cfe4b6fc2b8efcd285f7ff',1,'meshlib::PreciseSweepPoint2']]]
 ];

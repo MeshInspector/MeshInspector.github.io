@@ -1,5 +1,6 @@
 var NAVTREEINDEX42 =
 {
+"classmeshlib_1_1DistanceVolumeParams.html#a73a74ba3973fb7d45bfd70cc52ffabee":[9,6,1,0,0,292,8],
 "classmeshlib_1_1DistanceVolumeParams.html#a7c80df74462e124171680b10dd310ad4":[9,6,0,0,0,292,9],
 "classmeshlib_1_1DistanceVolumeParams.html#a7c80df74462e124171680b10dd310ad4":[9,6,1,0,0,292,9],
 "classmeshlib_1_1DistanceVolumeParams.html#a8d6e4b2e073b51ebe17f1718b2a263d9":[9,6,0,0,0,292,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX42 =
 "classmeshlib_1_1EdgeBMap.html#a10297d4f905418a5a710348ab8875a2b":[9,6,1,0,0,300,4],
 "classmeshlib_1_1EdgeBMap.html#a6bba393c9efc08e970430a27c729a785":[9,6,0,0,0,300,3],
 "classmeshlib_1_1EdgeBMap.html#a6bba393c9efc08e970430a27c729a785":[9,6,1,0,0,300,3],
-"classmeshlib_1_1EdgeBMap.html#a9b67ff4596e72fad455613a0ee1588e4":[9,6,0,0,0,300,2],
-"classmeshlib_1_1EdgeBMap.html#a9b67ff4596e72fad455613a0ee1588e4":[9,6,1,0,0,300,2]
+"classmeshlib_1_1EdgeBMap.html#a9b67ff4596e72fad455613a0ee1588e4":[9,6,0,0,0,300,2]
 };
