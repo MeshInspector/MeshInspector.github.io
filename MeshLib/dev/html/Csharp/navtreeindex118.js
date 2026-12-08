@@ -1,5 +1,7 @@
 var NAVTREEINDEX118 =
 {
+"classMR_1_1IntrinsicDeloneSettings.html":[9,3,0,0,0,1379],
+"classMR_1_1IntrinsicDeloneSettings.html#a09208d21d7e5e0ef57b0beb7dce16361":[9,3,0,0,0,1379,8],
 "classMR_1_1IntrinsicDeloneSettings.html#a60cc5fdd6e52023b9623498af0a26837":[9,3,0,0,0,1379,2],
 "classMR_1_1IntrinsicDeloneSettings.html#a6c0054a8013358c74ea9b00801170dec":[9,3,0,0,0,1379,7],
 "classMR_1_1IntrinsicDeloneSettings.html#a75296456ca58d6c73cdecf8980f046b6":[9,3,0,0,0,1379,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX118 =
 "classMR_1_1LineSegm2d.html#ab38ede4082b0b47f1e87867b86ab01f0":[9,3,0,0,0,1408,6],
 "classMR_1_1LineSegm2d.html#ac6daeb524c3ca376f8882720213d25e6":[9,3,0,0,0,1408,1],
 "classMR_1_1LineSegm2f.html":[9,3,0,0,0,1409],
-"classMR_1_1LineSegm2f.html#a371f540a91aca4763910e6af117f5453":[9,3,0,0,0,1409,1],
-"classMR_1_1LineSegm2f.html#a398ec29be0427c49032eeede518ed1d6":[9,3,0,0,0,1409,6],
-"classMR_1_1LineSegm2f.html#a6958c0a19d7ccbf5be7deb40eb4e40a9":[9,3,0,0,0,1409,4]
+"classMR_1_1LineSegm2f.html#a371f540a91aca4763910e6af117f5453":[9,3,0,0,0,1409,1]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX176 =
 {
+"std__shared__ptr__MR__Nesting__IBoxNestingPriority_8h.html#a4b410659c720854c46ac601e2ada710b":[9,2,2,0,0,0,0,2,392,8],
+"std__shared__ptr__MR__Nesting__IBoxNestingPriority_8h.html#a5ad494fa45b37c89419f1557fe34a76b":[9,2,2,0,0,0,0,2,392,2],
 "std__shared__ptr__MR__Nesting__IBoxNestingPriority_8h.html#a6f3f3f661ec2f7e91b61d08657ea7b5b":[9,2,2,0,0,0,0,2,392,12],
 "std__shared__ptr__MR__Nesting__IBoxNestingPriority_8h.html#a79049cfa4f2112bdf109a96fe85884cc":[9,2,2,0,0,0,0,2,392,1],
 "std__shared__ptr__MR__Nesting__IBoxNestingPriority_8h.html#a835aadb81f85293e57109af3dc9f5a24":[9,2,2,0,0,0,0,2,392,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX176 =
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#abf9a5705d8d8279055a8a79dc7334ab8":[9,2,2,0,0,0,0,2,404,9],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#ae86d6fec9d8cf86a5b542cc2e21fd26f":[9,2,2,0,0,0,0,2,404,11],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#ae8c96116a35aaa0467e35f689d24b4d3":[9,2,2,0,0,0,0,2,404,4],
-"std__shared__ptr__MR__ObjectPointsHolder_8h_source.html":[9,2,2,0,0,0,0,2,404],
-"std__shared__ptr__MR__ObjectPoints_8h.html":[9,2,2,0,0,0,0,2,403],
-"std__shared__ptr__MR__ObjectPoints_8h.html#a06131ff5d0ead5a591d92eee8aa06c91":[9,2,2,0,0,0,0,2,403,3]
+"std__shared__ptr__MR__ObjectPointsHolder_8h_source.html":[9,2,2,0,0,0,0,2,404]
 };

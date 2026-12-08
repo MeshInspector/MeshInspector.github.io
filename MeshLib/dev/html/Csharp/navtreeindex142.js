@@ -1,5 +1,7 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1SliceInfo.html#a9e04082cfceb469a794d842bf7de37da":[9,3,0,0,0,1764,3],
+"classMR_1_1SliceInfo.html#aeecf757557c921f0a6dfadb670f73a3a":[9,3,0,0,0,1764,2],
 "classMR_1_1SliceInfo.html#af1fa8fddec775cd2362f33f4f589e08d":[9,3,0,0,0,1764,0],
 "classMR_1_1SliceInfo.html#af2deed93295bf3b16a10cf22619ca9c6":[9,3,0,0,0,1764,7],
 "classMR_1_1SliceInfoBase.html":[9,3,0,0,0,1765],
@@ -247,7 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#a3e9c29930ea4cb9b8558a553e90ea75c":[9,3,0,0,0,1779,3,12],
 "classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#a691aec710db43ce9844b60e97bca1b78":[9,3,0,0,0,1779,3,6],
 "classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#a7089498a6e41301881f39bc79ae70379":[9,3,0,0,0,1779,3,7],
-"classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#a9274114fb5ee972822d9d17a78b69adb":[9,3,0,0,0,1779,3,8],
-"classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#aa041230bcb85c4b414d1b689d960e61e":[9,3,0,0,0,1779,3,10],
-"classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#ab1b03a47697f4da6837b1f12030209ae":[9,3,0,0,0,1779,3,13]
+"classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#a9274114fb5ee972822d9d17a78b69adb":[9,3,0,0,0,1779,3,8]
 };

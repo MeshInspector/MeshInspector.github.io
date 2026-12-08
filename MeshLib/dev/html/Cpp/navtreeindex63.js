@@ -10,6 +10,8 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#ada21c38059140ab54d2c729c198e39f4a35f16dc084a53860f5cb3962107d5378":[9,0,1,0,1,18,18,0],
 "namespaceMR_1_1ImageLoad.html":[9,0,0,19,5],
 "namespaceMR_1_1ImageLoad.html#a13d83aa7ec99dc7a9ae166be69ecac53":[9,0,1,0,1,14,0],
+"namespaceMR_1_1ImageLoad.html#a5cf832d4aaee8b3d2f7383773f28697b":[9,0,1,0,1,14,8],
+"namespaceMR_1_1ImageLoad.html#ac2551e24e63034acf91ce7ed97733ab4":[9,0,1,0,1,14,7],
 "namespaceMR_1_1ImageSave.html":[9,0,0,19,6],
 "namespaceMR_1_1ImageSave.html#af787ba09d658e9fdb5560be6d9d7f2eb":[9,0,1,0,1,15,0],
 "namespaceMR_1_1ImageTransform.html":[9,0,1,0,1,16],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a50faca3ede80078a742d8d38dc4aecab":[9,0,1,0,1,51,9,14],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a51051623b92f12d20be6b1cb0b6415b7":[9,0,1,0,1,51,9,17],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a5193f3c136e1dd90d3667140abe07142":[9,0,1,0,1,51,9,16],
-"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a62b6b78ca42168fc955fdefacf122dbc":[9,0,1,0,1,51,9,21],
-"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a67fe3715dd2312900f17fdaef28f483d":[9,0,1,0,1,51,9,28],
-"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a70b22cb58952dd71245928ab25162601":[9,0,1,0,1,51,9,7]
+"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a62b6b78ca42168fc955fdefacf122dbc":[9,0,1,0,1,51,9,21]
 };

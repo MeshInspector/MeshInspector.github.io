@@ -1,5 +1,7 @@
 var NAVTREEINDEX138 =
 {
+"classMR_1_1Polynomial__Float__2.html#aa13597a63f23c4fe31407eeddaaf6789":[9,3,0,0,0,1679,2],
+"classMR_1_1Polynomial__Float__2.html#ad0e80d680c2f90dcd6f415b702a5ff72":[9,3,0,0,0,1679,0],
 "classMR_1_1Polynomial__Float__3.html":[9,3,0,0,0,1680],
 "classMR_1_1Polynomial__Float__3.html#a1d5c38f6bdfd4a61086a2d4b96f8655c":[9,3,0,0,0,1680,0],
 "classMR_1_1Polynomial__Float__3.html#a5faa0534866993bbf193739c9eb0ac99":[9,3,0,0,0,1680,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX138 =
 "classMR_1_1RasterInfo.html":[9,3,0,0,0,1702],
 "classMR_1_1RasterInfo.html#a296b379e77666c7685709d6a280fecb7":[9,3,0,0,0,1702,5],
 "classMR_1_1RasterInfo.html#a53fdb7703806f6f5f4a2d8a166179d0e":[9,3,0,0,0,1702,7],
-"classMR_1_1RasterInfo.html#a544f27d346071f972572f80a62222b72":[9,3,0,0,0,1702,6],
-"classMR_1_1RasterInfo.html#a77c1ee44c1cc6cd71a66ffc74b846c09":[9,3,0,0,0,1702,1],
-"classMR_1_1RasterInfo.html#a8ccfe20cc504469f00c189e1f3eb6377":[9,3,0,0,0,1702,3]
+"classMR_1_1RasterInfo.html#a544f27d346071f972572f80a62222b72":[9,3,0,0,0,1702,6]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX255 =
 {
+"structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#a8690faeb89e36e83dbc9daa2726f973e":[9,5,1,0,0,20,0,10],
+"structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#aa0159ff9807ce20d3f67fd162f26370f":[9,5,0,0,0,33,0,12],
 "structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#aa0159ff9807ce20d3f67fd162f26370f":[9,5,1,0,0,20,0,12],
 "structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#aaa27a06bfc89ecc33dacafe5849d3e51":[9,5,0,0,0,33,0,5],
 "structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#aaa27a06bfc89ecc33dacafe5849d3e51":[9,5,1,0,0,20,0,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX255 =
 "structmeshlib_1_1voxels__save_1_1SavingSettings.html#a1971ee4f8de9c5cb1320c644f08f9835":[9,5,1,0,0,22,0,11],
 "structmeshlib_1_1voxels__save_1_1SavingSettings.html#a2cb8ec1c606b61adaa1358a1a3b8f5ec":[9,5,0,0,0,35,0,0],
 "structmeshlib_1_1voxels__save_1_1SavingSettings.html#a2cb8ec1c606b61adaa1358a1a3b8f5ec":[9,5,1,0,0,22,0,0],
-"structmeshlib_1_1voxels__save_1_1SavingSettings.html#a623a5c3b6e374d94993bc23a76b6ba5e":[9,5,0,0,0,35,0,3],
-"structmeshlib_1_1voxels__save_1_1SavingSettings.html#a623a5c3b6e374d94993bc23a76b6ba5e":[9,5,1,0,0,22,0,3],
-"structmeshlib_1_1voxels__save_1_1SavingSettings.html#a8b246d8233302876958f5ca9664d2f3e":[9,5,0,0,0,35,0,9]
+"structmeshlib_1_1voxels__save_1_1SavingSettings.html#a623a5c3b6e374d94993bc23a76b6ba5e":[9,5,0,0,0,35,0,3]
 };

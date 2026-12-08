@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a67fe3715dd2312900f17fdaef28f483d":[9,0,1,0,1,51,9,28],
+"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a70b22cb58952dd71245928ab25162601":[9,0,1,0,1,51,9,7],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a74d0cc8d7c6f77b21299297bf1209a48":[9,0,1,0,1,51,9,31],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a7d68c8f781e3418af969004dbd04dda9":[9,0,1,0,1,51,9,6],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a7fb2e55ac07a2151186d49e1b6401351":[9,0,1,0,1,51,9,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "namespacemembers_func_n.html":[9,0,1,1,1,13],
 "namespacemembers_func_o.html":[9,0,1,1,1,14],
 "namespacemembers_func_p.html":[9,0,1,1,1,15],
-"namespacemembers_func_q.html":[9,0,1,1,1,16],
-"namespacemembers_func_r.html":[9,0,1,1,1,17],
-"namespacemembers_func_s.html":[9,0,1,1,1,18]
+"namespacemembers_func_q.html":[9,0,1,1,1,16]
 };

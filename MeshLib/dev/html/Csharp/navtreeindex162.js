@@ -1,5 +1,7 @@
 var NAVTREEINDEX162 =
 {
+"classMR_1_1WeightedVertexd.html#a11c7921342a8b5d255d7e08188d7d289":[9,3,0,0,0,2020,0],
+"classMR_1_1WeightedVertexd.html#a1bd8705749131c302b6dad25ae3a5a58":[9,3,0,0,0,2020,5],
 "classMR_1_1WeightedVertexd.html#a6a738221621f32e66f13a8bf637e96a6":[9,3,0,0,0,2020,2],
 "classMR_1_1WeightedVertexd.html#a6eb3667cc7cdb1926aec25610d9a8e15":[9,3,0,0,0,2020,6],
 "classMR_1_1WeightedVertexd.html#aa6085973c18336b4963f77fad5508338":[9,3,0,0,0,2020,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX162 =
 "structMR_1_1AffineXf2f.html#ab2b8877d0d25cd8a3c10f195b20adc9b":[9,3,0,0,0,19,6],
 "structMR_1_1AffineXf2f.html#ab32839e34994e7060f2d555a3c62d7c6":[9,3,0,0,0,19,3],
 "structMR_1_1AffineXf2f.html#ab4e8e68b730d12f1738d167d515c3e6d":[9,3,0,0,0,19,21],
-"structMR_1_1AffineXf2f.html#ababcd902ada4a04a936021324d78ef0d":[9,3,0,0,0,19,26],
-"structMR_1_1AffineXf2f.html#abe640b4ad06d7e7448d45786737c82ca":[9,3,0,0,0,19,4],
-"structMR_1_1AffineXf2f.html#ac45a936935b7edbd6604559e20077f2c":[9,3,0,0,0,19,19]
+"structMR_1_1AffineXf2f.html#ababcd902ada4a04a936021324d78ef0d":[9,3,0,0,0,19,26]
 };

@@ -139,6 +139,7 @@ $(function(){initNavTree('MRSvg_8h.html','',''); });
 <div class="textblock"><code>#include &quot;<a class="el" href="MRIOExtras_2config_8h_source.html">config.h</a>&quot;</code><br />
 <code>#include &quot;exports.h&quot;</code><br />
 <code>#include &quot;<a class="el" href="MRExpected_8h_source.html">MRMesh/MRExpected.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MRImage_8h_source.html">MRMesh/MRImage.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MRLinesLoadSettings_8h_source.html">MRMesh/MRLinesLoadSettings.h</a>&quot;</code><br />
 <code>#include &lt;filesystem&gt;</code><br />
 </div>
@@ -149,6 +150,7 @@ Namespaces</h2></td></tr>
 <tr class="memitem:MR" id="r_MR"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR.html">MR</a></td></tr>
 <tr class="memdesc:namespaceMR"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only strictly necessary for the bindings (to make <span class="tt"><a class="el" href="structMR_1_1MeshIntersectionResult.html" title="the intersection point (proj stores intersected face and global coordinates) with its position on the...">MR::MeshIntersectionResult</a></span> a complete type). <br /></td></tr>
 <tr class="memitem:MR_3A_3ALinesLoad" id="r_MR_3A_3ALinesLoad"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1LinesLoad.html">MR::LinesLoad</a></td></tr>
+<tr class="memitem:MR_3A_3AImageLoad" id="r_MR_3A_3AImageLoad"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1ImageLoad.html">MR::ImageLoad</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -156,6 +158,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6c5aaedb0fddecc05327761329a8d9f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">loads shapes (polylines, paths, etc.) from file in .SVG format  <br /></td></tr>
 <tr class="memitem:adb7942f7aeca823b9ae28d698f599573" id="r_adb7942f7aeca823b9ae28d698f599573"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; Polyline3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1LinesLoad.html#adb7942f7aeca823b9ae28d698f599573">MR::LinesLoad::fromSvg</a> (std::istream &amp;in, const <a class="el" href="structMR_1_1LinesLoadSettings.html">LinesLoadSettings</a> &amp;settings={})</td></tr>
 <tr class="memitem:a7dcf879b73b8a97e9f65c04228e953e6" id="r_a7dcf879b73b8a97e9f65c04228e953e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; Polyline3 &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1LinesLoad.html#a7dcf879b73b8a97e9f65c04228e953e6">MR::LinesLoad::fromSvg</a> (const char *data, size_t <a class="el" href="group__GeneralGroup.html#ga306ff1f62992b3eb33c446913b64188a">size</a>, const <a class="el" href="structMR_1_1LinesLoadSettings.html">LinesLoadSettings</a> &amp;settings={})</td></tr>
+<tr class="memitem:a5cf832d4aaee8b3d2f7383773f28697b" id="r_a5cf832d4aaee8b3d2f7383773f28697b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Image.html">Image</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1ImageLoad.html#a5cf832d4aaee8b3d2f7383773f28697b">MR::ImageLoad::fromSvg</a> (const std::filesystem::path &amp;file, const Vector2i &amp;resolution)</td></tr>
+<tr class="memdesc:a5cf832d4aaee8b3d2f7383773f28697b"><td class="mdescLeft">&#160;</td><td class="mdescRight">rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons  <br /></td></tr>
+<tr class="memitem:ac2551e24e63034acf91ce7ed97733ab4" id="r_ac2551e24e63034acf91ce7ed97733ab4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Image.html">Image</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1ImageLoad.html#ac2551e24e63034acf91ce7ed97733ab4">MR::ImageLoad::fromSvg</a> (const char *data, size_t <a class="el" href="group__GeneralGroup.html#ga306ff1f62992b3eb33c446913b64188a">size</a>, const Vector2i &amp;resolution)</td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

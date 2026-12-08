@@ -1,5 +1,7 @@
 var NAVTREEINDEX140 =
 {
+"classMR_1_1RingIterator__MRNextEdgeSameLeft.html#a9bafc467c0c98fd3a782a97fac937b71":[9,3,0,0,0,1722,4],
+"classMR_1_1RingIterator__MRNextEdgeSameLeft.html#aafbf5c9d22cd444baf860cea8f67a6c8":[9,3,0,0,0,1722,2],
 "classMR_1_1RingIterator__MRNextEdgeSameLeft.html#aba8c28ef75f1e2fc3dfe61bffae7fe77":[9,3,0,0,0,1722,3],
 "classMR_1_1RingIterator__MRNextEdgeSameLeft.html#af03db6ae8bb39817b6151302b516541f":[9,3,0,0,0,1722,5],
 "classMR_1_1RingIterator__MRNextEdgeSameOrigin.html":[9,3,0,0,0,1723],
@@ -247,7 +249,5 @@ var NAVTREEINDEX140 =
 "classMR_1_1SetBitIteratorT__MRGraphVertBitSet.html":[9,3,0,0,0,1739],
 "classMR_1_1SetBitIteratorT__MRGraphVertBitSet.html#a0383c51b85349bc5aff46f605a4680a0":[9,3,0,0,0,1739,6],
 "classMR_1_1SetBitIteratorT__MRGraphVertBitSet.html#a4858206f1af9375cc2da19b7c4d57fd6":[9,3,0,0,0,1739,1],
-"classMR_1_1SetBitIteratorT__MRGraphVertBitSet.html#a4db49575a65624eb6b646c2a0efe65d5":[9,3,0,0,0,1739,3],
-"classMR_1_1SetBitIteratorT__MRGraphVertBitSet.html#a6d98265db465b85dde2b06780d047355":[9,3,0,0,0,1739,0],
-"classMR_1_1SetBitIteratorT__MRGraphVertBitSet.html#a99a2b1ea8e0c5f60964adda501e69074":[9,3,0,0,0,1739,5]
+"classMR_1_1SetBitIteratorT__MRGraphVertBitSet.html#a4db49575a65624eb6b646c2a0efe65d5":[9,3,0,0,0,1739,3]
 };

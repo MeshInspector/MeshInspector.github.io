@@ -220,18 +220,18 @@ var NAVTREEINDEX =
 "group__SurfacePathGroup.html#ga219897fc7869629ce5165c35fd571aab",
 "group__VoxelGroup.html#ga4640c0c164372ff567a458ce590c241b",
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#aaf160e58360dc1e2c715f0b72dba162da5c4562eb35560ecfac0098dbf8cb3a74",
-"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a74d0cc8d7c6f77b21299297bf1209a48",
-"namespacemembers_func_t.html",
-"structMR_1_1BooleanResultPoints.html#a758818e3193d5a31f2ce34e7fef01456",
-"structMR_1_1DragStartListener.html",
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_014_01_4.html#adfc0ecae222770b0db30cfc9c46495ca",
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html",
-"structMR_1_1Mesh.html#a074d71b712f4d3b75e9afe65903cba2f",
-"structMR_1_1Meta_1_1SharedPtrTraits.html#a47fdaa7dfd2dfb549cbc8209d27ec617",
-"structMR_1_1Polyline.html#ae04ad0d4adb7dd9912ec74fd39fcbad8",
-"structMR_1_1SegmPoint.html",
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html",
-"structMR_1_1VoxelsSave_1_1SavingSettings.html#abc7da521abdd392c79be9602cde3dc64"
+"namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a67fe3715dd2312900f17fdaef28f483d",
+"namespacemembers_func_r.html",
+"structMR_1_1BooleanResultPoints.html#a73c3b72527fa64512c86e99d2c0ce6c4",
+"structMR_1_1DragListener.html",
+"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize_3_014_01_4.html",
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#ad87040dbc57933ec415d89e0feff15be",
+"structMR_1_1Mesh.html#a0426a1ac11c53b02a2756afa0c205105",
+"structMR_1_1Meta_1_1SharedPtrTraits.html",
+"structMR_1_1Polyline.html#ad4be3d0739eaf55a7156960a61d9b1e3",
+"structMR_1_1SearchPathSettings.html",
+"structMR_1_1UI_1_1SeparatorParams.html",
+"structMR_1_1VoxelsSave_1_1SavingSettings.html#a8415f6dc84ccf8061fd256e2420cd4fd"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

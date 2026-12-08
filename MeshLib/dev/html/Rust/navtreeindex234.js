@@ -1,5 +1,7 @@
 var NAVTREEINDEX234 =
 {
+"structmeshlib_1_1std__vector__MR__Nesting__NestingResult__MR__Allocator__MR__Nesting__NestingResult.html#a8d523e4b397d6d65b5ee6e7d7db649d0":[9,5,1,0,0,1394,8],
+"structmeshlib_1_1std__vector__MR__Nesting__NestingResult__MR__Allocator__MR__Nesting__NestingResult.html#a8d5dcc68a8c8cb946e1915e44b99b659":[9,5,0,0,0,1407,7],
 "structmeshlib_1_1std__vector__MR__Nesting__NestingResult__MR__Allocator__MR__Nesting__NestingResult.html#a8d5dcc68a8c8cb946e1915e44b99b659":[9,5,1,0,0,1394,7],
 "structmeshlib_1_1std__vector__MR__Nesting__NestingResult__MR__Allocator__MR__Nesting__NestingResult.html#a9d07bf416e0c93dd583f48d3d2b554ff":[9,5,0,0,0,1407,12],
 "structmeshlib_1_1std__vector__MR__Nesting__NestingResult__MR__Allocator__MR__Nesting__NestingResult.html#a9d07bf416e0c93dd583f48d3d2b554ff":[9,5,1,0,0,1394,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX234 =
 "structmeshlib_1_1std__vector__MR__ObjVertId.html#aeda1104dff7261067376357cf297cbff":[9,5,1,0,0,1399,4],
 "structmeshlib_1_1std__vector__MR__ObjVertId.html#af581d708fc5c23e7172ecb19ffb77856":[9,5,0,0,0,1412,2],
 "structmeshlib_1_1std__vector__MR__ObjVertId.html#af581d708fc5c23e7172ecb19ffb77856":[9,5,1,0,0,1399,2],
-"structmeshlib_1_1std__vector__MR__OffsetContoursOrigins.html":[9,5,0,0,0,1413],
-"structmeshlib_1_1std__vector__MR__OffsetContoursOrigins.html":[9,5,1,0,0,1400],
-"structmeshlib_1_1std__vector__MR__OffsetContoursOrigins.html#a0bf29964e1b41c4acde6ef9bec14716d":[9,5,0,0,0,1413,13]
+"structmeshlib_1_1std__vector__MR__OffsetContoursOrigins.html":[9,5,0,0,0,1413]
 };

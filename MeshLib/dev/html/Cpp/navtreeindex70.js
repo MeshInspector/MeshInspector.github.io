@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1Mesh.html#a0426a1ac11c53b02a2756afa0c205105":[9,0,0,7,1,106],
+"structMR_1_1Mesh.html#a065ab2187cbcc73a21aa4bab438dc7fa":[9,0,0,7,1,92],
 "structMR_1_1Mesh.html#a074d71b712f4d3b75e9afe65903cba2f":[9,0,0,7,1,4],
 "structMR_1_1Mesh.html#a07d95933f6235de108fcb86097508b9f":[9,0,0,7,1,6],
 "structMR_1_1Mesh.html#a08b8517dc08f3f1509ff3a0deb390e82":[9,0,0,7,1,34],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1MeshToVolumeParams.html":[9,0,0,19,947],
 "structMR_1_1MeshTriPointT.html":[9,0,0,7,3],
 "structMR_1_1MeshTriPointT.html":[9,0,0,19,407],
-"structMR_1_1MeshVoxelsConverter.html":[9,0,0,19,894],
-"structMR_1_1Meta_1_1SharedPtrTraits.html":[9,0,1,0,1,30,0],
-"structMR_1_1Meta_1_1SharedPtrTraits.html":[9,0,2,0,1,17,0]
+"structMR_1_1MeshVoxelsConverter.html":[9,0,0,19,894]
 };

@@ -144,6 +144,7 @@ $(function(){initNavTree('MRSvg_8h.html','',''); });
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
 <tr class="memitem:af6111911cb00c2c2881d290dd9eef469" id="r_af6111911cb00c2c2881d290dd9eef469"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#af6111911cb00c2c2881d290dd9eef469">MR_LinesLoadSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6111911cb00c2c2881d290dd9eef469">MR_LinesLoadSettings</a></td></tr>
+<tr class="memitem:ac9edad53c37cc631c9de4431e0ca2907" id="r_ac9edad53c37cc631c9de4431e0ca2907"><td class="memItemLeft" align="right" valign="top">typedef struct MR_Vector2i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9edad53c37cc631c9de4431e0ca2907">MR_Vector2i</a></td></tr>
 <tr class="memitem:af91e6181653b78efd8dfe626e27a9575" id="r_af91e6181653b78efd8dfe626e27a9575"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#af91e6181653b78efd8dfe626e27a9575">MR_expected_MR_Polyline3_std_string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af91e6181653b78efd8dfe626e27a9575">MR_expected_MR_Polyline3_std_string</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
@@ -151,6 +152,9 @@ Functions</h2></td></tr>
 <tr class="memitem:a37ba251f0f6e81e240d3a65fa812fd9c" id="r_a37ba251f0f6e81e240d3a65fa812fd9c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#af91e6181653b78efd8dfe626e27a9575">MR_expected_MR_Polyline3_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37ba251f0f6e81e240d3a65fa812fd9c">MR_LinesLoad_fromSvg_2_std_filesystem_path</a> (const char *file, const char *file_end, const <a class="el" href="#af6111911cb00c2c2881d290dd9eef469">MR_LinesLoadSettings</a> *settings)</td></tr>
 <tr class="memitem:a75b5bf71f2a7f7b84824af46e2cd4e66" id="r_a75b5bf71f2a7f7b84824af46e2cd4e66"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#af91e6181653b78efd8dfe626e27a9575">MR_expected_MR_Polyline3_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75b5bf71f2a7f7b84824af46e2cd4e66">MR_LinesLoad_fromSvg_2_std_istream</a> (<a class="el" href="MRCtm_8h.html#aef22a11476e76208a3f9a5cf2eba4c98">MR_std_istream</a> *in, const <a class="el" href="#af6111911cb00c2c2881d290dd9eef469">MR_LinesLoadSettings</a> *settings)</td></tr>
 <tr class="memitem:a06bfebca80c2496a7cb9a7d00562f3d2" id="r_a06bfebca80c2496a7cb9a7d00562f3d2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#af91e6181653b78efd8dfe626e27a9575">MR_expected_MR_Polyline3_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a06bfebca80c2496a7cb9a7d00562f3d2">MR_LinesLoad_fromSvg_3</a> (const char *data, size_t size, const <a class="el" href="#af6111911cb00c2c2881d290dd9eef469">MR_LinesLoadSettings</a> *settings)</td></tr>
+<tr class="memitem:a5889f5381a6af8e908e7022b6fa12194" id="r_a5889f5381a6af8e908e7022b6fa12194"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRJpeg_8h.html#a4b3fdef77440565efc1c3cf3be1904f6">MR_expected_MR_Image_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5889f5381a6af8e908e7022b6fa12194">MR_ImageLoad_fromSvg_2</a> (const char *file, const char *file_end, const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *resolution)</td></tr>
+<tr class="memdesc:a5889f5381a6af8e908e7022b6fa12194"><td class="mdescLeft">&#160;</td><td class="mdescRight">rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons  <br /></td></tr>
+<tr class="memitem:a97002a019bc6228187df95b8f49295dc" id="r_a97002a019bc6228187df95b8f49295dc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRJpeg_8h.html#a4b3fdef77440565efc1c3cf3be1904f6">MR_expected_MR_Image_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97002a019bc6228187df95b8f49295dc">MR_ImageLoad_fromSvg_3</a> (const char *data, size_t size, const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *resolution)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="af91e6181653b78efd8dfe626e27a9575" name="af91e6181653b78efd8dfe626e27a9575"></a>
@@ -183,7 +187,77 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ac9edad53c37cc631c9de4431e0ca2907" name="ac9edad53c37cc631c9de4431e0ca2907"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac9edad53c37cc631c9de4431e0ca2907">&#9670;&#160;</a></span>MR_Vector2i</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct MR_Vector2i MR_Vector2i</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a5889f5381a6af8e908e7022b6fa12194" name="a5889f5381a6af8e908e7022b6fa12194"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5889f5381a6af8e908e7022b6fa12194">&#9670;&#160;</a></span>MR_ImageLoad_fromSvg_2()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRJpeg_8h.html#a4b3fdef77440565efc1c3cf3be1904f6">MR_expected_MR_Image_std_string</a> * MR_ImageLoad_fromSvg_2 </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>file_end</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *</td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons </p>
+<p>draws the shapes loaded by LinesLoad::fromSvg with solid fill and stroke, opacity and use of elements, fitting the view box in the center; curves are flattened into at most 32 segments each, fewer where that keeps them within 0.05 pixels; other features that would change the image give an error, except ignored clip-path and visibility and holes that FreeType's stroker may leave in strokes of closed paths and polygons wider than the largest circle inside them Generated from function <span class="tt">MR::ImageLoad::fromSvg</span>. Parameter <span class="tt">file</span> is a UTF-8 encoded filesystem path. Parameter <span class="tt">resolution</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__Image__std__string_8h.html#a546f00d8e86a2a77282047264d88e6a2" title="Destroys a heap-allocated instance of MR_expected_MR_Image_std_string. Does nothing if the pointer is...">MR_expected_MR_Image_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a97002a019bc6228187df95b8f49295dc" name="a97002a019bc6228187df95b8f49295dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a97002a019bc6228187df95b8f49295dc">&#9670;&#160;</a></span>MR_ImageLoad_fromSvg_3()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRJpeg_8h.html#a4b3fdef77440565efc1c3cf3be1904f6">MR_expected_MR_Image_std_string</a> * MR_ImageLoad_fromSvg_3 </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *</td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::ImageLoad::fromSvg</span>. Parameter <span class="tt">resolution</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__Image__std__string_8h.html#a546f00d8e86a2a77282047264d88e6a2" title="Destroys a heap-allocated instance of MR_expected_MR_Image_std_string. Does nothing if the pointer is...">MR_expected_MR_Image_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
 <a id="a37ba251f0f6e81e240d3a65fa812fd9c" name="a37ba251f0f6e81e240d3a65fa812fd9c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a37ba251f0f6e81e240d3a65fa812fd9c">&#9670;&#160;</a></span>MR_LinesLoad_fromSvg_2_std_filesystem_path()</h2>
 

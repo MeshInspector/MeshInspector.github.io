@@ -1,5 +1,7 @@
 var NAVTREEINDEX129 =
 {
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#aa707b131c53140dd8d021ba3839b2a80":[9,5,1,0,0,933,7],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#aa9852bd63ab1bbf79198ef5c7725bca9":[9,5,0,0,0,946,18],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#aa9852bd63ab1bbf79198ef5c7725bca9":[9,5,1,0,0,933,18],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#ab0f9226073fe2c430097a8e96c831117":[9,5,0,0,0,946,23],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#ab0f9226073fe2c430097a8e96c831117":[9,5,1,0,0,933,23],
@@ -247,7 +249,5 @@ var NAVTREEINDEX129 =
 "structmeshlib_1_1SimpleSegmentPolicy.html":[9,5,1,0,0,945],
 "structmeshlib_1_1SimpleSegmentPolicy.html#a2a7f7190a902b06b2e75b18f40247b02":[9,5,0,0,0,958,2],
 "structmeshlib_1_1SimpleSegmentPolicy.html#a2a7f7190a902b06b2e75b18f40247b02":[9,5,1,0,0,945,2],
-"structmeshlib_1_1SimpleSegmentPolicy.html#a9625e09849e849ccd399c3ea1556675e":[9,5,0,0,0,958,3],
-"structmeshlib_1_1SimpleSegmentPolicy.html#a9625e09849e849ccd399c3ea1556675e":[9,5,1,0,0,945,3],
-"structmeshlib_1_1SimpleSegmentPolicy.html#a9d5b841e69c97e991793ce67894c654c":[9,5,0,0,0,958,0]
+"structmeshlib_1_1SimpleSegmentPolicy.html#a9625e09849e849ccd399c3ea1556675e":[9,5,0,0,0,958,3]
 };

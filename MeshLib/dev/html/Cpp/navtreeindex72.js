@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1Polyline.html#ad4be3d0739eaf55a7156960a61d9b1e3":[9,0,0,14,1,28],
+"structMR_1_1Polyline.html#adcd14ead7b771006dcdc733950976288":[9,0,0,14,1,35],
 "structMR_1_1Polyline.html#ae04ad0d4adb7dd9912ec74fd39fcbad8":[9,0,0,14,1,23],
 "structMR_1_1Polyline.html#ae20e023266eab775d1ee6a336c27d7cd":[9,0,0,14,1,26],
 "structMR_1_1Polyline.html#ae6187af336b61283c5118d9aca6f0a12":[9,0,0,14,1,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1SceneSave_1_1Settings.html#a5eba607b1b31e9aa25865db38feea83b":[9,0,1,0,1,49,0,1],
 "structMR_1_1SceneSave_1_1Settings.html#a5eba607b1b31e9aa25865db38feea83b":[9,0,2,0,1,31,0,1],
 "structMR_1_1SceneSave_1_1Settings.html#abe24eb97f130222d8ab758179249597b":[9,0,1,0,1,49,0,0],
-"structMR_1_1SceneSave_1_1Settings.html#abe24eb97f130222d8ab758179249597b":[9,0,2,0,1,31,0,0],
-"structMR_1_1SearchPathSettings.html":[9,0,0,19,457],
-"structMR_1_1SegmEndColors.html":[9,0,0,19,874]
+"structMR_1_1SceneSave_1_1Settings.html#abe24eb97f130222d8ab758179249597b":[9,0,2,0,1,31,0,0]
 };

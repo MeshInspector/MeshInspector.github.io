@@ -1,5 +1,7 @@
 var NAVTREEINDEX120 =
 {
+"classMR_1_1MarchingCubesByParts.html#a7c69ed6465c11c8d303966db1fe8952b":[9,3,0,0,0,1432,3],
+"classMR_1_1MarchingCubesByParts.html#a8cfcd7c18166f2f8aedb84d88182a027":[9,3,0,0,0,1432,4],
 "classMR_1_1MarchingCubesByParts.html#aa5299e6762e6fd90d072b7d54e867f2a":[9,3,0,0,0,1432,2],
 "classMR_1_1MarchingCubesByParts.html#adac6d7cfc97b0d20c65c2f5108c05124":[9,3,0,0,0,1432,0],
 "classMR_1_1MarchingCubesParams.html":[9,3,0,0,0,1433],
@@ -247,7 +249,5 @@ var NAVTREEINDEX120 =
 "classMR_1_1MeasurementObject.html#af8fa0ab66f40e3d415b691aa4d3dc462":[9,3,0,0,0,1459,29],
 "classMR_1_1MeasurementObject.html#aff0a705f92aee08bb0bfd211df47d353":[9,3,0,0,0,1459,16],
 "classMR_1_1MergeVolumePartSettings.html":[9,3,0,0,0,1460],
-"classMR_1_1MergeVolumePartSettings.html#a1a2acc35d36aed7fc22ea18f85352e3d":[9,3,0,0,0,1460,7],
-"classMR_1_1MergeVolumePartSettings.html#a2d5f576a8a8525ae3ba29fecf0b21d1b":[9,3,0,0,0,1460,6],
-"classMR_1_1MergeVolumePartSettings.html#a47af78da95e13977df497e2fc843daf9":[9,3,0,0,0,1460,10]
+"classMR_1_1MergeVolumePartSettings.html#a1a2acc35d36aed7fc22ea18f85352e3d":[9,3,0,0,0,1460,7]
 };

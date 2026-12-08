@@ -1,5 +1,7 @@
 var NAVTREEINDEX134 =
 {
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a16ebb1492229ec90911370996d41cb3f":[9,3,0,0,0,1622,3,3],
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a1ccd728403ab96d87a742f3da1dc5737":[9,3,0,0,0,1622,3,9],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a1df1893c8f49f881a27782e2ee650ab4":[9,3,0,0,0,1622,3,8],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a21f0397c8f70d2bf5809a73d51b6db2b":[9,3,0,0,0,1622,3,2],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionsMap.html#a9005c3ad11daf882ca8e79ecdb33c616":[9,3,0,0,0,1622,3,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX134 =
 "classMR_1_1PointCloudPart.html#a57d8c5f787ab40f3c8ebc4f4fa6c6977":[9,3,0,0,0,1633,1],
 "classMR_1_1PointCloudRelaxParams.html":[9,3,0,0,0,1634],
 "classMR_1_1PointCloudRelaxParams.html#a16f1be7dcfa33ab5cabcac9e580116a8":[9,3,0,0,0,1634,10],
-"classMR_1_1PointCloudRelaxParams.html#a175501ac00160f3e4e57f5d365feed0e":[9,3,0,0,0,1634,4],
-"classMR_1_1PointCloudRelaxParams.html#a3f8d8730b5e1552c1ef9600bb7f845b8":[9,3,0,0,0,1634,7],
-"classMR_1_1PointCloudRelaxParams.html#a54b485c440d7a4e469fd1571a87c2887":[9,3,0,0,0,1634,0]
+"classMR_1_1PointCloudRelaxParams.html#a175501ac00160f3e4e57f5d365feed0e":[9,3,0,0,0,1634,4]
 };
