@@ -87,7 +87,7 @@ var searchData=
   ['reference_5fpoint_5fmut_84',['reference_point_mut',['../structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#a9053d042e9c2733746f05f6a4ae9a2ea',1,'meshlib::features::primitives::ConeSegment']]],
   ['reference_5fvalue_85',['reference_value',['../structmeshlib_1_1ObjectComparableWithReference__ComparableProperty.html#aa9387bb1bd60a0a75e7b920b53d14eba',1,'meshlib::ObjectComparableWithReference_ComparableProperty']]],
   ['reference_5fvalue_5fmut_86',['reference_value_mut',['../structmeshlib_1_1ObjectComparableWithReference__ComparableProperty.html#adbfd03bb5d294fbb4da8b3db9e7a8f36',1,'meshlib::ObjectComparableWithReference_ComparableProperty']]],
-  ['refine_5fcone_87',['refine_cone',['../namespacemeshlib.html#ae78470accda3f21a2a6b139d0ff22c7c',1,'meshlib']]],
+  ['refine_5fcone_87',['refine_cone',['../namespacemeshlib.html#af90db6909497f44c8fa033e2fe8d2389',1,'meshlib']]],
   ['refine_5fcylinder_88',['refine_cylinder',['../namespacemeshlib.html#ae1f316e3a5677fad235d13d3a1d2b948',1,'meshlib']]],
   ['refine_5ffeature_5fobject_5fmr_5fmesh_89',['refine_feature_object_mr_mesh',['../namespacemeshlib.html#af7f9ada8e48779d6d3c37cd338c6c95d',1,'meshlib']]],
   ['refine_5ffeature_5fobject_5fmr_5fpoint_5fcloud_90',['refine_feature_object_mr_point_cloud',['../namespacemeshlib.html#a4fe6e5b04654bb20b51a75ce5c84ae63',1,'meshlib']]],

@@ -97,7 +97,7 @@ var NAVTREEINDEX9 =
 "MRBestFit_8h.html#a3e3399a81a4dfd8a7a74cd82532af9d0":[9,2,2,0,0,0,0,1,20,43],
 "MRBestFit_8h.html#a45612d3fa3d5257d8d91bfd32b3cf19f":[9,2,2,0,0,0,0,1,20,23],
 "MRBestFit_8h.html#a47c990e52774bc8bd9e02d71ca3a353b":[9,2,2,0,0,0,0,1,20,6],
-"MRBestFit_8h.html#a51988b270700c4ba65825c62de181a67":[9,2,2,0,0,0,0,1,20,71],
+"MRBestFit_8h.html#a51558d1080f1cbd79e9709c8a258479d":[9,2,2,0,0,0,0,1,20,71],
 "MRBestFit_8h.html#a5253c0fa44c380da925900606c0b6406":[9,2,2,0,0,0,0,1,20,29],
 "MRBestFit_8h.html#a5299c727de26a1f7c36413d9bf297525":[9,2,2,0,0,0,0,1,20,62],
 "MRBestFit_8h.html#a549577e1777488686439a92a132547c8":[9,2,2,0,0,0,0,1,20,0],

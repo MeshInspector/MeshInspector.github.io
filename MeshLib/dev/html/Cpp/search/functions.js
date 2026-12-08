@@ -4841,7 +4841,7 @@ var searchData=
   ['reducepathviavertex_54',['reducePathViaVertex',['../group__PlanarPathGroup.html#ga4dcf8a62c1ef3b68774507c3d3557bc9',1,'MR']]],
   ['reducetotalangle_55',['reduceTotalAngle',['../group__GeneralGroup.html#ga19250559074367ec9c94fb269e4edbf0',1,'MR']]],
   ['reducetotalangleinmesh_56',['reduceTotalAngleInMesh',['../group__GeneralGroup.html#ga3fe97c1cb025727b2b2ee3ac20eccbcd',1,'MR']]],
-  ['refinecone_57',['refineCone',['../namespaceMR.html#ae0e6ba64aaea3c4a2b73a38b4c29cd00',1,'MR']]],
+  ['refinecone_57',['refineCone',['../namespaceMR.html#aff8cb6ce953b99bf48c104f5b3c3b1ee',1,'MR']]],
   ['refinecylinder_58',['refineCylinder',['../namespaceMR.html#a1d72cbf6d06c8244e54e90eea6f775c8',1,'MR']]],
   ['refinefeatureobject_59',['refineFeatureObject',['../group__GeneralGroup.html#ga71f4f87aeb04a7832f4c700f4df504fc',1,'MR::refineFeatureObject(const FeatureObject &amp;featObj, const Mesh &amp;mesh, const RefineParameters &amp;params={})'],['../group__GeneralGroup.html#gac246984809a85c70e162665d1c5069f9',1,'MR::refineFeatureObject(const FeatureObject &amp;featObj, const PointCloud &amp;pointCloud, const RefineParameters &amp;params={})']]],
   ['refinesphere_60',['refineSphere',['../namespaceMR.html#a702ed9db8088a82e968a09513db67ae7',1,'MR']]],

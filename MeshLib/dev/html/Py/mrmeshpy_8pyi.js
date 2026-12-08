@@ -4987,7 +4987,7 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.reducePathViaVertex", "namespacemrmeshpy.html#ab0e7611543bc77d712477d7d819e0000", null ],
     [ "mrmeshpy.reduceTotalAngle", "namespacemrmeshpy.html#a5bd324d9fd6b7213fb854c8c36b62fcc", null ],
     [ "mrmeshpy.reduceTotalAngleInMesh", "namespacemrmeshpy.html#a1a959636101dd9049b3b73f25c57fe62", null ],
-    [ "mrmeshpy.refineCone", "namespacemrmeshpy.html#af48692778bcfbc2484aeae8829b0ddab", null ],
+    [ "mrmeshpy.refineCone", "namespacemrmeshpy.html#afb1c6eb3de2ae6c523a7bdd81116ae4a", null ],
     [ "mrmeshpy.refineCylinder", "namespacemrmeshpy.html#a5a6747b563b1677175379df12db118c0", null ],
     [ "mrmeshpy.refineFeatureObject", "namespacemrmeshpy.html#aa8791cb9106badbec585658aa7496ec9", null ],
     [ "mrmeshpy.refineFeatureObject", "namespacemrmeshpy.html#aea9b1d69b69971f76e5e1315ff20ec1c", null ],

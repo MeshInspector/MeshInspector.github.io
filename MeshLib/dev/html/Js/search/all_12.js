@@ -78,7 +78,7 @@ var searchData=
   ['ref_75',['ref',['../classScalarOutput.html#aadb1aa2da20c24674581caca83dd5f13',1,'ScalarOutput']]],
   ['referencepoint_76',['referencePoint',['../classFeatures_1_1Primitives_1_1ConeSegment.html#a018443a336f78f8114b766e9c21b94c4',1,'Features::Primitives::ConeSegment']]],
   ['referencevalue_77',['referenceValue',['../classObjectComparableWithReference__ComparableProperty.html#a3d278ea496c4af7d878c0dc1bd28c6c3',1,'ObjectComparableWithReference_ComparableProperty']]],
-  ['refinecone_78',['refineCone',['../__all_8d_8mts.html#af28dea57a8ed1b2dc9ac3a03dc463760',1,'_all.d.mts']]],
+  ['refinecone_78',['refineCone',['../__all_8d_8mts.html#a1ce3308a2f37acc8baf205c13d0e2774',1,'_all.d.mts']]],
   ['refinecylinder_79',['refineCylinder',['../__all_8d_8mts.html#ae02e35d821e0097b8c33558432082d1a',1,'_all.d.mts']]],
   ['refinefeatureobject_80',['refineFeatureObject',['../index_8d_8mts.html#a35410f8b69fa5ed1aed13ce5e8a43f8d',1,'refineFeatureObject(FeatureObject featObj, Mesh mesh, RefineParameters params):&#160;index.d.mts'],['../index_8d_8mts.html#af1d5f6c1ff3495af8ca743f8dc7cc35c',1,'refineFeatureObject(FeatureObject featObj, PointCloud pointCloud, RefineParameters params):&#160;index.d.mts']]],
   ['refinefeatureobject_5fmr_5fmesh_81',['refineFeatureObject_MR_Mesh',['../__all_8d_8mts.html#ae96474773e466e769592eb24009e225c',1,'_all.d.mts']]],

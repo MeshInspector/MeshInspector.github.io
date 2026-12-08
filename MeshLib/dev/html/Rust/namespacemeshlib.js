@@ -4501,7 +4501,7 @@ var namespacemeshlib =
     [ "reduce_path_via_vertex", "namespacemeshlib.html#ad5a91cfacd68c93945504146f8f47604", null ],
     [ "reduce_total_angle", "namespacemeshlib.html#a488394de057c5b3d6fc54fd044e8ac44", null ],
     [ "reduce_total_angle_in_mesh", "namespacemeshlib.html#a6e0b827bbc0dd0fad8358321cb0b158a", null ],
-    [ "refine_cone", "namespacemeshlib.html#ae78470accda3f21a2a6b139d0ff22c7c", null ],
+    [ "refine_cone", "namespacemeshlib.html#af90db6909497f44c8fa033e2fe8d2389", null ],
     [ "refine_cylinder", "namespacemeshlib.html#ae1f316e3a5677fad235d13d3a1d2b948", null ],
     [ "refine_feature_object_mr_mesh", "namespacemeshlib.html#af7f9ada8e48779d6d3c37cd338c6c95d", null ],
     [ "refine_feature_object_mr_point_cloud", "namespacemeshlib.html#a4fe6e5b04654bb20b51a75ce5c84ae63", null ],

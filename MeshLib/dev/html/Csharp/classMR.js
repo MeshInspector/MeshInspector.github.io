@@ -4364,7 +4364,7 @@ var classMR =
     [ "reducePathViaVertex", "classMR.html#a239348ff011a378fab46ae6b63fc97d7", null ],
     [ "reduceTotalAngle", "classMR.html#ae4171f5402c2383f24804f51074d6311", null ],
     [ "reduceTotalAngleInMesh", "classMR.html#abcd3335b980057dbe48e9fa19efcc011", null ],
-    [ "refineCone", "classMR.html#a66182ba449eddacf302051832ba57fb4", null ],
+    [ "refineCone", "classMR.html#afcc60ce4d53080b486cc69de7f0ffc7f", null ],
     [ "refineCylinder", "classMR.html#a95a1ea37dc9d7e7d3a3c62b2f9366857", null ],
     [ "refineFeatureObject", "classMR.html#af458009255a5f3944e21a6260796b2e0", null ],
     [ "refineFeatureObject", "classMR.html#aea8ca8b3dd354780b2b9d5457211e175", null ],

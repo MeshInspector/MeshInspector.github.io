@@ -25237,7 +25237,7 @@ var searchData=
   ['mr_5freducetotalangleparams_5fset_5fnotflippable_25233',['MR_ReduceTotalAngleParams_Set_notFlippable',['../MRMeshTotalAngle_8h.html#a10d58584f3bf8aa8ee24083f479abe27',1,'MRMeshTotalAngle.h']]],
   ['mr_5freducetotalangleparams_5fset_5fregion_25234',['MR_ReduceTotalAngleParams_Set_region',['../MRMeshTotalAngle_8h.html#aa4216abc10ebd9420f62fdf733d992d4',1,'MRMeshTotalAngle.h']]],
   ['mr_5freducetotalangleparams_5fset_5fvertregion_25235',['MR_ReduceTotalAngleParams_Set_vertRegion',['../MRMeshTotalAngle_8h.html#a51a559215e7acbe52dcc4c2941a359f3',1,'MRMeshTotalAngle.h']]],
-  ['mr_5frefinecone_25236',['MR_refineCone',['../MRBestFit_8h.html#a51988b270700c4ba65825c62de181a67',1,'MRBestFit.h']]],
+  ['mr_5frefinecone_25236',['MR_refineCone',['../MRBestFit_8h.html#a51558d1080f1cbd79e9709c8a258479d',1,'MRBestFit.h']]],
   ['mr_5frefinecylinder_25237',['MR_refineCylinder',['../MRBestFit_8h.html#a7858a9187081803b1758b27c498ce85c',1,'MRBestFit.h']]],
   ['mr_5frefinefeatureobject_5fmr_5fmesh_25238',['MR_refineFeatureObject_MR_Mesh',['../MRFeatureRefine_8h.html#adb7c24cf33dac98bc007e009f7960cd5',1,'MRFeatureRefine.h']]],
   ['mr_5frefinefeatureobject_5fmr_5fpointcloud_25239',['MR_refineFeatureObject_MR_PointCloud',['../MRFeatureRefine_8h.html#a17e841a1235c0700ac619c44c9f01e0b',1,'MRFeatureRefine.h']]],

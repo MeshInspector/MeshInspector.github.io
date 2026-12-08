@@ -71,7 +71,7 @@ var MRBestFit_8h =
     [ "MR_PointAccumulator_OffsetMutablePtr", "MRBestFit_8h.html#af79f17995da1217ae5a971f6bc825fc2", null ],
     [ "MR_PointAccumulator_OffsetPtr", "MRBestFit_8h.html#a5e5f36d87eb981ca5c8a3d3cdbe36011", null ],
     [ "MR_PointAccumulator_valid", "MRBestFit_8h.html#a98cf86ec5d992347b4f5bc1ac6d6edf5", null ],
-    [ "MR_refineCone", "MRBestFit_8h.html#a51988b270700c4ba65825c62de181a67", null ],
+    [ "MR_refineCone", "MRBestFit_8h.html#a51558d1080f1cbd79e9709c8a258479d", null ],
     [ "MR_refineCylinder", "MRBestFit_8h.html#a7858a9187081803b1758b27c498ce85c", null ],
     [ "MR_refineSphere", "MRBestFit_8h.html#afc1480a114c9b3c7a5abe6c093865884", null ],
     [ "MR_refineTorus", "MRBestFit_8h.html#a7d1668789713f85542b05a91fc3fa0ab", null ]

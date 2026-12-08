@@ -3580,7 +3580,7 @@ var namespaceMR =
     [ "reducePathViaVertex", "group__PlanarPathGroup.html#ga4dcf8a62c1ef3b68774507c3d3557bc9", null ],
     [ "reduceTotalAngle", "group__GeneralGroup.html#ga19250559074367ec9c94fb269e4edbf0", null ],
     [ "reduceTotalAngleInMesh", "group__GeneralGroup.html#ga3fe97c1cb025727b2b2ee3ac20eccbcd", null ],
-    [ "refineCone", "namespaceMR.html#ae0e6ba64aaea3c4a2b73a38b4c29cd00", null ],
+    [ "refineCone", "namespaceMR.html#aff8cb6ce953b99bf48c104f5b3c3b1ee", null ],
     [ "refineCylinder", "namespaceMR.html#a1d72cbf6d06c8244e54e90eea6f775c8", null ],
     [ "refineFeatureObject", "group__GeneralGroup.html#ga71f4f87aeb04a7832f4c700f4df504fc", null ],
     [ "refineFeatureObject", "group__GeneralGroup.html#gac246984809a85c70e162665d1c5069f9", null ],

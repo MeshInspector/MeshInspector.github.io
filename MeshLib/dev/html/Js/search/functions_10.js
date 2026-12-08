@@ -54,7 +54,7 @@ var searchData=
   ['reducetotalangleinmesh_51',['reduceTotalAngleInMesh',['../__all_8d_8mts.html#a33624123210baec74af9f698993abf5c',1,'_all.d.mts']]],
   ['reducetotalangleparams_52',['ReduceTotalAngleParams',['../classReduceTotalAngleParams.html#a3e90ac306059ac36faba086377e199e6',1,'ReduceTotalAngleParams::ReduceTotalAngleParams()'],['../classReduceTotalAngleParams.html#a782a594104a45ccf0f693ce575f5993d',1,'ReduceTotalAngleParams::ReduceTotalAngleParams(ReduceTotalAngleParams _other)'],['../classReduceTotalAngleParams.html#aa1ba996a6cb6f2e492ced9f9502d5efc',1,'ReduceTotalAngleParams::ReduceTotalAngleParams(number maxAngleChange, number criticalTriAspectRatio, number factorDelone, FaceBitSet region, UndirectedEdgeBitSet notFlippable, VertBitSet vertRegion)']]],
   ['ref_53',['ref',['../classScalarOutput.html#aadb1aa2da20c24674581caca83dd5f13',1,'ScalarOutput']]],
-  ['refinecone_54',['refineCone',['../__all_8d_8mts.html#af28dea57a8ed1b2dc9ac3a03dc463760',1,'_all.d.mts']]],
+  ['refinecone_54',['refineCone',['../__all_8d_8mts.html#a1ce3308a2f37acc8baf205c13d0e2774',1,'_all.d.mts']]],
   ['refinecylinder_55',['refineCylinder',['../__all_8d_8mts.html#ae02e35d821e0097b8c33558432082d1a',1,'_all.d.mts']]],
   ['refinefeatureobject_56',['refineFeatureObject',['../index_8d_8mts.html#a35410f8b69fa5ed1aed13ce5e8a43f8d',1,'refineFeatureObject(FeatureObject featObj, Mesh mesh, RefineParameters params):&#160;index.d.mts'],['../index_8d_8mts.html#af1d5f6c1ff3495af8ca743f8dc7cc35c',1,'refineFeatureObject(FeatureObject featObj, PointCloud pointCloud, RefineParameters params):&#160;index.d.mts']]],
   ['refinefeatureobject_5fmr_5fmesh_57',['refineFeatureObject_MR_Mesh',['../__all_8d_8mts.html#ae96474773e466e769592eb24009e225c',1,'_all.d.mts']]],

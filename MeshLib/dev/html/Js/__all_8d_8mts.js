@@ -5407,7 +5407,7 @@ var __all_8d_8mts =
     [ "reducePathViaVertex", "__all_8d_8mts.html#afe647cc8850acade449b081321d74233", null ],
     [ "reduceTotalAngle", "__all_8d_8mts.html#a3d1b9af0f470f543105b1fde6aed1573", null ],
     [ "reduceTotalAngleInMesh", "__all_8d_8mts.html#a33624123210baec74af9f698993abf5c", null ],
-    [ "refineCone", "__all_8d_8mts.html#af28dea57a8ed1b2dc9ac3a03dc463760", null ],
+    [ "refineCone", "__all_8d_8mts.html#a1ce3308a2f37acc8baf205c13d0e2774", null ],
     [ "refineCylinder", "__all_8d_8mts.html#ae02e35d821e0097b8c33558432082d1a", null ],
     [ "refineFeatureObject_MR_Mesh", "__all_8d_8mts.html#ae96474773e466e769592eb24009e225c", null ],
     [ "refineFeatureObject_MR_PointCloud", "__all_8d_8mts.html#a4659629076e27158d665dd39351d43f6", null ],
