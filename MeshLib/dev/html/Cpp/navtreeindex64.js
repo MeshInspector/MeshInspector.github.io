@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1SpaceMouse.html":[9,0,0,19,37],
 "namespaceMR_1_1SpaceMouse.html#a0125a493583e2d875e2b9cb7607f9ef0":[9,0,1,0,1,51,7],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191":[9,0,1,0,1,51,9],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a0449de604a44d5f7f5e7807469982f24":[9,0,1,0,1,51,9,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "namespacemembers_c.html":[9,0,1,1,0,3],
 "namespacemembers_d.html":[9,0,1,1,0,4],
 "namespacemembers_e.html":[9,0,1,1,0,5],
-"namespacemembers_enum.html":[9,0,1,1,4],
-"namespacemembers_eval.html":[9,0,1,1,5]
+"namespacemembers_enum.html":[9,0,1,1,4]
 };

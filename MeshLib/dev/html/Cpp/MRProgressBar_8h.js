@@ -21,5 +21,6 @@ var MRProgressBar_8h =
     [ "MR::ProgressBar::setProgress", "group__GeneralGroup.html#ga7690f1438a78e4425cf267703a4417af", null ],
     [ "MR::ProgressBar::setTaskCount", "group__GeneralGroup.html#gade04240ad8738aaaa546963751589438", null ],
     [ "MR::ProgressBar::setup", "group__GeneralGroup.html#ga5186ca7deffe05b352f5ce76760bd999", null ],
-    [ "MR::ProgressBar::simpleCallBackSetProgress", "group__GeneralGroup.html#gae0dfc3a5d6c1229334b6a4cb1b0e9d76", null ]
+    [ "MR::ProgressBar::simpleCallBackSetProgress", "group__GeneralGroup.html#gae0dfc3a5d6c1229334b6a4cb1b0e9d76", null ],
+    [ "MR::ProgressBar::tryRunBeforeOrder", "group__GeneralGroup.html#ga79993c234b49bfe0d59d504a75b142a5", null ]
 ];

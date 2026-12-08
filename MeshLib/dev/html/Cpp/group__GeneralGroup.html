@@ -9980,6 +9980,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:gaf0e9eec73f02a06a7d4ed2853f75a41c"><td class="mdescLeft">&#160;</td><td class="mdescRight">call this function on frame end  <br /></td></tr>
 <tr class="memitem:ga0c353bb9426d6936512a39b4b69fd0bc" id="r_ga0c353bb9426d6936512a39b4b69fd0bc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0c353bb9426d6936512a39b4b69fd0bc">MR::ProgressBar::order</a> (const char *name, const std::function&lt; void()&gt; &amp;task, int taskCount=1)</td></tr>
 <tr class="memitem:gabc41f4ce7ec06c152aee9b10df068278" id="r_gabc41f4ce7ec06c152aee9b10df068278"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabc41f4ce7ec06c152aee9b10df068278">MR::ProgressBar::orderWithMainThreadPostProcessing</a> (const char *name, <a class="el" href="#ga096de280a40715b2c4db2b4ccfeb821d">TaskWithMainThreadPostProcessing</a> task, int taskCount=1)</td></tr>
+<tr class="memitem:ga79993c234b49bfe0d59d504a75b142a5" id="r_ga79993c234b49bfe0d59d504a75b142a5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga79993c234b49bfe0d59d504a75b142a5">MR::ProgressBar::tryRunBeforeOrder</a> (const char *name, <a class="el" href="#ga096de280a40715b2c4db2b4ccfeb821d">TaskWithMainThreadPostProcessing</a> task, float maxWaitSec, int taskCount=1)</td></tr>
 <tr class="memitem:ga55d51874f9ce196ad5b985f88917ae22" id="r_ga55d51874f9ce196ad5b985f88917ae22"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga55d51874f9ce196ad5b985f88917ae22">MR::ProgressBar::orderWithManualFinish</a> (const char *name, std::function&lt; void()&gt; task, int taskCount=1)</td></tr>
 <tr class="memitem:ga8d9a935714b1d261a95ada1ece3baf5a" id="r_ga8d9a935714b1d261a95ada1ece3baf5a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8d9a935714b1d261a95ada1ece3baf5a">MR::ProgressBar::isCanceled</a> ()</td></tr>
 <tr class="memitem:gaa0d4b2b85fa7685f6d9f5e4abcc2f74d" id="r_gaa0d4b2b85fa7685f6d9f5e4abcc2f74d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa0d4b2b85fa7685f6d9f5e4abcc2f74d">MR::ProgressBar::isFinished</a> ()</td></tr>
@@ -202343,6 +202344,45 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="ImGuiMenu_8h.html">MRViewer/ImGuiMenu.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga79993c234b49bfe0d59d504a75b142a5" name="ga79993c234b49bfe0d59d504a75b142a5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga79993c234b49bfe0d59d504a75b142a5">&#9670;&#160;</a></span>tryRunBeforeOrder()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::ProgressBar::tryRunBeforeOrder </td>
+          <td>(</td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ga096de280a40715b2c4db2b4ccfeb821d">TaskWithMainThreadPostProcessing</a></td>          <td class="paramname"><span class="paramname"><em>task</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxWaitSec</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>taskCount</em></span><span class="paramdefsep"> = </span><span class="paramdefval">1</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRProgressBar_8h.html">MRViewer/MRProgressBar.h</a>&gt;</code></p>
+<p>starts the task in the progress thread and waits for it up to maxWaitSec in the calling (main) thread, showing nothing on screen. If the task finishes in time, returns true: its post-processing is called in the next frame from <a class="el" href="#ga5186ca7deffe05b352f5ce76760bd999" title="this function should be called only once for each frame (it is called in MR::Menu (MR::RibbonMenu))">setup()</a>, as after any operation, but the progress dialog does not open, so a fast operation neither flickers it nor takes the focus from the item the user works with. Otherwise the progress dialog opens in the next frame, and false is returned. Does not wait and returns false, after ordering the task as orderWithMainThreadPostProcessing does: if another operation is ordered, and in the multi-threaded Emscripten build, where a new thread cannot start while the main thread waits. In the single-threaded Emscripten build runs the task in place and returns true. The task must not wait for the main thread (e.g. <a class="el" href="#ga202b8c94e30555c39d1b5ce85573b7cd">CommandLoop::runCommandFromGUIThread</a>): it would stall until maxWaitSec passes. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">maxWaitSec</td><td>not positive - no waiting, 1e6 or more - no limit </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>

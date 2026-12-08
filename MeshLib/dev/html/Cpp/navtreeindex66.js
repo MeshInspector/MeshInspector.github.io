@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1BooleanResultMapper.html#a3a2abc280314da83919063aff2e0490f":[9,0,0,8,0,11],
 "structMR_1_1BooleanResultMapper.html#a3c9521a76c9f0ff1327150e75980e48f":[9,0,0,8,0,6],
 "structMR_1_1BooleanResultMapper.html#a4025520e93584d2b0b95e661d513df2b":[9,0,0,8,0,8],
 "structMR_1_1BooleanResultMapper.html#a49d9476b91391ce052bbd2b26db33be5":[9,0,0,8,0,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1DistanceMapSaveSettings.html#a9f997144e49ed33ed02e13c2f32edbf0":[9,0,0,5,7,1],
 "structMR_1_1DistanceMapSaveSettings.html#aec3a1ee780a0e876728e2fcfab35daa2":[9,0,0,5,7,0],
 "structMR_1_1DistanceMapToWorld.html":[9,0,0,5,5],
-"structMR_1_1DistanceMapToWorld.html#a0360bc9aa1c6d3b0fbb427a31737d45e":[9,0,0,5,5,6],
-"structMR_1_1DistanceMapToWorld.html#a0c1936ef3e3658b717e91379b4f57651":[9,0,0,5,5,2]
+"structMR_1_1DistanceMapToWorld.html#a0360bc9aa1c6d3b0fbb427a31737d45e":[9,0,0,5,5,6]
 };

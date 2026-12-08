@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html#a1c7efed40362c244fe3448ccb9b4f5b8":[9,0,1,0,1,54,11,0,1],
 "structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html#a1c7efed40362c244fe3448ccb9b4f5b8":[9,0,2,0,1,35,9,0,1],
 "structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html#a3294cc10df7525536273d925395bb8f4":[9,0,1,0,1,54,11,0,2],
 "structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html#a3294cc10df7525536273d925395bb8f4":[9,0,2,0,1,35,9,0,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1VoxelTraits.html":[9,0,0,19,957],
 "structMR_1_1VoxelTraits_3_01FloatGrid_01_4.html":[9,0,0,19,961],
 "structMR_1_1VoxelTraits_3_01Vector_3_01T_00_01VoxelId_01_4_01_4.html":[9,0,0,19,958],
-"structMR_1_1VoxelTraits_3_01VoxelBitSet_01_4.html":[9,0,0,19,959],
-"structMR_1_1VoxelTraits_3_01VoxelValueGetter_3_01T_01_4_01_4.html":[9,0,0,19,960]
+"structMR_1_1VoxelTraits_3_01VoxelBitSet_01_4.html":[9,0,0,19,959]
 };

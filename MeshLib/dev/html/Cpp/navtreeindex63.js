@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"namespaceMR_1_1ImGuiMath_1_1detail.html":[9,0,1,0,1,17,0],
 "namespaceMR_1_1ImGuiMeasurementIndicators.html":[9,0,1,0,1,18],
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#a10f8eed093365dade4b8f37a4bdf05fb":[9,0,1,0,1,18,21],
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#a491df75b1eafcddfde28b6ed4dd4c88c":[9,0,1,0,1,18,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1SceneLoad.html#ad9301168bfb0258833ac6729cfb138a9":[9,0,1,0,1,48,2],
 "namespaceMR_1_1SceneSave.html":[9,0,0,19,20],
 "namespaceMR_1_1SceneSave.html#a2c6d3ab6c6b433b7958ebb92cb464f02":[9,0,1,0,1,49,1],
-"namespaceMR_1_1SelfIntersections.html":[9,0,0,19,22],
-"namespaceMR_1_1SpaceMouse.html":[9,0,0,19,37]
+"namespaceMR_1_1SelfIntersections.html":[9,0,0,19,22]
 };
