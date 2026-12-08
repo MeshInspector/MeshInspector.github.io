@@ -10302,7 +10302,6 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga7200bd05b72f77ec5cb880c7a0f95ccb" id="r_ga7200bd05b72f77ec5cb880c7a0f95ccb"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7200bd05b72f77ec5cb880c7a0f95ccb">MR::RibbonIcons::free</a> ()</td></tr>
 <tr class="memdesc:ga7200bd05b72f77ec5cb880c7a0f95ccb"><td class="mdescLeft">&#160;</td><td class="mdescRight">this should be called once before program stops (called in <a class="el" href="#gaa2b191015aac7b3611b346cdf5ab0af4" title="This function is called before shutdown.">RibbonMenu::shutdown</a>)  <br /></td></tr>
 <tr class="memitem:ga4b5c283c5be7cbd06e3dace86569fbe5" id="r_ga4b5c283c5be7cbd06e3dace86569fbe5"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="classMR_1_1ImGuiImage.html">ImGuiImage</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4b5c283c5be7cbd06e3dace86569fbe5">MR::RibbonIcons::findByName</a> (const std::string &amp;name, float <a class="el" href="group__BoxGroup.html#ga03ccb991cf0d9c433fd5a054a5d026af">width</a>, <a class="el" href="#gacd06ecfde8f0637bb01c0d36d8605bef">ColorType</a> colorType, <a class="el" href="#ga2d10e82f8fd5c6cc53279374e9bd3931">IconType</a> iconType)</td></tr>
-<tr class="memdesc:ga4b5c283c5be7cbd06e3dace86569fbe5"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds icon with best fitting size, if there is no returns nullptr  <br /></td></tr>
 <tr class="memitem:ga3930f402786f9fc077eb6b0c2e18076e" id="r_ga3930f402786f9fc077eb6b0c2e18076e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1RibbonConfig.html">RibbonConfig</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3930f402786f9fc077eb6b0c2e18076e">MR::createRibbonConfigFromJson</a> (const Json::Value &amp;root)</td></tr>
 <tr class="memdesc:ga3930f402786f9fc077eb6b0c2e18076e"><td class="mdescLeft">&#160;</td><td class="mdescRight">parse given json and setup <span class="tt"><a class="el" href="structMR_1_1RibbonConfig.html">RibbonConfig</a></span> from it  <br /></td></tr>
 <tr class="memitem:ga53ed527d48ac5f73d332b491e1b4af56" id="r_ga53ed527d48ac5f73d332b491e1b4af56"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga53ed527d48ac5f73d332b491e1b4af56">MR::applyRibbonConfig</a> (const <a class="el" href="structMR_1_1RibbonConfig.html">RibbonConfig</a> &amp;config)</td></tr>
@@ -14959,6 +14958,9 @@ Variables</h2></td></tr>
 <tr class="memdesc:gab3b0a0f725a458351575eea540e60d2c"><td class="mdescLeft">&#160;</td><td class="mdescRight">merge into previous font; mapped to ImFontConfig::MergeMode  <br /></td></tr>
 <tr class="memitem:gaed0f3941ebd4706c243f8028f00fa10b" id="r_gaed0f3941ebd4706c243f8028f00fa10b"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; <a class="el" href="classMR_1_1ImGuiImage.html">ImGuiImage</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaed0f3941ebd4706c243f8028f00fa10b">MR::RibbonIcons::Icons::colored</a></td></tr>
 <tr class="memitem:ga5393f41d456609657a0ec506c3d1006b" id="r_ga5393f41d456609657a0ec506c3d1006b"><td class="memItemLeft" align="right" valign="top">std::unique_ptr&lt; <a class="el" href="classMR_1_1ImGuiImage.html">ImGuiImage</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5393f41d456609657a0ec506c3d1006b">MR::RibbonIcons::Icons::white</a></td></tr>
+<tr class="memitem:ga426b89cf2dc1c06474408ec118bff13f" id="r_ga426b89cf2dc1c06474408ec118bff13f"><td class="memItemLeft" align="right" valign="top">SizedIcons&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga426b89cf2dc1c06474408ec118bff13f">MR::RibbonIcons::IconSet::png</a></td></tr>
+<tr class="memitem:gaa1416fcfc62c69cefcdd3ce99434a457" id="r_gaa1416fcfc62c69cefcdd3ce99434a457"><td class="memItemLeft" align="right" valign="top">std::array&lt; std::vector&lt; char &gt;, size_t(Sizes::Count)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa1416fcfc62c69cefcdd3ce99434a457">MR::RibbonIcons::IconSet::svg</a></td></tr>
+<tr class="memitem:gabdced4511cbf70b0de90c54b233cb171" id="r_gabdced4511cbf70b0de90c54b233cb171"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt; int, Icons &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabdced4511cbf70b0de90c54b233cb171">MR::RibbonIcons::IconSet::svgRasters</a></td></tr>
 <tr class="memitem:ga28d2b1e47f08e3056248c65e76b12b4f" id="r_ga28d2b1e47f08e3056248c65e76b12b4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MeshTexture.html">MeshTexture</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga28d2b1e47f08e3056248c65e76b12b4f">MR::RibbonIcons::Textures::colored</a></td></tr>
 <tr class="memitem:ga24c98877a397997373e6b8ce6668616e" id="r_ga24c98877a397997373e6b8ce6668616e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MeshTexture.html">MeshTexture</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga24c98877a397997373e6b8ce6668616e">MR::RibbonIcons::Textures::white</a></td></tr>
 <tr class="memitem:gae03b229c8f349a488dfe2825b0cf6109" id="r_gae03b229c8f349a488dfe2825b0cf6109"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae03b229c8f349a488dfe2825b0cf6109">MR::RibbonIcons::IconTypeData::folder</a></td></tr>
@@ -14966,7 +14968,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ga4731ad96d4ed20fddf9a1f57bdf7a532" id="r_ga4731ad96d4ed20fddf9a1f57bdf7a532"><td class="memItemLeft" align="right" valign="top">std::pair&lt; Sizes, Sizes &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4731ad96d4ed20fddf9a1f57bdf7a532">MR::RibbonIcons::IconTypeData::minMaxSizes</a></td></tr>
 <tr class="memdesc:ga4731ad96d4ed20fddf9a1f57bdf7a532"><td class="mdescLeft">&#160;</td><td class="mdescRight">first - min size, second - max size  <br /></td></tr>
 <tr class="memitem:ga0773e7767a6caea3e52277c10bab8610" id="r_ga0773e7767a6caea3e52277c10bab8610"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga89fce585b7e09d0b6603c162d80d5991">AvailableColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0773e7767a6caea3e52277c10bab8610">MR::RibbonIcons::IconTypeData::availableColor</a> = <a class="el" href="#gga89fce585b7e09d0b6603c162d80d5991a25a81701fbfa4a1efdf660a950c1d006">AvailableColor::White</a></td></tr>
-<tr class="memitem:ga05fb9b2891ce6c47d3792e32d2f762ea" id="r_ga05fb9b2891ce6c47d3792e32d2f762ea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt; std::string, SizedIcons &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga05fb9b2891ce6c47d3792e32d2f762ea">MR::RibbonIcons::IconTypeData::map</a></td></tr>
+<tr class="memitem:ga5cfa0a6535714bc96ed496d095468013" id="r_ga5cfa0a6535714bc96ed496d095468013"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt; std::string, IconSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5cfa0a6535714bc96ed496d095468013">MR::RibbonIcons::IconTypeData::map</a></td></tr>
 <tr class="memitem:gadd5db6ebcba46e60e03d40bd3b1ad0d7" id="r_gadd5db6ebcba46e60e03d40bd3b1ad0d7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadd5db6ebcba46e60e03d40bd3b1ad0d7">MR::RibbonIcons::IconTypeData::loaded</a> = false</td></tr>
 <tr class="memitem:ga5002834cd308d2eeda7cc7f532840f8a" id="r_ga5002834cd308d2eeda7cc7f532840f8a"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1RibbonMenuUIConfig.html">RibbonMenuUIConfig</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5002834cd308d2eeda7cc7f532840f8a">MR::RibbonConfig::menuUIConfig</a></td></tr>
 <tr class="memitem:ga678575ecbadf5b880fab6e6072873ee5" id="r_ga678575ecbadf5b880fab6e6072873ee5"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1Color.html">Color</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga678575ecbadf5b880fab6e6072873ee5">MR::RibbonConfig::monochromeRibbonIcons</a></td></tr>
@@ -75766,8 +75768,7 @@ template&lt;typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRibbonIcons_8h.html">MRViewer/MRRibbonIcons.h</a>&gt;</code></p>
-
-<p>finds icon with best fitting size, if there is no returns nullptr </p>
+<p>finds icon with best fitting size, if there is no returns nullptr: a PNG from 100% to 105% of the width, else the SVG drawing rasterized at the width on first request, else the smallest PNG bigger than 95% of the width or the biggest one </p>
 
 </div>
 </div>
@@ -123141,7 +123142,7 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRibbonIcons_8h.html">MRViewer/MRRibbonIcons.h</a>&gt;</code></p>
-<p>this should be called once on start of program (called in <a class="el" href="#ga1ead9bda756b557c004a8b3048fc882c" title="This function is called when the viewer is initialized (no mesh will be loaded at this stage)">RibbonMenu::init</a>); if resource/icons*.zip exist (one archive per library, made by the build, entries like "icons/X1/name.png"), loads all icons from them, otherwise loads all icon types from <span class="tt">resource/&lt;type&gt;</span> folders except Logos, which are loaded on first findByName request </p>
+<p>this should be called once on start of program (called in <a class="el" href="#ga1ead9bda756b557c004a8b3048fc882c" title="This function is called when the viewer is initialized (no mesh will be loaded at this stage)">RibbonMenu::init</a>); if resource/icons*.zip exist (one archive per library, made by the build, entries like "icons/X1/name.png"), loads all icons from them, otherwise loads all icon types from <span class="tt">resource/&lt;type&gt;</span> folders except Logos, which are loaded on first findByName request; an icon is a .png image; a ribbon item icon may also be an .svg drawing made for the size of its folder: X0_5 - 16 pixels, X0_75 - 24, X1 - 32, X3 - 96 </p>
 
 </div>
 </div>
@@ -232652,14 +232653,14 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="ga05fb9b2891ce6c47d3792e32d2f762ea" name="ga05fb9b2891ce6c47d3792e32d2f762ea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga05fb9b2891ce6c47d3792e32d2f762ea">&#9670;&#160;</a></span>map <span class="overload">[3/3]</span></h2>
+<a id="ga5cfa0a6535714bc96ed496d095468013" name="ga5cfa0a6535714bc96ed496d095468013"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5cfa0a6535714bc96ed496d095468013">&#9670;&#160;</a></span>map <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt;std::string, SizedIcons&gt; MR::RibbonIcons::IconTypeData::map</td>
+          <td class="memname"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt;std::string, IconSet&gt; MR::RibbonIcons::IconTypeData::map</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -240764,6 +240765,20 @@ template&lt;UnitEnum E&gt; </div>
 
 </div>
 </div>
+<a id="ga426b89cf2dc1c06474408ec118bff13f" name="ga426b89cf2dc1c06474408ec118bff13f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga426b89cf2dc1c06474408ec118bff13f">&#9670;&#160;</a></span>png</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">SizedIcons MR::RibbonIcons::IconSet::png</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ga1d523113f6c1fed152ce4ac0ca682b22" name="ga1d523113f6c1fed152ce4ac0ca682b22"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga1d523113f6c1fed152ce4ac0ca682b22">&#9670;&#160;</a></span>pNormals</h2>
 
@@ -248751,6 +248766,34 @@ template&lt;typename T&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>Parameters for configuring the surface point widget Parameters affect to future points only </p>
+
+</div>
+</div>
+<a id="gaa1416fcfc62c69cefcdd3ce99434a457" name="gaa1416fcfc62c69cefcdd3ce99434a457"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa1416fcfc62c69cefcdd3ce99434a457">&#9670;&#160;</a></span>svg</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt;std::vector&lt;char&gt;, size_t( Sizes::Count )&gt; MR::RibbonIcons::IconSet::svg</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="gabdced4511cbf70b0de90c54b233cb171" name="gabdced4511cbf70b0de90c54b233cb171"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabdced4511cbf70b0de90c54b233cb171">&#9670;&#160;</a></span>svgRasters</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt;int, Icons&gt; MR::RibbonIcons::IconSet::svgRasters</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

@@ -1,5 +1,8 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1MenuItemShortcut.html":[9,0,0,19,739],
+"structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4],
+"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,954],
 "structMR_1_1Mesh.html":[9,0,0,7,1],
 "structMR_1_1Mesh.html#a017bf9ba11329c4596f14d33cbc8a654":[9,0,0,7,1,97],
 "structMR_1_1Mesh.html#a029d8d453e90f13a14ae22b25a71db47":[9,0,0,7,1,28],
@@ -246,8 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1MeshToDistanceMapParams.html#aca3b29afef50e241d1f0cb88665f5f9b":[9,0,0,5,3,3],
 "structMR_1_1MeshToDistanceMapParams.html#acbd0c885022ae4d52662d581094cee10":[9,0,0,5,3,18],
 "structMR_1_1MeshToDistanceMapParams.html#ace32ee073907bc00f51a76ba214f6d3c":[9,0,0,5,3,17],
-"structMR_1_1MeshToDistanceMapParams.html#acea3bbf8d8d0c8750d496ed6934725de":[9,0,0,5,3,0],
-"structMR_1_1MeshToDistanceMapParams.html#ad5c988e350636c3a7804f51132290869":[9,0,0,5,3,10],
-"structMR_1_1MeshToDistanceMapParams.html#aee9b39f6d40e82b31a7ac6661925c1f1":[9,0,0,5,3,4],
-"structMR_1_1MeshToDistanceMapParams.html#af2eb0fe8049e968df27f68d2950bff6c":[9,0,0,5,3,5]
+"structMR_1_1MeshToDistanceMapParams.html#acea3bbf8d8d0c8750d496ed6934725de":[9,0,0,5,3,0]
 };

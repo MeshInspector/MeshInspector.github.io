@@ -1,5 +1,8 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DivideMeshWithPlaneParams.html":[9,0,0,19,368],
+"structMR_1_1DividePointCloudOptionalOutput.html":[9,0,0,19,476],
+"structMR_1_1DividePolylineParameters.html":[9,0,0,19,495],
 "structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,950],
 "structMR_1_1DracoSaveOptions.html":[9,0,0,19,97],
 "structMR_1_1DragDropListener.html":[9,0,0,19,846],
@@ -246,8 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1ImGuiMath_1_1CompareAny.html":[9,0,1,0,1,17,3],
 "structMR_1_1ImGuiMath_1_1CompareAny.html":[9,0,2,0,1,6,3],
 "structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize.html":[9,0,1,0,1,17,0,0],
-"structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize.html":[9,0,2,0,1,6,0,0],
-"structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize_3_01T_00_01P_8_8_8_01_4.html":[9,0,1,0,1,17,0,1],
-"structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize_3_01T_00_01P_8_8_8_01_4.html":[9,0,2,0,1,6,0,1],
-"structMR_1_1ImGuiMath_1_1detail_1_1VecFromSize.html":[9,0,1,0,1,17,0,2]
+"structMR_1_1ImGuiMath_1_1detail_1_1CommonVecSize.html":[9,0,2,0,1,6,0,0]
 };

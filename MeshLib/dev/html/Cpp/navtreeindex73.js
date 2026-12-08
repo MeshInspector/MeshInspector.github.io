@@ -1,5 +1,8 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1SceneLoad_1_1Settings.html#af5b8ca73e0491595900574e2c8ab17d8":[9,0,2,0,1,30,1,3],
+"structMR_1_1SceneReorder.html":[9,0,0,19,760],
+"structMR_1_1SceneSave_1_1Settings.html":[9,0,1,0,1,49,0],
 "structMR_1_1SceneSave_1_1Settings.html":[9,0,2,0,1,31,0],
 "structMR_1_1SceneSave_1_1Settings.html#a5eba607b1b31e9aa25865db38feea83b":[9,0,1,0,1,49,0,1],
 "structMR_1_1SceneSave_1_1Settings.html#a5eba607b1b31e9aa25865db38feea83b":[9,0,2,0,1,31,0,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html#ab1d43c463dad455d38df62802e67d941":[9,0,2,0,1,35,9,0,0],
 "structMR_1_1UI_1_1PlotAxis.html":[9,0,0,19,812],
 "structMR_1_1UI_1_1RadioButtonOrModifierState.html":[9,0,0,19,814],
-"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html":[9,0,1,0,1,54,14,0],
-"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html":[9,0,2,0,1,35,12,0],
-"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a423ad35700fd7a37eae40c7cba627783":[9,0,1,0,1,54,14,0,0],
-"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a423ad35700fd7a37eae40c7cba627783":[9,0,2,0,1,35,12,0,0]
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html":[9,0,1,0,1,54,14,0]
 };

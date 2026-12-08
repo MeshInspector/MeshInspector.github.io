@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1BooleanResultMapper_1_1Maps.html":[9,0,0,8,0,0],
+"structMR_1_1BooleanResultMapper_1_1Maps.html#a70a6c9015f66d50b0889a5cfbdc6b9a9":[9,0,0,8,0,0,2],
+"structMR_1_1BooleanResultMapper_1_1Maps.html#a759f148ae9dcef7ecb6908d19f726e7c":[9,0,0,8,0,0,0],
 "structMR_1_1BooleanResultMapper_1_1Maps.html#a854bf26bb7bda5effd4d5f1be56f0aa9":[9,0,0,8,0,0,1],
 "structMR_1_1BooleanResultMapper_1_1Maps.html#accfdff73b6e9b6265313ff04878b8973":[9,0,0,8,0,0,3],
 "structMR_1_1BooleanResultPoints.html":[9,0,1,0,1,113],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1DistanceMapToWorld.html#aafedbe9db4bcbe9cf1a98dd2daa8da7f":[9,0,0,5,5,1],
 "structMR_1_1DistanceMapToWorld.html#ac20206aa1ac29437ea53266ea70723dc":[9,0,0,5,5,10],
 "structMR_1_1DistanceToMeshOptions.html":[9,0,0,19,215],
-"structMR_1_1DistanceVolumeParams.html":[9,0,0,19,898],
-"structMR_1_1DivideMeshWithPlaneParams.html":[9,0,0,19,368],
-"structMR_1_1DividePointCloudOptionalOutput.html":[9,0,0,19,476],
-"structMR_1_1DividePolylineParameters.html":[9,0,0,19,495]
+"structMR_1_1DistanceVolumeParams.html":[9,0,0,19,898]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html":[9,0,2,0,1,35,12,0],
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a423ad35700fd7a37eae40c7cba627783":[9,0,1,0,1,54,14,0,0],
+"structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a423ad35700fd7a37eae40c7cba627783":[9,0,2,0,1,35,12,0,0],
 "structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a7bad8f2ab7400f08c728b644d1b1033e":[9,0,1,0,1,54,14,0,1],
 "structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a7bad8f2ab7400f08c728b644d1b1033e":[9,0,2,0,1,35,12,0,1],
 "structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a97ed99b906b672210756ad692b5a3a2a":[9,0,1,0,1,54,14,0,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1VoxelsLoad_1_1RasterFolderLoadSettings.html#a6f55869c63bb8067acb4a7014d657fee":[9,0,1,0,1,57,2,1],
 "structMR_1_1VoxelsLoad_1_1RasterFolderLoadSettings.html#a6f55869c63bb8067acb4a7014d657fee":[9,0,2,0,1,36,2,1],
 "structMR_1_1VoxelsLoad_1_1RasterFolderLoadSettings.html#a8f8a4ec016fe0cb39efd887065b6ced9":[9,0,1,0,1,57,2,2],
-"structMR_1_1VoxelsLoad_1_1RasterFolderLoadSettings.html#a8f8a4ec016fe0cb39efd887065b6ced9":[9,0,2,0,1,36,2,2],
-"structMR_1_1VoxelsLoad_1_1RawParameters.html":[9,0,1,0,1,57,3],
-"structMR_1_1VoxelsLoad_1_1RawParameters.html":[9,0,2,0,1,36,3],
-"structMR_1_1VoxelsLoad_1_1RawParameters.html#a5d28afdbdf8874a171bdaa3da9a77db7":[9,0,1,0,1,57,3,1]
+"structMR_1_1VoxelsLoad_1_1RasterFolderLoadSettings.html#a8f8a4ec016fe0cb39efd887065b6ced9":[9,0,2,0,1,36,2,2]
 };

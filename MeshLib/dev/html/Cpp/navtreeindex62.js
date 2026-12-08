@@ -1,5 +1,8 @@
 var NAVTREEINDEX62 =
 {
+"group__VoxelGroup.html":[9,0,0,16],
+"group__VoxelGroup.html#ga1a728fc2d1e7dd47e0f137af620f6985":[9,0,0,16,20],
+"group__VoxelGroup.html#ga1d7ef8146c7e01018cfd181e0967ac35":[9,0,0,16,17],
 "group__VoxelGroup.html#ga1e9ca6412f80a5ce4751fb16cad4ce2c":[9,0,0,16,25],
 "group__VoxelGroup.html#ga242530ea0c7771c807c769bcb292f37f":[9,0,0,16,8],
 "group__VoxelGroup.html#ga381737dfbef1fd95586ae4f44b63b468":[9,0,0,16,23],
@@ -246,8 +249,5 @@ var NAVTREEINDEX62 =
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#a57d1104a2e78b1f148bbd864c7d7cd6a":[9,0,1,0,1,18,16],
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#a57d1104a2e78b1f148bbd864c7d7cd6aa334c4a4c42fdb79d7ebc3e73b517e6f8":[9,0,1,0,1,18,16,0],
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#a57d1104a2e78b1f148bbd864c7d7cd6aa78ee54aa8f813885fe2fe20d232518b9":[9,0,1,0,1,18,16,4],
-"namespaceMR_1_1ImGuiMeasurementIndicators.html#a57d1104a2e78b1f148bbd864c7d7cd6aa9022a153e6190f10d9b57aa4232b8aea":[9,0,1,0,1,18,16,3],
-"namespaceMR_1_1ImGuiMeasurementIndicators.html#a57d1104a2e78b1f148bbd864c7d7cd6aae0a91e6db6ff1103171559559f2d9698":[9,0,1,0,1,18,16,2],
-"namespaceMR_1_1ImGuiMeasurementIndicators.html#a57d1104a2e78b1f148bbd864c7d7cd6aae3ce6f35dccfb7791bc311b81504efe9":[9,0,1,0,1,18,16,1],
-"namespaceMR_1_1ImGuiMeasurementIndicators.html#a6ef5d71c48a4e7485fa77f40c981eab4":[9,0,1,0,1,18,22]
+"namespaceMR_1_1ImGuiMeasurementIndicators.html#a57d1104a2e78b1f148bbd864c7d7cd6aa9022a153e6190f10d9b57aa4232b8aea":[9,0,1,0,1,18,16,3]
 };
