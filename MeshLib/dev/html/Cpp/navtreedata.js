@@ -231,7 +231,7 @@ var NAVTREEINDEX =
 "structMR_1_1Polyline.html#ab9e9cb920eced56be83119d6d268691f",
 "structMR_1_1SceneSave_1_1Settings.html",
 "structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a7bad8f2ab7400f08c728b644d1b1033e",
-"structMR_1_1VoxelsSave_1_1SavingSettings.html"
+"structMR_1_1VoxelsLoad_1_1RawParameters.html#a5d28afdbdf8874a171bdaa3da9a77db7"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
