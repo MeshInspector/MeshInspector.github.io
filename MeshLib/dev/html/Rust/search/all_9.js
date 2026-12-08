@@ -43,7 +43,7 @@ var searchData=
   ['image_5fmut_40',['image_mut',['../structmeshlib_1_1nesting_1_1Nesting3mfParams.html#ac1736442a7c98133ce6a1461e9478494',1,'meshlib::nesting::Nesting3mfParams']]],
   ['image_5fpos_41',['image_pos',['../structmeshlib_1_1SliceInfo.html#a085336e47d8ce7dc3cf81dd4dd399da7',1,'meshlib::SliceInfo']]],
   ['image_5fpos_5fmut_42',['image_pos_mut',['../structmeshlib_1_1SliceInfo.html#ac1b574d699f6c71471a1f33d8049d647',1,'meshlib::SliceInfo']]],
-  ['improve_5fdirection_43',['improve_direction',['../namespacemeshlib_1_1fix__undercuts.html#acdb20652e596c385149413a29bdb581a',1,'meshlib::fix_undercuts']]],
+  ['improve_5fdirection_43',['improve_direction',['../namespacemeshlib_1_1fix__undercuts.html#ae8e40faf83496fd909593d205471e91c',1,'meshlib::fix_undercuts']]],
   ['improve_5fsampling_44',['improve_sampling',['../namespacemeshlib.html#a4e524c9446a164005d2b5ad9508170e6',1,'meshlib']]],
   ['improvedirectionparameters_45',['ImproveDirectionParameters',['../structmeshlib_1_1fix__undercuts_1_1ImproveDirectionParameters.html',1,'meshlib::fix_undercuts']]],
   ['improvesamplingsettings_46',['ImproveSamplingSettings',['../structmeshlib_1_1ImproveSamplingSettings.html',1,'meshlib']]],
