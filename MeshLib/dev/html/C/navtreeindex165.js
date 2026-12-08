@@ -1,5 +1,12 @@
 var NAVTREEINDEX165 =
 {
+"std__optional__MR__PolylineIntersectionResult2_8h.html#a687ec6cfc6119bc6934b032c46581ee5":[9,2,2,0,0,0,0,2,244,6],
+"std__optional__MR__PolylineIntersectionResult2_8h.html#a6c2d4cc257a02e3dd4c1e170f18e2d3c":[9,2,2,0,0,0,0,2,244,12],
+"std__optional__MR__PolylineIntersectionResult2_8h.html#a6e5817d02f4a5b4d5f8eae2bed9469d1":[9,2,2,0,0,0,0,2,244,10],
+"std__optional__MR__PolylineIntersectionResult2_8h.html#aab8ca47902d7c4c1ac19071c75ac56d3":[9,2,2,0,0,0,0,2,244,4],
+"std__optional__MR__PolylineIntersectionResult2_8h.html#ad3264ceeed199d92fdebc3fa148a4cc7":[9,2,2,0,0,0,0,2,244,1],
+"std__optional__MR__PolylineIntersectionResult2_8h_source.html":[9,2,2,0,0,0,0,2,244],
+"std__optional__MR__SignedDistanceToMeshResult_8h.html":[9,2,2,0,0,0,0,2,245],
 "std__optional__MR__SignedDistanceToMeshResult_8h.html#a161d8e449886927b2605d802e650e616":[9,2,2,0,0,0,0,2,245,4],
 "std__optional__MR__SignedDistanceToMeshResult_8h.html#a2fe07979d378f2957cd1e14dedb59b8e":[9,2,2,0,0,0,0,2,245,12],
 "std__optional__MR__SignedDistanceToMeshResult_8h.html#a31751180fa24dc5f4eacbc3737c93080":[9,2,2,0,0,0,0,2,245,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX165 =
 "std__optional__MR__VertScalars_8h.html#a441f0c22057eeef87e3cf3c1560325d9":[9,2,2,0,0,0,0,2,261,6],
 "std__optional__MR__VertScalars_8h.html#a5b8a30a5be8696e54ce9b57f67b6bbdf":[9,2,2,0,0,0,0,2,261,8],
 "std__optional__MR__VertScalars_8h.html#a6cad6357986884be90a1a4f9c0669e8a":[9,2,2,0,0,0,0,2,261,9],
-"std__optional__MR__VertScalars_8h.html#a7cf4c115443f20006fe0f575fe14566f":[9,2,2,0,0,0,0,2,261,4],
-"std__optional__MR__VertScalars_8h.html#a8d023e303146634dd9f3039ec362c73c":[9,2,2,0,0,0,0,2,261,3],
-"std__optional__MR__VertScalars_8h.html#a9e86cf3db01a9f5ba3687c1b35b6076e":[9,2,2,0,0,0,0,2,261,0],
-"std__optional__MR__VertScalars_8h.html#aad949fcb7d67cd038b62ab66b515d56f":[9,2,2,0,0,0,0,2,261,2],
-"std__optional__MR__VertScalars_8h.html#aae7d4561389fdc4f6c14a99b114fc1a1":[9,2,2,0,0,0,0,2,261,7],
-"std__optional__MR__VertScalars_8h.html#ade290c0e6181ce35bef23bb16e83c5f0":[9,2,2,0,0,0,0,2,261,12],
-"std__optional__MR__VertScalars_8h.html#ae5d609b5803f25900ae10c9ce662ac1f":[9,2,2,0,0,0,0,2,261,1],
-"std__optional__MR__VertScalars_8h.html#ae64eca139018200b5ae7b8215e173a0f":[9,2,2,0,0,0,0,2,261,10]
+"std__optional__MR__VertScalars_8h.html#a7cf4c115443f20006fe0f575fe14566f":[9,2,2,0,0,0,0,2,261,4]
 };

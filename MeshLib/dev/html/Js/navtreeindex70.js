@@ -1,5 +1,10 @@
 var NAVTREEINDEX70 =
 {
+"classRemeshSettings.html#ae73223c55de91131199eb7d2284137ba":[9,4,1,0,795,16],
+"classRemeshSettings.html#ae886ac045ad3095da1d9e905f58c2b4f":[9,4,1,0,795,11],
+"classRemeshSettings.html#af6abf96836e254bf7bf8f8a7669b0509":[9,4,1,0,795,6],
+"classRemeshSettings.html#afab3fd24e27fb6c433cf43fefbe2676b":[9,4,1,0,795,15],
+"classRemeshSettings.html#afcae5a99427817defb816aeb39dee6c2":[9,4,1,0,795,13],
 "classResolveMeshDegenSettings.html":[9,4,1,0,796],
 "classResolveMeshDegenSettings.html#a09fb94e74b9e133ff6d51f8b29c372de":[9,4,1,0,796,3],
 "classResolveMeshDegenSettings.html#a13cafd002f85e9ce2f703f897df6ed60":[9,4,1,0,796,6],
@@ -244,10 +249,5 @@ var NAVTREEINDEX70 =
 "classSegmPointd.html#a659bb86153838406cefd2de55cba07e4":[9,4,1,0,812,8],
 "classSegmPointd.html#a7a889e46666112db0752d3252874a357":[9,4,1,0,812,4],
 "classSegmPointd.html#aaea7a1f30f6eb6788020337e6fd2b240":[9,4,1,0,812,9],
-"classSegmPointd.html#aaf809bccb31854590478ea92ed2f567e":[9,4,1,0,812,15],
-"classSegmPointd.html#abad29527c0874562eeae2a19293c4ddb":[9,4,1,0,812,6],
-"classSegmPointd.html#ac05f6519570fbf002a332cccfb9fba31":[9,4,1,0,812,12],
-"classSegmPointd.html#ad4316b334b1e10fc552588ddee2a6e58":[9,4,1,0,812,3],
-"classSegmPointd.html#ad587715e701c70ddef508e8d5e0abfc3":[9,4,1,0,812,14],
-"classSegmPointd.html#aefa08e705f1fe87bb332a63782b97e7f":[9,4,1,0,812,0]
+"classSegmPointd.html#aaf809bccb31854590478ea92ed2f567e":[9,4,1,0,812,15]
 };

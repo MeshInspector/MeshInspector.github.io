@@ -1,5 +1,10 @@
 var NAVTREEINDEX33 =
 {
+"classFaceColors.html#af8af5fc302f9ad32fc5f5c13ff91fd83":[9,4,1,0,366,33],
+"classFaceColors.html#af8ff5609de9cd8d6890feb3d1716cbb5":[9,4,1,0,366,35],
+"classFaceColors.html#af928c583476483479421d2af878dee8b":[9,4,1,0,366,2],
+"classFaceColors.html#afd704dc73812fa7de6905b80e929070b":[9,4,1,0,366,1],
+"classFaceDistancesSettings.html":[9,4,1,0,367],
 "classFaceDistancesSettings.html#a056ce0d000a4515168befb406ad0bff8":[9,4,1,0,367,4],
 "classFaceDistancesSettings.html#a0b21dcc508f97d7166f25355bb5164a3":[9,4,1,0,367,3],
 "classFaceDistancesSettings.html#a21cd56cc855f5c00d21c287cedd34f56":[9,4,1,0,367,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX33 =
 "classFastInSphereTesterSoS.html#a6983cbab172dec76ee5804ef3076c2a1":[9,4,1,0,378,1],
 "classFastInSphereTesterSoS.html#a8d4ab387095e94d7f49054d933199fcc":[9,4,1,0,378,4],
 "classFastInSphereTesterSoS.html#a9661ea649d310c7e12c50630ed36f16b":[9,4,1,0,378,6],
-"classFastInSphereTesterSoS.html#abf546d27cdfc1f916ab6d6cda47d2aec":[9,4,1,0,378,8],
-"classFastInSphereTesterSoS.html#ac3df872abc1cf3332739730ac553632e":[9,4,1,0,378,5],
-"classFastInSphereTesterSoS.html#ae68d0a849d3dade410c348d6540850b3":[9,4,1,0,378,9],
-"classFastInSphereTesterSoS.html#aea7a0bb734334b20434f3b4deee7da0d":[9,4,1,0,378,0],
-"classFastWindingNumber.html":[9,4,1,0,379],
-"classFastWindingNumber.html#a0be01dbb2df4aa5cdcce58787e428408":[9,4,1,0,379,2]
+"classFastInSphereTesterSoS.html#abf546d27cdfc1f916ab6d6cda47d2aec":[9,4,1,0,378,8]
 };

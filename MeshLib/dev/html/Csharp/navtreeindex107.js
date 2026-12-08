@@ -1,5 +1,11 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1CutByProjectionSettings.html#aeb6c52ddc7105374ea595db9469cb578":[9,3,0,0,0,1214,2],
+"classMR_1_1CutByProjectionSettings.html#af4530181b0b21c811a0cca7106f3c0e1":[9,3,0,0,0,1214,6],
+"classMR_1_1CutMeshParameters.html":[9,3,0,0,0,1215],
+"classMR_1_1CutMeshParameters.html#a09f00bd0b51c745e195525112957c609":[9,3,0,0,0,1215,6],
+"classMR_1_1CutMeshParameters.html#a0bfacdbe87e0d7bd267d01d197bc8196":[9,3,0,0,0,1215,8],
+"classMR_1_1CutMeshParameters.html#a4304e4adcd416f63541c7e0f4a874ede":[9,3,0,0,0,1215,2],
 "classMR_1_1CutMeshParameters.html#a6180e9d8a2a74ed1ffa2c9805d694ff6":[9,3,0,0,0,1215,9],
 "classMR_1_1CutMeshParameters.html#a86c557a13fb651f22f1ca95c48624782":[9,3,0,0,0,1215,5],
 "classMR_1_1CutMeshParameters.html#a8d88ac630c5da03281753aa42a575c22":[9,3,0,0,0,1215,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1DenoiseViaNormalsSettings.html#aa4396848d0d42010f285365a71827e4b":[9,3,0,0,0,1227,13],
 "classMR_1_1DenoiseViaNormalsSettings.html#aa969bb3f8ab3f04e2bce245b7133f138":[9,3,0,0,0,1227,3],
 "classMR_1_1DenoiseViaNormalsSettings.html#ab07b9f575bb4133537d15df4199052e0":[9,3,0,0,0,1227,1],
-"classMR_1_1DenoiseViaNormalsSettings.html#abe00d72ed96852991c897033dde4373d":[9,3,0,0,0,1227,2],
-"classMR_1_1DenoiseViaNormalsSettings.html#ac5be253b3c15fecfec62a0a5df893131":[9,3,0,0,0,1227,14],
-"classMR_1_1DenoiseViaNormalsSettings.html#adb3af5a3ba12b28f690ec76e46a1a439":[9,3,0,0,0,1227,5],
-"classMR_1_1DenoiseWithCreasesSettings.html":[9,3,0,0,0,1228],
-"classMR_1_1DenoiseWithCreasesSettings.html#a2811b6e89df4b0484c15b559d0cb8426":[9,3,0,0,0,1228,0],
-"classMR_1_1DenoiseWithCreasesSettings.html#a58f3ad257e43fa698e8f263d2b5d91ed":[9,3,0,0,0,1228,2],
-"classMR_1_1DenoiseWithCreasesSettings.html#a5b48e64ce96eeab5fa023ea483f4d350":[9,3,0,0,0,1228,3]
+"classMR_1_1DenoiseViaNormalsSettings.html#abe00d72ed96852991c897033dde4373d":[9,3,0,0,0,1227,2]
 };

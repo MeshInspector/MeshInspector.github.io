@@ -1,5 +1,10 @@
 var NAVTREEINDEX100 =
 {
+"classVolumeToMeshByPartsSettings.html":[9,4,1,0,1599],
+"classVolumeToMeshByPartsSettings.html#a1fa2b40f3f8577c2d2593437752353bf":[9,4,1,0,1599,0],
+"classVolumeToMeshByPartsSettings.html#a63fe3f1a6f758955900db5d04c421579":[9,4,1,0,1599,1],
+"classVolumeToMeshByPartsSettings.html#a6d7d74239e54d816120362cf8c3811cd":[9,4,1,0,1599,3],
+"classVolumeToMeshByPartsSettings.html#aa3ff4fac294a8e14265f9e20a977d08d":[9,4,1,0,1599,2],
 "classVolumeToMeshByPartsSettings.html#aa5563836dc6dc51557d4a4403ffd84d7":[9,4,1,0,1599,4],
 "classVolumeToMeshByPartsSettings.html#ace951dfa0a2f6cbffbae872b05b9def6":[9,4,1,0,1599,5],
 "classVoxelBitSet.html":[9,4,1,0,1600],
@@ -244,10 +249,5 @@ var NAVTREEINDEX100 =
 "classVoxelsLoad_1_1DicomVolumeAsVdb.html#aecf5e39c7fd99b8e2e8adb2272d95847":[9,4,0,0,34,2,3],
 "classVoxelsLoad_1_1DicomVolumeAsVdb.html#aecf5e39c7fd99b8e2e8adb2272d95847":[9,4,1,0,19,2,3],
 "classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,0,0,34,3],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,1,0,19,3],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a177612d74ab2f067838663dc286188b1":[9,4,0,0,34,3,6],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a177612d74ab2f067838663dc286188b1":[9,4,1,0,19,3,6],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a291a60096c7e8a611e2cad0ca444c756":[9,4,0,0,34,3,0],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a291a60096c7e8a611e2cad0ca444c756":[9,4,1,0,19,3,0],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a35471f90546ac93905162f6c11c84e76":[9,4,0,0,34,3,3]
+"classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,1,0,19,3]
 };

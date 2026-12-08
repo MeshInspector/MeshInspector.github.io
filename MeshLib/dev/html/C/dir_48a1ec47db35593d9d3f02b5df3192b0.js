@@ -16,6 +16,7 @@ var dir_48a1ec47db35593d9d3f02b5df3192b0 =
     [ "MRAlphaShape.h", "MRAlphaShape_8h.html", "MRAlphaShape_8h" ],
     [ "MRAngleMeasurementObject.h", "MRAngleMeasurementObject_8h.html", "MRAngleMeasurementObject_8h" ],
     [ "MRArrow.h", "MRArrow_8h.html", "MRArrow_8h" ],
+    [ "MRAtan2.h", "MRAtan2_8h.html", "MRAtan2_8h" ],
     [ "MRAxis.h", "MRAxis_8h.html", "MRAxis_8h" ],
     [ "MRBall.h", "MRBall_8h.html", "MRBall_8h" ],
     [ "MRBase64.h", "MRBase64_8h.html", "MRBase64_8h" ],

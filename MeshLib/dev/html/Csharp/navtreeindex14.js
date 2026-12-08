@@ -1,5 +1,11 @@
 var NAVTREEINDEX14 =
 {
+"classMR_1_1BMap__MRObjId__MRObjId.html#a0f57b91e453803103d68c542afa80a13":[9,3,0,0,0,55,5],
+"classMR_1_1BMap__MRObjId__MRObjId.html#a1f529a182a61e6217bb1656b649f1dc3":[9,3,0,0,0,55,0],
+"classMR_1_1BMap__MRObjId__MRObjId.html#aa84e807b449db334ee4a668b9822768b":[9,3,0,0,0,55,3],
+"classMR_1_1BMap__MRObjId__MRObjId.html#ad094ed20f043fdac6f1dd1c97d4e4196":[9,3,0,0,0,55,1],
+"classMR_1_1BMap__MRObjId__MRObjId.html#ae1e69fe3cb0a30788ced08c27319775a":[9,3,0,0,0,55,4],
+"classMR_1_1BMap__MRPixelId__MRPixelId.html":[9,3,0,0,0,56],
 "classMR_1_1BMap__MRPixelId__MRPixelId.html#a207d8a892c5bf2ab401234cae57c270c":[9,3,0,0,0,56,1],
 "classMR_1_1BMap__MRPixelId__MRPixelId.html#a29f20bbc16ee7f850ff8f8c39ac1b141":[9,3,0,0,0,56,5],
 "classMR_1_1BMap__MRPixelId__MRPixelId.html#a2a0fac056cfb06abedf7e8a1964488d0":[9,3,0,0,0,56,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX14 =
 "classMR_1_1BestFitParabolaf.html#a36edccb2a1f1cabc500bd3bcabc10848":[9,3,0,0,0,47,5],
 "classMR_1_1BestFitParabolaf.html#a656de04d25835d400371d7961e9e005f":[9,3,0,0,0,47,2],
 "classMR_1_1BestFitParabolaf.html#a790634ba65314c304caed6b4600fc7da":[9,3,0,0,0,47,1],
-"classMR_1_1BestFitParabolaf.html#ad7f9cd5d7c6753d9d61fa1125346ffeb":[9,3,0,0,0,47,0],
-"classMR_1_1BestFitParabolaf.html#adf33dc76211e05f2a3c914beaaa96b32":[9,3,0,0,0,47,4],
-"classMR_1_1BestFitParabolaf.html#afbcaca824ae91bcfbcd43b02ab8db432":[9,3,0,0,0,47,3],
-"classMR_1_1BitSet.html":[9,3,0,0,0,48],
-"classMR_1_1BitSet.html#a009c9053c312e423c8654ad8eda49a3f":[9,3,0,0,0,48,29],
-"classMR_1_1BitSet.html#a080895da5751a312ecacfd41528d37d4":[9,3,0,0,0,48,25],
-"classMR_1_1BitSet.html#a0c4e2027e4ac77fcc1b56eaf6909f2ff":[9,3,0,0,0,48,10]
+"classMR_1_1BestFitParabolaf.html#ad7f9cd5d7c6753d9d61fa1125346ffeb":[9,3,0,0,0,47,0]
 };

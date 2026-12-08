@@ -1,5 +1,11 @@
 var NAVTREEINDEX160 =
 {
+"classMR_1_1VolumeSegmenter.html#a52e42c1f2611d2737f4df69b42a66ed0":[9,3,0,0,0,1996,5],
+"classMR_1_1VolumeSegmenter.html#a557f727dbad7061d2d7f56635a3ad5da":[9,3,0,0,0,1996,0],
+"classMR_1_1VolumeSegmenter.html#a9fa1e8b09e026db14ed3858dd6847266":[9,3,0,0,0,1996,1],
+"classMR_1_1VolumeSegmenter.html#aca5e093ace0c9beeeb2ac827ed76d8df":[9,3,0,0,0,1996,6],
+"classMR_1_1VolumeSegmenter.html#adc0bd50d7fa7c1bd55a15e014bd98633":[9,3,0,0,0,1996,4],
+"classMR_1_1VolumeSegmenter.html#aedfaacc5cdfc01faafbd5c24994019df":[9,3,0,0,0,1996,2],
 "classMR_1_1VolumeSegmenter.html#afe08c044d7a7f062ee74382664f061ad":[9,3,0,0,0,1996,3],
 "classMR_1_1VolumeToMeshByPartsSettings.html":[9,3,0,0,0,1997],
 "classMR_1_1VolumeToMeshByPartsSettings.html#a1c8714cfb5dab788db643218a7421f36":[9,3,0,0,0,1997,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX160 =
 "classMR_1_1VoxelsLoad_1_1DicomVolume.html#a195f2af4ac72d8a23bf87c9d27e765e7":[9,3,0,0,0,2003,6,8],
 "classMR_1_1VoxelsLoad_1_1DicomVolume.html#a712b62a3917eff84ad9ffcc3ca45f95b":[9,3,0,0,0,2003,6,2],
 "classMR_1_1VoxelsLoad_1_1DicomVolume.html#a8286e133990e0a3b26f4085baebe9a49":[9,3,0,0,0,2003,6,0],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#aafe236ba8ce9ba482959c6e2c498a324":[9,3,0,0,0,2003,6,5],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#ab2af87955f85db2837ee20c2695f000a":[9,3,0,0,0,2003,6,1],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#abd7c795158f6de08b4970e0d8058b628":[9,3,0,0,0,2003,6,3],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#abe0d90be31b0c0bf151c7448dfd5893b":[9,3,0,0,0,2003,6,4],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#ac57e1552d3c9ee11cd98a863cf7defe4":[9,3,0,0,0,2003,6,7],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#ad731c3b0afeac78179b3b58ec5ab498a":[9,3,0,0,0,2003,6,6],
-"classMR_1_1VoxelsLoad_1_1DicomVolumeAsVdb.html":[9,3,0,0,0,2003,7]
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#aafe236ba8ce9ba482959c6e2c498a324":[9,3,0,0,0,2003,6,5]
 };

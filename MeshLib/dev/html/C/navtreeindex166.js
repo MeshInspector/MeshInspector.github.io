@@ -1,5 +1,12 @@
 var NAVTREEINDEX166 =
 {
+"std__optional__MR__VertScalars_8h.html#a8d023e303146634dd9f3039ec362c73c":[9,2,2,0,0,0,0,2,261,3],
+"std__optional__MR__VertScalars_8h.html#a9e86cf3db01a9f5ba3687c1b35b6076e":[9,2,2,0,0,0,0,2,261,0],
+"std__optional__MR__VertScalars_8h.html#aad949fcb7d67cd038b62ab66b515d56f":[9,2,2,0,0,0,0,2,261,2],
+"std__optional__MR__VertScalars_8h.html#aae7d4561389fdc4f6c14a99b114fc1a1":[9,2,2,0,0,0,0,2,261,7],
+"std__optional__MR__VertScalars_8h.html#ade290c0e6181ce35bef23bb16e83c5f0":[9,2,2,0,0,0,0,2,261,12],
+"std__optional__MR__VertScalars_8h.html#ae5d609b5803f25900ae10c9ce662ac1f":[9,2,2,0,0,0,0,2,261,1],
+"std__optional__MR__VertScalars_8h.html#ae64eca139018200b5ae7b8215e173a0f":[9,2,2,0,0,0,0,2,261,10],
 "std__optional__MR__VertScalars_8h.html#af59d21bfd44bdf61bf9786e0fbe2b1f3":[9,2,2,0,0,0,0,2,261,5],
 "std__optional__MR__VertScalars_8h_source.html":[9,2,2,0,0,0,0,2,261],
 "std__optional__double_8h.html":[9,2,2,0,0,0,0,2,215],
@@ -242,12 +249,5 @@ var NAVTREEINDEX166 =
 "std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#aa20eea99c987f26b67ae8f38afce1017":[9,2,2,0,0,0,0,2,303,12],
 "std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#aa6c14773793a365f8cb0fbb0fcd484cd":[9,2,2,0,0,0,0,2,303,11],
 "std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#ab514c0a0fee47274af5aaa9219beb3f8":[9,2,2,0,0,0,0,2,303,2],
-"std__pair__MR__Polyline2__MR__AffineXf3f_8h_source.html":[9,2,2,0,0,0,0,2,303],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html":[9,2,2,0,0,0,0,2,304],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a38a89b2079a748584eb255e4304342b3":[9,2,2,0,0,0,0,2,304,9],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a4338640dfbd8282c52f9d87f9c377d3b":[9,2,2,0,0,0,0,2,304,4],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a47c4b734351b10d7bb5c09f5d87d8274":[9,2,2,0,0,0,0,2,304,5],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a68135dabc0de9350d630cd8665ba35b8":[9,2,2,0,0,0,0,2,304,8],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#a75e15f0aac8f7efc2cb7994eb54c1f94":[9,2,2,0,0,0,0,2,304,11],
-"std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet_8h.html#aa777714f1b2bca8e621968410c2562bf":[9,2,2,0,0,0,0,2,304,10]
+"std__pair__MR__Polyline2__MR__AffineXf3f_8h_source.html":[9,2,2,0,0,0,0,2,303]
 };

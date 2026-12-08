@@ -1,5 +1,11 @@
 var NAVTREEINDEX83 =
 {
+"classMR_1_1Const__SetBitIteratorT__MRPixelBitSet.html#ad6d4719807d84e816123dbd04406922e":[9,3,0,0,0,870,7],
+"classMR_1_1Const__SetBitIteratorT__MRPixelBitSet.html#ad7838de73853b0eb9552e47134a46d7e":[9,3,0,0,0,870,2],
+"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html":[9,3,0,0,0,871],
+"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#a1ec1efbc6882699cea253f9218578912":[9,3,0,0,0,871,8],
+"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#a2effcd3a8ebee756d30b541d583b910f":[9,3,0,0,0,871,6],
+"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#a4d85e8d2656f50979d60923a7fce08b6":[9,3,0,0,0,871,7],
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#a5b0f4b1d4f82192e8a31e5f4d296182d":[9,3,0,0,0,871,10],
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#a6db5f09cf676bbd87446f144ecae535f":[9,3,0,0,0,871,0],
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#a71ffb9479479483b1d669555e19fc83d":[9,3,0,0,0,871,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX83 =
 "classMR_1_1Const__SimpleSegmentData.html#a1339fef793c7793935df2246ef7284ea":[9,3,0,0,0,885,4],
 "classMR_1_1Const__SimpleSegmentData.html#a3668b7b4f5d11c416c886df61db2afd7":[9,3,0,0,0,885,1],
 "classMR_1_1Const__SimpleSegmentData.html#a5eeefa61e45985b8eaf75df3506761d4":[9,3,0,0,0,885,7],
-"classMR_1_1Const__SimpleSegmentData.html#a8830cc17c1baa33788c2409664163953":[9,3,0,0,0,885,3],
-"classMR_1_1Const__SimpleSegmentData.html#ac227a2586bf060e4633579a488cd02f6":[9,3,0,0,0,885,0],
-"classMR_1_1Const__SimpleSegmentData.html#aec18e977996d4d5cb7f674adc72cf663":[9,3,0,0,0,885,5],
-"classMR_1_1Const__SimpleSegmentData.html#af0e075383e1ea01a5a9853d39b34bb55":[9,3,0,0,0,885,6],
-"classMR_1_1Const__SimpleSegmentPolicy.html":[9,3,0,0,0,886],
-"classMR_1_1Const__SimpleSegmentPolicy.html#a0e5f70f427ad29e24bbafa1fe764776e":[9,3,0,0,0,886,4],
-"classMR_1_1Const__SimpleSegmentPolicy.html#a3e506f19d22631810b46a6b3e3098039":[9,3,0,0,0,886,0]
+"classMR_1_1Const__SimpleSegmentData.html#a8830cc17c1baa33788c2409664163953":[9,3,0,0,0,885,3]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX80 =
 {
+"classMR_1_1Const__RadiusMeasurementObject.html#af63762393a4c1fcdd7bdebd04aff4243":[9,3,0,0,0,834,58],
+"classMR_1_1Const__RadiusMeasurementObject.html#aff65ae13893b22f1419ca9936ff4125b":[9,3,0,0,0,834,76],
+"classMR_1_1Const__Raster.html":[9,3,0,0,0,835],
+"classMR_1_1Const__Raster.html#a0919e35b6cea27d404a75703707325a0":[9,3,0,0,0,835,1],
+"classMR_1_1Const__Raster.html#a25974fee47d04b00533311817948df7c":[9,3,0,0,0,835,6],
+"classMR_1_1Const__Raster.html#a4437c2e307c86031810241cdbc1d058a":[9,3,0,0,0,835,7],
 "classMR_1_1Const__Raster.html#a5b3e309c406a708d949ece7b837e798d":[9,3,0,0,0,835,2],
 "classMR_1_1Const__Raster.html#a6263edc644eacd0d294a168c12b61b4e":[9,3,0,0,0,835,3],
 "classMR_1_1Const__Raster.html#a719a62a28ab87aefca580c9e00d33c2a":[9,3,0,0,0,835,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX80 =
 "classMR_1_1Const__RemeshSettings.html#abcdcadd25453203f51297e8a2d082c2e":[9,3,0,0,0,846,34],
 "classMR_1_1Const__RemeshSettings.html#ac0ee070d65d6aa05fb44c4d9471e75ef":[9,3,0,0,0,846,18],
 "classMR_1_1Const__RemeshSettings.html#ac8ffc8c2856f2c2e5239d7c9fcdc3cca":[9,3,0,0,0,846,17],
-"classMR_1_1Const__RemeshSettings.html#acaf59e5d38e5380c59859633a79e1fb6":[9,3,0,0,0,846,21],
-"classMR_1_1Const__RemeshSettings.html#acb488ebcd17aa8acec2532bfdc42248c":[9,3,0,0,0,846,29],
-"classMR_1_1Const__RemeshSettings.html#adca1bb84e7e5f1001e243a43e4165e2d":[9,3,0,0,0,846,30],
-"classMR_1_1Const__RemeshSettings.html#aeb88e106485800461c4fa3b06fa4ca2a":[9,3,0,0,0,846,31],
-"classMR_1_1Const__RemeshSettings.html#aec8ff790284e8efca3c63bc46efc2929":[9,3,0,0,0,846,11],
-"classMR_1_1Const__RemeshSettings.html#af6ba364603cabf15e7c4a94c2684303f":[9,3,0,0,0,846,33],
-"classMR_1_1Const__RemeshSettings.html#af92a88f2b80500863ec0fad94ce1f744":[9,3,0,0,0,846,20]
+"classMR_1_1Const__RemeshSettings.html#acaf59e5d38e5380c59859633a79e1fb6":[9,3,0,0,0,846,21]
 };

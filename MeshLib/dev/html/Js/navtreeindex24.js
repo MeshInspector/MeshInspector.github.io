@@ -1,5 +1,10 @@
 var NAVTREEINDEX24 =
 {
+"classChangePointCloudPointsAction.html#af3f225ad27e665563904b106f4cb7030":[9,4,1,0,163,0],
+"classChangePointPointSelectionAction.html":[9,4,1,0,164],
+"classChangePointPointSelectionAction.html#a2144f4161c8d1dcffef39f8d7baee580":[9,4,1,0,164,2],
+"classChangePointPointSelectionAction.html#a3ffe7adf027d75d2cf79070ba4515300":[9,4,1,0,164,1],
+"classChangePointPointSelectionAction.html#a56c785c90014c512897c9ce209d82c03":[9,4,1,0,164,4],
 "classChangePointPointSelectionAction.html#a90948d6d252de1c31888e41651f06342":[9,4,1,0,164,6],
 "classChangePointPointSelectionAction.html#a9486f24ba770d04024ec5b93d90fc5c3":[9,4,1,0,164,0],
 "classChangePointPointSelectionAction.html#aa68604d76d9ca189f562a2afe475c15a":[9,4,1,0,164,7],
@@ -244,10 +249,5 @@ var NAVTREEINDEX24 =
 "classCircleObject.html#af4a99be4c58470036e619f607a5ba1f4":[9,4,1,0,179,40],
 "classCircleObject.html#af744fee2f9aad6d528e23790d6f09df4":[9,4,1,0,179,47],
 "classCircleObject.html#afa6265ac81da398a467c063811543903":[9,4,1,0,179,122],
-"classCircleObject.html#afe5c4fb1cca856d5dcf8f5a63abc43d5":[9,4,1,0,179,48],
-"classCircleObject.html#afee3092e49837ad165ae994ac7319956":[9,4,1,0,179,10],
-"classCloseToMeshVolumeParams.html":[9,4,1,0,180],
-"classCloseToMeshVolumeParams.html#a00c755a809beb544ffec0576a6e2a170":[9,4,1,0,180,2],
-"classCloseToMeshVolumeParams.html#a07ae6527c07582b7ce82141c329ca8b8":[9,4,1,0,180,5],
-"classCloseToMeshVolumeParams.html#a0e4f6fe3b6f40126e9b164b6b49cc91b":[9,4,1,0,180,4]
+"classCircleObject.html#afe5c4fb1cca856d5dcf8f5a63abc43d5":[9,4,1,0,179,48]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX162 =
 {
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a416b09f71c1ee3cf727e1e254a200d09":[9,2,2,0,0,0,0,2,201,12],
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a70a7d73128ebb7d9fd343a6267be5ba2":[9,2,2,0,0,0,0,2,201,8],
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a82e6c6380d4fa19ffa7316e27b90ce26":[9,2,2,0,0,0,0,2,201,4],
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a8c2fa53ad83f323c9861955e03be7316":[9,2,2,0,0,0,0,2,201,5],
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a96e4610d372a36006366ea589ace65e3":[9,2,2,0,0,0,0,2,201,6],
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a983abbe985e9489b3e12a1ace050f3a4":[9,2,2,0,0,0,0,2,201,7],
+"std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a999b015f2b7d9b893c5b708ba352b633":[9,2,2,0,0,0,0,2,201,0],
 "std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#a9b3366472cdf92b05f72394aad399e16":[9,2,2,0,0,0,0,2,201,10],
 "std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#acfd03440a9fe967986cbf4833fee668e":[9,2,2,0,0,0,0,2,201,2],
 "std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId_8h.html#adc1147f87f82a10bb24172050eb9fb4d":[9,2,2,0,0,0,0,2,201,9],
@@ -242,12 +249,5 @@ var NAVTREEINDEX162 =
 "std__function__void__from__const__MR__EdgePoint__ref_8h.html#a9adc4f0423f44196f7362da0265c2b0b":[9,2,2,0,0,0,0,2,191,12],
 "std__function__void__from__const__MR__EdgePoint__ref_8h.html#a9c823446e433a08f426b828644602758":[9,2,2,0,0,0,0,2,191,10],
 "std__function__void__from__const__MR__EdgePoint__ref_8h.html#aa5c72957ee5ad71faa4e65f59e98bdd6":[9,2,2,0,0,0,0,2,191,0],
-"std__function__void__from__const__MR__EdgePoint__ref_8h.html#ac09f0ab44fb0af759d01a759185bc387":[9,2,2,0,0,0,0,2,191,9],
-"std__function__void__from__const__MR__EdgePoint__ref_8h.html#ad5a27a753eb6fce7d456549cc7803824":[9,2,2,0,0,0,0,2,191,4],
-"std__function__void__from__const__MR__EdgePoint__ref_8h.html#aed378b13d52717bab8ef847c24aee64e":[9,2,2,0,0,0,0,2,191,2],
-"std__function__void__from__const__MR__EdgePoint__ref_8h.html#afcfc6787b546989dd34da998413921db":[9,2,2,0,0,0,0,2,191,13],
-"std__function__void__from__const__MR__EdgePoint__ref_8h_source.html":[9,2,2,0,0,0,0,2,191],
-"std__function__void__from__const__MR__Features__SubfeatureInfo__ref_8h.html":[9,2,2,0,0,0,0,2,192],
-"std__function__void__from__const__MR__Features__SubfeatureInfo__ref_8h.html#a1d7f9768aca99854c4cea243fef53a01":[9,2,2,0,0,0,0,2,192,6],
-"std__function__void__from__const__MR__Features__SubfeatureInfo__ref_8h.html#a20754dede7579d5e399ca096ed2119f0":[9,2,2,0,0,0,0,2,192,2]
+"std__function__void__from__const__MR__EdgePoint__ref_8h.html#ac09f0ab44fb0af759d01a759185bc387":[9,2,2,0,0,0,0,2,191,9]
 };

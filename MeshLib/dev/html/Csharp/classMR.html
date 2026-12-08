@@ -9696,6 +9696,14 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4b787558bf096cc4d2fa775326d22b1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#a4b787558bf096cc4d2fa775326d22b1f" title="Generated from function MR.makeArrow. Parameter thickness defaults to 0.0500000007f....">MR.makeArrow</a></span>. Parameter <span class="tt">thickness</span> defaults to <span class="tt">0.0500000007f</span>. Parameter <span class="tt">coneRadius</span> defaults to <span class="tt">0.100000001f</span>. Parameter <span class="tt">coneSize</span> defaults to <span class="tt">0.200000003f</span>. Parameter <span class="tt">qual</span> defaults to <span class="tt">32</span>.  <br /></td></tr>
 <tr class="memitem:a8805e38cb5bbbf4834a5fa13919d84e8" id="r_a8805e38cb5bbbf4834a5fa13919d84e8"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8805e38cb5bbbf4834a5fa13919d84e8">makeBasisAxes</a> (float? size=null, float? thickness=null, float? coneRadius=null, float? coneSize=null, int? qual=null)</td></tr>
 <tr class="memdesc:a8805e38cb5bbbf4834a5fa13919d84e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#a8805e38cb5bbbf4834a5fa13919d84e8" title="Generated from function MR.makeBasisAxes. Parameter size defaults to 1.0f. Parameter thickness defaul...">MR.makeBasisAxes</a></span>. Parameter <span class="tt">size</span> defaults to <span class="tt">1.0f</span>. Parameter <span class="tt">thickness</span> defaults to <span class="tt">0.0500000007f</span>. Parameter <span class="tt">coneRadius</span> defaults to <span class="tt">0.100000001f</span>. Parameter <span class="tt">coneSize</span> defaults to <span class="tt">0.200000003f</span>. Parameter <span class="tt">qual</span> defaults to <span class="tt">32</span>.  <br /></td></tr>
+<tr class="memitem:a2cc0c62d86f9715760cbfb151514971f" id="r_a2cc0c62d86f9715760cbfb151514971f"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f">atan2</a> (float y, float x)</td></tr>
+<tr class="memdesc:a2cc0c62d86f9715760cbfb151514971f"><td class="mdescLeft">&#160;</td><td class="mdescRight">the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;float, float&amp;gt;</span>.  <br /></td></tr>
+<tr class="memitem:a705700dace08717f0e79f92f336b2fb6" id="r_a705700dace08717f0e79f92f336b2fb6"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a705700dace08717f0e79f92f336b2fb6">atan2</a> (double y, double x)</td></tr>
+<tr class="memdesc:a705700dace08717f0e79f92f336b2fb6"><td class="mdescLeft">&#160;</td><td class="mdescRight">the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;double, double&amp;gt;</span>.  <br /></td></tr>
+<tr class="memitem:aaf5bd1a05cbd363c3aa45bdb29a85452" id="r_aaf5bd1a05cbd363c3aa45bdb29a85452"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf5bd1a05cbd363c3aa45bdb29a85452">atan2</a> (double y, int x)</td></tr>
+<tr class="memdesc:aaf5bd1a05cbd363c3aa45bdb29a85452"><td class="mdescLeft">&#160;</td><td class="mdescRight">the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;double, int&amp;gt;</span>.  <br /></td></tr>
+<tr class="memitem:a8efa314ba0c16af9d53b942a9d66a6a4" id="r_a8efa314ba0c16af9d53b942a9d66a6a4"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8efa314ba0c16af9d53b942a9d66a6a4">atan2</a> (int y, int x)</td></tr>
+<tr class="memdesc:a8efa314ba0c16af9d53b942a9d66a6a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;int, int&amp;gt;</span>.  <br /></td></tr>
 <tr class="memitem:acdf53934f4f0878c4c6500737af25aae" id="r_acdf53934f4f0878c4c6500737af25aae"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acdf53934f4f0878c4c6500737af25aae">encode64</a> (byte? data, nuint size)</td></tr>
 <tr class="memdesc:acdf53934f4f0878c4c6500737af25aae"><td class="mdescLeft">&#160;</td><td class="mdescRight">encodes binary data into textual Base64 format Generated from function <span class="tt"><a class="el" href="#acdf53934f4f0878c4c6500737af25aae" title="encodes binary data into textual Base64 format Generated from function MR.encode64.">MR.encode64</a></span>.  <br /></td></tr>
 <tr class="memitem:ac37088ef3b1cf713abdc57959919e573" id="r_ac37088ef3b1cf713abdc57959919e573"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_UnsignedChar&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac37088ef3b1cf713abdc57959919e573">decode64</a> (string val)</td></tr>
@@ -9748,6 +9756,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ada21d07cd6d1f9ffe8ff6bed1dab2b7f"><td class="mdescLeft">&#160;</td><td class="mdescRight">std::bit_cast wrapper with the compiler's intrinsic fallback Generated from function <span class="tt">MR::bit_cast&amp;lt;float, unsigned int&amp;gt;</span>.  <br /></td></tr>
 <tr class="memitem:a19d25ce43d9d05bdd8585c50c0bc860e" id="r_a19d25ce43d9d05bdd8585c50c0bc860e"><td class="memItemLeft" align="right" valign="top">static unsafe int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19d25ce43d9d05bdd8585c50c0bc860e">bitCast_Int_Float</a> (float from)</td></tr>
 <tr class="memdesc:a19d25ce43d9d05bdd8585c50c0bc860e"><td class="mdescLeft">&#160;</td><td class="mdescRight">std::bit_cast wrapper with the compiler's intrinsic fallback Generated from function <span class="tt">MR::bit_cast&amp;lt;int, float&amp;gt;</span>.  <br /></td></tr>
+<tr class="memitem:a1a4efdb123280a64cbc93c0e7de6c202" id="r_a1a4efdb123280a64cbc93c0e7de6c202"><td class="memItemLeft" align="right" valign="top">static unsafe float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a4efdb123280a64cbc93c0e7de6c202">bitCast</a> (int from)</td></tr>
+<tr class="memdesc:a1a4efdb123280a64cbc93c0e7de6c202"><td class="mdescLeft">&#160;</td><td class="mdescRight">std::bit_cast wrapper with the compiler's intrinsic fallback Generated from function <span class="tt">MR::bit_cast&amp;lt;float, int&amp;gt;</span>.  <br /></td></tr>
 <tr class="memitem:ae1bdf887987f0a6402a400ace765e33e" id="r_ae1bdf887987f0a6402a400ace765e33e"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceSetBitIterator.html">MR.FaceSetBitIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1bdf887987f0a6402a400ace765e33e">begin</a> (<a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a> a)</td></tr>
 <tr class="memdesc:ae1bdf887987f0a6402a400ace765e33e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#ae1bdf887987f0a6402a400ace765e33e" title="Generated from function MR.begin.">MR.begin</a></span>.  <br /></td></tr>
 <tr class="memitem:a0c385f7a49af5e22d4df16e0367ee26f" id="r_a0c385f7a49af5e22d4df16e0367ee26f"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceSetBitIterator.html">MR.FaceSetBitIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c385f7a49af5e22d4df16e0367ee26f">end</a> (<a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a> _1)</td></tr>
@@ -17154,6 +17164,130 @@ Related Symbols</h2></td></tr>
 </div><div class="memdoc">
 
 <p>returns string representation of enum values Generated from function <span class="tt"><a class="el" href="#af6c12a615a62c7eb3634b3b2ae26a0fe" title="returns string representation of enum values Generated from function MR.asString.">MR.asString</a></span>. </p>
+
+</div>
+</div>
+<a id="a705700dace08717f0e79f92f336b2fb6" name="a705700dace08717f0e79f92f336b2fb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a705700dace08717f0e79f92f336b2fb6">&#9670;&#160;</a></span>atan2() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double MR.atan2 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;double, double&amp;gt;</span>. </p>
+
+</div>
+</div>
+<a id="aaf5bd1a05cbd363c3aa45bdb29a85452" name="aaf5bd1a05cbd363c3aa45bdb29a85452"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf5bd1a05cbd363c3aa45bdb29a85452">&#9670;&#160;</a></span>atan2() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double MR.atan2 </td>
+          <td>(</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;double, int&amp;gt;</span>. </p>
+
+</div>
+</div>
+<a id="a2cc0c62d86f9715760cbfb151514971f" name="a2cc0c62d86f9715760cbfb151514971f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2cc0c62d86f9715760cbfb151514971f">&#9670;&#160;</a></span>atan2() <span class="overload">[3/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR.atan2 </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;float, float&amp;gt;</span>. </p>
+
+</div>
+</div>
+<a id="a8efa314ba0c16af9d53b942a9d66a6a4" name="a8efa314ba0c16af9d53b942a9d66a6a4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8efa314ba0c16af9d53b942a9d66a6a4">&#9670;&#160;</a></span>atan2() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">double MR.atan2 </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>y</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;int, int&amp;gt;</span>. </p>
 
 </div>
 </div>
@@ -25280,7 +25414,7 @@ Related Symbols</h2></td></tr>
 </div>
 </div>
 <a id="a731c47f21fe5dffd9eeab06ada167ca5" name="a731c47f21fe5dffd9eeab06ada167ca5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a731c47f21fe5dffd9eeab06ada167ca5">&#9670;&#160;</a></span>bitCast() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a731c47f21fe5dffd9eeab06ada167ca5">&#9670;&#160;</a></span>bitCast() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -25306,8 +25440,35 @@ Related Symbols</h2></td></tr>
 
 </div>
 </div>
+<a id="a1a4efdb123280a64cbc93c0e7de6c202" name="a1a4efdb123280a64cbc93c0e7de6c202"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a4efdb123280a64cbc93c0e7de6c202">&#9670;&#160;</a></span>bitCast() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe float MR.bitCast </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>from</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>std::bit_cast wrapper with the compiler's intrinsic fallback Generated from function <span class="tt">MR::bit_cast&amp;lt;float, int&amp;gt;</span>. </p>
+
+</div>
+</div>
 <a id="ada21d07cd6d1f9ffe8ff6bed1dab2b7f" name="ada21d07cd6d1f9ffe8ff6bed1dab2b7f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ada21d07cd6d1f9ffe8ff6bed1dab2b7f">&#9670;&#160;</a></span>bitCast() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ada21d07cd6d1f9ffe8ff6bed1dab2b7f">&#9670;&#160;</a></span>bitCast() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -25334,7 +25495,7 @@ Related Symbols</h2></td></tr>
 </div>
 </div>
 <a id="ab8d2a6ef1f7983da63cb3fdec9a93469" name="ab8d2a6ef1f7983da63cb3fdec9a93469"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab8d2a6ef1f7983da63cb3fdec9a93469">&#9670;&#160;</a></span>bitCast() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8d2a6ef1f7983da63cb3fdec9a93469">&#9670;&#160;</a></span>bitCast() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -85904,6 +86065,7 @@ default metric: ComplexStitchMetric. </p>
 <li><a class="el" href="MRAlignContoursToMesh_8cs.html">MRAlignContoursToMesh.cs</a></li>
 <li><a class="el" href="MRAlphaShape_8cs.html">MRAlphaShape.cs</a></li>
 <li><a class="el" href="MRArrow_8cs.html">MRArrow.cs</a></li>
+<li><a class="el" href="MRAtan2_8cs.html">MRAtan2.cs</a></li>
 <li><a class="el" href="MRBase64_8cs.html">MRBase64.cs</a></li>
 <li><a class="el" href="MRBasinVolume_8cs.html">MRBasinVolume.cs</a></li>
 <li><a class="el" href="MRBestFit_8cs.html">MRBestFit.cs</a></li>

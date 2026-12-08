@@ -17,6 +17,7 @@ var dir_4a4373b543825dea578dc6d9916dbe56 =
     [ "MRAlphaShape.rs", "MRAlphaShape_8rs.html", "MRAlphaShape_8rs" ],
     [ "MRAngleMeasurementObject.rs", "MRAngleMeasurementObject_8rs.html", "MRAngleMeasurementObject_8rs" ],
     [ "MRArrow.rs", "MRArrow_8rs.html", "MRArrow_8rs" ],
+    [ "MRAtan2.rs", "MRAtan2_8rs.html", "MRAtan2_8rs" ],
     [ "MRAxis.rs", "MRAxis_8rs.html", "MRAxis_8rs" ],
     [ "MRBall.rs", "MRBall_8rs.html", "MRBall_8rs" ],
     [ "MRBase64.rs", "MRBase64_8rs.html", "MRBase64_8rs" ],

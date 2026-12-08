@@ -1,5 +1,10 @@
 var NAVTREEINDEX81 =
 {
+"classVector2i.html#a5f3d514b92d7a5a09fdff45ebb3304e6":[9,4,1,0,1476,8],
+"classVector2i.html#a614f1aeeb5ebc829066cf9010cfc5683":[9,4,1,0,1476,5],
+"classVector2i.html#a8a1151f80a32d9e2c7165d79c5e6d08b":[9,4,1,0,1476,9],
+"classVector2i.html#ab57392df82817fed09f58584df2bd845":[9,4,1,0,1476,10],
+"classVector2i.html#abfe872d371995f950a1a5b36226c4062":[9,4,1,0,1476,7],
 "classVector2i.html#ac0ceb4ccaf603bf5bbe9765ed1caa91e":[9,4,1,0,1476,3],
 "classVector2i.html#ae4ae824b84cfb6d2984e858d11804ea1":[9,4,1,0,1476,6],
 "classVector2i.html#af7591e3b419896ac998a7ed71efc1905":[9,4,1,0,1476,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX81 =
 "classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a31ae944768c7caa54e2b2301e8905d65":[9,4,1,0,1502,24],
 "classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a395ae508d7a3631f7fd0dfefc223c74e":[9,4,1,0,1502,15],
 "classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a3a88c0ad43a9880df643a4ca14323a66":[9,4,1,0,1502,22],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a3ece45d365d021621b8846b120afa958":[9,4,1,0,1502,35],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a42c403b8fbec20a0e491832326a4f7b0":[9,4,1,0,1502,14],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a4345d677d92f935d3e972074a7f85df4":[9,4,1,0,1502,13],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a4655c9e415f6d03e17ad566e018f9a21":[9,4,1,0,1502,26],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a4dc0e64b0b4f0ceb3405d34cbd0d8f70":[9,4,1,0,1502,38],
-"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a4ef12f706d1a5842e0ecf0a27b0419cc":[9,4,1,0,1502,4]
+"classVector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#a3ece45d365d021621b8846b120afa958":[9,4,1,0,1502,35]
 };

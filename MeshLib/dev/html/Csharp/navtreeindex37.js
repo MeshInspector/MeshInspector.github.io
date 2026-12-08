@@ -1,5 +1,11 @@
 var NAVTREEINDEX37 =
 {
+"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a10d5214fab73d7c760bb7e3f01f16dd1":[9,3,0,0,0,311,4],
+"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a3dbbd7db0abae78ef136fdc4b3dd679e":[9,3,0,0,0,311,2],
+"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a629a67a2467891e42e47b57e3372fa47":[9,3,0,0,0,311,14],
+"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a62c04e24d1594523b5a1b7b7054498ac":[9,3,0,0,0,311,8],
+"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a76b27810de4c3e380ec7cc57de72d5dc":[9,3,0,0,0,311,12],
+"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a828f268f9c3891585d833e6914971bb0":[9,3,0,0,0,311,13],
 "classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a8e12a43420b861ab1ca010e674c7d384":[9,3,0,0,0,311,7],
 "classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a98ee35866cebbc0587ea7d732281ff74":[9,3,0,0,0,311,10],
 "classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a9e9a176fd7f828dbf0aec2d32573e69a":[9,3,0,0,0,311,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX37 =
 "classMR_1_1Const__CNCMachineSettings.html#a41e8d8f18b7750ff08576785b0266fd2":[9,3,0,0,0,373,2],
 "classMR_1_1Const__CNCMachineSettings.html#a61c5e53033d50ed711c0ce217172190d":[9,3,0,0,0,373,6],
 "classMR_1_1Const__CNCMachineSettings.html#a69c99d26d6ecb9cd73208f08a5f875bb":[9,3,0,0,0,373,5],
-"classMR_1_1Const__CNCMachineSettings.html#a75e9c393463ac8d3ffc30b7f251ee328":[9,3,0,0,0,373,1],
-"classMR_1_1Const__CNCMachineSettings.html#a9e44b4f5d7dada9588191e6f4660697d":[9,3,0,0,0,373,4],
-"classMR_1_1Const__CNCMachineSettings.html#ab6b8f2fb1d5a02ca7a4f722c9bb4564b":[9,3,0,0,0,373,8],
-"classMR_1_1Const__CNCMachineSettings.html#ad10baedf4aeab435b20a77c80609b9bf":[9,3,0,0,0,373,11],
-"classMR_1_1Const__CNCMachineSettings.html#adac848440e55dd7f1e81119c82fa739a":[9,3,0,0,0,373,10],
-"classMR_1_1Const__CNCMachineSettings.html#adb2c2c37f93c216bfadeee4a0abcfd37":[9,3,0,0,0,373,3],
-"classMR_1_1Const__CNCMachineSettings.html#af2824d9cd018a0ecedba27c811d34f9f":[9,3,0,0,0,373,12]
+"classMR_1_1Const__CNCMachineSettings.html#a75e9c393463ac8d3ffc30b7f251ee328":[9,3,0,0,0,373,1]
 };

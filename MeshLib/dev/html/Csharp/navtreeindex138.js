@@ -1,5 +1,11 @@
 var NAVTREEINDEX138 =
 {
+"classMR_1_1Polynomial__Double__6.html#a09556a6e640be265cf98fc9699285d6f":[9,3,0,0,0,1677,0],
+"classMR_1_1Polynomial__Double__6.html#a1a1aacc08d0c6e31559f49877d44fa6f":[9,3,0,0,0,1677,2],
+"classMR_1_1Polynomial__Double__6.html#aa33cab28377aa8713b3f6d905db5dc2b":[9,3,0,0,0,1677,3],
+"classMR_1_1Polynomial__Double__6.html#aa83c872893eb054ca190a693698bcb55":[9,3,0,0,0,1677,1],
+"classMR_1_1Polynomial__Float__0.html":[9,3,0,0,0,1678],
+"classMR_1_1Polynomial__Float__0.html#a5440ae6c86e150c47424e12ee031eb64":[9,3,0,0,0,1678,1],
 "classMR_1_1Polynomial__Float__0.html#a654e1b29180c879c5defa00d9042a7ad":[9,3,0,0,0,1678,3],
 "classMR_1_1Polynomial__Float__0.html#af03903345c9d927c7758686af4a13699":[9,3,0,0,0,1678,2],
 "classMR_1_1Polynomial__Float__0.html#af332bae5b3bd2f1e46fc819fe91f8182":[9,3,0,0,0,1678,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX138 =
 "classMR_1_1RadiusMeasurementObject.html#ab5f925d389b59d68f53be690cc3a4abe":[9,3,0,0,0,1702,31],
 "classMR_1_1RadiusMeasurementObject.html#abd773c80e2dfa9d8b2439393359efebc":[9,3,0,0,0,1702,49],
 "classMR_1_1RadiusMeasurementObject.html#ac0b6a9685964df73fe5f9a9f957fa070":[9,3,0,0,0,1702,12],
-"classMR_1_1RadiusMeasurementObject.html#ac0bec7f1804e324f20dd4a19d376881e":[9,3,0,0,0,1702,11],
-"classMR_1_1RadiusMeasurementObject.html#ac31b903f7de4c10700cab7209de50abf":[9,3,0,0,0,1702,44],
-"classMR_1_1RadiusMeasurementObject.html#ac361f0cd8d0c212f21e147e11f35683e":[9,3,0,0,0,1702,36],
-"classMR_1_1RadiusMeasurementObject.html#ad66e266faf26f0db5084167cc86e13f6":[9,3,0,0,0,1702,45],
-"classMR_1_1RadiusMeasurementObject.html#ad9775cc17f851e7361fdd7637fa635af":[9,3,0,0,0,1702,29],
-"classMR_1_1RadiusMeasurementObject.html#ade40579c00b12392728f888fb662bd06":[9,3,0,0,0,1702,17],
-"classMR_1_1RadiusMeasurementObject.html#ae0b8392c581c228708b6f4438b389cb3":[9,3,0,0,0,1702,52]
+"classMR_1_1RadiusMeasurementObject.html#ac0bec7f1804e324f20dd4a19d376881e":[9,3,0,0,0,1702,11]
 };

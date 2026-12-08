@@ -1,5 +1,11 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1CNCMachineSettings.html":[9,5,0,0,0,208],
+"structmeshlib_1_1CNCMachineSettings.html":[9,5,1,0,0,195],
+"structmeshlib_1_1CNCMachineSettings.html#a1a8d81d4409368fe2725f154883f9f6e":[9,5,0,0,0,208,11],
+"structmeshlib_1_1CNCMachineSettings.html#a1a8d81d4409368fe2725f154883f9f6e":[9,5,1,0,0,195,11],
+"structmeshlib_1_1CNCMachineSettings.html#a31cffd6aa4a0e6d260a1602f15514452":[9,5,0,0,0,208,7],
+"structmeshlib_1_1CNCMachineSettings.html#a31cffd6aa4a0e6d260a1602f15514452":[9,5,1,0,0,195,7],
 "structmeshlib_1_1CNCMachineSettings.html#a42769b0c076bcbae953fee0e0b2236af":[9,5,0,0,0,208,6],
 "structmeshlib_1_1CNCMachineSettings.html#a42769b0c076bcbae953fee0e0b2236af":[9,5,1,0,0,195,6],
 "structmeshlib_1_1CNCMachineSettings.html#a5021e87532e369a295bb8f42ce3cc74f":[9,5,0,0,0,208,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeMeshPointsAction.html#a5d698f49a3094e90349fa56d8b4f2203":[9,5,0,0,0,173,1],
 "structmeshlib_1_1ChangeMeshPointsAction.html#a5d698f49a3094e90349fa56d8b4f2203":[9,5,1,0,0,160,1],
 "structmeshlib_1_1ChangeMeshPointsAction.html#a7f35dd0e758c8bf95ed30188476c1bb5":[9,5,0,0,0,173,6],
-"structmeshlib_1_1ChangeMeshPointsAction.html#a7f35dd0e758c8bf95ed30188476c1bb5":[9,5,1,0,0,160,6],
-"structmeshlib_1_1ChangeMeshPointsAction.html#a9e0a46fa8db09d5c9133af9011f87202":[9,5,0,0,0,173,3],
-"structmeshlib_1_1ChangeMeshPointsAction.html#a9e0a46fa8db09d5c9133af9011f87202":[9,5,1,0,0,160,3],
-"structmeshlib_1_1ChangeMeshPointsAction.html#aa67fc61a37d618c3ce3c6058f4c2897d":[9,5,0,0,0,173,0],
-"structmeshlib_1_1ChangeMeshPointsAction.html#aa67fc61a37d618c3ce3c6058f4c2897d":[9,5,1,0,0,160,0],
-"structmeshlib_1_1ChangeMeshTexturePerFaceAction.html":[9,5,0,0,0,174],
-"structmeshlib_1_1ChangeMeshTexturePerFaceAction.html":[9,5,1,0,0,161]
+"structmeshlib_1_1ChangeMeshPointsAction.html#a7f35dd0e758c8bf95ed30188476c1bb5":[9,5,1,0,0,160,6]
 };

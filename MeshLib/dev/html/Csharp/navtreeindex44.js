@@ -1,5 +1,11 @@
 var NAVTREEINDEX44 =
 {
+"classMR_1_1Const__DecimateSettings.html#a27f3e3531623261f1c018736674582b5":[9,3,0,0,0,411,65],
+"classMR_1_1Const__DecimateSettings.html#a2a05cd90eff2e8506f8a3eab71281876":[9,3,0,0,0,411,53],
+"classMR_1_1Const__DecimateSettings.html#a3183d68ebbeed51b585bb98bc6177249":[9,3,0,0,0,411,1],
+"classMR_1_1Const__DecimateSettings.html#a34798cc3e7ea63add5d391ccf3032c61":[9,3,0,0,0,411,68],
+"classMR_1_1Const__DecimateSettings.html#a35d47882f056f71b0855b174817dc979":[9,3,0,0,0,411,54],
+"classMR_1_1Const__DecimateSettings.html#a3a224d397338d60b39de339802c6aa90":[9,3,0,0,0,411,39],
 "classMR_1_1Const__DecimateSettings.html#a3a3dde2ea4cfeb3893a023c4ad3769fa":[9,3,0,0,0,411,0],
 "classMR_1_1Const__DecimateSettings.html#a3e442e0e6b96b9c62c50ddcb526ead72":[9,3,0,0,0,411,11],
 "classMR_1_1Const__DecimateSettings.html#a416cbe92341394d850efa8a7306a0d67":[9,3,0,0,0,411,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX44 =
 "classMR_1_1Const__Dirty.html#aae59ee1c145c2e5cfd00435b336a35f1":[9,3,0,0,0,422,1],
 "classMR_1_1Const__Dirty.html#ae8e924b7b346aa540c05d4e69619b7a3":[9,3,0,0,0,422,3],
 "classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html":[9,3,0,0,0,423],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a0b4c00660350f23015603f72587cf176":[9,3,0,0,0,423,16],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a0b9b2bdee31bc68af3fa229833ce2928":[9,3,0,0,0,423,6],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a1f9f88e1c18eafb317448236e1b4240a":[9,3,0,0,0,423,7],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a35471abdb46329fad5ad29dd56bdd123":[9,3,0,0,0,423,3],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a3aef63ab7d21822ed81ff642cc810a91":[9,3,0,0,0,423,4],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a3b8808a81dd3c54328eb9c0dedfb3d74":[9,3,0,0,0,423,8],
-"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a414868c0c1d77634ee8a9afaa791f3c4":[9,3,0,0,0,423,13]
+"classMR_1_1Const__DistanceFromWeightedPointsComputeParams.html#a0b4c00660350f23015603f72587cf176":[9,3,0,0,0,423,16]
 };

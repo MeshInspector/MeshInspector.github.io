@@ -1,5 +1,11 @@
 var NAVTREEINDEX77 =
 {
+"classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a38cee5f5e50c969c20d0b9418aed56a6":[9,3,0,0,0,787,11],
+"classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a3968f37caa626969f7a0484bbb89ece9":[9,3,0,0,0,787,9],
+"classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a46bf33c5abd373a62036b7faad8a1030":[9,3,0,0,0,787,0],
+"classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a565f4c4d8273fc9c733481e8bd1c5a80":[9,3,0,0,0,787,8],
+"classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a6f3da930b80b9be5e9f00398c9c1601a":[9,3,0,0,0,787,10],
+"classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a72fec54dde2b24b9c56799dd04e5ee9a":[9,3,0,0,0,787,4],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#abc351411d39187bd7d00e94ae0b6b952":[9,3,0,0,0,787,7],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#ad91c1fde0f39ff2b322141ff58f5a6b5":[9,3,0,0,0,787,2],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#ae795aeaa1eb8a9b8b9302d4e54f5e08b":[9,3,0,0,0,787,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX77 =
 "classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a8bb1eb5ba5e8228de4bde93cc047b092":[9,3,0,0,0,802,11],
 "classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ab22a0953e123c85165e5d74e64c968c0":[9,3,0,0,0,802,10],
 "classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ab941c621fe077ee445bc62ee7fda3725":[9,3,0,0,0,802,6],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ac4bcd952d51d7ec8462b56811ebb0e1d":[9,3,0,0,0,802,7],
-"classMR_1_1Const__PolynomialWrapper__Double.html":[9,3,0,0,0,817],
-"classMR_1_1Const__PolynomialWrapper__Double.html#a4739892854a821402c891bf98195a740":[9,3,0,0,0,817,6],
-"classMR_1_1Const__PolynomialWrapper__Double.html#a5fe042b1ec436bf59052bd6dfe4572ae":[9,3,0,0,0,817,2],
-"classMR_1_1Const__PolynomialWrapper__Double.html#ab505bc64da830c1efbdee501dc271725":[9,3,0,0,0,817,7],
-"classMR_1_1Const__PolynomialWrapper__Double.html#ac06f0d83ed31cf79fb36a37fab673d81":[9,3,0,0,0,817,3],
-"classMR_1_1Const__PolynomialWrapper__Double.html#ac6c5f87b4f909218c48f71ee867a25bc":[9,3,0,0,0,817,0]
+"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ac4bcd952d51d7ec8462b56811ebb0e1d":[9,3,0,0,0,802,7]
 };

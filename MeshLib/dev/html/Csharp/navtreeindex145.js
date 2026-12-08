@@ -1,5 +1,11 @@
 var NAVTREEINDEX145 =
 {
+"classMR_1_1TexturePerFace.html#a559c4a174d00671bcd9e60cb9f2c7ae6":[9,3,0,0,0,1811,27],
+"classMR_1_1TexturePerFace.html#a56da713c1b4e0e6e1847f685ea135b2c":[9,3,0,0,0,1811,6],
+"classMR_1_1TexturePerFace.html#a7bbd39f74f34c16f4268431cf41482be":[9,3,0,0,0,1811,15],
+"classMR_1_1TexturePerFace.html#a85348a5151a263d63e14711f290aa9dc":[9,3,0,0,0,1811,3],
+"classMR_1_1TexturePerFace.html#a9384b23a2cc15b410d4dd7b8fbae3457":[9,3,0,0,0,1811,28],
+"classMR_1_1TexturePerFace.html#aa221523ba8d9e5ef29f6788f4101fc09":[9,3,0,0,0,1811,20],
 "classMR_1_1TexturePerFace.html#ab0dde7c38953c6213ee0df935aa9a101":[9,3,0,0,0,1811,18],
 "classMR_1_1TexturePerFace.html#ab2b2f415bb2b21ee803e4a9eb58a0a90":[9,3,0,0,0,1811,22],
 "classMR_1_1TexturePerFace.html#ab8fee625453ab317aa2a8c980aa844b5":[9,3,0,0,0,1811,17],
@@ -243,11 +249,5 @@ var NAVTREEINDEX145 =
 "classMR_1_1TriangleSegmentIntersectResult.html#abc0fa906139af0501505dea989aa973e":[9,3,0,0,0,1823,6],
 "classMR_1_1TriangulateHolesParams.html":[9,3,0,0,0,1824],
 "classMR_1_1TriangulateHolesParams.html#a3043f8b1602a124c1dc1ba7734ef2bad":[9,3,0,0,0,1824,4],
-"classMR_1_1TriangulateHolesParams.html#a36000ae5828d56c5896bf164e67ee61f":[9,3,0,0,0,1824,0],
-"classMR_1_1TriangulateHolesParams.html#a51af84dcd1ea0b747fbb105f31a8963a":[9,3,0,0,0,1824,1],
-"classMR_1_1TriangulateHolesParams.html#a65aa9380a614b934e879471c97a1403b":[9,3,0,0,0,1824,5],
-"classMR_1_1TriangulateHolesParams.html#a783970b45daa78c8e4c16a54d628f06b":[9,3,0,0,0,1824,6],
-"classMR_1_1TriangulateHolesParams.html#acc11bd449fb970f5005fb49c8fc5dcb8":[9,3,0,0,0,1824,2],
-"classMR_1_1TriangulateHolesParams.html#ada8ed7e075e5dc665f48dcd8b1c54952":[9,3,0,0,0,1824,3],
-"classMR_1_1Triangulation.html":[9,3,0,0,0,1825]
+"classMR_1_1TriangulateHolesParams.html#a36000ae5828d56c5896bf164e67ee61f":[9,3,0,0,0,1824,0]
 };

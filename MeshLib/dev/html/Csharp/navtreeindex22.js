@@ -1,5 +1,11 @@
 var NAVTREEINDEX22 =
 {
+"classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag.html#a0d457bfb39175a76c85f8931dee3105e":[9,3,0,0,0,222,2],
+"classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag.html#a0d457bfb39175a76c85f8931dee3105ea6b551379c3c0b59326abdaf3b4395bd3":[9,3,0,0,0,222,2,0],
+"classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag.html#a0d457bfb39175a76c85f8931dee3105ea84e358c0cfad27b29c41c888167828f3":[9,3,0,0,0,222,2,1],
+"classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1Const__PartialColorMap.html":[9,3,0,0,0,222,0],
+"classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1Const__PartialColorMap.html#a3d66b62f7db3390651aad85e50e712d4":[9,3,0,0,0,222,0,1],
+"classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1Const__PartialColorMap.html#a650d949cb0b04635da1a89e4438badf6":[9,3,0,0,0,222,0,4],
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1Const__PartialColorMap.html#a700c498b403574234b6c32e1bb1d99d4":[9,3,0,0,0,222,0,3],
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1Const__PartialColorMap.html#a7055590da9c140b038ec793a9262e5cd":[9,3,0,0,0,222,0,2],
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag_1_1Const__PartialColorMap.html#ab0a6ea69731958a8b8159b04b4d64b3c":[9,3,0,0,0,222,0,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX22 =
 "classMR_1_1ConstBox__AffineXf2f.html#a888b492a29926283a785142c2331775f":[9,3,0,0,0,1134,13],
 "classMR_1_1ConstBox__AffineXf2f.html#a9494b7d0031e19de412d9204162a49df":[9,3,0,0,0,1134,16],
 "classMR_1_1ConstBox__AffineXf2f.html#a9a92cf37bdb7b07de73e3c1f6f0b45f1":[9,3,0,0,0,1134,6],
-"classMR_1_1ConstBox__AffineXf2f.html#aa4962ba331d370c4ef3e830935de9051":[9,3,0,0,0,1134,17],
-"classMR_1_1ConstBox__AffineXf2f.html#ab068a4646cd667e4246b075c87546eab":[9,3,0,0,0,1134,18],
-"classMR_1_1ConstBox__AffineXf2f.html#ab95c7cce85e93bf75974e4f854902a21":[9,3,0,0,0,1134,7],
-"classMR_1_1ConstBox__AffineXf2f.html#aba2a645321a607834adf47547e924fe1":[9,3,0,0,0,1134,5],
-"classMR_1_1ConstBox__AffineXf2f.html#ac131d01ee1c826a17d6b1f79e88bdea3":[9,3,0,0,0,1134,8],
-"classMR_1_1ConstBox__AffineXf2f.html#acbaa32779b7000ccf0a6919dca721aed":[9,3,0,0,0,1134,4],
-"classMR_1_1ConstBox__AffineXf2f.html#accb96ea3ac37333bfe95be956e95e037":[9,3,0,0,0,1134,11]
+"classMR_1_1ConstBox__AffineXf2f.html#aa4962ba331d370c4ef3e830935de9051":[9,3,0,0,0,1134,17]
 };

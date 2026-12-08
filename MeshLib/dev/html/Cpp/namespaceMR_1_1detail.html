@@ -136,7 +136,7 @@ $(function(){initNavTree('namespaceMR_1_1detail.html','',''); });
 <a href="#typedef-members">Typedefs</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
-  <div class="headertitle"><div class="title">MR::detail Namespace Reference<div class="ingroups"><a class="el" href="group__GeneralGroup.html">GeneralGroup</a> &#124; <a class="el" href="group__MathGroup.html">Math group</a> &raquo; <a class="el" href="group__HighPrecisionGroup.html">High Precision</a> &#124; <a class="el" href="group__MathGroup.html">Math group</a></div></div></div>
+  <div class="headertitle"><div class="title">MR::detail Namespace Reference<div class="ingroups"><a class="el" href="group__GeneralGroup.html">GeneralGroup</a> &#124; <a class="el" href="group__MathGroup.html">Math group</a> &#124; <a class="el" href="group__MathGroup.html">Math group</a> &raquo; <a class="el" href="group__HighPrecisionGroup.html">High Precision</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
@@ -176,6 +176,17 @@ Functions</h2></td></tr>
 <tr class="memitem:ga40997e17f9eb79aaaf4e29357afe3370" id="r_ga40997e17f9eb79aaaf4e29357afe3370"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga40997e17f9eb79aaaf4e29357afe3370">mimallocNewN</a> (std::size_t count, std::size_t <a class="el" href="group__GeneralGroup.html#ga306ff1f62992b3eb33c446913b64188a">size</a>)</td></tr>
 <tr class="memitem:gab32953fc29375291584c951497d17ea6" id="r_gab32953fc29375291584c951497d17ea6"><td class="memItemLeft" align="right" valign="top">void *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gab32953fc29375291584c951497d17ea6">mimallocNewAligned</a> (std::size_t <a class="el" href="group__GeneralGroup.html#ga306ff1f62992b3eb33c446913b64188a">size</a>, std::size_t alignment)</td></tr>
 <tr class="memitem:ga64cf4cb8faf6a631347f4a980eaaec9b" id="r_ga64cf4cb8faf6a631347f4a980eaaec9b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga64cf4cb8faf6a631347f4a980eaaec9b">mimallocFree</a> (void *p) noexcept</td></tr>
+<tr class="memitem:a7b803e2b65628c2eced6789b761d27ae" id="r_a7b803e2b65628c2eced6789b761d27ae"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a7b803e2b65628c2eced6789b761d27ae template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b803e2b65628c2eced6789b761d27ae">atan2Float</a> (T yT, T xT)</td></tr>
+<tr class="memdesc:a7b803e2b65628c2eced6789b761d27ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">selections are written with 0/1 and +-1 factors from copysign instead of ?:, which can compile into mispredicted branches  <br /></td></tr>
+<tr class="memitem:a8fd51ad1c25420b06db8ca2184b1329c" id="r_a8fd51ad1c25420b06db8ca2184b1329c"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:a8fd51ad1c25420b06db8ca2184b1329c template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fd51ad1c25420b06db8ca2184b1329c">twoProd</a> (T a, T b, T &amp;p, T &amp;e)</td></tr>
+<tr class="memdesc:a8fd51ad1c25420b06db8ca2184b1329c"><td class="mdescLeft">&#160;</td><td class="mdescRight">a * b = p + e exactly  <br /></td></tr>
+<tr class="memitem:af4eb4377cf35e57692a450cf16954f00" id="r_af4eb4377cf35e57692a450cf16954f00"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:af4eb4377cf35e57692a450cf16954f00 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4eb4377cf35e57692a450cf16954f00">fastTwoSum</a> (T a, T b, T &amp;s, T &amp;e)</td></tr>
+<tr class="memdesc:af4eb4377cf35e57692a450cf16954f00"><td class="mdescLeft">&#160;</td><td class="mdescRight">a + b = s + e exactly if |a| &gt;= |b| or a == 0  <br /></td></tr>
+<tr class="memitem:aa61393a8d7824294b0e53d2e4e3147a2" id="r_aa61393a8d7824294b0e53d2e4e3147a2"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:aa61393a8d7824294b0e53d2e4e3147a2 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa61393a8d7824294b0e53d2e4e3147a2">atan2Double</a> (T yIn, T x)</td></tr>
 <tr class="memitem:a1c3d4f65be2335aa2156f777bfe33154" id="r_a1c3d4f65be2335aa2156f777bfe33154"><td class="memItemLeft" align="right" valign="top">constexpr std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c3d4f65be2335aa2156f777bfe33154">addCarry64</a> (std::uint64_t a, std::uint64_t b, std::uint64_t &amp;carry) noexcept</td></tr>
 <tr class="memdesc:a1c3d4f65be2335aa2156f777bfe33154"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns a + b + carry modulo 2^64, and replaces carry with the carry-out (0 or 1)  <br /></td></tr>
 <tr class="memitem:a7fc59c8caf263e5cec996db9f596920d" id="r_a7fc59c8caf263e5cec996db9f596920d"><td class="memItemLeft" align="right" valign="top">constexpr std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fc59c8caf263e5cec996db9f596920d">subBorrow64</a> (std::uint64_t a, std::uint64_t b, std::uint64_t &amp;borrow) noexcept</td></tr>
@@ -335,6 +346,92 @@ template&lt;std::int64_t M&gt; </div>
 
 </div>
 </div>
+<a id="aa61393a8d7824294b0e53d2e4e3147a2" name="aa61393a8d7824294b0e53d2e4e3147a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa61393a8d7824294b0e53d2e4e3147a2">&#9670;&#160;</a></span>atan2Double()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> T MR::detail::atan2Double </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>yIn</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>x</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>double atan2 below 1 ulp: the ratio and the final pi/4 multiple are carried as double-double; force-inlined because MSVC does not inline it into loops otherwise, which costs 10% there </p>
+<p>exact scaling by a power of 2 to mx in [1, 4), which keeps Dekker's split away from overflow; the max with DBL_MIN is for the largest exponent: a 64-bit integer clamp would stop GCC from vectorizing (no such SSE2 compare)</p>
+<p>atan(t) = pi/4 + atan((t-1)/(t+1)); 0 if x == y == 0</p>
+<p>numerator mn - big*mx = nh + nl</p>
+<p>denominator mx + big*mn = dh + dl</p>
+<p>x == y == 0</p>
+<p>t from the reciprocal is off by up to 1 ulp; the exact remainder gives the correction tl</p>
+<p>atan(t) = t + t * s * q(s) for |t| &lt;= tan(pi/8), relative error 1.3e-18</p>
+<p>atan'(t) = 1/(1+s) ~ 1-s for the small tl</p>
+<p>ng*pi + s3*( sw*pi/2 + s2*( big*pi/4 + r ) ) = K*pi/4 + S*r with integer K in 0..4 and S = +-1; double(pi/4) ends with three zero bits, so K * pi4hi is exact</p>
+<p>sw = 1 if y &gt; |x|</p>
+<p>ng = 1 if x &lt; 0</p>
+<p>|t| &lt;= tan(pi/8) &lt; pi/4</p>
+
+</div>
+</div>
+<a id="a7b803e2b65628c2eced6789b761d27ae" name="a7b803e2b65628c2eced6789b761d27ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b803e2b65628c2eced6789b761d27ae">&#9670;&#160;</a></span>atan2Float()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> T MR::detail::atan2Float </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>yT</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>xT</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>selections are written with 0/1 and +-1 factors from copysign instead of ?:, which can compile into mispredicted branches </p>
+<p>float atan2 computed in double: nearly correct rounding at no extra cost in scalar code </p>
+<p>infinities become FLT_MAX * 1e260, which gives the std::atan2 results for them (0, pi/2, pi/4, pi...); all in int32 bit patterns: GCC turns std::min with a constant and bool-&gt;double into branches, which stop vectorizing</p>
+<p>FLT_MAX</p>
+<p>iy - cy is 1 only for infinity</p>
+<p>atan(t) = pi/4 + atan((t-1)/(t+1)); 0 if x == y == 0</p>
+<p>x == y == 0</p>
+<p>atan(t) / t for |t| &lt;= tan(pi/8)</p>
+<p>sw = 1 if y &gt; |x|: pi/2 - r</p>
+<p>ng = 1 if x &lt; 0: pi - r</p>
+
+</div>
+</div>
 <a id="a642d79bba1a218c9810ee5a91c1362b9" name="a642d79bba1a218c9810ee5a91c1362b9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a642d79bba1a218c9810ee5a91c1362b9">&#9670;&#160;</a></span>doubleFromWords()</h2>
 
@@ -362,6 +459,41 @@ template&lt;std::int64_t M&gt; </div>
 </table>
 </div><div class="memdoc">
 <p>the nearest double to the two's-complement value in the n words at w, least significant first; see toDouble below for the guarantees, which this function alone provides for the whole family </p>
+
+</div>
+</div>
+<a id="af4eb4377cf35e57692a450cf16954f00" name="af4eb4377cf35e57692a450cf16954f00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4eb4377cf35e57692a450cf16954f00">&#9670;&#160;</a></span>fastTwoSum()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> void MR::detail::fastTwoSum </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>s</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>e</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a + b = s + e exactly if |a| &gt;= |b| or a == 0 </p>
 
 </div>
 </div>
@@ -1275,6 +1407,43 @@ template&lt;std::int64_t M&gt; </div>
 </div><div class="memdoc">
 
 <p>returns a - b - borrow modulo 2^64, and replaces borrow with the borrow-out (0 or 1) </p>
+
+</div>
+</div>
+<a id="a8fd51ad1c25420b06db8ca2184b1329c" name="a8fd51ad1c25420b06db8ca2184b1329c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8fd51ad1c25420b06db8ca2184b1329c">&#9670;&#160;</a></span>twoProd()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> void MR::detail::twoProd </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>b</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>p</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">T &amp;</td>          <td class="paramname"><span class="paramname"><em>e</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>a * b = p + e exactly </p>
+<p>Dekker's product; the arguments are small here, so the split cannot overflow</p>
+<p>2^27 + 1</p>
 
 </div>
 </div>

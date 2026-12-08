@@ -1,5 +1,11 @@
 var NAVTREEINDEX180 =
 {
+"structmeshlib_1_1VoxelBitSet.html#a84ea68af6f7e3cb1d85951dd46bcc338":[9,5,1,0,0,1734,20],
+"structmeshlib_1_1VoxelBitSet.html#a891db29345ec08807edced7e6faaa6ea":[9,5,0,0,0,1747,43],
+"structmeshlib_1_1VoxelBitSet.html#a891db29345ec08807edced7e6faaa6ea":[9,5,1,0,0,1734,43],
+"structmeshlib_1_1VoxelBitSet.html#a8c4e675fffec272a89edc20b70ad9908":[9,5,0,0,0,1747,57],
+"structmeshlib_1_1VoxelBitSet.html#a8c4e675fffec272a89edc20b70ad9908":[9,5,1,0,0,1734,57],
+"structmeshlib_1_1VoxelBitSet.html#a8c85c41b95b4837be774492bc4228b24":[9,5,0,0,0,1747,13],
 "structmeshlib_1_1VoxelBitSet.html#a8c85c41b95b4837be774492bc4228b24":[9,5,1,0,0,1734,13],
 "structmeshlib_1_1VoxelBitSet.html#a977141742e87f8bcc6ecb26ef7306a4f":[9,5,0,0,0,1747,8],
 "structmeshlib_1_1VoxelBitSet.html#a977141742e87f8bcc6ecb26ef7306a4f":[9,5,1,0,0,1734,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX180 =
 "structmeshlib_1_1VoxelsVolumeAccessor__MR__FunctionVolume.html#ae44e1e9d5a0c7bf7f2804d1f5b472a00":[9,5,1,0,0,1741,2],
 "structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html":[9,5,0,0,0,1755],
 "structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html":[9,5,1,0,0,1742],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#a3ea1b1bb47c871e21007d37675234278":[9,5,0,0,0,1755,1],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#a3ea1b1bb47c871e21007d37675234278":[9,5,1,0,0,1742,1],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#ab8ec5c3bc5a00a861072876496af5f62":[9,5,0,0,0,1755,2],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#ab8ec5c3bc5a00a861072876496af5f62":[9,5,1,0,0,1742,2],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#ac3c7905c957372e1df7c36894e3ad494":[9,5,0,0,0,1755,0],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#ac3c7905c957372e1df7c36894e3ad494":[9,5,1,0,0,1742,0],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolumeMinMax.html":[9,5,0,0,0,1756]
+"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#a3ea1b1bb47c871e21007d37675234278":[9,5,0,0,0,1755,1]
 };

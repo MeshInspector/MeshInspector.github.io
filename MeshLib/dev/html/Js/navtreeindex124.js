@@ -1,5 +1,10 @@
 var NAVTREEINDEX124 =
 {
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#ab23a5310f9311c0158c0a3d02c2d77aa":[9,4,1,0,1181,25],
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#ab85896241639ee830ab4ce1ef7c9789b":[9,4,1,0,1181,0],
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#abee19d21ee2a467e0203e72d31d34abe":[9,4,1,0,1181,29],
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#acdcdd4abf2b89c584df38326210a09e7":[9,4,1,0,1181,1],
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#ad1b18f7e19e5a40c74790d95f26bcefd":[9,4,1,0,1181,12],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#ad531f1d06a73e8f05ee8fe881b5fd36a":[9,4,1,0,1181,21],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#ae42b446201e4bccb68fa2ed029a982b2":[9,4,1,0,1181,4],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#aea65776a54263ab0f7d9bcd525ddf3b9":[9,4,1,0,1181,31],
@@ -244,10 +249,5 @@ var NAVTREEINDEX124 =
 "classstd__vector__MR__AffineXf3f.html":[9,4,1,0,1204],
 "classstd__vector__MR__AffineXf3f.html#a073d00e07ee0a64292c24b1c503afe18":[9,4,1,0,1204,1],
 "classstd__vector__MR__AffineXf3f.html#a134b0d82ef85ef3ad55b55463cc4a16f":[9,4,1,0,1204,4],
-"classstd__vector__MR__AffineXf3f.html#a1cad0c7e7e5f6c27518b503e769e9d19":[9,4,1,0,1204,24],
-"classstd__vector__MR__AffineXf3f.html#a1e3625a5f67522ead7b893d0d56ebeae":[9,4,1,0,1204,6],
-"classstd__vector__MR__AffineXf3f.html#a2b94820fbda652951c82afbb624fd36a":[9,4,1,0,1204,3],
-"classstd__vector__MR__AffineXf3f.html#a2d2e6b6a309fffb3f69f7a3ba602c375":[9,4,1,0,1204,0],
-"classstd__vector__MR__AffineXf3f.html#a41dc568d3aae836a030079e2c862719a":[9,4,1,0,1204,22],
-"classstd__vector__MR__AffineXf3f.html#a420bcc4ddebc66b80c235f52ec353791":[9,4,1,0,1204,7]
+"classstd__vector__MR__AffineXf3f.html#a1cad0c7e7e5f6c27518b503e769e9d19":[9,4,1,0,1204,24]
 };

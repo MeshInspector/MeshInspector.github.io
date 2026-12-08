@@ -1,5 +1,11 @@
 var NAVTREEINDEX161 =
 {
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#ab2af87955f85db2837ee20c2695f000a":[9,3,0,0,0,2003,6,1],
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#abd7c795158f6de08b4970e0d8058b628":[9,3,0,0,0,2003,6,3],
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#abe0d90be31b0c0bf151c7448dfd5893b":[9,3,0,0,0,2003,6,4],
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#ac57e1552d3c9ee11cd98a863cf7defe4":[9,3,0,0,0,2003,6,7],
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#ad731c3b0afeac78179b3b58ec5ab498a":[9,3,0,0,0,2003,6,6],
+"classMR_1_1VoxelsLoad_1_1DicomVolumeAsVdb.html":[9,3,0,0,0,2003,7],
 "classMR_1_1VoxelsLoad_1_1DicomVolumeAsVdb.html#a0f438afea011a2e92a9001fa49368d56":[9,3,0,0,0,2003,7,4],
 "classMR_1_1VoxelsLoad_1_1DicomVolumeAsVdb.html#a311a2140e4a3e0194b657cdd065f35c3":[9,3,0,0,0,2003,7,0],
 "classMR_1_1VoxelsLoad_1_1DicomVolumeAsVdb.html#a40dad51fa6e81737e341cf31cc20e6a3":[9,3,0,0,0,2003,7,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX161 =
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#aa1aad134aff0dcae9c13083a39a245de":[9,3,0,0,0,2020,6,5],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#aacef6ded7117e592c6a19078d77f6931":[9,3,0,0,0,2020,6,1],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#ac84edd9957b85c5628d8227863afb45a":[9,3,0,0,0,2020,6,9],
-"classMR_1_1WeightedShell_1_1ParametersMetric.html#aed23b668a2f6acf1cbcb446ce2c047c6":[9,3,0,0,0,2020,6,8],
-"classMR_1_1WeightedShell_1_1ParametersMetric.html#afe986ada87964990d7046bc7312d2a42":[9,3,0,0,0,2020,6,4],
-"classMR_1_1WeightedShell_1_1ParametersRegions.html":[9,3,0,0,0,2020,7],
-"classMR_1_1WeightedShell_1_1ParametersRegions.html#a03863c078de19ae327c2267bf49b1eea":[9,3,0,0,0,2020,7,12],
-"classMR_1_1WeightedShell_1_1ParametersRegions.html#a0ccaa4089b390f1d51deddee4d00808f":[9,3,0,0,0,2020,7,10],
-"classMR_1_1WeightedShell_1_1ParametersRegions.html#a15cf974de31ac65eb620225f6a17f918":[9,3,0,0,0,2020,7,1],
-"classMR_1_1WeightedShell_1_1ParametersRegions.html#a23c68804051fe40d4f602adfbb6b1337":[9,3,0,0,0,2020,7,7]
+"classMR_1_1WeightedShell_1_1ParametersMetric.html#aed23b668a2f6acf1cbcb446ce2c047c6":[9,3,0,0,0,2020,6,8]
 };

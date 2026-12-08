@@ -1,5 +1,11 @@
 var NAVTREEINDEX36 =
 {
+"classMR_1_1Const__BooleanPreCutResult.html#ac17fae34f5c872eb5b83ac587b28513b":[9,3,0,0,0,294,12],
+"classMR_1_1Const__BooleanPreCutResult.html#ac2528e2c7d51f2225833e15d9de32a38":[9,3,0,0,0,294,5],
+"classMR_1_1Const__BooleanPreCutResult.html#ac5f6336bbeea85c865a65960ed28fee9":[9,3,0,0,0,294,2],
+"classMR_1_1Const__BooleanPreCutResult.html#acf38ba3469d87aaee0fb3ea71ac2d972":[9,3,0,0,0,294,7],
+"classMR_1_1Const__BooleanPreCutResult.html#adc257265bd509ffbd0c26829991f94e5":[9,3,0,0,0,294,1],
+"classMR_1_1Const__BooleanPreCutResult.html#adc462e98edff664992f36e5cdd1b33a1":[9,3,0,0,0,294,4],
 "classMR_1_1Const__BooleanPreCutResult.html#aef06323af4de6938d398928ae4107023":[9,3,0,0,0,294,15],
 "classMR_1_1Const__BooleanPreCutResult.html#af0fd6e1ffa3b3e1f1edf8fbf531b45ba":[9,3,0,0,0,294,9],
 "classMR_1_1Const__BooleanPreCutResult.html#af3edb06a431e29bc41c6b6785708ce21":[9,3,0,0,0,294,11],
@@ -243,11 +249,5 @@ var NAVTREEINDEX36 =
 "classMR_1_1Const__Buffer__MRGraphEdgeId__MRGraphEdgeId.html#ac9600dfb297a7b252cc3f89ce60db047":[9,3,0,0,0,310,10],
 "classMR_1_1Const__Buffer__MRGraphEdgeId__MRGraphEdgeId.html#af04a64e9255e900182e436ebfd0b8eb0":[9,3,0,0,0,310,8],
 "classMR_1_1Const__Buffer__MRGraphEdgeId__MRGraphEdgeId.html#af466d59f5fed832be29694dac8885395":[9,3,0,0,0,310,2],
-"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html":[9,3,0,0,0,311],
-"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a10d5214fab73d7c760bb7e3f01f16dd1":[9,3,0,0,0,311,4],
-"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a3dbbd7db0abae78ef136fdc4b3dd679e":[9,3,0,0,0,311,2],
-"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a629a67a2467891e42e47b57e3372fa47":[9,3,0,0,0,311,14],
-"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a62c04e24d1594523b5a1b7b7054498ac":[9,3,0,0,0,311,8],
-"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a76b27810de4c3e380ec7cc57de72d5dc":[9,3,0,0,0,311,12],
-"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html#a828f268f9c3891585d833e6914971bb0":[9,3,0,0,0,311,13]
+"classMR_1_1Const__Buffer__MRGraphVertId__MRGraphVertId.html":[9,3,0,0,0,311]
 };

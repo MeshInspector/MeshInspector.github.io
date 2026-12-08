@@ -1,5 +1,12 @@
 var NAVTREEINDEX177 =
 {
+"std__shared__ptr__MR__ObjectPointsHolder_8h.html":[9,2,2,0,0,0,0,2,404],
+"std__shared__ptr__MR__ObjectPointsHolder_8h.html#a1672c686fbffa6ea438c62863812cb27":[9,2,2,0,0,0,0,2,404,0],
+"std__shared__ptr__MR__ObjectPointsHolder_8h.html#a1a89cd99e04115e3fd2046820a560e76":[9,2,2,0,0,0,0,2,404,13],
+"std__shared__ptr__MR__ObjectPointsHolder_8h.html#a1c756bec15bac33eba6d9007c7f1b5f3":[9,2,2,0,0,0,0,2,404,10],
+"std__shared__ptr__MR__ObjectPointsHolder_8h.html#a1fe61655d49675c84bbde06c75e29bd7":[9,2,2,0,0,0,0,2,404,16],
+"std__shared__ptr__MR__ObjectPointsHolder_8h.html#a2085547b2f7896677cd3da21c3b4f49f":[9,2,2,0,0,0,0,2,404,20],
+"std__shared__ptr__MR__ObjectPointsHolder_8h.html#a2383e6ca8314a160d0ca701d326cc611":[9,2,2,0,0,0,0,2,404,15],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#a37d98217b384655bdf1b1666c2a94826":[9,2,2,0,0,0,0,2,404,17],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#a3f6f7ea3cb9d6569298b5672b07a374c":[9,2,2,0,0,0,0,2,404,12],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#a482a1a625cf9355181de5610ec3b12dd":[9,2,2,0,0,0,0,2,404,19],
@@ -242,12 +249,5 @@ var NAVTREEINDEX177 =
 "std__shared__ptr__MR__PointCloud_8h.html#a2ecc386035687cfd70785514893b9c84":[9,2,2,0,0,0,0,2,412,5],
 "std__shared__ptr__MR__PointCloud_8h.html#a47d4e330b326002b61503bd7c63a4b28":[9,2,2,0,0,0,0,2,412,19],
 "std__shared__ptr__MR__PointCloud_8h.html#a50bb983b16d12546ac3d0ebc24177f39":[9,2,2,0,0,0,0,2,412,10],
-"std__shared__ptr__MR__PointCloud_8h.html#a53a2a242abebc5eae3843c17896a7928":[9,2,2,0,0,0,0,2,412,4],
-"std__shared__ptr__MR__PointCloud_8h.html#a634276b01dff98c7b3d26d0f8e29368b":[9,2,2,0,0,0,0,2,412,18],
-"std__shared__ptr__MR__PointCloud_8h.html#a6f485bee4002ee362ee27d5f11f78266":[9,2,2,0,0,0,0,2,412,17],
-"std__shared__ptr__MR__PointCloud_8h.html#a73eb9ddc8e0bc3537ce6fdf53f6e6a30":[9,2,2,0,0,0,0,2,412,13],
-"std__shared__ptr__MR__PointCloud_8h.html#a74dbb7fa2b16738b8b18081f5828c0f6":[9,2,2,0,0,0,0,2,412,2],
-"std__shared__ptr__MR__PointCloud_8h.html#a8745d41b9f72ed2dcfb319abd96870ab":[9,2,2,0,0,0,0,2,412,1],
-"std__shared__ptr__MR__PointCloud_8h.html#a9e24d9d39ee77fa61b0e7803e41b67aa":[9,2,2,0,0,0,0,2,412,16],
-"std__shared__ptr__MR__PointCloud_8h.html#ac34684284bc99935c4b60616b89c870c":[9,2,2,0,0,0,0,2,412,3]
+"std__shared__ptr__MR__PointCloud_8h.html#a53a2a242abebc5eae3843c17896a7928":[9,2,2,0,0,0,0,2,412,4]
 };

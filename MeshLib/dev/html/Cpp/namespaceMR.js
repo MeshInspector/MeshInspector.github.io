@@ -1996,6 +1996,7 @@ var namespaceMR =
     [ "asString", "group__BasicGroup.html#gae19e95b1a9a0a6b0a74848dc36d9f863", null ],
     [ "asU8String", "group__BasicGroup.html#ga37f4340272986dcbde4f0fb5503a0912", null ],
     [ "asU8String", "group__BasicGroup.html#gaa010d1f339c974fa6ff486c6cad89c7d", null ],
+    [ "atan2", "group__MathGroup.html#ga143795a9ddcc943e6415bfae0ca114dd", null ],
     [ "autoOrientLocalTriangulations", "group__GeneralGroup.html#gadb594f27c4b0102d6c539ec19902b9a8", null ],
     [ "averageEdgeLength", "group__GeneralGroup.html#gaeff342b2f43c1fca2cc91870988288e8", null ],
     [ "Ball< float >", "group__GeneralGroup.html#ga3e462fecbd9d1141926d1ac58bd0b764", null ],

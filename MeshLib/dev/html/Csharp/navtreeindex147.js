@@ -1,5 +1,11 @@
 var NAVTREEINDEX147 =
 {
+"classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a1b598ea0c21cc5d089866bc35cbda740":[9,3,0,0,0,1844,19],
+"classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a2772b5e0ef96b96b3607cdab2a898f66":[9,3,0,0,0,1844,22],
+"classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a29260bb301dc323de75b0d06c443d3f4":[9,3,0,0,0,1844,7],
+"classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a2d19f7c1ae2789c7b4b6449bf5487440":[9,3,0,0,0,1844,8],
+"classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a314cdb569a1b75e18e746290d7f98cb6":[9,3,0,0,0,1844,34],
+"classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a356a7b6a545458d2d5892581091e1da8":[9,3,0,0,0,1844,15],
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a35c7275d8e430b3176791b369d9bada0":[9,3,0,0,0,1844,6],
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a3c220c4f18e21db8562b6f15769cc6e6":[9,3,0,0,0,1844,14],
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a3ee5142fc0633a604311caac87b5bb3e":[9,3,0,0,0,1844,33],
@@ -243,11 +249,5 @@ var NAVTREEINDEX147 =
 "classMR_1_1UndirectedEdgeSetBitIterator.html#a9b1a1aa02b3be65b3af062d8898cbf2d":[9,3,0,0,0,1855,0],
 "classMR_1_1UndirectedEdgeSetBitIterator.html#ac7a3fcf0989bcd598837def1ba22e884":[9,3,0,0,0,1855,1],
 "classMR_1_1UndirectedEdgeSetBitIterator.html#aca5fcfdf42a09a6ad3d8d7b9ff5ff204":[9,3,0,0,0,1855,5],
-"classMR_1_1UndirectedEdgeSetBitIterator.html#adbcbf6a3a24d0e6d2d78d46e8774915e":[9,3,0,0,0,1855,6],
-"classMR_1_1UndirectedEdgeUndirectedEdge.html":[9,3,0,0,0,1856],
-"classMR_1_1UndirectedEdgeUndirectedEdge.html#a0cd51293bf36075a34ce50abb426b91c":[9,3,0,0,0,1856,4],
-"classMR_1_1UndirectedEdgeUndirectedEdge.html#a285e8092d1ceb14d6c242949b9aed61a":[9,3,0,0,0,1856,1],
-"classMR_1_1UndirectedEdgeUndirectedEdge.html#a5a69c50a06dde7621cc885677c92a76d":[9,3,0,0,0,1856,3],
-"classMR_1_1UndirectedEdgeUndirectedEdge.html#a66a631be0176d0a43027a995b82c7175":[9,3,0,0,0,1856,6],
-"classMR_1_1UndirectedEdgeUndirectedEdge.html#a91d5cf0a9113a9d57b38098fe5b5ac73":[9,3,0,0,0,1856,2]
+"classMR_1_1UndirectedEdgeSetBitIterator.html#adbcbf6a3a24d0e6d2d78d46e8774915e":[9,3,0,0,0,1855,6]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX208 =
 {
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#a9418959e87d3646ff6e800f73b9c3aae":[9,5,1,0,0,1165,1],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#a9bf1fecff31870faf5a14e9f1bbb34d9":[9,5,0,0,0,1178,4],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#a9bf1fecff31870faf5a14e9f1bbb34d9":[9,5,1,0,0,1165,4],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#aabd39d3919ab76df9efdbeb5df97fe5e":[9,5,0,0,0,1178,2],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#aabd39d3919ab76df9efdbeb5df97fe5e":[9,5,1,0,0,1165,2],
+"structmeshlib_1_1std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#aca3f318dbf705f62b3e4569e84671506":[9,5,0,0,0,1178,3],
 "structmeshlib_1_1std__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#aca3f318dbf705f62b3e4569e84671506":[9,5,1,0,0,1165,3],
 "structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html":[9,5,0,0,0,1179],
 "structmeshlib_1_1std__pair__MR__UndirectedEdgeId__bool.html":[9,5,1,0,0,1166],
@@ -243,11 +249,5 @@ var NAVTREEINDEX208 =
 "structmeshlib_1_1std__pair__const__MR__VertId__MR__VertPathInfo.html#a13f745e8778505bd208263f9b211ddb9":[9,5,1,0,0,1147,1],
 "structmeshlib_1_1std__pair__const__MR__VertId__MR__VertPathInfo.html#a8fc41ea46af11c347cc14d7548e70811":[9,5,0,0,0,1160,0],
 "structmeshlib_1_1std__pair__const__MR__VertId__MR__VertPathInfo.html#a8fc41ea46af11c347cc14d7548e70811":[9,5,1,0,0,1147,0],
-"structmeshlib_1_1std__pair__const__MR__VertId__MR__VertPathInfo.html#a9519367ca97889cebc380dadad9ff4fe":[9,5,0,0,0,1160,2],
-"structmeshlib_1_1std__pair__const__MR__VertId__MR__VertPathInfo.html#a9519367ca97889cebc380dadad9ff4fe":[9,5,1,0,0,1147,2],
-"structmeshlib_1_1std__pair__const__MR__VertId__float.html":[9,5,0,0,0,1157],
-"structmeshlib_1_1std__pair__const__MR__VertId__float.html":[9,5,1,0,0,1144],
-"structmeshlib_1_1std__pair__const__MR__VertId__float.html#a00135bdc87ad6db40630c98a4176a9e4":[9,5,0,0,0,1157,0],
-"structmeshlib_1_1std__pair__const__MR__VertId__float.html#a00135bdc87ad6db40630c98a4176a9e4":[9,5,1,0,0,1144,0],
-"structmeshlib_1_1std__pair__const__MR__VertId__float.html#a6cb51fbd1c2750419b675e3a2a359622":[9,5,0,0,0,1157,2]
+"structmeshlib_1_1std__pair__const__MR__VertId__MR__VertPathInfo.html#a9519367ca97889cebc380dadad9ff4fe":[9,5,0,0,0,1160,2]
 };

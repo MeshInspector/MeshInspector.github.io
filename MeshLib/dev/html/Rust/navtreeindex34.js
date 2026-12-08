@@ -1,5 +1,11 @@
 var NAVTREEINDEX34 =
 {
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ab706778251d8e1fa0ffed2d943d4850a":[9,5,0,0,0,150,3],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ab706778251d8e1fa0ffed2d943d4850a":[9,5,1,0,0,137,3],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ac4b3f71310b6753e35de2e928106e850":[9,5,0,0,0,150,11],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ac4b3f71310b6753e35de2e928106e850":[9,5,1,0,0,137,11],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#acf16b686500f5e79e1f69278aeae2ba5":[9,5,0,0,0,150,8],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#acf16b686500f5e79e1f69278aeae2ba5":[9,5,1,0,0,137,8],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#af6edd4b6023b69c2d9635432d331b48e":[9,5,0,0,0,150,5],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#af6edd4b6023b69c2d9635432d331b48e":[9,5,1,0,0,137,5],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html":[9,5,0,0,0,151],
@@ -243,11 +249,5 @@ var NAVTREEINDEX34 =
 "structmeshlib_1_1Buffer__unsigned__char.html#ae8e97db5729ca5e1c780713196ca6281":[9,5,0,0,0,157,9],
 "structmeshlib_1_1Buffer__unsigned__char.html#ae8e97db5729ca5e1c780713196ca6281":[9,5,1,0,0,144,9],
 "structmeshlib_1_1BypassDirection.html":[9,5,0,0,0,158],
-"structmeshlib_1_1BypassDirection.html":[9,5,1,0,0,145],
-"structmeshlib_1_1CNCMachineSettings.html":[9,5,0,0,0,208],
-"structmeshlib_1_1CNCMachineSettings.html":[9,5,1,0,0,195],
-"structmeshlib_1_1CNCMachineSettings.html#a1a8d81d4409368fe2725f154883f9f6e":[9,5,0,0,0,208,11],
-"structmeshlib_1_1CNCMachineSettings.html#a1a8d81d4409368fe2725f154883f9f6e":[9,5,1,0,0,195,11],
-"structmeshlib_1_1CNCMachineSettings.html#a31cffd6aa4a0e6d260a1602f15514452":[9,5,0,0,0,208,7],
-"structmeshlib_1_1CNCMachineSettings.html#a31cffd6aa4a0e6d260a1602f15514452":[9,5,1,0,0,195,7]
+"structmeshlib_1_1BypassDirection.html":[9,5,1,0,0,145]
 };

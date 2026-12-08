@@ -1,5 +1,11 @@
 var NAVTREEINDEX152 =
 {
+"classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a614f6a6d2e2d96bc89ffe72b06acb720":[9,3,0,0,0,1915,2],
+"classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a6279de622bddf525739a7302e236dcea":[9,3,0,0,0,1915,17],
+"classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a74b22f501768b91703c623c31fe6e15f":[9,3,0,0,0,1915,5],
+"classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a80836698a98ffba0d7b6e64172fabaec":[9,3,0,0,0,1915,16],
+"classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a8105352dab376215574c500c94004591":[9,3,0,0,0,1915,26],
+"classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a90de1db03abaab916bede4d8ed8ee3d1":[9,3,0,0,0,1915,27],
 "classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a955e3a2bf035c1ff0b2dd18b8d735e78":[9,3,0,0,0,1915,7],
 "classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#a9b71da7d5ed7c6ea4e0f958458ea40e7":[9,3,0,0,0,1915,23],
 "classMR_1_1Vector__MRGraphEdgeId__MRGraphEdgeId.html#aa5c451728af37c158f386894d6ed3604":[9,3,0,0,0,1915,25],
@@ -243,11 +249,5 @@ var NAVTREEINDEX152 =
 "classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#ad8b14f1e0c846cd3bc6cd61da2bad032":[9,3,0,0,0,1923,20],
 "classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#aebde8c50190cd8e45c88df3f116bbb84":[9,3,0,0,0,1923,12],
 "classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#af0ab3b5469342cfc26cf8bb23b03285d":[9,3,0,0,0,1923,6],
-"classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#af5d9ca4b80dc4ac531aa810e4602135e":[9,3,0,0,0,1923,22],
-"classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#afcf20a47ddf2c4f0d52c36fc415c7967":[9,3,0,0,0,1923,11],
-"classMR_1_1Vector__MRMeshOrPointsXf__MRObjId.html":[9,3,0,0,0,1924],
-"classMR_1_1Vector__MRMeshOrPointsXf__MRObjId.html#a195dc26a5f42190f8592a9a3c5ffb308":[9,3,0,0,0,1924,17],
-"classMR_1_1Vector__MRMeshOrPointsXf__MRObjId.html#a25102edbe0ae06b51573802e7c1457de":[9,3,0,0,0,1924,23],
-"classMR_1_1Vector__MRMeshOrPointsXf__MRObjId.html#a29b9c8a2b8662d7906af00e9b4575741":[9,3,0,0,0,1924,21],
-"classMR_1_1Vector__MRMeshOrPointsXf__MRObjId.html#a2fabbe402df89d6f8dcc67fb7ba91f4b":[9,3,0,0,0,1924,20]
+"classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#af5d9ca4b80dc4ac531aa810e4602135e":[9,3,0,0,0,1923,22]
 };

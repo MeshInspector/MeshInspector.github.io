@@ -1,5 +1,10 @@
 var NAVTREEINDEX126 =
 {
+"classstd__vector__MR__CNCMachineSettings__RotationAxisName.html#aff2056acbe3598748843fe16dd93a81e":[9,4,1,0,1213,20],
+"classstd__vector__MR__Color.html":[9,4,1,0,1214],
+"classstd__vector__MR__Color.html#a11cfe03d30f1af9daf92de67c7d0a469":[9,4,1,0,1214,17],
+"classstd__vector__MR__Color.html#a150eab210daf1376364bdbc247f5f83e":[9,4,1,0,1214,25],
+"classstd__vector__MR__Color.html#a1ff94c6e77da7ba4e923a0f5452b8588":[9,4,1,0,1214,20],
 "classstd__vector__MR__Color.html#a3a75410cf94b4d7241328bc3451c89bb":[9,4,1,0,1214,11],
 "classstd__vector__MR__Color.html#a3d1dbe296e5adbde7f7da1cd1e032400":[9,4,1,0,1214,10],
 "classstd__vector__MR__Color.html#a3e612eec4cfa2820d1b8906505c4aed7":[9,4,1,0,1214,23],
@@ -244,10 +249,5 @@ var NAVTREEINDEX126 =
 "classstd__vector__MR__EdgePointPair.html#ab249cb6c04dffce928c9dfcf16fe2309":[9,4,1,0,1223,21],
 "classstd__vector__MR__EdgePointPair.html#ae28cf84d114f9091912e6970a7e67c1c":[9,4,1,0,1223,3],
 "classstd__vector__MR__EdgePointPair.html#af3a6b3a1c362b5be5bb47bc9c86d09ba":[9,4,1,0,1223,13],
-"classstd__vector__MR__EdgePointPair.html#af4e9c3adf4b143771307b5e65d631200":[9,4,1,0,1223,6],
-"classstd__vector__MR__EdgePointPair.html#afa1a238904b5585a957ba9a01e952252":[9,4,1,0,1223,12],
-"classstd__vector__MR__EdgeSegment.html":[9,4,1,0,1224],
-"classstd__vector__MR__EdgeSegment.html#a01abec0313d4c628e623b2544877fd15":[9,4,1,0,1224,6],
-"classstd__vector__MR__EdgeSegment.html#a03ad2ef04404d4de749e8ad8c96c9841":[9,4,1,0,1224,7],
-"classstd__vector__MR__EdgeSegment.html#a06489744bcbd85a4f095bf2f88490b46":[9,4,1,0,1224,5]
+"classstd__vector__MR__EdgePointPair.html#af4e9c3adf4b143771307b5e65d631200":[9,4,1,0,1223,6]
 };

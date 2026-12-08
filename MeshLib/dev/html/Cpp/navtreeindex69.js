@@ -1,5 +1,12 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html":[9,0,2,0,1,7,10,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#a4e2480a0595f86ed76d23eaf54937085":[9,0,1,0,1,18,10,0,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#a4e2480a0595f86ed76d23eaf54937085":[9,0,2,0,1,7,10,0,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#abef55d08e12e74ed849345c2dc54cf34":[9,0,1,0,1,18,10,0,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#abef55d08e12e74ed849345c2dc54cf34":[9,0,2,0,1,7,10,0,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html":[9,0,1,0,1,18,10,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html":[9,0,2,0,1,7,10,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a17831741c05ccdf8eb71b79f1239dd82":[9,0,1,0,1,18,10,1,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a17831741c05ccdf8eb71b79f1239dd82":[9,0,2,0,1,7,10,1,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a23c806d42e41fad352f5eb6862a3505a":[9,0,1,0,1,18,10,1,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1Mcp_1_1Server_1_1Params.html":[9,0,2,0,1,10,1,0],
 "structMR_1_1Mcp_1_1Server_1_1Params.html#a0e68cc6febfbc4ba9d3476926b5a0b9e":[9,0,1,0,1,23,1,0,1],
 "structMR_1_1Mcp_1_1Server_1_1Params.html#a0e68cc6febfbc4ba9d3476926b5a0b9e":[9,0,2,0,1,10,1,0,1],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a1b10c4eacad93eb635abd96e90d589a3":[9,0,1,0,1,23,1,0,2],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a1b10c4eacad93eb635abd96e90d589a3":[9,0,2,0,1,10,1,0,2],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a479b3030c97430bbda1df708db934180":[9,0,1,0,1,23,1,0,0],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a479b3030c97430bbda1df708db934180":[9,0,2,0,1,10,1,0,0],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a625291c626b9b11ba1bb9f26bf16b096":[9,0,1,0,1,23,1,0,3],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a625291c626b9b11ba1bb9f26bf16b096":[9,0,2,0,1,10,1,0,3],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a8ffc749a3e333b5f1eb3a02f21c78c30":[9,0,1,0,1,23,1,0,5],
-"structMR_1_1Mcp_1_1Server_1_1Params.html#a8ffc749a3e333b5f1eb3a02f21c78c30":[9,0,2,0,1,10,1,0,5]
+"structMR_1_1Mcp_1_1Server_1_1Params.html#a1b10c4eacad93eb635abd96e90d589a3":[9,0,1,0,1,23,1,0,2]
 };

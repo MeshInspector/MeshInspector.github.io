@@ -1,5 +1,11 @@
 var NAVTREEINDEX38 =
 {
+"classMR_1_1Const__CNCMachineSettings.html#a9e44b4f5d7dada9588191e6f4660697d":[9,3,0,0,0,373,4],
+"classMR_1_1Const__CNCMachineSettings.html#ab6b8f2fb1d5a02ca7a4f722c9bb4564b":[9,3,0,0,0,373,8],
+"classMR_1_1Const__CNCMachineSettings.html#ad10baedf4aeab435b20a77c80609b9bf":[9,3,0,0,0,373,11],
+"classMR_1_1Const__CNCMachineSettings.html#adac848440e55dd7f1e81119c82fa739a":[9,3,0,0,0,373,10],
+"classMR_1_1Const__CNCMachineSettings.html#adb2c2c37f93c216bfadeee4a0abcfd37":[9,3,0,0,0,373,3],
+"classMR_1_1Const__CNCMachineSettings.html#af2824d9cd018a0ecedba27c811d34f9f":[9,3,0,0,0,373,12],
 "classMR_1_1Const__CameraPointsTriangulationSettings.html":[9,3,0,0,0,326],
 "classMR_1_1Const__CameraPointsTriangulationSettings.html#a00d330d7976a458d56bbd26ad1c82d38":[9,3,0,0,0,326,9],
 "classMR_1_1Const__CameraPointsTriangulationSettings.html#a0a377ba24f0c1b643898d57ce0f0fc14":[9,3,0,0,0,326,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX38 =
 "classMR_1_1Const__ChangeMeshUVCoordsAction.html#a35a8739d63d19731df1085e557704f2c":[9,3,0,0,0,343,6],
 "classMR_1_1Const__ChangeMeshUVCoordsAction.html#a51f0764dd60ba0b7a4ff55476968e6f4":[9,3,0,0,0,343,4],
 "classMR_1_1Const__ChangeMeshUVCoordsAction.html#a61c188607bd4e9e958a27f2a082ba953":[9,3,0,0,0,343,11],
-"classMR_1_1Const__ChangeMeshUVCoordsAction.html#a77a64dc62a63e22d240ea84b9d691060":[9,3,0,0,0,343,2],
-"classMR_1_1Const__ChangeMeshUVCoordsAction.html#a8af455ca2e6af2a30bd3588d61b96a3c":[9,3,0,0,0,343,10],
-"classMR_1_1Const__ChangeMeshUVCoordsAction.html#a91bedd4ade53b0df2b6e1bf82568d03f":[9,3,0,0,0,343,3],
-"classMR_1_1Const__ChangeMeshUVCoordsAction.html#ab30df7e5dfb25337f992ed0f649b4fa8":[9,3,0,0,0,343,0],
-"classMR_1_1Const__ChangeMeshUVCoordsAction.html#ab390a2ac340fcdee12ee899e38e51878":[9,3,0,0,0,343,9],
-"classMR_1_1Const__ChangeMeshUVCoordsAction.html#acb7d56ecf60e6ee88177361a7b282ff7":[9,3,0,0,0,343,7],
-"classMR_1_1Const__ChangeMeshUVCoordsAction.html#adde5b5866b19437f50678e9890139f7b":[9,3,0,0,0,343,5]
+"classMR_1_1Const__ChangeMeshUVCoordsAction.html#a77a64dc62a63e22d240ea84b9d691060":[9,3,0,0,0,343,2]
 };

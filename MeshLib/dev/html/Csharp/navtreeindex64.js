@@ -1,5 +1,11 @@
 var NAVTREEINDEX64 =
 {
+"classMR_1_1Const__MultiRayMeshIntersectResult.html#adb26b7f987a9e0bc3ae56f3013ed7632":[9,3,0,0,0,660,8],
+"classMR_1_1Const__MultiRayMeshIntersectResult.html#adb41c6e109e72b4b2571061d0b081bb3":[9,3,0,0,0,660,9],
+"classMR_1_1Const__MultiRayMeshIntersectResult.html#afb278623a519da5c90dff265837ae7af":[9,3,0,0,0,660,7],
+"classMR_1_1Const__MultiRayMeshIntersectResult.html#afdddec1a71aae97e50e4c8a9185f614c":[9,3,0,0,0,660,13],
+"classMR_1_1Const__MultiwayAligningTransform.html":[9,3,0,0,0,661],
+"classMR_1_1Const__MultiwayAligningTransform.html#a268a750747b13031ddb55f0d25faddb1":[9,3,0,0,0,661,5],
 "classMR_1_1Const__MultiwayAligningTransform.html#a61d663328bb2d436a672a348bd7667cd":[9,3,0,0,0,661,2],
 "classMR_1_1Const__MultiwayAligningTransform.html#a61d672bd8ae895e6e06bc0a6a393d4a3":[9,3,0,0,0,661,8],
 "classMR_1_1Const__MultiwayAligningTransform.html#a624bf1ff1a1568c133ebb6fbe6ae9bcf":[9,3,0,0,0,661,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX64 =
 "classMR_1_1Const__NoDefInit__MREdgeId.html#ae5dc717bb92a5290d6a32ea9881662d3":[9,3,0,0,0,688,12],
 "classMR_1_1Const__NoDefInit__MREdgeId.html#aeae1f42e455b41341ae4241cec3240ba":[9,3,0,0,0,688,11],
 "classMR_1_1Const__NoDefInit__MREdgeId.html#af29a79bdc89df964ea94f6b5cd5aefe7":[9,3,0,0,0,688,4],
-"classMR_1_1Const__NoDefInit__MREdgeId.html#afaa7b06ddc868067d38fffcc5a6a5bf7":[9,3,0,0,0,688,19],
-"classMR_1_1Const__NoDefInit__MRFaceId.html":[9,3,0,0,0,689],
-"classMR_1_1Const__NoDefInit__MRFaceId.html#a13eb7bc13380dba4ce5af66578bf9d6a":[9,3,0,0,0,689,3],
-"classMR_1_1Const__NoDefInit__MRFaceId.html#a2295ffd34ce273add1fa570e379cb887":[9,3,0,0,0,689,9],
-"classMR_1_1Const__NoDefInit__MRFaceId.html#a2425032ca2db56dcd643cd86616af6ee":[9,3,0,0,0,689,1],
-"classMR_1_1Const__NoDefInit__MRFaceId.html#a3106c533306fc89b5fc0a8fe9a6ec6a5":[9,3,0,0,0,689,0],
-"classMR_1_1Const__NoDefInit__MRFaceId.html#a34414d6a0544a1f706dde2403af26791":[9,3,0,0,0,689,4]
+"classMR_1_1Const__NoDefInit__MREdgeId.html#afaa7b06ddc868067d38fffcc5a6a5bf7":[9,3,0,0,0,688,19]
 };

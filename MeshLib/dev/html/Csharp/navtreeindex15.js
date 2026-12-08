@@ -1,5 +1,11 @@
 var NAVTREEINDEX15 =
 {
+"classMR_1_1BestFitParabolaf.html#adf33dc76211e05f2a3c914beaaa96b32":[9,3,0,0,0,47,4],
+"classMR_1_1BestFitParabolaf.html#afbcaca824ae91bcfbcd43b02ab8db432":[9,3,0,0,0,47,3],
+"classMR_1_1BitSet.html":[9,3,0,0,0,48],
+"classMR_1_1BitSet.html#a009c9053c312e423c8654ad8eda49a3f":[9,3,0,0,0,48,29],
+"classMR_1_1BitSet.html#a080895da5751a312ecacfd41528d37d4":[9,3,0,0,0,48,25],
+"classMR_1_1BitSet.html#a0c4e2027e4ac77fcc1b56eaf6909f2ff":[9,3,0,0,0,48,10],
 "classMR_1_1BitSet.html#a0db32d794751115b8870bb93a92150e1":[9,3,0,0,0,48,34],
 "classMR_1_1BitSet.html#a0f32e3425a37e736e2bcb98238bc2db3":[9,3,0,0,0,48,9],
 "classMR_1_1BitSet.html#a2ad37fba8d5afd1f0d3c58022d14bbcd":[9,3,0,0,0,48,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX15 =
 "classMR_1_1Box__Box3d.html#a147e038485c0995175ee76acdaf583fc":[9,3,0,0,0,92,10],
 "classMR_1_1Box__Box3d.html#a17abb45424a0600313db6b656714d0bb":[9,3,0,0,0,92,1],
 "classMR_1_1Box__Box3d.html#a1a62fafdf725635cc3a060b1d5a2a931":[9,3,0,0,0,92,5],
-"classMR_1_1Box__Box3d.html#a462885e0968f7f522eaf2e10a2ff37d5":[9,3,0,0,0,92,0],
-"classMR_1_1Box__Box3d.html#a5604b3189d13c071327f7ac3721aae1c":[9,3,0,0,0,92,6],
-"classMR_1_1Box__Box3d.html#a56c155aee9c8a7ee7ec899784743daf6":[9,3,0,0,0,92,9],
-"classMR_1_1Box__Box3d.html#aac9172dd93695a25a150a55feb3c9c85":[9,3,0,0,0,92,2],
-"classMR_1_1Box__Box3d.html#ac2c76487de73e7bc60a00822918db513":[9,3,0,0,0,92,7],
-"classMR_1_1Box__Box3d.html#ac822221ab537294a636b0bb557c06a5b":[9,3,0,0,0,92,11],
-"classMR_1_1Box__Box3d.html#adf044b7c0223658dcba84c3b7320eff7":[9,3,0,0,0,92,3]
+"classMR_1_1Box__Box3d.html#a462885e0968f7f522eaf2e10a2ff37d5":[9,3,0,0,0,92,0]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX205 =
 {
+"structMR__GraphVertId.html#af778bf9a44503915cd6dda7e7d09acc7":[9,2,1,0,21,0],
+"structMR__LocaleDomainId.html":[9,2,1,0,22],
+"structMR__LocaleDomainId.html#a8a2ced44aea1d046c7594287d82d9d25":[9,2,1,0,22,0],
+"structMR__Matrix2b.html":[9,2,1,0,23],
+"structMR__Matrix2b.html#a6b666f1ef04efd81c799779bffe772e5":[9,2,1,0,23,1],
+"structMR__Matrix2b.html#ae8fcb61b6e7f60d03f75fd88aac45833":[9,2,1,0,23,0],
+"structMR__Matrix2d.html":[9,2,1,0,24],
 "structMR__Matrix2d.html#a3cd6db01cb1e22c79f603e4a81e94011":[9,2,1,0,24,0],
 "structMR__Matrix2d.html#ad94dda79ed82546495459108b665ab4e":[9,2,1,0,24,1],
 "structMR__Matrix2f.html":[9,2,1,0,25],

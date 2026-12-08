@@ -1,5 +1,11 @@
 var NAVTREEINDEX129 =
 {
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a56ca2031790231b82043147c3a632044":[9,5,1,0,0,934,1],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a594fcb7f1b3d972e2d921468cb5ab020":[9,5,0,0,0,947,31],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a594fcb7f1b3d972e2d921468cb5ab020":[9,5,1,0,0,934,31],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a62e70b51699a67a1845fd84a0fdd5469":[9,5,0,0,0,947,6],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a62e70b51699a67a1845fd84a0fdd5469":[9,5,1,0,0,934,6],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a637250f1eed5ea014d0b6a993dc9d651":[9,5,0,0,0,947,15],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a637250f1eed5ea014d0b6a993dc9d651":[9,5,1,0,0,934,15],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a63dc8acf3ccd3ac3de946d26dff06848":[9,5,0,0,0,947,13],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#a63dc8acf3ccd3ac3de946d26dff06848":[9,5,1,0,0,934,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX129 =
 "structmeshlib_1_1SimpleSegmentBdData.html#a6f660e1a35dfd050665b82f27f8cc247":[9,5,1,0,0,944,3],
 "structmeshlib_1_1SimpleSegmentBdData.html#a870637139f825b4b80a7708a0a2db778":[9,5,0,0,0,957,6],
 "structmeshlib_1_1SimpleSegmentBdData.html#a870637139f825b4b80a7708a0a2db778":[9,5,1,0,0,944,6],
-"structmeshlib_1_1SimpleSegmentBdData.html#a89e989060e34b81f9d9c753837195aa7":[9,5,0,0,0,957,7],
-"structmeshlib_1_1SimpleSegmentBdData.html#a89e989060e34b81f9d9c753837195aa7":[9,5,1,0,0,944,7],
-"structmeshlib_1_1SimpleSegmentBdData.html#aa7d32ac3bed59f023c4c28d738c966da":[9,5,0,0,0,957,5],
-"structmeshlib_1_1SimpleSegmentBdData.html#aa7d32ac3bed59f023c4c28d738c966da":[9,5,1,0,0,944,5],
-"structmeshlib_1_1SimpleSegmentData.html":[9,5,0,0,0,958],
-"structmeshlib_1_1SimpleSegmentData.html":[9,5,1,0,0,945],
-"structmeshlib_1_1SimpleSegmentData.html#a66d3d0a5b29b7a7e899c5c25ddcd5667":[9,5,0,0,0,958,2]
+"structmeshlib_1_1SimpleSegmentBdData.html#a89e989060e34b81f9d9c753837195aa7":[9,5,0,0,0,957,7]
 };

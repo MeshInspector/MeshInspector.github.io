@@ -1,5 +1,10 @@
 var NAVTREEINDEX77 =
 {
+"classTriPointf.html#a231cd56a59749b645890eea69b3e82bc":[9,4,1,0,1435,5],
+"classTriPointf.html#a460cc1f2f3dd1e6a766b3e436626d0f8":[9,4,1,0,1435,9],
+"classTriPointf.html#a463601a7d9f1dc08b6ed08fb0b992a6a":[9,4,1,0,1435,11],
+"classTriPointf.html#a51fe5407e3b9feaa767d2dd0f55caa09":[9,4,1,0,1435,8],
+"classTriPointf.html#a5bb4d21b8b9f967d9646045bdfe56abb":[9,4,1,0,1435,2],
 "classTriPointf.html#a62cf3b52b59f802cb73a1326642ade8e":[9,4,1,0,1435,1],
 "classTriPointf.html#a7c05cba44e4ad86a030bda934f77d1b8":[9,4,1,0,1435,3],
 "classTriPointf.html#a7c83b390cb05e62c4bd03f41c50b644b":[9,4,1,0,1435,6],
@@ -244,10 +249,5 @@ var NAVTREEINDEX77 =
 "classTwoLineSegmClosestPoints__double.html#ac844f3698bc63909168961873deeaec0":[9,4,1,0,1441,2],
 "classTwoLineSegmClosestPoints__float.html":[9,4,1,0,1442],
 "classTwoLineSegmClosestPoints__float.html#a0e63c145c281e1b69b258c037a02f08c":[9,4,1,0,1442,6],
-"classTwoLineSegmClosestPoints__float.html#a1735f3cd535d510f6d6dd66408b4f65d":[9,4,1,0,1442,3],
-"classTwoLineSegmClosestPoints__float.html#a706bbc9aa60d11f4405c0ee1df3124c0":[9,4,1,0,1442,5],
-"classTwoLineSegmClosestPoints__float.html#a96a93777e8bb5b69c21683416783a0db":[9,4,1,0,1442,2],
-"classTwoLineSegmClosestPoints__float.html#aa5bdfe1bf6a7d749192f1011157a7cba":[9,4,1,0,1442,0],
-"classTwoLineSegmClosestPoints__float.html#ad2d8f241176850584a7030a726628264":[9,4,1,0,1442,1],
-"classTwoLineSegmClosestPoints__float.html#afc064df65183d86d27ba28436011693f":[9,4,1,0,1442,4]
+"classTwoLineSegmClosestPoints__float.html#a1735f3cd535d510f6d6dd66408b4f65d":[9,4,1,0,1442,3]
 };

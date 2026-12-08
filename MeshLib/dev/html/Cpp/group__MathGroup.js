@@ -264,6 +264,7 @@ var group__MathGroup =
       [ "MR::InSphereResult::OnSphere", "group__MathGroup.html#gga924383ee24cd4b41824111cdf4cd50b2afafb7f61d461ef0a67d555f97ee39e52", null ],
       [ "MR::InSphereResult::Inside", "group__MathGroup.html#gga924383ee24cd4b41824111cdf4cd50b2a9b6d3000134648fc9f1e71094ae0847d", null ]
     ] ],
+    [ "MR::atan2", "group__MathGroup.html#ga143795a9ddcc943e6415bfae0ca114dd", null ],
     [ "MR::ccwAroundLine", "group__MathGroup.html#gaa25e42c5c1a4ba6b998eb518b9dacafe", null ],
     [ "MR::ccwAroundLine", "group__MathGroup.html#ga55fa84104f9667699a40034291a40723", null ],
     [ "MR::circumcircleDiameter", "group__MathGroup.html#gaba44f8d705d9bc1b98f635bdabe488ae", null ],

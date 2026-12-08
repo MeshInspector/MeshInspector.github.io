@@ -1,5 +1,10 @@
 var NAVTREEINDEX104 =
 {
+"classexpected__MR__UnionFind__MR__VertId__std__string.html#a461a9629a36d662e9903483b985a53ef":[9,4,1,0,320,3],
+"classexpected__MR__UnionFind__MR__VertId__std__string.html#a52a300d02bebaa00e7a69b6f89564ad7":[9,4,1,0,320,0],
+"classexpected__MR__UnionFind__MR__VertId__std__string.html#a812c2fbf6e19df76f5fb4253b67108c6":[9,4,1,0,320,7],
+"classexpected__MR__UnionFind__MR__VertId__std__string.html#a994fa9fbc3333cf6ca188209c3a136dc":[9,4,1,0,320,5],
+"classexpected__MR__UnionFind__MR__VertId__std__string.html#abcef143792cbcf6252953b567e0aacf8":[9,4,1,0,320,8],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#abd11fc81379ba367edfe7b06cff1eb60":[9,4,1,0,320,4],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#ae2b1bdd68669765739869eeb1b85d43a":[9,4,1,0,320,6],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#ae6ac0d9f48448cf6b99161a2d49629af":[9,4,1,0,320,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX104 =
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a8181492c3c1a2eb3ad5c02da5da09ea6":[9,4,1,0,344,7],
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html#ac3c95f96334f4db04bd82c03269cef43":[9,4,1,0,344,1],
 "classexpected__std__vector__MR__EdgePoint__std__string.html":[9,4,1,0,345],
-"classexpected__std__vector__MR__EdgePoint__std__string.html#a128f9fb5e493acd4b09a6888ded7fb4c":[9,4,1,0,345,6],
-"classexpected__std__vector__MR__EdgePoint__std__string.html#a15838dd8284bba0c93c75d8d67edbd19":[9,4,1,0,345,8],
-"classexpected__std__vector__MR__EdgePoint__std__string.html#a38820747f74b5869ddfecdf0ae4615e6":[9,4,1,0,345,7],
-"classexpected__std__vector__MR__EdgePoint__std__string.html#a3eb9d39e9e458f9c7f5cd621ca61f7d7":[9,4,1,0,345,2],
-"classexpected__std__vector__MR__EdgePoint__std__string.html#a49b96b02196292ec3bdd4c4b01cdb0f4":[9,4,1,0,345,1],
-"classexpected__std__vector__MR__EdgePoint__std__string.html#a5b288dc585ba059223b3feb539da42c4":[9,4,1,0,345,5]
+"classexpected__std__vector__MR__EdgePoint__std__string.html#a128f9fb5e493acd4b09a6888ded7fb4c":[9,4,1,0,345,6]
 };

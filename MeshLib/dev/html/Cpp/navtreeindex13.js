@@ -1,5 +1,7 @@
 var NAVTREEINDEX13 =
 {
+"classMR_1_1TypedBitSet.html#ae0cd24595367501d92c1d903b48d8719":[9,0,0,3,4,25],
+"classMR_1_1TypedBitSet.html#ae8d95e98e9c75e421fa7b11cac718833":[9,0,0,3,4,35],
 "classMR_1_1TypedBitSet.html#ae94c743dc8b5ce0898c5e3e4cbf884d6":[9,0,0,3,4,21],
 "classMR_1_1TypedBitSet.html#af128e7c662fdfb16768d3f19de265794":[9,0,0,3,4,29],
 "classMR_1_1TypedBitSet.html#af68ef102b7a101a12239b7dcaaad7bf9":[9,0,0,3,4,42],
@@ -247,7 +249,5 @@ var NAVTREEINDEX13 =
 "classMR_1_1VisualObject.html#afba4e36ba430b26b2a358fe7669c568b":[9,0,0,11,2,5,0],
 "classMR_1_1VisualObject.html#afd16375df437a376f44c3bdea5186b82":[9,0,0,11,2,5,14],
 "classMR_1_1VisualObjectTagManager.html":[9,0,0,19,892],
-"classMR_1_1VolumeIndexer.html":[9,0,0,16,0,1],
-"classMR_1_1VolumeSegmenter.html":[9,0,0,16,2,1],
-"classMR_1_1VolumeSegmenter.html#a242c92f855e0f1f786a42f0b09995b70":[9,0,0,16,2,1,3]
+"classMR_1_1VolumeIndexer.html":[9,0,0,16,0,1]
 };

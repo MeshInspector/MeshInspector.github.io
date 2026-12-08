@@ -1,5 +1,11 @@
 var NAVTREEINDEX159 =
 {
+"classMR_1_1VertMap.html#a1a76c24b74b17ebb629748dd71753fb3":[9,3,0,0,0,1979,15],
+"classMR_1_1VertMap.html#a2f679f99894bd3b6888478bd3020c66f":[9,3,0,0,0,1979,27],
+"classMR_1_1VertMap.html#a4ddc84cc50703d20b8103d3b93a0613c":[9,3,0,0,0,1979,28],
+"classMR_1_1VertMap.html#a4f4dff2ad949a6c09ae1a287ad5c2ceb":[9,3,0,0,0,1979,4],
+"classMR_1_1VertMap.html#a4f8975c4965b8a806fbf94e71c817feb":[9,3,0,0,0,1979,13],
+"classMR_1_1VertMap.html#a541fe84e8141ab0d8b276a0c82504e2c":[9,3,0,0,0,1979,8],
 "classMR_1_1VertMap.html#a5860251a02b1d0b6305116f5c3cb9b6a":[9,3,0,0,0,1979,24],
 "classMR_1_1VertMap.html#a6229213b99e139c757ea6e589eb719dc":[9,3,0,0,0,1979,16],
 "classMR_1_1VertMap.html#a6c6aa6f68c05017d7d03c9e2201fe3d3":[9,3,0,0,0,1979,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX159 =
 "classMR_1_1VolumeSegmentationParameters.html#ad1a6e3794ca8ec9882f5128ac93c68e9":[9,3,0,0,0,1995,6],
 "classMR_1_1VolumeSegmenter.html":[9,3,0,0,0,1996],
 "classMR_1_1VolumeSegmenter.html#a04d16dcdfb30aa222e40e8bb8a4e5b0e":[9,3,0,0,0,1996,7],
-"classMR_1_1VolumeSegmenter.html#a1a656944440414b0aab1aad3ca1aa741":[9,3,0,0,0,1996,8],
-"classMR_1_1VolumeSegmenter.html#a52e42c1f2611d2737f4df69b42a66ed0":[9,3,0,0,0,1996,5],
-"classMR_1_1VolumeSegmenter.html#a557f727dbad7061d2d7f56635a3ad5da":[9,3,0,0,0,1996,0],
-"classMR_1_1VolumeSegmenter.html#a9fa1e8b09e026db14ed3858dd6847266":[9,3,0,0,0,1996,1],
-"classMR_1_1VolumeSegmenter.html#aca5e093ace0c9beeeb2ac827ed76d8df":[9,3,0,0,0,1996,6],
-"classMR_1_1VolumeSegmenter.html#adc0bd50d7fa7c1bd55a15e014bd98633":[9,3,0,0,0,1996,4],
-"classMR_1_1VolumeSegmenter.html#aedfaacc5cdfc01faafbd5c24994019df":[9,3,0,0,0,1996,2]
+"classMR_1_1VolumeSegmenter.html#a1a656944440414b0aab1aad3ca1aa741":[9,3,0,0,0,1996,8]
 };

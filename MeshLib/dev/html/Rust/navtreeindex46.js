@@ -1,5 +1,11 @@
 var NAVTREEINDEX46 =
 {
+"structmeshlib_1_1DecimateSettings.html#a6b1c4b9e4955e01fb8887c839b5f266a":[9,5,0,0,0,264,52],
+"structmeshlib_1_1DecimateSettings.html#a6b1c4b9e4955e01fb8887c839b5f266a":[9,5,1,0,0,251,52],
+"structmeshlib_1_1DecimateSettings.html#a6c20483c5fddf17e0ff17ee955741bca":[9,5,0,0,0,264,51],
+"structmeshlib_1_1DecimateSettings.html#a6c20483c5fddf17e0ff17ee955741bca":[9,5,1,0,0,251,51],
+"structmeshlib_1_1DecimateSettings.html#a6d4c3a9e65fd5c1edde381d64a05c98d":[9,5,0,0,0,264,54],
+"structmeshlib_1_1DecimateSettings.html#a6d4c3a9e65fd5c1edde381d64a05c98d":[9,5,1,0,0,251,54],
 "structmeshlib_1_1DecimateSettings.html#a6fdf3665c4eb2da8d4ff4d91ec7d8867":[9,5,0,0,0,264,14],
 "structmeshlib_1_1DecimateSettings.html#a6fdf3665c4eb2da8d4ff4d91ec7d8867":[9,5,1,0,0,251,14],
 "structmeshlib_1_1DecimateSettings.html#a708f5bf42c00ab9565e390be73df6efc":[9,5,0,0,0,264,92],
@@ -243,11 +249,5 @@ var NAVTREEINDEX46 =
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3ddbec946a8b9329b365901f5958956":[9,5,0,0,0,268,9],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3ddbec946a8b9329b365901f5958956":[9,5,1,0,0,255,9],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3f2dd52371cd69c04f507e11a9731a5":[9,5,0,0,0,268,23],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3f2dd52371cd69c04f507e11a9731a5":[9,5,1,0,0,255,23],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#aca16952cfcf078984171ffffec5b1121":[9,5,0,0,0,268,25],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#aca16952cfcf078984171ffffec5b1121":[9,5,1,0,0,255,25],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#ace9564f9eed37aec21d2dbe413694988":[9,5,0,0,0,268,12],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#ace9564f9eed37aec21d2dbe413694988":[9,5,1,0,0,255,12],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#ad0d4d7a8f32d1df63cc3d9f8628bc85c":[9,5,0,0,0,268,19],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#ad0d4d7a8f32d1df63cc3d9f8628bc85c":[9,5,1,0,0,255,19]
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3f2dd52371cd69c04f507e11a9731a5":[9,5,1,0,0,255,23]
 };
