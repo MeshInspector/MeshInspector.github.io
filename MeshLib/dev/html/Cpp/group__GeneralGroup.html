@@ -13549,7 +13549,6 @@ Variables</h2></td></tr>
 <tr class="memitem:gac31ec54e79c7c73e956dd8f91eb4e37c" id="r_gac31ec54e79c7c73e956dd8f91eb4e37c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6b8606e6618471611100352ed5a178a7">Plane3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac31ec54e79c7c73e956dd8f91eb4e37c">MR::TrimWithPlaneParams::plane</a></td></tr>
 <tr class="memdesc:gac31ec54e79c7c73e956dd8f91eb4e37c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Input plane to cut mesh with.  <br /></td></tr>
 <tr class="memitem:ga21fbd4b8bfa38a079a62c8911d914b35" id="r_ga21fbd4b8bfa38a079a62c8911d914b35"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga21fbd4b8bfa38a079a62c8911d914b35">MR::TrimWithPlaneParams::eps</a> = 0</td></tr>
-<tr class="memdesc:ga21fbd4b8bfa38a079a62c8911d914b35"><td class="mdescLeft">&#160;</td><td class="mdescRight">if existing vertex is within eps distance from the plane, then move the vertex not introducing new ones  <br /></td></tr>
 <tr class="memitem:gaad3ace62ca2c0713d844f88dc24df14c" id="r_gaad3ace62ca2c0713d844f88dc24df14c"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(EdgeId, EdgeId, float)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaad3ace62ca2c0713d844f88dc24df14c">MR::TrimWithPlaneParams::onEdgeSplitCallback</a></td></tr>
 <tr class="memdesc:gaad3ace62ca2c0713d844f88dc24df14c"><td class="mdescLeft">&#160;</td><td class="mdescRight">is invoked each time when an edge is split. Receives edge ID before split, edge ID after split, and weight of the origin vertex  <br /></td></tr>
 <tr class="memitem:gab2764c07e0136d9d3309b44b8bf8eca7" id="r_gab2764c07e0136d9d3309b44b8bf8eca7"><td class="memItemLeft" align="right" valign="top">UndirectedEdgeBitSet *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab2764c07e0136d9d3309b44b8bf8eca7">MR::TrimOptionalOutput::outCutEdges</a> = nullptr</td></tr>
@@ -226788,8 +226787,7 @@ template&lt;typename T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>if existing vertex is within eps distance from the plane, then move the vertex not introducing new ones </p>
+<p>if existing vertex is within eps distance from the plane, then move the vertex not introducing new ones; a vertex within float rounding noise of the plane is moved on it for any eps </p>
 
 </div>
 </div>
