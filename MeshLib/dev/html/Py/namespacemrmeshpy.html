@@ -4771,6 +4771,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a2d0a38ea49ab02d82697eaabed13bdd1" id="r_a2d0a38ea49ab02d82697eaabed13bdd1"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d0a38ea49ab02d82697eaabed13bdd1">serializeMesh</a> (<a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a> mesh, os.PathLike|str|bytes path, <a class="el" href="classmrmeshpy_1_1ConstFaceBitSet.html">ConstFaceBitSet</a> selection=None, str serializeFormat='&quot;.mrmesh&quot;')</td></tr>
 <tr class="memitem:a9defc449d144324d8a76cf9943f00930" id="r_a9defc449d144324d8a76cf9943f00930"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9defc449d144324d8a76cf9943f00930">serializeObjectTree</a> (<a class="el" href="classmrmeshpy_1_1ConstObject.html">ConstObject</a> object, os.PathLike|str|bytes path, <a class="el" href="classmrmeshpy_1_1Const__func__void__from__std__filesystem__path.html">Const_func_void_from_std_filesystem_path</a> preCompress, <a class="el" href="classmrmeshpy_1_1SceneSave_1_1ConstSettings.html">SceneSave.ConstSettings</a> settings=...)</td></tr>
 <tr class="memitem:a77377c28dbe5bae31b60e49e291b81e9" id="r_a77377c28dbe5bae31b60e49e291b81e9"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77377c28dbe5bae31b60e49e291b81e9">serializeObjectTree</a> (<a class="el" href="classmrmeshpy_1_1ConstObject.html">ConstObject</a> object, os.PathLike|str|bytes path, <a class="el" href="classmrmeshpy_1_1SceneSave_1_1ConstSettings.html">SceneSave.ConstSettings</a> settings=...)</td></tr>
+<tr class="memitem:a02ffe667efbc33efe5a59c649595d6ec" id="r_a02ffe667efbc33efe5a59c649595d6ec"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02ffe667efbc33efe5a59c649595d6ec">serializeObjectTreeTo3mf</a> (<a class="el" href="classmrmeshpy_1_1ConstObject.html">ConstObject</a> object, os.PathLike|str|bytes file, <a class="el" href="classmrmeshpy_1_1SceneSave_1_1ConstSettings.html">SceneSave.ConstSettings</a> settings=...)</td></tr>
 <tr class="memitem:aec8cc95abb14725b588ddecb3877f037" id="r_aec8cc95abb14725b588ddecb3877f037"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec8cc95abb14725b588ddecb3877f037">serializeObjectTreeToGltf</a> (<a class="el" href="classmrmeshpy_1_1ConstObject.html">ConstObject</a> root, os.PathLike|str|bytes file, <a class="el" href="classmrmeshpy_1_1SceneSave_1_1ConstSettings.html">SceneSave.ConstSettings</a> settings)</td></tr>
 <tr class="memitem:a6a71342aaeab9b63031d8b72b705609b" id="r_a6a71342aaeab9b63031d8b72b705609b"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a71342aaeab9b63031d8b72b705609b">setLevelSetType</a> (<a class="el" href="classmrmeshpy_1_1FloatGrid.html">FloatGrid</a> grid)</td></tr>
 <tr class="memitem:a8e3d5ccb11c7f8700aeed263da382b44" id="r_a8e3d5ccb11c7f8700aeed263da382b44"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e3d5ccb11c7f8700aeed263da382b44">setNewHandlerIfNeeded</a> ()</td></tr>
@@ -53133,6 +53134,34 @@ saving is controlled with Object::serializeModel_ and Object::serializeFields_
       </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="a02ffe667efbc33efe5a59c649595d6ec" name="a02ffe667efbc33efe5a59c649595d6ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02ffe667efbc33efe5a59c649595d6ec">&#9670;&#160;</a></span>serializeObjectTreeTo3mf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrmeshpy.serializeObjectTreeTo3mf </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstObject.html">ConstObject</a></td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">os.PathLike | str | bytes</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1SceneSave_1_1ConstSettings.html">SceneSave.ConstSettings</a> </td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">...</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">saves all meshes of the object subtree in .3mf file as separate models with their names, colors and world transformations;
+the hierarchy of objects is not preserved, and the objects of other types and the meshes without triangles are skipped
+</pre> 
 </div>
 </div>
 <a id="aec8cc95abb14725b588ddecb3877f037" name="aec8cc95abb14725b588ddecb3877f037"></a>

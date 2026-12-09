@@ -1,5 +1,6 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1CutByProjectionSettings.html#adbaa4f1db2e1aceaad4f152052bfe642":[9,3,0,0,0,1214,0],
 "classMR_1_1CutByProjectionSettings.html#aeb6c52ddc7105374ea595db9469cb578":[9,3,0,0,0,1214,2],
 "classMR_1_1CutByProjectionSettings.html#af4530181b0b21c811a0cca7106f3c0e1":[9,3,0,0,0,1214,6],
 "classMR_1_1CutMeshParameters.html":[9,3,0,0,0,1215],
@@ -248,6 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1DenoiseViaNormalsSettings.html#a9f2d3a49973385aa25c60257c066d7a7":[9,3,0,0,0,1227,10],
 "classMR_1_1DenoiseViaNormalsSettings.html#aa4396848d0d42010f285365a71827e4b":[9,3,0,0,0,1227,13],
 "classMR_1_1DenoiseViaNormalsSettings.html#aa969bb3f8ab3f04e2bce245b7133f138":[9,3,0,0,0,1227,3],
-"classMR_1_1DenoiseViaNormalsSettings.html#ab07b9f575bb4133537d15df4199052e0":[9,3,0,0,0,1227,1],
-"classMR_1_1DenoiseViaNormalsSettings.html#abe00d72ed96852991c897033dde4373d":[9,3,0,0,0,1227,2]
+"classMR_1_1DenoiseViaNormalsSettings.html#ab07b9f575bb4133537d15df4199052e0":[9,3,0,0,0,1227,1]
 };

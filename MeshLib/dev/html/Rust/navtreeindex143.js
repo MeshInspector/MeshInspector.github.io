@@ -1,5 +1,6 @@
 var NAVTREEINDEX143 =
 {
+"structmeshlib_1_1TriangulateHolesParams.html#aaaaaece7d6781a219ff514eae10f861c":[9,5,0,0,0,1564,3],
 "structmeshlib_1_1TriangulateHolesParams.html#aaaaaece7d6781a219ff514eae10f861c":[9,5,1,0,0,1551,3],
 "structmeshlib_1_1TriangulateHolesParams.html#aaf87409b6ea0cc93582544f140ed299c":[9,5,0,0,0,1564,2],
 "structmeshlib_1_1TriangulateHolesParams.html#aaf87409b6ea0cc93582544f140ed299c":[9,5,1,0,0,1551,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX143 =
 "structmeshlib_1_1TwoLineSegmClosestPoints__float.html#af9b161bfe3db2c2a7e8474e6d8eb9383":[9,5,0,0,0,1583,1],
 "structmeshlib_1_1TwoLineSegmClosestPoints__float.html#af9b161bfe3db2c2a7e8474e6d8eb9383":[9,5,1,0,0,1570,1],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html":[9,5,0,0,0,1584],
-"structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html":[9,5,1,0,0,1571],
-"structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a011129e15a0dbc39c36d7f4eb371eabf":[9,5,0,0,0,1584,26]
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html":[9,5,1,0,0,1571]
 };

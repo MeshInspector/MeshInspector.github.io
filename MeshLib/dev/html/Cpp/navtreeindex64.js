@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1SelfIntersections.html":[9,0,0,19,22],
 "namespaceMR_1_1SpaceMouse.html":[9,0,0,19,37],
 "namespaceMR_1_1SpaceMouse.html#a0125a493583e2d875e2b9cb7607f9ef0":[9,0,1,0,1,51,7],
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191":[9,0,1,0,1,51,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "namespacemembers_b.html":[9,0,1,1,0,2],
 "namespacemembers_c.html":[9,0,1,1,0,3],
 "namespacemembers_d.html":[9,0,1,1,0,4],
-"namespacemembers_e.html":[9,0,1,1,0,5],
-"namespacemembers_enum.html":[9,0,1,1,4]
+"namespacemembers_e.html":[9,0,1,1,0,5]
 };

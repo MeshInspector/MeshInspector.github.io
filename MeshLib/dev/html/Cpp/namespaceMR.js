@@ -3670,6 +3670,7 @@ var namespaceMR =
     [ "serializeMesh", "group__SerializerGroup.html#ga90211e09abe3bf9ca2a52975a6595b7d", null ],
     [ "serializeObjectTree", "group__GeneralGroup.html#ga52f72eaec639a525805b33872f567ba2", null ],
     [ "serializeObjectTree", "group__GeneralGroup.html#ga3fa67e9b2bffd51623fd22f0bc905c63", null ],
+    [ "serializeObjectTreeTo3mf", "group__GeneralGroup.html#ga97148be8b6e68311d82686ebbc778826", null ],
     [ "serializeObjectTreeToGltf", "group__GeneralGroup.html#ga01574256a10162ba5b6e30329e70503e", null ],
     [ "serializeToJson", "group__SerializerGroup.html#ga1f6407e1b88df7f3eac9f06c8a777f2e", null ],
     [ "serializeToJson", "group__SerializerGroup.html#ga895ec9f1543120b7620e5431d7ad37a6", null ],

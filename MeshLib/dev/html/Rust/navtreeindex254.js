@@ -1,5 +1,6 @@
 var NAVTREEINDEX254 =
 {
+"structmeshlib_1_1std__vector__std__vector__MR__Vector3d.html#a79172907da6d3c68521ece2493ec866a":[9,5,0,0,0,1512,12],
 "structmeshlib_1_1std__vector__std__vector__MR__Vector3d.html#a79172907da6d3c68521ece2493ec866a":[9,5,1,0,0,1499,12],
 "structmeshlib_1_1std__vector__std__vector__MR__Vector3d.html#a7a39628e602e080ba50e5e33e683e237":[9,5,0,0,0,1512,2],
 "structmeshlib_1_1std__vector__std__vector__MR__Vector3d.html#a7a39628e602e080ba50e5e33e683e237":[9,5,1,0,0,1499,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX254 =
 "structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html":[9,5,0,0,0,33,0],
 "structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html":[9,5,1,0,0,20,0],
 "structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#a0929d49ed729ac8ffad8d079c0d83635":[9,5,0,0,0,33,0,9],
-"structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#a0929d49ed729ac8ffad8d079c0d83635":[9,5,1,0,0,20,0,9],
-"structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#a35ff956ca813d8d76d2933acdd3acea0":[9,5,0,0,0,33,0,2]
+"structmeshlib_1_1triangulation__helpers_1_1FanOptimizerQueueElement.html#a0929d49ed729ac8ffad8d079c0d83635":[9,5,1,0,0,20,0,9]
 };

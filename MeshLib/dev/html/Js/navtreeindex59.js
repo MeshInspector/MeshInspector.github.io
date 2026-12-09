@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"classObjectMeshMergeOptions.html":[9,4,1,0,665],
 "classObjectMeshMergeOptions.html#a07386d5c09cf4999eaaa2934cf651745":[9,4,1,0,665,4],
 "classObjectMeshMergeOptions.html#a40d3b92b441eeac3fb4911030a6a3581":[9,4,1,0,665,0],
 "classObjectMeshMergeOptions.html#a52e1896415ee9e91771ce91b5ea0ed6a":[9,4,1,0,665,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "classObjectPointsHolder.html#ac0bf319ab7ae15218d73d330711fdcaf":[9,4,1,0,667,26],
 "classObjectPointsHolder.html#ac585e8783bc9731dce534d66f6d96850":[9,4,1,0,667,10],
 "classObjectPointsHolder.html#ac59246c1164565a0bb2fd6c927ef1c0d":[9,4,1,0,667,103],
-"classObjectPointsHolder.html#ac61bb7b3939f1806d8b255ae0b15be3c":[9,4,1,0,667,79],
-"classObjectPointsHolder.html#ac7c901b11b708770f2141708c8c0307c":[9,4,1,0,667,28]
+"classObjectPointsHolder.html#ac61bb7b3939f1806d8b255ae0b15be3c":[9,4,1,0,667,79]
 };

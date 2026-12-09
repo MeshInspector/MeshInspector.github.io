@@ -1,5 +1,6 @@
 var NAVTREEINDEX216 =
 {
+"structmeshlib_1_1std__shared__ptr__MR__Object.html#a8317ae90bc237ec67afab6d8bec616a0":[9,5,0,0,0,1272,0],
 "structmeshlib_1_1std__shared__ptr__MR__Object.html#a8317ae90bc237ec67afab6d8bec616a0":[9,5,1,0,0,1259,0],
 "structmeshlib_1_1std__shared__ptr__MR__ObjectChildrenHolder.html":[9,5,0,0,0,1273],
 "structmeshlib_1_1std__shared__ptr__MR__ObjectChildrenHolder.html":[9,5,1,0,0,1260],
@@ -248,6 +249,5 @@ var NAVTREEINDEX216 =
 "structmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a1c669f11124d35fc2c8a628127c6398e":[9,5,0,0,0,1284,4],
 "structmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a1c669f11124d35fc2c8a628127c6398e":[9,5,1,0,0,1271,4],
 "structmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a69dc1406a0de9a91f6fb5e1cb7b90353":[9,5,0,0,0,1284,8],
-"structmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a69dc1406a0de9a91f6fb5e1cb7b90353":[9,5,1,0,0,1271,8],
-"structmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a6ea39354f859b23ac845a2b1b2c28ca0":[9,5,0,0,0,1284,0]
+"structmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a69dc1406a0de9a91f6fb5e1cb7b90353":[9,5,1,0,0,1271,8]
 };

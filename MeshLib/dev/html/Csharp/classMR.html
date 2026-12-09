@@ -11590,6 +11590,8 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:af702e9b74d95b909a3ceef7639599a13"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves object subtree in given scene file (zip/mru)  <br /></td></tr>
 <tr class="memitem:a91868bc1255b7cc4a0593bdb2b6747d2" id="r_a91868bc1255b7cc4a0593bdb2b6747d2"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91868bc1255b7cc4a0593bdb2b6747d2">serializeObjectTree</a> (<a class="el" href="classMR_1_1Const__Object.html">MR.Const_Object</a> object_, string path, <a class="el" href="classMR_1_1SceneSave_1_1Const__Settings.html">MR.SceneSave.Const_Settings</a>? settings=null)</td></tr>
 <tr class="memdesc:a91868bc1255b7cc4a0593bdb2b6747d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#af702e9b74d95b909a3ceef7639599a13" title="saves object subtree in given scene file (zip/mru)">MR.serializeObjectTree</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:ac5dfe944a23d9823c69f4d6ce0cec856" id="r_ac5dfe944a23d9823c69f4d6ce0cec856"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5dfe944a23d9823c69f4d6ce0cec856">serializeObjectTreeTo3mf</a> (<a class="el" href="classMR_1_1Const__Object.html">MR.Const_Object</a> object_, string file, <a class="el" href="classMR_1_1SceneSave_1_1Const__Settings.html">MR.SceneSave.Const_Settings</a>? settings=null)</td></tr>
+<tr class="memdesc:ac5dfe944a23d9823c69f4d6ce0cec856"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves all meshes of the object subtree in .3mf file as separate models with their names, colors and world transformations; the hierarchy of objects is not preserved, and the objects of other types and the meshes without triangles are skipped Generated from function <span class="tt"><a class="el" href="#ac5dfe944a23d9823c69f4d6ce0cec856" title="saves all meshes of the object subtree in .3mf file as separate models with their names,...">MR.serializeObjectTreeTo3mf</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:a8f80818732ef934288bcb3335ec8e1de" id="r_a8f80818732ef934288bcb3335ec8e1de"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_StdVectorMRVector2f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f80818732ef934288bcb3335ec8e1de">offsetContours</a> (MR.Std.Const_Vector_StdVectorMRVector2f contours, float offset, <a class="el" href="classMR_1_1Const__OffsetContoursParams.html">MR.Const_OffsetContoursParams</a>? params_=null)</td></tr>
 <tr class="memdesc:a8f80818732ef934288bcb3335ec8e1de"><td class="mdescLeft">&#160;</td><td class="mdescRight">offsets 2d contours in plane Generated from function <span class="tt"><a class="el" href="#a8f80818732ef934288bcb3335ec8e1de" title="offsets 2d contours in plane Generated from function MR.offsetContours. Parameter params_ defaults to...">MR.offsetContours</a></span>. Parameter <span class="tt">params_</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
 <tr class="memitem:abeb3f2c124a7cc360384b80dea83d90d" id="r_abeb3f2c124a7cc360384b80dea83d90d"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_StdVectorMRVector2f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abeb3f2c124a7cc360384b80dea83d90d">offsetContours</a> (MR.Std.Const_Vector_StdVectorMRVector2f contours, MR.Std._ByValue_Function_Float_From_Int_Int offset, <a class="el" href="classMR_1_1Const__OffsetContoursParams.html">MR.Const_OffsetContoursParams</a>? params_=null)</td></tr>
@@ -80345,6 +80347,42 @@ do not really keeps volume but tries hard </p>
 
 <p>saves object subtree in given scene file (zip/mru) </p>
 <p>format specification: children are saved under folder with name of their parent object all objects parameters are saved in one JSON file in the root folder if preCompress is set, it is called before compression saving is controlled with Object::serializeModel_ and Object::serializeFields_ Generated from function <span class="tt"><a class="el" href="#af702e9b74d95b909a3ceef7639599a13" title="saves object subtree in given scene file (zip/mru)">MR.serializeObjectTree</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>. </p>
+
+</div>
+</div>
+<a id="ac5dfe944a23d9823c69f4d6ce0cec856" name="ac5dfe944a23d9823c69f4d6ce0cec856"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5dfe944a23d9823c69f4d6ce0cec856">&#9670;&#160;</a></span>serializeObjectTreeTo3mf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe void MR.serializeObjectTreeTo3mf </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Object.html">MR.Const_Object</a></td>          <td class="paramname"><span class="paramname"><em>object_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1SceneSave_1_1Const__Settings.html">MR.SceneSave.Const_Settings</a>?</td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>saves all meshes of the object subtree in .3mf file as separate models with their names, colors and world transformations; the hierarchy of objects is not preserved, and the objects of other types and the meshes without triangles are skipped Generated from function <span class="tt"><a class="el" href="#ac5dfe944a23d9823c69f4d6ce0cec856" title="saves all meshes of the object subtree in .3mf file as separate models with their names,...">MR.serializeObjectTreeTo3mf</a></span>. Parameter <span class="tt">settings</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

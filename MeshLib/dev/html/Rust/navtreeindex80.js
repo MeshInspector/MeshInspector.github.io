@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"structmeshlib_1_1Mesh.html#a9969016dc60ac9cc36bc5c93c6793af4":[9,5,1,0,0,600,33],
 "structmeshlib_1_1Mesh.html#a9a003089b8341191092559e2d1b80e4a":[9,5,0,0,0,613,25],
 "structmeshlib_1_1Mesh.html#a9a003089b8341191092559e2d1b80e4a":[9,5,1,0,0,600,25],
 "structmeshlib_1_1Mesh.html#a9bb46ad3d35be2f41f14a1aee069aac6":[9,5,0,0,0,613,88],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#af15cf523f6bea60a386b25a4a24eb2aa":[9,5,1,0,0,605,5],
 "structmeshlib_1_1MeshIntersectionResult.html":[9,5,0,0,0,619],
 "structmeshlib_1_1MeshIntersectionResult.html":[9,5,1,0,0,606],
-"structmeshlib_1_1MeshIntersectionResult.html#a063ac7c14c14094cc8714f5fe148935b":[9,5,0,0,0,619,8],
-"structmeshlib_1_1MeshIntersectionResult.html#a063ac7c14c14094cc8714f5fe148935b":[9,5,1,0,0,606,8]
+"structmeshlib_1_1MeshIntersectionResult.html#a063ac7c14c14094cc8714f5fe148935b":[9,5,0,0,0,619,8]
 };

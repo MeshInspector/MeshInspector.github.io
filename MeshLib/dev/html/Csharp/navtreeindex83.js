@@ -1,5 +1,6 @@
 var NAVTREEINDEX83 =
 {
+"classMR_1_1Const__SetBitIteratorT__MRPixelBitSet.html#ac35f0b61f7629b96e6d2941e93209bc6":[9,3,0,0,0,870,3],
 "classMR_1_1Const__SetBitIteratorT__MRPixelBitSet.html#ad6d4719807d84e816123dbd04406922e":[9,3,0,0,0,870,7],
 "classMR_1_1Const__SetBitIteratorT__MRPixelBitSet.html#ad7838de73853b0eb9552e47134a46d7e":[9,3,0,0,0,870,2],
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html":[9,3,0,0,0,871],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "classMR_1_1Const__SimpleSegmentData.html#a0209a5c9f68d0c4afc38772d1053c402":[9,3,0,0,0,885,2],
 "classMR_1_1Const__SimpleSegmentData.html#a1339fef793c7793935df2246ef7284ea":[9,3,0,0,0,885,4],
 "classMR_1_1Const__SimpleSegmentData.html#a3668b7b4f5d11c416c886df61db2afd7":[9,3,0,0,0,885,1],
-"classMR_1_1Const__SimpleSegmentData.html#a5eeefa61e45985b8eaf75df3506761d4":[9,3,0,0,0,885,7],
-"classMR_1_1Const__SimpleSegmentData.html#a8830cc17c1baa33788c2409664163953":[9,3,0,0,0,885,3]
+"classMR_1_1Const__SimpleSegmentData.html#a5eeefa61e45985b8eaf75df3506761d4":[9,3,0,0,0,885,7]
 };

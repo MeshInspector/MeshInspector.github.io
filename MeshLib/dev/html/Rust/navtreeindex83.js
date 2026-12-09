@@ -1,5 +1,6 @@
 var NAVTREEINDEX83 =
 {
+"structmeshlib_1_1MeshPartBoundaryMetrics.html#ab503e5318713b21c9365163d5e23276d":[9,5,1,0,0,624,2],
 "structmeshlib_1_1MeshPartBoundaryMetrics.html#ae5122bc6458d9225d2e2c9c1befe3ee7":[9,5,0,0,0,637,6],
 "structmeshlib_1_1MeshPartBoundaryMetrics.html#ae5122bc6458d9225d2e2c9c1befe3ee7":[9,5,1,0,0,624,6],
 "structmeshlib_1_1MeshPartBoundaryMetrics.html#ae537dca530335a3d471f6a49371f7f2f":[9,5,0,0,0,637,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "structmeshlib_1_1MeshRelaxParams.html#a61855487ca24afe1230a8e0953db2efb":[9,5,1,0,0,631,21],
 "structmeshlib_1_1MeshRelaxParams.html#a6cff211861608c3655af9e0d1714e779":[9,5,0,0,0,644,12],
 "structmeshlib_1_1MeshRelaxParams.html#a6cff211861608c3655af9e0d1714e779":[9,5,1,0,0,631,12],
-"structmeshlib_1_1MeshRelaxParams.html#a74b219cb5b0cc123a33448f84ecd1e0e":[9,5,0,0,0,644,23],
-"structmeshlib_1_1MeshRelaxParams.html#a74b219cb5b0cc123a33448f84ecd1e0e":[9,5,1,0,0,631,23]
+"structmeshlib_1_1MeshRelaxParams.html#a74b219cb5b0cc123a33448f84ecd1e0e":[9,5,0,0,0,644,23]
 };

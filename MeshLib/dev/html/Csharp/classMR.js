@@ -4432,6 +4432,7 @@ var classMR =
     [ "serializeMesh", "classMR.html#ad02456448a04959c5b886d2dae32efad", null ],
     [ "serializeObjectTree", "classMR.html#a91868bc1255b7cc4a0593bdb2b6747d2", null ],
     [ "serializeObjectTree", "classMR.html#af702e9b74d95b909a3ceef7639599a13", null ],
+    [ "serializeObjectTreeTo3mf", "classMR.html#ac5dfe944a23d9823c69f4d6ce0cec856", null ],
     [ "serializeObjectTreeToGltf", "classMR.html#a508f5e435240bd997724cb93c20413c8", null ],
     [ "setCurrentThreadName", "classMR.html#a993531e2266c46f2928b7f763c13d345", null ],
     [ "setLevelSetType", "classMR.html#aa9a7b3d441870b1fca936f93def21e4d", null ],

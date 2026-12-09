@@ -1,5 +1,6 @@
 var NAVTREEINDEX146 =
 {
+"MRVoxelsVolume_8h.html#acc0d41931f41b8ea5aaadd6eda791e2c":[9,2,2,0,0,0,0,4,38,106],
 "MRVoxelsVolume_8h.html#acc828e5277b60564cacedd15260a55ae":[9,2,2,0,0,0,0,4,38,122],
 "MRVoxelsVolume_8h.html#ad0359001497c52a30035de6722789bd1":[9,2,2,0,0,0,0,4,38,239],
 "MRVoxelsVolume_8h.html#ad0eeb0d43b7e3bfcf5e0dc22d7009505":[9,2,2,0,0,0,0,4,38,244],
@@ -248,6 +249,5 @@ var NAVTREEINDEX146 =
 "MRWeightedPointsShell_8h.html#aa00d62e4fc4864a939f650ad00acc0f7":[9,2,2,0,0,0,0,4,40,57],
 "MRWeightedPointsShell_8h.html#aa3a3d2a4498a60d3710cf27722d5bf22":[9,2,2,0,0,0,0,4,40,93],
 "MRWeightedPointsShell_8h.html#aa5247cabb855289fe6e813f1e7221499":[9,2,2,0,0,0,0,4,40,86],
-"MRWeightedPointsShell_8h.html#aa5ff82e0a2a2d54ee9ba534036fff230":[9,2,2,0,0,0,0,4,40,66],
-"MRWeightedPointsShell_8h.html#aaa30d3d931693ee148b6f45278308efb":[9,2,2,0,0,0,0,4,40,111]
+"MRWeightedPointsShell_8h.html#aa5ff82e0a2a2d54ee9ba534036fff230":[9,2,2,0,0,0,0,4,40,66]
 };

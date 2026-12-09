@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"classMR_1_1Const__PixelBitSet.html#a3e4f2732760be2818a2401681d01cf37":[9,3,0,0,0,759,35],
 "classMR_1_1Const__PixelBitSet.html#a3e7e63d46cdeece11cbed7c99b54ef5b":[9,3,0,0,0,759,12],
 "classMR_1_1Const__PixelBitSet.html#a3f653684afe0e7442612aa7ddf1b1d51":[9,3,0,0,0,759,32],
 "classMR_1_1Const__PixelBitSet.html#a4d8137ad9523c2285f6b82ed714de7da":[9,3,0,0,0,759,49],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "classMR_1_1Const__PointCloud.html#a2ed45108a2b34dc41abfd2b4a891e0fd":[9,3,0,0,0,767,12],
 "classMR_1_1Const__PointCloud.html#a3e7d4776e167d4bd61e8eddb01fb2e36":[9,3,0,0,0,767,4],
 "classMR_1_1Const__PointCloud.html#a486381fc6a18c7f4e5112bc035a207b5":[9,3,0,0,0,767,2],
-"classMR_1_1Const__PointCloud.html#a4fbdd74f6594f8668fbeefc9660fd190":[9,3,0,0,0,767,18],
-"classMR_1_1Const__PointCloud.html#a59abbd89562fad50d6114c2177e5e076":[9,3,0,0,0,767,0]
+"classMR_1_1Const__PointCloud.html#a4fbdd74f6594f8668fbeefc9660fd190":[9,3,0,0,0,767,18]
 };

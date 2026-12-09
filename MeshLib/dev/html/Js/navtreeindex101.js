@@ -1,5 +1,6 @@
 var NAVTREEINDEX101 =
 {
+"classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,1,0,19,3],
 "classVoxelsLoad_1_1RasterFolderLoadSettings.html#a177612d74ab2f067838663dc286188b1":[9,4,0,0,34,3,6],
 "classVoxelsLoad_1_1RasterFolderLoadSettings.html#a177612d74ab2f067838663dc286188b1":[9,4,1,0,19,3,6],
 "classVoxelsLoad_1_1RasterFolderLoadSettings.html#a291a60096c7e8a611e2cad0ca444c756":[9,4,0,0,34,3,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX101 =
 "classWeightedShell_1_1ParametersRegions__Region.html#a7ef2692464c745b1dd704f622da739f2":[9,4,0,0,36,4,1],
 "classWeightedShell_1_1ParametersRegions__Region.html#a7ef2692464c745b1dd704f622da739f2":[9,4,1,0,21,4,1],
 "classWeightedShell_1_1ParametersRegions__Region.html#aad524e0a23ec11cd1f71862c462958a7":[9,4,0,0,36,4,0],
-"classWeightedShell_1_1ParametersRegions__Region.html#aad524e0a23ec11cd1f71862c462958a7":[9,4,1,0,21,4,0],
-"classWeightedShell_1_1ParametersRegions__Region.html#ac4dc3374d503f85d92dfac3a24d48ee5":[9,4,0,0,36,4,3]
+"classWeightedShell_1_1ParametersRegions__Region.html#aad524e0a23ec11cd1f71862c462958a7":[9,4,1,0,21,4,0]
 };

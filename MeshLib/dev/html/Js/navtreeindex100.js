@@ -1,5 +1,6 @@
 var NAVTREEINDEX100 =
 {
+"classVolumeSegmenter.html#ae6dad87b3b5a6fe153828bd0168a04fe":[9,4,1,0,1598,6],
 "classVolumeToMeshByPartsSettings.html":[9,4,1,0,1599],
 "classVolumeToMeshByPartsSettings.html#a1fa2b40f3f8577c2d2593437752353bf":[9,4,1,0,1599,0],
 "classVolumeToMeshByPartsSettings.html#a63fe3f1a6f758955900db5d04c421579":[9,4,1,0,1599,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX100 =
 "classVoxelsLoad_1_1DicomVolumeAsVdb.html#aecb088003faeca196e58322a7d43ce0b":[9,4,1,0,19,2,0],
 "classVoxelsLoad_1_1DicomVolumeAsVdb.html#aecf5e39c7fd99b8e2e8adb2272d95847":[9,4,0,0,34,2,3],
 "classVoxelsLoad_1_1DicomVolumeAsVdb.html#aecf5e39c7fd99b8e2e8adb2272d95847":[9,4,1,0,19,2,3],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,0,0,34,3],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,1,0,19,3]
+"classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,0,0,34,3]
 };

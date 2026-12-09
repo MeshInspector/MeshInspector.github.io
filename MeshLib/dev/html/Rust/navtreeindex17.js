@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"std__optional__MR__Box3f_8rs.html":[9,5,2,0,0,1,3,219],
 "std__optional__MR__Color_8rs.html":[9,5,2,0,0,1,3,222],
 "std__optional__MR__Cone3d_8rs.html":[9,5,2,0,0,1,3,223],
 "std__optional__MR__Cylinder3d_8rs.html":[9,5,2,0,0,1,3,224],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8rs.html":[9,5,2,0,0,1,3,473],
 "std__vector__MR__EdgePointPair_8rs.html":[9,5,2,0,0,1,3,475],
 "std__vector__MR__EdgePoint_8rs.html":[9,5,2,0,0,1,3,474],
-"std__vector__MR__EdgeSegment_8rs.html":[9,5,2,0,0,1,3,476],
-"std__vector__MR__EdgeTri_8rs.html":[9,5,2,0,0,1,3,477]
+"std__vector__MR__EdgeSegment_8rs.html":[9,5,2,0,0,1,3,476]
 };

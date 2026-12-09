@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"structmeshlib_1_1ChangeSceneAction__Type.html":[9,5,1,0,0,182],
 "structmeshlib_1_1ChangeSceneObjectsOrder.html":[9,5,0,0,0,196],
 "structmeshlib_1_1ChangeSceneObjectsOrder.html":[9,5,1,0,0,183],
 "structmeshlib_1_1ChangeSceneObjectsOrder.html#a1ff4a2135c6b289e15cd44613596cf3e":[9,5,0,0,0,196,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "structmeshlib_1_1CircleObject.html#a6ce2ae65e1b19a917fd4c7c0e92274a4":[9,5,1,0,0,191,5],
 "structmeshlib_1_1CircleObject.html#a7034955c4e7d235867f5494ffec62bbc":[9,5,0,0,0,204,25],
 "structmeshlib_1_1CircleObject.html#a7034955c4e7d235867f5494ffec62bbc":[9,5,1,0,0,191,25],
-"structmeshlib_1_1CircleObject.html#a713b1c402aff6b76433ec14a24487845":[9,5,0,0,0,204,20],
-"structmeshlib_1_1CircleObject.html#a713b1c402aff6b76433ec14a24487845":[9,5,1,0,0,191,20]
+"structmeshlib_1_1CircleObject.html#a713b1c402aff6b76433ec14a24487845":[9,5,0,0,0,204,20]
 };

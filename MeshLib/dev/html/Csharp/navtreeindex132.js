@@ -1,5 +1,6 @@
 var NAVTREEINDEX132 =
 {
+"classMR_1_1ObjectPointsHolder.html#af1ca5d785a811029d1432eb138fa0763":[9,3,0,0,0,1580,53],
 "classMR_1_1ObjectPointsHolder.html#af8372f2b6248721f262274ff2fa6b7d4":[9,3,0,0,0,1580,17],
 "classMR_1_1ObjectPointsHolder.html#afb674567827470211247b14c1d1095c7":[9,3,0,0,0,1580,16],
 "classMR_1_1ObjectSave.html":[9,3,0,0,0,1581],
@@ -248,6 +249,5 @@ var NAVTREEINDEX132 =
 "classMR_1_1OutAttributesFillingSettings.html#a47c33b733fcb06498370999edf83544a":[9,3,0,0,0,1606,4],
 "classMR_1_1OutAttributesFillingSettings.html#a4b4a872335eee2915df670c8dbb294bf":[9,3,0,0,0,1606,3],
 "classMR_1_1OutAttributesFillingSettings.html#a5f6b7a05262b53174e2799e4f4fe8c6f":[9,3,0,0,0,1606,0],
-"classMR_1_1OutAttributesFillingSettings.html#a7b22d7b1c08e4a022edeaf5e8d5d6452":[9,3,0,0,0,1606,5],
-"classMR_1_1OutAttributesFillingSettings.html#a7b689f36cfc5e7e9f338f3786fb696ea":[9,3,0,0,0,1606,6]
+"classMR_1_1OutAttributesFillingSettings.html#a7b22d7b1c08e4a022edeaf5e8d5d6452":[9,3,0,0,0,1606,5]
 };

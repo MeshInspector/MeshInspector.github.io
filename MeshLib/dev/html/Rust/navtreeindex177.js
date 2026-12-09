@@ -1,5 +1,6 @@
 var NAVTREEINDEX177 =
 {
+"structmeshlib_1_1VertMap.html#a7184dd24d6c4bdee6a94e77f6edc4e64":[9,5,0,0,0,1724,32],
 "structmeshlib_1_1VertMap.html#a7184dd24d6c4bdee6a94e77f6edc4e64":[9,5,1,0,0,1711,32],
 "structmeshlib_1_1VertMap.html#a821d0ffba69d232eeb2140896e26c5f4":[9,5,0,0,0,1724,34],
 "structmeshlib_1_1VertMap.html#a821d0ffba69d232eeb2140896e26c5f4":[9,5,1,0,0,1711,34],
@@ -248,6 +249,5 @@ var NAVTREEINDEX177 =
 "structmeshlib_1_1ViewportProperty__MR__Color.html#a017180db973f784c4d3b23e13b4c79dc":[9,5,0,0,0,1734,6],
 "structmeshlib_1_1ViewportProperty__MR__Color.html#a017180db973f784c4d3b23e13b4c79dc":[9,5,1,0,0,1721,6],
 "structmeshlib_1_1ViewportProperty__MR__Color.html#a0bcb1619953543c2858872db62f3df42":[9,5,0,0,0,1734,2],
-"structmeshlib_1_1ViewportProperty__MR__Color.html#a0bcb1619953543c2858872db62f3df42":[9,5,1,0,0,1721,2],
-"structmeshlib_1_1ViewportProperty__MR__Color.html#a185fd9101f2319cb029cec56150e1db5":[9,5,0,0,0,1734,0]
+"structmeshlib_1_1ViewportProperty__MR__Color.html#a0bcb1619953543c2858872db62f3df42":[9,5,1,0,0,1721,2]
 };

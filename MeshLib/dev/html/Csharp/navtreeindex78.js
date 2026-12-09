@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ac4bcd952d51d7ec8462b56811ebb0e1d":[9,3,0,0,0,802,7],
 "classMR_1_1Const__PolynomialWrapper__Double.html":[9,3,0,0,0,817],
 "classMR_1_1Const__PolynomialWrapper__Double.html#a4739892854a821402c891bf98195a740":[9,3,0,0,0,817,6],
 "classMR_1_1Const__PolynomialWrapper__Double.html#a5fe042b1ec436bf59052bd6dfe4572ae":[9,3,0,0,0,817,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "classMR_1_1Const__PrecipitationSimulator_1_1SimulationStep.html#afda7a6d2c2850e81748b3d9a43173548":[9,3,0,0,0,821,1,0],
 "classMR_1_1Const__PreciseSweepPoint2.html":[9,3,0,0,0,822],
 "classMR_1_1Const__PreciseSweepPoint2.html#a0e5c588d1332e0f265d308ab3a52c64e":[9,3,0,0,0,822,6],
-"classMR_1_1Const__PreciseSweepPoint2.html#a17abf8ec6ee359572c3eeb7b95002355":[9,3,0,0,0,822,2],
-"classMR_1_1Const__PreciseSweepPoint2.html#a21f90440f0ce41b6eb700f4fbaf4fd71":[9,3,0,0,0,822,0]
+"classMR_1_1Const__PreciseSweepPoint2.html#a17abf8ec6ee359572c3eeb7b95002355":[9,3,0,0,0,822,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX147 =
 {
+"classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a1aa8bf889df1add3f8bd20e6627c519b":[9,3,0,0,0,1844,30],
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a1b598ea0c21cc5d089866bc35cbda740":[9,3,0,0,0,1844,19],
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a2772b5e0ef96b96b3607cdab2a898f66":[9,3,0,0,0,1844,22],
 "classMR_1_1TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a29260bb301dc323de75b0d06c443d3f4":[9,3,0,0,0,1844,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX147 =
 "classMR_1_1UndirectedEdgeSetBitIterator.html#a91b2b513a64a02b3d7532a3c8280592b":[9,3,0,0,0,1855,4],
 "classMR_1_1UndirectedEdgeSetBitIterator.html#a9b1a1aa02b3be65b3af062d8898cbf2d":[9,3,0,0,0,1855,0],
 "classMR_1_1UndirectedEdgeSetBitIterator.html#ac7a3fcf0989bcd598837def1ba22e884":[9,3,0,0,0,1855,1],
-"classMR_1_1UndirectedEdgeSetBitIterator.html#aca5fcfdf42a09a6ad3d8d7b9ff5ff204":[9,3,0,0,0,1855,5],
-"classMR_1_1UndirectedEdgeSetBitIterator.html#adbcbf6a3a24d0e6d2d78d46e8774915e":[9,3,0,0,0,1855,6]
+"classMR_1_1UndirectedEdgeSetBitIterator.html#aca5fcfdf42a09a6ad3d8d7b9ff5ff204":[9,3,0,0,0,1855,5]
 };

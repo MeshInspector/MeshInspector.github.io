@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classUndirectedEdgeScalars.html#ad214358b5c136ec808dbf7c873fc7190":[9,4,1,0,1454,30],
 "classUndirectedEdgeScalars.html#ad735b52e8598e62828a3e9e99656be87":[9,4,1,0,1454,11],
 "classUndirectedEdgeScalars.html#ada3400e3f25dc901eefe20642b1aaa9a":[9,4,1,0,1454,24],
 "classUndirectedEdgeScalars.html#adaceb81a2341dbcd7eca5291781f5380":[9,4,1,0,1454,29],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classVector2f.html#adecf4e1b721ccda0209cbcad135de656":[9,4,1,0,1475,9],
 "classVector2i.html":[9,4,1,0,1476],
 "classVector2i.html#a1297e50ad3c00431524bd0ac6986bd2d":[9,4,1,0,1476,4],
-"classVector2i.html#a22b82dd47ffaab5544d0c95d349b1d7e":[9,4,1,0,1476,2],
-"classVector2i.html#a3f7a56b468a864fabef9f15e6a85a256":[9,4,1,0,1476,1]
+"classVector2i.html#a22b82dd47ffaab5544d0c95d349b1d7e":[9,4,1,0,1476,2]
 };

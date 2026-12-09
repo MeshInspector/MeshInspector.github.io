@@ -5071,6 +5071,7 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.serializeMesh", "namespacemrmeshpy.html#a2d0a38ea49ab02d82697eaabed13bdd1", null ],
     [ "mrmeshpy.serializeObjectTree", "namespacemrmeshpy.html#a9defc449d144324d8a76cf9943f00930", null ],
     [ "mrmeshpy.serializeObjectTree", "namespacemrmeshpy.html#a77377c28dbe5bae31b60e49e291b81e9", null ],
+    [ "mrmeshpy.serializeObjectTreeTo3mf", "namespacemrmeshpy.html#a02ffe667efbc33efe5a59c649595d6ec", null ],
     [ "mrmeshpy.serializeObjectTreeToGltf", "namespacemrmeshpy.html#aec8cc95abb14725b588ddecb3877f037", null ],
     [ "mrmeshpy.SetCurrentThreadName", "namespacemrmeshpy.html#ae3b6f044297773dc2daa86952d50ab49", null ],
     [ "mrmeshpy.setLevelSetType", "namespacemrmeshpy.html#a6a71342aaeab9b63031d8b72b705609b", null ],

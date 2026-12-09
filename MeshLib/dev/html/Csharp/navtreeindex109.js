@@ -1,5 +1,6 @@
 var NAVTREEINDEX109 =
 {
+"classMR_1_1DistanceMeasurementObject.html#ae76e6d68782e58ee4640878e85253a42":[9,3,0,0,0,1244,16],
 "classMR_1_1DistanceMeasurementObject.html#aeaec2967073feb62deda520493d7f1cf":[9,3,0,0,0,1244,54],
 "classMR_1_1DistanceMeasurementObject.html#aee91b33d8cefacc77edd416549f91883":[9,3,0,0,0,1244,49],
 "classMR_1_1DistanceMeasurementObject.html#af2787022b98b2017be163c5cccd9931f":[9,3,0,0,0,1244,44],
@@ -248,6 +249,5 @@ var NAVTREEINDEX109 =
 "classMR_1_1EdgePathsBuilderT__MRTrivialMetricToPenalty.html#a47132c9775cf57b1dd51021d0174bda1":[9,3,0,0,0,1260,1],
 "classMR_1_1EdgePathsBuilderT__MRTrivialMetricToPenalty.html#a7b202808163d3dd5d9eb8cd6443dc60f":[9,3,0,0,0,1260,8],
 "classMR_1_1EdgePathsBuilderT__MRTrivialMetricToPenalty.html#aa0d4b7ae7640ad7bae71bbac0124eafc":[9,3,0,0,0,1260,0],
-"classMR_1_1EdgePathsBuilderT__MRTrivialMetricToPenalty.html#aa510fa8ba0c864bdc58b314c92bde300":[9,3,0,0,0,1260,7],
-"classMR_1_1EdgePathsBuilderT__MRTrivialMetricToPenalty.html#ad896daa77e2a000d966606c52f18f62c":[9,3,0,0,0,1260,6]
+"classMR_1_1EdgePathsBuilderT__MRTrivialMetricToPenalty.html#aa510fa8ba0c864bdc58b314c92bde300":[9,3,0,0,0,1260,7]
 };

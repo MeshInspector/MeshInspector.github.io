@@ -1,5 +1,6 @@
 var NAVTREEINDEX117 =
 {
+"classstd__shared__ptr__MR__AngleMeasurementObject.html#ac1ab438624ebc949721832f9012b8f57":[9,4,1,0,1078,9],
 "classstd__shared__ptr__MR__AngleMeasurementObject.html#ac1bff87023fad129258c4641e8fe9be1":[9,4,1,0,1078,1],
 "classstd__shared__ptr__MR__AngleMeasurementObject.html#ac36379dc8ba2adafc9251a94cd054f26":[9,4,1,0,1078,11],
 "classstd__shared__ptr__MR__AngleMeasurementObject.html#ad00572af54720b55b83108bcfc9f5801":[9,4,1,0,1078,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX117 =
 "classstd__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#ad3a6b1b5ae5e8d2fa5d889a581ac7e7c":[9,4,1,0,1092,4],
 "classstd__shared__ptr__MR__ChangeMeshPointsAction.html":[9,4,1,0,1093],
 "classstd__shared__ptr__MR__ChangeMeshPointsAction.html#a018edeb866c2578d5dee3ba86851d6a4":[9,4,1,0,1093,4],
-"classstd__shared__ptr__MR__ChangeMeshPointsAction.html#a44cd97feddd2ee8d521f0d2e46dd7d74":[9,4,1,0,1093,8],
-"classstd__shared__ptr__MR__ChangeMeshPointsAction.html#a4ea7f5dbe98266e1c41e6cc7e9e0e3aa":[9,4,1,0,1093,9]
+"classstd__shared__ptr__MR__ChangeMeshPointsAction.html#a44cd97feddd2ee8d521f0d2e46dd7d74":[9,4,1,0,1093,8]
 };

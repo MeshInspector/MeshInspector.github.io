@@ -1,5 +1,6 @@
 var NAVTREEINDEX126 =
 {
+"classMR_1_1MultiMeshIntersectionResult.html#abae793fbbd3654e8008eee3ed3ec6893":[9,3,0,0,0,1514,3],
 "classMR_1_1MultiMeshIntersectionResult.html#ac572d4ac53a18a8d702c367369f1e72a":[9,3,0,0,0,1514,7],
 "classMR_1_1MultiRayMeshIntersectResult.html":[9,3,0,0,0,1515],
 "classMR_1_1MultiRayMeshIntersectResult.html#a22c3fe6969e21ca25cc06d6d59b2942b":[9,3,0,0,0,1515,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX126 =
 "classMR_1_1Nesting_1_1Const__TetrisDensifyParams.html#aa5771515aad1fb3abab9a99a3c9a800b":[9,3,0,0,0,1522,13,8],
 "classMR_1_1Nesting_1_1Const__TetrisDensifyParams.html#ae7487152233ecefc07950dc7685d6a3a":[9,3,0,0,0,1522,13,7],
 "classMR_1_1Nesting_1_1IBoxNestingPriority.html":[9,3,0,0,0,1522,14],
-"classMR_1_1Nesting_1_1IBoxNestingPriority.html#a5940ea5ba997290be39ced5023287815":[9,3,0,0,0,1522,14,0],
-"classMR_1_1Nesting_1_1IBoxNestingPriority.html#acee614b9493a599773ad6d6852865fb0":[9,3,0,0,0,1522,14,1]
+"classMR_1_1Nesting_1_1IBoxNestingPriority.html#a5940ea5ba997290be39ced5023287815":[9,3,0,0,0,1522,14,0]
 };

@@ -2365,6 +2365,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:aa2b2171f90a360b9fc97610f5f9c599f" id="r_aa2b2171f90a360b9fc97610f5f9c599f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2b2171f90a360b9fc97610f5f9c599f">serializeObjectTree</a> (<a class="el" href="classmeshlib_1_1Object.html">meshlib.Object</a> object, java.lang.String path, <a class="el" href="classmeshlib_1_1std__function__void__from__const__std__filesystem__path__ref.html">meshlib.std_function_void_from_const_std_filesystem_path_ref</a> preCompress, <a class="el" href="classmeshlib_1_1scenesave_1_1Settings.html">meshlib.scenesave.Settings</a> settings)</td></tr>
 <tr class="memdesc:aa2b2171f90a360b9fc97610f5f9c599f"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves object subtree in given scene file (zip/mru)  <br /></td></tr>
 <tr class="memitem:a93aa9e2440e8d5c72e5bdd4d59182a35" id="r_a93aa9e2440e8d5c72e5bdd4d59182a35"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93aa9e2440e8d5c72e5bdd4d59182a35">serializeObjectTree</a> (<a class="el" href="classmeshlib_1_1Object.html">meshlib.Object</a> object, java.lang.String path, <a class="el" href="classmeshlib_1_1scenesave_1_1Settings.html">meshlib.scenesave.Settings</a> settings)</td></tr>
+<tr class="memitem:ac0cda7364262855c676f0bdde99264ca" id="r_ac0cda7364262855c676f0bdde99264ca"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0cda7364262855c676f0bdde99264ca">serializeObjectTreeTo3mf</a> (<a class="el" href="classmeshlib_1_1Object.html">meshlib.Object</a> object, java.lang.String file, <a class="el" href="classmeshlib_1_1scenesave_1_1Settings.html">meshlib.scenesave.Settings</a> settings)</td></tr>
 <tr class="memitem:a7391a67282800ddc5774fa608ca7f082" id="r_a7391a67282800ddc5774fa608ca7f082"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1std__shared__ptr__MR__Object.html">meshlib.std_shared_ptr_MR_Object</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7391a67282800ddc5774fa608ca7f082">asSelectivityType_MR_Object</a> (<a class="el" href="classmeshlib_1_1std__shared__ptr__MR__Object.html">meshlib.std_shared_ptr_MR_Object</a> obj, <a class="el" href="classmeshlib_1_1ObjectSelectivityType.html">meshlib.ObjectSelectivityType</a> type)</td></tr>
 <tr class="memitem:a3f0bc00d8cd85d293f23f9cd04565149" id="r_a3f0bc00d8cd85d293f23f9cd04565149"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1std__shared__ptr__MR__VisualObject.html">meshlib.std_shared_ptr_MR_VisualObject</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f0bc00d8cd85d293f23f9cd04565149">asSelectivityType_MR_VisualObject</a> (<a class="el" href="classmeshlib_1_1std__shared__ptr__MR__Object.html">meshlib.std_shared_ptr_MR_Object</a> obj, <a class="el" href="classmeshlib_1_1ObjectSelectivityType.html">meshlib.ObjectSelectivityType</a> type)</td></tr>
 <tr class="memitem:a5fb77a5cf65af4718f853e6ed294f90b" id="r_a5fb77a5cf65af4718f853e6ed294f90b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1std__shared__ptr__MR__ObjectPoints.html">meshlib.std_shared_ptr_MR_ObjectPoints</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5fb77a5cf65af4718f853e6ed294f90b">asSelectivityType_MR_ObjectPoints</a> (<a class="el" href="classmeshlib_1_1std__shared__ptr__MR__Object.html">meshlib.std_shared_ptr_MR_Object</a> obj, <a class="el" href="classmeshlib_1_1ObjectSelectivityType.html">meshlib.ObjectSelectivityType</a> type)</td></tr>
@@ -92071,6 +92072,42 @@ do not really keeps volume but tries hard </p><dl class="section return"><dt>Ret
 <p>if preCompress is set, it is called before compression saving is controlled with Object::serializeModel_ and Object::serializeFields_</p>
 <p>Generated from function <span class="tt">MR::serializeObjectTree</span>.</p>
 <p>Calls <span class="tt">MR_serializeObjectTree_4()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
+
+</div>
+</div>
+<a id="ac0cda7364262855c676f0bdde99264ca" name="ac0cda7364262855c676f0bdde99264ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0cda7364262855c676f0bdde99264ca">&#9670;&#160;</a></span>serializeObjectTreeTo3mf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.Functions.serializeObjectTreeTo3mf </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Object.html">meshlib.Object</a></td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">java.lang.String</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1scenesave_1_1Settings.html">meshlib.scenesave.Settings</a></td>          <td class="paramname"><span class="paramname"><em>settings</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>saves all meshes of the object subtree in .3mf file as separate models with their names, colors and world transformations; the hierarchy of objects is not preserved, and the objects of other types and the meshes without triangles are skipped Generated from function <span class="tt">MR::serializeObjectTreeTo3mf</span>.</p>
+<p>Calls <span class="tt">MR_serializeObjectTreeTo3mf()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
 </div>

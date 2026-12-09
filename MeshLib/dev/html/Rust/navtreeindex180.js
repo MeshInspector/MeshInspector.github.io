@@ -1,5 +1,6 @@
 var NAVTREEINDEX180 =
 {
+"structmeshlib_1_1VoxelBitSet.html#a84ea68af6f7e3cb1d85951dd46bcc338":[9,5,0,0,0,1747,20],
 "structmeshlib_1_1VoxelBitSet.html#a84ea68af6f7e3cb1d85951dd46bcc338":[9,5,1,0,0,1734,20],
 "structmeshlib_1_1VoxelBitSet.html#a891db29345ec08807edced7e6faaa6ea":[9,5,0,0,0,1747,43],
 "structmeshlib_1_1VoxelBitSet.html#a891db29345ec08807edced7e6faaa6ea":[9,5,1,0,0,1734,43],
@@ -248,6 +249,5 @@ var NAVTREEINDEX180 =
 "structmeshlib_1_1VoxelsVolumeAccessor__MR__FunctionVolume.html#ae44e1e9d5a0c7bf7f2804d1f5b472a00":[9,5,0,0,0,1754,2],
 "structmeshlib_1_1VoxelsVolumeAccessor__MR__FunctionVolume.html#ae44e1e9d5a0c7bf7f2804d1f5b472a00":[9,5,1,0,0,1741,2],
 "structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html":[9,5,0,0,0,1755],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html":[9,5,1,0,0,1742],
-"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html#a3ea1b1bb47c871e21007d37675234278":[9,5,0,0,0,1755,1]
+"structmeshlib_1_1VoxelsVolumeAccessor__MR__SimpleVolume.html":[9,5,1,0,0,1742]
 };

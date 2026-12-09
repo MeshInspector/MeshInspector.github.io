@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1SimpleVolumeMinMaxU16.html#ae5c63c09034fe96fd9a19bd3a3aa6ae8":[9,3,0,0,0,1763,5],
 "classMR_1_1SimpleVolumeU16.html":[9,3,0,0,0,1764],
 "classMR_1_1SimpleVolumeU16.html#a0a125c36aacc3a723a0e2626e185edd6":[9,3,0,0,0,1764,7],
 "classMR_1_1SimpleVolumeU16.html#a175bd9fcd1e00f552f0412dbd02442b6":[9,3,0,0,0,1764,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1Std_1_1Const__SharedPtr__MRCudaFastWindingNumber.html#ad78d2f15c777502748de31aaff75fedf":[9,3,0,0,0,1781,1,2],
 "classMR_1_1Std_1_1Const__SharedPtr__MRCudaFastWindingNumber.html#aee4fe4ccb030fd22fb55c21de6788516":[9,3,0,0,0,1781,1,5],
 "classMR_1_1Std_1_1Const__SharedPtr__MRCudaFastWindingNumber.html#aff13bd74dd381d6a57391bc634d7cef4":[9,3,0,0,0,1781,1,0],
-"classMR_1_1Std_1_1Const__SharedPtr__MRCudaPointsToMeshProjector.html":[9,3,0,0,0,1781,2],
-"classMR_1_1Std_1_1Const__SharedPtr__MRCudaPointsToMeshProjector.html#a006a85c62af532a4b2da9fd44ceb5b13":[9,3,0,0,0,1781,2,2]
+"classMR_1_1Std_1_1Const__SharedPtr__MRCudaPointsToMeshProjector.html":[9,3,0,0,0,1781,2]
 };

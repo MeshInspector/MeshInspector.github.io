@@ -1,5 +1,6 @@
 var NAVTREEINDEX177 =
 {
+"std__shared__ptr__MR__ObjectMesh_8h_source.html":[9,2,2,0,0,0,0,2,401],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html":[9,2,2,0,0,0,0,2,404],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#a1672c686fbffa6ea438c62863812cb27":[9,2,2,0,0,0,0,2,404,0],
 "std__shared__ptr__MR__ObjectPointsHolder_8h.html#a1a89cd99e04115e3fd2046820a560e76":[9,2,2,0,0,0,0,2,404,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX177 =
 "std__shared__ptr__MR__PointCloud_8h.html#a1b2cc012ea13bab21913375cd820b287":[9,2,2,0,0,0,0,2,412,15],
 "std__shared__ptr__MR__PointCloud_8h.html#a2ecc386035687cfd70785514893b9c84":[9,2,2,0,0,0,0,2,412,5],
 "std__shared__ptr__MR__PointCloud_8h.html#a47d4e330b326002b61503bd7c63a4b28":[9,2,2,0,0,0,0,2,412,19],
-"std__shared__ptr__MR__PointCloud_8h.html#a50bb983b16d12546ac3d0ebc24177f39":[9,2,2,0,0,0,0,2,412,10],
-"std__shared__ptr__MR__PointCloud_8h.html#a53a2a242abebc5eae3843c17896a7928":[9,2,2,0,0,0,0,2,412,4]
+"std__shared__ptr__MR__PointCloud_8h.html#a50bb983b16d12546ac3d0ebc24177f39":[9,2,2,0,0,0,0,2,412,10]
 };

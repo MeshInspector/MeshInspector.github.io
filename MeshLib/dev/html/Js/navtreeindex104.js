@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"classexpected__MR__UnionFind__MR__VertId__std__string.html#a18edac1f7ededd78fc85c08db9084c94":[9,4,1,0,320,2],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#a461a9629a36d662e9903483b985a53ef":[9,4,1,0,320,3],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#a52a300d02bebaa00e7a69b6f89564ad7":[9,4,1,0,320,0],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#a812c2fbf6e19df76f5fb4253b67108c6":[9,4,1,0,320,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a7ada72a93411be4bc6a7edde7561fcc3":[9,4,1,0,344,0],
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a8181492c3c1a2eb3ad5c02da5da09ea6":[9,4,1,0,344,7],
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html#ac3c95f96334f4db04bd82c03269cef43":[9,4,1,0,344,1],
-"classexpected__std__vector__MR__EdgePoint__std__string.html":[9,4,1,0,345],
-"classexpected__std__vector__MR__EdgePoint__std__string.html#a128f9fb5e493acd4b09a6888ded7fb4c":[9,4,1,0,345,6]
+"classexpected__std__vector__MR__EdgePoint__std__string.html":[9,4,1,0,345]
 };

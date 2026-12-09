@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"classPointsSave_1_1CtmSavePointsOptions.html#aec93c717c60eb97c8b7e0c3b47e4f335":[9,4,1,0,13,0,10],
 "classPointsSave_1_1CtmSavePointsOptions.html#afa4c154b21c57bfa21f13d318578ef4c":[9,4,0,0,26,0,16],
 "classPointsSave_1_1CtmSavePointsOptions.html#afa4c154b21c57bfa21f13d318578ef4c":[9,4,1,0,13,0,16],
 "classPointsToDistanceVolumeParams.html":[9,4,1,0,728],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "classPolylineToDistanceVolumeParams.html#adc6d71325789ae22bf5475c813f23e16":[9,4,1,0,744,6],
 "classPolylineToVolumeParams.html":[9,4,1,0,746],
 "classPolylineToVolumeParams.html#a32c7a32d800731c6bdb731b5115383ce":[9,4,1,0,746,1],
-"classPolylineToVolumeParams.html#a4a3af33227a51b590efd375db6fcd952":[9,4,1,0,746,5],
-"classPolylineToVolumeParams.html#a666ef05354c2e48688295c004d836389":[9,4,1,0,746,3]
+"classPolylineToVolumeParams.html#a4a3af33227a51b590efd375db6fcd952":[9,4,1,0,746,5]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX153 =
 {
+"classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#af5d9ca4b80dc4ac531aa810e4602135e":[9,3,0,0,0,1923,22],
 "classMR_1_1Vector__MRMeshBuilderVertSpan__MRFaceId.html#afcf20a47ddf2c4f0d52c36fc415c7967":[9,3,0,0,0,1923,11],
 "classMR_1_1Vector__MRMeshOrPointsXf__MRObjId.html":[9,3,0,0,0,1924],
 "classMR_1_1Vector__MRMeshOrPointsXf__MRObjId.html#a195dc26a5f42190f8592a9a3c5ffb308":[9,3,0,0,0,1924,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX153 =
 "classMR_1_1Vector__MROneMeshContour.html#a6314f57509293e3da9446b454603835e":[9,3,0,0,0,1932,22],
 "classMR_1_1Vector__MROneMeshContour.html#a67d46e79b6f436c12140b0a28fa1657b":[9,3,0,0,0,1932,23],
 "classMR_1_1Vector__MROneMeshContour.html#a6a7e739190d20f8b43ca31b2ae0d7a1d":[9,3,0,0,0,1932,17],
-"classMR_1_1Vector__MROneMeshContour.html#a6e79b81a29a55974eca47f1f6e468642":[9,3,0,0,0,1932,18],
-"classMR_1_1Vector__MROneMeshContour.html#a7ea8bbf2145a6cd0c974706e71c1bd6b":[9,3,0,0,0,1932,0]
+"classMR_1_1Vector__MROneMeshContour.html#a6e79b81a29a55974eca47f1f6e468642":[9,3,0,0,0,1932,18]
 };

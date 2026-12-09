@@ -4436,6 +4436,7 @@ Functions</h2></td></tr>
 <tr class="memitem:aa639b1b830316149b70118a3635e6f7b" id="r_aa639b1b830316149b70118a3635e6f7b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa639b1b830316149b70118a3635e6f7b">serializeObjectTree_4</a> (<a class="el" href="classObject.html">Object</a> object, string path, <a class="el" href="classstd__function__void__from__const__std__filesystem__path__ref.html">std_function_void_from_const_std_filesystem_path_ref</a> preCompress, <a class="el" href="classSceneSave_1_1Settings.html">SceneSave::Settings</a> settings)</td></tr>
 <tr class="memdesc:aa639b1b830316149b70118a3635e6f7b"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves object subtree in given scene file (zip/mru)  <br /></td></tr>
 <tr class="memitem:a023f2c260b6581f6b5d6f71786b4ea6d" id="r_a023f2c260b6581f6b5d6f71786b4ea6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a023f2c260b6581f6b5d6f71786b4ea6d">serializeObjectTree_3</a> (<a class="el" href="classObject.html">Object</a> object, string path, <a class="el" href="classSceneSave_1_1Settings.html">SceneSave::Settings</a> settings)</td></tr>
+<tr class="memitem:a7da211803e2c84c7d5e2e6bdbaa7ddd0" id="r_a7da211803e2c84c7d5e2e6bdbaa7ddd0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7da211803e2c84c7d5e2e6bdbaa7ddd0">serializeObjectTreeTo3mf</a> (<a class="el" href="classObject.html">Object</a> object, string file, <a class="el" href="classSceneSave_1_1Settings.html">SceneSave::Settings</a> settings)</td></tr>
 <tr class="memitem:ae20dede861f76da473dfbadb9a2a3418" id="r_ae20dede861f76da473dfbadb9a2a3418"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__shared__ptr__MR__Object.html">std_shared_ptr_MR_Object</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae20dede861f76da473dfbadb9a2a3418">asSelectivityType</a> (<a class="el" href="classstd__shared__ptr__MR__Object.html">std_shared_ptr_MR_Object</a> obj, <a class="el" href="#aac637eaf4da8390e1909b413fa93519e">ObjectSelectivityType</a> type)</td></tr>
 <tr class="memitem:a406e11ae958eebd870cb56d6161e866a" id="r_a406e11ae958eebd870cb56d6161e866a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__shared__ptr__MR__VisualObject.html">std_shared_ptr_MR_VisualObject</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a406e11ae958eebd870cb56d6161e866a">asSelectivityType_MR_VisualObject</a> (<a class="el" href="classstd__shared__ptr__MR__Object.html">std_shared_ptr_MR_Object</a> obj, <a class="el" href="#aac637eaf4da8390e1909b413fa93519e">ObjectSelectivityType</a> type)</td></tr>
 <tr class="memitem:a22f96a377d48951c13d1bf2e7eaddfc2" id="r_a22f96a377d48951c13d1bf2e7eaddfc2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__shared__ptr__MR__ObjectPoints.html">std_shared_ptr_MR_ObjectPoints</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22f96a377d48951c13d1bf2e7eaddfc2">asSelectivityType_MR_ObjectPoints</a> (<a class="el" href="classstd__shared__ptr__MR__Object.html">std_shared_ptr_MR_Object</a> obj, <a class="el" href="#aac637eaf4da8390e1909b413fa93519e">ObjectSelectivityType</a> type)</td></tr>
@@ -76375,6 +76376,34 @@ do not really keeps volume but tries hard </p><dl class="section return"><dt>Ret
 <p>if preCompress is set, it is called before compression saving is controlled with Object::serializeModel_ and Object::serializeFields_</p>
 <p>Generated from function <span class="tt">MR::serializeObjectTree</span>.</p>
 <p>Calls <span class="tt">MR_serializeObjectTree_4()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">settings</span> defaults to <span class="tt">{}</span>. </p>
+
+</div>
+</div>
+<a id="a7da211803e2c84c7d5e2e6bdbaa7ddd0" name="a7da211803e2c84c7d5e2e6bdbaa7ddd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7da211803e2c84c7d5e2e6bdbaa7ddd0">&#9670;&#160;</a></span>serializeObjectTreeTo3mf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void serializeObjectTreeTo3mf </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classObject.html">Object</a></td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classSceneSave_1_1Settings.html">SceneSave::Settings</a></td>          <td class="paramname"><span class="paramname"><em>settings</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>saves all meshes of the object subtree in .3mf file as separate models with their names, colors and world transformations; the hierarchy of objects is not preserved, and the objects of other types and the meshes without triangles are skipped Generated from function <span class="tt">MR::serializeObjectTreeTo3mf</span>.</p>
+<p>Calls <span class="tt">MR_serializeObjectTreeTo3mf()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">settings</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
 </div>

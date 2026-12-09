@@ -5480,6 +5480,7 @@ var __all_8d_8mts =
     [ "serializeMesh", "__all_8d_8mts.html#ad101d9438f71ace74b9881c47f110ad3", null ],
     [ "serializeObjectTree_3", "__all_8d_8mts.html#a023f2c260b6581f6b5d6f71786b4ea6d", null ],
     [ "serializeObjectTree_4", "__all_8d_8mts.html#aa639b1b830316149b70118a3635e6f7b", null ],
+    [ "serializeObjectTreeTo3mf", "__all_8d_8mts.html#a7da211803e2c84c7d5e2e6bdbaa7ddd0", null ],
     [ "serializeObjectTreeToGltf", "__all_8d_8mts.html#a61123bc6c767e4fb3ec7d01d1899ec94", null ],
     [ "SetCurrentThreadName", "__all_8d_8mts.html#aa7df5d2c823f2a6627bcc2eb4ac9ec4f", null ],
     [ "setLevelSetType", "__all_8d_8mts.html#ac0a4be3a0260ce1ce15674d79ab34c07", null ],

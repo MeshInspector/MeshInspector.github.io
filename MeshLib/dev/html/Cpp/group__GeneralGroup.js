@@ -16202,6 +16202,7 @@ var group__GeneralGroup =
     [ "MR::SphereObject::serializeModel_", "group__GeneralGroup.html#gace4163b1d52950147e9fac4b263d2005", null ],
     [ "MR::serializeObjectTree", "group__GeneralGroup.html#ga52f72eaec639a525805b33872f567ba2", null ],
     [ "MR::serializeObjectTree", "group__GeneralGroup.html#ga3fa67e9b2bffd51623fd22f0bc905c63", null ],
+    [ "MR::serializeObjectTreeTo3mf", "group__GeneralGroup.html#ga97148be8b6e68311d82686ebbc778826", null ],
     [ "MR::serializeObjectTreeToGltf", "group__GeneralGroup.html#ga01574256a10162ba5b6e30329e70503e", null ],
     [ "MR::serializeToJson", "group__GeneralGroup.html#ga574f1f2f571db84f8b2338212fc11745", null ],
     [ "MR::serializeToJson", "group__GeneralGroup.html#ga9d3e2e70f92ff142b799e7d581e9d329", null ],

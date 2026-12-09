@@ -7219,6 +7219,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga3fa67e9b2bffd51623fd22f0bc905c63" id="r_ga3fa67e9b2bffd51623fd22f0bc905c63"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3fa67e9b2bffd51623fd22f0bc905c63">MR::serializeObjectTree</a> (const <a class="el" href="classMR_1_1Object.html">Object</a> &amp;object, const std::filesystem::path &amp;path, <a class="el" href="#ga3f12c695d99ddb646e5d824fa7257413">FolderCallback</a> preCompress, const <a class="el" href="structMR_1_1SceneSave_1_1Settings.html">SceneSave::Settings</a> &amp;settings={})</td></tr>
 <tr class="memdesc:ga3fa67e9b2bffd51623fd22f0bc905c63"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves object subtree in given scene file (zip/mru)  <br /></td></tr>
 <tr class="memitem:ga52f72eaec639a525805b33872f567ba2" id="r_ga52f72eaec639a525805b33872f567ba2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga52f72eaec639a525805b33872f567ba2">MR::serializeObjectTree</a> (const <a class="el" href="classMR_1_1Object.html">Object</a> &amp;object, const std::filesystem::path &amp;path, const <a class="el" href="structMR_1_1SceneSave_1_1Settings.html">SceneSave::Settings</a> &amp;settings={})</td></tr>
+<tr class="memitem:ga97148be8b6e68311d82686ebbc778826" id="r_ga97148be8b6e68311d82686ebbc778826"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga97148be8b6e68311d82686ebbc778826">MR::serializeObjectTreeTo3mf</a> (const <a class="el" href="classMR_1_1Object.html">Object</a> &amp;object, const std::filesystem::path &amp;file, const <a class="el" href="structMR_1_1SceneSave_1_1Settings.html">SceneSave::Settings</a> &amp;settings={})</td></tr>
 <tr class="memitem:gae14906b90359ad1f7db1d1f5ad93901f" id="r_gae14906b90359ad1f7db1d1f5ad93901f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classMR_1_1ObjectTagEventDispatcher.html">ObjectTagEventDispatcher</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae14906b90359ad1f7db1d1f5ad93901f">MR::ObjectTagEventDispatcher::instance</a> ()</td></tr>
 <tr class="memdesc:gae14906b90359ad1f7db1d1f5ad93901f"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns singleton instance  <br /></td></tr>
 <tr class="memitem:gae382efff2f4e2a54df6db8e72d4c7420" id="r_gae382efff2f4e2a54df6db8e72d4c7420"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae382efff2f4e2a54df6db8e72d4c7420">MR::OffsetContourIndex::valid</a> () const</td></tr>
@@ -174503,6 +174504,35 @@ template&lt;typename T&gt; </div>
 <p>saves object subtree in given scene file (zip/mru) </p>
 <p>format specification: children are saved under folder with name of their parent object all objects parameters are saved in one JSON file in the root folder</p>
 <p>if preCompress is set, it is called before compression saving is controlled with <a class="el" href="classMR_1_1Object.html#a50700fd5697a12cef45947f3b26adc2b">Object::serializeModel_</a> and <a class="el" href="classMR_1_1Object.html#af1776b0b1ac82e06055823a9cac2eafa">Object::serializeFields_</a> </p>
+
+</div>
+</div>
+<a id="ga97148be8b6e68311d82686ebbc778826" name="ga97148be8b6e68311d82686ebbc778826"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga97148be8b6e68311d82686ebbc778826">&#9670;&#160;</a></span>serializeObjectTreeTo3mf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::serializeObjectTreeTo3mf </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1Object.html">Object</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::filesystem::path &amp;</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1SceneSave_1_1Settings.html">SceneSave::Settings</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>settings</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRObjectSave_8h.html">MRMesh/MRObjectSave.h</a>&gt;</code></p>
+<p>saves all meshes of the object subtree in .3mf file as separate models with their names, colors and world transformations; the hierarchy of objects is not preserved, and the objects of other types and the meshes without triangles are skipped </p>
 
 </div>
 </div>

@@ -152,6 +152,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a9d2bc41bf00f30b4253c1b1d37e7b269" id="r_a9d2bc41bf00f30b4253c1b1d37e7b269"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d2bc41bf00f30b4253c1b1d37e7b269">MR_serializeObjectTree_4</a> (const <a class="el" href="MRGltf_8h.html#accce9c9179cadabc541edda0fc7a2571">MR_Object</a> *object, const char *path, const char *path_end, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> preCompress_pass_by, <a class="el" href="MRObjectLoad_8h.html#a30107ef4120845cdac99e9368f431014">MR_std_function_void_from_const_std_filesystem_path_ref</a> *preCompress, const <a class="el" href="MRGltf_8h.html#a79b7b3af550c1fa290e3cdc1e94d092b">MR_SceneSave_Settings</a> *settings)</td></tr>
 <tr class="memdesc:a9d2bc41bf00f30b4253c1b1d37e7b269"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves object subtree in given scene file (zip/mru)  <br /></td></tr>
 <tr class="memitem:a299e71ff45307299b3d8aec0528eb147" id="r_a299e71ff45307299b3d8aec0528eb147"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a299e71ff45307299b3d8aec0528eb147">MR_serializeObjectTree_3</a> (const <a class="el" href="MRGltf_8h.html#accce9c9179cadabc541edda0fc7a2571">MR_Object</a> *object, const char *path, const char *path_end, const <a class="el" href="MRGltf_8h.html#a79b7b3af550c1fa290e3cdc1e94d092b">MR_SceneSave_Settings</a> *settings)</td></tr>
+<tr class="memitem:a1c18bb27ba6a6a2ff27fa180148a2f10" id="r_a1c18bb27ba6a6a2ff27fa180148a2f10"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c18bb27ba6a6a2ff27fa180148a2f10">MR_serializeObjectTreeTo3mf</a> (const <a class="el" href="MRGltf_8h.html#accce9c9179cadabc541edda0fc7a2571">MR_Object</a> *object, const char *file, const char *file_end, const <a class="el" href="MRGltf_8h.html#a79b7b3af550c1fa290e3cdc1e94d092b">MR_SceneSave_Settings</a> *settings)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a8ea0856fcd01d21e1d2d78a04eb46c1c" name="a8ea0856fcd01d21e1d2d78a04eb46c1c"></a>
@@ -308,6 +309,38 @@ Functions</h2></td></tr>
 <p>saves object subtree in given scene file (zip/mru) </p>
 <p>format specification: children are saved under folder with name of their parent object all objects parameters are saved in one JSON file in the root folder</p>
 <p>if preCompress is set, it is called before compression saving is controlled with Object::serializeModel_ and Object::serializeFields_ Generated from function <span class="tt">MR::serializeObjectTree</span>. Parameter <span class="tt">object</span> can not be null. It is a single object. Parameter <span class="tt">path</span> is a UTF-8 encoded filesystem path. Parameter <span class="tt">settings</span> is a single object. Parameter <span class="tt">settings</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a1c18bb27ba6a6a2ff27fa180148a2f10" name="a1c18bb27ba6a6a2ff27fa180148a2f10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c18bb27ba6a6a2ff27fa180148a2f10">&#9670;&#160;</a></span>MR_serializeObjectTreeTo3mf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> * MR_serializeObjectTreeTo3mf </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRGltf_8h.html#accce9c9179cadabc541edda0fc7a2571">MR_Object</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const char *</td>          <td class="paramname"><span class="paramname"><em>file_end</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRGltf_8h.html#a79b7b3af550c1fa290e3cdc1e94d092b">MR_SceneSave_Settings</a> *</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>saves all meshes of the object subtree in .3mf file as separate models with their names, colors and world transformations; the hierarchy of objects is not preserved, and the objects of other types and the meshes without triangles are skipped Generated from function <span class="tt">MR::serializeObjectTreeTo3mf</span>. Parameter <span class="tt">object</span> can not be null. It is a single object. Parameter <span class="tt">file</span> is a UTF-8 encoded filesystem path. Parameter <span class="tt">settings</span> is a single object. Parameter <span class="tt">settings</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>

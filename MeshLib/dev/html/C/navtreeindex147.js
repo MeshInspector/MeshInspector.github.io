@@ -1,5 +1,6 @@
 var NAVTREEINDEX147 =
 {
+"MRWeightedPointsShell_8h.html#aaa30d3d931693ee148b6f45278308efb":[9,2,2,0,0,0,0,4,40,111],
 "MRWeightedPointsShell_8h.html#aacb383abbd190406bb9a43259983fc3b":[9,2,2,0,0,0,0,4,40,73],
 "MRWeightedPointsShell_8h.html#aae4acedc1c160a7a8d5810d85a8928b4":[9,2,2,0,0,0,0,4,40,53],
 "MRWeightedPointsShell_8h.html#ab60c2c41b508841a331f5d81fe5cc39a":[9,2,2,0,0,0,0,4,40,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX147 =
 "expected__MR__CurveFunc__std__string_8h.html#a19860d01eb217f025e6817c666da4b3d":[9,2,2,0,0,0,0,2,5,8],
 "expected__MR__CurveFunc__std__string_8h.html#a1c8782a60a8bdedcef4ddf95bf72a366":[9,2,2,0,0,0,0,2,5,3],
 "expected__MR__CurveFunc__std__string_8h.html#a20bf424ce5f299b4b9a53a91e22313f8":[9,2,2,0,0,0,0,2,5,1],
-"expected__MR__CurveFunc__std__string_8h.html#a4972f04b0db3a05d9fd7f82cb331f1d5":[9,2,2,0,0,0,0,2,5,6],
-"expected__MR__CurveFunc__std__string_8h.html#a7ac785d13585504a213a4e39c7924617":[9,2,2,0,0,0,0,2,5,9]
+"expected__MR__CurveFunc__std__string_8h.html#a4972f04b0db3a05d9fd7f82cb331f1d5":[9,2,2,0,0,0,0,2,5,6]
 };

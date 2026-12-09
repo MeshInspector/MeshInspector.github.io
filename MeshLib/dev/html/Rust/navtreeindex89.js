@@ -1,5 +1,6 @@
 var NAVTREEINDEX89 =
 {
+"structmeshlib_1_1NoDefInit__MR__EdgeId.html#affe92c5189d3d62eea0f6723ee413ca4":[9,5,1,0,0,687,6],
 "structmeshlib_1_1NoDefInit__MR__FaceId.html":[9,5,0,0,0,701],
 "structmeshlib_1_1NoDefInit__MR__FaceId.html":[9,5,1,0,0,688],
 "structmeshlib_1_1NoDefInit__MR__FaceId.html#a1ddb0c7ab5778d2ffa747ba8c426a63f":[9,5,0,0,0,701,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX89 =
 "structmeshlib_1_1NoDefInit__MR__PixelId.html#ab207463bd79c3dbad9891fd487264bfb":[9,5,1,0,0,695,10],
 "structmeshlib_1_1NoDefInit__MR__PixelId.html#abe7d375f497cdc76d7340d9941361f35":[9,5,0,0,0,708,4],
 "structmeshlib_1_1NoDefInit__MR__PixelId.html#abe7d375f497cdc76d7340d9941361f35":[9,5,1,0,0,695,4],
-"structmeshlib_1_1NoDefInit__MR__PixelId.html#acd406b64ef6467000cec65ce2d7e5ff4":[9,5,0,0,0,708,6],
-"structmeshlib_1_1NoDefInit__MR__PixelId.html#acd406b64ef6467000cec65ce2d7e5ff4":[9,5,1,0,0,695,6]
+"structmeshlib_1_1NoDefInit__MR__PixelId.html#acd406b64ef6467000cec65ce2d7e5ff4":[9,5,0,0,0,708,6]
 };

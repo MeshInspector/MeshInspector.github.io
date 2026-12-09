@@ -4568,6 +4568,7 @@ var namespacemeshlib =
     [ "serialize_mesh", "namespacemeshlib.html#a554f0fbbbf8c97a8c9777578b439431f", null ],
     [ "serialize_object_tree_3", "namespacemeshlib.html#a2b7ab68cc7b73ea017d7baa1dc21ddd9", null ],
     [ "serialize_object_tree_4", "namespacemeshlib.html#affa4b7841d1d429c04e596ba4addd6ac", null ],
+    [ "serialize_object_tree_to3mf", "namespacemeshlib.html#a2b1b488bd1b480feaeff3c67ef705a7d", null ],
     [ "serialize_object_tree_to_gltf", "namespacemeshlib.html#a46b9ea14a90c692c5fbfde2761cce823", null ],
     [ "set_current_thread_name", "namespacemeshlib.html#a0284d782f0ac23c52eed862741f07ede", null ],
     [ "set_level_set_type", "namespacemeshlib.html#a4a14fa88b08f403d4cc292bc4f4a6e11", null ],

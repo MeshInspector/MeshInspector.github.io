@@ -1,5 +1,6 @@
 var NAVTREEINDEX77 =
 {
+"classTriPointf.html":[9,4,1,0,1435],
 "classTriPointf.html#a231cd56a59749b645890eea69b3e82bc":[9,4,1,0,1435,5],
 "classTriPointf.html#a460cc1f2f3dd1e6a766b3e436626d0f8":[9,4,1,0,1435,9],
 "classTriPointf.html#a463601a7d9f1dc08b6ed08fb0b992a6a":[9,4,1,0,1435,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX77 =
 "classTwoLineSegmClosestPoints__double.html#abbdf94a3ea8272e432aedc1b8e4582a9":[9,4,1,0,1441,6],
 "classTwoLineSegmClosestPoints__double.html#ac844f3698bc63909168961873deeaec0":[9,4,1,0,1441,2],
 "classTwoLineSegmClosestPoints__float.html":[9,4,1,0,1442],
-"classTwoLineSegmClosestPoints__float.html#a0e63c145c281e1b69b258c037a02f08c":[9,4,1,0,1442,6],
-"classTwoLineSegmClosestPoints__float.html#a1735f3cd535d510f6d6dd66408b4f65d":[9,4,1,0,1442,3]
+"classTwoLineSegmClosestPoints__float.html#a0e63c145c281e1b69b258c037a02f08c":[9,4,1,0,1442,6]
 };
