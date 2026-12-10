@@ -13,6 +13,7 @@ var namespaceMR_1_1PlanarTriangulation =
       [ "Positive", "group__GeneralGroup.html#gga41b088a697624ae295c7b3a7b137bca9a3289297424e01eda5b788c083bbf3147", null ],
       [ "Negative", "group__GeneralGroup.html#gga41b088a697624ae295c7b3a7b137bca9affb9356ff2b7da85c75c92fa7ea03b8b", null ]
     ] ],
+    [ "addMonotoneChordsWithCrossings", "group__GeneralGroup.html#gad92e16772d1eeff985ccc568f1bb7d4e", null ],
     [ "dominantAxis", "group__GeneralGroup.html#ga576882cdb2df21cbe5b25096956daba9", null ],
     [ "findCrossings", "group__GeneralGroup.html#gaf4ebcc59118a772e43a75252ef34fa0c", null ],
     [ "findCrossings", "group__GeneralGroup.html#ga04bd0d46349578cd3771680db6c85a16", null ],

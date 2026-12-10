@@ -998,6 +998,9 @@ var hierarchy =
       [ "MR.Const_FillHoleParams", "classMR_1_1Const__FillHoleParams.html", [
         [ "MR.FillHoleParams", "classMR_1_1FillHoleParams.html", null ]
       ] ],
+      [ "MR.Const_FillPlanarHoleParams", "classMR_1_1Const__FillPlanarHoleParams.html", [
+        [ "MR.FillPlanarHoleParams", "classMR_1_1FillPlanarHoleParams.html", null ]
+      ] ],
       [ "MR.Const_FindDisorientationParams", "classMR_1_1Const__FindDisorientationParams.html", [
         [ "MR.FindDisorientationParams", "classMR_1_1FindDisorientationParams.html", null ]
       ] ],
@@ -4282,6 +4285,7 @@ var hierarchy =
       [ "MR.Const_FillHoleMetric", "classMR_1_1Const__FillHoleMetric.html", null ],
       [ "MR.Const_FillHoleNicelySettings", "classMR_1_1Const__FillHoleNicelySettings.html", null ],
       [ "MR.Const_FillHoleParams", "classMR_1_1Const__FillHoleParams.html", null ],
+      [ "MR.Const_FillPlanarHoleParams", "classMR_1_1Const__FillPlanarHoleParams.html", null ],
       [ "MR.Const_FindDisorientationParams", "classMR_1_1Const__FindDisorientationParams.html", null ],
       [ "MR.Const_FindInnerShellSettings", "classMR_1_1Const__FindInnerShellSettings.html", null ],
       [ "MR.Const_FindOutliersParams", "classMR_1_1Const__FindOutliersParams.html", null ],

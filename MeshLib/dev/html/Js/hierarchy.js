@@ -359,6 +359,7 @@ var hierarchy =
       [ "FillHoleMetric", "classFillHoleMetric.html", null ],
       [ "FillHoleNicelySettings", "classFillHoleNicelySettings.html", null ],
       [ "FillHoleParams", "classFillHoleParams.html", null ],
+      [ "FillPlanarHoleParams", "classFillPlanarHoleParams.html", null ],
       [ "FillingSurface::CellularSurface::Params", "classFillingSurface_1_1CellularSurface_1_1Params.html", null ],
       [ "FillingSurface::TPMS::MeshParams", "classFillingSurface_1_1TPMS_1_1MeshParams.html", null ],
       [ "FillingSurface::TPMS::VolumeParams", "classFillingSurface_1_1TPMS_1_1VolumeParams.html", null ],

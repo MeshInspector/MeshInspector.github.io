@@ -11,6 +11,7 @@ var namespacePlanarTriangulation =
       [ "Positive", "namespacePlanarTriangulation.html#ae37268ac29c04b0b6bf9ba06d7fb7ecca5d83935cd0de1f862c660a3bc95e3f11", null ],
       [ "Negative", "namespacePlanarTriangulation.html#ae37268ac29c04b0b6bf9ba06d7fb7ecca976691bbe99bbb40d89b9cbdca3e3df2", null ]
     ] ],
+    [ "addMonotoneChordsWithCrossings", "namespacePlanarTriangulation.html#ad91f63acc4d4fa3470a5cccd67546029", null ],
     [ "getMonotonePlan", "namespacePlanarTriangulation.html#a23149f9123a58f6e5e463f63708e2d0d", null ],
     [ "getOutline", "namespacePlanarTriangulation.html#a7f142b194da45a6cd093b7fd20d46047", null ],
     [ "getOutline", "namespacePlanarTriangulation.html#ad3211054c1a6b04c576ecc55cb8af325", null ],

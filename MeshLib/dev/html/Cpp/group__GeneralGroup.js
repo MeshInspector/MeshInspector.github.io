@@ -1820,6 +1820,9 @@ var group__GeneralGroup =
       [ "~IFillContours2DPlanCache", "group__GeneralGroup.html#ga0bdf3ace1d0ea134aadd936c4f9ff747", null ],
       [ "operator=", "group__GeneralGroup.html#gae172c477a54668981920e53b0b00f142", null ]
     ] ],
+    [ "MR::FillPlanarHoleParams", "structMR_1_1FillPlanarHoleParams.html", [
+      [ "crossingNormal", "group__GeneralGroup.html#gaa4ce11bd0d3987a0984dff27ee698659", null ]
+    ] ],
     [ "MR::SubdivideFillingSettings", "structMR_1_1SubdivideFillingSettings.html", [
       [ "beforeEdgeSplit", "group__GeneralGroup.html#ga72c374e0d427e8beca46de3aa27d29f8", null ],
       [ "maxAngleChangeAfterFlip", "group__GeneralGroup.html#gadf8a3a24d258da848836a556b3b42e34", null ],
@@ -2739,6 +2742,7 @@ var group__GeneralGroup =
     [ "MR::DivideMeshWithPlaneParams", "structMR_1_1DivideMeshWithPlaneParams.html", [
       [ "eps", "group__GeneralGroup.html#ga20a33b87ca2c2a4f88d39eebbd7cab8d", null ],
       [ "errors", "group__GeneralGroup.html#gadedb7fe0325b1310d6c666862f5be293", null ],
+      [ "fillCrossingContours", "group__GeneralGroup.html#gadef88748879c2dd4e0b657a3110bd73c", null ],
       [ "fillCut", "group__GeneralGroup.html#ga6b07f61ba2e62fbea15a71fbc0fb499a", null ],
       [ "otherPart", "group__GeneralGroup.html#ga2f9dc36203cfe7e63482f518ca9b8ce5", null ],
       [ "subdivideFilling", "group__GeneralGroup.html#gad0ee283f46fb5da51c8071394fcb4cb3", null ]
@@ -11389,6 +11393,7 @@ var group__GeneralGroup =
     [ "MR::Pdf::addImageFromFile", "group__GeneralGroup.html#ga9faa835647e6c612ecee586a242bedc7", null ],
     [ "MR::RibbonSchemaHolder::addItem", "group__GeneralGroup.html#ga491e8581f21922ee290c001066597755", null ],
     [ "MR::addLeftBand", "group__SurfacePathGroup.html#ga76647b99785eef207f1f05c7dc568e35", null ],
+    [ "MR::PlanarTriangulation::addMonotoneChordsWithCrossings", "group__GeneralGroup.html#gad92e16772d1eeff985ccc568f1bb7d4e", null ],
     [ "MR::Nesting::IBoxNestingPriority::addNested", "group__GeneralGroup.html#gade02b304d212d0b796e804a9ebe361c7", null ],
     [ "MR::addNoise", "group__GeneralGroup.html#gacd4364d821d22b26a1ca1f4b1b3a7d00", null ],
     [ "MR::addNoise", "group__GeneralGroup.html#ga338195e16e71101c8dc2efe46c3d558a", null ],
@@ -12738,7 +12743,7 @@ var group__GeneralGroup =
     [ "MR::fillContours2DPlan", "group__GeneralGroup.html#ga88978dc2a299b9b88ea0033da1865186", null ],
     [ "MR::fillHoleNicely", "group__GeneralGroup.html#gab840077428711c450df977dffcef0380", null ],
     [ "MR::Nesting::fillNestingSocketCorneres", "group__GeneralGroup.html#ga8f860a129bbe1a4488d5582755393292", null ],
-    [ "MR::fillPlanarHole", "group__GeneralGroup.html#gaf6bdf308d7a325fb349bc72dc306b788", null ],
+    [ "MR::fillPlanarHole", "group__GeneralGroup.html#gaf5c8466c1fc3abdd3b9aa1c118191426", null ],
     [ "MR::ViewportGL::fillViewport", "group__GeneralGroup.html#ga35ccca6814c2d2d405ce84f40381147c", null ],
     [ "MR::CombinedHistoryAction::filter", "group__GeneralGroup.html#ga6c4c522fab61f8a95e539f9b9449a6ee", null ],
     [ "MR::filterCreaseEdges", "group__GeneralGroup.html#gad903feed64243051f5347b7fab87f04d", null ],
@@ -18106,6 +18111,7 @@ var group__GeneralGroup =
     [ "MR::cRibbonItemMinWidth", "group__GeneralGroup.html#gadbae2e800a57d6abde1fb15532241615", null ],
     [ "MR::ReduceTotalAngleParams::criticalTriAspectRatio", "group__GeneralGroup.html#gace64fccf341d37315ad4d9ac7af391bd", null ],
     [ "MR::ToolPathParams::critTransitionLength", "group__GeneralGroup.html#ga24c0b4801961990c4c8e6b4003bf2bb2", null ],
+    [ "MR::FillPlanarHoleParams::crossingNormal", "group__GeneralGroup.html#gaa4ce11bd0d3987a0984dff27ee698659", null ],
     [ "MR::cScrollBarSize", "group__GeneralGroup.html#ga617cd90c338d4e739823f0bf7bc42ee4", null ],
     [ "MR::cSeparateBlocksSpacing", "group__GeneralGroup.html#ga3111d6c67340775339a2b320ca618a6a", null ],
     [ "MR::cSeparatorIndentMultiplier", "group__GeneralGroup.html#ga27ab0aa461b99e7829305e508180f40c", null ],
@@ -18384,6 +18390,7 @@ var group__GeneralGroup =
     [ "MR::ViewerSetup::LoadedModule::filename", "group__GeneralGroup.html#ga35513ae94fe050c531007ff11ed80236", null ],
     [ "MR::SliceInfoBase::fileNum", "group__GeneralGroup.html#ga0f4b29a9c38aac83de066f74ddc95c4d", null ],
     [ "MR::EmbeddedStructureParameters::fillAngle", "group__GeneralGroup.html#gaa7558ae5f2adc54f37b0610cb406b7a3", null ],
+    [ "MR::DivideMeshWithPlaneParams::fillCrossingContours", "group__GeneralGroup.html#gadef88748879c2dd4e0b657a3110bd73c", null ],
     [ "MR::DivideMeshWithPlaneParams::fillCut", "group__GeneralGroup.html#ga6b07f61ba2e62fbea15a71fbc0fb499a", null ],
     [ "MR::FramebufferData::DrawParams::filter", "group__GeneralGroup.html#gaf3933a416ea15973b12dec22ee93d2e9", null ],
     [ "MR::GlTexture::Settings::filter", "group__GeneralGroup.html#ga877a27fbb560e4c2b894f410f8d07eaf", null ],

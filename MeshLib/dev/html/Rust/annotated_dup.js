@@ -609,6 +609,7 @@ var annotated_dup =
       [ "FillHoleNicelySettings", "structmeshlib_1_1FillHoleNicelySettings.html", "structmeshlib_1_1FillHoleNicelySettings" ],
       [ "FillHoleParams", "structmeshlib_1_1FillHoleParams.html", "structmeshlib_1_1FillHoleParams" ],
       [ "FillHoleParams_MultipleEdgesResolveMode", "structmeshlib_1_1FillHoleParams__MultipleEdgesResolveMode.html", null ],
+      [ "FillPlanarHoleParams", "structmeshlib_1_1FillPlanarHoleParams.html", "structmeshlib_1_1FillPlanarHoleParams" ],
       [ "FilterType", "structmeshlib_1_1FilterType.html", null ],
       [ "FindDisorientationParams", "structmeshlib_1_1FindDisorientationParams.html", "structmeshlib_1_1FindDisorientationParams" ],
       [ "FindDisorientationParams_RayMode", "structmeshlib_1_1FindDisorientationParams__RayMode.html", null ],

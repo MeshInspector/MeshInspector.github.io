@@ -222,6 +222,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a56524124261f4c428fec706b38a83ed4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#ad635cafea2c2834c0679bd865982b6a1" title="triangulate 2d contours only closed contours are allowed (first point of each contour should be the s...">MR.PlanarTriangulation.triangulateDisjointContours</a></span>.  <br /></td></tr>
 <tr class="memitem:a416c05781c33fbcf3c9c3e2c61cf70b1" id="r_a416c05781c33fbcf3c9c3e2c61cf70b1"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Optional_MRMesh&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a416c05781c33fbcf3c9c3e2c61cf70b1">triangulateDisjointContours</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, MR.Std.Const_Vector_StdVectorMREdgeId loops, in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a> <a class="el" href="classMR.html#a01e25ff53effd03122fa769db4e2a4b2">normal</a>, <a class="el" href="classMR_1_1WholeEdgeMap.html">MR.WholeEdgeMap</a>? outPatchMap=null, <a class="el" href="classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html">MR.PlanarTriangulation.ISweepLineCache</a>? cache=null)</td></tr>
 <tr class="memdesc:a416c05781c33fbcf3c9c3e2c61cf70b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">triangulate hole boundary loops of <code class="param">mesh</code> in the mesh's own 3d space, orienting faces around <code class="param">normal</code> combinatorics run on the dominant-axis projection of <code class="param">normal</code>; output vertices keep the exact mesh coordinates (no projection round-trip), and loops sharing a mesh vertex are merged by identity.  <br /></td></tr>
+<tr class="memitem:a1afa4d54874970901dd4882f8e590d19" id="r_a1afa4d54874970901dd4882f8e590d19"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1afa4d54874970901dd4882f8e590d19">addMonotoneChordsWithCrossings</a> (<a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> mesh, MR.Std.Const_Vector_StdVectorMREdgeId loops, in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a> <a class="el" href="classMR.html#a01e25ff53effd03122fa769db4e2a4b2">normal</a>)</td></tr>
+<tr class="memdesc:a1afa4d54874970901dd4882f8e590d19"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds to <code class="param">mesh</code> the chords that split the region of positive winding number of <code class="param">loops</code> around <code class="param">normal</code> in monotone parts; the loops must run with their holes on the left, as trackRightBoundaryLoop gives them, and may cross each other, as the sweep splits them at the crossings. A chord end that the mesh lacks moves forward along the face that the chord splits to the first earlier chord or loop edge leaving a mesh vertex along its loop, and a chord joining a vertex with itself or two joined vertices is skipped  <br /></td></tr>
 <tr class="memitem:aaf3dae5bbd300ace7a08d735961239a5" id="r_aaf3dae5bbd300ace7a08d735961239a5"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Optional_MRHoleFillPlan&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf3dae5bbd300ace7a08d735961239a5">getMonotonePlan</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, MR.Std.Const_Vector_StdVectorMREdgeId loops, in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a> <a class="el" href="classMR.html#a01e25ff53effd03122fa769db4e2a4b2">normal</a>)</td></tr>
 <tr class="memdesc:aaf3dae5bbd300ace7a08d735961239a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">splits the near-planar region bounded by <code class="param">loops</code> in monotone parts, without triangulating them this is the sweep-line triangulation stopped right after monotonation  <br /></td></tr>
 </table>
@@ -248,6 +250,43 @@ Static Public Member Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a1afa4d54874970901dd4882f8e590d19" name="a1afa4d54874970901dd4882f8e590d19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1afa4d54874970901dd4882f8e590d19">&#9670;&#160;</a></span>addMonotoneChordsWithCrossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.PlanarTriangulation.addMonotoneChordsWithCrossings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std.Const_Vector_StdVectorMREdgeId</td>          <td class="paramname"><span class="paramname"><em>loops</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>normal</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>adds to <code class="param">mesh</code> the chords that split the region of positive winding number of <code class="param">loops</code> around <code class="param">normal</code> in monotone parts; the loops must run with their holes on the left, as trackRightBoundaryLoop gives them, and may cross each other, as the sweep splits them at the crossings. A chord end that the mesh lacks moves forward along the face that the chord splits to the first earlier chord or loop edge leaving a mesh vertex along its loop, and a chord joining a vertex with itself or two joined vertices is skipped </p>
+<dl class="section return"><dt>Returns</dt><dd>false if no chords fit, and then <code class="param">mesh</code> is not changed Generated from function <span class="tt"><a class="el" href="#a1afa4d54874970901dd4882f8e590d19" title="adds to mesh the chords that split the region of positive winding number of loops around normal in mo...">MR.PlanarTriangulation.addMonotoneChordsWithCrossings</a></span>. </dd></dl>
+
+</div>
+</div>
 <a id="aaf3dae5bbd300ace7a08d735961239a5" name="aaf3dae5bbd300ace7a08d735961239a5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aaf3dae5bbd300ace7a08d735961239a5">&#9670;&#160;</a></span>getMonotonePlan()</h2>
 

@@ -507,6 +507,8 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3AFile" id="r_MR_3A_3AFile"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1File.html">MR::File</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">the class to open C FILE handle and automatically close it in the destructor  <a href="classMR_1_1File.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AIFillContours2DPlanCache" id="r_MR_3A_3AIFillContours2DPlanCache"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1IFillContours2DPlanCache.html">MR::IFillContours2DPlanCache</a></td></tr>
+<tr class="memitem:MR_3A_3AFillPlanarHoleParams" id="r_MR_3A_3AFillPlanarHoleParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FillPlanarHoleParams.html">MR::FillPlanarHoleParams</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">the parameters of <a class="el" href="#gaf5c8466c1fc3abdd3b9aa1c118191426">fillPlanarHole</a>  <a href="structMR_1_1FillPlanarHoleParams.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ASubdivideFillingSettings" id="r_MR_3A_3ASubdivideFillingSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SubdivideFillingSettings.html">MR::SubdivideFillingSettings</a></td></tr>
 <tr class="memitem:MR_3A_3ASmoothFillingSettings" id="r_MR_3A_3ASmoothFillingSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SmoothFillingSettings.html">MR::SmoothFillingSettings</a></td></tr>
 <tr class="memitem:MR_3A_3AOutAttributesFillingSettings" id="r_MR_3A_3AOutAttributesFillingSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1OutAttributesFillingSettings.html">MR::OutAttributesFillingSettings</a></td></tr>
@@ -3738,6 +3740,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ga3b3c6c939868a97b44c3b77793d46515" id="r_ga3b3c6c939868a97b44c3b77793d46515"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3b3c6c939868a97b44c3b77793d46515">MR::PlanarTriangulation::triangulateDisjointContours</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>, WholeEdgeMap *outPatchMap=nullptr, <a class="el" href="classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html">ISweepLineCache</a> *cache=nullptr)</td></tr>
 <tr class="memdesc:ga3b3c6c939868a97b44c3b77793d46515"><td class="mdescLeft">&#160;</td><td class="mdescRight">triangulate hole boundary loops of <code class="param">mesh</code> in the mesh's own 3d space, orienting faces around <code class="param">normal</code> combinatorics run on the dominant-axis projection of <code class="param">normal</code>; output vertices keep the exact mesh coordinates (no projection round-trip), and loops sharing a mesh vertex are merged by identity.  <br /></td></tr>
 <tr class="memitem:ga670a4a3be38a53ff2d5cfb234592370d" id="r_ga670a4a3be38a53ff2d5cfb234592370d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga670a4a3be38a53ff2d5cfb234592370d">MR::PlanarTriangulation::triangulateDisjointContoursTopology</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>, WholeEdgeMap &amp;outPatchMap, <a class="el" href="classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html">ISweepLineCache</a> &amp;cache)</td></tr>
+<tr class="memitem:gad92e16772d1eeff985ccc568f1bb7d4e" id="r_gad92e16772d1eeff985ccc568f1bb7d4e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad92e16772d1eeff985ccc568f1bb7d4e">MR::PlanarTriangulation::addMonotoneChordsWithCrossings</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>)</td></tr>
 <tr class="memitem:ga6bf92ff9850bc3bd73ec9926a31dcfed" id="r_ga6bf92ff9850bc3bd73ec9926a31dcfed"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6bf92ff9850bc3bd73ec9926a31dcfed">MR::PlanarTriangulation::getMonotonePlan</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>)</td></tr>
 <tr class="memdesc:ga6bf92ff9850bc3bd73ec9926a31dcfed"><td class="mdescLeft">&#160;</td><td class="mdescRight">splits the near-planar region bounded by <code class="param">loops</code> in monotone parts, without triangulating them this is the sweep-line triangulation stopped right after monotonation  <br /></td></tr>
 <tr class="memitem:ga2194b2290fdfdde2ae235951040fc371" id="r_ga2194b2290fdfdde2ae235951040fc371"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2194b2290fdfdde2ae235951040fc371">MR::PlanarTriangulation::getMonotonePlan</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;loops, const Vector3f &amp;<a class="el" href="#gaeaaa231de17fd92490d5ffbdac7d7c16">normal</a>, const std::function&lt; Vector3d(VertId)&gt; &amp;pointOf)</td></tr>
@@ -5103,7 +5106,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:ga88978dc2a299b9b88ea0033da1865186"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepare filling plan for hole or face with border in same plane (i.e. after cut by plane)  <br /></td></tr>
 <tr class="memitem:gaafdd9eb0912943e6c057d7f3fc8d140b" id="r_gaafdd9eb0912943e6c057d7f3fc8d140b"><td class="memItemLeft" align="right" valign="top">AffineXf3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaafdd9eb0912943e6c057d7f3fc8d140b">MR::getXfFromOxyPlane</a> (const <a class="el" href="#ga4c444df98a6ef4e28be3eaab462d38a1">Contours3f</a> &amp;contours)</td></tr>
 <tr class="memitem:gaaee16285913fcc24c3f7ac59e8f82904" id="r_gaaee16285913fcc24c3f7ac59e8f82904"><td class="memItemLeft" align="right" valign="top">AffineXf3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaaee16285913fcc24c3f7ac59e8f82904">MR::getXfFromOxyPlane</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const std::vector&lt; <a class="el" href="#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &gt; &amp;paths)</td></tr>
-<tr class="memitem:gaf6bdf308d7a325fb349bc72dc306b788" id="r_gaf6bdf308d7a325fb349bc72dc306b788"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf6bdf308d7a325fb349bc72dc306b788">MR::fillPlanarHole</a> (<a class="el" href="structMR_1_1ObjectMeshData.html">ObjectMeshData</a> &amp;data, std::vector&lt; <a class="el" href="#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt; &amp;holeContours)</td></tr>
+<tr class="memitem:gaf5c8466c1fc3abdd3b9aa1c118191426" id="r_gaf5c8466c1fc3abdd3b9aa1c118191426"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf5c8466c1fc3abdd3b9aa1c118191426">MR::fillPlanarHole</a> (<a class="el" href="structMR_1_1ObjectMeshData.html">ObjectMeshData</a> &amp;data, std::vector&lt; <a class="el" href="#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt; &amp;holeContours, const <a class="el" href="structMR_1_1FillPlanarHoleParams.html">FillPlanarHoleParams</a> &amp;params={})</td></tr>
 <tr class="memitem:gab840077428711c450df977dffcef0380" id="r_gab840077428711c450df977dffcef0380"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab840077428711c450df977dffcef0380">MR::fillHoleNicely</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, EdgeId holeEdge, const <a class="el" href="structMR_1_1FillHoleNicelySettings.html">FillHoleNicelySettings</a> &amp;settings)</td></tr>
 <tr class="memdesc:gab840077428711c450df977dffcef0380"><td class="mdescLeft">&#160;</td><td class="mdescRight">fills a hole in mesh specified by one of its edge, optionally subdivides new patch on smaller triangles, optionally make smooth connection with existing triangles outside the hole  <br /></td></tr>
 <tr class="memitem:ga5b7046fd268a56376489379737381aee" id="r_ga5b7046fd268a56376489379737381aee"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5b7046fd268a56376489379737381aee">MR::stitchHolesNicely</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, EdgeId hole0Edge, EdgeId hole1Edge, const <a class="el" href="structMR_1_1StitchHolesNicelySettings.html">StitchHolesNicelySettings</a> &amp;settings)</td></tr>
@@ -12989,6 +12992,7 @@ Variables</h2></td></tr>
 <tr class="memdesc:ga731f13b3d4c4682e0a206151de46f1c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Signed distance between the matched planes or axis centers along the fixed primary normal or axis.  <br /></td></tr>
 <tr class="memitem:gaa92975ffea36348b416103b54b9674ed" id="r_gaa92975ffea36348b416103b54b9674ed"><td class="memItemLeft" align="right" valign="top">int *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa92975ffea36348b416103b54b9674ed">MR::Features::AlignParams::freeDofs</a> = nullptr</td></tr>
 <tr class="memdesc:gaa92975ffea36348b416103b54b9674ed"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional output: the number of rigid degrees of freedom the features leave free (0 - the placement is fully defined).  <br /></td></tr>
+<tr class="memitem:gaa4ce11bd0d3987a0984dff27ee698659" id="r_gaa4ce11bd0d3987a0984dff27ee698659"><td class="memItemLeft" align="right" valign="top">std::optional&lt; Vector3f &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa4ce11bd0d3987a0984dff27ee698659">MR::FillPlanarHoleParams::crossingNormal</a></td></tr>
 <tr class="memitem:ga873defafe8bd5f0ef51bd6d0c3f92f2d" id="r_ga873defafe8bd5f0ef51bd6d0c3f92f2d"><td class="memItemLeft" align="right" valign="top">UndirectedEdgeBitSet *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga873defafe8bd5f0ef51bd6d0c3f92f2d">MR::SubdivideFillingSettings::notFlippable</a> = nullptr</td></tr>
 <tr class="memdesc:ga873defafe8bd5f0ef51bd6d0c3f92f2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">in triangulateOnly = false mode, edges specified by this bit-set will never be flipped, but they can be split so it is updated during the operation  <br /></td></tr>
 <tr class="memitem:ga82b0b627885b0136d5cbb0bd093cf88b" id="r_ga82b0b627885b0136d5cbb0bd093cf88b"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga82b0b627885b0136d5cbb0bd093cf88b">MR::SubdivideFillingSettings::maxEdgeLen</a> = 0</td></tr>
@@ -13365,6 +13369,7 @@ Variables</h2></td></tr>
 <tr class="memdesc:ga2f9dc36203cfe7e63482f518ca9b8ce5"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional output other part of dividing (expected to be empty)  <br /></td></tr>
 <tr class="memitem:gadedb7fe0325b1310d6c666862f5be293" id="r_gadedb7fe0325b1310d6c666862f5be293"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadedb7fe0325b1310d6c666862f5be293">MR::DivideMeshWithPlaneParams::errors</a> { nullptr }</td></tr>
 <tr class="memdesc:gadedb7fe0325b1310d6c666862f5be293"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional output list of errors that could possibly happen during 'divideMeshWithPlane' function call  <br /></td></tr>
+<tr class="memitem:gadef88748879c2dd4e0b657a3110bd73c" id="r_gadef88748879c2dd4e0b657a3110bd73c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadef88748879c2dd4e0b657a3110bd73c">MR::DivideMeshWithPlaneParams::fillCrossingContours</a> { false }</td></tr>
 <tr class="memitem:ga7d6c4b4b9c582144c01aad1b8bf29605" id="r_ga7d6c4b4b9c582144c01aad1b8bf29605"><td class="memItemLeft" align="right" valign="top">FaceBitSet *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7d6c4b4b9c582144c01aad1b8bf29605">MR::MakeDegenerateBandAroundRegionParams::outNewFaces</a> = nullptr</td></tr>
 <tr class="memdesc:ga7d6c4b4b9c582144c01aad1b8bf29605"><td class="mdescLeft">&#160;</td><td class="mdescRight">(optional) output newly generated faces  <br /></td></tr>
 <tr class="memitem:ga9a43bd53420bdfcd8981d9dc16830775" id="r_ga9a43bd53420bdfcd8981d9dc16830775"><td class="memItemLeft" align="right" valign="top">UndirectedEdgeBitSet *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9a43bd53420bdfcd8981d9dc16830775">MR::MakeDegenerateBandAroundRegionParams::outExtrudedEdges</a> = nullptr</td></tr>
@@ -33122,6 +33127,35 @@ template&lt;typename V&gt; </div>
 <p><code>#include &lt;<a class="el" href="MREdgePaths_8h.html">MRMesh/MREdgePaths.h</a>&gt;</code></p>
 
 <p>adds all faces incident to loop vertices and located to the left from the loop to given FaceBitSet </p>
+
+</div>
+</div>
+<a id="gad92e16772d1eeff985ccc568f1bb7d4e" name="gad92e16772d1eeff985ccc568f1bb7d4e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad92e16772d1eeff985ccc568f1bb7d4e">&#9670;&#160;</a></span>addMonotoneChordsWithCrossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::PlanarTriangulation::addMonotoneChordsWithCrossings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ga1964726fd495b12be5c3bce9a751f898">EdgeLoops</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>loops</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>normal</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MR2DContoursTriangulation_8h.html">MRMesh/MR2DContoursTriangulation.h</a>&gt;</code></p>
+<p>adds to <code class="param">mesh</code> the chords that split the region of positive winding number of <code class="param">loops</code> around <code class="param">normal</code> in monotone parts; the loops must run with their holes on the left, as trackRightBoundaryLoop gives them, and may cross each other, as the sweep splits them at the crossings. A chord end that the mesh lacks moves forward along the face that the chord splits to the first earlier chord or loop edge leaving a mesh vertex along its loop, and a chord joining a vertex with itself or two joined vertices is skipped </p><dl class="section return"><dt>Returns</dt><dd>false if no chords fit, and then <code class="param">mesh</code> is not changed </dd></dl>
 
 </div>
 </div>
@@ -74553,8 +74587,8 @@ also adding corners in intersections of <span class="tt">nestedBoxes</span> </p>
 
 </div>
 </div>
-<a id="gaf6bdf308d7a325fb349bc72dc306b788" name="gaf6bdf308d7a325fb349bc72dc306b788"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf6bdf308d7a325fb349bc72dc306b788">&#9670;&#160;</a></span>fillPlanarHole()</h2>
+<a id="gaf5c8466c1fc3abdd3b9aa1c118191426" name="gaf5c8466c1fc3abdd3b9aa1c118191426"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf5c8466c1fc3abdd3b9aa1c118191426">&#9670;&#160;</a></span>fillPlanarHole()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -74567,7 +74601,12 @@ also adding corners in intersections of <span class="tt">nestedBoxes</span> </p>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">std::vector&lt; <a class="el" href="#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>holeContours</em></span>&#160;)</td>
+          <td class="paramtype">std::vector&lt; <a class="el" href="#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>holeContours</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1FillPlanarHoleParams.html">FillPlanarHoleParams</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -222929,6 +222968,21 @@ template&lt;typename Tag&gt; </div>
 
 </div>
 </div>
+<a id="gaa4ce11bd0d3987a0984dff27ee698659" name="gaa4ce11bd0d3987a0984dff27ee698659"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa4ce11bd0d3987a0984dff27ee698659">&#9670;&#160;</a></span>crossingNormal</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;Vector3f&gt; MR::FillPlanarHoleParams::crossingNormal</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of <a class="el" href="#gad92e16772d1eeff985ccc568f1bb7d4e">PlanarTriangulation::addMonotoneChordsWithCrossings</a> in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part </p>
+
+</div>
+</div>
 <a id="ga617cd90c338d4e739823f0bf7bc42ee4" name="ga617cd90c338d4e739823f0bf7bc42ee4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga617cd90c338d4e739823f0bf7bc42ee4">&#9670;&#160;</a></span>cScrollBarSize</h2>
 
@@ -227841,6 +227895,21 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>angle of fill cone (mound) </p>
+
+</div>
+</div>
+<a id="gadef88748879c2dd4e0b657a3110bd73c" name="gadef88748879c2dd4e0b657a3110bd73c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadef88748879c2dd4e0b657a3110bd73c">&#9670;&#160;</a></span>fillCrossingContours</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::DivideMeshWithPlaneParams::fillCrossingContours { false }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if set and fillContours2D fails, as on cut contours crossing each other (a self-intersecting mesh), fills the cut anyway by monotone chords (every contour alone if none fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part </p>
 
 </div>
 </div>

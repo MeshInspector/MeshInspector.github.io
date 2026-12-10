@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3ddbec946a8b9329b365901f5958956":[9,5,0,0,0,268,9],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3ddbec946a8b9329b365901f5958956":[9,5,1,0,0,255,9],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3f2dd52371cd69c04f507e11a9731a5":[9,5,0,0,0,268,23],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#ac3f2dd52371cd69c04f507e11a9731a5":[9,5,1,0,0,255,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "structmeshlib_1_1Dipoles.html#adeacbbda48350efb3c66ec12e6dad10e":[9,5,0,0,0,277,12],
 "structmeshlib_1_1Dipoles.html#adeacbbda48350efb3c66ec12e6dad10e":[9,5,1,0,0,264,12],
 "structmeshlib_1_1Dipoles.html#ae6220e16952bb5c3873617cb0c19965d":[9,5,0,0,0,277,4],
-"structmeshlib_1_1Dipoles.html#ae6220e16952bb5c3873617cb0c19965d":[9,5,1,0,0,264,4],
-"structmeshlib_1_1Dipoles.html#af110e12ce4da17407f6c8057c07f5ab5":[9,5,0,0,0,277,6]
+"structmeshlib_1_1Dipoles.html#ae6220e16952bb5c3873617cb0c19965d":[9,5,1,0,0,264,4]
 };

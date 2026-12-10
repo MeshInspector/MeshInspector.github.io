@@ -157,6 +157,7 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:ab43b35d794610c98b65228d36bd62798" id="r_ab43b35d794610c98b65228d36bd62798"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab43b35d794610c98b65228d36bd62798">addMonotoneChordsWithCrossings</a> (<a class="el" href="classmrmeshpy_1_1Mesh.html">Mesh</a> mesh, <a class="el" href="classmrmeshpy_1_1Const__std__vector__std__vector__Id__EdgeTag.html">Const_std_vector_std_vector_Id_EdgeTag</a> loops, <a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a> <a class="el" href="namespacemrmeshpy.html#a00014959eb9857e2baea754333731dae">normal</a>)</td></tr>
 <tr class="memitem:a7c355df6d6f7db59b807901893ff5fae" id="r_a7c355df6d6f7db59b807901893ff5fae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1HoleFillPlan.html">HoleFillPlan</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c355df6d6f7db59b807901893ff5fae">getMonotonePlan</a> (<a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a> mesh, <a class="el" href="classmrmeshpy_1_1Const__std__vector__std__vector__Id__EdgeTag.html">Const_std_vector_std_vector_Id_EdgeTag</a> loops, <a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a> <a class="el" href="namespacemrmeshpy.html#a00014959eb9857e2baea754333731dae">normal</a>)</td></tr>
 <tr class="memitem:ab77a79c2710c9181d73ab4d5e4f882aa" id="r_ab77a79c2710c9181d73ab4d5e4f882aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1std__vector__std__vector__Vector2__float.html">std_vector_std_vector_Vector2_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab77a79c2710c9181d73ab4d5e4f882aa">getOutline</a> (<a class="el" href="classmrmeshpy_1_1Const__std__vector__std__vector__Vector2__float.html">Const_std_vector_std_vector_Vector2_float</a> contours, <a class="el" href="classmrmeshpy_1_1PlanarTriangulation_1_1ConstOutlineParameters.html">PlanarTriangulation.ConstOutlineParameters</a> params=...)</td></tr>
 <tr class="memitem:aed233f6e473556e1a808726ae7ccd48b" id="r_aed233f6e473556e1a808726ae7ccd48b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1std__vector__std__vector__Vector2__float.html">std_vector_std_vector_Vector2_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed233f6e473556e1a808726ae7ccd48b">getOutline</a> (<a class="el" href="classmrmeshpy_1_1Const__std__vector__std__vector__Vector2__double.html">Const_std_vector_std_vector_Vector2_double</a> contours, <a class="el" href="classmrmeshpy_1_1PlanarTriangulation_1_1ConstOutlineParameters.html">PlanarTriangulation.ConstOutlineParameters</a> params=...)</td></tr>
@@ -181,6 +182,45 @@ Static Public Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">This is a namespace.
 </pre> </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ab43b35d794610c98b65228d36bd62798" name="ab43b35d794610c98b65228d36bd62798"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab43b35d794610c98b65228d36bd62798">&#9670;&#160;</a></span>addMonotoneChordsWithCrossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.PlanarTriangulation.addMonotoneChordsWithCrossings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1Mesh.html">Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1Const__std__vector__std__vector__Id__EdgeTag.html">Const_std_vector_std_vector_Id_EdgeTag</a></td>          <td class="paramname"><span class="paramname"><em>loops</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a></td>          <td class="paramname"><span class="paramname"><em>normal</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">adds to \\p mesh the chords that split the region of positive winding number of \\p loops around \\p normal in monotone parts; the loops must
+run with their holes on the left, as trackRightBoundaryLoop gives them, and may cross each other, as the sweep splits them at the crossings.
+A chord end that the mesh lacks moves forward along the face that the chord splits to the first earlier chord or loop edge leaving a mesh vertex
+along its loop, and a chord joining a vertex with itself or two joined vertices is skipped
+\\return false if no chords fit, and then \\p mesh is not changed
+</pre> 
+</div>
+</div>
 <a id="a7c355df6d6f7db59b807901893ff5fae" name="a7c355df6d6f7db59b807901893ff5fae"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7c355df6d6f7db59b807901893ff5fae">&#9670;&#160;</a></span>getMonotonePlan()</h2>
 

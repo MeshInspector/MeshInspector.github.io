@@ -7,6 +7,7 @@ var MR2DContoursTriangulation_8h =
       [ "MR::PlanarTriangulation::WindingMode::Positive", "group__GeneralGroup.html#gga41b088a697624ae295c7b3a7b137bca9a3289297424e01eda5b788c083bbf3147", null ],
       [ "MR::PlanarTriangulation::WindingMode::Negative", "group__GeneralGroup.html#gga41b088a697624ae295c7b3a7b137bca9affb9356ff2b7da85c75c92fa7ea03b8b", null ]
     ] ],
+    [ "MR::PlanarTriangulation::addMonotoneChordsWithCrossings", "group__GeneralGroup.html#gad92e16772d1eeff985ccc568f1bb7d4e", null ],
     [ "MR::PlanarTriangulation::dominantAxis", "group__GeneralGroup.html#ga576882cdb2df21cbe5b25096956daba9", null ],
     [ "MR::PlanarTriangulation::findCrossings", "group__GeneralGroup.html#gaf4ebcc59118a772e43a75252ef34fa0c", null ],
     [ "MR::PlanarTriangulation::findCrossings", "group__GeneralGroup.html#ga04bd0d46349578cd3771680db6c85a16", null ],

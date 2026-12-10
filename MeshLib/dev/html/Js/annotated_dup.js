@@ -551,6 +551,7 @@ var annotated_dup =
     [ "FillHoleMetric", "classFillHoleMetric.html", "classFillHoleMetric" ],
     [ "FillHoleNicelySettings", "classFillHoleNicelySettings.html", "classFillHoleNicelySettings" ],
     [ "FillHoleParams", "classFillHoleParams.html", "classFillHoleParams" ],
+    [ "FillPlanarHoleParams", "classFillPlanarHoleParams.html", "classFillPlanarHoleParams" ],
     [ "FindDisorientationParams", "classFindDisorientationParams.html", "classFindDisorientationParams" ],
     [ "FindInnerShellSettings", "classFindInnerShellSettings.html", "classFindInnerShellSettings" ],
     [ "FindOutliersParams", "classFindOutliersParams.html", "classFindOutliersParams" ],

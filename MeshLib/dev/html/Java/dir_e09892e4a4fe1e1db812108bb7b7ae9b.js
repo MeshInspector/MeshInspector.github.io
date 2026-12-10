@@ -443,6 +443,7 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "FillHoleNicelySettings.java", "FillHoleNicelySettings_8java.html", "FillHoleNicelySettings_8java" ],
     [ "FillHoleParams.java", "FillHoleParams_8java.html", "FillHoleParams_8java" ],
     [ "FillHoleParams_MultipleEdgesResolveMode.java", "FillHoleParams__MultipleEdgesResolveMode_8java.html", "FillHoleParams__MultipleEdgesResolveMode_8java" ],
+    [ "FillPlanarHoleParams.java", "FillPlanarHoleParams_8java.html", "FillPlanarHoleParams_8java" ],
     [ "FilterType.java", "FilterType_8java.html", "FilterType_8java" ],
     [ "FindDisorientationParams.java", "FindDisorientationParams_8java.html", "FindDisorientationParams_8java" ],
     [ "FindDisorientationParams_RayMode.java", "FindDisorientationParams__RayMode_8java.html", "FindDisorientationParams__RayMode_8java" ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"classmeshlib_1_1BooleanParameters.html#a05ab4885c384e93cca0d08939054a895":[9,6,0,0,0,112,17],
 "classmeshlib_1_1BooleanParameters.html#a05ab4885c384e93cca0d08939054a895":[9,6,1,0,0,112,17],
 "classmeshlib_1_1BooleanParameters.html#a10efca0eb5b7d8b06d9866f4420e22e7":[9,6,0,0,0,112,10],
 "classmeshlib_1_1BooleanParameters.html#a10efca0eb5b7d8b06d9866f4420e22e7":[9,6,1,0,0,112,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "classmeshlib_1_1Box1d.html#a6af1c0e070dde465c5ee13abc81b7133":[9,6,0,0,0,119,30],
 "classmeshlib_1_1Box1d.html#a6af1c0e070dde465c5ee13abc81b7133":[9,6,1,0,0,119,30],
 "classmeshlib_1_1Box1d.html#a7020d76b7018321ae6f2aad66dada298":[9,6,0,0,0,119,9],
-"classmeshlib_1_1Box1d.html#a7020d76b7018321ae6f2aad66dada298":[9,6,1,0,0,119,9],
-"classmeshlib_1_1Box1d.html#a752e23ee5b312a95a2df9fc43a3e1928":[9,6,0,0,0,119,24]
+"classmeshlib_1_1Box1d.html#a7020d76b7018321ae6f2aad66dada298":[9,6,1,0,0,119,9]
 };

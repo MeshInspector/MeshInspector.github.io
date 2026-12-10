@@ -1,5 +1,12 @@
 var NAVTREEINDEX104 =
 {
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#a1993e8e8ba90efc86785aa2b4aa55797":[9,4,1,0,319,7],
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#a3852ac5c82d09706b71cb72eab4ffe61":[9,4,1,0,319,0],
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#a6aac7afe754e6641410634cd78a0257f":[9,4,1,0,319,1],
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#a786419c905f80af7b4d2cb5d540f98f6":[9,4,1,0,319,8],
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#a9e65c0714e3c5063effcc6b7dac68503":[9,4,1,0,319,6],
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#ac14642f0829b5fb152ecf88e4119f938":[9,4,1,0,319,2],
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#af3d8413807fb4cfa74d7f2e41fd8f962":[9,4,1,0,319,5],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html":[9,4,1,0,320],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#a18edac1f7ededd78fc85c08db9084c94":[9,4,1,0,320,2],
 "classexpected__MR__UnionFind__MR__VertId__std__string.html#a461a9629a36d662e9903483b985a53ef":[9,4,1,0,320,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX104 =
 "classexpected__std__vector__MR__EdgeId__std__string.html#ac994db294f139cdc6ff6b7c36d606137":[9,4,1,0,343,1],
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html":[9,4,1,0,344],
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a141f9e93101c3e43985ed04326a4bab2":[9,4,1,0,344,2],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a22f83914102eb5c5a59de29600652f01":[9,4,1,0,344,8],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a4cc4dcc4d01b0d5fa43c583157afe86f":[9,4,1,0,344,4],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a5ff797fd27e15dcad74ce8a1d61fa8fb":[9,4,1,0,344,3],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a7046ba79a8d5ca647f980d7cf475bdb6":[9,4,1,0,344,5],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a78206799d64c50e9cf320b0d685f674e":[9,4,1,0,344,6],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a7ada72a93411be4bc6a7edde7561fcc3":[9,4,1,0,344,0],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a8181492c3c1a2eb3ad5c02da5da09ea6":[9,4,1,0,344,7],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#ac3c95f96334f4db04bd82c03269cef43":[9,4,1,0,344,1]
+"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a22f83914102eb5c5a59de29600652f01":[9,4,1,0,344,8]
 };

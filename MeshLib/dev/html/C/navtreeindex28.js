@@ -1,5 +1,6 @@
 var NAVTREEINDEX28 =
 {
+"MRClosestWeightedPoint_8h.html#a39be7ccd78d702fedbf83c587b302dc1":[9,2,2,0,0,0,0,1,52,44],
 "MRClosestWeightedPoint_8h.html#a4122b8b078af6e75d8ce3954e4ccd867":[9,2,2,0,0,0,0,1,52,50],
 "MRClosestWeightedPoint_8h.html#a41a2ff358264ee968b5a72810a5bf22a":[9,2,2,0,0,0,0,1,52,102],
 "MRClosestWeightedPoint_8h.html#a429e8b104a41bda294c2aa2cd11ad9e0":[9,2,2,0,0,0,0,1,52,37],
@@ -248,6 +249,5 @@ var NAVTREEINDEX28 =
 "MRColor_8h.html#a7d3627298f071cfaee654b5977089645":[9,2,2,0,0,0,0,1,56,29],
 "MRColor_8h.html#a85fee9e6a73751a62f8c8ecfeaf8ae27":[9,2,2,0,0,0,0,1,56,36],
 "MRColor_8h.html#a8e7a4d8cba6b0f19fb43ec534c7319cf":[9,2,2,0,0,0,0,1,56,23],
-"MRColor_8h.html#a9de8af2d9a9b115fd91e5f0f70f791fe":[9,2,2,0,0,0,0,1,56,40],
-"MRColor_8h.html#a9ef106230e42377718e5039685152b19":[9,2,2,0,0,0,0,1,56,16]
+"MRColor_8h.html#a9de8af2d9a9b115fd91e5f0f70f791fe":[9,2,2,0,0,0,0,1,56,40]
 };

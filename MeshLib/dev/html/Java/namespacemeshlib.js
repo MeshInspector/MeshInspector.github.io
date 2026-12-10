@@ -443,6 +443,7 @@ var namespacemeshlib =
     [ "FillHoleNicelySettings", "classmeshlib_1_1FillHoleNicelySettings.html", "classmeshlib_1_1FillHoleNicelySettings" ],
     [ "FillHoleParams", "classmeshlib_1_1FillHoleParams.html", "classmeshlib_1_1FillHoleParams" ],
     [ "FillHoleParams_MultipleEdgesResolveMode", "classmeshlib_1_1FillHoleParams__MultipleEdgesResolveMode.html", "classmeshlib_1_1FillHoleParams__MultipleEdgesResolveMode" ],
+    [ "FillPlanarHoleParams", "classmeshlib_1_1FillPlanarHoleParams.html", "classmeshlib_1_1FillPlanarHoleParams" ],
     [ "FilterType", "classmeshlib_1_1FilterType.html", "classmeshlib_1_1FilterType" ],
     [ "FindDisorientationParams", "classmeshlib_1_1FindDisorientationParams.html", "classmeshlib_1_1FindDisorientationParams" ],
     [ "FindDisorientationParams_RayMode", "classmeshlib_1_1FindDisorientationParams__RayMode.html", "classmeshlib_1_1FindDisorientationParams__RayMode" ],

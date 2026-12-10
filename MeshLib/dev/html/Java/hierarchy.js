@@ -269,6 +269,7 @@ var hierarchy =
         [ "meshlib.FillHoleMetric", "classmeshlib_1_1FillHoleMetric.html", null ],
         [ "meshlib.FillHoleNicelySettings", "classmeshlib_1_1FillHoleNicelySettings.html", null ],
         [ "meshlib.FillHoleParams", "classmeshlib_1_1FillHoleParams.html", null ],
+        [ "meshlib.FillPlanarHoleParams", "classmeshlib_1_1FillPlanarHoleParams.html", null ],
         [ "meshlib.FindDisorientationParams", "classmeshlib_1_1FindDisorientationParams.html", null ],
         [ "meshlib.FindInnerShellSettings", "classmeshlib_1_1FindInnerShellSettings.html", null ],
         [ "meshlib.FindOutliersParams", "classmeshlib_1_1FindOutliersParams.html", null ],

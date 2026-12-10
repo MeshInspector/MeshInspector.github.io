@@ -73,13 +73,14 @@ var searchData=
   ['criticalaspectratioflip_70',['criticalAspectRatioFlip',['../classSubdivideSettings.html#a7032cf2d56432faa16f66d42ef95d00c',1,'SubdivideSettings']]],
   ['criticaltriaspectratio_71',['criticalTriAspectRatio',['../classDecimateSettings.html#a1898ef5c461d801cbe7cffd9b9c194ca',1,'DecimateSettings::criticalTriAspectRatio'],['../classDeloneSettings.html#aa01ed0778d9fc667ff20aaec3754b16e',1,'DeloneSettings::criticalTriAspectRatio'],['../classFixCreasesParams.html#a9113d9c046ec2ea89d5c4e1acf7b65bd',1,'FixCreasesParams::criticalTriAspectRatio'],['../classFixMeshDegeneraciesParams.html#ad576d981a5f6954e8751f8050a07f855',1,'FixMeshDegeneraciesParams::criticalTriAspectRatio'],['../classReduceTotalAngleParams.html#a5498d7265e0918bdc13586c862db47e2',1,'ReduceTotalAngleParams::criticalTriAspectRatio']]],
   ['crittransitionlength_72',['critTransitionLength',['../classConstantCuspParams.html#ae6f2f223cedb09121172f5bebd744c00',1,'ConstantCuspParams::critTransitionLength'],['../classToolPathParams.html#ab2e225e068e2cebdc53a178570ead1f2',1,'ToolPathParams::critTransitionLength']]],
-  ['curvaturepriority_73',['curvaturePriority',['../classSubdivideSettings.html#a6b0b71d010e461adef6da3a1dc639649',1,'SubdivideSettings']]],
-  ['curvmetric_74',['curvMetric',['../classNarrowNeckSegmentPolicy.html#a9712dae2711d8cb6981e451bed06cf7e',1,'NarrowNeckSegmentPolicy::curvMetric'],['../classSimpleSegmentPolicy.html#a38fb50335ec692028ef6c54916b1c6cb',1,'SimpleSegmentPolicy::curvMetric']]],
-  ['customxf_75',['customXf',['../classMeshLoad_1_1ObjLoadSettings.html#acf003c896a37cd56b1191551e1736504',1,'MeshLoad::ObjLoadSettings']]],
-  ['cut2newfaces_76',['cut2newFaces',['../classBooleanResultMapper__Maps.html#abdbb97968a1c7b8a6592a79cffae7eea',1,'BooleanResultMapper_Maps']]],
-  ['cut2origin_77',['cut2origin',['../classBooleanResultMapper__Maps.html#ac4468deef7a0bdadea9d756701608626',1,'BooleanResultMapper_Maps']]],
-  ['cutangle_78',['cutAngle',['../classEmbeddedStructureParameters.html#a84b15cef724417fe8f09bc1c89510341',1,'EmbeddedStructureParameters']]],
-  ['cutter_79',['cutter',['../classEndMillTool.html#a33d30d0e02202c679a74e9ef4265c0a4',1,'EndMillTool']]],
-  ['cuttingangle_80',['cuttingAngle',['../classEndMillCutter.html#ace05c01b4d3e4f302648f7fc45e017fd',1,'EndMillCutter']]],
-  ['cwfromvk_81',['cwFromVk',['../classBallPivotCandidate.html#add63c97967887cdd0d66bc7e61f13896',1,'BallPivotCandidate']]]
+  ['crossingnormal_73',['crossingNormal',['../classFillPlanarHoleParams.html#aa37ad1ccf365314c7f8a68333418bf9d',1,'FillPlanarHoleParams']]],
+  ['curvaturepriority_74',['curvaturePriority',['../classSubdivideSettings.html#a6b0b71d010e461adef6da3a1dc639649',1,'SubdivideSettings']]],
+  ['curvmetric_75',['curvMetric',['../classNarrowNeckSegmentPolicy.html#a9712dae2711d8cb6981e451bed06cf7e',1,'NarrowNeckSegmentPolicy::curvMetric'],['../classSimpleSegmentPolicy.html#a38fb50335ec692028ef6c54916b1c6cb',1,'SimpleSegmentPolicy::curvMetric']]],
+  ['customxf_76',['customXf',['../classMeshLoad_1_1ObjLoadSettings.html#acf003c896a37cd56b1191551e1736504',1,'MeshLoad::ObjLoadSettings']]],
+  ['cut2newfaces_77',['cut2newFaces',['../classBooleanResultMapper__Maps.html#abdbb97968a1c7b8a6592a79cffae7eea',1,'BooleanResultMapper_Maps']]],
+  ['cut2origin_78',['cut2origin',['../classBooleanResultMapper__Maps.html#ac4468deef7a0bdadea9d756701608626',1,'BooleanResultMapper_Maps']]],
+  ['cutangle_79',['cutAngle',['../classEmbeddedStructureParameters.html#a84b15cef724417fe8f09bc1c89510341',1,'EmbeddedStructureParameters']]],
+  ['cutter_80',['cutter',['../classEndMillTool.html#a33d30d0e02202c679a74e9ef4265c0a4',1,'EndMillTool']]],
+  ['cuttingangle_81',['cuttingAngle',['../classEndMillCutter.html#ace05c01b4d3e4f302648f7fc45e017fd',1,'EndMillCutter']]],
+  ['cwfromvk_82',['cwFromVk',['../classBallPivotCandidate.html#add63c97967887cdd0d66bc7e61f13896',1,'BallPivotCandidate']]]
 ];

@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"MRAddVisualPropertiesMixin_8h.html#a031e1a02beafea2cc7d52bc70eab6c46":[9,2,2,0,0,0,0,1,9,131],
 "MRAddVisualPropertiesMixin_8h.html#a039b39d0c4ac5057117693198b24dee6":[9,2,2,0,0,0,0,1,9,26],
 "MRAddVisualPropertiesMixin_8h.html#a05411842860db9b06c2e1dd0a3b5cb32":[9,2,2,0,0,0,0,1,9,8],
 "MRAddVisualPropertiesMixin_8h.html#a059fbaf7475025a058acfdb42b4cebaa":[9,2,2,0,0,0,0,1,9,76],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "MRAddVisualPropertiesMixin_8h.html#a885c80027393487e24d69bbf80f3a6ec":[9,2,2,0,0,0,0,1,9,323],
 "MRAddVisualPropertiesMixin_8h.html#a8861e561bef468c77bee8751f65fdac1":[9,2,2,0,0,0,0,1,9,137],
 "MRAddVisualPropertiesMixin_8h.html#a88969ba59f283212f8a2de5119ccbc9f":[9,2,2,0,0,0,0,1,9,67],
-"MRAddVisualPropertiesMixin_8h.html#a88acdcb4ffccd702729d1b786d94ca3f":[9,2,2,0,0,0,0,1,9,414],
-"MRAddVisualPropertiesMixin_8h.html#a88b21acbe7d47e62018600f880785ffd":[9,2,2,0,0,0,0,1,9,308]
+"MRAddVisualPropertiesMixin_8h.html#a88acdcb4ffccd702729d1b786d94ca3f":[9,2,2,0,0,0,0,1,9,414]
 };

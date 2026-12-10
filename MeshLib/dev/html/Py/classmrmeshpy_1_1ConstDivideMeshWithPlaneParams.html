@@ -153,6 +153,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac84986ad83f46b800625a319deb9dc22" id="r_ac84986ad83f46b800625a319deb9dc22"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac84986ad83f46b800625a319deb9dc22">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a4587aaafa7b8b5b34d5068f761b92db6" id="r_a4587aaafa7b8b5b34d5068f761b92db6"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4587aaafa7b8b5b34d5068f761b92db6">eps</a> (self)</td></tr>
 <tr class="memitem:a2781abc409c5b94594be4e4a33c1d1df" id="r_a2781abc409c5b94594be4e4a33c1d1df"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1std__vector__std__string.html">std_vector_std_string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2781abc409c5b94594be4e4a33c1d1df">errors</a> (self)</td></tr>
+<tr class="memitem:a905cf49f6a5086d78bdf6809af96d626" id="r_a905cf49f6a5086d78bdf6809af96d626"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a905cf49f6a5086d78bdf6809af96d626">fillCrossingContours</a> (self)</td></tr>
 <tr class="memitem:a88da192085a6b602aba26558dc12fe9d" id="r_a88da192085a6b602aba26558dc12fe9d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88da192085a6b602aba26558dc12fe9d">fillCut</a> (self)</td></tr>
 <tr class="memitem:afa4ee1943ae360cda21c13dc48ab7e44" id="r_afa4ee1943ae360cda21c13dc48ab7e44"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ObjectMeshData.html">ObjectMeshData</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa4ee1943ae360cda21c13dc48ab7e44">otherPart</a> (self)</td></tr>
 <tr class="memitem:ab172c117100df9f23d289a519793879f" id="r_ab172c117100df9f23d289a519793879f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab172c117100df9f23d289a519793879f">subdivideFilling</a> (self)</td></tr>
@@ -161,6 +162,7 @@ Public Member Functions</h2></td></tr>
 Static Protected Attributes</h2></td></tr>
 <tr class="memitem:a251ce84e115a3ec67a767980b559d5d6" id="r_a251ce84e115a3ec67a767980b559d5d6"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a251ce84e115a3ec67a767980b559d5d6">_offsetof_eps</a> = 0</td></tr>
 <tr class="memitem:ac8c385e2def8ba87e2f3d3a591a82511" id="r_ac8c385e2def8ba87e2f3d3a591a82511"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8c385e2def8ba87e2f3d3a591a82511">_offsetof_errors</a> = 16</td></tr>
+<tr class="memitem:a3af3b006ed8d8f37945deb8f98d60eed" id="r_a3af3b006ed8d8f37945deb8f98d60eed"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3af3b006ed8d8f37945deb8f98d60eed">_offsetof_fillCrossingContours</a> = 24</td></tr>
 <tr class="memitem:a61ffc813a7ff5e43518e46c74ddffbda" id="r_a61ffc813a7ff5e43518e46c74ddffbda"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61ffc813a7ff5e43518e46c74ddffbda">_offsetof_fillCut</a> = 4</td></tr>
 <tr class="memitem:a9f14051a989da5f5db8ecb89baa808a1" id="r_a9f14051a989da5f5db8ecb89baa808a1"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f14051a989da5f5db8ecb89baa808a1">_offsetof_otherPart</a> = 8</td></tr>
 <tr class="memitem:aa39a7726d12a36ced174cfa9b87c8efc" id="r_aa39a7726d12a36ced174cfa9b87c8efc"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa39a7726d12a36ced174cfa9b87c8efc">_offsetof_subdivideFilling</a> = 5</td></tr>
@@ -200,7 +202,7 @@ Overloaded function.
 
 Implicit copy constructor.
 
-3. __init__(self: meshlib.mrmeshpy.ConstDivideMeshWithPlaneParams, eps: float, fillCut: bool, subdivideFilling: bool, otherPart: meshlib.mrmeshpy.ObjectMeshData, errors: meshlib.mrmeshpy.std_vector_std_string) -&gt; None
+3. __init__(self: meshlib.mrmeshpy.ConstDivideMeshWithPlaneParams, eps: float, fillCut: bool, subdivideFilling: bool, otherPart: meshlib.mrmeshpy.ObjectMeshData, errors: meshlib.mrmeshpy.std_vector_std_string, fillCrossingContours: bool) -&gt; None
 
 Implicit aggregate constructor.
 
@@ -246,6 +248,27 @@ Implicit aggregate constructor.
 <pre class="fragment">optional output list of errors that could possibly happen during 'divideMeshWithPlane' function call
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1DivideMeshWithPlaneParams.html#a66037292b6c1a65832f48f270a397057">mrmeshpy.DivideMeshWithPlaneParams</a>, and <a class="el" href="classmrmeshpy_1_1DivideMeshWithPlaneParams.html#a51533b6d0c91c683d595d5068cdefde3">mrmeshpy.DivideMeshWithPlaneParams</a>.</p>
+
+</div>
+</div>
+<a id="a905cf49f6a5086d78bdf6809af96d626" name="a905cf49f6a5086d78bdf6809af96d626"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a905cf49f6a5086d78bdf6809af96d626">&#9670;&#160;</a></span>fillCrossingContours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstDivideMeshWithPlaneParams.fillCrossingContours </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">if set and fillContours2D fails, as on cut contours crossing each other (a self-intersecting mesh), fills the cut anyway
+by monotone chords (every contour alone if none fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1DivideMeshWithPlaneParams.html#a95aa0a76a7bc985576573dce6a0e8419">mrmeshpy.DivideMeshWithPlaneParams</a>, and <a class="el" href="classmrmeshpy_1_1DivideMeshWithPlaneParams.html#a5d0f9e0eba6408085d8a6db525a28a8c">mrmeshpy.DivideMeshWithPlaneParams</a>.</p>
 
 </div>
 </div>
@@ -343,6 +366,28 @@ Implicit aggregate constructor.
       <table class="memname">
         <tr>
           <td class="memname">typing mrmeshpy.ConstDivideMeshWithPlaneParams._offsetof_errors = 16</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3af3b006ed8d8f37945deb8f98d60eed" name="a3af3b006ed8d8f37945deb8f98d60eed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3af3b006ed8d8f37945deb8f98d60eed">&#9670;&#160;</a></span>_offsetof_fillCrossingContours</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">typing mrmeshpy.ConstDivideMeshWithPlaneParams._offsetof_fillCrossingContours = 24</td>
         </tr>
       </table>
   </td>

@@ -293,6 +293,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a5bced5b58925b9a430cf0ce5a154cb0f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::PlanarTriangulation::triangulateDisjointContours</span>. Parameter <span class="tt">contours</span> can not be null. It is a single object. Parameter <span class="tt">cache</span> defaults to a null pointer in C++. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="std__optional__MR__Mesh_8h.html#a543c0258d04b6eb7e1cc8ac22d34c3d4" title="Destroys a heap-allocated instance of MR_std_optional_MR_Mesh. Does nothing if the pointer is null.">MR_std_optional_MR_Mesh_Destroy()</a></span> to free it when you're done using it.  <br /></td></tr>
 <tr class="memitem:ad5c5858ec84c8fcfc4d2443564262f09" id="r_ad5c5858ec84c8fcfc4d2443564262f09"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a3bbe7529fd9a3b454d1fe7040289bf3c">MR_std_optional_MR_Mesh</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5c5858ec84c8fcfc4d2443564262f09">MR_PlanarTriangulation_triangulateDisjointContours_5</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *loops, const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *normal, <a class="el" href="#a50066b58d97b0be73d826cfdcc9eb188">MR_WholeEdgeMap</a> *outPatchMap, <a class="el" href="#aa3e2d47169e39ff9786e16d91f8f703c">MR_PlanarTriangulation_ISweepLineCache</a> *cache)</td></tr>
 <tr class="memdesc:ad5c5858ec84c8fcfc4d2443564262f09"><td class="mdescLeft">&#160;</td><td class="mdescRight">triangulate hole boundary loops of <code class="param">mesh</code> in the mesh's own 3d space, orienting faces around <code class="param">normal</code> combinatorics run on the dominant-axis projection of <code class="param">normal</code>; output vertices keep the exact mesh coordinates (no projection round-trip), and loops sharing a mesh vertex are merged by identity.  <br /></td></tr>
+<tr class="memitem:a4e41bbf907dea77f340fea3c9a2c6802" id="r_a4e41bbf907dea77f340fea3c9a2c6802"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e41bbf907dea77f340fea3c9a2c6802">MR_PlanarTriangulation_addMonotoneChordsWithCrossings</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *loops, const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *normal)</td></tr>
+<tr class="memdesc:a4e41bbf907dea77f340fea3c9a2c6802"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds to <code class="param">mesh</code> the chords that split the region of positive winding number of <code class="param">loops</code> around <code class="param">normal</code> in monotone parts; the loops must run with their holes on the left, as trackRightBoundaryLoop gives them, and may cross each other, as the sweep splits them at the crossings. A chord end that the mesh lacks moves forward along the face that the chord splits to the first earlier chord or loop edge leaving a mesh vertex along its loop, and a chord joining a vertex with itself or two joined vertices is skipped  <br /></td></tr>
 <tr class="memitem:a096c2450a4ec19741e247bb38d87de95" id="r_a096c2450a4ec19741e247bb38d87de95"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab9ea483d49601b3017056ba3df23921e">MR_std_optional_MR_HoleFillPlan</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a096c2450a4ec19741e247bb38d87de95">MR_PlanarTriangulation_getMonotonePlan</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *loops, const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *normal)</td></tr>
 <tr class="memdesc:a096c2450a4ec19741e247bb38d87de95"><td class="mdescLeft">&#160;</td><td class="mdescRight">splits the near-planar region bounded by <code class="param">loops</code> in monotone parts, without triangulating them this is the sweep-line triangulation stopped right after monotonation  <br /></td></tr>
 </table>
@@ -575,6 +577,35 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a4e41bbf907dea77f340fea3c9a2c6802" name="a4e41bbf907dea77f340fea3c9a2c6802"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e41bbf907dea77f340fea3c9a2c6802">&#9670;&#160;</a></span>MR_PlanarTriangulation_addMonotoneChordsWithCrossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_PlanarTriangulation_addMonotoneChordsWithCrossings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>loops</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *</td>          <td class="paramname"><span class="paramname"><em>normal</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>adds to <code class="param">mesh</code> the chords that split the region of positive winding number of <code class="param">loops</code> around <code class="param">normal</code> in monotone parts; the loops must run with their holes on the left, as trackRightBoundaryLoop gives them, and may cross each other, as the sweep splits them at the crossings. A chord end that the mesh lacks moves forward along the face that the chord splits to the first earlier chord or loop edge leaving a mesh vertex along its loop, and a chord joining a vertex with itself or two joined vertices is skipped </p>
+<dl class="section return"><dt>Returns</dt><dd>false if no chords fit, and then <code class="param">mesh</code> is not changed Generated from function <span class="tt">MR::PlanarTriangulation::addMonotoneChordsWithCrossings</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">loops</span> can not be null. It is a single object. Parameter <span class="tt">normal</span> can not be null. It is a single object. </dd></dl>
+
+</div>
+</div>
 <a id="a9f42bbe24f5f6ce1177c05f7b1dc34e5" name="a9f42bbe24f5f6ce1177c05f7b1dc34e5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9f42bbe24f5f6ce1177c05f7b1dc34e5">&#9670;&#160;</a></span>MR_PlanarTriangulation_BaseOutlineParameters_AssignFromAnother()</h2>
 

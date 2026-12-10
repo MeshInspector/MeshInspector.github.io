@@ -1960,7 +1960,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8bf5a4d897101ee4127f544be6773653"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepare filling plan for hole or face with border in same plane (i.e. after cut by plane)  <br /></td></tr>
 <tr class="memitem:a9134350dc9e6de18bd7fabe23499bc6c" id="r_a9134350dc9e6de18bd7fabe23499bc6c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9134350dc9e6de18bd7fabe23499bc6c">getXfFromOxyPlane</a> (<a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__Vector3f.html">meshlib.std_vector_std_vector_MR_Vector3f</a> contours)</td></tr>
 <tr class="memitem:af3eae501db2541135202d8209f3b5c52" id="r_af3eae501db2541135202d8209f3b5c52"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3eae501db2541135202d8209f3b5c52">getXfFromOxyPlane</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib.std_vector_std_vector_MR_EdgeId</a> paths)</td></tr>
-<tr class="memitem:ad7f2b94dc0fda9fbac222a0f443f0da2" id="r_ad7f2b94dc0fda9fbac222a0f443f0da2"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad7f2b94dc0fda9fbac222a0f443f0da2">fillPlanarHole</a> (<a class="el" href="classmeshlib_1_1ObjectMeshData.html">meshlib.ObjectMeshData</a> data, <a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib.std_vector_std_vector_MR_EdgeId</a> holeContours)</td></tr>
+<tr class="memitem:a4834b94a90c980a5a4b8d3576067e126" id="r_a4834b94a90c980a5a4b8d3576067e126"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4834b94a90c980a5a4b8d3576067e126">fillPlanarHole</a> (<a class="el" href="classmeshlib_1_1ObjectMeshData.html">meshlib.ObjectMeshData</a> data, <a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib.std_vector_std_vector_MR_EdgeId</a> holeContours, <a class="el" href="classmeshlib_1_1FillPlanarHoleParams.html">meshlib.FillPlanarHoleParams</a> params)</td></tr>
 <tr class="memitem:af4e0093800a9dca9548162f17ae3288c" id="r_af4e0093800a9dca9548162f17ae3288c"><td class="memItemLeft" align="right" valign="top">static double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af4e0093800a9dca9548162f17ae3288c">calcCombinedFillMetric</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a> filledRegion, <a class="el" href="classmeshlib_1_1FillHoleMetric.html">meshlib.FillHoleMetric</a> metric)</td></tr>
 <tr class="memitem:a223fe7ee09b0f261979b01168c83b301" id="r_a223fe7ee09b0f261979b01168c83b301"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1FillHoleMetric.html">meshlib.FillHoleMetric</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a223fe7ee09b0f261979b01168c83b301">getCircumscribedMetric</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh)</td></tr>
 <tr class="memitem:aef757d9726f92da2c45fe69ed6edb703" id="r_aef757d9726f92da2c45fe69ed6edb703"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1FillHoleMetric.html">meshlib.FillHoleMetric</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef757d9726f92da2c45fe69ed6edb703">getPlaneFillMetric</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1EdgeId.html">meshlib.EdgeId</a> e)</td></tr>
@@ -36217,8 +36217,8 @@ Trivial fill with smooth</div></div>
 
 </div>
 </div>
-<a id="ad7f2b94dc0fda9fbac222a0f443f0da2" name="ad7f2b94dc0fda9fbac222a0f443f0da2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad7f2b94dc0fda9fbac222a0f443f0da2">&#9670;&#160;</a></span>fillPlanarHole()</h2>
+<a id="a4834b94a90c980a5a4b8d3576067e126" name="a4834b94a90c980a5a4b8d3576067e126"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4834b94a90c980a5a4b8d3576067e126">&#9670;&#160;</a></span>fillPlanarHole()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -36234,7 +36234,12 @@ Trivial fill with smooth</div></div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib.std_vector_std_vector_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>holeContours</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib.std_vector_std_vector_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>holeContours</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1FillPlanarHoleParams.html">meshlib.FillPlanarHoleParams</a></td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -58321,8 +58326,8 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line">    meshParams.texturePerFace = &amp;texturePerFace;</div>
 <div class="line">subs.onEdgeSplit = <a class="code hl_function" href="#aa382a636f7160ba96b64a8f8c637e570">meshOnEdgeSplitAttribute</a>( *obj_-&gt;varMesh(), meshParams );</div>
 <div class="line"><a class="code hl_function" href="#af5dddfa988210f3dc5340ef6cf87dad8">subdivideMesh</a>( *obj_-&gt;varMesh(), subs );</div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_aa382a636f7160ba96b64a8f8c637e570"><div class="ttname"><a href="#aa382a636f7160ba96b64a8f8c637e570">meshlib.Functions.meshOnEdgeSplitAttribute</a></div><div class="ttdeci">static meshlib.std_function_void_from_MR_EdgeId_MR_EdgeId meshOnEdgeSplitAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:53522</div></div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_af5dddfa988210f3dc5340ef6cf87dad8"><div class="ttname"><a href="#af5dddfa988210f3dc5340ef6cf87dad8">meshlib.Functions.subdivideMesh</a></div><div class="ttdeci">static int subdivideMesh(meshlib.Mesh mesh, meshlib.SubdivideSettings settings)</div><div class="ttdef"><b>Definition</b> Functions.java:53407</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_aa382a636f7160ba96b64a8f8c637e570"><div class="ttname"><a href="#aa382a636f7160ba96b64a8f8c637e570">meshlib.Functions.meshOnEdgeSplitAttribute</a></div><div class="ttdeci">static meshlib.std_function_void_from_MR_EdgeId_MR_EdgeId meshOnEdgeSplitAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:53523</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_af5dddfa988210f3dc5340ef6cf87dad8"><div class="ttname"><a href="#af5dddfa988210f3dc5340ef6cf87dad8">meshlib.Functions.subdivideMesh</a></div><div class="ttdeci">static int subdivideMesh(meshlib.Mesh mesh, meshlib.SubdivideSettings settings)</div><div class="ttdef"><b>Definition</b> Functions.java:53408</div></div>
 <div class="ttc" id="aclassmeshlib_1_1MeshAttributesToUpdate_html"><div class="ttname"><a href="classmeshlib_1_1MeshAttributesToUpdate.html">meshlib.MeshAttributesToUpdate</a></div><div class="ttdef"><b>Definition</b> MeshAttributesToUpdate.java:11</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshOnEdgeSplitAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshOnEdgeSplitAttribute()</span>. </p>
@@ -58489,8 +58494,8 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line">auto preCollapse = <a class="code hl_function" href="#a166299cba3c97de3a69adc7140487547">meshPreCollapseVertAttribute</a>( mesh, meshParams );</div>
 <div class="line"><a class="code hl_function" href="#a9376f6e96aa742bea4a4257595c70838">decimateMesh</a>( mesh, <a class="code hl_class" href="classmeshlib_1_1DecimateSettings.html">DecimateSettings</a>{ .preCollapse = preCollapse } );</div>
 <div class="ttc" id="aclassmeshlib_1_1DecimateSettings_html"><div class="ttname"><a href="classmeshlib_1_1DecimateSettings.html">meshlib.DecimateSettings</a></div><div class="ttdef"><b>Definition</b> DecimateSettings.java:17</div></div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_a166299cba3c97de3a69adc7140487547"><div class="ttname"><a href="#a166299cba3c97de3a69adc7140487547">meshlib.Functions.meshPreCollapseVertAttribute</a></div><div class="ttdeci">static meshlib.std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref meshPreCollapseVertAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:49821</div></div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_a9376f6e96aa742bea4a4257595c70838"><div class="ttname"><a href="#a9376f6e96aa742bea4a4257595c70838">meshlib.Functions.decimateMesh</a></div><div class="ttdeci">static meshlib.DecimateResult decimateMesh(meshlib.Mesh mesh, meshlib.DecimateSettings settings)</div><div class="ttdoc">Performs mesh simplification in mesh region according to the settings.</div><div class="ttdef"><b>Definition</b> Functions.java:49586</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_a166299cba3c97de3a69adc7140487547"><div class="ttname"><a href="#a166299cba3c97de3a69adc7140487547">meshlib.Functions.meshPreCollapseVertAttribute</a></div><div class="ttdeci">static meshlib.std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref meshPreCollapseVertAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:49822</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_a9376f6e96aa742bea4a4257595c70838"><div class="ttname"><a href="#a9376f6e96aa742bea4a4257595c70838">meshlib.Functions.decimateMesh</a></div><div class="ttdeci">static meshlib.DecimateResult decimateMesh(meshlib.Mesh mesh, meshlib.DecimateSettings settings)</div><div class="ttdoc">Performs mesh simplification in mesh region according to the settings.</div><div class="ttdef"><b>Definition</b> Functions.java:49587</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshPreCollapseVertAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshPreCollapseVertAttribute()</span>. </p>
 

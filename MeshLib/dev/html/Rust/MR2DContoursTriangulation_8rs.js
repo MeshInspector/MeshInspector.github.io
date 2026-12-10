@@ -7,6 +7,7 @@ var MR2DContoursTriangulation_8rs =
     [ "meshlib::planar_triangulation::IntersectionsMap", "structmeshlib_1_1planar__triangulation_1_1IntersectionsMap.html", "structmeshlib_1_1planar__triangulation_1_1IntersectionsMap" ],
     [ "meshlib::planar_triangulation::OutlineParameters", "structmeshlib_1_1planar__triangulation_1_1OutlineParameters.html", "structmeshlib_1_1planar__triangulation_1_1OutlineParameters" ],
     [ "meshlib::planar_triangulation::TriangulationParameters", "structmeshlib_1_1planar__triangulation_1_1TriangulationParameters.html", "structmeshlib_1_1planar__triangulation_1_1TriangulationParameters" ],
+    [ "meshlib::planar_triangulation::add_monotone_chords_with_crossings", "namespacemeshlib_1_1planar__triangulation.html#a63cf5e2c654a8f5c1da592bf1cf06b11", null ],
     [ "meshlib::planar_triangulation::get_monotone_plan", "namespacemeshlib_1_1planar__triangulation.html#a74807bc77acee10851580302ca19e870", null ],
     [ "meshlib::planar_triangulation::get_outline_mesh_std_vector_std_vector_mr_vector2d", "namespacemeshlib_1_1planar__triangulation.html#ad12811cb6983d2ac622f6d9d1c78b41a", null ],
     [ "meshlib::planar_triangulation::get_outline_mesh_std_vector_std_vector_mr_vector2f", "namespacemeshlib_1_1planar__triangulation.html#a34cac3f7af48bde25891fede3135ee56", null ],

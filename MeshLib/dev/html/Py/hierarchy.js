@@ -2066,6 +2066,9 @@ var hierarchy =
     [ "mrmeshpy.ConstFillHoleParams", "classmrmeshpy_1_1ConstFillHoleParams.html", [
       [ "mrmeshpy.FillHoleParams", "classmrmeshpy_1_1FillHoleParams.html", null ]
     ] ],
+    [ "mrmeshpy.ConstFillPlanarHoleParams", "classmrmeshpy_1_1ConstFillPlanarHoleParams.html", [
+      [ "mrmeshpy.FillPlanarHoleParams", "classmrmeshpy_1_1FillPlanarHoleParams.html", null ]
+    ] ],
     [ "mrmeshpy.ConstFindDisorientationParams", "classmrmeshpy_1_1ConstFindDisorientationParams.html", [
       [ "mrmeshpy.FindDisorientationParams", "classmrmeshpy_1_1FindDisorientationParams.html", null ]
     ] ],

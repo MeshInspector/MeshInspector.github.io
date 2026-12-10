@@ -162,10 +162,39 @@ Functions</h2></td></tr>
 <tr class="memitem:af6b369aa82ab1f82c28e04dd80bbc329" id="r_af6b369aa82ab1f82c28e04dd80bbc329"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6b369aa82ab1f82c28e04dd80bbc329">triangulate_disjoint_contours_2_std_vector_std_vector_mr_vector2f</a> (contours:&amp;<a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__Vector2f.html">meshlib::std_vector_std_vector_MR_Vector2f</a>, cache:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1planar__triangulation_1_1ISweepLineCache.html">meshlib::planar_triangulation::ISweepLineCache</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__optional__MR__Mesh.html">meshlib::std_optional_MR_Mesh</a> &gt;</td></tr>
 <tr class="memitem:a43fac518ae4b09c0f730362071d3be0e" id="r_a43fac518ae4b09c0f730362071d3be0e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43fac518ae4b09c0f730362071d3be0e">triangulate_disjoint_contours_5</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, loops:&amp;<a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a>, normal:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a>, outPatchMap:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1WholeEdgeMap.html">meshlib::WholeEdgeMap</a> &gt;, cache:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1planar__triangulation_1_1ISweepLineCache.html">meshlib::planar_triangulation::ISweepLineCache</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__optional__MR__Mesh.html">meshlib::std_optional_MR_Mesh</a> &gt;</td></tr>
 <tr class="memdesc:a43fac518ae4b09c0f730362071d3be0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">triangulate hole boundary loops of <code class="param">mesh</code> in the mesh's own 3d space, orienting faces around <code class="param">normal</code> combinatorics run on the dominant-axis projection of <code class="param">normal</code>; output vertices keep the exact mesh coordinates (no projection round-trip), and loops sharing a mesh vertex are merged by identity.  <br /></td></tr>
+<tr class="memitem:a63cf5e2c654a8f5c1da592bf1cf06b11" id="r_a63cf5e2c654a8f5c1da592bf1cf06b11"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63cf5e2c654a8f5c1da592bf1cf06b11">add_monotone_chords_with_crossings</a> (mesh:&amp;mut <a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, loops:&amp;<a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a>, normal:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a>) -&gt; bool</td></tr>
 <tr class="memitem:a74807bc77acee10851580302ca19e870" id="r_a74807bc77acee10851580302ca19e870"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74807bc77acee10851580302ca19e870">get_monotone_plan</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, loops:&amp;<a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a>, normal:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__optional__MR__HoleFillPlan.html">meshlib::std_optional_MR_HoleFillPlan</a> &gt;</td></tr>
 <tr class="memdesc:a74807bc77acee10851580302ca19e870"><td class="mdescLeft">&#160;</td><td class="mdescRight">splits the near-planar region bounded by <code class="param">loops</code> in monotone parts, without triangulating them this is the sweep-line triangulation stopped right after monotonation  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="a63cf5e2c654a8f5c1da592bf1cf06b11" name="a63cf5e2c654a8f5c1da592bf1cf06b11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63cf5e2c654a8f5c1da592bf1cf06b11">&#9670;&#160;</a></span>add_monotone_chords_with_crossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::planar_triangulation::add_monotone_chords_with_crossings </td>
+          <td>(</td>
+          <td class="paramtype">mesh:&amp;mut <a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">loops:&amp;<a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">normal:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>adds to <code class="param">mesh</code> the chords that split the region of positive winding number of <code class="param">loops</code> around <code class="param">normal</code> in monotone parts; the loops must run with their holes on the left, as trackRightBoundaryLoop gives them, and may cross each other, as the sweep splits them at the crossings. A chord end that the mesh lacks moves forward along the face that the chord splits to the first earlier chord or loop edge leaving a mesh vertex along its loop, and a chord joining a vertex with itself or two joined vertices is skipped </p><dl class="section return"><dt>Returns</dt><dd>false if no chords fit, and then <code class="param">mesh</code> is not changed Generated from function <span class="tt">MR::PlanarTriangulation::addMonotoneChordsWithCrossings</span>.</dd></dl>
+<p>Calls <span class="tt">MR_PlanarTriangulation_addMonotoneChordsWithCrossings()</span>. </p>
+
+</div>
+</div>
 <a id="a74807bc77acee10851580302ca19e870" name="a74807bc77acee10851580302ca19e870"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a74807bc77acee10851580302ca19e870">&#9670;&#160;</a></span>get_monotone_plan()</h2>
 
