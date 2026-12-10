@@ -1500,6 +1500,7 @@ Classes</h2></td></tr>
 Macros</h2></td></tr>
 <tr class="memitem:gacceb51312ffcedf923f69bfea9ab9770" id="r_gacceb51312ffcedf923f69bfea9ab9770"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacceb51312ffcedf923f69bfea9ab9770">MR_RETURN_IF_UNEXPECTED</a>(expr)</td></tr>
 <tr class="memdesc:gacceb51312ffcedf923f69bfea9ab9770"><td class="mdescLeft">&#160;</td><td class="mdescRight">Exits the current function with an error if the given expression contains an error.  <br /></td></tr>
+<tr class="memitem:ga5c8eb71256e330839aed92e528912ef1" id="r_ga5c8eb71256e330839aed92e528912ef1"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5c8eb71256e330839aed92e528912ef1">MR_TRY_ASSIGN</a>(var, ...)</td></tr>
 <tr class="memitem:ga92169ed57f83dca5f30d4d158983d9a0" id="r_ga92169ed57f83dca5f30d4d158983d9a0"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga92169ed57f83dca5f30d4d158983d9a0">MR_REGISTER_RENDER_OBJECT_IMPL</a>(objectType, ...)</td></tr>
 <tr class="memitem:ga51e60d4d94856e5e896a7a222e68986e" id="r_ga51e60d4d94856e5e896a7a222e68986e"><td class="memItemLeft" align="right" valign="top">#define&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga51e60d4d94856e5e896a7a222e68986e">DETAIL_MR_UNIT_ENUMS</a>(X)</td></tr>
 <tr class="memdesc:ga51e60d4d94856e5e896a7a222e68986e"><td class="mdescLeft">&#160;</td><td class="mdescRight">A list of all unit enums, for internal use.  <br /></td></tr>
@@ -16770,6 +16771,34 @@ Friends</h2></td></tr>
 <div class="ttc" id="aclassMR_1_1RibbonMenuItemCall_html"><div class="ttname"><a href="classMR_1_1RibbonMenuItemCall.html">MR::RibbonMenuItemCall</a></div><div class="ttdef"><b>Definition</b> MRRibbonSchema.h:196</div></div>
 </div><!-- fragment -->
 <p>calls f(const std::shared_ptr&lt;plugin&gt; &amp;) on module loading, and calls g(const std::shared_ptr&lt;plugin&gt; &amp;) on module unloading </p>
+
+</div>
+</div>
+<a id="ga5c8eb71256e330839aed92e528912ef1" name="ga5c8eb71256e330839aed92e528912ef1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5c8eb71256e330839aed92e528912ef1">&#9670;&#160;</a></span>MR_TRY_ASSIGN</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">#define MR_TRY_ASSIGN</td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>var</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em></em></span>...&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRExpected_8h.html">MRMesh/MRExpected.h</a>&gt;</code></p>
+<b>Value:</b><div class="fragment"><div class="line">    <span class="keyword">auto</span>&amp;&amp; var##Expected_ = ( __VA_ARGS__ ); \</div>
+<div class="line">    if ( !var##Expected_ ) \</div>
+<div class="line">        <span class="keywordflow">return</span> unexpected( std::move( var##Expected_.error() ) ); \</div>
+<div class="line">    <span class="keyword">auto</span>&amp;&amp; var = *std::move( var##Expected_ )</div>
+</div><!-- fragment --><p>Evaluates the given expression returning Expected&lt;T&gt;, exits the current function with its error if any, otherwise declares local variable <span class="tt">var</span> referencing the value, e.g.: <a class="el" href="#ga5c8eb71256e330839aed92e528912ef1">MR_TRY_ASSIGN( mesh, MeshLoad::fromAnySupportedFormat( path ) )</a>; </p>
 
 </div>
 </div>

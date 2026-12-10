@@ -223,8 +223,16 @@ $(function(){initNavTree('MRExpected_8h_source.html','',''); });
 <div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="preprocessor">    if ( auto&amp;&amp; res = ( expr ); !res ) \</span></div>
 <div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="preprocessor">        return unexpected( std::move( res.error() ) );</span></div>
 </div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span> </div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span>}</div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span></div>
+<div class="foldopen" id="foldopen00088" data-start="" data-end="">
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga5c8eb71256e330839aed92e528912ef1">   88</a></span><span class="preprocessor">#define MR_TRY_ASSIGN( var, ... ) \</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="preprocessor">    auto&amp;&amp; var##Expected_ = ( __VA_ARGS__ ); \</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="preprocessor">    if ( !var##Expected_ ) \</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="preprocessor">        return unexpected( std::move( var##Expected_.error() ) ); \</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno">   92</span><span class="preprocessor">    auto&amp;&amp; var = *std::move( var##Expected_ )</span></div>
+</div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span> </div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span>}</div>
 <div class="ttc" id="aMRMeshFwd_8h_html"><div class="ttname"><a href="MRMeshFwd_8h.html">MRMeshFwd.h</a></div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga16a5b8c4cc02edf2d0f1c8fa6d8815c6"><div class="ttname"><a href="group__GeneralGroup.html#ga16a5b8c4cc02edf2d0f1c8fa6d8815c6">MR::unexpectedUnsupportedFileFormat</a></div><div class="ttdeci">auto unexpectedUnsupportedFileFormat()</div><div class="ttdoc">returns Expected error with stringUnsupportedFileFormat()</div><div class="ttdef"><b>Definition</b> MRExpected.h:75</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga495049b3b06ee96752f92ac2e75f3e2c"><div class="ttname"><a href="group__GeneralGroup.html#ga495049b3b06ee96752f92ac2e75f3e2c">MR::stringOperationCanceled</a></div><div class="ttdeci">std::string stringOperationCanceled()</div><div class="ttdoc">common message about user termination of an operation</div><div class="ttdef"><b>Definition</b> MRExpected.h:45</div></div>

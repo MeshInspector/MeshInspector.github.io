@@ -1,6 +1,7 @@
 var MRExpected_8h =
 [
     [ "MR_RETURN_IF_UNEXPECTED", "group__GeneralGroup.html#gacceb51312ffcedf923f69bfea9ab9770", null ],
+    [ "MR_TRY_ASSIGN", "group__GeneralGroup.html#ga5c8eb71256e330839aed92e528912ef1", null ],
     [ "MR::Expected", "group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735", null ],
     [ "MR::Unexpected", "group__GeneralGroup.html#ga7c86003c754649f6ef52d71fcfb9d382", null ],
     [ "MR::stringOperationCanceled", "group__GeneralGroup.html#ga495049b3b06ee96752f92ac2e75f3e2c", null ],

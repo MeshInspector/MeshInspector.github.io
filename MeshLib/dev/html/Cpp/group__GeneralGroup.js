@@ -9579,6 +9579,7 @@ var group__GeneralGroup =
     [ "MR_REGISTER_RIBBON_ITEM", "group__GeneralGroup.html#gad1709955819b9d2eb38aa06ebd34272c", null ],
     [ "MR_RETURN_IF_UNEXPECTED", "group__GeneralGroup.html#gacceb51312ffcedf923f69bfea9ab9770", null ],
     [ "MR_RIBBON_ITEM_CALL", "group__GeneralGroup.html#ga6ab153d81501eb8ea4a0bb964864eaef", null ],
+    [ "MR_TRY_ASSIGN", "group__GeneralGroup.html#ga5c8eb71256e330839aed92e528912ef1", null ],
     [ "MR_WRITER", "group__GeneralGroup.html#ga76ba7d688be2473881f1f42c2f685060", null ],
     [ "MR_X", "group__GeneralGroup.html#ga0bd0e9453da08815bd042baada75c822", null ],
     [ "MR_X", "group__GeneralGroup.html#ga0bd0e9453da08815bd042baada75c822", null ],
