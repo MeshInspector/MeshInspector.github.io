@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classFixUndercuts_1_1FixParams.html#a6d3bb430545697ba34cdb9e2aec46275":[9,4,1,0,2,2,9],
 "classFixUndercuts_1_1FixParams.html#aa085163f9275dba3c26e519453a62890":[9,4,0,0,5,2,4],
 "classFixUndercuts_1_1FixParams.html#aa085163f9275dba3c26e519453a62890":[9,4,1,0,2,2,4],
 "classFixUndercuts_1_1FixParams.html#aa10be22f7180b3b32cf6ddd76232949d":[9,4,0,0,5,2,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classGraphEdgeBitSet.html#a1580cd624a34f8e6747acecb2b6e5f15":[9,4,1,0,422,14],
 "classGraphEdgeBitSet.html#a1741488f4dbc428ae5591cbc12f07cd4":[9,4,1,0,422,1],
 "classGraphEdgeBitSet.html#a188eef7e63854e3cf81c6906bfc44d45":[9,4,1,0,422,21],
-"classGraphEdgeBitSet.html#a1ad08abb8db9711382f01ae15cf2776b":[9,4,1,0,422,61],
-"classGraphEdgeBitSet.html#a1ce9fc503ae508f16db61b21ac900e18":[9,4,1,0,422,67]
+"classGraphEdgeBitSet.html#a1ad08abb8db9711382f01ae15cf2776b":[9,4,1,0,422,61]
 };

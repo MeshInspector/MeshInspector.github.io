@@ -1,5 +1,7 @@
 var NAVTREEINDEX19 =
 {
+"classMR_1_1Box__VoxelId.html#a5cb45299e9f8cec6c6a245d263abe42f":[9,3,0,0,0,144,11],
+"classMR_1_1Box__VoxelId.html#a810fef1ecaf516ddc87363416415f671":[9,3,0,0,0,144,5],
 "classMR_1_1Box__VoxelId.html#a9feb90007619bfc499104e6b965818d7":[9,3,0,0,0,144,3],
 "classMR_1_1Box__VoxelId.html#aa85ad1c6b5afa96ef70bd94ec018b226":[9,3,0,0,0,144,1],
 "classMR_1_1Box__VoxelId.html#ac14403dc075375f4e3dc10b95f963a95":[9,3,0,0,0,144,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX19 =
 "classMR_1_1CNCMachineSettings.html#a171d75b6d259c0b4818c8a7410e75cf0":[9,3,0,0,0,219,6],
 "classMR_1_1CNCMachineSettings.html#a49a5713cd05b825f45bd113702303424":[9,3,0,0,0,219,5],
 "classMR_1_1CNCMachineSettings.html#a4dd9282030f1490657fde831d167695b":[9,3,0,0,0,219,8],
-"classMR_1_1CNCMachineSettings.html#a71343f7e63e5ab7e071e81df9a0b10ee":[9,3,0,0,0,219,2],
-"classMR_1_1CNCMachineSettings.html#a79d26578bb84a72e098ced3fca4517ab":[9,3,0,0,0,219,10],
-"classMR_1_1CNCMachineSettings.html#a7c5a3d8b7e6f235b34f24802618d9164":[9,3,0,0,0,219,9]
+"classMR_1_1CNCMachineSettings.html#a71343f7e63e5ab7e071e81df9a0b10ee":[9,3,0,0,0,219,2]
 };

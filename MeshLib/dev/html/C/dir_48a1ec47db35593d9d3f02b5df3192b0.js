@@ -263,6 +263,7 @@ var dir_48a1ec47db35593d9d3f02b5df3192b0 =
     [ "MROverlappingTris.h", "MROverlappingTris_8h.html", "MROverlappingTris_8h" ],
     [ "MRParabola.h", "MRParabola_8h.html", "MRParabola_8h" ],
     [ "MRParallel.h", "MRParallel_8h.html", "MRParallel_8h" ],
+    [ "MRParallelFor.h", "MRParallelFor_8h.html", "MRParallelFor_8h" ],
     [ "MRPartialChangeMeshAction.h", "MRPartialChangeMeshAction_8h.html", "MRPartialChangeMeshAction_8h" ],
     [ "MRPartMapping.h", "MRPartMapping_8h.html", "MRPartMapping_8h" ],
     [ "MRPartMappingAdapters.h", "MRPartMappingAdapters_8h.html", "MRPartMappingAdapters_8h" ],

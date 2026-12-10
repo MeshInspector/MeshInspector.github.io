@@ -1,5 +1,7 @@
 var NAVTREEINDEX161 =
 {
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#a712b62a3917eff84ad9ffcc3ca45f95b":[9,3,0,0,0,2003,6,2],
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#a8286e133990e0a3b26f4085baebe9a49":[9,3,0,0,0,2003,6,0],
 "classMR_1_1VoxelsLoad_1_1DicomVolume.html#aafe236ba8ce9ba482959c6e2c498a324":[9,3,0,0,0,2003,6,5],
 "classMR_1_1VoxelsLoad_1_1DicomVolume.html#ab2af87955f85db2837ee20c2695f000a":[9,3,0,0,0,2003,6,1],
 "classMR_1_1VoxelsLoad_1_1DicomVolume.html#abd7c795158f6de08b4970e0d8058b628":[9,3,0,0,0,2003,6,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX161 =
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#a7de848ed9ad5d6bb182ec2f87885856f":[9,3,0,0,0,2020,6,7],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#a89334b4528722951fe6d1171f2b3a81b":[9,3,0,0,0,2020,6,10],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#a8a270d73d77a602d0fc4adb6b5fe034f":[9,3,0,0,0,2020,6,3],
-"classMR_1_1WeightedShell_1_1ParametersMetric.html#aa1aad134aff0dcae9c13083a39a245de":[9,3,0,0,0,2020,6,5],
-"classMR_1_1WeightedShell_1_1ParametersMetric.html#aacef6ded7117e592c6a19078d77f6931":[9,3,0,0,0,2020,6,1],
-"classMR_1_1WeightedShell_1_1ParametersMetric.html#ac84edd9957b85c5628d8227863afb45a":[9,3,0,0,0,2020,6,9]
+"classMR_1_1WeightedShell_1_1ParametersMetric.html#aa1aad134aff0dcae9c13083a39a245de":[9,3,0,0,0,2020,6,5]
 };

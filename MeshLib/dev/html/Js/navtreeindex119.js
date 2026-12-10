@@ -1,5 +1,6 @@
 var NAVTREEINDEX119 =
 {
+"classstd__shared__ptr__MR__ChangePointPointSelectionAction.html#ad3348d24ddfbe1ff10dc7c6cd883f97e":[9,4,1,0,1108,13],
 "classstd__shared__ptr__MR__ChangePointPointSelectionAction.html#ad392123e81115f8edbb5c81f14644799":[9,4,1,0,1108,4],
 "classstd__shared__ptr__MR__ChangePointPointSelectionAction.html#af9b307ad4fc81c38845d0652f7584625":[9,4,1,0,1108,0],
 "classstd__shared__ptr__MR__ChangePointPointSelectionAction.html#afdf5a9f5b4364be952b801a84de73126":[9,4,1,0,1108,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX119 =
 "classstd__shared__ptr__MR__DistanceMap.html#a14b8d857218314fc9972adb993891fff":[9,4,1,0,1125,3],
 "classstd__shared__ptr__MR__DistanceMap.html#a2697dacc7172a63995826e60046468a4":[9,4,1,0,1125,0],
 "classstd__shared__ptr__MR__DistanceMap.html#a2877e4ce0d841f9b3c77b779ad643dbe":[9,4,1,0,1125,12],
-"classstd__shared__ptr__MR__DistanceMap.html#a3854f16a0256167a1e7eabc009ff1262":[9,4,1,0,1125,7],
-"classstd__shared__ptr__MR__DistanceMap.html#a3d9444cdab78c421b99b8beda67c347e":[9,4,1,0,1125,1]
+"classstd__shared__ptr__MR__DistanceMap.html#a3854f16a0256167a1e7eabc009ff1262":[9,4,1,0,1125,7]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX160 =
 {
+"classMR_1_1VolumeSegmenter.html":[9,3,0,0,0,1996],
+"classMR_1_1VolumeSegmenter.html#a04d16dcdfb30aa222e40e8bb8a4e5b0e":[9,3,0,0,0,1996,7],
 "classMR_1_1VolumeSegmenter.html#a1a656944440414b0aab1aad3ca1aa741":[9,3,0,0,0,1996,8],
 "classMR_1_1VolumeSegmenter.html#a52e42c1f2611d2737f4df69b42a66ed0":[9,3,0,0,0,1996,5],
 "classMR_1_1VolumeSegmenter.html#a557f727dbad7061d2d7f56635a3ad5da":[9,3,0,0,0,1996,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX160 =
 "classMR_1_1VoxelsLoad_1_1DicomStatus.html#ae43d266acc6830a2f6e06345fa82d65e":[9,3,0,0,0,2003,5,5],
 "classMR_1_1VoxelsLoad_1_1DicomStatus.html#af3019892dad38f7958684ae0327cdd7c":[9,3,0,0,0,2003,5,4],
 "classMR_1_1VoxelsLoad_1_1DicomVolume.html":[9,3,0,0,0,2003,6],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#a195f2af4ac72d8a23bf87c9d27e765e7":[9,3,0,0,0,2003,6,8],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#a712b62a3917eff84ad9ffcc3ca45f95b":[9,3,0,0,0,2003,6,2],
-"classMR_1_1VoxelsLoad_1_1DicomVolume.html#a8286e133990e0a3b26f4085baebe9a49":[9,3,0,0,0,2003,6,0]
+"classMR_1_1VoxelsLoad_1_1DicomVolume.html#a195f2af4ac72d8a23bf87c9d27e765e7":[9,3,0,0,0,2003,6,8]
 };

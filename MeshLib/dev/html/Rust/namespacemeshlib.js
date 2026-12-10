@@ -4612,6 +4612,7 @@ var namespacemeshlib =
     [ "sqr_float_mr_vector3f", "namespacemeshlib.html#a70a1bc47cd5f8d7998d8270aaeaf69c4", null ],
     [ "sqr_int_mr_vector2i", "namespacemeshlib.html#a956cd88f7682995b2599bd55cd37ea69", null ],
     [ "sqr_int_mr_vector3i", "namespacemeshlib.html#a3544c90db6727b27ca9835a7da3f7e1a", null ],
+    [ "start_tbb_workers", "namespacemeshlib.html#a94a673c90ef7b8df6ac8f3805cbbbc13", null ],
     [ "stitch_contours", "namespacemeshlib.html#a10e78d8611f845684828f1425e846650", null ],
     [ "stitch_holes", "namespacemeshlib.html#aab7577fafed2663c4ec5536e8ffde2e1", null ],
     [ "stitch_holes_auto", "namespacemeshlib.html#a9d2aa6fd0fe7e59234241356eb8e599e", null ],

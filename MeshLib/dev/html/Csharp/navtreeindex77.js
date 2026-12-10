@@ -1,5 +1,7 @@
 var NAVTREEINDEX77 =
 {
+"classMR_1_1Const__Polyline2.html#aff73db1834d59d57a99adff17f31bd6d":[9,3,0,0,0,786,25],
+"classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html":[9,3,0,0,0,787],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a27728bb4e587fc710e91b7cdaa77f7d3":[9,3,0,0,0,787,6],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a38cee5f5e50c969c20d0b9418aed56a6":[9,3,0,0,0,787,11],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a3968f37caa626969f7a0484bbb89ece9":[9,3,0,0,0,787,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX77 =
 "classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a53bcfc242247b92bb564de5eb7885c62":[9,3,0,0,0,802,9],
 "classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a6a80a86ed9c982f6fdcc91e55446a3fd":[9,3,0,0,0,802,2],
 "classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a83f1060220ce0cddde4698b32aab860a":[9,3,0,0,0,802,4],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a8bb1eb5ba5e8228de4bde93cc047b092":[9,3,0,0,0,802,11],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ab22a0953e123c85165e5d74e64c968c0":[9,3,0,0,0,802,10],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ab941c621fe077ee445bc62ee7fda3725":[9,3,0,0,0,802,6]
+"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a8bb1eb5ba5e8228de4bde93cc047b092":[9,3,0,0,0,802,11]
 };

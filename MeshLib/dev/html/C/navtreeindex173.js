@@ -1,5 +1,8 @@
 var NAVTREEINDEX173 =
 {
+"std__shared__ptr__MR__ChangePolylinePointsAction_8h.html#a92549f6c5ed60163dd442bf88ce085fc":[9,2,2,0,0,0,0,2,361,1],
+"std__shared__ptr__MR__ChangePolylinePointsAction_8h.html#a96d2422c5df54d698aa5c20cd830c045":[9,2,2,0,0,0,0,2,361,0],
+"std__shared__ptr__MR__ChangePolylinePointsAction_8h.html#a97c16ad4806a7bb4d03861b5bf3c7838":[9,2,2,0,0,0,0,2,361,20],
 "std__shared__ptr__MR__ChangePolylinePointsAction_8h.html#a9934027903f9157bded30046132310dd":[9,2,2,0,0,0,0,2,361,8],
 "std__shared__ptr__MR__ChangePolylinePointsAction_8h.html#a9c40e9dbe2202a15cbe20c29523e1c67":[9,2,2,0,0,0,0,2,361,7],
 "std__shared__ptr__MR__ChangePolylinePointsAction_8h.html#a9d8988181cc2c9eae1fc727a6a1b0a3f":[9,2,2,0,0,0,0,2,361,11],
@@ -246,8 +249,5 @@ var NAVTREEINDEX173 =
 "std__shared__ptr__MR__CombinedHistoryAction_8h.html#ad21f2e970ee819ea4b19436337bc9fc4":[9,2,2,0,0,0,0,2,372,9],
 "std__shared__ptr__MR__CombinedHistoryAction_8h.html#ad2948a4b3e4a560a7b4c86816c8a296e":[9,2,2,0,0,0,0,2,372,20],
 "std__shared__ptr__MR__CombinedHistoryAction_8h.html#ad3324709926a09ff0d61b8d2dc7ce9cc":[9,2,2,0,0,0,0,2,372,13],
-"std__shared__ptr__MR__CombinedHistoryAction_8h.html#ae379f2fe001aa4d89462a739ce2834d7":[9,2,2,0,0,0,0,2,372,12],
-"std__shared__ptr__MR__CombinedHistoryAction_8h.html#afc497912780fa9f4e9bbde5e4a7926ee":[9,2,2,0,0,0,0,2,372,7],
-"std__shared__ptr__MR__CombinedHistoryAction_8h_source.html":[9,2,2,0,0,0,0,2,372],
-"std__shared__ptr__MR__ComputePointsToDistanceVolume_8h.html":[9,2,2,0,0,0,0,2,373]
+"std__shared__ptr__MR__CombinedHistoryAction_8h.html#ae379f2fe001aa4d89462a739ce2834d7":[9,2,2,0,0,0,0,2,372,12]
 };

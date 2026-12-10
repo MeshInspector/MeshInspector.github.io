@@ -1,5 +1,7 @@
 var NAVTREEINDEX137 =
 {
+"classMR_1_1Polyline2.html#af186a27466c1bce310a8cc139bce3c01":[9,3,0,0,0,1653,6],
+"classMR_1_1Polyline2.html#af1a2fdbf3dd496e48a8eefb55e750978":[9,3,0,0,0,1653,15],
 "classMR_1_1Polyline2ProjectionWithOffsetResult.html":[9,3,0,0,0,1654],
 "classMR_1_1Polyline2ProjectionWithOffsetResult.html#a1ae9c210e43362347bdc6f6b8184526a":[9,3,0,0,0,1654,5],
 "classMR_1_1Polyline2ProjectionWithOffsetResult.html#a1d9ab17c14b17b26f6debe5d0fcd4ee0":[9,3,0,0,0,1654,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX137 =
 "classMR_1_1Polynomial__Double__4.html#af00c465eb12f29f6904fb689b9a32fcd":[9,3,0,0,0,1675,2],
 "classMR_1_1Polynomial__Double__5.html":[9,3,0,0,0,1676],
 "classMR_1_1Polynomial__Double__5.html#a1d9a9c673ba805e9ab8e052b4b7552c6":[9,3,0,0,0,1676,2],
-"classMR_1_1Polynomial__Double__5.html#ae3d4c5eed692c66a9ca0bb72b1822bb4":[9,3,0,0,0,1676,0],
-"classMR_1_1Polynomial__Double__5.html#aeed0424f86687298929683413c77b258":[9,3,0,0,0,1676,1],
-"classMR_1_1Polynomial__Double__5.html#af41395fa479627ea3fc117cdb3d1753e":[9,3,0,0,0,1676,3]
+"classMR_1_1Polynomial__Double__5.html#ae3d4c5eed692c66a9ca0bb72b1822bb4":[9,3,0,0,0,1676,0]
 };

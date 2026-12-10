@@ -4476,6 +4476,7 @@ var classMR =
     [ "sqr", "classMR.html#a1df5e8df7f9b12cd509ed4c82e768e40", null ],
     [ "sqr", "classMR.html#adaa707cf38ff9aa9f4f76621ee9aa643", null ],
     [ "sqr", "classMR.html#abcb6232da612113a3d13316152666638", null ],
+    [ "startTbbWorkers", "classMR.html#af9b23f3870f3ede55e34b7527683f12e", null ],
     [ "stitchContours", "classMR.html#a12b00e36cf48ad83fe06eb98f39d3131", null ],
     [ "stitchHoles", "classMR.html#a676137af5f039808fa6e86cd815a603e", null ],
     [ "stitchHoles", "classMR.html#a4d6b7ee98d4541f1ce78ac9eaa4c8e7c", null ],

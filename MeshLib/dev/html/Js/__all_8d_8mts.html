@@ -4537,6 +4537,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a56c5d17bfd4c0bf1c2b461c8830dbc1c" id="r_a56c5d17bfd4c0bf1c2b461c8830dbc1c"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56c5d17bfd4c0bf1c2b461c8830dbc1c">opMul_assign_MR_OutlierTypeMask_bool</a> (number a, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> b)</td></tr>
 <tr class="memitem:a0256a92e3015e672c58e094c2265d257" id="r_a0256a92e3015e672c58e094c2265d257"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVertBitSet.html">VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0256a92e3015e672c58e094c2265d257">findOutliers</a> (<a class="el" href="classPointCloud.html">PointCloud</a> pc, <a class="el" href="classFindOutliersParams.html">FindOutliersParams</a> params)</td></tr>
 <tr class="memitem:aa683bf4a0d2403a33d0a13b510650da4" id="r_aa683bf4a0d2403a33d0a13b510650da4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa683bf4a0d2403a33d0a13b510650da4">findOverlappingTris</a> (<a class="el" href="classMeshPart.html">MeshPart</a> mp, <a class="el" href="classFindOverlappingSettings.html">FindOverlappingSettings</a> settings)</td></tr>
+<tr class="memitem:a9203d71100775f73aebc5f36b3d450cb" id="r_a9203d71100775f73aebc5f36b3d450cb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9203d71100775f73aebc5f36b3d450cb">startTbbWorkers</a> ()</td></tr>
 <tr class="memitem:a7f0ad751a375e386221efb74978c428a" id="r_a7f0ad751a375e386221efb74978c428a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__ostream.html">std_ostream</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f0ad751a375e386221efb74978c428a">opPrint_MR_Plane3f</a> (<a class="el" href="classstd__ostream.html">std_ostream</a> s, <a class="el" href="classPlane3f.html">Plane3f</a> pl)</td></tr>
 <tr class="memitem:a926f8322f19b892942f2e0c2e57b8251" id="r_a926f8322f19b892942f2e0c2e57b8251"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__istream.html">std_istream</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a926f8322f19b892942f2e0c2e57b8251">opInput_MR_Plane3f</a> (<a class="el" href="classstd__istream.html">std_istream</a> s, <a class="el" href="classPlane3f.html">Plane3f</a> pl)</td></tr>
 <tr class="memitem:a2cd16bfcfe3f9026fb99b6d0173ad055" id="r_a2cd16bfcfe3f9026fb99b6d0173ad055"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__ostream.html">std_ostream</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2cd16bfcfe3f9026fb99b6d0173ad055">opPrint_MR_Plane3d</a> (<a class="el" href="classstd__ostream.html">std_ostream</a> s, <a class="el" href="classPlane3d.html">Plane3d</a> pl)</td></tr>
@@ -77478,6 +77479,25 @@ do not really keeps volume but tries hard </p><dl class="section return"><dt>Ret
 </div><div class="memdoc">
 <p>squared length Generated from function <span class="tt">MR::sqr&lt;int&gt;</span>.</p>
 <p>Calls <span class="tt">MR_sqr_int_MR_Vector3i()</span>. </p>
+
+</div>
+</div>
+<a id="a9203d71100775f73aebc5f36b3d450cb" name="a9203d71100775f73aebc5f36b3d450cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9203d71100775f73aebc5f36b3d450cb">&#9670;&#160;</a></span>startTbbWorkers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void startTbbWorkers </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>starts all TBB worker threads and waits (at most a second) until each of them runs a task; Emscripten starts workers only while the main thread waits or returns to its event loop, so call it there before long synchronous calls Generated from function <span class="tt">MR::startTbbWorkers</span>.</p>
+<p>Calls <span class="tt">MR_startTbbWorkers()</span>. </p>
 
 </div>
 </div>

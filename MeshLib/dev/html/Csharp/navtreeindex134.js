@@ -1,5 +1,7 @@
 var NAVTREEINDEX134 =
 {
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionInfo.html#a030dd0d3d6e8ee96e87a11438a61df74":[9,3,0,0,0,1623,2,16],
+"classMR_1_1PlanarTriangulation_1_1Const__IntersectionInfo.html#a1c7c8a9f9f86e156bcc2889f1fa6963d":[9,3,0,0,0,1623,2,11],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionInfo.html#a1cc311d6eb3ceb07dd42866856e61c96":[9,3,0,0,0,1623,2,3],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionInfo.html#a1d7aaae6b931f2d439e784eecd2c495c":[9,3,0,0,0,1623,2,0],
 "classMR_1_1PlanarTriangulation_1_1Const__IntersectionInfo.html#a250f60da9618048e5f3e9352497ad447":[9,3,0,0,0,1623,2,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX134 =
 "classMR_1_1PointCloudApproxRelaxParams.html#a938d917fb6e74c12b252eec61aefc5e9":[9,3,0,0,0,1632,3],
 "classMR_1_1PointCloudApproxRelaxParams.html#a9f212056331e43f999e81fea6369b897":[9,3,0,0,0,1632,12],
 "classMR_1_1PointCloudApproxRelaxParams.html#ab630953d03bfb929d16344bb18fa3129":[9,3,0,0,0,1632,7],
-"classMR_1_1PointCloudApproxRelaxParams.html#ac2da44309cc6f470a18fb6fde664c92e":[9,3,0,0,0,1632,9],
-"classMR_1_1PointCloudApproxRelaxParams.html#adb3da3ede39a30ae15552a28af089b9d":[9,3,0,0,0,1632,4],
-"classMR_1_1PointCloudApproxRelaxParams.html#ae850ca670b2e026dcc7dddb01852d070":[9,3,0,0,0,1632,1]
+"classMR_1_1PointCloudApproxRelaxParams.html#ac2da44309cc6f470a18fb6fde664c92e":[9,3,0,0,0,1632,9]
 };

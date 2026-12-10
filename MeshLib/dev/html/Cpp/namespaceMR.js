@@ -3763,6 +3763,7 @@ var namespaceMR =
     [ "sqr", "structMR_1_1Vector2.html#a032f22a51118a92560ace51190d8eb0d", null ],
     [ "sqr", "group__GeneralGroup.html#ga54dc2aba870f99fd60fbe3ce03fc7c7f", null ],
     [ "sqr", "group__GeneralGroup.html#ga33b3fc58679756e00cf9e473c4053f15", null ],
+    [ "startTbbWorkers", "group__BasicGroup.html#ga39a80cd3faf32b8ede5983581b13b5fd", null ],
     [ "stitchContours", "group__GeneralGroup.html#ga87506fc61d2601b4f1eb46cda6f84fd6", null ],
     [ "stitchHoles", "group__FillHoleGroup.html#ga1d5c1c9ce33580b95bdf4834f022ed3e", null ],
     [ "stitchHoles", "group__FillHoleGroup.html#ga1411d5a294195af4ea96f30d4e47a108", null ],

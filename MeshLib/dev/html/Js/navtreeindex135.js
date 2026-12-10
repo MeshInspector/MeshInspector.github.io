@@ -1,5 +1,6 @@
 var NAVTREEINDEX135 =
 {
+"classstd__vector__MR__UnorientedTriangle.html#a3fb1d898ce5fe763d60184825e052e02":[9,4,1,0,1307,10],
 "classstd__vector__MR__UnorientedTriangle.html#a47a464e3bfae8e21deeafe93335c74b9":[9,4,1,0,1307,1],
 "classstd__vector__MR__UnorientedTriangle.html#a491362e91227f6318740bd2349acd1bf":[9,4,1,0,1307,13],
 "classstd__vector__MR__UnorientedTriangle.html#a50de072ac7ed3a4c53f8e93a38326b5e":[9,4,1,0,1307,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX135 =
 "classstd__vector__MR__Vector3f.html#a90dad268eae2e9fe40911937de8d8c8f":[9,4,1,0,1316,24],
 "classstd__vector__MR__Vector3f.html#a9b002fe8cf875e469698b02d0de7c16c":[9,4,1,0,1316,5],
 "classstd__vector__MR__Vector3f.html#aa8399863a7a6f1b84049de740a580f73":[9,4,1,0,1316,21],
-"classstd__vector__MR__Vector3f.html#aabac6c562f6c8eb97a9c847df44f63f3":[9,4,1,0,1316,16],
-"classstd__vector__MR__Vector3f.html#ab41d0fa76bf1601a05930859b952ff6b":[9,4,1,0,1316,11]
+"classstd__vector__MR__Vector3f.html#aabac6c562f6c8eb97a9c847df44f63f3":[9,4,1,0,1316,16]
 };

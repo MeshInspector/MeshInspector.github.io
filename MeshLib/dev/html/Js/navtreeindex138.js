@@ -1,5 +1,6 @@
 var NAVTREEINDEX138 =
 {
+"classstd__vector__char.html#aeb8288bceccb9d81670d177f88b719ad":[9,4,1,0,1188,19],
 "classstd__vector__char.html#af4f5244096b4ef154836450b46e54f27":[9,4,1,0,1188,26],
 "classstd__vector__char.html#af7bc4b5ddc06b3bec383be43aefccbcf":[9,4,1,0,1188,14],
 "classstd__vector__char.html#afff48e63f2dbc12fc309c45385cc604d":[9,4,1,0,1188,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX138 =
 "classstd__vector__int__MR__Allocator__int.html#a3a07a15bd5d17be5cd82d650a58a5769":[9,4,1,0,1198,10],
 "classstd__vector__int__MR__Allocator__int.html#a41fe9b7365623f0f0b46f6d4479bdee8":[9,4,1,0,1198,13],
 "classstd__vector__int__MR__Allocator__int.html#a486c5e1526d956a44814c5e6759f02c5":[9,4,1,0,1198,8],
-"classstd__vector__int__MR__Allocator__int.html#a48ff8c4c9b6b4dab0b2f61b7a94b0963":[9,4,1,0,1198,11],
-"classstd__vector__int__MR__Allocator__int.html#a529cbe0da13b37ea02963173a58e3260":[9,4,1,0,1198,5]
+"classstd__vector__int__MR__Allocator__int.html#a48ff8c4c9b6b4dab0b2f61b7a94b0963":[9,4,1,0,1198,11]
 };

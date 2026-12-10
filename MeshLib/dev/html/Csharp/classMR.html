@@ -11662,6 +11662,8 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:a27bf2c0b9934d2e218338a55977b4acd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finding outlier points Generated from function <span class="tt"><a class="el" href="#a27bf2c0b9934d2e218338a55977b4acd" title="Finding outlier points Generated from function MR.findOutliers.">MR.findOutliers</a></span>.  <br /></td></tr>
 <tr class="memitem:a3b944107ce8c4354150cda1d1498bca6" id="r_a3b944107ce8c4354150cda1d1498bca6"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b944107ce8c4354150cda1d1498bca6">findOverlappingTris</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> mp, <a class="el" href="classMR_1_1Const__FindOverlappingSettings.html">MR.Const_FindOverlappingSettings</a> settings)</td></tr>
 <tr class="memdesc:a3b944107ce8c4354150cda1d1498bca6"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds all triangles that have oppositely (or similarly, see minNormalDot) oriented close triangle in the mesh Generated from function <span class="tt"><a class="el" href="#a3b944107ce8c4354150cda1d1498bca6" title="finds all triangles that have oppositely (or similarly, see minNormalDot) oriented close triangle in ...">MR.findOverlappingTris</a></span>.  <br /></td></tr>
+<tr class="memitem:af9b23f3870f3ede55e34b7527683f12e" id="r_af9b23f3870f3ede55e34b7527683f12e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9b23f3870f3ede55e34b7527683f12e">startTbbWorkers</a> ()</td></tr>
+<tr class="memdesc:af9b23f3870f3ede55e34b7527683f12e"><td class="mdescLeft">&#160;</td><td class="mdescRight">starts all TBB worker threads and waits (at most a second) until each of them runs a task; Emscripten starts workers only while the main thread waits or returns to its event loop, so call it there before long synchronous calls Generated from function <span class="tt"><a class="el" href="#af9b23f3870f3ede55e34b7527683f12e" title="starts all TBB worker threads and waits (at most a second) until each of them runs a task; Emscripten...">MR.startTbbWorkers</a></span>.  <br /></td></tr>
 <tr class="memitem:a1c375e356ade23144ab6588af27fcc8a" id="r_a1c375e356ade23144ab6588af27fcc8a"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1VertCoords.html">MR.VertCoords</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c375e356ade23144ab6588af27fcc8a">loadPly</a> (MR.Std.Istream in_, <a class="el" href="classMR_1_1Const__PlyLoadParams.html">MR.Const_PlyLoadParams</a> params_)</td></tr>
 <tr class="memdesc:a1c375e356ade23144ab6588af27fcc8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#af63461f4bef0e9032aad746cac324464" title="loads mesh from file in .PLY format; Generated from function MR.loadPly. Parameter settings defaults ...">MR.loadPly</a></span>.  <br /></td></tr>
 <tr class="memitem:aee9c51ae109f9315624450df26808e81" id="r_aee9c51ae109f9315624450df26808e81"><td class="memItemLeft" align="right" valign="top">static unsafe float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee9c51ae109f9315624450df26808e81">findMaxDistanceSqOneWay</a> (<a class="el" href="classMR_1_1Const__PointCloud.html">MR.Const_PointCloud</a> a, <a class="el" href="classMR_1_1Const__PointCloud.html">MR.Const_PointCloud</a> b, <a class="el" href="structMR_1_1AffineXf3f.html">MR.AffineXf3f</a>? rigidB2A=null, float? maxDistanceSq=null)</td></tr>
@@ -81812,6 +81814,33 @@ do not really keeps volume but tries hard </p>
 
 </div>
 </div>
+<a id="af9b23f3870f3ede55e34b7527683f12e" name="af9b23f3870f3ede55e34b7527683f12e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af9b23f3870f3ede55e34b7527683f12e">&#9670;&#160;</a></span>startTbbWorkers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR.startTbbWorkers </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>starts all TBB worker threads and waits (at most a second) until each of them runs a task; Emscripten starts workers only while the main thread waits or returns to its event loop, so call it there before long synchronous calls Generated from function <span class="tt"><a class="el" href="#af9b23f3870f3ede55e34b7527683f12e" title="starts all TBB worker threads and waits (at most a second) until each of them runs a task; Emscripten...">MR.startTbbWorkers</a></span>. </p>
+
+</div>
+</div>
 <a id="a12b00e36cf48ad83fe06eb98f39d3131" name="a12b00e36cf48ad83fe06eb98f39d3131"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a12b00e36cf48ad83fe06eb98f39d3131">&#9670;&#160;</a></span>stitchContours()</h2>
 
@@ -86234,6 +86263,7 @@ default metric: ComplexStitchMetric. </p>
 <li><a class="el" href="MROrder_8cs.html">MROrder.cs</a></li>
 <li><a class="el" href="MROutlierPoints_8cs.html">MROutlierPoints.cs</a></li>
 <li><a class="el" href="MROverlappingTris_8cs.html">MROverlappingTris.cs</a></li>
+<li><a class="el" href="MRParallelFor_8cs.html">MRParallelFor.cs</a></li>
 <li><a class="el" href="MRPly_8cs.html">MRPly.cs</a></li>
 <li><a class="el" href="MRPointCloudDistance_8cs.html">MRPointCloudDistance.cs</a></li>
 <li><a class="el" href="MRPointCloudDivideWithPlane_8cs.html">MRPointCloudDivideWithPlane.cs</a></li>

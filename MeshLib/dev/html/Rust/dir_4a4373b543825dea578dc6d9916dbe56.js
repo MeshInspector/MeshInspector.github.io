@@ -264,6 +264,7 @@ var dir_4a4373b543825dea578dc6d9916dbe56 =
     [ "MROverlappingTris.rs", "MROverlappingTris_8rs.html", "MROverlappingTris_8rs" ],
     [ "MRParabola.rs", "MRParabola_8rs.html", "MRParabola_8rs" ],
     [ "MRParallel.rs", "MRParallel_8rs.html", "MRParallel_8rs" ],
+    [ "MRParallelFor.rs", "MRParallelFor_8rs.html", "MRParallelFor_8rs" ],
     [ "MRPartialChangeMeshAction.rs", "MRPartialChangeMeshAction_8rs.html", "MRPartialChangeMeshAction_8rs" ],
     [ "MRPartMapping.rs", "MRPartMapping_8rs.html", "MRPartMapping_8rs" ],
     [ "MRPartMappingAdapters.rs", "MRPartMappingAdapters_8rs.html", "MRPartMappingAdapters_8rs" ],

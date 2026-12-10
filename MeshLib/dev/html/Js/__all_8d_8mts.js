@@ -5524,6 +5524,7 @@ var __all_8d_8mts =
     [ "sqr_float_MR_Vector3f", "__all_8d_8mts.html#ab4974d2b626ee15d9a1abdd166ce1064", null ],
     [ "sqr_int_MR_Vector2i", "__all_8d_8mts.html#a006d5ef377a018e39c7f1f2d2191747e", null ],
     [ "sqr_int_MR_Vector3i", "__all_8d_8mts.html#a672fe5c44614d65085f102c992223bc5", null ],
+    [ "startTbbWorkers", "__all_8d_8mts.html#a9203d71100775f73aebc5f36b3d450cb", null ],
     [ "stitchContours", "__all_8d_8mts.html#a6b9361883b8b89b463bae37d054ab6c4", null ],
     [ "stitchHoles_2", "__all_8d_8mts.html#a4610aeb302846d9e9a51a09f9c4d664a", null ],
     [ "stitchHoles_auto", "__all_8d_8mts.html#a6a173368c77eb61b07c4577003f1414f", null ],

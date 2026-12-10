@@ -3555,6 +3555,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a7240555f699bcd0b0e5ea4e5370890d1" id="r_a7240555f699bcd0b0e5ea4e5370890d1"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7240555f699bcd0b0e5ea4e5370890d1">op_mul_assign_mr_outlier_type_mask_bool</a> (a:&amp;mut <a class="el" href="structmeshlib_1_1OutlierTypeMask.html">meshlib::OutlierTypeMask</a>, b:bool) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1OutlierTypeMask.html">meshlib::OutlierTypeMask</a></td></tr>
 <tr class="memitem:a109a61cd655107f00ab5c81d4713a358" id="r_a109a61cd655107f00ab5c81d4713a358"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a109a61cd655107f00ab5c81d4713a358">find_outliers</a> (pc:&amp;<a class="el" href="structmeshlib_1_1PointCloud.html">meshlib::PointCloud</a>, params:&amp;<a class="el" href="structmeshlib_1_1FindOutliersParams.html">meshlib::FindOutliersParams</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__VertBitSet__std__string.html">meshlib::expected_MR_VertBitSet_std_string</a> &gt;</td></tr>
 <tr class="memitem:adf2ac4f2fb785548fdcab4b477ad6b28" id="r_adf2ac4f2fb785548fdcab4b477ad6b28"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf2ac4f2fb785548fdcab4b477ad6b28">find_overlapping_tris</a> (mp:&amp;<a class="el" href="structmeshlib_1_1MeshPart.html">meshlib::MeshPart</a>, settings:&amp;<a class="el" href="structmeshlib_1_1FindOverlappingSettings.html">meshlib::FindOverlappingSettings</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__FaceBitSet__std__string.html">meshlib::expected_MR_FaceBitSet_std_string</a> &gt;</td></tr>
+<tr class="memitem:a94a673c90ef7b8df6ac8f3805cbbbc13" id="r_a94a673c90ef7b8df6ac8f3805cbbbc13"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94a673c90ef7b8df6ac8f3805cbbbc13">start_tbb_workers</a> ()</td></tr>
 <tr class="memitem:a164bfdf34cd31e7a162c7d28550ce8e6" id="r_a164bfdf34cd31e7a162c7d28550ce8e6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a164bfdf34cd31e7a162c7d28550ce8e6">op_print_mr_plane3f</a> (s:&amp;mut <a class="el" href="structmeshlib_1_1std__ostream.html">meshlib::std_ostream</a>, pl:&amp;<a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a>) -&gt; *mut meshlib::ffi::MR_std_ostream</td></tr>
 <tr class="memitem:af2c8c88e2a60bee8fa963dd581035af4" id="r_af2c8c88e2a60bee8fa963dd581035af4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2c8c88e2a60bee8fa963dd581035af4">op_input_mr_plane3f</a> (s:&amp;mut <a class="el" href="structmeshlib_1_1std__istream.html">meshlib::std_istream</a>, pl:&amp;mut <a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a>) -&gt; *mut meshlib::ffi::MR_std_istream</td></tr>
 <tr class="memitem:a7599176eb7a016a92bb6066b2bfa6a95" id="r_a7599176eb7a016a92bb6066b2bfa6a95"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7599176eb7a016a92bb6066b2bfa6a95">op_print_mr_plane3d</a> (s:&amp;mut <a class="el" href="structmeshlib_1_1std__ostream.html">meshlib::std_ostream</a>, pl:&amp;<a class="el" href="structmeshlib_1_1Plane3d.html">meshlib::Plane3d</a>) -&gt; *mut meshlib::ffi::MR_std_ostream</td></tr>
@@ -73468,6 +73469,25 @@ do not really keeps volume but tries hard </p><dl class="section return"><dt>Ret
 </div><div class="memdoc">
 <p>squared length Generated from function <span class="tt">MR::sqr&lt;int&gt;</span>.</p>
 <p>Calls <span class="tt">MR_sqr_int_MR_Vector3i()</span>. </p>
+
+</div>
+</div>
+<a id="a94a673c90ef7b8df6ac8f3805cbbbc13" name="a94a673c90ef7b8df6ac8f3805cbbbc13"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a94a673c90ef7b8df6ac8f3805cbbbc13">&#9670;&#160;</a></span>start_tbb_workers()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::start_tbb_workers </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>starts all TBB worker threads and waits (at most a second) until each of them runs a task; Emscripten starts workers only while the main thread waits or returns to its event loop, so call it there before long synchronous calls Generated from function <span class="tt">MR::startTbbWorkers</span>.</p>
+<p>Calls <span class="tt">MR_startTbbWorkers()</span>. </p>
 
 </div>
 </div>

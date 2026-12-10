@@ -1,5 +1,7 @@
 var NAVTREEINDEX120 =
 {
+"structmeshlib_1_1PolynomialWrapper__float.html#ad5ed36845045c9883f626e8c5eb9b10b":[9,5,0,0,0,869,6],
+"structmeshlib_1_1PolynomialWrapper__float.html#ad5ed36845045c9883f626e8c5eb9b10b":[9,5,1,0,0,856,6],
 "structmeshlib_1_1Polynomial__double__0.html":[9,5,0,0,0,854],
 "structmeshlib_1_1Polynomial__double__0.html":[9,5,1,0,0,841],
 "structmeshlib_1_1Polynomial__double__0.html#a2274387a67ee89e274cddee80dcc1194":[9,5,0,0,0,854,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX120 =
 "structmeshlib_1_1PreciseSweepPoint2.html#a5e0f53a3832a3af72c4ace7b1b7860e2":[9,5,0,0,0,875,2],
 "structmeshlib_1_1PreciseSweepPoint2.html#a5e0f53a3832a3af72c4ace7b1b7860e2":[9,5,1,0,0,862,2],
 "structmeshlib_1_1PreciseSweepPoint2.html#a64f38f395ccbb4eb7f63d82e3034db2e":[9,5,0,0,0,875,0],
-"structmeshlib_1_1PreciseSweepPoint2.html#a64f38f395ccbb4eb7f63d82e3034db2e":[9,5,1,0,0,862,0],
-"structmeshlib_1_1PreciseSweepPoint2.html#abcebb3ea850528f23eaeb063efc5a2bd":[9,5,0,0,0,875,1],
-"structmeshlib_1_1PreciseSweepPoint2.html#abcebb3ea850528f23eaeb063efc5a2bd":[9,5,1,0,0,862,1]
+"structmeshlib_1_1PreciseSweepPoint2.html#a64f38f395ccbb4eb7f63d82e3034db2e":[9,5,1,0,0,862,0]
 };

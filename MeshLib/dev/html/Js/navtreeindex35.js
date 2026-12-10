@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"classFeatures_1_1MeasureResult__BasicPart.html#a560cf7b457b9c50880e7484b30aa0f25":[9,4,0,0,3,6,2],
 "classFeatures_1_1MeasureResult__BasicPart.html#a560cf7b457b9c50880e7484b30aa0f25":[9,4,1,0,0,6,2],
 "classFeatures_1_1MeasureResult__BasicPart.html#a680fb9c5cdf4f5be929bf52f59c3ed68":[9,4,0,0,3,6,1],
 "classFeatures_1_1MeasureResult__BasicPart.html#a680fb9c5cdf4f5be929bf52f59c3ed68":[9,4,1,0,0,6,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "classFillHoleMetric.html#a5dd3d0eab66db31140a82ded513bddc2":[9,4,1,0,386,5],
 "classFillHoleMetric.html#a9de4a8146297643d0fa852342a850409":[9,4,1,0,386,6],
 "classFillHoleMetric.html#af06f220b93173acf37d3f701769d8b25":[9,4,1,0,386,4],
-"classFillHoleMetric.html#afba6fa9af6bfa06b96506f053e81a29d":[9,4,1,0,386,2],
-"classFillHoleNicelySettings.html":[9,4,1,0,387]
+"classFillHoleMetric.html#afba6fa9af6bfa06b96506f053e81a29d":[9,4,1,0,386,2]
 };

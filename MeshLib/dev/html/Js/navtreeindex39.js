@@ -1,5 +1,6 @@
 var NAVTREEINDEX39 =
 {
+"classHeap__double__MR__GraphEdgeId__std__greater__double__Element.html#aec5e89c09cd42f9c8e6753e6b9eedbb6":[9,4,1,0,429,4],
 "classHeap__float__MR__GraphVertId__std__greater__float.html":[9,4,1,0,430],
 "classHeap__float__MR__GraphVertId__std__greater__float.html#a00c7bef470fca309b21927c3712a13e2":[9,4,1,0,430,1],
 "classHeap__float__MR__GraphVertId__std__greater__float.html#a06a60cb78998d95683f6a67529c016ed":[9,4,1,0,430,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX39 =
 "classId__MR__SurfaceDistanceStartTag.html#af0acc8ae3fb5a418f2f236875847b148":[9,4,1,0,446,4],
 "classId__MR__SurfaceDistanceStartTag.html#af1e61f6ff3f6fd917dc5bea920163703":[9,4,1,0,446,10],
 "classId__MR__SurfaceDistanceStartTag.html#af65d0681346965758e3f4b7c849e7da7":[9,4,1,0,446,11],
-"classId__MR__SurfaceDistanceStartTag.html#af9e8ee759c8a3f7cca46e48c69d8823f":[9,4,1,0,446,2],
-"classImage.html":[9,4,1,0,451]
+"classId__MR__SurfaceDistanceStartTag.html#af9e8ee759c8a3f7cca46e48c69d8823f":[9,4,1,0,446,2]
 };

@@ -470,6 +470,7 @@ var group__BasicGroup =
     [ "MR::Heap::setSmallerValue", "group__BasicGroup.html#ga5ce1725f1cb927e3e594d52b5a565ed7", null ],
     [ "MR::Heap::setValue", "group__BasicGroup.html#ga113ac866225ab4355eef002299a93671", null ],
     [ "MR::split", "group__BasicGroup.html#gabb251db9705506c0578f5d14e6f4b3a7", null ],
+    [ "MR::startTbbWorkers", "group__BasicGroup.html#ga39a80cd3faf32b8ede5983581b13b5fd", null ],
     [ "MR::systemToUtf8", "group__BasicGroup.html#gaada9bbf0cb2bbb2d2c272f82ff9f9e00", null ],
     [ "MR::toLower", "group__BasicGroup.html#ga7721e95c71046a6aa880ada0f4ac74a0", null ],
     [ "MR::toLower", "group__BasicGroup.html#ga9df757bed3e05730b0419527ec647dc5", null ],

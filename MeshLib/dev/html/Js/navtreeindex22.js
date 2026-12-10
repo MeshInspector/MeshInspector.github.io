@@ -1,5 +1,6 @@
 var NAVTREEINDEX22 =
 {
+"classBuffer__MR__Id__MR__SurfaceDistanceStartTag__MR__Id__MR__SurfaceDistanceStartTag.html#aecadb26a23618cab10b0d1d63f5ad074":[9,4,1,0,122,16],
 "classBuffer__MR__Id__MR__SurfaceDistanceStartTag__MR__Id__MR__SurfaceDistanceStartTag.html#aed1aeec5f85672df27c27e87a9e129a6":[9,4,1,0,122,6],
 "classBuffer__MR__Id__MR__SurfaceDistanceStartTag__MR__Id__MR__SurfaceDistanceStartTag.html#af46627fc7a24373fddf046915ca9800d":[9,4,1,0,122,0],
 "classBuffer__MR__NodeId__MR__NodeId.html":[9,4,1,0,123],
@@ -248,6 +249,5 @@ var NAVTREEINDEX22 =
 "classCNCMachineSettings.html":[9,4,1,0,183],
 "classCNCMachineSettings.html#a012a3697ea4d5fa60bebbc2eee4bf464":[9,4,1,0,183,5],
 "classCNCMachineSettings.html#a2761c6ab3e5f298386df2950d6d23ffd":[9,4,1,0,183,8],
-"classCNCMachineSettings.html#a4cf5933cb0695d4b7c86598945afc8f3":[9,4,1,0,183,9],
-"classCNCMachineSettings.html#a4d6990b782bcbb3d9eb775b108c952f7":[9,4,1,0,183,3]
+"classCNCMachineSettings.html#a4cf5933cb0695d4b7c86598945afc8f3":[9,4,1,0,183,9]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX22 =
 {
+"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html#ad599b4ecb6e8c2ad3de45e753620f52d":[9,3,0,0,0,221,1,1],
+"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html#af49da7ccc4688214344557d6bce72fba":[9,3,0,0,0,221,1,2],
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag.html":[9,3,0,0,0,222],
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag.html#a0d457bfb39175a76c85f8931dee3105e":[9,3,0,0,0,222,2],
 "classMR_1_1ColorMapAggregator__MRUndirectedEdgeTag.html#a0d457bfb39175a76c85f8931dee3105ea6b551379c3c0b59326abdaf3b4395bd3":[9,3,0,0,0,222,2,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX22 =
 "classMR_1_1ConstBox__AffineXf2f.html#a1c1c6d21626888d889bf4ede6e91e641":[9,3,0,0,0,1134,1],
 "classMR_1_1ConstBox__AffineXf2f.html#a26acb732fb0cbff35726d9a058dbe7c0":[9,3,0,0,0,1134,9],
 "classMR_1_1ConstBox__AffineXf2f.html#a3e9f2808916f6561e78f01652ea97648":[9,3,0,0,0,1134,14],
-"classMR_1_1ConstBox__AffineXf2f.html#a888b492a29926283a785142c2331775f":[9,3,0,0,0,1134,13],
-"classMR_1_1ConstBox__AffineXf2f.html#a9494b7d0031e19de412d9204162a49df":[9,3,0,0,0,1134,16],
-"classMR_1_1ConstBox__AffineXf2f.html#a9a92cf37bdb7b07de73e3c1f6f0b45f1":[9,3,0,0,0,1134,6]
+"classMR_1_1ConstBox__AffineXf2f.html#a888b492a29926283a785142c2331775f":[9,3,0,0,0,1134,13]
 };

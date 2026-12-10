@@ -1,5 +1,7 @@
 var NAVTREEINDEX40 =
 {
+"classMR_1_1Const__ChangeSurfaceAction.html#aeaf645983489f5279b686c096e4e3acc":[9,3,0,0,0,362,8],
+"classMR_1_1Const__ChangeSurfaceAction.html#af52b32d03552f92925b407cb5aa717b6":[9,3,0,0,0,362,2],
 "classMR_1_1Const__ChangeTextureAction.html":[9,3,0,0,0,363],
 "classMR_1_1Const__ChangeTextureAction.html#a0b0b307c43c0f0df425c4aca1bc80da2":[9,3,0,0,0,363,7],
 "classMR_1_1Const__ChangeTextureAction.html#a28e50f2ed95f8e26f0000431effcd982":[9,3,0,0,0,363,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX40 =
 "classMR_1_1Const__CompressZipSettings.html#ad1a9004b0dcfe529bcede2f20fd714ef":[9,3,0,0,0,376,7],
 "classMR_1_1Const__CompressZipSettings.html#ae0404313f2b136c662db58e7e7ceb547":[9,3,0,0,0,376,11],
 "classMR_1_1Const__CompressZipSettings.html#aefbdf690f854470947ac93114522c218":[9,3,0,0,0,376,3],
-"classMR_1_1Const__CompressZipSettings.html#afaeb0c77363d41d2468371ad58fc390a":[9,3,0,0,0,376,0],
-"classMR_1_1Const__ComputePointsToDistanceVolume.html":[9,3,0,0,0,377],
-"classMR_1_1Const__ComputePointsToDistanceVolume.html#a1fe95a92593e00175346f28f602cb2c8":[9,3,0,0,0,377,4]
+"classMR_1_1Const__CompressZipSettings.html#afaeb0c77363d41d2468371ad58fc390a":[9,3,0,0,0,376,0]
 };

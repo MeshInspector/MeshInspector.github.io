@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1VoxelTraits_3_01Vector_3_01T_00_01VoxelId_01_4_01_4.html":[9,0,0,19,958],
 "structMR_1_1VoxelTraits_3_01VoxelBitSet_01_4.html":[9,0,0,19,959],
 "structMR_1_1VoxelTraits_3_01VoxelValueGetter_3_01T_01_4_01_4.html":[9,0,0,19,960],
 "structMR_1_1VoxelsLoad_1_1DicomStatus.html":[9,0,0,19,897],

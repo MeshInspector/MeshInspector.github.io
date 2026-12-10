@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"classPlaneAccumulator.html#a5484a838bb2eaad44c1a05ce212a6654":[9,4,1,0,709,4],
 "classPlaneAccumulator.html#a5a1bfeaa3a3c4cf506789fe03e341070":[9,4,1,0,709,3],
 "classPlaneAccumulator.html#a63f4c2698d28fa12d027f8dc8776efc6":[9,4,1,0,709,7],
 "classPlaneAccumulator.html#a6fdf0a2da6c7016a0250aa9a98cd90c4":[9,4,1,0,709,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "classPointCloudApproxRelaxParams.html#a6178a061e15c10a35d0a77df20fbece0":[9,4,1,0,715,9],
 "classPointCloudApproxRelaxParams.html#a76430838e84a4b6ef8026528dce57753":[9,4,1,0,715,7],
 "classPointCloudApproxRelaxParams.html#a8b062b149ff8026244160c2929f9643c":[9,4,1,0,715,10],
-"classPointCloudApproxRelaxParams.html#a9833dfe5dbe6d0eeadd5adac169c04b4":[9,4,1,0,715,8],
-"classPointCloudApproxRelaxParams.html#a990e96858acb3e1687476b6d065f4b11":[9,4,1,0,715,5]
+"classPointCloudApproxRelaxParams.html#a9833dfe5dbe6d0eeadd5adac169c04b4":[9,4,1,0,715,8]
 };

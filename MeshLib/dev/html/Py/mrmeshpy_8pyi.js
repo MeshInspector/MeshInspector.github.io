@@ -5115,6 +5115,7 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.sqr", "namespacemrmeshpy.html#a129eb1c9f748990c98336352e6f97ca7", null ],
     [ "mrmeshpy.sqr", "namespacemrmeshpy.html#aeb6a7abab80b54e789caf490dcc99639", null ],
     [ "mrmeshpy.sqr", "namespacemrmeshpy.html#ab994252caa139cb219b1876ae62c172f", null ],
+    [ "mrmeshpy.startTbbWorkers", "namespacemrmeshpy.html#ab5e971fcdfd79ee0ff7fe45658a2d95d", null ],
     [ "mrmeshpy.stitchContours", "namespacemrmeshpy.html#aa34dc9d19310de9a7d467a86128e9a01", null ],
     [ "mrmeshpy.stitchHoles", "namespacemrmeshpy.html#a3be97d321d95f7a3607a351bd39ac304", null ],
     [ "mrmeshpy.stitchHoles", "namespacemrmeshpy.html#a19bb9d36af787a21e873fd54e34b5b1d", null ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX52 =
 {
+"structmeshlib_1_1EdgeBitSet.html#af1a24db74db6e0654847ee9ab3754e9d":[9,5,1,0,0,282,60],
+"structmeshlib_1_1EdgeBitSet.html#af28f542310d711da53e4e4d68a3a6b9e":[9,5,0,0,0,295,25],
 "structmeshlib_1_1EdgeBitSet.html#af28f542310d711da53e4e4d68a3a6b9e":[9,5,1,0,0,282,25],
 "structmeshlib_1_1EdgeBitSet.html#af579d15c5678ec7862d5908f175af664":[9,5,0,0,0,295,13],
 "structmeshlib_1_1EdgeBitSet.html#af579d15c5678ec7862d5908f175af664":[9,5,1,0,0,282,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX52 =
 "structmeshlib_1_1EdgePathsAStarBuilder.html#aa99c9258fec6700646fe9a8891a844e6":[9,5,1,0,0,288,4],
 "structmeshlib_1_1EdgePathsAStarBuilder.html#aaf1486e27148f9234a1b1c23fb7e8b0a":[9,5,0,0,0,301,12],
 "structmeshlib_1_1EdgePathsAStarBuilder.html#aaf1486e27148f9234a1b1c23fb7e8b0a":[9,5,1,0,0,288,12],
-"structmeshlib_1_1EdgePathsAStarBuilder.html#ab4bf8422fcaa8d25a42fcd4fc756fb82":[9,5,0,0,0,301,10],
-"structmeshlib_1_1EdgePathsAStarBuilder.html#ab4bf8422fcaa8d25a42fcd4fc756fb82":[9,5,1,0,0,288,10],
-"structmeshlib_1_1EdgePathsAStarBuilder.html#acc559a50951b970df51b6445087cda41":[9,5,0,0,0,301,3]
+"structmeshlib_1_1EdgePathsAStarBuilder.html#ab4bf8422fcaa8d25a42fcd4fc756fb82":[9,5,0,0,0,301,10]
 };

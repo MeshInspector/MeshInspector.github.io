@@ -1,5 +1,7 @@
 var NAVTREEINDEX199 =
 {
+"structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html#a538354ab33e63b13138184e4c94e8231":[9,5,0,0,0,26,0,27],
+"structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html#a538354ab33e63b13138184e4c94e8231":[9,5,1,0,0,14,0,27],
 "structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html#a583a2d1665ba2770ace4ffc8c79d87f5":[9,5,0,0,0,26,0,22],
 "structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html#a583a2d1665ba2770ace4ffc8c79d87f5":[9,5,1,0,0,14,0,22],
 "structmeshlib_1_1points__save_1_1CtmSavePointsOptions.html#a5f6d499fad426823ff7e73d8e44a7b09":[9,5,0,0,0,26,0,46],
@@ -247,7 +249,5 @@ var NAVTREEINDEX199 =
 "structmeshlib_1_1self__intersections_1_1Settings.html#af4667277e781249ebeb4fd650c45c4d1":[9,5,0,0,0,32,0,14],
 "structmeshlib_1_1self__intersections_1_1Settings.html#af4667277e781249ebeb4fd650c45c4d1":[9,5,1,0,0,19,0,14],
 "structmeshlib_1_1self__intersections_1_1Settings.html#af642d1b36b9873ca72dcaf4ab0889101":[9,5,0,0,0,32,0,9],
-"structmeshlib_1_1self__intersections_1_1Settings.html#af642d1b36b9873ca72dcaf4ab0889101":[9,5,1,0,0,19,0,9],
-"structmeshlib_1_1self__intersections_1_1Settings__Method.html":[9,5,0,0,0,32,1],
-"structmeshlib_1_1self__intersections_1_1Settings__Method.html":[9,5,1,0,0,19,1]
+"structmeshlib_1_1self__intersections_1_1Settings.html#af642d1b36b9873ca72dcaf4ab0889101":[9,5,1,0,0,19,0,9]
 };

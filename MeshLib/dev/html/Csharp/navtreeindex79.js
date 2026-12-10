@@ -1,5 +1,7 @@
 var NAVTREEINDEX79 =
 {
+"classMR_1_1Const__PreciseSweepPoint2.html#a0e5c588d1332e0f265d308ab3a52c64e":[9,3,0,0,0,822,6],
+"classMR_1_1Const__PreciseSweepPoint2.html#a17abf8ec6ee359572c3eeb7b95002355":[9,3,0,0,0,822,2],
 "classMR_1_1Const__PreciseSweepPoint2.html#a21f90440f0ce41b6eb700f4fbaf4fd71":[9,3,0,0,0,822,0],
 "classMR_1_1Const__PreciseSweepPoint2.html#a32a207f11acd0c16cc2a769465f98f90":[9,3,0,0,0,822,4],
 "classMR_1_1Const__PreciseSweepPoint2.html#a49c8903f31b3e03288c97d0a227f258d":[9,3,0,0,0,822,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX79 =
 "classMR_1_1Const__RadiusMeasurementObject.html#ae525fd2d455de66d11534350926734c5":[9,3,0,0,0,834,18],
 "classMR_1_1Const__RadiusMeasurementObject.html#ae5b62f62414e8a7533c5aff5d9358ac6":[9,3,0,0,0,834,29],
 "classMR_1_1Const__RadiusMeasurementObject.html#ae5d6fb236ff6480c11610d433ae0f72b":[9,3,0,0,0,834,7],
-"classMR_1_1Const__RadiusMeasurementObject.html#ae6e9facec9960857514ad5e84f3eb164":[9,3,0,0,0,834,54],
-"classMR_1_1Const__RadiusMeasurementObject.html#ae71dd66b897eb5006d764995cf54090f":[9,3,0,0,0,834,14],
-"classMR_1_1Const__RadiusMeasurementObject.html#aec780ac8d06d50a6a324aae9b13d7156":[9,3,0,0,0,834,27]
+"classMR_1_1Const__RadiusMeasurementObject.html#ae6e9facec9960857514ad5e84f3eb164":[9,3,0,0,0,834,54]
 };

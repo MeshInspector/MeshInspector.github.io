@@ -1,5 +1,7 @@
 var NAVTREEINDEX16 =
 {
+"namespacemeshlib_1_1points__save.html#a193b6e6a899a0510b204850b32c1b546":[9,5,0,0,0,26,20],
+"namespacemeshlib_1_1points__save.html#a1f7c7dc0311ea12bbaf0e8efa2a443b8":[9,5,0,0,0,26,13],
 "namespacemeshlib_1_1points__save.html#a31bea67eda17208b3ed3f067e3b05d81":[9,5,0,0,0,26,17],
 "namespacemeshlib_1_1points__save.html#a3bd75fe978a74bae651bf3d68c4bba01":[9,5,0,0,0,26,10],
 "namespacemeshlib_1_1points__save.html#a4f154ee67392f5910de042bf14ba9329":[9,5,0,0,0,26,21],
@@ -247,7 +249,5 @@ var NAVTREEINDEX16 =
 "std__function__void__from__int_8rs.html":[9,5,2,0,0,1,3,195],
 "std__optional__MR__AffineXf3f_8rs.html":[9,5,2,0,0,1,3,216],
 "std__optional__MR__AllLocalTriangulations_8rs.html":[9,5,2,0,0,1,3,217],
-"std__optional__MR__BSplineCurve_8rs.html":[9,5,2,0,0,1,3,220],
-"std__optional__MR__BSplineSurface_8rs.html":[9,5,2,0,0,1,3,221],
-"std__optional__MR__Box1f_8rs.html":[9,5,2,0,0,1,3,218]
+"std__optional__MR__BSplineCurve_8rs.html":[9,5,2,0,0,1,3,220]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX26 =
 {
+"structmeshlib_1_1BMap__MR__VoxelId__MR__VoxelId.html#a47c28668f68de8713d2573a3ec463276":[9,5,1,0,0,95,4],
+"structmeshlib_1_1BMap__MR__VoxelId__MR__VoxelId.html#a70afe111f3eded978b2a712d9a1df534":[9,5,0,0,0,108,1],
 "structmeshlib_1_1BMap__MR__VoxelId__MR__VoxelId.html#a70afe111f3eded978b2a712d9a1df534":[9,5,1,0,0,95,1],
 "structmeshlib_1_1BMap__MR__VoxelId__MR__VoxelId.html#a78dc60c17b6c1e00a24bd4a2ea3a5b43":[9,5,0,0,0,108,6],
 "structmeshlib_1_1BMap__MR__VoxelId__MR__VoxelId.html#a78dc60c17b6c1e00a24bd4a2ea3a5b43":[9,5,1,0,0,95,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX26 =
 "structmeshlib_1_1BallPivotCandidate.html#afb4d0732513dbe9087dee02e88a01666":[9,5,1,0,0,66,6],
 "structmeshlib_1_1BaseRenderParams.html":[9,5,0,0,0,80],
 "structmeshlib_1_1BaseRenderParams.html":[9,5,1,0,0,67],
-"structmeshlib_1_1BaseRenderParams.html#a13b53b6b7e3ba4ab5bc52aea2d6c9d03":[9,5,0,0,0,80,0],
-"structmeshlib_1_1BaseRenderParams.html#a13b53b6b7e3ba4ab5bc52aea2d6c9d03":[9,5,1,0,0,67,0],
-"structmeshlib_1_1BaseRenderParams.html#a34ae92fb2d205cfff3b9a114070e0f99":[9,5,0,0,0,80,6]
+"structmeshlib_1_1BaseRenderParams.html#a13b53b6b7e3ba4ab5bc52aea2d6c9d03":[9,5,0,0,0,80,0]
 };

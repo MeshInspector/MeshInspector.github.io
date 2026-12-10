@@ -1,5 +1,7 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1Buffer__unsigned__char.html#ae8e97db5729ca5e1c780713196ca6281":[9,5,1,0,0,144,9],
+"structmeshlib_1_1BypassDirection.html":[9,5,0,0,0,158],
 "structmeshlib_1_1BypassDirection.html":[9,5,1,0,0,145],
 "structmeshlib_1_1CNCMachineSettings.html":[9,5,0,0,0,208],
 "structmeshlib_1_1CNCMachineSettings.html":[9,5,1,0,0,195],
@@ -247,7 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeMeshPointsAction.html#a3eec0e845d369d21dd4764a2070bda5d":[9,5,1,0,0,160,2],
 "structmeshlib_1_1ChangeMeshPointsAction.html#a505d39cd57cb2af7da54b40eb7b8b586":[9,5,0,0,0,173,5],
 "structmeshlib_1_1ChangeMeshPointsAction.html#a505d39cd57cb2af7da54b40eb7b8b586":[9,5,1,0,0,160,5],
-"structmeshlib_1_1ChangeMeshPointsAction.html#a5d698f49a3094e90349fa56d8b4f2203":[9,5,0,0,0,173,1],
-"structmeshlib_1_1ChangeMeshPointsAction.html#a5d698f49a3094e90349fa56d8b4f2203":[9,5,1,0,0,160,1],
-"structmeshlib_1_1ChangeMeshPointsAction.html#a7f35dd0e758c8bf95ed30188476c1bb5":[9,5,0,0,0,173,6]
+"structmeshlib_1_1ChangeMeshPointsAction.html#a5d698f49a3094e90349fa56d8b4f2203":[9,5,0,0,0,173,1]
 };

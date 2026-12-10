@@ -1,5 +1,7 @@
 var NAVTREEINDEX200 =
 {
+"structmeshlib_1_1self__intersections_1_1Settings__Method.html":[9,5,0,0,0,32,1],
+"structmeshlib_1_1self__intersections_1_1Settings__Method.html":[9,5,1,0,0,19,1],
 "structmeshlib_1_1std__array__MR__AffineXf3d__4.html":[9,5,0,0,0,984],
 "structmeshlib_1_1std__array__MR__AffineXf3d__4.html":[9,5,1,0,0,971],
 "structmeshlib_1_1std__array__MR__AffineXf3d__4.html#a96f57dfe65bd9d2d57fd31040ae36247":[9,5,0,0,0,984,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX200 =
 "structmeshlib_1_1std__array__int__4.html":[9,5,0,0,0,983],
 "structmeshlib_1_1std__array__int__4.html":[9,5,1,0,0,970],
 "structmeshlib_1_1std__array__int__4.html#a7ef8f797e627cbfc7ca3377cd0dba52f":[9,5,0,0,0,983,0],
-"structmeshlib_1_1std__array__int__4.html#a7ef8f797e627cbfc7ca3377cd0dba52f":[9,5,1,0,0,970,0],
-"structmeshlib_1_1std__array__std__filesystem__path__4.html":[9,5,0,0,0,1002],
-"structmeshlib_1_1std__array__std__filesystem__path__4.html":[9,5,1,0,0,989]
+"structmeshlib_1_1std__array__int__4.html#a7ef8f797e627cbfc7ca3377cd0dba52f":[9,5,1,0,0,970,0]
 };
