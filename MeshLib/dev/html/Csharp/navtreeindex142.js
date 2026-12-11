@@ -1,5 +1,8 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1SimpleVolumeMinMax.html#a42c2b6f5e28a5989e4d0fc4272980814":[9,3,0,0,0,1764,10],
+"classMR_1_1SimpleVolumeMinMax.html#a4819acbe631bef3605a2dc431ce71907":[9,3,0,0,0,1764,0],
+"classMR_1_1SimpleVolumeMinMax.html#a57b9395845a5c83fe7c50fe54cf89a72":[9,3,0,0,0,1764,4],
 "classMR_1_1SimpleVolumeMinMax.html#a7257fe2dd5b4f34afbaa0a757957f604":[9,3,0,0,0,1764,12],
 "classMR_1_1SimpleVolumeMinMax.html#a7d23100be34e54522523bb6f38fa5507":[9,3,0,0,0,1764,7],
 "classMR_1_1SimpleVolumeMinMax.html#a80511b3be1bfb2705c43727c32ea296f":[9,3,0,0,0,1764,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#a74395c9f44478bd8f62acc50d5f6ef4a":[9,3,0,0,0,1783,0,2],
 "classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#a77242cfe2ea1d8582020f245d08a6cee":[9,3,0,0,0,1783,0,12],
 "classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#a9397978dcfce34b823da0f2cf74a311f":[9,3,0,0,0,1783,0,8],
-"classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#a990b55b9668811d1f8c04a434d6df0fa":[9,3,0,0,0,1783,0,4],
-"classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#aa5fdcfe7ce5156776eb15a926c03f33c":[9,3,0,0,0,1783,0,10],
-"classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#acf02afac972da8fc062ffd6c4c1558e7":[9,3,0,0,0,1783,0,11],
-"classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#acf0563cff13baa4c0140ff73f8d112f5":[9,3,0,0,0,1783,0,1]
+"classMR_1_1Std_1_1Const__SharedPtr__MRCudaComputePointsToDistanceVolume.html#a990b55b9668811d1f8c04a434d6df0fa":[9,3,0,0,0,1783,0,4]
 };

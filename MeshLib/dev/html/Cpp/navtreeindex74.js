@@ -1,5 +1,8 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1TrivialMetricToPenalty.html":[9,0,0,19,224],
+"structMR_1_1TwoLineSegmClosestPoints.html":[9,0,0,19,567],
+"structMR_1_1TypedFlatTree.html":[9,0,0,19,761],
 "structMR_1_1UI_1_1ButtonCustomizationParams.html":[9,0,0,19,812],
 "structMR_1_1UI_1_1ButtonIconCustomizationParams.html":[9,0,0,19,813],
 "structMR_1_1UI_1_1CachedTextSize.html":[9,0,0,19,817],
@@ -246,8 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1VolumeSegmentationParameters.html#af000ea80a099a9de6d4f4f4475580b6c":[9,0,0,16,2,0,0],
 "structMR_1_1VolumeToMeshByPartsSettings.html":[9,0,0,16,5],
 "structMR_1_1VolumeToMeshByPartsSettings.html":[9,0,0,19,957],
-"structMR_1_1VoxelLocation.html":[9,0,0,16,0,0],
-"structMR_1_1VoxelMetricParameters.html":[9,0,0,16,3,0],
-"structMR_1_1VoxelMetricParameters.html#a3ae620491a9dd4eff4445eb022a73b7e":[9,0,0,16,3,0,0],
-"structMR_1_1VoxelMetricParameters.html#a4a39f4473b82dc98d9b380e6c081a438":[9,0,0,16,3,0,2]
+"structMR_1_1VoxelLocation.html":[9,0,0,16,0,0]
 };

@@ -161,6 +161,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a67e24d4209ea8035fa5e610f08fe8a5f" id="r_a67e24d4209ea8035fa5e610f08fe8a5f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67e24d4209ea8035fa5e610f08fe8a5f">set_MR_SceneSettings_StringType</a> (<a class="el" href="__all_8d_8mts.html#a7470b629432941bb856739cc30afb2df">SceneSettings_StringType</a> type, string value)</td></tr>
 <tr class="memitem:ab998b0228635fbaea41e4ad2c7809a5b" id="r_ab998b0228635fbaea41e4ad2c7809a5b"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="__all_8d_8mts.html#aba2caba469280a10930ab65d5162ff2a">SceneSettings_ShadingMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab998b0228635fbaea41e4ad2c7809a5b">getDefaultShadingMode</a> ()</td></tr>
 <tr class="memitem:adfe7e394882e00cbe0309e28c7e30f39" id="r_adfe7e394882e00cbe0309e28c7e30f39"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfe7e394882e00cbe0309e28c7e30f39">setDefaultShadingMode</a> (<a class="el" href="__all_8d_8mts.html#aba2caba469280a10930ab65d5162ff2a">SceneSettings_ShadingMode</a> mode)</td></tr>
+<tr class="memitem:a44bc122b438bd19e5ce2f2bb056a6e09" id="r_a44bc122b438bd19e5ce2f2bb056a6e09"><td class="memItemLeft" align="right" valign="top">static number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44bc122b438bd19e5ce2f2bb056a6e09">getUIScale</a> ()</td></tr>
+<tr class="memitem:a32b0de8cdfb3530b87c507b4f0d0e64d" id="r_a32b0de8cdfb3530b87c507b4f0d0e64d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32b0de8cdfb3530b87c507b4f0d0e64d">setUIScale</a> (number scale)</td></tr>
 <tr class="memitem:a2301ba1efcf0df1fd0d58fb31d5f4a2c" id="r_a2301ba1efcf0df1fd0d58fb31d5f4a2c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classCNCMachineSettings.html">CNCMachineSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2301ba1efcf0df1fd0d58fb31d5f4a2c">getCNCMachineSettings</a> ()</td></tr>
 <tr class="memitem:a63d5dc538af3ce50ed664e43885f2e46" id="r_a63d5dc538af3ce50ed664e43885f2e46"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63d5dc538af3ce50ed664e43885f2e46">setCNCMachineSettings</a> (<a class="el" href="classCNCMachineSettings.html">CNCMachineSettings</a> settings)</td></tr>
 </table><table class="memberdecls">
@@ -309,6 +311,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Default shading mode for new mesh objects, or imported form files Tools may consider this setting when creating new meshes <span class="tt">AutoDetect</span>: choose depending of file format and mesh shape, fallback to smooth Generated from method <span class="tt">MR::SceneSettings::getDefaultShadingMode</span>.</p>
 <p>Calls <span class="tt">MR_SceneSettings_getDefaultShadingMode()</span>. </p>
+
+</div>
+</div>
+<a id="a44bc122b438bd19e5ce2f2bb056a6e09" name="a44bc122b438bd19e5ce2f2bb056a6e09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a44bc122b438bd19e5ce2f2bb056a6e09">&#9670;&#160;</a></span>getUIScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">number SceneSettings::getUIScale </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>scale of the user interface; pixel sizes of new objects (like PointCloudPointSize) are multiplied by it; it is set by the viewer and is not changed by <a class="el" href="#a1f2504507e5b0c2a8108bb4bc456a9bb">reset()</a> Generated from method <span class="tt">MR::SceneSettings::getUIScale</span>.</p>
+<p>Calls <span class="tt">MR_SceneSettings_getUIScale()</span>. </p>
 
 </div>
 </div>
@@ -576,6 +605,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SceneSettings::setDefaultShadingMode</span>.</p>
 <p>Calls <span class="tt">MR_SceneSettings_setDefaultShadingMode()</span>. </p>
+
+</div>
+</div>
+<a id="a32b0de8cdfb3530b87c507b4f0d0e64d" name="a32b0de8cdfb3530b87c507b4f0d0e64d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a32b0de8cdfb3530b87c507b4f0d0e64d">&#9670;&#160;</a></span>setUIScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void SceneSettings::setUIScale </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>scale</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::SceneSettings::setUIScale</span>.</p>
+<p>Calls <span class="tt">MR_SceneSettings_setUIScale()</span>. </p>
 
 </div>
 </div>

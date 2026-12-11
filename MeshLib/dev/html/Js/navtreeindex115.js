@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"classstd__optional__std__string.html#af2c8d09960179ef670d21bb8eb78eb87":[9,4,1,0,1012,2],
 "classstd__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html":[9,4,1,0,1013],
 "classstd__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a1c56ebacd0d8e0308ce6782054f5e69a":[9,4,1,0,1013,1],
 "classstd__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a4318e6eb14405a11afd460c74c6f3898":[9,4,1,0,1013,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "classstd__pair__const__MR__NodeId__MR__NodeId.html#a8e260d9a93a602b45c7bea29b4b4e295":[9,4,1,0,1025,4],
 "classstd__pair__const__MR__NodeId__MR__NodeId.html#a91669ea88149cbd15ca9ce61a378afae":[9,4,1,0,1025,0],
 "classstd__pair__const__MR__NodeId__MR__NodeId.html#ae063d640d62f3f5bc79e2d1523a3add5":[9,4,1,0,1025,3],
-"classstd__pair__const__MR__ObjId__MR__ObjId.html":[9,4,1,0,1026],
-"classstd__pair__const__MR__ObjId__MR__ObjId.html#a08b6483d86ffe6502370a28efcbb89c4":[9,4,1,0,1026,4]
+"classstd__pair__const__MR__ObjId__MR__ObjId.html":[9,4,1,0,1026]
 };

@@ -2601,7 +2601,9 @@ Enumerations</h2></td></tr>
 &#160;&#160;<a class="el" href="#ggad40f8b0bfec68b50393b6e9e021b0261abaca4c96c2c2eb0beb55075d1dfb25ce">MR::SceneSettings::FloatType::FeaturePointSize</a>
 , <a class="el" href="#ggad40f8b0bfec68b50393b6e9e021b0261a42e73be4e6a3c410002eb381e9575f5b">MR::SceneSettings::FloatType::FeatureSubPointSize</a>
 , <a class="el" href="#ggad40f8b0bfec68b50393b6e9e021b0261a8ac314a210ce649b6362765e85106c2a">MR::SceneSettings::FloatType::AmbientCoefSelectedObj</a>
-, <a class="el" href="#ggad40f8b0bfec68b50393b6e9e021b0261ae93f994f01c537c4e2f7d8528c3eb5e9">MR::SceneSettings::FloatType::Count</a>
+, <a class="el" href="#ggad40f8b0bfec68b50393b6e9e021b0261a2c0d59b2c818390b86771bb7a9099147">MR::SceneSettings::FloatType::PointCloudPointSize</a>
+, <br />
+&#160;&#160;<a class="el" href="#ggad40f8b0bfec68b50393b6e9e021b0261ae93f994f01c537c4e2f7d8528c3eb5e9">MR::SceneSettings::FloatType::Count</a>
 <br />
  }</td></tr>
 <tr class="memitem:gaca4cbb22b4674eb9de491e91090d5be6" id="r_gaca4cbb22b4674eb9de491e91090d5be6"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaca4cbb22b4674eb9de491e91090d5be6">MR::SceneSettings::StringType</a> { <a class="el" href="#ggaca4cbb22b4674eb9de491e91090d5be6a7c7083efbc53c626f151a4d9e7b029bb">MR::SceneSettings::StringType::MeshSerializeFormat</a>
@@ -8059,6 +8061,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gac40e194648e293ad6f0fd7bc22382c50" id="r_gac40e194648e293ad6f0fd7bc22382c50"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac40e194648e293ad6f0fd7bc22382c50">MR::SceneSettings::set</a> (<a class="el" href="#gaca4cbb22b4674eb9de491e91090d5be6">StringType</a> type, std::string value)</td></tr>
 <tr class="memitem:ga02b287347092463de5476b8ec75d358f" id="r_ga02b287347092463de5476b8ec75d358f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ga308e72dcfc90ae1a9370ca7c7bc3290c">ShadingMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga02b287347092463de5476b8ec75d358f">MR::SceneSettings::getDefaultShadingMode</a> ()</td></tr>
 <tr class="memitem:gafca3894ccff66bbec70307b98b8b79cd" id="r_gafca3894ccff66bbec70307b98b8b79cd"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafca3894ccff66bbec70307b98b8b79cd">MR::SceneSettings::setDefaultShadingMode</a> (<a class="el" href="#ga308e72dcfc90ae1a9370ca7c7bc3290c">ShadingMode</a> mode)</td></tr>
+<tr class="memitem:ga34dcd6e7b4190da79bc5fd1ad6d0a482" id="r_ga34dcd6e7b4190da79bc5fd1ad6d0a482"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga34dcd6e7b4190da79bc5fd1ad6d0a482">MR::SceneSettings::getUIScale</a> ()</td></tr>
+<tr class="memitem:gab6ca9495b70c3d4b943bb57aefd6e8bc" id="r_gab6ca9495b70c3d4b943bb57aefd6e8bc"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab6ca9495b70c3d4b943bb57aefd6e8bc">MR::SceneSettings::setUIScale</a> (float scale)</td></tr>
 <tr class="memitem:gadb3726c677eae05ad9e1d00f757913c0" id="r_gadb3726c677eae05ad9e1d00f757913c0"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="classMR_1_1CNCMachineSettings.html">CNCMachineSettings</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadb3726c677eae05ad9e1d00f757913c0">MR::SceneSettings::getCNCMachineSettings</a> ()</td></tr>
 <tr class="memitem:gaeeec7a68a9468bf16f9a6de3ab6566bf" id="r_gaeeec7a68a9468bf16f9a6de3ab6566bf"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaeeec7a68a9468bf16f9a6de3ab6566bf">MR::SceneSettings::setCNCMachineSettings</a> (const <a class="el" href="classMR_1_1CNCMachineSettings.html">CNCMachineSettings</a> &amp;settings)</td></tr>
 <tr class="memitem:gaabda96d9384f3d5e65c51a7147840ab1" id="r_gaabda96d9384f3d5e65c51a7147840ab1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">GroupOrder</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaabda96d9384f3d5e65c51a7147840ab1">MR::segmentMesh</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="#ga89c45ed75d3ee7e49964d4afe5a64651">EdgeMetric</a> &amp;curvMetric, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
@@ -26430,6 +26434,8 @@ template&lt;typename Tag&gt; </div>
 <tr><td class="fieldname"><a id="ggad40f8b0bfec68b50393b6e9e021b0261a42e73be4e6a3c410002eb381e9575f5b" name="ggad40f8b0bfec68b50393b6e9e021b0261a42e73be4e6a3c410002eb381e9575f5b"></a>FeatureSubPointSize&#160;</td><td class="fielddoc"><p>Size of point subfeatures (various centers). </p>
 </td></tr>
 <tr><td class="fieldname"><a id="ggad40f8b0bfec68b50393b6e9e021b0261a8ac314a210ce649b6362765e85106c2a" name="ggad40f8b0bfec68b50393b6e9e021b0261a8ac314a210ce649b6362765e85106c2a"></a>AmbientCoefSelectedObj&#160;</td><td class="fielddoc"><p>Ambient multiplication coefficient for ambientStrength for selected objects. </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ggad40f8b0bfec68b50393b6e9e021b0261a2c0d59b2c818390b86771bb7a9099147" name="ggad40f8b0bfec68b50393b6e9e021b0261a2c0d59b2c818390b86771bb7a9099147"></a>PointCloudPointSize&#160;</td><td class="fielddoc"><p>Size of points in new point cloud objects, in pixels for <a class="el" href="namespaceMR_1_1UI.html">UI</a> scale 1 (multiplied by <a class="el" href="#ga34dcd6e7b4190da79bc5fd1ad6d0a482">getUIScale()</a>) </p>
 </td></tr>
 <tr><td class="fieldname"><a id="ggad40f8b0bfec68b50393b6e9e021b0261ae93f994f01c537c4e2f7d8528c3eb5e9" name="ggad40f8b0bfec68b50393b6e9e021b0261ae93f994f01c537c4e2f7d8528c3eb5e9"></a>Count&#160;</td><td class="fielddoc"></td></tr>
 </table>
@@ -104697,6 +104703,34 @@ template&lt;typename T&gt; </div>
 <p><code>#include &lt;<a class="el" href="ImGuiMenu_8h.html">MRViewer/ImGuiMenu.h</a>&gt;</code></p>
 
 <p>This class helps the viewer to <span class="tt">renderUi()</span> from <span class="tt"><a class="el" href="classMR_1_1IRenderObject.html">IRenderObject</a></span>s. </p>
+
+</div>
+</div>
+<a id="ga34dcd6e7b4190da79bc5fd1ad6d0a482" name="ga34dcd6e7b4190da79bc5fd1ad6d0a482"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga34dcd6e7b4190da79bc5fd1ad6d0a482">&#9670;&#160;</a></span>getUIScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::SceneSettings::getUIScale </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSceneSettings_8h.html">MRMesh/MRSceneSettings.h</a>&gt;</code></p>
+<p>scale of the user interface; pixel sizes of new objects (like PointCloudPointSize) are multiplied by it; it is set by the viewer and is not changed by <a class="el" href="#ga894fcc815298b0aebea325e64d09c495" title="Reset all scene settings to default values.">reset()</a> </p>
 
 </div>
 </div>
@@ -185108,6 +185142,33 @@ template&lt;typename T&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRStatePlugin_8h.html">MRViewer/MRStatePlugin.h</a>&gt;</code></p>
 
 <p>set plugin name that will be used for dialog in <span class="tt">ImGuiBeginWindow_</span> </p>
+
+</div>
+</div>
+<a id="gab6ca9495b70c3d4b943bb57aefd6e8bc" name="gab6ca9495b70c3d4b943bb57aefd6e8bc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab6ca9495b70c3d4b943bb57aefd6e8bc">&#9670;&#160;</a></span>setUIScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::SceneSettings::setUIScale </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scale</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSceneSettings_8h.html">MRMesh/MRSceneSettings.h</a>&gt;</code></p>
 
 </div>
 </div>

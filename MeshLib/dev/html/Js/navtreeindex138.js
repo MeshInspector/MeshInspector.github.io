@@ -1,5 +1,6 @@
 var NAVTREEINDEX138 =
 {
+"classstd__vector__char.html#aa3cb4c693fc46629b61805f04b72d728":[9,4,1,0,1189,1],
 "classstd__vector__char.html#aa4dfbcd98e7fad9b39a2ef9d78ae942c":[9,4,1,0,1189,4],
 "classstd__vector__char.html#aa78224e8153c97a9f1d68bee10c30b89":[9,4,1,0,1189,10],
 "classstd__vector__char.html#abb6e8631c50ed9c7b57387d73abb04ef":[9,4,1,0,1189,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX138 =
 "classstd__vector__int.html#ae95bc8eeaa91c20e25260928e13afb82":[9,4,1,0,1198,16],
 "classstd__vector__int.html#af02f3ec358a087fe56f1a40129eb8e21":[9,4,1,0,1198,13],
 "classstd__vector__int.html#afa65f6036fe3c14f61069aeeeb0c7a85":[9,4,1,0,1198,5],
-"classstd__vector__int__MR__Allocator__int.html":[9,4,1,0,1199],
-"classstd__vector__int__MR__Allocator__int.html#a015565859d9c8d685fe266e23da55e18":[9,4,1,0,1199,24]
+"classstd__vector__int__MR__Allocator__int.html":[9,4,1,0,1199]
 };

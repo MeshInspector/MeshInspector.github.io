@@ -1,5 +1,8 @@
 var NAVTREEINDEX162 =
 {
+"classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#ac2def685bbbe61ccab09b3234b12755d":[9,3,0,0,0,2022,4,7],
+"classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#ad19111135621bab74fa2b1773f70bf55":[9,3,0,0,0,2022,4,6],
+"classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#ad66f6050e65285128ae7c6b388c12190":[9,3,0,0,0,2022,4,5],
 "classMR_1_1WeightedShell_1_1ParametersBase.html":[9,3,0,0,0,2022,5],
 "classMR_1_1WeightedShell_1_1ParametersBase.html#a10fe087e6766131346a424b19a04d168":[9,3,0,0,0,2022,5,9],
 "classMR_1_1WeightedShell_1_1ParametersBase.html#a2e35f96d3d5ca6df739ed8fe5cbf1956":[9,3,0,0,0,2022,5,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX162 =
 "functions_y.html":[9,3,0,3,0,24],
 "functions_z.html":[9,3,0,3,0,25],
 "hierarchy.html":[9,3,0,2],
-"index.html":[],
-"pages.html":[],
-"std__shared__ptr__MR__Cuda__ComputePointsToDistanceVolume_8cs.html":[9,3,1,0,0,0,0,11],
-"std__shared__ptr__MR__Cuda__FastWindingNumber_8cs.html":[9,3,1,0,0,0,0,12]
+"index.html":[]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"classFastInSphereTesterSoS.html#a6983cbab172dec76ee5804ef3076c2a1":[9,4,1,0,378,1],
 "classFastInSphereTesterSoS.html#a8d4ab387095e94d7f49054d933199fcc":[9,4,1,0,378,4],
 "classFastInSphereTesterSoS.html#a9661ea649d310c7e12c50630ed36f16b":[9,4,1,0,378,6],
 "classFastInSphereTesterSoS.html#abf546d27cdfc1f916ab6d6cda47d2aec":[9,4,1,0,378,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "classFeatures_1_1MeasureResult__Angle.html#ada3094c4b41dbcb2e09112fcb5f10c00":[9,4,0,0,3,5,11],
 "classFeatures_1_1MeasureResult__Angle.html#ada3094c4b41dbcb2e09112fcb5f10c00":[9,4,1,0,0,5,11],
 "classFeatures_1_1MeasureResult__Angle.html#aef87ce2fb03f6f268678873dc747b8db":[9,4,0,0,3,5,5],
-"classFeatures_1_1MeasureResult__Angle.html#aef87ce2fb03f6f268678873dc747b8db":[9,4,1,0,0,5,5],
-"classFeatures_1_1MeasureResult__BasicPart.html":[9,4,0,0,3,6]
+"classFeatures_1_1MeasureResult__Angle.html#aef87ce2fb03f6f268678873dc747b8db":[9,4,1,0,0,5,5]
 };

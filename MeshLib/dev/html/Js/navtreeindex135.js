@@ -1,5 +1,6 @@
 var NAVTREEINDEX135 =
 {
+"classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#aec490a1288c843581f01a27fbb545b8a":[9,4,1,0,1307,7],
 "classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#af81bce1b6b36acd6a0a0bf4340b27cbc":[9,4,1,0,1307,10],
 "classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#afdbaaa8cc0bbe2539731fadb592c2d6c":[9,4,1,0,1307,0],
 "classstd__vector__MR__UnorientedTriangle.html":[9,4,1,0,1308],
@@ -248,6 +249,5 @@ var NAVTREEINDEX135 =
 "classstd__vector__MR__Vector3f.html#a3f1850418d39a68187c0594c9c4fa6db":[9,4,1,0,1317,23],
 "classstd__vector__MR__Vector3f.html#a424713cd5e4c40e787616ecd9eabd45a":[9,4,1,0,1317,7],
 "classstd__vector__MR__Vector3f.html#a4e98e505f3995b1948c02be5a2fda8b0":[9,4,1,0,1317,8],
-"classstd__vector__MR__Vector3f.html#a511246665993df8caec4809a46621912":[9,4,1,0,1317,2],
-"classstd__vector__MR__Vector3f.html#a594a1dae15dc2ca62b4fbed4e92682fb":[9,4,1,0,1317,6]
+"classstd__vector__MR__Vector3f.html#a511246665993df8caec4809a46621912":[9,4,1,0,1317,2]
 };

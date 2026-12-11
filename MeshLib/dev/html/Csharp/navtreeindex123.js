@@ -1,5 +1,8 @@
 var NAVTREEINDEX123 =
 {
+"classMR_1_1MeshEqualizeTriAreasParams.html#ac16cac43b7aee6645062e4bc905743dc":[9,3,0,0,0,1470,8],
+"classMR_1_1MeshEqualizeTriAreasParams.html#adbcaef58601f7c404b72267c05f07988":[9,3,0,0,0,1470,6],
+"classMR_1_1MeshEqualizeTriAreasParams.html#af5841b71eb6b9c923a283caeef3aa586":[9,3,0,0,0,1470,11],
 "classMR_1_1MeshFromVoxelsPostProcessingParams.html":[9,3,0,0,0,1471],
 "classMR_1_1MeshFromVoxelsPostProcessingParams.html#a09da04f0f1026028b10165ed29316737":[9,3,0,0,0,1471,2],
 "classMR_1_1MeshFromVoxelsPostProcessingParams.html#a17bda4461bebac9543e6f59700f5ed7d":[9,3,0,0,0,1471,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX123 =
 "classMR_1_1MeshOrPoints.html":[9,3,0,0,0,1485],
 "classMR_1_1MeshOrPoints.html#a02ce3752d2f32c41d5bfcc0dab8f595e":[9,3,0,0,0,1485,4],
 "classMR_1_1MeshOrPoints.html#a1c9371bec1a8549059ff0210a697f586":[9,3,0,0,0,1485,6],
-"classMR_1_1MeshOrPoints.html#a33c5d1f9795f6e2e3e479cad09d47293":[9,3,0,0,0,1485,8],
-"classMR_1_1MeshOrPoints.html#a352f78743cc8e249e9cfc94433068078":[9,3,0,0,0,1485,7],
-"classMR_1_1MeshOrPoints.html#a3acfd2feb6d0f1e210649f7ce32b29b1":[9,3,0,0,0,1485,1],
-"classMR_1_1MeshOrPoints.html#a410c33a416939556592661e9812ec581":[9,3,0,0,0,1485,2]
+"classMR_1_1MeshOrPoints.html#a33c5d1f9795f6e2e3e479cad09d47293":[9,3,0,0,0,1485,8]
 };

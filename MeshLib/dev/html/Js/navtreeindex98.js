@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"classVertCoords2.html#a59a43f656c22b5072051a70153d0708f":[9,4,1,0,1578,22],
 "classVertCoords2.html#a649d7da934f33a61738a6455ac32d62b":[9,4,1,0,1578,16],
 "classVertCoords2.html#a65141c5410eff429dabc99c3b7803628":[9,4,1,0,1578,8],
 "classVertCoords2.html#a6f66c53dfc20121f46d07a9faf8e4100":[9,4,1,0,1578,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "classViewportProperty__MR__Color.html":[9,4,1,0,1591],
 "classViewportProperty__MR__Color.html#a0083563c48c2c98382215c3bf598ebce":[9,4,1,0,1591,16],
 "classViewportProperty__MR__Color.html#a00e378d1bb0c3b149f59fd6fbcfb8980":[9,4,1,0,1591,8],
-"classViewportProperty__MR__Color.html#a0638e066446e26af11b0f8a4f56f2ae7":[9,4,1,0,1591,4],
-"classViewportProperty__MR__Color.html#a200aea3ae8e8a0e497044d682dde0fdb":[9,4,1,0,1591,2]
+"classViewportProperty__MR__Color.html#a0638e066446e26af11b0f8a4f56f2ae7":[9,4,1,0,1591,4]
 };

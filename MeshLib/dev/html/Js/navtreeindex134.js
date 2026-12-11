@@ -1,5 +1,6 @@
 var NAVTREEINDEX134 =
 {
+"classstd__vector__MR__RigidXf3d.html#ac3e25af5366890cd498a6bda1f960151":[9,4,1,0,1297,9],
 "classstd__vector__MR__RigidXf3d.html#aca3e868486cc6d79102030f052844945":[9,4,1,0,1297,13],
 "classstd__vector__MR__RigidXf3d.html#ae596ff916c244d7859715a5fed8da99e":[9,4,1,0,1297,2],
 "classstd__vector__MR__SkyPatch.html":[9,4,1,0,1298],
@@ -248,6 +249,5 @@ var NAVTREEINDEX134 =
 "classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#ad07868d98fa1800d1787266572aeab1b":[9,4,1,0,1307,18],
 "classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#ad82ec56b0deb70eaba643281d11d6c87":[9,4,1,0,1307,19],
 "classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#adb69f55956c1f7a311eebabf01b4ec9c":[9,4,1,0,1307,11],
-"classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#adf506aa84462f05f2d0a3fcdab4e6e3c":[9,4,1,0,1307,12],
-"classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#aec490a1288c843581f01a27fbb545b8a":[9,4,1,0,1307,7]
+"classstd__vector__MR__UndirectedEdgeUndirectedEdge.html#adf506aa84462f05f2d0a3fcdab4e6e3c":[9,4,1,0,1307,12]
 };

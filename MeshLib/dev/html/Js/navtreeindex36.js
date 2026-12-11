@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"classFillHoleMetric.html#af06f220b93173acf37d3f701769d8b25":[9,4,1,0,386,4],
 "classFillHoleMetric.html#afba6fa9af6bfa06b96506f053e81a29d":[9,4,1,0,386,2],
 "classFillHoleNicelySettings.html":[9,4,1,0,387],
 "classFillHoleNicelySettings.html#a083c23446dad2aa0d5c69f4a9dabf9d0":[9,4,1,0,387,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "classFixUndercuts_1_1FixParams.html":[9,4,1,0,2,2],
 "classFixUndercuts_1_1FixParams.html#a20197361b3a7ba200ce915f4b97c15dd":[9,4,0,0,5,2,1],
 "classFixUndercuts_1_1FixParams.html#a20197361b3a7ba200ce915f4b97c15dd":[9,4,1,0,2,2,1],
-"classFixUndercuts_1_1FixParams.html#a569b594af271261413568e545208e4ec":[9,4,0,0,5,2,7],
-"classFixUndercuts_1_1FixParams.html#a569b594af271261413568e545208e4ec":[9,4,1,0,2,2,7]
+"classFixUndercuts_1_1FixParams.html#a569b594af271261413568e545208e4ec":[9,4,0,0,5,2,7]
 };

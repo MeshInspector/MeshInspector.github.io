@@ -1,5 +1,8 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1CurvePoint.html#ae8b151e635f60413a2b2013806dee6ee":[9,3,0,0,0,1213,5],
+"classMR_1_1CurvePoint.html#af069b8675cdef463b4703a6f538d3128":[9,3,0,0,0,1213,3],
+"classMR_1_1CutAroundVertSetsParams.html":[9,3,0,0,0,1214],
 "classMR_1_1CutAroundVertSetsParams.html#a1fa9e2ba0c93f89cb476cd1d3ab1a7be":[9,3,0,0,0,1214,2],
 "classMR_1_1CutAroundVertSetsParams.html#a4717c7cd8183cacef60339b1ce07614f":[9,3,0,0,0,1214,0],
 "classMR_1_1CutAroundVertSetsParams.html#a60ff4d5fabbdff6bb25002179461cf48":[9,3,0,0,0,1214,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1DeloneSettings.html#adb69bac74bb385015b463084b5c3bcbd":[9,3,0,0,0,1227,8],
 "classMR_1_1DeloneSettings.html#ae4f3c99af90bd740d245f2fedee68fd5":[9,3,0,0,0,1227,7],
 "classMR_1_1DeloneSettings.html#af16cdb23fce67a0a260b39ebae85f8ca":[9,3,0,0,0,1227,2],
-"classMR_1_1DeloneSettings.html#af323484166ee92091eaf6a6fea8d735b":[9,3,0,0,0,1227,1],
-"classMR_1_1DeloneSettings.html#af38fc3d1b54200d822b175bdb4c99ceb":[9,3,0,0,0,1227,4],
-"classMR_1_1DeloneSettings.html#aff233148205194709d50b37f4722aa19":[9,3,0,0,0,1227,0],
-"classMR_1_1DenoiseViaNormalsSettings.html":[9,3,0,0,0,1228]
+"classMR_1_1DeloneSettings.html#af323484166ee92091eaf6a6fea8d735b":[9,3,0,0,0,1227,1]
 };

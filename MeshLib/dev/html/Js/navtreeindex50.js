@@ -1,5 +1,6 @@
 var NAVTREEINDEX50 =
 {
+"classMetricToAStarPenalty.html#af237780354014eaebad7c558546e3a70":[9,4,1,0,591,4],
 "classMinMaxArg__float__MR__VertId.html":[9,4,1,0,592],
 "classMinMaxArg__float__MR__VertId.html#a10a1197fa1d39163eb0073078d75357a":[9,4,1,0,592,7],
 "classMinMaxArg__float__MR__VertId.html#a2344cc0f65a5e54df55e61a41b9960e4":[9,4,1,0,592,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX50 =
 "classNesting_1_1MeshXf.html#a1616bc3a237cb3a88ad00061cd98cfe9":[9,4,1,0,7,4,3],
 "classNesting_1_1MeshXf.html#a1b7a696eccaad5c73376f1f0821bc526":[9,4,0,0,19,4,5],
 "classNesting_1_1MeshXf.html#a1b7a696eccaad5c73376f1f0821bc526":[9,4,1,0,7,4,5],
-"classNesting_1_1MeshXf.html#a3139f8800714ff1183dc992f4103fb58":[9,4,0,0,19,4,1],
-"classNesting_1_1MeshXf.html#a3139f8800714ff1183dc992f4103fb58":[9,4,1,0,7,4,1]
+"classNesting_1_1MeshXf.html#a3139f8800714ff1183dc992f4103fb58":[9,4,0,0,19,4,1]
 };

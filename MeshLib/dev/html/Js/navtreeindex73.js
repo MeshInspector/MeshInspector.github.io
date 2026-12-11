@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"classSphere3f.html#aeb196a02e7dca690fba9eeabd48535e6":[9,4,1,0,854,4],
 "classSphere3f.html#afea20d317d690bfdcaa3cd33365775d0":[9,4,1,0,854,5],
 "classSphereObject.html":[9,4,1,0,855],
 "classSphereObject.html#a066742104cd63106a33cd9e07e5bd14b":[9,4,1,0,855,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "classSymMatrix2b.html#a9ca54ec177e4a35dc946a57b78a74d01":[9,4,1,0,1389,9],
 "classSymMatrix2b.html#aa05cc5d0117bd9335a8f4e26bd833d68":[9,4,1,0,1389,3],
 "classSymMatrix2b.html#ad05cc743cd42a6e0a8be383971f92448":[9,4,1,0,1389,6],
-"classSymMatrix2b.html#ae30044cecd1d700685aa0c22d367e996":[9,4,1,0,1389,11],
-"classSymMatrix2b.html#ae7f236cdb7daaf1443620503c7fc0c2c":[9,4,1,0,1389,1]
+"classSymMatrix2b.html#ae30044cecd1d700685aa0c22d367e996":[9,4,1,0,1389,11]
 };

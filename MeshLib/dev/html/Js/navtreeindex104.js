@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"classexpected__MR__UndirectedEdgeBitSet__std__string.html#a193b502c2d4eeb93a868d0d520cbb076":[9,4,1,0,319,3],
 "classexpected__MR__UndirectedEdgeBitSet__std__string.html#a1993e8e8ba90efc86785aa2b4aa55797":[9,4,1,0,319,7],
 "classexpected__MR__UndirectedEdgeBitSet__std__string.html#a3852ac5c82d09706b71cb72eab4ffe61":[9,4,1,0,319,0],
 "classexpected__MR__UndirectedEdgeBitSet__std__string.html#a6aac7afe754e6641410634cd78a0257f":[9,4,1,0,319,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "classexpected__std__vector__MR__EdgeId__std__string.html#aab2f4445b11e6c9519554ae40eec25a8":[9,4,1,0,343,2],
 "classexpected__std__vector__MR__EdgeId__std__string.html#ac994db294f139cdc6ff6b7c36d606137":[9,4,1,0,343,1],
 "classexpected__std__vector__MR__EdgePoint__MR__PathError.html":[9,4,1,0,344],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a141f9e93101c3e43985ed04326a4bab2":[9,4,1,0,344,2],
-"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a22f83914102eb5c5a59de29600652f01":[9,4,1,0,344,8]
+"classexpected__std__vector__MR__EdgePoint__MR__PathError.html#a141f9e93101c3e43985ed04326a4bab2":[9,4,1,0,344,2]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1SceneColors.html":[9,0,0,17,3],
+"structMR_1_1SceneColors.html":[9,0,0,19,533],
+"structMR_1_1SceneLoad_1_1Result.html":[9,0,1,0,1,48,0],
 "structMR_1_1SceneLoad_1_1Result.html":[9,0,2,0,1,30,0],
 "structMR_1_1SceneLoad_1_1Result.html#a0dcfb794202c73cf1889f44eaed89d0d":[9,0,1,0,1,48,0,1],
 "structMR_1_1SceneLoad_1_1Result.html#a0dcfb794202c73cf1889f44eaed89d0d":[9,0,2,0,1,30,0,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1TriangulationParameters.html#aebe6d2d03a26dccb4842f001e3506202":[9,0,0,13,1,2],
 "structMR_1_1TriangulationParameters.html#af9e046f71d9cf4b908279bd24f0a1707":[9,0,0,13,1,4],
 "structMR_1_1TrimOptionalOutput.html":[9,0,0,19,406],
-"structMR_1_1TrimWithPlaneParams.html":[9,0,0,19,405],
-"structMR_1_1TrivialMetricToPenalty.html":[9,0,0,19,224],
-"structMR_1_1TwoLineSegmClosestPoints.html":[9,0,0,19,567],
-"structMR_1_1TypedFlatTree.html":[9,0,0,19,761]
+"structMR_1_1TrimWithPlaneParams.html":[9,0,0,19,405]
 };

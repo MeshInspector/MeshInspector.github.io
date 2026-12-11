@@ -4822,6 +4822,7 @@ var group__GeneralGroup =
         [ "FeaturePointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261abaca4c96c2c2eb0beb55075d1dfb25ce", null ],
         [ "FeatureSubPointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a42e73be4e6a3c410002eb381e9575f5b", null ],
         [ "AmbientCoefSelectedObj", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a8ac314a210ce649b6362765e85106c2a", null ],
+        [ "PointCloudPointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a2c0d59b2c818390b86771bb7a9099147", null ],
         [ "Count", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261ae93f994f01c537c4e2f7d8528c3eb5e9", null ]
       ] ],
       [ "ShadingMode", "group__GeneralGroup.html#ga308e72dcfc90ae1a9370ca7c7bc3290c", [
@@ -10356,6 +10357,7 @@ var group__GeneralGroup =
       [ "MR::SceneSettings::FloatType::FeaturePointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261abaca4c96c2c2eb0beb55075d1dfb25ce", null ],
       [ "MR::SceneSettings::FloatType::FeatureSubPointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a42e73be4e6a3c410002eb381e9575f5b", null ],
       [ "MR::SceneSettings::FloatType::AmbientCoefSelectedObj", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a8ac314a210ce649b6362765e85106c2a", null ],
+      [ "MR::SceneSettings::FloatType::PointCloudPointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a2c0d59b2c818390b86771bb7a9099147", null ],
       [ "MR::SceneSettings::FloatType::Count", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261ae93f994f01c537c4e2f7d8528c3eb5e9", null ]
     ] ],
     [ "MR::RibbonFontManager::FontFile", "group__GeneralGroup.html#ga467cb9c5acd294f0d22ad2b2388f4ccb", [
@@ -13765,6 +13767,7 @@ var group__GeneralGroup =
     [ "MR::getTypeConverter", "group__GeneralGroup.html#gaced528923d8f8fed3f529de962457a9a", null ],
     [ "MR::Color::getUInt32", "group__GeneralGroup.html#ga97a5b103a46bec5a9f09026fb693bb67", null ],
     [ "MR::ImGuiMenu::getUiRenderManager", "group__GeneralGroup.html#ga960994b2cf7ea83b62d0709572c3f591", null ],
+    [ "MR::SceneSettings::getUIScale", "group__GeneralGroup.html#ga34dcd6e7b4190da79bc5fd1ad6d0a482", null ],
     [ "MR::FixUndercuts::getUndercutAreaMetric", "group__GeneralGroup.html#gafd0f3743555a716efc72e912b027a9a4", null ],
     [ "MR::FixUndercuts::getUndercutAreaProjectionMetric", "group__GeneralGroup.html#ga4a31713485aaf559be4ecdccf4d8b4fe", null ],
     [ "MR::getUnitInfo", "group__GeneralGroup.html#ga6443d7b50482979e4b2287d29423ee25", null ],
@@ -16613,6 +16616,7 @@ var group__GeneralGroup =
     [ "MR::MouseController::setTrasformModifierCb", "group__GeneralGroup.html#gaad7e4bd9f3d1de6069e852940644b5e9", null ],
     [ "MR::TouchesController::setTrasformModifierCb", "group__GeneralGroup.html#gae56f9f544af1474b71a68848efdbe18c", null ],
     [ "MR::StateBasePlugin::setUIName", "group__GeneralGroup.html#ga0223aec29e05a326d4505029393e7608", null ],
+    [ "MR::SceneSettings::setUIScale", "group__GeneralGroup.html#gab6ca9495b70c3d4b943bb57aefd6e8bc", null ],
     [ "MR::ProgressBar::setup", "group__GeneralGroup.html#ga5186ca7deffe05b352f5ce76760bd999", null ],
     [ "MR::ViewerSetup::setupBasePlugins", "group__GeneralGroup.html#ga2ee9a09ee077eec46a7ad935be02b503", null ],
     [ "MR::ColorTheme::setupByTypeName", "group__GeneralGroup.html#gaabeeaac6c5f23c8ca182e9e7f6542538", null ],

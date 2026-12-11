@@ -2358,6 +2358,7 @@ var __all_8d_8mts =
       [ "FeaturePointSize", "__all_8d_8mts.html#a11bd456462477f28c3fff2ee074115afa63fdf6fd8f28d31ea4c843c1485d7724", null ],
       [ "FeatureSubPointSize", "__all_8d_8mts.html#a11bd456462477f28c3fff2ee074115afac26a7e824d7536a7501871942718d608", null ],
       [ "AmbientCoefSelectedObj", "__all_8d_8mts.html#a11bd456462477f28c3fff2ee074115afa8a2f006f1d12b1d1cd7de6d0c94848be", null ],
+      [ "PointCloudPointSize", "__all_8d_8mts.html#a11bd456462477f28c3fff2ee074115afa87e494f0b683a190f69f46beb73eb067", null ],
       [ "Count", "__all_8d_8mts.html#a397b9d40025f4a6506e605b821cb3149a667cf9067873997ae884f744c2efceeb", null ]
     ] ],
     [ "SceneSettings_ShadingMode", "__all_8d_8mts.html#aba2caba469280a10930ab65d5162ff2a", [

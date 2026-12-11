@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"classTwoLineSegmClosestPoints__double.html#a1e718d52102fb27320489aedf2471395":[9,4,1,0,1442,5],
 "classTwoLineSegmClosestPoints__double.html#a23c164c68ab145868779099d3e4c7bde":[9,4,1,0,1442,4],
 "classTwoLineSegmClosestPoints__double.html#a368647011fe06c10cdb2ee6b5cf352e0":[9,4,1,0,1442,3],
 "classTwoLineSegmClosestPoints__double.html#a49bab71ffbb781b83dad2ecac71f5d9b":[9,4,1,0,1442,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "classUndirectedEdge2RegionMap.html#acccf33f2635efe8ea8752a45ce825444":[9,4,1,0,1448,7],
 "classUndirectedEdge2RegionMap.html#ad25d6ea3ccf3ed89f5458ac85bb42289":[9,4,1,0,1448,39],
 "classUndirectedEdge2RegionMap.html#ad5a7e911cbdbae18f74588931de2bba2":[9,4,1,0,1448,23],
-"classUndirectedEdge2RegionMap.html#ad5ad24d088ceb476fc7d536971c6e20d":[9,4,1,0,1448,47],
-"classUndirectedEdge2RegionMap.html#ad64cde7a06c0f25ad01a244cf9fe49cd":[9,4,1,0,1448,38]
+"classUndirectedEdge2RegionMap.html#ad5ad24d088ceb476fc7d536971c6e20d":[9,4,1,0,1448,47]
 };

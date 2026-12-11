@@ -1,5 +1,8 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1Polyline.html#a119663899ffa7bc20f9b3ab77cc3b6db":[9,0,0,14,1,9],
+"structMR_1_1Polyline.html#a29635bdcaade26236bf38e9044e1605a":[9,0,0,14,1,14],
+"structMR_1_1Polyline.html#a2c547895888165d873db848b161cb5c0":[9,0,0,14,1,16],
 "structMR_1_1Polyline.html#a31c2d8e3b6a9e6729084fbb4221d8d57":[9,0,0,14,1,27],
 "structMR_1_1Polyline.html#a32c77b23ecee22eeb23aff9b7e7e0392":[9,0,0,14,1,33],
 "structMR_1_1Polyline.html#a363c6648b8fe1702f69d019676856179":[9,0,0,14,1,24],
@@ -246,8 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1SaveObjectSettings.html":[9,0,0,19,752],
 "structMR_1_1SaveSettings.html":[9,0,0,19,531],
 "structMR_1_1ScannerCapabilities.html":[9,0,0,19,754],
-"structMR_1_1ScannerLiveFrame.html":[9,0,0,19,755],
-"structMR_1_1SceneColors.html":[9,0,0,17,3],
-"structMR_1_1SceneColors.html":[9,0,0,19,533],
-"structMR_1_1SceneLoad_1_1Result.html":[9,0,1,0,1,48,0]
+"structMR_1_1ScannerLiveFrame.html":[9,0,0,19,755]
 };

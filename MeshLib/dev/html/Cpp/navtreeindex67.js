@@ -1,5 +1,8 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DistanceFromWeightedPointsParams.html":[9,0,0,19,183],
+"structMR_1_1DistanceMapLoadSettings.html":[9,0,0,5,6],
+"structMR_1_1DistanceMapLoadSettings.html#a4329716168946bea274736a95808880e":[9,0,0,5,6,0],
 "structMR_1_1DistanceMapLoadSettings.html#ac98a6aecff7b146c598462c9c382a18f":[9,0,0,5,6,1],
 "structMR_1_1DistanceMapSaveSettings.html":[9,0,0,5,7],
 "structMR_1_1DistanceMapSaveSettings.html#a9f997144e49ed33ed02e13c2f32edbf0":[9,0,0,5,7,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html":[9,0,1,0,1,17,1],
 "structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html":[9,0,2,0,1,6,1],
 "structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#a1c450d64b652cb7ba2f84995e30c41d9":[9,0,1,0,1,17,1,7],
-"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#a1c450d64b652cb7ba2f84995e30c41d9":[9,0,2,0,1,6,1,7],
-"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#a45f2a7a4631ecb502475eeddcf0947e8":[9,0,1,0,1,17,1,1],
-"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#a45f2a7a4631ecb502475eeddcf0947e8":[9,0,2,0,1,6,1,1],
-"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#a49e819d8fd52f135a5f61dcf9bdd1159":[9,0,1,0,1,17,1,2]
+"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#a1c450d64b652cb7ba2f84995e30c41d9":[9,0,2,0,1,6,1,7]
 };

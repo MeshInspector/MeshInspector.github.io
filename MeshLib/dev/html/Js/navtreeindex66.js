@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"classPointsSave_1_1CtmSavePointsOptions.html#aba22575764e2df3350194fee80c471ff":[9,4,0,0,26,0,9],
 "classPointsSave_1_1CtmSavePointsOptions.html#aba22575764e2df3350194fee80c471ff":[9,4,1,0,13,0,9],
 "classPointsSave_1_1CtmSavePointsOptions.html#abd9a8edf2aa024e7778dcbb09e16648d":[9,4,0,0,26,0,6],
 "classPointsSave_1_1CtmSavePointsOptions.html#abd9a8edf2aa024e7778dcbb09e16648d":[9,4,1,0,13,0,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "classPolylineToDistanceVolumeParams.html":[9,4,1,0,745],
 "classPolylineToDistanceVolumeParams.html#a218b7be378dbbd9204a9f11e7d891421":[9,4,1,0,745,3],
 "classPolylineToDistanceVolumeParams.html#a5a5ed944a95fe56c9fb208c156c49016":[9,4,1,0,745,0],
-"classPolylineToDistanceVolumeParams.html#a744662e00d20ce3246a5adcf1327004d":[9,4,1,0,745,1],
-"classPolylineToDistanceVolumeParams.html#a76deff671d5dcc2ee8ad43b4f94d870c":[9,4,1,0,745,4]
+"classPolylineToDistanceVolumeParams.html#a744662e00d20ce3246a5adcf1327004d":[9,4,1,0,745,1]
 };

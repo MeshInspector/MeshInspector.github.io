@@ -21,6 +21,7 @@ var MRSceneSettings_8h =
       [ "MR_SceneSettings_FloatType_FeaturePointSize", "MRSceneSettings_8h.html#ae897549c10cee2a94efa47e00fd49f5aac154b74eade46154dddb97f39af07474", null ],
       [ "MR_SceneSettings_FloatType_FeatureSubPointSize", "MRSceneSettings_8h.html#ae897549c10cee2a94efa47e00fd49f5aa21d77c2fac5d3290bfee83a9afc860df", null ],
       [ "MR_SceneSettings_FloatType_AmbientCoefSelectedObj", "MRSceneSettings_8h.html#ae897549c10cee2a94efa47e00fd49f5aac6139ca174f3b409f55421b48ee3b63e", null ],
+      [ "MR_SceneSettings_FloatType_PointCloudPointSize", "MRSceneSettings_8h.html#ae897549c10cee2a94efa47e00fd49f5aa97528363a2c964e9d7584173886c31ee", null ],
       [ "MR_SceneSettings_FloatType_Count", "MRSceneSettings_8h.html#ae897549c10cee2a94efa47e00fd49f5aa72473618effa8d52d344427bdaca5181", null ]
     ] ],
     [ "MR_SceneSettings_ShadingMode", "MRSceneSettings_8h.html#ad36202035d26a38fd21ab7870e5a527c", [
@@ -39,6 +40,7 @@ var MRSceneSettings_8h =
     [ "MR_SceneSettings_get_MR_SceneSettings_StringType", "MRSceneSettings_8h.html#a18f9b2c08de9246c4f29dbb31a3348cd", null ],
     [ "MR_SceneSettings_getCNCMachineSettings", "MRSceneSettings_8h.html#a79465aef7f1817ef1eada7eac8374fa7", null ],
     [ "MR_SceneSettings_getDefaultShadingMode", "MRSceneSettings_8h.html#a81fb989e8e1e7db26369df3d8d294961", null ],
+    [ "MR_SceneSettings_getUIScale", "MRSceneSettings_8h.html#acb27746e79362f0b3c19ca4021b9624b", null ],
     [ "MR_SceneSettings_OffsetMutablePtr", "MRSceneSettings_8h.html#a1cd1addbea44181de2a79bc39980dc1e", null ],
     [ "MR_SceneSettings_OffsetPtr", "MRSceneSettings_8h.html#aea17ebfe537db1e53a70eb8d8d587358", null ],
     [ "MR_SceneSettings_reset", "MRSceneSettings_8h.html#ac398ae069f5b6ed067e0ceacdb82e060", null ],
@@ -46,5 +48,6 @@ var MRSceneSettings_8h =
     [ "MR_SceneSettings_set_MR_SceneSettings_FloatType", "MRSceneSettings_8h.html#a9e8c8ff62b21948e15c8bb790016863b", null ],
     [ "MR_SceneSettings_set_MR_SceneSettings_StringType", "MRSceneSettings_8h.html#a6cd0925e3f23eea6835101e50eec97a6", null ],
     [ "MR_SceneSettings_setCNCMachineSettings", "MRSceneSettings_8h.html#a9609e9aa7b73b84b017efb0680b8942d", null ],
-    [ "MR_SceneSettings_setDefaultShadingMode", "MRSceneSettings_8h.html#a7692ae8be694b0e839f86b766f0c45eb", null ]
+    [ "MR_SceneSettings_setDefaultShadingMode", "MRSceneSettings_8h.html#a7692ae8be694b0e839f86b766f0c45eb", null ],
+    [ "MR_SceneSettings_setUIScale", "MRSceneSettings_8h.html#a267a391c40f6b1e7ee4877443e3b1a05", null ]
 ];

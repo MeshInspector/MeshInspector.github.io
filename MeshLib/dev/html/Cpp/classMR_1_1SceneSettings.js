@@ -16,6 +16,7 @@ var classMR_1_1SceneSettings =
       [ "FeaturePointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261abaca4c96c2c2eb0beb55075d1dfb25ce", null ],
       [ "FeatureSubPointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a42e73be4e6a3c410002eb381e9575f5b", null ],
       [ "AmbientCoefSelectedObj", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a8ac314a210ce649b6362765e85106c2a", null ],
+      [ "PointCloudPointSize", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261a2c0d59b2c818390b86771bb7a9099147", null ],
       [ "Count", "group__GeneralGroup.html#ggad40f8b0bfec68b50393b6e9e021b0261ae93f994f01c537c4e2f7d8528c3eb5e9", null ]
     ] ],
     [ "ShadingMode", "group__GeneralGroup.html#ga308e72dcfc90ae1a9370ca7c7bc3290c", [

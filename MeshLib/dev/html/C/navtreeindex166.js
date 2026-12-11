@@ -1,5 +1,8 @@
 var NAVTREEINDEX166 =
 {
+"std__optional__MR__VertCoords_8h.html#ae269c21c219909bd1d7290539cd0adf4":[9,2,2,0,0,0,0,2,258,1],
+"std__optional__MR__VertCoords_8h.html#aff99aec306eb489de58349be87793b16":[9,2,2,0,0,0,0,2,258,0],
+"std__optional__MR__VertCoords_8h_source.html":[9,2,2,0,0,0,0,2,258],
 "std__optional__MR__VertMap_8h.html":[9,2,2,0,0,0,0,2,260],
 "std__optional__MR__VertMap_8h.html#a07d341ba050f1164ba32b2cbd0e7fa8b":[9,2,2,0,0,0,0,2,260,3],
 "std__optional__MR__VertMap_8h.html#a1c56cb3f2621199b9af177b829aaaf51":[9,2,2,0,0,0,0,2,260,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX166 =
 "std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a3f4a0eee9cfb2c031ae8e72f8b7d046c":[9,2,2,0,0,0,0,2,302,12],
 "std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a5295bc3f2d9ec47f57f5e8454786bc78":[9,2,2,0,0,0,0,2,302,3],
 "std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a6314cff565533cd3b218954152e292a4":[9,2,2,0,0,0,0,2,302,7],
-"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a6c1f05186a04743b6478df832004bc2f":[9,2,2,0,0,0,0,2,302,0],
-"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a7240750811cec9adbd8f6ae664e34540":[9,2,2,0,0,0,0,2,302,8],
-"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a92e30b28c31140a693c36e6d41058b0d":[9,2,2,0,0,0,0,2,302,4],
-"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a9e3ce11cc69106d8479150fe60c5f653":[9,2,2,0,0,0,0,2,302,1]
+"std__pair__MR__Id__MR__SurfaceDistanceStartTag__bool_8h.html#a6c1f05186a04743b6478df832004bc2f":[9,2,2,0,0,0,0,2,302,0]
 };

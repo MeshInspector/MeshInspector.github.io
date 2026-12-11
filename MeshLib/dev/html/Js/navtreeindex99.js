@@ -1,5 +1,6 @@
 var NAVTREEINDEX99 =
 {
+"classViewportProperty__MR__Color.html#a200aea3ae8e8a0e497044d682dde0fdb":[9,4,1,0,1591,2],
 "classViewportProperty__MR__Color.html#a22103790c2a5527ae1f351ef44630fcc":[9,4,1,0,1591,10],
 "classViewportProperty__MR__Color.html#a2888d644c84b9369ef31259dd66fd0f5":[9,4,1,0,1591,12],
 "classViewportProperty__MR__Color.html#a2918c84ae91df98dbfac6a47c95e7193":[9,4,1,0,1591,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX99 =
 "classVolumeSegmentationParameters.html#a573aa43ece4bfd47d3fa4cef32029aee":[9,4,1,0,1598,1],
 "classVolumeSegmentationParameters.html#a69a90a3d70e46dfd6f29f0c9ec9fa84d":[9,4,1,0,1598,4],
 "classVolumeSegmentationParameters.html#ad72fc69da701d0136265389eb74404dd":[9,4,1,0,1598,6],
-"classVolumeSegmenter.html":[9,4,1,0,1599],
-"classVolumeSegmenter.html#a0ff84867cf8a3e17b118f41e8fa6b4dc":[9,4,1,0,1599,7]
+"classVolumeSegmenter.html":[9,4,1,0,1599]
 };

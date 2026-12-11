@@ -1,5 +1,8 @@
 var NAVTREEINDEX129 =
 {
+"classMR_1_1ObjKindTraits__MRFeaturesObjectKindSphere.html#add9765f8ca600a3bdbaf9a16a07bda7b":[9,3,0,0,0,1594,2],
+"classMR_1_1ObjMap.html":[9,3,0,0,0,1595],
+"classMR_1_1ObjMap.html#a0080da5fd18d1a59ae48507572da017b":[9,3,0,0,0,1595,4],
 "classMR_1_1ObjMap.html#a0f21d04bc9d1b714c7e09e4e0a4d8486":[9,3,0,0,0,1595,24],
 "classMR_1_1ObjMap.html#a167b5999a5e54f2490e6bad97fbfbce5":[9,3,0,0,0,1595,27],
 "classMR_1_1ObjMap.html#a1bc903e7da072c59598526634c70726f":[9,3,0,0,0,1595,15],
@@ -246,8 +249,5 @@ var NAVTREEINDEX129 =
 "classMR_1_1ObjectLabel.html#a0e0e9f837c576de849bee1bff0d27042":[9,3,0,0,0,1574,51],
 "classMR_1_1ObjectLabel.html#a19cea85535815c31c7f0b0cd7fade979":[9,3,0,0,0,1574,48],
 "classMR_1_1ObjectLabel.html#a1dfd01c238a2256d56995a69fa73d88e":[9,3,0,0,0,1574,37],
-"classMR_1_1ObjectLabel.html#a211deed76909ce2712706922d5364db0":[9,3,0,0,0,1574,1],
-"classMR_1_1ObjectLabel.html#a21ff7e6d3839f045131652e64ab351ce":[9,3,0,0,0,1574,54],
-"classMR_1_1ObjectLabel.html#a284fd42b29cb88faaa44dc599b3efb7d":[9,3,0,0,0,1574,34],
-"classMR_1_1ObjectLabel.html#a2ba01a5a39ffef853393703ad9f16db1":[9,3,0,0,0,1574,35]
+"classMR_1_1ObjectLabel.html#a211deed76909ce2712706922d5364db0":[9,3,0,0,0,1574,1]
 };

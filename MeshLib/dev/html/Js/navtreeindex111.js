@@ -1,5 +1,6 @@
 var NAVTREEINDEX111 =
 {
+"classstd__function__MR__Processing__from__const__MR__EdgePoint__ref__float__float__ref__float__ref.html#a49ea4721fb9727f8d76b7773afb44992":[9,4,1,0,925,5],
 "classstd__function__MR__Processing__from__const__MR__EdgePoint__ref__float__float__ref__float__ref.html#a5b10ca2d0beedb055ec4f505be64c1a8":[9,4,1,0,925,2],
 "classstd__function__MR__Processing__from__const__MR__EdgePoint__ref__float__float__ref__float__ref.html#a64a6382327d53aa6d157e395531de0a2":[9,4,1,0,925,0],
 "classstd__function__MR__Processing__from__const__MR__EdgePoint__ref__float__float__ref__float__ref.html#ac1359b10f930279885cb5c5ffbcc6207":[9,4,1,0,925,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX111 =
 "classstd__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref__int.html#a649fd71deea34a159e416f589dd262f1":[9,4,1,0,907,3],
 "classstd__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref__int.html#a87c9b588aedc9ad61544a8b3c00cccec":[9,4,1,0,907,5],
 "classstd__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref__int.html#aafd7146ba4c917dcbbd81950bb161ae0":[9,4,1,0,907,4],
-"classstd__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref__int.html#ab1635edc10b4d0e81d81f8b83d35508a":[9,4,1,0,907,2],
-"classstd__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref__int.html#ac12f6770ef37ab8e57c6953b1c9a12e6":[9,4,1,0,907,1]
+"classstd__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref__int.html#ab1635edc10b4d0e81d81f8b83d35508a":[9,4,1,0,907,2]
 };
