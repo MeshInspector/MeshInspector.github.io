@@ -1761,7 +1761,8 @@ turning it off (together with maxTriangleAspectRatio = FLT_MAX) makes decimation
       </table>
 </div><div class="memdoc">
 <pre class="fragment">Small stabilizer is important to achieve good results on completely planar mesh parts,
-if your mesh is not-planer everywhere, then you can set it to zero
+if your mesh is not-planer everywhere, then you can set it to zero;
+larger values make triangles more regular, but increase the error of decimated mesh and stop decimation earlier by maxError
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstDecimateSettings.html#abf68f6cf5ada81dfdfe234c85c101c98">mrmeshpy.ConstDecimateSettings</a>.</p>
 
@@ -1786,7 +1787,8 @@ if your mesh is not-planer everywhere, then you can set it to zero
       </table>
 </div><div class="memdoc">
 <pre class="fragment">Small stabilizer is important to achieve good results on completely planar mesh parts,
-if your mesh is not-planer everywhere, then you can set it to zero
+if your mesh is not-planer everywhere, then you can set it to zero;
+larger values make triangles more regular, but increase the error of decimated mesh and stop decimation earlier by maxError
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstDecimateSettings.html#abf68f6cf5ada81dfdfe234c85c101c98">mrmeshpy.ConstDecimateSettings</a>.</p>
 
