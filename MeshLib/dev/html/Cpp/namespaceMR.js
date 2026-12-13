@@ -280,6 +280,7 @@ var namespaceMR =
     [ "BSplineSurface", "structMR_1_1BSplineSurface.html", "structMR_1_1BSplineSurface" ],
     [ "BSplineSurfaceFitSettings", "structMR_1_1BSplineSurfaceFitSettings.html", "structMR_1_1BSplineSurfaceFitSettings" ],
     [ "Buffer", "classMR_1_1Buffer.html", "classMR_1_1Buffer" ],
+    [ "CacheLinePriorityQueue", "classMR_1_1CacheLinePriorityQueue.html", "classMR_1_1CacheLinePriorityQueue" ],
     [ "CameraOrientation", "classMR_1_1CameraOrientation.html", "classMR_1_1CameraOrientation" ],
     [ "CameraPointsTriangulationSettings", "structMR_1_1CameraPointsTriangulationSettings.html", "structMR_1_1CameraPointsTriangulationSettings" ],
     [ "CaptureScreenshotMenuItem", "classMR_1_1CaptureScreenshotMenuItem.html", "classMR_1_1CaptureScreenshotMenuItem" ],
