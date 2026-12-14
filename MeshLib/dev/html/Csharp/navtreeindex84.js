@@ -1,5 +1,7 @@
 var NAVTREEINDEX84 =
 {
+"classMR_1_1Const__SimpleBinaryVolume.html#a302f315bfea42852b2a1e9ae9d0ed389":[9,3,0,0,0,884,6],
+"classMR_1_1Const__SimpleBinaryVolume.html#a396453558f5da0072f5229279dc32a75":[9,3,0,0,0,884,1],
 "classMR_1_1Const__SimpleBinaryVolume.html#a46e307b52716252b7272cf93ac3e0c72":[9,3,0,0,0,884,7],
 "classMR_1_1Const__SimpleBinaryVolume.html#a598342e2936a3db2fe496f5a57764509":[9,3,0,0,0,884,2],
 "classMR_1_1Const__SimpleBinaryVolume.html#a81be251d82a0a3af8d7691aac14af6fb":[9,3,0,0,0,884,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX84 =
 "classMR_1_1Const__SomeLocalTriangulations.html#aad72511a879606bc755a8c22bc0364f2":[9,3,0,0,0,897,8],
 "classMR_1_1Const__SomeLocalTriangulations.html#ac2bb2456f57008c332569d948d9ab80b":[9,3,0,0,0,897,1],
 "classMR_1_1Const__SomeLocalTriangulations.html#aebf7bbd3335dde3749178c6ad35e4a6d":[9,3,0,0,0,897,9],
-"classMR_1_1Const__SomeLocalTriangulations.html#af67b29273f59fd819df68ddf268096ec":[9,3,0,0,0,897,3],
-"classMR_1_1Const__SortIntersectionsData.html":[9,3,0,0,0,898],
-"classMR_1_1Const__SortIntersectionsData.html#a0727b8237d7fb4671173c6522d0b3c5b":[9,3,0,0,0,898,1]
+"classMR_1_1Const__SomeLocalTriangulations.html#af67b29273f59fd819df68ddf268096ec":[9,3,0,0,0,897,3]
 };

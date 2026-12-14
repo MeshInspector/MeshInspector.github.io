@@ -1,5 +1,11 @@
 var NAVTREEINDEX125 =
 {
+"classmrmeshpy_1_1DistanceMeasurementObject_1_1DistanceMode.html#a7674adb395150359deafa323340bafd2":[9,1,1,0,1,1550,0,0],
+"classmrmeshpy_1_1DistanceMeasurementObject_1_1DistanceMode.html#a7f97e7d4fdb1c8f26f86fd06b40bfdb6":[9,1,0,0,2,1550,0,2],
+"classmrmeshpy_1_1DistanceMeasurementObject_1_1DistanceMode.html#a7f97e7d4fdb1c8f26f86fd06b40bfdb6":[9,1,1,0,1,1550,0,2],
+"classmrmeshpy_1_1DistanceToMeshOptions.html":[9,1,0,0,2,1551],
+"classmrmeshpy_1_1DistanceToMeshOptions.html":[9,1,1,0,1,1551],
+"classmrmeshpy_1_1DistanceToMeshOptions.html#a0b0ea7eed543ddf956334e99c053fc4f":[9,1,0,0,2,1551,12],
 "classmrmeshpy_1_1DistanceToMeshOptions.html#a0b0ea7eed543ddf956334e99c053fc4f":[9,1,1,0,1,1551,12],
 "classmrmeshpy_1_1DistanceToMeshOptions.html#a1a3519767c036b77f65c2f182d35dacb":[9,1,0,0,2,1551,6],
 "classmrmeshpy_1_1DistanceToMeshOptions.html#a1a3519767c036b77f65c2f182d35dacb":[9,1,1,0,1,1551,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX125 =
 "classmrmeshpy_1_1EdgeBitSet.html#a4f6ada927f21aca0f586b2da7846049b":[9,1,1,0,1,1559,5],
 "classmrmeshpy_1_1EdgeBitSet.html#a5d9e89037823e67dea4a900ad7effa11":[9,1,0,0,2,1559,14],
 "classmrmeshpy_1_1EdgeBitSet.html#a5d9e89037823e67dea4a900ad7effa11":[9,1,1,0,1,1559,14],
-"classmrmeshpy_1_1EdgeBitSet.html#a63d6986c9f707407aef6ceea4769eb04":[9,1,0,0,2,1559,20],
-"classmrmeshpy_1_1EdgeBitSet.html#a63d6986c9f707407aef6ceea4769eb04":[9,1,1,0,1,1559,20],
-"classmrmeshpy_1_1EdgeBitSet.html#a662b007e369c43c686a368832fac496a":[9,1,0,0,2,1559,25],
-"classmrmeshpy_1_1EdgeBitSet.html#a662b007e369c43c686a368832fac496a":[9,1,1,0,1,1559,25],
-"classmrmeshpy_1_1EdgeBitSet.html#a6d45e93fe093cc422b6332e37c7c16ce":[9,1,0,0,2,1559,11],
-"classmrmeshpy_1_1EdgeBitSet.html#a6d45e93fe093cc422b6332e37c7c16ce":[9,1,1,0,1,1559,11],
-"classmrmeshpy_1_1EdgeBitSet.html#a7d96367c4bb68cd5ccbd48c20639450a":[9,1,0,0,2,1559,27]
+"classmrmeshpy_1_1EdgeBitSet.html#a63d6986c9f707407aef6ceea4769eb04":[9,1,0,0,2,1559,20]
 };

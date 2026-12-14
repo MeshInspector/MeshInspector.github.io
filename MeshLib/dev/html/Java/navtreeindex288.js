@@ -1,5 +1,9 @@
 var NAVTREEINDEX288 =
 {
+"std__shared__ptr__MR__OpenVdbFloatGrid_8java.html":[9,6,2,0,0,1,0,0,1297],
+"std__shared__ptr__MR__PartialChangeMeshAction_8java.html":[9,6,2,0,0,1,0,0,1298],
+"std__shared__ptr__MR__PartialChangeMeshDataAction_8java.html":[9,6,2,0,0,1,0,0,1299],
+"std__shared__ptr__MR__PartialChangeMeshPointsAction_8java.html":[9,6,2,0,0,1,0,0,1300],
 "std__shared__ptr__MR__PartialChangeMeshTopologyAction_8java.html":[9,6,2,0,0,1,0,0,1301],
 "std__shared__ptr__MR__PlaneObject_8java.html":[9,6,2,0,0,1,0,0,1302],
 "std__shared__ptr__MR__PointCloud_8java.html":[9,6,2,0,0,1,0,0,1303],

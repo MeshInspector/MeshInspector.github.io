@@ -1,5 +1,11 @@
 var NAVTREEINDEX75 =
 {
+"structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__EdgeId.html#afb98eb4281d5d3fa282e3786422f541e":[9,5,0,0,0,580,2],
+"structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__EdgeId.html#afb98eb4281d5d3fa282e3786422f541e":[9,5,1,0,0,567,2],
+"structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__EdgeId.html#afba218a11d32cce00a87f935a999d1da":[9,5,0,0,0,580,5],
+"structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__EdgeId.html#afba218a11d32cce00a87f935a999d1da":[9,5,1,0,0,567,5],
+"structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__EdgeId.html#afe7b54267e8d2e643e6a444c667b6190":[9,5,0,0,0,580,9],
+"structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__EdgeId.html#afe7b54267e8d2e643e6a444c667b6190":[9,5,1,0,0,567,9],
 "structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__UndirectedEdgeId.html":[9,5,0,0,0,581],
 "structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__UndirectedEdgeId.html":[9,5,1,0,0,568],
 "structmeshlib_1_1MapOrHashMap__MR__UndirectedEdgeId__MR__UndirectedEdgeId.html#a25f6616815efd580a7c9351a21816bf5":[9,5,0,0,0,581,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX75 =
 "structmeshlib_1_1Matrix2i.html#aaac3518f839fe6e4f8cb6777017e5e15":[9,5,0,0,0,590,0],
 "structmeshlib_1_1Matrix2i.html#aaac3518f839fe6e4f8cb6777017e5e15":[9,5,1,0,0,577,0],
 "structmeshlib_1_1Matrix2i.html#ade5b0cea96b95d3795ad37d5f1bcaac7":[9,5,0,0,0,590,2],
-"structmeshlib_1_1Matrix2i.html#ade5b0cea96b95d3795ad37d5f1bcaac7":[9,5,1,0,0,577,2],
-"structmeshlib_1_1Matrix2i64.html":[9,5,0,0,0,591],
-"structmeshlib_1_1Matrix2i64.html":[9,5,1,0,0,578],
-"structmeshlib_1_1Matrix2i64.html#a0b48343deb1bae80e624d4c51015c241":[9,5,0,0,0,591,7],
-"structmeshlib_1_1Matrix2i64.html#a0b48343deb1bae80e624d4c51015c241":[9,5,1,0,0,578,7],
-"structmeshlib_1_1Matrix2i64.html#a61f0db6550aefd788814baeaab90635a":[9,5,0,0,0,591,3],
-"structmeshlib_1_1Matrix2i64.html#a61f0db6550aefd788814baeaab90635a":[9,5,1,0,0,578,3]
+"structmeshlib_1_1Matrix2i.html#ade5b0cea96b95d3795ad37d5f1bcaac7":[9,5,1,0,0,577,2]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX146 =
 {
+"classMR_1_1TriPointd.html#aeec7cf26f64f1a04aed9d5c49ad79d37":[9,3,0,0,0,1836,1],
+"classMR_1_1TriPointf.html":[9,3,0,0,0,1837],
+"classMR_1_1TriPointf.html#a2e97040ec5a1a1d0356ef32c60593578":[9,3,0,0,0,1837,9],
 "classMR_1_1TriPointf.html#a53a012dc06c06dcf26b1770a7a4a64af":[9,3,0,0,0,1837,8],
 "classMR_1_1TriPointf.html#a57163638eee50451720e19df03005f98":[9,3,0,0,0,1837,3],
 "classMR_1_1TriPointf.html#a6a8aabe92f2e67bfb882083f2c360728":[9,3,0,0,0,1837,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX146 =
 "classMR_1_1TrimWithPlaneParams.html#ac6bda8d02678708d5cf85f108e53f742":[9,3,0,0,0,1835,8],
 "classMR_1_1TrimWithPlaneParams.html#af3e5eb147cd03147b10d42fbbfef02a1":[9,3,0,0,0,1835,4],
 "classMR_1_1TrivialMetricToPenalty.html":[9,3,0,0,0,1842],
-"classMR_1_1TrivialMetricToPenalty.html#a3bf50067170df2dde31d51c67c5027f3":[9,3,0,0,0,1842,0],
-"classMR_1_1TrivialMetricToPenalty.html#a4733fe60e96fbfac00659287575f5317":[9,3,0,0,0,1842,1],
-"classMR_1_1TrivialMetricToPenalty.html#a4f4f59add88cf4a2cc7b4ba2dc58f65e":[9,3,0,0,0,1842,2],
-"classMR_1_1TrivialMetricToPenalty.html#a5e6a08f363b119daf8bb9b346c38b145":[9,3,0,0,0,1842,3]
+"classMR_1_1TrivialMetricToPenalty.html#a3bf50067170df2dde31d51c67c5027f3":[9,3,0,0,0,1842,0]
 };

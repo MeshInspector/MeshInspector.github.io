@@ -1,5 +1,11 @@
 var NAVTREEINDEX240 =
 {
+"classmrmeshpy_1_1std__vector__Id__VertTag.html#abf2cccbec95f6954f08582a1ae8228cc":[9,1,1,0,1,2359,7],
+"classmrmeshpy_1_1std__vector__Id__VertTag.html#aec6a7697175411c37c99998f8dc4eb4c":[9,1,0,0,2,2359,2],
+"classmrmeshpy_1_1std__vector__Id__VertTag.html#aec6a7697175411c37c99998f8dc4eb4c":[9,1,1,0,1,2359,2],
+"classmrmeshpy_1_1std__vector__Id__VertTag.html#afecb972adc26792b251d0c558161afcd":[9,1,0,0,2,2359,8],
+"classmrmeshpy_1_1std__vector__Id__VertTag.html#afecb972adc26792b251d0c558161afcd":[9,1,1,0,1,2359,8],
+"classmrmeshpy_1_1std__vector__Id__VertTag__Allocator__Id__VertTag.html":[9,1,0,0,2,2360],
 "classmrmeshpy_1_1std__vector__Id__VertTag__Allocator__Id__VertTag.html":[9,1,1,0,1,2360],
 "classmrmeshpy_1_1std__vector__Id__VertTag__Allocator__Id__VertTag.html#a06fb15718a7b8824d84463fd9c7dd33a":[9,1,0,0,2,2360,5],
 "classmrmeshpy_1_1std__vector__Id__VertTag__Allocator__Id__VertTag.html#a06fb15718a7b8824d84463fd9c7dd33a":[9,1,1,0,1,2360,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX240 =
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ad81b194d6b578fbce2cd1abf0d92f998":[9,1,1,0,1,2374,8],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ae7ad94eaa2d1e986cb17d721fc066357":[9,1,0,0,2,2374,0],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ae7ad94eaa2d1e986cb17d721fc066357":[9,1,1,0,1,2374,0],
-"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#af291eaa1833512a7c572a0b9de09b62a":[9,1,0,0,2,2374,3],
-"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#af291eaa1833512a7c572a0b9de09b62a":[9,1,1,0,1,2374,3],
-"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#afbbc1ac0764ae210692a69b3e8586952":[9,1,0,0,2,2374,4],
-"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#afbbc1ac0764ae210692a69b3e8586952":[9,1,1,0,1,2374,4],
-"classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html":[9,1,0,0,2,2375],
-"classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html":[9,1,1,0,1,2375],
-"classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#a20e03e821742b24f02c6804136dbbca1":[9,1,0,0,2,2375,8]
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#af291eaa1833512a7c572a0b9de09b62a":[9,1,0,0,2,2374,3]
 };

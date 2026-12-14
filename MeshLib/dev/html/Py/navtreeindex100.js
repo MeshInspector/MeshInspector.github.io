@@ -1,5 +1,7 @@
 var NAVTREEINDEX100 =
 {
+"classmrmeshpy_1_1Const__std__optional__Vector3__float.html#acb9bfe759990057c84b56efbcdf53b71":[9,1,1,0,1,328,1],
+"classmrmeshpy_1_1Const__std__optional__Vector3__float.html#ae2123a54936dca4861d02074713735f3":[9,1,0,0,2,328,0],
 "classmrmeshpy_1_1Const__std__optional__Vector3__float.html#ae2123a54936dca4861d02074713735f3":[9,1,1,0,1,328,0],
 "classmrmeshpy_1_1Const__std__optional__Vector__ThreeVertIds__Id__FaceTag.html":[9,1,0,0,2,330],
 "classmrmeshpy_1_1Const__std__optional__Vector__ThreeVertIds__Id__FaceTag.html":[9,1,1,0,1,330],
@@ -247,7 +249,5 @@ var NAVTREEINDEX100 =
 "classmrmeshpy_1_1Const__std__vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box__Vecto7f114e7b95fdae6fd263c464e1ec5430.html":[9,1,1,0,1,346],
 "classmrmeshpy_1_1Const__std__vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box__Vecto7f114e7b95fdae6fd263c464e1ec5430.html#a3a1ab716739be7633a570ce2678fba15":[9,1,0,0,2,346,1],
 "classmrmeshpy_1_1Const__std__vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box__Vecto7f114e7b95fdae6fd263c464e1ec5430.html#a3a1ab716739be7633a570ce2678fba15":[9,1,1,0,1,346,1],
-"classmrmeshpy_1_1Const__std__vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box__Vecto7f114e7b95fdae6fd263c464e1ec5430.html#a568fb73f1b1ae0b0a2e9e86e0ee8c82b":[9,1,0,0,2,346,2],
-"classmrmeshpy_1_1Const__std__vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box__Vecto7f114e7b95fdae6fd263c464e1ec5430.html#a568fb73f1b1ae0b0a2e9e86e0ee8c82b":[9,1,1,0,1,346,2],
-"classmrmeshpy_1_1Const__std__vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box__Vecto7f114e7b95fdae6fd263c464e1ec5430.html#a678c0b2fde2abd8d4d91da34008cf526":[9,1,0,0,2,346,5]
+"classmrmeshpy_1_1Const__std__vector__AABBTreeNode__AABBTreeTraits__UndirectedEdgeTag__Box__Vecto7f114e7b95fdae6fd263c464e1ec5430.html#a568fb73f1b1ae0b0a2e9e86e0ee8c82b":[9,1,0,0,2,346,2]
 };

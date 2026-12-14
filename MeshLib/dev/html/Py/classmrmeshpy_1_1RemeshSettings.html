@@ -1106,7 +1106,9 @@ this does not affect the vertices moved on other stages of the processing
       </table>
 </div><div class="memdoc">
 <pre class="fragment">the algorithm will try to keep the length of all edges close to this value,
-splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen
+splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen;
+the elimination keeps the estimated surface deviation below targetEdgeLen / 2,
+so regions curved tighter than about targetEdgeLen / 4 keep more and shorter edges
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstRemeshSettings.html#a3bb5fb9d785e3fcdd90e85142e8fc807">mrmeshpy.ConstRemeshSettings</a>.</p>
 
@@ -1131,7 +1133,9 @@ splitting the edges longer than targetEdgeLen, and then eliminating the edges sh
       </table>
 </div><div class="memdoc">
 <pre class="fragment">the algorithm will try to keep the length of all edges close to this value,
-splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen
+splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen;
+the elimination keeps the estimated surface deviation below targetEdgeLen / 2,
+so regions curved tighter than about targetEdgeLen / 4 keep more and shorter edges
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstRemeshSettings.html#a3bb5fb9d785e3fcdd90e85142e8fc807">mrmeshpy.ConstRemeshSettings</a>.</p>
 

@@ -1,5 +1,6 @@
 var NAVTREEINDEX100 =
 {
+"classVisualObject.html#aea6c3f6f8e8061878ff61a49fa1eb388":[9,4,1,0,1596,91],
 "classVisualObject.html#af1b9122e9b946a3e6bf6556e0d030f61":[9,4,1,0,1596,108],
 "classVisualObject.html#af8e9e38a43122eb23fb083cfcecd6c6c":[9,4,1,0,1596,34],
 "classVisualObject.html#af8fb25ba32aa6bd0142f16462691a674":[9,4,1,0,1596,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX100 =
 "classVoxelTraits__std__function__float__func__from__const__MR__Vector3i__ref.html":[9,4,1,0,1618],
 "classVoxelTraits__std__function__float__func__from__const__MR__Vector3i__ref.html#a328b9c448af5113eca29f0a753277c05":[9,4,1,0,1618,1],
 "classVoxelTraits__std__function__float__func__from__const__MR__Vector3i__ref.html#a69929fb9d4bf7668708e82c5cd4fb867":[9,4,1,0,1618,2],
-"classVoxelTraits__std__function__float__func__from__const__MR__Vector3i__ref.html#a798ca26d630f2ac717acf83fc6be1c1c":[9,4,1,0,1618,0],
-"classVoxelTraits__std__function__unsigned__char__func__from__const__MR__Vector3i__ref.html":[9,4,1,0,1619]
+"classVoxelTraits__std__function__float__func__from__const__MR__Vector3i__ref.html#a798ca26d630f2ac717acf83fc6be1c1c":[9,4,1,0,1618,0]
 };

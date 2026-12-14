@@ -223,15 +223,15 @@ var NAVTREEINDEX =
 "namespaceMR_1_1PythonViewer.html#ac71602de763d2647a6b7c7818a844431",
 "namespaceMR_1_1detail.html#ab652e2278f32034e7f2aa5960239c222",
 "structMR_1_1BooleanParameters.html#af4d200cef62096c6780b126ec5eaf0a7",
-"structMR_1_1DetectTunnelSettings.html#a1179dac4ffbe7c13245c98e8833a6178",
+"structMR_1_1DetectTunnelSettings.html",
 "structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b",
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html",
 "structMR_1_1Mcp_1_1Schema_1_1Base.html#ab3722df7873d35858a407287f4bad904",
-"structMR_1_1MeshProjectionTransforms.html",
-"structMR_1_1PointsLoad_1_1NamedCloud.html#af2d5b81d7968e83a07655bf1a5cb95b8",
-"structMR_1_1ResolveMeshDegenSettings.html#a109fa850f78fd8bce1db8edf8f434645",
+"structMR_1_1MeshProjectionResult.html#a685a3370c122d23e376f36b0ebb9fa29",
+"structMR_1_1PointsLoad_1_1NamedCloud.html#a78c9aa18106b86c2d1fb9c2434889ab2",
+"structMR_1_1ResolveMeshDegenSettings.html",
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a97127b609f58b4ac11085781558f55f6",
-"structMR_1_1VertDistance.html#a6a8273bff57db797404893811ae3f24a"
+"structMR_1_1VertDistance.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

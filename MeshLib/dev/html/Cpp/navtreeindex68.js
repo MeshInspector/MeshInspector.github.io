@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,3,7,0,0],
 "structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,19,385,0,0],
 "structMR_1_1HexPalette.html":[9,0,0,19,300],
 "structMR_1_1HoleEdgePoint.html":[9,0,0,19,677],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#a9e3d5ac123e9d4946e2528d2e39fc91b":[9,0,1,0,1,18,11,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#a9e3d5ac123e9d4946e2528d2e39fc91b":[9,0,2,0,1,7,11,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#ae345223a87d4417bf78dfd0a28df08bb":[9,0,1,0,1,18,11,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#ae345223a87d4417bf78dfd0a28df08bb":[9,0,2,0,1,7,11,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html":[9,0,1,0,1,18,12]
+"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#ae345223a87d4417bf78dfd0a28df08bb":[9,0,2,0,1,7,11,1]
 };

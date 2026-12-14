@@ -18455,7 +18455,7 @@ the contours are split where they cross (see CutMeshParameters::ForceFill::Split
 </div><div class="memdoc">
 
 <p>Performs mesh simplification in mesh region according to the settings. </p>
-<p>A closed tetrahedron is never collapsed in two triangles lying on each other: it is removed completely if its four vertices can be collapsed in one point within maxError (for ShortestEdgeFirst: none of its edges is longer than maxError), and preCollapse, the limits on deleted faces and vertices, region, fixed boundary vertices, notFlippable and edgesToCollapse permit it; otherwise it is kept whole.</p>
+<p>A closed tetrahedron is never collapsed in two triangles lying on each other: it is removed completely if its four vertices can be collapsed in one point within maxError, none of its edges is longer than maxCollapsibleEdgeLen, and preCollapse, the limits on deleted faces and vertices, region, fixed boundary vertices, notFlippable and edgesToCollapse permit it; otherwise it is kept whole.</p>
 <div class="fragment"></div><!-- fragment --><div class="image">
 <img src="decimate_before.png" alt="" width="350cm"/>
 <div class="caption">
@@ -47057,7 +47057,7 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line">    meshParams.colorMap = &amp;colorMap;</div>
 <div class="line"><span class="keyword">auto</span> preCollapse = meshPreCollapseVertAttribute( mesh, meshParams );</div>
 <div class="line">decimateMesh( mesh, <a class="code hl_struct" href="structmeshlib_1_1DecimateSettings.html">DecimateSettings</a>{ .preCollapse = preCollapse } );</div>
-<div class="ttc" id="astructmeshlib_1_1DecimateSettings_html"><div class="ttname"><a href="structmeshlib_1_1DecimateSettings.html">meshlib::DecimateSettings</a></div><div class="ttdef"><b>Definition</b> MRMeshDecimate.rs:147</div></div>
+<div class="ttc" id="astructmeshlib_1_1DecimateSettings_html"><div class="ttname"><a href="structmeshlib_1_1DecimateSettings.html">meshlib::DecimateSettings</a></div><div class="ttdef"><b>Definition</b> MRMeshDecimate.rs:150</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshPreCollapseVertAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshPreCollapseVertAttribute()</span>. </p>
 

@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"classSphere2f.html":[9,4,1,0,852],
 "classSphere2f.html#a23c54cdce9b3a5a2031c575c1216726b":[9,4,1,0,852,7],
 "classSphere2f.html#a3071c2e9a5b87fd4bb9a6e42b37a6724":[9,4,1,0,852,3],
 "classSphere2f.html#a53d88ba78dc77464fc64ca4c99042a74":[9,4,1,0,852,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "classSubdivideSettings.html#acaa1777290215377fdd3e61d18cc5a77":[9,4,1,0,1386,14],
 "classSubdivideSettings.html#ad081cec1b89d75c7e58d5fd4129c1759":[9,4,1,0,1386,20],
 "classSubdivideSettings.html#ae3dc2501c82e5f1f51f78d7667e91d37":[9,4,1,0,1386,16],
-"classSubdivideSettings.html#af1d1fd293efd21bd4a1aafc16504cd7d":[9,4,1,0,1386,0],
-"classSurfaceDistanceBuilder.html":[9,4,1,0,1387]
+"classSubdivideSettings.html#af1d1fd293efd21bd4a1aafc16504cd7d":[9,4,1,0,1386,0]
 };

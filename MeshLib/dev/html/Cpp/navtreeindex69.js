@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html":[9,0,1,0,1,18,12],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html":[9,0,2,0,1,7,12],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a47b6424fbecbea19cd78a5e947b9b944":[9,0,1,0,1,18,12,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a47b6424fbecbea19cd78a5e947b9b944":[9,0,2,0,1,7,12,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1Mcp_1_1Schema_1_1Base.html":[9,0,1,0,1,23,0,2],
 "structMR_1_1Mcp_1_1Schema_1_1Base.html":[9,0,2,0,1,10,0,2],
 "structMR_1_1Mcp_1_1Schema_1_1Base.html#a7d669690e5854d01f79f9d2da549f059":[9,0,1,0,1,23,0,2,1],
-"structMR_1_1Mcp_1_1Schema_1_1Base.html#a7d669690e5854d01f79f9d2da549f059":[9,0,2,0,1,10,0,2,1],
-"structMR_1_1Mcp_1_1Schema_1_1Base.html#ab3722df7873d35858a407287f4bad904":[9,0,1,0,1,23,0,2,0]
+"structMR_1_1Mcp_1_1Schema_1_1Base.html#a7d669690e5854d01f79f9d2da549f059":[9,0,2,0,1,10,0,2,1]
 };

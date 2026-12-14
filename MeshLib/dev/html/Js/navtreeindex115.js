@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"classstd__optional__MR__VertCoords2.html#aba7c02e7ebb81bec9fe748c6c6a69f0c":[9,4,1,0,1009,6],
 "classstd__optional__MR__VertCoords2.html#af0cba24d37b4caddbf496a17b96e42f7":[9,4,1,0,1009,3],
 "classstd__optional__MR__VertMap.html":[9,4,1,0,1010],
 "classstd__optional__MR__VertMap.html#a2288f64df22155950d388884b5233a1f":[9,4,1,0,1010,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "classstd__pair__const__MR__EdgeId__MR__EdgeId.html":[9,4,1,0,1019],
 "classstd__pair__const__MR__EdgeId__MR__EdgeId.html#a093dbac8fe4c17fa50f91adf2d366b34":[9,4,1,0,1019,5],
 "classstd__pair__const__MR__EdgeId__MR__EdgeId.html#a3ed13a0a748260ebbf125bb67e74de60":[9,4,1,0,1019,1],
-"classstd__pair__const__MR__EdgeId__MR__EdgeId.html#a40416d2706df54093ffc890dc8370371":[9,4,1,0,1019,4],
-"classstd__pair__const__MR__EdgeId__MR__EdgeId.html#ab138839c3cb3a69efd0c8c35635e4b06":[9,4,1,0,1019,0]
+"classstd__pair__const__MR__EdgeId__MR__EdgeId.html#a40416d2706df54093ffc890dc8370371":[9,4,1,0,1019,4]
 };

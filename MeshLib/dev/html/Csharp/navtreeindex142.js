@@ -1,5 +1,8 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1SimpleBinaryVolume.html#ad9e31731391fdffd65fc94baa6316897":[9,3,0,0,0,1759,1],
+"classMR_1_1SimpleBinaryVolume.html#af9321f5d2c6f2e7c269d1f45926107d5":[9,3,0,0,0,1759,4],
+"classMR_1_1SimpleSegmentBdData.html":[9,3,0,0,0,1760],
 "classMR_1_1SimpleSegmentBdData.html#a0a10d05e16258c178cad1e776a6a4080":[9,3,0,0,0,1760,7],
 "classMR_1_1SimpleSegmentBdData.html#a1eb5ab75574f5973d31831a5d6204cbf":[9,3,0,0,0,1760,1],
 "classMR_1_1SimpleSegmentBdData.html#a373e130a68c329634ff304cb616e1463":[9,3,0,0,0,1760,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1SphereObject.html#ae87e06a1491dc54a983df6f64791938c":[9,3,0,0,0,1779,16],
 "classMR_1_1SphereObject.html#ae8ee5ad72254eb8f876e27c5a2ce472d":[9,3,0,0,0,1779,56],
 "classMR_1_1SphereObject.html#aef322125c2c40e8044229046a1cf9401":[9,3,0,0,0,1779,47],
-"classMR_1_1SphereObject.html#af3ec5464c6d8cd549b392476dcdb7156":[9,3,0,0,0,1779,37],
-"classMR_1_1SphereObject.html#af538694e11445e88b401ff899c066ae2":[9,3,0,0,0,1779,53],
-"classMR_1_1SphereParams.html":[9,3,0,0,0,1780],
-"classMR_1_1SphereParams.html#a2ca6bbf3a073011a91f4c2d24540469e":[9,3,0,0,0,1780,2]
+"classMR_1_1SphereObject.html#af3ec5464c6d8cd549b392476dcdb7156":[9,3,0,0,0,1779,37]
 };

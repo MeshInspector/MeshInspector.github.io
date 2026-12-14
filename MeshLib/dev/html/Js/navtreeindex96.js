@@ -1,5 +1,6 @@
 var NAVTREEINDEX96 =
 {
+"classVector__std__filesystem__path__MR__TextureId.html#a6970258596546811c5a0c77760dd80f6":[9,4,1,0,1565,34],
 "classVector__std__filesystem__path__MR__TextureId.html#a6de02a51d988436d1359ceb8e67018be":[9,4,1,0,1565,43],
 "classVector__std__filesystem__path__MR__TextureId.html#a71a332288d2edc524e60401a84569113":[9,4,1,0,1565,7],
 "classVector__std__filesystem__path__MR__TextureId.html#a75cd977384741bdfdb55e18599dbd043":[9,4,1,0,1565,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX96 =
 "classVector__unsigned__short__MR__VoxelId.html#aac7769e07cc73797e9667fc369d7133c":[9,4,1,0,1570,19],
 "classVector__unsigned__short__MR__VoxelId.html#aaf9690ed4449e52ead893c3e98400538":[9,4,1,0,1570,34],
 "classVector__unsigned__short__MR__VoxelId.html#ab268a78582d0ee4b9947b6596b3fd4c5":[9,4,1,0,1570,35],
-"classVector__unsigned__short__MR__VoxelId.html#ab76de73faa56a2c25e868056b39d38c3":[9,4,1,0,1570,9],
-"classVector__unsigned__short__MR__VoxelId.html#ab7a65bacdbf7372442edb9f54ae8a530":[9,4,1,0,1570,0]
+"classVector__unsigned__short__MR__VoxelId.html#ab76de73faa56a2c25e868056b39d38c3":[9,4,1,0,1570,9]
 };

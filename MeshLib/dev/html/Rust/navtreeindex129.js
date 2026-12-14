@@ -1,5 +1,11 @@
 var NAVTREEINDEX129 =
 {
+"structmeshlib_1_1SharpOffsetParameters.html#a5debbe2be3d424b2b825da4783687bdc":[9,5,1,0,0,936,2],
+"structmeshlib_1_1SharpOffsetParameters.html#a61b1e972779e797b152bc0d95205b9cc":[9,5,0,0,0,949,18],
+"structmeshlib_1_1SharpOffsetParameters.html#a61b1e972779e797b152bc0d95205b9cc":[9,5,1,0,0,936,18],
+"structmeshlib_1_1SharpOffsetParameters.html#a66733f5d0819cdd7bd1a645f76702fba":[9,5,0,0,0,949,31],
+"structmeshlib_1_1SharpOffsetParameters.html#a66733f5d0819cdd7bd1a645f76702fba":[9,5,1,0,0,936,31],
+"structmeshlib_1_1SharpOffsetParameters.html#a6c760f20fd5cc11de781b700a69e8ca4":[9,5,0,0,0,949,38],
 "structmeshlib_1_1SharpOffsetParameters.html#a6c760f20fd5cc11de781b700a69e8ca4":[9,5,1,0,0,936,38],
 "structmeshlib_1_1SharpOffsetParameters.html#a769041945a43bfce1b47bfd22b309128":[9,5,0,0,0,949,47],
 "structmeshlib_1_1SharpOffsetParameters.html#a769041945a43bfce1b47bfd22b309128":[9,5,1,0,0,936,47],
@@ -243,11 +249,5 @@ var NAVTREEINDEX129 =
 "structmeshlib_1_1SignedDistanceToMeshOptions.html#aacc6f2f33b5b87791043deebd1822581":[9,5,1,0,0,942,3],
 "structmeshlib_1_1SignedDistanceToMeshOptions.html#ab2bb872345c9cb8caeb1ef6356531a52":[9,5,0,0,0,955,16],
 "structmeshlib_1_1SignedDistanceToMeshOptions.html#ab2bb872345c9cb8caeb1ef6356531a52":[9,5,1,0,0,942,16],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#ace9a2c018c239da5f28b7900209cc88b":[9,5,0,0,0,955,9],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#ace9a2c018c239da5f28b7900209cc88b":[9,5,1,0,0,942,9],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#ad1a51c66a55fa1dad17d389f9b949fa9":[9,5,0,0,0,955,13],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#ad1a51c66a55fa1dad17d389f9b949fa9":[9,5,1,0,0,942,13],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#add768c9cae4d080ae5877c9040613a86":[9,5,0,0,0,955,14],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#add768c9cae4d080ae5877c9040613a86":[9,5,1,0,0,942,14],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#ae37ea486bb91db855afadc5436875a06":[9,5,0,0,0,955,17]
+"structmeshlib_1_1SignedDistanceToMeshOptions.html#ace9a2c018c239da5f28b7900209cc88b":[9,5,0,0,0,955,9]
 };

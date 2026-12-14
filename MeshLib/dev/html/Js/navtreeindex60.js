@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"classObjectPointsHolder.html#a818edd93a31b418c7f4579297ddea99f":[9,4,1,0,668,12],
 "classObjectPointsHolder.html#a8222cd798b3304a406d1f73da06a25e0":[9,4,1,0,668,89],
 "classObjectPointsHolder.html#a84d9d8c78232636561a9fa0081d26b48":[9,4,1,0,668,84],
 "classObjectPointsHolder.html#a87676329e47d5276df31ac1b7a0db4ce":[9,4,1,0,668,61],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "classObjectVoxels.html#aafe59f458b02dcffd5539954ba28301d":[9,4,1,0,670,97],
 "classObjectVoxels.html#ab16190b90c1ec8fe8af0fbb35a229987":[9,4,1,0,670,227],
 "classObjectVoxels.html#ab1978c853fbc54d32798b7b830a1ae99":[9,4,1,0,670,147],
-"classObjectVoxels.html#ab1bbb7d24d7f911f410d8cf72030e161":[9,4,1,0,670,77],
-"classObjectVoxels.html#ab2a3a951464aece6480536ae36652bd0":[9,4,1,0,670,209]
+"classObjectVoxels.html#ab1bbb7d24d7f911f410d8cf72030e161":[9,4,1,0,670,77]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"classTriangulationParameters.html#a71473e0286bcd03d22752972651c5b0c":[9,4,1,0,1428,1],
 "classTriangulationParameters.html#a878923c1e46dfe337c7f2bc8dc55a6b0":[9,4,1,0,1428,3],
 "classTriangulationParameters.html#a89820552c5f4f0bbe45a56036c565cf5":[9,4,1,0,1428,7],
 "classTriangulationParameters.html#ac310313b854eb77dd8b96bacfe9b49e7":[9,4,1,0,1428,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "classUndirectedEdge2RegionMap.html":[9,4,1,0,1448],
 "classUndirectedEdge2RegionMap.html#a0843697c0b88d7ae8c9c5ab46e7e3630":[9,4,1,0,1448,35],
 "classUndirectedEdge2RegionMap.html#a0b49c0643f902f34b6c4005586276b15":[9,4,1,0,1448,15],
-"classUndirectedEdge2RegionMap.html#a15683bb555a9a1515a9e5c3ea9f1eb8c":[9,4,1,0,1448,6],
-"classUndirectedEdge2RegionMap.html#a20536c0a145f238a739cbbcd69c55abf":[9,4,1,0,1448,43]
+"classUndirectedEdge2RegionMap.html#a15683bb555a9a1515a9e5c3ea9f1eb8c":[9,4,1,0,1448,6]
 };

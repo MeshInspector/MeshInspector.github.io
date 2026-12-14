@@ -1,5 +1,6 @@
 var NAVTREEINDEX93 =
 {
+"classVector__MR__WatershedGraph__BasinInfo__MR__GraphVertId.html#ae7b832670f0c7454f82831d8fe040e0e":[9,4,1,0,1560,4],
 "classVector__MR__WatershedGraph__BasinInfo__MR__GraphVertId.html#aec69aa25bd0ffd6617cf6114ceb8ea3a":[9,4,1,0,1560,42],
 "classVector__MR__WatershedGraph__BdInfo__MR__GraphEdgeId.html":[9,4,1,0,1561],
 "classVector__MR__WatershedGraph__BdInfo__MR__GraphEdgeId.html#a0047a6ae02cce2c98779175082636eb5":[9,4,1,0,1561,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX93 =
 "classVector__int.html#a0c9296350f816b0abb180c2da0b980ec":[9,4,1,0,1495,14],
 "classVector__int.html#a0d3c00dd6357317c8bbc0b44440aa8bf":[9,4,1,0,1495,38],
 "classVector__int.html#a0e29e45dd0b2feb1b7c4033cc04d2d05":[9,4,1,0,1495,0],
-"classVector__int.html#a1138ac191101cedfd8bb48eff07a6588":[9,4,1,0,1495,28],
-"classVector__int.html#a19137fb050db13ae0e9af407ac6e33ad":[9,4,1,0,1495,17]
+"classVector__int.html#a1138ac191101cedfd8bb48eff07a6588":[9,4,1,0,1495,28]
 };

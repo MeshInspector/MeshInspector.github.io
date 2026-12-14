@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1VertDistance.html":[9,0,0,15,2,0],
 "structMR_1_1VertDistance.html#a6a8273bff57db797404893811ae3f24a":[9,0,0,15,2,0,2],
 "structMR_1_1VertDistance.html#a7e288480095c91d543447305bb312076":[9,0,0,15,2,0,1],
 "structMR_1_1VertDistance.html#ab32da452523a0d3cd61407d73b038145":[9,0,0,15,2,0,3],

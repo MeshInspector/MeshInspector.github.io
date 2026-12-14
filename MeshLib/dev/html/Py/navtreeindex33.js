@@ -1,5 +1,7 @@
 var NAVTREEINDEX33 =
 {
+"classmrmeshpy_1_1ConstFeatureObject.html":[9,1,1,0,1,808],
+"classmrmeshpy_1_1ConstFeatureObject.html#a00d852086f4ce0c1047de249bf78478c":[9,1,0,0,2,808,13],
 "classmrmeshpy_1_1ConstFeatureObject.html#a00d852086f4ce0c1047de249bf78478c":[9,1,1,0,1,808,13],
 "classmrmeshpy_1_1ConstFeatureObject.html#a0182ffc602ca14f9133c786b0d384be1":[9,1,0,0,2,808,20],
 "classmrmeshpy_1_1ConstFeatureObject.html#a0182ffc602ca14f9133c786b0d384be1":[9,1,1,0,1,808,20],
@@ -247,7 +249,5 @@ var NAVTREEINDEX33 =
 "classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#a8e3163780090a82a0782ae4081cd40f3":[9,1,1,0,1,823,2],
 "classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af116feafbfc4a58f5e4f7fb956d34784":[9,1,0,0,2,823,0],
 "classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af116feafbfc4a58f5e4f7fb956d34784":[9,1,1,0,1,823,0],
-"classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af16789df5c0b4f54412d901a8ef9c037":[9,1,0,0,2,823,3],
-"classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af16789df5c0b4f54412d901a8ef9c037":[9,1,1,0,1,823,3],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html":[9,1,0,0,2,824]
+"classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af16789df5c0b4f54412d901a8ef9c037":[9,1,0,0,2,823,3]
 };

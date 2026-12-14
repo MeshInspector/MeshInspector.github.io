@@ -597,7 +597,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen Returns a pointer to a member variable of class <span class="tt">MR::RemeshSettings</span> named <span class="tt">targetEdgeLen</span>. The reference to this object might be preserved as the return value.</p>
+<p>the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen; the elimination keeps the estimated surface deviation below targetEdgeLen / 2, so regions curved tighter than about targetEdgeLen / 4 keep more and shorter edges Returns a pointer to a member variable of class <span class="tt">MR::RemeshSettings</span> named <span class="tt">targetEdgeLen</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_RemeshSettings_Get_targetEdgeLen()</span>. </p>
 
 </div>

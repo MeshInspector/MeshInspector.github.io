@@ -1,5 +1,9 @@
 var NAVTREEINDEX49 =
 {
+"classmeshlib_1_1FaceDistancesSettings.html":[9,6,0,0,0,415],
+"classmeshlib_1_1FaceDistancesSettings.html":[9,6,1,0,0,415],
+"classmeshlib_1_1FaceDistancesSettings.html#a27f79f74b092559b5a208dde2ec1ed51":[9,6,0,0,0,415,7],
+"classmeshlib_1_1FaceDistancesSettings.html#a27f79f74b092559b5a208dde2ec1ed51":[9,6,1,0,0,415,7],
 "classmeshlib_1_1FaceDistancesSettings.html#a2adf7630797a9e5e67ee59b2d6fa2942":[9,6,0,0,0,415,1],
 "classmeshlib_1_1FaceDistancesSettings.html#a2adf7630797a9e5e67ee59b2d6fa2942":[9,6,1,0,0,415,1],
 "classmeshlib_1_1FaceDistancesSettings.html#a479db7bf25e4eeb5a9ead29e36e2146c":[9,6,0,0,0,415,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX49 =
 "classmeshlib_1_1FaceNormals.html#a11e685452915a92f35b57e558b04d972":[9,6,0,0,0,421,16],
 "classmeshlib_1_1FaceNormals.html#a11e685452915a92f35b57e558b04d972":[9,6,1,0,0,421,16],
 "classmeshlib_1_1FaceNormals.html#a181f1555a2833c3999128415afbe303d":[9,6,0,0,0,421,2],
-"classmeshlib_1_1FaceNormals.html#a181f1555a2833c3999128415afbe303d":[9,6,1,0,0,421,2],
-"classmeshlib_1_1FaceNormals.html#a1d11855089f23ad05374859eadadf910":[9,6,0,0,0,421,3],
-"classmeshlib_1_1FaceNormals.html#a1d11855089f23ad05374859eadadf910":[9,6,1,0,0,421,3],
-"classmeshlib_1_1FaceNormals.html#a230711a2f7247e8bcd2f8926f890222c":[9,6,0,0,0,421,39],
-"classmeshlib_1_1FaceNormals.html#a230711a2f7247e8bcd2f8926f890222c":[9,6,1,0,0,421,39]
+"classmeshlib_1_1FaceNormals.html#a181f1555a2833c3999128415afbe303d":[9,6,1,0,0,421,2]
 };

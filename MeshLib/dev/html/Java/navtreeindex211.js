@@ -1,5 +1,9 @@
 var NAVTREEINDEX211 =
 {
+"classmeshlib_1_1pointssave_1_1CtmSavePointsOptions.html#a06aa03870062e1b222520539cb4e2649":[9,6,0,0,0,26,0,19],
+"classmeshlib_1_1pointssave_1_1CtmSavePointsOptions.html#a06aa03870062e1b222520539cb4e2649":[9,6,1,0,0,26,0,19],
+"classmeshlib_1_1pointssave_1_1CtmSavePointsOptions.html#a10dadae3e1d9e7acf3d0764357e48db2":[9,6,0,0,0,26,0,8],
+"classmeshlib_1_1pointssave_1_1CtmSavePointsOptions.html#a10dadae3e1d9e7acf3d0764357e48db2":[9,6,1,0,0,26,0,8],
 "classmeshlib_1_1pointssave_1_1CtmSavePointsOptions.html#a1f208bd552f08a46b9600f7333b924ac":[9,6,0,0,0,26,0,18],
 "classmeshlib_1_1pointssave_1_1CtmSavePointsOptions.html#a1f208bd552f08a46b9600f7333b924ac":[9,6,1,0,0,26,0,18],
 "classmeshlib_1_1pointssave_1_1CtmSavePointsOptions.html#a209fecfdd4dc8d17b2a1068f52edcdb8":[9,6,0,0,0,26,0,16],
@@ -245,9 +249,5 @@ var NAVTREEINDEX211 =
 "classmeshlib_1_1selfintersections_1_1Settings.html#ac90d4ceb772398b09cdcae9263065949":[9,6,0,0,0,32,1,16],
 "classmeshlib_1_1selfintersections_1_1Settings.html#ac90d4ceb772398b09cdcae9263065949":[9,6,1,0,0,32,1,16],
 "classmeshlib_1_1selfintersections_1_1Settings.html#ae2eccd4844d193b6a41e1d7f94464114":[9,6,0,0,0,32,1,13],
-"classmeshlib_1_1selfintersections_1_1Settings.html#ae2eccd4844d193b6a41e1d7f94464114":[9,6,1,0,0,32,1,13],
-"classmeshlib_1_1selfintersections_1_1Settings.html#afd647a7105407d1ca3aec393f52ec986":[9,6,0,0,0,32,1,20],
-"classmeshlib_1_1selfintersections_1_1Settings.html#afd647a7105407d1ca3aec393f52ec986":[9,6,1,0,0,32,1,20],
-"classmeshlib_1_1selfintersections_1_1Settings__Method.html":[9,6,0,0,0,32,2],
-"classmeshlib_1_1selfintersections_1_1Settings__Method.html":[9,6,1,0,0,32,2]
+"classmeshlib_1_1selfintersections_1_1Settings.html#ae2eccd4844d193b6a41e1d7f94464114":[9,6,1,0,0,32,1,13]
 };

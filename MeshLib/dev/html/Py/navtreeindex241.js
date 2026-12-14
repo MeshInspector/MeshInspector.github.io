@@ -1,5 +1,11 @@
 var NAVTREEINDEX241 =
 {
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#af291eaa1833512a7c572a0b9de09b62a":[9,1,1,0,1,2374,3],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#afbbc1ac0764ae210692a69b3e8586952":[9,1,0,0,2,2374,4],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#afbbc1ac0764ae210692a69b3e8586952":[9,1,1,0,1,2374,4],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html":[9,1,0,0,2,2375],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html":[9,1,1,0,1,2375],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#a20e03e821742b24f02c6804136dbbca1":[9,1,0,0,2,2375,8],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#a20e03e821742b24f02c6804136dbbca1":[9,1,1,0,1,2375,8],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#a2e97758179d27895f4ecd9b2e80e5501":[9,1,0,0,2,2375,1],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#a2e97758179d27895f4ecd9b2e80e5501":[9,1,1,0,1,2375,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX241 =
 "classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a1c0c1fb15d1067a4d1fcfd1dcc3bdedd":[9,1,1,0,1,2383,10],
 "classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a2843a4544a8839fb4b6bf861b23fa125":[9,1,0,0,2,2383,6],
 "classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a2843a4544a8839fb4b6bf861b23fa125":[9,1,1,0,1,2383,6],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a34b2aea88b525e86853cc777347e335e":[9,1,0,0,2,2383,9],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a34b2aea88b525e86853cc777347e335e":[9,1,1,0,1,2383,9],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a42e99520f81f8efc918b15be7e51839c":[9,1,0,0,2,2383,4],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a42e99520f81f8efc918b15be7e51839c":[9,1,1,0,1,2383,4],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a495e92a7d2ac1736dfbdbd17e25d380f":[9,1,0,0,2,2383,2],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a495e92a7d2ac1736dfbdbd17e25d380f":[9,1,1,0,1,2383,2],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a6faffdeb0ccc99ca645372cc14bd9ea5":[9,1,0,0,2,2383,1]
+"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a34b2aea88b525e86853cc777347e335e":[9,1,0,0,2,2383,9]
 };

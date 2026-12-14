@@ -1,5 +1,7 @@
 var NAVTREEINDEX85 =
 {
+"classMR_1_1Const__SortIntersectionsData.html":[9,3,0,0,0,898],
+"classMR_1_1Const__SortIntersectionsData.html#a0727b8237d7fb4671173c6522d0b3c5b":[9,3,0,0,0,898,1],
 "classMR_1_1Const__SortIntersectionsData.html#a1a0fab7e3578e8d3812684694395eeb7":[9,3,0,0,0,898,2],
 "classMR_1_1Const__SortIntersectionsData.html#a1baf18025a0fb5b91283d10f04b83c79":[9,3,0,0,0,898,8],
 "classMR_1_1Const__SortIntersectionsData.html#a52f49a7ddea40bb9769068cef5feb839":[9,3,0,0,0,898,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX85 =
 "classMR_1_1Const__StitchHolesNicelySettings.html#a88ae00da5204cb0b711509e6eff497d9":[9,3,0,0,0,908,15],
 "classMR_1_1Const__StitchHolesNicelySettings.html#a8a797953ac6852903702f849d6217010":[9,3,0,0,0,908,10],
 "classMR_1_1Const__StitchHolesNicelySettings.html#a9baba5ef8d2da22c22f39931cf389fb7":[9,3,0,0,0,908,3],
-"classMR_1_1Const__StitchHolesNicelySettings.html#ab6067b366f255f43736a34e42c78332d":[9,3,0,0,0,908,14],
-"classMR_1_1Const__StitchHolesNicelySettings.html#ab92ca0c33eb699a4f93ab8e10036ca18":[9,3,0,0,0,908,6],
-"classMR_1_1Const__StitchHolesNicelySettings.html#ae6e9e5b5afb26e09f4e4cfd01a558686":[9,3,0,0,0,908,8]
+"classMR_1_1Const__StitchHolesNicelySettings.html#ab6067b366f255f43736a34e42c78332d":[9,3,0,0,0,908,14]
 };

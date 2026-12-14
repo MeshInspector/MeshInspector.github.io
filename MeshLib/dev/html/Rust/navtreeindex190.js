@@ -1,5 +1,11 @@
 var NAVTREEINDEX190 =
 {
+"structmeshlib_1_1features_1_1MeasureResult__Angle.html#a3d228e45f6b722f27a64abd04ffe0b70":[9,5,1,0,0,1,5,28],
+"structmeshlib_1_1features_1_1MeasureResult__Angle.html#a3e4b8f03e97939b280cdf33de9b6901a":[9,5,0,0,0,3,5,6],
+"structmeshlib_1_1features_1_1MeasureResult__Angle.html#a3e4b8f03e97939b280cdf33de9b6901a":[9,5,1,0,0,1,5,6],
+"structmeshlib_1_1features_1_1MeasureResult__Angle.html#a401725226601f48482a916584d0563f2":[9,5,0,0,0,3,5,14],
+"structmeshlib_1_1features_1_1MeasureResult__Angle.html#a401725226601f48482a916584d0563f2":[9,5,1,0,0,1,5,14],
+"structmeshlib_1_1features_1_1MeasureResult__Angle.html#a4e5c20b684041c74ac9d25d47e8631dc":[9,5,0,0,0,3,5,9],
 "structmeshlib_1_1features_1_1MeasureResult__Angle.html#a4e5c20b684041c74ac9d25d47e8631dc":[9,5,1,0,0,1,5,9],
 "structmeshlib_1_1features_1_1MeasureResult__Angle.html#a65a8d888f8c2d8de40e396e95edbec17":[9,5,0,0,0,3,5,27],
 "structmeshlib_1_1features_1_1MeasureResult__Angle.html#a65a8d888f8c2d8de40e396e95edbec17":[9,5,1,0,0,1,5,27],
@@ -243,11 +249,5 @@ var NAVTREEINDEX190 =
 "structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html":[9,5,1,0,0,1,1,6],
 "structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#a642eb4381fd3189a25865d0424d7dce8":[9,5,0,0,0,3,1,6,1],
 "structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#a642eb4381fd3189a25865d0424d7dce8":[9,5,1,0,0,1,1,6,1],
-"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#a8d0dc409ee49c848b6659d9282f36094":[9,5,0,0,0,3,1,6,0],
-"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#a8d0dc409ee49c848b6659d9282f36094":[9,5,1,0,0,1,1,6,0],
-"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,5,0,0,0,3,1,7],
-"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,5,1,0,0,1,1,7],
-"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#af6a9bab36a80711c7b60cfdfaa5c2922":[9,5,0,0,0,3,1,7,1],
-"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#af6a9bab36a80711c7b60cfdfaa5c2922":[9,5,1,0,0,1,1,7,1],
-"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#af784c5f4ab12de84a4079abfa8885782":[9,5,0,0,0,3,1,7,0]
+"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#a8d0dc409ee49c848b6659d9282f36094":[9,5,0,0,0,3,1,6,0]
 };

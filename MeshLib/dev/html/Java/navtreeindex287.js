@@ -1,5 +1,9 @@
 var NAVTREEINDEX287 =
 {
+"std__function__bool__from__MR__VertId_8java.html":[9,6,2,0,0,1,0,0,1028],
+"std__function__bool__from__MR__VertId__MR__VertId__MR__VertId__MR__VertId__MR__VertId_8java.html":[9,6,2,0,0,1,0,0,1029],
+"std__function__bool__from__const__MR__MeshIntersectionResult__ref_8java.html":[9,6,2,0,0,1,0,0,1016],
+"std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_8java.html":[9,6,2,0,0,1,0,0,1017],
 "std__function__bool__from__const__MR__MeshProjectionResult__ref_8java.html":[9,6,2,0,0,1,0,0,1018],
 "std__function__bool__from__const__MR__Object__ref_8java.html":[9,6,2,0,0,1,0,0,1019],
 "std__function__bool__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref_8java.html":[9,6,2,0,0,1,0,0,1020],
@@ -245,9 +249,5 @@ var NAVTREEINDEX287 =
 "std__shared__ptr__MR__ObjectPointsHolder_8java.html":[9,6,2,0,0,1,0,0,1295],
 "std__shared__ptr__MR__ObjectPoints_8java.html":[9,6,2,0,0,1,0,0,1294],
 "std__shared__ptr__MR__ObjectVoxels_8java.html":[9,6,2,0,0,1,0,0,1296],
-"std__shared__ptr__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1284],
-"std__shared__ptr__MR__OpenVdbFloatGrid_8java.html":[9,6,2,0,0,1,0,0,1297],
-"std__shared__ptr__MR__PartialChangeMeshAction_8java.html":[9,6,2,0,0,1,0,0,1298],
-"std__shared__ptr__MR__PartialChangeMeshDataAction_8java.html":[9,6,2,0,0,1,0,0,1299],
-"std__shared__ptr__MR__PartialChangeMeshPointsAction_8java.html":[9,6,2,0,0,1,0,0,1300]
+"std__shared__ptr__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1284]
 };

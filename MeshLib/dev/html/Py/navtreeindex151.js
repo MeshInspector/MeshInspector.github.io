@@ -1,5 +1,11 @@
 var NAVTREEINDEX151 =
 {
+"classmrmeshpy_1_1Matrix4i64.html#a8f47eeb29b24de476e483b822c2b64ba":[9,1,1,0,1,1867,4],
+"classmrmeshpy_1_1Matrix4i64.html#a9b32b6104837fa278726c14103203fa9":[9,1,0,0,2,1867,22],
+"classmrmeshpy_1_1Matrix4i64.html#a9b32b6104837fa278726c14103203fa9":[9,1,1,0,1,1867,22],
+"classmrmeshpy_1_1Matrix4i64.html#aaa8c2a1b6d103598abf2577be870035c":[9,1,0,0,2,1867,11],
+"classmrmeshpy_1_1Matrix4i64.html#aaa8c2a1b6d103598abf2577be870035c":[9,1,1,0,1,1867,11],
+"classmrmeshpy_1_1Matrix4i64.html#ab7628b862263489badf2649828e17c7f":[9,1,0,0,2,1867,10],
 "classmrmeshpy_1_1Matrix4i64.html#ab7628b862263489badf2649828e17c7f":[9,1,1,0,1,1867,10],
 "classmrmeshpy_1_1Matrix4i64.html#ab8edb003e855877827715cba4284d88c":[9,1,0,0,2,1867,23],
 "classmrmeshpy_1_1Matrix4i64.html#ab8edb003e855877827715cba4284d88c":[9,1,1,0,1,1867,23],
@@ -243,11 +249,5 @@ var NAVTREEINDEX151 =
 "classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#a5c62d9b634d28e438ada61779ea2edba":[9,1,1,0,1,1875,4,4],
 "classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#ab9a292b430e4d53c2c3b3b0f62cc158e":[9,1,0,0,2,1875,4,1],
 "classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#ab9a292b430e4d53c2c3b3b0f62cc158e":[9,1,1,0,1,1875,4,1],
-"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#aca2528bfb4925e5cfedfc7f21213bb93":[9,1,0,0,2,1875,4,2],
-"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#aca2528bfb4925e5cfedfc7f21213bb93":[9,1,1,0,1,1875,4,2],
-"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#acba92993b0d4bfbe9e524c02131f42a3":[9,1,0,0,2,1875,4,3],
-"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#acba92993b0d4bfbe9e524c02131f42a3":[9,1,1,0,1,1875,4,3],
-"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#af3243e871c3797ff8653aa817476cc6e":[9,1,0,0,2,1875,4,0],
-"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#af3243e871c3797ff8653aa817476cc6e":[9,1,1,0,1,1875,4,0],
-"classmrmeshpy_1_1MeshBuilder_1_1ConstUniteCloseParams.html":[9,1,0,0,2,1875,5]
+"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#aca2528bfb4925e5cfedfc7f21213bb93":[9,1,0,0,2,1875,4,2]
 };

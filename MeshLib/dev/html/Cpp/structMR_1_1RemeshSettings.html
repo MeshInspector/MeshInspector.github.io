@@ -415,7 +415,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen </p>
+<p>the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen; the elimination keeps the estimated surface deviation below targetEdgeLen / 2, so regions curved tighter than about targetEdgeLen / 4 keep more and shorter edges </p>
 
 </div>
 </div>

@@ -1,5 +1,11 @@
 var NAVTREEINDEX191 =
 {
+"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#a8d0dc409ee49c848b6659d9282f36094":[9,5,1,0,0,1,1,6,0],
+"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,5,0,0,0,3,1,7],
+"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,5,1,0,0,1,1,7],
+"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#af6a9bab36a80711c7b60cfdfaa5c2922":[9,5,0,0,0,3,1,7,1],
+"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#af6a9bab36a80711c7b60cfdfaa5c2922":[9,5,1,0,0,1,1,7,1],
+"structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#af784c5f4ab12de84a4079abfa8885782":[9,5,0,0,0,3,1,7,0],
 "structmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#af784c5f4ab12de84a4079abfa8885782":[9,5,1,0,0,1,1,7,0],
 "structmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html":[9,5,0,0,0,3,1,8],
 "structmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html":[9,5,1,0,0,1,1,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX191 =
 "structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a0d14461119c7b779628e9d3cc093aa41":[9,5,1,0,0,4,4,8],
 "structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a1af88abef0be2bc4ae43bd4a3fbc89a6":[9,5,0,0,0,15,4,2],
 "structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a1af88abef0be2bc4ae43bd4a3fbc89a6":[9,5,1,0,0,4,4,2],
-"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a2711336b452321135ca792971cc1befb":[9,5,0,0,0,15,4,6],
-"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a2711336b452321135ca792971cc1befb":[9,5,1,0,0,4,4,6],
-"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a3c910e2bcbafa3de7a0734121ec783a1":[9,5,0,0,0,15,4,14],
-"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a3c910e2bcbafa3de7a0734121ec783a1":[9,5,1,0,0,4,4,14],
-"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a3f6fa8e77c4d2264953e826b05ae8441":[9,5,0,0,0,15,4,13],
-"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a3f6fa8e77c4d2264953e826b05ae8441":[9,5,1,0,0,4,4,13],
-"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a6c57ae14ffa0b7ea33c288e942361879":[9,5,0,0,0,15,4,0]
+"structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html#a2711336b452321135ca792971cc1befb":[9,5,0,0,0,15,4,6]
 };

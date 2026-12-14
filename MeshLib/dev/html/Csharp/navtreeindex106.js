@@ -1,5 +1,7 @@
 var NAVTREEINDEX106 =
 {
+"classMR_1_1ContourToDistanceMapParams.html#a4565543d30c56bde822dc6f34d9fb521":[9,3,0,0,0,1202,12],
+"classMR_1_1ContourToDistanceMapParams.html#a4af2acf3c570e39c3ddc9fccf9e7c009":[9,3,0,0,0,1202,11],
 "classMR_1_1ContourToDistanceMapParams.html#a4ddfbc5d17e30d59bf1d5f0b71e9a267":[9,3,0,0,0,1202,5],
 "classMR_1_1ContourToDistanceMapParams.html#a5a3f206c1b2f9cc19a24210af74a8e77":[9,3,0,0,0,1202,7],
 "classMR_1_1ContourToDistanceMapParams.html#a5eb3471a6b3af5b12f185217fa0489d7":[9,3,0,0,0,1202,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX106 =
 "classMR_1_1Cuda_1_1PointsToMeshProjector.html#a263e55037a7f445f7b9f05a94241789a":[9,3,0,0,0,1211,11,5],
 "classMR_1_1Cuda_1_1PointsToMeshProjector.html#a2f4b72901c08c20ff897d5e159f1707e":[9,3,0,0,0,1211,11,2],
 "classMR_1_1Cuda_1_1PointsToMeshProjector.html#a4352edd884565a055ba8c8b99587e89f":[9,3,0,0,0,1211,11,0],
-"classMR_1_1Cuda_1_1PointsToMeshProjector.html#a4ee5ea6f8afeac1d14ad67782e27c90a":[9,3,0,0,0,1211,11,6],
-"classMR_1_1Cuda_1_1PointsToMeshProjector.html#a815104f321881eb9a84153195b94f856":[9,3,0,0,0,1211,11,7],
-"classMR_1_1Cuda_1_1PointsToMeshProjector.html#a858ac968d4f39307c071fe428a6876b1":[9,3,0,0,0,1211,11,3]
+"classMR_1_1Cuda_1_1PointsToMeshProjector.html#a4ee5ea6f8afeac1d14ad67782e27c90a":[9,3,0,0,0,1211,11,6]
 };

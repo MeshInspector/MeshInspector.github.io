@@ -1,5 +1,11 @@
 var NAVTREEINDEX148 =
 {
+"structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#a93939d231efd158fdcfb8cac9be9d57f":[9,5,1,0,0,1588,2],
+"structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#a9df5adf93c5a07f0b3af4d4cfa997c13":[9,5,0,0,0,1601,12],
+"structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#a9df5adf93c5a07f0b3af4d4cfa997c13":[9,5,1,0,0,1588,12],
+"structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#abbfbe113f34f8fd72a85ce5fc3a33736":[9,5,0,0,0,1601,7],
+"structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#abbfbe113f34f8fd72a85ce5fc3a33736":[9,5,1,0,0,1588,7],
+"structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#ad68c09ea2053038172da9428876784b5":[9,5,0,0,0,1601,3],
 "structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#ad68c09ea2053038172da9428876784b5":[9,5,1,0,0,1588,3],
 "structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#ae3f444dfd5c5d59d0148eac7c1649088":[9,5,0,0,0,1601,1],
 "structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#ae3f444dfd5c5d59d0148eac7c1649088":[9,5,1,0,0,1588,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX148 =
 "structmeshlib_1_1VarEdgeTri.html#a3116c8103d74ab20b132bdc667a7c2a1":[9,5,1,0,0,1600,12],
 "structmeshlib_1_1VarEdgeTri.html#a3ac2a2bb7625a068c346024beb491ae0":[9,5,0,0,0,1613,9],
 "structmeshlib_1_1VarEdgeTri.html#a3ac2a2bb7625a068c346024beb491ae0":[9,5,1,0,0,1600,9],
-"structmeshlib_1_1VarEdgeTri.html#a3ba2a11cbf482f1543219592bb55b1ec":[9,5,0,0,0,1613,3],
-"structmeshlib_1_1VarEdgeTri.html#a3ba2a11cbf482f1543219592bb55b1ec":[9,5,1,0,0,1600,3],
-"structmeshlib_1_1VarEdgeTri.html#a403fe64e27630201fda609cc61dcaf01":[9,5,0,0,0,1613,11],
-"structmeshlib_1_1VarEdgeTri.html#a403fe64e27630201fda609cc61dcaf01":[9,5,1,0,0,1600,11],
-"structmeshlib_1_1VarEdgeTri.html#a4cee3d555f66e36fce41fc1729969386":[9,5,0,0,0,1613,4],
-"structmeshlib_1_1VarEdgeTri.html#a4cee3d555f66e36fce41fc1729969386":[9,5,1,0,0,1600,4],
-"structmeshlib_1_1VarEdgeTri.html#a6da9ab855c1570293e5c8388a8445df1":[9,5,0,0,0,1613,13]
+"structmeshlib_1_1VarEdgeTri.html#a3ba2a11cbf482f1543219592bb55b1ec":[9,5,0,0,0,1613,3]
 };

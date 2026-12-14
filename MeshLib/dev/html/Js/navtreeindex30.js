@@ -1,5 +1,6 @@
 var NAVTREEINDEX30 =
 {
+"classDracoSaveOptions.html#a96192f28aec927f3b2dff81f17407eb8":[9,4,1,0,255,20],
 "classDracoSaveOptions.html#aa13af2485a2ea88553c97bad6fbc5359":[9,4,1,0,255,1],
 "classDracoSaveOptions.html#aa40498d72151b9a7ee68bad9acb4dfdf":[9,4,1,0,255,12],
 "classDracoSaveOptions.html#aa9e8ed40f8289d111a1b57a0517ebd3d":[9,4,1,0,255,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX30 =
 "classEdgePathsAStarBuilder.html#a9a08a5c4d5e02f22eba0d462e7bfd2bd":[9,4,1,0,262,4],
 "classEdgePathsAStarBuilder.html#a9afa93c4ba725e7174ce5f74bfd5ac42":[9,4,1,0,262,5],
 "classEdgePathsAStarBuilder.html#a9d62d7ac5ed39b5f45d9412c1818ed41":[9,4,1,0,262,9],
-"classEdgePathsAStarBuilder.html#aa12aa57d469f301895ed7275df4a2fe7":[9,4,1,0,262,7],
-"classEdgePathsAStarBuilder.html#aa30453e86fdf3479b9d77895058f80cb":[9,4,1,0,262,8]
+"classEdgePathsAStarBuilder.html#aa12aa57d469f301895ed7275df4a2fe7":[9,4,1,0,262,7]
 };

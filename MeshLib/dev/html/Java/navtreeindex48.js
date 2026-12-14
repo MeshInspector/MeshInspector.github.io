@@ -1,5 +1,9 @@
 var NAVTREEINDEX48 =
 {
+"classmeshlib_1_1FaceBitSet.html#a03130542f9bb168482bc7e02bd5f1477":[9,6,0,0,0,411,63],
+"classmeshlib_1_1FaceBitSet.html#a03130542f9bb168482bc7e02bd5f1477":[9,6,1,0,0,411,63],
+"classmeshlib_1_1FaceBitSet.html#a03d134eda035e69049744521e302aa55":[9,6,0,0,0,411,18],
+"classmeshlib_1_1FaceBitSet.html#a03d134eda035e69049744521e302aa55":[9,6,1,0,0,411,18],
 "classmeshlib_1_1FaceBitSet.html#a0c4a38e25718bb9b26828402dde239c0":[9,6,0,0,0,411,58],
 "classmeshlib_1_1FaceBitSet.html#a0c4a38e25718bb9b26828402dde239c0":[9,6,1,0,0,411,58],
 "classmeshlib_1_1FaceBitSet.html#a0c50b996d42fe1403bb4a244eda691ff":[9,6,0,0,0,411,53],
@@ -245,9 +249,5 @@ var NAVTREEINDEX48 =
 "classmeshlib_1_1FaceColors.html#af75a65343ee38d10070627b0a767e3f4":[9,6,0,0,0,414,31],
 "classmeshlib_1_1FaceColors.html#af75a65343ee38d10070627b0a767e3f4":[9,6,1,0,0,414,31],
 "classmeshlib_1_1FaceColors.html#afe1833c25be9aa3d458a38a3713531e3":[9,6,0,0,0,414,35],
-"classmeshlib_1_1FaceColors.html#afe1833c25be9aa3d458a38a3713531e3":[9,6,1,0,0,414,35],
-"classmeshlib_1_1FaceDistancesSettings.html":[9,6,0,0,0,415],
-"classmeshlib_1_1FaceDistancesSettings.html":[9,6,1,0,0,415],
-"classmeshlib_1_1FaceDistancesSettings.html#a27f79f74b092559b5a208dde2ec1ed51":[9,6,0,0,0,415,7],
-"classmeshlib_1_1FaceDistancesSettings.html#a27f79f74b092559b5a208dde2ec1ed51":[9,6,1,0,0,415,7]
+"classmeshlib_1_1FaceColors.html#afe1833c25be9aa3d458a38a3713531e3":[9,6,1,0,0,414,35]
 };

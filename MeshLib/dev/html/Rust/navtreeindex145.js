@@ -1,5 +1,11 @@
 var NAVTREEINDEX145 =
 {
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a3d4713355f74fa8b2d249f86a69ea470":[9,5,1,0,0,1573,23],
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a4260c020531b018d3fc24e7bfe75ce95":[9,5,0,0,0,1586,54],
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a4260c020531b018d3fc24e7bfe75ce95":[9,5,1,0,0,1573,54],
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a45b9cc6167689dab31b2e97f7fa6830e":[9,5,0,0,0,1586,14],
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a45b9cc6167689dab31b2e97f7fa6830e":[9,5,1,0,0,1573,14],
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a48dec3a6f3009b0d6e1ba71c4fd2c063":[9,5,0,0,0,1586,13],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a48dec3a6f3009b0d6e1ba71c4fd2c063":[9,5,1,0,0,1573,13],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a4b63de53639e9acba43c41aced350a31":[9,5,0,0,0,1586,22],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a4b63de53639e9acba43c41aced350a31":[9,5,1,0,0,1573,22],
@@ -243,11 +249,5 @@ var NAVTREEINDEX145 =
 "structmeshlib_1_1UndirectedEdgeBMap.html#ae4a6f5b7110fc93ad38cee32bb4a62cd":[9,5,1,0,0,1578,5],
 "structmeshlib_1_1UndirectedEdgeBMap.html#aeaebdf9cd5017f7a9484057bca155d6d":[9,5,0,0,0,1591,1],
 "structmeshlib_1_1UndirectedEdgeBMap.html#aeaebdf9cd5017f7a9484057bca155d6d":[9,5,1,0,0,1578,1],
-"structmeshlib_1_1UndirectedEdgeBMap.html#af5bd4d367e51c0e1a93aa45a7ec9d620":[9,5,0,0,0,1591,6],
-"structmeshlib_1_1UndirectedEdgeBMap.html#af5bd4d367e51c0e1a93aa45a7ec9d620":[9,5,1,0,0,1578,6],
-"structmeshlib_1_1UndirectedEdgeBitSet.html":[9,5,0,0,0,1590],
-"structmeshlib_1_1UndirectedEdgeBitSet.html":[9,5,1,0,0,1577],
-"structmeshlib_1_1UndirectedEdgeBitSet.html#a01c58ccf389ad9f12683ffd495a3663c":[9,5,0,0,0,1590,9],
-"structmeshlib_1_1UndirectedEdgeBitSet.html#a01c58ccf389ad9f12683ffd495a3663c":[9,5,1,0,0,1577,9],
-"structmeshlib_1_1UndirectedEdgeBitSet.html#a050af2caf83050986365fd4750d2c541":[9,5,0,0,0,1590,60]
+"structmeshlib_1_1UndirectedEdgeBMap.html#af5bd4d367e51c0e1a93aa45a7ec9d620":[9,5,0,0,0,1591,6]
 };

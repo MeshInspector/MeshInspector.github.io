@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"classPolylineProjectionWithOffsetResult3.html":[9,4,1,0,743],
 "classPolylineProjectionWithOffsetResult3.html#a048742143edc5a3dbc5ccdeeed9f40b1":[9,4,1,0,743,0],
 "classPolylineProjectionWithOffsetResult3.html#a0aa6706bb29adebe3e21a52b7ca8dd67":[9,4,1,0,743,4],
 "classPolylineProjectionWithOffsetResult3.html#a2b8d8f456e7fdc850646ba04dc3847fe":[9,4,1,0,743,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "classPositionedText.html#a933691280c9cfb26cfeb314a0d0d0f85":[9,4,1,0,767,3],
 "classPositionedText.html#aa73cdf9756ae53f6f26e65904fe12172":[9,4,1,0,767,1],
 "classPositionedText.html#acf27f233511198135e8f9f930d439fe3":[9,4,1,0,767,7],
-"classPositionedText.html#ae6193b939e010ae5bbbd6fc604ef1161":[9,4,1,0,767,4],
-"classPositionedText.html#af37d20d72efae8106ca1c4896e34ff95":[9,4,1,0,767,5]
+"classPositionedText.html#ae6193b939e010ae5bbbd6fc604ef1161":[9,4,1,0,767,4]
 };

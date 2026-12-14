@@ -1,5 +1,8 @@
 var NAVTREEINDEX140 =
 {
+"classMR_1_1RemeshSettings.html#a1e54e7c58f6a61255a7ce70d49fe62dc":[9,3,0,0,0,1719,8],
+"classMR_1_1RemeshSettings.html#a29dd5f95d7806750d40e89020792465a":[9,3,0,0,0,1719,7],
+"classMR_1_1RemeshSettings.html#a4988f45d0845680c492db7a1ab546f7f":[9,3,0,0,0,1719,15],
 "classMR_1_1RemeshSettings.html#a4a6b57a51515f6901d862d9de703f739":[9,3,0,0,0,1719,22],
 "classMR_1_1RemeshSettings.html#a4f2c8225746fce47bdebd0ffd0182f28":[9,3,0,0,0,1719,20],
 "classMR_1_1RemeshSettings.html#a4f4cd661547e1581808c4ed8b7e79192":[9,3,0,0,0,1719,17],
@@ -246,8 +249,5 @@ var NAVTREEINDEX140 =
 "classMR_1_1SegmPointf.html#a9cd1fcf1878d6daeda23d7e2c5870323":[9,3,0,0,0,1738,4],
 "classMR_1_1SegmPointf.html#aaa814d1b0c9279af10a35e4e1bd5bfe5":[9,3,0,0,0,1738,7],
 "classMR_1_1SegmPointf.html#ae4ed9cb284cee2c143d002de2b00b178":[9,3,0,0,0,1738,6],
-"classMR_1_1SegmPointf.html#af85f0e8bf729561fa0d2691a93a576ce":[9,3,0,0,0,1738,1],
-"classMR_1_1SegmentSegmentIntersectResult.html":[9,3,0,0,0,1736],
-"classMR_1_1SegmentSegmentIntersectResult.html#a037e445b43a25df4786ae917027ab074":[9,3,0,0,0,1736,1],
-"classMR_1_1SegmentSegmentIntersectResult.html#a0ff2a0a9a2026cf4b2672b703114087e":[9,3,0,0,0,1736,2]
+"classMR_1_1SegmPointf.html#af85f0e8bf729561fa0d2691a93a576ce":[9,3,0,0,0,1738,1]
 };

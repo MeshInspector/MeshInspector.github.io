@@ -1,5 +1,11 @@
 var NAVTREEINDEX143 =
 {
+"structmeshlib_1_1TriTriDistanceResult__double.html#a9994b29b25d90acff1f9cfa758b1afa5":[9,5,1,0,0,1565,19],
+"structmeshlib_1_1TriTriDistanceResult__double.html#aa15acbff2a8491c245dafcec1bda30be":[9,5,0,0,0,1578,16],
+"structmeshlib_1_1TriTriDistanceResult__double.html#aa15acbff2a8491c245dafcec1bda30be":[9,5,1,0,0,1565,16],
+"structmeshlib_1_1TriTriDistanceResult__double.html#aaa26d4864f127fdf727775c1ee170f2c":[9,5,0,0,0,1578,14],
+"structmeshlib_1_1TriTriDistanceResult__double.html#aaa26d4864f127fdf727775c1ee170f2c":[9,5,1,0,0,1565,14],
+"structmeshlib_1_1TriTriDistanceResult__double.html#abb2ef7d1f47bc7814ea03535721a456a":[9,5,0,0,0,1578,9],
 "structmeshlib_1_1TriTriDistanceResult__double.html#abb2ef7d1f47bc7814ea03535721a456a":[9,5,1,0,0,1565,9],
 "structmeshlib_1_1TriTriDistanceResult__double.html#ada5d2b62a5367d61e8bdbe0f359f1728":[9,5,0,0,0,1578,13],
 "structmeshlib_1_1TriTriDistanceResult__double.html#ada5d2b62a5367d61e8bdbe0f359f1728":[9,5,1,0,0,1565,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX143 =
 "structmeshlib_1_1TrimOptionalOutput.html#a99142a644e40ea78f9933c40aa84ccde":[9,5,1,0,0,1559,15],
 "structmeshlib_1_1TrimOptionalOutput.html#aa7c99f333540bbdad75e7df2da0d2b95":[9,5,0,0,0,1572,4],
 "structmeshlib_1_1TrimOptionalOutput.html#aa7c99f333540bbdad75e7df2da0d2b95":[9,5,1,0,0,1559,4],
-"structmeshlib_1_1TrimOptionalOutput.html#aa9b40f9ed66ff11cd5d40a5dae186c54":[9,5,0,0,0,1572,5],
-"structmeshlib_1_1TrimOptionalOutput.html#aa9b40f9ed66ff11cd5d40a5dae186c54":[9,5,1,0,0,1559,5],
-"structmeshlib_1_1TrimOptionalOutput.html#ab79dd6a6c2104e5dcd7d69f73e01287c":[9,5,0,0,0,1572,13],
-"structmeshlib_1_1TrimOptionalOutput.html#ab79dd6a6c2104e5dcd7d69f73e01287c":[9,5,1,0,0,1559,13],
-"structmeshlib_1_1TrimOptionalOutput.html#ad5978e90b558fa476a15366093945581":[9,5,0,0,0,1572,18],
-"structmeshlib_1_1TrimOptionalOutput.html#ad5978e90b558fa476a15366093945581":[9,5,1,0,0,1559,18],
-"structmeshlib_1_1TrimOptionalOutput.html#ad60dba001f5b8c294c5aedf58baf815b":[9,5,0,0,0,1572,14]
+"structmeshlib_1_1TrimOptionalOutput.html#aa9b40f9ed66ff11cd5d40a5dae186c54":[9,5,0,0,0,1572,5]
 };

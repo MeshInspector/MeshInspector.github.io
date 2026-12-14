@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"classEdges.html#aaa04902a9239e809edc613c3b1c2a507":[9,4,1,0,270,14],
 "classEdges.html#aab21d1d2679f771d6c3b2420b2424b29":[9,4,1,0,270,19],
 "classEdges.html#aae0b6217a1b9e7763af997006479264d":[9,4,1,0,270,8],
 "classEdges.html#aba784683d018e21fcab2e8e5f22861ad":[9,4,1,0,270,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "classFaceColors.html#a9f9bf318a1d291daf790fe08a7545894":[9,4,1,0,366,27],
 "classFaceColors.html#a9fc4147b08107dbd97d8e471adca7a8d":[9,4,1,0,366,36],
 "classFaceColors.html#aa47e8fc0f0a78f7b7065c0e40e0e59b0":[9,4,1,0,366,7],
-"classFaceColors.html#aa8bd1872813acc7cd9d70db97896c3cb":[9,4,1,0,366,38],
-"classFaceColors.html#aac7d0e7893b699b601f32d44af9e54e8":[9,4,1,0,366,11]
+"classFaceColors.html#aa8bd1872813acc7cd9d70db97896c3cb":[9,4,1,0,366,38]
 };

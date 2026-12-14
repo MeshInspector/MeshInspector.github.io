@@ -1,5 +1,8 @@
 var NAVTREEINDEX98 =
 {
+"MRPositionVertsSmoothly_8h.html#a18dea15cc30907269f084bed0af12831":[9,2,2,0,0,0,0,1,306,56],
+"MRPositionVertsSmoothly_8h.html#a21442c1ce5a378c8d4d3b69760b05d3a":[9,2,2,0,0,0,0,1,306,3],
+"MRPositionVertsSmoothly_8h.html#a2794542fd7d28b913af0694a0b881d81":[9,2,2,0,0,0,0,1,306,61],
 "MRPositionVertsSmoothly_8h.html#a295aacec501e7d627ea75dd3d54d93a2":[9,2,2,0,0,0,0,1,306,97],
 "MRPositionVertsSmoothly_8h.html#a29767e810aa0cb57d3b79e4aefbb8d7a":[9,2,2,0,0,0,0,1,306,6],
 "MRPositionVertsSmoothly_8h.html#a2b92f2499d65c80aa0e0f6338f4f4f16":[9,2,2,0,0,0,0,1,306,58],
@@ -246,8 +249,5 @@ var NAVTREEINDEX98 =
 "MRPrecisePredicates2_8h.html#ad04819661f2ef5d57d252286e0765860":[9,2,2,0,0,0,0,1,308,70],
 "MRPrecisePredicates2_8h.html#ad41c5cdf7ceec874d09771c352d00dc1":[9,2,2,0,0,0,0,1,308,86],
 "MRPrecisePredicates2_8h.html#ad63c778afe08c94fb6c57d18a96ac383":[9,2,2,0,0,0,0,1,308,67],
-"MRPrecisePredicates2_8h.html#ad83f4bd93cc9a0a0e8cb56635740c910":[9,2,2,0,0,0,0,1,308,93],
-"MRPrecisePredicates2_8h.html#adc590f8e9ac75a55cc583a9bc13bcd52":[9,2,2,0,0,0,0,1,308,97],
-"MRPrecisePredicates2_8h.html#adc69b051e54722540ca70a43b415e3d4":[9,2,2,0,0,0,0,1,308,50],
-"MRPrecisePredicates2_8h.html#adde8a70b7bdba5443497ae12880b91ec":[9,2,2,0,0,0,0,1,308,59]
+"MRPrecisePredicates2_8h.html#ad83f4bd93cc9a0a0e8cb56635740c910":[9,2,2,0,0,0,0,1,308,93]
 };

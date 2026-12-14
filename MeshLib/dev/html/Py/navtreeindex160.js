@@ -1,5 +1,11 @@
 var NAVTREEINDEX160 =
 {
+"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingCorner.html#aced196b129a3695d5a459d07c981532d":[9,1,1,0,1,1938,3,1],
+"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html":[9,1,0,0,2,1938,4],
+"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html":[9,1,1,0,1,1938,4],
+"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html#a3daf1586a3e0e19764d0b8cad87b6953":[9,1,0,0,2,1938,4,1],
+"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html#a3daf1586a3e0e19764d0b8cad87b6953":[9,1,1,0,1,1938,4,1],
+"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html#a5711d0b95957acbb5d37c01a6f966f01":[9,1,0,0,2,1938,4,2],
 "classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html#a5711d0b95957acbb5d37c01a6f966f01":[9,1,1,0,1,1938,4,2],
 "classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html#a5f758f6579d569339b1a98cce7fc2b31":[9,1,0,0,2,1938,4,0],
 "classmrmeshpy_1_1Nesting_1_1ConstBoxNestingOptions.html#a5f758f6579d569339b1a98cce7fc2b31":[9,1,1,0,1,1938,4,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX160 =
 "classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#ae84ab341ad0706bf89d7d0d03b807bba":[9,1,1,0,1,1938,20,7],
 "classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#aefd401b7381e5702bf33327e28e662b9":[9,1,0,0,2,1938,20,4],
 "classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#aefd401b7381e5702bf33327e28e662b9":[9,1,1,0,1,1938,20,4],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#af858d12513ea9342d47afdb8cd640b49":[9,1,0,0,2,1938,20,6],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#af858d12513ea9342d47afdb8cd640b49":[9,1,1,0,1,1938,20,6],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyParams.html":[9,1,0,0,2,1938,21],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyParams.html":[9,1,1,0,1,1938,21],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyParams.html#a27dee5a8f2e6bb42bbd9e7244d5e5f65":[9,1,0,0,2,1938,21,7],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyParams.html#a27dee5a8f2e6bb42bbd9e7244d5e5f65":[9,1,1,0,1,1938,21,7],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyParams.html#a281a4d3062e711db67d72cb369fcf92c":[9,1,0,0,2,1938,21,6]
+"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#af858d12513ea9342d47afdb8cd640b49":[9,1,0,0,2,1938,20,6]
 };

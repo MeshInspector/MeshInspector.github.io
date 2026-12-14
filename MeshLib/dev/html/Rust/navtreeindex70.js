@@ -1,5 +1,11 @@
 var NAVTREEINDEX70 =
 {
+"structmeshlib_1_1IntersectionPrecomputes__float.html#aef4bc6f0b96950fe86769cd0f2370c6b":[9,5,0,0,0,526,0],
+"structmeshlib_1_1IntersectionPrecomputes__float.html#aef4bc6f0b96950fe86769cd0f2370c6b":[9,5,1,0,0,513,0],
+"structmeshlib_1_1IntersectionPrecomputes__float.html#af795950456f24f74db0bda04b5c88860":[9,5,0,0,0,526,6],
+"structmeshlib_1_1IntersectionPrecomputes__float.html#af795950456f24f74db0bda04b5c88860":[9,5,1,0,0,513,6],
+"structmeshlib_1_1IntrinsicDeloneSettings.html":[9,5,0,0,0,528],
+"structmeshlib_1_1IntrinsicDeloneSettings.html":[9,5,1,0,0,515],
 "structmeshlib_1_1IntrinsicDeloneSettings.html#a0255e6519670586cd511ae0f4180e728":[9,5,0,0,0,528,8],
 "structmeshlib_1_1IntrinsicDeloneSettings.html#a0255e6519670586cd511ae0f4180e728":[9,5,1,0,0,515,8],
 "structmeshlib_1_1IntrinsicDeloneSettings.html#a049ff9aec7355780cfa806bd19b8fbab":[9,5,0,0,0,528,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX70 =
 "structmeshlib_1_1Line2f.html#a6f6c602023170d7cca795e9ad59c48dd":[9,5,0,0,0,554,1],
 "structmeshlib_1_1Line2f.html#a6f6c602023170d7cca795e9ad59c48dd":[9,5,1,0,0,541,1],
 "structmeshlib_1_1Line2f.html#a9b50c4d343c1302c1ed6c939ecb84a76":[9,5,0,0,0,554,11],
-"structmeshlib_1_1Line2f.html#a9b50c4d343c1302c1ed6c939ecb84a76":[9,5,1,0,0,541,11],
-"structmeshlib_1_1Line2f.html#aa8c7c5511e8a8bd8b967f6da4b757233":[9,5,0,0,0,554,0],
-"structmeshlib_1_1Line2f.html#aa8c7c5511e8a8bd8b967f6da4b757233":[9,5,1,0,0,541,0],
-"structmeshlib_1_1Line2f.html#aad4254d98efd9b743ed262269e7faa80":[9,5,0,0,0,554,12],
-"structmeshlib_1_1Line2f.html#aad4254d98efd9b743ed262269e7faa80":[9,5,1,0,0,541,12],
-"structmeshlib_1_1Line2f.html#ab211d7818874d95b344de811a0c30496":[9,5,0,0,0,554,5],
-"structmeshlib_1_1Line2f.html#ab211d7818874d95b344de811a0c30496":[9,5,1,0,0,541,5]
+"structmeshlib_1_1Line2f.html#a9b50c4d343c1302c1ed6c939ecb84a76":[9,5,1,0,0,541,11]
 };

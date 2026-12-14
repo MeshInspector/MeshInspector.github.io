@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"classmrmeshpy_1_1ConstSceneRootObject.html#ae75f94b4599201f25de60f25b66ec6b1":[9,1,1,0,1,1218,0],
+"classmrmeshpy_1_1ConstSceneRootObject.html#ae97b21fa3a88acffdeba62ad622acf46":[9,1,0,0,2,1218,1],
 "classmrmeshpy_1_1ConstSceneRootObject.html#ae97b21fa3a88acffdeba62ad622acf46":[9,1,1,0,1,1218,1],
 "classmrmeshpy_1_1ConstSceneSettings.html":[9,1,0,0,2,1219],
 "classmrmeshpy_1_1ConstSceneSettings.html":[9,1,1,0,1,1219],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "classmrmeshpy_1_1ConstSimpleBinaryVolume.html#a6bea9c8759a218524c1f89790df9c008":[9,1,1,0,1,1232,0],
 "classmrmeshpy_1_1ConstSimpleBinaryVolume.html#aabd1d62864887f8bb1506318ace7e337":[9,1,0,0,2,1232,4],
 "classmrmeshpy_1_1ConstSimpleBinaryVolume.html#aabd1d62864887f8bb1506318ace7e337":[9,1,1,0,1,1232,4],
-"classmrmeshpy_1_1ConstSimpleBinaryVolume.html#aac3217d0472cd0ab3c2370fcd672d55e":[9,1,0,0,2,1232,2],
-"classmrmeshpy_1_1ConstSimpleBinaryVolume.html#aac3217d0472cd0ab3c2370fcd672d55e":[9,1,1,0,1,1232,2],
-"classmrmeshpy_1_1ConstSimpleSegmentBdData.html":[9,1,0,0,2,1233]
+"classmrmeshpy_1_1ConstSimpleBinaryVolume.html#aac3217d0472cd0ab3c2370fcd672d55e":[9,1,0,0,2,1232,2]
 };

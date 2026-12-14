@@ -1,5 +1,8 @@
 var NAVTREEINDEX147 =
 {
+"classMR_1_1TrivialMetricToPenalty.html#a4733fe60e96fbfac00659287575f5317":[9,3,0,0,0,1842,1],
+"classMR_1_1TrivialMetricToPenalty.html#a4f4f59add88cf4a2cc7b4ba2dc58f65e":[9,3,0,0,0,1842,2],
+"classMR_1_1TrivialMetricToPenalty.html#a5e6a08f363b119daf8bb9b346c38b145":[9,3,0,0,0,1842,3],
 "classMR_1_1TwoLineSegmClosestPoints__Double.html":[9,3,0,0,0,1843],
 "classMR_1_1TwoLineSegmClosestPoints__Double.html#a5094deef402e32037fa85c34de4bf3e0":[9,3,0,0,0,1843,1],
 "classMR_1_1TwoLineSegmClosestPoints__Double.html#a51890143204d14aa4520681bcfbe640e":[9,3,0,0,0,1843,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX147 =
 "classMR_1_1UndirectedEdgeIterator.html#a10332c483375f3dbf7b2c5fbcd8bb93b":[9,3,0,0,0,1854,5],
 "classMR_1_1UndirectedEdgeIterator.html#a168f1a55364f062dd2cd5e122ff6309c":[9,3,0,0,0,1854,4],
 "classMR_1_1UndirectedEdgeIterator.html#a9e1f81ee6baf3189b15421033f6930f1":[9,3,0,0,0,1854,0],
-"classMR_1_1UndirectedEdgeIterator.html#aa86fb3f350eaadcc6f0f76c17e1873ec":[9,3,0,0,0,1854,6],
-"classMR_1_1UndirectedEdgeIterator.html#ad1ac3fd4dcd0948ce2c62ed878e6e15e":[9,3,0,0,0,1854,3],
-"classMR_1_1UndirectedEdgeIterator.html#ad5dbb51bf3442bd4bfef2460c4592be1":[9,3,0,0,0,1854,2],
-"classMR_1_1UndirectedEdgeMap.html":[9,3,0,0,0,1855]
+"classMR_1_1UndirectedEdgeIterator.html#aa86fb3f350eaadcc6f0f76c17e1873ec":[9,3,0,0,0,1854,6]
 };

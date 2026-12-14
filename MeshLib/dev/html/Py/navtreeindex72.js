@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a54fa64eea0f6b630d5ea0ecee4ff5914":[9,1,1,0,1,1324,0],
+"classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a55e7fcbc30488a2abfcd4bac52da0787":[9,1,0,0,2,1324,11],
 "classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a55e7fcbc30488a2abfcd4bac52da0787":[9,1,1,0,1,1324,11],
 "classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a5d4b89359b03d80f8bd78ebf079ea792":[9,1,0,0,2,1324,9],
 "classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a5d4b89359b03d80f8bd78ebf079ea792":[9,1,1,0,1,1324,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "classmrmeshpy_1_1ConstUnorientedTriangle.html#a679b7ed5b3119917c2f2d03fc5ff5366":[9,1,1,0,1,1340,6],
 "classmrmeshpy_1_1ConstUnorientedTriangle.html#aa3c5b480170ae4a57101600653cf3ae0":[9,1,0,0,2,1340,5],
 "classmrmeshpy_1_1ConstUnorientedTriangle.html#aa3c5b480170ae4a57101600653cf3ae0":[9,1,1,0,1,1340,5],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#af293822eda33d1b341723bf1e4b4b58b":[9,1,0,0,2,1340,3],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#af293822eda33d1b341723bf1e4b4b58b":[9,1,1,0,1,1340,3],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#afd6833d4af86edda9865a0d31beecea2":[9,1,0,0,2,1340,0]
+"classmrmeshpy_1_1ConstUnorientedTriangle.html#af293822eda33d1b341723bf1e4b4b58b":[9,1,0,0,2,1340,3]
 };

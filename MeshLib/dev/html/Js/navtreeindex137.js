@@ -1,5 +1,6 @@
 var NAVTREEINDEX137 =
 {
+"classstd__vector__MR__VertBitSet.html#aa76a5857b132d0c594409932fec5966b":[9,4,1,0,1325,10],
 "classstd__vector__MR__VertBitSet.html#aa86769b76126406001ffe39eac03b325":[9,4,1,0,1325,12],
 "classstd__vector__MR__VertBitSet.html#aaccffd20b27216d1ff6eca653dcb4e17":[9,4,1,0,1325,3],
 "classstd__vector__MR__VertBitSet.html#ac75a6fd38127e683b90625d1dbb3a280":[9,4,1,0,1325,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX137 =
 "classstd__vector__MR__WeightedShell__ParametersRegions__Region.html#a7ec6a5cd6cd77b35223193dffb96a1c7":[9,4,1,0,1335,11],
 "classstd__vector__MR__WeightedShell__ParametersRegions__Region.html#a86129f9fad7d5be949cfb3d6d39ef2dc":[9,4,1,0,1335,5],
 "classstd__vector__MR__WeightedShell__ParametersRegions__Region.html#a872da51fae60ddce2437dbe89b1aab71":[9,4,1,0,1335,13],
-"classstd__vector__MR__WeightedShell__ParametersRegions__Region.html#a8893fb2ff4eefc8ad6688b3687f361dd":[9,4,1,0,1335,14],
-"classstd__vector__MR__WeightedShell__ParametersRegions__Region.html#a8c9045d0dcb4bf7a7b9715e559ac3caa":[9,4,1,0,1335,19]
+"classstd__vector__MR__WeightedShell__ParametersRegions__Region.html#a8893fb2ff4eefc8ad6688b3687f361dd":[9,4,1,0,1335,14]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX123 =
 {
+"classstd__shared__ptr__MR__SphereObject.html#ac6ef41c694a74d45ee536d12999a51e7":[9,4,1,0,1169,0],
 "classstd__shared__ptr__MR__SphereObject.html#aeb9dae79ea2b938c3c3654e9139b019a":[9,4,1,0,1169,1],
 "classstd__shared__ptr__MR__VersatileChangeMeshPointsAction.html":[9,4,1,0,1170],
 "classstd__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a2a0542065b689ffaa234f59c6c6aaaa4":[9,4,1,0,1170,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX123 =
 "classstd__variant__MR__FaceMap__phmap__flat__hash__map__MR__FaceId__MR__FaceId__phmap__Hash__MR_b48ad3e3ea373164e028ef048542c23a.html#a8d6130e252710a4c575862e19397e69d":[9,4,1,0,1180,11],
 "classstd__variant__MR__FaceMap__phmap__flat__hash__map__MR__FaceId__MR__FaceId__phmap__Hash__MR_b48ad3e3ea373164e028ef048542c23a.html#a8e7ca74f04402e49ca21aee9b1cd4a68":[9,4,1,0,1180,0],
 "classstd__variant__MR__FaceMap__phmap__flat__hash__map__MR__FaceId__MR__FaceId__phmap__Hash__MR_b48ad3e3ea373164e028ef048542c23a.html#a9e92cf1003832243817f09e97537762c":[9,4,1,0,1180,2],
-"classstd__variant__MR__FaceMap__phmap__flat__hash__map__MR__FaceId__MR__FaceId__phmap__Hash__MR_b48ad3e3ea373164e028ef048542c23a.html#aab7e02029f0da2ddff1342580d3447d5":[9,4,1,0,1180,7],
-"classstd__variant__MR__FaceMap__phmap__flat__hash__map__MR__FaceId__MR__FaceId__phmap__Hash__MR_b48ad3e3ea373164e028ef048542c23a.html#ab7da7a5a1b13d7a4c9d74cae219945da":[9,4,1,0,1180,5]
+"classstd__variant__MR__FaceMap__phmap__flat__hash__map__MR__FaceId__MR__FaceId__phmap__Hash__MR_b48ad3e3ea373164e028ef048542c23a.html#aab7e02029f0da2ddff1342580d3447d5":[9,4,1,0,1180,7]
 };

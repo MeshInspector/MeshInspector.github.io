@@ -1,5 +1,6 @@
 var NAVTREEINDEX62 =
 {
+"classParabolaf.html#a8f4fa1cca342148cec4cd3f420cc38df":[9,4,1,0,700,3],
 "classParabolaf.html#ad1f0754f89645d141d60366de9503f25":[9,4,1,0,700,6],
 "classParabolaf.html#ad60e6aff4fb5ff209163f685a5fb8c7b":[9,4,1,0,700,9],
 "classParabolaf.html#adb2a348ed08da7e40c5961381018328d":[9,4,1,0,700,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX62 =
 "classPlanarTriangulation_1_1TriangulationParameters.html#a5c6a831020b646e666c2c2aa9ae87b83":[9,4,1,0,11,5,4],
 "classPlanarTriangulation_1_1TriangulationParameters.html#a6682f4c9fbd3505937d349c645aa0525":[9,4,0,0,23,5,1],
 "classPlanarTriangulation_1_1TriangulationParameters.html#a6682f4c9fbd3505937d349c645aa0525":[9,4,1,0,11,5,1],
-"classPlanarTriangulation_1_1TriangulationParameters.html#a857cbdfe254d4552604e1a8f2309db41":[9,4,0,0,23,5,5],
-"classPlanarTriangulation_1_1TriangulationParameters.html#a857cbdfe254d4552604e1a8f2309db41":[9,4,1,0,11,5,5]
+"classPlanarTriangulation_1_1TriangulationParameters.html#a857cbdfe254d4552604e1a8f2309db41":[9,4,0,0,23,5,5]
 };

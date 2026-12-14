@@ -1,5 +1,6 @@
 var NAVTREEINDEX101 =
 {
+"classVoxelTraits__std__function__unsigned__char__func__from__const__MR__Vector3i__ref.html":[9,4,1,0,1619],
 "classVoxelTraits__std__function__unsigned__char__func__from__const__MR__Vector3i__ref.html#a3880e386e652cf6dc84199886abfc58d":[9,4,1,0,1619,1],
 "classVoxelTraits__std__function__unsigned__char__func__from__const__MR__Vector3i__ref.html#abb2167f706b09f925d2bde37c4b6d65c":[9,4,1,0,1619,0],
 "classVoxelTraits__std__function__unsigned__char__func__from__const__MR__Vector3i__ref.html#ac551a3819dbe2dcf0f3366f9fa1ec470":[9,4,1,0,1619,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX101 =
 "classWeightedShell_1_1ParametersBase.html#a9afe9825568f5ce2a4b7d8c212f07e0e":[9,4,1,0,21,1,1],
 "classWeightedShell_1_1ParametersBase.html#ae595c1f39a62d545d22d215023f163be":[9,4,0,0,36,1,2],
 "classWeightedShell_1_1ParametersBase.html#ae595c1f39a62d545d22d215023f163be":[9,4,1,0,21,1,2],
-"classWeightedShell_1_1ParametersMetric.html":[9,4,0,0,36,2],
-"classWeightedShell_1_1ParametersMetric.html":[9,4,1,0,21,2]
+"classWeightedShell_1_1ParametersMetric.html":[9,4,0,0,36,2]
 };

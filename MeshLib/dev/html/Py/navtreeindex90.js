@@ -1,5 +1,7 @@
 var NAVTREEINDEX90 =
 {
+"classmrmeshpy_1_1ConstVisualObject.html#a7c0b771fcb785bc5d3b7f7e8561daac2":[9,1,1,0,1,1465,12],
+"classmrmeshpy_1_1ConstVisualObject.html#a84967bba393d9ea1b4252ecf9a404b2a":[9,1,0,0,2,1465,23],
 "classmrmeshpy_1_1ConstVisualObject.html#a84967bba393d9ea1b4252ecf9a404b2a":[9,1,1,0,1,1465,23],
 "classmrmeshpy_1_1ConstVisualObject.html#a8fad6f6bfeda196e4a1189cf13383373":[9,1,0,0,2,1465,2],
 "classmrmeshpy_1_1ConstVisualObject.html#a8fad6f6bfeda196e4a1189cf13383373":[9,1,1,0,1,1465,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX90 =
 "classmrmeshpy_1_1ConstVoxelTraits__FloatGrid.html#a441bd1811b8fb558748e95a720180a68":[9,1,1,0,1,1483,0],
 "classmrmeshpy_1_1ConstVoxelTraits__Vector__unsigned__short__VoxelId.html":[9,1,0,0,2,1486],
 "classmrmeshpy_1_1ConstVoxelTraits__Vector__unsigned__short__VoxelId.html":[9,1,1,0,1,1486],
-"classmrmeshpy_1_1ConstVoxelTraits__Vector__unsigned__short__VoxelId.html#a9cdfba63dd21d95b7ffd1808776366fc":[9,1,0,0,2,1486,0],
-"classmrmeshpy_1_1ConstVoxelTraits__Vector__unsigned__short__VoxelId.html#a9cdfba63dd21d95b7ffd1808776366fc":[9,1,1,0,1,1486,0],
-"classmrmeshpy_1_1ConstVoxelTraits__VoxelBitSet.html":[9,1,0,0,2,1487]
+"classmrmeshpy_1_1ConstVoxelTraits__Vector__unsigned__short__VoxelId.html#a9cdfba63dd21d95b7ffd1808776366fc":[9,1,0,0,2,1486,0]
 };

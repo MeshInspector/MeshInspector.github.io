@@ -1,5 +1,8 @@
 var NAVTREEINDEX96 =
 {
+"MRPolylineDecimate_8h.html#ad296663c6f6427842e4aa91626fca8c9":[9,2,2,0,0,0,0,1,298,66],
+"MRPolylineDecimate_8h.html#ad4cfd0c7fdb3969db265fe2ae7e765d2":[9,2,2,0,0,0,0,1,298,48],
+"MRPolylineDecimate_8h.html#adbe37882d244f57e7a22f8912c651548":[9,2,2,0,0,0,0,1,298,88],
 "MRPolylineDecimate_8h.html#add8034c714617445577ec358b1708f2b":[9,2,2,0,0,0,0,1,298,69],
 "MRPolylineDecimate_8h.html#ae072557a407d48a81c5e61f418e7db91":[9,2,2,0,0,0,0,1,298,16],
 "MRPolylineDecimate_8h.html#ae4dec180168cf6481f21ed3e8ac33f02":[9,2,2,0,0,0,0,1,298,65],
@@ -246,8 +249,5 @@ var NAVTREEINDEX96 =
 "MRPolylineToVoxels_8h.html#aa171f52da2fbebc64933488d747ccc99":[9,2,2,0,0,0,0,4,19,38],
 "MRPolylineToVoxels_8h.html#aaf4787c0588bd02ad39570a060d08f32":[9,2,2,0,0,0,0,4,19,6],
 "MRPolylineToVoxels_8h.html#aaff1b07181e60562dfd708792296f217":[9,2,2,0,0,0,0,4,19,22],
-"MRPolylineToVoxels_8h.html#ab18988229b3cee667bdd2c184fd0bcbf":[9,2,2,0,0,0,0,4,19,4],
-"MRPolylineToVoxels_8h.html#ab1fed7db36db331ff78df4785d5c770c":[9,2,2,0,0,0,0,4,19,8],
-"MRPolylineToVoxels_8h.html#ab8ec1bb711b1959add86c9f6d4651e2c":[9,2,2,0,0,0,0,4,19,14],
-"MRPolylineToVoxels_8h.html#ac3188559d0692634b6fb53a992ee1ed1":[9,2,2,0,0,0,0,4,19,7]
+"MRPolylineToVoxels_8h.html#ab18988229b3cee667bdd2c184fd0bcbf":[9,2,2,0,0,0,0,4,19,4]
 };

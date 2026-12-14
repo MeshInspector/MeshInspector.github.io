@@ -1,5 +1,11 @@
 var NAVTREEINDEX128 =
 {
+"structmeshlib_1_1SegmPointf.html#af43d0f1a461cf925dca6df07ee0a50e6":[9,5,1,0,0,920,1],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html":[9,5,0,0,0,931],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html":[9,5,1,0,0,918],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a0a7af01dfc89556aa50dd804831ff42c":[9,5,0,0,0,931,6],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a0a7af01dfc89556aa50dd804831ff42c":[9,5,1,0,0,918,6],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a22176680192f3f3fe6c8292c51cd63c2":[9,5,0,0,0,931,2],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#a22176680192f3f3fe6c8292c51cd63c2":[9,5,1,0,0,918,2],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#a2296e1e7584b6970d8008d97fb90abd3":[9,5,0,0,0,931,4],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#a2296e1e7584b6970d8008d97fb90abd3":[9,5,1,0,0,918,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX128 =
 "structmeshlib_1_1SharpOffsetParameters.html#a57136ed87daface166d97a92fa48b6b8":[9,5,1,0,0,936,24],
 "structmeshlib_1_1SharpOffsetParameters.html#a5930f5666840cab8d0d153456a3234db":[9,5,0,0,0,949,32],
 "structmeshlib_1_1SharpOffsetParameters.html#a5930f5666840cab8d0d153456a3234db":[9,5,1,0,0,936,32],
-"structmeshlib_1_1SharpOffsetParameters.html#a5debbe2be3d424b2b825da4783687bdc":[9,5,0,0,0,949,2],
-"structmeshlib_1_1SharpOffsetParameters.html#a5debbe2be3d424b2b825da4783687bdc":[9,5,1,0,0,936,2],
-"structmeshlib_1_1SharpOffsetParameters.html#a61b1e972779e797b152bc0d95205b9cc":[9,5,0,0,0,949,18],
-"structmeshlib_1_1SharpOffsetParameters.html#a61b1e972779e797b152bc0d95205b9cc":[9,5,1,0,0,936,18],
-"structmeshlib_1_1SharpOffsetParameters.html#a66733f5d0819cdd7bd1a645f76702fba":[9,5,0,0,0,949,31],
-"structmeshlib_1_1SharpOffsetParameters.html#a66733f5d0819cdd7bd1a645f76702fba":[9,5,1,0,0,936,31],
-"structmeshlib_1_1SharpOffsetParameters.html#a6c760f20fd5cc11de781b700a69e8ca4":[9,5,0,0,0,949,38]
+"structmeshlib_1_1SharpOffsetParameters.html#a5debbe2be3d424b2b825da4783687bdc":[9,5,0,0,0,949,2]
 };

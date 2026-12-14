@@ -1,5 +1,7 @@
 var NAVTREEINDEX34 =
 {
+"classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af16789df5c0b4f54412d901a8ef9c037":[9,1,1,0,1,823,3],
+"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html":[9,1,0,0,2,824],
 "classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html":[9,1,1,0,1,824],
 "classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html#a2083bcd0ada39f6324662e288081345f":[9,1,0,0,2,824,3],
 "classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html#a2083bcd0ada39f6324662e288081345f":[9,1,1,0,1,824,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX34 =
 "classmrmeshpy_1_1ConstGcodeProcessor_1_1BaseAction__Vector2f.html#a413befa4ee28b9cb9ab1b4aa078b9b43":[9,1,1,0,1,837,0,3],
 "classmrmeshpy_1_1ConstGcodeProcessor_1_1BaseAction__Vector2f.html#a6f2650bebef6c8d9441688e44a7bb6c6":[9,1,0,0,2,837,0,0],
 "classmrmeshpy_1_1ConstGcodeProcessor_1_1BaseAction__Vector2f.html#a6f2650bebef6c8d9441688e44a7bb6c6":[9,1,1,0,1,837,0,0],
-"classmrmeshpy_1_1ConstGcodeProcessor_1_1BaseAction__Vector2f.html#a842aaae7b21ceb19e9558b057c0fdb40":[9,1,0,0,2,837,0,7],
-"classmrmeshpy_1_1ConstGcodeProcessor_1_1BaseAction__Vector2f.html#a842aaae7b21ceb19e9558b057c0fdb40":[9,1,1,0,1,837,0,7],
-"classmrmeshpy_1_1ConstGcodeProcessor_1_1BaseAction__Vector2f.html#a8c93c4ff2f6d349f9c3a3ebf0aaba027":[9,1,0,0,2,837,0,4]
+"classmrmeshpy_1_1ConstGcodeProcessor_1_1BaseAction__Vector2f.html#a842aaae7b21ceb19e9558b057c0fdb40":[9,1,0,0,2,837,0,7]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX146 =
 {
+"classmeshlib_1_1TwoLineSegmClosestPoints__float.html#ac9c709d6df2a8e0c7a26b7f1dd6fcad6":[9,6,0,0,0,1596,10],
+"classmeshlib_1_1TwoLineSegmClosestPoints__float.html#ac9c709d6df2a8e0c7a26b7f1dd6fcad6":[9,6,1,0,0,1596,10],
+"classmeshlib_1_1TwoLineSegmClosestPoints__float.html#acd5055c26693011d8f1023e6e9217bca":[9,6,0,0,0,1596,5],
+"classmeshlib_1_1TwoLineSegmClosestPoints__float.html#acd5055c26693011d8f1023e6e9217bca":[9,6,1,0,0,1596,5],
 "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html":[9,6,0,0,0,1597],
 "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html":[9,6,1,0,0,1597],
 "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a091039783d3f463ac4768ffb5c5b2ea5":[9,6,0,0,0,1597,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX146 =
 "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#ab1f6ca4dc68826f169326f0ce4710849":[9,6,0,0,0,1598,15],
 "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#ab1f6ca4dc68826f169326f0ce4710849":[9,6,1,0,0,1598,15],
 "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#ab33806596ace15533a5f66d1a11a6d1a":[9,6,0,0,0,1598,13],
-"classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#ab33806596ace15533a5f66d1a11a6d1a":[9,6,1,0,0,1598,13],
-"classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#abd2ae898ba3d5d7c42c121740ba43d86":[9,6,0,0,0,1598,0],
-"classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#abd2ae898ba3d5d7c42c121740ba43d86":[9,6,1,0,0,1598,0],
-"classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#abd7b3be73d7ae867c6095b1e04483ecb":[9,6,0,0,0,1598,43],
-"classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#abd7b3be73d7ae867c6095b1e04483ecb":[9,6,1,0,0,1598,43]
+"classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#ab33806596ace15533a5f66d1a11a6d1a":[9,6,1,0,0,1598,13]
 };

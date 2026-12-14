@@ -1,5 +1,9 @@
 var NAVTREEINDEX133 =
 {
+"classmeshlib_1_1SlicePlane.html#a3067a42e88abe4f3c843243eac1a6099":[9,6,0,0,0,978,2],
+"classmeshlib_1_1SlicePlane.html#a3067a42e88abe4f3c843243eac1a6099":[9,6,1,0,0,978,2],
+"classmeshlib_1_1SlicePlane.html#a52551b8b9ca38a1f2bb65a1d6852d978":[9,6,0,0,0,978,3],
+"classmeshlib_1_1SlicePlane.html#a52551b8b9ca38a1f2bb65a1d6852d978":[9,6,1,0,0,978,3],
 "classmeshlib_1_1SmoothCameraMeshDepthSettings.html":[9,6,0,0,0,979],
 "classmeshlib_1_1SmoothCameraMeshDepthSettings.html":[9,6,1,0,0,979],
 "classmeshlib_1_1SmoothCameraMeshDepthSettings.html#a0aa7c889bd33e558d269e7430802a27d":[9,6,0,0,0,979,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX133 =
 "classmeshlib_1_1Sphere3f.html#ac2e4d63c00cc2a79191ab573e119ec46":[9,6,0,0,0,987,9],
 "classmeshlib_1_1Sphere3f.html#ac2e4d63c00cc2a79191ab573e119ec46":[9,6,1,0,0,987,9],
 "classmeshlib_1_1Sphere3f.html#aef8357dddf393cec5d852f18c82b3bfe":[9,6,0,0,0,987,6],
-"classmeshlib_1_1Sphere3f.html#aef8357dddf393cec5d852f18c82b3bfe":[9,6,1,0,0,987,6],
-"classmeshlib_1_1Sphere3f.html#af600f04c42f5b1ccdaa850976566e307":[9,6,0,0,0,987,10],
-"classmeshlib_1_1Sphere3f.html#af600f04c42f5b1ccdaa850976566e307":[9,6,1,0,0,987,10],
-"classmeshlib_1_1SphereObject.html":[9,6,0,0,0,988],
-"classmeshlib_1_1SphereObject.html":[9,6,1,0,0,988]
+"classmeshlib_1_1Sphere3f.html#aef8357dddf393cec5d852f18c82b3bfe":[9,6,1,0,0,987,6]
 };

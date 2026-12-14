@@ -1,5 +1,9 @@
 var NAVTREEINDEX45 =
 {
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#a9ac12e813f20f00e26fc47497835a7e7":[9,6,0,0,0,307,4],
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#a9ac12e813f20f00e26fc47497835a7e7":[9,6,1,0,0,307,4],
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#aadefdcd9887578568b9cb24213611c4c":[9,6,0,0,0,307,1],
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#aadefdcd9887578568b9cb24213611c4c":[9,6,1,0,0,307,1],
 "classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#acbbb1bfc4336834cba5cf56c4211f51d":[9,6,0,0,0,307,9],
 "classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#acbbb1bfc4336834cba5cf56c4211f51d":[9,6,1,0,0,307,9],
 "classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#ada6522873b21559294e8f82f2086e1a7":[9,6,0,0,0,307,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX45 =
 "classmeshlib_1_1EdgeScalars.html#a9528ef9f316d00063ce6c83c5360aaaa":[9,6,0,0,0,314,35],
 "classmeshlib_1_1EdgeScalars.html#a9528ef9f316d00063ce6c83c5360aaaa":[9,6,1,0,0,314,35],
 "classmeshlib_1_1EdgeScalars.html#a954e229a8e890458ff4c9692985ff8f0":[9,6,0,0,0,314,15],
-"classmeshlib_1_1EdgeScalars.html#a954e229a8e890458ff4c9692985ff8f0":[9,6,1,0,0,314,15],
-"classmeshlib_1_1EdgeScalars.html#a9d938ff28e296b1367643803d8e78f2c":[9,6,0,0,0,314,31],
-"classmeshlib_1_1EdgeScalars.html#a9d938ff28e296b1367643803d8e78f2c":[9,6,1,0,0,314,31],
-"classmeshlib_1_1EdgeScalars.html#aa758b546a2a63200f68413a940ff4169":[9,6,0,0,0,314,8],
-"classmeshlib_1_1EdgeScalars.html#aa758b546a2a63200f68413a940ff4169":[9,6,1,0,0,314,8]
+"classmeshlib_1_1EdgeScalars.html#a954e229a8e890458ff4c9692985ff8f0":[9,6,1,0,0,314,15]
 };
