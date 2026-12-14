@@ -1,5 +1,7 @@
 var NAVTREEINDEX41 =
 {
+"classMR_1_1Const__CompressZipSettings.html#aefbdf690f854470947ac93114522c218":[9,3,0,0,0,376,3],
+"classMR_1_1Const__CompressZipSettings.html#afaeb0c77363d41d2468371ad58fc390a":[9,3,0,0,0,376,0],
 "classMR_1_1Const__ComputePointsToDistanceVolume.html":[9,3,0,0,0,377],
 "classMR_1_1Const__ComputePointsToDistanceVolume.html#a1fe95a92593e00175346f28f602cb2c8":[9,3,0,0,0,377,4],
 "classMR_1_1Const__ComputePointsToDistanceVolume.html#a2788e4df1af95963b7ebe80e759664aa":[9,3,0,0,0,377,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX41 =
 "classMR_1_1Const__ConstantCuspParams.html#a4473cf52c7613e6ce48c96112765adcf":[9,3,0,0,0,384,6],
 "classMR_1_1Const__ConstantCuspParams.html#a54c81ef5515f30ce098633d12d301405":[9,3,0,0,0,384,44],
 "classMR_1_1Const__ConstantCuspParams.html#a54cb9d1e0b35b4d58a34146b481463cf":[9,3,0,0,0,384,17],
-"classMR_1_1Const__ConstantCuspParams.html#a58a77b9aa0888cd0f3e6ff41eedd57a8":[9,3,0,0,0,384,3],
-"classMR_1_1Const__ConstantCuspParams.html#a61c30944ca076e91ecce110af507b844":[9,3,0,0,0,384,37],
-"classMR_1_1Const__ConstantCuspParams.html#a67f59c4f83d1d4359d40bfc4f8fe7171":[9,3,0,0,0,384,16]
+"classMR_1_1Const__ConstantCuspParams.html#a58a77b9aa0888cd0f3e6ff41eedd57a8":[9,3,0,0,0,384,3]
 };

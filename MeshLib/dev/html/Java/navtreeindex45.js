@@ -1,5 +1,13 @@
 var NAVTREEINDEX45 =
 {
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#ae87474ef93d6aac02f702b9020104b71":[9,6,0,0,0,307,12],
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#ae87474ef93d6aac02f702b9020104b71":[9,6,1,0,0,307,12],
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#af2740b6082d539c2612a592dcc9f7126":[9,6,0,0,0,307,5],
+"classmeshlib_1_1EdgePathsBuilderT__MR__MetricToAStarPenalty__ReachedVert.html#af2740b6082d539c2612a592dcc9f7126":[9,6,1,0,0,307,5],
+"classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty.html":[9,6,0,0,0,308],
+"classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty.html":[9,6,1,0,0,308],
+"classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a1519cfb2f2e96f03cbe890ad8f039f2f":[9,6,0,0,0,308,1],
+"classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a1519cfb2f2e96f03cbe890ad8f039f2f":[9,6,1,0,0,308,1],
 "classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a2314352d6933fecf3b8471cd9eb8db5e":[9,6,0,0,0,308,6],
 "classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a2314352d6933fecf3b8471cd9eb8db5e":[9,6,1,0,0,308,6],
 "classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a683d4b73aa9a9eab3a6ffa03995bf9b0":[9,6,0,0,0,308,14],
@@ -241,13 +249,5 @@ var NAVTREEINDEX45 =
 "classmeshlib_1_1EdgeScalars.html#aad2b9ea62975503d4ce25a782c1c16fa":[9,6,0,0,0,314,13],
 "classmeshlib_1_1EdgeScalars.html#aad2b9ea62975503d4ce25a782c1c16fa":[9,6,1,0,0,314,13],
 "classmeshlib_1_1EdgeScalars.html#aafe6351e49606bb2d30a77813afc8162":[9,6,0,0,0,314,5],
-"classmeshlib_1_1EdgeScalars.html#aafe6351e49606bb2d30a77813afc8162":[9,6,1,0,0,314,5],
-"classmeshlib_1_1EdgeScalars.html#ac25efc01a78edb348bac02b82d2706ea":[9,6,0,0,0,314,21],
-"classmeshlib_1_1EdgeScalars.html#ac25efc01a78edb348bac02b82d2706ea":[9,6,1,0,0,314,21],
-"classmeshlib_1_1EdgeScalars.html#ac6962c57f23a8b3909508c8a9a441c2d":[9,6,0,0,0,314,9],
-"classmeshlib_1_1EdgeScalars.html#ac6962c57f23a8b3909508c8a9a441c2d":[9,6,1,0,0,314,9],
-"classmeshlib_1_1EdgeScalars.html#ac9642eaaf1b8daf6f2ed6a25623231a5":[9,6,0,0,0,314,2],
-"classmeshlib_1_1EdgeScalars.html#ac9642eaaf1b8daf6f2ed6a25623231a5":[9,6,1,0,0,314,2],
-"classmeshlib_1_1EdgeScalars.html#acdfba0aeded720508ad1d47b392cd906":[9,6,0,0,0,314,39],
-"classmeshlib_1_1EdgeScalars.html#acdfba0aeded720508ad1d47b392cd906":[9,6,1,0,0,314,39]
+"classmeshlib_1_1EdgeScalars.html#aafe6351e49606bb2d30a77813afc8162":[9,6,1,0,0,314,5]
 };

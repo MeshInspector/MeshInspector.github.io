@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"classMR_1_1ChangeOnePointInCloudAction.html":[9,0,0,19,171],
+"classMR_1_1ChangeOnePointInPolylineAction.html":[9,0,0,4,25],
 "classMR_1_1ChangeOnePointInPolylineAction.html#a38ca71433b431c0f9253e2140cea35ef":[9,0,0,4,25,3],
 "classMR_1_1ChangeOnePointInPolylineAction.html#a60545394635e0a3adb2be644e7bdafee":[9,0,0,4,25,5],
 "classMR_1_1ChangeOnePointInPolylineAction.html#a6fa396d1c46311032a718c9eaf3f34bc":[9,0,0,4,25,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "classMR_1_1FastInt.html#adc826ada3574b780f6bd6bf4739bb725":[9,0,0,0,5,1,0],
 "classMR_1_1FastInt.html#aed6bcb954638768286a8966116339f08":[9,0,0,0,5,1,6],
 "classMR_1_1FastInt.html#aef342f52d379f8b2ac6e7eac40b17e31":[9,0,0,0,5,1,12],
-"classMR_1_1FastWindingNumber.html":[9,0,0,1,18],
-"classMR_1_1FastWindingNumber.html":[9,0,0,19,239],
-"classMR_1_1FeatureObject.html":[9,0,0,19,252]
+"classMR_1_1FastWindingNumber.html":[9,0,0,1,18]
 };

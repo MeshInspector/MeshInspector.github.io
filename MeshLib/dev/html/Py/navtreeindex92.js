@@ -1,5 +1,9 @@
 var NAVTREEINDEX92 =
 {
+"classmrmeshpy_1_1ConstWholeEdgeMap.html#a128dd249723a1405ace7d1c5f8371463":[9,1,1,0,1,1493,3],
+"classmrmeshpy_1_1ConstWholeEdgeMap.html#a20edca4ce85ebe01640e76a4165f6481":[9,1,0,0,2,1493,7],
+"classmrmeshpy_1_1ConstWholeEdgeMap.html#a20edca4ce85ebe01640e76a4165f6481":[9,1,1,0,1,1493,7],
+"classmrmeshpy_1_1ConstWholeEdgeMap.html#a354e5ef93853c7b91e369573be827520":[9,1,0,0,2,1493,15],
 "classmrmeshpy_1_1ConstWholeEdgeMap.html#a354e5ef93853c7b91e369573be827520":[9,1,1,0,1,1493,15],
 "classmrmeshpy_1_1ConstWholeEdgeMap.html#a744ba2593529817ba5a8c4615fc357d8":[9,1,0,0,2,1493,8],
 "classmrmeshpy_1_1ConstWholeEdgeMap.html#a744ba2593529817ba5a8c4615fc357d8":[9,1,1,0,1,1493,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX92 =
 "classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html":[9,1,1,0,1,236],
 "classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#a6cbf69e6cafb404da234d934d478e585":[9,1,0,0,2,236,4],
 "classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#a6cbf69e6cafb404da234d934d478e585":[9,1,1,0,1,236,4],
-"classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#a7e36322618cc7cac1f05954bc528d304":[9,1,0,0,2,236,1],
-"classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#a7e36322618cc7cac1f05954bc528d304":[9,1,1,0,1,236,1],
-"classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#ac7ade7c4e66cdcf07db61a7d290ddd7a":[9,1,0,0,2,236,2],
-"classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#ac7ade7c4e66cdcf07db61a7d290ddd7a":[9,1,1,0,1,236,2],
-"classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#ac85eb1af4dcc0a61a041a6d51ae7d009":[9,1,0,0,2,236,3]
+"classmrmeshpy_1_1Const__func__TypedBitSet__Id__FaceTag__const__ptr__from__unsigned__long.html#a7e36322618cc7cac1f05954bc528d304":[9,1,0,0,2,236,1]
 };

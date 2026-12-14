@@ -1,5 +1,13 @@
 var NAVTREEINDEX126 =
 {
+"classmrmeshpy_1_1EdgeColors.html#a0dffd6e824a392974e02c2df2072702b":[9,1,1,0,1,1561,26],
+"classmrmeshpy_1_1EdgeColors.html#a0eb95306664ff2c9333095bdb7898a69":[9,1,0,0,2,1561,19],
+"classmrmeshpy_1_1EdgeColors.html#a0eb95306664ff2c9333095bdb7898a69":[9,1,1,0,1,1561,19],
+"classmrmeshpy_1_1EdgeColors.html#a126503499a99ca5bc96ae0fcb0be1528":[9,1,0,0,2,1561,25],
+"classmrmeshpy_1_1EdgeColors.html#a126503499a99ca5bc96ae0fcb0be1528":[9,1,1,0,1,1561,25],
+"classmrmeshpy_1_1EdgeColors.html#a12957a79e186b335b8dc8d6ea7430336":[9,1,0,0,2,1561,29],
+"classmrmeshpy_1_1EdgeColors.html#a12957a79e186b335b8dc8d6ea7430336":[9,1,1,0,1,1561,29],
+"classmrmeshpy_1_1EdgeColors.html#a181e1ae0c2dc1551da40cf2b6d826e6e":[9,1,0,0,2,1561,2],
 "classmrmeshpy_1_1EdgeColors.html#a181e1ae0c2dc1551da40cf2b6d826e6e":[9,1,1,0,1,1561,2],
 "classmrmeshpy_1_1EdgeColors.html#a1e5f739d07bdf36e7f68a60cd875b873":[9,1,0,0,2,1561,3],
 "classmrmeshpy_1_1EdgeColors.html#a1e5f739d07bdf36e7f68a60cd875b873":[9,1,1,0,1,1561,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX126 =
 "classmrmeshpy_1_1EdgePathsBuilderT__MetricToAStarPenalty_1_1ReachedVert.html#ad5df24e428876835a38b5b3d32414104":[9,1,1,0,1,1566,1,3],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html":[9,1,0,0,2,1567],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html":[9,1,1,0,1,1567],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a09ac8a901f8e46911fe530100c4f0787":[9,1,0,0,2,1567,5],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a09ac8a901f8e46911fe530100c4f0787":[9,1,1,0,1,1567,5],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a220cc2925250dc0a5d1f357d59ee5da6":[9,1,0,0,2,1567,3],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a220cc2925250dc0a5d1f357d59ee5da6":[9,1,1,0,1,1567,3],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,0,0,2,1567,8],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,1,0,1,1567,8],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,0,0,2,1567,4],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,1,0,1,1567,4],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#acfebfcb1fceffb001e3223916da8abea":[9,1,0,0,2,1567,7]
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a09ac8a901f8e46911fe530100c4f0787":[9,1,0,0,2,1567,5]
 };

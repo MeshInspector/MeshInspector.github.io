@@ -18032,6 +18032,7 @@ var group__GeneralGroup =
     [ "MR::PlanarTriangulation::cMaxSegmentsInPairs", "group__GeneralGroup.html#ga7c3537adfba23ebaf54fedc6f9301ba8", null ],
     [ "MR::cMiddleFontSize", "group__GeneralGroup.html#gaf967dac752a05397da587b76ec72feb5", null ],
     [ "MR::cMiddleIconSize", "group__GeneralGroup.html#ga8a7826f17744adf420a5075847c99e9e", null ],
+    [ "MR::CacheLinePriorityQueue::cMinParallelRestoreSize", "group__GeneralGroup.html#gabb30084dfff4ffb9e92c02697ba0b35d", null ],
     [ "MR::cModalButtonWidth", "group__GeneralGroup.html#ga31f77e731e7a4fa3bb8606a8a801848d", null ],
     [ "MR::cModalWindowPaddingX", "group__GeneralGroup.html#ga01fdaef48cbd3fbf6ece5c4e0b288dbe", null ],
     [ "MR::cModalWindowPaddingY", "group__GeneralGroup.html#ga53f35f62e69998bf7994a89743f1110d", null ],

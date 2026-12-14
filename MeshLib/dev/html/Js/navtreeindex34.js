@@ -1,5 +1,11 @@
 var NAVTREEINDEX34 =
 {
+"classFanRecordWithCenter.html#aeab18424a8491a2880c714c474e94f1c":[9,4,1,0,377,3],
+"classFastInSphereTesterSoS.html":[9,4,1,0,378],
+"classFastInSphereTesterSoS.html#a10a9e0f17cd06dc435316bf183a2d8ab":[9,4,1,0,378,2],
+"classFastInSphereTesterSoS.html#a10fc0850a4dfaba83c5f38e1f2114348":[9,4,1,0,378,3],
+"classFastInSphereTesterSoS.html#a4916fee35c0a875f45335fdea7c88ffc":[9,4,1,0,378,7],
+"classFastInSphereTesterSoS.html#a5c996b92ea1f15537100c0afa3fc2d2b":[9,4,1,0,378,10],
 "classFastInSphereTesterSoS.html#a6983cbab172dec76ee5804ef3076c2a1":[9,4,1,0,378,1],
 "classFastInSphereTesterSoS.html#a8d4ab387095e94d7f49054d933199fcc":[9,4,1,0,378,4],
 "classFastInSphereTesterSoS.html#a9661ea649d310c7e12c50630ed36f16b":[9,4,1,0,378,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX34 =
 "classFeatures_1_1MeasureResult__Angle.html#ac1848449d51ea5855309ce8f46946f2f":[9,4,0,0,3,5,10],
 "classFeatures_1_1MeasureResult__Angle.html#ac1848449d51ea5855309ce8f46946f2f":[9,4,1,0,0,5,10],
 "classFeatures_1_1MeasureResult__Angle.html#aca0128403fa08505e3e8373330d1c9df":[9,4,0,0,3,5,6],
-"classFeatures_1_1MeasureResult__Angle.html#aca0128403fa08505e3e8373330d1c9df":[9,4,1,0,0,5,6],
-"classFeatures_1_1MeasureResult__Angle.html#acef3e1a8f5de3fc4121921c8fda4db06":[9,4,0,0,3,5,13],
-"classFeatures_1_1MeasureResult__Angle.html#acef3e1a8f5de3fc4121921c8fda4db06":[9,4,1,0,0,5,13],
-"classFeatures_1_1MeasureResult__Angle.html#ada3094c4b41dbcb2e09112fcb5f10c00":[9,4,0,0,3,5,11],
-"classFeatures_1_1MeasureResult__Angle.html#ada3094c4b41dbcb2e09112fcb5f10c00":[9,4,1,0,0,5,11],
-"classFeatures_1_1MeasureResult__Angle.html#aef87ce2fb03f6f268678873dc747b8db":[9,4,0,0,3,5,5],
-"classFeatures_1_1MeasureResult__Angle.html#aef87ce2fb03f6f268678873dc747b8db":[9,4,1,0,0,5,5]
+"classFeatures_1_1MeasureResult__Angle.html#aca0128403fa08505e3e8373330d1c9df":[9,4,1,0,0,5,6]
 };

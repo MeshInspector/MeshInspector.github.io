@@ -177,7 +177,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:afe15b2f0eb4bc2a508e47a3607247f27" id="r_afe15b2f0eb4bc2a508e47a3607247f27"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classNodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe15b2f0eb4bc2a508e47a3607247f27">set_2</a> (<a class="el" href="classNodeId.html">NodeId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
 <tr class="memitem:aa0e4102d347fded9481099078383559a" id="r_aa0e4102d347fded9481099078383559a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classNodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0e4102d347fded9481099078383559a">set_bit</a> (<a class="el" href="classNodeId.html">NodeId</a> n)</td></tr>
 <tr class="memitem:a77529a4fc61f33136d73beb2704b30b7" id="r_a77529a4fc61f33136d73beb2704b30b7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classNodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77529a4fc61f33136d73beb2704b30b7">set_all</a> ()</td></tr>
+<tr class="memitem:a628a1bdd18c92a2fd754f3046fc5ec18" id="r_a628a1bdd18c92a2fd754f3046fc5ec18"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classNodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a628a1bdd18c92a2fd754f3046fc5ec18">setBits</a> (<a class="el" href="classNodeId.html">NodeId</a> n, number <a class="el" href="#aeab19d231ab3238cb10660963c654654">bits</a>)</td></tr>
 <tr class="memitem:a9fe3cd6af2eee68d15a205c9e2329c0b" id="r_a9fe3cd6af2eee68d15a205c9e2329c0b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fe3cd6af2eee68d15a205c9e2329c0b">atomicTestSet</a> (<a class="el" href="classNodeId.html">NodeId</a> n)</td></tr>
+<tr class="memitem:a8afb10fc576e788e0e7c232e215b6a1c" id="r_a8afb10fc576e788e0e7c232e215b6a1c"><td class="memItemLeft" align="right" valign="top">bigint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8afb10fc576e788e0e7c232e215b6a1c">atomicTestSetBits</a> (<a class="el" href="classNodeId.html">NodeId</a> n, number <a class="el" href="#aeab19d231ab3238cb10660963c654654">bits</a>)</td></tr>
 <tr class="memitem:ac8e08085a8192b7abb89453c9410dae7" id="r_ac8e08085a8192b7abb89453c9410dae7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classNodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8e08085a8192b7abb89453c9410dae7">reset_2</a> (<a class="el" href="classNodeId.html">NodeId</a> n, number len)</td></tr>
 <tr class="memitem:a1b61f0b200b2a1a53be6418221fa14e9" id="r_a1b61f0b200b2a1a53be6418221fa14e9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classNodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b61f0b200b2a1a53be6418221fa14e9">reset_1</a> (<a class="el" href="classNodeId.html">NodeId</a> n)</td></tr>
 <tr class="memitem:a7cb2de08bf6e45e44a9e1d9751e732ec" id="r_a7cb2de08bf6e45e44a9e1d9751e732ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classNodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cb2de08bf6e45e44a9e1d9751e732ec">reset_0</a> ()</td></tr>
@@ -409,6 +411,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::NodeBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_NodeBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a8afb10fc576e788e0e7c232e215b6a1c" name="a8afb10fc576e788e0e7c232e215b6a1c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8afb10fc576e788e0e7c232e215b6a1c">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bigint NodeBitSet::atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classNodeId.html">NodeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::NodeBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_NodeBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1779,6 +1804,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::NodeBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_NodeBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a628a1bdd18c92a2fd754f3046fc5ec18" name="a628a1bdd18c92a2fd754f3046fc5ec18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a628a1bdd18c92a2fd754f3046fc5ec18">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classNodeBitSet.html">NodeBitSet</a> NodeBitSet::setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classNodeId.html">NodeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::NodeBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_NodeBitSet_setBits()</span>. </p>
 
 </div>
 </div>

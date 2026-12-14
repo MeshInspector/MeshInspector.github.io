@@ -157,7 +157,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a169220c51f22ef76ac71a4f678f39573" id="r_a169220c51f22ef76ac71a4f678f39573"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a169220c51f22ef76ac71a4f678f39573">set</a> (n:meshlib::ObjId, val:bool) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td></tr>
 <tr class="memitem:abe88ab54652bcfc71bcbbe26621e9bdf" id="r_abe88ab54652bcfc71bcbbe26621e9bdf"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe88ab54652bcfc71bcbbe26621e9bdf">set_bit</a> (n:meshlib::ObjId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td></tr>
 <tr class="memitem:a2494d2df09ae505fd04457f4b251dd22" id="r_a2494d2df09ae505fd04457f4b251dd22"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2494d2df09ae505fd04457f4b251dd22">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td></tr>
+<tr class="memitem:a8e57c830797f59b958a2c1c6bd9ac041" id="r_a8e57c830797f59b958a2c1c6bd9ac041"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e57c830797f59b958a2c1c6bd9ac041">set_bits</a> (n:meshlib::ObjId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td></tr>
 <tr class="memitem:a7f8a94f1ec9116dcfbdea20517d5c6c9" id="r_a7f8a94f1ec9116dcfbdea20517d5c6c9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f8a94f1ec9116dcfbdea20517d5c6c9">atomic_test_set</a> (n:meshlib::ObjId) -&gt; bool</td></tr>
+<tr class="memitem:aa3ab338ca045415f9b78daae8d91c926" id="r_aa3ab338ca045415f9b78daae8d91c926"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3ab338ca045415f9b78daae8d91c926">atomic_test_set_bits</a> (n:meshlib::ObjId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:ad22c63639587e6841f7269c6258e0af1" id="r_ad22c63639587e6841f7269c6258e0af1"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad22c63639587e6841f7269c6258e0af1">reset_2</a> (n:meshlib::ObjId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td></tr>
 <tr class="memitem:ad06407042eb29b9e408f874665008f66" id="r_ad06407042eb29b9e408f874665008f66"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad06407042eb29b9e408f874665008f66">reset_1</a> (n:meshlib::ObjId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td></tr>
 <tr class="memitem:af7c01e649a4fea0eec448597d666d003" id="r_af7c01e649a4fea0eec448597d666d003"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7c01e649a4fea0eec448597d666d003">reset_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td></tr>
@@ -309,6 +311,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::ObjBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_ObjBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="aa3ab338ca045415f9b78daae8d91c926" name="aa3ab338ca045415f9b78daae8d91c926"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3ab338ca045415f9b78daae8d91c926">&#9670;&#160;</a></span>atomic_test_set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::ObjBitSet::atomic_test_set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::ObjId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  u64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::ObjBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_ObjBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1453,6 +1478,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::ObjBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_ObjBitSet_set_bit()</span>. </p>
+
+</div>
+</div>
+<a id="a8e57c830797f59b958a2c1c6bd9ac041" name="a8e57c830797f59b958a2c1c6bd9ac041"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8e57c830797f59b958a2c1c6bd9ac041">&#9670;&#160;</a></span>set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::ObjBitSet::set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::ObjId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1ObjBitSet.html">meshlib::ObjBitSet</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::ObjBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_ObjBitSet_setBits()</span>. </p>
 
 </div>
 </div>

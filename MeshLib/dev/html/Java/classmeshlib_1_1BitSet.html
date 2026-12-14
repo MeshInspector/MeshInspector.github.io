@@ -172,7 +172,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a817f24b3c2307e36eb0c1785525bdf1c" id="r_a817f24b3c2307e36eb0c1785525bdf1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a817f24b3c2307e36eb0c1785525bdf1c">set</a> (long n, boolean val)</td></tr>
 <tr class="memitem:ab022ecb5e796b7eed64bbee7894ede6b" id="r_ab022ecb5e796b7eed64bbee7894ede6b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab022ecb5e796b7eed64bbee7894ede6b">set</a> (long n)</td></tr>
 <tr class="memitem:a941c15bcbb02f2ba6aeb1cf6500d2a70" id="r_a941c15bcbb02f2ba6aeb1cf6500d2a70"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a941c15bcbb02f2ba6aeb1cf6500d2a70">set</a> ()</td></tr>
+<tr class="memitem:a18412cdb32a2c00d830168ae89e54473" id="r_a18412cdb32a2c00d830168ae89e54473"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18412cdb32a2c00d830168ae89e54473">setBits</a> (long n, long <a class="el" href="#ac0a9d3a084b109220f3ef4aab1e024ff">bits</a>)</td></tr>
 <tr class="memitem:a7666cf39c096b36df484599012c88f9d" id="r_a7666cf39c096b36df484599012c88f9d"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7666cf39c096b36df484599012c88f9d">atomicTestSet</a> (long n)</td></tr>
+<tr class="memitem:ae140d291c493e91b4a9c9460165f1e09" id="r_ae140d291c493e91b4a9c9460165f1e09"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae140d291c493e91b4a9c9460165f1e09">atomicTestSetBits</a> (long n, long <a class="el" href="#ac0a9d3a084b109220f3ef4aab1e024ff">bits</a>)</td></tr>
 <tr class="memitem:a1e2712605c1edd4a5191618bf45b14a1" id="r_a1e2712605c1edd4a5191618bf45b14a1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e2712605c1edd4a5191618bf45b14a1">reset</a> (long n, long len)</td></tr>
 <tr class="memitem:ac564b608efd0b76763eac24d44337ac3" id="r_ac564b608efd0b76763eac24d44337ac3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac564b608efd0b76763eac24d44337ac3">reset</a> (long n)</td></tr>
 <tr class="memitem:a4866dd0104ee695bdeea8a65a801b983" id="r_a4866dd0104ee695bdeea8a65a801b983"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4866dd0104ee695bdeea8a65a801b983">reset</a> ()</td></tr>
@@ -393,6 +395,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>sets n-th bit and returns its previous value; it is safe to call simultaneously from several threads for any bits of the same bitset, provided no other modification of the bitset (including resizing) is performed in parallel Generated from method <span class="tt">MR::BitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_BitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="ae140d291c493e91b4a9c9460165f1e09" name="ae140d291c493e91b4a9c9460165f1e09"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae140d291c493e91b4a9c9460165f1e09">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.BitSet.atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>sets several bits located in one block by one atomic operation: bit (n+i) is set if i-th bit of <code class="param">bits</code> is set; returns the previous values of these bits in the same form (i-th bit of the result is the previous value of bit (n+i)); all set bits of <code class="param">bits</code> must correspond to the bits of the same block as n-th bit, and be within the size of the bitset; it is safe to call simultaneously from several threads for any bits of the same bitset, provided no other modification of the bitset (including resizing) is performed in parallel Generated from method <span class="tt">MR::BitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1322,6 +1347,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::BitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_BitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a18412cdb32a2c00d830168ae89e54473" name="a18412cdb32a2c00d830168ae89e54473"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a18412cdb32a2c00d830168ae89e54473">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a> meshlib.BitSet.setBits </td>
+          <td>(</td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>sets several bits located in one block by one operation: bit (n+i) is set if i-th bit of <code class="param">bits</code> is set; all set bits of <code class="param">bits</code> must correspond to the bits of the same block as n-th bit, and be within the size of the bitset Generated from method <span class="tt">MR::BitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_setBits()</span>. </p>
 
 </div>
 </div>

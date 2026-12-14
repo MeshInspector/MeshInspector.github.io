@@ -157,7 +157,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6a95cd97f6d11f9f01a1902ccbebf9c8" id="r_a6a95cd97f6d11f9f01a1902ccbebf9c8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a95cd97f6d11f9f01a1902ccbebf9c8">set</a> (n:meshlib::RegionId, val:bool) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
 <tr class="memitem:aa879a0839ffc2929068bd421ff53d213" id="r_aa879a0839ffc2929068bd421ff53d213"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa879a0839ffc2929068bd421ff53d213">set_bit</a> (n:meshlib::RegionId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
 <tr class="memitem:a3b84ce6d11d98b8d697df4b3d478a35e" id="r_a3b84ce6d11d98b8d697df4b3d478a35e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b84ce6d11d98b8d697df4b3d478a35e">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
+<tr class="memitem:a6ebfa64621c2ca7f98d105082e1c3640" id="r_a6ebfa64621c2ca7f98d105082e1c3640"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ebfa64621c2ca7f98d105082e1c3640">set_bits</a> (n:meshlib::RegionId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
 <tr class="memitem:a9e2e39bb1f9e02c99b1d30bc0b3ca91a" id="r_a9e2e39bb1f9e02c99b1d30bc0b3ca91a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e2e39bb1f9e02c99b1d30bc0b3ca91a">atomic_test_set</a> (n:meshlib::RegionId) -&gt; bool</td></tr>
+<tr class="memitem:a096f72d5900c4c0ceac9e69335ab0f25" id="r_a096f72d5900c4c0ceac9e69335ab0f25"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a096f72d5900c4c0ceac9e69335ab0f25">atomic_test_set_bits</a> (n:meshlib::RegionId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:a7d22639a113dcad33f5c5ee9dbd87eec" id="r_a7d22639a113dcad33f5c5ee9dbd87eec"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d22639a113dcad33f5c5ee9dbd87eec">reset_2</a> (n:meshlib::RegionId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
 <tr class="memitem:acc64cee2a2e19a805500c1e2f8c5a3a2" id="r_acc64cee2a2e19a805500c1e2f8c5a3a2"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc64cee2a2e19a805500c1e2f8c5a3a2">reset_1</a> (n:meshlib::RegionId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
 <tr class="memitem:af1b4392f61099afa21bb5d8345e33357" id="r_af1b4392f61099afa21bb5d8345e33357"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1b4392f61099afa21bb5d8345e33357">reset_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
@@ -309,6 +311,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::RegionBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_RegionBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a096f72d5900c4c0ceac9e69335ab0f25" name="a096f72d5900c4c0ceac9e69335ab0f25"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a096f72d5900c4c0ceac9e69335ab0f25">&#9670;&#160;</a></span>atomic_test_set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::RegionBitSet::atomic_test_set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::RegionId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  u64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::RegionBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_RegionBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1453,6 +1478,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::RegionBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_RegionBitSet_set_bit()</span>. </p>
+
+</div>
+</div>
+<a id="a6ebfa64621c2ca7f98d105082e1c3640" name="a6ebfa64621c2ca7f98d105082e1c3640"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ebfa64621c2ca7f98d105082e1c3640">&#9670;&#160;</a></span>set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::RegionBitSet::set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::RegionId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::RegionBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_RegionBitSet_setBits()</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,10 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1HoleEdgePoint.html":[9,0,0,19,677],
+"structMR_1_1HoleFillPlan.html":[9,0,0,19,305],
+"structMR_1_1ICPGroupPair.html":[9,0,0,19,411],
+"structMR_1_1ICPGroupPairs.html":[9,0,0,19,412],
+"structMR_1_1ICPPairData.html":[9,0,0,19,306],
 "structMR_1_1ICPProperties.html":[9,0,0,19,311],
 "structMR_1_1IConnectable.html":[9,0,0,19,830],
 "structMR_1_1IOFilter.html":[9,0,0,2,7,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#ae345223a87d4417bf78dfd0a28df08bb":[9,0,2,0,1,7,11,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html":[9,0,1,0,1,18,12],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html":[9,0,2,0,1,7,12],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a47b6424fbecbea19cd78a5e947b9b944":[9,0,1,0,1,18,12,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a47b6424fbecbea19cd78a5e947b9b944":[9,0,2,0,1,7,12,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a5a7d4f1938b9ff815a4cdf0ab7a0493b":[9,0,1,0,1,18,12,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a5a7d4f1938b9ff815a4cdf0ab7a0493b":[9,0,2,0,1,7,12,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextParams.html":[9,0,1,0,1,18,13],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextParams.html":[9,0,2,0,1,7,13]
+"structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a47b6424fbecbea19cd78a5e947b9b944":[9,0,1,0,1,18,12,0]
 };

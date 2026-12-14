@@ -1,5 +1,9 @@
 var NAVTREEINDEX31 =
 {
+"classmeshlib_1_1ComputeSteepestDescentPathSettings.html#aca8c41b2636389a8e439b3bd67d69053":[9,6,0,0,0,224,6],
+"classmeshlib_1_1ComputeSteepestDescentPathSettings.html#aca8c41b2636389a8e439b3bd67d69053":[9,6,1,0,0,224,6],
+"classmeshlib_1_1ComputeSteepestDescentPathSettings.html#acdd79f153c97082126344c642bacd3d2":[9,6,0,0,0,224,7],
+"classmeshlib_1_1ComputeSteepestDescentPathSettings.html#acdd79f153c97082126344c642bacd3d2":[9,6,1,0,0,224,7],
 "classmeshlib_1_1ComputeSweptVolumeParameters.html":[9,6,0,0,0,225],
 "classmeshlib_1_1ComputeSweptVolumeParameters.html":[9,6,1,0,0,225],
 "classmeshlib_1_1ComputeSweptVolumeParameters.html#a0391826f424159c51bed5b88e935b054":[9,6,0,0,0,225,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX31 =
 "classmeshlib_1_1ConeObject.html#a5173707510caedca596ab6631568904d":[9,6,0,0,0,230,69],
 "classmeshlib_1_1ConeObject.html#a5173707510caedca596ab6631568904d":[9,6,1,0,0,230,69],
 "classmeshlib_1_1ConeObject.html#a525bd14c1936d9e10510de6b4d80a30b":[9,6,0,0,0,230,3],
-"classmeshlib_1_1ConeObject.html#a525bd14c1936d9e10510de6b4d80a30b":[9,6,1,0,0,230,3],
-"classmeshlib_1_1ConeObject.html#a56955d3dbac2f61cf501a4c1365eaaa7":[9,6,0,0,0,230,33],
-"classmeshlib_1_1ConeObject.html#a56955d3dbac2f61cf501a4c1365eaaa7":[9,6,1,0,0,230,33],
-"classmeshlib_1_1ConeObject.html#a592125e6363d1ae1b0fc1f3313ec6af9":[9,6,0,0,0,230,122],
-"classmeshlib_1_1ConeObject.html#a592125e6363d1ae1b0fc1f3313ec6af9":[9,6,1,0,0,230,122]
+"classmeshlib_1_1ConeObject.html#a525bd14c1936d9e10510de6b4d80a30b":[9,6,1,0,0,230,3]
 };

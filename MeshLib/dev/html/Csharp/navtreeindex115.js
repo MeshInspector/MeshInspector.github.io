@@ -1,5 +1,11 @@
 var NAVTREEINDEX115 =
 {
+"classMR_1_1FittedSmoothSurface.html#aaa261dbd9844069c6c003340234d5081":[9,3,0,0,0,1316,3],
+"classMR_1_1FittedSmoothSurface.html#ac56c235382fc62726a165456b306ca17":[9,3,0,0,0,1316,6],
+"classMR_1_1FittedSmoothSurface.html#ac62502627fefca7382b607193df15153":[9,3,0,0,0,1316,2],
+"classMR_1_1FittedSmoothSurface.html#ad8acbce0d9c19269f8b23c07aec244f2":[9,3,0,0,0,1316,7],
+"classMR_1_1FittedSmoothSurface.html#ae595cc0adbd691fc36871b21f85302a4":[9,3,0,0,0,1316,4],
+"classMR_1_1FittedSmoothSurface.html#afcc851873546bc37f03968680f2fb1d9":[9,3,0,0,0,1316,1],
 "classMR_1_1FixCreasesParams.html":[9,3,0,0,0,1317],
 "classMR_1_1FixCreasesParams.html#a24289f1c3d7fdf4d197dce5d5632e2ac":[9,3,0,0,0,1317,1],
 "classMR_1_1FixCreasesParams.html#a2f33ec700fda47d26df3427091fa4132":[9,3,0,0,0,1317,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX115 =
 "classMR_1_1GcodeSave.html#a7cde51eb482746c5f58611a67669a687":[9,3,0,0,0,1330,2],
 "classMR_1_1GcodeSave.html#a925250ff01b98220f2dd389efa8d6ede":[9,3,0,0,0,1330,0],
 "classMR_1_1GcodeSave.html#af05a1d5ee7c8bf623d800745ffd05fe5":[9,3,0,0,0,1330,3],
-"classMR_1_1GeneralOffsetParameters.html":[9,3,0,0,0,1332],
-"classMR_1_1GeneralOffsetParameters.html#a0154fdb1b9e7c1acf552bc4a349d57d9":[9,3,0,0,0,1332,12],
-"classMR_1_1GeneralOffsetParameters.html#a074237cdad0689df36a2104165e6e7ef":[9,3,0,0,0,1332,2],
-"classMR_1_1GeneralOffsetParameters.html#a088b4a87c595fdf9cf7ed6867faa33be":[9,3,0,0,0,1332,24],
-"classMR_1_1GeneralOffsetParameters.html#a1c3f01d7d61cbf01a5d9669e634c6301":[9,3,0,0,0,1332,22],
-"classMR_1_1GeneralOffsetParameters.html#a2b01c4229906ec9186128b96ed48a782":[9,3,0,0,0,1332,8],
-"classMR_1_1GeneralOffsetParameters.html#a3174f7ffd455fc609b29bff1269aeec7":[9,3,0,0,0,1332,0]
+"classMR_1_1GeneralOffsetParameters.html":[9,3,0,0,0,1332]
 };

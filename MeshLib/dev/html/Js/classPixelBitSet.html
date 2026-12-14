@@ -177,7 +177,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae06b4a1a7f3144e6bb7e1f69d0541d68" id="r_ae06b4a1a7f3144e6bb7e1f69d0541d68"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae06b4a1a7f3144e6bb7e1f69d0541d68">set_2</a> (<a class="el" href="classPixelId.html">PixelId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
 <tr class="memitem:a5bc2210284b7536acf77218b1de3452e" id="r_a5bc2210284b7536acf77218b1de3452e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5bc2210284b7536acf77218b1de3452e">set_bit</a> (<a class="el" href="classPixelId.html">PixelId</a> n)</td></tr>
 <tr class="memitem:a0e6aadb668b868b1a01ecd92d865f2ea" id="r_a0e6aadb668b868b1a01ecd92d865f2ea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e6aadb668b868b1a01ecd92d865f2ea">set_all</a> ()</td></tr>
+<tr class="memitem:aed0a6997980f92b21b8218fb5da76785" id="r_aed0a6997980f92b21b8218fb5da76785"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed0a6997980f92b21b8218fb5da76785">setBits</a> (<a class="el" href="classPixelId.html">PixelId</a> n, number <a class="el" href="#a1c1cb3b7716d9f0d07d7f33466b9d8b5">bits</a>)</td></tr>
 <tr class="memitem:a9cd94159dda7177fac3b44153285b4d2" id="r_a9cd94159dda7177fac3b44153285b4d2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9cd94159dda7177fac3b44153285b4d2">atomicTestSet</a> (<a class="el" href="classPixelId.html">PixelId</a> n)</td></tr>
+<tr class="memitem:a35c19eac2f8887482315a111957fd94f" id="r_a35c19eac2f8887482315a111957fd94f"><td class="memItemLeft" align="right" valign="top">bigint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35c19eac2f8887482315a111957fd94f">atomicTestSetBits</a> (<a class="el" href="classPixelId.html">PixelId</a> n, number <a class="el" href="#a1c1cb3b7716d9f0d07d7f33466b9d8b5">bits</a>)</td></tr>
 <tr class="memitem:ab7530e1accc523637da572cd618d0cfb" id="r_ab7530e1accc523637da572cd618d0cfb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab7530e1accc523637da572cd618d0cfb">reset_2</a> (<a class="el" href="classPixelId.html">PixelId</a> n, number len)</td></tr>
 <tr class="memitem:a2569cb2df187399f862a1e91b968c95d" id="r_a2569cb2df187399f862a1e91b968c95d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2569cb2df187399f862a1e91b968c95d">reset_1</a> (<a class="el" href="classPixelId.html">PixelId</a> n)</td></tr>
 <tr class="memitem:a0cf064d7d940a95a320b1bf3e6dacc30" id="r_a0cf064d7d940a95a320b1bf3e6dacc30"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0cf064d7d940a95a320b1bf3e6dacc30">reset_0</a> ()</td></tr>
@@ -409,6 +411,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::PixelBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_PixelBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a35c19eac2f8887482315a111957fd94f" name="a35c19eac2f8887482315a111957fd94f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35c19eac2f8887482315a111957fd94f">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bigint PixelBitSet::atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classPixelId.html">PixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PixelBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_PixelBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1779,6 +1804,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::PixelBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_PixelBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="aed0a6997980f92b21b8218fb5da76785" name="aed0a6997980f92b21b8218fb5da76785"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed0a6997980f92b21b8218fb5da76785">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classPixelBitSet.html">PixelBitSet</a> PixelBitSet::setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classPixelId.html">PixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PixelBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_PixelBitSet_setBits()</span>. </p>
 
 </div>
 </div>

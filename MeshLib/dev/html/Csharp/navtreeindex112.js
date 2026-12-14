@@ -1,5 +1,11 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1FastWindingNumber.html#a3c6a2974fc27307859bfec5f0d585a8c":[9,3,0,0,0,1295,5],
+"classMR_1_1FastWindingNumber.html#a3e8fa54c1c2f7dabd209d10e90a81933":[9,3,0,0,0,1295,11],
+"classMR_1_1FastWindingNumber.html#a41f2f9f848745d516df5425c4765feb4":[9,3,0,0,0,1295,3],
+"classMR_1_1FastWindingNumber.html#a70d567f636ab1569db03b9d1331bdb0d":[9,3,0,0,0,1295,2],
+"classMR_1_1FastWindingNumber.html#a8352001ba5e2db508b809573ddf2842d":[9,3,0,0,0,1295,10],
+"classMR_1_1FastWindingNumber.html#aaa8719ddc0d615ebf4292c16205064ae":[9,3,0,0,0,1295,7],
 "classMR_1_1FastWindingNumber.html#ad7b3b9e5aa9ae7837980d0fd067d6afc":[9,3,0,0,0,1295,8],
 "classMR_1_1FastWindingNumber.html#ae54426a6eae97c812ad3d73b4f0410f2":[9,3,0,0,0,1295,9],
 "classMR_1_1FastWindingNumber.html#ae87b5a21727b451a7a4cd381620a1b46":[9,3,0,0,0,1295,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#a2aef90a7b4209736cead6b2c00c5e693":[9,3,0,0,0,1299,4,5,6],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#a337e1bd55f1726c8f7a561ce8b40a663":[9,3,0,0,0,1299,4,5,3],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#a63776962e23527460c820010bac85770":[9,3,0,0,0,1299,4,5,8],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#a90955f7990f0b4b85599a485fc32f5f7":[9,3,0,0,0,1299,4,5,1],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#ab611a46e015619ab7767d55bd8ecb6fa":[9,3,0,0,0,1299,4,5,7],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#ab6920cbd6631967fd905647ab82f2e3b":[9,3,0,0,0,1299,4,5,4],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#ad028e4f9dc5f2f70fa64a16b5521c574":[9,3,0,0,0,1299,4,5,2],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#af9ef97094715969cea959866a8f44435":[9,3,0,0,0,1299,4,5,0],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#afc15e24fa43ea2c144a8678efe0d08a1":[9,3,0,0,0,1299,4,5,5],
-"classMR_1_1Features_1_1Const__SubfeatureInfo.html":[9,3,0,0,0,1299,5]
+"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#a90955f7990f0b4b85599a485fc32f5f7":[9,3,0,0,0,1299,4,5,1]
 };

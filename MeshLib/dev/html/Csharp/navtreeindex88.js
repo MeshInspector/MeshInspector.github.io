@@ -1,5 +1,7 @@
 var NAVTREEINDEX88 =
 {
+"classMR_1_1Const__SymMatrix4i.html#a8868529084ba18accd82a80cf4dd96cd":[9,3,0,0,0,929,19],
+"classMR_1_1Const__SymMatrix4i.html#a8b031678a31a2390f27ebacfce222354":[9,3,0,0,0,929,15],
 "classMR_1_1Const__SymMatrix4i.html#a8c7b7da88628a1e30c3fc4c7463bfbed":[9,3,0,0,0,929,1],
 "classMR_1_1Const__SymMatrix4i.html#a919b5254ac3aa1e6101ae735fa54bc32":[9,3,0,0,0,929,10],
 "classMR_1_1Const__SymMatrix4i.html#aa5df2f304a6281b25df9e8cf8faefae2":[9,3,0,0,0,929,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX88 =
 "classMR_1_1Const__TexturePerFace.html#aad45b2f47a5a5ef2fe416849046df826":[9,3,0,0,0,937,7],
 "classMR_1_1Const__TexturePerFace.html#ab18e4fcf43da76cd0b45711d5c09453f":[9,3,0,0,0,937,9],
 "classMR_1_1Const__TexturePerFace.html#ac4b343531d4f52eb7e9b4f48e471c4d3":[9,3,0,0,0,937,10],
-"classMR_1_1Const__TexturePerFace.html#acd3a55a100ff566a92dfc18a6d564410":[9,3,0,0,0,937,8],
-"classMR_1_1Const__TexturePerFace.html#ae855165c82cd2b3d3ef5357eec1259ba":[9,3,0,0,0,937,2],
-"classMR_1_1Const__TexturePerFace.html#aec426953f98ee25d134809ed8f3e3618":[9,3,0,0,0,937,11]
+"classMR_1_1Const__TexturePerFace.html#acd3a55a100ff566a92dfc18a6d564410":[9,3,0,0,0,937,8]
 };

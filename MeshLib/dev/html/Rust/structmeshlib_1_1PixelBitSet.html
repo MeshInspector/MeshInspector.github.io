@@ -157,7 +157,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a59f5a90c61e21120ed72da87f76e6c93" id="r_a59f5a90c61e21120ed72da87f76e6c93"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59f5a90c61e21120ed72da87f76e6c93">set</a> (n:meshlib::PixelId, val:bool) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td></tr>
 <tr class="memitem:a1daa5995215bc33cadd463b3f691503e" id="r_a1daa5995215bc33cadd463b3f691503e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1daa5995215bc33cadd463b3f691503e">set_bit</a> (n:meshlib::PixelId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td></tr>
 <tr class="memitem:a994a8c9e25620cb89d46f8b57ad57b23" id="r_a994a8c9e25620cb89d46f8b57ad57b23"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a994a8c9e25620cb89d46f8b57ad57b23">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td></tr>
+<tr class="memitem:a0f7784d5215f06281176dba54484e980" id="r_a0f7784d5215f06281176dba54484e980"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f7784d5215f06281176dba54484e980">set_bits</a> (n:meshlib::PixelId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td></tr>
 <tr class="memitem:ab6e25632fd966eced216b6458d482aed" id="r_ab6e25632fd966eced216b6458d482aed"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6e25632fd966eced216b6458d482aed">atomic_test_set</a> (n:meshlib::PixelId) -&gt; bool</td></tr>
+<tr class="memitem:a9c7da061d570c69d7010e03b6a3d6aed" id="r_a9c7da061d570c69d7010e03b6a3d6aed"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c7da061d570c69d7010e03b6a3d6aed">atomic_test_set_bits</a> (n:meshlib::PixelId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:a8225119cde566192e4c3a85231652b24" id="r_a8225119cde566192e4c3a85231652b24"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8225119cde566192e4c3a85231652b24">reset_2</a> (n:meshlib::PixelId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td></tr>
 <tr class="memitem:a8b24c2597abad90866b5171ca438e66e" id="r_a8b24c2597abad90866b5171ca438e66e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b24c2597abad90866b5171ca438e66e">reset_1</a> (n:meshlib::PixelId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td></tr>
 <tr class="memitem:af58b336b5cb9d379db55d6a1ed4b40c5" id="r_af58b336b5cb9d379db55d6a1ed4b40c5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af58b336b5cb9d379db55d6a1ed4b40c5">reset_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td></tr>
@@ -309,6 +311,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::PixelBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_PixelBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a9c7da061d570c69d7010e03b6a3d6aed" name="a9c7da061d570c69d7010e03b6a3d6aed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c7da061d570c69d7010e03b6a3d6aed">&#9670;&#160;</a></span>atomic_test_set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::PixelBitSet::atomic_test_set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::PixelId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  u64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PixelBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_PixelBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1453,6 +1478,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::PixelBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_PixelBitSet_set_bit()</span>. </p>
+
+</div>
+</div>
+<a id="a0f7784d5215f06281176dba54484e980" name="a0f7784d5215f06281176dba54484e980"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f7784d5215f06281176dba54484e980">&#9670;&#160;</a></span>set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::PixelBitSet::set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::PixelId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1PixelBitSet.html">meshlib::PixelBitSet</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PixelBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_PixelBitSet_setBits()</span>. </p>
 
 </div>
 </div>

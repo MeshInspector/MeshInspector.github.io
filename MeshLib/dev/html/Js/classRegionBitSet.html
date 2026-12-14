@@ -177,7 +177,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a07446d734b460af87a434c5b96c26d97" id="r_a07446d734b460af87a434c5b96c26d97"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07446d734b460af87a434c5b96c26d97">set_2</a> (<a class="el" href="classRegionId.html">RegionId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
 <tr class="memitem:a47c7ff4974cd657ca5c529ed67b854e7" id="r_a47c7ff4974cd657ca5c529ed67b854e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47c7ff4974cd657ca5c529ed67b854e7">set_bit</a> (<a class="el" href="classRegionId.html">RegionId</a> n)</td></tr>
 <tr class="memitem:aaf6d13b9c44ff723f0d11efe92b4d65c" id="r_aaf6d13b9c44ff723f0d11efe92b4d65c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf6d13b9c44ff723f0d11efe92b4d65c">set_all</a> ()</td></tr>
+<tr class="memitem:a48e04555c63a8b8cb1b637079c8dc495" id="r_a48e04555c63a8b8cb1b637079c8dc495"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48e04555c63a8b8cb1b637079c8dc495">setBits</a> (<a class="el" href="classRegionId.html">RegionId</a> n, number <a class="el" href="#a85d0376a477d157941acc3957d2c4682">bits</a>)</td></tr>
 <tr class="memitem:a48a26011fcc3fad50529f7e6e41d571e" id="r_a48a26011fcc3fad50529f7e6e41d571e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48a26011fcc3fad50529f7e6e41d571e">atomicTestSet</a> (<a class="el" href="classRegionId.html">RegionId</a> n)</td></tr>
+<tr class="memitem:a8bcb68fc49beff6a0b0976d8a934c568" id="r_a8bcb68fc49beff6a0b0976d8a934c568"><td class="memItemLeft" align="right" valign="top">bigint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8bcb68fc49beff6a0b0976d8a934c568">atomicTestSetBits</a> (<a class="el" href="classRegionId.html">RegionId</a> n, number <a class="el" href="#a85d0376a477d157941acc3957d2c4682">bits</a>)</td></tr>
 <tr class="memitem:a215e4490733b116749f5ef192102b2f1" id="r_a215e4490733b116749f5ef192102b2f1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a215e4490733b116749f5ef192102b2f1">reset_2</a> (<a class="el" href="classRegionId.html">RegionId</a> n, number len)</td></tr>
 <tr class="memitem:a4c1f025ea48673c1a73445a070e1412e" id="r_a4c1f025ea48673c1a73445a070e1412e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c1f025ea48673c1a73445a070e1412e">reset_1</a> (<a class="el" href="classRegionId.html">RegionId</a> n)</td></tr>
 <tr class="memitem:a14346c654ea5fc3d4630bf1de61131cc" id="r_a14346c654ea5fc3d4630bf1de61131cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14346c654ea5fc3d4630bf1de61131cc">reset_0</a> ()</td></tr>
@@ -409,6 +411,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::RegionBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_RegionBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a8bcb68fc49beff6a0b0976d8a934c568" name="a8bcb68fc49beff6a0b0976d8a934c568"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8bcb68fc49beff6a0b0976d8a934c568">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bigint RegionBitSet::atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classRegionId.html">RegionId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::RegionBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_RegionBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1779,6 +1804,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::RegionBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_RegionBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a48e04555c63a8b8cb1b637079c8dc495" name="a48e04555c63a8b8cb1b637079c8dc495"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48e04555c63a8b8cb1b637079c8dc495">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classRegionBitSet.html">RegionBitSet</a> RegionBitSet::setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classRegionId.html">RegionId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::RegionBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_RegionBitSet_setBits()</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,7 @@
 var NAVTREEINDEX74 =
 {
+"classMR_1_1Const__Pdf_1_1TextParams.html#af50b5a64de19773d7f668bac67e4ef25":[9,3,0,0,0,758,11,4],
+"classMR_1_1Const__PixelBitSet.html":[9,3,0,0,0,760],
 "classMR_1_1Const__PixelBitSet.html#a008a20b5dba77125289d6e1ed2be92db":[9,3,0,0,0,760,0],
 "classMR_1_1Const__PixelBitSet.html#a05e94795f4b03b7c76e8581b46585122":[9,3,0,0,0,760,44],
 "classMR_1_1Const__PixelBitSet.html#a0aa4781c8aae2cba0b9bb7a799741ef5":[9,3,0,0,0,760,45],
@@ -247,7 +249,5 @@ var NAVTREEINDEX74 =
 "classMR_1_1Const__PointAndDistance.html#a1e4f8bcab72aad67d14495ecd4fafca0":[9,3,0,0,0,767,0],
 "classMR_1_1Const__PointAndDistance.html#a555b48f48adc15405bba1394c518617e":[9,3,0,0,0,767,3],
 "classMR_1_1Const__PointAndDistance.html#a60fc603715cb3781ffddafe43b35e30b":[9,3,0,0,0,767,10],
-"classMR_1_1Const__PointAndDistance.html#a69163e5d881eb2148e3898feab5a182a":[9,3,0,0,0,767,1],
-"classMR_1_1Const__PointAndDistance.html#a8f41991c2b1235327a0f98f3668d863f":[9,3,0,0,0,767,6],
-"classMR_1_1Const__PointAndDistance.html#a8f4a3555a2227b1909f2a371dc352be2":[9,3,0,0,0,767,8]
+"classMR_1_1Const__PointAndDistance.html#a69163e5d881eb2148e3898feab5a182a":[9,3,0,0,0,767,1]
 };

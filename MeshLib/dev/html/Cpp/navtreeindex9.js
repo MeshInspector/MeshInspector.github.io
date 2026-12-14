@@ -1,5 +1,7 @@
 var NAVTREEINDEX9 =
 {
+"classMR_1_1FastWindingNumber.html":[9,0,0,19,239],
+"classMR_1_1FeatureObject.html":[9,0,0,19,252],
 "classMR_1_1FewSmallest.html":[9,0,0,19,273],
 "classMR_1_1File.html":[9,0,0,19,274],
 "classMR_1_1FitDataMenuItem.html":[9,0,0,19,81],
@@ -247,7 +249,5 @@ var NAVTREEINDEX9 =
 "classMR_1_1MeshOnVoxelsT.html#af58ef77dad414cc3d972d8af48ce149a":[9,0,0,16,1,1,3],
 "classMR_1_1MeshOnVoxelsT.html#af87e6d76b06d61e9eec3a84ad52b1e8d":[9,0,0,16,1,1,12],
 "classMR_1_1MeshOrPoints.html":[9,0,0,19,390],
-"classMR_1_1MeshOrPointsObject.html":[9,0,0,19,393],
-"classMR_1_1MeshSave_1_1BinaryStlSaver.html":[9,0,0,2,13,0],
-"classMR_1_1MeshSave_1_1BinaryStlSaver.html#a19ffef9e176e926a358e0913adc6949d":[9,0,0,2,13,0,2]
+"classMR_1_1MeshOrPointsObject.html":[9,0,0,19,393]
 };

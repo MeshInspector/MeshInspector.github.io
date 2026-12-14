@@ -1,5 +1,7 @@
 var NAVTREEINDEX75 =
 {
+"classMR_1_1Const__PointAndDistance.html#a8f41991c2b1235327a0f98f3668d863f":[9,3,0,0,0,767,6],
+"classMR_1_1Const__PointAndDistance.html#a8f4a3555a2227b1909f2a371dc352be2":[9,3,0,0,0,767,8],
 "classMR_1_1Const__PointAndDistance.html#a93b4a007debe4aa217e13b2e632c55b7":[9,3,0,0,0,767,7],
 "classMR_1_1Const__PointAndDistance.html#aa36a3a6a0d9de7291cff3a5d10da11d2":[9,3,0,0,0,767,5],
 "classMR_1_1Const__PointAndDistance.html#aade413fbc114fe6727fb8d366c9b3194":[9,3,0,0,0,767,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX75 =
 "classMR_1_1Const__PointObject.html#ac6f56918684e48196fc5cfa84d7d4517":[9,3,0,0,0,773,50],
 "classMR_1_1Const__PointObject.html#acaf192d1f6fca935fc54b5948f040da0":[9,3,0,0,0,773,65],
 "classMR_1_1Const__PointObject.html#ace63021bda4d48e6b294cedccc036927":[9,3,0,0,0,773,85],
-"classMR_1_1Const__PointObject.html#ace6e37d46f0d41c4a9cc780726c91b08":[9,3,0,0,0,773,53],
-"classMR_1_1Const__PointObject.html#acf490670cd1351dfa81bf515286ddf68":[9,3,0,0,0,773,29],
-"classMR_1_1Const__PointObject.html#ad172a44489441bd111b87a9b5b827493":[9,3,0,0,0,773,56]
+"classMR_1_1Const__PointObject.html#ace6e37d46f0d41c4a9cc780726c91b08":[9,3,0,0,0,773,53]
 };

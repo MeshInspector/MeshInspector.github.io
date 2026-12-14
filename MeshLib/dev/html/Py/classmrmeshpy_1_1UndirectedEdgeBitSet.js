@@ -11,6 +11,7 @@ var classmrmeshpy_1_1UndirectedEdgeBitSet =
     [ "__ixor__", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a3de89e8685eee7d4321996c42b4d1d03", null ],
     [ "assign", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a37ec8cbf9e25b53252b3ee4473ad6088", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a6612b29a34622b1907231729a066e74d", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#ae69230f7ad0d2f7ef44eb8333bbcdbf4", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a5a2de45441950879991defaab0557236", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a46a765cbd6ed420f0fb4bccf83b8f9c6", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a72963f468207a169430432f20747f19a", null ],
@@ -24,6 +25,7 @@ var classmrmeshpy_1_1UndirectedEdgeBitSet =
     [ "set", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a5939490635070ed566d93f1a11bdcc73", null ],
     [ "set", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#ae579f781279922b589e72e1fb738cf48", null ],
     [ "set", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a339f3708cf575ed664239747ce712c38", null ],
+    [ "setBits", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#a0721e6b80519a6d3d91d70ce82c23f8d", null ],
     [ "subtract", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#ae2bfcec86e5e4f836f139c93d51cbcd3", null ],
     [ "test_set", "classmrmeshpy_1_1UndirectedEdgeBitSet.html#abd3d5eced0c1362d809b8b7c66c719c4", null ]
 ];

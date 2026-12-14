@@ -11,6 +11,7 @@ var classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag =
     [ "__ixor__", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#a295b7c6d198f7adc4803bd147e13be8d", null ],
     [ "assign", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#aaa940b09a934958c88891b796e73ee42", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#a4bd538b6df7fe3b048564d9fd997a5b4", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#aa946a35cbccf9b65f8a13f68d1e4a2bc", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#af65f522196a0d2d25b29cafbaa61344a", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#a3e069820be3d3dae747bc569a4731b0c", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#ae71b5a2a5efdac90b4529a4bb3c7c0d3", null ],
@@ -24,6 +25,7 @@ var classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag =
     [ "set", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#a76f79f0e88a678f95794627ee10fb426", null ],
     [ "set", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#a5c9b20ee48277c37575a38021451e3aa", null ],
     [ "set", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#a44e6977e8c864614553baadb9958781d", null ],
+    [ "setBits", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#ab39cdea74b5bda641bfd4e8bdebfe78b", null ],
     [ "subtract", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#a7d97b0b4fdfac07a81e52bfdb046bc4e", null ],
     [ "test_set", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html#ac37a7e73b61b219ff40ae47cd183884f", null ]
 ];

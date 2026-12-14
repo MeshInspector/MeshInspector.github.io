@@ -157,7 +157,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a50b3fdb02a97b2f61fddb066a22ddfef" id="r_a50b3fdb02a97b2f61fddb066a22ddfef"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50b3fdb02a97b2f61fddb066a22ddfef">set</a> (n:meshlib::UndirectedEdgeId, val:bool) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
 <tr class="memitem:a6a00b6c8f8dcb878917b418484b7c595" id="r_a6a00b6c8f8dcb878917b418484b7c595"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a00b6c8f8dcb878917b418484b7c595">set_bit</a> (n:meshlib::UndirectedEdgeId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
 <tr class="memitem:a42e64214af0bec98f612c01475fc43c3" id="r_a42e64214af0bec98f612c01475fc43c3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42e64214af0bec98f612c01475fc43c3">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
+<tr class="memitem:ad76134855d7cced10cefe4b9fdcfd447" id="r_ad76134855d7cced10cefe4b9fdcfd447"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad76134855d7cced10cefe4b9fdcfd447">set_bits</a> (n:meshlib::UndirectedEdgeId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
 <tr class="memitem:ad576de2969cc14e29ccbd0017f908089" id="r_ad576de2969cc14e29ccbd0017f908089"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad576de2969cc14e29ccbd0017f908089">atomic_test_set</a> (n:meshlib::UndirectedEdgeId) -&gt; bool</td></tr>
+<tr class="memitem:a811ba206e4e41b27190ea1d2b8ac0fa6" id="r_a811ba206e4e41b27190ea1d2b8ac0fa6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a811ba206e4e41b27190ea1d2b8ac0fa6">atomic_test_set_bits</a> (n:meshlib::UndirectedEdgeId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:a20ba7bf1a8fb9065d0a51906925e2878" id="r_a20ba7bf1a8fb9065d0a51906925e2878"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20ba7bf1a8fb9065d0a51906925e2878">reset_2</a> (n:meshlib::UndirectedEdgeId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
 <tr class="memitem:a251bae5762a8dc1c3a23523fc5ddac33" id="r_a251bae5762a8dc1c3a23523fc5ddac33"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a251bae5762a8dc1c3a23523fc5ddac33">reset_1</a> (n:meshlib::UndirectedEdgeId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
 <tr class="memitem:ab4120c35b708871cf1c78dc9cecd10bf" id="r_ab4120c35b708871cf1c78dc9cecd10bf"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4120c35b708871cf1c78dc9cecd10bf">reset_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
@@ -309,6 +311,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::UndirectedEdgeBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_UndirectedEdgeBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a811ba206e4e41b27190ea1d2b8ac0fa6" name="a811ba206e4e41b27190ea1d2b8ac0fa6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a811ba206e4e41b27190ea1d2b8ac0fa6">&#9670;&#160;</a></span>atomic_test_set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::UndirectedEdgeBitSet::atomic_test_set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::UndirectedEdgeId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  u64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::UndirectedEdgeBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_UndirectedEdgeBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1453,6 +1478,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::UndirectedEdgeBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_UndirectedEdgeBitSet_set_bit()</span>. </p>
+
+</div>
+</div>
+<a id="ad76134855d7cced10cefe4b9fdcfd447" name="ad76134855d7cced10cefe4b9fdcfd447"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad76134855d7cced10cefe4b9fdcfd447">&#9670;&#160;</a></span>set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::UndirectedEdgeBitSet::set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::UndirectedEdgeId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::UndirectedEdgeBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_UndirectedEdgeBitSet_setBits()</span>. </p>
 
 </div>
 </div>

@@ -177,7 +177,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a2c054604a0616a8e3843db35d259b6cd" id="r_a2c054604a0616a8e3843db35d259b6cd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c054604a0616a8e3843db35d259b6cd">set_2</a> (<a class="el" href="classFaceId.html">FaceId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
 <tr class="memitem:aac0a7bdca5df30813667670794c5986b" id="r_aac0a7bdca5df30813667670794c5986b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac0a7bdca5df30813667670794c5986b">set_bit</a> (<a class="el" href="classFaceId.html">FaceId</a> n)</td></tr>
 <tr class="memitem:a26141028e528e09be4a1d65a644beb52" id="r_a26141028e528e09be4a1d65a644beb52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26141028e528e09be4a1d65a644beb52">set_all</a> ()</td></tr>
+<tr class="memitem:a5b3bc6c2186d69106436e6b4ab1b0efa" id="r_a5b3bc6c2186d69106436e6b4ab1b0efa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b3bc6c2186d69106436e6b4ab1b0efa">setBits</a> (<a class="el" href="classFaceId.html">FaceId</a> n, number <a class="el" href="#a0ad4baee4b4152ca805b62e7acac7f32">bits</a>)</td></tr>
 <tr class="memitem:a2c5d58c343a36d98495f3275f90774e4" id="r_a2c5d58c343a36d98495f3275f90774e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c5d58c343a36d98495f3275f90774e4">atomicTestSet</a> (<a class="el" href="classFaceId.html">FaceId</a> n)</td></tr>
+<tr class="memitem:a0497cb7c93dada312885a996f9249219" id="r_a0497cb7c93dada312885a996f9249219"><td class="memItemLeft" align="right" valign="top">bigint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0497cb7c93dada312885a996f9249219">atomicTestSetBits</a> (<a class="el" href="classFaceId.html">FaceId</a> n, number <a class="el" href="#a0ad4baee4b4152ca805b62e7acac7f32">bits</a>)</td></tr>
 <tr class="memitem:a3e818316ec250a8bc7bc90f65a0c18d6" id="r_a3e818316ec250a8bc7bc90f65a0c18d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e818316ec250a8bc7bc90f65a0c18d6">reset_2</a> (<a class="el" href="classFaceId.html">FaceId</a> n, number len)</td></tr>
 <tr class="memitem:aa2fad351560031347b61872f37baaf37" id="r_aa2fad351560031347b61872f37baaf37"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2fad351560031347b61872f37baaf37">reset_1</a> (<a class="el" href="classFaceId.html">FaceId</a> n)</td></tr>
 <tr class="memitem:afbf1b3bd2967390a2c899d07d3a947d0" id="r_afbf1b3bd2967390a2c899d07d3a947d0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afbf1b3bd2967390a2c899d07d3a947d0">reset_0</a> ()</td></tr>
@@ -409,6 +411,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::FaceBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_FaceBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a0497cb7c93dada312885a996f9249219" name="a0497cb7c93dada312885a996f9249219"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0497cb7c93dada312885a996f9249219">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bigint FaceBitSet::atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classFaceId.html">FaceId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::FaceBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_FaceBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1779,6 +1804,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::FaceBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_FaceBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a5b3bc6c2186d69106436e6b4ab1b0efa" name="a5b3bc6c2186d69106436e6b4ab1b0efa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5b3bc6c2186d69106436e6b4ab1b0efa">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classFaceBitSet.html">FaceBitSet</a> FaceBitSet::setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classFaceId.html">FaceId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::FaceBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_FaceBitSet_setBits()</span>. </p>
 
 </div>
 </div>

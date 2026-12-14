@@ -160,7 +160,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8cbc250571713bd672303ba57dd4dda4" id="r_a8cbc250571713bd672303ba57dd4dda4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8cbc250571713bd672303ba57dd4dda4">set</a> (<a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a> n, boolean val)</td></tr>
 <tr class="memitem:a16649ae2a59db0081e21ab86211e4c01" id="r_a16649ae2a59db0081e21ab86211e4c01"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16649ae2a59db0081e21ab86211e4c01">set</a> (<a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a> n)</td></tr>
 <tr class="memitem:ac317c871cf6a309f74d9e7cc6c86652b" id="r_ac317c871cf6a309f74d9e7cc6c86652b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac317c871cf6a309f74d9e7cc6c86652b">set</a> ()</td></tr>
+<tr class="memitem:a060e5ded99fcc81e21138d0f73817041" id="r_a060e5ded99fcc81e21138d0f73817041"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a060e5ded99fcc81e21138d0f73817041">setBits</a> (<a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a> n, long <a class="el" href="#aa9094d99b539d5cfc296395fd22c6166">bits</a>)</td></tr>
 <tr class="memitem:a9f07ab345c1505c956a2fdab65dbd1c9" id="r_a9f07ab345c1505c956a2fdab65dbd1c9"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f07ab345c1505c956a2fdab65dbd1c9">atomicTestSet</a> (<a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a> n)</td></tr>
+<tr class="memitem:af89563c84bbe05593eb77976e52681ad" id="r_af89563c84bbe05593eb77976e52681ad"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af89563c84bbe05593eb77976e52681ad">atomicTestSetBits</a> (<a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a> n, long <a class="el" href="#aa9094d99b539d5cfc296395fd22c6166">bits</a>)</td></tr>
 <tr class="memitem:a593eb37b807da9684c5e5313105debf4" id="r_a593eb37b807da9684c5e5313105debf4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a593eb37b807da9684c5e5313105debf4">reset</a> (<a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a> n, long len)</td></tr>
 <tr class="memitem:aff69b10e50511f301138d69174163439" id="r_aff69b10e50511f301138d69174163439"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff69b10e50511f301138d69174163439">reset</a> (<a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a> n)</td></tr>
 <tr class="memitem:a36de40ff3ef5111c3497466bcad9dfe2" id="r_a36de40ff3ef5111c3497466bcad9dfe2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36de40ff3ef5111c3497466bcad9dfe2">reset</a> ()</td></tr>
@@ -402,6 +404,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::PixelBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_PixelBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="af89563c84bbe05593eb77976e52681ad" name="af89563c84bbe05593eb77976e52681ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af89563c84bbe05593eb77976e52681ad">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.PixelBitSet.atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PixelBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_PixelBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1488,6 +1513,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::PixelBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_PixelBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a060e5ded99fcc81e21138d0f73817041" name="a060e5ded99fcc81e21138d0f73817041"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a060e5ded99fcc81e21138d0f73817041">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1PixelBitSet.html">meshlib.PixelBitSet</a> meshlib.PixelBitSet.setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1PixelId.html">meshlib.PixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PixelBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_PixelBitSet_setBits()</span>. </p>
 
 </div>
 </div>

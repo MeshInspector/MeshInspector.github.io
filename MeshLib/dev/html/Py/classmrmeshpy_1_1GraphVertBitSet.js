@@ -11,6 +11,7 @@ var classmrmeshpy_1_1GraphVertBitSet =
     [ "__ixor__", "classmrmeshpy_1_1GraphVertBitSet.html#aa3192742bbc1817eef3fda5a21c8c86c", null ],
     [ "assign", "classmrmeshpy_1_1GraphVertBitSet.html#a444f5a94d79aa3c39e9a968742f605fa", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1GraphVertBitSet.html#a748f45128c534dc956133a5e3777095f", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1GraphVertBitSet.html#ab70911e10bbe5f34bb6c1283f0abf8b7", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1GraphVertBitSet.html#a09eed62f1412b0172945ff58df4cf23e", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1GraphVertBitSet.html#a1a175a1bd15955085a0680f36b50085d", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1GraphVertBitSet.html#a5c91c5f0a77cd92ba9d0c6725ff21444", null ],
@@ -24,6 +25,7 @@ var classmrmeshpy_1_1GraphVertBitSet =
     [ "set", "classmrmeshpy_1_1GraphVertBitSet.html#a46e0e807b732ca8bb8cfe89c61682780", null ],
     [ "set", "classmrmeshpy_1_1GraphVertBitSet.html#ae92670a789bfdc29f14af032c8af2f80", null ],
     [ "set", "classmrmeshpy_1_1GraphVertBitSet.html#aa40f749d337cd466771debdcb0c89cc9", null ],
+    [ "setBits", "classmrmeshpy_1_1GraphVertBitSet.html#a400b7f1ad162e2c84a4cdc59160bbcca", null ],
     [ "subtract", "classmrmeshpy_1_1GraphVertBitSet.html#a3b1a80f8e74c109a939a9bc0d3b82b8f", null ],
     [ "test_set", "classmrmeshpy_1_1GraphVertBitSet.html#a22969a441754497beb9b2c798d53d980", null ]
 ];

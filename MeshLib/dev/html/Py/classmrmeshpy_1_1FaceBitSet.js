@@ -11,6 +11,7 @@ var classmrmeshpy_1_1FaceBitSet =
     [ "__ixor__", "classmrmeshpy_1_1FaceBitSet.html#a9080b3886d409f9f2fc3d8ff7b40ca2e", null ],
     [ "assign", "classmrmeshpy_1_1FaceBitSet.html#a18d200cf09c46aa67c3c101b01aa9def", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1FaceBitSet.html#aecea7ffe0949dacca1c07291b91faf5a", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1FaceBitSet.html#a34708654439b31fbd9368d5fa5193b7f", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1FaceBitSet.html#a4b8430f5465b6186daa426805af1704a", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1FaceBitSet.html#a1ddda44ce503eb5647597e855197f20f", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1FaceBitSet.html#a609655cc2eda87b7901cacf370826fbd", null ],
@@ -24,6 +25,7 @@ var classmrmeshpy_1_1FaceBitSet =
     [ "set", "classmrmeshpy_1_1FaceBitSet.html#afb5bf0adb88cbd0a390523bc94e59335", null ],
     [ "set", "classmrmeshpy_1_1FaceBitSet.html#a77c986d036154a559a0e760d249e5abe", null ],
     [ "set", "classmrmeshpy_1_1FaceBitSet.html#aad5c955bf2063be9175249d6a9ecd467", null ],
+    [ "setBits", "classmrmeshpy_1_1FaceBitSet.html#a1faf774e7206754f2a6f5766f33069d6", null ],
     [ "subtract", "classmrmeshpy_1_1FaceBitSet.html#a5bf5738900253e612801b3dcc83ed8fa", null ],
     [ "test_set", "classmrmeshpy_1_1FaceBitSet.html#a4b36a69c7d664ef864e23e14caf57fc1", null ]
 ];

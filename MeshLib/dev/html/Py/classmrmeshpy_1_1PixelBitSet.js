@@ -11,6 +11,7 @@ var classmrmeshpy_1_1PixelBitSet =
     [ "__ixor__", "classmrmeshpy_1_1PixelBitSet.html#a3b32087088027b5da131c9ab7cd5779f", null ],
     [ "assign", "classmrmeshpy_1_1PixelBitSet.html#a82a43f88b66d6944d5c148373d415b0e", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1PixelBitSet.html#ab2353513c9fb17533d7992609d7bc9b2", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1PixelBitSet.html#a71f555e965ef163725954a9ab749f266", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1PixelBitSet.html#aac6c01515d18fa1b18efb95191fc2011", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1PixelBitSet.html#a8185feebd8fdfa9b54dd6a0c7d471b47", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1PixelBitSet.html#a75a88e25cd459b3e1846e0d10b33c8d5", null ],
@@ -24,6 +25,7 @@ var classmrmeshpy_1_1PixelBitSet =
     [ "set", "classmrmeshpy_1_1PixelBitSet.html#a34c9306ede0de7d35fd830864b6995e1", null ],
     [ "set", "classmrmeshpy_1_1PixelBitSet.html#adcf6c3d184cb0d4c39456e4d02a77756", null ],
     [ "set", "classmrmeshpy_1_1PixelBitSet.html#aec0219b347f615da63cd99068b8b91f7", null ],
+    [ "setBits", "classmrmeshpy_1_1PixelBitSet.html#a3a5a66a58d08da1728153e80ddf46ecb", null ],
     [ "subtract", "classmrmeshpy_1_1PixelBitSet.html#a434903f628cda6861f222f00eeffb129", null ],
     [ "test_set", "classmrmeshpy_1_1PixelBitSet.html#a268617b58ef47700a0e0c9a240f4c1c9", null ]
 ];

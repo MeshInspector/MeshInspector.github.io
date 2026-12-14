@@ -160,7 +160,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a969726b13f8f1865b7657c8628dc071a" id="r_a969726b13f8f1865b7657c8628dc071a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a969726b13f8f1865b7657c8628dc071a">set</a> (<a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a> n, boolean val)</td></tr>
 <tr class="memitem:a46898c7bbf46fb94339ac4df6ed936db" id="r_a46898c7bbf46fb94339ac4df6ed936db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a46898c7bbf46fb94339ac4df6ed936db">set</a> (<a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a> n)</td></tr>
 <tr class="memitem:a4bf50e8a375b878bfc0298ad56e80de3" id="r_a4bf50e8a375b878bfc0298ad56e80de3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bf50e8a375b878bfc0298ad56e80de3">set</a> ()</td></tr>
+<tr class="memitem:a2b98f883ada073bee1c9419d4dbf8461" id="r_a2b98f883ada073bee1c9419d4dbf8461"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b98f883ada073bee1c9419d4dbf8461">setBits</a> (<a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a> n, long <a class="el" href="#a1573700035e31427ff35d1379bb7793f">bits</a>)</td></tr>
 <tr class="memitem:ae3fe6027bc71f26a6e86f640069cf029" id="r_ae3fe6027bc71f26a6e86f640069cf029"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3fe6027bc71f26a6e86f640069cf029">atomicTestSet</a> (<a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a> n)</td></tr>
+<tr class="memitem:ab53c0b85255fe8a45f039a8c10fa68e2" id="r_ab53c0b85255fe8a45f039a8c10fa68e2"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab53c0b85255fe8a45f039a8c10fa68e2">atomicTestSetBits</a> (<a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a> n, long <a class="el" href="#a1573700035e31427ff35d1379bb7793f">bits</a>)</td></tr>
 <tr class="memitem:a9870d64a280abf3689923933c4a001f3" id="r_a9870d64a280abf3689923933c4a001f3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9870d64a280abf3689923933c4a001f3">reset</a> (<a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a> n, long len)</td></tr>
 <tr class="memitem:a934a3b4253430b460527da066e56dbec" id="r_a934a3b4253430b460527da066e56dbec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a934a3b4253430b460527da066e56dbec">reset</a> (<a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a> n)</td></tr>
 <tr class="memitem:ad43667ae0a1d29a6ec6613346272a904" id="r_ad43667ae0a1d29a6ec6613346272a904"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad43667ae0a1d29a6ec6613346272a904">reset</a> ()</td></tr>
@@ -402,6 +404,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::GraphVertBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_GraphVertBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="ab53c0b85255fe8a45f039a8c10fa68e2" name="ab53c0b85255fe8a45f039a8c10fa68e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab53c0b85255fe8a45f039a8c10fa68e2">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.GraphVertBitSet.atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GraphVertBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_GraphVertBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1488,6 +1513,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::GraphVertBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_GraphVertBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a2b98f883ada073bee1c9419d4dbf8461" name="a2b98f883ada073bee1c9419d4dbf8461"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b98f883ada073bee1c9419d4dbf8461">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1GraphVertBitSet.html">meshlib.GraphVertBitSet</a> meshlib.GraphVertBitSet.setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1GraphVertId.html">meshlib.GraphVertId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GraphVertBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_GraphVertBitSet_setBits()</span>. </p>
 
 </div>
 </div>

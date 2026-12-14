@@ -157,7 +157,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad9ee9319736a621b117daf7a2c031b85" id="r_ad9ee9319736a621b117daf7a2c031b85"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9ee9319736a621b117daf7a2c031b85">set</a> (n:meshlib::VertId, val:bool) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td></tr>
 <tr class="memitem:a8cfc985ad73f764be7c20e40744e21be" id="r_a8cfc985ad73f764be7c20e40744e21be"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8cfc985ad73f764be7c20e40744e21be">set_bit</a> (n:meshlib::VertId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td></tr>
 <tr class="memitem:a5ef99032f7d4527bd651a6f016ecf438" id="r_a5ef99032f7d4527bd651a6f016ecf438"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ef99032f7d4527bd651a6f016ecf438">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td></tr>
+<tr class="memitem:aeb32aad8791a7a98c5e602a879419533" id="r_aeb32aad8791a7a98c5e602a879419533"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb32aad8791a7a98c5e602a879419533">set_bits</a> (n:meshlib::VertId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td></tr>
 <tr class="memitem:ae485c9ca99f826c85fccaefc45de6a30" id="r_ae485c9ca99f826c85fccaefc45de6a30"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae485c9ca99f826c85fccaefc45de6a30">atomic_test_set</a> (n:meshlib::VertId) -&gt; bool</td></tr>
+<tr class="memitem:a6d7f38a6a01b0ce70c4ca2fcfca13771" id="r_a6d7f38a6a01b0ce70c4ca2fcfca13771"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d7f38a6a01b0ce70c4ca2fcfca13771">atomic_test_set_bits</a> (n:meshlib::VertId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:ac3e99b9a95acab1c9bc4ffb8312efccb" id="r_ac3e99b9a95acab1c9bc4ffb8312efccb"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3e99b9a95acab1c9bc4ffb8312efccb">reset_2</a> (n:meshlib::VertId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td></tr>
 <tr class="memitem:aa49e5a958c5c685e58cd10ab39db3422" id="r_aa49e5a958c5c685e58cd10ab39db3422"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa49e5a958c5c685e58cd10ab39db3422">reset_1</a> (n:meshlib::VertId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td></tr>
 <tr class="memitem:af2586f1118c0b0abb06ebd8e049bff22" id="r_af2586f1118c0b0abb06ebd8e049bff22"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2586f1118c0b0abb06ebd8e049bff22">reset_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td></tr>
@@ -309,6 +311,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::VertBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_VertBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a6d7f38a6a01b0ce70c4ca2fcfca13771" name="a6d7f38a6a01b0ce70c4ca2fcfca13771"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d7f38a6a01b0ce70c4ca2fcfca13771">&#9670;&#160;</a></span>atomic_test_set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::VertBitSet::atomic_test_set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::VertId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  u64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VertBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_VertBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1453,6 +1478,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::VertBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_VertBitSet_set_bit()</span>. </p>
+
+</div>
+</div>
+<a id="aeb32aad8791a7a98c5e602a879419533" name="aeb32aad8791a7a98c5e602a879419533"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb32aad8791a7a98c5e602a879419533">&#9670;&#160;</a></span>set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::VertBitSet::set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::VertId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VertBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_VertBitSet_setBits()</span>. </p>
 
 </div>
 </div>

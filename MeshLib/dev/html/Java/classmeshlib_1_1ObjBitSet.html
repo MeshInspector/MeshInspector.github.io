@@ -160,7 +160,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a810ef3c280c14a9ad657346405b2beae" id="r_a810ef3c280c14a9ad657346405b2beae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a810ef3c280c14a9ad657346405b2beae">set</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n, boolean val)</td></tr>
 <tr class="memitem:a78e8da662f4f7df4212906defe3812ee" id="r_a78e8da662f4f7df4212906defe3812ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78e8da662f4f7df4212906defe3812ee">set</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n)</td></tr>
 <tr class="memitem:ae6931a4b7e81792c80cbfae8a1e20adc" id="r_ae6931a4b7e81792c80cbfae8a1e20adc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6931a4b7e81792c80cbfae8a1e20adc">set</a> ()</td></tr>
+<tr class="memitem:a2ee6fb895bad84e1cbcf160497ee1a16" id="r_a2ee6fb895bad84e1cbcf160497ee1a16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ee6fb895bad84e1cbcf160497ee1a16">setBits</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n, long <a class="el" href="#aa3b76a02d3861bfb02f1621fea2e876e">bits</a>)</td></tr>
 <tr class="memitem:a3e407cc91796c7194ff60633c9e3278d" id="r_a3e407cc91796c7194ff60633c9e3278d"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e407cc91796c7194ff60633c9e3278d">atomicTestSet</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n)</td></tr>
+<tr class="memitem:ab5b6a36b76462244371dd7db2b452e45" id="r_ab5b6a36b76462244371dd7db2b452e45"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5b6a36b76462244371dd7db2b452e45">atomicTestSetBits</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n, long <a class="el" href="#aa3b76a02d3861bfb02f1621fea2e876e">bits</a>)</td></tr>
 <tr class="memitem:aa0c0b852c08fb35a92ad17f2fbe579ec" id="r_aa0c0b852c08fb35a92ad17f2fbe579ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0c0b852c08fb35a92ad17f2fbe579ec">reset</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n, long len)</td></tr>
 <tr class="memitem:a7ed32934549f21887c5c4a913db241a2" id="r_a7ed32934549f21887c5c4a913db241a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ed32934549f21887c5c4a913db241a2">reset</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n)</td></tr>
 <tr class="memitem:afec866ff70680b88e2d652d8cabd8c3a" id="r_afec866ff70680b88e2d652d8cabd8c3a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afec866ff70680b88e2d652d8cabd8c3a">reset</a> ()</td></tr>
@@ -402,6 +404,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::ObjBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_ObjBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="ab5b6a36b76462244371dd7db2b452e45" name="ab5b6a36b76462244371dd7db2b452e45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5b6a36b76462244371dd7db2b452e45">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.ObjBitSet.atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::ObjBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_ObjBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1488,6 +1513,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::ObjBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_ObjBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a2ee6fb895bad84e1cbcf160497ee1a16" name="a2ee6fb895bad84e1cbcf160497ee1a16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ee6fb895bad84e1cbcf160497ee1a16">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a> meshlib.ObjBitSet.setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::ObjBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_ObjBitSet_setBits()</span>. </p>
 
 </div>
 </div>

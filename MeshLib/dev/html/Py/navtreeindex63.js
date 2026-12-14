@@ -1,5 +1,9 @@
 var NAVTREEINDEX63 =
 {
+"classmrmeshpy_1_1ConstRegularMapMesher.html#a04df1269125113a6bc7071fcae96d3b9":[9,1,1,0,1,1204,1],
+"classmrmeshpy_1_1ConstRegularMapMesher.html#ac34c1b0812d396a7a360f64fdff0f989":[9,1,0,0,2,1204,0],
+"classmrmeshpy_1_1ConstRegularMapMesher.html#ac34c1b0812d396a7a360f64fdff0f989":[9,1,1,0,1,1204,0],
+"classmrmeshpy_1_1ConstRelaxParams.html":[9,1,0,0,2,1205],
 "classmrmeshpy_1_1ConstRelaxParams.html":[9,1,1,0,1,1205],
 "classmrmeshpy_1_1ConstRelaxParams.html#a05a46d79e1c3ea73a47b3ee824d82c7a":[9,1,0,0,2,1205,4],
 "classmrmeshpy_1_1ConstRelaxParams.html#a05a46d79e1c3ea73a47b3ee824d82c7a":[9,1,1,0,1,1205,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX63 =
 "classmrmeshpy_1_1ConstSceneSettings_1_1FloatType.html#a75ae255183ce0e420aaabb7540d29338":[9,1,1,0,1,1219,1,2],
 "classmrmeshpy_1_1ConstSceneSettings_1_1FloatType.html#a87d66d32305f704e03c1af197eaec57e":[9,1,0,0,2,1219,1,0],
 "classmrmeshpy_1_1ConstSceneSettings_1_1FloatType.html#a87d66d32305f704e03c1af197eaec57e":[9,1,1,0,1,1219,1,0],
-"classmrmeshpy_1_1ConstSceneSettings_1_1FloatType.html#ab3d8f612e7041ba2c68db4d3475a7a5d":[9,1,0,0,2,1219,1,1],
-"classmrmeshpy_1_1ConstSceneSettings_1_1FloatType.html#ab3d8f612e7041ba2c68db4d3475a7a5d":[9,1,1,0,1,1219,1,1],
-"classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html":[9,1,0,0,2,1219,2],
-"classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html":[9,1,1,0,1,1219,2],
-"classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html#a59d4497fb0eeb3235ea08083366bfcc2":[9,1,0,0,2,1219,2,1]
+"classmrmeshpy_1_1ConstSceneSettings_1_1FloatType.html#ab3d8f612e7041ba2c68db4d3475a7a5d":[9,1,0,0,2,1219,1,1]
 };

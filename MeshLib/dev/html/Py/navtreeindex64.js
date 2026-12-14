@@ -1,5 +1,9 @@
 var NAVTREEINDEX64 =
 {
+"classmrmeshpy_1_1ConstSceneSettings_1_1FloatType.html#ab3d8f612e7041ba2c68db4d3475a7a5d":[9,1,1,0,1,1219,1,1],
+"classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html":[9,1,0,0,2,1219,2],
+"classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html":[9,1,1,0,1,1219,2],
+"classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html#a59d4497fb0eeb3235ea08083366bfcc2":[9,1,0,0,2,1219,2,1],
 "classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html#a59d4497fb0eeb3235ea08083366bfcc2":[9,1,1,0,1,1219,2,1],
 "classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html#ae3847a7aa34ddcdface5154bf676b3d5":[9,1,0,0,2,1219,2,0],
 "classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html#ae3847a7aa34ddcdface5154bf676b3d5":[9,1,1,0,1,1219,2,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX64 =
 "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html":[9,1,1,0,1,1235],
 "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a185115e5ef987a8f2c6b7375516b396d":[9,1,0,0,2,1235,4],
 "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a185115e5ef987a8f2c6b7375516b396d":[9,1,1,0,1,1235,4],
-"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a3f395d2b0bc37350bbabd105a099de34":[9,1,0,0,2,1235,3],
-"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a3f395d2b0bc37350bbabd105a099de34":[9,1,1,0,1,1235,3],
-"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a7dff32d85f855641ca6852224a216eba":[9,1,0,0,2,1235,1],
-"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a7dff32d85f855641ca6852224a216eba":[9,1,1,0,1,1235,1],
-"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a8c90935ca0d1ed112eaf0ad340345421":[9,1,0,0,2,1235,0]
+"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a3f395d2b0bc37350bbabd105a099de34":[9,1,0,0,2,1235,3]
 };

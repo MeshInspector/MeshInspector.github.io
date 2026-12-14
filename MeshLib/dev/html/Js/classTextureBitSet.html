@@ -177,7 +177,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a360bb000fd1ffb31be8f7d0284e5b1ef" id="r_a360bb000fd1ffb31be8f7d0284e5b1ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a360bb000fd1ffb31be8f7d0284e5b1ef">set_2</a> (<a class="el" href="classTextureId.html">TextureId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
 <tr class="memitem:a4a6769e1b9e64fe489750e8db71c6086" id="r_a4a6769e1b9e64fe489750e8db71c6086"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a6769e1b9e64fe489750e8db71c6086">set_bit</a> (<a class="el" href="classTextureId.html">TextureId</a> n)</td></tr>
 <tr class="memitem:aa64e461d40763a8169f27a0be65188a2" id="r_aa64e461d40763a8169f27a0be65188a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa64e461d40763a8169f27a0be65188a2">set_all</a> ()</td></tr>
+<tr class="memitem:a63a04b1990c81d62c6658eeedfdb9f95" id="r_a63a04b1990c81d62c6658eeedfdb9f95"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63a04b1990c81d62c6658eeedfdb9f95">setBits</a> (<a class="el" href="classTextureId.html">TextureId</a> n, number <a class="el" href="#a74641fc8cf953e5ab70ebfd44304fa31">bits</a>)</td></tr>
 <tr class="memitem:aca47503f60b6c717089d2320fb978276" id="r_aca47503f60b6c717089d2320fb978276"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca47503f60b6c717089d2320fb978276">atomicTestSet</a> (<a class="el" href="classTextureId.html">TextureId</a> n)</td></tr>
+<tr class="memitem:a89a84dabadcc339440f7d4b91fed1821" id="r_a89a84dabadcc339440f7d4b91fed1821"><td class="memItemLeft" align="right" valign="top">bigint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89a84dabadcc339440f7d4b91fed1821">atomicTestSetBits</a> (<a class="el" href="classTextureId.html">TextureId</a> n, number <a class="el" href="#a74641fc8cf953e5ab70ebfd44304fa31">bits</a>)</td></tr>
 <tr class="memitem:a6dea78ea51fe533b4b640ec2cec99887" id="r_a6dea78ea51fe533b4b640ec2cec99887"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6dea78ea51fe533b4b640ec2cec99887">reset_2</a> (<a class="el" href="classTextureId.html">TextureId</a> n, number len)</td></tr>
 <tr class="memitem:a499278bf6abd363cf720a70a12f297ea" id="r_a499278bf6abd363cf720a70a12f297ea"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a499278bf6abd363cf720a70a12f297ea">reset_1</a> (<a class="el" href="classTextureId.html">TextureId</a> n)</td></tr>
 <tr class="memitem:ae2d6d35afe0e61b58393df7080f782ef" id="r_ae2d6d35afe0e61b58393df7080f782ef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2d6d35afe0e61b58393df7080f782ef">reset_0</a> ()</td></tr>
@@ -409,6 +411,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::TextureBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_TextureBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a89a84dabadcc339440f7d4b91fed1821" name="a89a84dabadcc339440f7d4b91fed1821"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89a84dabadcc339440f7d4b91fed1821">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bigint TextureBitSet::atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classTextureId.html">TextureId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TextureBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_TextureBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1779,6 +1804,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::TextureBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_TextureBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a63a04b1990c81d62c6658eeedfdb9f95" name="a63a04b1990c81d62c6658eeedfdb9f95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a63a04b1990c81d62c6658eeedfdb9f95">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classTextureBitSet.html">TextureBitSet</a> TextureBitSet::setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classTextureId.html">TextureId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TextureBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_TextureBitSet_setBits()</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,15 @@
 var NAVTREEINDEX41 =
 {
+"classLaplacian.html#a91d6a2ce400bed7552211ee5234bf2dd":[9,4,1,0,488,7],
+"classLaplacian.html#a98e8eab08afdefcc842a01530f314ccf":[9,4,1,0,488,20],
+"classLaplacian.html#aab21c8041fb1da7c018a1bf5440439e9":[9,4,1,0,488,17],
+"classLaplacian.html#acd200f8fc4e94a2c6802639f254806d5":[9,4,1,0,488,10],
+"classLaplacian.html#ad8eda249aed93e7bdd498376a4821921":[9,4,1,0,488,9],
+"classLaplacian.html#ae2d581993271c14f62ad97a95df9ef2f":[9,4,1,0,488,15],
+"classLaplacian.html#af798ad1354a5f52f0025f65fdf9e05bc":[9,4,1,0,488,13],
+"classLaplacian.html#aff6ea561c4887aba863ec91a72e150d0":[9,4,1,0,488,12],
+"classLaplacian.html#affd44e85973436ddbd141c772ddd3fbb":[9,4,1,0,488,16],
+"classLaplacian__Attractor.html":[9,4,1,0,489],
 "classLaplacian__Attractor.html#a0a142bf6aec5bcc37eb1b7ed6f7fcf80":[9,4,1,0,489,1],
 "classLaplacian__Attractor.html#a2120a99067b1ef2d0598d748da9a1fb9":[9,4,1,0,489,2],
 "classLaplacian__Attractor.html#a309f34a2cdf53f493670857a50a97709":[9,4,1,0,489,0],
@@ -239,15 +249,5 @@ var NAVTREEINDEX41 =
 "classLineObject.html#aff13d213011f569ed7167fc1dcf85b62":[9,4,1,0,497,5],
 "classLineObject.html#affeda2f518d77562c52a922ea75578cd":[9,4,1,0,497,116],
 "classLineSegm2d.html":[9,4,1,0,498],
-"classLineSegm2d.html#a1cddcba8e99304b4031e9ef613cbaefc":[9,4,1,0,498,1],
-"classLineSegm2d.html#a2107f186e2843f10510fd3c94a257769":[9,4,1,0,498,3],
-"classLineSegm2d.html#a4124c160fdeb7e182314fea87e4a1adf":[9,4,1,0,498,4],
-"classLineSegm2d.html#a41891b4bf7e41676e909f4499e42a299":[9,4,1,0,498,5],
-"classLineSegm2d.html#a45cac29ea871c510f2e51aaec1346b30":[9,4,1,0,498,8],
-"classLineSegm2d.html#a66b4a0ead0a6c1032ce71757df913d37":[9,4,1,0,498,0],
-"classLineSegm2d.html#a6a21c7eed791a78c06f779c5a96a3eda":[9,4,1,0,498,9],
-"classLineSegm2d.html#a76758f26986ca3ce297f57158f9ea078":[9,4,1,0,498,6],
-"classLineSegm2d.html#aa91f80e1d19b60c8c4e5dcea5ec8a382":[9,4,1,0,498,7],
-"classLineSegm2d.html#af69e3f30809e4882c15a438b8ee93b99":[9,4,1,0,498,2],
-"classLineSegm2f.html":[9,4,1,0,499]
+"classLineSegm2d.html#a1cddcba8e99304b4031e9ef613cbaefc":[9,4,1,0,498,1]
 };

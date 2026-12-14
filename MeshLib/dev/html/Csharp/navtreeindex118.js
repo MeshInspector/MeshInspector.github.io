@@ -1,5 +1,15 @@
 var NAVTREEINDEX118 =
 {
+"classMR_1_1IntersectionPrecomputes2__Double.html#a02c65ae042c03f23e79b09e21330a8ed":[9,3,0,0,0,1377,4],
+"classMR_1_1IntersectionPrecomputes2__Double.html#a1c6f377ae82f06071dfd565c082e8145":[9,3,0,0,0,1377,9],
+"classMR_1_1IntersectionPrecomputes2__Double.html#a1f16875b17f5cab3f82568dc483ddbe2":[9,3,0,0,0,1377,5],
+"classMR_1_1IntersectionPrecomputes2__Double.html#a3691dae59879b948953edc9712c97d49":[9,3,0,0,0,1377,8],
+"classMR_1_1IntersectionPrecomputes2__Double.html#a7db207b0c44fc3b892c7c37ee6f1a988":[9,3,0,0,0,1377,2],
+"classMR_1_1IntersectionPrecomputes2__Double.html#a84e4cd7d6975564fcac645d9ab81223e":[9,3,0,0,0,1377,11],
+"classMR_1_1IntersectionPrecomputes2__Double.html#a859affe4c84be0d4cae113c9e78512c4":[9,3,0,0,0,1377,0],
+"classMR_1_1IntersectionPrecomputes2__Double.html#a895447a158cf76dfbf726c08192a1919":[9,3,0,0,0,1377,1],
+"classMR_1_1IntersectionPrecomputes2__Double.html#aaf04b4b05d998e69d97f8118593a529c":[9,3,0,0,0,1377,6],
+"classMR_1_1IntersectionPrecomputes2__Double.html#acd00d84ce33007bf9169e5bf4a9cd3a1":[9,3,0,0,0,1377,7],
 "classMR_1_1IntersectionPrecomputes2__Double.html#ad7293b67a517d96f53ac66f04a415679":[9,3,0,0,0,1377,10],
 "classMR_1_1IntersectionPrecomputes2__Double.html#af5c5b4fd376e9c0098ad9504bbbca758":[9,3,0,0,0,1377,3],
 "classMR_1_1IntersectionPrecomputes2__Float.html":[9,3,0,0,0,1378],
@@ -239,15 +249,5 @@ var NAVTREEINDEX118 =
 "classMR_1_1LineObject.html#a6c227f7b150740b241db0b4f186a7468":[9,3,0,0,0,1410,13],
 "classMR_1_1LineObject.html#a6caa72a1b57c576bbf75f3ded3b3c346":[9,3,0,0,0,1410,8],
 "classMR_1_1LineObject.html#a6d41bf43031c7e53769cedea053b0be0":[9,3,0,0,0,1410,36],
-"classMR_1_1LineObject.html#a6db3718ea8ad2726cf131692f5ca82f6":[9,3,0,0,0,1410,18],
-"classMR_1_1LineObject.html#a715274723261b485e6c66eda581ec2b3":[9,3,0,0,0,1410,26],
-"classMR_1_1LineObject.html#a767624affea58fde7e6c3f3c29894c50":[9,3,0,0,0,1410,39],
-"classMR_1_1LineObject.html#a76c1667093fc00caa65f6c40921a9e66":[9,3,0,0,0,1410,25],
-"classMR_1_1LineObject.html#a7a1f1d4ba2419adcc702f18ea71520e2":[9,3,0,0,0,1410,52],
-"classMR_1_1LineObject.html#a7a422ce39cdb1d85aaaf9678ca19f933":[9,3,0,0,0,1410,6],
-"classMR_1_1LineObject.html#a7e25b48d57d5059c734fb9c0ce5f1df6":[9,3,0,0,0,1410,12],
-"classMR_1_1LineObject.html#a7fd46f32221d4beeeff2896085ab37cb":[9,3,0,0,0,1410,60],
-"classMR_1_1LineObject.html#a8635e88d13d8fbb602a9bd2395686d4a":[9,3,0,0,0,1410,65],
-"classMR_1_1LineObject.html#a8d04f215cf81c3b038174bb0d7b63a51":[9,3,0,0,0,1410,45],
-"classMR_1_1LineObject.html#a8ec991bf81289d6c62f35cf3e5f8960e":[9,3,0,0,0,1410,31]
+"classMR_1_1LineObject.html#a6db3718ea8ad2726cf131692f5ca82f6":[9,3,0,0,0,1410,18]
 };

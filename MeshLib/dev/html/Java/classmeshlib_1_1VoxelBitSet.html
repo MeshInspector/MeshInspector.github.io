@@ -160,7 +160,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aab16efd142e522b0fb63174b53277240" id="r_aab16efd142e522b0fb63174b53277240"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab16efd142e522b0fb63174b53277240">set</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n, boolean val)</td></tr>
 <tr class="memitem:a6ffb920adb0d87a75cc94f966c27c0af" id="r_a6ffb920adb0d87a75cc94f966c27c0af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ffb920adb0d87a75cc94f966c27c0af">set</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n)</td></tr>
 <tr class="memitem:a0ef31c85f3bed4fa3554d06e44387a36" id="r_a0ef31c85f3bed4fa3554d06e44387a36"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ef31c85f3bed4fa3554d06e44387a36">set</a> ()</td></tr>
+<tr class="memitem:a129b5ea803d025a2e61730871799a028" id="r_a129b5ea803d025a2e61730871799a028"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a129b5ea803d025a2e61730871799a028">setBits</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n, long <a class="el" href="#ad9cba4e030c62303ac2ef52705026097">bits</a>)</td></tr>
 <tr class="memitem:aa33a984e1fe8935756b4a48c01c0e002" id="r_aa33a984e1fe8935756b4a48c01c0e002"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa33a984e1fe8935756b4a48c01c0e002">atomicTestSet</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n)</td></tr>
+<tr class="memitem:a1215f171b0297d4a4a2fb6f1483ff7d6" id="r_a1215f171b0297d4a4a2fb6f1483ff7d6"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1215f171b0297d4a4a2fb6f1483ff7d6">atomicTestSetBits</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n, long <a class="el" href="#ad9cba4e030c62303ac2ef52705026097">bits</a>)</td></tr>
 <tr class="memitem:a259e468007a747977e8d33b7faf66e35" id="r_a259e468007a747977e8d33b7faf66e35"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a259e468007a747977e8d33b7faf66e35">reset</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n, long len)</td></tr>
 <tr class="memitem:a6bc9c0adfe18855df1e41b4863e0de63" id="r_a6bc9c0adfe18855df1e41b4863e0de63"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6bc9c0adfe18855df1e41b4863e0de63">reset</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n)</td></tr>
 <tr class="memitem:a55aea737aebd959a78fbf0ad68102d0a" id="r_a55aea737aebd959a78fbf0ad68102d0a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55aea737aebd959a78fbf0ad68102d0a">reset</a> ()</td></tr>
@@ -402,6 +404,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::VoxelBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_VoxelBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="a1215f171b0297d4a4a2fb6f1483ff7d6" name="a1215f171b0297d4a4a2fb6f1483ff7d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1215f171b0297d4a4a2fb6f1483ff7d6">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.VoxelBitSet.atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1488,6 +1513,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::VoxelBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_VoxelBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a129b5ea803d025a2e61730871799a028" name="a129b5ea803d025a2e61730871799a028"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a129b5ea803d025a2e61730871799a028">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a> meshlib.VoxelBitSet.setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_setBits()</span>. </p>
 
 </div>
 </div>

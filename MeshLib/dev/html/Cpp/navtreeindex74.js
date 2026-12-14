@@ -1,5 +1,10 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1TriangulationHelpers_1_1Settings.html#ad5edcde965a734c44ce7cb176b8784c2":[9,0,2,0,1,34,1,0],
+"structMR_1_1TriangulationHelpers_1_1Settings.html#adaecbf29331f6b90ae2a11acaa0c153a":[9,0,1,0,1,53,1,4],
+"structMR_1_1TriangulationHelpers_1_1Settings.html#adaecbf29331f6b90ae2a11acaa0c153a":[9,0,2,0,1,34,1,4],
+"structMR_1_1TriangulationHelpers_1_1Settings.html#adfa09c4f869d92627a0ca88966af3bef":[9,0,1,0,1,53,1,7],
+"structMR_1_1TriangulationHelpers_1_1Settings.html#adfa09c4f869d92627a0ca88966af3bef":[9,0,2,0,1,34,1,7],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#aeadcc460fdb58725f5fd22d6457ea9b2":[9,0,1,0,1,53,1,8],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#aeadcc460fdb58725f5fd22d6457ea9b2":[9,0,2,0,1,34,1,8],
 "structMR_1_1TriangulationHelpers_1_1TriangulatedFanData.html":[9,0,0,13,0,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1VectorTraits_3_01Vector4_3_01T_01_4_01_4.html":[9,0,0,19,584],
 "structMR_1_1VertDistance.html":[9,0,0,15,2,0],
 "structMR_1_1VertDistance.html#a6a8273bff57db797404893811ae3f24a":[9,0,0,15,2,0,2],
-"structMR_1_1VertDistance.html#a7e288480095c91d543447305bb312076":[9,0,0,15,2,0,1],
-"structMR_1_1VertDistance.html#ab32da452523a0d3cd61407d73b038145":[9,0,0,15,2,0,3],
-"structMR_1_1VertDistance.html#ae19ef1f7b79abb8e541d35f8cb12a614":[9,0,0,15,2,0,0],
-"structMR_1_1VertPathInfo.html":[9,0,0,15,5],
-"structMR_1_1VertPathInfo.html":[9,0,0,19,222],
-"structMR_1_1ViewerSignals.html":[9,0,0,19,875]
+"structMR_1_1VertDistance.html#a7e288480095c91d543447305bb312076":[9,0,0,15,2,0,1]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX25 =
 {
+"classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html":[9,1,1,0,1,703],
+"classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#a0607d69b5e439c15a1fdcb3c3b812fbb":[9,1,0,0,2,703,0],
+"classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#a0607d69b5e439c15a1fdcb3c3b812fbb":[9,1,1,0,1,703,0],
+"classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#ae73171eb31d00ee973ffebb78359b1b8":[9,1,0,0,2,703,2],
 "classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#ae73171eb31d00ee973ffebb78359b1b8":[9,1,1,0,1,703,2],
 "classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#af9ed095200514aa279eb0638278b3b7e":[9,1,0,0,2,703,1],
 "classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#af9ed095200514aa279eb0638278b3b7e":[9,1,1,0,1,703,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX25 =
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#ac8beb97d41244002c7fbd5ee69e9a5a0":[9,1,1,0,1,718,6],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#af28823529c767e66f1ac887d7915dda7":[9,1,0,0,2,718,7],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#af28823529c767e66f1ac887d7915dda7":[9,1,1,0,1,718,7],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html":[9,1,0,0,2,718,0],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html":[9,1,1,0,1,718,0],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#aaa0de8be32acf3ae3750338c00ba57b8":[9,1,0,0,2,718,0,0],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#aaa0de8be32acf3ae3750338c00ba57b8":[9,1,1,0,1,718,0,0],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#ac38c92bf04c013dd1a9d754a6d14601f":[9,1,0,0,2,718,0,1]
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html":[9,1,0,0,2,718,0]
 };

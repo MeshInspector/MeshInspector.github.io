@@ -1,5 +1,9 @@
 var NAVTREEINDEX58 =
 {
+"classmrmeshpy_1_1ConstPointAccumulator.html#a2a5727c64597094c402cc90ab284c5b3":[9,1,1,0,1,1124,8],
+"classmrmeshpy_1_1ConstPointAccumulator.html#a46fb3996d54d204bd61bf3bd5e4462e0":[9,1,0,0,2,1124,7],
+"classmrmeshpy_1_1ConstPointAccumulator.html#a46fb3996d54d204bd61bf3bd5e4462e0":[9,1,1,0,1,1124,7],
+"classmrmeshpy_1_1ConstPointAccumulator.html#a65ad65447a6bdd64e714f0dc87a468af":[9,1,0,0,2,1124,3],
 "classmrmeshpy_1_1ConstPointAccumulator.html#a65ad65447a6bdd64e714f0dc87a468af":[9,1,1,0,1,1124,3],
 "classmrmeshpy_1_1ConstPointAccumulator.html#a7870700d364d280e4c447a273ac72a72":[9,1,0,0,2,1124,1],
 "classmrmeshpy_1_1ConstPointAccumulator.html#a7870700d364d280e4c447a273ac72a72":[9,1,1,0,1,1124,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX58 =
 "classmrmeshpy_1_1ConstPointToPointAligningTransform.html#ad4a136fa08e0dc1127cf58d8556f3312":[9,1,1,0,1,1144,2],
 "classmrmeshpy_1_1ConstPointToPointAligningTransform.html#add0730dea4d0858599df72e1e3874bc4":[9,1,0,0,2,1144,0],
 "classmrmeshpy_1_1ConstPointToPointAligningTransform.html#add0730dea4d0858599df72e1e3874bc4":[9,1,1,0,1,1144,0],
-"classmrmeshpy_1_1ConstPointToPointAligningTransform.html#aded4ec322dd6265d8834db5c2a893449":[9,1,0,0,2,1144,4],
-"classmrmeshpy_1_1ConstPointToPointAligningTransform.html#aded4ec322dd6265d8834db5c2a893449":[9,1,1,0,1,1144,4],
-"classmrmeshpy_1_1ConstPointsLoadSettings.html":[9,1,0,0,2,1137],
-"classmrmeshpy_1_1ConstPointsLoadSettings.html":[9,1,1,0,1,1137],
-"classmrmeshpy_1_1ConstPointsLoadSettings.html#a2a17f60fc24af8f25b88eba1e54f7b70":[9,1,0,0,2,1137,1]
+"classmrmeshpy_1_1ConstPointToPointAligningTransform.html#aded4ec322dd6265d8834db5c2a893449":[9,1,0,0,2,1144,4]
 };

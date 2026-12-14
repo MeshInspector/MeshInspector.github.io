@@ -157,7 +157,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa3ce14a6818999106817fabb01236073" id="r_aa3ce14a6818999106817fabb01236073"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3ce14a6818999106817fabb01236073">set</a> (n:meshlib::GraphEdgeId, val:bool) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td></tr>
 <tr class="memitem:a0bf2de0d9cf68e226b0d4a103270ab11" id="r_a0bf2de0d9cf68e226b0d4a103270ab11"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bf2de0d9cf68e226b0d4a103270ab11">set_bit</a> (n:meshlib::GraphEdgeId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td></tr>
 <tr class="memitem:ae8049e338058dd63a99b8505a8b5c6f0" id="r_ae8049e338058dd63a99b8505a8b5c6f0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8049e338058dd63a99b8505a8b5c6f0">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td></tr>
+<tr class="memitem:ad0ec6c8958f3e7f497e5650b13d6dc17" id="r_ad0ec6c8958f3e7f497e5650b13d6dc17"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0ec6c8958f3e7f497e5650b13d6dc17">set_bits</a> (n:meshlib::GraphEdgeId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td></tr>
 <tr class="memitem:a3d01eff4489430e740cfa054e676c00e" id="r_a3d01eff4489430e740cfa054e676c00e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d01eff4489430e740cfa054e676c00e">atomic_test_set</a> (n:meshlib::GraphEdgeId) -&gt; bool</td></tr>
+<tr class="memitem:aada01c6bcc7184ac9734b0a977837682" id="r_aada01c6bcc7184ac9734b0a977837682"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aada01c6bcc7184ac9734b0a977837682">atomic_test_set_bits</a> (n:meshlib::GraphEdgeId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:a9edd55449cc260d3a5f0b99dd146ad7d" id="r_a9edd55449cc260d3a5f0b99dd146ad7d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9edd55449cc260d3a5f0b99dd146ad7d">reset_2</a> (n:meshlib::GraphEdgeId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td></tr>
 <tr class="memitem:a84a08df19d30d27c7462bddb1e5df722" id="r_a84a08df19d30d27c7462bddb1e5df722"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84a08df19d30d27c7462bddb1e5df722">reset_1</a> (n:meshlib::GraphEdgeId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td></tr>
 <tr class="memitem:a1e87276c4bac7ef51c57fcb00c6081f0" id="r_a1e87276c4bac7ef51c57fcb00c6081f0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e87276c4bac7ef51c57fcb00c6081f0">reset_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td></tr>
@@ -309,6 +311,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::GraphEdgeBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_GraphEdgeBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="aada01c6bcc7184ac9734b0a977837682" name="aada01c6bcc7184ac9734b0a977837682"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aada01c6bcc7184ac9734b0a977837682">&#9670;&#160;</a></span>atomic_test_set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::GraphEdgeBitSet::atomic_test_set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::GraphEdgeId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  u64</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GraphEdgeBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_GraphEdgeBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1453,6 +1478,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::GraphEdgeBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_GraphEdgeBitSet_set_bit()</span>. </p>
+
+</div>
+</div>
+<a id="ad0ec6c8958f3e7f497e5650b13d6dc17" name="ad0ec6c8958f3e7f497e5650b13d6dc17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0ec6c8958f3e7f497e5650b13d6dc17">&#9670;&#160;</a></span>set_bits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::GraphEdgeBitSet::set_bits </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::GraphEdgeId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bits:u64</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1GraphEdgeBitSet.html">meshlib::GraphEdgeBitSet</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GraphEdgeBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_GraphEdgeBitSet_setBits()</span>. </p>
 
 </div>
 </div>

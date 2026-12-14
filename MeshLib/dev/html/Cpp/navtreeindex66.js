@@ -1,5 +1,10 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1BooleanPreCutResult.html":[9,0,1,0,1,110],
+"structMR_1_1BooleanPreCutResult.html":[9,0,2,0,1,89],
+"structMR_1_1BooleanPreCutResult.html#a16235a0591e2098384fc5980ae07dc63":[9,0,1,0,1,110,5],
+"structMR_1_1BooleanPreCutResult.html#a16235a0591e2098384fc5980ae07dc63":[9,0,2,0,1,89,5],
+"structMR_1_1BooleanPreCutResult.html#a280ab48ae9fd32915e474952558ff157":[9,0,1,0,1,110,6],
 "structMR_1_1BooleanPreCutResult.html#a280ab48ae9fd32915e474952558ff157":[9,0,2,0,1,89,6],
 "structMR_1_1BooleanPreCutResult.html#a312e3c6e2a9e1b26cac0374ec54fb6ee":[9,0,1,0,1,110,0],
 "structMR_1_1BooleanPreCutResult.html#a312e3c6e2a9e1b26cac0374ec54fb6ee":[9,0,2,0,1,89,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1DenseBox.html":[9,0,0,19,209],
 "structMR_1_1DetectTunnelSettings.html":[9,0,0,15,4,0],
 "structMR_1_1DetectTunnelSettings.html#a1179dac4ffbe7c13245c98e8833a6178":[9,0,0,15,4,0,0],
-"structMR_1_1DetectTunnelSettings.html#a2529d1b4547bb2eed9bb781f0c131829":[9,0,0,15,4,0,5],
-"structMR_1_1DetectTunnelSettings.html#a27a0181891bd9064803eb7608e3f0e10":[9,0,0,15,4,0,3],
-"structMR_1_1DetectTunnelSettings.html#a4cf5671891104927d0393e7dd378f34b":[9,0,0,15,4,0,1],
-"structMR_1_1DetectTunnelSettings.html#a8d6b7fc11355d114ed558fb05291e839":[9,0,0,15,4,0,2],
-"structMR_1_1DetectTunnelSettings.html#abce133e9001f28cbce044fc8c1206ace":[9,0,0,15,4,0,4],
-"structMR_1_1DetectTunnelSettings.html#ae823ab96c2d11f1cccba5d61003a1202":[9,0,0,15,4,0,6]
+"structMR_1_1DetectTunnelSettings.html#a2529d1b4547bb2eed9bb781f0c131829":[9,0,0,15,4,0,5]
 };

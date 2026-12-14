@@ -1,5 +1,10 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1ResolveMeshDegenSettings.html#a1fd9db224a1fdd6e4d55700db57c1ab4":[9,0,0,10,2,3],
+"structMR_1_1ResolveMeshDegenSettings.html#a24c4323fd4bbfa56d8c69237a847dbf6":[9,0,0,10,2,0],
+"structMR_1_1ResolveMeshDegenSettings.html#a662cd36008283eda54cd0986ab6b3b96":[9,0,0,10,2,5],
+"structMR_1_1ResolveMeshDegenSettings.html#afc054861d37dd821d8c02677da8774da":[9,0,0,10,2,4],
+"structMR_1_1RibbonButtonDrawer_1_1ButtonItemWidth.html":[9,0,0,19,722],
 "structMR_1_1RibbonConfig.html":[9,0,0,19,727],
 "structMR_1_1RibbonMenuSearch_1_1Parameters.html":[9,0,0,19,733],
 "structMR_1_1RibbonMenuUIConfig.html":[9,0,0,19,734],
@@ -244,10 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a86643849d573e87b6dd3e459323b97a3":[9,0,2,0,1,34,1,10],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a97127b609f58b4ac11085781558f55f6":[9,0,1,0,1,53,1,9],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a97127b609f58b4ac11085781558f55f6":[9,0,2,0,1,34,1,9],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#ad5edcde965a734c44ce7cb176b8784c2":[9,0,1,0,1,53,1,0],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#ad5edcde965a734c44ce7cb176b8784c2":[9,0,2,0,1,34,1,0],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#adaecbf29331f6b90ae2a11acaa0c153a":[9,0,1,0,1,53,1,4],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#adaecbf29331f6b90ae2a11acaa0c153a":[9,0,2,0,1,34,1,4],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#adfa09c4f869d92627a0ca88966af3bef":[9,0,1,0,1,53,1,7],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#adfa09c4f869d92627a0ca88966af3bef":[9,0,2,0,1,34,1,7]
+"structMR_1_1TriangulationHelpers_1_1Settings.html#ad5edcde965a734c44ce7cb176b8784c2":[9,0,1,0,1,53,1,0]
 };

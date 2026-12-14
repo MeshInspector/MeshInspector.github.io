@@ -4052,12 +4052,12 @@ Functions</h2></td></tr>
 <tr class="memitem:gafd43242ee0580d7d9b839dea8fdd33d8" id="r_gafd43242ee0580d7d9b839dea8fdd33d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafd43242ee0580d7d9b839dea8fdd33d8">MR::CacheLinePriorityQueue&lt; T, P &gt;::pop</a> ()</td></tr>
 <tr class="memdesc:gafd43242ee0580d7d9b839dea8fdd33d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">removes the top element from the priority queue  <br /></td></tr>
 <tr class="memitem:gad987ddf600bb9fea43e1cdd0cfe2ef4c" id="r_gad987ddf600bb9fea43e1cdd0cfe2ef4c"><td class="memItemLeft" align="right" valign="top">std::span&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad987ddf600bb9fea43e1cdd0cfe2ef4c">MR::CacheLinePriorityQueue&lt; T, P &gt;::elements</a> ()</td></tr>
-<tr class="memdesc:gad987ddf600bb9fea43e1cdd0cfe2ef4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements">restoreHeap()</a> before calling of any other method  <br /></td></tr>
+<tr class="memdesc:gad987ddf600bb9fea43e1cdd0cfe2ef4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method  <br /></td></tr>
 <tr class="memitem:ga9e0cb53c5ce4cc2beada06cf19181e76" id="r_ga9e0cb53c5ce4cc2beada06cf19181e76"><td class="memTemplParams" colspan="2">template&lt;typename F&gt; </td></tr>
 <tr class="memitem:ga9e0cb53c5ce4cc2beada06cf19181e76 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9e0cb53c5ce4cc2beada06cf19181e76">MR::CacheLinePriorityQueue&lt; T, P &gt;::eraseIf</a> (F &amp;&amp;f)</td></tr>
-<tr class="memdesc:ga9e0cb53c5ce4cc2beada06cf19181e76"><td class="mdescLeft">&#160;</td><td class="mdescRight">removes all elements satisfying given predicate; then the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements">restoreHeap()</a> before calling of any other method  <br /></td></tr>
+<tr class="memdesc:ga9e0cb53c5ce4cc2beada06cf19181e76"><td class="mdescLeft">&#160;</td><td class="mdescRight">removes all elements satisfying given predicate; then the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method  <br /></td></tr>
 <tr class="memitem:ga8dd4c2f75bbe7f9f43f9fa2509b76937" id="r_ga8dd4c2f75bbe7f9f43f9fa2509b76937"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937">MR::CacheLinePriorityQueue&lt; T, P &gt;::restoreHeap</a> ()</td></tr>
-<tr class="memdesc:ga8dd4c2f75bbe7f9f43f9fa2509b76937"><td class="mdescLeft">&#160;</td><td class="mdescRight">restores the heap property of all elements  <br /></td></tr>
+<tr class="memdesc:ga8dd4c2f75bbe7f9f43f9fa2509b76937"><td class="mdescLeft">&#160;</td><td class="mdescRight">restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize of them  <br /></td></tr>
 <tr class="memitem:ga868201390f7de0a75f629ef7dfed0aa9" id="r_ga868201390f7de0a75f629ef7dfed0aa9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga868201390f7de0a75f629ef7dfed0aa9">MR::triangulateCameraPoints</a> (const VertCoords &amp;points, const <a class="el" href="structMR_1_1CameraPointsTriangulationSettings.html">CameraPointsTriangulationSettings</a> &amp;settings, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memitem:ga3619e11f13e5c6e182d8c26d6df842fa" id="r_ga3619e11f13e5c6e182d8c26d6df842fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3619e11f13e5c6e182d8c26d6df842fa">MR::triangulateCameraPoints</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1CameraPointsTriangulationSettings.html">CameraPointsTriangulationSettings</a> &amp;settings, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memdesc:ga3619e11f13e5c6e182d8c26d6df842fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as above, but only valid points of the cloud participate in the triangulation (invalid points become invalid vertices)  <br /></td></tr>
@@ -12737,6 +12737,8 @@ Variables</h2></td></tr>
 <tr class="memitem:ga0217084b21fc22cff9a9627e3c574716" id="r_ga0217084b21fc22cff9a9627e3c574716"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0217084b21fc22cff9a9627e3c574716">MR::CacheLinePriorityQueue&lt; T, P &gt;::cArity</a> = <a class="el" href="#gac21acc71c9d0b1b52fb4163a71223958">cLineSize</a> / sizeof( T )</td></tr>
 <tr class="memdesc:ga0217084b21fc22cff9a9627e3c574716"><td class="mdescLeft">&#160;</td><td class="mdescRight">the number of children of each node  <br /></td></tr>
 <tr class="memitem:ga81785cd81e523a69c3cd4cb6bfa01fd9" id="r_ga81785cd81e523a69c3cd4cb6bfa01fd9"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga81785cd81e523a69c3cd4cb6bfa01fd9">MR::CacheLinePriorityQueue&lt; T, P &gt;::cPad</a> = <a class="el" href="#ga0217084b21fc22cff9a9627e3c574716">cArity</a> - 1</td></tr>
+<tr class="memitem:gabb30084dfff4ffb9e92c02697ba0b35d" id="r_gabb30084dfff4ffb9e92c02697ba0b35d"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabb30084dfff4ffb9e92c02697ba0b35d">MR::CacheLinePriorityQueue&lt; T, P &gt;::cMinParallelRestoreSize</a> = size_t( 1 ) &lt;&lt; 22</td></tr>
+<tr class="memdesc:gabb30084dfff4ffb9e92c02697ba0b35d"><td class="mdescLeft">&#160;</td><td class="mdescRight">the minimal number of elements, with which <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> works in parallel  <br /></td></tr>
 <tr class="memitem:gafa802ce05f0836466b3ed6f087bd9f72" id="r_gafa802ce05f0836466b3ed6f087bd9f72"><td class="memItemLeft" align="right" valign="top">Matrix3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafa802ce05f0836466b3ed6f087bd9f72">MR::CameraPointsTriangulationSettings::intrinsics</a></td></tr>
 <tr class="memdesc:gafa802ce05f0836466b3ed6f087bd9f72"><td class="mdescLeft">&#160;</td><td class="mdescRight">camera intrinsic matrix: the image-plane (pixel) position of a point p in camera space is ( K * p ).xy / ( K * p ).z  <br /></td></tr>
 <tr class="memitem:ga99a952155e869aac1012346df7c9adad" id="r_ga99a952155e869aac1012346df7c9adad"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga99a952155e869aac1012346df7c9adad">MR::CameraPointsTriangulationSettings::weldPixels</a> = 1</td></tr>
@@ -70774,7 +70776,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
 
-<p>all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements">restoreHeap()</a> before calling of any other method </p>
+<p>all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method </p>
 
 </div>
 </div>
@@ -72229,7 +72231,7 @@ template&lt;typename F&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
 
-<p>removes all elements satisfying given predicate; then the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements">restoreHeap()</a> before calling of any other method </p>
+<p>removes all elements satisfying given predicate; then the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method </p>
 
 </div>
 </div>
@@ -168932,7 +168934,9 @@ template&lt;typename T, typename P&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
 
-<p>restores the heap property of all elements </p>
+<p>restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize of them </p>
+<p>the nodes having at least one child</p>
+<p>the same order as above, except inside one level of the heap, where the nodes have not-intersecting subtrees and are sifted down independently, so the result is the same</p>
 
 </div>
 </div>
@@ -221577,6 +221581,32 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRibbonConstants_8h.html">MRViewer/MRRibbonConstants.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="gabb30084dfff4ffb9e92c02697ba0b35d" name="gabb30084dfff4ffb9e92c02697ba0b35d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb30084dfff4ffb9e92c02697ba0b35d">&#9670;&#160;</a></span>cMinParallelRestoreSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::cMinParallelRestoreSize = size_t( 1 ) &lt;&lt; 22</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel constexpr">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the minimal number of elements, with which <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> works in parallel </p>
 
 </div>
 </div>

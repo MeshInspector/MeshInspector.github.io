@@ -1,5 +1,9 @@
 var NAVTREEINDEX26 =
 {
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html":[9,1,1,0,1,718,0],
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#aaa0de8be32acf3ae3750338c00ba57b8":[9,1,0,0,2,718,0,0],
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#aaa0de8be32acf3ae3750338c00ba57b8":[9,1,1,0,1,718,0,0],
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#ac38c92bf04c013dd1a9d754a6d14601f":[9,1,0,0,2,718,0,1],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#ac38c92bf04c013dd1a9d754a6d14601f":[9,1,1,0,1,718,0,1],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#afa5170e946e65bc3c3b4beb885e741e1":[9,1,0,0,2,718,0,2],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#afa5170e946e65bc3c3b4beb885e741e1":[9,1,1,0,1,718,0,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX26 =
 "classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a499e3a45e8b802564b3262b2d3ec4fc5":[9,1,1,0,1,739,8],
 "classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a5a7aea28663d807f475f9ebd219a1434":[9,1,0,0,2,739,5],
 "classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a5a7aea28663d807f475f9ebd219a1434":[9,1,1,0,1,739,5],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a81b1ca82e8a84e77e817c3985d48cb42":[9,1,0,0,2,739,9],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a81b1ca82e8a84e77e817c3985d48cb42":[9,1,1,0,1,739,9],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#aaba42e369fb2b898f62f17b5c83cabb7":[9,1,0,0,2,739,6],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#aaba42e369fb2b898f62f17b5c83cabb7":[9,1,1,0,1,739,6],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#ab780a5b851eed15ba3900476f7cb733f":[9,1,0,0,2,739,0]
+"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a81b1ca82e8a84e77e817c3985d48cb42":[9,1,0,0,2,739,9]
 };

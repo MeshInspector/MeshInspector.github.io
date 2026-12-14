@@ -1,5 +1,9 @@
 var NAVTREEINDEX57 =
 {
+"classmrmeshpy_1_1ConstPdf_1_1ImageParams_1_1UniformScale.html#a148e3b87c7b7d7e7228495fb12acf0c4":[9,1,1,0,1,1115,9,1,1],
+"classmrmeshpy_1_1ConstPdf_1_1ImageParams_1_1UniformScale.html#a5e8d2ec05efa74746a25395709dcf7e0":[9,1,0,0,2,1115,9,1,2],
+"classmrmeshpy_1_1ConstPdf_1_1ImageParams_1_1UniformScale.html#a5e8d2ec05efa74746a25395709dcf7e0":[9,1,1,0,1,1115,9,1,2],
+"classmrmeshpy_1_1ConstPdf_1_1ImageParams_1_1UniformScale.html#aedd67df6c44d56581b1466610e238bf4":[9,1,0,0,2,1115,9,1,0],
 "classmrmeshpy_1_1ConstPdf_1_1ImageParams_1_1UniformScale.html#aedd67df6c44d56581b1466610e238bf4":[9,1,1,0,1,1115,9,1,0],
 "classmrmeshpy_1_1ConstPdf_1_1PaletteRowStats.html":[9,1,0,0,2,1115,10],
 "classmrmeshpy_1_1ConstPdf_1_1PaletteRowStats.html":[9,1,1,0,1,1115,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX57 =
 "classmrmeshpy_1_1ConstPlyLoadParams.html#af2f4ec1aeda7a1b29559beda8df33152":[9,1,1,0,1,1123,3],
 "classmrmeshpy_1_1ConstPointAccumulator.html":[9,1,0,0,2,1124],
 "classmrmeshpy_1_1ConstPointAccumulator.html":[9,1,1,0,1,1124],
-"classmrmeshpy_1_1ConstPointAccumulator.html#a2a5727c64597094c402cc90ab284c5b3":[9,1,0,0,2,1124,8],
-"classmrmeshpy_1_1ConstPointAccumulator.html#a2a5727c64597094c402cc90ab284c5b3":[9,1,1,0,1,1124,8],
-"classmrmeshpy_1_1ConstPointAccumulator.html#a46fb3996d54d204bd61bf3bd5e4462e0":[9,1,0,0,2,1124,7],
-"classmrmeshpy_1_1ConstPointAccumulator.html#a46fb3996d54d204bd61bf3bd5e4462e0":[9,1,1,0,1,1124,7],
-"classmrmeshpy_1_1ConstPointAccumulator.html#a65ad65447a6bdd64e714f0dc87a468af":[9,1,0,0,2,1124,3]
+"classmrmeshpy_1_1ConstPointAccumulator.html#a2a5727c64597094c402cc90ab284c5b3":[9,1,0,0,2,1124,8]
 };

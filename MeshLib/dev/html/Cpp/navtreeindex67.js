@@ -1,5 +1,10 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DetectTunnelSettings.html#a27a0181891bd9064803eb7608e3f0e10":[9,0,0,15,4,0,3],
+"structMR_1_1DetectTunnelSettings.html#a4cf5671891104927d0393e7dd378f34b":[9,0,0,15,4,0,1],
+"structMR_1_1DetectTunnelSettings.html#a8d6b7fc11355d114ed558fb05291e839":[9,0,0,15,4,0,2],
+"structMR_1_1DetectTunnelSettings.html#abce133e9001f28cbce044fc8c1206ace":[9,0,0,15,4,0,4],
+"structMR_1_1DetectTunnelSettings.html#ae823ab96c2d11f1cccba5d61003a1202":[9,0,0,15,4,0,6],
 "structMR_1_1DihedralAngleProcessParams.html":[9,0,0,19,220],
 "structMR_1_1Dipole.html":[9,0,0,19,210],
 "structMR_1_1DirectionWidget_1_1Arrow.html":[9,0,0,19,632],
@@ -244,10 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1Heap_1_1Element.html#a7bd4aa28de0c5142c7149308ec9da563":[9,0,0,19,385,0,1],
 "structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,3,7,0,0],
 "structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,19,385,0,0],
-"structMR_1_1HexPalette.html":[9,0,0,19,300],
-"structMR_1_1HoleEdgePoint.html":[9,0,0,19,677],
-"structMR_1_1HoleFillPlan.html":[9,0,0,19,305],
-"structMR_1_1ICPGroupPair.html":[9,0,0,19,411],
-"structMR_1_1ICPGroupPairs.html":[9,0,0,19,412],
-"structMR_1_1ICPPairData.html":[9,0,0,19,306]
+"structMR_1_1HexPalette.html":[9,0,0,19,300]
 };

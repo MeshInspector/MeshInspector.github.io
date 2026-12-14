@@ -1,5 +1,9 @@
 var NAVTREEINDEX98 =
 {
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__VertTag__VertPathInfo__phmap__Hash__Id__Vert9a86726fd14b2688528eb64f8113d392.html#acee93d8fbaa655a5d0410e0243b50ae0":[9,1,1,0,1,287,2],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__VertTag__float__phmap__Hash__Id__VertTag__phd154edd8ea45e2daafdf091df0705366.html":[9,1,0,0,2,284],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__VertTag__float__phmap__Hash__Id__VertTag__phd154edd8ea45e2daafdf091df0705366.html":[9,1,1,0,1,284],
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__VertTag__float__phmap__Hash__Id__VertTag__phd154edd8ea45e2daafdf091df0705366.html#a0e34d1596368fdbb8a5185852725ae2e":[9,1,0,0,2,284,7],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__VertTag__float__phmap__Hash__Id__VertTag__phd154edd8ea45e2daafdf091df0705366.html#a0e34d1596368fdbb8a5185852725ae2e":[9,1,1,0,1,284,7],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__VertTag__float__phmap__Hash__Id__VertTag__phd154edd8ea45e2daafdf091df0705366.html#a1974d663f2a122b1f5cb8ff28b8d098a":[9,1,0,0,2,284,4],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__VertTag__float__phmap__Hash__Id__VertTag__phd154edd8ea45e2daafdf091df0705366.html#a1974d663f2a122b1f5cb8ff28b8d098a":[9,1,1,0,1,284,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX98 =
 "classmrmeshpy_1_1Const__std__array__PreciseVertCoords__4.html#a4e26e196bc808ec4331afbda2310d1a5":[9,1,1,0,1,306,1],
 "classmrmeshpy_1_1Const__std__array__PreciseVertCoords__4.html#aebb3eae3f50571b7468d6549d3a91be7":[9,1,0,0,2,306,3],
 "classmrmeshpy_1_1Const__std__array__PreciseVertCoords__4.html#aebb3eae3f50571b7468d6549d3a91be7":[9,1,1,0,1,306,3],
-"classmrmeshpy_1_1Const__std__array__PreciseVertCoords__4.html#aee6d49e9d141d379e7556814723cafe0":[9,1,0,0,2,306,0],
-"classmrmeshpy_1_1Const__std__array__PreciseVertCoords__4.html#aee6d49e9d141d379e7556814723cafe0":[9,1,1,0,1,306,0],
-"classmrmeshpy_1_1Const__std__array__PreciseVertCoords__5.html":[9,1,0,0,2,307],
-"classmrmeshpy_1_1Const__std__array__PreciseVertCoords__5.html":[9,1,1,0,1,307],
-"classmrmeshpy_1_1Const__std__array__PreciseVertCoords__5.html#a229f710a60f6c470910e4656f8ade012":[9,1,0,0,2,307,3]
+"classmrmeshpy_1_1Const__std__array__PreciseVertCoords__4.html#aee6d49e9d141d379e7556814723cafe0":[9,1,0,0,2,306,0]
 };

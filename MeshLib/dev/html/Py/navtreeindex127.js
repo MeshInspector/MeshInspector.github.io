@@ -1,5 +1,13 @@
 var NAVTREEINDEX127 =
 {
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a09ac8a901f8e46911fe530100c4f0787":[9,1,1,0,1,1567,5],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a220cc2925250dc0a5d1f357d59ee5da6":[9,1,0,0,2,1567,3],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a220cc2925250dc0a5d1f357d59ee5da6":[9,1,1,0,1,1567,3],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,0,0,2,1567,8],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,1,0,1,1567,8],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,0,0,2,1567,4],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,1,0,1,1567,4],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#acfebfcb1fceffb001e3223916da8abea":[9,1,0,0,2,1567,7],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#acfebfcb1fceffb001e3223916da8abea":[9,1,1,0,1,1567,7],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#ad29c2d4402d8695202d9a74e988ea083":[9,1,0,0,2,1567,6],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#ad29c2d4402d8695202d9a74e988ea083":[9,1,1,0,1,1567,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX127 =
 "classmrmeshpy_1_1EdgeTri.html#adbb23d81bbe15857272a61fa4ef543b4":[9,1,1,0,1,1575,1],
 "classmrmeshpy_1_1EdgeWeights.html":[9,1,0,0,2,1576],
 "classmrmeshpy_1_1EdgeWeights.html":[9,1,1,0,1,1576],
-"classmrmeshpy_1_1EdgeWeights.html#a10e2fdd135c97fdbda10d6dd20aba9a9":[9,1,0,0,2,1576,1],
-"classmrmeshpy_1_1EdgeWeights.html#a10e2fdd135c97fdbda10d6dd20aba9a9":[9,1,1,0,1,1576,1],
-"classmrmeshpy_1_1EdgeWeights.html#a7ef926fefa74cb353ff7d24b59ffd436":[9,1,0,0,2,1576,2],
-"classmrmeshpy_1_1EdgeWeights.html#a7ef926fefa74cb353ff7d24b59ffd436":[9,1,1,0,1,1576,2],
-"classmrmeshpy_1_1EdgeWeights.html#ac5c7e6113ed579f60650951098f048cd":[9,1,0,0,2,1576,0],
-"classmrmeshpy_1_1EdgeWeights.html#ac5c7e6113ed579f60650951098f048cd":[9,1,1,0,1,1576,0],
-"classmrmeshpy_1_1Edges.html":[9,1,0,0,2,1571],
-"classmrmeshpy_1_1Edges.html":[9,1,1,0,1,1571],
-"classmrmeshpy_1_1Edges.html#a034ca5c060121ea9ca1ea62b6c3979d4":[9,1,0,0,2,1571,0]
+"classmrmeshpy_1_1EdgeWeights.html#a10e2fdd135c97fdbda10d6dd20aba9a9":[9,1,0,0,2,1576,1]
 };

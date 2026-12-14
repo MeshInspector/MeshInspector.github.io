@@ -177,7 +177,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a107ceb0ef4604a1691552fcb8ad49427" id="r_a107ceb0ef4604a1691552fcb8ad49427"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a107ceb0ef4604a1691552fcb8ad49427">set_2</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
 <tr class="memitem:acb7023d0e3eda3254ad9da74f48c5d82" id="r_acb7023d0e3eda3254ad9da74f48c5d82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb7023d0e3eda3254ad9da74f48c5d82">set_bit</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n)</td></tr>
 <tr class="memitem:a66706878382dafb0b1c16e37e77d7766" id="r_a66706878382dafb0b1c16e37e77d7766"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66706878382dafb0b1c16e37e77d7766">set_all</a> ()</td></tr>
+<tr class="memitem:a70ba115119ecfaf8ebe264916844fb16" id="r_a70ba115119ecfaf8ebe264916844fb16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70ba115119ecfaf8ebe264916844fb16">setBits</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n, number <a class="el" href="#ad3b6eae5b6a2d23fd6ba3e07f3a6fdda">bits</a>)</td></tr>
 <tr class="memitem:a4503e864669f5a4b43c36caf3394a5c2" id="r_a4503e864669f5a4b43c36caf3394a5c2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4503e864669f5a4b43c36caf3394a5c2">atomicTestSet</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n)</td></tr>
+<tr class="memitem:ad5d46b7c5ec1ec3254bb2cde9cb401f4" id="r_ad5d46b7c5ec1ec3254bb2cde9cb401f4"><td class="memItemLeft" align="right" valign="top">bigint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad5d46b7c5ec1ec3254bb2cde9cb401f4">atomicTestSetBits</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n, number <a class="el" href="#ad3b6eae5b6a2d23fd6ba3e07f3a6fdda">bits</a>)</td></tr>
 <tr class="memitem:acc952f5081d94920fd7355989c17ad35" id="r_acc952f5081d94920fd7355989c17ad35"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc952f5081d94920fd7355989c17ad35">reset_2</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n, number len)</td></tr>
 <tr class="memitem:a4d05ea511cfb48e9aed183cb25341344" id="r_a4d05ea511cfb48e9aed183cb25341344"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4d05ea511cfb48e9aed183cb25341344">reset_1</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n)</td></tr>
 <tr class="memitem:a95cf57220aec743781f8008375a45eed" id="r_a95cf57220aec743781f8008375a45eed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95cf57220aec743781f8008375a45eed">reset_0</a> ()</td></tr>
@@ -409,6 +411,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::EdgeBitSet::atomicTestSet</span>.</p>
 <p>Calls <span class="tt">MR_EdgeBitSet_atomicTestSet()</span>. </p>
+
+</div>
+</div>
+<a id="ad5d46b7c5ec1ec3254bb2cde9cb401f4" name="ad5d46b7c5ec1ec3254bb2cde9cb401f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad5d46b7c5ec1ec3254bb2cde9cb401f4">&#9670;&#160;</a></span>atomicTestSetBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bigint EdgeBitSet::atomicTestSetBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classEdgeId.html">EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::EdgeBitSet::atomicTestSetBits</span>.</p>
+<p>Calls <span class="tt">MR_EdgeBitSet_atomicTestSetBits()</span>. </p>
 
 </div>
 </div>
@@ -1779,6 +1804,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::EdgeBitSet::set</span>.</p>
 <p>Calls <span class="tt">MR_EdgeBitSet_set_range()</span>. </p>
+
+</div>
+</div>
+<a id="a70ba115119ecfaf8ebe264916844fb16" name="a70ba115119ecfaf8ebe264916844fb16"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a70ba115119ecfaf8ebe264916844fb16">&#9670;&#160;</a></span>setBits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a> EdgeBitSet::setBits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classEdgeId.html">EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>bits</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::EdgeBitSet::setBits</span>.</p>
+<p>Calls <span class="tt">MR_EdgeBitSet_setBits()</span>. </p>
 
 </div>
 </div>

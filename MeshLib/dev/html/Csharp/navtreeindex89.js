@@ -1,5 +1,7 @@
 var NAVTREEINDEX89 =
 {
+"classMR_1_1Const__TexturePerFace.html#ae855165c82cd2b3d3ef5357eec1259ba":[9,3,0,0,0,937,2],
+"classMR_1_1Const__TexturePerFace.html#aec426953f98ee25d134809ed8f3e3618":[9,3,0,0,0,937,11],
 "classMR_1_1Const__TexturePerFace.html#aed0edf05243d33a804a4292f44d883c9":[9,3,0,0,0,937,15],
 "classMR_1_1Const__TexturePerFace.html#aef4038c9ba297c680a85d487fa1f7433":[9,3,0,0,0,937,14],
 "classMR_1_1Const__TexturePerFace.html#af010444b5648263feb0a00c62951b6ac":[9,3,0,0,0,937,23],
@@ -247,7 +249,5 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__TriPointd.html#a49308178467be8b956c72bbb6c0a5df1":[9,3,0,0,0,958,10],
 "classMR_1_1Const__TriPointd.html#a4d345fd2a12f2204f615797c360cdaf6":[9,3,0,0,0,958,9],
 "classMR_1_1Const__TriPointd.html#a55abbc680ac2ff16bbb67225b7ad44f1":[9,3,0,0,0,958,7],
-"classMR_1_1Const__TriPointd.html#a6de7ec4630d6060d7d56299838e7a02a":[9,3,0,0,0,958,12],
-"classMR_1_1Const__TriPointd.html#a9f8ab2ee81aaf006feb7d7629d081c11":[9,3,0,0,0,958,15],
-"classMR_1_1Const__TriPointd.html#aa131ca9457daca50c50ca5e3732c7f67":[9,3,0,0,0,958,21]
+"classMR_1_1Const__TriPointd.html#a6de7ec4630d6060d7d56299838e7a02a":[9,3,0,0,0,958,12]
 };
