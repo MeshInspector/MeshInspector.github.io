@@ -1,5 +1,9 @@
 var NAVTREEINDEX17 =
 {
+"std__function__void__from__const__std__variant__float__MR__Vector3f__ref__MR__FeatureObject__ptr__MR__Viewp____37af_8rs.html":[9,5,2,0,0,1,3,194],
+"std__function__void__from__int_8rs.html":[9,5,2,0,0,1,3,195],
+"std__optional__MR__AffineXf3f_8rs.html":[9,5,2,0,0,1,3,216],
+"std__optional__MR__AllLocalTriangulations_8rs.html":[9,5,2,0,0,1,3,217],
 "std__optional__MR__BSplineCurve_8rs.html":[9,5,2,0,0,1,3,220],
 "std__optional__MR__BSplineSurface_8rs.html":[9,5,2,0,0,1,3,221],
 "std__optional__MR__Box1f_8rs.html":[9,5,2,0,0,1,3,218],
@@ -245,9 +249,5 @@ var NAVTREEINDEX17 =
 "std__vector__MR__Color_8rs.html":[9,5,2,0,0,1,3,466],
 "std__vector__MR__Color__MR__Allocator__MR__Color_8rs.html":[9,5,2,0,0,1,3,467],
 "std__vector__MR__CurvePoint_8rs.html":[9,5,2,0,0,1,3,468],
-"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8rs.html":[9,5,2,0,0,1,3,469],
-"std__vector__MR__DistanceMap_8rs.html":[9,5,2,0,0,1,3,470],
-"std__vector__MR__EdgeBitSet_8rs.html":[9,5,2,0,0,1,3,471],
-"std__vector__MR__EdgeId_8rs.html":[9,5,2,0,0,1,3,472],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8rs.html":[9,5,2,0,0,1,3,473]
+"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8rs.html":[9,5,2,0,0,1,3,469]
 };

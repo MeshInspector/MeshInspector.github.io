@@ -1,5 +1,10 @@
 var NAVTREEINDEX33 =
 {
+"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#ad5039125f0d3cd805ebd3c98267f24fb":[9,5,1,0,0,128,6],
+"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#ae1765ad2215e6daa0f9920cb8a5d8a47":[9,5,0,0,0,141,7],
+"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#ae1765ad2215e6daa0f9920cb8a5d8a47":[9,5,1,0,0,128,7],
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html":[9,5,0,0,0,142],
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html":[9,5,1,0,0,129],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a32d72b820aab85bf2ee07a1b67299194":[9,5,0,0,0,142,10],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a32d72b820aab85bf2ee07a1b67299194":[9,5,1,0,0,129,10],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a3b073fd0f2c7b339bd3fd96a9f7e54ee":[9,5,0,0,0,142,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX33 =
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a018f5c4af0c9a91cd6687d493a3a98e8":[9,5,1,0,0,137,12],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3735932cd4a43d1d5821f20c08123746":[9,5,0,0,0,150,7],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3735932cd4a43d1d5821f20c08123746":[9,5,1,0,0,137,7],
-"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3eebd1acedcf1d4c408a4161bc459d69":[9,5,0,0,0,150,6],
-"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3eebd1acedcf1d4c408a4161bc459d69":[9,5,1,0,0,137,6],
-"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a423344596a0f33d4a5d53d6b6b5d2c81":[9,5,0,0,0,150,4],
-"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a423344596a0f33d4a5d53d6b6b5d2c81":[9,5,1,0,0,137,4],
-"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a56789dab9538e1e0fd0381a733dd5705":[9,5,0,0,0,150,2],
-"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a56789dab9538e1e0fd0381a733dd5705":[9,5,1,0,0,137,2]
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3eebd1acedcf1d4c408a4161bc459d69":[9,5,0,0,0,150,6]
 };

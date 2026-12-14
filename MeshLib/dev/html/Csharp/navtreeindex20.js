@@ -1,5 +1,9 @@
 var NAVTREEINDEX20 =
 {
+"classMR_1_1CNCMachineSettings.html":[9,3,0,0,0,219],
+"classMR_1_1CNCMachineSettings.html#a132a8bff9228105157d3173e487f921c":[9,3,0,0,0,219,1],
+"classMR_1_1CNCMachineSettings.html#a171d75b6d259c0b4818c8a7410e75cf0":[9,3,0,0,0,219,6],
+"classMR_1_1CNCMachineSettings.html#a49a5713cd05b825f45bd113702303424":[9,3,0,0,0,219,5],
 "classMR_1_1CNCMachineSettings.html#a4dd9282030f1490657fde831d167695b":[9,3,0,0,0,219,8],
 "classMR_1_1CNCMachineSettings.html#a71343f7e63e5ab7e071e81df9a0b10ee":[9,3,0,0,0,219,2],
 "classMR_1_1CNCMachineSettings.html#a79d26578bb84a72e098ced3fca4517ab":[9,3,0,0,0,219,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX20 =
 "classMR_1_1ChangeOnePointInPolylineAction.html#aa353c19c15b340eb6aebef735279fd60":[9,3,0,0,0,197,6],
 "classMR_1_1ChangeOnePointInPolylineAction.html#aa38f9be9a4e2ad4a867fabd68216e132":[9,3,0,0,0,197,4],
 "classMR_1_1ChangeOnePointInPolylineAction.html#aa897f0f0fcb2daff3aea612bf737526c":[9,3,0,0,0,197,1],
-"classMR_1_1ChangeOnePointInPolylineAction.html#aaddf77920eb8860879f0702f7ea1fb57":[9,3,0,0,0,197,5],
-"classMR_1_1ChangeOnePointInPolylineAction.html#adad9aff3af078eea25ea18900e297ace":[9,3,0,0,0,197,2],
-"classMR_1_1ChangePointCloudAction.html":[9,3,0,0,0,198],
-"classMR_1_1ChangePointCloudAction.html#a1ad60546bf27a07549a8f5d999929ea4":[9,3,0,0,0,198,5],
-"classMR_1_1ChangePointCloudAction.html#a45569c4f694e222d27a5c85f9d63ea2e":[9,3,0,0,0,198,4]
+"classMR_1_1ChangeOnePointInPolylineAction.html#aaddf77920eb8860879f0702f7ea1fb57":[9,3,0,0,0,197,5]
 };

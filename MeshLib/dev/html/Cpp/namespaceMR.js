@@ -3456,6 +3456,7 @@ var namespaceMR =
     [ "packPointsWithHistory", "group__GeneralGroup.html#ga0d480862185e9cad5867f3bd064b7fe2", null ],
     [ "packPointsWithHistory", "group__GeneralGroup.html#ga1955fa1618a5c3e418195c43b821205f", null ],
     [ "Parabola< float >", "group__GeneralGroup.html#gaad665292a0dadac96093e96293f5bf1d", null ],
+    [ "parallelCompact", "group__GeneralGroup.html#ga6660afcaccf78db79191d08d92b75411", null ],
     [ "ParallelFor", "group__BasicGroup.html#gaa664be0d4a143c7d20d57678d5903669", null ],
     [ "ParallelFor", "group__BasicGroup.html#ga97e8749c8a61bfc6c81edcebdcebbdd6", null ],
     [ "ParallelFor", "group__BasicGroup.html#ga465ce65b82d1fa8749312b1b6de8ede6", null ],

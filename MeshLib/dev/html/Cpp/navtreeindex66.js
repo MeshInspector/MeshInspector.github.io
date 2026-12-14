@@ -1,5 +1,8 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1BooleanParameters.html#aa7d29b950e89579308197da903b43d92":[9,0,2,0,1,88,7],
+"structMR_1_1BooleanParameters.html#af122b254d2e75cc6cb395664d901d802":[9,0,1,0,1,109,2],
+"structMR_1_1BooleanParameters.html#af122b254d2e75cc6cb395664d901d802":[9,0,2,0,1,88,2],
 "structMR_1_1BooleanParameters.html#af4d200cef62096c6780b126ec5eaf0a7":[9,0,1,0,1,109,5],
 "structMR_1_1BooleanParameters.html#af4d200cef62096c6780b126ec5eaf0a7":[9,0,2,0,1,88,5],
 "structMR_1_1BooleanPreCutResult.html":[9,0,1,0,1,110],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1DeloneSettings.html#ac1d8b0d536be2f423ac9a2d1b2bce7d2":[9,0,2,0,1,204,1],
 "structMR_1_1DeloneSettings.html#acc54a4a2c29214632bccda65b6e0cba0":[9,0,1,0,1,225,3],
 "structMR_1_1DeloneSettings.html#acc54a4a2c29214632bccda65b6e0cba0":[9,0,2,0,1,204,3],
-"structMR_1_1DenoiseViaNormalsSettings.html":[9,0,0,19,422],
-"structMR_1_1DenoiseWithCreasesSettings.html":[9,0,0,19,423],
-"structMR_1_1DenseBox.html":[9,0,0,0,20],
-"structMR_1_1DenseBox.html":[9,0,0,19,209]
+"structMR_1_1DenoiseViaNormalsSettings.html":[9,0,0,19,422]
 };

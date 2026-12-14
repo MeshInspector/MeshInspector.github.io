@@ -1,5 +1,6 @@
 var NAVTREEINDEX128 =
 {
+"classmeshlib_1_1SceneRoot.html#ab6aa9a38ae5d7bbb6972b793135883d0":[9,6,1,0,0,933,2],
 "classmeshlib_1_1SceneRoot.html#acd3c302824f29ced851c3187da0cc7c4":[9,6,0,0,0,933,0],
 "classmeshlib_1_1SceneRoot.html#acd3c302824f29ced851c3187da0cc7c4":[9,6,1,0,0,933,0],
 "classmeshlib_1_1SceneRootObject.html":[9,6,0,0,0,934],
@@ -248,6 +249,5 @@ var NAVTREEINDEX128 =
 "classmeshlib_1_1SegmPointf.html#a3514e4bc19585e8cca9691481020b999":[9,6,1,0,0,943,1],
 "classmeshlib_1_1SegmPointf.html#a468cbe64944d41c81c6a1db998c59416":[9,6,0,0,0,943,10],
 "classmeshlib_1_1SegmPointf.html#a468cbe64944d41c81c6a1db998c59416":[9,6,1,0,0,943,10],
-"classmeshlib_1_1SegmPointf.html#a474f58c093dce7bdf5a18e5da39ab66b":[9,6,0,0,0,943,6],
-"classmeshlib_1_1SegmPointf.html#a474f58c093dce7bdf5a18e5da39ab66b":[9,6,1,0,0,943,6]
+"classmeshlib_1_1SegmPointf.html#a474f58c093dce7bdf5a18e5da39ab66b":[9,6,0,0,0,943,6]
 };

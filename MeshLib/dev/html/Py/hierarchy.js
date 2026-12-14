@@ -4453,6 +4453,9 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_ThreeVertIds", "classmrmeshpy_1_1ConstVector__ThreeVertIds.html", [
       [ "mrmeshpy.Vector_ThreeVertIds", "classmrmeshpy_1_1Vector__ThreeVertIds.html", null ]
     ] ],
+    [ "mrmeshpy.ConstVector_unsigned_long", "classmrmeshpy_1_1ConstVector__unsigned__long.html", [
+      [ "mrmeshpy.Vector_unsigned_long", "classmrmeshpy_1_1Vector__unsigned__long.html", null ]
+    ] ],
     [ "mrmeshpy.ConstVector_unsigned_short_VoxelId", "classmrmeshpy_1_1ConstVector__unsigned__short__VoxelId.html", [
       [ "mrmeshpy.Vector_unsigned_short_VoxelId", "classmrmeshpy_1_1Vector__unsigned__short__VoxelId.html", null ]
     ] ],

@@ -1,5 +1,8 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#a9e3d5ac123e9d4946e2528d2e39fc91b":[9,0,2,0,1,7,11,3],
+"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#ae345223a87d4417bf78dfd0a28df08bb":[9,0,1,0,1,18,11,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#ae345223a87d4417bf78dfd0a28df08bb":[9,0,2,0,1,7,11,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html":[9,0,1,0,1,18,12],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html":[9,0,2,0,1,7,12],
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextFont.html#a47b6424fbecbea19cd78a5e947b9b944":[9,0,1,0,1,18,12,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1Mcp_1_1Schema_1_1Array.html":[9,0,2,0,1,10,0,1],
 "structMR_1_1Mcp_1_1Schema_1_1Array.html#a80a4e6ffb1a7ec7fddabf00b31a7c2b5":[9,0,1,0,1,23,0,1,0],
 "structMR_1_1Mcp_1_1Schema_1_1Array.html#a80a4e6ffb1a7ec7fddabf00b31a7c2b5":[9,0,2,0,1,10,0,1,0],
-"structMR_1_1Mcp_1_1Schema_1_1Base.html":[9,0,1,0,1,23,0,2],
-"structMR_1_1Mcp_1_1Schema_1_1Base.html":[9,0,2,0,1,10,0,2],
-"structMR_1_1Mcp_1_1Schema_1_1Base.html#a7d669690e5854d01f79f9d2da549f059":[9,0,1,0,1,23,0,2,1],
-"structMR_1_1Mcp_1_1Schema_1_1Base.html#a7d669690e5854d01f79f9d2da549f059":[9,0,2,0,1,10,0,2,1]
+"structMR_1_1Mcp_1_1Schema_1_1Base.html":[9,0,1,0,1,23,0,2]
 };

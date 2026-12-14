@@ -1,5 +1,6 @@
 var NAVTREEINDEX16 =
 {
+"classmeshlib_1_1BendTextAlongCurveParams.html#a31b9ad17b7a3e136a9afa6c17997f073":[9,6,1,0,0,91,9],
 "classmeshlib_1_1BendTextAlongCurveParams.html#a38d508e57d949668c4f10ccaa2150918":[9,6,0,0,0,91,0],
 "classmeshlib_1_1BendTextAlongCurveParams.html#a38d508e57d949668c4f10ccaa2150918":[9,6,1,0,0,91,0],
 "classmeshlib_1_1BendTextAlongCurveParams.html#a42b558c32855103b052ef547546503e7":[9,6,0,0,0,91,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX16 =
 "classmeshlib_1_1BooleanOperation.html#a1d459e0001ec93235ab1e84ca8a2b8d7":[9,6,1,0,0,111,2],
 "classmeshlib_1_1BooleanOperation.html#a2c1da82d343fc5e6371397bdb69f0b5c":[9,6,0,0,0,111,4],
 "classmeshlib_1_1BooleanOperation.html#a2c1da82d343fc5e6371397bdb69f0b5c":[9,6,1,0,0,111,4],
-"classmeshlib_1_1BooleanOperation.html#ad4634f458d1f8bc105f3976a42151875":[9,6,0,0,0,111,0],
-"classmeshlib_1_1BooleanOperation.html#ad4634f458d1f8bc105f3976a42151875":[9,6,1,0,0,111,0]
+"classmeshlib_1_1BooleanOperation.html#ad4634f458d1f8bc105f3976a42151875":[9,6,0,0,0,111,0]
 };

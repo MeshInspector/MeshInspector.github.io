@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"classmeshlib_1_1MarchingCubesByParts.html#a5a20dab3ebc5aa9d96a51d600b4e80ae":[9,6,1,0,0,591,7],
 "classmeshlib_1_1MarchingCubesByParts.html#a87f43100a9589b05d4c41246a96f1f18":[9,6,0,0,0,591,0],
 "classmeshlib_1_1MarchingCubesByParts.html#a87f43100a9589b05d4c41246a96f1f18":[9,6,1,0,0,591,0],
 "classmeshlib_1_1MarchingCubesByParts.html#af4246524ccc7878c9c302f16b1868738":[9,6,0,0,0,591,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "classmeshlib_1_1Matrix2i64.html#a108c1e544515113d8dc14cba9921d150":[9,6,1,0,0,599,10],
 "classmeshlib_1_1Matrix2i64.html#a1731f6ecff9f6a99f6a5163e5884f0b8":[9,6,0,0,0,599,15],
 "classmeshlib_1_1Matrix2i64.html#a1731f6ecff9f6a99f6a5163e5884f0b8":[9,6,1,0,0,599,15],
-"classmeshlib_1_1Matrix2i64.html#a27d0cd1ed12ee6e83ad1486ca7d91307":[9,6,0,0,0,599,6],
-"classmeshlib_1_1Matrix2i64.html#a27d0cd1ed12ee6e83ad1486ca7d91307":[9,6,1,0,0,599,6]
+"classmeshlib_1_1Matrix2i64.html#a27d0cd1ed12ee6e83ad1486ca7d91307":[9,6,0,0,0,599,6]
 };

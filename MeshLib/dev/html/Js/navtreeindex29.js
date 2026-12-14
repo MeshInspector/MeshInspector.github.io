@@ -1,5 +1,9 @@
 var NAVTREEINDEX29 =
 {
+"classDistanceMap.html#abd2cc1a6dfc5159ca601526865bb41e7":[9,4,1,0,243,53],
+"classDistanceMap.html#abe36bc2b1906bc3b4e794d9ad6a663fa":[9,4,1,0,243,61],
+"classDistanceMap.html#abff2816e1e1f5ccfd439520a3d583fe7":[9,4,1,0,243,25],
+"classDistanceMap.html#ac9d7a9d2f7656d13fab892de94f47e32":[9,4,1,0,243,34],
 "classDistanceMap.html#ad07733e8a3f01e5cc3af73df7874b576":[9,4,1,0,243,22],
 "classDistanceMap.html#ad11f858ce454ab2736a4489beeed8a07":[9,4,1,0,243,20],
 "classDistanceMap.html#ad320aeb2b223320d145e675cce6bfff1":[9,4,1,0,243,51],
@@ -245,9 +249,5 @@ var NAVTREEINDEX29 =
 "classDracoSaveOptions.html#a1e5210d12f48e66baa221a56edad9ff4":[9,4,1,0,255,15],
 "classDracoSaveOptions.html#a39631291336d58d91bf1394c75a459ff":[9,4,1,0,255,13],
 "classDracoSaveOptions.html#a56620cd6ebfa1b08988743fce0c0c366":[9,4,1,0,255,0],
-"classDracoSaveOptions.html#a5d48165f6735affbf28670fce9c2fa2c":[9,4,1,0,255,6],
-"classDracoSaveOptions.html#a65ae1c3f08f378af231efda7fa698b00":[9,4,1,0,255,10],
-"classDracoSaveOptions.html#a7649a952bbd8767925785c0a2c36363c":[9,4,1,0,255,8],
-"classDracoSaveOptions.html#a85d9ef141370029cb4c4eac2146e031e":[9,4,1,0,255,18],
-"classDracoSaveOptions.html#a8a8835c76b16bcc7fda4d4c9e7a0a7cb":[9,4,1,0,255,4]
+"classDracoSaveOptions.html#a5d48165f6735affbf28670fce9c2fa2c":[9,4,1,0,255,6]
 };

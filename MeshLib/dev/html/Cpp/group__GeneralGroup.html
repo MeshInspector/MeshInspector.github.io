@@ -7352,6 +7352,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gad5299ab010ebcba9b1e37ad61cb59b25" id="r_gad5299ab010ebcba9b1e37ad61cb59b25"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad5299ab010ebcba9b1e37ad61cb59b25">MR::Parallel::CallWithTLS&lt; T &gt;::operator()</a> (auto &amp;&amp;f, auto id) const</td></tr>
 <tr class="memitem:gabc22f0ca644c177ec27809d7804e79fc" id="r_gabc22f0ca644c177ec27809d7804e79fc"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabc22f0ca644c177ec27809d7804e79fc">MR::Parallel::CallWithTLS&lt; T &gt;::operator()</a> (auto &amp;&amp;f, auto id, auto &amp;&amp;subrange) const</td></tr>
 <tr class="memitem:ga50441918634a0e7c8376e3c370c3604f" id="r_ga50441918634a0e7c8376e3c370c3604f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga50441918634a0e7c8376e3c370c3604f">MR::Parallel::CallWithTLSMaker&lt; L &gt;::operator()</a> () const</td></tr>
+<tr class="memitem:ga6660afcaccf78db79191d08d92b75411" id="r_ga6660afcaccf78db79191d08d92b75411"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
+<tr class="memitem:ga6660afcaccf78db79191d08d92b75411 template"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6660afcaccf78db79191d08d92b75411">MR::parallelCompact</a> (T *elems, const <a class="el" href="classMR_1_1BitSet.html">BitSet</a> &amp;keep)</td></tr>
 <tr class="memitem:ga76ba72400c108fa8da0ade91509a4215" id="r_ga76ba72400c108fa8da0ade91509a4215"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:ga76ba72400c108fa8da0ade91509a4215 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MinMaxArg.html">MinMaxArg</a>&lt; T, size_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga76ba72400c108fa8da0ade91509a4215">MR::parallelMinMaxArg</a> (const T *data, size_t <a class="el" href="#ga306ff1f62992b3eb33c446913b64188a">size</a>, const <a class="el" href="classMR_1_1BitSet.html">BitSet</a> *region=nullptr, const T *topExcluding=nullptr)</td></tr>
 <tr class="memitem:ga2abd5d87d7473042366051414d91e416" id="r_ga2abd5d87d7473042366051414d91e416"><td class="memTemplParams" colspan="2">template&lt;typename T, typename Itag&gt; </td></tr>
@@ -154328,6 +154330,53 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMeshFwd_8h.html">MRMesh/MRMeshFwd.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga6660afcaccf78db79191d08d92b75411" name="ga6660afcaccf78db79191d08d92b75411"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6660afcaccf78db79191d08d92b75411">&#9670;&#160;</a></span>parallelCompact()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t MR::parallelCompact </td>
+          <td>(</td>
+          <td class="paramtype">T *</td>          <td class="paramname"><span class="paramname"><em>elems</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1BitSet.html">BitSet</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>keep</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRParallelCompact_8h.html">MRMesh/MRParallelCompact.h</a>&gt;</code></p>
+<p>moves all elements with set bits in <code class="param">keep</code> into the first keep.count() positions in parallel, like std::remove_if but without preserving the order of kept elements: the elements with set bits located at or after keep.count() are moved in their order into the positions with not-set bits before keep.count(), the elements with set bits located before keep.count() are not touched; the elements at or after keep.count() are left in valid but unspecified (moved-from or original) state </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">elems</td><td>the array of keep.size() elements </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>keep.count(), the number of kept elements </dd></dl>
+<p>a chunk consists of whole blocks</p>
+<p>kept[c] is the number of set bits in all chunks before c</p>
+<p>holes are not-set bits before numKeep, movers are set bits at or after it: the i-th mover goes to the i-th hole; the number of set bits before numKeep, so the i-th mover is (keptBefore + i)-th set bit</p>
+<p>the chunk containing the position numKeep</p>
+<p>no holes</p>
+<p>every chunk fills its holes, different chunks take different movers</p>
+<p>set bits in [beg, end)</p>
+<p>no holes in this chunk</p>
+<p>the mover for the first hole of this chunk is r-th set bit, where (beg - kept[c]) is the number of holes before this chunk</p>
+<p>the chunk containing that mover: kept[t] &lt;= r &lt; kept[t + 1]</p>
+<p>the number of set bits to skip from the beginning of that chunk</p>
+<p>the block of the current mover</p>
+<p>skip whole blocks</p>
+<p>not yet used movers in the block, all bits after keep.size() are not-set</p>
+<p>not yet filled holes in the block</p>
 
 </div>
 </div>

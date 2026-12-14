@@ -1,5 +1,9 @@
 var NAVTREEINDEX15 =
 {
+"classMR_1_1BestFitParabolad.html#ad2d43cd0b2627c7f0a1b28ab2791736e":[9,3,0,0,0,46,1],
+"classMR_1_1BestFitParabolad.html#ad8f24ad5c50618949028bdfb8872eb07":[9,3,0,0,0,46,2],
+"classMR_1_1BestFitParabolaf.html":[9,3,0,0,0,47],
+"classMR_1_1BestFitParabolaf.html#a36edccb2a1f1cabc500bd3bcabc10848":[9,3,0,0,0,47,5],
 "classMR_1_1BestFitParabolaf.html#a656de04d25835d400371d7961e9e005f":[9,3,0,0,0,47,2],
 "classMR_1_1BestFitParabolaf.html#a790634ba65314c304caed6b4600fc7da":[9,3,0,0,0,47,1],
 "classMR_1_1BestFitParabolaf.html#ad7f9cd5d7c6753d9d61fa1125346ffeb":[9,3,0,0,0,47,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX15 =
 "classMR_1_1Box__Box2i64.html#a451d972c54e904b5a3b29700354d2498":[9,3,0,0,0,91,2],
 "classMR_1_1Box__Box2i64.html#a4a9e378791c2bc5cee44174c6c515451":[9,3,0,0,0,91,6],
 "classMR_1_1Box__Box2i64.html#a706271cffc547ac74fec21b90af9972b":[9,3,0,0,0,91,8],
-"classMR_1_1Box__Box2i64.html#aa8e5867cb6eb8fc2dc81230ece98eb1e":[9,3,0,0,0,91,9],
-"classMR_1_1Box__Box2i64.html#abd1ca3ce003331f95e3c1b67849feb60":[9,3,0,0,0,91,5],
-"classMR_1_1Box__Box2i64.html#acb705e33130b0654faa1c493b4d6be31":[9,3,0,0,0,91,3],
-"classMR_1_1Box__Box2i64.html#ad380309aa510eb59a20ea124959c7b09":[9,3,0,0,0,91,0],
-"classMR_1_1Box__Box2i64.html#adb23f04930fc9c26e6268ed4aff0177d":[9,3,0,0,0,91,7]
+"classMR_1_1Box__Box2i64.html#aa8e5867cb6eb8fc2dc81230ece98eb1e":[9,3,0,0,0,91,9]
 };

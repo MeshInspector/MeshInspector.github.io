@@ -1,5 +1,9 @@
 var NAVTREEINDEX68 =
 {
+"classPositionedText.html#a933691280c9cfb26cfeb314a0d0d0f85":[9,4,1,0,767,3],
+"classPositionedText.html#aa73cdf9756ae53f6f26e65904fe12172":[9,4,1,0,767,1],
+"classPositionedText.html#acf27f233511198135e8f9f930d439fe3":[9,4,1,0,767,7],
+"classPositionedText.html#ae6193b939e010ae5bbbd6fc604ef1161":[9,4,1,0,767,4],
 "classPositionedText.html#af37d20d72efae8106ca1c4896e34ff95":[9,4,1,0,767,5],
 "classPrecipitationSimulator.html":[9,4,1,0,769],
 "classPrecipitationSimulator.html#a6053651755b6285a227affc61563a4bf":[9,4,1,0,769,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX68 =
 "classRadiusMeasurementObject.html#a7ef4475305f9922ec9516583142d6752":[9,4,1,0,783,89],
 "classRadiusMeasurementObject.html#a801f94493cf155c4c8d684a717c2e78d":[9,4,1,0,783,119],
 "classRadiusMeasurementObject.html#a8399c73a52b4ca39491d275aaec4a634":[9,4,1,0,783,101],
-"classRadiusMeasurementObject.html#a83d9206628ad378a3b967dfbfdbea98b":[9,4,1,0,783,98],
-"classRadiusMeasurementObject.html#a84d17568d7ae36f9a1dcc17315d1e21b":[9,4,1,0,783,102],
-"classRadiusMeasurementObject.html#a84e6647eb4ed0e512ac97212fc5a1802":[9,4,1,0,783,107],
-"classRadiusMeasurementObject.html#a86e77a56d66cb475de196f523ed3b05d":[9,4,1,0,783,16],
-"classRadiusMeasurementObject.html#a8a55f1374328c12525c15992bde5bc5a":[9,4,1,0,783,58]
+"classRadiusMeasurementObject.html#a83d9206628ad378a3b967dfbfdbea98b":[9,4,1,0,783,98]
 };

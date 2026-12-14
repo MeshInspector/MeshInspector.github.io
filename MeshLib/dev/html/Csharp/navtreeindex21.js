@@ -1,5 +1,9 @@
 var NAVTREEINDEX21 =
 {
+"classMR_1_1ChangeOnePointInPolylineAction.html#adad9aff3af078eea25ea18900e297ace":[9,3,0,0,0,197,2],
+"classMR_1_1ChangePointCloudAction.html":[9,3,0,0,0,198],
+"classMR_1_1ChangePointCloudAction.html#a1ad60546bf27a07549a8f5d999929ea4":[9,3,0,0,0,198,5],
+"classMR_1_1ChangePointCloudAction.html#a45569c4f694e222d27a5c85f9d63ea2e":[9,3,0,0,0,198,4],
 "classMR_1_1ChangePointCloudAction.html#a4b6ae3c462d01341e3702cbed08646e1":[9,3,0,0,0,198,3],
 "classMR_1_1ChangePointCloudAction.html#a58e46e66cf5ecd858e3a3597bf58e782":[9,3,0,0,0,198,2],
 "classMR_1_1ChangePointCloudAction.html#a5dfd08420ebd3afa6080ac3948353ac3":[9,3,0,0,0,198,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX21 =
 "classMR_1_1ColorMapAggregator__MRFaceTag_1_1Const__PartialColorMap.html#abbf5a34d138c2cb17f5026c22b6ca259":[9,3,0,0,0,221,0,7],
 "classMR_1_1ColorMapAggregator__MRFaceTag_1_1Const__PartialColorMap.html#af47d4c90e89be5fef1a8e1203f2339fa":[9,3,0,0,0,221,0,4],
 "classMR_1_1ColorMapAggregator__MRFaceTag_1_1Const__PartialColorMap.html#af7770f04f8526a35f4e30f3dc0f2f08b":[9,3,0,0,0,221,0,2],
-"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html":[9,3,0,0,0,221,1],
-"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html#a07b2cd1ea99317457d2811feaeee194c":[9,3,0,0,0,221,1,3],
-"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html#a1580900b339baa604ef682f42ed7f643":[9,3,0,0,0,221,1,7],
-"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html#a99d8a3e1887ed2bf7a1220c967caccba":[9,3,0,0,0,221,1,5],
-"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html#aadb13cb8e2853a286f5f77173eba17fd":[9,3,0,0,0,221,1,0]
+"classMR_1_1ColorMapAggregator__MRFaceTag_1_1PartialColorMap.html":[9,3,0,0,0,221,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"classmeshlib_1_1DecimateStrategy.html#adc29908ffc581cad739eb76dcdba5bd4":[9,6,1,0,0,268,4],
 "classmeshlib_1_1DeloneFlipsCache.html":[9,6,0,0,0,269],
 "classmeshlib_1_1DeloneFlipsCache.html":[9,6,1,0,0,269],
 "classmeshlib_1_1DeloneFlipsCache.html#a054957844bebbaa1c9ab6a9b6ed8050f":[9,6,0,0,0,269,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "classmeshlib_1_1DetectTunnelSettings.html#ab6fe01a3ddc1e75b10142c535c0e561d":[9,6,1,0,0,276,13],
 "classmeshlib_1_1DetectTunnelSettings.html#ab71df8e3fe41e46e0b531105bf9555f7":[9,6,0,0,0,276,0],
 "classmeshlib_1_1DetectTunnelSettings.html#ab71df8e3fe41e46e0b531105bf9555f7":[9,6,1,0,0,276,0],
-"classmeshlib_1_1DetectTunnelSettings.html#aba6ef370307464d47466293544f40481":[9,6,0,0,0,276,1],
-"classmeshlib_1_1DetectTunnelSettings.html#aba6ef370307464d47466293544f40481":[9,6,1,0,0,276,1]
+"classmeshlib_1_1DetectTunnelSettings.html#aba6ef370307464d47466293544f40481":[9,6,0,0,0,276,1]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX74 =
 {
+"classMR_1_1Const__Pdf_1_1TextCellParams.html#ae4836a8b04b4ef34dff6a03f6387ca90":[9,3,0,0,0,758,10,2],
+"classMR_1_1Const__Pdf_1_1TextCellParams.html#aebf4c783f20bd60bc4a4262bb647f55c":[9,3,0,0,0,758,10,9],
+"classMR_1_1Const__Pdf_1_1TextParams.html":[9,3,0,0,0,758,11],
+"classMR_1_1Const__Pdf_1_1TextParams.html#a404b2cb86fed71a7c75a25ee861e1cc0":[9,3,0,0,0,758,11,5],
 "classMR_1_1Const__Pdf_1_1TextParams.html#a5e0480acb8e563772ae2dc68ff014b6f":[9,3,0,0,0,758,11,0],
 "classMR_1_1Const__Pdf_1_1TextParams.html#a65ef05f8ee7f33e66663dfd1d07362eb":[9,3,0,0,0,758,11,1],
 "classMR_1_1Const__Pdf_1_1TextParams.html#a6bfc5c794813c70638e6b7412370a8bf":[9,3,0,0,0,758,11,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX74 =
 "classMR_1_1Const__PointAccumulator.html#a43f9e288790ace312b5d718c462a2086":[9,3,0,0,0,766,6],
 "classMR_1_1Const__PointAccumulator.html#a4a0c7378f84b372c38ed64d9db10a2a1":[9,3,0,0,0,766,1],
 "classMR_1_1Const__PointAccumulator.html#a508dcd8c6d2da3ee94f442a0781abf1f":[9,3,0,0,0,766,4],
-"classMR_1_1Const__PointAccumulator.html#a533432b8f6cc0c3ee9efbcc34663aba4":[9,3,0,0,0,766,13],
-"classMR_1_1Const__PointAccumulator.html#a7acbd748e3aa4a47a3e463bdcd538e27":[9,3,0,0,0,766,7],
-"classMR_1_1Const__PointAccumulator.html#a8e41a5439a623311242863efbeb38c61":[9,3,0,0,0,766,12],
-"classMR_1_1Const__PointAccumulator.html#aa9e66b674661b5c422a29237001fc895":[9,3,0,0,0,766,10],
-"classMR_1_1Const__PointAccumulator.html#abe41bec9fbc502679e53f76091abf9ea":[9,3,0,0,0,766,11]
+"classMR_1_1Const__PointAccumulator.html#a533432b8f6cc0c3ee9efbcc34663aba4":[9,3,0,0,0,766,13]
 };

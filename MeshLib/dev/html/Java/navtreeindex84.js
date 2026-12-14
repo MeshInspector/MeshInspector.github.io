@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings.html#ab371ee45ca8bb3dc722821f2e0620106":[9,6,1,0,0,674,6],
 "classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings.html#abb89d62b79f851e3bd3286247156a245":[9,6,0,0,0,674,13],
 "classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings.html#abb89d62b79f851e3bd3286247156a245":[9,6,1,0,0,674,13],
 "classmeshlib_1_1MoveMeshToVoxelMaxDerivSettings.html#ac2d5f960ac53096a086059650ee051ba":[9,6,0,0,0,674,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "classmeshlib_1_1MultiwayICPSamplingParameters.html#aa98009e0889333b37d24541c5457f670":[9,6,1,0,0,681,12],
 "classmeshlib_1_1MultiwayICPSamplingParameters.html#aacbed6fb681026c3dcd5c1040aeea910":[9,6,0,0,0,681,10],
 "classmeshlib_1_1MultiwayICPSamplingParameters.html#aacbed6fb681026c3dcd5c1040aeea910":[9,6,1,0,0,681,10],
-"classmeshlib_1_1MultiwayICPSamplingParameters.html#ac613246d2ea564aea916b1d52dcf14c6":[9,6,0,0,0,681,4],
-"classmeshlib_1_1MultiwayICPSamplingParameters.html#ac613246d2ea564aea916b1d52dcf14c6":[9,6,1,0,0,681,4]
+"classmeshlib_1_1MultiwayICPSamplingParameters.html#ac613246d2ea564aea916b1d52dcf14c6":[9,6,0,0,0,681,4]
 };

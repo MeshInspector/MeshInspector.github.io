@@ -308,6 +308,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MROverlappingTris.h", "MROverlappingTris_8h.html", "MROverlappingTris_8h" ],
     [ "MRParabola.h", "MRParabola_8h.html", null ],
     [ "MRParallel.h", "MRParallel_8h.html", null ],
+    [ "MRParallelCompact.h", "MRParallelCompact_8h.html", "MRParallelCompact_8h" ],
     [ "MRParallelFor.h", "MRParallelFor_8h.html", "MRParallelFor_8h" ],
     [ "MRParallelMinMax.h", "MRParallelMinMax_8h.html", "MRParallelMinMax_8h" ],
     [ "MRParallelProgressReporter.h", "MRParallelProgressReporter_8h.html", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX19 =
 {
+"classmeshlib_1_1Box2d.html#a02366cbd04e58908487e0c6f2d8f6083":[9,6,1,0,0,123,4],
 "classmeshlib_1_1Box2d.html#a092596d234f7014eabcc84ee9cba342f":[9,6,0,0,0,123,14],
 "classmeshlib_1_1Box2d.html#a092596d234f7014eabcc84ee9cba342f":[9,6,1,0,0,123,14],
 "classmeshlib_1_1Box2d.html#a0d954daf0fdd4a77ced9f7bcbcc8cca6":[9,6,0,0,0,123,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "classmeshlib_1_1Box2i64.html#ab7334d8f8b3cea7aee48f242f0087a83":[9,6,1,0,0,126,7],
 "classmeshlib_1_1Box2i64.html#ab8fb7a61ff0bec0e7a28b503cae65432":[9,6,0,0,0,126,22],
 "classmeshlib_1_1Box2i64.html#ab8fb7a61ff0bec0e7a28b503cae65432":[9,6,1,0,0,126,22],
-"classmeshlib_1_1Box2i64.html#ac2b4afc957e6e061e8853d98e63973f4":[9,6,0,0,0,126,5],
-"classmeshlib_1_1Box2i64.html#ac2b4afc957e6e061e8853d98e63973f4":[9,6,1,0,0,126,5]
+"classmeshlib_1_1Box2i64.html#ac2b4afc957e6e061e8853d98e63973f4":[9,6,0,0,0,126,5]
 };

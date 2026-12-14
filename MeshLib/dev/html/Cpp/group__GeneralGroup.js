@@ -15515,6 +15515,7 @@ var group__GeneralGroup =
     [ "MR::Parabola::Parabola", "group__GeneralGroup.html#ga35b32607bcb14a8f5c89da76ea131304", null ],
     [ "MR::Parabola::Parabola", "group__GeneralGroup.html#gaa24552a8fee4499ec38064ef05db41ac", null ],
     [ "MR::Parabola< float >", "group__GeneralGroup.html#gaad665292a0dadac96093e96293f5bf1d", null ],
+    [ "MR::parallelCompact", "group__GeneralGroup.html#ga6660afcaccf78db79191d08d92b75411", null ],
     [ "MR::parallelForContourPieces", "group__GeneralGroup.html#gae7bf4b83e9394a02bc7fc1b6f0636330", null ],
     [ "MR::parallelMinMax", "group__GeneralGroup.html#ga37052239684b8d892b2c4bdfcff0c7f8", null ],
     [ "MR::parallelMinMax", "group__GeneralGroup.html#ga5de91105f52c153a74baec119d5e3d89", null ],

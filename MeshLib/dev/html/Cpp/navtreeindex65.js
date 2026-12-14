@@ -1,5 +1,8 @@
 var NAVTREEINDEX65 =
 {
+"namespaceMR_1_1detail.html#a990b41fced17c618bc99356949941d38":[9,0,1,0,1,3,19],
+"namespaceMR_1_1detail.html#aa0d575ca9be16ac96f646ddd488eb50a":[9,0,1,0,1,3,17],
+"namespaceMR_1_1detail.html#aa61393a8d7824294b0e53d2e4e3147a2":[9,0,1,0,1,3,13],
 "namespaceMR_1_1detail.html#ab652e2278f32034e7f2aa5960239c222":[9,0,1,0,1,3,48],
 "namespaceMR_1_1detail.html#abb20ccf3e812eb5f79cc1822c56d4e4b":[9,0,1,0,1,3,36],
 "namespaceMR_1_1detail.html#abef3dabe28a505f8320c98516e9c7ac1":[9,0,1,0,1,3,58],
@@ -246,8 +249,5 @@ var NAVTREEINDEX65 =
 "structMR_1_1BooleanParameters.html#a4617bb49dfbad4a7fda08bd0c7a9fe2e":[9,0,2,0,1,88,3],
 "structMR_1_1BooleanParameters.html#a4e9fd686cd57658f583e243451c94393":[9,0,1,0,1,109,4],
 "structMR_1_1BooleanParameters.html#a4e9fd686cd57658f583e243451c94393":[9,0,2,0,1,88,4],
-"structMR_1_1BooleanParameters.html#aa7d29b950e89579308197da903b43d92":[9,0,1,0,1,109,7],
-"structMR_1_1BooleanParameters.html#aa7d29b950e89579308197da903b43d92":[9,0,2,0,1,88,7],
-"structMR_1_1BooleanParameters.html#af122b254d2e75cc6cb395664d901d802":[9,0,1,0,1,109,2],
-"structMR_1_1BooleanParameters.html#af122b254d2e75cc6cb395664d901d802":[9,0,2,0,1,88,2]
+"structMR_1_1BooleanParameters.html#aa7d29b950e89579308197da903b43d92":[9,0,1,0,1,109,7]
 };

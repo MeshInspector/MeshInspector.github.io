@@ -1,5 +1,10 @@
 var NAVTREEINDEX39 =
 {
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html":[9,5,1,0,0,200],
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a12f73cc94efe8900879e00916c42783b":[9,5,0,0,0,213,2],
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a12f73cc94efe8900879e00916c42783b":[9,5,1,0,0,200,2],
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a61529b46ef765d96f99c9efbd8441c5f":[9,5,0,0,0,213,0],
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a61529b46ef765d96f99c9efbd8441c5f":[9,5,1,0,0,200,0],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a651d2d23987699440adf2666172adc75":[9,5,0,0,0,213,6],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a651d2d23987699440adf2666172adc75":[9,5,1,0,0,200,6],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a8c00940d9a3fa9a381c280dba42f7131":[9,5,0,0,0,213,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX39 =
 "structmeshlib_1_1Cone3ApproximationParams.html#a9a67aa2bd10a24630aedeb0184d597e1":[9,5,1,0,0,211,9],
 "structmeshlib_1_1Cone3ApproximationParams.html#ac317e43e251c703fbcbe5598926da946":[9,5,0,0,0,224,1],
 "structmeshlib_1_1Cone3ApproximationParams.html#ac317e43e251c703fbcbe5598926da946":[9,5,1,0,0,211,1],
-"structmeshlib_1_1Cone3ApproximationParams.html#ae17541bb26dfde6d2c60b9fd31086595":[9,5,0,0,0,224,8],
-"structmeshlib_1_1Cone3ApproximationParams.html#ae17541bb26dfde6d2c60b9fd31086595":[9,5,1,0,0,211,8],
-"structmeshlib_1_1Cone3ApproximationParams.html#af65361aa2d784d9351f62a963b5a7854":[9,5,0,0,0,224,4],
-"structmeshlib_1_1Cone3ApproximationParams.html#af65361aa2d784d9351f62a963b5a7854":[9,5,1,0,0,211,4],
-"structmeshlib_1_1Cone3ApproximationParams.html#afb501f47ed2f33442c2b3d162bbb0c52":[9,5,0,0,0,224,5],
-"structmeshlib_1_1Cone3ApproximationParams.html#afb501f47ed2f33442c2b3d162bbb0c52":[9,5,1,0,0,211,5]
+"structmeshlib_1_1Cone3ApproximationParams.html#ae17541bb26dfde6d2c60b9fd31086595":[9,5,0,0,0,224,8]
 };
