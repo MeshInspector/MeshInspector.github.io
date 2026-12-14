@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"MRMeshTopology_8h.html#af431f4284a13d1a5c11c51a510c4894b":[9,2,2,0,0,0,0,1,220,21],
 "MRMeshTopology_8h.html#af49110e9b54b7e9e310840e89bba7a0c":[9,2,2,0,0,0,0,1,220,31],
 "MRMeshTopology_8h.html#af5f9fce64356e3c0f6b937a4082acfea":[9,2,2,0,0,0,0,1,220,115],
 "MRMeshTopology_8h.html#af70a49c31f4ad139ff5e6991b14decca":[9,2,2,0,0,0,0,1,220,113],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "MRMesh_8h.html#a5b120d16168818c8c364c4818a6d2c56":[9,2,2,0,0,0,0,1,174,5],
 "MRMesh_8h.html#a5be26a5bd067a175abe19871cfe0cff8":[9,2,2,0,0,0,0,1,174,99],
 "MRMesh_8h.html#a5c71fcd0cf9a6266daed5ec4baf06026":[9,2,2,0,0,0,0,1,174,49],
-"MRMesh_8h.html#a60550e8658c519978af36a5818d9fba4":[9,2,2,0,0,0,0,1,174,94],
-"MRMesh_8h.html#a61c383473b97b9434c5860a64ebfccb5":[9,2,2,0,0,0,0,1,174,32]
+"MRMesh_8h.html#a60550e8658c519978af36a5818d9fba4":[9,2,2,0,0,0,0,1,174,94]
 };

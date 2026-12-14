@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"classMR_1_1Const__ObjectDistanceMap.html#affd8d969252399a043b0866ba90d3d74":[9,3,0,0,0,713,116],
 "classMR_1_1Const__ObjectFactoryBase.html":[9,3,0,0,0,714],
 "classMR_1_1Const__ObjectFactoryBase.html#a01596031a5a07c8745d4bd541f6816b7":[9,3,0,0,0,714,1],
 "classMR_1_1Const__ObjectFactoryBase.html#a20e69363dd45828b5890a6cf84398550":[9,3,0,0,0,714,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "classMR_1_1Const__ObjectLines.html#ac3e724d2a76479a688f2261de1931a13":[9,3,0,0,0,717,12],
 "classMR_1_1Const__ObjectLines.html#ac3f7236d1d6cb8e8d2e8a3057f7b5408":[9,3,0,0,0,717,24],
 "classMR_1_1Const__ObjectLines.html#ac4bc6ff12085eaf93bdce490d77c0db8":[9,3,0,0,0,717,6],
-"classMR_1_1Const__ObjectLines.html#ac6a2d98d5ddddce2e0e5b93cc4f2e94d":[9,3,0,0,0,717,55],
-"classMR_1_1Const__ObjectLines.html#ac6d441ca7adb53e3e3a4f892fdf5f126":[9,3,0,0,0,717,25]
+"classMR_1_1Const__ObjectLines.html#ac6a2d98d5ddddce2e0e5b93cc4f2e94d":[9,3,0,0,0,717,55]
 };

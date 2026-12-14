@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"structmeshlib_1_1TransparencyMode.html":[9,5,1,0,0,1551],
 "structmeshlib_1_1TransparencyMode.html#a28841ba7309b1f7afd3a9ea2e34ab58b":[9,5,0,0,0,1564,4],
 "structmeshlib_1_1TransparencyMode.html#a28841ba7309b1f7afd3a9ea2e34ab58b":[9,5,1,0,0,1551,4],
 "structmeshlib_1_1TransparencyMode.html#a471e48bed1cad8386e8b2c22deaf62d3":[9,5,0,0,0,1564,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "structmeshlib_1_1TriTriDistanceResult__double.html#a7e5d4fee1d1c80ed460dcf2fdde9edf1":[9,5,1,0,0,1566,7],
 "structmeshlib_1_1TriTriDistanceResult__double.html#a7fba4250739702433967cd880f22642e":[9,5,0,0,0,1579,10],
 "structmeshlib_1_1TriTriDistanceResult__double.html#a7fba4250739702433967cd880f22642e":[9,5,1,0,0,1566,10],
-"structmeshlib_1_1TriTriDistanceResult__double.html#a88055182ecca2a703bf231ba9073c4bf":[9,5,0,0,0,1579,15],
-"structmeshlib_1_1TriTriDistanceResult__double.html#a88055182ecca2a703bf231ba9073c4bf":[9,5,1,0,0,1566,15]
+"structmeshlib_1_1TriTriDistanceResult__double.html#a88055182ecca2a703bf231ba9073c4bf":[9,5,0,0,0,1579,15]
 };

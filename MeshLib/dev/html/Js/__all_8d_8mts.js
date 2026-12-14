@@ -3546,6 +3546,7 @@ var __all_8d_8mts =
     [ "evalGridMinMax", "__all_8d_8mts.html#ad65b37dcec3e7d66aa9cda0157a127b2", null ],
     [ "MeshComponents::excludeFullySelectedComponents", "namespaceMeshComponents.html#a55d25a39bb133267abb2fbf0859d7303", null ],
     [ "executeHoleFillPlan", "__all_8d_8mts.html#a01bdfc9b8ea697bdb4036ae07a5d33f6", null ],
+    [ "executeHoleFillPlanWithIds", "__all_8d_8mts.html#a1b9001857a55cc93c38fcd14f8b01e89", null ],
     [ "expand_MR_FaceBitSet", "__all_8d_8mts.html#a9863ced07f20b256451af6aec0b67355", null ],
     [ "expand_MR_FaceId", "__all_8d_8mts.html#af795cd1206f8f9b21b3705803c8b2d1d", null ],
     [ "expand_MR_VertBitSet", "__all_8d_8mts.html#a9d174282c07b7afe8448f58547a770f4", null ],

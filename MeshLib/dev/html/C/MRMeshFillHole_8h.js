@@ -15,6 +15,7 @@ var MRMeshFillHole_8h =
     [ "MR_buildCylinderBetweenTwoHoles_2", "MRMeshFillHole_8h.html#a2d5baa17cf2b7f5cb69237f5e4ae0457", null ],
     [ "MR_buildCylinderBetweenTwoHoles_4", "MRMeshFillHole_8h.html#a7f3e17319c8051786af783b7c341f240", null ],
     [ "MR_executeHoleFillPlan", "MRMeshFillHole_8h.html#a8a4acb7a8ccb5362c26e291ff61fcf73", null ],
+    [ "MR_executeHoleFillPlanWithIds", "MRMeshFillHole_8h.html#a943abfbeef9ef3509391cef5d3bd2e3a", null ],
     [ "MR_extendAllHoles", "MRMeshFillHole_8h.html#a72cb0db59d814d22cfe4126161849a28", null ],
     [ "MR_extendHole_MR_Plane3f", "MRMeshFillHole_8h.html#abca14fa17a07d46c358511eed12213c6", null ],
     [ "MR_extendHole_std_function_MR_Vector3f_func_from_const_MR_Vector3f_ref", "MRMeshFillHole_8h.html#abae759a65b4265c37703c6830d3930fc", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"classMR_1_1Const__CNCMachineSettings.html":[9,3,0,0,0,373],
 "classMR_1_1Const__CNCMachineSettings.html#a012812bc82f5fd6fb4548955005395a7":[9,3,0,0,0,373,0],
 "classMR_1_1Const__CNCMachineSettings.html#a012812bc82f5fd6fb4548955005395a7a0d61f8370cad1d412f80b84d143e1257":[9,3,0,0,0,373,0,2],
 "classMR_1_1Const__CNCMachineSettings.html#a012812bc82f5fd6fb4548955005395a7a7fc56270e7a70fa81a5935b72eacbe29":[9,3,0,0,0,373,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "classMR_1_1Const__ChangeMeshTopologyAction.html#abc6b9ce7d4c74d397fc207c7cd50ad8b":[9,3,0,0,0,342,5],
 "classMR_1_1Const__ChangeMeshTopologyAction.html#ac049f1344111306019c56f1f20b42bd4":[9,3,0,0,0,342,8],
 "classMR_1_1Const__ChangeMeshTopologyAction.html#acb78ea008ec64085265ad90aaba8ae69":[9,3,0,0,0,342,2],
-"classMR_1_1Const__ChangeMeshTopologyAction.html#accab54269f519fa8967a74207f82c443":[9,3,0,0,0,342,1],
-"classMR_1_1Const__ChangeMeshTopologyAction.html#acf2aeb193df175c1f4b433a26fcd6a5a":[9,3,0,0,0,342,11]
+"classMR_1_1Const__ChangeMeshTopologyAction.html#accab54269f519fa8967a74207f82c443":[9,3,0,0,0,342,1]
 };

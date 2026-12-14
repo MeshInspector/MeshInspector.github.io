@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1VectorTraits_3_01ImVec2_01_4.html":[9,0,0,19,825],
 "structMR_1_1VectorTraits_3_01ImVec4_01_4.html":[9,0,0,19,826],
 "structMR_1_1VectorTraits_3_01Vector2_3_01T_01_4_01_4.html":[9,0,0,19,582],
 "structMR_1_1VectorTraits_3_01Vector3_3_01T_01_4_01_4.html":[9,0,0,19,583],

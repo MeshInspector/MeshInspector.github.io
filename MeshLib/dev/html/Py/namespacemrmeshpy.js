@@ -3731,6 +3731,7 @@ var namespacemrmeshpy =
     [ "erodeRegionByMetric", "namespacemrmeshpy.html#aeee7cf0f8d7a39c134dd9a82e426ae89", null ],
     [ "evalGridMinMax", "namespacemrmeshpy.html#a604f502e0576532e1b3c29fb966a092a", null ],
     [ "executeHoleFillPlan", "namespacemrmeshpy.html#abc3ae25eb9980a95355f40ba0a2f1607", null ],
+    [ "executeHoleFillPlanWithIds", "namespacemrmeshpy.html#aacdeae566e25f24472d7ee6632519720", null ],
     [ "expand", "namespacemrmeshpy.html#a2937377dc913605344911e534e1d6d16", null ],
     [ "expand", "namespacemrmeshpy.html#a686677e29c49080accfb125aeade2104", null ],
     [ "expand", "namespacemrmeshpy.html#a3d6b69539e9ac1ff2f6eb854aa3f6725", null ],

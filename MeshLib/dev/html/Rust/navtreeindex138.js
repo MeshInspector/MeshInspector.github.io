@@ -1,5 +1,6 @@
 var NAVTREEINDEX138 =
 {
+"structmeshlib_1_1SymMatrix4d.html#afce4218bc4d7e02bff7a32a974b2e9af":[9,5,1,0,0,1525,18],
 "structmeshlib_1_1SymMatrix4f.html":[9,5,0,0,0,1539],
 "structmeshlib_1_1SymMatrix4f.html":[9,5,1,0,0,1526],
 "structmeshlib_1_1SymMatrix4f.html#a01ab691c66cb83b0bdcc151cd5905b25":[9,5,0,0,0,1539,30],
@@ -248,6 +249,5 @@ var NAVTREEINDEX138 =
 "structmeshlib_1_1SymMatrix4i64.html#aff4f9ec1c657099b3bacb3c8c8083861":[9,5,1,0,0,1528,9],
 "structmeshlib_1_1SymbolMeshParams.html":[9,5,0,0,0,1524],
 "structmeshlib_1_1SymbolMeshParams.html":[9,5,1,0,0,1511],
-"structmeshlib_1_1SymbolMeshParams.html#a03a267fc851f93bea2570175e9146eb7":[9,5,0,0,0,1524,1],
-"structmeshlib_1_1SymbolMeshParams.html#a03a267fc851f93bea2570175e9146eb7":[9,5,1,0,0,1511,1]
+"structmeshlib_1_1SymbolMeshParams.html#a03a267fc851f93bea2570175e9146eb7":[9,5,0,0,0,1524,1]
 };

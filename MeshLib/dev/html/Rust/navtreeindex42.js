@@ -1,5 +1,6 @@
 var NAVTREEINDEX42 =
 {
+"structmeshlib_1_1ConstantCuspParams.html#aa19db01952a3ae00a287cd9c15466be1":[9,5,0,0,0,229,60],
 "structmeshlib_1_1ConstantCuspParams.html#aa19db01952a3ae00a287cd9c15466be1":[9,5,1,0,0,216,60],
 "structmeshlib_1_1ConstantCuspParams.html#aa23578be4c4f0906d8fdcbf9d6b05015":[9,5,0,0,0,229,6],
 "structmeshlib_1_1ConstantCuspParams.html#aa23578be4c4f0906d8fdcbf9d6b05015":[9,5,1,0,0,216,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX42 =
 "structmeshlib_1_1CubicBezierCurve2f.html":[9,5,0,0,0,245],
 "structmeshlib_1_1CubicBezierCurve2f.html":[9,5,1,0,0,232],
 "structmeshlib_1_1CubicBezierCurve2f.html#a1a2b05e369b2e0d589cb94060cb5d94e":[9,5,0,0,0,245,0],
-"structmeshlib_1_1CubicBezierCurve2f.html#a1a2b05e369b2e0d589cb94060cb5d94e":[9,5,1,0,0,232,0],
-"structmeshlib_1_1CubicBezierCurve2f.html#a615b2c65c2032bde3d58bba8f20c2adb":[9,5,0,0,0,245,2]
+"structmeshlib_1_1CubicBezierCurve2f.html#a1a2b05e369b2e0d589cb94060cb5d94e":[9,5,1,0,0,232,0]
 };

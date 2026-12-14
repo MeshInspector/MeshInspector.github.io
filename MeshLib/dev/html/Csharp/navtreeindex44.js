@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"classMR_1_1Const__DecimateSettings.html#a0cc3b4e9dff78e46780d7d37406e3ece":[9,3,0,0,0,411,22],
 "classMR_1_1Const__DecimateSettings.html#a0db58b5dfc996b7da8cb64062bcc4f9a":[9,3,0,0,0,411,46],
 "classMR_1_1Const__DecimateSettings.html#a0e42c453a37e6cb6765b4f4fc226c86f":[9,3,0,0,0,411,63],
 "classMR_1_1Const__DecimateSettings.html#a13aa77795e9c44082a4e1ab4b2bb2820":[9,3,0,0,0,411,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "classMR_1_1Const__Dipoles.html#adf3a06d30c67ac805f7b80eaa78b7457":[9,3,0,0,0,421,9],
 "classMR_1_1Const__Dipoles.html#ae21bbf5e190fa05fecdd4f25b9848fbd":[9,3,0,0,0,421,14],
 "classMR_1_1Const__Dipoles.html#aea533e9afca68fe096af0ebb1a20d5db":[9,3,0,0,0,421,0],
-"classMR_1_1Const__Dipoles.html#af142d87a1ff4a562d150d063191d1601":[9,3,0,0,0,421,18],
-"classMR_1_1Const__Dipoles.html#af68ededddea7a353279e3bde78bf03ea":[9,3,0,0,0,421,6]
+"classMR_1_1Const__Dipoles.html#af142d87a1ff4a562d150d063191d1601":[9,3,0,0,0,421,18]
 };

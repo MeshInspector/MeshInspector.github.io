@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"classAlphaShapeData.html#aeec9edd82f1dc148e65404c5e6acf6c2":[9,4,1,0,46,6],
 "classAlphaShapeData.html#af1949b3d5edbebea69d20c932594c24f":[9,4,1,0,46,2],
 "classAlphaShapeNei.html":[9,4,1,0,47],
 "classAlphaShapeNei.html#a1819f0207a6b0402e3e2d0ac61eed0a2":[9,4,1,0,47,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "classBMap__MR__VoxelId__MR__VoxelId.html#ac02a47889737124fbb10982466183a6e":[9,4,1,0,86,5],
 "classBSplineCurve.html":[9,4,1,0,111],
 "classBSplineCurve.html#a22184b5be54760d7f5c3f3db9edd71bb":[9,4,1,0,111,7],
-"classBSplineCurve.html#a25c54400c4332d5e24c37eb09c8d27a0":[9,4,1,0,111,8],
-"classBSplineCurve.html#a36e98bbd215a3133d4d077104f0b8682":[9,4,1,0,111,6]
+"classBSplineCurve.html#a25c54400c4332d5e24c37eb09c8d27a0":[9,4,1,0,111,8]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX177 =
 {
+"structMR_1_1Vector4i.html#a8613cc2e70801e9f9fefe53ba24864d9":[9,3,0,0,0,1889,13],
 "structMR_1_1Vector4i.html#a87fa1c62d4b1f519c90a1ce60f619626":[9,3,0,0,0,1889,2],
 "structMR_1_1Vector4i.html#a888861987bb42750ccc38bc2252190e1":[9,3,0,0,0,1889,29],
 "structMR_1_1Vector4i.html#a8e7e481995908de300dda2b908de39d4":[9,3,0,0,0,1889,0],

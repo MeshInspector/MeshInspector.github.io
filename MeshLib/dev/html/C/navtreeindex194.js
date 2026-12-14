@@ -1,5 +1,6 @@
 var NAVTREEINDEX194 =
 {
+"std__vector__MR__SomeLocalTriangulations_8h.html#a9a05f67cae2666629ef7bf09dd0af7eb":[9,2,2,0,0,0,0,2,554,12],
 "std__vector__MR__SomeLocalTriangulations_8h.html#aa1bce67ff988ba613292643cd7edb77d":[9,2,2,0,0,0,0,2,554,26],
 "std__vector__MR__SomeLocalTriangulations_8h.html#aa9e74713c09769545def2ac3127fb3a2":[9,2,2,0,0,0,0,2,554,25],
 "std__vector__MR__SomeLocalTriangulations_8h.html#aad814752aa2df4efa6dd0b97eae7b4e9":[9,2,2,0,0,0,0,2,554,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX194 =
 "std__vector__MR__UnorientedTriangle_8h.html#ac51f5356003efb07b5f8dbec297bc740":[9,2,2,0,0,0,0,2,562,0],
 "std__vector__MR__UnorientedTriangle_8h.html#accb7a26f5d728cfa3fd9cd90d0f8f265":[9,2,2,0,0,0,0,2,562,14],
 "std__vector__MR__UnorientedTriangle_8h.html#ada6be04dc09f3121570a2e9bc764445b":[9,2,2,0,0,0,0,2,562,16],
-"std__vector__MR__UnorientedTriangle_8h.html#aefd54e614fbbe3d72d1bcbd99c856f29":[9,2,2,0,0,0,0,2,562,8],
-"std__vector__MR__UnorientedTriangle_8h.html#afc493e470b66603a75e049a36d371a94":[9,2,2,0,0,0,0,2,562,1]
+"std__vector__MR__UnorientedTriangle_8h.html#aefd54e614fbbe3d72d1bcbd99c856f29":[9,2,2,0,0,0,0,2,562,8]
 };

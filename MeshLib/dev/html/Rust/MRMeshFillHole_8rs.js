@@ -9,6 +9,7 @@ var MRMeshFillHole_8rs =
     [ "meshlib::build_cylinder_between_two_holes_2", "namespacemeshlib.html#a9ac024d66281b22a491cd6ad284540b7", null ],
     [ "meshlib::build_cylinder_between_two_holes_4", "namespacemeshlib.html#ae676064bd16b4271136c13c043266da1", null ],
     [ "meshlib::execute_hole_fill_plan", "namespacemeshlib.html#a540ef907ae99f20678370f13e557231d", null ],
+    [ "meshlib::execute_hole_fill_plan_with_ids", "namespacemeshlib.html#a92064a2cd76e251ab9707793054333ed", null ],
     [ "meshlib::extend_all_holes", "namespacemeshlib.html#aba4756d60bd69d9b00ed214fb56800df", null ],
     [ "meshlib::extend_hole_mr_plane3f", "namespacemeshlib.html#a7e8cfdc4e635fd08d81dfbaa0baa00cc", null ],
     [ "meshlib::extend_hole_std_function_mr_vector3f_func_from_const_mr_vector3f_ref", "namespacemeshlib.html#aeffb41f8a966b5a653742228b8c5df5f", null ],

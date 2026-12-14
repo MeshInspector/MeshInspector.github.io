@@ -1,5 +1,6 @@
 var NAVTREEINDEX132 =
 {
+"structmeshlib_1_1SpacingSettings.html#a7d9998f9f2bc129af7125088e6ef5fe9":[9,5,1,0,0,959,0],
 "structmeshlib_1_1SpacingSettings.html#a8317109c3b43c5fbaa5d10f519cadc22":[9,5,0,0,0,972,5],
 "structmeshlib_1_1SpacingSettings.html#a8317109c3b43c5fbaa5d10f519cadc22":[9,5,1,0,0,959,5],
 "structmeshlib_1_1SpacingSettings.html#a86084ae127b5cc18c27b0c7d4c9d8962":[9,5,0,0,0,972,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX132 =
 "structmeshlib_1_1SphereObject.html#a68130bd23914cfdd7ee62da4dc1ae2d5":[9,5,1,0,0,964,77],
 "structmeshlib_1_1SphereObject.html#a6be386cffd3b9fd51df3bf9bea1f924e":[9,5,0,0,0,977,34],
 "structmeshlib_1_1SphereObject.html#a6be386cffd3b9fd51df3bf9bea1f924e":[9,5,1,0,0,964,34],
-"structmeshlib_1_1SphereObject.html#a6d19ce3948f5161c6d9f549812f1b254":[9,5,0,0,0,977,43],
-"structmeshlib_1_1SphereObject.html#a6d19ce3948f5161c6d9f549812f1b254":[9,5,1,0,0,964,43]
+"structmeshlib_1_1SphereObject.html#a6d19ce3948f5161c6d9f549812f1b254":[9,5,0,0,0,977,43]
 };

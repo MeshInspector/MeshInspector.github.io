@@ -1,5 +1,6 @@
 var NAVTREEINDEX117 =
 {
+"classMR_1_1Heap__Float__MRGraphVertId__StdGreaterFloat.html#ac7f401c8f7877773be0370c1062b0278":[9,3,0,0,0,1345,14],
 "classMR_1_1Heap__Float__MRGraphVertId__StdGreaterFloat.html#aed450093e07c9c1c8df7a0cba6a93c6f":[9,3,0,0,0,1345,3],
 "classMR_1_1HexPalette.html":[9,3,0,0,0,1346],
 "classMR_1_1HexPalette.html#a7804b24230163010a20eba2ffc95ffb5":[9,3,0,0,0,1346,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX117 =
 "classMR_1_1InSphereTesterSoS.html#a6092a9a1d5ba5c00f843ac6d9dceeb4a":[9,3,0,0,0,1376,0],
 "classMR_1_1InSphereTesterSoS.html#a6aed073cd00a65e5ded402b154d988d8":[9,3,0,0,0,1376,4],
 "classMR_1_1InSphereTesterSoS.html#a976095aeaabcaeb3f5007e6ad7a95537":[9,3,0,0,0,1376,5],
-"classMR_1_1InSphereTesterSoS.html#aa81d872a1692085553d301199fc9cc90":[9,3,0,0,0,1376,2],
-"classMR_1_1InSphereTester__Double.html":[9,3,0,0,0,1373]
+"classMR_1_1InSphereTesterSoS.html#aa81d872a1692085553d301199fc9cc90":[9,3,0,0,0,1376,2]
 };

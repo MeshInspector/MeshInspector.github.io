@@ -2455,6 +2455,7 @@ var namespaceMR =
     [ "excludeAllEdgesWithHistory", "group__GeneralGroup.html#ga95547a76468408157849252520624e74", null ],
     [ "excludeLoneEdgesWithHistory", "group__GeneralGroup.html#gac39e3965b535fe8d3ebb78d99b94cfe1", null ],
     [ "executeHoleFillPlan", "group__FillHoleGroup.html#ga9c0d16866c22ddd9f9a804ceaafa6def", null ],
+    [ "executeHoleFillPlanWithIds", "group__FillHoleGroup.html#ga6200de0d6d935c61a0773304ea1495ef", null ],
     [ "expand", "group__GeneralGroup.html#ga0aa76473eb16c1962035c1d6561a08da", null ],
     [ "expand", "group__GeneralGroup.html#ga2073d173115bc6c1e1b246b9b362ca49", null ],
     [ "expand", "group__GeneralGroup.html#ga38da58a83ca505962b3a3cfec032624c", null ],

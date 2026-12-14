@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"classMeshOrPoints.html#a99cf7f3b4695b3cb19ff15c18b3c4489":[9,4,1,0,567,13],
 "classMeshOrPoints.html#aadebb1c0a1ba1c25101ce5caabe60ddc":[9,4,1,0,567,15],
 "classMeshOrPoints.html#ac28243da2bbc5026d4469938366aebfe":[9,4,1,0,567,1],
 "classMeshOrPoints.html#aca76f9e311e0d7b167b30e06bfd77456":[9,4,1,0,567,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "classMeshToDistanceMapParams.html#a4cf6a8c55e5ddb00920c2937df5041f1":[9,4,1,0,582,0],
 "classMeshToDistanceMapParams.html#a59d9b0887113ec1182783665973f1a7b":[9,4,1,0,582,17],
 "classMeshToDistanceMapParams.html#a5df303276255719c5676005e1cd54f13":[9,4,1,0,582,13],
-"classMeshToDistanceMapParams.html#a6461c47fa3172133f6884d24df7e8f22":[9,4,1,0,582,9],
-"classMeshToDistanceMapParams.html#a6dba577e360bb360f1135aef151e3c90":[9,4,1,0,582,7]
+"classMeshToDistanceMapParams.html#a6461c47fa3172133f6884d24df7e8f22":[9,4,1,0,582,9]
 };

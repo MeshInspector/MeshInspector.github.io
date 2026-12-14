@@ -1,5 +1,6 @@
 var NAVTREEINDEX127 =
 {
+"structmeshlib_1_1SaveSettings.html#a74aabdff69b9ebab0cc8cb36bffdb1d9":[9,5,1,0,0,906,9],
 "structmeshlib_1_1SaveSettings.html#a7b37e2e187851ba6c49a6f6cf87f5a91":[9,5,0,0,0,919,17],
 "structmeshlib_1_1SaveSettings.html#a7b37e2e187851ba6c49a6f6cf87f5a91":[9,5,1,0,0,906,17],
 "structmeshlib_1_1SaveSettings.html#a8d3cc5a685dcce25e6db5764c529bdd3":[9,5,0,0,0,919,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX127 =
 "structmeshlib_1_1SegmPointf.html#a9b2e76cb794857b03fc2e44f99aee0a4":[9,5,1,0,0,920,0],
 "structmeshlib_1_1SegmPointf.html#aa7c2084da8bd4664946c6c26341cd18a":[9,5,0,0,0,933,9],
 "structmeshlib_1_1SegmPointf.html#aa7c2084da8bd4664946c6c26341cd18a":[9,5,1,0,0,920,9],
-"structmeshlib_1_1SegmPointf.html#ac533674348a486bcb65816da0c389204":[9,5,0,0,0,933,5],
-"structmeshlib_1_1SegmPointf.html#ac533674348a486bcb65816da0c389204":[9,5,1,0,0,920,5]
+"structmeshlib_1_1SegmPointf.html#ac533674348a486bcb65816da0c389204":[9,5,0,0,0,933,5]
 };

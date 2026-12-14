@@ -1,5 +1,6 @@
 var NAVTREEINDEX126 =
 {
+"classMR_1_1MetricToAStarPenalty.html#a09f96427c600308b875dec994060ae19":[9,3,0,0,0,1510,2],
 "classMR_1_1MetricToAStarPenalty.html#a12dd03698156e39ad014bbf7098ff0a4":[9,3,0,0,0,1510,6],
 "classMR_1_1MetricToAStarPenalty.html#a2a9fd2fe373e5d2b6f9c1c41293d361b":[9,3,0,0,0,1510,3],
 "classMR_1_1MetricToAStarPenalty.html#a6c00066f5fe1a710fbd2c0eb964871c8":[9,3,0,0,0,1510,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX126 =
 "classMR_1_1Nesting_1_1Const__MeshXf.html#a33e5107f653c0c2896e2fd444ac299ff":[9,3,0,0,0,1525,7,1],
 "classMR_1_1Nesting_1_1Const__MeshXf.html#a44cf4c9ad986e5de59d7b75cb844a431":[9,3,0,0,0,1525,7,6],
 "classMR_1_1Nesting_1_1Const__MeshXf.html#a5a7bb10cfebd2160666100fd9535b3a2":[9,3,0,0,0,1525,7,5],
-"classMR_1_1Nesting_1_1Const__MeshXf.html#a6e9eefbed113351cdb2a6b50586a58c5":[9,3,0,0,0,1525,7,2],
-"classMR_1_1Nesting_1_1Const__MeshXf.html#a99a8d7ea88472cb67d0160fcca1a1909":[9,3,0,0,0,1525,7,0]
+"classMR_1_1Nesting_1_1Const__MeshXf.html#a6e9eefbed113351cdb2a6b50586a58c5":[9,3,0,0,0,1525,7,2]
 };

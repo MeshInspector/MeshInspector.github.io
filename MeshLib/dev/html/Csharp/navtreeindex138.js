@@ -1,5 +1,6 @@
 var NAVTREEINDEX138 =
 {
+"classMR_1_1PolylineToVolumeParams.html#a495c915c75b27f6a306a6008bc00bd12":[9,3,0,0,0,1670,5],
 "classMR_1_1PolylineToVolumeParams.html#a9232689f1bb30d1ff175ff8c39c298bb":[9,3,0,0,0,1670,6],
 "classMR_1_1PolylineToVolumeParams.html#ac2ec5e5b10cf4365301b8eb7e6ad234f":[9,3,0,0,0,1670,4],
 "classMR_1_1PolylineToVolumeParams.html#af796a8406b0827e0bef6f2e7bc6f318c":[9,3,0,0,0,1670,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX138 =
 "classMR_1_1QuadraticForm3f.html#aa0401cf6c7f8460f4e56da7a5e53e0c5":[9,3,0,0,0,1701,1],
 "classMR_1_1QuadraticForm3f.html#acb2ac5410ce3dd94a3fa7251f68f4ed3":[9,3,0,0,0,1701,9],
 "classMR_1_1QuadraticForm3f.html#adee74e959bc77036f4b7ec9a0e7d782a":[9,3,0,0,0,1701,5],
-"classMR_1_1QuadraticForm3f.html#af1ec92cbb99e2a70a9c3735fa2e58b0f":[9,3,0,0,0,1701,0],
-"classMR_1_1QuadricApprox.html":[9,3,0,0,0,1702]
+"classMR_1_1QuadraticForm3f.html#af1ec92cbb99e2a70a9c3735fa2e58b0f":[9,3,0,0,0,1701,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"MRMeshLoadSettings_8h.html#a61825ee70c5e9b8d18969e43e68019d5":[9,2,2,0,0,0,0,1,199,48],
 "MRMeshLoadSettings_8h.html#a61fcba4dd2cab5f8aaae9341a918b6bc":[9,2,2,0,0,0,0,1,199,33],
 "MRMeshLoadSettings_8h.html#a660d1d74665eb66602201f4e4822dcba":[9,2,2,0,0,0,0,1,199,22],
 "MRMeshLoadSettings_8h.html#a6733b8876c9ead76b3263c11d75964b1":[9,2,2,0,0,0,0,1,199,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "MRMeshMetrics_8h.html#a7b71317d0a1586b2e8f003adb2e7f078":[9,2,2,0,0,0,0,1,202,3],
 "MRMeshMetrics_8h.html#a80e75edc0a953ff704c014233f482d81":[9,2,2,0,0,0,0,1,202,29],
 "MRMeshMetrics_8h.html#a84c44bec98e2831e912f87be37392a9b":[9,2,2,0,0,0,0,1,202,6],
-"MRMeshMetrics_8h.html#a87eeba6b560f3de5ecc94f45d2a1c544":[9,2,2,0,0,0,0,1,202,1],
-"MRMeshMetrics_8h.html#a8c52693db7fce614c8f22c0ac52c6860":[9,2,2,0,0,0,0,1,202,18]
+"MRMeshMetrics_8h.html#a87eeba6b560f3de5ecc94f45d2a1c544":[9,2,2,0,0,0,0,1,202,1]
 };

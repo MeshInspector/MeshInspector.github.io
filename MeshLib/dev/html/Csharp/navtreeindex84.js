@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"classMR_1_1Const__SignedDistanceToMeshResult.html#ad941d7e4df25237c7f127d3b21f2e6db":[9,3,0,0,0,883,5],
 "classMR_1_1Const__SignedDistanceToMeshResult.html#af83f14d3338808df77853c2846426310":[9,3,0,0,0,883,7],
 "classMR_1_1Const__SignedDistanceToMeshResult.html#afd725cb3987220cfb6866bcd2b81cbe5":[9,3,0,0,0,883,9],
 "classMR_1_1Const__SimpleBinaryVolume.html":[9,3,0,0,0,884],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "classMR_1_1Const__SomeLocalTriangulations.html#a44e3b3f445d1546306ce51a65211cc9c":[9,3,0,0,0,897,6],
 "classMR_1_1Const__SomeLocalTriangulations.html#a486125d5b59eba7f2984be20f13dc63c":[9,3,0,0,0,897,10],
 "classMR_1_1Const__SomeLocalTriangulations.html#a51522985c6326fe27a126906e8be1f90":[9,3,0,0,0,897,0],
-"classMR_1_1Const__SomeLocalTriangulations.html#a5b24103591967231d4894d6a866c311e":[9,3,0,0,0,897,4],
-"classMR_1_1Const__SomeLocalTriangulations.html#a8dd3bc2d3457155bfd30cd3122beb7b7":[9,3,0,0,0,897,5]
+"classMR_1_1Const__SomeLocalTriangulations.html#a5b24103591967231d4894d6a866c311e":[9,3,0,0,0,897,4]
 };

@@ -10898,6 +10898,8 @@ default metric: CircumscribedFillMetric.  <br /></td></tr>
 <tr class="memdesc:a702b3c01d993bc100430bc1e1449dddb"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepares the plans how to triangulate the planar faces or holes, each given by a boundary edge (with filling target to the left), the plans are prepared in parallel with minimal memory allocation compared to manual calling of several <a class="el" href="#a5afd14262a992d5522fbe5b5315c40c7" title="prepares the plan how to triangulate the planar face or planar hole to the left of (e) (not filling i...">getPlanarHoleFillPlan()</a>, but it can inefficient when some holes are very complex Generated from function <span class="tt"><a class="el" href="#a702b3c01d993bc100430bc1e1449dddb" title="prepares the plans how to triangulate the planar faces or holes, each given by a boundary edge (with ...">MR.getPlanarHoleFillPlans</a></span>.  <br /></td></tr>
 <tr class="memitem:abfb452e0e82cc49c11c92ec37457abd9" id="r_abfb452e0e82cc49c11c92ec37457abd9"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9">executeHoleFillPlan</a> (<a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> mesh, <a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> a0, <a class="el" href="classMR_1_1HoleFillPlan.html">MR.HoleFillPlan</a> plan, <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>? outNewFaces=null)</td></tr>
 <tr class="memdesc:abfb452e0e82cc49c11c92ec37457abd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole function) Generated from function <span class="tt"><a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">MR.executeHoleFillPlan</a></span>.  <br /></td></tr>
+<tr class="memitem:a09708f4f6669eabdc06a2f736d56daa0" id="r_a09708f4f6669eabdc06a2f736d56daa0"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09708f4f6669eabdc06a2f736d56daa0">executeHoleFillPlanWithIds</a> (<a class="el" href="classMR_1_1MeshTopology.html">MR.MeshTopology</a> topology, <a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> a0, <a class="el" href="classMR_1_1HoleFillPlan.html">MR.HoleFillPlan</a> plan, <a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> firstNewEdge, <a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a> firstNewFace)</td></tr>
+<tr class="memdesc:a09708f4f6669eabdc06a2f736d56daa0"><td class="mdescLeft">&#160;</td><td class="mdescRight">triangulates the face to the left of (a0) given the plan as <a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">executeHoleFillPlan()</a> does, but with the new edges from firstNewEdge on (plan.items.size() of them) and the new faces from firstNewFace on (plan.numTris - 1 of them), made in advance in this order (e.g. by <a class="el" href="classMR_1_1MeshTopology.html#a02ee04325326c20370abc6873f75f9a8" title="creates given number of edges not associated with any vertex or face, returns the first of them; edge...">MeshTopology.makeEdges</a> and <a class="el" href="classMR_1_1MeshTopology.html#a18af6bbf0f5244c7165d78568490e6d6" title="explicitly increases the size of faces vector Generated from method MR.MeshTopology....">MeshTopology.faceResize</a>), so the plans of different faces can be executed in parallel while the topology does not update its valid faces; (a0) must have a face to its left, not a hole, and the plan must have items: a plan without them (a triangle, or a trivial fill with a new vertex) is for <a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">executeHoleFillPlan()</a> Generated from function <span class="tt"><a class="el" href="#a09708f4f6669eabdc06a2f736d56daa0" title="triangulates the face to the left of (a0) given the plan as executeHoleFillPlan() does,...">MR.executeHoleFillPlanWithIds</a></span>.  <br /></td></tr>
 <tr class="memitem:a7ea8a5bf0cbfab64a32a2c43a731f580" id="r_a7ea8a5bf0cbfab64a32a2c43a731f580"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ea8a5bf0cbfab64a32a2c43a731f580">isFillingMultipleEdgeFree</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, <a class="el" href="classMR_1_1Const__HoleFillPlan.html">MR.Const_HoleFillPlan</a> plan)</td></tr>
 <tr class="memdesc:a7ea8a5bf0cbfab64a32a2c43a731f580"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if <a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">executeHoleFillPlan()</a> with the same topology and plan does not introduce any edge with the same end-vertices as any existed edge in the mesh; note: this function can be used for checking a fill plan that was generated before filling other holes Generated from function <span class="tt"><a class="el" href="#a7ea8a5bf0cbfab64a32a2c43a731f580" title="returns true if executeHoleFillPlan() with the same topology and plan does not introduce any edge wit...">MR.isFillingMultipleEdgeFree</a></span>.  <br /></td></tr>
 <tr class="memitem:a7fb32b0d4b27bbd85dba9a26067c3199" id="r_a7fb32b0d4b27bbd85dba9a26067c3199"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="structMR_1_1VertId.html">MR.VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fb32b0d4b27bbd85dba9a26067c3199">fillHoleTrivially</a> (<a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> mesh, <a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> a, <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>? outNewFaces=null)</td></tr>
@@ -47898,6 +47900,52 @@ the contours are split where they cross (see <a class="el" href="classMR_1_1Cons
 </div><div class="memdoc">
 
 <p>quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole function) Generated from function <span class="tt"><a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">MR.executeHoleFillPlan</a></span>. </p>
+
+</div>
+</div>
+<a id="a09708f4f6669eabdc06a2f736d56daa0" name="a09708f4f6669eabdc06a2f736d56daa0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09708f4f6669eabdc06a2f736d56daa0">&#9670;&#160;</a></span>executeHoleFillPlanWithIds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe void MR.executeHoleFillPlanWithIds </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1MeshTopology.html">MR.MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>a0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1HoleFillPlan.html">MR.HoleFillPlan</a></td>          <td class="paramname"><span class="paramname"><em>plan</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewEdge</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewFace</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>triangulates the face to the left of (a0) given the plan as <a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">executeHoleFillPlan()</a> does, but with the new edges from firstNewEdge on (plan.items.size() of them) and the new faces from firstNewFace on (plan.numTris - 1 of them), made in advance in this order (e.g. by <a class="el" href="classMR_1_1MeshTopology.html#a02ee04325326c20370abc6873f75f9a8" title="creates given number of edges not associated with any vertex or face, returns the first of them; edge...">MeshTopology.makeEdges</a> and <a class="el" href="classMR_1_1MeshTopology.html#a18af6bbf0f5244c7165d78568490e6d6" title="explicitly increases the size of faces vector Generated from method MR.MeshTopology....">MeshTopology.faceResize</a>), so the plans of different faces can be executed in parallel while the topology does not update its valid faces; (a0) must have a face to its left, not a hole, and the plan must have items: a plan without them (a triangle, or a trivial fill with a new vertex) is for <a class="el" href="#abfb452e0e82cc49c11c92ec37457abd9" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">executeHoleFillPlan()</a> Generated from function <span class="tt"><a class="el" href="#a09708f4f6669eabdc06a2f736d56daa0" title="triangulates the face to the left of (a0) given the plan as executeHoleFillPlan() does,...">MR.executeHoleFillPlanWithIds</a></span>. </p>
 
 </div>
 </div>

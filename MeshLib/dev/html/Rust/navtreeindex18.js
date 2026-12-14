@@ -1,5 +1,6 @@
 var NAVTREEINDEX18 =
 {
+"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8rs.html":[9,5,2,0,0,1,3,469],
 "std__vector__MR__DistanceMap_8rs.html":[9,5,2,0,0,1,3,470],
 "std__vector__MR__EdgeBitSet_8rs.html":[9,5,2,0,0,1,3,471],
 "std__vector__MR__EdgeId_8rs.html":[9,5,2,0,0,1,3,472],
@@ -248,6 +249,5 @@ var NAVTREEINDEX18 =
 "structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#a961546abadbb955a0763cf5e29932325":[9,5,0,0,0,38,10],
 "structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#a961546abadbb955a0763cf5e29932325":[9,5,1,0,0,25,10],
 "structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#abe1dafb652cadaba44ff2fb485a97840":[9,5,0,0,0,38,14],
-"structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#abe1dafb652cadaba44ff2fb485a97840":[9,5,1,0,0,25,14],
-"structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#ac2a43303105736f882e42c11b07e9d06":[9,5,0,0,0,38,5]
+"structmeshlib_1_1AABBTreeBase__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#abe1dafb652cadaba44ff2fb485a97840":[9,5,1,0,0,25,14]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX15 =
 {
+"classMR_1_1BestFitParabolad.html#ab13a5517f0c948f5871c4740b140377d":[9,3,0,0,0,46,5],
 "classMR_1_1BestFitParabolad.html#ad2d43cd0b2627c7f0a1b28ab2791736e":[9,3,0,0,0,46,1],
 "classMR_1_1BestFitParabolad.html#ad8f24ad5c50618949028bdfb8872eb07":[9,3,0,0,0,46,2],
 "classMR_1_1BestFitParabolaf.html":[9,3,0,0,0,47],
@@ -248,6 +249,5 @@ var NAVTREEINDEX15 =
 "classMR_1_1Box__Box2i64.html#a360b6b6189870d9ced22f23e23f266a0":[9,3,0,0,0,91,10],
 "classMR_1_1Box__Box2i64.html#a451d972c54e904b5a3b29700354d2498":[9,3,0,0,0,91,2],
 "classMR_1_1Box__Box2i64.html#a4a9e378791c2bc5cee44174c6c515451":[9,3,0,0,0,91,6],
-"classMR_1_1Box__Box2i64.html#a706271cffc547ac74fec21b90af9972b":[9,3,0,0,0,91,8],
-"classMR_1_1Box__Box2i64.html#aa8e5867cb6eb8fc2dc81230ece98eb1e":[9,3,0,0,0,91,9]
+"classMR_1_1Box__Box2i64.html#a706271cffc547ac74fec21b90af9972b":[9,3,0,0,0,91,8]
 };

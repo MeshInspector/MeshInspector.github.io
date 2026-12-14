@@ -3560,6 +3560,7 @@ var classMR =
     [ "erodeRegionByMetric", "classMR.html#ae6442b8c2b69387f3e9d119d8cd339b2", null ],
     [ "evalGridMinMax", "classMR.html#a152303b3df12c8101c6fcc182ea358e2", null ],
     [ "executeHoleFillPlan", "classMR.html#abfb452e0e82cc49c11c92ec37457abd9", null ],
+    [ "executeHoleFillPlanWithIds", "classMR.html#a09708f4f6669eabdc06a2f736d56daa0", null ],
     [ "expand", "classMR.html#a04f8b4668e8d810a139093e706eb72f4", null ],
     [ "expand", "classMR.html#aebb9a1bb98b0dbc672bdc964ab00bc9d", null ],
     [ "expand", "classMR.html#af0a1e531048fee5e35c5427ba97c6a0d", null ],

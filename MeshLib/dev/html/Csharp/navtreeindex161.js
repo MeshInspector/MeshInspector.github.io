@@ -1,5 +1,6 @@
 var NAVTREEINDEX161 =
 {
+"classMR_1_1VoxelTraits__MRVoxelBitSet.html#af215ee84e4e27c3434fcd0012f948ad6":[9,3,0,0,0,2019,2],
 "classMR_1_1VoxelTraits__MRVoxelScalars.html":[9,3,0,0,0,2020],
 "classMR_1_1VoxelTraits__MRVoxelScalars.html#a0ab03b6f4d03faa419e75fd4f7347adc":[9,3,0,0,0,2020,2],
 "classMR_1_1VoxelTraits__MRVoxelScalars.html#ab19b4088a6b003c1afe9a64b603ee80c":[9,3,0,0,0,2020,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX161 =
 "classMR_1_1VoxelsVolume__MRFloatGrid.html#a459dcbadf6ef50c05e1870e705cf8fe7":[9,3,0,0,0,2009,3],
 "classMR_1_1VoxelsVolume__MRFloatGrid.html#a46d206acd2da9a815f6da057c90bbb19":[9,3,0,0,0,2009,2],
 "classMR_1_1VoxelsVolume__MRFloatGrid.html#a77a033829ec3eeca03c96570d2b98107":[9,3,0,0,0,2009,6],
-"classMR_1_1VoxelsVolume__MRFloatGrid.html#a8bf00afde8726207eb2204d8ceddda5d":[9,3,0,0,0,2009,7],
-"classMR_1_1VoxelsVolume__MRFloatGrid.html#a95ab4e10f04457c3262a1dece0ddfe0a":[9,3,0,0,0,2009,1]
+"classMR_1_1VoxelsVolume__MRFloatGrid.html#a8bf00afde8726207eb2204d8ceddda5d":[9,3,0,0,0,2009,7]
 };

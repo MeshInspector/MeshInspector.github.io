@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"classMeshBuilder_1_1BuildSettings.html#a4ae060b59b8b02a05bd8ac73d8d94806":[9,4,0,0,15,0,7],
 "classMeshBuilder_1_1BuildSettings.html#a4ae060b59b8b02a05bd8ac73d8d94806":[9,4,1,0,3,0,7],
 "classMeshBuilder_1_1BuildSettings.html#a76993e4221a67e6b172c894b35b15715":[9,4,0,0,15,0,0],
 "classMeshBuilder_1_1BuildSettings.html#a76993e4221a67e6b172c894b35b15715":[9,4,1,0,3,0,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "classMeshEqualizeTriAreasParams.html#aee3307407bbeb097b509592fbe30c238":[9,4,1,0,553,3],
 "classMeshFromVoxelsPostProcessingParams.html":[9,4,1,0,554],
 "classMeshFromVoxelsPostProcessingParams.html#a0ef0fc90db290103fe79f435da31f4d7":[9,4,1,0,554,3],
-"classMeshFromVoxelsPostProcessingParams.html#a2acb749f74d75c777d61379cf6d5515a":[9,4,1,0,554,5],
-"classMeshFromVoxelsPostProcessingParams.html#a2d19cfd08d01cf68328d0d78ef782d28":[9,4,1,0,554,7]
+"classMeshFromVoxelsPostProcessingParams.html#a2acb749f74d75c777d61379cf6d5515a":[9,4,1,0,554,5]
 };

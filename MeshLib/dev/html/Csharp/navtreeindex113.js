@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a7b2aa58e7f96eb5e66ff1a7510217ccc":[9,3,0,0,0,1300,4,2,1],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a807047056e74db5d3aea4b51d1a0bad7":[9,3,0,0,0,1300,4,2,0],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a80a02d1e5fdadc4c46f2f0a292ec26e8":[9,3,0,0,0,1300,4,2,10],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a8cd4291015a551e42db279ada8727373":[9,3,0,0,0,1300,4,2,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "classMR_1_1Features_1_1Traits_1_1Const__Unary__MRFeaturesPrimitivesPlane.html#a30110e1ebb65e1950042fa0e7ec5324f":[9,3,0,0,0,1300,9,13,2],
 "classMR_1_1Features_1_1Traits_1_1Const__Unary__MRFeaturesPrimitivesPlane.html#ab8ee3c653c2171053b4abe8199e87e63":[9,3,0,0,0,1300,9,13,1],
 "classMR_1_1Features_1_1Traits_1_1Const__Unary__MRFeaturesPrimitivesPlane.html#ae39be43567ac710eb05fdc7049bc6a08":[9,3,0,0,0,1300,9,13,4],
-"classMR_1_1Features_1_1Traits_1_1Const__Unary__MRFeaturesPrimitivesPlane.html#ae444074c95b25ad1415fe2a9dc06c5ce":[9,3,0,0,0,1300,9,13,3],
-"classMR_1_1Features_1_1Traits_1_1Const__Unary__MRFeaturesPrimitivesPlane.html#ae9aea1ad5d5949b0d95bdf3e80d347fa":[9,3,0,0,0,1300,9,13,5]
+"classMR_1_1Features_1_1Traits_1_1Const__Unary__MRFeaturesPrimitivesPlane.html#ae444074c95b25ad1415fe2a9dc06c5ce":[9,3,0,0,0,1300,9,13,3]
 };

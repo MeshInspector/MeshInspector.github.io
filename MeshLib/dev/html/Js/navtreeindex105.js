@@ -1,5 +1,6 @@
 var NAVTREEINDEX105 =
 {
+"classexpected__MR__VoxelsLoad__DicomVolume__std__string.html#a7dedeeb3b50803d7ed8494560ef4f55f":[9,4,1,0,333,3],
 "classexpected__MR__VoxelsLoad__DicomVolume__std__string.html#a853eb387d9bd237481615d29ffa16383":[9,4,1,0,333,1],
 "classexpected__MR__VoxelsLoad__DicomVolume__std__string.html#a8bbc36f31f8993026f91587a765e9908":[9,4,1,0,333,0],
 "classexpected__MR__VoxelsLoad__DicomVolume__std__string.html#a9a0840eb297126230c4027b0c46b783d":[9,4,1,0,333,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX105 =
 "classexpected__std__vector__std__vector__MR__EdgeId__std__string.html#ae4ed45e7ea6d15a3823c582f6206b60a":[9,4,1,0,357,6],
 "classexpected__std__vector__std__vector__MR__EdgeId__std__string.html#af57198e38c99342f74c422a5ae6a7596":[9,4,1,0,357,5],
 "classexpected__std__vector__std__vector__MR__Vector2f__std__string.html":[9,4,1,0,358],
-"classexpected__std__vector__std__vector__MR__Vector2f__std__string.html#a19772769326b219eb2ca2b1a2fc1291e":[9,4,1,0,358,6],
-"classexpected__std__vector__std__vector__MR__Vector2f__std__string.html#a1ba6c55e1c9e3a04128ad5cbd8c7d468":[9,4,1,0,358,2]
+"classexpected__std__vector__std__vector__MR__Vector2f__std__string.html#a19772769326b219eb2ca2b1a2fc1291e":[9,4,1,0,358,6]
 };

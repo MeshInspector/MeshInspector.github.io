@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"classFanRecord.html#ae685abd92bcd1ad335997d00352b55ee":[9,4,1,0,376,1],
 "classFanRecordWithCenter.html":[9,4,1,0,377],
 "classFanRecordWithCenter.html#a39d2479abe18ae1d2d5e72ad79c15eb6":[9,4,1,0,377,2],
 "classFanRecordWithCenter.html#a5bbb8862967ddc5bab99e1e35a3cba0c":[9,4,1,0,377,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "classFeatures_1_1MeasureResult__Angle.html#a4d8dbc457a5a2affec35fe5ccc736f65":[9,4,1,0,0,5,7],
 "classFeatures_1_1MeasureResult__Angle.html#a6afdfe2e72af40251d05632b085560bc":[9,4,0,0,3,5,4],
 "classFeatures_1_1MeasureResult__Angle.html#a6afdfe2e72af40251d05632b085560bc":[9,4,1,0,0,5,4],
-"classFeatures_1_1MeasureResult__Angle.html#a8db1879a84911c45de11ab4696559413":[9,4,0,0,3,5,12],
-"classFeatures_1_1MeasureResult__Angle.html#a8db1879a84911c45de11ab4696559413":[9,4,1,0,0,5,12]
+"classFeatures_1_1MeasureResult__Angle.html#a8db1879a84911c45de11ab4696559413":[9,4,0,0,3,5,12]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"classNoDefInit__MR__GraphEdgeId.html#a2c27446a7ad19f0eb3ec682715095352":[9,4,1,0,630,8],
 "classNoDefInit__MR__GraphEdgeId.html#a4813192960eac542db27742377377b01":[9,4,1,0,630,11],
 "classNoDefInit__MR__GraphEdgeId.html#a60639e46d4c83da27c7b923584cf0416":[9,4,1,0,630,2],
 "classNoDefInit__MR__GraphEdgeId.html#a69497a71dc262e976b33819c82fd8c31":[9,4,1,0,630,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "classNodeBitSet.html#a9851e8d41035136b3bc53f6b419fd8bb":[9,4,1,0,627,27],
 "classNodeBitSet.html#a9b36783f9f285f604ac472a1a1a75324":[9,4,1,0,627,46],
 "classNodeBitSet.html#a9fe3cd6af2eee68d15a205c9e2329c0b":[9,4,1,0,627,7],
-"classNodeBitSet.html#aa039a6b85cb948fb056f4a90aaf79d5e":[9,4,1,0,627,55],
-"classNodeBitSet.html#aa0e4102d347fded9481099078383559a":[9,4,1,0,627,71]
+"classNodeBitSet.html#aa039a6b85cb948fb056f4a90aaf79d5e":[9,4,1,0,627,55]
 };

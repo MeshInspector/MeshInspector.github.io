@@ -2884,6 +2884,7 @@ var namespacemeshlib =
     [ "erode_region_by_metric_mr_vert_bit_set", "namespacemeshlib.html#a3e093d78f12e1aa7a57af1fcfa3cf643", null ],
     [ "eval_grid_min_max", "namespacemeshlib.html#a348d4b54daf671da5eb947a8b27ae49c", null ],
     [ "execute_hole_fill_plan", "namespacemeshlib.html#a540ef907ae99f20678370f13e557231d", null ],
+    [ "execute_hole_fill_plan_with_ids", "namespacemeshlib.html#a92064a2cd76e251ab9707793054333ed", null ],
     [ "expand_faces", "namespacemeshlib.html#ac2794f00911c3c6d818f9773f41917ea", null ],
     [ "expand_holes", "namespacemeshlib.html#a6e34b3c9647bdddd398c0ae65f2a2d1a", null ],
     [ "expand_mr_face_bit_set", "namespacemeshlib.html#a8eeb3677af15548312bc80c970d1df04", null ],

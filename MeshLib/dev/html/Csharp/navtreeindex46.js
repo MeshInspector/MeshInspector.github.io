@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"classMR_1_1Const__DistanceToMeshOptions.html#af5ed58bfd0d9ae1962f09c3f1dc19a18":[9,3,0,0,0,430,13],
 "classMR_1_1Const__DistanceVolumeParams.html":[9,3,0,0,0,431],
 "classMR_1_1Const__DistanceVolumeParams.html#a00dcbe6c87abf82cce29da87d09fa8ac":[9,3,0,0,0,431,9],
 "classMR_1_1Const__DistanceVolumeParams.html#a1eca5befa0f274e08f3c57592e56851f":[9,3,0,0,0,431,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "classMR_1_1Const__EdgeMap.html#a302934458849aaf60e584462ea201195":[9,3,0,0,0,441,19],
 "classMR_1_1Const__EdgeMap.html#a3acd27ba35c1a652aff1e4194f27049b":[9,3,0,0,0,441,3],
 "classMR_1_1Const__EdgeMap.html#a5b97f2097965979d1e979e6c6f0d0e6e":[9,3,0,0,0,441,20],
-"classMR_1_1Const__EdgeMap.html#a60f285fd0dfe2c158c66d894a83646d1":[9,3,0,0,0,441,9],
-"classMR_1_1Const__EdgeMap.html#a62078cf402b2189927e6755bd1f391e6":[9,3,0,0,0,441,24]
+"classMR_1_1Const__EdgeMap.html#a60f285fd0dfe2c158c66d894a83646d1":[9,3,0,0,0,441,9]
 };

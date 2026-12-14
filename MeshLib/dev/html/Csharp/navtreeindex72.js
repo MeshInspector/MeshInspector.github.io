@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#ace91659bab4c9661013af8b42fb29754":[9,3,0,0,0,726,1,9],
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#ada1bed71d0bc092278fc104ed739038c":[9,3,0,0,0,726,1,3],
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#ae26bf6c88f15db3f1d06e58cb9174d39":[9,3,0,0,0,726,1,7],
 "classMR_1_1Const__OffsetContourIndex.html":[9,3,0,0,0,736],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "classMR_1_1Const__Parabolaf.html#a795833b2e045913289248fba24a3332c":[9,3,0,0,0,752,12],
 "classMR_1_1Const__Parabolaf.html#a99f2badf236b04c2dd6b93074043ea84":[9,3,0,0,0,752,9],
 "classMR_1_1Const__Parabolaf.html#ab38adfb52cc128fea353f332a7a03b73":[9,3,0,0,0,752,8],
-"classMR_1_1Const__Parabolaf.html#ab39de5ca4a95e9ead8a78aff3cbb6e44":[9,3,0,0,0,752,4],
-"classMR_1_1Const__Parabolaf.html#abc67720aac650d6b5a29b546da284800":[9,3,0,0,0,752,6]
+"classMR_1_1Const__Parabolaf.html#ab39de5ca4a95e9ead8a78aff3cbb6e44":[9,3,0,0,0,752,4]
 };

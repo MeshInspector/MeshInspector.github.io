@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1Buffer__unsigned__char.html#a8644b05d608d38656ced492faec0aa2e":[9,5,0,0,0,157,2],
 "structmeshlib_1_1Buffer__unsigned__char.html#a8644b05d608d38656ced492faec0aa2e":[9,5,1,0,0,144,2],
 "structmeshlib_1_1Buffer__unsigned__char.html#a8cad3300494c171b38df6791c1b5915a":[9,5,0,0,0,157,8],
 "structmeshlib_1_1Buffer__unsigned__char.html#a8cad3300494c171b38df6791c1b5915a":[9,5,1,0,0,144,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeMeshFaceSelectionAction.html#a73f8dcf925e08d3323c1e0249d491d5a":[9,5,0,0,0,172,2],
 "structmeshlib_1_1ChangeMeshFaceSelectionAction.html#a73f8dcf925e08d3323c1e0249d491d5a":[9,5,1,0,0,159,2],
 "structmeshlib_1_1ChangeMeshFaceSelectionAction.html#ab80a08e854c3796255813cc046d29056":[9,5,0,0,0,172,0],
-"structmeshlib_1_1ChangeMeshFaceSelectionAction.html#ab80a08e854c3796255813cc046d29056":[9,5,1,0,0,159,0],
-"structmeshlib_1_1ChangeMeshFaceSelectionAction.html#adbe88e31f904620cb6517703d595d9c6":[9,5,0,0,0,172,4]
+"structmeshlib_1_1ChangeMeshFaceSelectionAction.html#ab80a08e854c3796255813cc046d29056":[9,5,1,0,0,159,0]
 };

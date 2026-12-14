@@ -1,5 +1,6 @@
 var NAVTREEINDEX129 =
 {
+"structmeshlib_1_1SharpOffsetParameters.html#a545fed296e8f746be885d562221c0e30":[9,5,1,0,0,936,21],
 "structmeshlib_1_1SharpOffsetParameters.html#a57136ed87daface166d97a92fa48b6b8":[9,5,0,0,0,949,24],
 "structmeshlib_1_1SharpOffsetParameters.html#a57136ed87daface166d97a92fa48b6b8":[9,5,1,0,0,936,24],
 "structmeshlib_1_1SharpOffsetParameters.html#a5930f5666840cab8d0d153456a3234db":[9,5,0,0,0,949,32],
@@ -248,6 +249,5 @@ var NAVTREEINDEX129 =
 "structmeshlib_1_1SignedDistanceToMeshOptions.html#a94efe6aefb37bfd8ce29b3880bc160c9":[9,5,1,0,0,942,2],
 "structmeshlib_1_1SignedDistanceToMeshOptions.html#a980fdcc20681d058ed19579e5e896f50":[9,5,0,0,0,955,10],
 "structmeshlib_1_1SignedDistanceToMeshOptions.html#a980fdcc20681d058ed19579e5e896f50":[9,5,1,0,0,942,10],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#a9e4cd8fa66daa8a42f85eb929879c366":[9,5,0,0,0,955,4],
-"structmeshlib_1_1SignedDistanceToMeshOptions.html#a9e4cd8fa66daa8a42f85eb929879c366":[9,5,1,0,0,942,4]
+"structmeshlib_1_1SignedDistanceToMeshOptions.html#a9e4cd8fa66daa8a42f85eb929879c366":[9,5,0,0,0,955,4]
 };

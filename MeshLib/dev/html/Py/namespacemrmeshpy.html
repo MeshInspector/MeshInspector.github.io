@@ -3882,6 +3882,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ad89c3d682493f8b640ca3e2258bdf455" id="r_ad89c3d682493f8b640ca3e2258bdf455"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad89c3d682493f8b640ca3e2258bdf455">erodeRegionByMetric</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1Const__func__float__from__Id__EdgeTag.html">Const_func_float_from_Id_EdgeTag</a> metric, <a class="el" href="classmrmeshpy_1_1UndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a> region, float dilation, <a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a> callback='{}')</td></tr>
 <tr class="memitem:a604f502e0576532e1b3c29fb966a092a" id="r_a604f502e0576532e1b3c29fb966a092a"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a604f502e0576532e1b3c29fb966a092a">evalGridMinMax</a> (<a class="el" href="classmrmeshpy_1_1ConstFloatGrid.html">ConstFloatGrid</a> grid, <a class="el" href="classmrmeshpy_1_1float__output.html">float_output</a> min, <a class="el" href="classmrmeshpy_1_1float__output.html">float_output</a> max)</td></tr>
 <tr class="memitem:abc3ae25eb9980a95355f40ba0a2f1607" id="r_abc3ae25eb9980a95355f40ba0a2f1607"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc3ae25eb9980a95355f40ba0a2f1607">executeHoleFillPlan</a> (<a class="el" href="classmrmeshpy_1_1Mesh.html">Mesh</a> mesh, <a class="el" href="classmrmeshpy_1_1ConstEdgeId.html">ConstEdgeId</a> a0, <a class="el" href="classmrmeshpy_1_1HoleFillPlan.html">HoleFillPlan</a> plan, <a class="el" href="classmrmeshpy_1_1FaceBitSet.html">FaceBitSet</a> outNewFaces=None)</td></tr>
+<tr class="memitem:aacdeae566e25f24472d7ee6632519720" id="r_aacdeae566e25f24472d7ee6632519720"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aacdeae566e25f24472d7ee6632519720">executeHoleFillPlanWithIds</a> (<a class="el" href="classmrmeshpy_1_1MeshTopology.html">MeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstEdgeId.html">ConstEdgeId</a> a0, <a class="el" href="classmrmeshpy_1_1HoleFillPlan.html">HoleFillPlan</a> plan, <a class="el" href="classmrmeshpy_1_1ConstEdgeId.html">ConstEdgeId</a> firstNewEdge, <a class="el" href="classmrmeshpy_1_1ConstFaceId.html">ConstFaceId</a> firstNewFace)</td></tr>
 <tr class="memitem:a3d6b69539e9ac1ff2f6eb854aa3f6725" id="r_a3d6b69539e9ac1ff2f6eb854aa3f6725"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d6b69539e9ac1ff2f6eb854aa3f6725">expand</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1FaceBitSet.html">FaceBitSet</a> region, int hops=1)</td></tr>
 <tr class="memitem:a2937377dc913605344911e534e1d6d16" id="r_a2937377dc913605344911e534e1d6d16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1FaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2937377dc913605344911e534e1d6d16">expand</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstFaceId.html">ConstFaceId</a> f, int hops)</td></tr>
 <tr class="memitem:a3dd6a898fd98113454e375409a244a58" id="r_a3dd6a898fd98113454e375409a244a58"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3dd6a898fd98113454e375409a244a58">expand</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1VertBitSet.html">VertBitSet</a> region, int hops=1)</td></tr>
@@ -27934,6 +27935,48 @@ returns false if callback also returns false
       </table>
 </div><div class="memdoc">
 <pre class="fragment">quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole function)
+</pre> 
+</div>
+</div>
+<a id="aacdeae566e25f24472d7ee6632519720" name="aacdeae566e25f24472d7ee6632519720"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aacdeae566e25f24472d7ee6632519720">&#9670;&#160;</a></span>executeHoleFillPlanWithIds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrmeshpy.executeHoleFillPlanWithIds </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1MeshTopology.html">MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstEdgeId.html">ConstEdgeId</a></td>          <td class="paramname"><span class="paramname"><em>a0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1HoleFillPlan.html">HoleFillPlan</a></td>          <td class="paramname"><span class="paramname"><em>plan</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstEdgeId.html">ConstEdgeId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewEdge</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstFaceId.html">ConstFaceId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewFace</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">triangulates the face to the left of (a0) given the plan as executeHoleFillPlan() does, but with the new edges from firstNewEdge on
+(plan.items.size() of them) and the new faces from firstNewFace on (plan.numTris - 1 of them), made in advance in this order
+(e.g. by MeshTopology::makeEdges and MeshTopology::faceResize), so the plans of different faces can be executed in parallel
+while the topology does not update its valid faces;
+(a0) must have a face to its left, not a hole, and the plan must have items: a plan without them (a triangle,
+or a trivial fill with a new vertex) is for executeHoleFillPlan()
 </pre> 
 </div>
 </div>

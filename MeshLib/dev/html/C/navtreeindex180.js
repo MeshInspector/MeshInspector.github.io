@@ -1,5 +1,6 @@
 var NAVTREEINDEX180 =
 {
+"std__shared__ptr__const__MR__SceneRootObject_8h.html":[9,2,2,0,0,0,0,2,324],
 "std__shared__ptr__const__MR__SceneRootObject_8h.html#a074a1fadc9f5f1e910f707efb549376e":[9,2,2,0,0,0,0,2,324,12],
 "std__shared__ptr__const__MR__SceneRootObject_8h.html#a07625858975427cb0fbea3559b286797":[9,2,2,0,0,0,0,2,324,11],
 "std__shared__ptr__const__MR__SceneRootObject_8h.html#a0ab592d30e47971eb072afbe94361c8a":[9,2,2,0,0,0,0,2,324,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX180 =
 "std__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double__2__MR__Polynomi____dfcd_8h.html#a101e33ac80dd331041b4004a4b024a83":[9,2,2,0,0,0,0,2,434,15],
 "std__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double__2__MR__Polynomi____dfcd_8h.html#a10a081c685890b2eb36671c2b45c32b9":[9,2,2,0,0,0,0,2,434,8],
 "std__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double__2__MR__Polynomi____dfcd_8h.html#a14910164a9062662f20e1ae8b6dfc038":[9,2,2,0,0,0,0,2,434,19],
-"std__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double__2__MR__Polynomi____dfcd_8h.html#a292fc0c7824401f7f1450bd8438e4115":[9,2,2,0,0,0,0,2,434,10],
-"std__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double__2__MR__Polynomi____dfcd_8h.html#a37ac8f49364c0dd294a869d3ae7b177c":[9,2,2,0,0,0,0,2,434,31]
+"std__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double__2__MR__Polynomi____dfcd_8h.html#a292fc0c7824401f7f1450bd8438e4115":[9,2,2,0,0,0,0,2,434,10]
 };

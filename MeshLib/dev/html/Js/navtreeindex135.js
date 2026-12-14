@@ -1,5 +1,6 @@
 var NAVTREEINDEX135 =
 {
+"classstd__vector__MR__TriPointf.html#af12e41c75e4cdd3ce6b16076e631c90c":[9,4,1,0,1303,5],
 "classstd__vector__MR__UndirectedEdgeBitSet.html":[9,4,1,0,1304],
 "classstd__vector__MR__UndirectedEdgeBitSet.html#a1a23089d359a67807b0acc296c8f9a40":[9,4,1,0,1304,7],
 "classstd__vector__MR__UndirectedEdgeBitSet.html#a1de9811050258b5c735fb4c2e7c4303f":[9,4,1,0,1304,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX135 =
 "classstd__vector__MR__Vector2f.html#ac2c64ebddfbb4bd5f9c51a83ed7b7a38":[9,4,1,0,1313,23],
 "classstd__vector__MR__Vector2f.html#ac8ca652020005a71259d11e4750f7af5":[9,4,1,0,1313,4],
 "classstd__vector__MR__Vector2f.html#ad36224aa2be5811276f9df2272d0dddb":[9,4,1,0,1313,18],
-"classstd__vector__MR__Vector2f.html#ae028cab7944f777f5f96a9da1f78bdd9":[9,4,1,0,1313,20],
-"classstd__vector__MR__Vector2f.html#ae5170bb02ffc4ebbabe74a0feaeafa38":[9,4,1,0,1313,25]
+"classstd__vector__MR__Vector2f.html#ae028cab7944f777f5f96a9da1f78bdd9":[9,4,1,0,1313,20]
 };

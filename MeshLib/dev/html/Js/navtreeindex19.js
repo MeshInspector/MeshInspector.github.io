@@ -1,5 +1,6 @@
 var NAVTREEINDEX19 =
 {
+"classBitSet.html#a5e1babb6612d6b45a058cac1210028d3":[9,4,1,0,72,7],
 "classBitSet.html#a60bb25a29d4a634930eaf5051fd3d4ef":[9,4,1,0,72,12],
 "classBitSet.html#a672307918ac0a71fa2aae57e47637b29":[9,4,1,0,72,63],
 "classBitSet.html#a67e99f3d563d653b66c18be656d54a42":[9,4,1,0,72,36],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "classBox1i64.html#a07e307dc83199e58df8e156b4e3517bb":[9,4,1,0,98,32],
 "classBox1i64.html#a1d4473d647fae11ced5404d640549b74":[9,4,1,0,98,11],
 "classBox1i64.html#a2a5834f482e0fc0f18eab02ca11fad7c":[9,4,1,0,98,0],
-"classBox1i64.html#a3265ec331a66304af9bfb0161e04a96f":[9,4,1,0,98,4],
-"classBox1i64.html#a3b706d7ba1275ce3fdc6ed356e25f3fb":[9,4,1,0,98,21]
+"classBox1i64.html#a3265ec331a66304af9bfb0161e04a96f":[9,4,1,0,98,4]
 };

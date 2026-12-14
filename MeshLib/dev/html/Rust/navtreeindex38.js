@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"structmeshlib_1_1CircleObject.html#a67b2cf2753f4dc968d8cc751d4cdb07c":[9,5,0,0,0,204,139],
 "structmeshlib_1_1CircleObject.html#a67b2cf2753f4dc968d8cc751d4cdb07c":[9,5,1,0,0,191,139],
 "structmeshlib_1_1CircleObject.html#a6b7c7fa64d4f6a71118abe0767490d3e":[9,5,0,0,0,204,27],
 "structmeshlib_1_1CircleObject.html#a6b7c7fa64d4f6a71118abe0767490d3e":[9,5,1,0,0,191,27],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "structmeshlib_1_1Color.html#afb142d9996e676e3b9ea81b3cac68a45":[9,5,0,0,0,210,2],
 "structmeshlib_1_1Color.html#afb142d9996e676e3b9ea81b3cac68a45":[9,5,1,0,0,197,2],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__AggregateMode.html":[9,5,0,0,0,212],
-"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__AggregateMode.html":[9,5,1,0,0,199],
-"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html":[9,5,0,0,0,213]
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__AggregateMode.html":[9,5,1,0,0,199]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DeloneSettings.html#acc54a4a2c29214632bccda65b6e0cba0":[9,0,2,0,1,204,3],
 "structMR_1_1DenoiseViaNormalsSettings.html":[9,0,0,19,422],
 "structMR_1_1DenoiseWithCreasesSettings.html":[9,0,0,19,423],
 "structMR_1_1DenseBox.html":[9,0,0,0,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1GlobalRegistrationParams.html":[9,0,0,19,293],
 "structMR_1_1GlobalRegistrationResult.html":[9,0,0,19,294],
 "structMR_1_1Graph_1_1EndVertices.html":[9,0,0,19,296],
-"structMR_1_1GridSettings.html":[9,0,0,19,299],
-"structMR_1_1GridToMeshSettings.html":[9,0,0,19,951]
+"structMR_1_1GridSettings.html":[9,0,0,19,299]
 };

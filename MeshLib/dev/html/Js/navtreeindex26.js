@@ -1,5 +1,6 @@
 var NAVTREEINDEX26 =
 {
+"classConeObject.html#a76418101a0a6e7bdc4b27ff5ef15d182":[9,4,1,0,197,0],
 "classConeObject.html#a7940a00a27979de4a94ff1101c4e6b86":[9,4,1,0,197,106],
 "classConeObject.html#a7a64d6fac9a072b351a2b5e0a33b811f":[9,4,1,0,197,65],
 "classConeObject.html#a7c1903f94e3bedf5a552d8d5cc500d3b":[9,4,1,0,197,125],
@@ -248,6 +249,5 @@ var NAVTREEINDEX26 =
 "classCutAroundVertSetsParams.html#a9adf9d8e4123ab0f29d5a7a9e7e84878":[9,4,1,0,218,1],
 "classCutByProjectionSettings.html":[9,4,1,0,219],
 "classCutByProjectionSettings.html#a396f274b9f30847af7ed9598d468d939":[9,4,1,0,219,1],
-"classCutByProjectionSettings.html#a427d5647ddf57c536ba2e9499c014e3a":[9,4,1,0,219,2],
-"classCutByProjectionSettings.html#a5a2732c2a654709fc3bcd1b1e5c9f067":[9,4,1,0,219,0]
+"classCutByProjectionSettings.html#a427d5647ddf57c536ba2e9499c014e3a":[9,4,1,0,219,2]
 };

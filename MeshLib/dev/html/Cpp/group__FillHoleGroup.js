@@ -38,6 +38,7 @@ var group__FillHoleGroup =
     [ "MR::buildCylinderBetweenTwoHoles", "group__FillHoleGroup.html#ga2f24ede2ab1d007b775443aff87d052a", null ],
     [ "MR::calcCombinedFillMetric", "group__FillHoleGroup.html#ga633f1395df33828b2f19fc042879aa29", null ],
     [ "MR::executeHoleFillPlan", "group__FillHoleGroup.html#ga9c0d16866c22ddd9f9a804ceaafa6def", null ],
+    [ "MR::executeHoleFillPlanWithIds", "group__FillHoleGroup.html#ga6200de0d6d935c61a0773304ea1495ef", null ],
     [ "MR::extendAllHoles", "group__FillHoleGroup.html#gaba3046572685dab52de61c3dcf252303", null ],
     [ "MR::extendHole", "group__FillHoleGroup.html#ga244a805b5382fa02935a6196bbe11cba", null ],
     [ "MR::extendHole", "group__FillHoleGroup.html#gaa350b72dbcd48b11d06c127fce0fb7fd", null ],

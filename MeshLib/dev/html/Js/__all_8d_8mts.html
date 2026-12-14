@@ -4051,6 +4051,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a6386d1ed57bc198aa402e5a7096757ee" id="r_a6386d1ed57bc198aa402e5a7096757ee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classHoleFillPlan.html">HoleFillPlan</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6386d1ed57bc198aa402e5a7096757ee">getPlanarHoleFillPlan</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classEdgeId.html">EdgeId</a> e, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> allowSweptLine)</td></tr>
 <tr class="memitem:aa8de0c65f7cb0baaeceb8002d4b32611" id="r_aa8de0c65f7cb0baaeceb8002d4b32611"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__vector__MR__HoleFillPlan.html">std_vector_MR_HoleFillPlan</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8de0c65f7cb0baaeceb8002d4b32611">getPlanarHoleFillPlans</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classstd__vector__MR__EdgeId.html">std_vector_MR_EdgeId</a> holeRepresentativeEdges)</td></tr>
 <tr class="memitem:a01bdfc9b8ea697bdb4036ae07a5d33f6" id="r_a01bdfc9b8ea697bdb4036ae07a5d33f6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01bdfc9b8ea697bdb4036ae07a5d33f6">executeHoleFillPlan</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classEdgeId.html">EdgeId</a> a0, <a class="el" href="classHoleFillPlan.html">HoleFillPlan</a> plan, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> outNewFaces)</td></tr>
+<tr class="memitem:a1b9001857a55cc93c38fcd14f8b01e89" id="r_a1b9001857a55cc93c38fcd14f8b01e89"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b9001857a55cc93c38fcd14f8b01e89">executeHoleFillPlanWithIds</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classEdgeId.html">EdgeId</a> a0, <a class="el" href="classHoleFillPlan.html">HoleFillPlan</a> plan, <a class="el" href="classEdgeId.html">EdgeId</a> firstNewEdge, <a class="el" href="classFaceId.html">FaceId</a> firstNewFace)</td></tr>
 <tr class="memitem:a7948894a536e75bc0bceedeb6ff9bb28" id="r_a7948894a536e75bc0bceedeb6ff9bb28"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7948894a536e75bc0bceedeb6ff9bb28">isFillingMultipleEdgeFree</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> topology, <a class="el" href="classHoleFillPlan.html">HoleFillPlan</a> plan)</td></tr>
 <tr class="memitem:abb77b62ddb2d3c3880f58cbce16a4c24" id="r_abb77b62ddb2d3c3880f58cbce16a4c24"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVertId.html">VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb77b62ddb2d3c3880f58cbce16a4c24">fillHoleTrivially</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classEdgeId.html">EdgeId</a> a, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> outNewFaces)</td></tr>
 <tr class="memdesc:abb77b62ddb2d3c3880f58cbce16a4c24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triangulates face of hole in mesh trivially<br  />
@@ -32485,6 +32486,44 @@ After</div></div>
 </div><div class="memdoc">
 <p>quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole function) Generated from function <span class="tt">MR::executeHoleFillPlan</span>.</p>
 <p>Calls <span class="tt">MR_executeHoleFillPlan()</span>. <span class="tt">outNewFaces</span> defaults to <span class="tt">nullptr</span>. </p>
+
+</div>
+</div>
+<a id="a1b9001857a55cc93c38fcd14f8b01e89" name="a1b9001857a55cc93c38fcd14f8b01e89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b9001857a55cc93c38fcd14f8b01e89">&#9670;&#160;</a></span>executeHoleFillPlanWithIds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void executeHoleFillPlanWithIds </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMeshTopology.html">MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classEdgeId.html">EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>a0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classHoleFillPlan.html">HoleFillPlan</a></td>          <td class="paramname"><span class="paramname"><em>plan</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classEdgeId.html">EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewEdge</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classFaceId.html">FaceId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewFace</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>triangulates the face to the left of (a0) given the plan as <a class="el" href="#a01bdfc9b8ea697bdb4036ae07a5d33f6">executeHoleFillPlan()</a> does, but with the new edges from firstNewEdge on (plan.items.size() of them) and the new faces from firstNewFace on (plan.numTris - 1 of them), made in advance in this order (e.g. by <a class="el" href="classMeshTopology.html#a2953cb4413f783fa1a96d3c05606ee30">MeshTopology::makeEdges</a> and <a class="el" href="classMeshTopology.html#af46f31f57c5490368b0df55a09870cad">MeshTopology::faceResize</a>), so the plans of different faces can be executed in parallel while the topology does not update its valid faces; (a0) must have a face to its left, not a hole, and the plan must have items: a plan without them (a triangle, or a trivial fill with a new vertex) is for <a class="el" href="#a01bdfc9b8ea697bdb4036ae07a5d33f6">executeHoleFillPlan()</a> Generated from function <span class="tt">MR::executeHoleFillPlanWithIds</span>.</p>
+<p>Calls <span class="tt">MR_executeHoleFillPlanWithIds()</span>. </p>
 
 </div>
 </div>

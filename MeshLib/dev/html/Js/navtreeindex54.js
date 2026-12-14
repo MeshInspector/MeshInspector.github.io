@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"classObjMap.html#aa3f64f6bd82888a7797be0f6714b506e":[9,4,1,0,681,8],
 "classObjMap.html#ab148ba1498344af5ee37c5066306453c":[9,4,1,0,681,19],
 "classObjMap.html#ab60350874cebc843c196425ace2c3744":[9,4,1,0,681,41],
 "classObjMap.html#ab634a4e8b416db9d53c6470d907f603a":[9,4,1,0,681,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "classObjectDistanceMap.html#a85d683b451db8aaa3c7bd8e3913cdc08":[9,4,1,0,657,23],
 "classObjectDistanceMap.html#a86040c6ff064d191039ca0bb25e69581":[9,4,1,0,657,69],
 "classObjectDistanceMap.html#a868c63d518017afa9302ba8c6427d100":[9,4,1,0,657,163],
-"classObjectDistanceMap.html#a86f7f96000e266b89d3b8c58fba030f1":[9,4,1,0,657,95],
-"classObjectDistanceMap.html#a893f937b7bcef514803293385446c524":[9,4,1,0,657,64]
+"classObjectDistanceMap.html#a86f7f96000e266b89d3b8c58fba030f1":[9,4,1,0,657,95]
 };
