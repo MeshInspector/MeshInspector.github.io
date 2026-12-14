@@ -1,5 +1,6 @@
 var NAVTREEINDEX87 =
 {
+"classVector__MR__ModelPointsData__MR__ObjId.html#a4d21f5099a1782444d86b7768b291ab5":[9,4,1,0,1530,33],
 "classVector__MR__ModelPointsData__MR__ObjId.html#a506c356797e58f7ba0dc3fafe2658458":[9,4,1,0,1530,21],
 "classVector__MR__ModelPointsData__MR__ObjId.html#a50e8a0040c6dd030aac33ef01a13a7cf":[9,4,1,0,1530,17],
 "classVector__MR__ModelPointsData__MR__ObjId.html#a5a66a1d65687378cfd7d224008e1ec2c":[9,4,1,0,1530,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX87 =
 "classVector__MR__ObjId__MR__VoxelId.html#a8dac071f251f503f4178192ae29e99a1":[9,4,1,0,1535,32],
 "classVector__MR__ObjId__MR__VoxelId.html#a90bef37ec4532858f98ca011006c2cd5":[9,4,1,0,1535,43],
 "classVector__MR__ObjId__MR__VoxelId.html#a9fe6b353fa030e816cff54ac80d87d0e":[9,4,1,0,1535,4],
-"classVector__MR__ObjId__MR__VoxelId.html#aa41a9cc297017bb1a319bf15a6b51368":[9,4,1,0,1535,15],
-"classVector__MR__ObjId__MR__VoxelId.html#aa44f3ae7c88f357cabefee9090566eb1":[9,4,1,0,1535,12]
+"classVector__MR__ObjId__MR__VoxelId.html#aa41a9cc297017bb1a319bf15a6b51368":[9,4,1,0,1535,15]
 };

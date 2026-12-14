@@ -125,6 +125,7 @@ var MRMeshTopology_8h =
     [ "MR_MeshTopology_prevLeftBd", "MRMeshTopology_8h.html#aa59f382867ab2f2a2398ee9754c50352", null ],
     [ "MR_MeshTopology_read", "MRMeshTopology_8h.html#a890f371fdee6a6f49117e80f679d291e", null ],
     [ "MR_MeshTopology_resizeBeforeParallelAdd", "MRMeshTopology_8h.html#a421295a00019b23307cfa4c80b6dbf9e", null ],
+    [ "MR_MeshTopology_resumeUpdatingValids", "MRMeshTopology_8h.html#a37f06bee25c932df7a28d7f51de54d1f", null ],
     [ "MR_MeshTopology_right", "MRMeshTopology_8h.html#a1c2e97c08fced8c05966da4227348960", null ],
     [ "MR_MeshTopology_rotateTriangles", "MRMeshTopology_8h.html#abfda334f8fe1010b448f3c49419ed03b", null ],
     [ "MR_MeshTopology_setLeft", "MRMeshTopology_8h.html#a91f2c8d5dccb6adefc236dff25ecd4ff", null ],

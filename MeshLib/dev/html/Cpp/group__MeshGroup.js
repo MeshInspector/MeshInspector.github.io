@@ -266,6 +266,7 @@ var group__MeshGroup =
       [ "prevLeftBd", "group__GeneralGroup.html#gab4c4f7414e097980b6b0624fa7f0b5d9", null ],
       [ "read", "group__GeneralGroup.html#gae53000ef54becc9aaca40915c254c24f", null ],
       [ "resizeBeforeParallelAdd", "group__GeneralGroup.html#ga365a012f4cca05d6ad5abd4570b993cd", null ],
+      [ "resumeUpdatingValids", "group__GeneralGroup.html#gae5f0cb202e38d840082ab3aa6a00e820", null ],
       [ "right", "group__GeneralGroup.html#gad584643e2e3233eea5dbb51eab4b1ba0", null ],
       [ "rotateTriangles", "group__GeneralGroup.html#ga6e36bbc83e30c437d92e8d9253ae2a59", null ],
       [ "setLeft", "group__GeneralGroup.html#ga9d14ed95daaeb28bc7cab7f2046a13eb", null ],

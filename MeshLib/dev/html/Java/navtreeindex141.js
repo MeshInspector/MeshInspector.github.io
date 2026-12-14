@@ -1,5 +1,7 @@
 var NAVTREEINDEX141 =
 {
+"classmeshlib_1_1TextureBitSet.html#a07f15b0c5994b24224cc2bb3ed745bac":[9,6,1,0,0,1562,4],
+"classmeshlib_1_1TextureBitSet.html#a0fdfab5dd50398cfc5112be86f6c24d3":[9,6,0,0,0,1562,39],
 "classmeshlib_1_1TextureBitSet.html#a0fdfab5dd50398cfc5112be86f6c24d3":[9,6,1,0,0,1562,39],
 "classmeshlib_1_1TextureBitSet.html#a124fb7b058f7d2963b52676b0f0e0600":[9,6,0,0,0,1562,38],
 "classmeshlib_1_1TextureBitSet.html#a124fb7b058f7d2963b52676b0f0e0600":[9,6,1,0,0,1562,38],
@@ -247,7 +249,5 @@ var NAVTREEINDEX141 =
 "classmeshlib_1_1TexturePerFace.html#adbde0e58f2a03c90ec3ad4e36c4dbfb2":[9,6,1,0,0,1564,27],
 "classmeshlib_1_1TexturePerFace.html#ae1ac81e7fd5c78d99bf5ba9533888d36":[9,6,0,0,0,1564,2],
 "classmeshlib_1_1TexturePerFace.html#ae1ac81e7fd5c78d99bf5ba9533888d36":[9,6,1,0,0,1564,2],
-"classmeshlib_1_1TexturePerFace.html#ae65122263d3c98c982864c0dff2b0733":[9,6,0,0,0,1564,29],
-"classmeshlib_1_1TexturePerFace.html#ae65122263d3c98c982864c0dff2b0733":[9,6,1,0,0,1564,29],
-"classmeshlib_1_1TexturePerFace.html#ae97a123da33a8664c6a832e3782dbb6f":[9,6,0,0,0,1564,4]
+"classmeshlib_1_1TexturePerFace.html#ae65122263d3c98c982864c0dff2b0733":[9,6,0,0,0,1564,29]
 };

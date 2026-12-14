@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"classTriangulationParameters.html":[9,4,1,0,1429],
 "classTriangulationParameters.html#a1031625caaa50b57cbc11270151748e2":[9,4,1,0,1429,10],
 "classTriangulationParameters.html#a37dbbfe5c12d066381a74429b9f39512":[9,4,1,0,1429,8],
 "classTriangulationParameters.html#a4476662dc1f7848565f0f56231157e1b":[9,4,1,0,1429,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "classUndirEdgeColorMapAggregator.html#aa22ca1094843d872e67421f0a43320a9":[9,4,1,0,1459,1],
 "classUndirEdgeColorMapAggregator.html#aa2abe7c7936a681cb8b016eb96d1a57a":[9,4,1,0,1459,4],
 "classUndirEdgeColorMapAggregator.html#ab8f9205d9e1425e34bc47873fa1ece97":[9,4,1,0,1459,5],
-"classUndirEdgeColorMapAggregator.html#ad6a387c5a39c1496af9ab9bf5868b2bf":[9,4,1,0,1459,7],
-"classUndirEdgeColorMapAggregator.html#ad784256935f0ba17224fd58e96a23e9f":[9,4,1,0,1459,0]
+"classUndirEdgeColorMapAggregator.html#ad6a387c5a39c1496af9ab9bf5868b2bf":[9,4,1,0,1459,7]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX102 =
 {
+"classWatershedGraph__BasinInfo.html#aad9761b3c707abb92f7931ef08f4a4ce":[9,4,1,0,1623,5],
 "classWatershedGraph__BasinInfo.html#ab2e6cea1f22bac1dc771fa6988b69806":[9,4,1,0,1623,12],
 "classWatershedGraph__BasinInfo.html#ab5baa775523f0c95eed96ac59d93d289":[9,4,1,0,1623,3],
 "classWatershedGraph__BasinInfo.html#ac7f06e05b326ee03d7ec5b38a2f042b1":[9,4,1,0,1623,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX102 =
 "classexpected__MR__BooleanResultPoints__std__string.html#a6e84f949f5095f8cd70ce13a540c83df":[9,4,1,0,283,1],
 "classexpected__MR__BooleanResultPoints__std__string.html#a993bb7b5aedb15cff9223241b819065f":[9,4,1,0,283,8],
 "classexpected__MR__BooleanResultPoints__std__string.html#aaf8ea0b6e1a75459df0ec839b626677a":[9,4,1,0,283,0],
-"classexpected__MR__BooleanResultPoints__std__string.html#add81439c2112299aa3abd55bf96e098f":[9,4,1,0,283,4],
-"classexpected__MR__CurveFunc__std__string.html":[9,4,1,0,284]
+"classexpected__MR__BooleanResultPoints__std__string.html#add81439c2112299aa3abd55bf96e098f":[9,4,1,0,283,4]
 };

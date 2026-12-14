@@ -119,6 +119,7 @@ var classmeshlib_1_1MeshTopology =
     [ "prevLeftBd", "classmeshlib_1_1MeshTopology.html#a1aa3a72127d775a453c53bede5a666e9", null ],
     [ "read", "classmeshlib_1_1MeshTopology.html#a92492b6e4d08e68df0163ed936382388", null ],
     [ "resizeBeforeParallelAdd", "classmeshlib_1_1MeshTopology.html#aaa04a71b73603ac3bef5f0bb3d8e0d9b", null ],
+    [ "resumeUpdatingValids", "classmeshlib_1_1MeshTopology.html#a0fc5c8cc78340df2b1337294e13c75a9", null ],
     [ "right", "classmeshlib_1_1MeshTopology.html#a7eec486fa439de5a823e2d6e363a0e71", null ],
     [ "rotateTriangles", "classmeshlib_1_1MeshTopology.html#a5add5649ab5010c3c6fc793442d53aa3", null ],
     [ "setLeft", "classmeshlib_1_1MeshTopology.html#a81ed460068d8d65d110759865fac6069", null ],

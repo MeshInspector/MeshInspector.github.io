@@ -1,5 +1,6 @@
 var NAVTREEINDEX95 =
 {
+"MRPointsToMeshFusion_8h.html":[9,2,2,0,0,0,0,4,18],
 "MRPointsToMeshFusion_8h.html#a034f78c5cba6357e5b738b6ab38598de":[9,2,2,0,0,0,0,4,18,30],
 "MRPointsToMeshFusion_8h.html#a127533903f16d0c2a9d34af42f0fab53":[9,2,2,0,0,0,0,4,18,10],
 "MRPointsToMeshFusion_8h.html#a16253cd2747a4a603593707250c885b2":[9,2,2,0,0,0,0,4,18,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX95 =
 "MRPolylineDecimate_8h.html#ac1d2b2db6e35a1354b8715422c5e9434":[9,2,2,0,0,0,0,1,298,21],
 "MRPolylineDecimate_8h.html#ac5e4f1427515ed8ad950c5dcc6ebd3c9":[9,2,2,0,0,0,0,1,298,20],
 "MRPolylineDecimate_8h.html#ac66cce5b0850ae9b355503447df887fd":[9,2,2,0,0,0,0,1,298,1],
-"MRPolylineDecimate_8h.html#ac6aa3867531427bcdb5ceb7baec497e8":[9,2,2,0,0,0,0,1,298,96],
-"MRPolylineDecimate_8h.html#acbd23c57812e89e51a24db89d7f71f92":[9,2,2,0,0,0,0,1,298,47]
+"MRPolylineDecimate_8h.html#ac6aa3867531427bcdb5ceb7baec497e8":[9,2,2,0,0,0,0,1,298,96]
 };

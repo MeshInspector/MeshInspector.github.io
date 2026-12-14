@@ -183,6 +183,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa084a2abc8dd7ad3e3d670bfc4376d7e" id="r_aa084a2abc8dd7ad3e3d670bfc4376d7e"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa084a2abc8dd7ad3e3d670bfc4376d7e">preferEdges</a> (self, <a class="el" href="classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html">ConstUndirectedEdgeBitSet</a> stableEdges)</td></tr>
 <tr class="memitem:adbca5209295602568cf565908f5217a8" id="r_adbca5209295602568cf565908f5217a8"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adbca5209295602568cf565908f5217a8">read</a> (self, typing.Any s, <a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a> callback='{}')</td></tr>
 <tr class="memitem:ae43b443bf38f622ce1f1184e795f1de2" id="r_ae43b443bf38f622ce1f1184e795f1de2"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae43b443bf38f622ce1f1184e795f1de2">resizeBeforeParallelAdd</a> (self, int <a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html#a10cccb130c861ed7de23748581cc6407">edgeSize</a>, int <a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html#ad0e96cc0e88774f9dedbdc37292113df">vertSize</a>, int <a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html#abc62047022f9dcfe0358e5c20e830289">faceSize</a>)</td></tr>
+<tr class="memitem:add9228e4042e8aa115a06e493c813c5c" id="r_add9228e4042e8aa115a06e493c813c5c"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add9228e4042e8aa115a06e493c813c5c">resumeUpdatingValids</a> (self)</td></tr>
 <tr class="memitem:a119902e335df6e5124b7e67fd5e407d2" id="r_a119902e335df6e5124b7e67fd5e407d2"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a119902e335df6e5124b7e67fd5e407d2">rotateTriangles</a> (self)</td></tr>
 <tr class="memitem:a3e4d05ff1d76bf0ede0c2de7561e2a8d" id="r_a3e4d05ff1d76bf0ede0c2de7561e2a8d"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e4d05ff1d76bf0ede0c2de7561e2a8d">setLeft</a> (self, <a class="el" href="classmrmeshpy_1_1ConstEdgeId.html">ConstEdgeId</a> a, <a class="el" href="classmrmeshpy_1_1ConstFaceId.html">ConstFaceId</a> f)</td></tr>
 <tr class="memitem:a058fa7fe67c69d2332808869352a42c2" id="r_a058fa7fe67c69d2332808869352a42c2"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a058fa7fe67c69d2332808869352a42c2">setOrg</a> (self, <a class="el" href="classmrmeshpy_1_1ConstEdgeId.html">ConstEdgeId</a> a, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> v)</td></tr>
@@ -1237,6 +1238,26 @@ this is important in parallel algorithms where other edges may change but stable
 <pre class="fragment">These function are for parallel mesh creation from different threads. If you are not sure, do not use them.
 \\details resizes all internal vectors and sets the numbers of valid elements in preparation for addPackedPart;
 edges are resized without initialization (so the user must initialize them using addPackedPart)
+</pre> 
+</div>
+</div>
+<a id="add9228e4042e8aa115a06e493c813c5c" name="add9228e4042e8aa115a06e493c813c5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#add9228e4042e8aa115a06e493c813c5c">&#9670;&#160;</a></span>resumeUpdatingValids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrmeshpy.MeshTopology.resumeUpdatingValids </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">resumes updating validVerts(), validFaces(), numValidVerts(), numValidFaces() after stopUpdatingValids(), if since then only
+vertices and faces were added, all valid, and the others kept their validity; unlike computeValidsFromEdges(), it takes the time
+of the new elements only; not after resizeBeforeParallelAdd(), which resizes the valid sets: then use computeValidsFromEdges()
 </pre> 
 </div>
 </div>

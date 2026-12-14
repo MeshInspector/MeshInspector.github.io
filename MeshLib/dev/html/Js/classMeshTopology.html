@@ -300,6 +300,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ada449e0d35b0281fe92f5dd8658758d4" id="r_ada449e0d35b0281fe92f5dd8658758d4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada449e0d35b0281fe92f5dd8658758d4">addPackedPart</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> from, <a class="el" href="classEdgeId.html">EdgeId</a> toEdgeId, <a class="el" href="classFaceMap.html">FaceMap</a> fmap, <a class="el" href="classVertMap.html">VertMap</a> vmap, number shiftFaceId)</td></tr>
 <tr class="memitem:a3c0d566236c8c358c36f367d5b94a687" id="r_a3c0d566236c8c358c36f367d5b94a687"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c0d566236c8c358c36f367d5b94a687">computeValidsFromEdges</a> (<a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> cb)</td></tr>
 <tr class="memitem:a6fcf37eac9fd2d2cc02a4dab8d5d20f1" id="r_a6fcf37eac9fd2d2cc02a4dab8d5d20f1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fcf37eac9fd2d2cc02a4dab8d5d20f1">stopUpdatingValids</a> ()</td></tr>
+<tr class="memitem:a879ae2cbc5777d6ae7a1f7c29b79c5d0" id="r_a879ae2cbc5777d6ae7a1f7c29b79c5d0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a879ae2cbc5777d6ae7a1f7c29b79c5d0">resumeUpdatingValids</a> ()</td></tr>
 <tr class="memitem:a133e3bda6a1ecf0a2bd6e77d436c8171" id="r_a133e3bda6a1ecf0a2bd6e77d436c8171"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a133e3bda6a1ecf0a2bd6e77d436c8171">updatingValids</a> ()</td></tr>
 <tr class="memitem:a02ad11853709bae2fe9b24fe3453b3ca" id="r_a02ad11853709bae2fe9b24fe3453b3ca"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02ad11853709bae2fe9b24fe3453b3ca">preferEdges</a> (<a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a> stableEdges)</td></tr>
 <tr class="memitem:aea3f2708d524e7524627609819715317" id="r_aea3f2708d524e7524627609819715317"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea3f2708d524e7524627609819715317">buildGridMesh</a> (<a class="el" href="classGridSettings.html">GridSettings</a> settings, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> cb)</td></tr>
@@ -3339,6 +3340,25 @@ Public Member Functions</h2></td></tr>
 <p>These function are for parallel mesh creation from different threads. If you are not sure, do not use them.</p>
 <p>resizes all internal vectors and sets the numbers of valid elements in preparation for addPackedPart; edges are resized without initialization (so the user must initialize them using addPackedPart) Generated from method <span class="tt">MR::MeshTopology::resizeBeforeParallelAdd</span>.</p>
 <p>Calls <span class="tt">MR_MeshTopology_resizeBeforeParallelAdd()</span>. </p>
+
+</div>
+</div>
+<a id="a879ae2cbc5777d6ae7a1f7c29b79c5d0" name="a879ae2cbc5777d6ae7a1f7c29b79c5d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a879ae2cbc5777d6ae7a1f7c29b79c5d0">&#9670;&#160;</a></span>resumeUpdatingValids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MeshTopology::resumeUpdatingValids </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>resumes updating validVerts(), validFaces(), <a class="el" href="#aca49204d020dc907b95b2b94a7c3b428">numValidVerts()</a>, <a class="el" href="#a17bfd5964d2e4f3b8da447ae49863dc8">numValidFaces()</a> after <a class="el" href="#a6fcf37eac9fd2d2cc02a4dab8d5d20f1">stopUpdatingValids()</a>, if since then only vertices and faces were added, all valid, and the others kept their validity; unlike <a class="el" href="#a3c0d566236c8c358c36f367d5b94a687">computeValidsFromEdges()</a>, it takes the time of the new elements only; not after <a class="el" href="#af64e8d69aff394788d26250912bb78e1">resizeBeforeParallelAdd()</a>, which resizes the valid sets: then use <a class="el" href="#a3c0d566236c8c358c36f367d5b94a687">computeValidsFromEdges()</a> Generated from method <span class="tt">MR::MeshTopology::resumeUpdatingValids</span>.</p>
+<p>Calls <span class="tt">MR_MeshTopology_resumeUpdatingValids()</span>. </p>
 
 </div>
 </div>

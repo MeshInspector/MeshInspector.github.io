@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"MRObjectPoints_8h.html#aff23e8e92f8c38e75aa0403c51080db8":[9,2,2,0,0,0,0,1,249,106],
 "MRObjectPoints_8h_source.html":[9,2,2,0,0,0,0,1,249],
 "MRObjectSaveSettings_8h.html":[9,2,2,0,0,0,0,1,253],
 "MRObjectSaveSettings_8h.html#a011af96c0b269370f7f01deedb5d7c5f":[9,2,2,0,0,0,0,1,253,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "MRObject_8h.html#af0dca314682c86ad4583074c7d663025":[9,2,2,0,0,0,0,1,237,80],
 "MRObject_8h.html#af494c81627d44c2b0d194f4ec64669f1":[9,2,2,0,0,0,0,1,237,20],
 "MRObject_8h.html#af7fad265a5987041d6b5313524aa3285":[9,2,2,0,0,0,0,1,237,15],
-"MRObject_8h.html#af8490501c0ef9a5a586a088081fb1208":[9,2,2,0,0,0,0,1,237,29],
-"MRObject_8h.html#af96409854919d5f6c1b74c702e311ce6":[9,2,2,0,0,0,0,1,237,54]
+"MRObject_8h.html#af8490501c0ef9a5a586a088081fb1208":[9,2,2,0,0,0,0,1,237,29]
 };

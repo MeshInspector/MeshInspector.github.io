@@ -6545,6 +6545,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga2125e27e8dfe29a6b457ec6ed685539c" id="r_ga2125e27e8dfe29a6b457ec6ed685539c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2125e27e8dfe29a6b457ec6ed685539c">MR::MeshTopology::computeValidsFromEdges</a> (<a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> cb={})</td></tr>
 <tr class="memitem:gac675cc2e5656941060f7db9be54b92a0" id="r_gac675cc2e5656941060f7db9be54b92a0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac675cc2e5656941060f7db9be54b92a0">MR::MeshTopology::stopUpdatingValids</a> ()</td></tr>
 <tr class="memdesc:gac675cc2e5656941060f7db9be54b92a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">stops updating validVerts(), validFaces(), <a class="el" href="#ga720c7a299f00a1e717e4bd34ce86591f" title="returns the number of valid vertices">numValidVerts()</a>, <a class="el" href="#ga94378f70606fda1a41eb0605de0c8cbe" title="returns the number of valid faces">numValidFaces()</a> for parallel processing of mesh parts  <br /></td></tr>
+<tr class="memitem:gae5f0cb202e38d840082ab3aa6a00e820" id="r_gae5f0cb202e38d840082ab3aa6a00e820"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae5f0cb202e38d840082ab3aa6a00e820">MR::MeshTopology::resumeUpdatingValids</a> ()</td></tr>
 <tr class="memitem:ga45129b46fde8337018f14ecc690ddb81" id="r_ga45129b46fde8337018f14ecc690ddb81"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga45129b46fde8337018f14ecc690ddb81">MR::MeshTopology::updatingValids</a> () const</td></tr>
 <tr class="memdesc:ga45129b46fde8337018f14ecc690ddb81"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns whether the methods validVerts(), validFaces(), <a class="el" href="#ga720c7a299f00a1e717e4bd34ce86591f" title="returns the number of valid vertices">numValidVerts()</a>, <a class="el" href="#ga94378f70606fda1a41eb0605de0c8cbe" title="returns the number of valid faces">numValidFaces()</a> can be called  <br /></td></tr>
 <tr class="memitem:gabf2f3abf6b3d6899c61b6d9821d30a0a" id="r_gabf2f3abf6b3d6899c61b6d9821d30a0a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabf2f3abf6b3d6899c61b6d9821d30a0a">MR::MeshTopology::preferEdges</a> (const UndirectedEdgeBitSet &amp;stableEdges)</td></tr>
@@ -168986,6 +168987,26 @@ template&lt;typename T, typename P&gt; </div>
 <p>restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize of them </p>
 <p>the nodes having at least one child</p>
 <p>the same order as above, except inside one level of the heap, where the nodes have not-intersecting subtrees and are sifted down independently, so the result is the same</p>
+
+</div>
+</div>
+<a id="gae5f0cb202e38d840082ab3aa6a00e820" name="gae5f0cb202e38d840082ab3aa6a00e820"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae5f0cb202e38d840082ab3aa6a00e820">&#9670;&#160;</a></span>resumeUpdatingValids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::MeshTopology::resumeUpdatingValids </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshTopology_8h.html">MRMesh/MRMeshTopology.h</a>&gt;</code></p>
+<p>resumes updating validVerts(), validFaces(), <a class="el" href="#ga720c7a299f00a1e717e4bd34ce86591f" title="returns the number of valid vertices">numValidVerts()</a>, <a class="el" href="#ga94378f70606fda1a41eb0605de0c8cbe" title="returns the number of valid faces">numValidFaces()</a> after <a class="el" href="#gac675cc2e5656941060f7db9be54b92a0" title="stops updating validVerts(), validFaces(), numValidVerts(), numValidFaces() for parallel processing o...">stopUpdatingValids()</a>, if since then only vertices and faces were added, all valid, and the others kept their validity; unlike <a class="el" href="#ga2125e27e8dfe29a6b457ec6ed685539c">computeValidsFromEdges()</a>, it takes the time of the new elements only; not after <a class="el" href="#ga365a012f4cca05d6ad5abd4570b993cd">resizeBeforeParallelAdd()</a>, which resizes the valid sets: then use <a class="el" href="#ga2125e27e8dfe29a6b457ec6ed685539c">computeValidsFromEdges()</a> </p>
 
 </div>
 </div>

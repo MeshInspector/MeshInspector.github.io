@@ -116,6 +116,7 @@ var structmeshlib_1_1MeshTopology =
     [ "prev_left_bd", "structmeshlib_1_1MeshTopology.html#aeee8a9b8e619276dacb94babf1393e50", null ],
     [ "read", "structmeshlib_1_1MeshTopology.html#a1de53c3442c3a0e743abc010fe50cc3f", null ],
     [ "resize_before_parallel_add", "structmeshlib_1_1MeshTopology.html#a65f5119f0d28105ad5a7472a058153fe", null ],
+    [ "resume_updating_valids", "structmeshlib_1_1MeshTopology.html#a6ba1f15b9780633069d4bf992b5f7b97", null ],
     [ "right", "structmeshlib_1_1MeshTopology.html#a5fb56470ff1736a595a5ef019c1af4f9", null ],
     [ "rotate_triangles", "structmeshlib_1_1MeshTopology.html#a3aa228de620c9eea38ea8bf2622bad7d", null ],
     [ "set_left", "structmeshlib_1_1MeshTopology.html#a733017c0e406eb6d3ed992e4936ada53", null ],

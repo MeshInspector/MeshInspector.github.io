@@ -35,6 +35,7 @@ var classMR_1_1MeshTopology =
     [ "preferEdges", "classMR_1_1MeshTopology.html#ab672fd19e5797ccbe94eed1f4fc47690", null ],
     [ "read", "classMR_1_1MeshTopology.html#a5a427b567c5dcafd1f0d7d7e23966d9d", null ],
     [ "resizeBeforeParallelAdd", "classMR_1_1MeshTopology.html#ad44166229d576cbcb3debba9a8a6d925", null ],
+    [ "resumeUpdatingValids", "classMR_1_1MeshTopology.html#ae9c9e3e08d7b0f6d1bc4396e8b28fd8b", null ],
     [ "rotateTriangles", "classMR_1_1MeshTopology.html#a3003427f4a7585b1541d6859faf20424", null ],
     [ "setLeft", "classMR_1_1MeshTopology.html#a1fa9107b60d9309ddf3247005a3a4fb1", null ],
     [ "setOrg", "classMR_1_1MeshTopology.html#add9d777e7b522152daa32c58e6ca991b", null ],

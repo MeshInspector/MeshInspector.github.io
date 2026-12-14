@@ -1,5 +1,6 @@
 var NAVTREEINDEX138 =
 {
+"classstd__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo.html#a32adfbee5001a3b3f6a4fcdeb0ba79c0":[9,4,1,0,1333,7],
 "classstd__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo.html#a3d6216816c316ae06ad778947c5367eb":[9,4,1,0,1333,20],
 "classstd__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo.html#a43669ae81ccc3d282c4ba84136090fc6":[9,4,1,0,1333,13],
 "classstd__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo.html#a5a6c761bd1a7962377344134f98f1c49":[9,4,1,0,1333,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX138 =
 "classstd__vector__expected__MR__VoxelsLoad__DicomVolume__std__string.html#a0eddb317858faf2d825aa227c38fbc85":[9,4,1,0,1194,9],
 "classstd__vector__expected__MR__VoxelsLoad__DicomVolume__std__string.html#a11a8644e9bbe659e2466c23d081c7d80":[9,4,1,0,1194,20],
 "classstd__vector__expected__MR__VoxelsLoad__DicomVolume__std__string.html#a2339716bc35dc5b0d539892c90c2a77f":[9,4,1,0,1194,11],
-"classstd__vector__expected__MR__VoxelsLoad__DicomVolume__std__string.html#a2c4eb2223648dcb6a40b9cbf689eb18b":[9,4,1,0,1194,2],
-"classstd__vector__expected__MR__VoxelsLoad__DicomVolume__std__string.html#a3edbb9a299ed34ead014c37f07ce9c63":[9,4,1,0,1194,5]
+"classstd__vector__expected__MR__VoxelsLoad__DicomVolume__std__string.html#a2c4eb2223648dcb6a40b9cbf689eb18b":[9,4,1,0,1194,2]
 };

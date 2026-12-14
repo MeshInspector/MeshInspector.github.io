@@ -1,5 +1,7 @@
 var NAVTREEINDEX287 =
 {
+"namespacemeshlib_1_1imagesave.html":[9,6,0,0,0,10],
+"namespacemeshlib_1_1imagetransform.html":[9,6,0,0,0,11],
 "namespacemeshlib_1_1linesload.html":[9,6,0,0,0,12],
 "namespacemeshlib_1_1linessave.html":[9,6,0,0,0,13],
 "namespacemeshlib_1_1locale.html":[9,6,0,0,0,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX287 =
 "std__optional__std__string_8java.html":[9,6,2,0,0,1,0,0,1147],
 "std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8java.html":[9,6,2,0,0,1,0,0,1148],
 "std__optional__std__vector__MR__ObjVertId_8java.html":[9,6,2,0,0,1,0,0,1149],
-"std__optional__std__vector__MR__SomeLocalTriangulations_8java.html":[9,6,2,0,0,1,0,0,1150],
-"std__optional__std__vector__std__string_8java.html":[9,6,2,0,0,1,0,0,1151],
-"std__ostream_8java.html":[9,6,2,0,0,1,0,0,1152]
+"std__optional__std__vector__MR__SomeLocalTriangulations_8java.html":[9,6,2,0,0,1,0,0,1150]
 };

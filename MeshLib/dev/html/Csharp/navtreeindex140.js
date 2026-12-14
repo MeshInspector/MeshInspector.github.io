@@ -1,5 +1,6 @@
 var NAVTREEINDEX140 =
 {
+"classMR_1_1RegionBitSet.html#ace17ac7376049d7a87ab807e3cc1e077":[9,3,0,0,0,1716,2],
 "classMR_1_1RegionBitSet.html#acf8e488b21360a169741af5d79593a81":[9,3,0,0,0,1716,29],
 "classMR_1_1RegionBitSet.html#ad874ab63a68ae1f609d335dea5be1854":[9,3,0,0,0,1716,20],
 "classMR_1_1RegionBitSet.html#ad91b34876d33d32f193c1ca59623d90d":[9,3,0,0,0,1716,34],
@@ -248,6 +249,5 @@ var NAVTREEINDEX140 =
 "classMR_1_1SceneSave_1_1Const__Settings.html#ac8bffe38d1d85cd7d68f23ebad4a28a9":[9,3,0,0,0,1734,0,8],
 "classMR_1_1SceneSave_1_1Settings.html":[9,3,0,0,0,1734,1],
 "classMR_1_1SceneSave_1_1Settings.html#a14d4cbe22728b139df609530c7124cf7":[9,3,0,0,0,1734,1,3],
-"classMR_1_1SceneSave_1_1Settings.html#a2f6df54ebe971bab9016f6a4a599680f":[9,3,0,0,0,1734,1,5],
-"classMR_1_1SceneSave_1_1Settings.html#a5e595203147ecda13f226eb110e20d49":[9,3,0,0,0,1734,1,7]
+"classMR_1_1SceneSave_1_1Settings.html#a2f6df54ebe971bab9016f6a4a599680f":[9,3,0,0,0,1734,1,5]
 };

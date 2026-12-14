@@ -1,5 +1,7 @@
 var NAVTREEINDEX196 =
 {
+"classmrmeshpy_1_1UniformSamplingSettings.html#af7ce976698e9971ce6162648d7bcfb37":[9,1,1,0,1,2570,7],
+"classmrmeshpy_1_1UnionFind__UndirectedEdgeId.html":[9,1,0,0,2,2571],
 "classmrmeshpy_1_1UnionFind__UndirectedEdgeId.html":[9,1,1,0,1,2571],
 "classmrmeshpy_1_1UnionFind__UndirectedEdgeId.html#a089e281e578d08f53a5ccb1c2b9c2e40":[9,1,0,0,2,2571,1],
 "classmrmeshpy_1_1UnionFind__UndirectedEdgeId.html#a089e281e578d08f53a5ccb1c2b9c2e40":[9,1,1,0,1,2571,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX196 =
 "classmrmeshpy_1_1VarEdgeTri_1_1ConstFlaggedTri.html":[9,1,1,0,1,2583,0],
 "classmrmeshpy_1_1VarEdgeTri_1_1ConstFlaggedTri.html#ac388b454e33b8092cb68bb55a0f58cb0":[9,1,0,0,2,2583,0,0],
 "classmrmeshpy_1_1VarEdgeTri_1_1ConstFlaggedTri.html#ac388b454e33b8092cb68bb55a0f58cb0":[9,1,1,0,1,2583,0,0],
-"classmrmeshpy_1_1VarEdgeTri_1_1FlaggedTri.html":[9,1,0,0,2,2583,1],
-"classmrmeshpy_1_1VarEdgeTri_1_1FlaggedTri.html":[9,1,1,0,1,2583,1],
-"classmrmeshpy_1_1VarEdgeTri_1_1FlaggedTri.html#a04c518f688c2af4d738c4c6ad7d135d4":[9,1,0,0,2,2583,1,0]
+"classmrmeshpy_1_1VarEdgeTri_1_1FlaggedTri.html":[9,1,0,0,2,2583,1]
 };
