@@ -7,6 +7,7 @@ var MRFastInt_8h =
     [ "MR::Vector3i128mul", "group__HighPrecisionGroup.html#ga8065860768f5dfd050e97b1b53d20b23", null ],
     [ "MR::detail::addCarry64", "namespaceMR_1_1detail.html#a1c3d4f65be2335aa2156f777bfe33154", null ],
     [ "MR::detail::doubleFromWords", "namespaceMR_1_1detail.html#a642d79bba1a218c9810ee5a91c1362b9", null ],
+    [ "MR::detail::highWord", "namespaceMR_1_1detail.html#a0984a4d471ee69b7e8c17371c0c898d0", null ],
     [ "MR::detail::mulWords", "namespaceMR_1_1detail.html#adef9954c65821ab458734f64ae86e011", null ],
     [ "MR::detail::mulWordsOf", "namespaceMR_1_1detail.html#a0c3c7fc10991c0eb99094bb42d438de2", null ],
     [ "MR::operator*", "group__HighPrecisionGroup.html#gaecdf817ffa38a7bad5a32666f7e71ab9", null ],

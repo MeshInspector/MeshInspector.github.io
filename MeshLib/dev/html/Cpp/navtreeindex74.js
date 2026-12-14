@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1TriangulationHelpers_1_1Settings.html#a6f5bf92c6fb3063c2d70ea917ba4a458":[9,0,1,0,1,53,1,1],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a6f5bf92c6fb3063c2d70ea917ba4a458":[9,0,2,0,1,34,1,1],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a86643849d573e87b6dd3e459323b97a3":[9,0,1,0,1,53,1,10],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a86643849d573e87b6dd3e459323b97a3":[9,0,2,0,1,34,1,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1Vector4.html":[9,0,0,0,12,2],
 "structMR_1_1Vector4.html":[9,0,0,19,580],
 "structMR_1_1VectorTraits.html":[9,0,0,19,581],
-"structMR_1_1VectorTraits_3_01ImVec2_01_4.html":[9,0,0,19,825],
-"structMR_1_1VectorTraits_3_01ImVec4_01_4.html":[9,0,0,19,826]
+"structMR_1_1VectorTraits_3_01ImVec2_01_4.html":[9,0,0,19,825]
 };

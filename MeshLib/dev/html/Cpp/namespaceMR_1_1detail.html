@@ -187,6 +187,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:af4eb4377cf35e57692a450cf16954f00"><td class="mdescLeft">&#160;</td><td class="mdescRight">a + b = s + e exactly if |a| &gt;= |b| or a == 0  <br /></td></tr>
 <tr class="memitem:aa61393a8d7824294b0e53d2e4e3147a2" id="r_aa61393a8d7824294b0e53d2e4e3147a2"><td class="memTemplParams" colspan="2">template&lt;typename T&gt; </td></tr>
 <tr class="memitem:aa61393a8d7824294b0e53d2e4e3147a2 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">MR_FORCE_INLINE</a> T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa61393a8d7824294b0e53d2e4e3147a2">atan2Double</a> (T yIn, T x)</td></tr>
+<tr class="memitem:a0984a4d471ee69b7e8c17371c0c898d0" id="r_a0984a4d471ee69b7e8c17371c0c898d0"><td class="memItemLeft" align="right" valign="top">constexpr std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0984a4d471ee69b7e8c17371c0c898d0">highWord</a> (const <a class="el" href="namespaceMR.html#a906daf2182f2898fb3e5ad598d8960ae">FastUInt128</a> &amp;v) noexcept</td></tr>
 <tr class="memitem:a1c3d4f65be2335aa2156f777bfe33154" id="r_a1c3d4f65be2335aa2156f777bfe33154"><td class="memItemLeft" align="right" valign="top">constexpr std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c3d4f65be2335aa2156f777bfe33154">addCarry64</a> (std::uint64_t a, std::uint64_t b, std::uint64_t &amp;carry) noexcept</td></tr>
 <tr class="memdesc:a1c3d4f65be2335aa2156f777bfe33154"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns a + b + carry modulo 2^64, and replaces carry with the carry-out (0 or 1)  <br /></td></tr>
 <tr class="memitem:a7fc59c8caf263e5cec996db9f596920d" id="r_a7fc59c8caf263e5cec996db9f596920d"><td class="memItemLeft" align="right" valign="top">constexpr std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fc59c8caf263e5cec996db9f596920d">subBorrow64</a> (std::uint64_t a, std::uint64_t b, std::uint64_t &amp;borrow) noexcept</td></tr>
@@ -908,6 +909,32 @@ template&lt;typename MeshType&gt; </div>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a0984a4d471ee69b7e8c17371c0c898d0" name="a0984a4d471ee69b7e8c17371c0c898d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0984a4d471ee69b7e8c17371c0c898d0">&#9670;&#160;</a></span>highWord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::uint64_t MR::detail::highWord </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="namespaceMR.html#a906daf2182f2898fb3e5ad598d8960ae">FastUInt128</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>v</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>the higher 64 bits of the value: std::_Unsigned128 gives them directly, since its shift by 64 leaves a variable shift instruction in the loops that MSVC unrolls, on the very chain of their carries </p>
 
 </div>
 </div>

@@ -221,17 +221,17 @@ var NAVTREEINDEX =
 "group__VisualObjectGroup.html#ga03255e831f4895337e7cf27d64e51269",
 "namespaceMR_1_1FillingSurface_1_1TPMS.html#aa0042e4e52a341abae2d86e3f384c63fa9e3f153bc66d4e5028f2843a44894038",
 "namespaceMR_1_1PythonViewer.html#ac231350b1d6643cf11fb17eebf68a50a",
-"namespaceMR_1_1detail.html#a990b41fced17c618bc99356949941d38",
+"namespaceMR_1_1detail.html#a988aa7d17de48b4cacb5729c7804b6b4",
 "structMR_1_1BooleanParameters.html#aa7d29b950e89579308197da903b43d92",
-"structMR_1_1DenoiseWithCreasesSettings.html",
+"structMR_1_1DenoiseViaNormalsSettings.html",
 "structMR_1_1Heap_1_1Element.html",
 "structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#a9e3d5ac123e9d4946e2528d2e39fc91b",
 "structMR_1_1Mcp_1_1Schema_1_1Base.html",
-"structMR_1_1MeshPointAndDistance.html",
-"structMR_1_1PointsLoad_1_1NamedCloud.html#a77bdcb1f510b0515f87b17324c8d67aa",
+"structMR_1_1MeshPoint.html",
+"structMR_1_1PointsLoad_1_1NamedCloud.html#a70e3d0a1a91b137c484075351c1bda3e",
 "structMR_1_1RenderWrapObject_1_1detail_1_1SubobjectStorage.html",
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a6f5bf92c6fb3063c2d70ea917ba4a458",
-"structMR_1_1VectorTraits_3_01Vector2_3_01T_01_4_01_4.html"
+"structMR_1_1VectorTraits_3_01ImVec4_01_4.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';
