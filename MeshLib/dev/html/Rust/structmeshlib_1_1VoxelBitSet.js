@@ -16,6 +16,7 @@ var structmeshlib_1_1VoxelBitSet =
     [ "clear", "structmeshlib_1_1VoxelBitSet.html#acf9e3e7e3eba79d0e3699bae045d9e11", null ],
     [ "count", "structmeshlib_1_1VoxelBitSet.html#a8c85c41b95b4837be774492bc4228b24", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1VoxelBitSet.html#a597e2287e9d8060ca5301e89c6808e65", null ],
+    [ "count_in_range", "structmeshlib_1_1VoxelBitSet.html#a57caafafe97fbd1278ca18ea172cc4b4", null ],
     [ "empty", "structmeshlib_1_1VoxelBitSet.html#a10a51e25668e45ab92277c470ba7d315", null ],
     [ "end_id", "structmeshlib_1_1VoxelBitSet.html#aa5eafe782d509da55eb915cade5ae4fc", null ],
     [ "find_first", "structmeshlib_1_1VoxelBitSet.html#a5b909ce9a0060a97d073931911d6d59f", null ],

@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a4111016874fc3f86f6ec66044068b306"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1EdgeBitSet.html#ac0f46fc942c3011a15c73f12cf354d9b" title="Constructs an empty (default-constructed) instance.">MR.EdgeBitSet.EdgeBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:a791aa1b6ac4940b330ef065147d7d453" id="r_a791aa1b6ac4940b330ef065147d7d453"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a791aa1b6ac4940b330ef065147d7d453">test</a> (<a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> n)</td></tr>
 <tr class="memdesc:a791aa1b6ac4940b330ef065147d7d453"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a791aa1b6ac4940b330ef065147d7d453" title="Generated from method MR.EdgeBitSet.test.">MR.EdgeBitSet.test</a></span>.  <br /></td></tr>
+<tr class="memitem:a6e76308b6a1f74db7b97ddfed2d9fb1b" id="r_a6e76308b6a1f74db7b97ddfed2d9fb1b"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e76308b6a1f74db7b97ddfed2d9fb1b">countInRange</a> (<a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> n, nuint len)</td></tr>
+<tr class="memdesc:a6e76308b6a1f74db7b97ddfed2d9fb1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a6e76308b6a1f74db7b97ddfed2d9fb1b" title="Generated from method MR.EdgeBitSet.countInRange.">MR.EdgeBitSet.countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:ae2e5374e10423eb785f59c876652b0ac" id="r_ae2e5374e10423eb785f59c876652b0ac"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2e5374e10423eb785f59c876652b0ac">findFirst</a> ()</td></tr>
 <tr class="memdesc:ae2e5374e10423eb785f59c876652b0ac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::EdgeBitSet::find_first</span>.  <br /></td></tr>
 <tr class="memitem:a3ba9629639d181ff82e64c6570dbda92" id="r_a3ba9629639d181ff82e64c6570dbda92"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ba9629639d181ff82e64c6570dbda92">findNext</a> (<a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> pos)</td></tr>
@@ -677,6 +679,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#a0aded52ad3b96ea779f22b576abcdce6" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.EdgeBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a6e76308b6a1f74db7b97ddfed2d9fb1b" name="a6e76308b6a1f74db7b97ddfed2d9fb1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e76308b6a1f74db7b97ddfed2d9fb1b">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_EdgeBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a6e76308b6a1f74db7b97ddfed2d9fb1b" title="Generated from method MR.EdgeBitSet.countInRange.">MR.EdgeBitSet.countInRange</a></span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,14 @@
 var NAVTREEINDEX72 =
 {
+"classSharpenMarchingCubesMeshSettings.html#a71a3efc72660b8d2ec90e98b824c9aa7":[9,4,1,0,829,7],
+"classSharpenMarchingCubesMeshSettings.html#a7659ed398e332b75d54d87cfc8c15719":[9,4,1,0,829,2],
+"classSharpenMarchingCubesMeshSettings.html#a8bb9efdacec3e5e24b8ab21929293498":[9,4,1,0,829,3],
+"classSharpenMarchingCubesMeshSettings.html#a9a06181c8bead5d0b48e101699eeacec":[9,4,1,0,829,5],
+"classSharpenMarchingCubesMeshSettings.html#a9acf3cd4518559f5972fdad91e977aa5":[9,4,1,0,829,14],
+"classSharpenMarchingCubesMeshSettings.html#abb8482adb8fa634c6b566123e45d1369":[9,4,1,0,829,0],
+"classSharpenMarchingCubesMeshSettings.html#abd7a522757321ecd74285a3fad6963c3":[9,4,1,0,829,8],
+"classSharpenMarchingCubesMeshSettings.html#ac6fe2f0e3a791af0f597b671321fd6bc":[9,4,1,0,829,13],
+"classSharpenMarchingCubesMeshSettings.html#af70ef8a07852959e234fdf78da16900d":[9,4,1,0,829,10],
 "classShellVertexInfo.html":[9,4,1,0,831],
 "classShellVertexInfo.html#a360460ccdef3301a72d5c10ab946d4e0":[9,4,1,0,831,2],
 "classShellVertexInfo.html#a4c5a5ed29f4f1e98bd769cd337f6154d":[9,4,1,0,831,6],
@@ -240,14 +249,5 @@ var NAVTREEINDEX72 =
 "classSphere2d.html#abd997b3e4a584b36a73ef374dce6d414":[9,4,1,0,851,2],
 "classSphere2d.html#ac42b6705486b06f5c9c8e6f41a868263":[9,4,1,0,851,4],
 "classSphere2d.html#af93a5f4fbd124be89e1517f56900bcc0":[9,4,1,0,851,6],
-"classSphere2f.html":[9,4,1,0,852],
-"classSphere2f.html#a23c54cdce9b3a5a2031c575c1216726b":[9,4,1,0,852,7],
-"classSphere2f.html#a3071c2e9a5b87fd4bb9a6e42b37a6724":[9,4,1,0,852,3],
-"classSphere2f.html#a53d88ba78dc77464fc64ca4c99042a74":[9,4,1,0,852,4],
-"classSphere2f.html#a674bd436f93d3cb657cd2f5ac3c3092c":[9,4,1,0,852,8],
-"classSphere2f.html#a6d4a0fcbf034e420e7f6fccb40c60eca":[9,4,1,0,852,5],
-"classSphere2f.html#a73119ecb0ed1be52b237a9b7ecc03b11":[9,4,1,0,852,0],
-"classSphere2f.html#a7ddb434cfa7ad2bb43e5078f21dbb3ee":[9,4,1,0,852,1],
-"classSphere2f.html#a9444145d72f3b2310736418697983601":[9,4,1,0,852,6],
-"classSphere2f.html#ad07615a0d76473006e1b4a09b9dfc87e":[9,4,1,0,852,2]
+"classSphere2f.html":[9,4,1,0,852]
 };

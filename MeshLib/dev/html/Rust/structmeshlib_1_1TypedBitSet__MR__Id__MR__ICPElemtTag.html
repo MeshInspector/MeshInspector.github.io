@@ -168,6 +168,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a63f1e15043e12c608dab888de82cb7d7" id="r_a63f1e15043e12c608dab888de82cb7d7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63f1e15043e12c608dab888de82cb7d7">flip_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html">meshlib::TypedBitSet_MR_Id_MR_ICPElemtTag</a></td></tr>
 <tr class="memitem:a28550e178a73f80846511ba38744e5d8" id="r_a28550e178a73f80846511ba38744e5d8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28550e178a73f80846511ba38744e5d8">test</a> (n:&amp;<a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a>) const -&gt; bool</td></tr>
 <tr class="memitem:a8c5b5a5c392289ab59881401be66dc8c" id="r_a8c5b5a5c392289ab59881401be66dc8c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c5b5a5c392289ab59881401be66dc8c">test_set</a> (n:&amp;<a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a>, val:Option&lt; bool &gt;) -&gt; bool</td></tr>
+<tr class="memitem:aff7dbeea806ea8f4f7b8d5dcb44c28fb" id="r_aff7dbeea806ea8f4f7b8d5dcb44c28fb"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff7dbeea806ea8f4f7b8d5dcb44c28fb">count_in_range</a> (n:&amp;<a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a>, len:usize) const -&gt; usize</td></tr>
 <tr class="memitem:a35ce6d33ed521bb64de93e35061c7007" id="r_a35ce6d33ed521bb64de93e35061c7007"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35ce6d33ed521bb64de93e35061c7007">find_first</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a> &gt;</td></tr>
 <tr class="memitem:acf5729c780ccb721e08a91567ac2cd36" id="r_acf5729c780ccb721e08a91567ac2cd36"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf5729c780ccb721e08a91567ac2cd36">find_next</a> (pos:&amp;<a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a>) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a> &gt;</td></tr>
 <tr class="memitem:a7829413d676782d200ef8bce67e5ff55" id="r_a7829413d676782d200ef8bce67e5ff55"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7829413d676782d200ef8bce67e5ff55">find_last</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a> &gt;</td></tr>
@@ -726,6 +727,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::TypedBitSet&lt;MR::Id&lt;MR::ICPElemtTag&gt;&gt;::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_TypedBitSet_MR_Id_MR_ICPElemtTag_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="aff7dbeea806ea8f4f7b8d5dcb44c28fb" name="aff7dbeea806ea8f4f7b8d5dcb44c28fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff7dbeea806ea8f4f7b8d5dcb44c28fb">&#9670;&#160;</a></span>count_in_range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::TypedBitSet_MR_Id_MR_ICPElemtTag::count_in_range </td>
+          <td>(</td>
+          <td class="paramtype">n:&amp;<a class="el" href="structmeshlib_1_1Id__MR__ICPElemtTag.html">meshlib::Id_MR_ICPElemtTag</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">len:usize</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const -&gt;  usize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TypedBitSet&lt;MR::Id&lt;MR::ICPElemtTag&gt;&gt;::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_TypedBitSet_MR_Id_MR_ICPElemtTag_countInRange()</span>. </p>
 
 </div>
 </div>

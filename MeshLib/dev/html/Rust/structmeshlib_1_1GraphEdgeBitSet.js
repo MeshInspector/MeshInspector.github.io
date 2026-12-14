@@ -16,6 +16,7 @@ var structmeshlib_1_1GraphEdgeBitSet =
     [ "clear", "structmeshlib_1_1GraphEdgeBitSet.html#a45d586c6238d398a0fa5ce7801eea939", null ],
     [ "count", "structmeshlib_1_1GraphEdgeBitSet.html#a39383b8f31124f5d67c4e80dea33388e", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1GraphEdgeBitSet.html#a7d18314b030487e7a686c17cfc26630e", null ],
+    [ "count_in_range", "structmeshlib_1_1GraphEdgeBitSet.html#a55d4584e545280b90107ec4553786ba7", null ],
     [ "empty", "structmeshlib_1_1GraphEdgeBitSet.html#ac44a85fdb6fe9b6908f71601b4f51112", null ],
     [ "end_id", "structmeshlib_1_1GraphEdgeBitSet.html#a49d78cd0e63e42bb424cffbc9cea3a38", null ],
     [ "find_first", "structmeshlib_1_1GraphEdgeBitSet.html#ab294a7da6971edf3c081164fd2a03158", null ],

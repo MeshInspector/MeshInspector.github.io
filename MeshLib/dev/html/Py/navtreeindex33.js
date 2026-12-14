@@ -1,5 +1,11 @@
 var NAVTREEINDEX33 =
 {
+"classmrmeshpy_1_1ConstFeatureObject.html#a00d852086f4ce0c1047de249bf78478c":[9,1,1,0,1,808,13],
+"classmrmeshpy_1_1ConstFeatureObject.html#a0182ffc602ca14f9133c786b0d384be1":[9,1,0,0,2,808,20],
+"classmrmeshpy_1_1ConstFeatureObject.html#a0182ffc602ca14f9133c786b0d384be1":[9,1,1,0,1,808,20],
+"classmrmeshpy_1_1ConstFeatureObject.html#a0580537aa02525b8efb8c8f1b720d60c":[9,1,0,0,2,808,21],
+"classmrmeshpy_1_1ConstFeatureObject.html#a0580537aa02525b8efb8c8f1b720d60c":[9,1,1,0,1,808,21],
+"classmrmeshpy_1_1ConstFeatureObject.html#a15f20a7cb32b49ed2825700e10bf95e5":[9,1,0,0,2,808,14],
 "classmrmeshpy_1_1ConstFeatureObject.html#a15f20a7cb32b49ed2825700e10bf95e5":[9,1,1,0,1,808,14],
 "classmrmeshpy_1_1ConstFeatureObject.html#a22e3ff3bbdb2a4420827ec6815b273ba":[9,1,0,0,2,808,6],
 "classmrmeshpy_1_1ConstFeatureObject.html#a22e3ff3bbdb2a4420827ec6815b273ba":[9,1,1,0,1,808,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX33 =
 "classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af116feafbfc4a58f5e4f7fb956d34784":[9,1,1,0,1,823,0],
 "classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af16789df5c0b4f54412d901a8ef9c037":[9,1,0,0,2,823,3],
 "classmrmeshpy_1_1ConstFindProjectionOnPointsSettings.html#af16789df5c0b4f54412d901a8ef9c037":[9,1,1,0,1,823,3],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html":[9,1,0,0,2,824],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html":[9,1,1,0,1,824],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html#a2083bcd0ada39f6324662e288081345f":[9,1,0,0,2,824,3],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html#a2083bcd0ada39f6324662e288081345f":[9,1,1,0,1,824,3],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html#a87715619b43e51c840fab8a810ea36b5":[9,1,0,0,2,824,2],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html#a87715619b43e51c840fab8a810ea36b5":[9,1,1,0,1,824,2],
-"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html#a91ad4eab93b9dbd2edb91f8220c3e951":[9,1,0,0,2,824,0]
+"classmrmeshpy_1_1ConstFitBSplineSurfaceToMeshSettings.html":[9,1,0,0,2,824]
 };

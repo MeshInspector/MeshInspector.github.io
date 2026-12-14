@@ -16,6 +16,7 @@ var classMR_1_1Const__EdgeBitSet =
     [ "capacity", "classMR_1_1Const__EdgeBitSet.html#a0331703835552523d66d14b656a844bc", null ],
     [ "count", "classMR_1_1Const__EdgeBitSet.html#a8624549464d5be1979c47bf2f0b6cb84", null ],
     [ "countBitsAndBlocks", "classMR_1_1Const__EdgeBitSet.html#a0aded52ad3b96ea779f22b576abcdce6", null ],
+    [ "countInRange", "classMR_1_1Const__EdgeBitSet.html#a6e76308b6a1f74db7b97ddfed2d9fb1b", null ],
     [ "Dispose", "classMR_1_1Const__EdgeBitSet.html#a3a1afbf366be763e118c65a83b460a85", null ],
     [ "Dispose", "classMR_1_1Const__EdgeBitSet.html#a34a73afe941c35fc42015f292657d6c0", null ],
     [ "empty", "classMR_1_1Const__EdgeBitSet.html#ad6c733bd556923fd5b7ca57ed73c8f71", null ],

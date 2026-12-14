@@ -1,5 +1,6 @@
 var NAVTREEINDEX10 =
 {
+"classMR_1_1MeshOrPointsObject.html":[9,0,0,19,393],
 "classMR_1_1MeshSave_1_1BinaryStlSaver.html":[9,0,0,2,13,0],
 "classMR_1_1MeshSave_1_1BinaryStlSaver.html#a19ffef9e176e926a358e0913adc6949d":[9,0,0,2,13,0,2],
 "classMR_1_1MeshSave_1_1BinaryStlSaver.html#a20ed9bc2a6d528a67539a8c8e6b539cc":[9,0,0,2,13,0,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX10 =
 "classMR_1_1PointAccumulator.html#afbfb79b9d6992c61be84d923573de937":[9,0,0,0,1,0,10],
 "classMR_1_1PointMeasurementObject.html":[9,0,0,19,481],
 "classMR_1_1PointObject.html":[9,0,0,11,0,5],
-"classMR_1_1PointObject.html":[9,0,0,19,482],
-"classMR_1_1PointToPlaneAligningTransform.html":[9,0,0,0,8,1]
+"classMR_1_1PointObject.html":[9,0,0,19,482]
 };

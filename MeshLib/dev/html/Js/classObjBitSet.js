@@ -22,6 +22,7 @@ var classObjBitSet =
     [ "clear", "classObjBitSet.html#aeab610c1d4695a2a79a08877940c68b8", null ],
     [ "count", "classObjBitSet.html#a608f0f4e4244afa641b8dd252a8af8c3", null ],
     [ "countBitsAndBlocks", "classObjBitSet.html#af2419be5213d945c80930ef647d71c5f", null ],
+    [ "countInRange", "classObjBitSet.html#a9fc79057e6ed5b31da3c420a6dc4d5f8", null ],
     [ "empty", "classObjBitSet.html#a78ca4ab89286f0b7e579fdb26cb50250", null ],
     [ "endId", "classObjBitSet.html#a6e70e697956d57cca01665a7ab05eec2", null ],
     [ "find_first", "classObjBitSet.html#a08cf49afcb0cfb36b2c98357f7ae8368", null ],

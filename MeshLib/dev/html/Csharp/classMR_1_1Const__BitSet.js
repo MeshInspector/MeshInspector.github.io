@@ -15,6 +15,7 @@ var classMR_1_1Const__BitSet =
     [ "capacity", "classMR_1_1Const__BitSet.html#ae4f365ad6d739b9ae0a27195314b0182", null ],
     [ "count", "classMR_1_1Const__BitSet.html#acf70e770c48fc532a2701a1dceb4b371", null ],
     [ "countBitsAndBlocks", "classMR_1_1Const__BitSet.html#afb10f9dc1a309b56242cc9331f45d566", null ],
+    [ "countInRange", "classMR_1_1Const__BitSet.html#ab57b55d6a82918f195e51d186413c38e", null ],
     [ "Dispose", "classMR_1_1Const__BitSet.html#a593bc6d52bce5fe191af2677e0915780", null ],
     [ "Dispose", "classMR_1_1Const__BitSet.html#aa170da6bd65109ad26e089609cc48508", null ],
     [ "empty", "classMR_1_1Const__BitSet.html#afa150d5275b7fb203c67227c3fc2f26f", null ],

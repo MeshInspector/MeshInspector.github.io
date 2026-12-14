@@ -20,6 +20,7 @@ var classMR_1_1BitSet =
     [ "clear", "classMR_1_1BitSet.html#a911e2daac2bf0277dfa9759afa552795", null ],
     [ "count", "classMR_1_1BitSet.html#afc187206a3427ae8c94638dd893f922a", null ],
     [ "countBitsAndBlocks", "classMR_1_1BitSet.html#a59ea8e43bbe9292d964b5674ce3c891c", null ],
+    [ "countInRange", "classMR_1_1BitSet.html#ab1a58dd9a375a0ae6a077b3e0f7b5abe", null ],
     [ "empty", "classMR_1_1BitSet.html#a68591813e27420d51ac2dbe237e85d36", null ],
     [ "endId", "classMR_1_1BitSet.html#a1f947bfd0ac71d4db95bbf1402d27ddf", null ],
     [ "find_first", "classMR_1_1BitSet.html#ac8e1e2ea2d5a77114c44b2d32f3e9e8b", null ],

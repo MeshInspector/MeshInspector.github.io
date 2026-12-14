@@ -1,5 +1,7 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DetectTunnelSettings.html#a1179dac4ffbe7c13245c98e8833a6178":[9,0,0,15,4,0,0],
+"structMR_1_1DetectTunnelSettings.html#a2529d1b4547bb2eed9bb781f0c131829":[9,0,0,15,4,0,5],
 "structMR_1_1DetectTunnelSettings.html#a27a0181891bd9064803eb7608e3f0e10":[9,0,0,15,4,0,3],
 "structMR_1_1DetectTunnelSettings.html#a4cf5671891104927d0393e7dd378f34b":[9,0,0,15,4,0,1],
 "structMR_1_1DetectTunnelSettings.html#a8d6b7fc11355d114ed558fb05291e839":[9,0,0,15,4,0,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1Heap_1_1Element.html":[9,0,0,19,385,0],
 "structMR_1_1Heap_1_1Element.html#a7bd4aa28de0c5142c7149308ec9da563":[9,0,0,3,7,0,1],
 "structMR_1_1Heap_1_1Element.html#a7bd4aa28de0c5142c7149308ec9da563":[9,0,0,19,385,0,1],
-"structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,3,7,0,0],
-"structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,19,385,0,0],
-"structMR_1_1HexPalette.html":[9,0,0,19,300]
+"structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,3,7,0,0]
 };

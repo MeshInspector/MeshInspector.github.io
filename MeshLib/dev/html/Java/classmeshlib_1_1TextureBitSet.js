@@ -20,6 +20,7 @@ var classmeshlib_1_1TextureBitSet =
     [ "clear", "classmeshlib_1_1TextureBitSet.html#a05e4b6bc7aec43d33d742f4e40719952", null ],
     [ "count", "classmeshlib_1_1TextureBitSet.html#ad71d01178cf70ef836a01a629064ea89", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1TextureBitSet.html#a7bc1cc8e1fd6425ac96a1cd9e7ffc461", null ],
+    [ "countInRange", "classmeshlib_1_1TextureBitSet.html#a6b6c23c806f6948249d3b8b3fde86804", null ],
     [ "empty", "classmeshlib_1_1TextureBitSet.html#a74bd7281bdfed106e76935744e6cbb2f", null ],
     [ "endId", "classmeshlib_1_1TextureBitSet.html#a2a5bb1db21a8cf4595b841f758354ea5", null ],
     [ "find_first", "classmeshlib_1_1TextureBitSet.html#a3689f26e83c5c29f242436b4e38a5995", null ],

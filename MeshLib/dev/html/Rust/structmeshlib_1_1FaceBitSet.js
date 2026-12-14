@@ -16,6 +16,7 @@ var structmeshlib_1_1FaceBitSet =
     [ "clear", "structmeshlib_1_1FaceBitSet.html#ad9d899e8a4955dc35e9f18404247438a", null ],
     [ "count", "structmeshlib_1_1FaceBitSet.html#a357778cf791653182ca3f03977affc47", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1FaceBitSet.html#af49ba1f04690d94390c97d3f7c54523e", null ],
+    [ "count_in_range", "structmeshlib_1_1FaceBitSet.html#aedf3bd51cf1ed2a1f1c069a1f5b665d2", null ],
     [ "empty", "structmeshlib_1_1FaceBitSet.html#a0a1d6bb0ab9ad13a1d6ddb02266df76c", null ],
     [ "end_id", "structmeshlib_1_1FaceBitSet.html#acf583fb31f0cd53222558021f4db0629", null ],
     [ "find_first", "structmeshlib_1_1FaceBitSet.html#a83be82497f6750844c6ef333aa849918", null ],

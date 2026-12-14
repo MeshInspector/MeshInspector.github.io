@@ -20,6 +20,7 @@ var classmeshlib_1_1FaceBitSet =
     [ "clear", "classmeshlib_1_1FaceBitSet.html#a6aad5985c2dd4c5b1bb44d1cc1b7eb91", null ],
     [ "count", "classmeshlib_1_1FaceBitSet.html#a03d134eda035e69049744521e302aa55", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1FaceBitSet.html#a38a892b24e282b2ef1f8249bf2960b00", null ],
+    [ "countInRange", "classmeshlib_1_1FaceBitSet.html#a34ead78d0a0be1f464496017d0ba536b", null ],
     [ "empty", "classmeshlib_1_1FaceBitSet.html#aa510226433296f8597d6884676a49111", null ],
     [ "endId", "classmeshlib_1_1FaceBitSet.html#aaf34a011002a6978235e28f353d37a2d", null ],
     [ "find_first", "classmeshlib_1_1FaceBitSet.html#a6022c269bcde928993d7041d77974ebe", null ],

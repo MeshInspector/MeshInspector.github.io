@@ -22,6 +22,7 @@ var classGraphEdgeBitSet =
     [ "clear", "classGraphEdgeBitSet.html#a4e3b61c98e41328c2612b09c6ae67ff9", null ],
     [ "count", "classGraphEdgeBitSet.html#ab9f994334373f63409fd53ef7407c95c", null ],
     [ "countBitsAndBlocks", "classGraphEdgeBitSet.html#aa8e4b823563b1cdf2f6f555e5171f499", null ],
+    [ "countInRange", "classGraphEdgeBitSet.html#ae2f829eb771cba337390272626d2fa95", null ],
     [ "empty", "classGraphEdgeBitSet.html#a188eef7e63854e3cf81c6906bfc44d45", null ],
     [ "endId", "classGraphEdgeBitSet.html#a6bc09f864dc8832711eb819043b02fcb", null ],
     [ "find_first", "classGraphEdgeBitSet.html#a244274651e6f93772beb8bec394221b3", null ],

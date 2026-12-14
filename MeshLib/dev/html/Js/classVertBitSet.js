@@ -22,6 +22,7 @@ var classVertBitSet =
     [ "clear", "classVertBitSet.html#a0bf0c3d7501d2d7fe17e82f42798ec64", null ],
     [ "count", "classVertBitSet.html#a41d1d5a2f4949e7310c7a3b88c6de161", null ],
     [ "countBitsAndBlocks", "classVertBitSet.html#a498e7884450ac06be3b927d63a05a00e", null ],
+    [ "countInRange", "classVertBitSet.html#ad060e6e40fba8b8afc7a86a96cbcbbd8", null ],
     [ "empty", "classVertBitSet.html#a6e11a766f56c5e607d5738b1900df6bc", null ],
     [ "endId", "classVertBitSet.html#a4ddaa0162846fc15c1e5ac5df4498d37", null ],
     [ "find_first", "classVertBitSet.html#aacbc2147016d73116d9cd2664fd4ad05", null ],

@@ -1,5 +1,14 @@
 var NAVTREEINDEX86 =
 {
+"classMR_1_1Const__StitchHolesNicelySettings.html#afc168262c601de475ce8ed687a2d3713":[9,3,0,0,0,908,5],
+"classMR_1_1Const__StitchHolesParams.html":[9,3,0,0,0,909],
+"classMR_1_1Const__StitchHolesParams.html#a0374bc6d31d0dca45350b65de930af3c":[9,3,0,0,0,909,1],
+"classMR_1_1Const__StitchHolesParams.html#a12998ee912b7f907a79da986d54beb2e":[9,3,0,0,0,909,7],
+"classMR_1_1Const__StitchHolesParams.html#a38b751689babfffe2176231306c94c86":[9,3,0,0,0,909,8],
+"classMR_1_1Const__StitchHolesParams.html#a6ec3d8a02ffb2f5860c89b089557bd94":[9,3,0,0,0,909,4],
+"classMR_1_1Const__StitchHolesParams.html#a7dc64fec0781683ddd8d5d3719670fb6":[9,3,0,0,0,909,9],
+"classMR_1_1Const__StitchHolesParams.html#a870ccc4389d5f39894a1268a0cfccbc5":[9,3,0,0,0,909,2],
+"classMR_1_1Const__StitchHolesParams.html#a893f6474fd1c13bbb12c82886cda8950":[9,3,0,0,0,909,3],
 "classMR_1_1Const__StitchHolesParams.html#a994aa68d5db97d21d51a79b64e725a30":[9,3,0,0,0,909,0],
 "classMR_1_1Const__StitchHolesParams.html#a9baf2beb151c6e8e307b9122e54349f0":[9,3,0,0,0,909,5],
 "classMR_1_1Const__StitchHolesParams.html#aa88d549c61e76cbc64cfa50d7e01174e":[9,3,0,0,0,909,6],
@@ -240,14 +249,5 @@ var NAVTREEINDEX86 =
 "classMR_1_1Const__SymMatrix3d.html#a5489d5484a9ba2b434d7d06e9e3b067e":[9,3,0,0,0,921,13],
 "classMR_1_1Const__SymMatrix3d.html#a69fed4a44b6c368f520b74b83c975277":[9,3,0,0,0,921,14],
 "classMR_1_1Const__SymMatrix3d.html#a6f375b3c0baae646f23cb93b5421a582":[9,3,0,0,0,921,17],
-"classMR_1_1Const__SymMatrix3d.html#a6fbaa57213016843ac6147066104bfb1":[9,3,0,0,0,921,4],
-"classMR_1_1Const__SymMatrix3d.html#a7b8998b7a8942e85544ac3fcc1766aae":[9,3,0,0,0,921,21],
-"classMR_1_1Const__SymMatrix3d.html#a7ebd6082bd38ad1df29a45f1b7b7bd06":[9,3,0,0,0,921,18],
-"classMR_1_1Const__SymMatrix3d.html#a865d49f28ace4cfedcf3e602e768d551":[9,3,0,0,0,921,6],
-"classMR_1_1Const__SymMatrix3d.html#a8676117ea0747adf5f53d02a17f476a8":[9,3,0,0,0,921,0],
-"classMR_1_1Const__SymMatrix3d.html#a873b8489401fcbd488d4ffc432ad6fbd":[9,3,0,0,0,921,19],
-"classMR_1_1Const__SymMatrix3d.html#a89c355c1500e84f2bafda5b6f842a477":[9,3,0,0,0,921,15],
-"classMR_1_1Const__SymMatrix3d.html#a8f8ab594c9a6a1bcb179abf0db43182a":[9,3,0,0,0,921,1],
-"classMR_1_1Const__SymMatrix3d.html#ab2a983c04eb7cdcc35d1eb8b2dd168fa":[9,3,0,0,0,921,2],
-"classMR_1_1Const__SymMatrix3d.html#ab9ee6b283b53fd28364b8e146a495452":[9,3,0,0,0,921,11]
+"classMR_1_1Const__SymMatrix3d.html#a6fbaa57213016843ac6147066104bfb1":[9,3,0,0,0,921,4]
 };

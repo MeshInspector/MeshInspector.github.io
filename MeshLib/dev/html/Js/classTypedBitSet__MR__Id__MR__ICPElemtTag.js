@@ -22,6 +22,7 @@ var classTypedBitSet__MR__Id__MR__ICPElemtTag =
     [ "clear", "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a7cde64ea2d8fa0d838b70d44191585e0", null ],
     [ "count", "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#ac217e6afafdbe802384317c2b34ecfa4", null ],
     [ "countBitsAndBlocks", "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a7561453111e26e7cebc276e4a9303af0", null ],
+    [ "countInRange", "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a02bae22d967a052c215dad8c7985d5ea", null ],
     [ "empty", "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#ad656651ce536b3038f30c726f753a50f", null ],
     [ "endId", "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#ac2474d9f803b811426c6e9d9b1f8bd98", null ],
     [ "find_first", "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#aeec0400be32280b5391ad71358459d74", null ],

@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:afc2f267dd2de638ec7c8468defd1142d" id="r_afc2f267dd2de638ec7c8468defd1142d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionBitSet.html">RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc2f267dd2de638ec7c8468defd1142d">flip_0</a> ()</td></tr>
 <tr class="memitem:ac8507e05143942c31e6b2fcbad827d64" id="r_ac8507e05143942c31e6b2fcbad827d64"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8507e05143942c31e6b2fcbad827d64">test</a> (<a class="el" href="classRegionId.html">RegionId</a> n)</td></tr>
 <tr class="memitem:a7dae276695726d98bf47d95fdf859133" id="r_a7dae276695726d98bf47d95fdf859133"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7dae276695726d98bf47d95fdf859133">test_set</a> (<a class="el" href="classRegionId.html">RegionId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:ab916663acc7a3040a9652aeac7ec5c2b" id="r_ab916663acc7a3040a9652aeac7ec5c2b"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab916663acc7a3040a9652aeac7ec5c2b">countInRange</a> (<a class="el" href="classRegionId.html">RegionId</a> n, number len)</td></tr>
 <tr class="memitem:a0c79d551fcf0d692fffd19c77c331baf" id="r_a0c79d551fcf0d692fffd19c77c331baf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionId.html">RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c79d551fcf0d692fffd19c77c331baf">find_first</a> ()</td></tr>
 <tr class="memitem:ad623724a09bda989efdfd80832292bd9" id="r_ad623724a09bda989efdfd80832292bd9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionId.html">RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad623724a09bda989efdfd80832292bd9">find_next</a> (<a class="el" href="classRegionId.html">RegionId</a> pos)</td></tr>
 <tr class="memitem:a1ee1e30fb633dd57023d153a23b3b2b3" id="r_a1ee1e30fb633dd57023d153a23b3b2b3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classRegionId.html">RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1ee1e30fb633dd57023d153a23b3b2b3">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::RegionBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_RegionBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="ab916663acc7a3040a9652aeac7ec5c2b" name="ab916663acc7a3040a9652aeac7ec5c2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab916663acc7a3040a9652aeac7ec5c2b">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number RegionBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classRegionId.html">RegionId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::RegionBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_RegionBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

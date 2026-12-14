@@ -1,5 +1,14 @@
 var NAVTREEINDEX85 =
 {
+"classMR_1_1Const__SortIntersectionsData.html#a1a0fab7e3578e8d3812684694395eeb7":[9,3,0,0,0,898,2],
+"classMR_1_1Const__SortIntersectionsData.html#a1baf18025a0fb5b91283d10f04b83c79":[9,3,0,0,0,898,8],
+"classMR_1_1Const__SortIntersectionsData.html#a52f49a7ddea40bb9769068cef5feb839":[9,3,0,0,0,898,6],
+"classMR_1_1Const__SortIntersectionsData.html#a5a7dedb049af20c48a05943fec0ee6d0":[9,3,0,0,0,898,10],
+"classMR_1_1Const__SortIntersectionsData.html#a5fe3060ba19c6b332601a4004af33495":[9,3,0,0,0,898,7],
+"classMR_1_1Const__SortIntersectionsData.html#a83b2dd20c32fc6819dc22742df2017d8":[9,3,0,0,0,898,12],
+"classMR_1_1Const__SortIntersectionsData.html#aa429fa88fcbd828ee8ed10799fdf849d":[9,3,0,0,0,898,9],
+"classMR_1_1Const__SortIntersectionsData.html#aa570b587b723abedd8b6fd0b82699a69":[9,3,0,0,0,898,13],
+"classMR_1_1Const__SortIntersectionsData.html#aa8614aa7b7d75a1bdad0bfcf8dc8a91d":[9,3,0,0,0,898,11],
 "classMR_1_1Const__SortIntersectionsData.html#aaa9a0740fd51729cc3031c048932d0aa":[9,3,0,0,0,898,4],
 "classMR_1_1Const__SortIntersectionsData.html#abbd4d6d3b8944538e8d1f2e9046270de":[9,3,0,0,0,898,5],
 "classMR_1_1Const__SortIntersectionsData.html#aea49ed5327bbb6b03569b27177938bf0":[9,3,0,0,0,898,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX85 =
 "classMR_1_1Const__StitchHolesNicelySettings.html#a9baba5ef8d2da22c22f39931cf389fb7":[9,3,0,0,0,908,3],
 "classMR_1_1Const__StitchHolesNicelySettings.html#ab6067b366f255f43736a34e42c78332d":[9,3,0,0,0,908,14],
 "classMR_1_1Const__StitchHolesNicelySettings.html#ab92ca0c33eb699a4f93ab8e10036ca18":[9,3,0,0,0,908,6],
-"classMR_1_1Const__StitchHolesNicelySettings.html#ae6e9e5b5afb26e09f4e4cfd01a558686":[9,3,0,0,0,908,8],
-"classMR_1_1Const__StitchHolesNicelySettings.html#afc168262c601de475ce8ed687a2d3713":[9,3,0,0,0,908,5],
-"classMR_1_1Const__StitchHolesParams.html":[9,3,0,0,0,909],
-"classMR_1_1Const__StitchHolesParams.html#a0374bc6d31d0dca45350b65de930af3c":[9,3,0,0,0,909,1],
-"classMR_1_1Const__StitchHolesParams.html#a12998ee912b7f907a79da986d54beb2e":[9,3,0,0,0,909,7],
-"classMR_1_1Const__StitchHolesParams.html#a38b751689babfffe2176231306c94c86":[9,3,0,0,0,909,8],
-"classMR_1_1Const__StitchHolesParams.html#a6ec3d8a02ffb2f5860c89b089557bd94":[9,3,0,0,0,909,4],
-"classMR_1_1Const__StitchHolesParams.html#a7dc64fec0781683ddd8d5d3719670fb6":[9,3,0,0,0,909,9],
-"classMR_1_1Const__StitchHolesParams.html#a870ccc4389d5f39894a1268a0cfccbc5":[9,3,0,0,0,909,2],
-"classMR_1_1Const__StitchHolesParams.html#a893f6474fd1c13bbb12c82886cda8950":[9,3,0,0,0,909,3]
+"classMR_1_1Const__StitchHolesNicelySettings.html#ae6e9e5b5afb26e09f4e4cfd01a558686":[9,3,0,0,0,908,8]
 };

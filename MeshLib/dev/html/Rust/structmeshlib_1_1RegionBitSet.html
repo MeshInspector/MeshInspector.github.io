@@ -168,6 +168,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4942bb12d23cee518e2979002860bc4e" id="r_a4942bb12d23cee518e2979002860bc4e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4942bb12d23cee518e2979002860bc4e">flip_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1RegionBitSet.html">meshlib::RegionBitSet</a></td></tr>
 <tr class="memitem:a646cd4db65cd02935006ec041c979d28" id="r_a646cd4db65cd02935006ec041c979d28"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a646cd4db65cd02935006ec041c979d28">test</a> (n:meshlib::RegionId) const -&gt; bool</td></tr>
 <tr class="memitem:af080056d1709fbfede3620cc18665b2d" id="r_af080056d1709fbfede3620cc18665b2d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af080056d1709fbfede3620cc18665b2d">test_set</a> (n:meshlib::RegionId, val:Option&lt; bool &gt;) -&gt; bool</td></tr>
+<tr class="memitem:a57d714143341638691bab0b4f8703efd" id="r_a57d714143341638691bab0b4f8703efd"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57d714143341638691bab0b4f8703efd">count_in_range</a> (n:meshlib::RegionId, len:usize) const -&gt; usize</td></tr>
 <tr class="memitem:abf88da62ca88992f5bdfe4fb9c39f4fe" id="r_abf88da62ca88992f5bdfe4fb9c39f4fe"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf88da62ca88992f5bdfe4fb9c39f4fe">find_first</a> () const -&gt; <a class="el" href="structmeshlib_1_1RegionId.html">meshlib::RegionId</a></td></tr>
 <tr class="memitem:aba9539f00508f0cc3c260cae8f0f1232" id="r_aba9539f00508f0cc3c260cae8f0f1232"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba9539f00508f0cc3c260cae8f0f1232">find_next</a> (pos:meshlib::RegionId) const -&gt; <a class="el" href="structmeshlib_1_1RegionId.html">meshlib::RegionId</a></td></tr>
 <tr class="memitem:a7e37a498ddf147984d76cae4ea97cef8" id="r_a7e37a498ddf147984d76cae4ea97cef8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e37a498ddf147984d76cae4ea97cef8">find_last</a> () const -&gt; <a class="el" href="structmeshlib_1_1RegionId.html">meshlib::RegionId</a></td></tr>
@@ -726,6 +727,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::RegionBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_RegionBitSet_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="a57d714143341638691bab0b4f8703efd" name="a57d714143341638691bab0b4f8703efd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57d714143341638691bab0b4f8703efd">&#9670;&#160;</a></span>count_in_range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::RegionBitSet::count_in_range </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::RegionId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">len:usize</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const -&gt;  usize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::RegionBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_RegionBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

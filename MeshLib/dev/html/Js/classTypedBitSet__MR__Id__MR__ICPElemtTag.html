@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a363c25f94fdf954fa7f59539c78ba7fb" id="r_a363c25f94fdf954fa7f59539c78ba7fb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTypedBitSet__MR__Id__MR__ICPElemtTag.html">TypedBitSet_MR_Id_MR_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a363c25f94fdf954fa7f59539c78ba7fb">flip_0</a> ()</td></tr>
 <tr class="memitem:af1dc7bd940cf18102ae6aa6bdbdddafd" id="r_af1dc7bd940cf18102ae6aa6bdbdddafd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1dc7bd940cf18102ae6aa6bdbdddafd">test</a> (<a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a> n)</td></tr>
 <tr class="memitem:abc9974995c72ec8aad8b36b26f422b7a" id="r_abc9974995c72ec8aad8b36b26f422b7a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc9974995c72ec8aad8b36b26f422b7a">test_set</a> (<a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:a02bae22d967a052c215dad8c7985d5ea" id="r_a02bae22d967a052c215dad8c7985d5ea"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02bae22d967a052c215dad8c7985d5ea">countInRange</a> (<a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a> n, number len)</td></tr>
 <tr class="memitem:aeec0400be32280b5391ad71358459d74" id="r_aeec0400be32280b5391ad71358459d74"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeec0400be32280b5391ad71358459d74">find_first</a> ()</td></tr>
 <tr class="memitem:a2ce7c771d187b9a24ce992e9149f4ab0" id="r_a2ce7c771d187b9a24ce992e9149f4ab0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ce7c771d187b9a24ce992e9149f4ab0">find_next</a> (<a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a> pos)</td></tr>
 <tr class="memitem:ad10e2614ac3a7ab8883547f82223ce68" id="r_ad10e2614ac3a7ab8883547f82223ce68"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad10e2614ac3a7ab8883547f82223ce68">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::TypedBitSet&lt;MR::Id&lt;MR::ICPElemtTag&gt;&gt;::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_TypedBitSet_MR_Id_MR_ICPElemtTag_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a02bae22d967a052c215dad8c7985d5ea" name="a02bae22d967a052c215dad8c7985d5ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02bae22d967a052c215dad8c7985d5ea">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number TypedBitSet_MR_Id_MR_ICPElemtTag::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classId__MR__ICPElemtTag.html">Id_MR_ICPElemtTag</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TypedBitSet&lt;MR::Id&lt;MR::ICPElemtTag&gt;&gt;::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_TypedBitSet_MR_Id_MR_ICPElemtTag_countInRange()</span>. </p>
 
 </div>
 </div>

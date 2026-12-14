@@ -20,6 +20,7 @@ var classmeshlib_1_1PixelBitSet =
     [ "clear", "classmeshlib_1_1PixelBitSet.html#a656269dd662ceb44ea2b2b9b39c8ef47", null ],
     [ "count", "classmeshlib_1_1PixelBitSet.html#ad51b8b7979ad2e89067b8816d1d0e81e", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1PixelBitSet.html#a28917e38286bd3e25dae277e1e6d814a", null ],
+    [ "countInRange", "classmeshlib_1_1PixelBitSet.html#af2f72eab5398177d92b1bcecce5ed071", null ],
     [ "empty", "classmeshlib_1_1PixelBitSet.html#a3d30f12c3d444fa87be69917db30c4b3", null ],
     [ "endId", "classmeshlib_1_1PixelBitSet.html#a85be85debef4eefc741eea05c1bc262f", null ],
     [ "find_first", "classmeshlib_1_1PixelBitSet.html#a44723b45e83ba99879f5da9be4135f8b", null ],

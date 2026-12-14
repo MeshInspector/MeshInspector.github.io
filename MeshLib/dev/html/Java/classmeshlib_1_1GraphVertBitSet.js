@@ -20,6 +20,7 @@ var classmeshlib_1_1GraphVertBitSet =
     [ "clear", "classmeshlib_1_1GraphVertBitSet.html#acfc33c43f2f2c66abd4199653e8bbd01", null ],
     [ "count", "classmeshlib_1_1GraphVertBitSet.html#a2a7eb59ef5e1e8176c5f090f076a9dd5", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1GraphVertBitSet.html#a6cead3e444755a569f7194ccf449b8e1", null ],
+    [ "countInRange", "classmeshlib_1_1GraphVertBitSet.html#a3fdf89ad510ed820ecb724cb31ad4d6c", null ],
     [ "empty", "classmeshlib_1_1GraphVertBitSet.html#a15537128f7e7a4ad1741b2c64344178d", null ],
     [ "endId", "classmeshlib_1_1GraphVertBitSet.html#a17583ea7fa269bec28830f002a4a45db", null ],
     [ "find_first", "classmeshlib_1_1GraphVertBitSet.html#ad7353abd6a53f427fffed1f1900ddc57", null ],

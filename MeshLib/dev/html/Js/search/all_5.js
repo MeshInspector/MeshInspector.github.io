@@ -411,7 +411,7 @@ var searchData=
   ['errors_408',['errors',['../classDivideMeshWithPlaneParams.html#a92101e13b2a074718994a0bd7b926a6b',1,'DivideMeshWithPlaneParams']]],
   ['errorstring_409',['errorString',['../classBooleanResult.html#a0fc922eebd12b27b467632c3b72f5162',1,'BooleanResult']]],
   ['errorsummary_410',['errorSummary',['../classSceneLoad_1_1Result.html#a1a1f29722977bad682590d8758dce78e',1,'SceneLoad::Result']]],
-  ['estimatedensity_411',['estimateDensity',['../namespaceFillingSurface_1_1TPMS.html#a89fd554bd89e4001dd8c40e4304f9da7',1,'FillingSurface::TPMS::estimateDensity()'],['../namespaceFillingSurface_1_1CellularSurface.html#a3648f9f75baa799235051ae96a0eae66',1,'FillingSurface::CellularSurface::estimateDensity()']]],
+  ['estimatedensity_411',['estimateDensity',['../namespaceFillingSurface_1_1CellularSurface.html#a3648f9f75baa799235051ae96a0eae66',1,'FillingSurface::CellularSurface::estimateDensity()'],['../namespaceFillingSurface_1_1TPMS.html#a89fd554bd89e4001dd8c40e4304f9da7',1,'FillingSurface::TPMS::estimateDensity(FillingSurface::TPMS::Type type, number targetIso)']]],
   ['estimateiso_412',['estimateIso',['../namespaceFillingSurface_1_1TPMS.html#a602203d076683177accd052725cab855',1,'FillingSurface::TPMS']]],
   ['estimatewidth_413',['estimateWidth',['../namespaceFillingSurface_1_1CellularSurface.html#a8e4905e6269e69081df6b3d297aed92a',1,'FillingSurface::CellularSurface']]],
   ['eucledeandist_414',['eucledeanDist',['../classMeshPointAndDistance.html#a1bab17e80466b8c788ebe3522b845f2f',1,'MeshPointAndDistance']]],

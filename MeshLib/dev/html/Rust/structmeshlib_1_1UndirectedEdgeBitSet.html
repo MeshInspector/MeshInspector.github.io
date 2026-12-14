@@ -168,6 +168,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac01bbc3f54bdf410fc54254d12e41382" id="r_ac01bbc3f54bdf410fc54254d12e41382"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac01bbc3f54bdf410fc54254d12e41382">flip_0</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a></td></tr>
 <tr class="memitem:a88fac3c7038833054aaab2e0ffcd4fc3" id="r_a88fac3c7038833054aaab2e0ffcd4fc3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88fac3c7038833054aaab2e0ffcd4fc3">test</a> (n:meshlib::UndirectedEdgeId) const -&gt; bool</td></tr>
 <tr class="memitem:aaf40c78c54ba6dfffdcebaf0e6b4495f" id="r_aaf40c78c54ba6dfffdcebaf0e6b4495f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf40c78c54ba6dfffdcebaf0e6b4495f">test_set</a> (n:meshlib::UndirectedEdgeId, val:Option&lt; bool &gt;) -&gt; bool</td></tr>
+<tr class="memitem:a0af6021840a960c6ba0f1096f20719fe" id="r_a0af6021840a960c6ba0f1096f20719fe"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0af6021840a960c6ba0f1096f20719fe">count_in_range</a> (n:meshlib::UndirectedEdgeId, len:usize) const -&gt; usize</td></tr>
 <tr class="memitem:ae7ebe612317d40f9e7efd8ba9c3acaab" id="r_ae7ebe612317d40f9e7efd8ba9c3acaab"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7ebe612317d40f9e7efd8ba9c3acaab">find_first</a> () const -&gt; <a class="el" href="structmeshlib_1_1UndirectedEdgeId.html">meshlib::UndirectedEdgeId</a></td></tr>
 <tr class="memitem:afbd40097f74f8410d902e27a12f6c175" id="r_afbd40097f74f8410d902e27a12f6c175"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afbd40097f74f8410d902e27a12f6c175">find_next</a> (pos:meshlib::UndirectedEdgeId) const -&gt; <a class="el" href="structmeshlib_1_1UndirectedEdgeId.html">meshlib::UndirectedEdgeId</a></td></tr>
 <tr class="memitem:ad03f787eafcd7f701165114660b5e603" id="r_ad03f787eafcd7f701165114660b5e603"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad03f787eafcd7f701165114660b5e603">find_last</a> () const -&gt; <a class="el" href="structmeshlib_1_1UndirectedEdgeId.html">meshlib::UndirectedEdgeId</a></td></tr>
@@ -726,6 +727,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::UndirectedEdgeBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_UndirectedEdgeBitSet_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="a0af6021840a960c6ba0f1096f20719fe" name="a0af6021840a960c6ba0f1096f20719fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0af6021840a960c6ba0f1096f20719fe">&#9670;&#160;</a></span>count_in_range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::UndirectedEdgeBitSet::count_in_range </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::UndirectedEdgeId</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">len:usize</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const -&gt;  usize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::UndirectedEdgeBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_UndirectedEdgeBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7da7901b4c29ad1da9f15cbf1adb886b"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1UndirectedEdgeBitSet.html#aedab5528715037f8eaa78e1df49bedc3" title="Constructs an empty (default-constructed) instance.">MR.UndirectedEdgeBitSet.UndirectedEdgeBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:adc9605ef4fcbf737a9b6d700f6272fcb" id="r_adc9605ef4fcbf737a9b6d700f6272fcb"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc9605ef4fcbf737a9b6d700f6272fcb">test</a> (<a class="el" href="structMR_1_1UndirectedEdgeId.html">MR.UndirectedEdgeId</a> n)</td></tr>
 <tr class="memdesc:adc9605ef4fcbf737a9b6d700f6272fcb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#adc9605ef4fcbf737a9b6d700f6272fcb" title="Generated from method MR.UndirectedEdgeBitSet.test.">MR.UndirectedEdgeBitSet.test</a></span>.  <br /></td></tr>
+<tr class="memitem:ad2e0b7d0a27ea251e298218b2320c4dd" id="r_ad2e0b7d0a27ea251e298218b2320c4dd"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2e0b7d0a27ea251e298218b2320c4dd">countInRange</a> (<a class="el" href="structMR_1_1UndirectedEdgeId.html">MR.UndirectedEdgeId</a> n, nuint len)</td></tr>
+<tr class="memdesc:ad2e0b7d0a27ea251e298218b2320c4dd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#ad2e0b7d0a27ea251e298218b2320c4dd" title="Generated from method MR.UndirectedEdgeBitSet.countInRange.">MR.UndirectedEdgeBitSet.countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:a0b0dd2d135d2491b0bb5317abdc1b5f2" id="r_a0b0dd2d135d2491b0bb5317abdc1b5f2"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1UndirectedEdgeId.html">MR.UndirectedEdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b0dd2d135d2491b0bb5317abdc1b5f2">findFirst</a> ()</td></tr>
 <tr class="memdesc:a0b0dd2d135d2491b0bb5317abdc1b5f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::UndirectedEdgeBitSet::find_first</span>.  <br /></td></tr>
 <tr class="memitem:ae11b57dcc9b4682e62e80de95f5a2c8a" id="r_ae11b57dcc9b4682e62e80de95f5a2c8a"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1UndirectedEdgeId.html">MR.UndirectedEdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae11b57dcc9b4682e62e80de95f5a2c8a">findNext</a> (<a class="el" href="structMR_1_1UndirectedEdgeId.html">MR.UndirectedEdgeId</a> pos)</td></tr>
@@ -677,6 +679,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#a6fb0ccfdf76a683e551901b9e3c6285c" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.UndirectedEdgeBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="ad2e0b7d0a27ea251e298218b2320c4dd" name="ad2e0b7d0a27ea251e298218b2320c4dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad2e0b7d0a27ea251e298218b2320c4dd">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_UndirectedEdgeBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1UndirectedEdgeId.html">MR.UndirectedEdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#ad2e0b7d0a27ea251e298218b2320c4dd" title="Generated from method MR.UndirectedEdgeBitSet.countInRange.">MR.UndirectedEdgeBitSet.countInRange</a></span>. </p>
 
 </div>
 </div>

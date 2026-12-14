@@ -9,6 +9,7 @@ var classMR_1_1TypedBitSet =
     [ "autoResizeSet", "classMR_1_1TypedBitSet.html#a68171098d647c6f4bce72bdded8ed1e2", null ],
     [ "autoResizeTestSet", "classMR_1_1TypedBitSet.html#acb1f6a8f6fc880f058586b91e7a28f0f", null ],
     [ "backId", "classMR_1_1TypedBitSet.html#a1e7bde75493bee03d4d0858b1511edb7", null ],
+    [ "countInRange", "classMR_1_1TypedBitSet.html#a7bad476991eeb45ed93cd79e52560bb4", null ],
     [ "endId", "classMR_1_1TypedBitSet.html#a6fd9d8edb77005867c8c9908e6fadac4", null ],
     [ "find_first", "classMR_1_1TypedBitSet.html#a93118917b1035ffa4c1f6656851d726c", null ],
     [ "find_first_not_set", "classMR_1_1TypedBitSet.html#a82659de629731949493377f977ce196d", null ],

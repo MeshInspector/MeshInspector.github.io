@@ -1,5 +1,7 @@
 var NAVTREEINDEX26 =
 {
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#af28823529c767e66f1ac887d7915dda7":[9,1,1,0,1,718,7],
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html":[9,1,0,0,2,718,0],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html":[9,1,1,0,1,718,0],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#aaa0de8be32acf3ae3750338c00ba57b8":[9,1,0,0,2,718,0,0],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html#aaa0de8be32acf3ae3750338c00ba57b8":[9,1,1,0,1,718,0,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX26 =
 "classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a48e507ee83d3416af57298d92e6a23d8":[9,1,1,0,1,739,10],
 "classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a499e3a45e8b802564b3262b2d3ec4fc5":[9,1,0,0,2,739,8],
 "classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a499e3a45e8b802564b3262b2d3ec4fc5":[9,1,1,0,1,739,8],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a5a7aea28663d807f475f9ebd219a1434":[9,1,0,0,2,739,5],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a5a7aea28663d807f475f9ebd219a1434":[9,1,1,0,1,739,5],
-"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a81b1ca82e8a84e77e817c3985d48cb42":[9,1,0,0,2,739,9]
+"classmrmeshpy_1_1ConstDecimatePolylineSettings__Vector2f.html#a5a7aea28663d807f475f9ebd219a1434":[9,1,0,0,2,739,5]
 };

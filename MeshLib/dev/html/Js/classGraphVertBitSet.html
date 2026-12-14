@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a991f89f1174d701bb908990f0b01c4ed" id="r_a991f89f1174d701bb908990f0b01c4ed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classGraphVertBitSet.html">GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a991f89f1174d701bb908990f0b01c4ed">flip_0</a> ()</td></tr>
 <tr class="memitem:a964378b2fc6ea078f8df955c57b87f14" id="r_a964378b2fc6ea078f8df955c57b87f14"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a964378b2fc6ea078f8df955c57b87f14">test</a> (<a class="el" href="classGraphVertId.html">GraphVertId</a> n)</td></tr>
 <tr class="memitem:a617d940915da65a4b6c8bb07d1407dcb" id="r_a617d940915da65a4b6c8bb07d1407dcb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a617d940915da65a4b6c8bb07d1407dcb">test_set</a> (<a class="el" href="classGraphVertId.html">GraphVertId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:ab8c6f8721d86d2adf6f9f847c2652163" id="r_ab8c6f8721d86d2adf6f9f847c2652163"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8c6f8721d86d2adf6f9f847c2652163">countInRange</a> (<a class="el" href="classGraphVertId.html">GraphVertId</a> n, number len)</td></tr>
 <tr class="memitem:a56f938df3a17d6e70cb3c739d1cfa8fe" id="r_a56f938df3a17d6e70cb3c739d1cfa8fe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classGraphVertId.html">GraphVertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56f938df3a17d6e70cb3c739d1cfa8fe">find_first</a> ()</td></tr>
 <tr class="memitem:a5850c58051fbd364793c815564a8b64a" id="r_a5850c58051fbd364793c815564a8b64a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classGraphVertId.html">GraphVertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5850c58051fbd364793c815564a8b64a">find_next</a> (<a class="el" href="classGraphVertId.html">GraphVertId</a> pos)</td></tr>
 <tr class="memitem:a76a2fed1074f185f7a7b1566fc903754" id="r_a76a2fed1074f185f7a7b1566fc903754"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classGraphVertId.html">GraphVertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76a2fed1074f185f7a7b1566fc903754">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::GraphVertBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_GraphVertBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="ab8c6f8721d86d2adf6f9f847c2652163" name="ab8c6f8721d86d2adf6f9f847c2652163"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8c6f8721d86d2adf6f9f847c2652163">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number GraphVertBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classGraphVertId.html">GraphVertId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GraphVertBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_GraphVertBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

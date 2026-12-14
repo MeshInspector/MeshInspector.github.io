@@ -15,6 +15,7 @@ var classMR_1_1Const__VertBitSet =
     [ "capacity", "classMR_1_1Const__VertBitSet.html#a52f89283d04f555380339d90939dc21c", null ],
     [ "count", "classMR_1_1Const__VertBitSet.html#a7d970cefc5e722a1b90fc2729d983457", null ],
     [ "countBitsAndBlocks", "classMR_1_1Const__VertBitSet.html#ae3a1634a7b967e9ea15e2a66d65f5807", null ],
+    [ "countInRange", "classMR_1_1Const__VertBitSet.html#a9f165779063949cb1c219b7907ada771", null ],
     [ "Dispose", "classMR_1_1Const__VertBitSet.html#a52228a203118282651dcb4379d838585", null ],
     [ "Dispose", "classMR_1_1Const__VertBitSet.html#a6a97c43c3c73afcf8eae9d36566f0137", null ],
     [ "empty", "classMR_1_1Const__VertBitSet.html#a4dcc0ad3e184a1b338cbc93db25a8e61", null ],

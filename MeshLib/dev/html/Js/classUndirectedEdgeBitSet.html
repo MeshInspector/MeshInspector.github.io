@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5a527d21a98e9ff54acb0def279e6dd4" id="r_a5a527d21a98e9ff54acb0def279e6dd4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeBitSet.html">UndirectedEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a527d21a98e9ff54acb0def279e6dd4">flip_0</a> ()</td></tr>
 <tr class="memitem:a14cef27c09387cda2798c4b121c3eb6d" id="r_a14cef27c09387cda2798c4b121c3eb6d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a14cef27c09387cda2798c4b121c3eb6d">test</a> (<a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a> n)</td></tr>
 <tr class="memitem:a1c00774e40b909b78642a56a1b224cc2" id="r_a1c00774e40b909b78642a56a1b224cc2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1c00774e40b909b78642a56a1b224cc2">test_set</a> (<a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:a55a8eae6082bdef5ab970913922c809c" id="r_a55a8eae6082bdef5ab970913922c809c"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55a8eae6082bdef5ab970913922c809c">countInRange</a> (<a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a> n, number len)</td></tr>
 <tr class="memitem:aaba95983b832ae24e346af2b40141611" id="r_aaba95983b832ae24e346af2b40141611"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaba95983b832ae24e346af2b40141611">find_first</a> ()</td></tr>
 <tr class="memitem:aa506872bed95650c840f40050ee057e9" id="r_aa506872bed95650c840f40050ee057e9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa506872bed95650c840f40050ee057e9">find_next</a> (<a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a> pos)</td></tr>
 <tr class="memitem:a92a5095b5c4ef641a14d34e1d2424ead" id="r_a92a5095b5c4ef641a14d34e1d2424ead"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92a5095b5c4ef641a14d34e1d2424ead">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::UndirectedEdgeBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_UndirectedEdgeBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a55a8eae6082bdef5ab970913922c809c" name="a55a8eae6082bdef5ab970913922c809c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55a8eae6082bdef5ab970913922c809c">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number UndirectedEdgeBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classUndirectedEdgeId.html">UndirectedEdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::UndirectedEdgeBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_UndirectedEdgeBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

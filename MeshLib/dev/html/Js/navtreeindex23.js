@@ -1,5 +1,6 @@
 var NAVTREEINDEX23 =
 {
+"classCNCMachineSettings.html":[9,4,1,0,183],
 "classCNCMachineSettings.html#a012a3697ea4d5fa60bebbc2eee4bf464":[9,4,1,0,183,5],
 "classCNCMachineSettings.html#a2761c6ab3e5f298386df2950d6d23ffd":[9,4,1,0,183,8],
 "classCNCMachineSettings.html#a4cf5933cb0695d4b7c86598945afc8f3":[9,4,1,0,183,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX23 =
 "classChangePointCloudNormalsAction.html#ac135cae09a22c8a448d94f432b7cef6c":[9,4,1,0,162,0],
 "classChangePointCloudNormalsAction.html#ac1bf5a39f481a7e3cdd133d6dd647def":[9,4,1,0,162,3],
 "classChangePointCloudNormalsAction.html#ae4379ade13766fe26c8cbb8913337241":[9,4,1,0,162,2],
-"classChangePointCloudPointsAction.html":[9,4,1,0,163],
-"classChangePointCloudPointsAction.html#aa35e6bc24649e4c2eedde6b0639d6e13":[9,4,1,0,163,5]
+"classChangePointCloudPointsAction.html":[9,4,1,0,163]
 };

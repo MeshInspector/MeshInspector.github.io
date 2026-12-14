@@ -16,6 +16,7 @@ var structmeshlib_1_1GraphVertBitSet =
     [ "clear", "structmeshlib_1_1GraphVertBitSet.html#ab0630085ca1b7e1c4760e23a4a2b1a6f", null ],
     [ "count", "structmeshlib_1_1GraphVertBitSet.html#aedc8fd97a449f43c6329614535276a85", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1GraphVertBitSet.html#a828a895f38a21cd55b8c64b407395309", null ],
+    [ "count_in_range", "structmeshlib_1_1GraphVertBitSet.html#a8a236e51f2422d40fc0ead1a80aae4e8", null ],
     [ "empty", "structmeshlib_1_1GraphVertBitSet.html#a1bcd28f54be2aba801edebc526968988", null ],
     [ "end_id", "structmeshlib_1_1GraphVertBitSet.html#a73c4abfe9507245122f0649660c44f8a", null ],
     [ "find_first", "structmeshlib_1_1GraphVertBitSet.html#a91dfc0c842171cf81e7fd0e79f200741", null ],

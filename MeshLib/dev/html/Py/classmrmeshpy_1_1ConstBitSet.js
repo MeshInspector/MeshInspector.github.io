@@ -19,6 +19,7 @@ var classmrmeshpy_1_1ConstBitSet =
     [ "capacity", "classmrmeshpy_1_1ConstBitSet.html#aa3d69fac4afa395fe0419e7ee2ca700e", null ],
     [ "count", "classmrmeshpy_1_1ConstBitSet.html#ab83c6f4f026bdff44c328696635c1632", null ],
     [ "countBitsAndBlocks", "classmrmeshpy_1_1ConstBitSet.html#aace364cb5869a707bbcc94ffaa0e0659", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstBitSet.html#a7e2864ca77b3b6ba79652d75386c5110", null ],
     [ "empty", "classmrmeshpy_1_1ConstBitSet.html#a2975de8f8306811b68d7b36a0d462cec", null ],
     [ "endId", "classmrmeshpy_1_1ConstBitSet.html#afc4f39744e5f152f766a84577d8c0ea2", null ],
     [ "find_first", "classmrmeshpy_1_1ConstBitSet.html#a676c5eb0e3902e3c974d5fbb5543f003", null ],

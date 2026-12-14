@@ -16,6 +16,7 @@ var structmeshlib_1_1NodeBitSet =
     [ "clear", "structmeshlib_1_1NodeBitSet.html#a2d59e2ced8de11bf146a45bc1f5d4e4e", null ],
     [ "count", "structmeshlib_1_1NodeBitSet.html#aacc5c9314a8d00411fda23c55425c9f6", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1NodeBitSet.html#a73e07b4d28e0b8820ac4515c32475f64", null ],
+    [ "count_in_range", "structmeshlib_1_1NodeBitSet.html#aa0d9378a54edc4d219f99a12e6371ba8", null ],
     [ "empty", "structmeshlib_1_1NodeBitSet.html#ae7650a4c2b189428e100e21537b63ae9", null ],
     [ "end_id", "structmeshlib_1_1NodeBitSet.html#a55300e4f1f33a849798c3060b6cfc09a", null ],
     [ "find_first", "structmeshlib_1_1NodeBitSet.html#a1c710dc29614d9312c8862c311cb03c0", null ],

@@ -22,6 +22,7 @@ var classGraphVertBitSet =
     [ "clear", "classGraphVertBitSet.html#abe96507ab9af102287913935ad761211", null ],
     [ "count", "classGraphVertBitSet.html#a386542ba56b79c853c6fa2d58bfc7350", null ],
     [ "countBitsAndBlocks", "classGraphVertBitSet.html#abe07a71863c47380be73826a4a7c0274", null ],
+    [ "countInRange", "classGraphVertBitSet.html#ab8c6f8721d86d2adf6f9f847c2652163", null ],
     [ "empty", "classGraphVertBitSet.html#a91b771195076bc3e0505a6b3ba14e61b", null ],
     [ "endId", "classGraphVertBitSet.html#a48e0776cf656d07d9fbc072966cb1e5c", null ],
     [ "find_first", "classGraphVertBitSet.html#a56f938df3a17d6e70cb3c739d1cfa8fe", null ],

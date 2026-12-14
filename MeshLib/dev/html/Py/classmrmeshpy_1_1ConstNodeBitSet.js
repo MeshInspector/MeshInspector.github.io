@@ -8,6 +8,7 @@ var classmrmeshpy_1_1ConstNodeBitSet =
     [ "__sub__", "classmrmeshpy_1_1ConstNodeBitSet.html#aec5d60be95d990fbdd8e678106da91a9", null ],
     [ "__xor__", "classmrmeshpy_1_1ConstNodeBitSet.html#ae95bf6b9e05ab392844a60512ca75b3b", null ],
     [ "backId", "classmrmeshpy_1_1ConstNodeBitSet.html#ac7fa5cb3ac87f064f4d53991b394fb5e", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstNodeBitSet.html#a0079c88aea8552423301c1cb53e87a89", null ],
     [ "endId", "classmrmeshpy_1_1ConstNodeBitSet.html#a2621c441b5ba29678e9bd6a4ee33e1eb", null ],
     [ "find_first", "classmrmeshpy_1_1ConstNodeBitSet.html#a52c030910af8c447d292767966eecb82", null ],
     [ "find_first_not_set", "classmrmeshpy_1_1ConstNodeBitSet.html#a58fc3b8a4e48f564b8250036b8afe614", null ],

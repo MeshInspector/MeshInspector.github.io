@@ -15,6 +15,7 @@ var classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag =
     [ "capacity", "classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#ad1feccb42e576912c85bcd63e7132bfd", null ],
     [ "count", "classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#af616fea2acec6c02a4e919e950ca84d3", null ],
     [ "countBitsAndBlocks", "classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#afe7210af940205de9ec5d74953470079", null ],
+    [ "countInRange", "classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a92be1d917d4f27638117d1d1f0ed5143", null ],
     [ "Dispose", "classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a711887eee3d9820d5b61a8176a9875ba", null ],
     [ "Dispose", "classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#a899cb886f7da4b76431ebab03389d69a", null ],
     [ "empty", "classMR_1_1Const__TypedBitSet__MRIdMRSurfaceDistanceStartTag.html#aeb6768b0f4fcc1a55ff8dc100d9b2b37", null ],

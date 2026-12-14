@@ -1,5 +1,14 @@
 var NAVTREEINDEX73 =
 {
+"classSphere2f.html#a23c54cdce9b3a5a2031c575c1216726b":[9,4,1,0,852,7],
+"classSphere2f.html#a3071c2e9a5b87fd4bb9a6e42b37a6724":[9,4,1,0,852,3],
+"classSphere2f.html#a53d88ba78dc77464fc64ca4c99042a74":[9,4,1,0,852,4],
+"classSphere2f.html#a674bd436f93d3cb657cd2f5ac3c3092c":[9,4,1,0,852,8],
+"classSphere2f.html#a6d4a0fcbf034e420e7f6fccb40c60eca":[9,4,1,0,852,5],
+"classSphere2f.html#a73119ecb0ed1be52b237a9b7ecc03b11":[9,4,1,0,852,0],
+"classSphere2f.html#a7ddb434cfa7ad2bb43e5078f21dbb3ee":[9,4,1,0,852,1],
+"classSphere2f.html#a9444145d72f3b2310736418697983601":[9,4,1,0,852,6],
+"classSphere2f.html#ad07615a0d76473006e1b4a09b9dfc87e":[9,4,1,0,852,2],
 "classSphere3d.html":[9,4,1,0,853],
 "classSphere3d.html#a233373f50a597d1da6c2b447a830f869":[9,4,1,0,853,3],
 "classSphere3d.html#a5271ce3e73249e1ca1bc5cf777f5955b":[9,4,1,0,853,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX73 =
 "classSubdivideSettings.html#ad081cec1b89d75c7e58d5fd4129c1759":[9,4,1,0,1386,20],
 "classSubdivideSettings.html#ae3dc2501c82e5f1f51f78d7667e91d37":[9,4,1,0,1386,16],
 "classSubdivideSettings.html#af1d1fd293efd21bd4a1aafc16504cd7d":[9,4,1,0,1386,0],
-"classSurfaceDistanceBuilder.html":[9,4,1,0,1387],
-"classSurfaceDistanceBuilder.html#a226d504b03599ec93ca9856888da0cf4":[9,4,1,0,1387,9],
-"classSurfaceDistanceBuilder.html#a22e0e8fda8d26d16acf22ac3aa41bd11":[9,4,1,0,1387,10],
-"classSurfaceDistanceBuilder.html#a44ca1a567725c5bb7318221ef5623002":[9,4,1,0,1387,8],
-"classSurfaceDistanceBuilder.html#a56b3ee1ca8b7a73a3059d573a569c0a4":[9,4,1,0,1387,4],
-"classSurfaceDistanceBuilder.html#a5948ef251db0777939952b177e4ba65b":[9,4,1,0,1387,6],
-"classSurfaceDistanceBuilder.html#a7a0238f72cb6fea5e94f8cf0cbafb54f":[9,4,1,0,1387,12],
-"classSurfaceDistanceBuilder.html#a9b1aeb90b0dc257c84b00ab8c34335f4":[9,4,1,0,1387,11],
-"classSurfaceDistanceBuilder.html#abd203050385835510d20c3d48f78c2d6":[9,4,1,0,1387,1],
-"classSurfaceDistanceBuilder.html#ac30d3862adbf85ac40b8dafdc1d02aae":[9,4,1,0,1387,3]
+"classSurfaceDistanceBuilder.html":[9,4,1,0,1387]
 };

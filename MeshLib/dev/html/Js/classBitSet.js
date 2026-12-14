@@ -21,6 +21,7 @@ var classBitSet =
     [ "clear", "classBitSet.html#abb90111a9496f10a5fe62b44572cec0b", null ],
     [ "count", "classBitSet.html#a7803a7d9ba6e09b35a04cf3295843332", null ],
     [ "countBitsAndBlocks", "classBitSet.html#acc60496a20718f7f2161d3f569911f1d", null ],
+    [ "countInRange", "classBitSet.html#ab80bb63a7b001e6b47bc84f6bcc5dd31", null ],
     [ "empty", "classBitSet.html#a9e53de686af2384707d6757a5c2f4bd6", null ],
     [ "endId", "classBitSet.html#a314365bad8aaf1de588714740b1f309c", null ],
     [ "find_first", "classBitSet.html#ab9767ae7ef347d600f25d3007e80297c", null ],

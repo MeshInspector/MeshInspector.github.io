@@ -8,6 +8,7 @@ var classmrmeshpy_1_1ConstVoxelBitSet =
     [ "__sub__", "classmrmeshpy_1_1ConstVoxelBitSet.html#a0178e7b1d098a4e1850ab61bb992733a", null ],
     [ "__xor__", "classmrmeshpy_1_1ConstVoxelBitSet.html#a0001a679112bbb37fb78a6ae549a6563", null ],
     [ "backId", "classmrmeshpy_1_1ConstVoxelBitSet.html#a0242980dfdf74c2bb1be4b2279b58cb2", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstVoxelBitSet.html#afeaec37c58ea2dd283f57bdd0fce33a6", null ],
     [ "endId", "classmrmeshpy_1_1ConstVoxelBitSet.html#a06ba73abb304082367a5aea7632ca5c3", null ],
     [ "find_first", "classmrmeshpy_1_1ConstVoxelBitSet.html#a9a5aa312d7907dcc361dfebf6f6c2300", null ],
     [ "find_first_not_set", "classmrmeshpy_1_1ConstVoxelBitSet.html#aa369ca174ad8f285ee49733a964ce606", null ],

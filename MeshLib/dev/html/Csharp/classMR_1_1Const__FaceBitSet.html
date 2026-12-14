@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac9c64df64662c5957967f337f36dec94"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1FaceBitSet.html#aa5ba4bad2eef59cc3aa9e38baa68821e" title="Constructs an empty (default-constructed) instance.">MR.FaceBitSet.FaceBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:a7e540db05cfc6e0f8ca4e145c417316d" id="r_a7e540db05cfc6e0f8ca4e145c417316d"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e540db05cfc6e0f8ca4e145c417316d">test</a> (<a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a> n)</td></tr>
 <tr class="memdesc:a7e540db05cfc6e0f8ca4e145c417316d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a7e540db05cfc6e0f8ca4e145c417316d" title="Generated from method MR.FaceBitSet.test.">MR.FaceBitSet.test</a></span>.  <br /></td></tr>
+<tr class="memitem:a4320c1d86120564d223a0c868964c3c5" id="r_a4320c1d86120564d223a0c868964c3c5"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4320c1d86120564d223a0c868964c3c5">countInRange</a> (<a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a> n, nuint len)</td></tr>
+<tr class="memdesc:a4320c1d86120564d223a0c868964c3c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a4320c1d86120564d223a0c868964c3c5" title="Generated from method MR.FaceBitSet.countInRange.">MR.FaceBitSet.countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:a5e749bcfd63493f1c3aec11ce82c60e6" id="r_a5e749bcfd63493f1c3aec11ce82c60e6"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e749bcfd63493f1c3aec11ce82c60e6">findFirst</a> ()</td></tr>
 <tr class="memdesc:a5e749bcfd63493f1c3aec11ce82c60e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::FaceBitSet::find_first</span>.  <br /></td></tr>
 <tr class="memitem:aaae98de3a19bc57aadb23fe8ed6e92b1" id="r_aaae98de3a19bc57aadb23fe8ed6e92b1"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaae98de3a19bc57aadb23fe8ed6e92b1">findNext</a> (<a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a> pos)</td></tr>
@@ -682,6 +684,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#ae899e31b949147f5ae83cda83184ed6b" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.FaceBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a4320c1d86120564d223a0c868964c3c5" name="a4320c1d86120564d223a0c868964c3c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4320c1d86120564d223a0c868964c3c5">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_FaceBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1FaceId.html">MR.FaceId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a4320c1d86120564d223a0c868964c3c5" title="Generated from method MR.FaceBitSet.countInRange.">MR.FaceBitSet.countInRange</a></span>. </p>
 
 </div>
 </div>

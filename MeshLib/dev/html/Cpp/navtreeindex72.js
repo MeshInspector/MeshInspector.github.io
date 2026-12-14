@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PointsLoad_1_1NamedCloud.html#af2d5b81d7968e83a07655bf1a5cb95b8":[9,0,1,0,1,37,2,1],
+"structMR_1_1PointsLoad_1_1NamedCloud.html#af2d5b81d7968e83a07655bf1a5cb95b8":[9,0,2,0,1,22,2,1],
 "structMR_1_1PointsLoad_1_1PointsLoader.html":[9,0,1,0,1,37,3],
 "structMR_1_1PointsLoad_1_1PointsLoader.html":[9,0,2,0,1,22,3],
 "structMR_1_1PointsLoad_1_1PointsLoader.html#a4cd96c08ac7c58d159d713edac45f799":[9,0,1,0,1,37,3,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1RenderWrapObject_1_1detail_1_1SubobjectStorage.html":[9,0,2,0,1,29,0,1],
 "structMR_1_1RenderWrapObject_1_1detail_1_1SubobjectStorage.html#aefbb8b64a400a9acc5e776111c7ae297":[9,0,1,0,1,47,0,1,0],
 "structMR_1_1RenderWrapObject_1_1detail_1_1SubobjectStorage.html#aefbb8b64a400a9acc5e776111c7ae297":[9,0,2,0,1,29,0,1,0],
-"structMR_1_1ResolveMeshDegenSettings.html":[9,0,0,10,2],
-"structMR_1_1ResolveMeshDegenSettings.html#a109fa850f78fd8bce1db8edf8f434645":[9,0,0,10,2,1],
-"structMR_1_1ResolveMeshDegenSettings.html#a1c8ab4ca92a23c0244bcd45ce40afdaa":[9,0,0,10,2,2]
+"structMR_1_1ResolveMeshDegenSettings.html":[9,0,0,10,2]
 };

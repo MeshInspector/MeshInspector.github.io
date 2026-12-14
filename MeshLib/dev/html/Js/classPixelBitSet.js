@@ -22,6 +22,7 @@ var classPixelBitSet =
     [ "clear", "classPixelBitSet.html#a7325666d16196af2a33c3913bd96853f", null ],
     [ "count", "classPixelBitSet.html#a2ec53708e48d0a818b48752786737e14", null ],
     [ "countBitsAndBlocks", "classPixelBitSet.html#a6fb4d7eeb2c861bf2ca255b94ed0d188", null ],
+    [ "countInRange", "classPixelBitSet.html#ab653497c98195fc1604aa2a0589b7db1", null ],
     [ "empty", "classPixelBitSet.html#a46f336cea8998162b2a7414eb743a85c", null ],
     [ "endId", "classPixelBitSet.html#abbf035f60941bb3af40592f178baa27a", null ],
     [ "find_first", "classPixelBitSet.html#a743eb8cac81324e2c411092cdd271477", null ],

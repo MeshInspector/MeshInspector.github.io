@@ -16,6 +16,7 @@ var structmeshlib_1_1TextureBitSet =
     [ "clear", "structmeshlib_1_1TextureBitSet.html#a9c5a01175db6ade621eb6f0f6c2e0088", null ],
     [ "count", "structmeshlib_1_1TextureBitSet.html#a19a8f2231f82acc354ffd56c69a900f2", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1TextureBitSet.html#ac1ee2243352890ff16084c28a4627f56", null ],
+    [ "count_in_range", "structmeshlib_1_1TextureBitSet.html#aff651a4bdacea16aa6cf02c698ea90ef", null ],
     [ "empty", "structmeshlib_1_1TextureBitSet.html#af075eafe0a2e00fd7009ae2d4442f708", null ],
     [ "end_id", "structmeshlib_1_1TextureBitSet.html#a72767ab4435bbafec09ba0fe969792e1", null ],
     [ "find_first", "structmeshlib_1_1TextureBitSet.html#ad53a9327da8090d4b28e51c58c0ae07d", null ],

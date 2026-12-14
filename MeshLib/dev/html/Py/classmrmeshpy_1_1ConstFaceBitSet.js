@@ -10,6 +10,7 @@ var classmrmeshpy_1_1ConstFaceBitSet =
     [ "__sub__", "classmrmeshpy_1_1ConstFaceBitSet.html#ae51a47d7c33bf23838c6cb9a00913734", null ],
     [ "__xor__", "classmrmeshpy_1_1ConstFaceBitSet.html#a1e78a618ddbdeead53c16704d0fd5a77", null ],
     [ "backId", "classmrmeshpy_1_1ConstFaceBitSet.html#a4a9e2dee35d499476e07aafeba003cec", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstFaceBitSet.html#a96ba4188f5c29d2b312a143b0a5a4f38", null ],
     [ "endId", "classmrmeshpy_1_1ConstFaceBitSet.html#a0eb5c1e6489edc46c048262f77d5a75a", null ],
     [ "find_first", "classmrmeshpy_1_1ConstFaceBitSet.html#a543c55aa32397aabb854abbc54dcf9d6", null ],
     [ "find_first_not_set", "classmrmeshpy_1_1ConstFaceBitSet.html#accb08c611bb8c670693d534630da88d0", null ],

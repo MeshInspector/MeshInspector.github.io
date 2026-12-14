@@ -1,5 +1,7 @@
 var NAVTREEINDEX39 =
 {
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a651d2d23987699440adf2666172adc75":[9,5,0,0,0,213,6],
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a651d2d23987699440adf2666172adc75":[9,5,1,0,0,200,6],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a8c00940d9a3fa9a381c280dba42f7131":[9,5,0,0,0,213,4],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a8c00940d9a3fa9a381c280dba42f7131":[9,5,1,0,0,200,4],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html#a98af0c87315d6de8731789fe3a344db7":[9,5,0,0,0,213,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX39 =
 "structmeshlib_1_1Cone3ApproximationParams.html#af65361aa2d784d9351f62a963b5a7854":[9,5,0,0,0,224,4],
 "structmeshlib_1_1Cone3ApproximationParams.html#af65361aa2d784d9351f62a963b5a7854":[9,5,1,0,0,211,4],
 "structmeshlib_1_1Cone3ApproximationParams.html#afb501f47ed2f33442c2b3d162bbb0c52":[9,5,0,0,0,224,5],
-"structmeshlib_1_1Cone3ApproximationParams.html#afb501f47ed2f33442c2b3d162bbb0c52":[9,5,1,0,0,211,5],
-"structmeshlib_1_1Cone3ApproximationParams.html#afbd5bfd171192ccc3bb032299a8ecb6b":[9,5,0,0,0,224,10],
-"structmeshlib_1_1Cone3ApproximationParams.html#afbd5bfd171192ccc3bb032299a8ecb6b":[9,5,1,0,0,211,10]
+"structmeshlib_1_1Cone3ApproximationParams.html#afb501f47ed2f33442c2b3d162bbb0c52":[9,5,1,0,0,211,5]
 };

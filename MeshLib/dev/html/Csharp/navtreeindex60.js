@@ -1,5 +1,10 @@
 var NAVTREEINDEX60 =
 {
+"classMR_1_1Const__MeshApproxRelaxParams.html#a62f547f8f60b11f960c54137b6f68d5a":[9,3,0,0,0,613,14],
+"classMR_1_1Const__MeshApproxRelaxParams.html#a6b08133bb7443e349d4d68fcf2d365fd":[9,3,0,0,0,613,17],
+"classMR_1_1Const__MeshApproxRelaxParams.html#a72401fa0e161e63e977d07f2d49237d1":[9,3,0,0,0,613,24],
+"classMR_1_1Const__MeshApproxRelaxParams.html#a83d147c2c369f150d6606203a8640efd":[9,3,0,0,0,613,20],
+"classMR_1_1Const__MeshApproxRelaxParams.html#a882c468acedf5d1f00bbf703bdfe4bb7":[9,3,0,0,0,613,16],
 "classMR_1_1Const__MeshApproxRelaxParams.html#a9f0c1d10bdce59ebae6e2cc3f775499a":[9,3,0,0,0,613,22],
 "classMR_1_1Const__MeshApproxRelaxParams.html#aa0b02a1c5a8ebf213cf1685d9a2a7034":[9,3,0,0,0,613,12],
 "classMR_1_1Const__MeshApproxRelaxParams.html#ac362678c59d37aa041fcdba84e5e2d37":[9,3,0,0,0,613,19],
@@ -244,10 +249,5 @@ var NAVTREEINDEX60 =
 "classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#aef5d6d34a5e5758704cc2ddc2ce70c2b":[9,3,0,0,0,626,13],
 "classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#af0ddc46dbf0f6830ca4db494dbda6e54":[9,3,0,0,0,626,1],
 "classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html":[9,3,0,0,0,627],
-"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html#a12b3c042cf3a0ee940f4bf4395312bd1":[9,3,0,0,0,627,14],
-"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html#a12c7b016e618827006fe0e61dba03922":[9,3,0,0,0,627,17],
-"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html#a1a70c35fc7cb678ab9376c648c862318":[9,3,0,0,0,627,22],
-"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html#a26c3e68b3286fec6ea5801d03f0882bc":[9,3,0,0,0,627,20],
-"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html#a2ca5dd28029a5e85d31a72d7edab937e":[9,3,0,0,0,627,2],
-"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html#a329bf89522d0dea2e5ede267c42828e5":[9,3,0,0,0,627,7]
+"classMR_1_1Const__MeshOnVoxelsT__MRMesh__MRFunctionVolume.html#a12b3c042cf3a0ee940f4bf4395312bd1":[9,3,0,0,0,627,14]
 };

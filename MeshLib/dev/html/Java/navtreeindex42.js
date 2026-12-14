@@ -1,5 +1,7 @@
 var NAVTREEINDEX42 =
 {
+"classmeshlib_1_1DistanceVolumeParams.html#a085cb4b629abfdc32b68456eb48e4051":[9,6,0,0,0,292,3],
+"classmeshlib_1_1DistanceVolumeParams.html#a085cb4b629abfdc32b68456eb48e4051":[9,6,1,0,0,292,3],
 "classmeshlib_1_1DistanceVolumeParams.html#a3a96d2656edf41899949b50a14b70125":[9,6,0,0,0,292,7],
 "classmeshlib_1_1DistanceVolumeParams.html#a3a96d2656edf41899949b50a14b70125":[9,6,1,0,0,292,7],
 "classmeshlib_1_1DistanceVolumeParams.html#a69f1c60d26c4c239df1f4bc2dfc0669e":[9,6,0,0,0,292,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX42 =
 "classmeshlib_1_1DracoSaveOptions.html#af81069cb39fed9d3a0233ba7df99a285":[9,6,0,0,0,298,38],
 "classmeshlib_1_1DracoSaveOptions.html#af81069cb39fed9d3a0233ba7df99a285":[9,6,1,0,0,298,38],
 "classmeshlib_1_1DracoSaveOptions.html#af8bd3933ac6d2a306e6e2c3f0709e40d":[9,6,0,0,0,298,1],
-"classmeshlib_1_1DracoSaveOptions.html#af8bd3933ac6d2a306e6e2c3f0709e40d":[9,6,1,0,0,298,1],
-"classmeshlib_1_1EdgeBMap.html":[9,6,0,0,0,300],
-"classmeshlib_1_1EdgeBMap.html":[9,6,1,0,0,300]
+"classmeshlib_1_1DracoSaveOptions.html#af8bd3933ac6d2a306e6e2c3f0709e40d":[9,6,1,0,0,298,1]
 };

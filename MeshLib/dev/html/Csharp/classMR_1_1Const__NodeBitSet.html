@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a228b66daccf83665477be65b8834b48a"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1NodeBitSet.html#aa05930b694752e4510abb92bb1e430ef" title="Constructs an empty (default-constructed) instance.">MR.NodeBitSet.NodeBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:ac3644edf2504d2ad38af252920a6176c" id="r_ac3644edf2504d2ad38af252920a6176c"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3644edf2504d2ad38af252920a6176c">test</a> (<a class="el" href="structMR_1_1NodeId.html">MR.NodeId</a> n)</td></tr>
 <tr class="memdesc:ac3644edf2504d2ad38af252920a6176c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#ac3644edf2504d2ad38af252920a6176c" title="Generated from method MR.NodeBitSet.test.">MR.NodeBitSet.test</a></span>.  <br /></td></tr>
+<tr class="memitem:a84ca7e393277b58735bc76ade0c4b754" id="r_a84ca7e393277b58735bc76ade0c4b754"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84ca7e393277b58735bc76ade0c4b754">countInRange</a> (<a class="el" href="structMR_1_1NodeId.html">MR.NodeId</a> n, nuint len)</td></tr>
+<tr class="memdesc:a84ca7e393277b58735bc76ade0c4b754"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a84ca7e393277b58735bc76ade0c4b754" title="Generated from method MR.NodeBitSet.countInRange.">MR.NodeBitSet.countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:af3d477ee4e8b37362b35472e894533e9" id="r_af3d477ee4e8b37362b35472e894533e9"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1NodeId.html">MR.NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af3d477ee4e8b37362b35472e894533e9">findFirst</a> ()</td></tr>
 <tr class="memdesc:af3d477ee4e8b37362b35472e894533e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::NodeBitSet::find_first</span>.  <br /></td></tr>
 <tr class="memitem:ac4830f1acc097e14c324aa2558740f11" id="r_ac4830f1acc097e14c324aa2558740f11"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1NodeId.html">MR.NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4830f1acc097e14c324aa2558740f11">findNext</a> (<a class="el" href="structMR_1_1NodeId.html">MR.NodeId</a> pos)</td></tr>
@@ -677,6 +679,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#a5d3c04070904fd071ba88437d9ef7e8c" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.NodeBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a84ca7e393277b58735bc76ade0c4b754" name="a84ca7e393277b58735bc76ade0c4b754"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84ca7e393277b58735bc76ade0c4b754">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_NodeBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1NodeId.html">MR.NodeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a84ca7e393277b58735bc76ade0c4b754" title="Generated from method MR.NodeBitSet.countInRange.">MR.NodeBitSet.countInRange</a></span>. </p>
 
 </div>
 </div>

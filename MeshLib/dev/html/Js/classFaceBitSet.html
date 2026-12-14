@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aa9c700cd0e11d482c68d6e2c108f3c45" id="r_aa9c700cd0e11d482c68d6e2c108f3c45"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9c700cd0e11d482c68d6e2c108f3c45">flip_0</a> ()</td></tr>
 <tr class="memitem:a3eb06a775303497b61303f0413381000" id="r_a3eb06a775303497b61303f0413381000"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3eb06a775303497b61303f0413381000">test</a> (<a class="el" href="classFaceId.html">FaceId</a> n)</td></tr>
 <tr class="memitem:abbb68e6c168cd314dd66f3e2680b5093" id="r_abbb68e6c168cd314dd66f3e2680b5093"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abbb68e6c168cd314dd66f3e2680b5093">test_set</a> (<a class="el" href="classFaceId.html">FaceId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:a058a77158935f68df89269d78c5688a8" id="r_a058a77158935f68df89269d78c5688a8"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a058a77158935f68df89269d78c5688a8">countInRange</a> (<a class="el" href="classFaceId.html">FaceId</a> n, number len)</td></tr>
 <tr class="memitem:a7ce4e29ed6dc82f56dd71fbf2b92d23a" id="r_a7ce4e29ed6dc82f56dd71fbf2b92d23a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceId.html">FaceId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ce4e29ed6dc82f56dd71fbf2b92d23a">find_first</a> ()</td></tr>
 <tr class="memitem:a4bfe2fa65eaff1f24cb049f815802c87" id="r_a4bfe2fa65eaff1f24cb049f815802c87"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceId.html">FaceId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bfe2fa65eaff1f24cb049f815802c87">find_next</a> (<a class="el" href="classFaceId.html">FaceId</a> pos)</td></tr>
 <tr class="memitem:a05754b0f922fbb1e509d625c37298d02" id="r_a05754b0f922fbb1e509d625c37298d02"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceId.html">FaceId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05754b0f922fbb1e509d625c37298d02">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::FaceBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_FaceBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a058a77158935f68df89269d78c5688a8" name="a058a77158935f68df89269d78c5688a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a058a77158935f68df89269d78c5688a8">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number FaceBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classFaceId.html">FaceId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::FaceBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_FaceBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,7 @@
 var NAVTREEINDEX24 =
 {
+"classmrmeshpy_1_1ConstChangeOnePointInPolylineAction.html":[9,1,1,0,1,677],
+"classmrmeshpy_1_1ConstChangeOnePointInPolylineAction.html#a16a9ac118aa58b36e5f168e2ae72d044":[9,1,0,0,2,677,1],
 "classmrmeshpy_1_1ConstChangeOnePointInPolylineAction.html#a16a9ac118aa58b36e5f168e2ae72d044":[9,1,1,0,1,677,1],
 "classmrmeshpy_1_1ConstChangeOnePointInPolylineAction.html#a1b7c9dd7ba5f4d5612dadc4919709121":[9,1,0,0,2,677,0],
 "classmrmeshpy_1_1ConstChangeOnePointInPolylineAction.html#a1b7c9dd7ba5f4d5612dadc4919709121":[9,1,1,0,1,677,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX24 =
 "classmrmeshpy_1_1ConstColorMapAggregator__FaceTag__PartialColorMap.html#a1398ab45985ec4a1e1d27275e4583553":[9,1,1,0,1,702,0],
 "classmrmeshpy_1_1ConstColorMapAggregator__FaceTag__PartialColorMap.html#a5de8ac8152810a76748e3fc0fcbe70a3":[9,1,0,0,2,702,1],
 "classmrmeshpy_1_1ConstColorMapAggregator__FaceTag__PartialColorMap.html#a5de8ac8152810a76748e3fc0fcbe70a3":[9,1,1,0,1,702,1],
-"classmrmeshpy_1_1ConstColorMapAggregator__FaceTag__PartialColorMap.html#aa091ec32d8b10443e3923544e99ae0fc":[9,1,0,0,2,702,2],
-"classmrmeshpy_1_1ConstColorMapAggregator__FaceTag__PartialColorMap.html#aa091ec32d8b10443e3923544e99ae0fc":[9,1,1,0,1,702,2],
-"classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html":[9,1,0,0,2,703]
+"classmrmeshpy_1_1ConstColorMapAggregator__FaceTag__PartialColorMap.html#aa091ec32d8b10443e3923544e99ae0fc":[9,1,0,0,2,702,2]
 };

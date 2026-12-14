@@ -20,6 +20,7 @@ var classmeshlib_1_1GraphEdgeBitSet =
     [ "clear", "classmeshlib_1_1GraphEdgeBitSet.html#aeeb457d3fd1370235dfae99df6eaec2c", null ],
     [ "count", "classmeshlib_1_1GraphEdgeBitSet.html#aabb49c8761694e37aa01a597997662c5", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1GraphEdgeBitSet.html#a54e87dddbcb0b1ae2e714c6f9d3e007f", null ],
+    [ "countInRange", "classmeshlib_1_1GraphEdgeBitSet.html#ab1e4aef1abd1f5c2e609ac66cde78658", null ],
     [ "empty", "classmeshlib_1_1GraphEdgeBitSet.html#ace95e093c0a6d08dfa1f3c7a6f88013d", null ],
     [ "endId", "classmeshlib_1_1GraphEdgeBitSet.html#ad22d9741a05b8b42165daab635a4f7c8", null ],
     [ "find_first", "classmeshlib_1_1GraphEdgeBitSet.html#a3085de529face1bedd2d4f9d9a68b667", null ],

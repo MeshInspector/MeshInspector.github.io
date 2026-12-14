@@ -171,6 +171,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab6edba9fffc1a33d7b162a0a7d2d8bc8" id="r_ab6edba9fffc1a33d7b162a0a7d2d8bc8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjBitSet.html">meshlib.ObjBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6edba9fffc1a33d7b162a0a7d2d8bc8">flip</a> ()</td></tr>
 <tr class="memitem:ab9f29ddd92596a65fdf44d1877c3b2b4" id="r_ab9f29ddd92596a65fdf44d1877c3b2b4"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9f29ddd92596a65fdf44d1877c3b2b4">test</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n)</td></tr>
 <tr class="memitem:aef9213c1b48d6c3883b1d35d70fb9ad4" id="r_aef9213c1b48d6c3883b1d35d70fb9ad4"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef9213c1b48d6c3883b1d35d70fb9ad4">test_set</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n, java.lang.Boolean val)</td></tr>
+<tr class="memitem:aa8f42f2d6d9b25839c11937dc4506c53" id="r_aa8f42f2d6d9b25839c11937dc4506c53"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8f42f2d6d9b25839c11937dc4506c53">countInRange</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> n, long len)</td></tr>
 <tr class="memitem:a513ae732ebaebdf2cae62b99443b6d51" id="r_a513ae732ebaebdf2cae62b99443b6d51"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a513ae732ebaebdf2cae62b99443b6d51">find_first</a> ()</td></tr>
 <tr class="memitem:a1447b69e69f38089d9ebed43db9792a5" id="r_a1447b69e69f38089d9ebed43db9792a5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1447b69e69f38089d9ebed43db9792a5">find_next</a> (<a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a> pos)</td></tr>
 <tr class="memitem:a7ec8ae0e7161bf9b05f9e2355a1d499e" id="r_a7ec8ae0e7161bf9b05f9e2355a1d499e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ec8ae0e7161bf9b05f9e2355a1d499e">find_last</a> ()</td></tr>
@@ -761,6 +762,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::ObjBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_ObjBitSet_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="aa8f42f2d6d9b25839c11937dc4506c53" name="aa8f42f2d6d9b25839c11937dc4506c53"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa8f42f2d6d9b25839c11937dc4506c53">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.ObjBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1ObjId.html">meshlib.ObjId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::ObjBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_ObjBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

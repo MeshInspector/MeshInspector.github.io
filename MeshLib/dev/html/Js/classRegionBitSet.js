@@ -22,6 +22,7 @@ var classRegionBitSet =
     [ "clear", "classRegionBitSet.html#a497120dccf0a4a10a2060664fffdad12", null ],
     [ "count", "classRegionBitSet.html#a38bcceb59566baca0a0a619df7a01efc", null ],
     [ "countBitsAndBlocks", "classRegionBitSet.html#a7e05d507da626e3c7c3fc504f817f3f7", null ],
+    [ "countInRange", "classRegionBitSet.html#ab916663acc7a3040a9652aeac7ec5c2b", null ],
     [ "empty", "classRegionBitSet.html#a80ada4a5edf6610c56ceca2f27cbeec4", null ],
     [ "endId", "classRegionBitSet.html#a20c7eb55971f307ec6f1e4f625a98853", null ],
     [ "find_first", "classRegionBitSet.html#a0c79d551fcf0d692fffd19c77c331baf", null ],

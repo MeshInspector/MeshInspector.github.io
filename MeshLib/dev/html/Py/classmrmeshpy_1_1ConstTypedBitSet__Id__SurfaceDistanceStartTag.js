@@ -8,6 +8,7 @@ var classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag =
     [ "__sub__", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html#a7d58fcb6bc0dc449cd9216a1ade87f85", null ],
     [ "__xor__", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html#a130fce4221ca7a3086835e28cac8daf0", null ],
     [ "backId", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html#a8f928a6f13c03ca6c5ddc87ed3f265ae", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html#a982ad83fbd3991f564585f41a4e6f59d", null ],
     [ "endId", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html#abe7060e71063a57c0f54fbf4887e6740", null ],
     [ "find_first", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html#a8761f9c327dc2b342ff715ea7a67c6bc", null ],
     [ "find_first_not_set", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html#a34be71d38f8291a7312a9059c16d2368", null ],

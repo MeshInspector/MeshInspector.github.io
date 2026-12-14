@@ -22,6 +22,7 @@ var classUndirectedEdgeBitSet =
     [ "clear", "classUndirectedEdgeBitSet.html#a4e448cde4066364de20d882df36b5960", null ],
     [ "count", "classUndirectedEdgeBitSet.html#a964186224828f3ce208158bec5372479", null ],
     [ "countBitsAndBlocks", "classUndirectedEdgeBitSet.html#a2415e2d9976dea8f6eb600940e19de60", null ],
+    [ "countInRange", "classUndirectedEdgeBitSet.html#a55a8eae6082bdef5ab970913922c809c", null ],
     [ "empty", "classUndirectedEdgeBitSet.html#a9af00199e922f37a1c97ae3b3ef51116", null ],
     [ "endId", "classUndirectedEdgeBitSet.html#a833c5c8e8c8c314ea8e792220a8e45e1", null ],
     [ "find_first", "classUndirectedEdgeBitSet.html#aaba95983b832ae24e346af2b40141611", null ],

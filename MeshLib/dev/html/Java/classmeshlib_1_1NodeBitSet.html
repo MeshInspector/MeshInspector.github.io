@@ -171,6 +171,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a1cf9c680a75b44f3c41dba1cd2f6f7fa" id="r_a1cf9c680a75b44f3c41dba1cd2f6f7fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1NodeBitSet.html">meshlib.NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1cf9c680a75b44f3c41dba1cd2f6f7fa">flip</a> ()</td></tr>
 <tr class="memitem:a78c14ecdf9d995fd9c03b877c19b5fed" id="r_a78c14ecdf9d995fd9c03b877c19b5fed"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78c14ecdf9d995fd9c03b877c19b5fed">test</a> (<a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a> n)</td></tr>
 <tr class="memitem:a0028c4a67e0794fd4b247a28b7dddb5b" id="r_a0028c4a67e0794fd4b247a28b7dddb5b"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0028c4a67e0794fd4b247a28b7dddb5b">test_set</a> (<a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a> n, java.lang.Boolean val)</td></tr>
+<tr class="memitem:a0467cacf1ac7593f7d4f8c4612efbb8d" id="r_a0467cacf1ac7593f7d4f8c4612efbb8d"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0467cacf1ac7593f7d4f8c4612efbb8d">countInRange</a> (<a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a> n, long len)</td></tr>
 <tr class="memitem:aa0c0a8ffd0543f38f37eb5aff6cf3de8" id="r_aa0c0a8ffd0543f38f37eb5aff6cf3de8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0c0a8ffd0543f38f37eb5aff6cf3de8">find_first</a> ()</td></tr>
 <tr class="memitem:a9af0a747144be6819e0f2f69cf0754c3" id="r_a9af0a747144be6819e0f2f69cf0754c3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9af0a747144be6819e0f2f69cf0754c3">find_next</a> (<a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a> pos)</td></tr>
 <tr class="memitem:ab8adbf6d300292016b46a4bd32fc244e" id="r_ab8adbf6d300292016b46a4bd32fc244e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8adbf6d300292016b46a4bd32fc244e">find_last</a> ()</td></tr>
@@ -761,6 +762,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::NodeBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_NodeBitSet_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="a0467cacf1ac7593f7d4f8c4612efbb8d" name="a0467cacf1ac7593f7d4f8c4612efbb8d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0467cacf1ac7593f7d4f8c4612efbb8d">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.NodeBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1NodeId.html">meshlib.NodeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::NodeBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_NodeBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

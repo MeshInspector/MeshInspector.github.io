@@ -191,6 +191,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a604ef16795b5a48fdfda6f0ef4c43b90" id="r_a604ef16795b5a48fdfda6f0ef4c43b90"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a604ef16795b5a48fdfda6f0ef4c43b90">any</a> () const -&gt; bool</td></tr>
 <tr class="memitem:ab2aefe40d8eacc0204cbc175e6615d97" id="r_ab2aefe40d8eacc0204cbc175e6615d97"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2aefe40d8eacc0204cbc175e6615d97">none</a> () const -&gt; bool</td></tr>
 <tr class="memitem:a7e07f741d3d64c498dd16f5af7e1f54c" id="r_a7e07f741d3d64c498dd16f5af7e1f54c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e07f741d3d64c498dd16f5af7e1f54c">count</a> () const -&gt; usize</td></tr>
+<tr class="memitem:abdfd80e967814d57c5916df116ada400" id="r_abdfd80e967814d57c5916df116ada400"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdfd80e967814d57c5916df116ada400">count_in_range</a> (n:usize, len:usize) const -&gt; usize</td></tr>
 <tr class="memitem:ae837cf154b3cdd4e9ad75b6fce80adc5" id="r_ae837cf154b3cdd4e9ad75b6fce80adc5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae837cf154b3cdd4e9ad75b6fce80adc5">count_bits_and_blocks</a> (maxBits:Option&lt; usize &gt;) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BitSet__Counts.html">meshlib::BitSet_Counts</a> &gt;</td></tr>
 <tr class="memitem:a8ee173e947e0f19a67620de35d2978b9" id="r_a8ee173e947e0f19a67620de35d2978b9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ee173e947e0f19a67620de35d2978b9">find_first</a> () const -&gt; usize</td></tr>
 <tr class="memitem:a1b6db44af7e3937ff7018571a02b6bfe" id="r_a1b6db44af7e3937ff7018571a02b6bfe"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b6db44af7e3937ff7018571a02b6bfe">find_next</a> (n:usize) const -&gt; usize</td></tr>
@@ -661,6 +662,29 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::BitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_BitSet_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="abdfd80e967814d57c5916df116ada400" name="abdfd80e967814d57c5916df116ada400"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdfd80e967814d57c5916df116ada400">&#9670;&#160;</a></span>count_in_range()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::BitSet::count_in_range </td>
+          <td>(</td>
+          <td class="paramtype">n:usize</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">len:usize</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) const -&gt;  usize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes the number of set bits in the range [n, n + len); all bits after <a class="el" href="#ab36be9109cdd9c7045d7b1bb9ef3c30f">size()</a> are considered as not-set Generated from method <span class="tt">MR::BitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_countInRange()</span>. </p>
 
 </div>
 </div>

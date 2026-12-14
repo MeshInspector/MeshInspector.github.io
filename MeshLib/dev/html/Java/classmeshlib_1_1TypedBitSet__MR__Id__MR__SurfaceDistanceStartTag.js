@@ -20,6 +20,7 @@ var classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag =
     [ "clear", "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a90b96498e93ba85c4b7cf61dd4306df6", null ],
     [ "count", "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a8bd325b898f0c6ae32e0284d6995c170", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a7188bb1a0c37e885111d43114f02c577", null ],
+    [ "countInRange", "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a2f8805a8a73de245b639fea2ca8352e5", null ],
     [ "empty", "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a473827ac8c6a9ca0f7f7097a2afed382", null ],
     [ "endId", "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#aecc345040dbe9ee4db24a062a7261481", null ],
     [ "find_first", "classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a19a132cd8970f49bcc746323e61433a7", null ],

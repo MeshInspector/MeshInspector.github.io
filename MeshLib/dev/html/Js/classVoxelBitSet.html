@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4317bd060597daecf715cc1c68564035" id="r_a4317bd060597daecf715cc1c68564035"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVoxelBitSet.html">VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4317bd060597daecf715cc1c68564035">flip_0</a> ()</td></tr>
 <tr class="memitem:aea643df6e06eda13e53d472e2e5781f3" id="r_aea643df6e06eda13e53d472e2e5781f3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea643df6e06eda13e53d472e2e5781f3">test</a> (<a class="el" href="classVoxelId.html">VoxelId</a> n)</td></tr>
 <tr class="memitem:a042c5883009d324abfd8ca6e8fcb9491" id="r_a042c5883009d324abfd8ca6e8fcb9491"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a042c5883009d324abfd8ca6e8fcb9491">test_set</a> (<a class="el" href="classVoxelId.html">VoxelId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:a07204e7b424e3e7fd7f8f17e284e92cd" id="r_a07204e7b424e3e7fd7f8f17e284e92cd"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07204e7b424e3e7fd7f8f17e284e92cd">countInRange</a> (<a class="el" href="classVoxelId.html">VoxelId</a> n, number len)</td></tr>
 <tr class="memitem:a745dbefd5b753ef603127eb602cef05d" id="r_a745dbefd5b753ef603127eb602cef05d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVoxelId.html">VoxelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a745dbefd5b753ef603127eb602cef05d">find_first</a> ()</td></tr>
 <tr class="memitem:a1908e0bd032dad542681842af9dfdcb2" id="r_a1908e0bd032dad542681842af9dfdcb2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVoxelId.html">VoxelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1908e0bd032dad542681842af9dfdcb2">find_next</a> (<a class="el" href="classVoxelId.html">VoxelId</a> pos)</td></tr>
 <tr class="memitem:a44718f8a2fc7caff4061765b542c7bef" id="r_a44718f8a2fc7caff4061765b542c7bef"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVoxelId.html">VoxelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44718f8a2fc7caff4061765b542c7bef">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::VoxelBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_VoxelBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a07204e7b424e3e7fd7f8f17e284e92cd" name="a07204e7b424e3e7fd7f8f17e284e92cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a07204e7b424e3e7fd7f8f17e284e92cd">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number VoxelBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classVoxelId.html">VoxelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,10 @@
 var NAVTREEINDEX46 =
 {
+"classMeshBuilder_1_1BuildSettings.html#abc72c4c9374d07a91bfaff7ce3cc32af":[9,4,0,0,15,0,5],
+"classMeshBuilder_1_1BuildSettings.html#abc72c4c9374d07a91bfaff7ce3cc32af":[9,4,1,0,3,0,5],
+"classMeshBuilder_1_1BuildSettings.html#abe4b3a91c0124775b148d0a923afacc0":[9,4,0,0,15,0,3],
+"classMeshBuilder_1_1BuildSettings.html#abe4b3a91c0124775b148d0a923afacc0":[9,4,1,0,3,0,3],
+"classMeshBuilder_1_1BuildSettings.html#ace2ebbf9c85b9ff40f0709762dc19d6d":[9,4,0,0,15,0,1],
 "classMeshBuilder_1_1BuildSettings.html#ace2ebbf9c85b9ff40f0709762dc19d6d":[9,4,1,0,3,0,1],
 "classMeshBuilder_1_1MeshPiece.html":[9,4,0,0,15,2],
 "classMeshBuilder_1_1MeshPiece.html":[9,4,1,0,3,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX46 =
 "classMeshFromVoxelsPostProcessingParams.html#a764514ab4001f032cfb5b579e35e59f1":[9,4,1,0,554,2],
 "classMeshFromVoxelsPostProcessingParams.html#ab4b752a61ff9c2c5ae0d2bd0d1efe7fe":[9,4,1,0,554,1],
 "classMeshFromVoxelsPostProcessingParams.html#abbf3c8970295d4cf16b0035729453700":[9,4,1,0,554,8],
-"classMeshFromVoxelsPostProcessingParams.html#ae477ef47c1a1d583f63a833ccbcc3b6c":[9,4,1,0,554,0],
-"classMeshFromVoxelsPostProcessingParams.html#aec556b9682fe38ba9d641d7f1cc924de":[9,4,1,0,554,6],
-"classMeshIntersectionResult.html":[9,4,1,0,555],
-"classMeshIntersectionResult.html#a156e230ccaacd9f3ed451358526ce64d":[9,4,1,0,555,6],
-"classMeshIntersectionResult.html#a31a498ce4c9941aec8f1a41a1a1249ff":[9,4,1,0,555,4],
-"classMeshIntersectionResult.html#a3b816b0cd8fa3da1b0a04258dc687126":[9,4,1,0,555,1]
+"classMeshFromVoxelsPostProcessingParams.html#ae477ef47c1a1d583f63a833ccbcc3b6c":[9,4,1,0,554,0]
 };

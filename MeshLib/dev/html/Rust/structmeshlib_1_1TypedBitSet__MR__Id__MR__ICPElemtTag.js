@@ -16,6 +16,7 @@ var structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag =
     [ "clear", "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a6127e6237be074907280e26111f0bc4b", null ],
     [ "count", "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a6b1659cacbc85cd48013e75b3abb1a5b", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#aa1a60084c92bd9cb86ae89f598be232a", null ],
+    [ "count_in_range", "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#aff7dbeea806ea8f4f7b8d5dcb44c28fb", null ],
     [ "empty", "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#af17a82d7d8ed831bd7810d0aab3e9cdf", null ],
     [ "end_id", "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a5b3a3c3074a226b980c1d37cebbbe33a", null ],
     [ "find_first", "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a35ce6d33ed521bb64de93e35061c7007", null ],

@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6952f49aa7025da63fb3701780e51d7b" id="r_a6952f49aa7025da63fb3701780e51d7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6952f49aa7025da63fb3701780e51d7b">flip_0</a> ()</td></tr>
 <tr class="memitem:ae494b7010738211729de2f9e6f210df9" id="r_ae494b7010738211729de2f9e6f210df9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae494b7010738211729de2f9e6f210df9">test</a> (<a class="el" href="classPixelId.html">PixelId</a> n)</td></tr>
 <tr class="memitem:ad83d1d95bbcafb1461ef32d8fa2e29b4" id="r_ad83d1d95bbcafb1461ef32d8fa2e29b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad83d1d95bbcafb1461ef32d8fa2e29b4">test_set</a> (<a class="el" href="classPixelId.html">PixelId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:ab653497c98195fc1604aa2a0589b7db1" id="r_ab653497c98195fc1604aa2a0589b7db1"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab653497c98195fc1604aa2a0589b7db1">countInRange</a> (<a class="el" href="classPixelId.html">PixelId</a> n, number len)</td></tr>
 <tr class="memitem:a743eb8cac81324e2c411092cdd271477" id="r_a743eb8cac81324e2c411092cdd271477"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelId.html">PixelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a743eb8cac81324e2c411092cdd271477">find_first</a> ()</td></tr>
 <tr class="memitem:a5dedbc2d34decbdfbff00407886738b0" id="r_a5dedbc2d34decbdfbff00407886738b0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelId.html">PixelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5dedbc2d34decbdfbff00407886738b0">find_next</a> (<a class="el" href="classPixelId.html">PixelId</a> pos)</td></tr>
 <tr class="memitem:ac215712a9719b2781bf2daadb337752d" id="r_ac215712a9719b2781bf2daadb337752d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPixelId.html">PixelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac215712a9719b2781bf2daadb337752d">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::PixelBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_PixelBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="ab653497c98195fc1604aa2a0589b7db1" name="ab653497c98195fc1604aa2a0589b7db1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab653497c98195fc1604aa2a0589b7db1">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number PixelBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classPixelId.html">PixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::PixelBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_PixelBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

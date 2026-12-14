@@ -171,6 +171,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a072ea299085c4917494c27fad38b9c84" id="r_a072ea299085c4917494c27fad38b9c84"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelBitSet.html">meshlib.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a072ea299085c4917494c27fad38b9c84">flip</a> ()</td></tr>
 <tr class="memitem:ab669f5da19b08aebb622c5edd68454b3" id="r_ab669f5da19b08aebb622c5edd68454b3"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab669f5da19b08aebb622c5edd68454b3">test</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n)</td></tr>
 <tr class="memitem:a793aee410eb2bcd485877c1f6e40733a" id="r_a793aee410eb2bcd485877c1f6e40733a"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a793aee410eb2bcd485877c1f6e40733a">test_set</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n, java.lang.Boolean val)</td></tr>
+<tr class="memitem:af39ab7716c87d0c58f7aface0619140b" id="r_af39ab7716c87d0c58f7aface0619140b"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af39ab7716c87d0c58f7aface0619140b">countInRange</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> n, long len)</td></tr>
 <tr class="memitem:a0e3fe0ad251c1c6ed9d3bcc30abca405" id="r_a0e3fe0ad251c1c6ed9d3bcc30abca405"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e3fe0ad251c1c6ed9d3bcc30abca405">find_first</a> ()</td></tr>
 <tr class="memitem:a58189acaa6962a2c6516aeb4061a1c75" id="r_a58189acaa6962a2c6516aeb4061a1c75"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58189acaa6962a2c6516aeb4061a1c75">find_next</a> (<a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a> pos)</td></tr>
 <tr class="memitem:ae7d351043cdeafcf3a93a3fadb122416" id="r_ae7d351043cdeafcf3a93a3fadb122416"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7d351043cdeafcf3a93a3fadb122416">find_last</a> ()</td></tr>
@@ -761,6 +762,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::VoxelBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_VoxelBitSet_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="af39ab7716c87d0c58f7aface0619140b" name="af39ab7716c87d0c58f7aface0619140b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af39ab7716c87d0c58f7aface0619140b">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.VoxelBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1VoxelId.html">meshlib.VoxelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

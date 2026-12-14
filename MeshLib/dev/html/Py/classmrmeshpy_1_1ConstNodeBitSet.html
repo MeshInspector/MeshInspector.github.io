@@ -159,6 +159,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:aec5d60be95d990fbdd8e678106da91a9" id="r_aec5d60be95d990fbdd8e678106da91a9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec5d60be95d990fbdd8e678106da91a9">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
 <tr class="memitem:ae95bf6b9e05ab392844a60512ca75b3b" id="r_ae95bf6b9e05ab392844a60512ca75b3b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae95bf6b9e05ab392844a60512ca75b3b">__xor__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
 <tr class="memitem:ac7fa5cb3ac87f064f4d53991b394fb5e" id="r_ac7fa5cb3ac87f064f4d53991b394fb5e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeId.html">NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7fa5cb3ac87f064f4d53991b394fb5e">backId</a> (self)</td></tr>
+<tr class="memitem:a0079c88aea8552423301c1cb53e87a89" id="r_a0079c88aea8552423301c1cb53e87a89"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0079c88aea8552423301c1cb53e87a89">countInRange</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeId.html">ConstNodeId</a> n, int len)</td></tr>
 <tr class="memitem:a2621c441b5ba29678e9bd6a4ee33e1eb" id="r_a2621c441b5ba29678e9bd6a4ee33e1eb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeId.html">NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2621c441b5ba29678e9bd6a4ee33e1eb">endId</a> (self)</td></tr>
 <tr class="memitem:a52c030910af8c447d292767966eecb82" id="r_a52c030910af8c447d292767966eecb82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeId.html">NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52c030910af8c447d292767966eecb82">find_first</a> (self)</td></tr>
 <tr class="memitem:a58fc3b8a4e48f564b8250036b8afe614" id="r_a58fc3b8a4e48f564b8250036b8afe614"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeId.html">NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58fc3b8a4e48f564b8250036b8afe614">find_first_not_set</a> (self)</td></tr>
@@ -431,6 +432,35 @@ Implicit copy constructor.
 <pre class="fragment">[beginId(), endId()) is the range of all bits in the set
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a70e96a2f2742c353e5d5bf15300575bd">mrmeshpy.ConstBitSet</a>.</p>
+
+</div>
+</div>
+<a id="a0079c88aea8552423301c1cb53e87a89" name="a0079c88aea8552423301c1cb53e87a89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0079c88aea8552423301c1cb53e87a89">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> int mrmeshpy.ConstNodeBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstNodeId.html">ConstNodeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">computes the number of set bits in the range [n, n + len); all bits after size() are considered as not-set
+</pre> 
+<p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a7e2864ca77b3b6ba79652d75386c5110">mrmeshpy.ConstBitSet</a>.</p>
 
 </div>
 </div>

@@ -22,6 +22,7 @@ var classVoxelBitSet =
     [ "clear", "classVoxelBitSet.html#a6543424a581ee08f7ac2f00298858ac4", null ],
     [ "count", "classVoxelBitSet.html#a2b970be3bb91d509059d13e2c0f8f696", null ],
     [ "countBitsAndBlocks", "classVoxelBitSet.html#af7d64301b4e097e57be5e2ec82478b63", null ],
+    [ "countInRange", "classVoxelBitSet.html#a07204e7b424e3e7fd7f8f17e284e92cd", null ],
     [ "empty", "classVoxelBitSet.html#a4b20b6e203de0b87a9a1eaae238ceaba", null ],
     [ "endId", "classVoxelBitSet.html#a4cc26aea2659852bfab76451d81c4248", null ],
     [ "find_first", "classVoxelBitSet.html#a745dbefd5b753ef603127eb602cef05d", null ],

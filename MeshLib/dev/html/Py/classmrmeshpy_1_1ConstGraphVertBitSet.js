@@ -8,6 +8,7 @@ var classmrmeshpy_1_1ConstGraphVertBitSet =
     [ "__sub__", "classmrmeshpy_1_1ConstGraphVertBitSet.html#aca4c2820848c8ce2f19d505066065c42", null ],
     [ "__xor__", "classmrmeshpy_1_1ConstGraphVertBitSet.html#a45884d05037c762b9efc653d5b4ca398", null ],
     [ "backId", "classmrmeshpy_1_1ConstGraphVertBitSet.html#a0bb96e970d6aff5c46ef148342250f37", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstGraphVertBitSet.html#a74ab5a1bdbb53a7338ed72bce8d3f298", null ],
     [ "endId", "classmrmeshpy_1_1ConstGraphVertBitSet.html#ac4b175cca35409d8b530d4c382ff0c8c", null ],
     [ "find_first", "classmrmeshpy_1_1ConstGraphVertBitSet.html#aafa7278ff806a3c9bb83159e71733801", null ],
     [ "find_first_not_set", "classmrmeshpy_1_1ConstGraphVertBitSet.html#a3a29006df8a8678a342a1b03b0e4a633", null ],

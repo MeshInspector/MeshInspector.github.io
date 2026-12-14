@@ -1,5 +1,7 @@
 var NAVTREEINDEX25 =
 {
+"classmrmeshpy_1_1ConstColorMapAggregator__FaceTag__PartialColorMap.html#aa091ec32d8b10443e3923544e99ae0fc":[9,1,1,0,1,702,2],
+"classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html":[9,1,0,0,2,703],
 "classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html":[9,1,1,0,1,703],
 "classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#a0607d69b5e439c15a1fdcb3c3b812fbb":[9,1,0,0,2,703,0],
 "classmrmeshpy_1_1ConstColorMapAggregator__UndirectedEdgeTag__PartialColorMap.html#a0607d69b5e439c15a1fdcb3c3b812fbb":[9,1,1,0,1,703,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX25 =
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#aaa5559fe31c24dcc8817828d2852888c":[9,1,1,0,1,718,1],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#ac8beb97d41244002c7fbd5ee69e9a5a0":[9,1,0,0,2,718,6],
 "classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#ac8beb97d41244002c7fbd5ee69e9a5a0":[9,1,1,0,1,718,6],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#af28823529c767e66f1ac887d7915dda7":[9,1,0,0,2,718,7],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#af28823529c767e66f1ac887d7915dda7":[9,1,1,0,1,718,7],
-"classmrmeshpy_1_1ConstContoursDistanceMapOptions_1_1SignedDetectionMethod.html":[9,1,0,0,2,718,0]
+"classmrmeshpy_1_1ConstContoursDistanceMapOptions.html#af28823529c767e66f1ac887d7915dda7":[9,1,0,0,2,718,7]
 };

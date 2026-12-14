@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5b3df84486ab781480f676ec7147c886"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt">MR::TypedBitSet&amp;lt;MR::Id&amp;lt;MR::SurfaceDistanceStartTag&amp;gt;&amp;gt;::TypedBitSet</span>.  <br /></td></tr>
 <tr class="memitem:aaec9a0245601f881e018adc6df3113fd" id="r_aaec9a0245601f881e018adc6df3113fd"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaec9a0245601f881e018adc6df3113fd">test</a> (<a class="el" href="classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html">MR.Const_Id_MRSurfaceDistanceStartTag</a> n)</td></tr>
 <tr class="memdesc:aaec9a0245601f881e018adc6df3113fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::TypedBitSet&amp;lt;MR::Id&amp;lt;MR::SurfaceDistanceStartTag&amp;gt;&amp;gt;<a class="el" href="#aaec9a0245601f881e018adc6df3113fd" title="Generated from method MR.TypedBitSet&lt;MR.Id&lt;MR.SurfaceDistanceStartTag&gt;&gt;test.">test</a></span>.  <br /></td></tr>
+<tr class="memitem:a92be1d917d4f27638117d1d1f0ed5143" id="r_a92be1d917d4f27638117d1d1f0ed5143"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92be1d917d4f27638117d1d1f0ed5143">countInRange</a> (<a class="el" href="classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html">MR.Const_Id_MRSurfaceDistanceStartTag</a> n, nuint len)</td></tr>
+<tr class="memdesc:a92be1d917d4f27638117d1d1f0ed5143"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::TypedBitSet&amp;lt;MR::Id&amp;lt;MR::SurfaceDistanceStartTag&amp;gt;&amp;gt;<a class="el" href="#a92be1d917d4f27638117d1d1f0ed5143" title="Generated from method MR.TypedBitSet&lt;MR.Id&lt;MR.SurfaceDistanceStartTag&gt;&gt;countInRange.">countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:aeb1831153d819fdfdf55785c1d8a916a" id="r_aeb1831153d819fdfdf55785c1d8a916a"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1Id__MRSurfaceDistanceStartTag.html">MR.Id_MRSurfaceDistanceStartTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeb1831153d819fdfdf55785c1d8a916a">findFirst</a> ()</td></tr>
 <tr class="memdesc:aeb1831153d819fdfdf55785c1d8a916a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::TypedBitSet&amp;lt;MR::Id&amp;lt;MR::SurfaceDistanceStartTag&amp;gt;&amp;gt;::find_first</span>.  <br /></td></tr>
 <tr class="memitem:a6e874f1fe4b1b21dd4cab309b6b6a0e3" id="r_a6e874f1fe4b1b21dd4cab309b6b6a0e3"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1Id__MRSurfaceDistanceStartTag.html">MR.Id_MRSurfaceDistanceStartTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e874f1fe4b1b21dd4cab309b6b6a0e3">findNext</a> (<a class="el" href="classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html">MR.Const_Id_MRSurfaceDistanceStartTag</a> pos)</td></tr>
@@ -677,6 +679,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::TypedBitSet&amp;lt;MR::Id&amp;lt;MR::SurfaceDistanceStartTag&amp;gt;&amp;gt;<a class="el" href="#afe7210af940205de9ec5d74953470079" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a92be1d917d4f27638117d1d1f0ed5143" name="a92be1d917d4f27638117d1d1f0ed5143"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a92be1d917d4f27638117d1d1f0ed5143">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_TypedBitSet_MRIdMRSurfaceDistanceStartTag.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html">MR.Const_Id_MRSurfaceDistanceStartTag</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt">MR::TypedBitSet&amp;lt;MR::Id&amp;lt;MR::SurfaceDistanceStartTag&amp;gt;&amp;gt;<a class="el" href="#a92be1d917d4f27638117d1d1f0ed5143" title="Generated from method MR.TypedBitSet&lt;MR.Id&lt;MR.SurfaceDistanceStartTag&gt;&gt;countInRange.">countInRange</a></span>. </p>
 
 </div>
 </div>

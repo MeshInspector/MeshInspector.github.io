@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a13cb6d17452ac9f60bbb6af70cc92c2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1PixelBitSet.html#a53055a7810b228297c473a39619b5934" title="Constructs an empty (default-constructed) instance.">MR.PixelBitSet.PixelBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:a05e94795f4b03b7c76e8581b46585122" id="r_a05e94795f4b03b7c76e8581b46585122"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05e94795f4b03b7c76e8581b46585122">test</a> (<a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a> n)</td></tr>
 <tr class="memdesc:a05e94795f4b03b7c76e8581b46585122"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a05e94795f4b03b7c76e8581b46585122" title="Generated from method MR.PixelBitSet.test.">MR.PixelBitSet.test</a></span>.  <br /></td></tr>
+<tr class="memitem:af8a85ad419f0e5f832a357d3647edeaa" id="r_af8a85ad419f0e5f832a357d3647edeaa"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8a85ad419f0e5f832a357d3647edeaa">countInRange</a> (<a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a> n, nuint len)</td></tr>
+<tr class="memdesc:af8a85ad419f0e5f832a357d3647edeaa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#af8a85ad419f0e5f832a357d3647edeaa" title="Generated from method MR.PixelBitSet.countInRange.">MR.PixelBitSet.countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:abf53a8da6bcd380e5bcd3b83a424223d" id="r_abf53a8da6bcd380e5bcd3b83a424223d"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf53a8da6bcd380e5bcd3b83a424223d">findFirst</a> ()</td></tr>
 <tr class="memdesc:abf53a8da6bcd380e5bcd3b83a424223d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::PixelBitSet::find_first</span>.  <br /></td></tr>
 <tr class="memitem:a8367ce71f3d94d29004bf504f1ea79b7" id="r_a8367ce71f3d94d29004bf504f1ea79b7"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8367ce71f3d94d29004bf504f1ea79b7">findNext</a> (<a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a> pos)</td></tr>
@@ -677,6 +679,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#af366498886c52f3d67cac0e961da929e" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.PixelBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="af8a85ad419f0e5f832a357d3647edeaa" name="af8a85ad419f0e5f832a357d3647edeaa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af8a85ad419f0e5f832a357d3647edeaa">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_PixelBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#af8a85ad419f0e5f832a357d3647edeaa" title="Generated from method MR.PixelBitSet.countInRange.">MR.PixelBitSet.countInRange</a></span>. </p>
 
 </div>
 </div>

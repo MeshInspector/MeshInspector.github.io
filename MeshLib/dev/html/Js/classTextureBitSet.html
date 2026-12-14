@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3148c3e08fd0adcf3f1eae678a9cba92" id="r_a3148c3e08fd0adcf3f1eae678a9cba92"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureBitSet.html">TextureBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3148c3e08fd0adcf3f1eae678a9cba92">flip_0</a> ()</td></tr>
 <tr class="memitem:a331e99a8ff169c28353fcd37184aa0ce" id="r_a331e99a8ff169c28353fcd37184aa0ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a331e99a8ff169c28353fcd37184aa0ce">test</a> (<a class="el" href="classTextureId.html">TextureId</a> n)</td></tr>
 <tr class="memitem:a5dcc0072e657acc84c2549c2169c9d40" id="r_a5dcc0072e657acc84c2549c2169c9d40"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5dcc0072e657acc84c2549c2169c9d40">test_set</a> (<a class="el" href="classTextureId.html">TextureId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:a250953b3300d0653e90b79514cfa87b6" id="r_a250953b3300d0653e90b79514cfa87b6"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a250953b3300d0653e90b79514cfa87b6">countInRange</a> (<a class="el" href="classTextureId.html">TextureId</a> n, number len)</td></tr>
 <tr class="memitem:a401b12496acafee075722ffd5d8a3dfc" id="r_a401b12496acafee075722ffd5d8a3dfc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureId.html">TextureId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a401b12496acafee075722ffd5d8a3dfc">find_first</a> ()</td></tr>
 <tr class="memitem:a18f5a2c2c2a06622b691f319ac53074a" id="r_a18f5a2c2c2a06622b691f319ac53074a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureId.html">TextureId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18f5a2c2c2a06622b691f319ac53074a">find_next</a> (<a class="el" href="classTextureId.html">TextureId</a> pos)</td></tr>
 <tr class="memitem:aeec39a709167be81d05aca8502ab8d1c" id="r_aeec39a709167be81d05aca8502ab8d1c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classTextureId.html">TextureId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeec39a709167be81d05aca8502ab8d1c">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::TextureBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_TextureBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a250953b3300d0653e90b79514cfa87b6" name="a250953b3300d0653e90b79514cfa87b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a250953b3300d0653e90b79514cfa87b6">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number TextureBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classTextureId.html">TextureId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TextureBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_TextureBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

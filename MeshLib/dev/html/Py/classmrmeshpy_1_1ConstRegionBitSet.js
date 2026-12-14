@@ -8,6 +8,7 @@ var classmrmeshpy_1_1ConstRegionBitSet =
     [ "__sub__", "classmrmeshpy_1_1ConstRegionBitSet.html#a355dcc8e6105ee12c9c8d895e5c6d522", null ],
     [ "__xor__", "classmrmeshpy_1_1ConstRegionBitSet.html#ac972de3c8f7030e1a6c9cfde81bae283", null ],
     [ "backId", "classmrmeshpy_1_1ConstRegionBitSet.html#aca041f3d493e365a02e9db602c15c723", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstRegionBitSet.html#a687356a1a440fba8036d49a822ef9a4d", null ],
     [ "endId", "classmrmeshpy_1_1ConstRegionBitSet.html#a81b601db53e92633145d6822c90bd973", null ],
     [ "find_first", "classmrmeshpy_1_1ConstRegionBitSet.html#af09d7a53702adfaf09f626b9fdc162dd", null ],
     [ "find_first_not_set", "classmrmeshpy_1_1ConstRegionBitSet.html#a585ebee2200a98928a230d7e748e00fd", null ],

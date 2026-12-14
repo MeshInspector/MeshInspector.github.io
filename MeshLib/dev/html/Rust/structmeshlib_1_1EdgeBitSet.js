@@ -16,6 +16,7 @@ var structmeshlib_1_1EdgeBitSet =
     [ "clear", "structmeshlib_1_1EdgeBitSet.html#a7c0a2b3b25f0bdb19e767c8c738575a1", null ],
     [ "count", "structmeshlib_1_1EdgeBitSet.html#af579d15c5678ec7862d5908f175af664", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1EdgeBitSet.html#a08257b4387125f4fa8549a18134a0124", null ],
+    [ "count_in_range", "structmeshlib_1_1EdgeBitSet.html#ab6aebf163149ebb4fd61753cd1f8ef26", null ],
     [ "empty", "structmeshlib_1_1EdgeBitSet.html#afbf14a2604b5d02b2e565ab9cf9569a2", null ],
     [ "end_id", "structmeshlib_1_1EdgeBitSet.html#a6f5623848950dd2d84674610654ec39e", null ],
     [ "find_first", "structmeshlib_1_1EdgeBitSet.html#a92592c86e12dd0a3a6a92dc6a8aa85c5", null ],

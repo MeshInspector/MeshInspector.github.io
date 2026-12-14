@@ -20,6 +20,7 @@ var classmeshlib_1_1UndirectedEdgeBitSet =
     [ "clear", "classmeshlib_1_1UndirectedEdgeBitSet.html#aca86dd704087485ac159995858f25b22", null ],
     [ "count", "classmeshlib_1_1UndirectedEdgeBitSet.html#a6070081953bb0d9d6c148bc035412c7b", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1UndirectedEdgeBitSet.html#a40c461564d1454e9954b0e50a6981423", null ],
+    [ "countInRange", "classmeshlib_1_1UndirectedEdgeBitSet.html#ac2ff7641449ab52bee17d522c4728043", null ],
     [ "empty", "classmeshlib_1_1UndirectedEdgeBitSet.html#a70252cffb2b6e85dedf1a3acea56e3a9", null ],
     [ "endId", "classmeshlib_1_1UndirectedEdgeBitSet.html#a8bfff72f4eef060515147cea8c447e0f", null ],
     [ "find_first", "classmeshlib_1_1UndirectedEdgeBitSet.html#ac8885f84ee5e5d3b1b06b31dd67125d0", null ],

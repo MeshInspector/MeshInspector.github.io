@@ -1,5 +1,11 @@
 var NAVTREEINDEX49 =
 {
+"classmeshlib_1_1FaceDistancesSettings.html#a2adf7630797a9e5e67ee59b2d6fa2942":[9,6,0,0,0,415,1],
+"classmeshlib_1_1FaceDistancesSettings.html#a2adf7630797a9e5e67ee59b2d6fa2942":[9,6,1,0,0,415,1],
+"classmeshlib_1_1FaceDistancesSettings.html#a479db7bf25e4eeb5a9ead29e36e2146c":[9,6,0,0,0,415,10],
+"classmeshlib_1_1FaceDistancesSettings.html#a479db7bf25e4eeb5a9ead29e36e2146c":[9,6,1,0,0,415,10],
+"classmeshlib_1_1FaceDistancesSettings.html#a6a50f1c912b847d5ecd4ffac73a933ee":[9,6,0,0,0,415,0],
+"classmeshlib_1_1FaceDistancesSettings.html#a6a50f1c912b847d5ecd4ffac73a933ee":[9,6,1,0,0,415,0],
 "classmeshlib_1_1FaceDistancesSettings.html#aa5046e79300af41f344b50c9f244b4f6":[9,6,0,0,0,415,4],
 "classmeshlib_1_1FaceDistancesSettings.html#aa5046e79300af41f344b50c9f244b4f6":[9,6,1,0,0,415,4],
 "classmeshlib_1_1FaceDistancesSettings.html#aa986985e9e25353db69745f52ee253e0":[9,6,0,0,0,415,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX49 =
 "classmeshlib_1_1FaceNormals.html#a1d11855089f23ad05374859eadadf910":[9,6,0,0,0,421,3],
 "classmeshlib_1_1FaceNormals.html#a1d11855089f23ad05374859eadadf910":[9,6,1,0,0,421,3],
 "classmeshlib_1_1FaceNormals.html#a230711a2f7247e8bcd2f8926f890222c":[9,6,0,0,0,421,39],
-"classmeshlib_1_1FaceNormals.html#a230711a2f7247e8bcd2f8926f890222c":[9,6,1,0,0,421,39],
-"classmeshlib_1_1FaceNormals.html#a2c695f344866ec7ee37ca95b2c0af11a":[9,6,0,0,0,421,27],
-"classmeshlib_1_1FaceNormals.html#a2c695f344866ec7ee37ca95b2c0af11a":[9,6,1,0,0,421,27],
-"classmeshlib_1_1FaceNormals.html#a338ca0289e868eccaf6ed6e50ce0bf76":[9,6,0,0,0,421,19],
-"classmeshlib_1_1FaceNormals.html#a338ca0289e868eccaf6ed6e50ce0bf76":[9,6,1,0,0,421,19],
-"classmeshlib_1_1FaceNormals.html#a38948a4309994a523c9b390dfa999076":[9,6,0,0,0,421,20],
-"classmeshlib_1_1FaceNormals.html#a38948a4309994a523c9b390dfa999076":[9,6,1,0,0,421,20]
+"classmeshlib_1_1FaceNormals.html#a230711a2f7247e8bcd2f8926f890222c":[9,6,1,0,0,421,39]
 };

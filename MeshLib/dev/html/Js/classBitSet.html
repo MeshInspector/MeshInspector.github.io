@@ -205,6 +205,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a8c9801d1aa0686382313c86072255e2d" id="r_a8c9801d1aa0686382313c86072255e2d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c9801d1aa0686382313c86072255e2d">any</a> ()</td></tr>
 <tr class="memitem:a0d3f68b729e0fb57b607d704dfa5a2d3" id="r_a0d3f68b729e0fb57b607d704dfa5a2d3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d3f68b729e0fb57b607d704dfa5a2d3">none</a> ()</td></tr>
 <tr class="memitem:a7803a7d9ba6e09b35a04cf3295843332" id="r_a7803a7d9ba6e09b35a04cf3295843332"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7803a7d9ba6e09b35a04cf3295843332">count</a> ()</td></tr>
+<tr class="memitem:ab80bb63a7b001e6b47bc84f6bcc5dd31" id="r_ab80bb63a7b001e6b47bc84f6bcc5dd31"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab80bb63a7b001e6b47bc84f6bcc5dd31">countInRange</a> (number n, number len)</td></tr>
 <tr class="memitem:acc60496a20718f7f2161d3f569911f1d" id="r_acc60496a20718f7f2161d3f569911f1d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBitSet__Counts.html">BitSet_Counts</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc60496a20718f7f2161d3f569911f1d">countBitsAndBlocks</a> (number maxBits)</td></tr>
 <tr class="memitem:ab9767ae7ef347d600f25d3007e80297c" id="r_ab9767ae7ef347d600f25d3007e80297c"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9767ae7ef347d600f25d3007e80297c">find_first</a> ()</td></tr>
 <tr class="memitem:a7f0f56b468de2e7bc74823174625b7a5" id="r_a7f0f56b468de2e7bc74823174625b7a5"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f0f56b468de2e7bc74823174625b7a5">find_next</a> (number n)</td></tr>
@@ -705,6 +706,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::BitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_BitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="ab80bb63a7b001e6b47bc84f6bcc5dd31" name="ab80bb63a7b001e6b47bc84f6bcc5dd31"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab80bb63a7b001e6b47bc84f6bcc5dd31">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number BitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes the number of set bits in the range [n, n + len); all bits after <a class="el" href="#a8a95a7326f4db8219432c5dfffefb122">size()</a> are considered as not-set Generated from method <span class="tt">MR::BitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_countInRange()</span>. </p>
 
 </div>
 </div>

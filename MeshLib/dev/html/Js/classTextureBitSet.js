@@ -22,6 +22,7 @@ var classTextureBitSet =
     [ "clear", "classTextureBitSet.html#a09f27acd513a082d7cf423adba905e3c", null ],
     [ "count", "classTextureBitSet.html#a1b569cc00c63330f8f4138c926448504", null ],
     [ "countBitsAndBlocks", "classTextureBitSet.html#a88a5d9c1874a682c8cfde14c4827010e", null ],
+    [ "countInRange", "classTextureBitSet.html#a250953b3300d0653e90b79514cfa87b6", null ],
     [ "empty", "classTextureBitSet.html#a86daa31a3d8f510a2c5d56ca00df2a71", null ],
     [ "endId", "classTextureBitSet.html#a4a968853dfee2e9bb00bf71ecce26072", null ],
     [ "find_first", "classTextureBitSet.html#a401b12496acafee075722ffd5d8a3dfc", null ],

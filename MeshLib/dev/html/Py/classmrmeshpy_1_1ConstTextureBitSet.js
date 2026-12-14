@@ -8,6 +8,7 @@ var classmrmeshpy_1_1ConstTextureBitSet =
     [ "__sub__", "classmrmeshpy_1_1ConstTextureBitSet.html#adabb51943eabd2ca9a2ed560e76ea965", null ],
     [ "__xor__", "classmrmeshpy_1_1ConstTextureBitSet.html#ae551d09e75e8d06ee0d99207db58197f", null ],
     [ "backId", "classmrmeshpy_1_1ConstTextureBitSet.html#acf8b5c63b9c05c4bdf8223633ef3f7ed", null ],
+    [ "countInRange", "classmrmeshpy_1_1ConstTextureBitSet.html#a82ee21de56bfa00ce8c1e95096245f67", null ],
     [ "endId", "classmrmeshpy_1_1ConstTextureBitSet.html#a4b73698020c775e9a3a864c129e97c17", null ],
     [ "find_first", "classmrmeshpy_1_1ConstTextureBitSet.html#a45c76549eba91d515f3ce3b52a3cde28", null ],
     [ "find_first_not_set", "classmrmeshpy_1_1ConstTextureBitSet.html#a838225b3639a5b2b73331dfa90b16b83", null ],

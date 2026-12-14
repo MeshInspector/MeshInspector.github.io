@@ -22,6 +22,7 @@ var classFaceBitSet =
     [ "clear", "classFaceBitSet.html#a153c6c3725818e0064c91e52e8fcc27e", null ],
     [ "count", "classFaceBitSet.html#a6a965a4344e2584bb372afd595917cad", null ],
     [ "countBitsAndBlocks", "classFaceBitSet.html#a1714b12976eaa662e9ab6ea65d243126", null ],
+    [ "countInRange", "classFaceBitSet.html#a058a77158935f68df89269d78c5688a8", null ],
     [ "empty", "classFaceBitSet.html#aa387f9297c925debc65fd47944e50e8b", null ],
     [ "endId", "classFaceBitSet.html#a7d7c17d7c84ff6ddc6306ce42976c247", null ],
     [ "find_first", "classFaceBitSet.html#a7ce4e29ed6dc82f56dd71fbf2b92d23a", null ],

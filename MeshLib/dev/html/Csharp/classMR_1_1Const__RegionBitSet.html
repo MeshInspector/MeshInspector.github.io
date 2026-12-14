@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:af4bf1fabe9cb8268e859078478549c97"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1RegionBitSet.html#a9ee2cf75252147e35db557f0a9318b1c" title="Constructs an empty (default-constructed) instance.">MR.RegionBitSet.RegionBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:a4c78a5813d8f4b8fa5b7c191511b75dc" id="r_a4c78a5813d8f4b8fa5b7c191511b75dc"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c78a5813d8f4b8fa5b7c191511b75dc">test</a> (<a class="el" href="structMR_1_1RegionId.html">MR.RegionId</a> n)</td></tr>
 <tr class="memdesc:a4c78a5813d8f4b8fa5b7c191511b75dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a4c78a5813d8f4b8fa5b7c191511b75dc" title="Generated from method MR.RegionBitSet.test.">MR.RegionBitSet.test</a></span>.  <br /></td></tr>
+<tr class="memitem:a00b633c157a47e93d699890e34bdf7dc" id="r_a00b633c157a47e93d699890e34bdf7dc"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a00b633c157a47e93d699890e34bdf7dc">countInRange</a> (<a class="el" href="structMR_1_1RegionId.html">MR.RegionId</a> n, nuint len)</td></tr>
+<tr class="memdesc:a00b633c157a47e93d699890e34bdf7dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a00b633c157a47e93d699890e34bdf7dc" title="Generated from method MR.RegionBitSet.countInRange.">MR.RegionBitSet.countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:ae36b51545cbcf5a7cbcd8a084273aa02" id="r_ae36b51545cbcf5a7cbcd8a084273aa02"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1RegionId.html">MR.RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae36b51545cbcf5a7cbcd8a084273aa02">findFirst</a> ()</td></tr>
 <tr class="memdesc:ae36b51545cbcf5a7cbcd8a084273aa02"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::RegionBitSet::find_first</span>.  <br /></td></tr>
 <tr class="memitem:a496fe6fc95738c28cb909ab9346ac280" id="r_a496fe6fc95738c28cb909ab9346ac280"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1RegionId.html">MR.RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a496fe6fc95738c28cb909ab9346ac280">findNext</a> (<a class="el" href="structMR_1_1RegionId.html">MR.RegionId</a> pos)</td></tr>
@@ -677,6 +679,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#ae5ad8bd0fa8a90dc661b796701706de1" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.RegionBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a00b633c157a47e93d699890e34bdf7dc" name="a00b633c157a47e93d699890e34bdf7dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a00b633c157a47e93d699890e34bdf7dc">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_RegionBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1RegionId.html">MR.RegionId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a00b633c157a47e93d699890e34bdf7dc" title="Generated from method MR.RegionBitSet.countInRange.">MR.RegionBitSet.countInRange</a></span>. </p>
 
 </div>
 </div>

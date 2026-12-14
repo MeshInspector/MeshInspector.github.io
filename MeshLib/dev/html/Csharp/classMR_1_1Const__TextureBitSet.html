@@ -180,6 +180,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab3bb834c5249471e629b2e9637f3338c"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1TextureBitSet.html#acef102524c6b2576717a31879b50dc47" title="Constructs an empty (default-constructed) instance.">MR.TextureBitSet.TextureBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:a6c8a604bf42aea48425c5163eab53942" id="r_a6c8a604bf42aea48425c5163eab53942"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c8a604bf42aea48425c5163eab53942">test</a> (<a class="el" href="structMR_1_1TextureId.html">MR.TextureId</a> n)</td></tr>
 <tr class="memdesc:a6c8a604bf42aea48425c5163eab53942"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a6c8a604bf42aea48425c5163eab53942" title="Generated from method MR.TextureBitSet.test.">MR.TextureBitSet.test</a></span>.  <br /></td></tr>
+<tr class="memitem:a2d5179da65118dd35abcae1cc2e6f8f1" id="r_a2d5179da65118dd35abcae1cc2e6f8f1"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d5179da65118dd35abcae1cc2e6f8f1">countInRange</a> (<a class="el" href="structMR_1_1TextureId.html">MR.TextureId</a> n, nuint len)</td></tr>
+<tr class="memdesc:a2d5179da65118dd35abcae1cc2e6f8f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a2d5179da65118dd35abcae1cc2e6f8f1" title="Generated from method MR.TextureBitSet.countInRange.">MR.TextureBitSet.countInRange</a></span>.  <br /></td></tr>
 <tr class="memitem:acda9adabbe7b7481fd67c7c30ead83d9" id="r_acda9adabbe7b7481fd67c7c30ead83d9"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1TextureId.html">MR.TextureId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acda9adabbe7b7481fd67c7c30ead83d9">findFirst</a> ()</td></tr>
 <tr class="memdesc:acda9adabbe7b7481fd67c7c30ead83d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::TextureBitSet::find_first</span>.  <br /></td></tr>
 <tr class="memitem:a325fdbc915c5d099ca3e4e80fd90e1ee" id="r_a325fdbc915c5d099ca3e4e80fd90e1ee"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1TextureId.html">MR.TextureId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a325fdbc915c5d099ca3e4e80fd90e1ee">findNext</a> (<a class="el" href="structMR_1_1TextureId.html">MR.TextureId</a> pos)</td></tr>
@@ -677,6 +679,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#a1bf5a6a35dea9d5e2dc0c05636ef7709" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.TextureBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a2d5179da65118dd35abcae1cc2e6f8f1" name="a2d5179da65118dd35abcae1cc2e6f8f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d5179da65118dd35abcae1cc2e6f8f1">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe nuint MR.Const_TextureBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1TextureId.html">MR.TextureId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">nuint</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a2d5179da65118dd35abcae1cc2e6f8f1" title="Generated from method MR.TextureBitSet.countInRange.">MR.TextureBitSet.countInRange</a></span>. </p>
 
 </div>
 </div>

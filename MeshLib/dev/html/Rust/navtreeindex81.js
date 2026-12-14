@@ -1,5 +1,15 @@
 var NAVTREEINDEX81 =
 {
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#ad0769e580debabcf90ac019f33fcdcca":[9,5,0,0,0,618,4],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#ad0769e580debabcf90ac019f33fcdcca":[9,5,1,0,0,605,4],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#ae06b3804f1b1b37d87c7039f42ac0e8c":[9,5,0,0,0,618,25],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#ae06b3804f1b1b37d87c7039f42ac0e8c":[9,5,1,0,0,605,25],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#ae6aa954bc0f1c54c852e903e8c49d23f":[9,5,0,0,0,618,14],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#ae6aa954bc0f1c54c852e903e8c49d23f":[9,5,1,0,0,605,14],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#aef27e77464188a92f3e7be58c76f196f":[9,5,0,0,0,618,15],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#aef27e77464188a92f3e7be58c76f196f":[9,5,1,0,0,605,15],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#af5e267515372840dfc03715fa9744163":[9,5,0,0,0,618,18],
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#af5e267515372840dfc03715fa9744163":[9,5,1,0,0,605,18],
 "structmeshlib_1_1MeshEqualizeTriAreasParams.html#afdf405bb8cd86e23d60297b028e5918e":[9,5,0,0,0,618,31],
 "structmeshlib_1_1MeshEqualizeTriAreasParams.html#afdf405bb8cd86e23d60297b028e5918e":[9,5,1,0,0,605,31],
 "structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html":[9,5,0,0,0,619],
@@ -239,15 +249,5 @@ var NAVTREEINDEX81 =
 "structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a32a38a51b7ff9901e239fae438b4e0fe":[9,5,0,0,0,630,5],
 "structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a32a38a51b7ff9901e239fae438b4e0fe":[9,5,1,0,0,617,5],
 "structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a35c6a67e4d23c98703aa9d7edfc4f747":[9,5,0,0,0,630,6],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a35c6a67e4d23c98703aa9d7edfc4f747":[9,5,1,0,0,617,6],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a36a80f881efe413ce674b88bebbcc31d":[9,5,0,0,0,630,0],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a36a80f881efe413ce674b88bebbcc31d":[9,5,1,0,0,617,0],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a5f3c9aa925154dfae8898ab1b9ead999":[9,5,0,0,0,630,9],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a5f3c9aa925154dfae8898ab1b9ead999":[9,5,1,0,0,617,9],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a67300690d87e80f94158e58789a24e41":[9,5,0,0,0,630,11],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a67300690d87e80f94158e58789a24e41":[9,5,1,0,0,617,11],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a74b4157464f26c918e1aff33cda9e56d":[9,5,0,0,0,630,1],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a74b4157464f26c918e1aff33cda9e56d":[9,5,1,0,0,617,1],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a768b2496a9193bfc43786b2cccd2b2e3":[9,5,0,0,0,630,2],
-"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a768b2496a9193bfc43786b2cccd2b2e3":[9,5,1,0,0,617,2]
+"structmeshlib_1_1MeshOnVoxelsT__MR__Mesh__MR__FunctionVolume.html#a35c6a67e4d23c98703aa9d7edfc4f747":[9,5,1,0,0,617,6]
 };

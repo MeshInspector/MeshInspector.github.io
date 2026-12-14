@@ -171,6 +171,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7559c89d2d0b60f994945d8a697fdb6c" id="r_a7559c89d2d0b60f994945d8a697fdb6c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1RegionBitSet.html">meshlib.RegionBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7559c89d2d0b60f994945d8a697fdb6c">flip</a> ()</td></tr>
 <tr class="memitem:acfb2aaea77e634d4c696c261eee87cf7" id="r_acfb2aaea77e634d4c696c261eee87cf7"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acfb2aaea77e634d4c696c261eee87cf7">test</a> (<a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a> n)</td></tr>
 <tr class="memitem:aebd8d4dac65d376dc5cfe09a913bde7e" id="r_aebd8d4dac65d376dc5cfe09a913bde7e"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aebd8d4dac65d376dc5cfe09a913bde7e">test_set</a> (<a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a> n, java.lang.Boolean val)</td></tr>
+<tr class="memitem:a9ee6147fe39ec4a76da476b7968db378" id="r_a9ee6147fe39ec4a76da476b7968db378"><td class="memItemLeft" align="right" valign="top">long&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ee6147fe39ec4a76da476b7968db378">countInRange</a> (<a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a> n, long len)</td></tr>
 <tr class="memitem:a7f9963ea955f0f1d880955b7d69639fb" id="r_a7f9963ea955f0f1d880955b7d69639fb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f9963ea955f0f1d880955b7d69639fb">find_first</a> ()</td></tr>
 <tr class="memitem:a2b604707662812150c315387e6e01e56" id="r_a2b604707662812150c315387e6e01e56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b604707662812150c315387e6e01e56">find_next</a> (<a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a> pos)</td></tr>
 <tr class="memitem:a112555a85c4af6eca5b4a2f3af58cbf5" id="r_a112555a85c4af6eca5b4a2f3af58cbf5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a112555a85c4af6eca5b4a2f3af58cbf5">find_last</a> ()</td></tr>
@@ -761,6 +762,29 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::RegionBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_RegionBitSet_countBitsAndBlocks()</span>. </p>
+
+</div>
+</div>
+<a id="a9ee6147fe39ec4a76da476b7968db378" name="a9ee6147fe39ec4a76da476b7968db378"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ee6147fe39ec4a76da476b7968db378">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">long meshlib.RegionBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1RegionId.html">meshlib.RegionId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::RegionBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_RegionBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

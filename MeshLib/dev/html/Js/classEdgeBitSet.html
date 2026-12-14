@@ -188,6 +188,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ade12346f5672da186f9ffac05d0e7c5c" id="r_ade12346f5672da186f9ffac05d0e7c5c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeBitSet.html">EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade12346f5672da186f9ffac05d0e7c5c">flip_0</a> ()</td></tr>
 <tr class="memitem:abe42523bda53c27fda0a3fb7c2603762" id="r_abe42523bda53c27fda0a3fb7c2603762"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abe42523bda53c27fda0a3fb7c2603762">test</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n)</td></tr>
 <tr class="memitem:a3cd1fd181cdac0f16b4290e38d71e9be" id="r_a3cd1fd181cdac0f16b4290e38d71e9be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cd1fd181cdac0f16b4290e38d71e9be">test_set</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> val)</td></tr>
+<tr class="memitem:a8c42cc57cff08359c24ec6e186843812" id="r_a8c42cc57cff08359c24ec6e186843812"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c42cc57cff08359c24ec6e186843812">countInRange</a> (<a class="el" href="classEdgeId.html">EdgeId</a> n, number len)</td></tr>
 <tr class="memitem:a988a5b29a429d94c42e1b8d5659158d4" id="r_a988a5b29a429d94c42e1b8d5659158d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeId.html">EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a988a5b29a429d94c42e1b8d5659158d4">find_first</a> ()</td></tr>
 <tr class="memitem:a75d364c5d9b86284c96ce75ef4e80465" id="r_a75d364c5d9b86284c96ce75ef4e80465"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeId.html">EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75d364c5d9b86284c96ce75ef4e80465">find_next</a> (<a class="el" href="classEdgeId.html">EdgeId</a> pos)</td></tr>
 <tr class="memitem:a8b72a4ee8808c379c7fedb8e73857c57" id="r_a8b72a4ee8808c379c7fedb8e73857c57"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classEdgeId.html">EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b72a4ee8808c379c7fedb8e73857c57">find_last</a> ()</td></tr>
@@ -765,6 +766,29 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt">MR::EdgeBitSet::countBitsAndBlocks</span>.</p>
 <p>Calls <span class="tt">MR_EdgeBitSet_countBitsAndBlocks()</span>. <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>. </p>
+
+</div>
+</div>
+<a id="a8c42cc57cff08359c24ec6e186843812" name="a8c42cc57cff08359c24ec6e186843812"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8c42cc57cff08359c24ec6e186843812">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number EdgeBitSet::countInRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classEdgeId.html">EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::EdgeBitSet::countInRange</span>.</p>
+<p>Calls <span class="tt">MR_EdgeBitSet_countInRange()</span>. </p>
 
 </div>
 </div>

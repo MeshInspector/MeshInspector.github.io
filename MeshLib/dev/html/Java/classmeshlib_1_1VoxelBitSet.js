@@ -20,6 +20,7 @@ var classmeshlib_1_1VoxelBitSet =
     [ "clear", "classmeshlib_1_1VoxelBitSet.html#a1827033be4a026c634867b9f0dea5e79", null ],
     [ "count", "classmeshlib_1_1VoxelBitSet.html#a489181a420442045e0acdaf0718b3c23", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1VoxelBitSet.html#ac488154918b886946848a88832b8621f", null ],
+    [ "countInRange", "classmeshlib_1_1VoxelBitSet.html#af39ab7716c87d0c58f7aface0619140b", null ],
     [ "empty", "classmeshlib_1_1VoxelBitSet.html#a445f9ef96d0fd04f1ad7c2ef7e19b4ad", null ],
     [ "endId", "classmeshlib_1_1VoxelBitSet.html#a7a1af81a94c5bf6cf3f85c16b9f0bfc3", null ],
     [ "find_first", "classmeshlib_1_1VoxelBitSet.html#a0e3fe0ad251c1c6ed9d3bcc30abca405", null ],

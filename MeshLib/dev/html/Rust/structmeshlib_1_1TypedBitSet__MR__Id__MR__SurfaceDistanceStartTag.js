@@ -16,6 +16,7 @@ var structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag =
     [ "clear", "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a48dec3a6f3009b0d6e1ba71c4fd2c063", null ],
     [ "count", "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a45b9cc6167689dab31b2e97f7fa6830e", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a3c3957c6d664aa67ff3168a6238ff1f8", null ],
+    [ "count_in_range", "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a6b511f2a8edc176b15e87ceb983e17ad", null ],
     [ "empty", "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#addb989c16c2d81901b529bfd69027514", null ],
     [ "end_id", "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a519abd6d086944be90567fdf907126b8", null ],
     [ "find_first", "structmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#ae8ea8803dac9339541db65a6309a9650", null ],

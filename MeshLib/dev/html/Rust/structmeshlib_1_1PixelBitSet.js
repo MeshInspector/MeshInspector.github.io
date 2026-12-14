@@ -16,6 +16,7 @@ var structmeshlib_1_1PixelBitSet =
     [ "clear", "structmeshlib_1_1PixelBitSet.html#a51fc683908b788778b7d16a25b863502", null ],
     [ "count", "structmeshlib_1_1PixelBitSet.html#a1e63fa3ec197ee35c975191426367dbc", null ],
     [ "count_bits_and_blocks", "structmeshlib_1_1PixelBitSet.html#aa12ceb30e7a8930f9e780c2e7f6c8feb", null ],
+    [ "count_in_range", "structmeshlib_1_1PixelBitSet.html#a902ee80e77410295d6ff00e13f1d97cf", null ],
     [ "empty", "structmeshlib_1_1PixelBitSet.html#a33f78c9d2e10ff2b673be2cdefaf89b7", null ],
     [ "end_id", "structmeshlib_1_1PixelBitSet.html#aefd8f22940ad7340fa33d53ab772d1bf", null ],
     [ "find_first", "structmeshlib_1_1PixelBitSet.html#aeb8eed4baee6ee520c2d8432d4aec64f", null ],

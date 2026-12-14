@@ -20,6 +20,7 @@ var classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag =
     [ "clear", "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#ad9c2215810a64605e624bef8045b0042", null ],
     [ "count", "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a46b9b608f901b1f93da7304b4b43b4fd", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a9d09dc32b61ba57d7841743452e0fbda", null ],
+    [ "countInRange", "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a56f8d91bf7243460814739e1bbd9851d", null ],
     [ "empty", "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a5e2ca6b62425b4f73fd54a3fac696629", null ],
     [ "endId", "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a93b67c490dbae8ec103dd078d45aeffd", null ],
     [ "find_first", "classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a5b57888a265d35e2ad473e14c09447b6", null ],

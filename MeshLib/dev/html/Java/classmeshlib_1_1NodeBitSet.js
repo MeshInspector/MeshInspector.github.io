@@ -20,6 +20,7 @@ var classmeshlib_1_1NodeBitSet =
     [ "clear", "classmeshlib_1_1NodeBitSet.html#a79ba88e8e21749a1055e4b6d8b36d7cc", null ],
     [ "count", "classmeshlib_1_1NodeBitSet.html#ab0a8e6f83f21d5b0ace4aac4a541772a", null ],
     [ "countBitsAndBlocks", "classmeshlib_1_1NodeBitSet.html#a0525c22c1e7bac1fbcb94539e93afb68", null ],
+    [ "countInRange", "classmeshlib_1_1NodeBitSet.html#a0467cacf1ac7593f7d4f8c4612efbb8d", null ],
     [ "empty", "classmeshlib_1_1NodeBitSet.html#a4679342bb6ea192ef896d68a616c8c44", null ],
     [ "endId", "classmeshlib_1_1NodeBitSet.html#a9973f769bbae68518831558f797c7a1a", null ],
     [ "find_first", "classmeshlib_1_1NodeBitSet.html#aa0c0a8ffd0543f38f37eb5aff6cf3de8", null ],

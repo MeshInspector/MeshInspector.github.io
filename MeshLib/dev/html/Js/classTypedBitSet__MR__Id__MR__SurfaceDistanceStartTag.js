@@ -22,6 +22,7 @@ var classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag =
     [ "clear", "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a7062ba5a6b66361f4b6dfa4fcc6c37ec", null ],
     [ "count", "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#aaf5b9a82e70e2f456ded87090be6e6a4", null ],
     [ "countBitsAndBlocks", "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a34703c27befc9c82906e2addcedcbe9c", null ],
+    [ "countInRange", "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a327e9220a4497e242721d6025db10af8", null ],
     [ "empty", "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#ab9011a84abfdc3326277df07ff70712f", null ],
     [ "endId", "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a3402712e9cd7c460d13d899e53dfe9cf", null ],
     [ "find_first", "classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html#a22e727b1eb0f966d385ac82bc9f3d6e9", null ],
