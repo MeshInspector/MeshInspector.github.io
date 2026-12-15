@@ -352,6 +352,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">flat map: I -&gt; T  <a href="structMR_1_1BMap.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3APackMapping" id="r_MR_3A_3APackMapping"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1PackMapping.html">MR::PackMapping</a></td></tr>
 <tr class="memitem:MR_3A_3ACacheLinePriorityQueue_3C_20T_2C_20P_20_3E" id="r_MR_3A_3ACacheLinePriorityQueue_3C_20T_2C_20P_20_3E"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue&lt; T, P &gt;</a></td></tr>
+<tr class="memitem:MR_3A_3ACacheLinePriorityQueue_3C_20T_2C_20P_20_3E_3A_3ATopPath" id="r_MR_3A_3ACacheLinePriorityQueue_3C_20T_2C_20P_20_3E_3A_3ATopPath"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1CacheLinePriorityQueue_1_1TopPath.html">MR::CacheLinePriorityQueue&lt; T, P &gt;::TopPath</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">the indices (as in operator[]) of the elements found on the way down from the top  <a href="structMR_1_1CacheLinePriorityQueue_1_1TopPath.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ACameraPointsTriangulationSettings" id="r_MR_3A_3ACameraPointsTriangulationSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1CameraPointsTriangulationSettings.html">MR::CameraPointsTriangulationSettings</a></td></tr>
 <tr class="memitem:MR_3A_3ASmoothCameraMeshDepthSettings" id="r_MR_3A_3ASmoothCameraMeshDepthSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SmoothCameraMeshDepthSettings.html">MR::SmoothCameraMeshDepthSettings</a></td></tr>
 <tr class="memitem:MR_3A_3AChangeObjectColorAction" id="r_MR_3A_3AChangeObjectColorAction"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1ChangeObjectColorAction.html">MR::ChangeObjectColorAction</a></td></tr>
@@ -4051,13 +4053,21 @@ Functions</h2></td></tr>
 <tr class="memdesc:gaeba3573e0bb59b58eb88fb28e16a41c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">accesses i-th element in the heap order: <a class="el" href="#gad43c41e463a6528586647cda5e7e6425" title="accesses the top element">top()</a> is the 0th, and its children are from 1 to cArity  <br /></td></tr>
 <tr class="memitem:ga9ccc09269561e401035d26c0c4e6c30f" id="r_ga9ccc09269561e401035d26c0c4e6c30f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9ccc09269561e401035d26c0c4e6c30f">MR::CacheLinePriorityQueue&lt; T, P &gt;::push</a> (T value)</td></tr>
 <tr class="memdesc:ga9ccc09269561e401035d26c0c4e6c30f"><td class="mdescLeft">&#160;</td><td class="mdescRight">inserts element in the queue  <br /></td></tr>
+<tr class="memitem:gaa4c7c57a7450860364a874cd1ca699e6" id="r_gaa4c7c57a7450860364a874cd1ca699e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1CacheLinePriorityQueue_1_1TopPath.html">TopPath</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa4c7c57a7450860364a874cd1ca699e6">MR::CacheLinePriorityQueue&lt; T, P &gt;::topPath</a> () const</td></tr>
+<tr class="memdesc:gaa4c7c57a7450860364a874cd1ca699e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the elements that will move up after removal of the top  <br /></td></tr>
 <tr class="memitem:gafd43242ee0580d7d9b839dea8fdd33d8" id="r_gafd43242ee0580d7d9b839dea8fdd33d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafd43242ee0580d7d9b839dea8fdd33d8">MR::CacheLinePriorityQueue&lt; T, P &gt;::pop</a> ()</td></tr>
 <tr class="memdesc:gafd43242ee0580d7d9b839dea8fdd33d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">removes the top element from the priority queue  <br /></td></tr>
+<tr class="memitem:ga8341c7cfe473fdb31d1c8fd78556b4b1" id="r_ga8341c7cfe473fdb31d1c8fd78556b4b1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8341c7cfe473fdb31d1c8fd78556b4b1">MR::CacheLinePriorityQueue&lt; T, P &gt;::pop</a> (const <a class="el" href="structMR_1_1CacheLinePriorityQueue_1_1TopPath.html">TopPath</a> &amp;path)</td></tr>
+<tr class="memdesc:ga8341c7cfe473fdb31d1c8fd78556b4b1"><td class="mdescLeft">&#160;</td><td class="mdescRight">the same, but reuses the result of <a class="el" href="#gaa4c7c57a7450860364a874cd1ca699e6" title="finds the elements that will move up after removal of the top">topPath()</a>, after which the queue was not modified  <br /></td></tr>
+<tr class="memitem:ga33a9de9365223753136f18d9f24f6484" id="r_ga33a9de9365223753136f18d9f24f6484"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga33a9de9365223753136f18d9f24f6484">MR::CacheLinePriorityQueue&lt; T, P &gt;::replaceTop</a> (T value, const <a class="el" href="structMR_1_1CacheLinePriorityQueue_1_1TopPath.html">TopPath</a> &amp;path)</td></tr>
+<tr class="memitem:ga94166a9db318274afe5534fc10d1eb41" id="r_ga94166a9db318274afe5534fc10d1eb41"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga94166a9db318274afe5534fc10d1eb41">MR::CacheLinePriorityQueue&lt; T, P &gt;::replaceTop</a> (T value)</td></tr>
 <tr class="memitem:gad987ddf600bb9fea43e1cdd0cfe2ef4c" id="r_gad987ddf600bb9fea43e1cdd0cfe2ef4c"><td class="memItemLeft" align="right" valign="top">std::span&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad987ddf600bb9fea43e1cdd0cfe2ef4c">MR::CacheLinePriorityQueue&lt; T, P &gt;::elements</a> ()</td></tr>
-<tr class="memdesc:gad987ddf600bb9fea43e1cdd0cfe2ef4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method  <br /></td></tr>
+<tr class="memdesc:gad987ddf600bb9fea43e1cdd0cfe2ef4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method except <a class="el" href="#gaf71260e34b72498b1c2b63720cb508f4" title="leaves only the first n elements of elements(), n &lt;= size(); if they were modified,...">keepFirst()</a>  <br /></td></tr>
 <tr class="memitem:ga9e0cb53c5ce4cc2beada06cf19181e76" id="r_ga9e0cb53c5ce4cc2beada06cf19181e76"><td class="memTemplParams" colspan="2">template&lt;typename F&gt; </td></tr>
 <tr class="memitem:ga9e0cb53c5ce4cc2beada06cf19181e76 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9e0cb53c5ce4cc2beada06cf19181e76">MR::CacheLinePriorityQueue&lt; T, P &gt;::eraseIf</a> (F &amp;&amp;f)</td></tr>
 <tr class="memdesc:ga9e0cb53c5ce4cc2beada06cf19181e76"><td class="mdescLeft">&#160;</td><td class="mdescRight">removes all elements satisfying given predicate; then the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method  <br /></td></tr>
+<tr class="memitem:gaf71260e34b72498b1c2b63720cb508f4" id="r_gaf71260e34b72498b1c2b63720cb508f4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf71260e34b72498b1c2b63720cb508f4">MR::CacheLinePriorityQueue&lt; T, P &gt;::keepFirst</a> (size_t n)</td></tr>
+<tr class="memdesc:gaf71260e34b72498b1c2b63720cb508f4"><td class="mdescLeft">&#160;</td><td class="mdescRight">leaves only the first n elements of <a class="el" href="#gad987ddf600bb9fea43e1cdd0cfe2ef4c" title="all elements in the heap order; after their modification, the user must call restoreHeap() before cal...">elements()</a>, n &lt;= <a class="el" href="#gac06a687b648689ec36828b2fdae660dd" title="returns the number of elements">size()</a>; if they were modified, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> after that  <br /></td></tr>
 <tr class="memitem:ga8dd4c2f75bbe7f9f43f9fa2509b76937" id="r_ga8dd4c2f75bbe7f9f43f9fa2509b76937"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937">MR::CacheLinePriorityQueue&lt; T, P &gt;::restoreHeap</a> ()</td></tr>
 <tr class="memdesc:ga8dd4c2f75bbe7f9f43f9fa2509b76937"><td class="mdescLeft">&#160;</td><td class="mdescRight">restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize of them  <br /></td></tr>
 <tr class="memitem:ga868201390f7de0a75f629ef7dfed0aa9" id="r_ga868201390f7de0a75f629ef7dfed0aa9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga868201390f7de0a75f629ef7dfed0aa9">MR::triangulateCameraPoints</a> (const VertCoords &amp;points, const <a class="el" href="structMR_1_1CameraPointsTriangulationSettings.html">CameraPointsTriangulationSettings</a> &amp;settings, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
@@ -12745,6 +12755,10 @@ Variables</h2></td></tr>
 <tr class="memitem:ga0217084b21fc22cff9a9627e3c574716" id="r_ga0217084b21fc22cff9a9627e3c574716"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0217084b21fc22cff9a9627e3c574716">MR::CacheLinePriorityQueue&lt; T, P &gt;::cArity</a> = <a class="el" href="#gac21acc71c9d0b1b52fb4163a71223958">cLineSize</a> / sizeof( T )</td></tr>
 <tr class="memdesc:ga0217084b21fc22cff9a9627e3c574716"><td class="mdescLeft">&#160;</td><td class="mdescRight">the number of children of each node  <br /></td></tr>
 <tr class="memitem:ga81785cd81e523a69c3cd4cb6bfa01fd9" id="r_ga81785cd81e523a69c3cd4cb6bfa01fd9"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga81785cd81e523a69c3cd4cb6bfa01fd9">MR::CacheLinePriorityQueue&lt; T, P &gt;::cPad</a> = <a class="el" href="#ga0217084b21fc22cff9a9627e3c574716">cArity</a> - 1</td></tr>
+<tr class="memitem:gad80364ed6559c4cf19ab5833a76eace5" id="r_gad80364ed6559c4cf19ab5833a76eace5"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad80364ed6559c4cf19ab5833a76eace5">MR::CacheLinePriorityQueue&lt; T, P &gt;::TopPath::child</a> = 0</td></tr>
+<tr class="memdesc:gad80364ed6559c4cf19ab5833a76eace5"><td class="mdescLeft">&#160;</td><td class="mdescRight">the greatest child of the top, which becomes the top after <a class="el" href="#gafd43242ee0580d7d9b839dea8fdd33d8" title="removes the top element from the priority queue">pop()</a>; or <a class="el" href="#gac06a687b648689ec36828b2fdae660dd" title="returns the number of elements">size()</a> if there are no children  <br /></td></tr>
+<tr class="memitem:gad89da971bc3464c2267eae339b635ff5" id="r_gad89da971bc3464c2267eae339b635ff5"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad89da971bc3464c2267eae339b635ff5">MR::CacheLinePriorityQueue&lt; T, P &gt;::TopPath::grandChild</a> = 0</td></tr>
+<tr class="memdesc:gad89da971bc3464c2267eae339b635ff5"><td class="mdescLeft">&#160;</td><td class="mdescRight">the greatest child of the element (child), or <a class="el" href="#gac06a687b648689ec36828b2fdae660dd" title="returns the number of elements">size()</a> if there are no children  <br /></td></tr>
 <tr class="memitem:gabb30084dfff4ffb9e92c02697ba0b35d" id="r_gabb30084dfff4ffb9e92c02697ba0b35d"><td class="memItemLeft" align="right" valign="top">static constexpr size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabb30084dfff4ffb9e92c02697ba0b35d">MR::CacheLinePriorityQueue&lt; T, P &gt;::cMinParallelRestoreSize</a> = size_t( 1 ) &lt;&lt; 22</td></tr>
 <tr class="memdesc:gabb30084dfff4ffb9e92c02697ba0b35d"><td class="mdescLeft">&#160;</td><td class="mdescRight">the minimal number of elements, with which <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> works in parallel  <br /></td></tr>
 <tr class="memitem:gafa802ce05f0836466b3ed6f087bd9f72" id="r_gafa802ce05f0836466b3ed6f087bd9f72"><td class="memItemLeft" align="right" valign="top">Matrix3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafa802ce05f0836466b3ed6f087bd9f72">MR::CameraPointsTriangulationSettings::intrinsics</a></td></tr>
@@ -70788,7 +70802,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
 
-<p>all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method </p>
+<p>all elements in the heap order; after their modification, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> before calling of any other method except <a class="el" href="#gaf71260e34b72498b1c2b63720cb508f4" title="leaves only the first n elements of elements(), n &lt;= size(); if they were modified,...">keepFirst()</a> </p>
 
 </div>
 </div>
@@ -121257,6 +121271,37 @@ template&lt;typename TreeT, typename Proc&gt; </div>
 
 </div>
 </div>
+<a id="gaf71260e34b72498b1c2b63720cb508f4" name="gaf71260e34b72498b1c2b63720cb508f4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf71260e34b72498b1c2b63720cb508f4">&#9670;&#160;</a></span>keepFirst()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::keepFirst </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
+
+<p>leaves only the first n elements of <a class="el" href="#gad987ddf600bb9fea43e1cdd0cfe2ef4c" title="all elements in the heap order; after their modification, the user must call restoreHeap() before cal...">elements()</a>, n &lt;= <a class="el" href="#gac06a687b648689ec36828b2fdae660dd" title="returns the number of elements">size()</a>; if they were modified, the user must call <a class="el" href="#ga8dd4c2f75bbe7f9f43f9fa2509b76937" title="restores the heap property of all elements; in parallel if there are at least cMinParallelRestoreSize...">restoreHeap()</a> after that </p>
+
+</div>
+</div>
 <a id="gad475d17f414267f6b59022d88dbd009c" name="gad475d17f414267f6b59022d88dbd009c"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gad475d17f414267f6b59022d88dbd009c">&#9670;&#160;</a></span>keyDown()</h2>
 
@@ -157540,7 +157585,7 @@ template&lt;size_t degree&gt; </div>
 </div>
 </div>
 <a id="gafd43242ee0580d7d9b839dea8fdd33d8" name="gafd43242ee0580d7d9b839dea8fdd33d8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafd43242ee0580d7d9b839dea8fdd33d8">&#9670;&#160;</a></span>pop() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd43242ee0580d7d9b839dea8fdd33d8">&#9670;&#160;</a></span>pop() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -157562,8 +157607,31 @@ template&lt;typename T, typename P&gt; </div>
 
 </div>
 </div>
+<a id="ga8341c7cfe473fdb31d1c8fd78556b4b1" name="ga8341c7cfe473fdb31d1c8fd78556b4b1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8341c7cfe473fdb31d1c8fd78556b4b1">&#9670;&#160;</a></span>pop() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::pop </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1CacheLinePriorityQueue_1_1TopPath.html">TopPath</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
+
+<p>the same, but reuses the result of <a class="el" href="#gaa4c7c57a7450860364a874cd1ca699e6" title="finds the elements that will move up after removal of the top">topPath()</a>, after which the queue was not modified </p>
+
+</div>
+</div>
 <a id="gada44a589fd04a828763560decb38cdf8" name="gada44a589fd04a828763560decb38cdf8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gada44a589fd04a828763560decb38cdf8">&#9670;&#160;</a></span>pop() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gada44a589fd04a828763560decb38cdf8">&#9670;&#160;</a></span>pop() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -166400,6 +166468,61 @@ template&lt;typename Tag&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRString_8h.html">MRMesh/MRString.h</a>&gt;</code></p>
 
 <p>Replaces <code class="param">from</code> with <code class="param">to</code> in <code class="param">target</code> (in-place), zero or more times. </p>
+
+</div>
+</div>
+<a id="ga94166a9db318274afe5534fc10d1eb41" name="ga94166a9db318274afe5534fc10d1eb41"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga94166a9db318274afe5534fc10d1eb41">&#9670;&#160;</a></span>replaceTop() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::replaceTop </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga33a9de9365223753136f18d9f24f6484" name="ga33a9de9365223753136f18d9f24f6484"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga33a9de9365223753136f18d9f24f6484">&#9670;&#160;</a></span>replaceTop() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::replaceTop </td>
+          <td>(</td>
+          <td class="paramtype">T</td>          <td class="paramname"><span class="paramname"><em>value</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1CacheLinePriorityQueue_1_1TopPath.html">TopPath</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
+<p>replaces the top element with given value, reusing the result of <a class="el" href="#gaa4c7c57a7450860364a874cd1ca699e6" title="finds the elements that will move up after removal of the top">topPath()</a>, after which the queue was not modified; the same as <a class="el" href="#gafd43242ee0580d7d9b839dea8fdd33d8" title="removes the top element from the priority queue">pop()</a> and push( value ), but with only one pass over the heap, which is short if the value remains close to the top </p>
 
 </div>
 </div>
@@ -198784,6 +198907,29 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="gaa4c7c57a7450860364a874cd1ca699e6" name="gaa4c7c57a7450860364a874cd1ca699e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa4c7c57a7450860364a874cd1ca699e6">&#9670;&#160;</a></span>topPath()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">auto <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::topPath </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCacheLinePriorityQueue_8h.html">MRMesh/MRCacheLinePriorityQueue.h</a>&gt;</code></p>
+
+<p>finds the elements that will move up after removal of the top </p>
+
+</div>
+</div>
 <a id="gaa06970e4aa6f9508425ab48758238239" name="gaa06970e4aa6f9508425ab48758238239"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaa06970e4aa6f9508425ab48758238239">&#9670;&#160;</a></span>toPrimitive() <span class="overload">[1/6]</span></h2>
 
@@ -221093,6 +221239,24 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="gad80364ed6559c4cf19ab5833a76eace5" name="gad80364ed6559c4cf19ab5833a76eace5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad80364ed6559c4cf19ab5833a76eace5">&#9670;&#160;</a></span>child</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::TopPath::child = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the greatest child of the top, which becomes the top after <a class="el" href="#gafd43242ee0580d7d9b839dea8fdd33d8" title="removes the top element from the priority queue">pop()</a>; or <a class="el" href="#gac06a687b648689ec36828b2fdae660dd" title="returns the number of elements">size()</a> if there are no children </p>
+
+</div>
+</div>
 <a id="ga52e5057bbe55444050f29109e7fe6369" name="ga52e5057bbe55444050f29109e7fe6369"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga52e5057bbe55444050f29109e7fe6369">&#9670;&#160;</a></span>cHistoryButtonSizeY</h2>
 
@@ -229919,6 +230083,24 @@ not recommended in most cases </dd></dl>
 </div><div class="memdoc">
 
 <p>whether to increase the pressure gradually during the iterations (recommended for best quality) </p>
+
+</div>
+</div>
+<a id="gad89da971bc3464c2267eae339b635ff5" name="gad89da971bc3464c2267eae339b635ff5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad89da971bc3464c2267eae339b635ff5">&#9670;&#160;</a></span>grandChild</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classMR_1_1CacheLinePriorityQueue.html">MR::CacheLinePriorityQueue</a>&lt; T, P &gt;::TopPath::grandChild = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the greatest child of the element (child), or <a class="el" href="#gac06a687b648689ec36828b2fdae660dd" title="returns the number of elements">size()</a> if there are no children </p>
 
 </div>
 </div>
