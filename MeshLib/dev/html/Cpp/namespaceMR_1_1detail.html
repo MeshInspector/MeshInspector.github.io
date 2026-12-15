@@ -194,6 +194,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:a7fc59c8caf263e5cec996db9f596920d"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns a - b - borrow modulo 2^64, and replaces borrow with the borrow-out (0 or 1)  <br /></td></tr>
 <tr class="memitem:a198d8073571caaae263de501236e6052" id="r_a198d8073571caaae263de501236e6052"><td class="memItemLeft" align="right" valign="top">constexpr std::uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a198d8073571caaae263de501236e6052">signWord</a> (std::uint64_t hi) noexcept</td></tr>
 <tr class="memdesc:a198d8073571caaae263de501236e6052"><td class="mdescLeft">&#160;</td><td class="mdescRight">all ones if the highest bit of the given word is set, and zeros otherwise  <br /></td></tr>
+<tr class="memitem:a563ba4d973ea7a2e1e9ac70de5089b3b" id="r_a563ba4d973ea7a2e1e9ac70de5089b3b"><td class="memTemplParams" colspan="2">template&lt;std::size_t k, std::size_t n, std::size_t m&gt; </td></tr>
+<tr class="memitem:a563ba4d973ea7a2e1e9ac70de5089b3b template"><td class="memItemLeft" align="right" valign="top">constexpr std::array&lt; std::uint64_t, k &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a563ba4d973ea7a2e1e9ac70de5089b3b">mulWordsTo</a> (const std::array&lt; std::uint64_t, n &gt; &amp;a, const std::array&lt; std::uint64_t, m &gt; &amp;b) noexcept</td></tr>
 <tr class="memitem:adef9954c65821ab458734f64ae86e011" id="r_adef9954c65821ab458734f64ae86e011"><td class="memTemplParams" colspan="2">template&lt;std::size_t n, std::size_t m&gt; </td></tr>
 <tr class="memitem:adef9954c65821ab458734f64ae86e011 template"><td class="memItemLeft" align="right" valign="top">constexpr std::array&lt; std::uint64_t, n+m &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adef9954c65821ab458734f64ae86e011">mulWords</a> (const std::array&lt; std::uint64_t, n &gt; &amp;a, const std::array&lt; std::uint64_t, m &gt; &amp;b) noexcept</td></tr>
 <tr class="memdesc:adef9954c65821ab458734f64ae86e011"><td class="mdescLeft">&#160;</td><td class="mdescRight">std::size_t and not int, to be deducible from std::array  <br /></td></tr>
@@ -343,7 +345,7 @@ template&lt;std::int64_t M&gt; </div>
 </div><div class="memdoc">
 
 <p>returns a + b + carry modulo 2^64, and replaces carry with the carry-out (0 or 1) </p>
-<p>the two functions below are spelled via <a class="el" href="namespaceMR.html#a906daf2182f2898fb3e5ad598d8960ae">FastUInt128</a>, where the carry-out is simply the higher word, as in mulWords below </p>
+<p>the two functions below are spelled via <a class="el" href="namespaceMR.html#a906daf2182f2898fb3e5ad598d8960ae">FastUInt128</a>, where the carry-out is simply the higher word, as in mulWordsTo below </p>
 
 </div>
 </div>
@@ -1137,12 +1139,7 @@ template&lt;std::size_t n, std::size_t m&gt; </div>
 </div><div class="memdoc">
 
 <p>std::size_t and not int, to be deducible from std::array </p>
-<p>the exact product of two two's-complement values given by their 64-bit words, which always fits in the sum of their word counts; the only multiplication of this file </p>
-<p>schoolbook multiplication of unsigned values</p>
-<p>this row adds nothing: 0 * b[j] leaves every res[i + j] unchanged, and res[i + m] is still 0 (never written before this row), so the skipped res[i + m] = carry (carry stays 0 here) would be a no-op. Small-magnitude values keep their high words at 0, so this is the common fast path; negative operands are sign-extended to all-ones top words and are not skipped.</p>
-<p>at most ( 2^64 - 1 )^2 + 2 * ( 2^64 - 1 ) &lt; 2^128 here</p>
-<p>never written before, since the loop above stops at i + m - 1</p>
-<p>a negative argument was taken 2^(64*words) times larger than it is; both subtractions below end exactly at the end of res, so the borrow never leaves it</p>
+<p>the exact product of two two's-complement values given by their 64-bit words, which always fits in the sum of their word counts </p>
 
 </div>
 </div>
@@ -1172,6 +1169,45 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>the words of a multiplier of <a class="el" href="classMR_1_1FastInt.html">FastInt</a>, sign-extended if it is signed </p>
+
+</div>
+</div>
+<a id="a563ba4d973ea7a2e1e9ac70de5089b3b" name="a563ba4d973ea7a2e1e9ac70de5089b3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a563ba4d973ea7a2e1e9ac70de5089b3b">&#9670;&#160;</a></span>mulWordsTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;std::size_t k, std::size_t n, std::size_t m&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::array&lt; std::uint64_t, k &gt; MR::detail::mulWordsTo </td>
+          <td>(</td>
+          <td class="paramtype">const std::array&lt; std::uint64_t, n &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::array&lt; std::uint64_t, m &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>the lowest k &lt;= n + m words of the product of two two's-complement values given by their 64-bit words, which is the product itself if it fits in them, as it always does for k = n + m; the only multiplication of this file </p>
+<p>schoolbook multiplication of unsigned values; first the rows that fit in res with their carry word</p>
+<p>this row adds nothing: 0 * b[j] leaves every res[i + j] unchanged, and res[i + m] is still 0 (never written before this row), so the skipped res[i + m] = carry (carry stays 0 here) would be a no-op. Small-magnitude values keep their high words at 0, so this is the common fast path; negative operands are sign-extended to all-ones top words and are not skipped.</p>
+<p>at most ( 2^64 - 1 )^2 + 2 * ( 2^64 - 1 ) &lt; 2^128 here</p>
+<p>never written before, since the loop above stops at i + m - 1</p>
+<p>then the rows cut at the end of res, none if k = n + m</p>
+<p>only the lower word of the last product is kept</p>
+<p>a negative argument was taken 2^(64*words) times larger than it is; both subtractions below stop at the end of res, where for k = n + m they end exactly, so no borrow is lost</p>
 
 </div>
 </div>

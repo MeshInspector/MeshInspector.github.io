@@ -172,6 +172,9 @@ Functions</h2></td></tr>
 <tr class="memitem:ga6575e8311c46a05ce2edc4ab8d1563b9" id="r_ga6575e8311c46a05ce2edc4ab8d1563b9"><td class="memTemplParams" colspan="2">template&lt;int nBits&gt; </td></tr>
 <tr class="memitem:ga6575e8311c46a05ce2edc4ab8d1563b9 template"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6575e8311c46a05ce2edc4ab8d1563b9">MR::toDouble</a> (const <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; nBits &gt; &amp;v) noexcept</td></tr>
 <tr class="memdesc:ga6575e8311c46a05ce2edc4ab8d1563b9"><td class="mdescLeft">&#160;</td><td class="mdescRight">the nearest double to the given value, with the same guarantees as <a class="el" href="#ga4e3109c6b7c94099e5ccae5f083f5b5e">toDouble( FastInt128 )</a> above  <br /></td></tr>
+<tr class="memitem:gabe8fd4893be0d3d929626d2f6b2d1b01" id="r_gabe8fd4893be0d3d929626d2f6b2d1b01"><td class="memTemplParams" colspan="2">template&lt;int rBits, int nBits, int mBits&gt; <br />
+requires ( rBits &lt;= nBits + mBits )</td></tr>
+<tr class="memitem:gabe8fd4893be0d3d929626d2f6b2d1b01 template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; rBits &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabe8fd4893be0d3d929626d2f6b2d1b01">MR::mulTo</a> (const <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; nBits &gt; &amp;a, const <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; mBits &gt; &amp;b) noexcept</td></tr>
 <tr class="memitem:gaecdf817ffa38a7bad5a32666f7e71ab9" id="r_gaecdf817ffa38a7bad5a32666f7e71ab9"><td class="memTemplParams" colspan="2">template&lt;int nBits, int mBits&gt; </td></tr>
 <tr class="memitem:gaecdf817ffa38a7bad5a32666f7e71ab9 template"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; nBits+mBits &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaecdf817ffa38a7bad5a32666f7e71ab9">MR::operator*</a> (const <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; nBits &gt; &amp;a, const <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; mBits &gt; &amp;b) noexcept</td></tr>
 <tr class="memitem:gafb082ddcbaf39f68c2ff73a88f4f1488" id="r_gafb082ddcbaf39f68c2ff73a88f4f1488"><td class="memTemplParams" colspan="2">template&lt;int nBits, typename T&gt; <br />
@@ -334,6 +337,42 @@ requires <a class="el" href="namespaceMR_1_1detail.html#af6206848d5379160c8a8684
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="gabe8fd4893be0d3d929626d2f6b2d1b01" name="gabe8fd4893be0d3d929626d2f6b2d1b01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabe8fd4893be0d3d929626d2f6b2d1b01">&#9670;&#160;</a></span>mulTo()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;int rBits, int nBits, int mBits&gt; <br />
+requires ( rBits &lt;= nBits + mBits )</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; rBits &gt; MR::mulTo </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; nBits &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1FastInt.html">FastInt</a>&lt; mBits &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRFastInt_8h.html">MRMesh/MRFastInt.h</a>&gt;</code></p>
+<p>every product below is exact, because the type of a product is as wide as the sum of the widths of its arguments; a value with a proven bound is brought back to a narrow type by the explicit narrowing constructor above the product of two values in a type of the given width, which must be enough to represent it exactly; for a width below the sum of the widths of the arguments it is faster than narrowing the full product </p>
+<p>the product does not fit in rBits bits</p>
+
+</div>
+</div>
 <a id="gaecdf817ffa38a7bad5a32666f7e71ab9" name="gaecdf817ffa38a7bad5a32666f7e71ab9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaecdf817ffa38a7bad5a32666f7e71ab9">&#9670;&#160;</a></span>operator*() <span class="overload">[1/3]</span></h2>
 
@@ -364,7 +403,6 @@ template&lt;int nBits, int mBits&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRFastInt_8h.html">MRMesh/MRFastInt.h</a>&gt;</code></p>
-<p>every product below is exact, because the type of a product is as wide as the sum of the widths of its arguments; a value with a proven bound is brought back to a narrow type by the explicit narrowing constructor above </p>
 
 </div>
 </div>

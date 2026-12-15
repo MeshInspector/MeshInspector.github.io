@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"namespaceMR_1_1Cuda.html#ab0b0e3af6fadf0842bbaef360071ea8e":[9,0,1,0,1,2,12],
 "namespaceMR_1_1Cuda.html#adf25e7fff401104651b00423b20fa287":[9,0,1,0,1,2,13],
 "namespaceMR_1_1DistanceMapLoad.html":[9,0,0,19,10],
 "namespaceMR_1_1DistanceMapLoad.html#af1f62813f68011847bea88c8d3bfe7bb":[9,0,1,0,1,4,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1PythonViewer.html":[9,0,1,0,1,41],
 "namespaceMR_1_1PythonViewer.html#a07559aa1161470058562a9e588df4bd7":[9,0,1,0,1,41,48],
 "namespaceMR_1_1PythonViewer.html#a0d576d900b1a2e682feb45e643655831":[9,0,1,0,1,41,11],
-"namespaceMR_1_1PythonViewer.html#a0d576d900b1a2e682feb45e643655831a92b09c7c48c520c3c55e497875da437c":[9,0,1,0,1,41,11,1],
-"namespaceMR_1_1PythonViewer.html#a0d576d900b1a2e682feb45e643655831a945d5e233cf7d6240f6b783b36a374ff":[9,0,1,0,1,41,11,0]
+"namespaceMR_1_1PythonViewer.html#a0d576d900b1a2e682feb45e643655831a92b09c7c48c520c3c55e497875da437c":[9,0,1,0,1,41,11,1]
 };

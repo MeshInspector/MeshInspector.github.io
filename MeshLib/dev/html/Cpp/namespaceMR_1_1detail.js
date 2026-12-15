@@ -44,6 +44,7 @@ var namespaceMR_1_1detail =
     [ "mimallocNewN", "group__GeneralGroup.html#ga40997e17f9eb79aaaf4e29357afe3370", null ],
     [ "mulWords", "namespaceMR_1_1detail.html#adef9954c65821ab458734f64ae86e011", null ],
     [ "mulWordsOf", "namespaceMR_1_1detail.html#a0c3c7fc10991c0eb99094bb42d438de2", null ],
+    [ "mulWordsTo", "namespaceMR_1_1detail.html#a563ba4d973ea7a2e1e9ac70de5089b3b", null ],
     [ "nonzeroBelowMax", "group__GeneralGroup.html#ga521b0117e2c5a46ef5b04f24250822f7", null ],
     [ "numValidFaces", "namespaceMR_1_1detail.html#ac9ecbebdbc8433ac031b9c49006d3333", null ],
     [ "numValidFaces", "namespaceMR_1_1detail.html#a1443eea2e4a26e22f272a5e8f750e136", null ],
