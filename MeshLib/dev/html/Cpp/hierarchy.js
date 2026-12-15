@@ -1528,6 +1528,7 @@ var hierarchy =
     [ "MR::ViewportIterator", "classMR_1_1ViewportIterator.html", null ],
     [ "MR::ViewportMask", "classMR_1_1ViewportMask.html", null ],
     [ "MR::ViewportPointsWithColors", "structMR_1_1ViewportPointsWithColors.html", null ],
+    [ "MR::ImGuiMenu::ViewportPositions", "structMR_1_1ImGuiMenu_1_1ViewportPositions.html", null ],
     [ "MR::ViewportProperty< T >", "classMR_1_1ViewportProperty.html", null ],
     [ "MR::ProvidesViewportWidget::ViewportWidgetInterface", "structMR_1_1ProvidesViewportWidget_1_1ViewportWidgetInterface.html", null ],
     [ "MR::VisualObjectTag", "structMR_1_1VisualObjectTag.html", null ],

@@ -1,7 +1,13 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1GeodesicPath.html#a8bce91a8b92164a84457e09d2f498961":[9,0,0,15,3,0,1],
+"structMR_1_1GeodesicPath.html#af134007969afd8d9e0854c05ab72e99b":[9,0,0,15,3,0,3],
+"structMR_1_1GlTexture_1_1Settings.html":[9,0,0,19,647],
+"structMR_1_1GlobalRegistrationParams.html":[9,0,0,19,293],
+"structMR_1_1GlobalRegistrationResult.html":[9,0,0,19,294],
+"structMR_1_1Graph_1_1EndVertices.html":[9,0,0,19,296],
 "structMR_1_1GridSettings.html":[9,0,0,19,299],
-"structMR_1_1GridToMeshSettings.html":[9,0,0,19,951],
+"structMR_1_1GridToMeshSettings.html":[9,0,0,19,952],
 "structMR_1_1Heap_1_1Element.html":[9,0,0,3,7,0],
 "structMR_1_1Heap_1_1Element.html":[9,0,0,19,385,0],
 "structMR_1_1Heap_1_1Element.html#a7bd4aa28de0c5142c7149308ec9da563":[9,0,0,3,7,0,1],
@@ -9,13 +15,13 @@ var NAVTREEINDEX68 =
 "structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,3,7,0,0],
 "structMR_1_1Heap_1_1Element.html#af5f2ab7653bc95405d4e20891982a46b":[9,0,0,19,385,0,0],
 "structMR_1_1HexPalette.html":[9,0,0,19,300],
-"structMR_1_1HoleEdgePoint.html":[9,0,0,19,677],
+"structMR_1_1HoleEdgePoint.html":[9,0,0,19,678],
 "structMR_1_1HoleFillPlan.html":[9,0,0,19,305],
 "structMR_1_1ICPGroupPair.html":[9,0,0,19,411],
 "structMR_1_1ICPGroupPairs.html":[9,0,0,19,412],
 "structMR_1_1ICPPairData.html":[9,0,0,19,306],
 "structMR_1_1ICPProperties.html":[9,0,0,19,311],
-"structMR_1_1IConnectable.html":[9,0,0,19,830],
+"structMR_1_1IConnectable.html":[9,0,0,19,831],
 "structMR_1_1IOFilter.html":[9,0,0,2,7,0],
 "structMR_1_1IOFilter.html#a18838c79f9c4e0c3b96c9c294f66b83b":[9,0,0,2,7,0,2],
 "structMR_1_1IOFilter.html#a54c41ce2b24a4ff3c52cb1bc4b87094a":[9,0,0,2,7,0,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text.html#ada8abd512f2564b6e933ba4332bdce0c":[9,0,1,0,1,18,10,17],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text.html#ada8abd512f2564b6e933ba4332bdce0c":[9,0,2,0,1,7,10,17],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text.html#ae831e755d5fa4e114cf8d2eaef532bdc":[9,0,1,0,1,18,10,3],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text.html#ae831e755d5fa4e114cf8d2eaef532bdc":[9,0,2,0,1,7,10,3],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text.html#af8b5e638410d87130b72445eb3a009cd":[9,0,1,0,1,18,10,16],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text.html#af8b5e638410d87130b72445eb3a009cd":[9,0,2,0,1,7,10,16],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html":[9,0,1,0,1,18,11],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html":[9,0,2,0,1,7,11],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#a3ec9519a874594345d17324a079237aa":[9,0,1,0,1,18,11,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextColor.html#a3ec9519a874594345d17324a079237aa":[9,0,2,0,1,7,11,2]
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text.html#ae831e755d5fa4e114cf8d2eaef532bdc":[9,0,2,0,1,7,10,3]
 };
