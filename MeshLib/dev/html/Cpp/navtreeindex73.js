@@ -1,6 +1,5 @@
 var NAVTREEINDEX73 =
 {
-"structMR_1_1RasterInfo.html#a88d0fd0db990df1d00fb625ccfb8fdcf":[9,0,0,17,0,0,1],
 "structMR_1_1RasterInfo.html#a8c02308e5d77f79bb7b5d6e2090a6273":[9,0,0,17,0,0,2],
 "structMR_1_1RasterInfo.html#ae6e6b33190a6ad4ff0fc9af5e2664d4d":[9,0,0,17,0,0,3],
 "structMR_1_1RasterLoadSettings.html":[9,0,0,17,0,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX73 =
 "structMR_1_1TouchpadSwipeGestureEndListener.html":[9,0,0,19,869],
 "structMR_1_1TouchpadSwipeGestureUpdateListener.html":[9,0,0,19,868],
 "structMR_1_1TouchpadZoomGestureBeginListener.html":[9,0,0,19,870],
-"structMR_1_1TouchpadZoomGestureEndListener.html":[9,0,0,19,872]
+"structMR_1_1TouchpadZoomGestureEndListener.html":[9,0,0,19,872],
+"structMR_1_1TouchpadZoomGestureUpdateListener.html":[9,0,0,19,871]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX65 =
 {
-"namespaceMR_1_1WeightedShell.html#a1828e77e08ab2c06e1b4bffe5866270f":[9,0,1,0,1,59,10],
 "namespaceMR_1_1WeightedShell.html#a27dc07084bd9d7ba531af503ee26ecaa":[9,0,1,0,1,59,12],
 "namespaceMR_1_1WeightedShell.html#a31f9c85adfd5e2b5553fb5dcb97384f0":[9,0,1,0,1,59,7],
 "namespaceMR_1_1WeightedShell.html#a521af3e40765a04b00069fa14da9a3fa":[9,0,1,0,1,59,5],
@@ -249,5 +248,6 @@ var NAVTREEINDEX65 =
 "structMR_1_1AllLocalTriangulations.html":[9,0,0,19,351],
 "structMR_1_1Allocator.html":[9,0,0,19,129],
 "structMR_1_1Allocator_1_1rebind.html":[9,0,0,19,130],
-"structMR_1_1AlphaShapeData.html":[9,0,0,19,131]
+"structMR_1_1AlphaShapeData.html":[9,0,0,19,131],
+"structMR_1_1AlphaShapeNei.html":[9,0,0,19,133]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX67 =
 {
-"structMR_1_1DecimateSettings.html#a83cf18a566f0fa10cc6421ddcc2487e6":[9,0,0,10,0,23],
 "structMR_1_1DecimateSettings.html#a8a682d43b723098485a748e97bd12111":[9,0,0,10,0,34],
 "structMR_1_1DecimateSettings.html#a8aa766a585699916998d60287d04347a":[9,0,0,10,0,9],
 "structMR_1_1DecimateSettings.html#a8f97c534c28993195cc07d01e1721fe4":[9,0,0,10,0,29],
@@ -249,5 +248,6 @@ var NAVTREEINDEX67 =
 "structMR_1_1FitSmoothSurfacesSettings.html":[9,0,0,19,399],
 "structMR_1_1FittedBSplineSurface.html":[9,0,0,0,21],
 "structMR_1_1FittedBSplineSurface.html":[9,0,0,19,283],
-"structMR_1_1FittedSmoothSurface.html":[9,0,0,19,398]
+"structMR_1_1FittedSmoothSurface.html":[9,0,0,19,398],
+"structMR_1_1FixCreasesParams.html":[9,0,0,9,4,1]
 };

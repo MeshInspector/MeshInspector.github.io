@@ -18955,7 +18955,6 @@ var group__GeneralGroup =
     [ "MR::OutlierParams::minHeight", "group__GeneralGroup.html#ga2e3bfef94b01f500d4471c14cd7e2660", null ],
     [ "MR::Nesting::NestingBaseParams::minInterval", "group__GeneralGroup.html#gae7d143b7c4539b2e2dcf4673296df520", null ],
     [ "MR::PolylineComponents::LargeByLengthComponentsSettings::minLength", "group__GeneralGroup.html#gabc19be05235214b2db88c9ce8fa747b0", null ],
-    [ "MR::RibbonIcons::IconTypeData::minMaxSizes", "group__GeneralGroup.html#ga4731ad96d4ed20fddf9a1f57bdf7a532", null ],
     [ "MR::SurfaceManipulationWidget::PickedVertData::minMouseDistSq", "group__GeneralGroup.html#gaf5f398eb21b5c7e30480b4dbea5e0a51", null ],
     [ "MR::SharpenMarchingCubesMeshSettings::minNewVertDev", "group__GeneralGroup.html#gac280940d9748f10a71a06ffc496d1802", null ],
     [ "MR::SharpOffsetParameters::minNewVertDev", "group__GeneralGroup.html#gaf01c8832be1a64bae952f261154116cf", null ],

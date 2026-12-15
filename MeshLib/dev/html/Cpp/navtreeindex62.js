@@ -1,6 +1,5 @@
 var NAVTREEINDEX62 =
 {
-"group__TriangulationHelpersGroup.html#gab7b3e43bb16453b2202ab3e82d052488":[9,0,0,13,0,2],
 "group__TriangulationHelpersGroup.html#gaf72ca8f1d6497ca42e99d5884312305c":[9,0,0,13,0,5],
 "group__TunnelDetectorGroup.html":[9,0,0,15,4],
 "group__TunnelDetectorGroup.html#ga002f332a7657596c6a7a3db1e4b3dc71":[9,0,0,15,4,11],
@@ -249,5 +248,6 @@ var NAVTREEINDEX62 =
 "namespaceMR_1_1Cuda.html#a792b4458c83f64c1727d146e5fce8b87":[9,0,1,0,1,2,16],
 "namespaceMR_1_1Cuda.html#a7ba990a5983700c59c0c6303716ac4e4":[9,0,1,0,1,2,20],
 "namespaceMR_1_1Cuda.html#a813d073483b28a48192f8264e62ba2bc":[9,0,1,0,1,2,14],
-"namespaceMR_1_1Cuda.html#a81bc74060b69da5645cc4e0fb491f0f0":[9,0,1,0,1,2,11]
+"namespaceMR_1_1Cuda.html#a81bc74060b69da5645cc4e0fb491f0f0":[9,0,1,0,1,2,11],
+"namespaceMR_1_1Cuda.html#ab0b0e3af6fadf0842bbaef360071ea8e":[9,0,1,0,1,2,12]
 };

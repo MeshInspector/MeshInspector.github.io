@@ -15072,8 +15072,6 @@ Variables</h2></td></tr>
 <tr class="memitem:ga24c98877a397997373e6b8ce6668616e" id="r_ga24c98877a397997373e6b8ce6668616e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1MeshTexture.html">MeshTexture</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga24c98877a397997373e6b8ce6668616e">MR::RibbonIcons::Textures::white</a></td></tr>
 <tr class="memitem:gae03b229c8f349a488dfe2825b0cf6109" id="r_gae03b229c8f349a488dfe2825b0cf6109"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae03b229c8f349a488dfe2825b0cf6109">MR::RibbonIcons::IconTypeData::folder</a></td></tr>
 <tr class="memdesc:gae03b229c8f349a488dfe2825b0cf6109"><td class="mdescLeft">&#160;</td><td class="mdescRight">folder of these icons in <span class="tt">&lt;resources directory&gt;/resource</span>  <br /></td></tr>
-<tr class="memitem:ga4731ad96d4ed20fddf9a1f57bdf7a532" id="r_ga4731ad96d4ed20fddf9a1f57bdf7a532"><td class="memItemLeft" align="right" valign="top">std::pair&lt; Sizes, Sizes &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4731ad96d4ed20fddf9a1f57bdf7a532">MR::RibbonIcons::IconTypeData::minMaxSizes</a></td></tr>
-<tr class="memdesc:ga4731ad96d4ed20fddf9a1f57bdf7a532"><td class="mdescLeft">&#160;</td><td class="mdescRight">first - min size, second - max size  <br /></td></tr>
 <tr class="memitem:ga0773e7767a6caea3e52277c10bab8610" id="r_ga0773e7767a6caea3e52277c10bab8610"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga89fce585b7e09d0b6603c162d80d5991">AvailableColor</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0773e7767a6caea3e52277c10bab8610">MR::RibbonIcons::IconTypeData::availableColor</a> = <a class="el" href="#gga89fce585b7e09d0b6603c162d80d5991a25a81701fbfa4a1efdf660a950c1d006">AvailableColor::White</a></td></tr>
 <tr class="memitem:ga5cfa0a6535714bc96ed496d095468013" id="r_ga5cfa0a6535714bc96ed496d095468013"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt; std::string, IconSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5cfa0a6535714bc96ed496d095468013">MR::RibbonIcons::IconTypeData::map</a></td></tr>
 <tr class="memitem:gadd5db6ebcba46e60e03d40bd3b1ad0d7" id="r_gadd5db6ebcba46e60e03d40bd3b1ad0d7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadd5db6ebcba46e60e03d40bd3b1ad0d7">MR::RibbonIcons::IconTypeData::loaded</a> = false</td></tr>
@@ -123919,7 +123917,7 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRibbonIcons_8h.html">MRViewer/MRRibbonIcons.h</a>&gt;</code></p>
-<p>this should be called once on start of program (called in <a class="el" href="#ga1ead9bda756b557c004a8b3048fc882c" title="This function is called when the viewer is initialized (no mesh will be loaded at this stage)">RibbonMenu::init</a>); if resource/icons*.zip exist (one archive per library, made by the build, entries like "icons/X1/name.png"), loads all icons from them, otherwise loads all icon types from <span class="tt">resource/&lt;type&gt;</span> folders except Logos, which are loaded on first findByName request; an icon is a .png image; a ribbon item icon may also be an .svg drawing made for the size of its folder: X0_5 - 16 pixels, X0_75 - 24, X1 - 32, X3 - 96 </p>
+<p>this should be called once on start of program (called in <a class="el" href="#ga1ead9bda756b557c004a8b3048fc882c" title="This function is called when the viewer is initialized (no mesh will be loaded at this stage)">RibbonMenu::init</a>); if resource/icons*.zip exist (one archive per library, made by the build, entries like "icons/X1/name.png"), loads all icons from them, otherwise loads all icon types from <span class="tt">resource/&lt;type&gt;</span> folders except Logos, which are loaded on first findByName request; an icon is a .png image or an .svg drawing made for the size of its folder: X0_5 - 16 pixels, X0_75 - 24, X1 - 32, X3 - 96 </p>
 
 </div>
 </div>
@@ -236859,22 +236857,6 @@ template&lt;typename T, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p>do not consider a component large if its length is below this value </p>
-
-</div>
-</div>
-<a id="ga4731ad96d4ed20fddf9a1f57bdf7a532" name="ga4731ad96d4ed20fddf9a1f57bdf7a532"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4731ad96d4ed20fddf9a1f57bdf7a532">&#9670;&#160;</a></span>minMaxSizes</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">std::pair&lt;Sizes, Sizes&gt; MR::RibbonIcons::IconTypeData::minMaxSizes</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>first - min size, second - max size </p>
 
 </div>
 </div>

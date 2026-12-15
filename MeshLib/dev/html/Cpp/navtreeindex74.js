@@ -1,6 +1,5 @@
 var NAVTREEINDEX74 =
 {
-"structMR_1_1TouchpadZoomGestureUpdateListener.html":[9,0,0,19,871],
 "structMR_1_1TransformControls_1_1VisualParams.html":[9,0,0,19,673],
 "structMR_1_1TransformVdbVolumeResult.html":[9,0,0,19,959],
 "structMR_1_1TransformedMesh.html":[9,0,0,19,363],
@@ -249,5 +248,6 @@ var NAVTREEINDEX74 =
 "structMR_1_1Vector2.html#a1161ba47f3f89a0c4e57fbc560689315":[9,0,0,0,12,0,6],
 "structMR_1_1Vector2.html#a121879d96138102e1471613ca1ac2815":[9,0,0,0,12,0,8],
 "structMR_1_1Vector2.html#a1f64d08ffa10b15e43c0a0b1e717715b":[9,0,0,0,12,0,7],
-"structMR_1_1Vector2.html#a2e63fb0714c8171732a8fa4493e0c5e1":[9,0,0,0,12,0,36]
+"structMR_1_1Vector2.html#a2e63fb0714c8171732a8fa4493e0c5e1":[9,0,0,0,12,0,36],
+"structMR_1_1Vector2.html#a344bd19e0a6d0ddfd67e5739333a38cd":[9,0,0,0,12,0,33]
 };

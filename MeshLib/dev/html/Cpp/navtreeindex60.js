@@ -1,6 +1,5 @@
 var NAVTREEINDEX60 =
 {
-"group__MeshComponentsGroup.html#gaf0690687907bc23ce3b2772500238124":[9,0,0,18,0,28],
 "group__MeshComponentsGroup.html#gaf4ae6e26c37957e4d8c21b753af0d451":[9,0,0,18,0,31],
 "group__MeshComponentsGroup.html#gafa8932336abeda4634ac75a8b9ecc38d":[9,0,0,18,0,42],
 "group__MeshComponentsGroup.html#gafb34a3c82c94661207c96d0fb0f48a27":[9,0,0,18,0,5],
@@ -249,5 +248,6 @@ var NAVTREEINDEX60 =
 "group__RayBoxIntersectionGroup.html":[9,0,0,0,9],
 "group__RayBoxIntersectionGroup.html#ga710fb3f98b472e45efdd6c3671f90581":[9,0,0,0,9,1],
 "group__RayBoxIntersectionGroup.html#ga774d7b2ef218b7634faca3e3300f13b9":[9,0,0,0,9,2],
-"group__SerializerGroup.html":[9,0,0,2,18]
+"group__SerializerGroup.html":[9,0,0,2,18],
+"group__SerializerGroup.html#ga0554aaf11fa5c4fa1b0a2c12a280c591":[9,0,0,2,18,16]
 };
