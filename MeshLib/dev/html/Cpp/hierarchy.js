@@ -1158,6 +1158,7 @@ var hierarchy =
     [ "MR::QuadricApprox", "classMR_1_1QuadricApprox.html", null ],
     [ "MR::QuadTextureVertexObject", "classMR_1_1QuadTextureVertexObject.html", null ],
     [ "MR::Quaternion< T >", "structMR_1_1Quaternion.html", null ],
+    [ "MR::Queue< T >", "classMR_1_1Queue.html", null ],
     [ "MR::UI::RadioButtonOrModifierState", "structMR_1_1UI_1_1RadioButtonOrModifierState.html", null ],
     [ "MR::RenderDimensions::RadiusParams", "structMR_1_1RenderDimensions_1_1RadiusParams.html", null ],
     [ "MR::RangeCounter< TreeT >", "classMR_1_1RangeCounter.html", null ],

@@ -172,45 +172,51 @@ $(function(){initNavTree('MRMacros_8h_source.html','',''); });
 <div class="line"><a id="l00047" name="l00047"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e">   47</a></span><span class="preprocessor">#define MR_FORCE_INLINE inline __attribute__((always_inline))</span></div>
 <div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span><span class="preprocessor">#endif</span></div>
 <div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span> </div>
-<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span></div>
-<div class="line"><a id="l00072" name="l00072"></a><span class="lineno">   72</span><span class="preprocessor">#ifdef __clang__</span></div>
-<div class="line"><a id="l00073" name="l00073"></a><span class="lineno">   73</span><span class="preprocessor">#  define MR_LIFETIMEBOUND [[clang::lifetimebound]]</span></div>
-<div class="line"><a id="l00074" name="l00074"></a><span class="lineno">   74</span><span class="preprocessor">#  if __clang_major__ &gt;= 20 </span><span class="comment">// Added in Clang 20.</span></div>
-<div class="line"><a id="l00075" name="l00075"></a><span class="lineno">   75</span><span class="preprocessor">#    define MR_LIFETIME_CAPTURE_BY(x)      [[clang::lifetime_capture_by(x)]]</span></div>
-<div class="line"><a id="l00076" name="l00076"></a><span class="lineno">   76</span><span class="preprocessor">#    define MR_THIS_LIFETIME_CAPTURE_BY(x) [[clang::lifetime_capture_by(x)]]</span></div>
-<div class="line"><a id="l00077" name="l00077"></a><span class="lineno">   77</span><span class="preprocessor">#  else</span></div>
-<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="preprocessor">#    define MR_LIFETIME_CAPTURE_BY(x)      [[clang::annotate     (&quot;mrbind::lifetime_capture_by=&quot; #x)]]</span></div>
-<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="preprocessor">#    define MR_THIS_LIFETIME_CAPTURE_BY(x) [[clang::annotate_type(&quot;mrbind::lifetime_capture_by=&quot; #x)]]</span></div>
-<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="preprocessor">#  endif</span></div>
-<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="preprocessor">#  define MR_LIFETIMEBOUND_NESTED      [[clang::annotate     (&quot;mrbind::lifetimebound_nested&quot;)]]</span></div>
-<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="preprocessor">#  define MR_THIS_LIFETIMEBOUND_NESTED [[clang::annotate_type(&quot;mrbind::lifetimebound_nested&quot;)]]</span></div>
-<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="preprocessor">#  define MR_LIFETIME_CAPTURE_BY_NESTED(x)      [[clang::annotate     (&quot;mrbind::lifetime_capture_by_nested=&quot; #x)]]</span></div>
-<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="preprocessor">#  define MR_THIS_LIFETIME_CAPTURE_BY_NESTED(x) [[clang::annotate_type(&quot;mrbind::lifetime_capture_by_nested=&quot; #x)]]</span></div>
-<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00086" name="l00086"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a5a14b15e367904df16d7473d4e5a33ea">   86</a></span><span class="preprocessor">#  define MR_LIFETIMEBOUND</span></div>
-<div class="line"><a id="l00087" name="l00087"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a39cc255fe35857a435c1f7857797b105">   87</a></span><span class="preprocessor">#  define MR_LIFETIME_CAPTURE_BY(x)</span></div>
-<div class="line"><a id="l00088" name="l00088"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#acf6c6b95060436517349016ba1997ced">   88</a></span><span class="preprocessor">#  define MR_THIS_LIFETIME_CAPTURE_BY(x)</span></div>
-<div class="line"><a id="l00089" name="l00089"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#ac4deec6386dbf5b5f121aaa2beb16cec">   89</a></span><span class="preprocessor">#  define MR_LIFETIMEBOUND_NESTED</span></div>
-<div class="line"><a id="l00090" name="l00090"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#ae5183c759a85bf4bf2bfebf125c3b783">   90</a></span><span class="preprocessor">#  define MR_THIS_LIFETIMEBOUND_NESTED</span></div>
-<div class="line"><a id="l00091" name="l00091"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#abac943cb4e78c29b3a46edd18cffe800">   91</a></span><span class="preprocessor">#  define MR_LIFETIME_CAPTURE_BY_NESTED(x)</span></div>
-<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a565fe9a8b72db5a6310b31aeaa3b5d39">   92</a></span><span class="preprocessor">#  define MR_THIS_LIFETIME_CAPTURE_BY_NESTED(x)</span></div>
-<div class="line"><a id="l00093" name="l00093"></a><span class="lineno">   93</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00094" name="l00094"></a><span class="lineno">   94</span> </div>
-<div class="line"><a id="l00095" name="l00095"></a><span class="lineno">   95</span></div>
-<div class="line"><a id="l00097" name="l00097"></a><span class="lineno">   97</span><span class="preprocessor">#if defined(_MSC_VER) &amp;&amp; !defined(__clang__) &amp;&amp; (!defined(_MSVC_TRADITIONAL) || _MSVC_TRADITIONAL == 1)</span></div>
-<div class="line"><a id="l00098" name="l00098"></a><span class="lineno">   98</span><span class="preprocessor">#define MR_LEGACY_MSVC_PREPROCESSOR 1</span></div>
-<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00100" name="l00100"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a0284b6bf2a09937d49518593207b00a6">  100</a></span><span class="preprocessor">#define MR_LEGACY_MSVC_PREPROCESSOR 0</span></div>
-<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00102" name="l00102"></a><span class="lineno">  102</span></div>
-<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="preprocessor">#if MR_LEGACY_MSVC_PREPROCESSOR</span></div>
-<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="preprocessor">#define MR_TRIM_LEADING_COMMA(...) DETAIL_MR_TRIM_LEADING_COMMA_ DETAIL_MR_TRIM_LEADING_COMMA_DEFER(__VA_ARGS__)</span></div>
-<div class="line"><a id="l00106" name="l00106"></a><span class="lineno">  106</span><span class="preprocessor">#define DETAIL_MR_TRIM_LEADING_COMMA_DEFER</span></div>
-<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="preprocessor">#else</span></div>
-<div class="line"><a id="l00108" name="l00108"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a11806a80fef697ddb9a820cc22204f3b">  108</a></span><span class="preprocessor">#define MR_TRIM_LEADING_COMMA(...) DETAIL_MR_TRIM_LEADING_COMMA_(__VA_ARGS__)</span></div>
-<div class="line"><a id="l00109" name="l00109"></a><span class="lineno">  109</span><span class="preprocessor">#endif</span></div>
-<div class="line"><a id="l00110" name="l00110"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#acaebd39479bb9677a7e966765a052de4">  110</a></span><span class="preprocessor">#define DETAIL_MR_TRIM_LEADING_COMMA_(x, ...) DETAIL_MR_TRIM_LEADING_COMMA_EMPTY(x) __VA_ARGS__</span></div>
-<div class="line"><a id="l00111" name="l00111"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a71b7b6d36fcf0ab6752038726c7b007d">  111</a></span><span class="preprocessor">#define DETAIL_MR_TRIM_LEADING_COMMA_EMPTY()</span></div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span><span class="preprocessor">#ifdef _MSC_VER</span></div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span><span class="preprocessor">#define MR_NO_INLINE __declspec(noinline)</span></div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a77a3cff7b07ecb9c94126d1b4d7ed323">   53</a></span><span class="preprocessor">#define MR_NO_INLINE __attribute__((noinline))</span></div>
+<div class="line"><a id="l00054" name="l00054"></a><span class="lineno">   54</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno">   55</span> </div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span></div>
+<div class="line"><a id="l00078" name="l00078"></a><span class="lineno">   78</span><span class="preprocessor">#ifdef __clang__</span></div>
+<div class="line"><a id="l00079" name="l00079"></a><span class="lineno">   79</span><span class="preprocessor">#  define MR_LIFETIMEBOUND [[clang::lifetimebound]]</span></div>
+<div class="line"><a id="l00080" name="l00080"></a><span class="lineno">   80</span><span class="preprocessor">#  if __clang_major__ &gt;= 20 </span><span class="comment">// Added in Clang 20.</span></div>
+<div class="line"><a id="l00081" name="l00081"></a><span class="lineno">   81</span><span class="preprocessor">#    define MR_LIFETIME_CAPTURE_BY(x)      [[clang::lifetime_capture_by(x)]]</span></div>
+<div class="line"><a id="l00082" name="l00082"></a><span class="lineno">   82</span><span class="preprocessor">#    define MR_THIS_LIFETIME_CAPTURE_BY(x) [[clang::lifetime_capture_by(x)]]</span></div>
+<div class="line"><a id="l00083" name="l00083"></a><span class="lineno">   83</span><span class="preprocessor">#  else</span></div>
+<div class="line"><a id="l00084" name="l00084"></a><span class="lineno">   84</span><span class="preprocessor">#    define MR_LIFETIME_CAPTURE_BY(x)      [[clang::annotate     (&quot;mrbind::lifetime_capture_by=&quot; #x)]]</span></div>
+<div class="line"><a id="l00085" name="l00085"></a><span class="lineno">   85</span><span class="preprocessor">#    define MR_THIS_LIFETIME_CAPTURE_BY(x) [[clang::annotate_type(&quot;mrbind::lifetime_capture_by=&quot; #x)]]</span></div>
+<div class="line"><a id="l00086" name="l00086"></a><span class="lineno">   86</span><span class="preprocessor">#  endif</span></div>
+<div class="line"><a id="l00087" name="l00087"></a><span class="lineno">   87</span><span class="preprocessor">#  define MR_LIFETIMEBOUND_NESTED      [[clang::annotate     (&quot;mrbind::lifetimebound_nested&quot;)]]</span></div>
+<div class="line"><a id="l00088" name="l00088"></a><span class="lineno">   88</span><span class="preprocessor">#  define MR_THIS_LIFETIMEBOUND_NESTED [[clang::annotate_type(&quot;mrbind::lifetimebound_nested&quot;)]]</span></div>
+<div class="line"><a id="l00089" name="l00089"></a><span class="lineno">   89</span><span class="preprocessor">#  define MR_LIFETIME_CAPTURE_BY_NESTED(x)      [[clang::annotate     (&quot;mrbind::lifetime_capture_by_nested=&quot; #x)]]</span></div>
+<div class="line"><a id="l00090" name="l00090"></a><span class="lineno">   90</span><span class="preprocessor">#  define MR_THIS_LIFETIME_CAPTURE_BY_NESTED(x) [[clang::annotate_type(&quot;mrbind::lifetime_capture_by_nested=&quot; #x)]]</span></div>
+<div class="line"><a id="l00091" name="l00091"></a><span class="lineno">   91</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00092" name="l00092"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a5a14b15e367904df16d7473d4e5a33ea">   92</a></span><span class="preprocessor">#  define MR_LIFETIMEBOUND</span></div>
+<div class="line"><a id="l00093" name="l00093"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a39cc255fe35857a435c1f7857797b105">   93</a></span><span class="preprocessor">#  define MR_LIFETIME_CAPTURE_BY(x)</span></div>
+<div class="line"><a id="l00094" name="l00094"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#acf6c6b95060436517349016ba1997ced">   94</a></span><span class="preprocessor">#  define MR_THIS_LIFETIME_CAPTURE_BY(x)</span></div>
+<div class="line"><a id="l00095" name="l00095"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#ac4deec6386dbf5b5f121aaa2beb16cec">   95</a></span><span class="preprocessor">#  define MR_LIFETIMEBOUND_NESTED</span></div>
+<div class="line"><a id="l00096" name="l00096"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#ae5183c759a85bf4bf2bfebf125c3b783">   96</a></span><span class="preprocessor">#  define MR_THIS_LIFETIMEBOUND_NESTED</span></div>
+<div class="line"><a id="l00097" name="l00097"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#abac943cb4e78c29b3a46edd18cffe800">   97</a></span><span class="preprocessor">#  define MR_LIFETIME_CAPTURE_BY_NESTED(x)</span></div>
+<div class="line"><a id="l00098" name="l00098"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a565fe9a8b72db5a6310b31aeaa3b5d39">   98</a></span><span class="preprocessor">#  define MR_THIS_LIFETIME_CAPTURE_BY_NESTED(x)</span></div>
+<div class="line"><a id="l00099" name="l00099"></a><span class="lineno">   99</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00100" name="l00100"></a><span class="lineno">  100</span> </div>
+<div class="line"><a id="l00101" name="l00101"></a><span class="lineno">  101</span></div>
+<div class="line"><a id="l00103" name="l00103"></a><span class="lineno">  103</span><span class="preprocessor">#if defined(_MSC_VER) &amp;&amp; !defined(__clang__) &amp;&amp; (!defined(_MSVC_TRADITIONAL) || _MSVC_TRADITIONAL == 1)</span></div>
+<div class="line"><a id="l00104" name="l00104"></a><span class="lineno">  104</span><span class="preprocessor">#define MR_LEGACY_MSVC_PREPROCESSOR 1</span></div>
+<div class="line"><a id="l00105" name="l00105"></a><span class="lineno">  105</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00106" name="l00106"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a0284b6bf2a09937d49518593207b00a6">  106</a></span><span class="preprocessor">#define MR_LEGACY_MSVC_PREPROCESSOR 0</span></div>
+<div class="line"><a id="l00107" name="l00107"></a><span class="lineno">  107</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00108" name="l00108"></a><span class="lineno">  108</span></div>
+<div class="line"><a id="l00110" name="l00110"></a><span class="lineno">  110</span><span class="preprocessor">#if MR_LEGACY_MSVC_PREPROCESSOR</span></div>
+<div class="line"><a id="l00111" name="l00111"></a><span class="lineno">  111</span><span class="preprocessor">#define MR_TRIM_LEADING_COMMA(...) DETAIL_MR_TRIM_LEADING_COMMA_ DETAIL_MR_TRIM_LEADING_COMMA_DEFER(__VA_ARGS__)</span></div>
+<div class="line"><a id="l00112" name="l00112"></a><span class="lineno">  112</span><span class="preprocessor">#define DETAIL_MR_TRIM_LEADING_COMMA_DEFER</span></div>
+<div class="line"><a id="l00113" name="l00113"></a><span class="lineno">  113</span><span class="preprocessor">#else</span></div>
+<div class="line"><a id="l00114" name="l00114"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a11806a80fef697ddb9a820cc22204f3b">  114</a></span><span class="preprocessor">#define MR_TRIM_LEADING_COMMA(...) DETAIL_MR_TRIM_LEADING_COMMA_(__VA_ARGS__)</span></div>
+<div class="line"><a id="l00115" name="l00115"></a><span class="lineno">  115</span><span class="preprocessor">#endif</span></div>
+<div class="line"><a id="l00116" name="l00116"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#acaebd39479bb9677a7e966765a052de4">  116</a></span><span class="preprocessor">#define DETAIL_MR_TRIM_LEADING_COMMA_(x, ...) DETAIL_MR_TRIM_LEADING_COMMA_EMPTY(x) __VA_ARGS__</span></div>
+<div class="line"><a id="l00117" name="l00117"></a><span class="lineno"><a class="line" href="MRMacros_8h.html#a71b7b6d36fcf0ab6752038726c7b007d">  117</a></span><span class="preprocessor">#define DETAIL_MR_TRIM_LEADING_COMMA_EMPTY()</span></div>
 </div><!-- fragment --></div><!-- contents -->
 </div><!-- doc-content -->
 </div><!-- container -->

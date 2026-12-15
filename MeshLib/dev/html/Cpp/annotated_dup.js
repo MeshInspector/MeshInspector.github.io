@@ -949,6 +949,7 @@ var annotated_dup =
       [ "QuadricApprox", "classMR_1_1QuadricApprox.html", "classMR_1_1QuadricApprox" ],
       [ "QuadTextureVertexObject", "classMR_1_1QuadTextureVertexObject.html", "classMR_1_1QuadTextureVertexObject" ],
       [ "Quaternion", "structMR_1_1Quaternion.html", "structMR_1_1Quaternion" ],
+      [ "Queue", "classMR_1_1Queue.html", "classMR_1_1Queue" ],
       [ "RadiusMeasurementObject", "classMR_1_1RadiusMeasurementObject.html", "classMR_1_1RadiusMeasurementObject" ],
       [ "RangeCounter", "classMR_1_1RangeCounter.html", "classMR_1_1RangeCounter" ],
       [ "RangeProcessor", "classMR_1_1RangeProcessor.html", "classMR_1_1RangeProcessor" ],

@@ -371,6 +371,7 @@ var dir_0cc3bc4bf87f190d6580fb811ae42f71 =
     [ "MRProtectedRun.h", "MRProtectedRun_8h.html", "MRProtectedRun_8h" ],
     [ "MRQuadraticForm.h", "MRQuadraticForm_8h.html", null ],
     [ "MRQuaternion.h", "MRQuaternion_8h.html", null ],
+    [ "MRQueue.h", "MRQueue_8h.html", null ],
     [ "MRRadiusCompensation.h", "MRRadiusCompensation_8h.html", "MRRadiusCompensation_8h" ],
     [ "MRRadiusMeasurementObject.h", "MRRadiusMeasurementObject_8h.html", null ],
     [ "MRRaster.h", "MRRaster_8h.html", "MRRaster_8h" ],

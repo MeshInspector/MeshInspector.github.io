@@ -1,8 +1,9 @@
 var NAVTREEINDEX3 =
 {
-"MRMacros_8h.html#adb4b71f9ebce86e54868bd967010ebbb":[9,0,3,0,7,197,17],
-"MRMacros_8h.html#adc8a2290a0ad34bf18acb8498b4bb91a":[9,0,3,0,7,197,16],
-"MRMacros_8h.html#ae5183c759a85bf4bf2bfebf125c3b783":[9,0,3,0,7,197,22],
+"MRMacros_8h.html#acf6c6b95060436517349016ba1997ced":[9,0,3,0,7,197,21],
+"MRMacros_8h.html#adb4b71f9ebce86e54868bd967010ebbb":[9,0,3,0,7,197,18],
+"MRMacros_8h.html#adc8a2290a0ad34bf18acb8498b4bb91a":[9,0,3,0,7,197,17],
+"MRMacros_8h.html#ae5183c759a85bf4bf2bfebf125c3b783":[9,0,3,0,7,197,23],
 "MRMacros_8h.html#af2577133e8c02d830609dc0c74a53949":[9,0,3,0,7,197,9],
 "MRMacros_8h_source.html":[9,0,3,0,7,197],
 "MRMakePlane_8h.html":[9,0,3,0,7,198],
@@ -167,10 +168,10 @@ var NAVTREEINDEX3 =
 "MRMeshTriPoint_8h_source.html":[9,0,3,0,7,265],
 "MRMeshTrimWithPlane_8h.html":[9,0,3,0,7,264],
 "MRMeshTrimWithPlane_8h_source.html":[9,0,3,0,7,264],
-"MRMesh_2MRVectorTraits_8h.html":[9,0,3,0,7,466],
-"MRMesh_2MRVectorTraits_8h_source.html":[9,0,3,0,7,466],
-"MRMesh_2MRZlib_8h.html":[9,0,3,0,7,478],
-"MRMesh_2MRZlib_8h_source.html":[9,0,3,0,7,478],
+"MRMesh_2MRVectorTraits_8h.html":[9,0,3,0,7,467],
+"MRMesh_2MRVectorTraits_8h_source.html":[9,0,3,0,7,467],
+"MRMesh_2MRZlib_8h.html":[9,0,3,0,7,479],
+"MRMesh_2MRZlib_8h_source.html":[9,0,3,0,7,479],
 "MRMesh_2config_8h.html":[9,0,3,0,7,0],
 "MRMesh_2config_8h_source.html":[9,0,3,0,7,0],
 "MRMesh_8h.html":[9,0,3,0,7,211],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "MRObjectMeshHistory_8h.html":[9,0,3,0,11,66],
 "MRObjectMeshHistory_8h_source.html":[9,0,3,0,11,66],
 "MRObjectMeshHolder_8h.html":[9,0,3,0,7,292],
-"MRObjectMeshHolder_8h_source.html":[9,0,3,0,7,292],
-"MRObjectMesh_8h.html":[9,0,3,0,7,290]
+"MRObjectMeshHolder_8h_source.html":[9,0,3,0,7,292]
 };

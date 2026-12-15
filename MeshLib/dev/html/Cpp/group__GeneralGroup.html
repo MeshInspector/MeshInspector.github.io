@@ -846,6 +846,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">this structure contains transformation for projection from one mesh to another and progress callback  <a href="structMR_1_1ProjectAttributeParams.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AQuadraticForm_3C_20V_20_3E" id="r_MR_3A_3AQuadraticForm_3C_20V_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1QuadraticForm.html">MR::QuadraticForm&lt; V &gt;</a></td></tr>
 <tr class="memitem:MR_3A_3AQuaternion_3C_20T_20_3E" id="r_MR_3A_3AQuaternion_3C_20T_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1Quaternion.html">MR::Quaternion&lt; T &gt;</a></td></tr>
+<tr class="memitem:MR_3A_3AQueue_3C_20T_20_3E" id="r_MR_3A_3AQueue_3C_20T_20_3E"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Queue.html">MR::Queue&lt; T &gt;</a></td></tr>
 <tr class="memitem:MR_3A_3ACompensateRadiusParams" id="r_MR_3A_3ACompensateRadiusParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1CompensateRadiusParams.html">MR::CompensateRadiusParams</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">structure with parameters for <span class="tt">compensateRadius</span> function  <a href="structMR_1_1CompensateRadiusParams.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ARadiusMeasurementObject" id="r_MR_3A_3ARadiusMeasurementObject"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1RadiusMeasurementObject.html">MR::RadiusMeasurementObject</a></td></tr>
@@ -1841,6 +1842,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ga657bf77bb26190bcd1415b93138f77d9" id="r_ga657bf77bb26190bcd1415b93138f77d9"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga657bf77bb26190bcd1415b93138f77d9">MR::PriorityQueue&lt; T, P &gt;::size_type</a> = typename <a class="el" href="#ga77dd2f223314af983b5d7e57de49e677">Container::size_type</a></td></tr>
 <tr class="memitem:ga040faabf3a0fafc7f0a8afadd3108d2a" id="r_ga040faabf3a0fafc7f0a8afadd3108d2a"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga040faabf3a0fafc7f0a8afadd3108d2a">MR::QuadraticForm&lt; V &gt;::T</a> = typename V::ValueType</td></tr>
 <tr class="memitem:gadea6aa750372ae79cb7d305a5f939f50" id="r_gadea6aa750372ae79cb7d305a5f939f50"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadea6aa750372ae79cb7d305a5f939f50">MR::QuadraticForm&lt; V &gt;::SM</a> = typename V::SymMatrixType</td></tr>
+<tr class="memitem:ga4b47209ec6757530bf980d18480575b8" id="r_ga4b47209ec6757530bf980d18480575b8"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4b47209ec6757530bf980d18480575b8">MR::Queue&lt; T &gt;::value_type</a> = T</td></tr>
 <tr class="memitem:ga1c3671ae104a3e05c4c521d25a4bab13" id="r_ga1c3671ae104a3e05c4c521d25a4bab13"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1c3671ae104a3e05c4c521d25a4bab13">MR::RegularGridLatticeValidator</a> = std::function&lt;bool( size_t x, size_t y )&gt;</td></tr>
 <tr class="memdesc:ga1c3671ae104a3e05c4c521d25a4bab13"><td class="mdescLeft">&#160;</td><td class="mdescRight">Lambda for validating grid lattice.  <br /></td></tr>
 <tr class="memitem:ga4d79ee45f0088d8ef788b1d7dabc72a6" id="r_ga4d79ee45f0088d8ef788b1d7dabc72a6"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4d79ee45f0088d8ef788b1d7dabc72a6">MR::RegularGridLatticePositioner</a> = std::function&lt;Vector3f( size_t x, size_t y )&gt;</td></tr>
@@ -7849,6 +7851,40 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gab982ee301028dfa3677f0f55da211868" id="r_gab982ee301028dfa3677f0f55da211868"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#gac964d34e63e2bd23c8ab1e4cea68ae71">AffineXf3</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab982ee301028dfa3677f0f55da211868">MR::Quaternion&lt; T &gt;::slerp</a> (const <a class="el" href="#gac964d34e63e2bd23c8ab1e4cea68ae71">AffineXf3</a>&lt; T &gt; &amp;xf0, const <a class="el" href="#gac964d34e63e2bd23c8ab1e4cea68ae71">AffineXf3</a>&lt; T &gt; &amp;xf1, T t, const <a class="el" href="structMR_1_1Vector3.html">Vector3</a>&lt; T &gt; &amp;p={})</td></tr>
 <tr class="memitem:ga6bdf64d46e1cf09dc8fe63fcf7153c17" id="r_ga6bdf64d46e1cf09dc8fe63fcf7153c17"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Quaternion.html">Quaternion</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6bdf64d46e1cf09dc8fe63fcf7153c17">MR::Quaternion&lt; T &gt;::operator*=</a> (T s)</td></tr>
 <tr class="memitem:ga7a8a7853bf5bb6ec9a6c108009d9a8e3" id="r_ga7a8a7853bf5bb6ec9a6c108009d9a8e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Quaternion.html">Quaternion</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7a8a7853bf5bb6ec9a6c108009d9a8e3">MR::Quaternion&lt; T &gt;::operator/=</a> (T s)</td></tr>
+<tr class="memitem:gabd012ddd3bcfcf1dd081db989633069f" id="r_gabd012ddd3bcfcf1dd081db989633069f"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabd012ddd3bcfcf1dd081db989633069f">MR::Queue&lt; T &gt;::Queue</a> () noexcept=default</td></tr>
+<tr class="memdesc:gabd012ddd3bcfcf1dd081db989633069f"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates empty queue without memory allocation  <br /></td></tr>
+<tr class="memitem:gaf79d87e88ffbf50a36b372bec7e25e17" id="r_gaf79d87e88ffbf50a36b372bec7e25e17"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf79d87e88ffbf50a36b372bec7e25e17">MR::Queue&lt; T &gt;::Queue</a> (<a class="el" href="classMR_1_1Queue.html">Queue</a> &amp;&amp;b) noexcept</td></tr>
+<tr class="memitem:ga50e923a52ebc03ac5e842191712b99ce" id="r_ga50e923a52ebc03ac5e842191712b99ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Queue.html">Queue</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga50e923a52ebc03ac5e842191712b99ce">MR::Queue&lt; T &gt;::operator=</a> (<a class="el" href="classMR_1_1Queue.html">Queue</a> &amp;&amp;b) noexcept</td></tr>
+<tr class="memitem:ga21749626491e0db720ab4e9299ac0d5e" id="r_ga21749626491e0db720ab4e9299ac0d5e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga21749626491e0db720ab4e9299ac0d5e">MR::Queue&lt; T &gt;::~Queue</a> ()</td></tr>
+<tr class="memitem:ga0fb09a80021cac827ee3f1a0043bd7f1" id="r_ga0fb09a80021cac827ee3f1a0043bd7f1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0fb09a80021cac827ee3f1a0043bd7f1">MR::Queue&lt; T &gt;::empty</a> () const</td></tr>
+<tr class="memitem:ga03196f6ea778b1da1d76213fafe8d44d" id="r_ga03196f6ea778b1da1d76213fafe8d44d"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga03196f6ea778b1da1d76213fafe8d44d">MR::Queue&lt; T &gt;::size</a> () const</td></tr>
+<tr class="memitem:ga06fe4d13b4c3d55a12839922891d7ce6" id="r_ga06fe4d13b4c3d55a12839922891d7ce6"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga06fe4d13b4c3d55a12839922891d7ce6">MR::Queue&lt; T &gt;::capacity</a> () const</td></tr>
+<tr class="memdesc:ga06fe4d13b4c3d55a12839922891d7ce6"><td class="mdescLeft">&#160;</td><td class="mdescRight">the number of elements that the queue can hold without reallocation, zero or a power of two  <br /></td></tr>
+<tr class="memitem:gae8b3b97c6cd125e92141b55d45899350" id="r_gae8b3b97c6cd125e92141b55d45899350"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae8b3b97c6cd125e92141b55d45899350">MR::Queue&lt; T &gt;::operator[]</a> (size_t i) const</td></tr>
+<tr class="memdesc:gae8b3b97c6cd125e92141b55d45899350"><td class="mdescLeft">&#160;</td><td class="mdescRight">accesses i-th element starting from the front  <br /></td></tr>
+<tr class="memitem:ga9ecae537505f22e9f0c2c545bef5931a" id="r_ga9ecae537505f22e9f0c2c545bef5931a"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9ecae537505f22e9f0c2c545bef5931a">MR::Queue&lt; T &gt;::operator[]</a> (size_t i)</td></tr>
+<tr class="memitem:ga9416f707ed755252ba87197faf79fb97" id="r_ga9416f707ed755252ba87197faf79fb97"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9416f707ed755252ba87197faf79fb97">MR::Queue&lt; T &gt;::front</a> () const</td></tr>
+<tr class="memdesc:ga9416f707ed755252ba87197faf79fb97"><td class="mdescLeft">&#160;</td><td class="mdescRight">accesses the element to be removed by the next <a class="el" href="#gae38ad10d367de3d1bce88aa8f3cbe2de" title="removes the first element">pop()</a>  <br /></td></tr>
+<tr class="memitem:gaee62ab1c75f8b7b11555c7a34141d5d6" id="r_gaee62ab1c75f8b7b11555c7a34141d5d6"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaee62ab1c75f8b7b11555c7a34141d5d6">MR::Queue&lt; T &gt;::front</a> ()</td></tr>
+<tr class="memitem:ga17ebf641edca47ad803f051687dc3c7c" id="r_ga17ebf641edca47ad803f051687dc3c7c"><td class="memItemLeft" align="right" valign="top">const T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga17ebf641edca47ad803f051687dc3c7c">MR::Queue&lt; T &gt;::back</a> () const</td></tr>
+<tr class="memdesc:ga17ebf641edca47ad803f051687dc3c7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">accesses the last element  <br /></td></tr>
+<tr class="memitem:ga9f159b22a431bef4a1e83cab19e40580" id="r_ga9f159b22a431bef4a1e83cab19e40580"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9f159b22a431bef4a1e83cab19e40580">MR::Queue&lt; T &gt;::back</a> ()</td></tr>
+<tr class="memitem:ga229ec3674be13cfdee78c10a4b555c35" id="r_ga229ec3674be13cfdee78c10a4b555c35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga229ec3674be13cfdee78c10a4b555c35">MR::Queue&lt; T &gt;::push</a> (const T &amp;t)</td></tr>
+<tr class="memdesc:ga229ec3674be13cfdee78c10a4b555c35"><td class="mdescLeft">&#160;</td><td class="mdescRight">inserts an element at the end; it is allowed to pass a reference to an element of this queue  <br /></td></tr>
+<tr class="memitem:ga71615982e31acc709ded6e61608eb1a2" id="r_ga71615982e31acc709ded6e61608eb1a2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga71615982e31acc709ded6e61608eb1a2">MR::Queue&lt; T &gt;::push</a> (T &amp;&amp;t)</td></tr>
+<tr class="memitem:ga085e49e45f5d8ed4d39ad1dfbdfe08ec" id="r_ga085e49e45f5d8ed4d39ad1dfbdfe08ec"><td class="memTemplParams" colspan="2">template&lt;typename... Args&gt; </td></tr>
+<tr class="memitem:ga085e49e45f5d8ed4d39ad1dfbdfe08ec template"><td class="memItemLeft" align="right" valign="top">T &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga085e49e45f5d8ed4d39ad1dfbdfe08ec">MR::Queue&lt; T &gt;::emplace</a> (Args &amp;&amp;... args)</td></tr>
+<tr class="memdesc:ga085e49e45f5d8ed4d39ad1dfbdfe08ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructs an element in-place at the end  <br /></td></tr>
+<tr class="memitem:ga1366593fd9d5121eb3f5b28c7ffd07de" id="r_ga1366593fd9d5121eb3f5b28c7ffd07de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1366593fd9d5121eb3f5b28c7ffd07de">MR::Queue&lt; T &gt;::pushFront</a> (const T &amp;t)</td></tr>
+<tr class="memdesc:ga1366593fd9d5121eb3f5b28c7ffd07de"><td class="mdescLeft">&#160;</td><td class="mdescRight">inserts an element before all others, so it will be removed by the next <a class="el" href="#gae38ad10d367de3d1bce88aa8f3cbe2de" title="removes the first element">pop()</a>  <br /></td></tr>
+<tr class="memitem:ga95e540728fbdea957641893050cf7479" id="r_ga95e540728fbdea957641893050cf7479"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga95e540728fbdea957641893050cf7479">MR::Queue&lt; T &gt;::pushFront</a> (T &amp;&amp;t)</td></tr>
+<tr class="memitem:gae38ad10d367de3d1bce88aa8f3cbe2de" id="r_gae38ad10d367de3d1bce88aa8f3cbe2de"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae38ad10d367de3d1bce88aa8f3cbe2de">MR::Queue&lt; T &gt;::pop</a> ()</td></tr>
+<tr class="memdesc:gae38ad10d367de3d1bce88aa8f3cbe2de"><td class="mdescLeft">&#160;</td><td class="mdescRight">removes the first element  <br /></td></tr>
+<tr class="memitem:gac1f54e8bcab881d9cef5c6de79e35dd0" id="r_gac1f54e8bcab881d9cef5c6de79e35dd0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac1f54e8bcab881d9cef5c6de79e35dd0">MR::Queue&lt; T &gt;::clear</a> ()</td></tr>
+<tr class="memdesc:gac1f54e8bcab881d9cef5c6de79e35dd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">removes all elements, keeping the memory for future use  <br /></td></tr>
+<tr class="memitem:ga06e3015a0cb851d12251dd7c77d26f9d" id="r_ga06e3015a0cb851d12251dd7c77d26f9d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga06e3015a0cb851d12251dd7c77d26f9d">MR::Queue&lt; T &gt;::swap</a> (<a class="el" href="classMR_1_1Queue.html">Queue</a> &amp;b) noexcept</td></tr>
+<tr class="memitem:ga8ad8f4f4c3e2bfd25b08b2e1eab5cd97" id="r_ga8ad8f4f4c3e2bfd25b08b2e1eab5cd97"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8ad8f4f4c3e2bfd25b08b2e1eab5cd97">MR::Queue&lt; T &gt;::heapBytes</a> () const</td></tr>
+<tr class="memdesc:ga8ad8f4f4c3e2bfd25b08b2e1eab5cd97"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the amount of memory this object occupies on heap  <br /></td></tr>
 <tr class="memitem:ga3dd2fe92b7669c20647e3ff3405df52f" id="r_ga3dd2fe92b7669c20647e3ff3405df52f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3dd2fe92b7669c20647e3ff3405df52f">MR::compensateRadius</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1CompensateRadiusParams.html">CompensateRadiusParams</a> &amp;params)</td></tr>
 <tr class="memitem:gafccf6fe9560dab8bface087cf76efc94" id="r_gafccf6fe9560dab8bface087cf76efc94"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafccf6fe9560dab8bface087cf76efc94">MR::RadiusMeasurementObject::RadiusMeasurementObject</a> ()</td></tr>
 <tr class="memitem:ga21bd1cbee7a50b939e1f8cfce837d477" id="r_ga21bd1cbee7a50b939e1f8cfce837d477"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga21bd1cbee7a50b939e1f8cfce837d477">MR::RadiusMeasurementObject::RadiusMeasurementObject</a> (<a class="el" href="classMR_1_1RadiusMeasurementObject.html">RadiusMeasurementObject</a> &amp;&amp;) noexcept=default</td></tr>
@@ -24027,7 +24063,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga8bd4851a1bc8ceaf4d330842802e0317" name="ga8bd4851a1bc8ceaf4d330842802e0317"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8bd4851a1bc8ceaf4d330842802e0317">&#9670;&#160;</a></span>value_type <span class="overload">[1/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8bd4851a1bc8ceaf4d330842802e0317">&#9670;&#160;</a></span>value_type <span class="overload">[1/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24043,7 +24079,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad816264908bdaf06f5629a4d163c16f6" name="gad816264908bdaf06f5629a4d163c16f6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad816264908bdaf06f5629a4d163c16f6">&#9670;&#160;</a></span>value_type <span class="overload">[2/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad816264908bdaf06f5629a4d163c16f6">&#9670;&#160;</a></span>value_type <span class="overload">[2/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24057,7 +24093,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga0582f399e5067aa8b73a82cf10fd6c8f" name="ga0582f399e5067aa8b73a82cf10fd6c8f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0582f399e5067aa8b73a82cf10fd6c8f">&#9670;&#160;</a></span>value_type <span class="overload">[3/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0582f399e5067aa8b73a82cf10fd6c8f">&#9670;&#160;</a></span>value_type <span class="overload">[3/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24071,7 +24107,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gabde093da72a4954525acb10be513677b" name="gabde093da72a4954525acb10be513677b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabde093da72a4954525acb10be513677b">&#9670;&#160;</a></span>value_type <span class="overload">[4/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabde093da72a4954525acb10be513677b">&#9670;&#160;</a></span>value_type <span class="overload">[4/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24087,7 +24123,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gae13501f43ea74a3e5ac234f3811e9241" name="gae13501f43ea74a3e5ac234f3811e9241"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae13501f43ea74a3e5ac234f3811e9241">&#9670;&#160;</a></span>value_type <span class="overload">[5/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae13501f43ea74a3e5ac234f3811e9241">&#9670;&#160;</a></span>value_type <span class="overload">[5/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24101,7 +24137,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3b6a5fb6f7530ae66dfec44b04efaf99" name="ga3b6a5fb6f7530ae66dfec44b04efaf99"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3b6a5fb6f7530ae66dfec44b04efaf99">&#9670;&#160;</a></span>value_type <span class="overload">[6/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3b6a5fb6f7530ae66dfec44b04efaf99">&#9670;&#160;</a></span>value_type <span class="overload">[6/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24116,8 +24152,24 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 
 </div>
 </div>
+<a id="ga4b47209ec6757530bf980d18480575b8" name="ga4b47209ec6757530bf980d18480575b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4b47209ec6757530bf980d18480575b8">&#9670;&#160;</a></span>value_type <span class="overload">[7/11]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::value_type = T</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="gaaccd4999a06a4556d2a8728ed4ae5b15" name="gaaccd4999a06a4556d2a8728ed4ae5b15"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaaccd4999a06a4556d2a8728ed4ae5b15">&#9670;&#160;</a></span>value_type <span class="overload">[7/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaaccd4999a06a4556d2a8728ed4ae5b15">&#9670;&#160;</a></span>value_type <span class="overload">[8/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24133,7 +24185,7 @@ template&lt;typename N&gt; </div>
 </div>
 </div>
 <a id="ga6e23910f1f1489edb91a42ffa3772012" name="ga6e23910f1f1489edb91a42ffa3772012"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6e23910f1f1489edb91a42ffa3772012">&#9670;&#160;</a></span>value_type <span class="overload">[8/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6e23910f1f1489edb91a42ffa3772012">&#9670;&#160;</a></span>value_type <span class="overload">[9/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24147,7 +24199,7 @@ template&lt;typename N&gt; </div>
 </div>
 </div>
 <a id="gafd61e3c0df7e5d0f0b23e76f6f0ca42e" name="gafd61e3c0df7e5d0f0b23e76f6f0ca42e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafd61e3c0df7e5d0f0b23e76f6f0ca42e">&#9670;&#160;</a></span>value_type <span class="overload">[9/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd61e3c0df7e5d0f0b23e76f6f0ca42e">&#9670;&#160;</a></span>value_type <span class="overload">[10/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -24161,7 +24213,7 @@ template&lt;typename N&gt; </div>
 </div>
 </div>
 <a id="ga7be74f23d170f0eb46a13492ccc523b5" name="ga7be74f23d170f0eb46a13492ccc523b5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7be74f23d170f0eb46a13492ccc523b5">&#9670;&#160;</a></span>value_type <span class="overload">[10/10]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7be74f23d170f0eb46a13492ccc523b5">&#9670;&#160;</a></span>value_type <span class="overload">[11/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -37937,8 +37989,68 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga9f159b22a431bef4a1e83cab19e40580" name="ga9f159b22a431bef4a1e83cab19e40580"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9f159b22a431bef4a1e83cab19e40580">&#9670;&#160;</a></span>back() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::back </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga17ebf641edca47ad803f051687dc3c7c" name="ga17ebf641edca47ad803f051687dc3c7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga17ebf641edca47ad803f051687dc3c7c">&#9670;&#160;</a></span>back() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const T &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::back </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>accesses the last element </p>
+
+</div>
+</div>
 <a id="gaa4bcfcbca3642d15aa0cdec1055c4472" name="gaa4bcfcbca3642d15aa0cdec1055c4472"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa4bcfcbca3642d15aa0cdec1055c4472">&#9670;&#160;</a></span>back() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa4bcfcbca3642d15aa0cdec1055c4472">&#9670;&#160;</a></span>back() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -37967,7 +38079,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gafe49f6b723cf6b2b08dfe4d50ddd1c53" name="gafe49f6b723cf6b2b08dfe4d50ddd1c53"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafe49f6b723cf6b2b08dfe4d50ddd1c53">&#9670;&#160;</a></span>back() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafe49f6b723cf6b2b08dfe4d50ddd1c53">&#9670;&#160;</a></span>back() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -44519,7 +44631,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf6b75ad9972a297c57f5ac949f0062ef" name="gaf6b75ad9972a297c57f5ac949f0062ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf6b75ad9972a297c57f5ac949f0062ef">&#9670;&#160;</a></span>capacity() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf6b75ad9972a297c57f5ac949f0062ef">&#9670;&#160;</a></span>capacity() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -44547,8 +44659,39 @@ template&lt;typename V, typename I&gt; </div>
 
 </div>
 </div>
+<a id="ga06fe4d13b4c3d55a12839922891d7ce6" name="ga06fe4d13b4c3d55a12839922891d7ce6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga06fe4d13b4c3d55a12839922891d7ce6">&#9670;&#160;</a></span>capacity() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::capacity </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>the number of elements that the queue can hold without reallocation, zero or a power of two </p>
+
+</div>
+</div>
 <a id="ga291f08448069b69e4286d064907e6fdd" name="ga291f08448069b69e4286d064907e6fdd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga291f08448069b69e4286d064907e6fdd">&#9670;&#160;</a></span>capacity() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga291f08448069b69e4286d064907e6fdd">&#9670;&#160;</a></span>capacity() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48625,7 +48768,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaca0b802e48cd228f6dae674149d771b3" name="gaca0b802e48cd228f6dae674149d771b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaca0b802e48cd228f6dae674149d771b3">&#9670;&#160;</a></span>clear() <span class="overload">[1/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaca0b802e48cd228f6dae674149d771b3">&#9670;&#160;</a></span>clear() <span class="overload">[1/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48646,7 +48789,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2f01b559e5cafefd57bef4c73f59b669" name="ga2f01b559e5cafefd57bef4c73f59b669"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2f01b559e5cafefd57bef4c73f59b669">&#9670;&#160;</a></span>clear() <span class="overload">[2/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2f01b559e5cafefd57bef4c73f59b669">&#9670;&#160;</a></span>clear() <span class="overload">[2/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48675,7 +48818,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gaf536aae957f76a53b47070d11d2a4181" name="gaf536aae957f76a53b47070d11d2a4181"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf536aae957f76a53b47070d11d2a4181">&#9670;&#160;</a></span>clear() <span class="overload">[3/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf536aae957f76a53b47070d11d2a4181">&#9670;&#160;</a></span>clear() <span class="overload">[3/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48706,7 +48849,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gab6a52148cc818bc6c42e287a95ef61b8" name="gab6a52148cc818bc6c42e287a95ef61b8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab6a52148cc818bc6c42e287a95ef61b8">&#9670;&#160;</a></span>clear() <span class="overload">[4/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab6a52148cc818bc6c42e287a95ef61b8">&#9670;&#160;</a></span>clear() <span class="overload">[4/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48727,7 +48870,7 @@ template&lt;typename K, typename V&gt; </div>
 </div>
 </div>
 <a id="ga2cf1d840779aa0c63f819f6e05a26f5b" name="ga2cf1d840779aa0c63f819f6e05a26f5b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2cf1d840779aa0c63f819f6e05a26f5b">&#9670;&#160;</a></span>clear() <span class="overload">[5/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2cf1d840779aa0c63f819f6e05a26f5b">&#9670;&#160;</a></span>clear() <span class="overload">[5/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48748,7 +48891,7 @@ template&lt;typename K, typename V&gt; </div>
 </div>
 </div>
 <a id="ga400bfa8033764f32d164e4a87ecefc41" name="ga400bfa8033764f32d164e4a87ecefc41"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga400bfa8033764f32d164e4a87ecefc41">&#9670;&#160;</a></span>clear() <span class="overload">[6/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga400bfa8033764f32d164e4a87ecefc41">&#9670;&#160;</a></span>clear() <span class="overload">[6/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48769,7 +48912,7 @@ template&lt;typename K, typename V&gt; </div>
 </div>
 </div>
 <a id="ga26ba45d6f8a921a6ce281e87bf57c405" name="ga26ba45d6f8a921a6ce281e87bf57c405"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga26ba45d6f8a921a6ce281e87bf57c405">&#9670;&#160;</a></span>clear() <span class="overload">[7/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga26ba45d6f8a921a6ce281e87bf57c405">&#9670;&#160;</a></span>clear() <span class="overload">[7/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48789,8 +48932,39 @@ template&lt;typename K, typename V&gt; </div>
 
 </div>
 </div>
+<a id="gac1f54e8bcab881d9cef5c6de79e35dd0" name="gac1f54e8bcab881d9cef5c6de79e35dd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac1f54e8bcab881d9cef5c6de79e35dd0">&#9670;&#160;</a></span>clear() <span class="overload">[8/12]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::clear </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>removes all elements, keeping the memory for future use </p>
+
+</div>
+</div>
 <a id="ga229a8e7249d6d753b590d2c3de6d043e" name="ga229a8e7249d6d753b590d2c3de6d043e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga229a8e7249d6d753b590d2c3de6d043e">&#9670;&#160;</a></span>clear() <span class="overload">[8/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga229a8e7249d6d753b590d2c3de6d043e">&#9670;&#160;</a></span>clear() <span class="overload">[9/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48811,7 +48985,7 @@ template&lt;typename K, typename V&gt; </div>
 </div>
 </div>
 <a id="gaf63c5d978771fdaceb4123fe296a6912" name="gaf63c5d978771fdaceb4123fe296a6912"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf63c5d978771fdaceb4123fe296a6912">&#9670;&#160;</a></span>clear() <span class="overload">[9/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf63c5d978771fdaceb4123fe296a6912">&#9670;&#160;</a></span>clear() <span class="overload">[10/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48838,7 +49012,7 @@ template&lt;typename K, typename V&gt; </div>
 </div>
 </div>
 <a id="ga0e593b171d655e35f554674f88083c76" name="ga0e593b171d655e35f554674f88083c76"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0e593b171d655e35f554674f88083c76">&#9670;&#160;</a></span>clear() <span class="overload">[10/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0e593b171d655e35f554674f88083c76">&#9670;&#160;</a></span>clear() <span class="overload">[11/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -48867,7 +49041,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gaa4c379f80b6cb834a38f930239028843" name="gaa4c379f80b6cb834a38f930239028843"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa4c379f80b6cb834a38f930239028843">&#9670;&#160;</a></span>clear() <span class="overload">[11/11]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa4c379f80b6cb834a38f930239028843">&#9670;&#160;</a></span>clear() <span class="overload">[12/12]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -70865,7 +71039,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga14e51732a3a52902181ca4b3d1f28374" name="ga14e51732a3a52902181ca4b3d1f28374"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga14e51732a3a52902181ca4b3d1f28374">&#9670;&#160;</a></span>emplace() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga14e51732a3a52902181ca4b3d1f28374">&#9670;&#160;</a></span>emplace() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -70895,8 +71069,41 @@ template&lt;class... Args&gt; </div>
 
 </div>
 </div>
+<a id="ga085e49e45f5d8ed4d39ad1dfbdfe08ec" name="ga085e49e45f5d8ed4d39ad1dfbdfe08ec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga085e49e45f5d8ed4d39ad1dfbdfe08ec">&#9670;&#160;</a></span>emplace() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<div class="memtemplate">
+template&lt;typename... Args&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::emplace </td>
+          <td>(</td>
+          <td class="paramtype">Args &amp;&amp;...</td>          <td class="paramname"><span class="paramname"><em>args</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>constructs an element in-place at the end </p>
+
+</div>
+</div>
 <a id="ga9f79a34b61d043c49f8b23a180bcd39c" name="ga9f79a34b61d043c49f8b23a180bcd39c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9f79a34b61d043c49f8b23a180bcd39c">&#9670;&#160;</a></span>emplace() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9f79a34b61d043c49f8b23a180bcd39c">&#9670;&#160;</a></span>emplace() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -70933,7 +71140,7 @@ template&lt;typename... Args&gt; </div>
 </div>
 </div>
 <a id="ga7aa91f7b5cc7541ac0f982fce5660507" name="ga7aa91f7b5cc7541ac0f982fce5660507"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7aa91f7b5cc7541ac0f982fce5660507">&#9670;&#160;</a></span>emplace() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7aa91f7b5cc7541ac0f982fce5660507">&#9670;&#160;</a></span>emplace() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71022,7 +71229,7 @@ template&lt;typename... Args&gt; </div>
 </div>
 </div>
 <a id="gadfd2bdcac093b71694cd1bab1ce47087" name="gadfd2bdcac093b71694cd1bab1ce47087"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadfd2bdcac093b71694cd1bab1ce47087">&#9670;&#160;</a></span>empty() <span class="overload">[1/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gadfd2bdcac093b71694cd1bab1ce47087">&#9670;&#160;</a></span>empty() <span class="overload">[1/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71053,7 +71260,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga639284e16d0d26e25ac330e5e04651ca" name="ga639284e16d0d26e25ac330e5e04651ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga639284e16d0d26e25ac330e5e04651ca">&#9670;&#160;</a></span>empty() <span class="overload">[2/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga639284e16d0d26e25ac330e5e04651ca">&#9670;&#160;</a></span>empty() <span class="overload">[2/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71082,7 +71289,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga5ad8f751af9f65e076c53ed259567b6b" name="ga5ad8f751af9f65e076c53ed259567b6b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5ad8f751af9f65e076c53ed259567b6b">&#9670;&#160;</a></span>empty() <span class="overload">[3/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5ad8f751af9f65e076c53ed259567b6b">&#9670;&#160;</a></span>empty() <span class="overload">[3/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71113,7 +71320,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga24336720e6ef2e49fe759978a653cd93" name="ga24336720e6ef2e49fe759978a653cd93"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga24336720e6ef2e49fe759978a653cd93">&#9670;&#160;</a></span>empty() <span class="overload">[4/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga24336720e6ef2e49fe759978a653cd93">&#9670;&#160;</a></span>empty() <span class="overload">[4/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71140,7 +71347,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga42865b58d6d71d73a87b0633e0b623f2" name="ga42865b58d6d71d73a87b0633e0b623f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga42865b58d6d71d73a87b0633e0b623f2">&#9670;&#160;</a></span>empty() <span class="overload">[5/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga42865b58d6d71d73a87b0633e0b623f2">&#9670;&#160;</a></span>empty() <span class="overload">[5/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71169,7 +71376,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga3a0382330d92b7c545f5607154fe236f" name="ga3a0382330d92b7c545f5607154fe236f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3a0382330d92b7c545f5607154fe236f">&#9670;&#160;</a></span>empty() <span class="overload">[6/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3a0382330d92b7c545f5607154fe236f">&#9670;&#160;</a></span>empty() <span class="overload">[6/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71196,7 +71403,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga5c8ddf759620fd8b0d272d4695422839" name="ga5c8ddf759620fd8b0d272d4695422839"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5c8ddf759620fd8b0d272d4695422839">&#9670;&#160;</a></span>empty() <span class="overload">[7/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5c8ddf759620fd8b0d272d4695422839">&#9670;&#160;</a></span>empty() <span class="overload">[7/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71227,7 +71434,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafd77626340713b7051876a035a07e8b6" name="gafd77626340713b7051876a035a07e8b6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafd77626340713b7051876a035a07e8b6">&#9670;&#160;</a></span>empty() <span class="overload">[8/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd77626340713b7051876a035a07e8b6">&#9670;&#160;</a></span>empty() <span class="overload">[8/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71254,7 +71461,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga10d6af2f304f8f8ce7d09de3b272a283" name="ga10d6af2f304f8f8ce7d09de3b272a283"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga10d6af2f304f8f8ce7d09de3b272a283">&#9670;&#160;</a></span>empty() <span class="overload">[9/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga10d6af2f304f8f8ce7d09de3b272a283">&#9670;&#160;</a></span>empty() <span class="overload">[9/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71284,8 +71491,37 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 
 </div>
 </div>
+<a id="ga0fb09a80021cac827ee3f1a0043bd7f1" name="ga0fb09a80021cac827ee3f1a0043bd7f1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0fb09a80021cac827ee3f1a0043bd7f1">&#9670;&#160;</a></span>empty() <span class="overload">[10/13]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::empty </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga3121c41d3714630889e95595c2ed63ba" name="ga3121c41d3714630889e95595c2ed63ba"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3121c41d3714630889e95595c2ed63ba">&#9670;&#160;</a></span>empty() <span class="overload">[10/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3121c41d3714630889e95595c2ed63ba">&#9670;&#160;</a></span>empty() <span class="overload">[11/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71316,7 +71552,7 @@ template&lt;typename C, typename D, D M&gt; </div>
 </div>
 </div>
 <a id="gac4b153c69fb7b5e1466b10723dd2f35b" name="gac4b153c69fb7b5e1466b10723dd2f35b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac4b153c69fb7b5e1466b10723dd2f35b">&#9670;&#160;</a></span>empty() <span class="overload">[11/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac4b153c69fb7b5e1466b10723dd2f35b">&#9670;&#160;</a></span>empty() <span class="overload">[12/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -71345,7 +71581,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="ga4dc042cec8aab4b4b067733ed3a819b3" name="ga4dc042cec8aab4b4b067733ed3a819b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4dc042cec8aab4b4b067733ed3a819b3">&#9670;&#160;</a></span>empty() <span class="overload">[12/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4dc042cec8aab4b4b067733ed3a819b3">&#9670;&#160;</a></span>empty() <span class="overload">[13/13]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -84691,8 +84927,68 @@ template&lt;typename C, typename D, D M&gt; </div>
 
 </div>
 </div>
+<a id="gaee62ab1c75f8b7b11555c7a34141d5d6" name="gaee62ab1c75f8b7b11555c7a34141d5d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaee62ab1c75f8b7b11555c7a34141d5d6">&#9670;&#160;</a></span>front() <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::front </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga9416f707ed755252ba87197faf79fb97" name="ga9416f707ed755252ba87197faf79fb97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9416f707ed755252ba87197faf79fb97">&#9670;&#160;</a></span>front() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const T &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::front </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>accesses the element to be removed by the next <a class="el" href="#gae38ad10d367de3d1bce88aa8f3cbe2de" title="removes the first element">pop()</a> </p>
+
+</div>
+</div>
 <a id="ga19509cb3f6dbf95c9f90c51a0b1c5a3c" name="ga19509cb3f6dbf95c9f90c51a0b1c5a3c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga19509cb3f6dbf95c9f90c51a0b1c5a3c">&#9670;&#160;</a></span>front() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga19509cb3f6dbf95c9f90c51a0b1c5a3c">&#9670;&#160;</a></span>front() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -84721,7 +85017,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gaf6959f781909eba002ffffbc6fe37c1f" name="gaf6959f781909eba002ffffbc6fe37c1f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf6959f781909eba002ffffbc6fe37c1f">&#9670;&#160;</a></span>front() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf6959f781909eba002ffffbc6fe37c1f">&#9670;&#160;</a></span>front() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109326,7 +109622,7 @@ template&lt;detail::Units::Scalar T&gt; </div>
 </div>
 </div>
 <a id="gaeb7792254b27842c6c5e0572db29d2f2" name="gaeb7792254b27842c6c5e0572db29d2f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaeb7792254b27842c6c5e0572db29d2f2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[1/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeb7792254b27842c6c5e0572db29d2f2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[1/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109357,7 +109653,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga7351432c6f65b963c17560ef8054076c" name="ga7351432c6f65b963c17560ef8054076c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7351432c6f65b963c17560ef8054076c">&#9670;&#160;</a></span>heapBytes() <span class="overload">[2/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7351432c6f65b963c17560ef8054076c">&#9670;&#160;</a></span>heapBytes() <span class="overload">[2/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109388,7 +109684,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gafaf2a1dbc8066a04913ea855a9488ca1" name="gafaf2a1dbc8066a04913ea855a9488ca1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafaf2a1dbc8066a04913ea855a9488ca1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[3/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafaf2a1dbc8066a04913ea855a9488ca1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[3/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109419,7 +109715,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga4c9d248392f35a9e929ab4dd107ff7d2" name="ga4c9d248392f35a9e929ab4dd107ff7d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4c9d248392f35a9e929ab4dd107ff7d2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[4/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4c9d248392f35a9e929ab4dd107ff7d2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[4/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109450,7 +109746,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gaeee3e56ac0c488d99b1fb638817c0a8f" name="gaeee3e56ac0c488d99b1fb638817c0a8f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaeee3e56ac0c488d99b1fb638817c0a8f">&#9670;&#160;</a></span>heapBytes() <span class="overload">[5/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeee3e56ac0c488d99b1fb638817c0a8f">&#9670;&#160;</a></span>heapBytes() <span class="overload">[5/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109481,7 +109777,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga44cff8296d6419da98913c39fdbd8050" name="ga44cff8296d6419da98913c39fdbd8050"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga44cff8296d6419da98913c39fdbd8050">&#9670;&#160;</a></span>heapBytes() <span class="overload">[6/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga44cff8296d6419da98913c39fdbd8050">&#9670;&#160;</a></span>heapBytes() <span class="overload">[6/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109512,7 +109808,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga5c000b7f2ed38d70be031166c9529327" name="ga5c000b7f2ed38d70be031166c9529327"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5c000b7f2ed38d70be031166c9529327">&#9670;&#160;</a></span>heapBytes() <span class="overload">[7/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5c000b7f2ed38d70be031166c9529327">&#9670;&#160;</a></span>heapBytes() <span class="overload">[7/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109543,7 +109839,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga78f9dfad757f976bb7af6f93bbfd2e74" name="ga78f9dfad757f976bb7af6f93bbfd2e74"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga78f9dfad757f976bb7af6f93bbfd2e74">&#9670;&#160;</a></span>heapBytes() <span class="overload">[8/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga78f9dfad757f976bb7af6f93bbfd2e74">&#9670;&#160;</a></span>heapBytes() <span class="overload">[8/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109574,7 +109870,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga74d98addc33191161e4cf6b9adaa55f2" name="ga74d98addc33191161e4cf6b9adaa55f2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga74d98addc33191161e4cf6b9adaa55f2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[9/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga74d98addc33191161e4cf6b9adaa55f2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[9/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109605,7 +109901,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga8b2119cba575337b8ff6ef6ed838ddad" name="ga8b2119cba575337b8ff6ef6ed838ddad"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8b2119cba575337b8ff6ef6ed838ddad">&#9670;&#160;</a></span>heapBytes() <span class="overload">[10/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8b2119cba575337b8ff6ef6ed838ddad">&#9670;&#160;</a></span>heapBytes() <span class="overload">[10/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109636,7 +109932,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga3755cc9192950a33d25ab548bc24ccc9" name="ga3755cc9192950a33d25ab548bc24ccc9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3755cc9192950a33d25ab548bc24ccc9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[11/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3755cc9192950a33d25ab548bc24ccc9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[11/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109667,7 +109963,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga037473fbea41f9ad41ed74351f148e01" name="ga037473fbea41f9ad41ed74351f148e01"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga037473fbea41f9ad41ed74351f148e01">&#9670;&#160;</a></span>heapBytes() <span class="overload">[12/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga037473fbea41f9ad41ed74351f148e01">&#9670;&#160;</a></span>heapBytes() <span class="overload">[12/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109698,7 +109994,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga67594b68431eb196ebfb45604cedbdb9" name="ga67594b68431eb196ebfb45604cedbdb9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga67594b68431eb196ebfb45604cedbdb9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[13/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga67594b68431eb196ebfb45604cedbdb9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[13/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109729,7 +110025,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga90c1e3a545b13734142bde8638b3ee63" name="ga90c1e3a545b13734142bde8638b3ee63"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga90c1e3a545b13734142bde8638b3ee63">&#9670;&#160;</a></span>heapBytes() <span class="overload">[14/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga90c1e3a545b13734142bde8638b3ee63">&#9670;&#160;</a></span>heapBytes() <span class="overload">[14/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109760,7 +110056,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gaea2ce2e41b3850a18e72e5766ccb86f5" name="gaea2ce2e41b3850a18e72e5766ccb86f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaea2ce2e41b3850a18e72e5766ccb86f5">&#9670;&#160;</a></span>heapBytes() <span class="overload">[15/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaea2ce2e41b3850a18e72e5766ccb86f5">&#9670;&#160;</a></span>heapBytes() <span class="overload">[15/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109791,7 +110087,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga2bcd7434c87c613e94dd6c3ea18b541e" name="ga2bcd7434c87c613e94dd6c3ea18b541e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2bcd7434c87c613e94dd6c3ea18b541e">&#9670;&#160;</a></span>heapBytes() <span class="overload">[16/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2bcd7434c87c613e94dd6c3ea18b541e">&#9670;&#160;</a></span>heapBytes() <span class="overload">[16/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109822,7 +110118,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gac066d3dab32b1ce9ab3d604be8a48afb" name="gac066d3dab32b1ce9ab3d604be8a48afb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac066d3dab32b1ce9ab3d604be8a48afb">&#9670;&#160;</a></span>heapBytes() <span class="overload">[17/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac066d3dab32b1ce9ab3d604be8a48afb">&#9670;&#160;</a></span>heapBytes() <span class="overload">[17/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109853,7 +110149,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga55c7a14904e79aef0cd60392a1fd9dd1" name="ga55c7a14904e79aef0cd60392a1fd9dd1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga55c7a14904e79aef0cd60392a1fd9dd1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[18/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga55c7a14904e79aef0cd60392a1fd9dd1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[18/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109884,7 +110180,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gacb3a8954c544741766f9e671680be129" name="gacb3a8954c544741766f9e671680be129"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacb3a8954c544741766f9e671680be129">&#9670;&#160;</a></span>heapBytes() <span class="overload">[19/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gacb3a8954c544741766f9e671680be129">&#9670;&#160;</a></span>heapBytes() <span class="overload">[19/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109915,7 +110211,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gae5412f501f79caacfb257cd392119c50" name="gae5412f501f79caacfb257cd392119c50"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae5412f501f79caacfb257cd392119c50">&#9670;&#160;</a></span>heapBytes() <span class="overload">[20/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae5412f501f79caacfb257cd392119c50">&#9670;&#160;</a></span>heapBytes() <span class="overload">[20/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109946,7 +110242,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga49b7b6012fb8adf78381f77cf6a1b9b1" name="ga49b7b6012fb8adf78381f77cf6a1b9b1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga49b7b6012fb8adf78381f77cf6a1b9b1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[21/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga49b7b6012fb8adf78381f77cf6a1b9b1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[21/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -109979,7 +110275,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gabb19b89e750bb13f1c80ec81118c2303" name="gabb19b89e750bb13f1c80ec81118c2303"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabb19b89e750bb13f1c80ec81118c2303">&#9670;&#160;</a></span>heapBytes() <span class="overload">[22/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb19b89e750bb13f1c80ec81118c2303">&#9670;&#160;</a></span>heapBytes() <span class="overload">[22/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110012,7 +110308,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga82fbcde1a6b6a67ddd9f760b0c43cf87" name="ga82fbcde1a6b6a67ddd9f760b0c43cf87"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga82fbcde1a6b6a67ddd9f760b0c43cf87">&#9670;&#160;</a></span>heapBytes() <span class="overload">[23/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga82fbcde1a6b6a67ddd9f760b0c43cf87">&#9670;&#160;</a></span>heapBytes() <span class="overload">[23/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110043,7 +110339,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga92b9d01bccf043de100f19110630ce24" name="ga92b9d01bccf043de100f19110630ce24"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga92b9d01bccf043de100f19110630ce24">&#9670;&#160;</a></span>heapBytes() <span class="overload">[24/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga92b9d01bccf043de100f19110630ce24">&#9670;&#160;</a></span>heapBytes() <span class="overload">[24/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110074,7 +110370,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga83839aa6c5c2a8896645421552f26edd" name="ga83839aa6c5c2a8896645421552f26edd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga83839aa6c5c2a8896645421552f26edd">&#9670;&#160;</a></span>heapBytes() <span class="overload">[25/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga83839aa6c5c2a8896645421552f26edd">&#9670;&#160;</a></span>heapBytes() <span class="overload">[25/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110105,7 +110401,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2ec215e7b7102eb9a43ce86c525e2425" name="ga2ec215e7b7102eb9a43ce86c525e2425"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2ec215e7b7102eb9a43ce86c525e2425">&#9670;&#160;</a></span>heapBytes() <span class="overload">[26/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ec215e7b7102eb9a43ce86c525e2425">&#9670;&#160;</a></span>heapBytes() <span class="overload">[26/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110136,7 +110432,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga4666262b73e1f92125d26cb27d2d5eca" name="ga4666262b73e1f92125d26cb27d2d5eca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4666262b73e1f92125d26cb27d2d5eca">&#9670;&#160;</a></span>heapBytes() <span class="overload">[27/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4666262b73e1f92125d26cb27d2d5eca">&#9670;&#160;</a></span>heapBytes() <span class="overload">[27/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110165,7 +110461,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad6df54da6a63ed83f15053507e8569de" name="gad6df54da6a63ed83f15053507e8569de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad6df54da6a63ed83f15053507e8569de">&#9670;&#160;</a></span>heapBytes() <span class="overload">[28/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad6df54da6a63ed83f15053507e8569de">&#9670;&#160;</a></span>heapBytes() <span class="overload">[28/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110196,7 +110492,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaed3087256e14a389e2e32449eb1233d1" name="gaed3087256e14a389e2e32449eb1233d1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaed3087256e14a389e2e32449eb1233d1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[29/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaed3087256e14a389e2e32449eb1233d1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[29/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110225,7 +110521,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga79569d09a46b696bc119c62ac7faaad8" name="ga79569d09a46b696bc119c62ac7faaad8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga79569d09a46b696bc119c62ac7faaad8">&#9670;&#160;</a></span>heapBytes() <span class="overload">[30/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga79569d09a46b696bc119c62ac7faaad8">&#9670;&#160;</a></span>heapBytes() <span class="overload">[30/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110256,7 +110552,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga33f480e43da49df5be723d1981cda6c8" name="ga33f480e43da49df5be723d1981cda6c8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga33f480e43da49df5be723d1981cda6c8">&#9670;&#160;</a></span>heapBytes() <span class="overload">[31/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga33f480e43da49df5be723d1981cda6c8">&#9670;&#160;</a></span>heapBytes() <span class="overload">[31/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110287,7 +110583,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafc1a1ad047dc4eb7b120e4cc9ab2c915" name="gafc1a1ad047dc4eb7b120e4cc9ab2c915"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafc1a1ad047dc4eb7b120e4cc9ab2c915">&#9670;&#160;</a></span>heapBytes() <span class="overload">[32/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafc1a1ad047dc4eb7b120e4cc9ab2c915">&#9670;&#160;</a></span>heapBytes() <span class="overload">[32/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110316,7 +110612,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga96477aa3c048344d7275870044e47783" name="ga96477aa3c048344d7275870044e47783"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga96477aa3c048344d7275870044e47783">&#9670;&#160;</a></span>heapBytes() <span class="overload">[33/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga96477aa3c048344d7275870044e47783">&#9670;&#160;</a></span>heapBytes() <span class="overload">[33/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110345,7 +110641,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaa4a8e6c2de54156f11ab33a657c3c2d9" name="gaa4a8e6c2de54156f11ab33a657c3c2d9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa4a8e6c2de54156f11ab33a657c3c2d9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[34/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa4a8e6c2de54156f11ab33a657c3c2d9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[34/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110374,7 +110670,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3eacd705a9caa806ca95559df911daaa" name="ga3eacd705a9caa806ca95559df911daaa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3eacd705a9caa806ca95559df911daaa">&#9670;&#160;</a></span>heapBytes() <span class="overload">[35/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3eacd705a9caa806ca95559df911daaa">&#9670;&#160;</a></span>heapBytes() <span class="overload">[35/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110405,7 +110701,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga74700d88dcaf478b8ae87e6b6cdb5806" name="ga74700d88dcaf478b8ae87e6b6cdb5806"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga74700d88dcaf478b8ae87e6b6cdb5806">&#9670;&#160;</a></span>heapBytes() <span class="overload">[36/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga74700d88dcaf478b8ae87e6b6cdb5806">&#9670;&#160;</a></span>heapBytes() <span class="overload">[36/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110436,7 +110732,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5b38b5c2336386cba4698801bf3a4abc" name="ga5b38b5c2336386cba4698801bf3a4abc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5b38b5c2336386cba4698801bf3a4abc">&#9670;&#160;</a></span>heapBytes() <span class="overload">[37/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5b38b5c2336386cba4698801bf3a4abc">&#9670;&#160;</a></span>heapBytes() <span class="overload">[37/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110467,7 +110763,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf1ab39f2aa085b410a6f1a3738fb9e12" name="gaf1ab39f2aa085b410a6f1a3738fb9e12"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf1ab39f2aa085b410a6f1a3738fb9e12">&#9670;&#160;</a></span>heapBytes() <span class="overload">[38/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf1ab39f2aa085b410a6f1a3738fb9e12">&#9670;&#160;</a></span>heapBytes() <span class="overload">[38/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110500,7 +110796,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5f3fabf962173f318cdc109b9768b8a2" name="ga5f3fabf962173f318cdc109b9768b8a2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5f3fabf962173f318cdc109b9768b8a2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[39/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5f3fabf962173f318cdc109b9768b8a2">&#9670;&#160;</a></span>heapBytes() <span class="overload">[39/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110529,7 +110825,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga088b746453f486538f4a92503bb57ad1" name="ga088b746453f486538f4a92503bb57ad1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga088b746453f486538f4a92503bb57ad1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[40/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga088b746453f486538f4a92503bb57ad1">&#9670;&#160;</a></span>heapBytes() <span class="overload">[40/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110562,7 +110858,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad5608afd5c7be7e2bc7402119cce44de" name="gad5608afd5c7be7e2bc7402119cce44de"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad5608afd5c7be7e2bc7402119cce44de">&#9670;&#160;</a></span>heapBytes() <span class="overload">[41/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad5608afd5c7be7e2bc7402119cce44de">&#9670;&#160;</a></span>heapBytes() <span class="overload">[41/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110593,7 +110889,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga4db820bb720239af368c1f2e8afca2a3" name="ga4db820bb720239af368c1f2e8afca2a3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4db820bb720239af368c1f2e8afca2a3">&#9670;&#160;</a></span>heapBytes() <span class="overload">[42/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4db820bb720239af368c1f2e8afca2a3">&#9670;&#160;</a></span>heapBytes() <span class="overload">[42/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110624,7 +110920,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5286b77a132b626476a159eca8284084" name="ga5286b77a132b626476a159eca8284084"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5286b77a132b626476a159eca8284084">&#9670;&#160;</a></span>heapBytes() <span class="overload">[43/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5286b77a132b626476a159eca8284084">&#9670;&#160;</a></span>heapBytes() <span class="overload">[43/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110655,7 +110951,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga5eb7fe6fc679735264bb38cb8c0a0090" name="ga5eb7fe6fc679735264bb38cb8c0a0090"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5eb7fe6fc679735264bb38cb8c0a0090">&#9670;&#160;</a></span>heapBytes() <span class="overload">[44/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5eb7fe6fc679735264bb38cb8c0a0090">&#9670;&#160;</a></span>heapBytes() <span class="overload">[44/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110683,8 +110979,39 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga8ad8f4f4c3e2bfd25b08b2e1eab5cd97" name="ga8ad8f4f4c3e2bfd25b08b2e1eab5cd97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8ad8f4f4c3e2bfd25b08b2e1eab5cd97">&#9670;&#160;</a></span>heapBytes() <span class="overload">[45/58]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::heapBytes </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>returns the amount of memory this object occupies on heap </p>
+
+</div>
+</div>
 <a id="gabc3ff595096e62f558025d61d5f30506" name="gabc3ff595096e62f558025d61d5f30506"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabc3ff595096e62f558025d61d5f30506">&#9670;&#160;</a></span>heapBytes() <span class="overload">[45/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabc3ff595096e62f558025d61d5f30506">&#9670;&#160;</a></span>heapBytes() <span class="overload">[46/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110715,7 +111042,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga25db5445ddf1fea48fe51be05daa5605" name="ga25db5445ddf1fea48fe51be05daa5605"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga25db5445ddf1fea48fe51be05daa5605">&#9670;&#160;</a></span>heapBytes() <span class="overload">[46/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga25db5445ddf1fea48fe51be05daa5605">&#9670;&#160;</a></span>heapBytes() <span class="overload">[47/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110746,7 +111073,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaa12bffc05afefbe768615e58b556ba07" name="gaa12bffc05afefbe768615e58b556ba07"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa12bffc05afefbe768615e58b556ba07">&#9670;&#160;</a></span>heapBytes() <span class="overload">[47/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa12bffc05afefbe768615e58b556ba07">&#9670;&#160;</a></span>heapBytes() <span class="overload">[48/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110777,7 +111104,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gab02cd1ea0027d6d6976037b84fbbbe33" name="gab02cd1ea0027d6d6976037b84fbbbe33"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab02cd1ea0027d6d6976037b84fbbbe33">&#9670;&#160;</a></span>heapBytes() <span class="overload">[48/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab02cd1ea0027d6d6976037b84fbbbe33">&#9670;&#160;</a></span>heapBytes() <span class="overload">[49/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110804,7 +111131,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2e7fc28637f457e02fe5dafff8f5d614" name="ga2e7fc28637f457e02fe5dafff8f5d614"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2e7fc28637f457e02fe5dafff8f5d614">&#9670;&#160;</a></span>heapBytes() <span class="overload">[49/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2e7fc28637f457e02fe5dafff8f5d614">&#9670;&#160;</a></span>heapBytes() <span class="overload">[50/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110833,7 +111160,7 @@ template&lt;typename ... Bases&gt; </div>
 </div>
 </div>
 <a id="gac57d8a541df401cff5ddf7566f0b9bb4" name="gac57d8a541df401cff5ddf7566f0b9bb4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac57d8a541df401cff5ddf7566f0b9bb4">&#9670;&#160;</a></span>heapBytes() <span class="overload">[50/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac57d8a541df401cff5ddf7566f0b9bb4">&#9670;&#160;</a></span>heapBytes() <span class="overload">[51/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110864,7 +111191,7 @@ template&lt;typename ... Bases&gt; </div>
 </div>
 </div>
 <a id="ga8ca1ddd65d7766ffffa225d6e58b3ad5" name="ga8ca1ddd65d7766ffffa225d6e58b3ad5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8ca1ddd65d7766ffffa225d6e58b3ad5">&#9670;&#160;</a></span>heapBytes() <span class="overload">[51/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8ca1ddd65d7766ffffa225d6e58b3ad5">&#9670;&#160;</a></span>heapBytes() <span class="overload">[52/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110895,7 +111222,7 @@ template&lt;typename ... Bases&gt; </div>
 </div>
 </div>
 <a id="ga16d2a2fd88ac9b6d7a5f884b3e295c3d" name="ga16d2a2fd88ac9b6d7a5f884b3e295c3d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga16d2a2fd88ac9b6d7a5f884b3e295c3d">&#9670;&#160;</a></span>heapBytes() <span class="overload">[52/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga16d2a2fd88ac9b6d7a5f884b3e295c3d">&#9670;&#160;</a></span>heapBytes() <span class="overload">[53/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110926,7 +111253,7 @@ template&lt;typename ... Bases&gt; </div>
 </div>
 </div>
 <a id="gaec455a92bb7ddcf98151e8d92cf2111f" name="gaec455a92bb7ddcf98151e8d92cf2111f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaec455a92bb7ddcf98151e8d92cf2111f">&#9670;&#160;</a></span>heapBytes() <span class="overload">[53/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaec455a92bb7ddcf98151e8d92cf2111f">&#9670;&#160;</a></span>heapBytes() <span class="overload">[54/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110957,7 +111284,7 @@ template&lt;typename ... Bases&gt; </div>
 </div>
 </div>
 <a id="ga8adb58b328ca5465266d3859a7bc1d72" name="ga8adb58b328ca5465266d3859a7bc1d72"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8adb58b328ca5465266d3859a7bc1d72">&#9670;&#160;</a></span>heapBytes() <span class="overload">[54/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8adb58b328ca5465266d3859a7bc1d72">&#9670;&#160;</a></span>heapBytes() <span class="overload">[55/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -110988,7 +111315,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="ga9be4a97f0424919cb8780014531a5624" name="ga9be4a97f0424919cb8780014531a5624"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9be4a97f0424919cb8780014531a5624">&#9670;&#160;</a></span>heapBytes() <span class="overload">[55/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9be4a97f0424919cb8780014531a5624">&#9670;&#160;</a></span>heapBytes() <span class="overload">[56/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -111019,7 +111346,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gac535b1f7665cf87c787eea93553218a9" name="gac535b1f7665cf87c787eea93553218a9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac535b1f7665cf87c787eea93553218a9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[56/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac535b1f7665cf87c787eea93553218a9">&#9670;&#160;</a></span>heapBytes() <span class="overload">[57/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -111048,7 +111375,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="ga6098927f3eb1a5ae05be948dd3ddf6ea" name="ga6098927f3eb1a5ae05be948dd3ddf6ea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6098927f3eb1a5ae05be948dd3ddf6ea">&#9670;&#160;</a></span>heapBytes() <span class="overload">[57/57]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6098927f3eb1a5ae05be948dd3ddf6ea">&#9670;&#160;</a></span>heapBytes() <span class="overload">[58/58]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148590,7 +148917,7 @@ template&lt;typename U&gt; </div>
 </div>
 </div>
 <a id="ga070a922323be7efce55dd8c8690ea31f" name="ga070a922323be7efce55dd8c8690ea31f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga070a922323be7efce55dd8c8690ea31f">&#9670;&#160;</a></span>operator=() <span class="overload">[1/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga070a922323be7efce55dd8c8690ea31f">&#9670;&#160;</a></span>operator=() <span class="overload">[1/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148617,7 +148944,7 @@ template&lt;typename U&gt; </div>
 </div>
 </div>
 <a id="ga5420cacb7b0e5953d10f72c74ca8f91a" name="ga5420cacb7b0e5953d10f72c74ca8f91a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5420cacb7b0e5953d10f72c74ca8f91a">&#9670;&#160;</a></span>operator=() <span class="overload">[2/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5420cacb7b0e5953d10f72c74ca8f91a">&#9670;&#160;</a></span>operator=() <span class="overload">[2/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148644,7 +148971,7 @@ template&lt;typename U&gt; </div>
 </div>
 </div>
 <a id="ga1ca43fe7d75b0248f913382d597ca50c" name="ga1ca43fe7d75b0248f913382d597ca50c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1ca43fe7d75b0248f913382d597ca50c">&#9670;&#160;</a></span>operator=() <span class="overload">[3/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1ca43fe7d75b0248f913382d597ca50c">&#9670;&#160;</a></span>operator=() <span class="overload">[3/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148671,7 +148998,7 @@ template&lt;typename U&gt; </div>
 </div>
 </div>
 <a id="ga5b991fd73a28962d40fc9a290e1c806f" name="ga5b991fd73a28962d40fc9a290e1c806f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5b991fd73a28962d40fc9a290e1c806f">&#9670;&#160;</a></span>operator=() <span class="overload">[4/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5b991fd73a28962d40fc9a290e1c806f">&#9670;&#160;</a></span>operator=() <span class="overload">[4/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148690,7 +149017,7 @@ template&lt;typename U&gt; </div>
 </div>
 </div>
 <a id="gaecec1c034a47b9b7d102ba9bf6366869" name="gaecec1c034a47b9b7d102ba9bf6366869"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaecec1c034a47b9b7d102ba9bf6366869">&#9670;&#160;</a></span>operator=() <span class="overload">[5/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaecec1c034a47b9b7d102ba9bf6366869">&#9670;&#160;</a></span>operator=() <span class="overload">[5/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148717,7 +149044,7 @@ template&lt;typename U&gt; </div>
 </div>
 </div>
 <a id="gad9e371006af6a03a0cfe38eaeb705a44" name="gad9e371006af6a03a0cfe38eaeb705a44"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad9e371006af6a03a0cfe38eaeb705a44">&#9670;&#160;</a></span>operator=() <span class="overload">[6/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad9e371006af6a03a0cfe38eaeb705a44">&#9670;&#160;</a></span>operator=() <span class="overload">[6/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148744,7 +149071,7 @@ template&lt;typename U&gt; </div>
 </div>
 </div>
 <a id="ga9b1ac7e192d228a673f6f986c31e3cc5" name="ga9b1ac7e192d228a673f6f986c31e3cc5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9b1ac7e192d228a673f6f986c31e3cc5">&#9670;&#160;</a></span>operator=() <span class="overload">[7/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9b1ac7e192d228a673f6f986c31e3cc5">&#9670;&#160;</a></span>operator=() <span class="overload">[7/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148773,7 +149100,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="gacb1826dab20e4f01008b7f825c8e9ac5" name="gacb1826dab20e4f01008b7f825c8e9ac5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacb1826dab20e4f01008b7f825c8e9ac5">&#9670;&#160;</a></span>operator=() <span class="overload">[8/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gacb1826dab20e4f01008b7f825c8e9ac5">&#9670;&#160;</a></span>operator=() <span class="overload">[8/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148802,7 +149129,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="gae4cd26a146e8e880ab41c0d4a04df064" name="gae4cd26a146e8e880ab41c0d4a04df064"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae4cd26a146e8e880ab41c0d4a04df064">&#9670;&#160;</a></span>operator=() <span class="overload">[9/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae4cd26a146e8e880ab41c0d4a04df064">&#9670;&#160;</a></span>operator=() <span class="overload">[9/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148829,7 +149156,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="gae03db3414263164b9321a4ed5d41838a" name="gae03db3414263164b9321a4ed5d41838a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae03db3414263164b9321a4ed5d41838a">&#9670;&#160;</a></span>operator=() <span class="overload">[10/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae03db3414263164b9321a4ed5d41838a">&#9670;&#160;</a></span>operator=() <span class="overload">[10/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148856,7 +149183,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="ga0f482dbbdc6658514696e4dc9294a58a" name="ga0f482dbbdc6658514696e4dc9294a58a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0f482dbbdc6658514696e4dc9294a58a">&#9670;&#160;</a></span>operator=() <span class="overload">[11/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0f482dbbdc6658514696e4dc9294a58a">&#9670;&#160;</a></span>operator=() <span class="overload">[11/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148883,7 +149210,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="gaed2d23faa5e35c40c16b5ab5550ed022" name="gaed2d23faa5e35c40c16b5ab5550ed022"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaed2d23faa5e35c40c16b5ab5550ed022">&#9670;&#160;</a></span>operator=() <span class="overload">[12/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaed2d23faa5e35c40c16b5ab5550ed022">&#9670;&#160;</a></span>operator=() <span class="overload">[12/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148910,7 +149237,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="gae8bd5243efd5066d7b24657c23126e25" name="gae8bd5243efd5066d7b24657c23126e25"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae8bd5243efd5066d7b24657c23126e25">&#9670;&#160;</a></span>operator=() <span class="overload">[13/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae8bd5243efd5066d7b24657c23126e25">&#9670;&#160;</a></span>operator=() <span class="overload">[13/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148937,7 +149264,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="gafa02a2926481fdba8023d277e998fb15" name="gafa02a2926481fdba8023d277e998fb15"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafa02a2926481fdba8023d277e998fb15">&#9670;&#160;</a></span>operator=() <span class="overload">[14/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafa02a2926481fdba8023d277e998fb15">&#9670;&#160;</a></span>operator=() <span class="overload">[14/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148964,7 +149291,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="ga30e0967b694b072f61a810e93ccd63c6" name="ga30e0967b694b072f61a810e93ccd63c6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga30e0967b694b072f61a810e93ccd63c6">&#9670;&#160;</a></span>operator=() <span class="overload">[15/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga30e0967b694b072f61a810e93ccd63c6">&#9670;&#160;</a></span>operator=() <span class="overload">[15/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -148991,7 +149318,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="ga0e75b59b59d0598284793e8509995bfe" name="ga0e75b59b59d0598284793e8509995bfe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0e75b59b59d0598284793e8509995bfe">&#9670;&#160;</a></span>operator=() <span class="overload">[16/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0e75b59b59d0598284793e8509995bfe">&#9670;&#160;</a></span>operator=() <span class="overload">[16/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149018,7 +149345,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="ga9ca34a6881807130cc132c87a37daf12" name="ga9ca34a6881807130cc132c87a37daf12"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9ca34a6881807130cc132c87a37daf12">&#9670;&#160;</a></span>operator=() <span class="overload">[17/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9ca34a6881807130cc132c87a37daf12">&#9670;&#160;</a></span>operator=() <span class="overload">[17/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149045,7 +149372,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="ga05f06d3436cf85a666543f93bc516284" name="ga05f06d3436cf85a666543f93bc516284"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga05f06d3436cf85a666543f93bc516284">&#9670;&#160;</a></span>operator=() <span class="overload">[18/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga05f06d3436cf85a666543f93bc516284">&#9670;&#160;</a></span>operator=() <span class="overload">[18/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149074,7 +149401,7 @@ template&lt;typename R, typename... Args&gt; </div>
 </div>
 </div>
 <a id="ga4d911f9ae8f1bfe18be5cfe46e516ee4" name="ga4d911f9ae8f1bfe18be5cfe46e516ee4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4d911f9ae8f1bfe18be5cfe46e516ee4">&#9670;&#160;</a></span>operator=() <span class="overload">[19/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4d911f9ae8f1bfe18be5cfe46e516ee4">&#9670;&#160;</a></span>operator=() <span class="overload">[19/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149105,7 +149432,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gaa86bea902bbc968c22771410b0e0e5b0" name="gaa86bea902bbc968c22771410b0e0e5b0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa86bea902bbc968c22771410b0e0e5b0">&#9670;&#160;</a></span>operator=() <span class="overload">[20/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa86bea902bbc968c22771410b0e0e5b0">&#9670;&#160;</a></span>operator=() <span class="overload">[20/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149132,7 +149459,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gac1f71cc8ecd3ae4b03b5b162ada7b3fa" name="gac1f71cc8ecd3ae4b03b5b162ada7b3fa"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac1f71cc8ecd3ae4b03b5b162ada7b3fa">&#9670;&#160;</a></span>operator=() <span class="overload">[21/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac1f71cc8ecd3ae4b03b5b162ada7b3fa">&#9670;&#160;</a></span>operator=() <span class="overload">[21/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149159,7 +149486,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gac05f999428948991b9e2451bf4d1cf19" name="gac05f999428948991b9e2451bf4d1cf19"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac05f999428948991b9e2451bf4d1cf19">&#9670;&#160;</a></span>operator=() <span class="overload">[22/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac05f999428948991b9e2451bf4d1cf19">&#9670;&#160;</a></span>operator=() <span class="overload">[22/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149186,7 +149513,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="ga04a1b44a9277a7f2dad9ca4c4ea14815" name="ga04a1b44a9277a7f2dad9ca4c4ea14815"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga04a1b44a9277a7f2dad9ca4c4ea14815">&#9670;&#160;</a></span>operator=() <span class="overload">[23/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga04a1b44a9277a7f2dad9ca4c4ea14815">&#9670;&#160;</a></span>operator=() <span class="overload">[23/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149213,7 +149540,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="ga3eb6e32c91c150d4fed57d55b4a55eae" name="ga3eb6e32c91c150d4fed57d55b4a55eae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3eb6e32c91c150d4fed57d55b4a55eae">&#9670;&#160;</a></span>operator=() <span class="overload">[24/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3eb6e32c91c150d4fed57d55b4a55eae">&#9670;&#160;</a></span>operator=() <span class="overload">[24/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149240,7 +149567,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gac21a82abf4c9db8c0cccce6aebd53a87" name="gac21a82abf4c9db8c0cccce6aebd53a87"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac21a82abf4c9db8c0cccce6aebd53a87">&#9670;&#160;</a></span>operator=() <span class="overload">[25/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac21a82abf4c9db8c0cccce6aebd53a87">&#9670;&#160;</a></span>operator=() <span class="overload">[25/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149267,7 +149594,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gae172c477a54668981920e53b0b00f142" name="gae172c477a54668981920e53b0b00f142"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae172c477a54668981920e53b0b00f142">&#9670;&#160;</a></span>operator=() <span class="overload">[26/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae172c477a54668981920e53b0b00f142">&#9670;&#160;</a></span>operator=() <span class="overload">[26/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149294,7 +149621,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gabb689ad7795aaeb7236800bec89a0cab" name="gabb689ad7795aaeb7236800bec89a0cab"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabb689ad7795aaeb7236800bec89a0cab">&#9670;&#160;</a></span>operator=() <span class="overload">[27/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb689ad7795aaeb7236800bec89a0cab">&#9670;&#160;</a></span>operator=() <span class="overload">[27/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149321,7 +149648,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gab45a73b14fac3dc080a3e99e4070de26" name="gab45a73b14fac3dc080a3e99e4070de26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab45a73b14fac3dc080a3e99e4070de26">&#9670;&#160;</a></span>operator=() <span class="overload">[28/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab45a73b14fac3dc080a3e99e4070de26">&#9670;&#160;</a></span>operator=() <span class="overload">[28/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149348,7 +149675,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="gab5915cce854bcb4f57f7e00bba6cb20e" name="gab5915cce854bcb4f57f7e00bba6cb20e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab5915cce854bcb4f57f7e00bba6cb20e">&#9670;&#160;</a></span>operator=() <span class="overload">[29/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab5915cce854bcb4f57f7e00bba6cb20e">&#9670;&#160;</a></span>operator=() <span class="overload">[29/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149375,7 +149702,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="ga0440d8357dd92c859ead3bb3c486be5e" name="ga0440d8357dd92c859ead3bb3c486be5e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0440d8357dd92c859ead3bb3c486be5e">&#9670;&#160;</a></span>operator=() <span class="overload">[30/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0440d8357dd92c859ead3bb3c486be5e">&#9670;&#160;</a></span>operator=() <span class="overload">[30/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149402,7 +149729,7 @@ template&lt;typename F, std::enable_if_t&lt; std::is_invocable_r_v&lt; R, F &amp
 </div>
 </div>
 <a id="ga8fbe26bcbe7891c7be47fb330920e3b4" name="ga8fbe26bcbe7891c7be47fb330920e3b4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8fbe26bcbe7891c7be47fb330920e3b4">&#9670;&#160;</a></span>operator=() <span class="overload">[31/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8fbe26bcbe7891c7be47fb330920e3b4">&#9670;&#160;</a></span>operator=() <span class="overload">[31/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149432,7 +149759,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gabb7351b3a06553b474e90d20d68efc30" name="gabb7351b3a06553b474e90d20d68efc30"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabb7351b3a06553b474e90d20d68efc30">&#9670;&#160;</a></span>operator=() <span class="overload">[32/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb7351b3a06553b474e90d20d68efc30">&#9670;&#160;</a></span>operator=() <span class="overload">[32/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149459,7 +149786,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gaccbf59471a9ce12f038a0358ae18405b" name="gaccbf59471a9ce12f038a0358ae18405b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaccbf59471a9ce12f038a0358ae18405b">&#9670;&#160;</a></span>operator=() <span class="overload">[33/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaccbf59471a9ce12f038a0358ae18405b">&#9670;&#160;</a></span>operator=() <span class="overload">[33/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149486,7 +149813,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gad1905b7160fa76212ab3913f59d132ce" name="gad1905b7160fa76212ab3913f59d132ce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad1905b7160fa76212ab3913f59d132ce">&#9670;&#160;</a></span>operator=() <span class="overload">[34/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad1905b7160fa76212ab3913f59d132ce">&#9670;&#160;</a></span>operator=() <span class="overload">[34/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149513,7 +149840,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga6079e4aac0a4e04a8055a9f639264096" name="ga6079e4aac0a4e04a8055a9f639264096"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6079e4aac0a4e04a8055a9f639264096">&#9670;&#160;</a></span>operator=() <span class="overload">[35/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6079e4aac0a4e04a8055a9f639264096">&#9670;&#160;</a></span>operator=() <span class="overload">[35/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149540,7 +149867,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gadf86e3267eaf731978a882003b39b9b6" name="gadf86e3267eaf731978a882003b39b9b6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadf86e3267eaf731978a882003b39b9b6">&#9670;&#160;</a></span>operator=() <span class="overload">[36/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gadf86e3267eaf731978a882003b39b9b6">&#9670;&#160;</a></span>operator=() <span class="overload">[36/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149567,7 +149894,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga964bd7e09c026c38216e2e84b35c1422" name="ga964bd7e09c026c38216e2e84b35c1422"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga964bd7e09c026c38216e2e84b35c1422">&#9670;&#160;</a></span>operator=() <span class="overload">[37/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga964bd7e09c026c38216e2e84b35c1422">&#9670;&#160;</a></span>operator=() <span class="overload">[37/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149594,7 +149921,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga0e9dc3b13cbd0cb09a69c514d5291c09" name="ga0e9dc3b13cbd0cb09a69c514d5291c09"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0e9dc3b13cbd0cb09a69c514d5291c09">&#9670;&#160;</a></span>operator=() <span class="overload">[38/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0e9dc3b13cbd0cb09a69c514d5291c09">&#9670;&#160;</a></span>operator=() <span class="overload">[38/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149621,7 +149948,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga50aaf3757356ccffb73f014770fa24e4" name="ga50aaf3757356ccffb73f014770fa24e4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga50aaf3757356ccffb73f014770fa24e4">&#9670;&#160;</a></span>operator=() <span class="overload">[39/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga50aaf3757356ccffb73f014770fa24e4">&#9670;&#160;</a></span>operator=() <span class="overload">[39/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149648,7 +149975,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gae26c6b747a929751fcc5ad90b70b9d66" name="gae26c6b747a929751fcc5ad90b70b9d66"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae26c6b747a929751fcc5ad90b70b9d66">&#9670;&#160;</a></span>operator=() <span class="overload">[40/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae26c6b747a929751fcc5ad90b70b9d66">&#9670;&#160;</a></span>operator=() <span class="overload">[40/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149675,7 +150002,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga399c6bd6321c060f5c6faffab0095bed" name="ga399c6bd6321c060f5c6faffab0095bed"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga399c6bd6321c060f5c6faffab0095bed">&#9670;&#160;</a></span>operator=() <span class="overload">[41/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga399c6bd6321c060f5c6faffab0095bed">&#9670;&#160;</a></span>operator=() <span class="overload">[41/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149702,7 +150029,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga90e2e79193a58687ce5b39eda75dba30" name="ga90e2e79193a58687ce5b39eda75dba30"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga90e2e79193a58687ce5b39eda75dba30">&#9670;&#160;</a></span>operator=() <span class="overload">[42/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga90e2e79193a58687ce5b39eda75dba30">&#9670;&#160;</a></span>operator=() <span class="overload">[42/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149729,7 +150056,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga9b6725a731d27509c295fc3a0acd2bfd" name="ga9b6725a731d27509c295fc3a0acd2bfd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9b6725a731d27509c295fc3a0acd2bfd">&#9670;&#160;</a></span>operator=() <span class="overload">[43/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9b6725a731d27509c295fc3a0acd2bfd">&#9670;&#160;</a></span>operator=() <span class="overload">[43/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149756,7 +150083,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga5831e567d62ac9ac7959897b98ee75ae" name="ga5831e567d62ac9ac7959897b98ee75ae"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5831e567d62ac9ac7959897b98ee75ae">&#9670;&#160;</a></span>operator=() <span class="overload">[44/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5831e567d62ac9ac7959897b98ee75ae">&#9670;&#160;</a></span>operator=() <span class="overload">[44/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149783,7 +150110,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga704442d942ed959e077e867fd13df5ef" name="ga704442d942ed959e077e867fd13df5ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga704442d942ed959e077e867fd13df5ef">&#9670;&#160;</a></span>operator=() <span class="overload">[45/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga704442d942ed959e077e867fd13df5ef">&#9670;&#160;</a></span>operator=() <span class="overload">[45/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149810,7 +150137,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga2f2260ca64565ffbedc9236f28e19b98" name="ga2f2260ca64565ffbedc9236f28e19b98"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2f2260ca64565ffbedc9236f28e19b98">&#9670;&#160;</a></span>operator=() <span class="overload">[46/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2f2260ca64565ffbedc9236f28e19b98">&#9670;&#160;</a></span>operator=() <span class="overload">[46/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149837,7 +150164,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga4f6e5b9408dbe06b4b1b129238cc298e" name="ga4f6e5b9408dbe06b4b1b129238cc298e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4f6e5b9408dbe06b4b1b129238cc298e">&#9670;&#160;</a></span>operator=() <span class="overload">[47/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4f6e5b9408dbe06b4b1b129238cc298e">&#9670;&#160;</a></span>operator=() <span class="overload">[47/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149864,7 +150191,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga9380ca590b2600cc64a333d4892f2ef1" name="ga9380ca590b2600cc64a333d4892f2ef1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9380ca590b2600cc64a333d4892f2ef1">&#9670;&#160;</a></span>operator=() <span class="overload">[48/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9380ca590b2600cc64a333d4892f2ef1">&#9670;&#160;</a></span>operator=() <span class="overload">[48/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149891,7 +150218,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gadaeb5cfe07e0bb5c613eeb2c30a67950" name="gadaeb5cfe07e0bb5c613eeb2c30a67950"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadaeb5cfe07e0bb5c613eeb2c30a67950">&#9670;&#160;</a></span>operator=() <span class="overload">[49/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gadaeb5cfe07e0bb5c613eeb2c30a67950">&#9670;&#160;</a></span>operator=() <span class="overload">[49/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149918,7 +150245,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga15a31f379a5e9fe7e7f2c58e7e1b0207" name="ga15a31f379a5e9fe7e7f2c58e7e1b0207"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga15a31f379a5e9fe7e7f2c58e7e1b0207">&#9670;&#160;</a></span>operator=() <span class="overload">[50/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga15a31f379a5e9fe7e7f2c58e7e1b0207">&#9670;&#160;</a></span>operator=() <span class="overload">[50/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149946,7 +150273,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga04651779fcd30d074c04198375b93a5c" name="ga04651779fcd30d074c04198375b93a5c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga04651779fcd30d074c04198375b93a5c">&#9670;&#160;</a></span>operator=() <span class="overload">[51/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga04651779fcd30d074c04198375b93a5c">&#9670;&#160;</a></span>operator=() <span class="overload">[51/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -149973,7 +150300,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gae0b89143bda253553841055632c8f8bd" name="gae0b89143bda253553841055632c8f8bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae0b89143bda253553841055632c8f8bd">&#9670;&#160;</a></span>operator=() <span class="overload">[52/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae0b89143bda253553841055632c8f8bd">&#9670;&#160;</a></span>operator=() <span class="overload">[52/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150000,7 +150327,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga7f6c27b4d8d26bfca58a49fc3a614732" name="ga7f6c27b4d8d26bfca58a49fc3a614732"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7f6c27b4d8d26bfca58a49fc3a614732">&#9670;&#160;</a></span>operator=() <span class="overload">[53/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7f6c27b4d8d26bfca58a49fc3a614732">&#9670;&#160;</a></span>operator=() <span class="overload">[53/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150026,8 +150353,37 @@ template&lt;typename RegionTag&gt; </div>
 
 </div>
 </div>
+<a id="ga50e923a52ebc03ac5e842191712b99ce" name="ga50e923a52ebc03ac5e842191712b99ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga50e923a52ebc03ac5e842191712b99ce">&#9670;&#160;</a></span>operator=() <span class="overload">[54/79]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Queue.html">Queue</a> &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::operator= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Queue.html">Queue</a>&lt; T &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga881370b0a38e287dc6a8ef290f2747e6" name="ga881370b0a38e287dc6a8ef290f2747e6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga881370b0a38e287dc6a8ef290f2747e6">&#9670;&#160;</a></span>operator=() <span class="overload">[54/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga881370b0a38e287dc6a8ef290f2747e6">&#9670;&#160;</a></span>operator=() <span class="overload">[55/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150054,7 +150410,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gaea937e4569c9c5431d5a6852d9b684d7" name="gaea937e4569c9c5431d5a6852d9b684d7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaea937e4569c9c5431d5a6852d9b684d7">&#9670;&#160;</a></span>operator=() <span class="overload">[55/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaea937e4569c9c5431d5a6852d9b684d7">&#9670;&#160;</a></span>operator=() <span class="overload">[56/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150081,7 +150437,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gaf5adb3060c521b2e091eff673e8780ce" name="gaf5adb3060c521b2e091eff673e8780ce"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf5adb3060c521b2e091eff673e8780ce">&#9670;&#160;</a></span>operator=() <span class="overload">[56/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf5adb3060c521b2e091eff673e8780ce">&#9670;&#160;</a></span>operator=() <span class="overload">[57/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150108,7 +150464,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga3e74b18bef132d73cfbd57d646961b95" name="ga3e74b18bef132d73cfbd57d646961b95"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3e74b18bef132d73cfbd57d646961b95">&#9670;&#160;</a></span>operator=() <span class="overload">[57/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3e74b18bef132d73cfbd57d646961b95">&#9670;&#160;</a></span>operator=() <span class="overload">[58/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150135,7 +150491,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gaea174e0acc86ab90ebe3d0b222305838" name="gaea174e0acc86ab90ebe3d0b222305838"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaea174e0acc86ab90ebe3d0b222305838">&#9670;&#160;</a></span>operator=() <span class="overload">[58/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaea174e0acc86ab90ebe3d0b222305838">&#9670;&#160;</a></span>operator=() <span class="overload">[59/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150164,7 +150520,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad2ac352405fa0b18359e9604a84d95eb" name="gad2ac352405fa0b18359e9604a84d95eb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad2ac352405fa0b18359e9604a84d95eb">&#9670;&#160;</a></span>operator=() <span class="overload">[59/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad2ac352405fa0b18359e9604a84d95eb">&#9670;&#160;</a></span>operator=() <span class="overload">[60/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150193,7 +150549,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga69ea1c4cfb77f79ea8c163ceb39ef970" name="ga69ea1c4cfb77f79ea8c163ceb39ef970"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga69ea1c4cfb77f79ea8c163ceb39ef970">&#9670;&#160;</a></span>operator=() <span class="overload">[60/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga69ea1c4cfb77f79ea8c163ceb39ef970">&#9670;&#160;</a></span>operator=() <span class="overload">[61/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150222,7 +150578,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafc914c440e4c94f219e3d213905b1edb" name="gafc914c440e4c94f219e3d213905b1edb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafc914c440e4c94f219e3d213905b1edb">&#9670;&#160;</a></span>operator=() <span class="overload">[61/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafc914c440e4c94f219e3d213905b1edb">&#9670;&#160;</a></span>operator=() <span class="overload">[62/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150249,7 +150605,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gade58c0ef13c1a69cfb93d12cf35bc0f1" name="gade58c0ef13c1a69cfb93d12cf35bc0f1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gade58c0ef13c1a69cfb93d12cf35bc0f1">&#9670;&#160;</a></span>operator=() <span class="overload">[62/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gade58c0ef13c1a69cfb93d12cf35bc0f1">&#9670;&#160;</a></span>operator=() <span class="overload">[63/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150276,7 +150632,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga21967781082125022521f93f1cd916f4" name="ga21967781082125022521f93f1cd916f4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga21967781082125022521f93f1cd916f4">&#9670;&#160;</a></span>operator=() <span class="overload">[63/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga21967781082125022521f93f1cd916f4">&#9670;&#160;</a></span>operator=() <span class="overload">[64/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150303,7 +150659,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gabe032465a924da8e89497c48367273a5" name="gabe032465a924da8e89497c48367273a5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabe032465a924da8e89497c48367273a5">&#9670;&#160;</a></span>operator=() <span class="overload">[64/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabe032465a924da8e89497c48367273a5">&#9670;&#160;</a></span>operator=() <span class="overload">[65/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150330,7 +150686,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad472a32e4da24e2c6a9a3cf0a5b4ff3b" name="gad472a32e4da24e2c6a9a3cf0a5b4ff3b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad472a32e4da24e2c6a9a3cf0a5b4ff3b">&#9670;&#160;</a></span>operator=() <span class="overload">[65/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad472a32e4da24e2c6a9a3cf0a5b4ff3b">&#9670;&#160;</a></span>operator=() <span class="overload">[66/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150357,7 +150713,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga686800cf738a0eed6cba651c112745b3" name="ga686800cf738a0eed6cba651c112745b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga686800cf738a0eed6cba651c112745b3">&#9670;&#160;</a></span>operator=() <span class="overload">[66/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga686800cf738a0eed6cba651c112745b3">&#9670;&#160;</a></span>operator=() <span class="overload">[67/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150384,7 +150740,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafd2182a569c18420a6c4b56bfccf1159" name="gafd2182a569c18420a6c4b56bfccf1159"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafd2182a569c18420a6c4b56bfccf1159">&#9670;&#160;</a></span>operator=() <span class="overload">[67/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd2182a569c18420a6c4b56bfccf1159">&#9670;&#160;</a></span>operator=() <span class="overload">[68/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150411,7 +150767,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga98d1be64f282627eb49ed2944adb718b" name="ga98d1be64f282627eb49ed2944adb718b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga98d1be64f282627eb49ed2944adb718b">&#9670;&#160;</a></span>operator=() <span class="overload">[68/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga98d1be64f282627eb49ed2944adb718b">&#9670;&#160;</a></span>operator=() <span class="overload">[69/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150438,7 +150794,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaab2ceb1171b2a26773ddd20b58e22a85" name="gaab2ceb1171b2a26773ddd20b58e22a85"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaab2ceb1171b2a26773ddd20b58e22a85">&#9670;&#160;</a></span>operator=() <span class="overload">[69/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaab2ceb1171b2a26773ddd20b58e22a85">&#9670;&#160;</a></span>operator=() <span class="overload">[70/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150467,7 +150823,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga12789ea5c04ee7a92d7b00755508df3f" name="ga12789ea5c04ee7a92d7b00755508df3f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga12789ea5c04ee7a92d7b00755508df3f">&#9670;&#160;</a></span>operator=() <span class="overload">[70/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga12789ea5c04ee7a92d7b00755508df3f">&#9670;&#160;</a></span>operator=() <span class="overload">[71/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150496,7 +150852,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga42efa327646696f0d3cafc2f14acb727" name="ga42efa327646696f0d3cafc2f14acb727"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga42efa327646696f0d3cafc2f14acb727">&#9670;&#160;</a></span>operator=() <span class="overload">[71/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga42efa327646696f0d3cafc2f14acb727">&#9670;&#160;</a></span>operator=() <span class="overload">[72/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150525,7 +150881,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga18f05667e76ccc9a5c5ef69bd3584e26" name="ga18f05667e76ccc9a5c5ef69bd3584e26"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga18f05667e76ccc9a5c5ef69bd3584e26">&#9670;&#160;</a></span>operator=() <span class="overload">[72/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga18f05667e76ccc9a5c5ef69bd3584e26">&#9670;&#160;</a></span>operator=() <span class="overload">[73/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150552,7 +150908,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga61854bf3fe886747be7d3c8ffe57841d" name="ga61854bf3fe886747be7d3c8ffe57841d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga61854bf3fe886747be7d3c8ffe57841d">&#9670;&#160;</a></span>operator=() <span class="overload">[73/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga61854bf3fe886747be7d3c8ffe57841d">&#9670;&#160;</a></span>operator=() <span class="overload">[74/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150579,7 +150935,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga14882a1632f2223a825f9252072c17d7" name="ga14882a1632f2223a825f9252072c17d7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga14882a1632f2223a825f9252072c17d7">&#9670;&#160;</a></span>operator=() <span class="overload">[74/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga14882a1632f2223a825f9252072c17d7">&#9670;&#160;</a></span>operator=() <span class="overload">[75/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150606,7 +150962,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf6d0b135cd7ea98a92eac23f1bac3642" name="gaf6d0b135cd7ea98a92eac23f1bac3642"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf6d0b135cd7ea98a92eac23f1bac3642">&#9670;&#160;</a></span>operator=() <span class="overload">[75/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf6d0b135cd7ea98a92eac23f1bac3642">&#9670;&#160;</a></span>operator=() <span class="overload">[76/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150633,7 +150989,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1540ae57916ae7af3244396a8443ff87" name="ga1540ae57916ae7af3244396a8443ff87"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1540ae57916ae7af3244396a8443ff87">&#9670;&#160;</a></span>operator=() <span class="overload">[76/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1540ae57916ae7af3244396a8443ff87">&#9670;&#160;</a></span>operator=() <span class="overload">[77/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150660,7 +151016,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gac3bc0c5c28107a3a11a89d8b43373be0" name="gac3bc0c5c28107a3a11a89d8b43373be0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac3bc0c5c28107a3a11a89d8b43373be0">&#9670;&#160;</a></span>operator=() <span class="overload">[77/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac3bc0c5c28107a3a11a89d8b43373be0">&#9670;&#160;</a></span>operator=() <span class="overload">[78/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -150689,7 +151045,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga51e46bdba8b867ecd3c48d42a29c6aac" name="ga51e46bdba8b867ecd3c48d42a29c6aac"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga51e46bdba8b867ecd3c48d42a29c6aac">&#9670;&#160;</a></span>operator=() <span class="overload">[78/78]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga51e46bdba8b867ecd3c48d42a29c6aac">&#9670;&#160;</a></span>operator=() <span class="overload">[79/79]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -151899,7 +152255,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gac94f623e90a49fd07aeb61722ab8e7f1" name="gac94f623e90a49fd07aeb61722ab8e7f1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac94f623e90a49fd07aeb61722ab8e7f1">&#9670;&#160;</a></span>operator[]() <span class="overload">[1/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac94f623e90a49fd07aeb61722ab8e7f1">&#9670;&#160;</a></span>operator[]() <span class="overload">[1/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -151930,7 +152286,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gac20d3e206804590699b1e944ebe0bb1d" name="gac20d3e206804590699b1e944ebe0bb1d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac20d3e206804590699b1e944ebe0bb1d">&#9670;&#160;</a></span>operator[]() <span class="overload">[2/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac20d3e206804590699b1e944ebe0bb1d">&#9670;&#160;</a></span>operator[]() <span class="overload">[2/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -151959,7 +152315,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="ga9db6d53dd2501eb585f56eb189af4340" name="ga9db6d53dd2501eb585f56eb189af4340"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9db6d53dd2501eb585f56eb189af4340">&#9670;&#160;</a></span>operator[]() <span class="overload">[3/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9db6d53dd2501eb585f56eb189af4340">&#9670;&#160;</a></span>operator[]() <span class="overload">[3/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -151988,7 +152344,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gaeba3573e0bb59b58eb88fb28e16a41c2" name="gaeba3573e0bb59b58eb88fb28e16a41c2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaeba3573e0bb59b58eb88fb28e16a41c2">&#9670;&#160;</a></span>operator[]() <span class="overload">[4/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaeba3573e0bb59b58eb88fb28e16a41c2">&#9670;&#160;</a></span>operator[]() <span class="overload">[4/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152019,7 +152375,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga30e8afba2ca683c433ab83718048a41e" name="ga30e8afba2ca683c433ab83718048a41e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga30e8afba2ca683c433ab83718048a41e">&#9670;&#160;</a></span>operator[]() <span class="overload">[5/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga30e8afba2ca683c433ab83718048a41e">&#9670;&#160;</a></span>operator[]() <span class="overload">[5/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152046,7 +152402,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga3671d8320e6244266951f9a5ea6ef33e" name="ga3671d8320e6244266951f9a5ea6ef33e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3671d8320e6244266951f9a5ea6ef33e">&#9670;&#160;</a></span>operator[]() <span class="overload">[6/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3671d8320e6244266951f9a5ea6ef33e">&#9670;&#160;</a></span>operator[]() <span class="overload">[6/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152073,7 +152429,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gabd262d110c14eb87676ed8a2fe7378cd" name="gabd262d110c14eb87676ed8a2fe7378cd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabd262d110c14eb87676ed8a2fe7378cd">&#9670;&#160;</a></span>operator[]() <span class="overload">[7/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabd262d110c14eb87676ed8a2fe7378cd">&#9670;&#160;</a></span>operator[]() <span class="overload">[7/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152100,7 +152456,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gad7378513642b2c47267cec213ca7154e" name="gad7378513642b2c47267cec213ca7154e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad7378513642b2c47267cec213ca7154e">&#9670;&#160;</a></span>operator[]() <span class="overload">[8/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad7378513642b2c47267cec213ca7154e">&#9670;&#160;</a></span>operator[]() <span class="overload">[8/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152129,7 +152485,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga191ed6b48bd26dd077d33ea6eb50bd21" name="ga191ed6b48bd26dd077d33ea6eb50bd21"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga191ed6b48bd26dd077d33ea6eb50bd21">&#9670;&#160;</a></span>operator[]() <span class="overload">[9/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga191ed6b48bd26dd077d33ea6eb50bd21">&#9670;&#160;</a></span>operator[]() <span class="overload">[9/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152158,7 +152514,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf65b16a9e3eb716ade27a46bde4dac29" name="gaf65b16a9e3eb716ade27a46bde4dac29"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf65b16a9e3eb716ade27a46bde4dac29">&#9670;&#160;</a></span>operator[]() <span class="overload">[10/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf65b16a9e3eb716ade27a46bde4dac29">&#9670;&#160;</a></span>operator[]() <span class="overload">[10/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152187,7 +152543,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3b6b9b5bd10ab0b951b4049866cb22fb" name="ga3b6b9b5bd10ab0b951b4049866cb22fb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3b6b9b5bd10ab0b951b4049866cb22fb">&#9670;&#160;</a></span>operator[]() <span class="overload">[11/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3b6b9b5bd10ab0b951b4049866cb22fb">&#9670;&#160;</a></span>operator[]() <span class="overload">[11/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152216,7 +152572,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga6ea7fda3271b8069b31c64acfa61c5d4" name="ga6ea7fda3271b8069b31c64acfa61c5d4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6ea7fda3271b8069b31c64acfa61c5d4">&#9670;&#160;</a></span>operator[]() <span class="overload">[12/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6ea7fda3271b8069b31c64acfa61c5d4">&#9670;&#160;</a></span>operator[]() <span class="overload">[12/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152243,7 +152599,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3dd0343a154cad09f33735a106dcc64b" name="ga3dd0343a154cad09f33735a106dcc64b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3dd0343a154cad09f33735a106dcc64b">&#9670;&#160;</a></span>operator[]() <span class="overload">[13/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3dd0343a154cad09f33735a106dcc64b">&#9670;&#160;</a></span>operator[]() <span class="overload">[13/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152272,7 +152628,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafcac114c6d43447ea0cae96eb9270de8" name="gafcac114c6d43447ea0cae96eb9270de8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafcac114c6d43447ea0cae96eb9270de8">&#9670;&#160;</a></span>operator[]() <span class="overload">[14/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafcac114c6d43447ea0cae96eb9270de8">&#9670;&#160;</a></span>operator[]() <span class="overload">[14/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152301,7 +152657,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaabbf695f8fc5b34d0c1ed9e215964a3e" name="gaabbf695f8fc5b34d0c1ed9e215964a3e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaabbf695f8fc5b34d0c1ed9e215964a3e">&#9670;&#160;</a></span>operator[]() <span class="overload">[15/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaabbf695f8fc5b34d0c1ed9e215964a3e">&#9670;&#160;</a></span>operator[]() <span class="overload">[15/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152332,7 +152688,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga381d5f34663c1e9db5856d7ae4459a61" name="ga381d5f34663c1e9db5856d7ae4459a61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga381d5f34663c1e9db5856d7ae4459a61">&#9670;&#160;</a></span>operator[]() <span class="overload">[16/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga381d5f34663c1e9db5856d7ae4459a61">&#9670;&#160;</a></span>operator[]() <span class="overload">[16/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152361,7 +152717,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3571bc7afa9d380e1da582750e9e0db2" name="ga3571bc7afa9d380e1da582750e9e0db2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3571bc7afa9d380e1da582750e9e0db2">&#9670;&#160;</a></span>operator[]() <span class="overload">[17/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3571bc7afa9d380e1da582750e9e0db2">&#9670;&#160;</a></span>operator[]() <span class="overload">[17/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152392,7 +152748,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga9d62fe6c280333946cbf8be544ccba2e" name="ga9d62fe6c280333946cbf8be544ccba2e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9d62fe6c280333946cbf8be544ccba2e">&#9670;&#160;</a></span>operator[]() <span class="overload">[18/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9d62fe6c280333946cbf8be544ccba2e">&#9670;&#160;</a></span>operator[]() <span class="overload">[18/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152421,7 +152777,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gac8c8b8aa3228dcf88a06287eb8fd8a82" name="gac8c8b8aa3228dcf88a06287eb8fd8a82"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac8c8b8aa3228dcf88a06287eb8fd8a82">&#9670;&#160;</a></span>operator[]() <span class="overload">[19/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac8c8b8aa3228dcf88a06287eb8fd8a82">&#9670;&#160;</a></span>operator[]() <span class="overload">[19/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152452,7 +152808,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gac7f03fbfef49ca31946e80ec1051e0bc" name="gac7f03fbfef49ca31946e80ec1051e0bc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac7f03fbfef49ca31946e80ec1051e0bc">&#9670;&#160;</a></span>operator[]() <span class="overload">[20/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac7f03fbfef49ca31946e80ec1051e0bc">&#9670;&#160;</a></span>operator[]() <span class="overload">[20/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152481,7 +152837,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafecad952410455a44da68e6c41f083a5" name="gafecad952410455a44da68e6c41f083a5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafecad952410455a44da68e6c41f083a5">&#9670;&#160;</a></span>operator[]() <span class="overload">[21/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafecad952410455a44da68e6c41f083a5">&#9670;&#160;</a></span>operator[]() <span class="overload">[21/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152508,7 +152864,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gab99f3e132fe375fd87cd27dafb991537" name="gab99f3e132fe375fd87cd27dafb991537"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab99f3e132fe375fd87cd27dafb991537">&#9670;&#160;</a></span>operator[]() <span class="overload">[22/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab99f3e132fe375fd87cd27dafb991537">&#9670;&#160;</a></span>operator[]() <span class="overload">[22/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152537,7 +152893,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf0bfe85ad789f3bba2ddfb104733e314" name="gaf0bfe85ad789f3bba2ddfb104733e314"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf0bfe85ad789f3bba2ddfb104733e314">&#9670;&#160;</a></span>operator[]() <span class="overload">[23/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf0bfe85ad789f3bba2ddfb104733e314">&#9670;&#160;</a></span>operator[]() <span class="overload">[23/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152565,8 +152921,68 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga9ecae537505f22e9f0c2c545bef5931a" name="ga9ecae537505f22e9f0c2c545bef5931a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9ecae537505f22e9f0c2c545bef5931a">&#9670;&#160;</a></span>operator[]() <span class="overload">[24/36]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">T &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::operator[] </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="gae8b3b97c6cd125e92141b55d45899350" name="gae8b3b97c6cd125e92141b55d45899350"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae8b3b97c6cd125e92141b55d45899350">&#9670;&#160;</a></span>operator[]() <span class="overload">[25/36]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">const T &amp; <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::operator[] </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>accesses i-th element starting from the front </p>
+
+</div>
+</div>
 <a id="gafd6a6d54cfc1f72dc7ecca75f9897146" name="gafd6a6d54cfc1f72dc7ecca75f9897146"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafd6a6d54cfc1f72dc7ecca75f9897146">&#9670;&#160;</a></span>operator[]() <span class="overload">[24/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd6a6d54cfc1f72dc7ecca75f9897146">&#9670;&#160;</a></span>operator[]() <span class="overload">[26/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152597,7 +153013,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gac1a44b2adb567a02f0d9fb32b7aeb7c0" name="gac1a44b2adb567a02f0d9fb32b7aeb7c0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac1a44b2adb567a02f0d9fb32b7aeb7c0">&#9670;&#160;</a></span>operator[]() <span class="overload">[25/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac1a44b2adb567a02f0d9fb32b7aeb7c0">&#9670;&#160;</a></span>operator[]() <span class="overload">[27/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152624,7 +153040,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gad96851cb689ace9d33ac0fcaacb73da8" name="gad96851cb689ace9d33ac0fcaacb73da8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad96851cb689ace9d33ac0fcaacb73da8">&#9670;&#160;</a></span>operator[]() <span class="overload">[26/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad96851cb689ace9d33ac0fcaacb73da8">&#9670;&#160;</a></span>operator[]() <span class="overload">[28/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152651,7 +153067,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3def19a0ec6d9b753da75d05825e1d0b" name="ga3def19a0ec6d9b753da75d05825e1d0b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3def19a0ec6d9b753da75d05825e1d0b">&#9670;&#160;</a></span>operator[]() <span class="overload">[27/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3def19a0ec6d9b753da75d05825e1d0b">&#9670;&#160;</a></span>operator[]() <span class="overload">[29/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152678,7 +153094,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1559dd0f63575b110b6d67c47cd8ca61" name="ga1559dd0f63575b110b6d67c47cd8ca61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1559dd0f63575b110b6d67c47cd8ca61">&#9670;&#160;</a></span>operator[]() <span class="overload">[28/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1559dd0f63575b110b6d67c47cd8ca61">&#9670;&#160;</a></span>operator[]() <span class="overload">[30/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152705,7 +153121,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga91b0398c10d527ac2433b92451a3dfb8" name="ga91b0398c10d527ac2433b92451a3dfb8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga91b0398c10d527ac2433b92451a3dfb8">&#9670;&#160;</a></span>operator[]() <span class="overload">[29/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga91b0398c10d527ac2433b92451a3dfb8">&#9670;&#160;</a></span>operator[]() <span class="overload">[31/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152734,7 +153150,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafd88975c7b25f8752c951f16a74ac7f5" name="gafd88975c7b25f8752c951f16a74ac7f5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafd88975c7b25f8752c951f16a74ac7f5">&#9670;&#160;</a></span>operator[]() <span class="overload">[30/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd88975c7b25f8752c951f16a74ac7f5">&#9670;&#160;</a></span>operator[]() <span class="overload">[32/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152763,7 +153179,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaad7806510075ef51fd4cb0c1cee64742" name="gaad7806510075ef51fd4cb0c1cee64742"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaad7806510075ef51fd4cb0c1cee64742">&#9670;&#160;</a></span>operator[]() <span class="overload">[31/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaad7806510075ef51fd4cb0c1cee64742">&#9670;&#160;</a></span>operator[]() <span class="overload">[33/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152792,7 +153208,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga26c8c6c0e41d80c33f348e16acb5ea40" name="ga26c8c6c0e41d80c33f348e16acb5ea40"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga26c8c6c0e41d80c33f348e16acb5ea40">&#9670;&#160;</a></span>operator[]() <span class="overload">[32/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga26c8c6c0e41d80c33f348e16acb5ea40">&#9670;&#160;</a></span>operator[]() <span class="overload">[34/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152821,7 +153237,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3a03ee463d5f6122ac940a592ac9ec88" name="ga3a03ee463d5f6122ac940a592ac9ec88"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3a03ee463d5f6122ac940a592ac9ec88">&#9670;&#160;</a></span>operator[]() <span class="overload">[33/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3a03ee463d5f6122ac940a592ac9ec88">&#9670;&#160;</a></span>operator[]() <span class="overload">[35/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -152850,7 +153266,7 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="ga8b3429bd5756af47e08186ebef6acd7e" name="ga8b3429bd5756af47e08186ebef6acd7e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8b3429bd5756af47e08186ebef6acd7e">&#9670;&#160;</a></span>operator[]() <span class="overload">[34/34]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8b3429bd5756af47e08186ebef6acd7e">&#9670;&#160;</a></span>operator[]() <span class="overload">[36/36]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -157585,7 +158001,7 @@ template&lt;size_t degree&gt; </div>
 </div>
 </div>
 <a id="gafd43242ee0580d7d9b839dea8fdd33d8" name="gafd43242ee0580d7d9b839dea8fdd33d8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafd43242ee0580d7d9b839dea8fdd33d8">&#9670;&#160;</a></span>pop() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafd43242ee0580d7d9b839dea8fdd33d8">&#9670;&#160;</a></span>pop() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -157608,7 +158024,7 @@ template&lt;typename T, typename P&gt; </div>
 </div>
 </div>
 <a id="ga8341c7cfe473fdb31d1c8fd78556b4b1" name="ga8341c7cfe473fdb31d1c8fd78556b4b1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8341c7cfe473fdb31d1c8fd78556b4b1">&#9670;&#160;</a></span>pop() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8341c7cfe473fdb31d1c8fd78556b4b1">&#9670;&#160;</a></span>pop() <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -157631,7 +158047,7 @@ template&lt;typename T, typename P&gt; </div>
 </div>
 </div>
 <a id="gada44a589fd04a828763560decb38cdf8" name="gada44a589fd04a828763560decb38cdf8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gada44a589fd04a828763560decb38cdf8">&#9670;&#160;</a></span>pop() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gada44a589fd04a828763560decb38cdf8">&#9670;&#160;</a></span>pop() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -157658,6 +158074,37 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRPriorityQueue_8h.html">MRMesh/MRPriorityQueue.h</a>&gt;</code></p>
 
 <p>removes the top element from the priority queue </p>
+
+</div>
+</div>
+<a id="gae38ad10d367de3d1bce88aa8f3cbe2de" name="gae38ad10d367de3d1bce88aa8f3cbe2de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae38ad10d367de3d1bce88aa8f3cbe2de">&#9670;&#160;</a></span>pop() <span class="overload">[4/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::pop </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>removes the first element </p>
 
 </div>
 </div>
@@ -161755,7 +162202,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga9ccc09269561e401035d26c0c4e6c30f" name="ga9ccc09269561e401035d26c0c4e6c30f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9ccc09269561e401035d26c0c4e6c30f">&#9670;&#160;</a></span>push() <span class="overload">[1/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9ccc09269561e401035d26c0c4e6c30f">&#9670;&#160;</a></span>push() <span class="overload">[1/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -161778,7 +162225,7 @@ template&lt;typename T, typename P&gt; </div>
 </div>
 </div>
 <a id="ga0efd17527f2b41be96da3c50f8837c38" name="ga0efd17527f2b41be96da3c50f8837c38"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0efd17527f2b41be96da3c50f8837c38">&#9670;&#160;</a></span>push() <span class="overload">[2/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0efd17527f2b41be96da3c50f8837c38">&#9670;&#160;</a></span>push() <span class="overload">[2/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -161801,7 +162248,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2e187afc12c2e65ace2f15cc047a4347" name="ga2e187afc12c2e65ace2f15cc047a4347"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2e187afc12c2e65ace2f15cc047a4347">&#9670;&#160;</a></span>push() <span class="overload">[3/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2e187afc12c2e65ace2f15cc047a4347">&#9670;&#160;</a></span>push() <span class="overload">[3/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -161832,7 +162279,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gaf459afbfa15d0c2d31e4deb76c8c0ba6" name="gaf459afbfa15d0c2d31e4deb76c8c0ba6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf459afbfa15d0c2d31e4deb76c8c0ba6">&#9670;&#160;</a></span>push() <span class="overload">[4/4]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf459afbfa15d0c2d31e4deb76c8c0ba6">&#9670;&#160;</a></span>push() <span class="overload">[4/6]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -161857,6 +162304,66 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRPriorityQueue_8h.html">MRMesh/MRPriorityQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga229ec3674be13cfdee78c10a4b555c35" name="ga229ec3674be13cfdee78c10a4b555c35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga229ec3674be13cfdee78c10a4b555c35">&#9670;&#160;</a></span>push() <span class="overload">[5/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::push </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>inserts an element at the end; it is allowed to pass a reference to an element of this queue </p>
+
+</div>
+</div>
+<a id="ga71615982e31acc709ded6e61608eb1a2" name="ga71615982e31acc709ded6e61608eb1a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga71615982e31acc709ded6e61608eb1a2">&#9670;&#160;</a></span>push() <span class="overload">[6/6]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::push </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
 
 </div>
 </div>
@@ -162033,6 +162540,66 @@ template&lt;typename K, typename V&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRRibbonFontHolder_8h.html">MRViewer/MRRibbonFontHolder.h</a>&gt;</code></p>
 
 <p>check the font for existence and push it </p>
+
+</div>
+</div>
+<a id="ga1366593fd9d5121eb3f5b28c7ffd07de" name="ga1366593fd9d5121eb3f5b28c7ffd07de"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1366593fd9d5121eb3f5b28c7ffd07de">&#9670;&#160;</a></span>pushFront() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::pushFront </td>
+          <td>(</td>
+          <td class="paramtype">const T &amp;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>inserts an element before all others, so it will be removed by the next <a class="el" href="#gae38ad10d367de3d1bce88aa8f3cbe2de" title="removes the first element">pop()</a> </p>
+
+</div>
+</div>
+<a id="ga95e540728fbdea957641893050cf7479" name="ga95e540728fbdea957641893050cf7479"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga95e540728fbdea957641893050cf7479">&#9670;&#160;</a></span>pushFront() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::pushFront </td>
+          <td>(</td>
+          <td class="paramtype">T &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>t</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
 
 </div>
 </div>
@@ -162643,6 +163210,66 @@ template&lt;typename T&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRMeshFwd_8h.html">MRMesh/MRMeshFwd.h</a>&gt;</code></p>
 
 <p>No canonical typedefs because <span class="tt">std::array</span> is not under our control. </p>
+
+</div>
+</div>
+<a id="gabd012ddd3bcfcf1dd081db989633069f" name="gabd012ddd3bcfcf1dd081db989633069f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabd012ddd3bcfcf1dd081db989633069f">&#9670;&#160;</a></span>Queue() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::Queue </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel default">default</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+<p>creates empty queue without memory allocation </p>
+
+</div>
+</div>
+<a id="gaf79d87e88ffbf50a36b372bec7e25e17" name="gaf79d87e88ffbf50a36b372bec7e25e17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf79d87e88ffbf50a36b372bec7e25e17">&#9670;&#160;</a></span>Queue() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::Queue </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Queue.html">Queue</a>&lt; T &gt; &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
 
 </div>
 </div>
@@ -189767,7 +190394,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1d3da8fd15b4043055b9d702644765a9" name="ga1d3da8fd15b4043055b9d702644765a9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1d3da8fd15b4043055b9d702644765a9">&#9670;&#160;</a></span>size() <span class="overload">[1/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1d3da8fd15b4043055b9d702644765a9">&#9670;&#160;</a></span>size() <span class="overload">[1/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189798,7 +190425,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="ga40bf924b784b4438431f70517b950d70" name="ga40bf924b784b4438431f70517b950d70"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga40bf924b784b4438431f70517b950d70">&#9670;&#160;</a></span>size() <span class="overload">[2/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga40bf924b784b4438431f70517b950d70">&#9670;&#160;</a></span>size() <span class="overload">[2/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189827,7 +190454,7 @@ template&lt;typename V, typename I&gt; </div>
 </div>
 </div>
 <a id="gac06a687b648689ec36828b2fdae660dd" name="gac06a687b648689ec36828b2fdae660dd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac06a687b648689ec36828b2fdae660dd">&#9670;&#160;</a></span>size() <span class="overload">[3/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac06a687b648689ec36828b2fdae660dd">&#9670;&#160;</a></span>size() <span class="overload">[3/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189858,7 +190485,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga1a7314cfced15e3be5d5495b7a618adf" name="ga1a7314cfced15e3be5d5495b7a618adf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1a7314cfced15e3be5d5495b7a618adf">&#9670;&#160;</a></span>size() <span class="overload">[4/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1a7314cfced15e3be5d5495b7a618adf">&#9670;&#160;</a></span>size() <span class="overload">[4/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189885,7 +190512,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gaa7fcea11aded20f38afd49e536c21323" name="gaa7fcea11aded20f38afd49e536c21323"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa7fcea11aded20f38afd49e536c21323">&#9670;&#160;</a></span>size() <span class="overload">[5/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa7fcea11aded20f38afd49e536c21323">&#9670;&#160;</a></span>size() <span class="overload">[5/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189916,7 +190543,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf066f608b196b3e48f709f22fc1fd0d4" name="gaf066f608b196b3e48f709f22fc1fd0d4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf066f608b196b3e48f709f22fc1fd0d4">&#9670;&#160;</a></span>size() <span class="overload">[6/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf066f608b196b3e48f709f22fc1fd0d4">&#9670;&#160;</a></span>size() <span class="overload">[6/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189943,7 +190570,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3943dc4f528bc49722114379614e4c2e" name="ga3943dc4f528bc49722114379614e4c2e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3943dc4f528bc49722114379614e4c2e">&#9670;&#160;</a></span>size() <span class="overload">[7/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3943dc4f528bc49722114379614e4c2e">&#9670;&#160;</a></span>size() <span class="overload">[7/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189970,7 +190597,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga31f2ca34c59318a7c4d59d8a4a37782a" name="ga31f2ca34c59318a7c4d59d8a4a37782a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga31f2ca34c59318a7c4d59d8a4a37782a">&#9670;&#160;</a></span>size() <span class="overload">[8/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga31f2ca34c59318a7c4d59d8a4a37782a">&#9670;&#160;</a></span>size() <span class="overload">[8/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189997,7 +190624,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1e4223327adb1bcde9e327c4234ec950" name="ga1e4223327adb1bcde9e327c4234ec950"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1e4223327adb1bcde9e327c4234ec950">&#9670;&#160;</a></span>size() <span class="overload">[9/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1e4223327adb1bcde9e327c4234ec950">&#9670;&#160;</a></span>size() <span class="overload">[9/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190026,7 +190653,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga21b4f073206e446af1e8c0c8895e56a8" name="ga21b4f073206e446af1e8c0c8895e56a8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga21b4f073206e446af1e8c0c8895e56a8">&#9670;&#160;</a></span>size() <span class="overload">[10/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga21b4f073206e446af1e8c0c8895e56a8">&#9670;&#160;</a></span>size() <span class="overload">[10/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190055,7 +190682,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaf9b0b334479670b3a71b41ea5652695e" name="gaf9b0b334479670b3a71b41ea5652695e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf9b0b334479670b3a71b41ea5652695e">&#9670;&#160;</a></span>size() <span class="overload">[11/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf9b0b334479670b3a71b41ea5652695e">&#9670;&#160;</a></span>size() <span class="overload">[11/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190082,7 +190709,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga57a171fbd5024682750b723475ed0c7b" name="ga57a171fbd5024682750b723475ed0c7b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga57a171fbd5024682750b723475ed0c7b">&#9670;&#160;</a></span>size() <span class="overload">[12/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga57a171fbd5024682750b723475ed0c7b">&#9670;&#160;</a></span>size() <span class="overload">[12/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190111,7 +190738,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gab6d4bc3f087a1d5b9e3acf5c3334f1af" name="gab6d4bc3f087a1d5b9e3acf5c3334f1af"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab6d4bc3f087a1d5b9e3acf5c3334f1af">&#9670;&#160;</a></span>size() <span class="overload">[13/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab6d4bc3f087a1d5b9e3acf5c3334f1af">&#9670;&#160;</a></span>size() <span class="overload">[13/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190141,8 +190768,37 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 
 </div>
 </div>
+<a id="ga03196f6ea778b1da1d76213fafe8d44d" name="ga03196f6ea778b1da1d76213fafe8d44d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga03196f6ea778b1da1d76213fafe8d44d">&#9670;&#160;</a></span>size() <span class="overload">[14/18]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::size </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga7a999ec2f9bcbbe78e53db8df8a5adc1" name="ga7a999ec2f9bcbbe78e53db8df8a5adc1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7a999ec2f9bcbbe78e53db8df8a5adc1">&#9670;&#160;</a></span>size() <span class="overload">[14/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7a999ec2f9bcbbe78e53db8df8a5adc1">&#9670;&#160;</a></span>size() <span class="overload">[15/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190173,7 +190829,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga306ff1f62992b3eb33c446913b64188a" name="ga306ff1f62992b3eb33c446913b64188a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga306ff1f62992b3eb33c446913b64188a">&#9670;&#160;</a></span>size() <span class="overload">[15/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga306ff1f62992b3eb33c446913b64188a">&#9670;&#160;</a></span>size() <span class="overload">[16/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190200,7 +190856,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga4da1c3da4d3946f1f18e9f79201f450f" name="ga4da1c3da4d3946f1f18e9f79201f450f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4da1c3da4d3946f1f18e9f79201f450f">&#9670;&#160;</a></span>size() <span class="overload">[16/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4da1c3da4d3946f1f18e9f79201f450f">&#9670;&#160;</a></span>size() <span class="overload">[17/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -190227,7 +190883,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2816ffd002bac70ab04d1bd18e2c5cfd" name="ga2816ffd002bac70ab04d1bd18e2c5cfd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2816ffd002bac70ab04d1bd18e2c5cfd">&#9670;&#160;</a></span>size() <span class="overload">[17/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2816ffd002bac70ab04d1bd18e2c5cfd">&#9670;&#160;</a></span>size() <span class="overload">[18/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -195308,7 +195964,7 @@ template&lt;typename BaseObjectType, auto ... Properties&gt; </div>
 </div>
 </div>
 <a id="gaa97ee917ff1e20f0094213f62d77ddac" name="gaa97ee917ff1e20f0094213f62d77ddac"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa97ee917ff1e20f0094213f62d77ddac">&#9670;&#160;</a></span>swap() <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa97ee917ff1e20f0094213f62d77ddac">&#9670;&#160;</a></span>swap() <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -195336,8 +195992,37 @@ template&lt;typename R, typename... Args&gt; </div>
 
 </div>
 </div>
+<a id="ga06e3015a0cb851d12251dd7c77d26f9d" name="ga06e3015a0cb851d12251dd7c77d26f9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga06e3015a0cb851d12251dd7c77d26f9d">&#9670;&#160;</a></span>swap() <span class="overload">[2/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void <a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::swap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Queue.html">Queue</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga88f6f4ca7bc43597aefadab08a67c3e5" name="ga88f6f4ca7bc43597aefadab08a67c3e5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga88f6f4ca7bc43597aefadab08a67c3e5">&#9670;&#160;</a></span>swap() <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga88f6f4ca7bc43597aefadab08a67c3e5">&#9670;&#160;</a></span>swap() <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -195370,7 +196055,7 @@ template&lt;typename R, typename... Args&gt; </div>
 </div>
 </div>
 <a id="gae03333f72ab69a79829ae5f0d6d426ef" name="gae03333f72ab69a79829ae5f0d6d426ef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae03333f72ab69a79829ae5f0d6d426ef">&#9670;&#160;</a></span>swap() <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gae03333f72ab69a79829ae5f0d6d426ef">&#9670;&#160;</a></span>swap() <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -214886,6 +215571,35 @@ template&lt;typename ... Connectables&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRDrawViewportWidgetsItem_8h.html">MRCommonPlugins/Basic/MRDrawViewportWidgetsItem.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga21749626491e0db720ab4e9299ac0d5e" name="ga21749626491e0db720ab4e9299ac0d5e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga21749626491e0db720ab4e9299ac0d5e">&#9670;&#160;</a></span>~Queue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Queue.html">MR::Queue</a>&lt; T &gt;::~<a class="el" href="classMR_1_1Queue.html">Queue</a> </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRQueue_8h.html">MRMesh/MRQueue.h</a>&gt;</code></p>
 
 </div>
 </div>
