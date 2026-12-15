@@ -1,5 +1,9 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DecimateSettings.html#a6d86579d9da2f3a27a05bd02a9c8af2c":[9,0,0,10,0,26],
+"structMR_1_1DecimateSettings.html#a75b6f5ba5cb1ddac954f9ffd4fb9b7fe":[9,0,0,10,0,5],
+"structMR_1_1DecimateSettings.html#a7b024d2a905ecd6515a263ec20d35dc6":[9,0,0,10,0,28],
+"structMR_1_1DecimateSettings.html#a7cc18ed533890cfc09a39ba3724b5f85":[9,0,0,10,0,15],
 "structMR_1_1DecimateSettings.html#a7d69e19f2609b7330c6ac5d17a9ebfff":[9,0,0,10,0,20],
 "structMR_1_1DecimateSettings.html#a83cf18a566f0fa10cc6421ddcc2487e6":[9,0,0,10,0,23],
 "structMR_1_1DecimateSettings.html#a8a682d43b723098485a748e97bd12111":[9,0,0,10,0,34],
@@ -245,9 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1FindProjectionOnPointsSettings.html#aa4d8d3a3b0dac4b24f0e182945040220":[9,0,0,1,33,0],
 "structMR_1_1FindProjectionOnPointsSettings.html#ad8f6c40c1465fcd41082510e2022e694":[9,0,0,1,33,5],
 "structMR_1_1FitBSplineSurfaceToMeshSettings.html":[9,0,0,19,284],
-"structMR_1_1FitBoxParams.html":[9,0,0,19,643],
-"structMR_1_1FitDataParams.html":[9,0,0,19,642],
-"structMR_1_1FitSmoothSurfacesSettings.html":[9,0,0,19,399],
-"structMR_1_1FittedBSplineSurface.html":[9,0,0,0,21],
-"structMR_1_1FittedBSplineSurface.html":[9,0,0,19,283]
+"structMR_1_1FitBoxParams.html":[9,0,0,19,643]
 };

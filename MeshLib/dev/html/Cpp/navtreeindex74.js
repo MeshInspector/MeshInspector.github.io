@@ -1,5 +1,9 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1TouchpadSwipeGestureBeginListener.html":[9,0,0,19,867],
+"structMR_1_1TouchpadSwipeGestureEndListener.html":[9,0,0,19,869],
+"structMR_1_1TouchpadSwipeGestureUpdateListener.html":[9,0,0,19,868],
+"structMR_1_1TouchpadZoomGestureBeginListener.html":[9,0,0,19,870],
 "structMR_1_1TouchpadZoomGestureEndListener.html":[9,0,0,19,872],
 "structMR_1_1TouchpadZoomGestureUpdateListener.html":[9,0,0,19,871],
 "structMR_1_1TransformControls_1_1VisualParams.html":[9,0,0,19,673],
@@ -245,9 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1Vector2.html#a04bd8b12649cc77863672d0a6d31e51c":[9,0,0,0,12,0,43],
 "structMR_1_1Vector2.html#a0537b0cb50cc7b0605e0fc95ffaf6b0b":[9,0,0,0,12,0,4],
 "structMR_1_1Vector2.html#a0704f4e80fa32a97a3c269ddbf09728d":[9,0,0,0,12,0,22],
-"structMR_1_1Vector2.html#a0704f4e80fa32a97a3c269ddbf09728d":[9,0,1,0,1,1704],
-"structMR_1_1Vector2.html#a0951427bd63b33bfd7c4ae388753d319":[9,0,0,0,12,0,27],
-"structMR_1_1Vector2.html#a1161ba47f3f89a0c4e57fbc560689315":[9,0,0,0,12,0,6],
-"structMR_1_1Vector2.html#a121879d96138102e1471613ca1ac2815":[9,0,0,0,12,0,8],
-"structMR_1_1Vector2.html#a1f64d08ffa10b15e43c0a0b1e717715b":[9,0,0,0,12,0,7]
+"structMR_1_1Vector2.html#a0704f4e80fa32a97a3c269ddbf09728d":[9,0,1,0,1,1704]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX8 =
 {
+"classMR_1_1ChangeObjectColorAction.html":[9,0,0,19,161],
+"classMR_1_1ChangeObjectSelectedAction.html":[9,0,0,4,15],
 "classMR_1_1ChangeObjectSelectedAction.html":[9,0,0,19,168],
 "classMR_1_1ChangeObjectVisibilityAction.html":[9,0,0,4,16],
 "classMR_1_1ChangeObjectVisibilityAction.html":[9,0,0,19,169],
@@ -247,7 +249,5 @@ var NAVTREEINDEX8 =
 "classMR_1_1FastInt.html#a30d3846c023a0e31c29f90e0284487a0":[9,0,0,0,5,1,5],
 "classMR_1_1FastInt.html#a51730f5fbbb7fdd879123cb526b31fe6":[9,0,0,0,5,1,8],
 "classMR_1_1FastInt.html#a5e086aa7ac4fa48de5b2b3b3dd922e17":[9,0,0,0,5,1,4],
-"classMR_1_1FastInt.html#a7a964d03ea02e3d65cfe851a6623cf1a":[9,0,0,0,5,1,10],
-"classMR_1_1FastInt.html#a8103f525de84a57f65124a8ed3a2bfa4":[9,0,0,0,5,1,9],
-"classMR_1_1FastInt.html#a9c22199fe268525f17daf7a5b916cb28":[9,0,0,0,5,1,1]
+"classMR_1_1FastInt.html#a7a964d03ea02e3d65cfe851a6623cf1a":[9,0,0,0,5,1,10]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1Raster.html#aba67d13f8d3fadd9281c8893af3b1eba":[9,0,0,17,0,1,0],
+"structMR_1_1Raster.html#afcb38dc34e0fdeda6a61ed5b5a99ac0e":[9,0,0,17,0,1,1],
+"structMR_1_1RasterInfo.html":[9,0,0,17,0,0],
+"structMR_1_1RasterInfo.html#a0ad46a0f55eeee9ff52ca84e3ae330a2":[9,0,0,17,0,0,0],
 "structMR_1_1RasterInfo.html#a36f891c8cd22da0d525bbbff20782d0f":[9,0,0,17,0,0,4],
 "structMR_1_1RasterInfo.html#a88d0fd0db990df1d00fb625ccfb8fdcf":[9,0,0,17,0,0,1],
 "structMR_1_1RasterInfo.html#a8c02308e5d77f79bb7b5d6e2090a6273":[9,0,0,17,0,0,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1TouchpadParameters.html":[9,0,0,19,814],
 "structMR_1_1TouchpadRotateGestureBeginListener.html":[9,0,0,19,864],
 "structMR_1_1TouchpadRotateGestureEndListener.html":[9,0,0,19,866],
-"structMR_1_1TouchpadRotateGestureUpdateListener.html":[9,0,0,19,865],
-"structMR_1_1TouchpadSwipeGestureBeginListener.html":[9,0,0,19,867],
-"structMR_1_1TouchpadSwipeGestureEndListener.html":[9,0,0,19,869],
-"structMR_1_1TouchpadSwipeGestureUpdateListener.html":[9,0,0,19,868],
-"structMR_1_1TouchpadZoomGestureBeginListener.html":[9,0,0,19,870]
+"structMR_1_1TouchpadRotateGestureUpdateListener.html":[9,0,0,19,865]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PointCloud.html#a050308043ec1ab0b5b1170e045463514":[9,0,0,12,0,20],
+"structMR_1_1PointCloud.html#a0da05bf74b7157037f314c884ab018b4":[9,0,0,12,0,23],
+"structMR_1_1PointCloud.html#a25c1039968a5dc3a24591ac5b74148ad":[9,0,0,12,0,22],
+"structMR_1_1PointCloud.html#a2a3bb316a10b49cacc3843090aa06a22":[9,0,0,12,0,15],
 "structMR_1_1PointCloud.html#a314c3d7c570cf70aed6cf664175740cd":[9,0,0,12,0,4],
 "structMR_1_1PointCloud.html#a400e79598dd6367452f3bfe56249615b":[9,0,0,12,0,14],
 "structMR_1_1PointCloud.html#a442397a4e191dbf7addbd86427681aaa":[9,0,0,12,0,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1Quaternion.html":[9,0,0,0,27],
 "structMR_1_1Quaternion.html":[9,0,0,19,519],
 "structMR_1_1RangeSize.html":[9,0,0,19,925],
-"structMR_1_1Raster.html":[9,0,0,17,0,1],
-"structMR_1_1Raster.html#aba67d13f8d3fadd9281c8893af3b1eba":[9,0,0,17,0,1,0],
-"structMR_1_1Raster.html#afcb38dc34e0fdeda6a61ed5b5a99ac0e":[9,0,0,17,0,1,1],
-"structMR_1_1RasterInfo.html":[9,0,0,17,0,0],
-"structMR_1_1RasterInfo.html#a0ad46a0f55eeee9ff52ca84e3ae330a2":[9,0,0,17,0,0,0]
+"structMR_1_1Raster.html":[9,0,0,17,0,1]
 };

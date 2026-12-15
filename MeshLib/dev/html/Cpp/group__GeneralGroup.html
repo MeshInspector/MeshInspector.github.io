@@ -9074,6 +9074,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:gaa7ee3e7a4a77594b927efba32415a464"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function is called when the viewer is initialized (no mesh will be loaded at this stage)  <br /></td></tr>
 <tr class="memitem:ga587478555bffc9440eae880bd0bcd307" id="r_ga587478555bffc9440eae880bd0bcd307"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga587478555bffc9440eae880bd0bcd307">MR::ImGuiMenu::initBackend</a> ()</td></tr>
 <tr class="memdesc:ga587478555bffc9440eae880bd0bcd307"><td class="mdescLeft">&#160;</td><td class="mdescRight">inits glfw and glsl backend  <br /></td></tr>
+<tr class="memitem:gad6dfcb637dcc0bda027de531b4d3f220" id="r_gad6dfcb637dcc0bda027de531b4d3f220"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad6dfcb637dcc0bda027de531b4d3f220">MR::ImGuiMenu::takeWindowCreated</a> ()</td></tr>
+<tr class="memdesc:gad6dfcb637dcc0bda027de531b4d3f220"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if <a class="el" href="namespaceImGui.html">ImGui</a> has created an OS window for a secondary viewport since the previous call  <br /></td></tr>
 <tr class="memitem:ga8b79c21599f784533ef4f70fddf1db36" id="r_ga8b79c21599f784533ef4f70fddf1db36"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8b79c21599f784533ef4f70fddf1db36">MR::ImGuiMenu::startFrame</a> ()</td></tr>
 <tr class="memdesc:ga8b79c21599f784533ef4f70fddf1db36"><td class="mdescLeft">&#160;</td><td class="mdescRight">call this to validate imgui context in the begining of the frame  <br /></td></tr>
 <tr class="memitem:ga1bcd52f7eae916075af2a2ec8afedfba" id="r_ga1bcd52f7eae916075af2a2ec8afedfba"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1bcd52f7eae916075af2a2ec8afedfba">MR::ImGuiMenu::finishFrame</a> ()</td></tr>
@@ -14548,6 +14550,8 @@ Variables</h2></td></tr>
 <tr class="memitem:ga14f04c70d93557e985305b01608c2e27" id="r_ga14f04c70d93557e985305b01608c2e27"><td class="memItemLeft" align="right" valign="top">Vector2f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga14f04c70d93557e985305b01608c2e27">MR::ImGuiMenu::ViewportPositions::imgui</a></td></tr>
 <tr class="memitem:ga365ae3302bada7905d44da3fae6b3e24" id="r_ga365ae3302bada7905d44da3fae6b3e24"><td class="memItemLeft" align="right" valign="top">Vector2f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga365ae3302bada7905d44da3fae6b3e24">MR::ImGuiMenu::ViewportPositions::os</a></td></tr>
 <tr class="memitem:ga0ea7db8020d7dc29639b8c1e1e382c8f" id="r_ga0ea7db8020d7dc29639b8c1e1e382c8f"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structMR_1_1ImGuiMenu_1_1ViewportPositions.html">ViewportPositions</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0ea7db8020d7dc29639b8c1e1e382c8f">MR::ImGuiMenu::prevViewportPositions_</a></td></tr>
+<tr class="memitem:gaad0ab5e42abf4e1df4af2b3f7bcd951c" id="r_gaad0ab5e42abf4e1df4af2b3f7bcd951c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaad0ab5e42abf4e1df4af2b3f7bcd951c">MR::ImGuiMenu::platformWindowsCreated_</a> = 0</td></tr>
+<tr class="memdesc:gaad0ab5e42abf4e1df4af2b3f7bcd951c"><td class="mdescLeft">&#160;</td><td class="mdescRight">the number of OS windows created by <a class="el" href="namespaceImGui.html">ImGui</a>, as of the last call of <a class="el" href="#gad6dfcb637dcc0bda027de531b4d3f220" title="returns true if ImGui has created an OS window for a secondary viewport since the previous call">takeWindowCreated()</a>  <br /></td></tr>
 <tr class="memitem:gad68df6b8216d5bb1c4b0b0d0ed0147c4" id="r_gad68df6b8216d5bb1c4b0b0d0ed0147c4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad68df6b8216d5bb1c4b0b0d0ed0147c4">MR::ImGuiMenu::pollEventsInPreDraw</a> = false</td></tr>
 <tr class="memdesc:gad68df6b8216d5bb1c4b0b0d0ed0147c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true, then pre_draw will start from polling glfw events  <br /></td></tr>
 <tr class="memitem:ga02f96b228edc61b7c42ab06b759d6f5d" id="r_ga02f96b228edc61b7c42ab06b759d6f5d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga02f96b228edc61b7c42ab06b759d6f5d">MR::ImGuiMenu::showShortcuts_</a> { false }</td></tr>
@@ -197536,6 +197540,27 @@ template&lt;typename U&gt; </div>
 
 </div>
 </div>
+<a id="gad6dfcb637dcc0bda027de531b4d3f220" name="gad6dfcb637dcc0bda027de531b4d3f220"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gad6dfcb637dcc0bda027de531b4d3f220">&#9670;&#160;</a></span>takeWindowCreated()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::ImGuiMenu::takeWindowCreated </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="ImGuiMenu_8h.html">MRViewer/ImGuiMenu.h</a>&gt;</code></p>
+
+<p>returns true if <a class="el" href="namespaceImGui.html">ImGui</a> has created an OS window for a secondary viewport since the previous call </p>
+
+</div>
+</div>
 <a id="gabaf47dc289648ef63121a1fcf174d80b" name="gabaf47dc289648ef63121a1fcf174d80b"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gabaf47dc289648ef63121a1fcf174d80b">&#9670;&#160;</a></span>tangentPlaneNormalToSpheres()</h2>
 
@@ -242530,6 +242555,30 @@ template&lt;class MetricToPenalty&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMeshFwd_8h.html">MRMesh/MRMeshFwd.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="gaad0ab5e42abf4e1df4af2b3f7bcd951c" name="gaad0ab5e42abf4e1df4af2b3f7bcd951c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaad0ab5e42abf4e1df4af2b3f7bcd951c">&#9670;&#160;</a></span>platformWindowsCreated_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">int MR::ImGuiMenu::platformWindowsCreated_ = 0</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the number of OS windows created by <a class="el" href="namespaceImGui.html">ImGui</a>, as of the last call of <a class="el" href="#gad6dfcb637dcc0bda027de531b4d3f220" title="returns true if ImGui has created an OS window for a secondary viewport since the previous call">takeWindowCreated()</a> </p>
 
 </div>
 </div>

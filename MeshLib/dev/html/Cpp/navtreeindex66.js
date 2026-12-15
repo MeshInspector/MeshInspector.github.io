@@ -1,5 +1,9 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1AffineXf.html":[9,0,0,19,122],
+"structMR_1_1AllLocalTriangulations.html":[9,0,0,19,351],
+"structMR_1_1Allocator.html":[9,0,0,19,129],
+"structMR_1_1Allocator_1_1rebind.html":[9,0,0,19,130],
 "structMR_1_1AlphaShapeData.html":[9,0,0,19,131],
 "structMR_1_1AlphaShapeNei.html":[9,0,0,19,133],
 "structMR_1_1AlphaShapeStats.html":[9,0,0,19,132],
@@ -245,9 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1DecimateSettings.html#a5c38997b3f0df2d9e534bf87f530cdd7":[9,0,0,10,0,33],
 "structMR_1_1DecimateSettings.html#a5c45e6bbbd754a83383dc12b0564c009":[9,0,0,10,0,21],
 "structMR_1_1DecimateSettings.html#a5ec13d6be73db6e77b404aea2c0d3371":[9,0,0,10,0,8],
-"structMR_1_1DecimateSettings.html#a5f0e2ae094cddee1b490103a349feda5":[9,0,0,10,0,4],
-"structMR_1_1DecimateSettings.html#a6d86579d9da2f3a27a05bd02a9c8af2c":[9,0,0,10,0,26],
-"structMR_1_1DecimateSettings.html#a75b6f5ba5cb1ddac954f9ffd4fb9b7fe":[9,0,0,10,0,5],
-"structMR_1_1DecimateSettings.html#a7b024d2a905ecd6515a263ec20d35dc6":[9,0,0,10,0,28],
-"structMR_1_1DecimateSettings.html#a7cc18ed533890cfc09a39ba3724b5f85":[9,0,0,10,0,15]
+"structMR_1_1DecimateSettings.html#a5f0e2ae094cddee1b490103a349feda5":[9,0,0,10,0,4]
 };

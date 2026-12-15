@@ -1,5 +1,7 @@
 var NAVTREEINDEX7 =
 {
+"classMR_1_1AABBTree.html#a794d7bf3c07a21a4e8fce9da11729cef":[9,0,0,1,2,22],
+"classMR_1_1AABBTree.html#a859699fc3e1690f17ab03cfbb44190ad":[9,0,0,1,2,20],
 "classMR_1_1AABBTree.html#a9c25f9c846aca0d219fec48105bebfd1":[9,0,0,1,2,18],
 "classMR_1_1AABBTree.html#ab294cdada261e6f8e7d8ad80fd236391":[9,0,0,1,2,29],
 "classMR_1_1AABBTree.html#abea29a2d21e3807703a04574779d3d71":[9,0,0,1,2,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX7 =
 "classMR_1_1ChangeNameAction.html":[9,0,0,19,165],
 "classMR_1_1ChangeObjectAction.html":[9,0,0,4,13],
 "classMR_1_1ChangeObjectAction.html":[9,0,0,19,166],
-"classMR_1_1ChangeObjectColorAction.html":[9,0,0,4,0],
-"classMR_1_1ChangeObjectColorAction.html":[9,0,0,19,161],
-"classMR_1_1ChangeObjectSelectedAction.html":[9,0,0,4,15]
+"classMR_1_1ChangeObjectColorAction.html":[9,0,0,4,0]
 };
