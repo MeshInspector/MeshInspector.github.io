@@ -152,8 +152,10 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstNodeBitSet.html','','classmrmesh
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a8487c7d0a1f91c35c118445236373b7b" id="r_a8487c7d0a1f91c35c118445236373b7b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8487c7d0a1f91c35c118445236373b7b">__and__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
+<tr class="memitem:af61ce0a54f46e78dfc747ec79ca58b30" id="r_af61ce0a54f46e78dfc747ec79ca58b30"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af61ce0a54f46e78dfc747ec79ca58b30">__eq__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
 <tr class="memitem:a90364b40e1e5ffe1fa7f8683d6ceb045" id="r_a90364b40e1e5ffe1fa7f8683d6ceb045"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a90364b40e1e5ffe1fa7f8683d6ceb045">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a250c4bc748a9be5408ed0cd290cd6914" id="r_a250c4bc748a9be5408ed0cd290cd6914"><td class="memItemLeft" align="right" valign="top">typing.Iterator[<a class="el" href="classmrmeshpy_1_1NodeId.html">NodeId</a>]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a250c4bc748a9be5408ed0cd290cd6914">__iter__</a> (self)</td></tr>
+<tr class="memitem:a13e1f779b141b21d4c13e842196526cd" id="r_a13e1f779b141b21d4c13e842196526cd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13e1f779b141b21d4c13e842196526cd">__ne__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
 <tr class="memitem:ad041b6d48ea9cb79e8d69c6f3a8edec3" id="r_ad041b6d48ea9cb79e8d69c6f3a8edec3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad041b6d48ea9cb79e8d69c6f3a8edec3">__or__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
 <tr class="memitem:a20560eb55a04d1200cec1402ee9c519e" id="r_a20560eb55a04d1200cec1402ee9c519e"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20560eb55a04d1200cec1402ee9c519e">__repr__</a> (self)</td></tr>
 <tr class="memitem:aec5d60be95d990fbdd8e678106da91a9" id="r_aec5d60be95d990fbdd8e678106da91a9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec5d60be95d990fbdd8e678106da91a9">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
@@ -290,6 +292,28 @@ Implicit copy constructor.
 
 </div>
 </div>
+<a id="af61ce0a54f46e78dfc747ec79ca58b30" name="af61ce0a54f46e78dfc747ec79ca58b30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af61ce0a54f46e78dfc747ec79ca58b30">&#9670;&#160;</a></span>__eq__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstNodeBitSet.__eq__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
+</div>
+</div>
 <a id="a250c4bc748a9be5408ed0cd290cd6914" name="a250c4bc748a9be5408ed0cd290cd6914"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a250c4bc748a9be5408ed0cd290cd6914">&#9670;&#160;</a></span>__iter__()</h2>
 
@@ -305,6 +329,28 @@ Implicit copy constructor.
       </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="a13e1f779b141b21d4c13e842196526cd" name="a13e1f779b141b21d4c13e842196526cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a13e1f779b141b21d4c13e842196526cd">&#9670;&#160;</a></span>__ne__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstNodeBitSet.__ne__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
 </div>
 </div>
 <a id="ad041b6d48ea9cb79e8d69c6f3a8edec3" name="ad041b6d48ea9cb79e8d69c6f3a8edec3"></a>

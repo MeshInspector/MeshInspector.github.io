@@ -1,4 +1,7 @@
 var searchData=
 [
-  ['xfbasedcache_5fmr_5fbox3f_0',['XfBasedCache_MR_Box3f',['../classmeshlib_1_1XfBasedCache__MR__Box3f.html',1,'meshlib']]]
+  ['zcompensateparams_0',['ZCompensateParams',['../classmeshlib_1_1ZCompensateParams.html',1,'meshlib']]],
+  ['zlibcompressparams_1',['ZlibCompressParams',['../classmeshlib_1_1ZlibCompressParams.html',1,'meshlib']]],
+  ['zlibcompressstats_2',['ZlibCompressStats',['../classmeshlib_1_1ZlibCompressStats.html',1,'meshlib']]],
+  ['zlibparams_3',['ZlibParams',['../classmeshlib_1_1ZlibParams.html',1,'meshlib']]]
 ];

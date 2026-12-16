@@ -151,7 +151,7 @@ $(function(){initNavTree('classMR_1_1Const__VoxelBitSet.html','','classMR_1_1Con
  <div class="center">
   <img src="classMR_1_1Const__VoxelBitSet.png" usemap="#MR_2EConst_5FVoxelBitSet_map" alt=""/>
   <map id="MR_2EConst_5FVoxelBitSet_map" name="MR_2EConst_5FVoxelBitSet_map">
-<area href="classMR_1_1VoxelBitSet.html" title="Vector&lt;bool, I&gt; like container (random-access, I - index type, bool - value type) with all bits after..." alt="MR.VoxelBitSet" shape="rect" coords="148,112,286,136"/>
+<area href="classMR_1_1VoxelBitSet.html" title="Vector&lt;bool, I&gt; like container (random-access, I - index type, bool - value type) with all bits after..." alt="MR.VoxelBitSet" shape="rect" coords="222,112,360,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -238,6 +238,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a690c68aeb2ed68a0ddb82313b3eee3d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#a690c68aeb2ed68a0ddb82313b3eee3d9" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.VoxelBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>.  <br /></td></tr>
 <tr class="memitem:a878929c91328ab62547d66a91c6c9e8c" id="r_a878929c91328ab62547d66a91c6c9e8c"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a878929c91328ab62547d66a91c6c9e8c">heapBytes</a> ()</td></tr>
 <tr class="memdesc:a878929c91328ab62547d66a91c6c9e8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the amount of memory this object occupies on heap Generated from method <span class="tt"><a class="el" href="#a878929c91328ab62547d66a91c6c9e8c" title="returns the amount of memory this object occupies on heap Generated from method MR....">MR.VoxelBitSet.heapBytes</a></span>.  <br /></td></tr>
+<tr class="memitem:a767be565af627d3a568d5bc721135d30" id="r_a767be565af627d3a568d5bc721135d30"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a767be565af627d3a568d5bc721135d30">Equals</a> (<a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a>? b)</td></tr>
+<tr class="memitem:a6b268cdbdbd10c79f38c21e634226e1d" id="r_a6b268cdbdbd10c79f38c21e634226e1d"><td class="memItemLeft" align="right" valign="top">override bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b268cdbdbd10c79f38c21e634226e1d">Equals</a> (object? other)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -254,6 +256,9 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a57732d2c51e98bfb468e5f00efc6557d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator^</span>.  <br /></td></tr>
 <tr class="memitem:a5dcb41ee4731ccdfadf82e148dc41bca" id="r_a5dcb41ee4731ccdfadf82e148dc41bca"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1VoxelBitSet.html">MR.VoxelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5dcb41ee4731ccdfadf82e148dc41bca">operator-</a> (<a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a> a, <a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a> b)</td></tr>
 <tr class="memdesc:a5dcb41ee4731ccdfadf82e148dc41bca"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator-</span>.  <br /></td></tr>
+<tr class="memitem:a7bf8853ea8513c8f7af56949a71a5094" id="r_a7bf8853ea8513c8f7af56949a71a5094"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7bf8853ea8513c8f7af56949a71a5094">operator==</a> (<a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a> a, <a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a> b)</td></tr>
+<tr class="memdesc:a7bf8853ea8513c8f7af56949a71a5094"><td class="mdescLeft">&#160;</td><td class="mdescRight">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off) Generated from function <span class="tt">MR::operator==</span>.  <br /></td></tr>
+<tr class="memitem:a1369c5f483d8c46654b87d09ff0d3f73" id="r_a1369c5f483d8c46654b87d09ff0d3f73"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1369c5f483d8c46654b87d09ff0d3f73">operator!=</a> (<a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a> a, <a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a> b)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -817,6 +822,56 @@ Properties</h2></td></tr>
 
 </div>
 </div>
+<a id="a767be565af627d3a568d5bc721135d30" name="a767be565af627d3a568d5bc721135d30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a767be565af627d3a568d5bc721135d30">&#9670;&#160;</a></span>Equals() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR.Const_VoxelBitSet.Equals </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a>?</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a6b268cdbdbd10c79f38c21e634226e1d" name="a6b268cdbdbd10c79f38c21e634226e1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b268cdbdbd10c79f38c21e634226e1d">&#9670;&#160;</a></span>Equals() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override bool MR.Const_VoxelBitSet.Equals </td>
+          <td>(</td>
+          <td class="paramtype">object?</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a465f4fd2e75fcfaf27eb5539d066d7b0" name="a465f4fd2e75fcfaf27eb5539d066d7b0"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a465f4fd2e75fcfaf27eb5539d066d7b0">&#9670;&#160;</a></span>findFirst()</h2>
 
@@ -1361,6 +1416,35 @@ Properties</h2></td></tr>
 
 </div>
 </div>
+<a id="a1369c5f483d8c46654b87d09ff0d3f73" name="a1369c5f483d8c46654b87d09ff0d3f73"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1369c5f483d8c46654b87d09ff0d3f73">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_VoxelBitSet.operator!= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a89750f47ff3381d8dc66fcf11242051d" name="a89750f47ff3381d8dc66fcf11242051d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a89750f47ff3381d8dc66fcf11242051d">&#9670;&#160;</a></span>operator&amp;()</h2>
 
@@ -1420,6 +1504,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Generated from function <span class="tt">MR::operator-</span>. </p>
+
+</div>
+</div>
+<a id="a7bf8853ea8513c8f7af56949a71a5094" name="a7bf8853ea8513c8f7af56949a71a5094"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7bf8853ea8513c8f7af56949a71a5094">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_VoxelBitSet.operator== </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__VoxelBitSet.html">MR.Const_VoxelBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off) Generated from function <span class="tt">MR::operator==</span>. </p>
 
 </div>
 </div>

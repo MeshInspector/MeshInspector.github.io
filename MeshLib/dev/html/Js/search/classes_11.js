@@ -41,6 +41,5 @@ var searchData=
   ['trivialmetrictopenalty_38',['TrivialMetricToPenalty',['../classTrivialMetricToPenalty.html',1,'']]],
   ['twolinesegmclosestpoints_5fdouble_39',['TwoLineSegmClosestPoints_double',['../classTwoLineSegmClosestPoints__double.html',1,'']]],
   ['twolinesegmclosestpoints_5ffloat_40',['TwoLineSegmClosestPoints_float',['../classTwoLineSegmClosestPoints__float.html',1,'']]],
-  ['typedbitset_5fmr_5fid_5fmr_5ficpelemttag_41',['TypedBitSet_MR_Id_MR_ICPElemtTag',['../classTypedBitSet__MR__Id__MR__ICPElemtTag.html',1,'']]],
-  ['typedbitset_5fmr_5fid_5fmr_5fsurfacedistancestarttag_42',['TypedBitSet_MR_Id_MR_SurfaceDistanceStartTag',['../classTypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html',1,'']]]
+  ['typedbitset_5fmr_5fid_5fmr_5ficpelemttag_41',['TypedBitSet_MR_Id_MR_ICPElemtTag',['../classTypedBitSet__MR__Id__MR__ICPElemtTag.html',1,'']]]
 ];

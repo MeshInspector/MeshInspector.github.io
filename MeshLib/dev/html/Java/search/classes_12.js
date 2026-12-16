@@ -47,6 +47,5 @@ var searchData=
   ['twolinesegmclosestpoints_5fdouble_44',['TwoLineSegmClosestPoints_double',['../classmeshlib_1_1TwoLineSegmClosestPoints__double.html',1,'meshlib']]],
   ['twolinesegmclosestpoints_5ffloat_45',['TwoLineSegmClosestPoints_float',['../classmeshlib_1_1TwoLineSegmClosestPoints__float.html',1,'meshlib']]],
   ['type_46',['Type',['../classmeshlib_1_1fillingsurface_1_1cellularsurface_1_1Type.html',1,'meshlib.fillingsurface.cellularsurface.Type'],['../classmeshlib_1_1fillingsurface_1_1tpms_1_1Type.html',1,'meshlib.fillingsurface.tpms.Type']]],
-  ['typedbitset_5fmr_5fid_5fmr_5ficpelemttag_47',['TypedBitSet_MR_Id_MR_ICPElemtTag',['../classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html',1,'meshlib']]],
-  ['typedbitset_5fmr_5fid_5fmr_5fsurfacedistancestarttag_48',['TypedBitSet_MR_Id_MR_SurfaceDistanceStartTag',['../classmeshlib_1_1TypedBitSet__MR__Id__MR__SurfaceDistanceStartTag.html',1,'meshlib']]]
+  ['typedbitset_5fmr_5fid_5fmr_5ficpelemttag_47',['TypedBitSet_MR_Id_MR_ICPElemtTag',['../classmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html',1,'meshlib']]]
 ];

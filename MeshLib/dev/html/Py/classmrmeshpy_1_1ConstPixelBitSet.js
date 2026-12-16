@@ -2,7 +2,9 @@ var classmrmeshpy_1_1ConstPixelBitSet =
 [
     [ "__init__", "classmrmeshpy_1_1ConstPixelBitSet.html#a716e7ee2217eaca4336db49e7c4fa2cb", null ],
     [ "__and__", "classmrmeshpy_1_1ConstPixelBitSet.html#ae11f6464cfa53faf0a65a5d3c91efc89", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstPixelBitSet.html#a7858a27c7db8c7d1fc2aa9ba1c136d34", null ],
     [ "__iter__", "classmrmeshpy_1_1ConstPixelBitSet.html#a9ec10bee5284e6a65d59ead835a8c72a", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstPixelBitSet.html#a84fea153af22f025202c4153f6e6f543", null ],
     [ "__or__", "classmrmeshpy_1_1ConstPixelBitSet.html#a3d7a27974e9005d8c9ae7b06ec5db64d", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstPixelBitSet.html#a4bd272c9fc3b719e1b16a3f3d1178345", null ],
     [ "__sub__", "classmrmeshpy_1_1ConstPixelBitSet.html#ac23f706b872c6d1ed1b73ab04b79b6fc", null ],

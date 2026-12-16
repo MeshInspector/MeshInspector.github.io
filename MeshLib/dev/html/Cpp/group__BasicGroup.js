@@ -87,6 +87,7 @@ var group__BasicGroup =
       [ "begin", "classMR_1_1BitSet.html#a2f5e8b404f7cb0db092f6f5070530477", null ],
       [ "end", "classMR_1_1BitSet.html#a0971e70b40f3a1f525922c4191716cbe", null ],
       [ "operator<<", "classMR_1_1BitSet.html#a6a67416a17d4bee21a1d349ba0e9b7f1", null ],
+      [ "operator==", "classMR_1_1BitSet.html#ad1b97f89f1e150e2b134cb016a425246", null ],
       [ "operator>>", "classMR_1_1BitSet.html#aadab48850b173a8c3542b620d35b4960", null ]
     ] ],
     [ "MR::TypedBitSet< I >", "classMR_1_1TypedBitSet.html", [
@@ -145,6 +146,7 @@ var group__BasicGroup =
       [ "operator&", "classMR_1_1TypedBitSet.html#a1d7e593eab694db06e7ee6cebbbf5ddd", null ],
       [ "operator-", "classMR_1_1TypedBitSet.html#a5c12d2b38ae2d0cc432992afdaa37ebf", null ],
       [ "operator-", "classMR_1_1TypedBitSet.html#a88e0df9899e14d07800c48cddc1c7551", null ],
+      [ "operator==", "classMR_1_1TypedBitSet.html#adafc6d03292110a420ff5a573904203f", null ],
       [ "operator^", "classMR_1_1TypedBitSet.html#a9a6311d580354711cb0ba92d6491c58d", null ],
       [ "operator^", "classMR_1_1TypedBitSet.html#a45b03be2ff39ce8ca4e1e908c7b74176", null ],
       [ "operator^", "classMR_1_1TypedBitSet.html#aabe9361a2741b55ec29aea0d5ff6797b", null ],
@@ -465,8 +467,6 @@ var group__BasicGroup =
     [ "MR::operator&", "group__BasicGroup.html#ga4383c7ccfb257c9434fe3e9e0b59a27b", null ],
     [ "MR::operator-", "group__BasicGroup.html#ga8775497b971463da8be7dcc606d9111d", null ],
     [ "MR::operator-", "group__BasicGroup.html#ga042aeb0c2011b3bc175a13e96a447a5f", null ],
-    [ "MR::operator==", "group__BasicGroup.html#ga477d12e4df21747098c68393607fe634", null ],
-    [ "MR::operator==", "group__BasicGroup.html#ga6eb99174c3e76c7cef9281244bb0352b", null ],
     [ "MR::operator==", "group__BasicGroup.html#ga4369afee04806dc72d3e0bca2ddaa0ec", null ],
     [ "MR::operator^", "group__BasicGroup.html#gab65fc0a0c66c90fa6083ac0e22b80fb8", null ],
     [ "MR::operator^", "group__BasicGroup.html#ga054c0d78bc29f3e36e9b94be0db4e09b", null ],

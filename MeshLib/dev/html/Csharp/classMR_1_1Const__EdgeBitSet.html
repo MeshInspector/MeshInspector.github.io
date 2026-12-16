@@ -151,7 +151,7 @@ $(function(){initNavTree('classMR_1_1Const__EdgeBitSet.html','','classMR_1_1Cons
  <div class="center">
   <img src="classMR_1_1Const__EdgeBitSet.png" usemap="#MR_2EConst_5FEdgeBitSet_map" alt=""/>
   <map id="MR_2EConst_5FEdgeBitSet_map" name="MR_2EConst_5FEdgeBitSet_map">
-<area href="classMR_1_1EdgeBitSet.html" title="Vector&lt;bool, I&gt; like container (random-access, I - index type, bool - value type) with all bits after..." alt="MR.EdgeBitSet" shape="rect" coords="145,112,280,136"/>
+<area href="classMR_1_1EdgeBitSet.html" title="Vector&lt;bool, I&gt; like container (random-access, I - index type, bool - value type) with all bits after..." alt="MR.EdgeBitSet" shape="rect" coords="217,112,352,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -238,6 +238,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a0aded52ad3b96ea779f22b576abcdce6"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed maxBits; both numbers are then partial, which makes a size test of a large set cheap Generated from method <span class="tt"><a class="el" href="#a0aded52ad3b96ea779f22b576abcdce6" title="computes the numbers of set bits and of non-empty blocks, stopping as soon as the set bits exceed max...">MR.EdgeBitSet.countBitsAndBlocks</a></span>. Parameter <span class="tt">maxBits</span> defaults to <span class="tt">~MR::BitSet::size_type{}</span>.  <br /></td></tr>
 <tr class="memitem:a2eeb920652260f5327851a9c2444f09f" id="r_a2eeb920652260f5327851a9c2444f09f"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2eeb920652260f5327851a9c2444f09f">heapBytes</a> ()</td></tr>
 <tr class="memdesc:a2eeb920652260f5327851a9c2444f09f"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the amount of memory this object occupies on heap Generated from method <span class="tt"><a class="el" href="#a2eeb920652260f5327851a9c2444f09f" title="returns the amount of memory this object occupies on heap Generated from method MR....">MR.EdgeBitSet.heapBytes</a></span>.  <br /></td></tr>
+<tr class="memitem:a22e7571fa01533cefe9ba719780dcaee" id="r_a22e7571fa01533cefe9ba719780dcaee"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22e7571fa01533cefe9ba719780dcaee">Equals</a> (<a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a>? b)</td></tr>
+<tr class="memitem:a310764ef5c1338681707fbb2631536f3" id="r_a310764ef5c1338681707fbb2631536f3"><td class="memItemLeft" align="right" valign="top">override bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a310764ef5c1338681707fbb2631536f3">Equals</a> (object? other)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -254,6 +256,9 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:abf1adbf965a78f783055d2ffd4e3d062"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator^</span>.  <br /></td></tr>
 <tr class="memitem:a4f8f29d3d26cfa2ec3b1ee5e14dad518" id="r_a4f8f29d3d26cfa2ec3b1ee5e14dad518"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1EdgeBitSet.html">MR.EdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f8f29d3d26cfa2ec3b1ee5e14dad518">operator-</a> (<a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a> a, <a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a> b)</td></tr>
 <tr class="memdesc:a4f8f29d3d26cfa2ec3b1ee5e14dad518"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator-</span>.  <br /></td></tr>
+<tr class="memitem:a585d44b1adf56d3de3992b376ad5d32a" id="r_a585d44b1adf56d3de3992b376ad5d32a"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a585d44b1adf56d3de3992b376ad5d32a">operator==</a> (<a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a> a, <a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a> b)</td></tr>
+<tr class="memdesc:a585d44b1adf56d3de3992b376ad5d32a"><td class="mdescLeft">&#160;</td><td class="mdescRight">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off) Generated from function <span class="tt">MR::operator==</span>.  <br /></td></tr>
+<tr class="memitem:a214a4294404c05a5f9148ee894ee97af" id="r_a214a4294404c05a5f9148ee894ee97af"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a214a4294404c05a5f9148ee894ee97af">operator!=</a> (<a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a> a, <a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a> b)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -817,6 +822,56 @@ Properties</h2></td></tr>
 
 </div>
 </div>
+<a id="a22e7571fa01533cefe9ba719780dcaee" name="a22e7571fa01533cefe9ba719780dcaee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22e7571fa01533cefe9ba719780dcaee">&#9670;&#160;</a></span>Equals() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR.Const_EdgeBitSet.Equals </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a>?</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a310764ef5c1338681707fbb2631536f3" name="a310764ef5c1338681707fbb2631536f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a310764ef5c1338681707fbb2631536f3">&#9670;&#160;</a></span>Equals() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override bool MR.Const_EdgeBitSet.Equals </td>
+          <td>(</td>
+          <td class="paramtype">object?</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ae2e5374e10423eb785f59c876652b0ac" name="ae2e5374e10423eb785f59c876652b0ac"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae2e5374e10423eb785f59c876652b0ac">&#9670;&#160;</a></span>findFirst()</h2>
 
@@ -1361,6 +1416,35 @@ Properties</h2></td></tr>
 
 </div>
 </div>
+<a id="a214a4294404c05a5f9148ee894ee97af" name="a214a4294404c05a5f9148ee894ee97af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a214a4294404c05a5f9148ee894ee97af">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_EdgeBitSet.operator!= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a27c9e7c816f80aeaffdc6bd687a54a9a" name="a27c9e7c816f80aeaffdc6bd687a54a9a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a27c9e7c816f80aeaffdc6bd687a54a9a">&#9670;&#160;</a></span>operator&amp;()</h2>
 
@@ -1420,6 +1504,37 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Generated from function <span class="tt">MR::operator-</span>. </p>
+
+</div>
+</div>
+<a id="a585d44b1adf56d3de3992b376ad5d32a" name="a585d44b1adf56d3de3992b376ad5d32a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a585d44b1adf56d3de3992b376ad5d32a">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_EdgeBitSet.operator== </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__EdgeBitSet.html">MR.Const_EdgeBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off) Generated from function <span class="tt">MR::operator==</span>. </p>
 
 </div>
 </div>

@@ -2,7 +2,9 @@ var classmrmeshpy_1_1ConstGraphEdgeBitSet =
 [
     [ "__init__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#af7d9fc19a4b74316c668d44ddd770b4c", null ],
     [ "__and__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#a7f05c9c1fa5a27b79ec240b3b5d8f8cf", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#ab85b9fb9be7a85ca51bbc8a1ec511ff0", null ],
     [ "__iter__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#a7c011033b2208a204c854955cb8ba8d4", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#a683c7cbc9ded40f93d83c80fe809d252", null ],
     [ "__or__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#ad8106f33a235983fff46e7a88ac32efe", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#aafd99777632ff28313ca43842b0185d3", null ],
     [ "__sub__", "classmrmeshpy_1_1ConstGraphEdgeBitSet.html#a7160b1cd9187fb9124a23ac538bdfa43", null ],

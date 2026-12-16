@@ -21,11 +21,9 @@ var searchData=
   ['unionfind_5fmr_5fundirectededgeid_18',['UnionFind_MR_UndirectedEdgeId',['../classUnionFind__MR__UndirectedEdgeId.html',1,'']]],
   ['unionfind_5fmr_5fvertid_19',['UnionFind_MR_VertId',['../classUnionFind__MR__VertId.html',1,'']]],
   ['uniquetemporaryfolder_20',['UniqueTemporaryFolder',['../classUniqueTemporaryFolder.html',1,'']]],
-  ['uniquethreadsafeowner_5fmr_5faabbtree_21',['UniqueThreadSafeOwner_MR_AABBTree',['../classUniqueThreadSafeOwner__MR__AABBTree.html',1,'']]],
-  ['uniquethreadsafeowner_5fmr_5faabbtreepoints_22',['UniqueThreadSafeOwner_MR_AABBTreePoints',['../classUniqueThreadSafeOwner__MR__AABBTreePoints.html',1,'']]],
-  ['unitecloseparams_23',['UniteCloseParams',['../classMeshBuilder_1_1UniteCloseParams.html',1,'MeshBuilder']]],
-  ['unitemanymeshesparams_24',['UniteManyMeshesParams',['../classUniteManyMeshesParams.html',1,'']]],
-  ['unitemeshnormalizationparams_25',['UniteMeshNormalizationParams',['../classUniteMeshNormalizationParams.html',1,'']]],
-  ['unitinfo_26',['UnitInfo',['../classUnitInfo.html',1,'']]],
-  ['unorientedtriangle_27',['UnorientedTriangle',['../classUnorientedTriangle.html',1,'']]]
+  ['unitecloseparams_21',['UniteCloseParams',['../classMeshBuilder_1_1UniteCloseParams.html',1,'MeshBuilder']]],
+  ['unitemanymeshesparams_22',['UniteManyMeshesParams',['../classUniteManyMeshesParams.html',1,'']]],
+  ['unitemeshnormalizationparams_23',['UniteMeshNormalizationParams',['../classUniteMeshNormalizationParams.html',1,'']]],
+  ['unitinfo_24',['UnitInfo',['../classUnitInfo.html',1,'']]],
+  ['unorientedtriangle_25',['UnorientedTriangle',['../classUnorientedTriangle.html',1,'']]]
 ];

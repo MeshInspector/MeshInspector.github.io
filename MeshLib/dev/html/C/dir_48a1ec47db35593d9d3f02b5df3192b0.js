@@ -123,7 +123,6 @@ var dir_48a1ec47db35593d9d3f02b5df3192b0 =
     [ "MRGridPlate.h", "MRGridPlate_8h.html", "MRGridPlate_8h" ],
     [ "MRGridSampling.h", "MRGridSampling_8h.html", "MRGridSampling_8h" ],
     [ "MRGridSettings.h", "MRGridSettings_8h.html", "MRGridSettings_8h" ],
-    [ "MRHeap.h", "MRHeap_8h.html", "MRHeap_8h" ],
     [ "MRHeapBytes.h", "MRHeapBytes_8h.html", "MRHeapBytes_8h" ],
     [ "MRHexPalette.h", "MRHexPalette_8h.html", "MRHexPalette_8h" ],
     [ "MRHistogram.h", "MRHistogram_8h.html", "MRHistogram_8h" ],
@@ -387,7 +386,6 @@ var dir_48a1ec47db35593d9d3f02b5df3192b0 =
     [ "MRUniformSampling.h", "MRUniformSampling_8h.html", "MRUniformSampling_8h" ],
     [ "MRUnionFind.h", "MRUnionFind_8h.html", "MRUnionFind_8h" ],
     [ "MRUniqueTemporaryFolder.h", "MRUniqueTemporaryFolder_8h.html", "MRUniqueTemporaryFolder_8h" ],
-    [ "MRUniqueThreadSafeOwner.h", "MRUniqueThreadSafeOwner_8h.html", "MRUniqueThreadSafeOwner_8h" ],
     [ "MRUniteManyMeshes.h", "MRUniteManyMeshes_8h.html", "MRUniteManyMeshes_8h" ],
     [ "MRUnitInfo.h", "MRUnitInfo_8h.html", "MRUnitInfo_8h" ],
     [ "MRUnorientedTriangle.h", "MRUnorientedTriangle_8h.html", "MRUnorientedTriangle_8h" ],
@@ -403,7 +401,6 @@ var dir_48a1ec47db35593d9d3f02b5df3192b0 =
     [ "MRVisualObject.h", "MRVisualObject_8h.html", "MRVisualObject_8h" ],
     [ "MRVolumeIndexer.h", "MRVolumeIndexer_8h.html", "MRVolumeIndexer_8h" ],
     [ "MRWatershedGraph.h", "MRWatershedGraph_8h.html", "MRWatershedGraph_8h" ],
-    [ "MRXfBasedCache.h", "MRXfBasedCache_8h.html", "MRXfBasedCache_8h" ],
     [ "MRZip.h", "MRZip_8h.html", "MRZip_8h" ],
     [ "MRZlib.h", "MRZlib_8h.html", "MRZlib_8h" ]
 ];

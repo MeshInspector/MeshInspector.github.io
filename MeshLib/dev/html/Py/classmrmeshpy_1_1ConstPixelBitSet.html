@@ -152,8 +152,10 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstPixelBitSet.html','','classmrmes
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:ae11f6464cfa53faf0a65a5d3c91efc89" id="r_ae11f6464cfa53faf0a65a5d3c91efc89"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1PixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae11f6464cfa53faf0a65a5d3c91efc89">__and__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a> b)</td></tr>
+<tr class="memitem:a7858a27c7db8c7d1fc2aa9ba1c136d34" id="r_a7858a27c7db8c7d1fc2aa9ba1c136d34"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7858a27c7db8c7d1fc2aa9ba1c136d34">__eq__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a> b)</td></tr>
 <tr class="memitem:a716e7ee2217eaca4336db49e7c4fa2cb" id="r_a716e7ee2217eaca4336db49e7c4fa2cb"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a716e7ee2217eaca4336db49e7c4fa2cb">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a9ec10bee5284e6a65d59ead835a8c72a" id="r_a9ec10bee5284e6a65d59ead835a8c72a"><td class="memItemLeft" align="right" valign="top">typing.Iterator[<a class="el" href="classmrmeshpy_1_1PixelId.html">PixelId</a>]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ec10bee5284e6a65d59ead835a8c72a">__iter__</a> (self)</td></tr>
+<tr class="memitem:a84fea153af22f025202c4153f6e6f543" id="r_a84fea153af22f025202c4153f6e6f543"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84fea153af22f025202c4153f6e6f543">__ne__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a> b)</td></tr>
 <tr class="memitem:a3d7a27974e9005d8c9ae7b06ec5db64d" id="r_a3d7a27974e9005d8c9ae7b06ec5db64d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1PixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d7a27974e9005d8c9ae7b06ec5db64d">__or__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a> b)</td></tr>
 <tr class="memitem:a4bd272c9fc3b719e1b16a3f3d1178345" id="r_a4bd272c9fc3b719e1b16a3f3d1178345"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bd272c9fc3b719e1b16a3f3d1178345">__repr__</a> (self)</td></tr>
 <tr class="memitem:ac23f706b872c6d1ed1b73ab04b79b6fc" id="r_ac23f706b872c6d1ed1b73ab04b79b6fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1PixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac23f706b872c6d1ed1b73ab04b79b6fc">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a> b)</td></tr>
@@ -290,6 +292,28 @@ Implicit copy constructor.
 
 </div>
 </div>
+<a id="a7858a27c7db8c7d1fc2aa9ba1c136d34" name="a7858a27c7db8c7d1fc2aa9ba1c136d34"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7858a27c7db8c7d1fc2aa9ba1c136d34">&#9670;&#160;</a></span>__eq__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstPixelBitSet.__eq__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
+</div>
+</div>
 <a id="a9ec10bee5284e6a65d59ead835a8c72a" name="a9ec10bee5284e6a65d59ead835a8c72a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9ec10bee5284e6a65d59ead835a8c72a">&#9670;&#160;</a></span>__iter__()</h2>
 
@@ -305,6 +329,28 @@ Implicit copy constructor.
       </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="a84fea153af22f025202c4153f6e6f543" name="a84fea153af22f025202c4153f6e6f543"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84fea153af22f025202c4153f6e6f543">&#9670;&#160;</a></span>__ne__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstPixelBitSet.__ne__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
 </div>
 </div>
 <a id="a3d7a27974e9005d8c9ae7b06ec5db64d" name="a3d7a27974e9005d8c9ae7b06ec5db64d"></a>

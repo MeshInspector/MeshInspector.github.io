@@ -18,6 +18,7 @@ var MRId_8h =
     [ "MR_FaceId", "MRId_8h.html#ab39337dacef7dd8c82199ebe90c50840", null ],
     [ "MR_GraphEdgeId", "MRId_8h.html#aad453befe94012cfe82c4343061bbd57", null ],
     [ "MR_GraphVertId", "MRId_8h.html#a713eade456c36dc58a8f6bf3cee44216", null ],
+    [ "MR_Id_MR_SurfaceDistanceStartTag", "MRId_8h.html#a4832cd6de9f2a7254ebb417a0248a261", null ],
     [ "MR_LocaleDomainId", "MRId_8h.html#a78288d3ce5d8570fe5fd5eca3c54dc60", null ],
     [ "MR_NodeId", "MRId_8h.html#a4868dc496d8f7783892b317cba77463e", null ],
     [ "MR_NoInitNodeId", "MRId_8h.html#acedd0882da39d84c71cca2e7fce27ba6", null ],

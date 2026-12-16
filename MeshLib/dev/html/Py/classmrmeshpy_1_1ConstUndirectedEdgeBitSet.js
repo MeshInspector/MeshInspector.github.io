@@ -2,7 +2,9 @@ var classmrmeshpy_1_1ConstUndirectedEdgeBitSet =
 [
     [ "__init__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#aac0f2d46fe3a979809320807048d7586", null ],
     [ "__and__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#a8d90d8c099f1f619038108eb1d937ac9", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#a3f74d56fb7dc246ab254bebd13495612", null ],
     [ "__iter__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#ac7a881d1966f0857d79f142f394f6934", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#ad7c4cd29d84d5b33c4694732bd90b5ae", null ],
     [ "__or__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#a29e0b34922b3d3045436c376dac71335", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#a1938b1e19e2b3702d84a87df233bb51c", null ],
     [ "__sub__", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#a726a406596c94314bbb510052324f1ee", null ],

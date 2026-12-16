@@ -2,7 +2,9 @@ var classmrmeshpy_1_1ConstNodeBitSet =
 [
     [ "__init__", "classmrmeshpy_1_1ConstNodeBitSet.html#a90364b40e1e5ffe1fa7f8683d6ceb045", null ],
     [ "__and__", "classmrmeshpy_1_1ConstNodeBitSet.html#a8487c7d0a1f91c35c118445236373b7b", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstNodeBitSet.html#af61ce0a54f46e78dfc747ec79ca58b30", null ],
     [ "__iter__", "classmrmeshpy_1_1ConstNodeBitSet.html#a250c4bc748a9be5408ed0cd290cd6914", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstNodeBitSet.html#a13e1f779b141b21d4c13e842196526cd", null ],
     [ "__or__", "classmrmeshpy_1_1ConstNodeBitSet.html#ad041b6d48ea9cb79e8d69c6f3a8edec3", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstNodeBitSet.html#a20560eb55a04d1200cec1402ee9c519e", null ],
     [ "__sub__", "classmrmeshpy_1_1ConstNodeBitSet.html#aec5d60be95d990fbdd8e678106da91a9", null ],

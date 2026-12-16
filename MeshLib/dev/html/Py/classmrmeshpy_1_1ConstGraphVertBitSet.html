@@ -152,8 +152,10 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstGraphVertBitSet.html','','classm
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a220b7745da5b6d5ab9b3624cc7666024" id="r_a220b7745da5b6d5ab9b3624cc7666024"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1GraphVertBitSet.html">GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a220b7745da5b6d5ab9b3624cc7666024">__and__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html">ConstGraphVertBitSet</a> b)</td></tr>
+<tr class="memitem:a6b219cba299cc9058eeea6b0706cdb89" id="r_a6b219cba299cc9058eeea6b0706cdb89"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b219cba299cc9058eeea6b0706cdb89">__eq__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html">ConstGraphVertBitSet</a> b)</td></tr>
 <tr class="memitem:a0dfcb60d15dbc6fb576814845bcd0581" id="r_a0dfcb60d15dbc6fb576814845bcd0581"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0dfcb60d15dbc6fb576814845bcd0581">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a084e775713a4070d9d676192128076b9" id="r_a084e775713a4070d9d676192128076b9"><td class="memItemLeft" align="right" valign="top">typing.Iterator[<a class="el" href="classmrmeshpy_1_1GraphVertId.html">GraphVertId</a>]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a084e775713a4070d9d676192128076b9">__iter__</a> (self)</td></tr>
+<tr class="memitem:a7ae2be9a59af717d3afdba9d3b98d7bd" id="r_a7ae2be9a59af717d3afdba9d3b98d7bd"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ae2be9a59af717d3afdba9d3b98d7bd">__ne__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html">ConstGraphVertBitSet</a> b)</td></tr>
 <tr class="memitem:a938268ca2d2e0220da38f725f51f44aa" id="r_a938268ca2d2e0220da38f725f51f44aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1GraphVertBitSet.html">GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a938268ca2d2e0220da38f725f51f44aa">__or__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html">ConstGraphVertBitSet</a> b)</td></tr>
 <tr class="memitem:ac58ec79cfc483f3693c52dd4ce591cfb" id="r_ac58ec79cfc483f3693c52dd4ce591cfb"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac58ec79cfc483f3693c52dd4ce591cfb">__repr__</a> (self)</td></tr>
 <tr class="memitem:aca4c2820848c8ce2f19d505066065c42" id="r_aca4c2820848c8ce2f19d505066065c42"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1GraphVertBitSet.html">GraphVertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca4c2820848c8ce2f19d505066065c42">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html">ConstGraphVertBitSet</a> b)</td></tr>
@@ -291,6 +293,28 @@ Implicit copy constructor.
 
 </div>
 </div>
+<a id="a6b219cba299cc9058eeea6b0706cdb89" name="a6b219cba299cc9058eeea6b0706cdb89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b219cba299cc9058eeea6b0706cdb89">&#9670;&#160;</a></span>__eq__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstGraphVertBitSet.__eq__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html">ConstGraphVertBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
+</div>
+</div>
 <a id="a084e775713a4070d9d676192128076b9" name="a084e775713a4070d9d676192128076b9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a084e775713a4070d9d676192128076b9">&#9670;&#160;</a></span>__iter__()</h2>
 
@@ -306,6 +330,28 @@ Implicit copy constructor.
       </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="a7ae2be9a59af717d3afdba9d3b98d7bd" name="a7ae2be9a59af717d3afdba9d3b98d7bd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ae2be9a59af717d3afdba9d3b98d7bd">&#9670;&#160;</a></span>__ne__()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstGraphVertBitSet.__ne__ </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html">ConstGraphVertBitSet</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
 </div>
 </div>
 <a id="a938268ca2d2e0220da38f725f51f44aa" name="a938268ca2d2e0220da38f725f51f44aa"></a>

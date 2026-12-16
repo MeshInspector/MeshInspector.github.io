@@ -12,12 +12,6 @@ var hierarchy =
     [ "mrmeshpy.Const_expected_VoxelsLoad_DicomVolumeT_VoxelsVolumeMinMax_Vector_float_Id_VoxelTag_std_string", "classmrmeshpy_1_1Const__expected__VoxelsLoad__DicomVolumeT__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__std__string.html", [
       [ "mrmeshpy.expected_VoxelsLoad_DicomVolumeT_VoxelsVolumeMinMax_Vector_float_Id_VoxelTag_std_string", "classmrmeshpy_1_1expected__VoxelsLoad__DicomVolumeT__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__std__string.html", null ]
     ] ],
-    [ "mrmeshpy.Const_func_AABBTree", "classmrmeshpy_1_1Const__func__AABBTree.html", [
-      [ "mrmeshpy.func_AABBTree", "classmrmeshpy_1_1func__AABBTree.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_func_AABBTreePoints", "classmrmeshpy_1_1Const__func__AABBTreePoints.html", [
-      [ "mrmeshpy.func_AABBTreePoints", "classmrmeshpy_1_1func__AABBTreePoints.html", null ]
-    ] ],
     [ "mrmeshpy.Const_func_bool_from_float", "classmrmeshpy_1_1Const__func__bool__from__float.html", [
       [ "mrmeshpy.func_bool_from_float", "classmrmeshpy_1_1func__bool__from__float.html", null ]
     ] ],
@@ -186,12 +180,6 @@ var hierarchy =
     [ "mrmeshpy.Const_func_void", "classmrmeshpy_1_1Const__func__void.html", [
       [ "mrmeshpy.func_void", "classmrmeshpy_1_1func__void.html", null ]
     ] ],
-    [ "mrmeshpy.Const_func_void_from_AABBTree", "classmrmeshpy_1_1Const__func__void__from__AABBTree.html", [
-      [ "mrmeshpy.func_void_from_AABBTree", "classmrmeshpy_1_1func__void__from__AABBTree.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_func_void_from_AABBTreePoints", "classmrmeshpy_1_1Const__func__void__from__AABBTreePoints.html", [
-      [ "mrmeshpy.func_void_from_AABBTreePoints", "classmrmeshpy_1_1func__void__from__AABBTreePoints.html", null ]
-    ] ],
     [ "mrmeshpy.Const_func_void_from_EdgePointT_float", "classmrmeshpy_1_1Const__func__void__from__EdgePointT__float.html", [
       [ "mrmeshpy.func_void_from_EdgePointT_float", "classmrmeshpy_1_1func__void__from__EdgePointT__float.html", null ]
     ] ],
@@ -287,9 +275,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_phmap_flat_hash_map_Id_RegionTag_Id_RegionTag_phmap_Hash_Id_RegionTag_phmap_EqualTo_Id_RegionTag_Allocator_std_pair_Id_RegionTag_const_Id_RegionTag", "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__RegionTag__Id__RegionTag__phmap__Hash__Id__R9264c8961954a483288833c1f4380c49.html", [
       [ "mrmeshpy.phmap_flat_hash_map_Id_RegionTag_Id_RegionTag_phmap_Hash_Id_RegionTag_phmap_EqualTo_Id_RegionTag_Allocator_std_pair_Id_RegionTag_const_Id_RegionTag", "classmrmeshpy_1_1phmap__flat__hash__map__Id__RegionTag__Id__RegionTag__phmap__Hash__Id__RegionTae297fe020697012fdca2083aec6eeaf6.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_phmap_flat_hash_map_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag_phmap_Hash_Id_SurfaceDistanceStartTag_phmap_EqualTo_Id_SurfaceDistanceStartTag_Allocator_std_pair_Id_SurfaceDistanceStartTag_const_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__SurfaceDistanceStartTag__Id__SurfaceDistance3b903a7cb9cee2f170218205241e89d3.html", [
-      [ "mrmeshpy.phmap_flat_hash_map_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag_phmap_Hash_Id_SurfaceDistanceStartTag_phmap_EqualTo_Id_SurfaceDistanceStartTag_Allocator_std_pair_Id_SurfaceDistanceStartTag_const_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1phmap__flat__hash__map__Id__SurfaceDistanceStartTag__Id__SurfaceDistanceStartTafe9194a3db1ab14f6e4f20a08e37724e.html", null ]
     ] ],
     [ "mrmeshpy.Const_phmap_flat_hash_map_Id_TextureTag_Id_TextureTag_phmap_Hash_Id_TextureTag_phmap_EqualTo_Id_TextureTag_Allocator_std_pair_Id_TextureTag_const_Id_TextureTag", "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__TextureTag__Id__TextureTag__phmap__Hash__Id_ea79adfb4caca75bbb5cf10cd4b3b867.html", [
       [ "mrmeshpy.phmap_flat_hash_map_Id_TextureTag_Id_TextureTag_phmap_Hash_Id_TextureTag_phmap_EqualTo_Id_TextureTag_Allocator_std_pair_Id_TextureTag_const_Id_TextureTag", "classmrmeshpy_1_1phmap__flat__hash__map__Id__TextureTag__Id__TextureTag__phmap__Hash__Id__Texturc040ae63a8de423822c84db1f3d5e77c.html", null ]
@@ -404,9 +389,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_std_optional_Box_float", "classmrmeshpy_1_1Const__std__optional__Box__float.html", [
       [ "mrmeshpy.std_optional_Box_float", "classmrmeshpy_1_1std__optional__Box__float.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_std_optional_Box_Vector3_float", "classmrmeshpy_1_1Const__std__optional__Box__Vector3__float.html", [
-      [ "mrmeshpy.std_optional_Box_Vector3_float", "classmrmeshpy_1_1std__optional__Box__Vector3__float.html", null ]
     ] ],
     [ "mrmeshpy.Const_std_optional_Color", "classmrmeshpy_1_1Const__std__optional__Color.html", [
       [ "mrmeshpy.std_optional_Color", "classmrmeshpy_1_1std__optional__Color.html", null ]
@@ -534,9 +516,6 @@ var hierarchy =
     [ "mrmeshpy.Const_std_vector_char", "classmrmeshpy_1_1Const__std__vector__char.html", [
       [ "mrmeshpy.std_vector_char", "classmrmeshpy_1_1std__vector__char.html", null ]
     ] ],
-    [ "mrmeshpy.Const_std_vector_char_Allocator_char", "classmrmeshpy_1_1Const__std__vector__char__Allocator__char.html", [
-      [ "mrmeshpy.std_vector_char_Allocator_char", "classmrmeshpy_1_1std__vector__char__Allocator__char.html", null ]
-    ] ],
     [ "mrmeshpy.Const_std_vector_CNCMachineSettings_RotationAxisName", "classmrmeshpy_1_1Const__std__vector__CNCMachineSettings__RotationAxisName.html", [
       [ "mrmeshpy.std_vector_CNCMachineSettings_RotationAxisName", "classmrmeshpy_1_1std__vector__CNCMachineSettings__RotationAxisName.html", null ]
     ] ],
@@ -621,12 +600,6 @@ var hierarchy =
     [ "mrmeshpy.Const_std_vector_Graph_EndVertices_Allocator_Graph_EndVertices", "classmrmeshpy_1_1Const__std__vector__Graph__EndVertices__Allocator__Graph__EndVertices.html", [
       [ "mrmeshpy.std_vector_Graph_EndVertices_Allocator_Graph_EndVertices", "classmrmeshpy_1_1std__vector__Graph__EndVertices__Allocator__Graph__EndVertices.html", null ]
     ] ],
-    [ "mrmeshpy.Const_std_vector_Heap_double_Id_GraphEdgeTag_std_greater_double_Element", "classmrmeshpy_1_1Const__std__vector__Heap__double__Id__GraphEdgeTag__std__greater__double__Element.html", [
-      [ "mrmeshpy.std_vector_Heap_double_Id_GraphEdgeTag_std_greater_double_Element", "classmrmeshpy_1_1std__vector__Heap__double__Id__GraphEdgeTag__std__greater__double__Element.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_std_vector_Heap_float_Id_GraphVertTag_std_greater_float_Element", "classmrmeshpy_1_1Const__std__vector__Heap__float__Id__GraphVertTag__std__greater__float__Element.html", [
-      [ "mrmeshpy.std_vector_Heap_float_Id_GraphVertTag_std_greater_float_Element", "classmrmeshpy_1_1std__vector__Heap__float__Id__GraphVertTag__std__greater__float__Element.html", null ]
-    ] ],
     [ "mrmeshpy.Const_std_vector_HoleFillPlan", "classmrmeshpy_1_1Const__std__vector__HoleFillPlan.html", [
       [ "mrmeshpy.std_vector_HoleFillPlan", "classmrmeshpy_1_1std__vector__HoleFillPlan.html", null ]
     ] ],
@@ -674,9 +647,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_std_vector_Id_RegionTag_Allocator_Id_RegionTag", "classmrmeshpy_1_1Const__std__vector__Id__RegionTag__Allocator__Id__RegionTag.html", [
       [ "mrmeshpy.std_vector_Id_RegionTag_Allocator_Id_RegionTag", "classmrmeshpy_1_1std__vector__Id__RegionTag__Allocator__Id__RegionTag.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_std_vector_Id_SurfaceDistanceStartTag_Allocator_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Const__std__vector__Id__SurfaceDistanceStartTag__Allocator__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.std_vector_Id_SurfaceDistanceStartTag_Allocator_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1std__vector__Id__SurfaceDistanceStartTag__Allocator__Id__SurfaceDistanceStartTag.html", null ]
     ] ],
     [ "mrmeshpy.Const_std_vector_Id_TextureTag_Allocator_Id_TextureTag", "classmrmeshpy_1_1Const__std__vector__Id__TextureTag__Allocator__Id__TextureTag.html", [
       [ "mrmeshpy.std_vector_Id_TextureTag_Allocator_Id_TextureTag", "classmrmeshpy_1_1std__vector__Id__TextureTag__Allocator__Id__TextureTag.html", null ]
@@ -867,9 +837,6 @@ var hierarchy =
     [ "mrmeshpy.Const_std_vector_std_pair_Id_EdgeTag_Id_EdgeTag", "classmrmeshpy_1_1Const__std__vector__std__pair__Id__EdgeTag__Id__EdgeTag.html", [
       [ "mrmeshpy.std_vector_std_pair_Id_EdgeTag_Id_EdgeTag", "classmrmeshpy_1_1std__vector__std__pair__Id__EdgeTag__Id__EdgeTag.html", null ]
     ] ],
-    [ "mrmeshpy.Const_std_vector_std_pair_Id_EdgeTag_Id_EdgeTag_Allocator_std_pair_Id_EdgeTag_Id_EdgeTag", "classmrmeshpy_1_1Const__std__vector__std__pair__Id__EdgeTag__Id__EdgeTag__Allocator__std__pair__Id__EdgeTag__Id__EdgeTag.html", [
-      [ "mrmeshpy.std_vector_std_pair_Id_EdgeTag_Id_EdgeTag_Allocator_std_pair_Id_EdgeTag_Id_EdgeTag", "classmrmeshpy_1_1std__vector__std__pair__Id__EdgeTag__Id__EdgeTag__Allocator__std__pair__Id__EdgeTag__Id__EdgeTag.html", null ]
-    ] ],
     [ "mrmeshpy.Const_std_vector_std_pair_Id_VertTag_Id_VertTag", "classmrmeshpy_1_1Const__std__vector__std__pair__Id__VertTag__Id__VertTag.html", [
       [ "mrmeshpy.std_vector_std_pair_Id_VertTag_Id_VertTag", "classmrmeshpy_1_1std__vector__std__pair__Id__VertTag__Id__VertTag.html", null ]
     ] ],
@@ -936,9 +903,6 @@ var hierarchy =
     [ "mrmeshpy.Const_std_vector_std_vector_EdgePointT_float", "classmrmeshpy_1_1Const__std__vector__std__vector__EdgePointT__float.html", [
       [ "mrmeshpy.std_vector_std_vector_EdgePointT_float", "classmrmeshpy_1_1std__vector__std__vector__EdgePointT__float.html", null ]
     ] ],
-    [ "mrmeshpy.Const_std_vector_std_vector_EdgePointT_float_Allocator_std_vector_EdgePointT_float", "classmrmeshpy_1_1Const__std__vector__std__vector__EdgePointT__float__Allocator__std__vector__EdgePointT__float.html", [
-      [ "mrmeshpy.std_vector_std_vector_EdgePointT_float_Allocator_std_vector_EdgePointT_float", "classmrmeshpy_1_1std__vector__std__vector__EdgePointT__float__Allocator__std__vector__EdgePointT__float.html", null ]
-    ] ],
     [ "mrmeshpy.Const_std_vector_std_vector_Id_EdgeTag", "classmrmeshpy_1_1Const__std__vector__std__vector__Id__EdgeTag.html", [
       [ "mrmeshpy.std_vector_std_vector_Id_EdgeTag", "classmrmeshpy_1_1std__vector__std__vector__Id__EdgeTag.html", null ]
     ] ],
@@ -998,9 +962,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_std_vector_TypedBitSet_Id_VertTag", "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag.html", [
       [ "mrmeshpy.std_vector_TypedBitSet_Id_VertTag", "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_std_vector_TypedBitSet_Id_VertTag_Allocator_TypedBitSet_Id_VertTag", "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html", [
-      [ "mrmeshpy.std_vector_TypedBitSet_Id_VertTag_Allocator_TypedBitSet_Id_VertTag", "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag__Allocator__TypedBitSet__Id__VertTag.html", null ]
     ] ],
     [ "mrmeshpy.Const_std_vector_TypedBitSet_Id_VoxelTag", "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__VoxelTag.html", [
       [ "mrmeshpy.std_vector_TypedBitSet_Id_VoxelTag", "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VoxelTag.html", null ]
@@ -1073,12 +1034,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_std_vector_VoxelsVolumeMinMax_FloatGrid", "classmrmeshpy_1_1Const__std__vector__VoxelsVolumeMinMax__FloatGrid.html", [
       [ "mrmeshpy.std_vector_VoxelsVolumeMinMax_FloatGrid", "classmrmeshpy_1_1std__vector__VoxelsVolumeMinMax__FloatGrid.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_std_vector_WatershedGraph_BasinInfo_Allocator_WatershedGraph_BasinInfo", "classmrmeshpy_1_1Const__std__vector__WatershedGraph__BasinInfo__Allocator__WatershedGraph__BasinInfo.html", [
-      [ "mrmeshpy.std_vector_WatershedGraph_BasinInfo_Allocator_WatershedGraph_BasinInfo", "classmrmeshpy_1_1std__vector__WatershedGraph__BasinInfo__Allocator__WatershedGraph__BasinInfo.html", null ]
-    ] ],
-    [ "mrmeshpy.Const_std_vector_WatershedGraph_BdInfo_Allocator_WatershedGraph_BdInfo", "classmrmeshpy_1_1Const__std__vector__WatershedGraph__BdInfo__Allocator__WatershedGraph__BdInfo.html", [
-      [ "mrmeshpy.std_vector_WatershedGraph_BdInfo_Allocator_WatershedGraph_BdInfo", "classmrmeshpy_1_1std__vector__WatershedGraph__BdInfo__Allocator__WatershedGraph__BdInfo.html", null ]
     ] ],
     [ "mrmeshpy.Const_std_vector_WatershedGraph_OverflowPoint", "classmrmeshpy_1_1Const__std__vector__WatershedGraph__OverflowPoint.html", [
       [ "mrmeshpy.std_vector_WatershedGraph_OverflowPoint", "classmrmeshpy_1_1std__vector__WatershedGraph__OverflowPoint.html", null ]
@@ -1262,9 +1217,6 @@ var hierarchy =
     [ "mrmeshpy.ConstBaseUnionFind_FaceId", "classmrmeshpy_1_1ConstBaseUnionFind__FaceId.html", [
       [ "mrmeshpy.BaseUnionFind_FaceId", "classmrmeshpy_1_1BaseUnionFind__FaceId.html", null ]
     ] ],
-    [ "mrmeshpy.ConstBaseUnionFind_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstBaseUnionFind__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.BaseUnionFind_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1BaseUnionFind__Id__SurfaceDistanceStartTag.html", null ]
-    ] ],
     [ "mrmeshpy.ConstBaseUnionFind_UndirectedEdgeId", "classmrmeshpy_1_1ConstBaseUnionFind__UndirectedEdgeId.html", [
       [ "mrmeshpy.BaseUnionFind_UndirectedEdgeId", "classmrmeshpy_1_1BaseUnionFind__UndirectedEdgeId.html", [
         [ "mrmeshpy.UnionFind_UndirectedEdgeId", "classmrmeshpy_1_1UnionFind__UndirectedEdgeId.html", null ]
@@ -1362,7 +1314,6 @@ var hierarchy =
         [ "mrmeshpy.RegionBitSet", "classmrmeshpy_1_1RegionBitSet.html", null ],
         [ "mrmeshpy.TextureBitSet", "classmrmeshpy_1_1TextureBitSet.html", null ],
         [ "mrmeshpy.TypedBitSet_Id_ICPElemtTag", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html", null ],
-        [ "mrmeshpy.TypedBitSet_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html", null ],
         [ "mrmeshpy.UndirectedEdgeBitSet", "classmrmeshpy_1_1UndirectedEdgeBitSet.html", null ],
         [ "mrmeshpy.VertBitSet", "classmrmeshpy_1_1VertBitSet.html", null ],
         [ "mrmeshpy.VoxelBitSet", "classmrmeshpy_1_1VoxelBitSet.html", null ]
@@ -1397,9 +1348,6 @@ var hierarchy =
       [ "mrmeshpy.ConstTypedBitSet_Id_ICPElemtTag", "classmrmeshpy_1_1ConstTypedBitSet__Id__ICPElemtTag.html", [
         [ "mrmeshpy.TypedBitSet_Id_ICPElemtTag", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html", null ]
       ] ],
-      [ "mrmeshpy.ConstTypedBitSet_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstTypedBitSet__Id__SurfaceDistanceStartTag.html", [
-        [ "mrmeshpy.TypedBitSet_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1TypedBitSet__Id__SurfaceDistanceStartTag.html", null ]
-      ] ],
       [ "mrmeshpy.ConstUndirectedEdgeBitSet", "classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html", [
         [ "mrmeshpy.UndirectedEdgeBitSet", "classmrmeshpy_1_1UndirectedEdgeBitSet.html", null ]
       ] ],
@@ -1426,9 +1374,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstBMap_Id_ICPElemtTag_Id_ICPElemtTag", "classmrmeshpy_1_1ConstBMap__Id__ICPElemtTag__Id__ICPElemtTag.html", [
       [ "mrmeshpy.BMap_Id_ICPElemtTag_Id_ICPElemtTag", "classmrmeshpy_1_1BMap__Id__ICPElemtTag__Id__ICPElemtTag.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstBMap_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstBMap__Id__SurfaceDistanceStartTag__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.BMap_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1BMap__Id__SurfaceDistanceStartTag__Id__SurfaceDistanceStartTag.html", null ]
     ] ],
     [ "mrmeshpy.ConstBMap_NodeId_NodeId", "classmrmeshpy_1_1ConstBMap__NodeId__NodeId.html", [
       [ "mrmeshpy.BMap_NodeId_NodeId", "classmrmeshpy_1_1BMap__NodeId__NodeId.html", null ]
@@ -1552,9 +1497,6 @@ var hierarchy =
     [ "mrmeshpy.ConstBSplineSurfaceFitSettings", "classmrmeshpy_1_1ConstBSplineSurfaceFitSettings.html", [
       [ "mrmeshpy.BSplineSurfaceFitSettings", "classmrmeshpy_1_1BSplineSurfaceFitSettings.html", null ]
     ] ],
-    [ "mrmeshpy.ConstBuffer_char", "classmrmeshpy_1_1ConstBuffer__char.html", [
-      [ "mrmeshpy.Buffer_char", "classmrmeshpy_1_1Buffer__char.html", null ]
-    ] ],
     [ "mrmeshpy.ConstBuffer_EdgeId_EdgeId", "classmrmeshpy_1_1ConstBuffer__EdgeId__EdgeId.html", [
       [ "mrmeshpy.Buffer_EdgeId_EdgeId", "classmrmeshpy_1_1Buffer__EdgeId__EdgeId.html", null ]
     ] ],
@@ -1576,9 +1518,6 @@ var hierarchy =
     [ "mrmeshpy.ConstBuffer_Id_ICPElemtTag_Id_ICPElemtTag", "classmrmeshpy_1_1ConstBuffer__Id__ICPElemtTag__Id__ICPElemtTag.html", [
       [ "mrmeshpy.Buffer_Id_ICPElemtTag_Id_ICPElemtTag", "classmrmeshpy_1_1Buffer__Id__ICPElemtTag__Id__ICPElemtTag.html", null ]
     ] ],
-    [ "mrmeshpy.ConstBuffer_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstBuffer__Id__SurfaceDistanceStartTag__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.Buffer_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Buffer__Id__SurfaceDistanceStartTag__Id__SurfaceDistanceStartTag.html", null ]
-    ] ],
     [ "mrmeshpy.ConstBuffer_NodeId_NodeId", "classmrmeshpy_1_1ConstBuffer__NodeId__NodeId.html", [
       [ "mrmeshpy.Buffer_NodeId_NodeId", "classmrmeshpy_1_1Buffer__NodeId__NodeId.html", null ]
     ] ],
@@ -1599,12 +1538,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstBuffer_UndirectedEdgeId_UndirectedEdgeId", "classmrmeshpy_1_1ConstBuffer__UndirectedEdgeId__UndirectedEdgeId.html", [
       [ "mrmeshpy.Buffer_UndirectedEdgeId_UndirectedEdgeId", "classmrmeshpy_1_1Buffer__UndirectedEdgeId__UndirectedEdgeId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstBuffer_unsigned_char", "classmrmeshpy_1_1ConstBuffer__unsigned__char.html", [
-      [ "mrmeshpy.Buffer_unsigned_char", "classmrmeshpy_1_1Buffer__unsigned__char.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstBuffer_unsigned_long", "classmrmeshpy_1_1ConstBuffer__unsigned__long.html", [
-      [ "mrmeshpy.Buffer_unsigned_long", "classmrmeshpy_1_1Buffer__unsigned__long.html", null ]
     ] ],
     [ "mrmeshpy.ConstBuffer_VertId", "classmrmeshpy_1_1ConstBuffer__VertId.html", [
       [ "mrmeshpy.Buffer_VertId", "classmrmeshpy_1_1Buffer__VertId.html", null ]
@@ -1948,16 +1881,6 @@ var hierarchy =
     [ "mrmeshpy.ConstEdgeTri", "classmrmeshpy_1_1ConstEdgeTri.html", [
       [ "mrmeshpy.EdgeTri", "classmrmeshpy_1_1EdgeTri.html", null ]
     ] ],
-    [ "mrmeshpy.ConstHeap_double_GraphEdgeId_std_greater_double.ConstElement", "classmrmeshpy_1_1ConstHeap__double__GraphEdgeId__std__greater__double_1_1ConstElement.html", null ],
-    [ "mrmeshpy.ConstHeap_float_GraphVertId_std_greater_float.ConstElement", "classmrmeshpy_1_1ConstHeap__float__GraphVertId__std__greater__float_1_1ConstElement.html", null ],
-    [ "mrmeshpy.Heap_double_GraphEdgeId_std_greater_double.ConstElement", "classmrmeshpy_1_1Heap__double__GraphEdgeId__std__greater__double_1_1ConstElement.html", [
-      [ "mrmeshpy.ConstHeap_double_GraphEdgeId_std_greater_double.Element", "classmrmeshpy_1_1ConstHeap__double__GraphEdgeId__std__greater__double_1_1Element.html", null ],
-      [ "mrmeshpy.Heap_double_GraphEdgeId_std_greater_double.Element", "classmrmeshpy_1_1Heap__double__GraphEdgeId__std__greater__double_1_1Element.html", null ]
-    ] ],
-    [ "mrmeshpy.Heap_float_GraphVertId_std_greater_float.ConstElement", "classmrmeshpy_1_1Heap__float__GraphVertId__std__greater__float_1_1ConstElement.html", [
-      [ "mrmeshpy.ConstHeap_float_GraphVertId_std_greater_float.Element", "classmrmeshpy_1_1ConstHeap__float__GraphVertId__std__greater__float_1_1Element.html", null ],
-      [ "mrmeshpy.Heap_float_GraphVertId_std_greater_float.Element", "classmrmeshpy_1_1Heap__float__GraphVertId__std__greater__float_1_1Element.html", null ]
-    ] ],
     [ "mrmeshpy.ConstEmbeddedStructureParameters", "classmrmeshpy_1_1ConstEmbeddedStructureParameters.html", [
       [ "mrmeshpy.EmbeddedStructureParameters", "classmrmeshpy_1_1EmbeddedStructureParameters.html", null ]
     ] ],
@@ -2184,12 +2107,6 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstGridToMeshSettings", "classmrmeshpy_1_1ConstGridToMeshSettings.html", [
       [ "mrmeshpy.GridToMeshSettings", "classmrmeshpy_1_1GridToMeshSettings.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstHeap_double_GraphEdgeId_std_greater_double", "classmrmeshpy_1_1ConstHeap__double__GraphEdgeId__std__greater__double.html", [
-      [ "mrmeshpy.Heap_double_GraphEdgeId_std_greater_double", "classmrmeshpy_1_1Heap__double__GraphEdgeId__std__greater__double.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstHeap_float_GraphVertId_std_greater_float", "classmrmeshpy_1_1ConstHeap__float__GraphVertId__std__greater__float.html", [
-      [ "mrmeshpy.Heap_float_GraphVertId_std_greater_float", "classmrmeshpy_1_1Heap__float__GraphVertId__std__greater__float.html", null ]
     ] ],
     [ "mrmeshpy.ConstHexPalette", "classmrmeshpy_1_1ConstHexPalette.html", [
       [ "mrmeshpy.HexPalette", "classmrmeshpy_1_1HexPalette.html", null ]
@@ -2448,12 +2365,7 @@ var hierarchy =
       ] ]
     ] ],
     [ "mrmeshpy.ConstId_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstId__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.ConstNoDefInit_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstNoDefInit__Id__SurfaceDistanceStartTag.html", [
-        [ "mrmeshpy.NoDefInit_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1NoDefInit__Id__SurfaceDistanceStartTag.html", null ]
-      ] ],
-      [ "mrmeshpy.Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Id__SurfaceDistanceStartTag.html", [
-        [ "mrmeshpy.NoDefInit_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1NoDefInit__Id__SurfaceDistanceStartTag.html", null ]
-      ] ]
+      [ "mrmeshpy.Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Id__SurfaceDistanceStartTag.html", null ]
     ] ],
     [ "meshlib.mrmeshpy.ConstIFastWindingNumber", null, [
       [ "mrcudapy.ConstFastWindingNumber", "classmrcudapy_1_1ConstFastWindingNumber.html", [
@@ -2607,9 +2519,6 @@ var hierarchy =
     [ "mrmeshpy.NormalsToPoints.ConstISolver", "classmrmeshpy_1_1NormalsToPoints_1_1ConstISolver.html", [
       [ "mrmeshpy.ConstNormalsToPoints.ISolver", "classmrmeshpy_1_1ConstNormalsToPoints_1_1ISolver.html", null ],
       [ "mrmeshpy.NormalsToPoints.ISolver", "classmrmeshpy_1_1NormalsToPoints_1_1ISolver.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstIsVisualizeMaskEnum_AnyVisualizeMaskEnum", "classmrmeshpy_1_1ConstIsVisualizeMaskEnum__AnyVisualizeMaskEnum.html", [
-      [ "mrmeshpy.IsVisualizeMaskEnum_AnyVisualizeMaskEnum", "classmrmeshpy_1_1IsVisualizeMaskEnum__AnyVisualizeMaskEnum.html", null ]
     ] ],
     [ "mrmeshpy.ConstIsVisualizeMaskEnum_DimensionsVisualizePropertyType", "classmrmeshpy_1_1ConstIsVisualizeMaskEnum__DimensionsVisualizePropertyType.html", [
       [ "mrmeshpy.IsVisualizeMaskEnum_DimensionsVisualizePropertyType", "classmrmeshpy_1_1IsVisualizeMaskEnum__DimensionsVisualizePropertyType.html", null ]
@@ -3028,57 +2937,6 @@ var hierarchy =
       [ "mrmeshpy.NextEdgeSameOrigin", "classmrmeshpy_1_1NextEdgeSameOrigin.html", [
         [ "mrmeshpy.RingIterator_NextEdgeSameOrigin", "classmrmeshpy_1_1RingIterator__NextEdgeSameOrigin.html", null ]
       ] ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_char", "classmrmeshpy_1_1ConstNoCtor__char.html", [
-      [ "mrmeshpy.NoCtor_char", "classmrmeshpy_1_1NoCtor__char.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_EdgeId", "classmrmeshpy_1_1ConstNoCtor__EdgeId.html", [
-      [ "mrmeshpy.NoCtor_EdgeId", "classmrmeshpy_1_1NoCtor__EdgeId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_FaceId", "classmrmeshpy_1_1ConstNoCtor__FaceId.html", [
-      [ "mrmeshpy.NoCtor_FaceId", "classmrmeshpy_1_1NoCtor__FaceId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_GraphEdgeId", "classmrmeshpy_1_1ConstNoCtor__GraphEdgeId.html", [
-      [ "mrmeshpy.NoCtor_GraphEdgeId", "classmrmeshpy_1_1NoCtor__GraphEdgeId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_GraphVertId", "classmrmeshpy_1_1ConstNoCtor__GraphVertId.html", [
-      [ "mrmeshpy.NoCtor_GraphVertId", "classmrmeshpy_1_1NoCtor__GraphVertId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_Id_ICPElemtTag", "classmrmeshpy_1_1ConstNoCtor__Id__ICPElemtTag.html", [
-      [ "mrmeshpy.NoCtor_Id_ICPElemtTag", "classmrmeshpy_1_1NoCtor__Id__ICPElemtTag.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstNoCtor__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.NoCtor_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1NoCtor__Id__SurfaceDistanceStartTag.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_NodeId", "classmrmeshpy_1_1ConstNoCtor__NodeId.html", [
-      [ "mrmeshpy.NoCtor_NodeId", "classmrmeshpy_1_1NoCtor__NodeId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_ObjId", "classmrmeshpy_1_1ConstNoCtor__ObjId.html", [
-      [ "mrmeshpy.NoCtor_ObjId", "classmrmeshpy_1_1NoCtor__ObjId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_PixelId", "classmrmeshpy_1_1ConstNoCtor__PixelId.html", [
-      [ "mrmeshpy.NoCtor_PixelId", "classmrmeshpy_1_1NoCtor__PixelId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_RegionId", "classmrmeshpy_1_1ConstNoCtor__RegionId.html", [
-      [ "mrmeshpy.NoCtor_RegionId", "classmrmeshpy_1_1NoCtor__RegionId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_TextureId", "classmrmeshpy_1_1ConstNoCtor__TextureId.html", [
-      [ "mrmeshpy.NoCtor_TextureId", "classmrmeshpy_1_1NoCtor__TextureId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_UndirectedEdgeId", "classmrmeshpy_1_1ConstNoCtor__UndirectedEdgeId.html", [
-      [ "mrmeshpy.NoCtor_UndirectedEdgeId", "classmrmeshpy_1_1NoCtor__UndirectedEdgeId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_unsigned_char", "classmrmeshpy_1_1ConstNoCtor__unsigned__char.html", [
-      [ "mrmeshpy.NoCtor_unsigned_char", "classmrmeshpy_1_1NoCtor__unsigned__char.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_unsigned_long", "classmrmeshpy_1_1ConstNoCtor__unsigned__long.html", [
-      [ "mrmeshpy.NoCtor_unsigned_long", "classmrmeshpy_1_1NoCtor__unsigned__long.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_VertId", "classmrmeshpy_1_1ConstNoCtor__VertId.html", [
-      [ "mrmeshpy.NoCtor_VertId", "classmrmeshpy_1_1NoCtor__VertId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstNoCtor_VoxelId", "classmrmeshpy_1_1ConstNoCtor__VoxelId.html", [
-      [ "mrmeshpy.NoCtor_VoxelId", "classmrmeshpy_1_1NoCtor__VoxelId.html", null ]
     ] ],
     [ "mrmeshpy.ConstNodeId", "classmrmeshpy_1_1ConstNodeId.html", [
       [ "mrmeshpy.ConstNoDefInit_NodeId", "classmrmeshpy_1_1ConstNoDefInit__NodeId.html", [
@@ -4198,12 +4056,6 @@ var hierarchy =
     [ "mrmeshpy.ConstUniqueTemporaryFolder", "classmrmeshpy_1_1ConstUniqueTemporaryFolder.html", [
       [ "mrmeshpy.UniqueTemporaryFolder", "classmrmeshpy_1_1UniqueTemporaryFolder.html", null ]
     ] ],
-    [ "mrmeshpy.ConstUniqueThreadSafeOwner_AABBTree", "classmrmeshpy_1_1ConstUniqueThreadSafeOwner__AABBTree.html", [
-      [ "mrmeshpy.UniqueThreadSafeOwner_AABBTree", "classmrmeshpy_1_1UniqueThreadSafeOwner__AABBTree.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstUniqueThreadSafeOwner_AABBTreePoints", "classmrmeshpy_1_1ConstUniqueThreadSafeOwner__AABBTreePoints.html", [
-      [ "mrmeshpy.UniqueThreadSafeOwner_AABBTreePoints", "classmrmeshpy_1_1UniqueThreadSafeOwner__AABBTreePoints.html", null ]
-    ] ],
     [ "mrmeshpy.MeshBuilder.ConstUniteCloseParams", "classmrmeshpy_1_1MeshBuilder_1_1ConstUniteCloseParams.html", [
       [ "mrmeshpy.MeshBuilder.UniteCloseParams", "classmrmeshpy_1_1MeshBuilder_1_1UniteCloseParams.html", null ]
     ] ],
@@ -4309,9 +4161,6 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_BoxedLeaf_ObjTreeTraits", "classmrmeshpy_1_1ConstVector__BoxedLeaf__ObjTreeTraits.html", [
       [ "mrmeshpy.Vector_BoxedLeaf_ObjTreeTraits", "classmrmeshpy_1_1Vector__BoxedLeaf__ObjTreeTraits.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_char_VertId", "classmrmeshpy_1_1ConstVector__char__VertId.html", [
-      [ "mrmeshpy.Vector_char_VertId", "classmrmeshpy_1_1Vector__char__VertId.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_double", "classmrmeshpy_1_1ConstVector__double.html", [
       [ "mrmeshpy.Vector_double", "classmrmeshpy_1_1Vector__double.html", null ]
     ] ],
@@ -4333,9 +4182,6 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_FittedSmoothSurface_RegionId", "classmrmeshpy_1_1ConstVector__FittedSmoothSurface__RegionId.html", [
       [ "mrmeshpy.Vector_FittedSmoothSurface_RegionId", "classmrmeshpy_1_1Vector__FittedSmoothSurface__RegionId.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_float_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstVector__float__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.Vector_float_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Vector__float__Id__SurfaceDistanceStartTag.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_Graph_EndVertices_GraphEdgeId", "classmrmeshpy_1_1ConstVector__Graph__EndVertices__GraphEdgeId.html", [
       [ "mrmeshpy.Vector_Graph_EndVertices_GraphEdgeId", "classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html", null ]
     ] ],
@@ -4351,29 +4197,14 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_Id_ICPElemtTag_Id_ICPElemtTag", "classmrmeshpy_1_1ConstVector__Id__ICPElemtTag__Id__ICPElemtTag.html", [
       [ "mrmeshpy.Vector_Id_ICPElemtTag_Id_ICPElemtTag", "classmrmeshpy_1_1Vector__Id__ICPElemtTag__Id__ICPElemtTag.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstVector__Id__SurfaceDistanceStartTag__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.Vector_Id_SurfaceDistanceStartTag_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Vector__Id__SurfaceDistanceStartTag__Id__SurfaceDistanceStartTag.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_Id_SurfaceDistanceStartTag_VertId", "classmrmeshpy_1_1ConstVector__Id__SurfaceDistanceStartTag__VertId.html", [
-      [ "mrmeshpy.Vector_Id_SurfaceDistanceStartTag_VertId", "classmrmeshpy_1_1Vector__Id__SurfaceDistanceStartTag__VertId.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_int", "classmrmeshpy_1_1ConstVector__int.html", [
       [ "mrmeshpy.Vector_int", "classmrmeshpy_1_1Vector__int.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_int_FaceId", "classmrmeshpy_1_1ConstVector__int__FaceId.html", [
       [ "mrmeshpy.Vector_int_FaceId", "classmrmeshpy_1_1Vector__int__FaceId.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_int_GraphEdgeId", "classmrmeshpy_1_1ConstVector__int__GraphEdgeId.html", [
-      [ "mrmeshpy.Vector_int_GraphEdgeId", "classmrmeshpy_1_1Vector__int__GraphEdgeId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_int_GraphVertId", "classmrmeshpy_1_1ConstVector__int__GraphVertId.html", [
-      [ "mrmeshpy.Vector_int_GraphVertId", "classmrmeshpy_1_1Vector__int__GraphVertId.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_int_RegionId", "classmrmeshpy_1_1ConstVector__int__RegionId.html", [
       [ "mrmeshpy.Vector_int_RegionId", "classmrmeshpy_1_1Vector__int__RegionId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_int_UndirectedEdgeId", "classmrmeshpy_1_1ConstVector__int__UndirectedEdgeId.html", [
-      [ "mrmeshpy.Vector_int_UndirectedEdgeId", "classmrmeshpy_1_1Vector__int__UndirectedEdgeId.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_int_VertId", "classmrmeshpy_1_1ConstVector__int__VertId.html", [
       [ "mrmeshpy.Vector_int_VertId", "classmrmeshpy_1_1Vector__int__VertId.html", null ]
@@ -4435,17 +4266,8 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_std_array_Vector3f_3_FaceId", "classmrmeshpy_1_1ConstVector__std__array__Vector3f__3__FaceId.html", [
       [ "mrmeshpy.Vector_std_array_Vector3f_3_FaceId", "classmrmeshpy_1_1Vector__std__array__Vector3f__3__FaceId.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_std_array_VertId_2", "classmrmeshpy_1_1ConstVector__std__array__VertId__2.html", [
-      [ "mrmeshpy.Vector_std_array_VertId_2", "classmrmeshpy_1_1Vector__std__array__VertId__2.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_std_filesystem_path_TextureId", "classmrmeshpy_1_1ConstVector__std__filesystem__path__TextureId.html", [
       [ "mrmeshpy.Vector_std_filesystem_path_TextureId", "classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_std_pair_EdgeId_EdgeId", "classmrmeshpy_1_1ConstVector__std__pair__EdgeId__EdgeId.html", [
-      [ "mrmeshpy.Vector_std_pair_EdgeId_EdgeId", "classmrmeshpy_1_1Vector__std__pair__EdgeId__EdgeId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_std_vector_EdgePoint_VertId", "classmrmeshpy_1_1ConstVector__std__vector__EdgePoint__VertId.html", [
-      [ "mrmeshpy.Vector_std_vector_EdgePoint_VertId", "classmrmeshpy_1_1Vector__std__vector__EdgePoint__VertId.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_std_vector_GraphEdgeId_GraphVertId", "classmrmeshpy_1_1ConstVector__std__vector__GraphEdgeId__GraphVertId.html", [
       [ "mrmeshpy.Vector_std_vector_GraphEdgeId_GraphVertId", "classmrmeshpy_1_1Vector__std__vector__GraphEdgeId__GraphVertId.html", null ]
@@ -4462,9 +4284,6 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_ToolPathSample", "classmrmeshpy_1_1ConstVector__ToolPathSample.html", [
       [ "mrmeshpy.Vector_ToolPathSample", "classmrmeshpy_1_1Vector__ToolPathSample.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_unsigned_long", "classmrmeshpy_1_1ConstVector__unsigned__long.html", [
-      [ "mrmeshpy.Vector_unsigned_long", "classmrmeshpy_1_1Vector__unsigned__long.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_unsigned_short_VoxelId", "classmrmeshpy_1_1ConstVector__unsigned__short__VoxelId.html", [
       [ "mrmeshpy.Vector_unsigned_short_VoxelId", "classmrmeshpy_1_1Vector__unsigned__short__VoxelId.html", null ]
     ] ],
@@ -4474,14 +4293,8 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_Vector2d", "classmrmeshpy_1_1ConstVector__Vector2d.html", [
       [ "mrmeshpy.Vector_Vector2d", "classmrmeshpy_1_1Vector__Vector2d.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_Vector2d_VertId", "classmrmeshpy_1_1ConstVector__Vector2d__VertId.html", [
-      [ "mrmeshpy.Vector_Vector2d_VertId", "classmrmeshpy_1_1Vector__Vector2d__VertId.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_Vector3d", "classmrmeshpy_1_1ConstVector__Vector3d.html", [
       [ "mrmeshpy.Vector_Vector3d", "classmrmeshpy_1_1Vector__Vector3d.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_Vector3f_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstVector__Vector3f__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.Vector_Vector3f_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Vector__Vector3f__Id__SurfaceDistanceStartTag.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_Vector3i_VertId", "classmrmeshpy_1_1ConstVector__Vector3i__VertId.html", [
       [ "mrmeshpy.Vector_Vector3i_VertId", "classmrmeshpy_1_1Vector__Vector3i__VertId.html", null ]
@@ -4498,29 +4311,17 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_Vector_Vector_ICPGroupPairs_Id_ICPElemtTag_Id_ICPElemtTag_int", "classmrmeshpy_1_1ConstVector__Vector__Vector__ICPGroupPairs__Id__ICPElemtTag__Id__ICPElemtTag__int.html", [
       [ "mrmeshpy.Vector_Vector_Vector_ICPGroupPairs_Id_ICPElemtTag_Id_ICPElemtTag_int", "classmrmeshpy_1_1Vector__Vector__Vector__ICPGroupPairs__Id__ICPElemtTag__Id__ICPElemtTag__int.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_VertBitSet_ObjId", "classmrmeshpy_1_1ConstVector__VertBitSet__ObjId.html", [
-      [ "mrmeshpy.Vector_VertBitSet_ObjId", "classmrmeshpy_1_1Vector__VertBitSet__ObjId.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_VertId", "classmrmeshpy_1_1ConstVector__VertId.html", [
       [ "mrmeshpy.Vector_VertId", "classmrmeshpy_1_1Vector__VertId.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_VertId_EdgeId", "classmrmeshpy_1_1ConstVector__VertId__EdgeId.html", [
       [ "mrmeshpy.Vector_VertId_EdgeId", "classmrmeshpy_1_1Vector__VertId__EdgeId.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVector_VertId_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1ConstVector__VertId__Id__SurfaceDistanceStartTag.html", [
-      [ "mrmeshpy.Vector_VertId_Id_SurfaceDistanceStartTag", "classmrmeshpy_1_1Vector__VertId__Id__SurfaceDistanceStartTag.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVector_VoxelId_FaceId", "classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html", [
       [ "mrmeshpy.Vector_VoxelId_FaceId", "classmrmeshpy_1_1Vector__VoxelId__FaceId.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_VoxelId_VoxelId", "classmrmeshpy_1_1ConstVector__VoxelId__VoxelId.html", [
       [ "mrmeshpy.Vector_VoxelId_VoxelId", "classmrmeshpy_1_1Vector__VoxelId__VoxelId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_WatershedGraph_BasinInfo_GraphVertId", "classmrmeshpy_1_1ConstVector__WatershedGraph__BasinInfo__GraphVertId.html", [
-      [ "mrmeshpy.Vector_WatershedGraph_BasinInfo_GraphVertId", "classmrmeshpy_1_1Vector__WatershedGraph__BasinInfo__GraphVertId.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVector_WatershedGraph_BdInfo_GraphEdgeId", "classmrmeshpy_1_1ConstVector__WatershedGraph__BdInfo__GraphEdgeId.html", [
-      [ "mrmeshpy.Vector_WatershedGraph_BdInfo_GraphEdgeId", "classmrmeshpy_1_1Vector__WatershedGraph__BdInfo__GraphEdgeId.html", null ]
     ] ],
     [ "mrmeshpy.ConstVert2RegionMap", "classmrmeshpy_1_1ConstVert2RegionMap.html", [
       [ "mrmeshpy.Vert2RegionMap", "classmrmeshpy_1_1Vert2RegionMap.html", null ]
@@ -4611,17 +4412,8 @@ var hierarchy =
     [ "mrmeshpy.ConstViewportProperty_Color", "classmrmeshpy_1_1ConstViewportProperty__Color.html", [
       [ "mrmeshpy.ViewportProperty_Color", "classmrmeshpy_1_1ViewportProperty__Color.html", null ]
     ] ],
-    [ "mrmeshpy.ConstViewportProperty_Matrix3f", "classmrmeshpy_1_1ConstViewportProperty__Matrix3f.html", [
-      [ "mrmeshpy.ViewportProperty_Matrix3f", "classmrmeshpy_1_1ViewportProperty__Matrix3f.html", null ]
-    ] ],
     [ "mrmeshpy.ConstViewportProperty_unsigned_char", "classmrmeshpy_1_1ConstViewportProperty__unsigned__char.html", [
       [ "mrmeshpy.ViewportProperty_unsigned_char", "classmrmeshpy_1_1ViewportProperty__unsigned__char.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstViewportProperty_Vector4_unsigned_char", "classmrmeshpy_1_1ConstViewportProperty__Vector4__unsigned__char.html", [
-      [ "mrmeshpy.ViewportProperty_Vector4_unsigned_char", "classmrmeshpy_1_1ViewportProperty__Vector4__unsigned__char.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstViewportProperty_XfBasedCache_Box3f", "classmrmeshpy_1_1ConstViewportProperty__XfBasedCache__Box3f.html", [
-      [ "mrmeshpy.ViewportProperty_XfBasedCache_Box3f", "classmrmeshpy_1_1ViewportProperty__XfBasedCache__Box3f.html", null ]
     ] ],
     [ "mrmeshpy.ConstVolumeIndexer", "classmrmeshpy_1_1ConstVolumeIndexer.html", [
       [ "mrmeshpy.VolumeIndexer", "classmrmeshpy_1_1VolumeIndexer.html", null ]
@@ -4671,46 +4463,14 @@ var hierarchy =
         [ "mrmeshpy.VdbVolume", "classmrmeshpy_1_1VdbVolume.html", null ]
       ] ]
     ] ],
-    [ "mrmeshpy.ConstVoxelsVolumeAccessor_FunctionVolume", "classmrmeshpy_1_1ConstVoxelsVolumeAccessor__FunctionVolume.html", [
-      [ "mrmeshpy.VoxelsVolumeAccessor_FunctionVolume", "classmrmeshpy_1_1VoxelsVolumeAccessor__FunctionVolume.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVoxelsVolumeAccessor_SimpleVolume", "classmrmeshpy_1_1ConstVoxelsVolumeAccessor__SimpleVolume.html", [
-      [ "mrmeshpy.ConstVoxelsVolumeAccessor_SimpleVolumeMinMax", "classmrmeshpy_1_1ConstVoxelsVolumeAccessor__SimpleVolumeMinMax.html", [
-        [ "mrmeshpy.VoxelsVolumeAccessor_SimpleVolumeMinMax", "classmrmeshpy_1_1VoxelsVolumeAccessor__SimpleVolumeMinMax.html", null ]
-      ] ],
-      [ "mrmeshpy.VoxelsVolumeAccessor_SimpleVolume", "classmrmeshpy_1_1VoxelsVolumeAccessor__SimpleVolume.html", [
-        [ "mrmeshpy.VoxelsVolumeAccessor_SimpleVolumeMinMax", "classmrmeshpy_1_1VoxelsVolumeAccessor__SimpleVolumeMinMax.html", null ]
-      ] ]
-    ] ],
     [ "mrmeshpy.ConstVoxelsVolumeAccessor_VdbVolume", "classmrmeshpy_1_1ConstVoxelsVolumeAccessor__VdbVolume.html", [
       [ "mrmeshpy.VoxelsVolumeAccessor_VdbVolume", "classmrmeshpy_1_1VoxelsVolumeAccessor__VdbVolume.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVoxelsVolumeInterpolatedAccessor_VoxelsVolumeAccessor_FunctionVolume", "classmrmeshpy_1_1ConstVoxelsVolumeInterpolatedAccessor__VoxelsVolumeAccessor__FunctionVolume.html", [
-      [ "mrmeshpy.VoxelsVolumeInterpolatedAccessor_VoxelsVolumeAccessor_FunctionVolume", "classmrmeshpy_1_1VoxelsVolumeInterpolatedAccessor__VoxelsVolumeAccessor__FunctionVolume.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVoxelsVolumeInterpolatedAccessor_VoxelsVolumeAccessor_SimpleVolumeMinMax", "classmrmeshpy_1_1ConstVoxelsVolumeInterpolatedAccessor__VoxelsVolumeAccessor__SimpleVolumeMinMax.html", [
-      [ "mrmeshpy.VoxelsVolumeInterpolatedAccessor_VoxelsVolumeAccessor_SimpleVolumeMinMax", "classmrmeshpy_1_1VoxelsVolumeInterpolatedAccessor__VoxelsVolumeAccessor__SimpleVolumeMinMax.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVoxelsVolumeInterpolatedAccessor_VoxelsVolumeAccessor_VdbVolume", "classmrmeshpy_1_1ConstVoxelsVolumeInterpolatedAccessor__VoxelsVolumeAccessor__VdbVolume.html", [
-      [ "mrmeshpy.VoxelsVolumeInterpolatedAccessor_VoxelsVolumeAccessor_VdbVolume", "classmrmeshpy_1_1VoxelsVolumeInterpolatedAccessor__VoxelsVolumeAccessor__VdbVolume.html", null ]
     ] ],
     [ "mrmeshpy.ConstVoxelTraits_FloatGrid", "classmrmeshpy_1_1ConstVoxelTraits__FloatGrid.html", [
       [ "mrmeshpy.VoxelTraits_FloatGrid", "classmrmeshpy_1_1VoxelTraits__FloatGrid.html", null ]
     ] ],
-    [ "mrmeshpy.ConstVoxelTraits_std_function_float_const_Vector3i", "classmrmeshpy_1_1ConstVoxelTraits__std__function__float__const__Vector3i.html", [
-      [ "mrmeshpy.VoxelTraits_std_function_float_const_Vector3i", "classmrmeshpy_1_1VoxelTraits__std__function__float__const__Vector3i.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVoxelTraits_std_function_unsigned_char_const_Vector3i", "classmrmeshpy_1_1ConstVoxelTraits__std__function__unsigned__char__const__Vector3i.html", [
-      [ "mrmeshpy.VoxelTraits_std_function_unsigned_char_const_Vector3i", "classmrmeshpy_1_1VoxelTraits__std__function__unsigned__char__const__Vector3i.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVoxelTraits_Vector_unsigned_short_VoxelId", "classmrmeshpy_1_1ConstVoxelTraits__Vector__unsigned__short__VoxelId.html", [
-      [ "mrmeshpy.VoxelTraits_Vector_unsigned_short_VoxelId", "classmrmeshpy_1_1VoxelTraits__Vector__unsigned__short__VoxelId.html", null ]
-    ] ],
     [ "mrmeshpy.ConstVoxelTraits_VoxelBitSet", "classmrmeshpy_1_1ConstVoxelTraits__VoxelBitSet.html", [
       [ "mrmeshpy.VoxelTraits_VoxelBitSet", "classmrmeshpy_1_1VoxelTraits__VoxelBitSet.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstVoxelTraits_VoxelScalars", "classmrmeshpy_1_1ConstVoxelTraits__VoxelScalars.html", [
-      [ "mrmeshpy.VoxelTraits_VoxelScalars", "classmrmeshpy_1_1VoxelTraits__VoxelScalars.html", null ]
     ] ],
     [ "mrmeshpy.ConstWatershedGraph", "classmrmeshpy_1_1ConstWatershedGraph.html", [
       [ "mrmeshpy.WatershedGraph", "classmrmeshpy_1_1WatershedGraph.html", null ]
@@ -4727,14 +4487,8 @@ var hierarchy =
     [ "mrmeshpy.ConstWholeEdgeMap", "classmrmeshpy_1_1ConstWholeEdgeMap.html", [
       [ "mrmeshpy.WholeEdgeMap", "classmrmeshpy_1_1WholeEdgeMap.html", null ]
     ] ],
-    [ "mrmeshpy.ConstXfBasedCache_Box3f", "classmrmeshpy_1_1ConstXfBasedCache__Box3f.html", [
-      [ "mrmeshpy.XfBasedCache_Box3f", "classmrmeshpy_1_1XfBasedCache__Box3f.html", null ]
-    ] ],
     [ "mrmeshpy.ConstZCompensateParams", "classmrmeshpy_1_1ConstZCompensateParams.html", [
       [ "mrmeshpy.ZCompensateParams", "classmrmeshpy_1_1ZCompensateParams.html", null ]
-    ] ],
-    [ "mrmeshpy.ConstZeroOnMove_unsigned_long", "classmrmeshpy_1_1ConstZeroOnMove__unsigned__long.html", [
-      [ "mrmeshpy.ZeroOnMove_unsigned_long", "classmrmeshpy_1_1ZeroOnMove__unsigned__long.html", null ]
     ] ],
     [ "mrmeshpy.ConstZlibCompressStats", "classmrmeshpy_1_1ConstZlibCompressStats.html", [
       [ "mrmeshpy.ZlibCompressStats", "classmrmeshpy_1_1ZlibCompressStats.html", null ]
@@ -4997,8 +4751,6 @@ var hierarchy =
     [ "mrmeshpy.SceneLoad", "classmrmeshpy_1_1SceneLoad.html", null ],
     [ "mrmeshpy.SceneSave", "classmrmeshpy_1_1SceneSave.html", null ],
     [ "mrmeshpy.SelfIntersections", "classmrmeshpy_1_1SelfIntersections.html", null ],
-    [ "mrmeshpy.std_greater_double", "classmrmeshpy_1_1std__greater__double.html", null ],
-    [ "mrmeshpy.std_greater_float", "classmrmeshpy_1_1std__greater__float.html", null ],
     [ "mrmeshpy.std_monostate", "classmrmeshpy_1_1std__monostate.html", null ],
     [ "mrmeshpy.std_string_output", "classmrmeshpy_1_1std__string__output.html", null ],
     [ "mrmeshpy.FillingSurface.TPMS", "classmrmeshpy_1_1FillingSurface_1_1TPMS.html", null ],

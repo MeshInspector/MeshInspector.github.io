@@ -30,7 +30,6 @@ var dir_c15aa31819ba78d9ac39be71b155d439 =
     [ "MRToolPath.rs", "MRToolPath_8rs.html", "MRToolPath_8rs" ],
     [ "MRVDBConversions.rs", "MRVDBConversions_8rs.html", "MRVDBConversions_8rs" ],
     [ "MRVDBFloatGrid.rs", "MRVDBFloatGrid_8rs.html", "MRVDBFloatGrid_8rs" ],
-    [ "MRVolumeInterpolation.rs", "MRVolumeInterpolation_8rs.html", "MRVolumeInterpolation_8rs" ],
     [ "MRVolumeSegment.rs", "MRVolumeSegment_8rs.html", "MRVolumeSegment_8rs" ],
     [ "MRVoxelFilter.rs", "MRVoxelFilter_8rs.html", "MRVoxelFilter_8rs" ],
     [ "MRVoxelGraphCut.rs", "MRVoxelGraphCut_8rs.html", "MRVoxelGraphCut_8rs" ],
