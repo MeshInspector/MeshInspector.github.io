@@ -228,7 +228,6 @@ Functions</h2></td></tr>
 <tr class="memitem:a6fe5f735598e2ce6e2a169131dea2eb7" id="r_a6fe5f735598e2ce6e2a169131dea2eb7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRHoleFillPlan_8h.html#a5a00aab77738cff176a767642f45dc93">MR_HoleFillPlan</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fe5f735598e2ce6e2a169131dea2eb7">MR_getPlanarHoleFillPlan</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> e, const bool *allowSweptLine)</td></tr>
 <tr class="memitem:a54a32a59198bfc9d67c03be518a035a3" id="r_a54a32a59198bfc9d67c03be518a035a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a71420d58f7bb7fb91fd83ff02a1848b1">MR_std_vector_MR_HoleFillPlan</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54a32a59198bfc9d67c03be518a035a3">MR_getPlanarHoleFillPlans</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *holeRepresentativeEdges)</td></tr>
 <tr class="memitem:a8a4acb7a8ccb5362c26e291ff61fcf73" id="r_a8a4acb7a8ccb5362c26e291ff61fcf73"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a4acb7a8ccb5362c26e291ff61fcf73">MR_executeHoleFillPlan</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> a0, <a class="el" href="MRHoleFillPlan_8h.html#a5a00aab77738cff176a767642f45dc93">MR_HoleFillPlan</a> *plan, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *outNewFaces)</td></tr>
-<tr class="memitem:a943abfbeef9ef3509391cef5d3bd2e3a" id="r_a943abfbeef9ef3509391cef5d3bd2e3a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a943abfbeef9ef3509391cef5d3bd2e3a">MR_executeHoleFillPlanWithIds</a> (<a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> a0, <a class="el" href="MRHoleFillPlan_8h.html#a5a00aab77738cff176a767642f45dc93">MR_HoleFillPlan</a> *plan, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> firstNewEdge, <a class="el" href="structMR__FaceId.html">MR_FaceId</a> firstNewFace)</td></tr>
 <tr class="memitem:a6212ddd3a0e794cbb7b10f4f4ab72887" id="r_a6212ddd3a0e794cbb7b10f4f4ab72887"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6212ddd3a0e794cbb7b10f4f4ab72887">MR_isFillingMultipleEdgeFree</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRHoleFillPlan_8h.html#a5a00aab77738cff176a767642f45dc93">MR_HoleFillPlan</a> *plan)</td></tr>
 <tr class="memitem:ab69be78c0192bae1938bf7487cc03342" id="r_ab69be78c0192bae1938bf7487cc03342"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__VertId.html">MR_VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab69be78c0192bae1938bf7487cc03342">MR_fillHoleTrivially</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> a, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *outNewFaces)</td></tr>
 <tr class="memdesc:ab69be78c0192bae1938bf7487cc03342"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triangulates face of hole in mesh trivially<br  />
@@ -512,43 +511,6 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole function) Generated from function <span class="tt">MR::executeHoleFillPlan</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">plan</span> can not be null. It is a single object. Parameter <span class="tt">outNewFaces</span> defaults to a null pointer in C++. </p>
-
-</div>
-</div>
-<a id="a943abfbeef9ef3509391cef5d3bd2e3a" name="a943abfbeef9ef3509391cef5d3bd2e3a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a943abfbeef9ef3509391cef5d3bd2e3a">&#9670;&#160;</a></span>MR_executeHoleFillPlanWithIds()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_executeHoleFillPlanWithIds </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *</td>          <td class="paramname"><span class="paramname"><em>topology</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="structMR__EdgeId.html">MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>a0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="MRHoleFillPlan_8h.html#a5a00aab77738cff176a767642f45dc93">MR_HoleFillPlan</a> *</td>          <td class="paramname"><span class="paramname"><em>plan</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="structMR__EdgeId.html">MR_EdgeId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewEdge</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="structMR__FaceId.html">MR_FaceId</a></td>          <td class="paramname"><span class="paramname"><em>firstNewFace</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>triangulates the face to the left of (a0) given the plan as executeHoleFillPlan() does, but with the new edges from firstNewEdge on (plan.items.size() of them) and the new faces from firstNewFace on (plan.numTris - 1 of them), made in advance in this order (e.g. by MeshTopology::makeEdges and MeshTopology::faceResize), so the plans of different faces can be executed in parallel while the topology does not update its valid faces; (a0) must have a face to its left, not a hole, and the plan must have items: a plan without them (a triangle, or a trivial fill with a new vertex) is for executeHoleFillPlan() Generated from function <span class="tt">MR::executeHoleFillPlanWithIds</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">plan</span> can not be null. It is a single object. </p>
 
 </div>
 </div>

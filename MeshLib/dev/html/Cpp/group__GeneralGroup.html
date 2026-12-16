@@ -5295,6 +5295,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:ga07a54d9fc1277411a84629ef8af1718e"><td class="mdescLeft">&#160;</td><td class="mdescRight">encodes this edge in a negative code  <br /></td></tr>
 <tr class="memitem:gaca7e1cf40d26625e3f68714cb7cd4150" id="r_gaca7e1cf40d26625e3f68714cb7cd4150"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="structMR_1_1FillHoleItemEdge.html">FillHoleItemEdge</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaca7e1cf40d26625e3f68714cb7cd4150">MR::FillHoleItemEdge::decode</a> (int code)</td></tr>
 <tr class="memdesc:gaca7e1cf40d26625e3f68714cb7cd4150"><td class="mdescLeft">&#160;</td><td class="mdescRight">decodes a negative code back in the edge it denotes  <br /></td></tr>
+<tr class="memitem:ga8aea29d9ca6a6c3dbb49c18d3f40af00" id="r_ga8aea29d9ca6a6c3dbb49c18d3f40af00"><td class="memItemLeft" align="right" valign="top">EdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8aea29d9ca6a6c3dbb49c18d3f40af00">MR::holeEdgeWithSameOrg</a> (const <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan, int code)</td></tr>
+<tr class="memdesc:ga8aea29d9ca6a6c3dbb49c18d3f40af00"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns an edge of the hole with the same origin as the edge given by (code) in the plan  <br /></td></tr>
 <tr class="memitem:gadbe70eca8faa13ce9fa22e4f15cb2d5a" id="r_gadbe70eca8faa13ce9fa22e4f15cb2d5a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadbe70eca8faa13ce9fa22e4f15cb2d5a">MR::IPointPairs::IPointPairs</a> ()=default</td></tr>
 <tr class="memdesc:gadbe70eca8faa13ce9fa22e4f15cb2d5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">required to declare explicitly to avoid warnings  <br /></td></tr>
 <tr class="memitem:ga3fcd8de5d97b49b84e9c984b494f10dc" id="r_ga3fcd8de5d97b49b84e9c984b494f10dc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3fcd8de5d97b49b84e9c984b494f10dc">MR::IPointPairs::IPointPairs</a> (const <a class="el" href="structMR_1_1IPointPairs.html">IPointPairs</a> &amp;)=default</td></tr>
@@ -111817,6 +111819,40 @@ template&lt;typename... Args&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRMeshMath_8h.html">MRMesh/MRMeshMath.h</a>&gt;</code></p>
 <p>computes directed area of the hole specified by one of its edges with no valid left face (left is hole); if the hole is planar then returned vector is orthogonal to the plane pointing outside and its magnitude is equal to hole area </p>
+
+</div>
+</div>
+<a id="ga8aea29d9ca6a6c3dbb49c18d3f40af00" name="ga8aea29d9ca6a6c3dbb49c18d3f40af00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8aea29d9ca6a6c3dbb49c18d3f40af00">&#9670;&#160;</a></span>holeEdgeWithSameOrg()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">EdgeId MR::holeEdgeWithSameOrg </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>plan</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>code</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRHoleFillPlan_8h.html">MRMesh/MRHoleFillPlan.h</a>&gt;</code></p>
+
+<p>returns an edge of the hole with the same origin as the edge given by (code) in the plan </p>
+<p>the edge of an item runs from the origin of its first code to the origin of its second code</p>
 
 </div>
 </div>

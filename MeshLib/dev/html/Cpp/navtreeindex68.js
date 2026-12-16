@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1FindOverhangsSettings.html":[9,0,0,19,395],
+"structMR_1_1FindOverlappingSettings.html":[9,0,0,19,464],
 "structMR_1_1FindProjectionOnPointsSettings.html":[9,0,0,1,33],
 "structMR_1_1FindProjectionOnPointsSettings.html#a33ab001af75b70c47485278f07082bd5":[9,0,0,1,33,1],
 "structMR_1_1FindProjectionOnPointsSettings.html#a3f9c60f79369db701c3869e757686217":[9,0,0,1,33,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#a82c49f908474da383b54cab422513525":[9,0,1,0,1,18,8,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#a82c49f908474da383b54cab422513525":[9,0,2,0,1,7,8,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,1,0,1,18,8,3],
-"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,2,0,1,7,8,3],
-"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,1,0,1,18,8,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,2,0,1,7,8,0]
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,2,0,1,7,8,3]
 };

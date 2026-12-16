@@ -1,5 +1,6 @@
 var NAVTREEINDEX56 =
 {
+"MRMapOrHashMap_8h.html#af92fa6d62f06d7ecc4a077718a08743d":[9,2,2,0,0,0,0,1,167,54],
 "MRMapOrHashMap_8h.html#afc398d40444cfaf1facaa2b38af2c3a7":[9,2,2,0,0,0,0,1,167,43],
 "MRMapOrHashMap_8h_source.html":[9,2,2,0,0,0,0,1,167],
 "MRMarchingCubes_8h.html":[9,2,2,0,0,0,0,4,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX56 =
 "MRMatrix2_8h.html#ab4127c3052c8fe86cdaeba703da9edf7":[9,2,2,0,0,0,0,1,170,153],
 "MRMatrix2_8h.html#ab5fb05528254a36b74f29854ecec7d02":[9,2,2,0,0,0,0,1,170,97],
 "MRMatrix2_8h.html#ab646a798a6fb99fd4cce13cf79a19a20":[9,2,2,0,0,0,0,1,170,14],
-"MRMatrix2_8h.html#ab6d61a5b1c62ded03cf967e2c0af5e95":[9,2,2,0,0,0,0,1,170,88],
-"MRMatrix2_8h.html#ab9753a1a9e10d45d302f9fadb0837f27":[9,2,2,0,0,0,0,1,170,10]
+"MRMatrix2_8h.html#ab6d61a5b1c62ded03cf967e2c0af5e95":[9,2,2,0,0,0,0,1,170,88]
 };

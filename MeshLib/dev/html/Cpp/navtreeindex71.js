@@ -1,5 +1,7 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1MeshBuilder_1_1MeshPiece.html":[9,0,0,19,365],
+"structMR_1_1MeshBuilder_1_1Triangle.html":[9,0,0,19,367],
 "structMR_1_1MeshBuilder_1_1UniteCloseParams.html":[9,0,0,19,366],
 "structMR_1_1MeshBuilder_1_1VertDuplication.html":[9,0,0,19,589],
 "structMR_1_1MeshBuilder_1_1VertInfo.html":[9,0,0,19,590],
@@ -247,7 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1Pdf_1_1TextCellParams.html":[9,0,0,19,108],
 "structMR_1_1Pdf_1_1TextParams.html":[9,0,0,19,102],
 "structMR_1_1PickPointManager_1_1ObjectState.html":[9,0,0,19,684],
-"structMR_1_1PickPointManager_1_1Params.html":[9,0,0,19,682],
-"structMR_1_1PickPointManager_1_1WidgetHistoryAction.html":[9,0,0,19,683],
-"structMR_1_1PlanarTriangulation_1_1BaseOutlineParameters.html":[9,0,0,19,113]
+"structMR_1_1PickPointManager_1_1Params.html":[9,0,0,19,682]
 };

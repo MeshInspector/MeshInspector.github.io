@@ -1,5 +1,7 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1ToolPathParams.html":[9,0,0,19,947],
+"structMR_1_1ToolPathResult.html":[9,0,0,19,952],
 "structMR_1_1ToolPathSample.html":[9,0,0,19,953],
 "structMR_1_1Torus3.html":[9,0,0,0,30],
 "structMR_1_1Torus3.html":[9,0,0,19,563],
@@ -247,7 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1VarEdgeTri.html#a9823b1d64efd1d93070b51f01ffa10c6":[9,0,0,1,22,1],
 "structMR_1_1VarEdgeTri.html#a9ff04d23bee5568116250292fe986af6":[9,0,0,1,22,11],
 "structMR_1_1VarEdgeTri.html#ab11feb222ecdf219d714ed2b9b058ec6":[9,0,0,1,22,2],
-"structMR_1_1VarEdgeTri.html#adf3bb4f9a10426c166bd866f89ddf797":[9,0,0,1,22,8],
-"structMR_1_1VarEdgeTri_1_1FlaggedTri.html":[9,0,0,1,22,0],
-"structMR_1_1VarEdgeTri_1_1FlaggedTri.html#a29688551fde640070c748b997eddb5ab":[9,0,0,1,22,0,2]
+"structMR_1_1VarEdgeTri.html#adf3bb4f9a10426c166bd866f89ddf797":[9,0,0,1,22,8]
 };

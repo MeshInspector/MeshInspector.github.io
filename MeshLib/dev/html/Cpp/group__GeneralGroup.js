@@ -14075,6 +14075,7 @@ var group__GeneralGroup =
     [ "MR::HistoryAction::HistoryAction", "group__GeneralGroup.html#ga40c5ce397ad19ecd8209131c33c364db", null ],
     [ "MR::HistoryAction::HistoryAction", "group__GeneralGroup.html#ga5619f8acd52326bd184417238d324c5c", null ],
     [ "MR::holeDirArea", "group__GeneralGroup.html#ga5b106fa80e17af7fd48d7bc054cd0dfd", null ],
+    [ "MR::holeEdgeWithSameOrg", "group__GeneralGroup.html#ga8aea29d9ca6a6c3dbb49c18d3f40af00", null ],
     [ "MR::holePerimeter", "group__GeneralGroup.html#ga239332466fb877302ca7dbd4d3e15cf8", null ],
     [ "MR::ITransformControls::hover", "group__GeneralGroup.html#ga18436dfbd4ff243fc8bd07d0a3f36b73", null ],
     [ "MR::ITransformControls::hover_", "group__GeneralGroup.html#ga866a780325d0337774ee4fc21b430da4", null ],

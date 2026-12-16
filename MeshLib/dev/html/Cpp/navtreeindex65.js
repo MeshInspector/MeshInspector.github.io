@@ -1,5 +1,7 @@
 var NAVTREEINDEX65 =
 {
+"namespaceMR_1_1VoxelsSave.html#a506f7db9c23f93fe5586a3494d704abe":[9,0,1,0,1,58,23],
+"namespaceMR_1_1VoxelsSave.html#a5289196c605171ac3410bbe845a26176":[9,0,1,0,1,58,1],
 "namespaceMR_1_1VoxelsSave.html#a56ebe06547e21b86384b5c3a557b9aa2":[9,0,1,0,1,58,7],
 "namespaceMR_1_1VoxelsSave.html#a718554fb1f1670650b40d39ce9a22541":[9,0,1,0,1,58,15],
 "namespaceMR_1_1VoxelsSave.html#a867d99fb48150c6bfcbe17cfdace59f6":[9,0,1,0,1,58,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX65 =
 "structMR_1_1AABBTreeSimdNode.html":[9,0,0,1,15],
 "structMR_1_1AABBTreeSimdNode.html#a02dac68eedf4fcc465195479162a0ef5":[9,0,0,1,15,0],
 "structMR_1_1AABBTreeSimdNode.html#a42a35d33a450280ae64f785fe13ef5db":[9,0,0,1,15,1],
-"structMR_1_1AABBTreeSimdNode.html#a607a824daeff05b1b4e0a8b96779707e":[9,0,0,1,15,2],
-"structMR_1_1AABBTreeTraits.html":[9,0,0,1,3],
-"structMR_1_1AABBTreeTraits.html#a0a4c21a59ab274d8edaf4ecf3702bb7a":[9,0,0,1,3,2]
+"structMR_1_1AABBTreeSimdNode.html#a607a824daeff05b1b4e0a8b96779707e":[9,0,0,1,15,2]
 };

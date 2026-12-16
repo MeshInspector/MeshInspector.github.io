@@ -45,10 +45,11 @@ var searchData=
   ['hint_5fdirection_42',['hint_direction',['../structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a0c0d52ecd5869ea29cd4fd2cd9ce6a0f',1,'meshlib::fix_undercuts::DistMapImproveDirectionParameters::hint_direction()'],['../structmeshlib_1_1fix__undercuts_1_1ImproveDirectionParameters.html#a2a98271bf9c4612d5e17b430dd808ceb',1,'meshlib::fix_undercuts::ImproveDirectionParameters::hint_direction()']]],
   ['hint_5fdirection_5fmut_43',['hint_direction_mut',['../structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a99666426be10e84bba8c55540a75ef7e',1,'meshlib::fix_undercuts::DistMapImproveDirectionParameters::hint_direction_mut()'],['../structmeshlib_1_1fix__undercuts_1_1ImproveDirectionParameters.html#a8bc0df74bcc4ac0827b6be9db9c5f4a4',1,'meshlib::fix_undercuts::ImproveDirectionParameters::hint_direction_mut()']]],
   ['histogram_44',['histogram',['../structmeshlib_1_1ObjectVoxels.html#ae43eca2e7744b311b5a2f25734af7a0f',1,'meshlib::ObjectVoxels']]],
-  ['hole_5fdir_5farea_45',['hole_dir_area',['../structmeshlib_1_1Mesh.html#ac9b7cfae5bfbac95c753ddffa0e58a5b',1,'meshlib::Mesh::hole_dir_area()'],['../namespacemeshlib.html#a07b3c8cae40b203b14bf843c7a1f2a22',1,'meshlib::hole_dir_area()']]],
-  ['hole_5fperimeter_46',['hole_perimeter',['../structmeshlib_1_1Mesh.html#afec46ea63ed73f9529ba199d3d2aed37',1,'meshlib::Mesh::hole_perimeter()'],['../namespacemeshlib.html#a447a4f7418bc91f7e0239e24ddf201ec',1,'meshlib::hole_perimeter()']]],
-  ['hollow_47',['hollow',['../structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#acf0141952376e491939e78205b03b4b3',1,'meshlib::features::primitives::ConeSegment']]],
-  ['hollow_5fmut_48',['hollow_mut',['../structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#ab8a278e9ad0915ae5268f12ed04205a0',1,'meshlib::features::primitives::ConeSegment']]],
-  ['hops_49',['hops',['../structmeshlib_1_1FindOverhangsSettings.html#a255b320e6d58b1f4ad7baea2ac1a3dd3',1,'meshlib::FindOverhangsSettings']]],
-  ['hops_5fmut_50',['hops_mut',['../structmeshlib_1_1FindOverhangsSettings.html#ad4f3b4012c3ec172e1b80740cabdf4a4',1,'meshlib::FindOverhangsSettings']]]
+  ['hole_5fdir_5farea_45',['hole_dir_area',['../structmeshlib_1_1Mesh.html#ac9b7cfae5bfbac95c753ddffa0e58a5b',1,'meshlib::Mesh::hole_dir_area()'],['../namespacemeshlib.html#a07b3c8cae40b203b14bf843c7a1f2a22',1,'meshlib::hole_dir_area(topology:&amp;meshlib::MeshTopology, points:&amp;meshlib::VertCoords, e:meshlib::EdgeId) -&gt; meshlib::Vector3d']]],
+  ['hole_5fedge_5fwith_5fsame_5forg_46',['hole_edge_with_same_org',['../namespacemeshlib.html#a13cc26089ce0730bf1ff4b39502e7a8d',1,'meshlib']]],
+  ['hole_5fperimeter_47',['hole_perimeter',['../structmeshlib_1_1Mesh.html#afec46ea63ed73f9529ba199d3d2aed37',1,'meshlib::Mesh::hole_perimeter()'],['../namespacemeshlib.html#a447a4f7418bc91f7e0239e24ddf201ec',1,'meshlib::hole_perimeter()']]],
+  ['hollow_48',['hollow',['../structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#acf0141952376e491939e78205b03b4b3',1,'meshlib::features::primitives::ConeSegment']]],
+  ['hollow_5fmut_49',['hollow_mut',['../structmeshlib_1_1features_1_1primitives_1_1ConeSegment.html#ab8a278e9ad0915ae5268f12ed04205a0',1,'meshlib::features::primitives::ConeSegment']]],
+  ['hops_50',['hops',['../structmeshlib_1_1FindOverhangsSettings.html#a255b320e6d58b1f4ad7baea2ac1a3dd3',1,'meshlib::FindOverhangsSettings']]],
+  ['hops_5fmut_51',['hops_mut',['../structmeshlib_1_1FindOverhangsSettings.html#ad4f3b4012c3ec172e1b80740cabdf4a4',1,'meshlib::FindOverhangsSettings']]]
 ];

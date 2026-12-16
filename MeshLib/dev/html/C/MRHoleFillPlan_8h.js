@@ -36,6 +36,7 @@ var MRHoleFillPlan_8h =
     [ "MR_FillHoleItemEdge_OffsetPtr", "MRHoleFillPlan_8h.html#a0b6ae28f368ec06139872ee4e633fc15", null ],
     [ "MR_FillHoleItemEdge_Set_item", "MRHoleFillPlan_8h.html#a817c0c31bef81e6698440cb5b4f96abd", null ],
     [ "MR_FillHoleItemEdge_Set_sym", "MRHoleFillPlan_8h.html#a87d02fe1d217eba0bb296b2e71628900", null ],
+    [ "MR_holeEdgeWithSameOrg", "MRHoleFillPlan_8h.html#a2efe8ddf11e5d6ead37043bb9d188eea", null ],
     [ "MR_HoleFillPlan_AssignFromAnother", "MRHoleFillPlan_8h.html#ac32c36372e199aa53a91b0ffc46e2187", null ],
     [ "MR_HoleFillPlan_ConstructFrom", "MRHoleFillPlan_8h.html#a9f36eb317df853b511c3041273997b98", null ],
     [ "MR_HoleFillPlan_ConstructFromAnother", "MRHoleFillPlan_8h.html#a014875d6f0bb1afb5bae9fbddf7e701b", null ],
