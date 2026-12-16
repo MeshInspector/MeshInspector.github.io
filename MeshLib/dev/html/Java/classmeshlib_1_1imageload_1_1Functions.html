@@ -402,7 +402,7 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons </p>
-<p>draws the shapes loaded by LinesLoad::fromSvg with solid fill and stroke, opacity and use of elements, fitting the view box in the center; curves are flattened into at most 32 segments each, fewer where that keeps them within 0.05 pixels; other features that would change the image give an error, except ignored clip-path and visibility and holes that FreeType's stroker may leave in strokes of closed paths and polygons wider than the largest circle inside them Generated from function <span class="tt">MR::ImageLoad::fromSvg</span>.</p>
+<p>draws the shapes loaded by LinesLoad::fromSvg with solid fill and stroke, linear and radial gradient fill in bounding box units, opacity and use of elements, fitting the view box in the center; curves are flattened into at most 32 segments each, fewer where that keeps them within 0.05 pixels; other features that would change the image give an error, except ignored clip-path and visibility and holes that FreeType's stroker may leave in strokes of closed paths and polygons wider than the largest circle inside them Generated from function <span class="tt">MR::ImageLoad::fromSvg</span>.</p>
 <p>Calls <span class="tt">MR_ImageLoad_fromSvg_2()</span>. The C++ function returns <span class="tt">expected&lt;MR::Image, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
