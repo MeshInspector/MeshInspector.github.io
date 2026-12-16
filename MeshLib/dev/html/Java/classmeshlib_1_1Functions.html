@@ -2338,6 +2338,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a34baacfed9f1cde863cc1e5a7cde5adb" id="r_a34baacfed9f1cde863cc1e5a7cde5adb"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34baacfed9f1cde863cc1e5a7cde5adb">trimWithPlane</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1TrimWithPlaneParams.html">meshlib.TrimWithPlaneParams</a> params, <a class="el" href="classmeshlib_1_1TrimOptionalOutput.html">meshlib.TrimOptionalOutput</a> optOut)</td></tr>
 <tr class="memdesc:a34baacfed9f1cde863cc1e5a7cde5adb"><td class="mdescLeft">&#160;</td><td class="mdescRight">trim mesh by plane  <br /></td></tr>
 <tr class="memitem:aa4b8bd3e1a4acb0a6b30be76f7700adf" id="r_aa4b8bd3e1a4acb0a6b30be76f7700adf"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4b8bd3e1a4acb0a6b30be76f7700adf">makeMovementBuildBody</a> (<a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__Vector3f.html">meshlib.std_vector_std_vector_MR_Vector3f</a> body, <a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__Vector3f.html">meshlib.std_vector_std_vector_MR_Vector3f</a> trajectory, <a class="el" href="classmeshlib_1_1MovementBuildBodyParams.html">meshlib.MovementBuildBodyParams</a> params)</td></tr>
+<tr class="memitem:ae2dafa043e235ad866470e8a662e0b7c" id="r_ae2dafa043e235ad866470e8a662e0b7c"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__Vector3f.html">meshlib.std_vector_std_vector_MR_Vector3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2dafa043e235ad866470e8a662e0b7c">makeToolProfile</a> (<a class="el" href="classmeshlib_1_1MeshPart.html">meshlib.MeshPart</a> tool, <a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a> plane)</td></tr>
 <tr class="memitem:a1acced38db3e27c7cfa7b87e1e02f63b" id="r_a1acced38db3e27c7cfa7b87e1e02f63b"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1acced38db3e27c7cfa7b87e1e02f63b">updateGroupPairs</a> (<a class="el" href="classmeshlib_1_1ICPGroupPairs.html">meshlib.ICPGroupPairs</a> pairs, <a class="el" href="classmeshlib_1_1Vector__MR__MeshOrPointsXf__MR__ObjId.html">meshlib.Vector_MR_MeshOrPointsXf_MR_ObjId</a> objs, <a class="el" href="classmeshlib_1_1std__function__void__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref__MR__ObjId__ref.html">meshlib.std_function_void_from_const_MR_Vector3f_ref_MR_MeshOrPoints_ProjectionResult_ref_MR_ObjId_ref</a> srcProjector, <a class="el" href="classmeshlib_1_1std__function__void__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref__MR__ObjId__ref.html">meshlib.std_function_void_from_const_MR_Vector3f_ref_MR_MeshOrPoints_ProjectionResult_ref_MR_ObjId_ref</a> tgtProjector, float cosThreshold, float distThresholdSq, boolean mutualClosest)</td></tr>
 <tr class="memitem:a087026b5e75417ffc9c4252fa9d651cf" id="r_a087026b5e75417ffc9c4252fa9d651cf"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a087026b5e75417ffc9c4252fa9d651cf">findNarrowConnections</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1NarrowConnectionsSettings.html">meshlib.NarrowConnectionsSettings</a> settings, <a class="el" href="classmeshlib_1_1std__function__bool__from__float.html">meshlib.std_function_bool_from_float</a> cb)</td></tr>
 <tr class="memitem:a0080314a21ed36bbec39a406ea573bfb" id="r_a0080314a21ed36bbec39a406ea573bfb"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0080314a21ed36bbec39a406ea573bfb">findNarrowConnectedArtifacts</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1NarrowConnectionsSettings.html">meshlib.NarrowConnectionsSettings</a> settings, <a class="el" href="classmeshlib_1_1std__function__bool__from__float.html">meshlib.std_function_bool_from_float</a> cb)</td></tr>
@@ -56861,6 +56862,37 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 <p>given a mesh <code class="param">m</code>, representing a surface, creates new closed mesh by cloning mirrored mesh, and shifting original part and cloned part in different directions according to <code class="param">params</code>, if original mesh was open then stitches corresponding boundaries of two parts Generated from function <span class="tt">MR::makeThickMesh</span>.</p>
 <p>Calls <span class="tt">MR_makeThickMesh()</span>. </p>
+
+</div>
+</div>
+<a id="ae2dafa043e235ad866470e8a662e0b7c" name="ae2dafa043e235ad866470e8a662e0b7c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2dafa043e235ad866470e8a662e0b7c">&#9670;&#160;</a></span>makeToolProfile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1std__vector__std__vector__MR__Vector3f.html">meshlib.std_vector_std_vector_MR_Vector3f</a> meshlib.Functions.makeToolProfile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1MeshPart.html">meshlib.MeshPart</a></td>          <td class="paramname"><span class="paramname"><em>tool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a></td>          <td class="paramname"><span class="paramname"><em>plane</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>the sections of <span class="tt">tool</span> by <span class="tt">plane</span>; the default plane x = 0 gives the profile of a tool whose axis is Z, for makeMovementBuildBody Generated from function <span class="tt">MR::makeToolProfile</span>.</p>
+<p>Calls <span class="tt">MR_makeToolProfile()</span>. </p>
 
 </div>
 </div>

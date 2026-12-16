@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1FitBoxParams.html":[9,0,0,19,643],
 "structMR_1_1FitDataParams.html":[9,0,0,19,642],
 "structMR_1_1FitSmoothSurfacesSettings.html":[9,0,0,19,399],
 "structMR_1_1FittedBSplineSurface.html":[9,0,0,0,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#ae57c16098d513998573613bc01be95d3":[9,0,1,0,1,18,9,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#ae57c16098d513998573613bc01be95d3":[9,0,2,0,1,7,9,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html":[9,0,1,0,1,18,9,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html":[9,0,2,0,1,7,9,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html#a4bffbd994362942f69eb09e7e455e883":[9,0,1,0,1,18,9,0,2]
+"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html":[9,0,2,0,1,7,9,0]
 };

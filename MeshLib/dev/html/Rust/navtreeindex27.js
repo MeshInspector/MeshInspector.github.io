@@ -1,5 +1,6 @@
 var NAVTREEINDEX27 =
 {
+"structmeshlib_1_1BallPivotCandidate.html#a8c8ab74ca425f81bb2f0d83f05626f30":[9,5,1,0,0,66,3],
 "structmeshlib_1_1BallPivotCandidate.html#aef925a3674b87a9cd574cf2a5f7c07ce":[9,5,0,0,0,79,1],
 "structmeshlib_1_1BallPivotCandidate.html#aef925a3674b87a9cd574cf2a5f7c07ce":[9,5,1,0,0,66,1],
 "structmeshlib_1_1BallPivotCandidate.html#afb4d0732513dbe9087dee02e88a01666":[9,5,0,0,0,79,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX27 =
 "structmeshlib_1_1BendTextAlongCurveParams.html#aafb323302a1fb1a82193165b193fcd6c":[9,5,1,0,0,78,4],
 "structmeshlib_1_1BendTextAlongCurveParams.html#abf7cc8134fc4be04b0905357434c0c29":[9,5,0,0,0,91,2],
 "structmeshlib_1_1BendTextAlongCurveParams.html#abf7cc8134fc4be04b0905357434c0c29":[9,5,1,0,0,78,2],
-"structmeshlib_1_1BendTextAlongCurveParams.html#ac8cf3ad2f298fb0724514eb44046bc92":[9,5,0,0,0,91,19],
-"structmeshlib_1_1BendTextAlongCurveParams.html#ac8cf3ad2f298fb0724514eb44046bc92":[9,5,1,0,0,78,19]
+"structmeshlib_1_1BendTextAlongCurveParams.html#ac8cf3ad2f298fb0724514eb44046bc92":[9,5,0,0,0,91,19]
 };

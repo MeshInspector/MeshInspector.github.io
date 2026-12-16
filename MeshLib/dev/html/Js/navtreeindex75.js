@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"classSymMatrix3i64.html#add66fe1ccfb782b334eb6aed71be0985":[9,4,1,0,1400,8],
 "classSymMatrix3i64.html#ae88de1955801da12eb84bc0255eeda09":[9,4,1,0,1400,14],
 "classSymMatrix3i64.html#afe052f00901abf284cfb454e41a776a3":[9,4,1,0,1400,7],
 "classSymMatrix4__unsigned__char.html":[9,4,1,0,1401],
@@ -248,6 +249,5 @@ var NAVTREEINDEX75 =
 "classTextureBitSet.html#a83a779b6d595b0c0bc739fd18024f7d2":[9,4,1,0,1413,58],
 "classTextureBitSet.html#a8425b1b29c942d940e00da8503b2bb9b":[9,4,1,0,1413,13],
 "classTextureBitSet.html#a86daa31a3d8f510a2c5d56ca00df2a71":[9,4,1,0,1413,23],
-"classTextureBitSet.html#a88a5d9c1874a682c8cfde14c4827010e":[9,4,1,0,1413,21],
-"classTextureBitSet.html#a89a84dabadcc339440f7d4b91fed1821":[9,4,1,0,1413,8]
+"classTextureBitSet.html#a88a5d9c1874a682c8cfde14c4827010e":[9,4,1,0,1413,21]
 };

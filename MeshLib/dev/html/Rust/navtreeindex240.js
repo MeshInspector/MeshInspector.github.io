@@ -1,5 +1,6 @@
 var NAVTREEINDEX240 =
 {
+"structmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a07d26c7c0504bef2131e10513f226440":[9,5,0,0,0,1439,3],
 "structmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a07d26c7c0504bef2131e10513f226440":[9,5,1,0,0,1426,3],
 "structmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a20fc8ce65f2d67dad75a34f1c5244a8e":[9,5,0,0,0,1439,19],
 "structmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a20fc8ce65f2d67dad75a34f1c5244a8e":[9,5,1,0,0,1426,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX240 =
 "structmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#ab310a87b5698ab664cc502f6b4cc34e3":[9,5,0,0,0,1444,17],
 "structmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#ab310a87b5698ab664cc502f6b4cc34e3":[9,5,1,0,0,1431,17],
 "structmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#ab8ff36fc89fcb2c9b3050ce3b49c3c4d":[9,5,0,0,0,1444,4],
-"structmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#ab8ff36fc89fcb2c9b3050ce3b49c3c4d":[9,5,1,0,0,1431,4],
-"structmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#ade3fd3a60f2ab9545b5557d1293b51cf":[9,5,0,0,0,1444,3]
+"structmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#ab8ff36fc89fcb2c9b3050ce3b49c3c4d":[9,5,1,0,0,1431,4]
 };

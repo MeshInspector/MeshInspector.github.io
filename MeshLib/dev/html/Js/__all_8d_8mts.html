@@ -4396,6 +4396,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a1e12080cc15576819e4876c079e11284" id="r_a1e12080cc15576819e4876c079e11284"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e12080cc15576819e4876c079e11284">trimWithPlane_MR_Mesh</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classTrimWithPlaneParams.html">TrimWithPlaneParams</a> params, <a class="el" href="classTrimOptionalOutput.html">TrimOptionalOutput</a> optOut)</td></tr>
 <tr class="memdesc:a1e12080cc15576819e4876c079e11284"><td class="mdescLeft">&#160;</td><td class="mdescRight">trim mesh by plane  <br /></td></tr>
 <tr class="memitem:a9f7f40c20ba975fe5d10a20f3eac5e6e" id="r_a9f7f40c20ba975fe5d10a20f3eac5e6e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMesh.html">Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f7f40c20ba975fe5d10a20f3eac5e6e">makeMovementBuildBody</a> (<a class="el" href="classstd__vector__std__vector__MR__Vector3f.html">std_vector_std_vector_MR_Vector3f</a> body, <a class="el" href="classstd__vector__std__vector__MR__Vector3f.html">std_vector_std_vector_MR_Vector3f</a> trajectory, <a class="el" href="classMovementBuildBodyParams.html">MovementBuildBodyParams</a> params)</td></tr>
+<tr class="memitem:adae8f8241ee6f49784d8a5d94386618c" id="r_adae8f8241ee6f49784d8a5d94386618c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__vector__std__vector__MR__Vector3f.html">std_vector_std_vector_MR_Vector3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adae8f8241ee6f49784d8a5d94386618c">makeToolProfile</a> (<a class="el" href="classMeshPart.html">MeshPart</a> tool, <a class="el" href="classPlane3f.html">Plane3f</a> plane)</td></tr>
 <tr class="memitem:a6c95e2052f547565690a2a167211a938" id="r_a6c95e2052f547565690a2a167211a938"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classPointCloud.html">PointCloud</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacePointsLoad.html#a6c95e2052f547565690a2a167211a938">PointsLoad::fromMultiScanFolder</a> (string folder, <a class="el" href="classPointsLoad_1_1MultiScanLoadSettings.html">PointsLoad::MultiScanLoadSettings</a> settings, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> callback)</td></tr>
 <tr class="memitem:a9a991d42780be6bbe31a50a33b52a99a" id="r_a9a991d42780be6bbe31a50a33b52a99a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a991d42780be6bbe31a50a33b52a99a">updateGroupPairs</a> (<a class="el" href="classICPGroupPairs.html">ICPGroupPairs</a> pairs, <a class="el" href="classVector__MR__MeshOrPointsXf__MR__ObjId.html">Vector_MR_MeshOrPointsXf_MR_ObjId</a> objs, <a class="el" href="classstd__function__void__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref__MR__ObjId__ref.html">std_function_void_from_const_MR_Vector3f_ref_MR_MeshOrPoints_ProjectionResult_ref_MR_ObjId_ref</a> srcProjector, <a class="el" href="classstd__function__void__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref__MR__ObjId__ref.html">std_function_void_from_const_MR_Vector3f_ref_MR_MeshOrPoints_ProjectionResult_ref_MR_ObjId_ref</a> tgtProjector, number cosThreshold, number distThresholdSq, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> mutualClosest)</td></tr>
 <tr class="memitem:a1f54fd05918b3836e732007471d6248c" id="r_a1f54fd05918b3836e732007471d6248c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classFaceBitSet.html">FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f54fd05918b3836e732007471d6248c">findNarrowConnections</a> (<a class="el" href="classMesh.html">Mesh</a> mesh, <a class="el" href="classNarrowConnectionsSettings.html">NarrowConnectionsSettings</a> settings, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> cb)</td></tr>
@@ -49802,6 +49803,29 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 <p>given a mesh <code class="param">m</code>, representing a surface, creates new closed mesh by cloning mirrored mesh, and shifting original part and cloned part in different directions according to <code class="param">params</code>, if original mesh was open then stitches corresponding boundaries of two parts Generated from function <span class="tt">MR::makeThickMesh</span>.</p>
 <p>Calls <span class="tt">MR_makeThickMesh()</span>. </p>
+
+</div>
+</div>
+<a id="adae8f8241ee6f49784d8a5d94386618c" name="adae8f8241ee6f49784d8a5d94386618c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adae8f8241ee6f49784d8a5d94386618c">&#9670;&#160;</a></span>makeToolProfile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classstd__vector__std__vector__MR__Vector3f.html">std_vector_std_vector_MR_Vector3f</a> makeToolProfile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMeshPart.html">MeshPart</a></td>          <td class="paramname"><span class="paramname"><em>tool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classPlane3f.html">Plane3f</a></td>          <td class="paramname"><span class="paramname"><em>plane</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the sections of <span class="tt">tool</span> by <span class="tt">plane</span>; the default plane x = 0 gives the profile of a tool whose axis is Z, for makeMovementBuildBody Generated from function <span class="tt">MR::makeToolProfile</span>.</p>
+<p>Calls <span class="tt">MR_makeToolProfile()</span>. <span class="tt">plane</span> defaults to <span class="tt">{MR::Vector3&lt;float&gt;::minusX(), 0.0f}</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1FaceSetBitIterator.html#a33cc8337540b5a96ed17ca31e1aa0dda":[9,3,0,0,0,1291,3],
 "classMR_1_1FaceSetBitIterator.html#a76e31410796bbf2f51077fab355cad7a":[9,3,0,0,0,1291,6],
 "classMR_1_1FaceSetBitIterator.html#a79cded9a146482a3456f9a91be564df0":[9,3,0,0,0,1291,5],
 "classMR_1_1FaceSetBitIterator.html#a9774b4e76265fd909a79c8e4cb1dec73":[9,3,0,0,0,1291,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a4013c8df953c511cc6d6f824992a5a88":[9,3,0,0,0,1300,4,2,11],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a47240e4993b8ad613c0e65cd6daab1dd":[9,3,0,0,0,1300,4,2,8],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a4fcbf2f343ebfd56a87f6d74c8a6b575":[9,3,0,0,0,1300,4,2,12],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a56b3cb43807d1cd6a265015d5fe0e52e":[9,3,0,0,0,1300,4,2,23],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a5a8ab12ab7e0c6fcdeaa7c7e05ea79c6":[9,3,0,0,0,1300,4,2,6]
+"classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Angle.html#a56b3cb43807d1cd6a265015d5fe0e52e":[9,3,0,0,0,1300,4,2,23]
 };

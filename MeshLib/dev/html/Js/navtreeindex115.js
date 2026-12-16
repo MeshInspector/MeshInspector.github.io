@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"classstd__optional__MR__Vector2f.html#abdc19037ecb5b48a5481f6dbdb45b0dd":[9,4,1,0,1003,7],
 "classstd__optional__MR__Vector2f.html#abdfe77347d1148662d9859a8e7ac5a59":[9,4,1,0,1003,3],
 "classstd__optional__MR__Vector2f.html#adb716a13846fe5c9945bd09bbb562307":[9,4,1,0,1003,1],
 "classstd__optional__MR__Vector2f.html#ae59f2f3f785c79d263580b1ebb5aacaa":[9,4,1,0,1003,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "classstd__pair__MR__Vector3d__MR__Vector3d.html#ae4d12bb404c03ae7dbc33dca47547569":[9,4,1,0,1057,2],
 "classstd__pair__MR__Vector3d__MR__Vector3d.html#af8eb6c2890c47cd1d329c68cbda0d523":[9,4,1,0,1057,1],
 "classstd__pair__MR__Vector3f__MR__TriPointf.html":[9,4,1,0,1058],
-"classstd__pair__MR__Vector3f__MR__TriPointf.html#a078a3eb85da1b9e2c61196fa22a19afb":[9,4,1,0,1058,6],
-"classstd__pair__MR__Vector3f__MR__TriPointf.html#a10f2aeec49720f36201e3b28d2681660":[9,4,1,0,1058,5]
+"classstd__pair__MR__Vector3f__MR__TriPointf.html#a078a3eb85da1b9e2c61196fa22a19afb":[9,4,1,0,1058,6]
 };

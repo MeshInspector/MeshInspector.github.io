@@ -11408,6 +11408,8 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:af4819d62fdf57e6005ca5d7a17d3cb40"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns <a class="el" href="classMR_1_1MeshTriPoint.html" title="encodes a point inside a triangular mesh face using barycentric coordinates">MeshTriPoint</a> representation of given vertex with given edge field; or invalid <a class="el" href="classMR_1_1MeshTriPoint.html" title="encodes a point inside a triangular mesh face using barycentric coordinates">MeshTriPoint</a> if it is not possible Generated from function <span class="tt"><a class="el" href="#af4819d62fdf57e6005ca5d7a17d3cb40" title="returns MeshTriPoint representation of given vertex with given edge field; or invalid MeshTriPoint if...">MR.getVertexAsMeshTriPoint</a>&amp;lt;float&amp;gt;</span>.  <br /></td></tr>
 <tr class="memitem:a0bfac490bed9af37383a4378eef3c578" id="r_a0bfac490bed9af37383a4378eef3c578"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bfac490bed9af37383a4378eef3c578">makeMovementBuildBody</a> (MR.Std.Const_Vector_StdVectorMRVector3f body, MR.Std.Const_Vector_StdVectorMRVector3f trajectory, <a class="el" href="classMR_1_1Const__MovementBuildBodyParams.html">MR.Const_MovementBuildBodyParams</a>? params_=null)</td></tr>
 <tr class="memdesc:a0bfac490bed9af37383a4378eef3c578"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes mesh by moving <span class="tt">body</span> along <span class="tt">trajectory</span> if allowRotation rotate it in corners Generated from function <span class="tt"><a class="el" href="#a0bfac490bed9af37383a4378eef3c578" title="makes mesh by moving body along trajectory if allowRotation rotate it in corners Generated from funct...">MR.makeMovementBuildBody</a></span>. Parameter <span class="tt">params_</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:a67a34166e0321ed5200d7c39ec9ef9b5" id="r_a67a34166e0321ed5200d7c39ec9ef9b5"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_StdVectorMRVector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67a34166e0321ed5200d7c39ec9ef9b5">makeToolProfile</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> tool, <a class="el" href="classMR_1_1Const__Plane3f.html">MR.Const_Plane3f</a>? plane=null)</td></tr>
+<tr class="memdesc:a67a34166e0321ed5200d7c39ec9ef9b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">the sections of <span class="tt">tool</span> by <span class="tt">plane</span>; the default plane x = 0 gives the profile of a tool whose axis is Z, for makeMovementBuildBody Generated from function <span class="tt"><a class="el" href="#a67a34166e0321ed5200d7c39ec9ef9b5" title="the sections of tool by plane; the default plane x = 0 gives the profile of a tool whose axis is Z,...">MR.makeToolProfile</a></span>. Parameter <span class="tt">plane</span> defaults to <span class="tt">{MR::Vector3&amp;lt;float&amp;gt;::minusX(), 0.0f}</span>.  <br /></td></tr>
 <tr class="memitem:a6027b8b74f4ebeecd72a953db5f82337" id="r_a6027b8b74f4ebeecd72a953db5f82337"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6027b8b74f4ebeecd72a953db5f82337">updateGroupPairs</a> (<a class="el" href="classMR_1_1ICPGroupPairs.html">MR.ICPGroupPairs</a> pairs, <a class="el" href="classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html">MR.Const_Vector_MRMeshOrPointsXf_MRObjId</a> objs, MR.Std._ByValue_Function_Void_From_ConstMRVector3fRef_MRMeshOrPointsProjectionResultRef_MRObjIdRef srcProjector, MR.Std._ByValue_Function_Void_From_ConstMRVector3fRef_MRMeshOrPointsProjectionResultRef_MRObjIdRef tgtProjector, float cosThreshold, float distThresholdSq, bool mutualClosest)</td></tr>
 <tr class="memdesc:a6027b8b74f4ebeecd72a953db5f82337"><td class="mdescLeft">&#160;</td><td class="mdescRight">in each pair updates the target data and performs basic filtering (activation) Generated from function <span class="tt"><a class="el" href="#a6027b8b74f4ebeecd72a953db5f82337" title="in each pair updates the target data and performs basic filtering (activation) Generated from functio...">MR.updateGroupPairs</a></span>.  <br /></td></tr>
 <tr class="memitem:af81f336a77640072a4379c59f6e4dc06" id="r_af81f336a77640072a4379c59f6e4dc06"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af81f336a77640072a4379c59f6e4dc06">findNarrowConnections</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, <a class="el" href="classMR_1_1Const__NarrowConnectionsSettings.html">MR.Const_NarrowConnectionsSettings</a>? settings=null, MR.Std.Const_Function_Bool_From_Float? cb=null)</td></tr>
@@ -69864,6 +69866,37 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 
 <p>given a mesh <code class="param">m</code>, representing a surface, creates new closed mesh by cloning mirrored mesh, and shifting original part and cloned part in different directions according to <code class="param">params</code>, if original mesh was open then stitches corresponding boundaries of two parts Generated from function <span class="tt"><a class="el" href="#ae3405f3ef708f2bf57e66017b1896cf6" title="given a mesh m, representing a surface, creates new closed mesh by cloning mirrored mesh,...">MR.makeThickMesh</a></span>. </p>
+
+</div>
+</div>
+<a id="a67a34166e0321ed5200d7c39ec9ef9b5" name="a67a34166e0321ed5200d7c39ec9ef9b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67a34166e0321ed5200d7c39ec9ef9b5">&#9670;&#160;</a></span>makeToolProfile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe MR.Std.Vector_StdVectorMRVector3f MR.makeToolProfile </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a></td>          <td class="paramname"><span class="paramname"><em>tool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Plane3f.html">MR.Const_Plane3f</a>?</td>          <td class="paramname"><span class="paramname"><em>plane</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>the sections of <span class="tt">tool</span> by <span class="tt">plane</span>; the default plane x = 0 gives the profile of a tool whose axis is Z, for makeMovementBuildBody Generated from function <span class="tt"><a class="el" href="#a67a34166e0321ed5200d7c39ec9ef9b5" title="the sections of tool by plane; the default plane x = 0 gives the profile of a tool whose axis is Z,...">MR.makeToolProfile</a></span>. Parameter <span class="tt">plane</span> defaults to <span class="tt">{MR::Vector3&amp;lt;float&amp;gt;::minusX(), 0.0f}</span>. </p>
 
 </div>
 </div>

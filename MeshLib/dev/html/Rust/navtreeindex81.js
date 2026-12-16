@@ -1,5 +1,6 @@
 var NAVTREEINDEX81 =
 {
+"structmeshlib_1_1MeshEqualizeTriAreasParams.html#a919c4f7a39fde7234e88fdd42461431a":[9,5,1,0,0,605,7],
 "structmeshlib_1_1MeshEqualizeTriAreasParams.html#a9a30f4079881fdf9764fba43cbf60b2a":[9,5,0,0,0,618,17],
 "structmeshlib_1_1MeshEqualizeTriAreasParams.html#a9a30f4079881fdf9764fba43cbf60b2a":[9,5,1,0,0,605,17],
 "structmeshlib_1_1MeshEqualizeTriAreasParams.html#ab3329dc47ce2d4ca002a5aee1ea6aec9":[9,5,0,0,0,618,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX81 =
 "structmeshlib_1_1MeshNormals.html#a334b9f2027d70ed33cd5c443561b8171":[9,5,1,0,0,613,2],
 "structmeshlib_1_1MeshNormals.html#a47c8c0235c85273ddf77a773e95d2d1a":[9,5,0,0,0,626,5],
 "structmeshlib_1_1MeshNormals.html#a47c8c0235c85273ddf77a773e95d2d1a":[9,5,1,0,0,613,5],
-"structmeshlib_1_1MeshNormals.html#a5f90470068d2ee5498ab244a70a7271a":[9,5,0,0,0,626,4],
-"structmeshlib_1_1MeshNormals.html#a5f90470068d2ee5498ab244a70a7271a":[9,5,1,0,0,613,4]
+"structmeshlib_1_1MeshNormals.html#a5f90470068d2ee5498ab244a70a7271a":[9,5,0,0,0,626,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX159 =
 {
+"classMR_1_1VertBitSet.html#add08ca7d039da793478349b9dd16fbb6":[9,3,0,0,0,1974,30],
 "classMR_1_1VertBitSet.html#ae94fc0f0e110370923be35807baff861":[9,3,0,0,0,1974,8],
 "classMR_1_1VertBitSet.html#aec76666d3d116a48b62d41e66475bd45":[9,3,0,0,0,1974,24],
 "classMR_1_1VertBitSet.html#af325a0809cce9f1168c959131d8864c3":[9,3,0,0,0,1974,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX159 =
 "classMR_1_1ViewportProperty__MRColor.html#a06cfe7fa243640fd717b00c49800cfb5":[9,3,0,0,0,1992,8],
 "classMR_1_1ViewportProperty__MRColor.html#a0f7adc4ca3cc2307c807b4992cf93710":[9,3,0,0,0,1992,2],
 "classMR_1_1ViewportProperty__MRColor.html#a1b924e27ed3bd3eebfaee306e4897053":[9,3,0,0,0,1992,6],
-"classMR_1_1ViewportProperty__MRColor.html#a3f1a0aadc626468a1aff3431ccbbb654":[9,3,0,0,0,1992,4],
-"classMR_1_1ViewportProperty__MRColor.html#a5f5ee4c200c6d1c0410cdf0b5adcc1a3":[9,3,0,0,0,1992,12]
+"classMR_1_1ViewportProperty__MRColor.html#a3f1a0aadc626468a1aff3431ccbbb654":[9,3,0,0,0,1992,4]
 };

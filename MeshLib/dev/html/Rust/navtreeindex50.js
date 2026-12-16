@@ -1,5 +1,6 @@
 var NAVTREEINDEX50 =
 {
+"structmeshlib_1_1DistanceMeasurementObject.html#abd2a929c8a02eacb364149857d098705":[9,5,1,0,0,273,84],
 "structmeshlib_1_1DistanceMeasurementObject.html#abd5d5dbd56892fed0097373d2e2ff707":[9,5,0,0,0,286,78],
 "structmeshlib_1_1DistanceMeasurementObject.html#abd5d5dbd56892fed0097373d2e2ff707":[9,5,1,0,0,273,78],
 "structmeshlib_1_1DistanceMeasurementObject.html#ac072b045ed4d07a8916666ea3b4e5299":[9,5,0,0,0,286,134],
@@ -248,6 +249,5 @@ var NAVTREEINDEX50 =
 "structmeshlib_1_1DoubleOffsetSettings.html#a4744021252b567cfc32a8f3b65ddb9f0":[9,5,1,0,0,280,14],
 "structmeshlib_1_1DoubleOffsetSettings.html#a4c40fa297b47f3be61f81a620a06d999":[9,5,0,0,0,293,20],
 "structmeshlib_1_1DoubleOffsetSettings.html#a4c40fa297b47f3be61f81a620a06d999":[9,5,1,0,0,280,20],
-"structmeshlib_1_1DoubleOffsetSettings.html#a50461292251705a89292adedf05ca700":[9,5,0,0,0,293,15],
-"structmeshlib_1_1DoubleOffsetSettings.html#a50461292251705a89292adedf05ca700":[9,5,1,0,0,280,15]
+"structmeshlib_1_1DoubleOffsetSettings.html#a50461292251705a89292adedf05ca700":[9,5,0,0,0,293,15]
 };

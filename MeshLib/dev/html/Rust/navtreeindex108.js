@@ -1,5 +1,6 @@
 var NAVTREEINDEX108 =
 {
+"structmeshlib_1_1OffsetContoursOrigins.html#aaec738c92cdf36b44f2e69d6caf9627c":[9,5,1,0,0,750,11],
 "structmeshlib_1_1OffsetContoursOrigins.html#ab0b31e8d0bd015e8803f0682f6afd1a2":[9,5,0,0,0,763,1],
 "structmeshlib_1_1OffsetContoursOrigins.html#ab0b31e8d0bd015e8803f0682f6afd1a2":[9,5,1,0,0,750,1],
 "structmeshlib_1_1OffsetContoursOrigins.html#ab600a40370f91f184d2d203e03c430eb":[9,5,0,0,0,763,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX108 =
 "structmeshlib_1_1OutliersDetector.html#a75b960539949c4bba03b01744c7ab828":[9,5,1,0,0,768,2],
 "structmeshlib_1_1OutliersDetector.html#a87f8cc594054197b279721ea435c3c2b":[9,5,0,0,0,781,1],
 "structmeshlib_1_1OutliersDetector.html#a87f8cc594054197b279721ea435c3c2b":[9,5,1,0,0,768,1],
-"structmeshlib_1_1OutliersDetector.html#aec1bb92b7506d4078bc6a11775cbab0f":[9,5,0,0,0,781,3],
-"structmeshlib_1_1OutliersDetector.html#aec1bb92b7506d4078bc6a11775cbab0f":[9,5,1,0,0,768,3]
+"structmeshlib_1_1OutliersDetector.html#aec1bb92b7506d4078bc6a11775cbab0f":[9,5,0,0,0,781,3]
 };

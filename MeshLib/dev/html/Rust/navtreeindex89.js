@@ -1,5 +1,6 @@
 var NAVTREEINDEX89 =
 {
+"structmeshlib_1_1NoCtor__MR__UndirectedEdgeId.html":[9,5,1,0,0,682],
 "structmeshlib_1_1NoCtor__MR__UndirectedEdgeId.html#ad2ec2b2d4f4a9b6a22c8c6f57fbf7bed":[9,5,0,0,0,695,0],
 "structmeshlib_1_1NoCtor__MR__UndirectedEdgeId.html#ad2ec2b2d4f4a9b6a22c8c6f57fbf7bed":[9,5,1,0,0,682,0],
 "structmeshlib_1_1NoCtor__MR__VertId.html":[9,5,0,0,0,696],
@@ -248,6 +249,5 @@ var NAVTREEINDEX89 =
 "structmeshlib_1_1NoDefInit__MR__NodeId.html#a88cba540fdeb550e7a2985ad7b9b3192":[9,5,1,0,0,694,1],
 "structmeshlib_1_1NoDefInit__MR__NodeId.html#aaab0a7b024618304bcd48c6b52911f1d":[9,5,0,0,0,707,3],
 "structmeshlib_1_1NoDefInit__MR__NodeId.html#aaab0a7b024618304bcd48c6b52911f1d":[9,5,1,0,0,694,3],
-"structmeshlib_1_1NoDefInit__MR__NodeId.html#ac527011213f4fb341061b7cbc3d155ae":[9,5,0,0,0,707,7],
-"structmeshlib_1_1NoDefInit__MR__NodeId.html#ac527011213f4fb341061b7cbc3d155ae":[9,5,1,0,0,694,7]
+"structmeshlib_1_1NoDefInit__MR__NodeId.html#ac527011213f4fb341061b7cbc3d155ae":[9,5,0,0,0,707,7]
 };

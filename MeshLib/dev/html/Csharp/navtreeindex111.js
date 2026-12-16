@@ -1,5 +1,6 @@
 var NAVTREEINDEX111 =
 {
+"classMR_1_1Expected__MRCudaDeviceInfo__StdString.html#a7b5ac970f42b23a464a30d76ae9001ff":[9,3,0,0,0,1277,5],
 "classMR_1_1Expected__MRCudaDeviceInfo__StdString.html#a9bafa10c981549baadde43b4d408e9df":[9,3,0,0,0,1277,1],
 "classMR_1_1Expected__MRCudaDeviceInfo__StdString.html#a9f52e1a485f5e38e5e705a3815fc0510":[9,3,0,0,0,1277,6],
 "classMR_1_1ExtraFormatSettings.html":[9,3,0,0,0,1278],
@@ -248,6 +249,5 @@ var NAVTREEINDEX111 =
 "classMR_1_1FaceScalars.html#ae7788c0d53c051bb4c385fdcf8bdf872":[9,3,0,0,0,1290,26],
 "classMR_1_1FaceScalars.html#afdb510e1bcc4a955201ce270e30ad08a":[9,3,0,0,0,1290,24],
 "classMR_1_1FaceSetBitIterator.html":[9,3,0,0,0,1291],
-"classMR_1_1FaceSetBitIterator.html#a24dfeedd92d7c64833321af8b6aac193":[9,3,0,0,0,1291,2],
-"classMR_1_1FaceSetBitIterator.html#a33cc8337540b5a96ed17ca31e1aa0dda":[9,3,0,0,0,1291,3]
+"classMR_1_1FaceSetBitIterator.html#a24dfeedd92d7c64833321af8b6aac193":[9,3,0,0,0,1291,2]
 };

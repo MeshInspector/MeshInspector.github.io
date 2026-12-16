@@ -1,5 +1,6 @@
 var NAVTREEINDEX96 =
 {
+"classMR_1_1Const__Vector__MREdgeId__MRVertId.html#ab44e5cd07a473e0a158dc36193883f7d":[9,3,0,0,0,1019,20],
 "classMR_1_1Const__Vector__MREdgeId__MRVertId.html#ab5746e55824fff161e2d1139f3ce92f0":[9,3,0,0,0,1019,4],
 "classMR_1_1Const__Vector__MREdgeId__MRVertId.html#ab6425179af2ebd2b425d2ade6e9f2034":[9,3,0,0,0,1019,14],
 "classMR_1_1Const__Vector__MREdgeId__MRVertId.html#aceba4a7fee78906d7547948204fd548d":[9,3,0,0,0,1019,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX96 =
 "classMR_1_1Const__Vector__MRIdMRSurfaceDistanceStartTag__MRVertId.html#a0dfa0342438c15ccb1c98b4d68d45584":[9,3,0,0,0,1029,13],
 "classMR_1_1Const__Vector__MRIdMRSurfaceDistanceStartTag__MRVertId.html#a0fe265a5fe8e9f34043ccd82e897572f":[9,3,0,0,0,1029,1],
 "classMR_1_1Const__Vector__MRIdMRSurfaceDistanceStartTag__MRVertId.html#a323105c385881aa446ad4caa183da505":[9,3,0,0,0,1029,22],
-"classMR_1_1Const__Vector__MRIdMRSurfaceDistanceStartTag__MRVertId.html#a50caedd46b5eef9f83ae99b03ffa0c59":[9,3,0,0,0,1029,6],
-"classMR_1_1Const__Vector__MRIdMRSurfaceDistanceStartTag__MRVertId.html#a524331bf42d07d27c5d307c61443c39e":[9,3,0,0,0,1029,2]
+"classMR_1_1Const__Vector__MRIdMRSurfaceDistanceStartTag__MRVertId.html#a50caedd46b5eef9f83ae99b03ffa0c59":[9,3,0,0,0,1029,6]
 };

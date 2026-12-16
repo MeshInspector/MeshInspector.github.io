@@ -1,5 +1,6 @@
 var NAVTREEINDEX143 =
 {
+"MRVisualObject_8h.html#a3cc33aeba2b09a400fe7f38b6c1d725d":[9,2,2,0,0,0,0,1,400,3],
 "MRVisualObject_8h.html#a3e641584476b1d8bb3f37184bd4997b3":[9,2,2,0,0,0,0,1,400,167],
 "MRVisualObject_8h.html#a3ff0b03d99a66d0fd5f89516618be85f":[9,2,2,0,0,0,0,1,400,77],
 "MRVisualObject_8h.html#a40745d28cd2c8441daee279825f66297":[9,2,2,0,0,0,0,1,400,231],
@@ -248,6 +249,5 @@ var NAVTREEINDEX143 =
 "MRVolumeIndexer_8h.html#ac0b4b1b9e5e55ac05fc9acb56d085232":[9,2,2,0,0,0,0,1,401,0],
 "MRVolumeIndexer_8h.html#ad058379d7eb70aead74319e83b233c74":[9,2,2,0,0,0,0,1,401,30],
 "MRVolumeIndexer_8h.html#ad1aa7bf1df493f7cab7a514b1a417849":[9,2,2,0,0,0,0,1,401,10],
-"MRVolumeIndexer_8h.html#ad4de50a0ab8e77d4cb89fc5220463a33":[9,2,2,0,0,0,0,1,401,26],
-"MRVolumeIndexer_8h.html#ad5d6248a90190c38b8654c6239e519e3":[9,2,2,0,0,0,0,1,401,27]
+"MRVolumeIndexer_8h.html#ad4de50a0ab8e77d4cb89fc5220463a33":[9,2,2,0,0,0,0,1,401,26]
 };

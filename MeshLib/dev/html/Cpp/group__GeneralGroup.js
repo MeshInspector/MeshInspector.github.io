@@ -14614,6 +14614,7 @@ var group__GeneralGroup =
     [ "MR::PlanarTriangulation::makeSweepLineCache", "group__GeneralGroup.html#ga6aa55c423349c3200c91a32652683cca", null ],
     [ "MR::makeThickMesh", "group__GeneralGroup.html#ga34f71b57fc7b583b62d9b1eac40249b7", null ],
     [ "MR::Viewer::makeTitleFromSceneRootPath", "group__GeneralGroup.html#ga9937d813493b08183d9e450ab55b6e77", null ],
+    [ "MR::makeToolProfile", "group__GeneralGroup.html#gad7a5f3d015c94d7f441e0edca0759787", null ],
     [ "MR::makeTorus", "group__GeneralGroup.html#gaed4ec2f46ef1b340aeb07c400c55357d", null ],
     [ "MR::makeTorusWithComponents", "group__GeneralGroup.html#ga57eb865bddfea0b83ba03d7d424a3589", null ],
     [ "MR::makeTorusWithSelfIntersections", "group__GeneralGroup.html#gaefe2a3413e9ffcfb9ee62b40c3eb6f90", null ],

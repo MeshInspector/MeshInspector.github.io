@@ -1,5 +1,6 @@
 var NAVTREEINDEX118 =
 {
+"classMR_1_1InSphereTesterSoS.html#aa81d872a1692085553d301199fc9cc90":[9,3,0,0,0,1376,2],
 "classMR_1_1InSphereTester__Double.html":[9,3,0,0,0,1373],
 "classMR_1_1InSphereTester__Double.html#a15fc0beabc71d2aba2fbd3fdd47b1285":[9,3,0,0,0,1373,1],
 "classMR_1_1InSphereTester__Double.html#a763f8aa6c2114eacead791c001be6ea2":[9,3,0,0,0,1373,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX118 =
 "classMR_1_1Line3d.html#a0549e357dcf71f815c8bcaf02dd4d2ac":[9,3,0,0,0,1406,3],
 "classMR_1_1Line3d.html#a361235a1ec326ee5c50e99cfffe7c983":[9,3,0,0,0,1406,6],
 "classMR_1_1Line3d.html#a53efd3e1cece17d00c0c2c69cd7f214e":[9,3,0,0,0,1406,4],
-"classMR_1_1Line3d.html#a88f047bcbe50b0106ec9508e8115a12c":[9,3,0,0,0,1406,1],
-"classMR_1_1Line3d.html#ac8dcf2d4ebba52b4f45a6c76b551515d":[9,3,0,0,0,1406,0]
+"classMR_1_1Line3d.html#a88f047bcbe50b0106ec9508e8115a12c":[9,3,0,0,0,1406,1]
 };

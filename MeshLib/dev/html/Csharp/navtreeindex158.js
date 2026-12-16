@@ -1,5 +1,6 @@
 var NAVTREEINDEX158 =
 {
+"classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a101a74b0397b70553d77cf5f72cc29fa":[9,3,0,0,0,1966,4],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a12ba95104ced624aac2b11d3cb6dfa08":[9,3,0,0,0,1966,21],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a153bc686471435604fff7602e3d29898":[9,3,0,0,0,1966,2],
 "classMR_1_1Vector__StdFilesystemPath__MRTextureId.html#a18d68a1f969733f74e33309efbd58d59":[9,3,0,0,0,1966,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX158 =
 "classMR_1_1VertBitSet.html#aba316f5e887bd41aa0c1efdb765f8ee5":[9,3,0,0,0,1974,16],
 "classMR_1_1VertBitSet.html#acdc76e83509227ae5c07e7a223b10ac9":[9,3,0,0,0,1974,9],
 "classMR_1_1VertBitSet.html#acfe54e30e60182a3e020988693cc3575":[9,3,0,0,0,1974,19],
-"classMR_1_1VertBitSet.html#acfff4c3f40404cf00ce257b892300853":[9,3,0,0,0,1974,14],
-"classMR_1_1VertBitSet.html#add08ca7d039da793478349b9dd16fbb6":[9,3,0,0,0,1974,30]
+"classMR_1_1VertBitSet.html#acfff4c3f40404cf00ce257b892300853":[9,3,0,0,0,1974,14]
 };

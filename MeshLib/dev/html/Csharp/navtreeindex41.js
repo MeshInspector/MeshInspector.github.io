@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"classMR_1_1Const__CompressZipSettings.html#a59b19e957ea5c6ae26bfa939a5e5188a":[9,3,0,0,0,376,8],
 "classMR_1_1Const__CompressZipSettings.html#a7a3585de05e24b20ed6c33cd3af3e699":[9,3,0,0,0,376,4],
 "classMR_1_1Const__CompressZipSettings.html#a7b7eed30a9084acae21ac1f5d40278f6":[9,3,0,0,0,376,1],
 "classMR_1_1Const__CompressZipSettings.html#aa7430c5f77e90ea55f2ceea18a2383cb":[9,3,0,0,0,376,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "classMR_1_1Const__ConstantCuspParams.html#a30e80d8f96affe09217f62342d208c5b":[9,3,0,0,0,384,8],
 "classMR_1_1Const__ConstantCuspParams.html#a32f8b7fa5c40f2c44f2248b24e1c80d6":[9,3,0,0,0,384,26],
 "classMR_1_1Const__ConstantCuspParams.html#a363fc42de2efe320e8316871291b28c8":[9,3,0,0,0,384,36],
-"classMR_1_1Const__ConstantCuspParams.html#a3cedd0991c743515e50ca0c6b8c847ba":[9,3,0,0,0,384,2],
-"classMR_1_1Const__ConstantCuspParams.html#a3e0aa7ae8d4f0bad840e7e4ff034324d":[9,3,0,0,0,384,31]
+"classMR_1_1Const__ConstantCuspParams.html#a3cedd0991c743515e50ca0c6b8c847ba":[9,3,0,0,0,384,2]
 };

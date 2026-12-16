@@ -1,5 +1,6 @@
 var NAVTREEINDEX148 =
 {
+"structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#a5abd7de83490a6721edf69ab5ba3ad18":[9,5,0,0,0,1602,6],
 "structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#a5abd7de83490a6721edf69ab5ba3ad18":[9,5,1,0,0,1589,6],
 "structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#a6bb0ec5ac52344f45c5c6f32900a2706":[9,5,0,0,0,1602,4],
 "structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html#a6bb0ec5ac52344f45c5c6f32900a2706":[9,5,1,0,0,1589,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX148 =
 "structmeshlib_1_1VarEdgeTri.html":[9,5,0,0,0,1614],
 "structmeshlib_1_1VarEdgeTri.html":[9,5,1,0,0,1601],
 "structmeshlib_1_1VarEdgeTri.html#a04705c758a92f5385e349862f0c59c64":[9,5,0,0,0,1614,5],
-"structmeshlib_1_1VarEdgeTri.html#a04705c758a92f5385e349862f0c59c64":[9,5,1,0,0,1601,5],
-"structmeshlib_1_1VarEdgeTri.html#a07224f760bc9ca5626bc43c61603045f":[9,5,0,0,0,1614,10]
+"structmeshlib_1_1VarEdgeTri.html#a04705c758a92f5385e349862f0c59c64":[9,5,1,0,0,1601,5]
 };

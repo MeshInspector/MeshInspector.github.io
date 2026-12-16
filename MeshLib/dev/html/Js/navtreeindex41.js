@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"classLaplacian.html#a03f08aa030df37c475abec1afedadaad":[9,4,1,0,488,6],
 "classLaplacian.html#a046936d024acdb488d0985c89da47275":[9,4,1,0,488,19],
 "classLaplacian.html#a086d923f1ec84086bd64ceb607f90229":[9,4,1,0,488,4],
 "classLaplacian.html#a0ee61b482c6b89286a4b1cd73e3f9b4e":[9,4,1,0,488,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "classLineObject.html#ae39a283f113f360b3008c9d263482914":[9,4,1,0,497,59],
 "classLineObject.html#ae3b968a712dddbd84843de415b7e109d":[9,4,1,0,497,100],
 "classLineObject.html#ae43f7d2fb7038aa176e1d1b06dc19af3":[9,4,1,0,497,115],
-"classLineObject.html#ae5589bb8b4ec597fce9aab38e9549cbb":[9,4,1,0,497,17],
-"classLineObject.html#ae72191efcfcca20fce9fa4727d3d5312":[9,4,1,0,497,37]
+"classLineObject.html#ae5589bb8b4ec597fce9aab38e9549cbb":[9,4,1,0,497,17]
 };

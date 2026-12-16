@@ -182,6 +182,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:a0e2292b0fa29af8e6d218b9064bcc85e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a5375b087a5cfb0fe16c5886caedd5172">MR_MovementBuildBodyParams</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:a665a6082c4a080d2bc82bb6f9a8898fa" id="r_a665a6082c4a080d2bc82bb6f9a8898fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5375b087a5cfb0fe16c5886caedd5172">MR_MovementBuildBodyParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a665a6082c4a080d2bc82bb6f9a8898fa">MR_MovementBuildBodyParams_AssignFromAnother</a> (<a class="el" href="#a5375b087a5cfb0fe16c5886caedd5172">MR_MovementBuildBodyParams</a> *_this, const <a class="el" href="#a5375b087a5cfb0fe16c5886caedd5172">MR_MovementBuildBodyParams</a> *_other)</td></tr>
 <tr class="memitem:a20045f48aabd261707d7e4b679d1601c" id="r_a20045f48aabd261707d7e4b679d1601c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20045f48aabd261707d7e4b679d1601c">MR_makeMovementBuildBody</a> (const <a class="el" href="MRContour_8h.html#a79b88ecd897f6c27c8428cecc4a91f30">MR_std_vector_std_vector_MR_Vector3f</a> *body, const <a class="el" href="MRContour_8h.html#a79b88ecd897f6c27c8428cecc4a91f30">MR_std_vector_std_vector_MR_Vector3f</a> *trajectory, const <a class="el" href="#a5375b087a5cfb0fe16c5886caedd5172">MR_MovementBuildBodyParams</a> *params)</td></tr>
+<tr class="memitem:a41a5d321fbed1beedebbc3dfe38d898a" id="r_a41a5d321fbed1beedebbc3dfe38d898a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContour_8h.html#a79b88ecd897f6c27c8428cecc4a91f30">MR_std_vector_std_vector_MR_Vector3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41a5d321fbed1beedebbc3dfe38d898a">MR_makeToolProfile</a> (const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *tool, const <a class="el" href="MRBestFit_8h.html#aa7548d3448b3b7da1ea96433fe902e9a">MR_Plane3f</a> *plane)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a5375b087a5cfb0fe16c5886caedd5172" name="a5375b087a5cfb0fe16c5886caedd5172"></a>
@@ -224,6 +225,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>makes mesh by moving <span class="tt">body</span> along <span class="tt">trajectory</span> if allowRotation rotate it in corners Generated from function <span class="tt">MR::makeMovementBuildBody</span>. Parameter <span class="tt">body</span> can not be null. It is a single object. Parameter <span class="tt">trajectory</span> can not be null. It is a single object. Parameter <span class="tt">params</span> is a single object. Parameter <span class="tt">params</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRMesh_8h.html#a0fdcb7b4857a7f6b0fa52a17112cace6" title="Destroys a heap-allocated instance of MR_Mesh. Does nothing if the pointer is null.">MR_Mesh_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a41a5d321fbed1beedebbc3dfe38d898a" name="a41a5d321fbed1beedebbc3dfe38d898a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41a5d321fbed1beedebbc3dfe38d898a">&#9670;&#160;</a></span>MR_makeToolProfile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRContour_8h.html#a79b88ecd897f6c27c8428cecc4a91f30">MR_std_vector_std_vector_MR_Vector3f</a> * MR_makeToolProfile </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#af1ba30a3fa8a895c1f72e182f3e73e17">MR_MeshPart</a> *</td>          <td class="paramname"><span class="paramname"><em>tool</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRBestFit_8h.html#aa7548d3448b3b7da1ea96433fe902e9a">MR_Plane3f</a> *</td>          <td class="paramname"><span class="paramname"><em>plane</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the sections of <span class="tt">tool</span> by <span class="tt">plane</span>; the default plane x = 0 gives the profile of a tool whose axis is Z, for makeMovementBuildBody Generated from function <span class="tt">MR::makeToolProfile</span>. Parameter <span class="tt">tool</span> can not be null. It is a single object. Parameter <span class="tt">plane</span> is a single object. Parameter <span class="tt">plane</span> has a default argument: <span class="tt">{MR::Vector3&lt;float&gt;::minusX(), 0.0f}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="std__vector__std__vector__MR__Vector3f_8h.html#a08f11bac5424cae534d0a451b6f8568a" title="Destroys a heap-allocated instance of MR_std_vector_std_vector_MR_Vector3f. Does nothing if the point...">MR_std_vector_std_vector_MR_Vector3f_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>

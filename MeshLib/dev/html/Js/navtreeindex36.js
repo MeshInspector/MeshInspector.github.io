@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"classFillHoleItem.html#a8349ee5e97bed739056ed4b42f25ed2d":[9,4,1,0,384,4],
 "classFillHoleItem.html#aea55da08582e3ef7cd955ca8ef16bd8d":[9,4,1,0,384,0],
 "classFillHoleItemEdge.html":[9,4,1,0,385],
 "classFillHoleItemEdge.html#a1d2e69b5c19b1108ab89e609b80705d7":[9,4,1,0,385,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "classFixUndercuts_1_1DistMapImproveDirectionParameters.html#adf2a2190bb11d8f37e6a003d1e4ec4b1":[9,4,1,0,2,0,4],
 "classFixUndercuts_1_1FindParams.html":[9,4,0,0,5,1],
 "classFixUndercuts_1_1FindParams.html":[9,4,1,0,2,1],
-"classFixUndercuts_1_1FindParams.html#a10a9113182c0846a83132576f84bf876":[9,4,0,0,5,1,3],
-"classFixUndercuts_1_1FindParams.html#a10a9113182c0846a83132576f84bf876":[9,4,1,0,2,1,3]
+"classFixUndercuts_1_1FindParams.html#a10a9113182c0846a83132576f84bf876":[9,4,0,0,5,1,3]
 };

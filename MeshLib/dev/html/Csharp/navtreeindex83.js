@@ -1,5 +1,6 @@
 var NAVTREEINDEX83 =
 {
+"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#a9b7b0a2e923539b7becd49a56eba5de3":[9,3,0,0,0,869,2],
 "classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#ab384b26cec62ee6e8836996e85891c8c":[9,3,0,0,0,869,4],
 "classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#ab4e6ee41e3b238ce30951ba189f4fa7d":[9,3,0,0,0,869,6],
 "classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#abec6d774c1327e8014b520816f4511c5":[9,3,0,0,0,869,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "classMR_1_1Const__SignedDistanceToMeshResult.html#a7de6ce0d68dd38e38fdccde2ed6d0e46":[9,3,0,0,0,883,3],
 "classMR_1_1Const__SignedDistanceToMeshResult.html#a8c6e0192983a6657e3aa1738448771b1":[9,3,0,0,0,883,11],
 "classMR_1_1Const__SignedDistanceToMeshResult.html#abbccc7229e8d986c1c4ba9e0cf7f50a8":[9,3,0,0,0,883,10],
-"classMR_1_1Const__SignedDistanceToMeshResult.html#acd89be8504f8976075dfc083f548bbfb":[9,3,0,0,0,883,2],
-"classMR_1_1Const__SignedDistanceToMeshResult.html#ad7997f12fbf481e3ccdb0a00c8e1e6d3":[9,3,0,0,0,883,4]
+"classMR_1_1Const__SignedDistanceToMeshResult.html#acd89be8504f8976075dfc083f548bbfb":[9,3,0,0,0,883,2]
 };
