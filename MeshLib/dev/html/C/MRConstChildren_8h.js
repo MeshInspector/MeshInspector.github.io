@@ -23,8 +23,8 @@ var MRConstChildren_8h =
     [ "MR_ConstChildren_OffsetPtr", "MRConstChildren_8h.html#aa37bbfdfc9376b908fa1af988b375932", null ],
     [ "MR_ConstChildren_size", "MRConstChildren_8h.html#a576d365815ba6f8ccf7c0fca2d9cc852", null ],
     [ "MR_deref_MR_ConstChildren_Iterator", "MRConstChildren_8h.html#a299e278c6c733bf4a69c943f391fa1d3", null ],
-    [ "MR_equal_MR_ConstChildren_Iterator", "MRConstChildren_8h.html#a529e8dfd9f1fcfa045d5d104fc027724", null ],
+    [ "MR_equal_MR_ConstChildren_Iterator", "MRConstChildren_8h.html#a41918df73d3bfe82b2c047e955dd5897", null ],
     [ "MR_incr_MR_ConstChildren_Iterator", "MRConstChildren_8h.html#ad5e2ce429367b122d0ba07b642620e31", null ],
-    [ "MR_not_equal_MR_ConstChildren_Iterator", "MRConstChildren_8h.html#a2b1fc5405c9e11e2b0b8f6c388ccb79c", null ],
+    [ "MR_not_equal_MR_ConstChildren_Iterator", "MRConstChildren_8h.html#ae1731fdf6e014dedd8ac70959ea5e8ac", null ],
     [ "MR_post_incr_MR_ConstChildren_Iterator", "MRConstChildren_8h.html#ad1015669672ae46f94eaf9dce6a9cc32", null ]
 ];

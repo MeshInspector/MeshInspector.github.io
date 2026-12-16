@@ -7,8 +7,6 @@ var classSymMatrix4i =
     [ "div_assign", "classSymMatrix4i.html#a7031388a49efe695e57ecc1416a8a28c", null ],
     [ "mul_assign", "classSymMatrix4i.html#a3665287825a523efc47acd7c8003fe91", null ],
     [ "normSq", "classSymMatrix4i.html#a81f26a340f06e2ab4be272ea705c8c7d", null ],
-    [ "opEqual", "classSymMatrix4i.html#a3964442f887a95205dbd6d115488459b", null ],
-    [ "opNotEqual", "classSymMatrix4i.html#abcd232d9bc4fbda1baabf30fa5d281c9", null ],
     [ "sub_assign", "classSymMatrix4i.html#aa59fc849dd2a7c5c40f4378fedcff569", null ],
     [ "trace", "classSymMatrix4i.html#a741aaf5871a5f5f569caa58cf4630c9d", null ],
     [ "ww", "classSymMatrix4i.html#a58ed43f145de806bacad2f9958cfbc20", null ],

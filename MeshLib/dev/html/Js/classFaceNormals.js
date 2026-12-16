@@ -27,8 +27,6 @@ var classFaceNormals =
     [ "index", "classFaceNormals.html#a62eeda1c59252298f02f13bccd8ae807", null ],
     [ "index_mut", "classFaceNormals.html#a319c3c743a888db6e4c928487171a734", null ],
     [ "max_size", "classFaceNormals.html#a6af46215d24755729ffce57fd7fb7f9d", null ],
-    [ "opEqual", "classFaceNormals.html#a9f1319a918cd8279fc985bed9100b307", null ],
-    [ "opNotEqual", "classFaceNormals.html#a6bf0f6bc8ed1c4b11e919055d8613f0a", null ],
     [ "pop_back", "classFaceNormals.html#a4cccab33375e17b402af542b2eb144a0", null ],
     [ "push_back", "classFaceNormals.html#abc5933827fcae4d50e7e6043c4b4cf5f", null ],
     [ "push_back_MR_Vector3f_rvalue_ref", "classFaceNormals.html#a2cc6a4369affaba1194ec1124264b3d2", null ],

@@ -27,8 +27,6 @@ var classVector__MR__PixelId__MR__PixelId =
     [ "index", "classVector__MR__PixelId__MR__PixelId.html#a394422703cba3136adab72d2f6023eae", null ],
     [ "index_mut", "classVector__MR__PixelId__MR__PixelId.html#a48d0649eddd61830836e7772482914eb", null ],
     [ "max_size", "classVector__MR__PixelId__MR__PixelId.html#a7303ffc0c0903db314abe46df38ddccd", null ],
-    [ "opEqual", "classVector__MR__PixelId__MR__PixelId.html#a7d25f9cebd5b3a5c457151338b433271", null ],
-    [ "opNotEqual", "classVector__MR__PixelId__MR__PixelId.html#ac73029ff16b86b4d6d6f3d0309f5d848", null ],
     [ "pop_back", "classVector__MR__PixelId__MR__PixelId.html#abc6148f0e29aa7f6b5db1bcf9e2f7694", null ],
     [ "push_back", "classVector__MR__PixelId__MR__PixelId.html#aae4fa0b0113742fa570f297dfd751f4f", null ],
     [ "push_back_MR_PixelId_rvalue_ref", "classVector__MR__PixelId__MR__PixelId.html#acbe46a65a37dc1f43c6df262d09cfa86", null ],

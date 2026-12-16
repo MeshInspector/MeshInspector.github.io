@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__unsigned__short__MR__VoxelId =
     [ "index", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a6db31709352e921f43f2e48896c6054d", null ],
     [ "index_mut", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#af819d4b31d207aeadcbbec367cb72028", null ],
     [ "max_size", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#af3d5fe65d19ddf295b67d73f09e43f85", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a5b781ea1d3c66407d571290800a83b03", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a7bda2b516eb369a91dc0530e8094a7f2", null ],
     [ "pop_back", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#af7ca97805f0b83b05a48fc2ae9ccde1d", null ],
     [ "push_back_unsigned_const_short_ref", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a2a2b8f67c4fea89f7c746185c7fbe5a7", null ],
     [ "push_back_unsigned_short_rvalue_ref", "classmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a16f8c503137f7e056aa09726f7660a25", null ],

@@ -26,8 +26,6 @@ var classmeshlib_1_1Triangulation =
     [ "index", "classmeshlib_1_1Triangulation.html#a047055865fa2ec388cb4b23f86a66b58", null ],
     [ "index_mut", "classmeshlib_1_1Triangulation.html#aa25a76db411b0d5f8a0306405edf7aef", null ],
     [ "max_size", "classmeshlib_1_1Triangulation.html#a805a43a9fcbfcd31bbf6efc8fe17b307", null ],
-    [ "opEqual", "classmeshlib_1_1Triangulation.html#ae248b35c4b16d65801827c54349b15da", null ],
-    [ "opNotEqual", "classmeshlib_1_1Triangulation.html#a2cf561144fbc20ebbdc66d641e0c09b4", null ],
     [ "pop_back", "classmeshlib_1_1Triangulation.html#a13978a46221620c58e0e0555cb8124e5", null ],
     [ "push_back_const_MR_ThreeVertIds_ref", "classmeshlib_1_1Triangulation.html#aff38c84151c863b6f8245d92553a3177", null ],
     [ "push_back_MR_ThreeVertIds_rvalue_ref", "classmeshlib_1_1Triangulation.html#ac8d28d26b8e263e19ebbf74dba2ca21f", null ],

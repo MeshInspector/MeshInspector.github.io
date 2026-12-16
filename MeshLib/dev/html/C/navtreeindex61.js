@@ -1,5 +1,14 @@
 var NAVTREEINDEX61 =
 {
+"MRMeshDecimate_8h.html#a6e51a5dce09fcd7dd4e2719da3db3ba8":[9,2,2,0,0,0,0,1,183,27],
+"MRMeshDecimate_8h.html#a6e9d60081fbdaa3806d65489d8b9e4ba":[9,2,2,0,0,0,0,1,183,64],
+"MRMeshDecimate_8h.html#a6eb386180454c343c170676c9fe5b415":[9,2,2,0,0,0,0,1,183,131],
+"MRMeshDecimate_8h.html#a6f291ce1fcb2de182c10f61447b23165":[9,2,2,0,0,0,0,1,183,204],
+"MRMeshDecimate_8h.html#a702f52ed4736e1b5c2d1d2c32ae6c252":[9,2,2,0,0,0,0,1,183,15],
+"MRMeshDecimate_8h.html#a71192febccae648d80fefdfdf94dadbc":[9,2,2,0,0,0,0,1,183,41],
+"MRMeshDecimate_8h.html#a72aefbee78f8e02f56527fd6eb8a307b":[9,2,2,0,0,0,0,1,183,162],
+"MRMeshDecimate_8h.html#a72ca06ab1ae9c36738df48f91521a681":[9,2,2,0,0,0,0,1,183,83],
+"MRMeshDecimate_8h.html#a73dc7fdf06a9fd264cd08b27cc6b39db":[9,2,2,0,0,0,0,1,183,30],
 "MRMeshDecimate_8h.html#a7478cad1175834e641730b3728782822":[9,2,2,0,0,0,0,1,183,180],
 "MRMeshDecimate_8h.html#a74f4e54a9db2504622b2c82b6d1a600f":[9,2,2,0,0,0,0,1,183,90],
 "MRMeshDecimate_8h.html#a76a9cc4816c2ca8b4b5dc31362e1bc44":[9,2,2,0,0,0,0,1,183,142],
@@ -240,14 +249,5 @@ var NAVTREEINDEX61 =
 "MRMeshDiff_8h.html#a77c7e5382ede67d1583d87c37ddbf46d":[9,2,2,0,0,0,0,1,187,1],
 "MRMeshDiff_8h.html#a78bd50b1a4392e3647d543bfd460a3b6":[9,2,2,0,0,0,0,1,187,4],
 "MRMeshDiff_8h.html#a8ee0516540010b13f99cb8a5eae0e690":[9,2,2,0,0,0,0,1,187,12],
-"MRMeshDiff_8h.html#a94b16726a80af6265f46457a99e4a784":[9,2,2,0,0,0,0,1,187,6],
-"MRMeshDiff_8h.html#a9aaa7a92d1ad195155bdb6072e9977b5":[9,2,2,0,0,0,0,1,187,7],
-"MRMeshDiff_8h.html#aab9961692fb33bb6186f156c456ebda3":[9,2,2,0,0,0,0,1,187,8],
-"MRMeshDiff_8h.html#ac63823962d3b004f57bf18e56f4bf958":[9,2,2,0,0,0,0,1,187,2],
-"MRMeshDiff_8h.html#af0a56f7e94427b7146a60e82e5fae853":[9,2,2,0,0,0,0,1,187,10],
-"MRMeshDiff_8h.html#afa2d2f020d50cc97a64fa2cd43b56b99":[9,2,2,0,0,0,0,1,187,3],
-"MRMeshDiff_8h.html#afb53825f2e10cb593c116fb23f8f6626":[9,2,2,0,0,0,0,1,187,0],
-"MRMeshDiff_8h_source.html":[9,2,2,0,0,0,0,1,187],
-"MRMeshDistance_8h.html":[9,2,2,0,0,0,0,1,188],
-"MRMeshDistance_8h.html#a0a0e88626e0157752af20facd0a1dd0b":[9,2,2,0,0,0,0,1,188,3]
+"MRMeshDiff_8h.html#a94b16726a80af6265f46457a99e4a784":[9,2,2,0,0,0,0,1,187,6]
 };

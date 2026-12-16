@@ -29,8 +29,6 @@ var classBox__unsigned__short =
     [ "intersect", "classBox__unsigned__short.html#aabaaa1be17eb8f1171ee365e17362e21", null ],
     [ "intersection", "classBox__unsigned__short.html#aa31831fee636cab3f2ce95c4503f4d94", null ],
     [ "intersects", "classBox__unsigned__short.html#a2c61260e4d4b9736026aa748fb5cf9a4", null ],
-    [ "opEqual", "classBox__unsigned__short.html#aceeff542f31d3cd810dc9010a9e1ad7f", null ],
-    [ "opNotEqual", "classBox__unsigned__short.html#a3380df03c8bc301870a8e98a465e03f1", null ],
     [ "size", "classBox__unsigned__short.html#a970718e4edfdab89d84f0a2128f9452d", null ],
     [ "valid", "classBox__unsigned__short.html#a7708be43d8a978a594019eb26044514e", null ],
     [ "volume", "classBox__unsigned__short.html#a88848f0a38ae97ceb3239a35803418ae", null ],

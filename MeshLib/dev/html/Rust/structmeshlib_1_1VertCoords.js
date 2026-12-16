@@ -21,8 +21,6 @@ var structmeshlib_1_1VertCoords =
     [ "index", "structmeshlib_1_1VertCoords.html#ac8dde530b10e907cb90f946cd38988dc", null ],
     [ "index_mut", "structmeshlib_1_1VertCoords.html#a0db4fa9130ee15ccaf557ee03151b7bc", null ],
     [ "max_size", "structmeshlib_1_1VertCoords.html#aad198b8cbf20bb8afa82ca223d03e826", null ],
-    [ "op_equal", "structmeshlib_1_1VertCoords.html#a5837badb609cbe119d1bebd415d084f0", null ],
-    [ "op_not_equal", "structmeshlib_1_1VertCoords.html#a89731df8e1d94f3a04efb9d8f3a4290d", null ],
     [ "pop_back", "structmeshlib_1_1VertCoords.html#a82e12620c04dd29bc670ea83621f6d05", null ],
     [ "push_back_const_mr_vector3f_ref", "structmeshlib_1_1VertCoords.html#a575f8906d8cda2c87e416f6003f24740", null ],
     [ "push_back_mr_vector3f_rvalue_ref", "structmeshlib_1_1VertCoords.html#adcb16f796fc86e92cfb7c6b585a7f04c", null ],

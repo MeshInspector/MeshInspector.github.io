@@ -6,8 +6,6 @@ var structmeshlib_1_1SymMatrix4f =
     [ "eigens", "structmeshlib_1_1SymMatrix4f.html#a0b0d1c886d90d9eae88fc693017e4e1b", null ],
     [ "mul_assign", "structmeshlib_1_1SymMatrix4f.html#a57ff0f6b751fb8b2300b6a074f49e59f", null ],
     [ "norm_sq", "structmeshlib_1_1SymMatrix4f.html#a233735f57301cc247ae843d05bd036e5", null ],
-    [ "op_equal", "structmeshlib_1_1SymMatrix4f.html#ae6b9e339d3aef427cbc02de22265a4e8", null ],
-    [ "op_not_equal", "structmeshlib_1_1SymMatrix4f.html#a12e7ec2f4134c60b151ec752a1fe97c9", null ],
     [ "pseudoinverse", "structmeshlib_1_1SymMatrix4f.html#a446d28ebec916166be72c617bec42184", null ],
     [ "set_ww", "structmeshlib_1_1SymMatrix4f.html#ad416aa755a052a1d41bcff7c68593df3", null ],
     [ "set_xw", "structmeshlib_1_1SymMatrix4f.html#a6a53fa5b8c5ab9aec05012204f633dcd", null ],

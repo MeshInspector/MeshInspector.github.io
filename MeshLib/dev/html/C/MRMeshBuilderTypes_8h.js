@@ -2,7 +2,7 @@ var MRMeshBuilderTypes_8h =
 [
     [ "MR_MeshBuilder_Triangle", "MRMeshBuilderTypes_8h.html#a549aa7bc469854fba9bf46cfa9e3f468", null ],
     [ "MR_MeshBuilder_VertSpan", "MRMeshBuilderTypes_8h.html#ab9551b9a8e23e47d28f61bc00b226409", null ],
-    [ "MR_equal_MR_MeshBuilder_Triangle", "MRMeshBuilderTypes_8h.html#a9bd6baeb09eacd882668e5a3019a0256", null ],
+    [ "MR_equal_MR_MeshBuilder_Triangle", "MRMeshBuilderTypes_8h.html#a7b72bf5ee3bb06309a4b2b53cd75c20c", null ],
     [ "MR_MeshBuilder_BuildSettings_AssignFromAnother", "MRMeshBuilderTypes_8h.html#a2b23e33518480f01fbb05b3b4bea7f44", null ],
     [ "MR_MeshBuilder_BuildSettings_ConstructFrom", "MRMeshBuilderTypes_8h.html#ae98d4bdbd7eb8dea105b85ec24dc416b", null ],
     [ "MR_MeshBuilder_BuildSettings_ConstructFromAnother", "MRMeshBuilderTypes_8h.html#a2a2de1c6a40d6cce78d00af1e11e9e54", null ],
@@ -54,5 +54,5 @@ var MRMeshBuilderTypes_8h =
     [ "MR_MeshBuilder_VertSpan_OffsetPtr", "MRMeshBuilderTypes_8h.html#aebcf0fba113ffa6b2408aa5d83e99758", null ],
     [ "MR_MeshBuilder_VertSpan_Set_firstVertex", "MRMeshBuilderTypes_8h.html#a89cef5895e1e8891e59c9bfb9d8fb7c8", null ],
     [ "MR_MeshBuilder_VertSpan_Set_lastVertex", "MRMeshBuilderTypes_8h.html#a7fd5ad62104581561ed97119846edc84", null ],
-    [ "MR_not_equal_MR_MeshBuilder_Triangle", "MRMeshBuilderTypes_8h.html#aa169e66622bd2aa824a67654671b072d", null ]
+    [ "MR_not_equal_MR_MeshBuilder_Triangle", "MRMeshBuilderTypes_8h.html#a12d1125c4e753dbb0b239b147b2ae0ae", null ]
 ];

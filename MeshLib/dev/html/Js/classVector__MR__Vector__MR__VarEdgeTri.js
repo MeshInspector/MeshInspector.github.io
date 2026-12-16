@@ -27,8 +27,6 @@ var classVector__MR__Vector__MR__VarEdgeTri =
     [ "index", "classVector__MR__Vector__MR__VarEdgeTri.html#a0984dafe673fa66acd99101c85a61f80", null ],
     [ "index_mut", "classVector__MR__Vector__MR__VarEdgeTri.html#aae9cc98d6e87f779d088a79c7f53b9db", null ],
     [ "max_size", "classVector__MR__Vector__MR__VarEdgeTri.html#ae86667627d58007c542e6ef32e4fb970", null ],
-    [ "opEqual", "classVector__MR__Vector__MR__VarEdgeTri.html#a81b095a48ac636c74297e38a6d5cc1e3", null ],
-    [ "opNotEqual", "classVector__MR__Vector__MR__VarEdgeTri.html#a726967046a00120dacfb87ca3b76ec7f", null ],
     [ "pop_back", "classVector__MR__Vector__MR__VarEdgeTri.html#a0ed3f1b4d41ef7bd7595290cef7772a7", null ],
     [ "push_back", "classVector__MR__Vector__MR__VarEdgeTri.html#a164e910b6db679286322ab3102340ebd", null ],
     [ "push_back_MR_Vector_MR_VarEdgeTri_rvalue_ref", "classVector__MR__Vector__MR__VarEdgeTri.html#a0f518b95a3a0238079c98413780306a4", null ],

@@ -27,8 +27,6 @@ var classObjMap =
     [ "index", "classObjMap.html#a43032972ad051a38f6fa4fd437fa83d4", null ],
     [ "index_mut", "classObjMap.html#ab634a4e8b416db9d53c6470d907f603a", null ],
     [ "max_size", "classObjMap.html#ae485bae58c3094ab5b4ac50525743222", null ],
-    [ "opEqual", "classObjMap.html#a7e521c452e83b7f28887a7bf568cdff5", null ],
-    [ "opNotEqual", "classObjMap.html#afd25e066f4111a1fd14d2014ef755572", null ],
     [ "pop_back", "classObjMap.html#a9b784cd36985c6f5a20e2bd4864bead6", null ],
     [ "push_back", "classObjMap.html#ae7fb54d64f50d8461adb0c078e5e77c2", null ],
     [ "push_back_MR_ObjId_rvalue_ref", "classObjMap.html#acaed7f5e56f6b4d24bd1ecf21284e49f", null ],

@@ -8,8 +8,6 @@ var classVarEdgeTri =
     [ "convertTo_bool", "classVarEdgeTri.html#a5adf53016d40c1d9e86ea34df5a5ce55", null ],
     [ "edgeTri", "classVarEdgeTri.html#a63cada93dfb5d9417dc2efb138a6f03a", null ],
     [ "isEdgeATriB", "classVarEdgeTri.html#a35fae5a832116bb6d570708da6fd77d9", null ],
-    [ "opEqual", "classVarEdgeTri.html#ad68c8d4283318514d1a71a9efd48a228", null ],
-    [ "opNotEqual", "classVarEdgeTri.html#a82f6fd93b9174bb0a4126c5f8badb288", null ],
     [ "tri", "classVarEdgeTri.html#a53d804ffb11e409c29aa74469b6e1840", null ],
     [ "valid", "classVarEdgeTri.html#a1de1c92d6cbb55937449fcb202e8bfb3", null ],
     [ "edge", "classVarEdgeTri.html#a83796845efbe74678728bbd228208a6c", null ],

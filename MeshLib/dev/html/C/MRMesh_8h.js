@@ -8,7 +8,7 @@ var MRMesh_8h =
     [ "MR_QuadraticForm3f", "MRMesh_8h.html#a5b120d16168818c8c364c4818a6d2c56", null ],
     [ "MR_std_function_bool_from_MR_VertId_MR_VertId_MR_VertId_MR_VertId_MR_VertId", "MRMesh_8h.html#a520dd9d9f446585bfc23542b2446d1d3", null ],
     [ "MR_VacantElements", "MRMesh_8h.html#adff90ec5624b225b247349e8f83ddc15", null ],
-    [ "MR_equal_MR_Mesh", "MRMesh_8h.html#a98609597c41cb20b1427f3345370ce48", null ],
+    [ "MR_equal_MR_Mesh", "MRMesh_8h.html#ae7882f542c33f4a2956952192abd7f10", null ],
     [ "MR_Mesh_addMesh", "MRMesh_8h.html#aca488ad3891999cb48aa7b92152fdd93", null ],
     [ "MR_Mesh_addMesh_outMaps", "MRMesh_8h.html#a48beac825dbf0c5407fe7dd610fe34ab", null ],
     [ "MR_Mesh_addMeshPart", "MRMesh_8h.html#a880c0bb4d68615e30ee3cf8d32728901", null ],
@@ -147,5 +147,5 @@ var MRMesh_8h =
     [ "MR_Mesh_updateCachesAfterSplits", "MRMesh_8h.html#a05e4c66aa50b651c29a788585b00e313", null ],
     [ "MR_Mesh_volume", "MRMesh_8h.html#a9947ce49e209c6d1b9b517cc729c706d", null ],
     [ "MR_Mesh_zeroUnusedPoints", "MRMesh_8h.html#aeaaaacfbe283dcc72b4d746621ecc651", null ],
-    [ "MR_not_equal_MR_Mesh", "MRMesh_8h.html#a97ad3ffa072a7b8d37493eff28b68546", null ]
+    [ "MR_not_equal_MR_Mesh", "MRMesh_8h.html#ab977a36c287fe0879760c2470cd445d0", null ]
 ];

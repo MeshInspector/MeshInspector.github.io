@@ -27,8 +27,6 @@ var classFaceColors =
     [ "index", "classFaceColors.html#a513c06cb8488e7bf8570d7b81d191756", null ],
     [ "index_mut", "classFaceColors.html#a8df97ed99fa644b8a8a7af34383ee3d2", null ],
     [ "max_size", "classFaceColors.html#a2d9e04d3ff2056e9455da504182d48b2", null ],
-    [ "opEqual", "classFaceColors.html#a9f9bf318a1d291daf790fe08a7545894", null ],
-    [ "opNotEqual", "classFaceColors.html#a28bd8a792b88109661172207fc10bfc6", null ],
     [ "pop_back", "classFaceColors.html#a33ef462e85830bc4642598e16f1b4cd1", null ],
     [ "push_back", "classFaceColors.html#ae67f53219d42e90bbf6d65d948fdefe1", null ],
     [ "push_back_MR_Color_rvalue_ref", "classFaceColors.html#ad7898a7ded7ec949bdfe2e9c5b42b424", null ],

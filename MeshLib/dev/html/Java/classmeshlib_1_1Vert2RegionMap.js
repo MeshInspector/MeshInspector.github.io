@@ -26,8 +26,6 @@ var classmeshlib_1_1Vert2RegionMap =
     [ "index", "classmeshlib_1_1Vert2RegionMap.html#af4522a468018d03559d3637251b92837", null ],
     [ "index_mut", "classmeshlib_1_1Vert2RegionMap.html#a01392be192bcfcbb60c40ef98e264a9a", null ],
     [ "max_size", "classmeshlib_1_1Vert2RegionMap.html#a609f56d4d397758f399f34939fd0cb51", null ],
-    [ "opEqual", "classmeshlib_1_1Vert2RegionMap.html#a0a63f9bc04e3c75818e72dc989cc8acf", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vert2RegionMap.html#a44e9feac2fa7de273c04656cf8e39a7c", null ],
     [ "pop_back", "classmeshlib_1_1Vert2RegionMap.html#a7f6d4f4a58f199e187ce0b91a54c88ce", null ],
     [ "push_back_const_MR_RegionId_ref", "classmeshlib_1_1Vert2RegionMap.html#a2e47c553a6f9012558e7fd73449e548f", null ],
     [ "push_back_MR_RegionId_rvalue_ref", "classmeshlib_1_1Vert2RegionMap.html#a37f53c93aae08f0b873d87f1692445e9", null ],

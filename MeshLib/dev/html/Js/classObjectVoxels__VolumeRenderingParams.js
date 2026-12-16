@@ -4,8 +4,6 @@ var classObjectVoxels__VolumeRenderingParams =
     [ "ObjectVoxels_VolumeRenderingParams", "classObjectVoxels__VolumeRenderingParams.html#afd87ce5d1d2f58cc51e2361e925237d2", null ],
     [ "ObjectVoxels_VolumeRenderingParams", "classObjectVoxels__VolumeRenderingParams.html#addba199e1b4b707b1840edfa2061b2a9", null ],
     [ "assignFromAnother", "classObjectVoxels__VolumeRenderingParams.html#a5d50b9b4d0b8e7b9b11fc1d3c3b53cdb", null ],
-    [ "opEqual", "classObjectVoxels__VolumeRenderingParams.html#af836409819c25cbaa1e72d342d7d42b5", null ],
-    [ "opNotEqual", "classObjectVoxels__VolumeRenderingParams.html#a15ac664eb82c0d75e88653bf50da30db", null ],
     [ "alphaLimit", "classObjectVoxels__VolumeRenderingParams.html#aab0f05d6e69c8203b1871769b9437eaa", null ],
     [ "alphaType", "classObjectVoxels__VolumeRenderingParams.html#a9c63e0e229258e741dbccbe6c2f44bc5", null ],
     [ "lutType", "classObjectVoxels__VolumeRenderingParams.html#a677036b77a701876b5590baef03d18d4", null ],

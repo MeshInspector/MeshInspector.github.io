@@ -21,8 +21,6 @@ var structmeshlib_1_1FaceColors =
     [ "index", "structmeshlib_1_1FaceColors.html#a4405e7f227498b1cfae197829e801ce5", null ],
     [ "index_mut", "structmeshlib_1_1FaceColors.html#ae2a54a10ba270661e15fd4345ed6e9df", null ],
     [ "max_size", "structmeshlib_1_1FaceColors.html#ac9a191e0053f4ac3ec9f4ebeee017040", null ],
-    [ "op_equal", "structmeshlib_1_1FaceColors.html#a5907d15d406a0c1ba1ab7eb9912163d6", null ],
-    [ "op_not_equal", "structmeshlib_1_1FaceColors.html#a1a4a36b3698e6f4c3112d51a8c1c2cef", null ],
     [ "pop_back", "structmeshlib_1_1FaceColors.html#a2a7e141268b21c45e280c05cb2daa796", null ],
     [ "push_back_const_mr_color_ref", "structmeshlib_1_1FaceColors.html#a321d175802b3da506b09b7351d95add1", null ],
     [ "push_back_mr_color_rvalue_ref", "structmeshlib_1_1FaceColors.html#a5b6572b7c179a021b7e76d047d07f383", null ],

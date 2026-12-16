@@ -26,8 +26,6 @@ var classmeshlib_1_1UndirectedEdgeScalars =
     [ "index", "classmeshlib_1_1UndirectedEdgeScalars.html#a5a61083284e45ca67c8239326aa05f92", null ],
     [ "index_mut", "classmeshlib_1_1UndirectedEdgeScalars.html#a9786bf203b58c80845347e35fce06e8c", null ],
     [ "max_size", "classmeshlib_1_1UndirectedEdgeScalars.html#aae16e46cf41a02262d23cff7973e84a2", null ],
-    [ "opEqual", "classmeshlib_1_1UndirectedEdgeScalars.html#a34c96f340ae9c7eca775454d42c9cc9a", null ],
-    [ "opNotEqual", "classmeshlib_1_1UndirectedEdgeScalars.html#abfffb93cb39419221a0eaa1cfd469772", null ],
     [ "pop_back", "classmeshlib_1_1UndirectedEdgeScalars.html#a4fe6c4fe644e2b39bd057e10baedcb14", null ],
     [ "push_back_const_float_ref", "classmeshlib_1_1UndirectedEdgeScalars.html#ab6ea0d21edd61522f608228cf70c83eb", null ],
     [ "push_back_float_rvalue_ref", "classmeshlib_1_1UndirectedEdgeScalars.html#a1910534486946f1b6782ee44587e295c", null ],

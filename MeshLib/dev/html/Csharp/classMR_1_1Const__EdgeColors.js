@@ -22,8 +22,8 @@ var classMR_1_1Const__EdgeColors =
     [ "GetEnumerator", "classMR_1_1Const__EdgeColors.html#a4889e10e5dfdc85c2d87953996cca1b9", null ],
     [ "heapBytes", "classMR_1_1Const__EdgeColors.html#aef584e0887cb9bed27f900257037093f", null ],
     [ "maxSize", "classMR_1_1Const__EdgeColors.html#a851b5a6d4cf3522fcefd0cbeb9d99da8", null ],
-    [ "operator!=", "classMR_1_1Const__EdgeColors.html#a9e77e5863ed66ae6e35ff64812f0df54", null ],
-    [ "operator==", "classMR_1_1Const__EdgeColors.html#aafb1d085425a3fb38240630d66759a68", null ],
+    [ "operator!=", "classMR_1_1Const__EdgeColors.html#aa0ad09fe73dfbae45f5f244fde6e7148", null ],
+    [ "operator==", "classMR_1_1Const__EdgeColors.html#a5956405206de077ac0065065f3d1a2eb", null ],
     [ "size", "classMR_1_1Const__EdgeColors.html#a2528562e1b75dccaa0db7e2fd85b7033", null ],
     [ "this[MR.EdgeId i]", "classMR_1_1Const__EdgeColors.html#a4c5b58e64d18f66b45b5cdd05385fb26", null ],
     [ "vec", "classMR_1_1Const__EdgeColors.html#af460903b59802aca6467f3826258b90b", null ]

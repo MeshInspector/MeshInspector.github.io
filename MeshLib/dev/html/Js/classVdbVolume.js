@@ -14,8 +14,6 @@ var classVdbVolume =
     [ "intersect", "classVdbVolume.html#a7024906d63a9e4c415cb93a733de972c", null ],
     [ "intersection", "classVdbVolume.html#abbd9fe347dd9c5753f4247340f1e7085", null ],
     [ "intersects", "classVdbVolume.html#aba9f5cff7be47feec4c41964273c3733", null ],
-    [ "opEqual", "classVdbVolume.html#ae1474e1f60c70c4f41bbac853f5fbbac", null ],
-    [ "opNotEqual", "classVdbVolume.html#a700e8e37a523eb4779db6179a17777e2", null ],
     [ "size", "classVdbVolume.html#a4da500b1625be95294fe4f3561a551e9", null ],
     [ "upcastToBox1f", "classVdbVolume.html#abfad7fd651a02ad5e79b674c7a938113", null ],
     [ "upcastToVoxelsVolume_MR_FloatGrid", "classVdbVolume.html#af0645575fe3febc6b3fac186d08c8cd6", null ],

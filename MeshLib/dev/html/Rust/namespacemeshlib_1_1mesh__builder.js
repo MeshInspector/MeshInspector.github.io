@@ -20,7 +20,9 @@ var namespacemeshlib_1_1mesh__builder =
     [ "from_triangles", "namespacemeshlib_1_1mesh__builder.html#a0417ef060d3d7f28bb5d5af67ac62e52", null ],
     [ "from_triangles_duplicating_non_manifold_vertices", "namespacemeshlib_1_1mesh__builder.html#a7f83cfdc867c41269ef8b1ea7c836ff1", null ],
     [ "inspect_vert_neighbourhood", "namespacemeshlib_1_1mesh__builder.html#ae47d022f5a5644ed18149b4728ec8904", null ],
+    [ "op_equal_mr_mesh_builder_triangle", "namespacemeshlib_1_1mesh__builder.html#ac9d28259126a8c7e5bbfd239d6381816", null ],
     [ "op_less_mr_mesh_builder_vert_tri", "namespacemeshlib_1_1mesh__builder.html#a8839882d682b6c38a8ff99dd4fa5b7d5", null ],
+    [ "op_not_equal_mr_mesh_builder_triangle", "namespacemeshlib_1_1mesh__builder.html#af2a5ef7279716df3fbb9be20f7bc77de", null ],
     [ "unite_close_vertices", "namespacemeshlib_1_1mesh__builder.html#a9f0b360ace03ec1d6ec8cb8ee970a145", null ],
     [ "unite_close_vertices_dist", "namespacemeshlib_1_1mesh__builder.html#ae72f4829f40e9e752dfeb19ae603286e", null ]
 ];

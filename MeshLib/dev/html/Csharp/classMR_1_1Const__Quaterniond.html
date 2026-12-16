@@ -152,7 +152,7 @@ $(function(){initNavTree('classMR_1_1Const__Quaterniond.html','','classMR_1_1Con
  <div class="center">
   <img src="classMR_1_1Const__Quaterniond.png" usemap="#MR_2EConst_5FQuaterniond_map" alt=""/>
   <map id="MR_2EConst_5FQuaterniond_map" name="MR_2EConst_5FQuaterniond_map">
-<area href="classMR_1_1Quaterniond.html" title="Represents a quaternion following the notations from https://en.wikipedia.org/wiki/Quaternion Generat..." alt="MR.Quaterniond" shape="rect" coords="77,112,221,136"/>
+<area href="classMR_1_1Quaterniond.html" title="Represents a quaternion following the notations from https://en.wikipedia.org/wiki/Quaternion Generat..." alt="MR.Quaterniond" shape="rect" coords="154,112,298,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -195,6 +195,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5d340899e0410e620b0414f6cb962bd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes reciprocal quaternion Generated from method <span class="tt"><a class="el" href="#a5d340899e0410e620b0414f6cb962bd2" title="computes reciprocal quaternion Generated from method MR.Quaterniond.inverse.">MR.Quaterniond.inverse</a></span>.  <br /></td></tr>
 <tr class="memitem:aa0b656a351d2196ca4f65440058194ff" id="r_aa0b656a351d2196ca4f65440058194ff"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa0b656a351d2196ca4f65440058194ff">call</a> (in <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a> p)</td></tr>
 <tr class="memdesc:aa0b656a351d2196ca4f65440058194ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">for unit quaternion returns the rotation of point p, which is faster to compute for single point; for multiple points it is faster to create matrix representation and apply it to the points Generated from method <span class="tt">MR::Quaterniond::operator()</span>.  <br /></td></tr>
+<tr class="memitem:a9dfcc6daf4c07bc1305c002fe55ca0ea" id="r_a9dfcc6daf4c07bc1305c002fe55ca0ea"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9dfcc6daf4c07bc1305c002fe55ca0ea">Equals</a> (<a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a>? <a class="el" href="#adc7167eaeed2283b688e354929b134b2">b</a>)</td></tr>
+<tr class="memitem:ad1dacda77be409e7c7e948c5a44b8daf" id="r_ad1dacda77be409e7c7e948c5a44b8daf"><td class="memItemLeft" align="right" valign="top">override bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad1dacda77be409e7c7e948c5a44b8daf">Equals</a> (object? other)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -212,6 +214,9 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac4cac63899493e757d27ea05e97e2b1c"><td class="mdescLeft">&#160;</td><td class="mdescRight">given t in [0,1] and two rotation matrices, interpolates them spherically and produces another rotation matrix Generated from method <span class="tt"><a class="el" href="#a4aaa6135fdf9d94d70d2f5648416cd80" title="given t in [0,1] and two unit quaternions, interpolates them spherically and produces another unit qu...">MR.Quaterniond.slerp</a></span>.  <br /></td></tr>
 <tr class="memitem:a89fdc741bf752fa9f40e174259ad1c8e" id="r_a89fdc741bf752fa9f40e174259ad1c8e"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="structMR_1_1AffineXf3d.html">MR.AffineXf3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89fdc741bf752fa9f40e174259ad1c8e">slerp</a> (in <a class="el" href="structMR_1_1AffineXf3d.html">MR.AffineXf3d</a> xf0, in <a class="el" href="structMR_1_1AffineXf3d.html">MR.AffineXf3d</a> xf1, double t, <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a>? p=null)</td></tr>
 <tr class="memdesc:a89fdc741bf752fa9f40e174259ad1c8e"><td class="mdescLeft">&#160;</td><td class="mdescRight">given t in [0,1] and rigid transformations, interpolates them spherically and produces another rigid transformation; p is the only point that will have straight line movement during interpolation Generated from method <span class="tt"><a class="el" href="#a4aaa6135fdf9d94d70d2f5648416cd80" title="given t in [0,1] and two unit quaternions, interpolates them spherically and produces another unit qu...">MR.Quaterniond.slerp</a></span>. Parameter <span class="tt">p</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:ac80d967a0d9f56b466d7165257babfd6" id="r_ac80d967a0d9f56b466d7165257babfd6"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac80d967a0d9f56b466d7165257babfd6">operator==</a> (<a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a> <a class="el" href="#a814357dd43744846e0285fe2c134d8dc">a</a>, <a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a> <a class="el" href="#adc7167eaeed2283b688e354929b134b2">b</a>)</td></tr>
+<tr class="memdesc:ac80d967a0d9f56b466d7165257babfd6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator==</span>.  <br /></td></tr>
+<tr class="memitem:a6a8e266b3662aa4606ecb9d6d6258ad5" id="r_a6a8e266b3662aa4606ecb9d6d6258ad5"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a8e266b3662aa4606ecb9d6d6258ad5">operator!=</a> (<a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a> <a class="el" href="#a814357dd43744846e0285fe2c134d8dc">a</a>, <a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a> <a class="el" href="#adc7167eaeed2283b688e354929b134b2">b</a>)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -615,6 +620,56 @@ Related Symbols</h2></td></tr>
 
 </div>
 </div>
+<a id="a9dfcc6daf4c07bc1305c002fe55ca0ea" name="a9dfcc6daf4c07bc1305c002fe55ca0ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dfcc6daf4c07bc1305c002fe55ca0ea">&#9670;&#160;</a></span>Equals() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR.Const_Quaterniond.Equals </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a>?</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad1dacda77be409e7c7e948c5a44b8daf" name="ad1dacda77be409e7c7e948c5a44b8daf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad1dacda77be409e7c7e948c5a44b8daf">&#9670;&#160;</a></span>Equals() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override bool MR.Const_Quaterniond.Equals </td>
+          <td>(</td>
+          <td class="paramtype">object?</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="aa76759f4b0386355469609d455e9bf36" name="aa76759f4b0386355469609d455e9bf36"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa76759f4b0386355469609d455e9bf36">&#9670;&#160;</a></span>im()</h2>
 
@@ -840,6 +895,35 @@ Related Symbols</h2></td></tr>
 
 </div>
 </div>
+<a id="a6a8e266b3662aa4606ecb9d6d6258ad5" name="a6a8e266b3662aa4606ecb9d6d6258ad5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a8e266b3662aa4606ecb9d6d6258ad5">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_Quaterniond.operator!= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a4623f61d29c24815020e45515f55188f" name="a4623f61d29c24815020e45515f55188f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4623f61d29c24815020e45515f55188f">&#9670;&#160;</a></span>operator-()</h2>
 
@@ -864,6 +948,37 @@ Related Symbols</h2></td></tr>
 </div><div class="memdoc">
 
 <p>returns quaternion representing the same rotation, using the opposite rotation direction and opposite angle Generated from method <span class="tt">MR::Quaterniond::operator-</span>. </p>
+
+</div>
+</div>
+<a id="ac80d967a0d9f56b466d7165257babfd6" name="ac80d967a0d9f56b466d7165257babfd6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac80d967a0d9f56b466d7165257babfd6">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_Quaterniond.operator== </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Quaterniond.html">MR.Const_Quaterniond</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from function <span class="tt">MR::operator==</span>. </p>
 
 </div>
 </div>

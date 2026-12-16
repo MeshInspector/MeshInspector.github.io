@@ -2,7 +2,7 @@ var MRMeshOrPointsObject_8h =
 [
     [ "MR_MeshOrPointsObject", "MRMeshOrPointsObject_8h.html#ae8694339b7677500c50d913374b15118", null ],
     [ "MR_ObjectPoints", "MRMeshOrPointsObject_8h.html#ab1c1a63bde0febef265b95d647c94932", null ],
-    [ "MR_equal_MR_MeshOrPointsObject_std_shared_ptr_MR_VisualObject", "MRMeshOrPointsObject_8h.html#af8338a04785c99c5c4cbf1483add410a", null ],
+    [ "MR_equal_MR_MeshOrPointsObject_std_shared_ptr_MR_VisualObject", "MRMeshOrPointsObject_8h.html#a4e09d940d134537f5db1979546be7ed3", null ],
     [ "MR_MeshOrPointsObject_arrow", "MRMeshOrPointsObject_8h.html#a599667592675ea7a86e3302ce5154764", null ],
     [ "MR_MeshOrPointsObject_asObjectMesh", "MRMeshOrPointsObject_8h.html#a705bb96442f22318cda168d45c99cb55", null ],
     [ "MR_MeshOrPointsObject_asObjectPoints", "MRMeshOrPointsObject_8h.html#a27c18047fa4da78a2f5af295dabdc6af", null ],
@@ -22,5 +22,5 @@ var MRMeshOrPointsObject_8h =
     [ "MR_MeshOrPointsObject_reset", "MRMeshOrPointsObject_8h.html#ab1e6c2e4148caa9df5333f5478d4de56", null ],
     [ "MR_MeshOrPointsObject_set_std_shared_ptr_MR_ObjectMesh", "MRMeshOrPointsObject_8h.html#a20656c1962893eae7d7d0ce8120f4d9b", null ],
     [ "MR_MeshOrPointsObject_set_std_shared_ptr_MR_ObjectPoints", "MRMeshOrPointsObject_8h.html#a2efe478aa2a8f2a203268e7e5f0c798d", null ],
-    [ "MR_not_equal_MR_MeshOrPointsObject_std_shared_ptr_MR_VisualObject", "MRMeshOrPointsObject_8h.html#adebf461da173194bdbd19450dc3caed9", null ]
+    [ "MR_not_equal_MR_MeshOrPointsObject_std_shared_ptr_MR_VisualObject", "MRMeshOrPointsObject_8h.html#abc0f1496d1f246f90abbb70b3d1d7b9c", null ]
 ];

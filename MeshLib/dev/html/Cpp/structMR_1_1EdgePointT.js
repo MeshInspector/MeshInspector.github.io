@@ -12,9 +12,9 @@ var structMR_1_1EdgePointT =
     [ "isBd", "group__GeneralGroup.html#ga0e4a25d014a289be406af1c41173c2bc", null ],
     [ "moveToClosestVertex", "group__GeneralGroup.html#gab05efd9fbdec1c8274cbcdc12722fe53", null ],
     [ "operator bool", "group__GeneralGroup.html#ga72afd5541163c06c93d4957d6d18a308", null ],
-    [ "operator==", "group__GeneralGroup.html#gaafdf9399f4a83f11c40d3ebea98de071", null ],
     [ "sym", "group__GeneralGroup.html#gaa29d3ed6355ced519e967726484dc72d", null ],
     [ "valid", "group__GeneralGroup.html#gaf0830c781cdfc67653c788b2211341bf", null ],
+    [ "operator==", "group__GeneralGroup.html#ga7932c46c08dc54555a71a2b652575c59", null ],
     [ "a", "group__GeneralGroup.html#ga6f7984cdd308a0c9cfdfdab64c870c2f", null ],
     [ "e", "group__GeneralGroup.html#ga23965c4e44a8127acd21535b70718c0c", null ]
 ];

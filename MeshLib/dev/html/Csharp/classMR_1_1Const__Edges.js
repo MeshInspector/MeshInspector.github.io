@@ -22,8 +22,8 @@ var classMR_1_1Const__Edges =
     [ "GetEnumerator", "classMR_1_1Const__Edges.html#a0ccb86afb66c166373c3e520ab1df4bc", null ],
     [ "heapBytes", "classMR_1_1Const__Edges.html#a06af482deed8c750904dd8b02a549f9d", null ],
     [ "maxSize", "classMR_1_1Const__Edges.html#a8bf01db75d41636e6a7882a321bdc069", null ],
-    [ "operator!=", "classMR_1_1Const__Edges.html#a5427d5e9d9836c35b161167761fe5e20", null ],
-    [ "operator==", "classMR_1_1Const__Edges.html#a66132a09adb7aad35b918362ea1f2e8b", null ],
+    [ "operator!=", "classMR_1_1Const__Edges.html#afde0f95bd134db8c4455dd067c824b3e", null ],
+    [ "operator==", "classMR_1_1Const__Edges.html#a142c1309a40402c9c88dad857ba1d9f4", null ],
     [ "size", "classMR_1_1Const__Edges.html#af7604f73e073cd694fee899ab21ed5c5", null ],
     [ "this[MR.UndirectedEdgeId i]", "classMR_1_1Const__Edges.html#a30b599c69665a658336c8fe56d74a605", null ],
     [ "vec", "classMR_1_1Const__Edges.html#af20030480fa2ad3833fe7e2e5b49cf27", null ]

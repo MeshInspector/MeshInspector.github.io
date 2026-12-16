@@ -28,6 +28,6 @@ var MRCNCMachineSettings_8h =
     [ "MR_CNCMachineSettings_setRotationAxis", "MRCNCMachineSettings_8h.html#af487debbcfff0196de970a23b7f9fce7", null ],
     [ "MR_CNCMachineSettings_setRotationLimits", "MRCNCMachineSettings_8h.html#abb045b1a093bc1ff3a2b14859e0b4dea", null ],
     [ "MR_CNCMachineSettings_setRotationOrder", "MRCNCMachineSettings_8h.html#a50b6d473c5d52659af5c012f4721bb4c", null ],
-    [ "MR_equal_MR_CNCMachineSettings", "MRCNCMachineSettings_8h.html#a8958492f4377352a629cdd478465daab", null ],
-    [ "MR_not_equal_MR_CNCMachineSettings", "MRCNCMachineSettings_8h.html#ae44e98a1b6b98be780fa1285fa90e0d9", null ]
+    [ "MR_equal_MR_CNCMachineSettings", "MRCNCMachineSettings_8h.html#afe4e4532fb1566b2f38cfc1f9b11c61f", null ],
+    [ "MR_not_equal_MR_CNCMachineSettings", "MRCNCMachineSettings_8h.html#a62c784cb32355462818edc05def1b484", null ]
 ];

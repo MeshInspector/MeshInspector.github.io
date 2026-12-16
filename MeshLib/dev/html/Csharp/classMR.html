@@ -11229,8 +11229,6 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:a95d29552f4b114e165126680101b1da1"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the point of B-polyline (inside its segments as well, not only in vertices) most distant from A-polyline; the distance to it is the one-sided Hausdorff distance from B to A  <br /></td></tr>
 <tr class="memitem:aebd31fa7c361f0d70ad50cca3f7457eb" id="r_aebd31fa7c361f0d70ad50cca3f7457eb"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1PolylinePolylineDistanceResult.html">MR.PolylinePolylineDistanceResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aebd31fa7c361f0d70ad50cca3f7457eb">findHausdorffDistance</a> (<a class="el" href="classMR_1_1Const__Polyline3.html">MR.Const_Polyline3</a> a, <a class="el" href="classMR_1_1Const__Polyline3.html">MR.Const_Polyline3</a> b, float tolerance, <a class="el" href="structMR_1_1AffineXf3f.html">MR.AffineXf3f</a>? rigidB2A=null, float? maxDistanceSq=null)</td></tr>
 <tr class="memdesc:aebd31fa7c361f0d70ad50cca3f7457eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds the point of one polyline (not only in vertices) most distant from the other polyline (in both directions); the distance to it is the Hausdorff distance between two polylines  <br /></td></tr>
-<tr class="memitem:a5828f4f5cf5ad19829e46c298247217a" id="r_a5828f4f5cf5ad19829e46c298247217a"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1IteratorRange__MRPolylineUndirectedEdgeIterator.html">MR.IteratorRange_MRPolylineUndirectedEdgeIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5828f4f5cf5ad19829e46c298247217a">undirectedEdges</a> (<a class="el" href="classMR_1_1Const__PolylineTopology.html">MR.Const_PolylineTopology</a> topology)</td></tr>
-<tr class="memdesc:a5828f4f5cf5ad19829e46c298247217a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#af80fc9878313c38c7eec7af256c43f2d" title="Generated from function MR.undirectedEdges.">MR.undirectedEdges</a></span>.  <br /></td></tr>
 <tr class="memitem:aa2754b3471d6f6dbb6fe68d5c350160c" id="r_aa2754b3471d6f6dbb6fe68d5c350160c"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1PolylineProjectionResult2.html">MR.PolylineProjectionResult2</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2754b3471d6f6dbb6fe68d5c350160c">findProjectionOnPolyline2</a> (in <a class="el" href="structMR_1_1Vector2f.html">MR.Vector2f</a> pt, <a class="el" href="classMR_1_1Const__Polyline2.html">MR.Const_Polyline2</a> polyline, float? upDistLimitSq=null, MR.Misc.InOut&lt; <a class="el" href="structMR_1_1AffineXf2f.html">MR.AffineXf2f</a> &gt;? xf=null, float? loDistLimitSq=null)</td></tr>
 <tr class="memdesc:aa2754b3471d6f6dbb6fe68d5c350160c"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the closest point on polyline to given point  <br /></td></tr>
 <tr class="memitem:a8d87d8867fe0902f70f0db9e3233d52c" id="r_a8d87d8867fe0902f70f0db9e3233d52c"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1PolylineProjectionResult3.html">MR.PolylineProjectionResult3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d87d8867fe0902f70f0db9e3233d52c">findProjectionOnPolyline</a> (in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a> pt, <a class="el" href="classMR_1_1Const__Polyline3.html">MR.Const_Polyline3</a> polyline, float? upDistLimitSq=null, MR.Misc.InOut&lt; <a class="el" href="structMR_1_1AffineXf3f.html">MR.AffineXf3f</a> &gt;? xf=null, float? loDistLimitSq=null)</td></tr>
@@ -13110,6 +13108,8 @@ Related Symbols</h2></td></tr>
 <tr class="memdesc:a850a2064fa3c92e73ff78e630eb2b642"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if points a and b are located on a boundary of the same triangle;  <br /></td></tr>
 <tr class="memitem:a9f963ccae761f7f43b1582f56897f852" id="r_a9f963ccae761f7f43b1582f56897f852"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f963ccae761f7f43b1582f56897f852">fromSameTriangle</a> (<a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a> topology, MR.Misc._Moved&lt; <a class="el" href="classMR_1_1EdgePointd.html">MR.EdgePointd</a> &gt; a, MR.Misc._Moved&lt; <a class="el" href="classMR_1_1EdgePointd.html">MR.EdgePointd</a> &gt; b)</td></tr>
 <tr class="memdesc:a9f963ccae761f7f43b1582f56897f852"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if points a and b are located on a boundary of the same triangle;  <br /></td></tr>
+<tr class="memitem:a499d989412a21ebef141e84a8e8d4221" id="r_a499d989412a21ebef141e84a8e8d4221"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1IteratorRange__MRPolylineUndirectedEdgeIterator.html">MR.IteratorRange_MRPolylineUndirectedEdgeIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a499d989412a21ebef141e84a8e8d4221">undirectedEdges</a> (<a class="el" href="classMR_1_1Const__PolylineTopology.html">MR.Const_PolylineTopology</a> topology)</td></tr>
+<tr class="memdesc:a499d989412a21ebef141e84a8e8d4221"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#af80fc9878313c38c7eec7af256c43f2d" title="Generated from function MR.undirectedEdges.">MR.undirectedEdges</a></span>.  <br /></td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a26510111e54c3ec0cf6367dc91c7c0f4" name="a26510111e54c3ec0cf6367dc91c7c0f4"></a>
@@ -81798,7 +81798,7 @@ default metric: ComplexStitchMetric. </p>
 </div>
 </div>
 <a id="af80fc9878313c38c7eec7af256c43f2d" name="af80fc9878313c38c7eec7af256c43f2d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af80fc9878313c38c7eec7af256c43f2d">&#9670;&#160;</a></span>undirectedEdges() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#af80fc9878313c38c7eec7af256c43f2d">&#9670;&#160;</a></span>undirectedEdges()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -81810,33 +81810,6 @@ default metric: ComplexStitchMetric. </p>
           <td class="memname">unsafe <a class="el" href="classMR_1_1IteratorRange__MRUndirectedEdgeIterator.html">MR.IteratorRange_MRUndirectedEdgeIterator</a> MR.undirectedEdges </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classMR_1_1Const__MeshTopology.html">MR.Const_MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Generated from function <span class="tt"><a class="el" href="#af80fc9878313c38c7eec7af256c43f2d" title="Generated from function MR.undirectedEdges.">MR.undirectedEdges</a></span>. </p>
-
-</div>
-</div>
-<a id="a5828f4f5cf5ad19829e46c298247217a" name="a5828f4f5cf5ad19829e46c298247217a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5828f4f5cf5ad19829e46c298247217a">&#9670;&#160;</a></span>undirectedEdges() <span class="overload">[2/2]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">unsafe <a class="el" href="classMR_1_1IteratorRange__MRPolylineUndirectedEdgeIterator.html">MR.IteratorRange_MRPolylineUndirectedEdgeIterator</a> MR.undirectedEdges </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__PolylineTopology.html">MR.Const_PolylineTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -83480,6 +83453,33 @@ default metric: ComplexStitchMetric. </p>
 <p>returns true if points a and b are located on a boundary of the same triangle; </p>
 <p>if true a.e and b.e are updated to have that triangle on the left</p>
 <p>Generated from function <span class="tt"><a class="el" href="#a81da99b61b4a57fd9176bac92b0507d2" title="returns true if points a and b are located on a boundary of the same triangle;">MR.fromSameTriangle</a>&amp;lt;double&amp;gt;</span>. </p>
+
+</div>
+</div>
+<a id="a499d989412a21ebef141e84a8e8d4221" name="a499d989412a21ebef141e84a8e8d4221"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a499d989412a21ebef141e84a8e8d4221">&#9670;&#160;</a></span>undirectedEdges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1IteratorRange__MRPolylineUndirectedEdgeIterator.html">MR.IteratorRange_MRPolylineUndirectedEdgeIterator</a> undirectedEdges </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__PolylineTopology.html">MR.Const_PolylineTopology</a></td>          <td class="paramname"><span class="paramname"><em>topology</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from function <span class="tt"><a class="el" href="#af80fc9878313c38c7eec7af256c43f2d" title="Generated from function MR.undirectedEdges.">MR.undirectedEdges</a></span>. </p>
 
 </div>
 </div>

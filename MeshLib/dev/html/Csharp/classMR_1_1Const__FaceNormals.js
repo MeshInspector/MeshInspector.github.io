@@ -21,8 +21,8 @@ var classMR_1_1Const__FaceNormals =
     [ "GetEnumerator", "classMR_1_1Const__FaceNormals.html#a90cf4b55ffad1fe0f9b6e62176e5f788", null ],
     [ "heapBytes", "classMR_1_1Const__FaceNormals.html#ab4250c275794fc3c7689143d1aadadc9", null ],
     [ "maxSize", "classMR_1_1Const__FaceNormals.html#af6f39d861400ffd91ec675c46214b8aa", null ],
-    [ "operator!=", "classMR_1_1Const__FaceNormals.html#ae0337c8c94ca5f8aa24a30a9bc3709c7", null ],
-    [ "operator==", "classMR_1_1Const__FaceNormals.html#a17d1b6c7284deb672077fa2fa3444ba6", null ],
+    [ "operator!=", "classMR_1_1Const__FaceNormals.html#a4ee3acc3239b83405fbe72659860775c", null ],
+    [ "operator==", "classMR_1_1Const__FaceNormals.html#af7175a304a2d220d15b37a01e3839092", null ],
     [ "size", "classMR_1_1Const__FaceNormals.html#a20b5541fc993d1733c2b61ef6e6ecb60", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__FaceNormals.html#a61be87566dbfcaf2b6b9b5474ffac429", null ],
     [ "vec", "classMR_1_1Const__FaceNormals.html#a52101ba3df45cbdedc3b1a34b6190016", null ]

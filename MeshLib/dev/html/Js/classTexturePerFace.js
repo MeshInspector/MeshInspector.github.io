@@ -27,8 +27,6 @@ var classTexturePerFace =
     [ "index", "classTexturePerFace.html#ad3c2c9ebffa2f7fbc711b81dd28f9aeb", null ],
     [ "index_mut", "classTexturePerFace.html#a8f44393c5399396b5f22226cfa57cf4a", null ],
     [ "max_size", "classTexturePerFace.html#a40295737c796e093662fb9fad5286af4", null ],
-    [ "opEqual", "classTexturePerFace.html#a08e37d8f52709359613db62b100cb195", null ],
-    [ "opNotEqual", "classTexturePerFace.html#a6955e9069b340c3d04cc29f77fa69968", null ],
     [ "pop_back", "classTexturePerFace.html#a64813e2f85e27a26b62546545228ffc9", null ],
     [ "push_back", "classTexturePerFace.html#a8a57f7fcd9f75864face61a2c2850734", null ],
     [ "push_back_MR_TextureId_rvalue_ref", "classTexturePerFace.html#aa6cccf019b1b04d37f7809bf98d8defb", null ],

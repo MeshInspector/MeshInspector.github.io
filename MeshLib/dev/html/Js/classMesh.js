@@ -114,8 +114,6 @@ var classMesh =
     [ "normal_MR_FaceId", "classMesh.html#a47d21a7a8bc50b6404beb90bce0f7af7", null ],
     [ "normal_MR_MeshTriPoint", "classMesh.html#aa54b531125eb87f918ae429b12fe445f", null ],
     [ "normal_MR_VertId", "classMesh.html#a40abbba29b5abe3792281eece6ec28b7", null ],
-    [ "opEqual", "classMesh.html#a140f8b2ca2b86ecefe1fb1e1793e64a3", null ],
-    [ "opNotEqual", "classMesh.html#adaf46b2599fc4bf12c1b170636386f5b", null ],
     [ "orgPnt", "classMesh.html#adfd85e24cda904c987607ddb959d8886", null ],
     [ "pack", "classMesh.html#a3dbefb95d1d10d93151c9194ab61a13f", null ],
     [ "pack", "classMesh.html#ab2cfaee705fc9363524eb353d9c2bf49", null ],

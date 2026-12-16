@@ -27,8 +27,6 @@ var classVector__MR__ThreeVertIds =
     [ "index", "classVector__MR__ThreeVertIds.html#a2e76b47f817aed611ecada0cdfa43f01", null ],
     [ "index_mut", "classVector__MR__ThreeVertIds.html#a4599966037026a870a7cfc30e0b36505", null ],
     [ "max_size", "classVector__MR__ThreeVertIds.html#a5217fb01151383558149b775f65ab4cd", null ],
-    [ "opEqual", "classVector__MR__ThreeVertIds.html#a57eeafb1724d48c2dc691e3f1d258db0", null ],
-    [ "opNotEqual", "classVector__MR__ThreeVertIds.html#a7b6973548c691511348f9220a43f8b54", null ],
     [ "pop_back", "classVector__MR__ThreeVertIds.html#abcd82b478962f7f7333e5a26b815c057", null ],
     [ "push_back", "classVector__MR__ThreeVertIds.html#aeccecf940521b949de675249036673a3", null ],
     [ "push_back_MR_ThreeVertIds_rvalue_ref", "classVector__MR__ThreeVertIds.html#afc823051b707941f41dd1b83ed59c2c8", null ],

@@ -21,8 +21,8 @@ var classMR_1_1Const__VertMap =
     [ "GetEnumerator", "classMR_1_1Const__VertMap.html#abf779cc145a625bf7845799480dd3fe7", null ],
     [ "heapBytes", "classMR_1_1Const__VertMap.html#a52d248d5543e99e904c1372ff58831f7", null ],
     [ "maxSize", "classMR_1_1Const__VertMap.html#ace0e1c6225f7f894540a41cf1a7a1d7f", null ],
-    [ "operator!=", "classMR_1_1Const__VertMap.html#a3233a5a27da5738b761137fe0a78c4c1", null ],
-    [ "operator==", "classMR_1_1Const__VertMap.html#af2d45f39af84d36e17eb2f0649ad1e7f", null ],
+    [ "operator!=", "classMR_1_1Const__VertMap.html#addb23f6040c411b4fb0491c6c20e8dba", null ],
+    [ "operator==", "classMR_1_1Const__VertMap.html#aa12819ebb70916bb28ef83c8212d0540", null ],
     [ "size", "classMR_1_1Const__VertMap.html#ab78fdf8907848042a0b2442348d02bf9", null ],
     [ "this[MR.VertId i]", "classMR_1_1Const__VertMap.html#afd72136e0d6547fbabf39ad504fd3d6c", null ],
     [ "vec", "classMR_1_1Const__VertMap.html#a70370e7eda8206aa92077c8b02b7a9e5", null ]

@@ -11,8 +11,6 @@ var classMeshOrPointsObject =
     [ "assignFromAnother", "classMeshOrPointsObject.html#ab29701abc08b8ab8bdebc7ce30620f22", null ],
     [ "get", "classMeshOrPointsObject.html#a555fecf91a4c7d9e3fd8043179044d8c", null ],
     [ "meshOrPoints", "classMeshOrPointsObject.html#aefa38b2332e93c94b15c9a0f84fb40ad", null ],
-    [ "opEqual", "classMeshOrPointsObject.html#a021a93d68fc9d6b3dcdeb49bcef766e7", null ],
-    [ "opNotEqual", "classMeshOrPointsObject.html#a27153d60e2e2b1c25b7198a0497c483f", null ],
     [ "reset", "classMeshOrPointsObject.html#ad42dfe97dde8f8f5b3e999091a252073", null ],
     [ "set", "classMeshOrPointsObject.html#a2519a491ec295f4ed41d7263119de03e", null ],
     [ "set", "classMeshOrPointsObject.html#a5ce9d4920a0139f86710778c5f6ae8bd", null ],

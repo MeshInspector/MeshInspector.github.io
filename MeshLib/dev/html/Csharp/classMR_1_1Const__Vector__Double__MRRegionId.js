@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__Double__MRRegionId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__Double__MRRegionId.html#addc7a6548e1ba18ea1b5199f1f195be9", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__Double__MRRegionId.html#a213c96a16cd50b3efa6e0b5779b968b5", null ],
     [ "maxSize", "classMR_1_1Const__Vector__Double__MRRegionId.html#a388dc6295f91939891c42dbd92ae8bc1", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__Double__MRRegionId.html#a70a83e7aeaebc9460283ce1cd6121d1e", null ],
-    [ "operator==", "classMR_1_1Const__Vector__Double__MRRegionId.html#aa26a44e3d0626d63a99f770a20f7d5d6", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__Double__MRRegionId.html#aaef6304a778958850f3dacd9ac5d9be8", null ],
+    [ "operator==", "classMR_1_1Const__Vector__Double__MRRegionId.html#a7ee4cb96772d2750bea5f43d463b5cd9", null ],
     [ "size", "classMR_1_1Const__Vector__Double__MRRegionId.html#a1b84e7f044e58423bf306db459d25702", null ],
     [ "this[MR.RegionId i]", "classMR_1_1Const__Vector__Double__MRRegionId.html#ab41586243cb34ad5684e05d7bfc69bb0", null ],
     [ "vec", "classMR_1_1Const__Vector__Double__MRRegionId.html#a7ad0a844eb7af3d3c47527e7054917b5", null ]

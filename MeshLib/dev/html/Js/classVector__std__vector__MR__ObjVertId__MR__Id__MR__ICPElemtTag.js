@@ -27,8 +27,6 @@ var classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag =
     [ "index", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#aa8a9bb0ca612967871a59f1944cfbc66", null ],
     [ "index_mut", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#af631ca09bdc3e3a098100bcd6242068b", null ],
     [ "max_size", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#a2b4b71a1ddea70e236c65558c826979b", null ],
-    [ "opEqual", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#a907290c9ef148f533b6bbc52d31151fd", null ],
-    [ "opNotEqual", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#acc34614a00ba0a78c59c76b488882634", null ],
     [ "pop_back", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#a1ba6e160d83d74df924b48beed0dfa16", null ],
     [ "push_back", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#a7fc8fa1c79fb4af060873766cf075f5b", null ],
     [ "push_back_std_vector_MR_ObjVertId_rvalue_ref", "classVector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag.html#a9d6b583720fdbf3a8e42783a25cb0101", null ],

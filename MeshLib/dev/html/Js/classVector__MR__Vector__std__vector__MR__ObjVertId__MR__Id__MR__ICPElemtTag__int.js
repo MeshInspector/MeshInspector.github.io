@@ -27,8 +27,6 @@ var classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag
     [ "index", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a02e5fb5abcffcca5a2bd4d40237c0ccd", null ],
     [ "index_mut", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a8a19ef53247ee028e9838e48638afb09", null ],
     [ "max_size", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a79c01d3af4ef8d75a60c9d1e56e0c902", null ],
-    [ "opEqual", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a016103f6e185f786515368a19642aa1c", null ],
-    [ "opNotEqual", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#ab637539c048a57b8885a838f469e3f97", null ],
     [ "pop_back", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#ace14a7c2cfa7cc1483e4edbad95d8f07", null ],
     [ "push_back", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#ac7d5b4b31ae15b38bb1b20c20b8ed7c0", null ],
     [ "push_back_MR_Vector_std_vector_MR_ObjVertId_MR_Id_MR_ICPElemtTag_rvalue_ref", "classVector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a7697012cded0cfc1c21670b6d81a6778", null ],

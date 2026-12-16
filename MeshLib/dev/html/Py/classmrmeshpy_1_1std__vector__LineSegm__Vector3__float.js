@@ -10,5 +10,6 @@ var classmrmeshpy_1_1std__vector__LineSegm__Vector3__float =
     [ "extend", "classmrmeshpy_1_1std__vector__LineSegm__Vector3__float.html#a5ce1473581ba99a368c30e22dc50b787", null ],
     [ "insert", "classmrmeshpy_1_1std__vector__LineSegm__Vector3__float.html#a21424d5758fb3917a4e6a6398479f960", null ],
     [ "pop", "classmrmeshpy_1_1std__vector__LineSegm__Vector3__float.html#a59354ae29b92389b250fca180e67b5e9", null ],
+    [ "remove", "classmrmeshpy_1_1std__vector__LineSegm__Vector3__float.html#a15787897f8f154a0b6c0cfc37c88853a", null ],
     [ "resize", "classmrmeshpy_1_1std__vector__LineSegm__Vector3__float.html#aad083119e5e25c6e0d6188f2d38e75ff", null ]
 ];

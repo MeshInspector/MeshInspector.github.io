@@ -133,6 +133,7 @@ $(function(){initNavTree('structMR_1_1MeshTriPointT.html','','structMR_1_1MeshTr
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="structMR_1_1MeshTriPointT-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">MR::MeshTriPointT&lt; T &gt; Struct Template Reference<div class="ingroups"><a class="el" href="group__GeneralGroup.html">GeneralGroup</a> &#124; <a class="el" href="group__MeshGroup.html">Mesh</a></div></div></div>
 </div><!--header-->
@@ -170,13 +171,16 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ga4fb04aec6bced1e1dfad46ca4caa5ac3"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns three weighted triangle's vertices with the sum of not-negative weights equal to 1, and the largest weight in the closest vertex  <br /></td></tr>
 <tr class="memitem:gad7c1e18fe0e046e48732bfc5fe53a630" id="r_gad7c1e18fe0e046e48732bfc5fe53a630"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gad7c1e18fe0e046e48732bfc5fe53a630">interpolate</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const VertScalars &amp;field) const</td></tr>
 <tr class="memdesc:gad7c1e18fe0e046e48732bfc5fe53a630"><td class="mdescLeft">&#160;</td><td class="mdescRight">linearly interpolates the values given in vertices to find the field's value at this point  <br /></td></tr>
-<tr class="memitem:ga0a37658bddeb046596dd8b3a8ea5c57c" id="r_ga0a37658bddeb046596dd8b3a8ea5c57c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga0a37658bddeb046596dd8b3a8ea5c57c">operator==</a> (const <a class="el" href="structMR_1_1MeshTriPointT.html">MeshTriPointT</a> &amp;rhs) const =default</td></tr>
-<tr class="memdesc:ga0a37658bddeb046596dd8b3a8ea5c57c"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if two points are equal including equal not-unique representation  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ga2a9d2efbff266a891a2aa84b3dddf136" id="r_ga2a9d2efbff266a891a2aa84b3dddf136"><td class="memItemLeft" align="right" valign="top">EdgeId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga2a9d2efbff266a891a2aa84b3dddf136">e</a></td></tr>
 <tr class="memitem:gaa720cdcbdf0ca2c1fc5f9698da729fa3" id="r_gaa720cdcbdf0ca2c1fc5f9698da729fa3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1TriPoint.html">TriPoint</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gaa720cdcbdf0ca2c1fc5f9698da729fa3">bary</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:ga05ff048f6df0c272937a27aee0b9acd8" id="r_ga05ff048f6df0c272937a27aee0b9acd8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga05ff048f6df0c272937a27aee0b9acd8">operator==</a> (const <a class="el" href="structMR_1_1MeshTriPointT.html">MeshTriPointT</a> &amp;a, const <a class="el" href="structMR_1_1MeshTriPointT.html">MeshTriPointT</a> &amp;b)=default</td></tr>
+<tr class="memdesc:ga05ff048f6df0c272937a27aee0b9acd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if two points are equal including equal not-unique representation  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><div class="compoundTemplParams">template&lt;typename T&gt;<br />

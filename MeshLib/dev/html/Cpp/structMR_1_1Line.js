@@ -12,6 +12,7 @@ var structMR_1_1Line =
     [ "project", "group__GeneralGroup.html#gad80390a7c278a694e5d5be75f7679025", null ],
     [ "projectionParam", "group__GeneralGroup.html#ga289a29dc24e0a37b072a5464a94f22ba", null ],
     [ "operator<<", "group__GeneralGroup.html#ga5dc2100d7d78aa2c5c2326d5f29e3e07", null ],
+    [ "operator==", "group__GeneralGroup.html#ga9e26f390ed407d1f6e7170b23f1afe9b", null ],
     [ "operator>>", "group__GeneralGroup.html#ga09331d1e71d783057a83633c1da58c96", null ],
     [ "transformed", "group__GeneralGroup.html#gac37f58d4c89d15f57d79214d25d5bf27", null ],
     [ "d", "group__GeneralGroup.html#ga8b3c7d000e9148d5f14f3c7d0325c95b", null ],

@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRObjFaceId__MRFaceId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#a627d8d1f72297365320c015fc43bfd51", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#a1bf67b332af5c66917b6bf766859efa3", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#ae5867f20af6da8c96c11f3bb75d95e39", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#af0cf0eb3effd9784fb4724b7960d403d", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#a28d8b1ae678752bb6451599879f64612", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#a3dd0cf2d63fb1162498b67c40645b17f", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#afece9bd463cbe88fb38159d707e84db1", null ],
     [ "size", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#a62d91bf0adf5d840e4f5b8a91cf90fe2", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#a6a8e38c8f50f66e5fd2851e669011fba", null ],
     [ "vec", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html#af4064133e22be8ee17a1ce1741e91d83", null ]

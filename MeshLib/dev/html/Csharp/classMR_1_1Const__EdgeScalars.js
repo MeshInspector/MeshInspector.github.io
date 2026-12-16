@@ -22,8 +22,8 @@ var classMR_1_1Const__EdgeScalars =
     [ "GetEnumerator", "classMR_1_1Const__EdgeScalars.html#a2180a0cd67970afbd6d09e0f79d1909f", null ],
     [ "heapBytes", "classMR_1_1Const__EdgeScalars.html#a6f0c64bbc2ef71d54c6d306fdcf0892a", null ],
     [ "maxSize", "classMR_1_1Const__EdgeScalars.html#a9dbdde4236c3bc38486e4ee712ab1088", null ],
-    [ "operator!=", "classMR_1_1Const__EdgeScalars.html#a855817d09e78b8523c4c370da582644a", null ],
-    [ "operator==", "classMR_1_1Const__EdgeScalars.html#ab7b84a092c884735f77a661fff16b681", null ],
+    [ "operator!=", "classMR_1_1Const__EdgeScalars.html#a1aa6bb74f41f94f7cac0259b5a62263f", null ],
+    [ "operator==", "classMR_1_1Const__EdgeScalars.html#abf008c2384eb1183f5bfe2d51e5248e8", null ],
     [ "size", "classMR_1_1Const__EdgeScalars.html#a676ba5e667f77f8ede73aa3b295f268b", null ],
     [ "this[MR.EdgeId i]", "classMR_1_1Const__EdgeScalars.html#a6a7dee672de7562558d98168cde8f458", null ],
     [ "vec", "classMR_1_1Const__EdgeScalars.html#a5cb968f94b91bc347fb412f88ce4ca83", null ]

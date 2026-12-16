@@ -294,8 +294,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4c03cef6dd88cb8b516cb74c18b369bf" id="r_a4c03cef6dd88cb8b516cb74c18b369bf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c03cef6dd88cb8b516cb74c18b369bf">packMinMem</a> (<a class="el" href="classPackMapping.html">PackMapping</a> map)</td></tr>
 <tr class="memitem:a2879ae29f45709b6d5fdb1d4faacbfe3" id="r_a2879ae29f45709b6d5fdb1d4faacbfe3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2879ae29f45709b6d5fdb1d4faacbfe3">write</a> (<a class="el" href="classstd__ostream.html">std_ostream</a> s)</td></tr>
 <tr class="memitem:a2bcfa0df8bfcd20f322105bd3669b633" id="r_a2bcfa0df8bfcd20f322105bd3669b633"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2bcfa0df8bfcd20f322105bd3669b633">read</a> (<a class="el" href="classstd__istream.html">std_istream</a> s, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> callback)</td></tr>
-<tr class="memitem:ae9684d18874162c37f206ceaa6b8897c" id="r_ae9684d18874162c37f206ceaa6b8897c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9684d18874162c37f206ceaa6b8897c">opEqual</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> b)</td></tr>
-<tr class="memitem:a78098789f338fae440887458505b4838" id="r_a78098789f338fae440887458505b4838"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78098789f338fae440887458505b4838">opNotEqual</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> b)</td></tr>
 <tr class="memitem:af64e8d69aff394788d26250912bb78e1" id="r_af64e8d69aff394788d26250912bb78e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af64e8d69aff394788d26250912bb78e1">resizeBeforeParallelAdd</a> (number <a class="el" href="#ab1209ceb7a7fbf2a6bab1342b9f737c5">edgeSize</a>, number <a class="el" href="#a874711b20d64457a19da2b13d45891d2">vertSize</a>, number <a class="el" href="#a4db4279e9aaa9d43723e85a8bbdeb66f">faceSize</a>)</td></tr>
 <tr class="memitem:ada449e0d35b0281fe92f5dd8658758d4" id="r_ada449e0d35b0281fe92f5dd8658758d4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada449e0d35b0281fe92f5dd8658758d4">addPackedPart</a> (<a class="el" href="classMeshTopology.html">MeshTopology</a> from, <a class="el" href="classEdgeId.html">EdgeId</a> toEdgeId, <a class="el" href="classFaceMap.html">FaceMap</a> fmap, <a class="el" href="classVertMap.html">VertMap</a> vmap, number shiftFaceId)</td></tr>
 <tr class="memitem:a3c0d566236c8c358c36f367d5b94a687" id="r_a3c0d566236c8c358c36f367d5b94a687"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c0d566236c8c358c36f367d5b94a687">computeValidsFromEdges</a> (<a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> cb)</td></tr>
@@ -3025,44 +3023,6 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>returns the number of valid vertices Generated from method <span class="tt">MR::MeshTopology::numValidVerts</span>.</p>
 <p>Calls <span class="tt">MR_MeshTopology_numValidVerts()</span>. </p>
-
-</div>
-</div>
-<a id="ae9684d18874162c37f206ceaa6b8897c" name="ae9684d18874162c37f206ceaa6b8897c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae9684d18874162c37f206ceaa6b8897c">&#9670;&#160;</a></span>opEqual()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> MeshTopology::opEqual </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classMeshTopology.html">MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>compare that two topologies are exactly the same Generated from method <span class="tt">MR::MeshTopology::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_MeshTopology()</span>. </p>
-
-</div>
-</div>
-<a id="a78098789f338fae440887458505b4838" name="a78098789f338fae440887458505b4838"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a78098789f338fae440887458505b4838">&#9670;&#160;</a></span>opNotEqual()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> MeshTopology::opNotEqual </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classMeshTopology.html">MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>compare that two topologies are exactly the same Generated from method <span class="tt">MR::MeshTopology::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_MeshTopology()</span>. </p>
 
 </div>
 </div>

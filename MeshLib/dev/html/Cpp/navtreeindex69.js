@@ -1,5 +1,15 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html":[9,0,2,0,1,7,8],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#a3816885bcfec02afae90a2eb378332a9":[9,0,1,0,1,18,8,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#a3816885bcfec02afae90a2eb378332a9":[9,0,2,0,1,7,8,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#a82c49f908474da383b54cab422513525":[9,0,1,0,1,18,8,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#a82c49f908474da383b54cab422513525":[9,0,2,0,1,7,8,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,1,0,1,18,8,3],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,2,0,1,7,8,3],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,1,0,1,18,8,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,2,0,1,7,8,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html":[9,0,1,0,1,18,9],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html":[9,0,2,0,1,7,9],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#a275878227f6987b781fd73d3741d8a6d":[9,0,1,0,1,18,9,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#a275878227f6987b781fd73d3741d8a6d":[9,0,2,0,1,7,9,1],
@@ -239,15 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1LinesSave_1_1LinesSaver.html#a735f5d3f3d96af8932f3ed31b33b2054":[9,0,2,0,1,9,0,1],
 "structMR_1_1LinesSave_1_1LinesSaver.html#ad73141f50545fb8920f07f75132ec6ec":[9,0,1,0,1,21,0,0],
 "structMR_1_1LinesSave_1_1LinesSaver.html#ad73141f50545fb8920f07f75132ec6ec":[9,0,2,0,1,9,0,0],
-"structMR_1_1LoadedMeshData.html":[9,0,0,19,344],
-"structMR_1_1LoadedObjectT.html":[9,0,0,19,345],
-"structMR_1_1LoadedObjects.html":[9,0,0,19,346],
-"structMR_1_1MakeBridgeResult.html":[9,0,0,9,3,2],
-"structMR_1_1MakeBridgeResult.html#a083042e18f6b7e0a27d0e66142053119":[9,0,0,9,3,2,0],
-"structMR_1_1MakeBridgeResult.html#a2d3386014f3867f61860546d2b63b02a":[9,0,0,9,3,2,3],
-"structMR_1_1MakeBridgeResult.html#a5959fa7b09b9a888870b4492e158145f":[9,0,0,9,3,2,1],
-"structMR_1_1MakeBridgeResult.html#ada00548262d69e8a5ce7f4536d752495":[9,0,0,9,3,2,2],
-"structMR_1_1MakeDegenerateBandAroundRegionParams.html":[9,0,0,19,371],
-"structMR_1_1MakeSignedByWindingNumberSettings.html":[9,0,0,19,952],
-"structMR_1_1MapOrHashMap.html":[9,0,0,19,353]
+"structMR_1_1LoadedMeshData.html":[9,0,0,19,344]
 };

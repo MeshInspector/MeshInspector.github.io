@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId =
     [ "index", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a462d3ba51afdf2e1d6bd3048f87df57e", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a32ba39aac8e7afe93edad3cc2a3cc4e2", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a22f9c561c83d23cbacf6b73bbfaf445e", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#ab87ce6ac216cae3f3be7976e34036a46", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a528643a5ed2e4f47a175aa3464125705", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a5cdc8d5ff72389b81d3591a3856319ac", null ],
     [ "push_back_const_MR_Graph_EndVertices_ref", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#a9e93a8c7961ebcdadb225787554901e0", null ],
     [ "push_back_MR_Graph_EndVertices_rvalue_ref", "classmeshlib_1_1Vector__MR__Graph__EndVertices__MR__GraphEdgeId.html#abae7599caee3e925ce45c1958b50ece2", null ],

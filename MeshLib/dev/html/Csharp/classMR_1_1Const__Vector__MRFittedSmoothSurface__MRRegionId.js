@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#afba07cbbc0b4b2a23da1743872570155", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a5a612beec747edd90f6d8fda1bf90f45", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a2a77aae59c18c74e14da900b6a6b48e7", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a1925474fe2a79c7ec00f3ac7d014a2b1", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a7908e70135c4e4e100eb9182fe9b1eae", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a9e6c85ae31c79135e248e14f8f3fc756", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#ae0b7cb0651642c34def747fb850dfb8a", null ],
     [ "size", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a035d14f8c9b3d9b42e40717c1bbbe281", null ],
     [ "this[MR.RegionId i]", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a20bc8ceea0f0f24e9102787fbcecf597", null ],
     [ "vec", "classMR_1_1Const__Vector__MRFittedSmoothSurface__MRRegionId.html#a79a7a02ac2644da7de9759416a68ba1f", null ]

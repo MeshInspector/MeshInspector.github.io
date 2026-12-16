@@ -27,8 +27,6 @@ var classTriangulation =
     [ "index", "classTriangulation.html#ade174ef7dc7f3a8319184f7455f8e642", null ],
     [ "index_mut", "classTriangulation.html#a7e8b674208e0155a6970bf36e5ed3c7d", null ],
     [ "max_size", "classTriangulation.html#ab702167a3b369d67788f1d6d01dc9f7f", null ],
-    [ "opEqual", "classTriangulation.html#a0241fd00e8f7ee3edfa3b24090c6c5b8", null ],
-    [ "opNotEqual", "classTriangulation.html#a7a93e57177c1f6a56b33ed036778292b", null ],
     [ "pop_back", "classTriangulation.html#a217b2b934b51598c8d97016557fb5e92", null ],
     [ "push_back", "classTriangulation.html#a096f5784dd852e3cede50afca8b514f5", null ],
     [ "push_back_MR_ThreeVertIds_rvalue_ref", "classTriangulation.html#afaf558361de223f705849c4c157c7621", null ],

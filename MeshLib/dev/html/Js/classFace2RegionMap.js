@@ -27,8 +27,6 @@ var classFace2RegionMap =
     [ "index", "classFace2RegionMap.html#af3d635262a4a10432506d6fd3e158eb7", null ],
     [ "index_mut", "classFace2RegionMap.html#a48abbcba576ca9aae09e7901fee9e6ec", null ],
     [ "max_size", "classFace2RegionMap.html#a3e80660a3bbdea11e941ca12c9890512", null ],
-    [ "opEqual", "classFace2RegionMap.html#aac53887e439ce53f72aea5850979d713", null ],
-    [ "opNotEqual", "classFace2RegionMap.html#aa41b0bd04f031899ece805c4750c8074", null ],
     [ "pop_back", "classFace2RegionMap.html#a9c6d658226e0e840f5adb4ee40987450", null ],
     [ "push_back", "classFace2RegionMap.html#a3fe9f21dcfa24c6bf1d1b63a6296c30a", null ],
     [ "push_back_MR_RegionId_rvalue_ref", "classFace2RegionMap.html#a1377827b5fe1a776dbdb74b7d4caeff8", null ],

@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__int =
     [ "index", "structmeshlib_1_1Vector__int.html#ac561cce0b8ebd6522f45ab91417b672c", null ],
     [ "index_mut", "structmeshlib_1_1Vector__int.html#a6b97b6b62dbee07a9c2a4e4818a685ab", null ],
     [ "max_size", "structmeshlib_1_1Vector__int.html#a740e9a4574a569cd3bcf40fc0eb4075c", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__int.html#adecf41f53b3e7734b134e04813613208", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__int.html#aa9ae229a73ec49af31b026eaa0cdda76", null ],
     [ "pop_back", "structmeshlib_1_1Vector__int.html#abdf8cb3f4635345b28e9f0595a3b36c0", null ],
     [ "push_back_const_int_ref", "structmeshlib_1_1Vector__int.html#a2704de8e6afa1e12fb90074ace360503", null ],
     [ "push_back_int_rvalue_ref", "structmeshlib_1_1Vector__int.html#a8ef5540a795eb32c24d6f48c0df9cdeb", null ],

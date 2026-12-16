@@ -42,8 +42,6 @@ var classPolylineTopology =
     [ "makePolyline", "classPolylineTopology.html#ae485a0b8c0ca784f9d45fd5b2e286dc0", null ],
     [ "next", "classPolylineTopology.html#ad5a4cf10f0b828832f31a9ccc30db0d3", null ],
     [ "numValidVerts", "classPolylineTopology.html#adf315ed44376f2c4ef459982b566c0fa", null ],
-    [ "opEqual", "classPolylineTopology.html#add6714cea7b6724f2c6e04d21d1bff9e", null ],
-    [ "opNotEqual", "classPolylineTopology.html#a9b9a6ba33e969ae172fe0ba1c91e4b29", null ],
     [ "org", "classPolylineTopology.html#af022f8be4091f6997cf12a80e0d4a44a", null ],
     [ "pack", "classPolylineTopology.html#aef3fca60e0591c96f7db4ef5cdf90add", null ],
     [ "read", "classPolylineTopology.html#a445c537a09a2db50721849781910de5e", null ],

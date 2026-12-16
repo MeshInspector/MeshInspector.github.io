@@ -22,8 +22,8 @@ var classMR_1_1Const__EdgeMap =
     [ "GetEnumerator", "classMR_1_1Const__EdgeMap.html#a302934458849aaf60e584462ea201195", null ],
     [ "heapBytes", "classMR_1_1Const__EdgeMap.html#a5b97f2097965979d1e979e6c6f0d0e6e", null ],
     [ "maxSize", "classMR_1_1Const__EdgeMap.html#affb18002a730b8eb3b5c115c496ecd4f", null ],
-    [ "operator!=", "classMR_1_1Const__EdgeMap.html#af7f4e1732778a4a5f892ef0a40663602", null ],
-    [ "operator==", "classMR_1_1Const__EdgeMap.html#a7b7e1b7efd5c7f50e3eae7884bc12245", null ],
+    [ "operator!=", "classMR_1_1Const__EdgeMap.html#a1aef140001997fe5a719fdf98b2b04aa", null ],
+    [ "operator==", "classMR_1_1Const__EdgeMap.html#a5e870e3184c422a81b7d0a53e79c6035", null ],
     [ "size", "classMR_1_1Const__EdgeMap.html#a62078cf402b2189927e6755bd1f391e6", null ],
     [ "this[MR.EdgeId i]", "classMR_1_1Const__EdgeMap.html#aa3dbba8d9d91db457b66d76f9363aac9", null ],
     [ "vec", "classMR_1_1Const__EdgeMap.html#af53b921d923aa10aa52a505084156c87", null ]

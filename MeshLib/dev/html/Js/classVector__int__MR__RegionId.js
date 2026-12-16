@@ -27,8 +27,6 @@ var classVector__int__MR__RegionId =
     [ "index", "classVector__int__MR__RegionId.html#acc2fd91af325279114ddec51fe1f8881", null ],
     [ "index_mut", "classVector__int__MR__RegionId.html#abeba2878848177ab18044ab6dd2af347", null ],
     [ "max_size", "classVector__int__MR__RegionId.html#a6892b5f25633edd453c987cc072bc70a", null ],
-    [ "opEqual", "classVector__int__MR__RegionId.html#ad82391eb67f4b157adf9c59578b78769", null ],
-    [ "opNotEqual", "classVector__int__MR__RegionId.html#ad6b553adb210c198e6b40e08753305e2", null ],
     [ "pop_back", "classVector__int__MR__RegionId.html#a2634a4a0ccdbf1938cfa955e3195497a", null ],
     [ "push_back", "classVector__int__MR__RegionId.html#ad91cd90a47b6adbb2d8f3b5ce60b0d2e", null ],
     [ "push_back_int_rvalue_ref", "classVector__int__MR__RegionId.html#af723208cd65b88a96f4fa9f7e0cd242d", null ],

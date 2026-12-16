@@ -27,8 +27,6 @@ var classFaceMap =
     [ "index", "classFaceMap.html#a13bb8f90f07d5e136e1e557aa9c770af", null ],
     [ "index_mut", "classFaceMap.html#ad8493bb93e3e078cb195287ebf2cd1e8", null ],
     [ "max_size", "classFaceMap.html#a30f85e1c4c61de2faa23b3a371a5349d", null ],
-    [ "opEqual", "classFaceMap.html#a2c9bc9280b4eafe05351e94c8e9c82a8", null ],
-    [ "opNotEqual", "classFaceMap.html#a02309f4b1d1d209f588b23f4dea76454", null ],
     [ "pop_back", "classFaceMap.html#a7caaeedbbe368830eae355bccb88264a", null ],
     [ "push_back", "classFaceMap.html#aa724512ac597fd5f7f91c546f2d911aa", null ],
     [ "push_back_MR_FaceId_rvalue_ref", "classFaceMap.html#a1a1501d57c892db3c898dd099b75451c", null ],

@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId =
     [ "index", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#af1e86c844ead9493270b799fc807949b", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#ab3753973d057adce70e743e860142477", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a903d67da70405c072ff6b6932bbce543", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a13850943ba75b1cd642fc18efeb3c452", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#acddecf12c04e0d574cdc469a0337e29b", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a085608b4150a07f3b7370a2c858d931e", null ],
     [ "push_back_const_MR_AffineXf3f_ref", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#af3c49d75ef783d332904684df0206913", null ],
     [ "push_back_MR_AffineXf3f_rvalue_ref", "classmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a59156884a330dd21e12ead45df48da52", null ],

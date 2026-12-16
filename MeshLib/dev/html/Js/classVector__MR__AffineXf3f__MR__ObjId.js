@@ -27,8 +27,6 @@ var classVector__MR__AffineXf3f__MR__ObjId =
     [ "index", "classVector__MR__AffineXf3f__MR__ObjId.html#a08774fe234af5e8eac8acc62b9394e86", null ],
     [ "index_mut", "classVector__MR__AffineXf3f__MR__ObjId.html#abf32d9786edd77b621758a57e136dfde", null ],
     [ "max_size", "classVector__MR__AffineXf3f__MR__ObjId.html#a98b016feea70596155b922ad0bdbbc60", null ],
-    [ "opEqual", "classVector__MR__AffineXf3f__MR__ObjId.html#aaaf4d9e361544a4e256342dac3a7b123", null ],
-    [ "opNotEqual", "classVector__MR__AffineXf3f__MR__ObjId.html#afc5e021c482f728c6816923f6201c065", null ],
     [ "pop_back", "classVector__MR__AffineXf3f__MR__ObjId.html#a7365a7ae48286a717a892163b093db18", null ],
     [ "push_back", "classVector__MR__AffineXf3f__MR__ObjId.html#a22ee11f086755c2fe1af44d09de36f44", null ],
     [ "push_back_MR_AffineXf3f_rvalue_ref", "classVector__MR__AffineXf3f__MR__ObjId.html#a210778d908a3f83237d6ca0511e87f12", null ],

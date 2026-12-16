@@ -132,6 +132,7 @@ $(function(){initNavTree('classMR_1_1PolylineTopology.html','','classMR_1_1Polyl
 <div class="header">
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="classMR_1_1PolylineTopology-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">MR::PolylineTopology Class Reference<div class="ingroups"><a class="el" href="group__GeneralGroup.html">GeneralGroup</a> &#124; <a class="el" href="group__PolylineGroup.html">Polyline</a></div></div></div>
 </div><!--header-->
@@ -229,9 +230,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:gacb25a0120c3f8a7ba2c6fb81d0ad8445"><td class="mdescLeft">&#160;</td><td class="mdescRight">saves this in binary stream  <br /></td></tr>
 <tr class="memitem:gacb1dae3b81b3bddbac931c3b4f0c0922" id="r_gacb1dae3b81b3bddbac931c3b4f0c0922"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gacb1dae3b81b3bddbac931c3b4f0c0922">read</a> (std::istream &amp;s)</td></tr>
 <tr class="memdesc:gacb1dae3b81b3bddbac931c3b4f0c0922"><td class="mdescLeft">&#160;</td><td class="mdescRight">loads this from binary stream  <br /></td></tr>
-<tr class="memitem:gaf1878c347e52b88e1e86d50a9f38264b" id="r_gaf1878c347e52b88e1e86d50a9f38264b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gaf1878c347e52b88e1e86d50a9f38264b">operator==</a> (const <a class="el" href="classMR_1_1PolylineTopology.html">PolylineTopology</a> &amp;b) const</td></tr>
-<tr class="memdesc:gaf1878c347e52b88e1e86d50a9f38264b"><td class="mdescLeft">&#160;</td><td class="mdescRight">comparison via edges (all other members are considered as not important caches)  <br /></td></tr>
-<tr class="memitem:gaee474c1238238690bc19c125fa62b857" id="r_gaee474c1238238690bc19c125fa62b857"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gaee474c1238238690bc19c125fa62b857">operator!=</a> (const <a class="el" href="classMR_1_1PolylineTopology.html">PolylineTopology</a> &amp;b) const</td></tr>
 <tr class="memitem:ga96c2c24ecc0e7c11f5acc74aaedfa10b" id="r_ga96c2c24ecc0e7c11f5acc74aaedfa10b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga96c2c24ecc0e7c11f5acc74aaedfa10b">isConsistentlyOriented</a> () const</td></tr>
 <tr class="memdesc:ga96c2c24ecc0e7c11f5acc74aaedfa10b"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if for each edge e: e == e.next() || e.odd() == next( e ).sym().odd()  <br /></td></tr>
 <tr class="memitem:ga676c9fb8dddc398dd7ee8544e124930a" id="r_ga676c9fb8dddc398dd7ee8544e124930a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga676c9fb8dddc398dd7ee8544e124930a">flip</a> ()</td></tr>
@@ -242,6 +240,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ga790c271ece14a8bd62f18cd688bde53a"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes numValidVerts_ and validVerts_ from edgePerVertex_  <br /></td></tr>
 <tr class="memitem:gad6d793f82aa9db41e5f47f7738281367" id="r_gad6d793f82aa9db41e5f47f7738281367"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gad6d793f82aa9db41e5f47f7738281367">isClosed</a> () const</td></tr>
 <tr class="memdesc:gad6d793f82aa9db41e5f47f7738281367"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the polyline does not have any holes  <br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:ga9a6fc307fc806ddf7e0fe87893991d01" id="r_ga9a6fc307fc806ddf7e0fe87893991d01"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga9a6fc307fc806ddf7e0fe87893991d01">operator==</a> (const <a class="el" href="classMR_1_1PolylineTopology.html">PolylineTopology</a> &amp;a, const <a class="el" href="classMR_1_1PolylineTopology.html">PolylineTopology</a> &amp;b)</td></tr>
+<tr class="memdesc:ga9a6fc307fc806ddf7e0fe87893991d01"><td class="mdescLeft">&#160;</td><td class="mdescRight">comparison via edges (all other members are considered as not important caches)  <br /></td></tr>
+<tr class="memitem:ga14b218163a684237ffebf0d47db372c8" id="r_ga14b218163a684237ffebf0d47db372c8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga14b218163a684237ffebf0d47db372c8">operator!=</a> (const <a class="el" href="classMR_1_1PolylineTopology.html">PolylineTopology</a> &amp;a, const <a class="el" href="classMR_1_1PolylineTopology.html">PolylineTopology</a> &amp;b)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>topology of one or several polylines (how line segments are connected in lines) common for 2D and 3D polylines </p>

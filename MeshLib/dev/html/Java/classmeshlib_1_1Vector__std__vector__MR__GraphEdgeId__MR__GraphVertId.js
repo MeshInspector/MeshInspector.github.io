@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId =
     [ "index", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#af9891f98ae3d5839e95ea5635a89607b", null ],
     [ "index_mut", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a06714cf8902193bbd9c77d00a7eb9806", null ],
     [ "max_size", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a1bcccc1aba22a1d35c88e31b806a72f7", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a43745aa5525f58798a9703aa9feb7594", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#a032b2dd2b2868b7422a6b7e3e99630da", null ],
     [ "pop_back", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#ad7d57350ccb32d70e3dd1b78d68e4a4a", null ],
     [ "push_back_const_std_vector_MR_GraphEdgeId_ref", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#af4422ba9e11ecada3485afb61fe4b106", null ],
     [ "push_back_std_vector_MR_GraphEdgeId_rvalue_ref", "classmeshlib_1_1Vector__std__vector__MR__GraphEdgeId__MR__GraphVertId.html#af8b33ac2517541080ab018e22720e2a5", null ],

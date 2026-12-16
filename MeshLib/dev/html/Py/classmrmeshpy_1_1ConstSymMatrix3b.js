@@ -1,6 +1,8 @@
 var classmrmeshpy_1_1ConstSymMatrix3b =
 [
     [ "__init__", "classmrmeshpy_1_1ConstSymMatrix3b.html#ac56ddb1de2fdb82f74c85711537478de", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstSymMatrix3b.html#aefb8fa880a1855c933871cff4f00d044", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstSymMatrix3b.html#aa1cdc0eda7c9e7c5eec9b43e4ccca85b", null ],
     [ "det", "classmrmeshpy_1_1ConstSymMatrix3b.html#aced53ba7a1fc391f023c49f1a437ae76", null ],
     [ "inverse", "classmrmeshpy_1_1ConstSymMatrix3b.html#a1bd801d6262c395c950c8854c01f4f0a", null ],
     [ "inverse", "classmrmeshpy_1_1ConstSymMatrix3b.html#ae76f6b3d0a571af9eec9f0aa446e58f6", null ],

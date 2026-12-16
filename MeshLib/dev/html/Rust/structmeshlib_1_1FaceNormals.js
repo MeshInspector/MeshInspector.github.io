@@ -21,8 +21,6 @@ var structmeshlib_1_1FaceNormals =
     [ "index", "structmeshlib_1_1FaceNormals.html#a6773179c8877d105bcbc790b69c25ba1", null ],
     [ "index_mut", "structmeshlib_1_1FaceNormals.html#a52d12e292d2b62c2aaac8ddbcc50b374", null ],
     [ "max_size", "structmeshlib_1_1FaceNormals.html#aafc319d7773729e11318a0b9f42bfb6c", null ],
-    [ "op_equal", "structmeshlib_1_1FaceNormals.html#ab053aa980e3611ebf44a09b8dcc75242", null ],
-    [ "op_not_equal", "structmeshlib_1_1FaceNormals.html#a0027d89db165db0e6db15f189c9ea3b8", null ],
     [ "pop_back", "structmeshlib_1_1FaceNormals.html#a1b5aed7a3b3eed226b057e580b7c2f6d", null ],
     [ "push_back_const_mr_vector3f_ref", "structmeshlib_1_1FaceNormals.html#a14648bbc28b53df1d31e5136a0c29b0d", null ],
     [ "push_back_mr_vector3f_rvalue_ref", "structmeshlib_1_1FaceNormals.html#a984d27349d1f1dcebf39158c40e5ec1d", null ],

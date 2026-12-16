@@ -10,8 +10,6 @@ var classTriPointf =
     [ "inVertex", "classTriPointf.html#ac8603fe31510effbccf701eb8b416489", null ],
     [ "lnext", "classTriPointf.html#a51fe5407e3b9feaa767d2dd0f55caa09", null ],
     [ "onEdge", "classTriPointf.html#a460cc1f2f3dd1e6a766b3e436626d0f8", null ],
-    [ "opEqual", "classTriPointf.html#ac555430ce12954f48297a7ff28eee9f1", null ],
-    [ "opNotEqual", "classTriPointf.html#a463601a7d9f1dc08b6ed08fb0b992a6a", null ],
     [ "a", "classTriPointf.html#aa5a6c6c9db9d844e98c3d296b3fef85d", null ],
     [ "b", "classTriPointf.html#adc14f23d046293329c5e9d9aba05291b", null ]
 ];

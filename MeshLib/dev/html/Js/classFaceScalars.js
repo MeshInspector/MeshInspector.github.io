@@ -27,8 +27,6 @@ var classFaceScalars =
     [ "index", "classFaceScalars.html#afc5f8624cfb50441c5330cbcae8e7516", null ],
     [ "index_mut", "classFaceScalars.html#aa2b6907ffb0192177c7f84e9d51d8c91", null ],
     [ "max_size", "classFaceScalars.html#ac6cc0a5cb5a970c7843f075c5779228d", null ],
-    [ "opEqual", "classFaceScalars.html#af11d89e5fecd5fb56530167a3095cb03", null ],
-    [ "opNotEqual", "classFaceScalars.html#adca621d821acb550f77c0fdd32c8e34f", null ],
     [ "pop_back", "classFaceScalars.html#a6c3559438054837a469283c560ce8299", null ],
     [ "push_back", "classFaceScalars.html#a58bce5023849e06bca552aef019c757b", null ],
     [ "push_back_float_rvalue_ref", "classFaceScalars.html#a2dc38bf0422b590fd31dc28cee062cdc", null ],

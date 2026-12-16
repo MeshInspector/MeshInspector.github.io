@@ -21,8 +21,8 @@ var classMR_1_1Const__VertColors =
     [ "GetEnumerator", "classMR_1_1Const__VertColors.html#a60428a23631778be469515db0fc2b65c", null ],
     [ "heapBytes", "classMR_1_1Const__VertColors.html#aae52d127f725d67f63effa12c57c296c", null ],
     [ "maxSize", "classMR_1_1Const__VertColors.html#a92f5e05de14bf8309e0a026e0ddbc43d", null ],
-    [ "operator!=", "classMR_1_1Const__VertColors.html#a185fc92a777168cba200cf1f2962ad43", null ],
-    [ "operator==", "classMR_1_1Const__VertColors.html#a46116e192e48847d7d6bda4806363634", null ],
+    [ "operator!=", "classMR_1_1Const__VertColors.html#a3cfd0b8b03d4b434fe312992d16aee4d", null ],
+    [ "operator==", "classMR_1_1Const__VertColors.html#a3e640c7c1766d06065721e673e3cea1c", null ],
     [ "size", "classMR_1_1Const__VertColors.html#a986f18cf32bb75da47800b8ee0eb5ec1", null ],
     [ "this[MR.VertId i]", "classMR_1_1Const__VertColors.html#af1947432ba238e04dff80d80901390c3", null ],
     [ "vec", "classMR_1_1Const__VertColors.html#a9d2df52277fc84bda0ce5211f2e1ba40", null ]

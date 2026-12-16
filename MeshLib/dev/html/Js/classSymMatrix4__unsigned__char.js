@@ -7,8 +7,6 @@ var classSymMatrix4__unsigned__char =
     [ "div_assign", "classSymMatrix4__unsigned__char.html#a03c0905dfe0c321e2903e443553ec46e", null ],
     [ "mul_assign", "classSymMatrix4__unsigned__char.html#ad77e68720ca9bf6b4dcd9dd3d52baf07", null ],
     [ "normSq", "classSymMatrix4__unsigned__char.html#a3ff51bed9f7a6e08b8a2e974769923ab", null ],
-    [ "opEqual", "classSymMatrix4__unsigned__char.html#a161365bf136b3a9197006eabe29ac7c0", null ],
-    [ "opNotEqual", "classSymMatrix4__unsigned__char.html#a1f8ea5ad5a3a7db596fd2d086f58ff7d", null ],
     [ "sub_assign", "classSymMatrix4__unsigned__char.html#a82b916f39e5da897a769ee43b273b9e0", null ],
     [ "trace", "classSymMatrix4__unsigned__char.html#aa3922e1110f002d3a32429ae9286c7c9", null ],
     [ "ww", "classSymMatrix4__unsigned__char.html#a01fca9a6412a789c8c96af6b0e403533", null ],

@@ -1,5 +1,15 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1Mesh.html#afd59cf617a2a73ead7947a41e275fed6":[9,0,0,7,1,35],
+"structMR_1_1Mesh.html#aff330955f978300560fd33b43cd77cdd":[9,0,0,7,1,85],
+"structMR_1_1MeshApproxRelaxParams.html":[9,0,0,9,6,2],
+"structMR_1_1MeshApproxRelaxParams.html#a1cee1338307334369140e04b54f03b51":[9,0,0,9,6,2,1],
+"structMR_1_1MeshApproxRelaxParams.html#aed8137acdd95c73e5606d4ad5fa7e3ae":[9,0,0,9,6,2,0],
+"structMR_1_1MeshAttributesToUpdate.html":[9,0,0,19,361],
+"structMR_1_1MeshBuilder_1_1BuildSettings.html":[9,0,0,19,367],
+"structMR_1_1MeshBuilder_1_1MeshPiece.html":[9,0,0,19,364],
+"structMR_1_1MeshBuilder_1_1Triangle.html":[9,0,0,19,366],
+"structMR_1_1MeshBuilder_1_1UniteCloseParams.html":[9,0,0,19,365],
 "structMR_1_1MeshBuilder_1_1VertDuplication.html":[9,0,0,19,585],
 "structMR_1_1MeshBuilder_1_1VertInfo.html":[9,0,0,19,586],
 "structMR_1_1MeshBuilder_1_1VertSpan.html":[9,0,0,19,368],
@@ -239,15 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1PartMapping.html":[9,0,0,19,469],
 "structMR_1_1PdfParameters.html":[9,0,0,19,99],
 "structMR_1_1Pdf_1_1Cell.html":[9,0,0,19,104],
-"structMR_1_1Pdf_1_1CellCustomParams.html":[9,0,0,19,106],
-"structMR_1_1Pdf_1_1Cell_1_1Empty.html":[9,0,0,19,105],
-"structMR_1_1Pdf_1_1ImageParams.html":[9,0,0,19,103],
-"structMR_1_1Pdf_1_1PaletteRowStats.html":[9,0,0,19,102],
-"structMR_1_1Pdf_1_1TextCellParams.html":[9,0,0,19,107],
-"structMR_1_1Pdf_1_1TextParams.html":[9,0,0,19,101],
-"structMR_1_1PickPointManager_1_1ObjectState.html":[9,0,0,19,680],
-"structMR_1_1PickPointManager_1_1Params.html":[9,0,0,19,678],
-"structMR_1_1PickPointManager_1_1WidgetHistoryAction.html":[9,0,0,19,679],
-"structMR_1_1PlanarTriangulation_1_1BaseOutlineParameters.html":[9,0,0,19,112],
-"structMR_1_1PlanarTriangulation_1_1IntersectionInfo.html":[9,0,0,19,110]
+"structMR_1_1Pdf_1_1CellCustomParams.html":[9,0,0,19,106]
 };

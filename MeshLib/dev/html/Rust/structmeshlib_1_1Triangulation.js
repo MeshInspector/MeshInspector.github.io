@@ -21,8 +21,6 @@ var structmeshlib_1_1Triangulation =
     [ "index", "structmeshlib_1_1Triangulation.html#a44b7b0206a59f217b692452740dce597", null ],
     [ "index_mut", "structmeshlib_1_1Triangulation.html#a563bcf3ceee585bf31fc7951f2f9ff12", null ],
     [ "max_size", "structmeshlib_1_1Triangulation.html#ae2f825d6aea159d4ecf2ae8f21658608", null ],
-    [ "op_equal", "structmeshlib_1_1Triangulation.html#aca6f2aec7a85876189fa135ce10e0b43", null ],
-    [ "op_not_equal", "structmeshlib_1_1Triangulation.html#a1b16851df911c49e38b794dcd46487e3", null ],
     [ "pop_back", "structmeshlib_1_1Triangulation.html#a9c05f9c676b80d57ecf6f7d090f99657", null ],
     [ "push_back_const_mr_three_vert_ids_ref", "structmeshlib_1_1Triangulation.html#ad9d84550eeed51bbc5dc3c7b7cb6cde0", null ],
     [ "push_back_mr_three_vert_ids_rvalue_ref", "structmeshlib_1_1Triangulation.html#a376edd3826945d3c8a5396efb26c5a18", null ],

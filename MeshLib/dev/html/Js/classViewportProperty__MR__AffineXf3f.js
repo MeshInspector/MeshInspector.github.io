@@ -10,8 +10,6 @@ var classViewportProperty__MR__AffineXf3f =
     [ "get_2", "classViewportProperty__MR__AffineXf3f.html#ae3e93666edd8070e6582cce6b88c804c", null ],
     [ "get_mut", "classViewportProperty__MR__AffineXf3f.html#ace392c9ab5d88ed0bd98147af8a823ef", null ],
     [ "index", "classViewportProperty__MR__AffineXf3f.html#a3187b39f36830f6bc69476e71b879b6c", null ],
-    [ "opEqual", "classViewportProperty__MR__AffineXf3f.html#a0dfa1f9e6c11b5f262730e799eec41d0", null ],
-    [ "opNotEqual", "classViewportProperty__MR__AffineXf3f.html#a308d1c45045fda3ac9f27716fbcf946c", null ],
     [ "reset", "classViewportProperty__MR__AffineXf3f.html#aa5875a4baf141d74ef6b6f1f7ed4c5ff", null ],
     [ "reset", "classViewportProperty__MR__AffineXf3f.html#a2cf417b636ac8718e45338d1c50d6916", null ],
     [ "reset_0", "classViewportProperty__MR__AffineXf3f.html#aaed14460208ca4ec4971f60012447c98", null ],

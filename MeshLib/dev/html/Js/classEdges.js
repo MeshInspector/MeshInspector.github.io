@@ -27,8 +27,6 @@ var classEdges =
     [ "index", "classEdges.html#a02a8ec7333fd15859da546e16d55758b", null ],
     [ "index_mut", "classEdges.html#aa8563a6022bb8abf2d1ef3a5278e3c9c", null ],
     [ "max_size", "classEdges.html#a30cd896104a6d3d51d22a0b6559f7b90", null ],
-    [ "opEqual", "classEdges.html#a34550c28ea24d5e4b95356582502c28c", null ],
-    [ "opNotEqual", "classEdges.html#a508a53812ceb80dccf9f0e8eff50e425", null ],
     [ "pop_back", "classEdges.html#a18238f490bf01f9f2b286484b5f6892d", null ],
     [ "push_back", "classEdges.html#a5ed9d733bd278c0222266a4f8f373862", null ],
     [ "push_back_std_array_MR_VertId_2_rvalue_ref", "classEdges.html#a2ec1c7e780795a5fe0ca05fda43b6f58", null ],

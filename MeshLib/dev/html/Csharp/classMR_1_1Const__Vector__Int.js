@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__Int =
     [ "GetEnumerator", "classMR_1_1Const__Vector__Int.html#a3cd4a0b1501c169085032a0a2985ddfd", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__Int.html#aef1f8c82c95bfffec44e870ef21b9539", null ],
     [ "maxSize", "classMR_1_1Const__Vector__Int.html#aa87d381a23949b84caf0cbcb2314fce4", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__Int.html#a2ec5889bb04425a525af91b861ed0792", null ],
-    [ "operator==", "classMR_1_1Const__Vector__Int.html#ae6635a3ac02de0ae1c21c7482f058795", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__Int.html#a19c1265a6462e5d2532a400457db2066", null ],
+    [ "operator==", "classMR_1_1Const__Vector__Int.html#a8f4a1be069f063e6844c9f0c7a2a2b6c", null ],
     [ "size", "classMR_1_1Const__Vector__Int.html#af0113d481141e240db058988500677ce", null ],
     [ "this[nuint i]", "classMR_1_1Const__Vector__Int.html#aefac8000cf28bb78385482312ca764bd", null ],
     [ "vec", "classMR_1_1Const__Vector__Int.html#a33efd90ddb54ccb9a19b7b7b3f3b0828", null ]

@@ -10,8 +10,8 @@ var structMR_1_1TriPoint =
     [ "inVertex", "group__GeneralGroup.html#ga4d5a222417a7c162c44bb932b91cdd7a", null ],
     [ "lnext", "group__GeneralGroup.html#ga02506879ef28b9372cf1868c17a808da", null ],
     [ "onEdge", "group__GeneralGroup.html#ga8cc175bbb2037eebe6e8f2ced01a4b10", null ],
-    [ "operator==", "group__GeneralGroup.html#gaaebb5e3d0837bb5c59e39b23498ccaa2", null ],
     [ "operator<<", "group__GeneralGroup.html#ga49b96d931ecbe6f88e3b838a6347d14e", null ],
+    [ "operator==", "group__GeneralGroup.html#ga52e5de9d2e6917452c539254ee4c40ba", null ],
     [ "operator>>", "group__GeneralGroup.html#gaae0ca13e381c0da0a32ffd38d5f8c346", null ],
     [ "a", "group__GeneralGroup.html#ga8b3c5d2f52bedd379a12737883685b69", null ],
     [ "b", "group__GeneralGroup.html#ga7ad9a3fd75d2c4414e75599a4eb0d497", null ]

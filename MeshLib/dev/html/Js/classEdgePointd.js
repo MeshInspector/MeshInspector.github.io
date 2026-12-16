@@ -19,8 +19,6 @@ var classEdgePointd =
     [ "inVertex_1_MR_PolylineTopology", "classEdgePointd.html#a63129e7a09170b9c2f649a9cf2d6147e", null ],
     [ "isBd", "classEdgePointd.html#afdbb95f3faf9505dcb300307c856494c", null ],
     [ "moveToClosestVertex", "classEdgePointd.html#ad8f61753eb63d1cc72ea14219c3a167a", null ],
-    [ "opEqual", "classEdgePointd.html#ab502f18bcc5361bee67313e4f5ac46ef", null ],
-    [ "opNotEqual", "classEdgePointd.html#ab42f6450cab1d6559c96cb1e48f506e8", null ],
     [ "sym", "classEdgePointd.html#af10dfa17ec722fa14db1c8f1cc55ccbd", null ],
     [ "valid", "classEdgePointd.html#a552607f65fd4229876d5c6088c58be2e", null ],
     [ "a", "classEdgePointd.html#a148b693f74c4267ab73300ec0a2d3e22", null ],

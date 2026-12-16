@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId =
     [ "index", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#a7cfbea96ecc60aba04322ff6bdd6e3a1", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#a2d1b60882210c51371739d4a7a3929a7", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#ad796e45c4c738b7aa9eb363215ca3f14", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#abab9699499afd37ad351ce166e7e1ca8", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#aa7c901d17e8123d154c89266f20c0d90", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#afdbf49e33fc558ca797fded617ee1482", null ],
     [ "push_back_const_MR_GraphVertId_ref", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#a82aac0afc0814392c391b2a52d93322c", null ],
     [ "push_back_MR_GraphVertId_rvalue_ref", "classmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#ac2d9fc6fd897de02d710b43cadd9539f", null ],

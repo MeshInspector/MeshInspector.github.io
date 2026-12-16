@@ -1,6 +1,6 @@
 var NAVTREEINDEX27 =
 {
-"MRClosestWeightedPoint_8h.html#aeca3fc0de7c75bda0f45f1c9e2417598":[9,2,2,0,0,0,0,1,52,42],
+"MRClosestWeightedPoint_8h.html#aedca9cfe47e38ec3fb0522ac134da527":[9,2,2,0,0,0,0,1,52,68],
 "MRClosestWeightedPoint_8h.html#af0660f2d8fe2590e150f46e0a024144f":[9,2,2,0,0,0,0,1,52,64],
 "MRClosestWeightedPoint_8h.html#af0aed4ab05536cca386de749ee99eb46":[9,2,2,0,0,0,0,1,52,98],
 "MRClosestWeightedPoint_8h.html#af24bea970e11cee88c639b7c4d267e55":[9,2,2,0,0,0,0,1,52,59],

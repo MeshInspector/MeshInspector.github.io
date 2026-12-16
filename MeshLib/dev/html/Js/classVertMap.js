@@ -27,8 +27,6 @@ var classVertMap =
     [ "index", "classVertMap.html#ad862e41988b4b84c3b8a7e0619b5582d", null ],
     [ "index_mut", "classVertMap.html#aa216d7c89c7c1c11f488a1d3edf95ff5", null ],
     [ "max_size", "classVertMap.html#adb8908d66036fe06abcbd3373b267bf1", null ],
-    [ "opEqual", "classVertMap.html#a7e9b26478159ed5c6ed73c17a7099d7c", null ],
-    [ "opNotEqual", "classVertMap.html#af536ffdf2b8f5bd00113d41e3e2b952d", null ],
     [ "pop_back", "classVertMap.html#a62216cea4d9c820449a3610ac59cade6", null ],
     [ "push_back", "classVertMap.html#a01d1e0d539b68989d2717f0bed3028ee", null ],
     [ "push_back_MR_VertId_rvalue_ref", "classVertMap.html#aad5fba81acfef780773de3d03d6200fe", null ],

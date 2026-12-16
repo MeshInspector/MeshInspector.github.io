@@ -8,8 +8,6 @@ var classCNCMachineSettings =
     [ "getRotationAxis", "classCNCMachineSettings.html#a012a3697ea4d5fa60bebbc2eee4bf464", null ],
     [ "getRotationLimits", "classCNCMachineSettings.html#abcab80cc2b35a761fcaed4f9041106b2", null ],
     [ "getRotationOrder", "classCNCMachineSettings.html#aab90cade844b9191e01cbaafb17d65fa", null ],
-    [ "opEqual", "classCNCMachineSettings.html#a2761c6ab3e5f298386df2950d6d23ffd", null ],
-    [ "opNotEqual", "classCNCMachineSettings.html#a4cf5933cb0695d4b7c86598945afc8f3", null ],
     [ "setFeedrateIdle", "classCNCMachineSettings.html#ad800ba79e19e1f4a66d84e66eaded111", null ],
     [ "setHomePosition", "classCNCMachineSettings.html#a5fb94abd3c27b2867a6d08d6f437cdbe", null ],
     [ "setRotationAxis", "classCNCMachineSettings.html#a594372fcbbc5fd9f82874141bef5c51d", null ],

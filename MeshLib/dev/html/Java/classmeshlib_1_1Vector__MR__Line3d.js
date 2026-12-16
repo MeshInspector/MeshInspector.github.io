@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__Line3d =
     [ "index", "classmeshlib_1_1Vector__MR__Line3d.html#a10a5ebedd28592546e7b2cb67f3c6e9e", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__Line3d.html#a25f8cf575343ef4ecba33d6e8c13bd4f", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__Line3d.html#af28bed4f164eea3a7f03d756110a3274", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__Line3d.html#ae635bfad404e63f34719b8bd10c6767d", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__Line3d.html#a19418a3b0d6c9c492c2ae7c23041eb0a", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__Line3d.html#acaff483331f98ddcbf62a36fe70605ea", null ],
     [ "push_back_const_MR_Line3d_ref", "classmeshlib_1_1Vector__MR__Line3d.html#acf16c3a6d314d94a5f427de34cd8b77f", null ],
     [ "push_back_MR_Line3d_rvalue_ref", "classmeshlib_1_1Vector__MR__Line3d.html#a2be47cb43f3fe933975aa19b3d91e0b7", null ],

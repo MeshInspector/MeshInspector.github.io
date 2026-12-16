@@ -9,8 +9,6 @@ var classmeshlib_1_1SymMatrix4f =
     [ "eigens", "classmeshlib_1_1SymMatrix4f.html#ac0b5a294df62b783d4842bdc11b45a73", null ],
     [ "mul_assign", "classmeshlib_1_1SymMatrix4f.html#a6850b7d82e76ab0db6ca0f0ec6d5a90a", null ],
     [ "normSq", "classmeshlib_1_1SymMatrix4f.html#afa39d9cc53b38ae0093d48565fbfa9b0", null ],
-    [ "opEqual", "classmeshlib_1_1SymMatrix4f.html#afcbc96262af103ad846df8fe0e673773", null ],
-    [ "opNotEqual", "classmeshlib_1_1SymMatrix4f.html#a4702ef90eb248b678b52e34a0b8d3e2f", null ],
     [ "pseudoinverse", "classmeshlib_1_1SymMatrix4f.html#ae6032771688775d514fad7f22867e820", null ],
     [ "setWw", "classmeshlib_1_1SymMatrix4f.html#a4dae40ccbf9457fc06bae780c867cfd9", null ],
     [ "setXw", "classmeshlib_1_1SymMatrix4f.html#abb0f641eac66bd2beeac7a7b9f3fbadd", null ],

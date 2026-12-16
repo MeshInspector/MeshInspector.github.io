@@ -26,8 +26,6 @@ var classmeshlib_1_1EdgeColors =
     [ "index", "classmeshlib_1_1EdgeColors.html#a815451c0200dbe7cd7dd6493a3478cc8", null ],
     [ "index_mut", "classmeshlib_1_1EdgeColors.html#adc9d1185b433b44bee6956422990a8ef", null ],
     [ "max_size", "classmeshlib_1_1EdgeColors.html#ab6ae02303a50623e4853d10eb7915e23", null ],
-    [ "opEqual", "classmeshlib_1_1EdgeColors.html#a7a51227f2ccbf816470742527954c415", null ],
-    [ "opNotEqual", "classmeshlib_1_1EdgeColors.html#a0adea6b3a668e6c627415bcaef71ee7b", null ],
     [ "pop_back", "classmeshlib_1_1EdgeColors.html#ab1e5b3261e4c590c1269324e70cd3e19", null ],
     [ "push_back_const_MR_Color_ref", "classmeshlib_1_1EdgeColors.html#af39a8b66efb390c57496a8f821e165cf", null ],
     [ "push_back_MR_Color_rvalue_ref", "classmeshlib_1_1EdgeColors.html#aee37e22747b1704f9707c0039715c21f", null ],

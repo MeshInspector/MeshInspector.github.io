@@ -139,6 +139,8 @@ $(function(){initNavTree('classmeshlib_1_1voxelsload_1_1Functions.html','','clas
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a6c3a8a9661ae708cd7b3b5f788a9d5dd" id="r_a6c3a8a9661ae708cd7b3b5f788a9d5dd"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c3a8a9661ae708cd7b3b5f788a9d5dd">opEqual</a> (<a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatus.html">meshlib.voxelsload.DicomStatus</a> a, <a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatusEnum.html">meshlib.voxelsload.DicomStatusEnum</a> b)</td></tr>
+<tr class="memitem:acab3962ebd1a577e47ea517e157df903" id="r_acab3962ebd1a577e47ea517e157df903"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acab3962ebd1a577e47ea517e157df903">opNotEqual</a> (<a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatus.html">meshlib.voxelsload.DicomStatus</a> a, <a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatusEnum.html">meshlib.voxelsload.DicomStatusEnum</a> b)</td></tr>
 <tr class="memitem:a8dc2a501ed01165ffea49d618725d8e8" id="r_a8dc2a501ed01165ffea49d618725d8e8"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatus.html">meshlib.voxelsload.DicomStatus</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dc2a501ed01165ffea49d618725d8e8">isDicomFile</a> (java.lang.String path, <a class="el" href="classmeshlib_1_1std__string.html">meshlib.std_string</a> seriesUid, <a class="el" href="classmeshlib_1_1Vector3i.html">meshlib.Vector3i</a> dims)</td></tr>
 <tr class="memitem:af7828cacf1cfad65ed330c4dabb0aacb" id="r_af7828cacf1cfad65ed330c4dabb0aacb"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7828cacf1cfad65ed330c4dabb0aacb">isDicomFolder</a> (java.lang.String dirPath)</td></tr>
 <tr class="memitem:ab253ca8a5f52be86e59b3f81d97860f4" id="r_ab253ca8a5f52be86e59b3f81d97860f4"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1std__vector__std__filesystem__path.html">meshlib.std_vector_std_filesystem_path</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab253ca8a5f52be86e59b3f81d97860f4">findDicomFoldersRecursively</a> (java.lang.String path)</td></tr>
@@ -1049,6 +1051,68 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="classmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a>; voxel size and position are in meters, as <a class="el" href="classmeshlib_1_1LoadedObjects.html#af48a0e50a550918fa5f496425f5e4349">LoadedObjects.lengthUnit</a> says Generated from function <span class="tt">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</span>.</p>
 <p>Calls <span class="tt">MR_VoxelsLoad_makeObjectVoxelsFromDicomFolder()</span>. The C++ function returns <span class="tt">expected&lt;MR::LoadedObjects, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
+
+</div>
+</div>
+<a id="a6c3a8a9661ae708cd7b3b5f788a9d5dd" name="a6c3a8a9661ae708cd7b3b5f788a9d5dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6c3a8a9661ae708cd7b3b5f788a9d5dd">&#9670;&#160;</a></span>opEqual()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean meshlib.voxelsload.Functions.opEqual </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatus.html">meshlib.voxelsload.DicomStatus</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatusEnum.html">meshlib.voxelsload.DicomStatusEnum</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::VoxelsLoad::operator==</span>.</p>
+<p>Calls <span class="tt">MR_equal_MR_VoxelsLoad_DicomStatus_MR_VoxelsLoad_DicomStatusEnum()</span>. </p>
+
+</div>
+</div>
+<a id="acab3962ebd1a577e47ea517e157df903" name="acab3962ebd1a577e47ea517e157df903"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acab3962ebd1a577e47ea517e157df903">&#9670;&#160;</a></span>opNotEqual()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">boolean meshlib.voxelsload.Functions.opNotEqual </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatus.html">meshlib.voxelsload.DicomStatus</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1voxelsload_1_1DicomStatusEnum.html">meshlib.voxelsload.DicomStatusEnum</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::VoxelsLoad::operator!=</span>.</p>
+<p>Calls <span class="tt">MR_not_equal_MR_VoxelsLoad_DicomStatus_MR_VoxelsLoad_DicomStatusEnum()</span>. </p>
 
 </div>
 </div>

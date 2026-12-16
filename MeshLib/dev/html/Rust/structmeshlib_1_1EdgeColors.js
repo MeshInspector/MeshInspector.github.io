@@ -21,8 +21,6 @@ var structmeshlib_1_1EdgeColors =
     [ "index", "structmeshlib_1_1EdgeColors.html#ad05a5bf4ac4f49805aef09701603b454", null ],
     [ "index_mut", "structmeshlib_1_1EdgeColors.html#a8d476bf3a4048f2569fc491ca5d9aeae", null ],
     [ "max_size", "structmeshlib_1_1EdgeColors.html#abb38de0e3c132bce8c683598f8cdc3d0", null ],
-    [ "op_equal", "structmeshlib_1_1EdgeColors.html#a5fb2d0fce2a34ec3720bcd4081a0b9eb", null ],
-    [ "op_not_equal", "structmeshlib_1_1EdgeColors.html#a025c8c032417e290f6ec5868552231e9", null ],
     [ "pop_back", "structmeshlib_1_1EdgeColors.html#a562c1a5451d309bdfa02a12c18bf7046", null ],
     [ "push_back_const_mr_color_ref", "structmeshlib_1_1EdgeColors.html#af7097ec7e78dc240acb7fe241853366a", null ],
     [ "push_back_mr_color_rvalue_ref", "structmeshlib_1_1EdgeColors.html#a6b7a670b944cb1d8480eff5ed6580c62", null ],

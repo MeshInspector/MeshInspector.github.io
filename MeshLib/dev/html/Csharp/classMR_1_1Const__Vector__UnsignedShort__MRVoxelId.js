@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__UnsignedShort__MRVoxelId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#ace0526280f39811afe9eeff1272f5dc1", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#a4b17771754972b1cd646962e75e3bca6", null ],
     [ "maxSize", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#a9b2983603f0d10738140a0bc3875b01a", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#aaa80e8b47300589ff2c4344eba6c9b41", null ],
-    [ "operator==", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#af2658d86b8a9925ee44404378445aa82", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#ae33e9bf7fc236539aea8106767715023", null ],
+    [ "operator==", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#a0b478332f06afed0faf46f56eb6ee6ae", null ],
     [ "size", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#a65156da97216262eb671c940d42f3dc2", null ],
     [ "this[MR.VoxelId i]", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#ae3bc690b8945e4fc2b7f306ba2c8f66c", null ],
     [ "vec", "classMR_1_1Const__Vector__UnsignedShort__MRVoxelId.html#a82fcd51b6f7a309f5afa6f7fd784a31c", null ]

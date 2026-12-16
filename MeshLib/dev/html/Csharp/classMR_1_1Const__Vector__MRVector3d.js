@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRVector3d =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRVector3d.html#a6ff0095d4141429be9f21c766322e606", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRVector3d.html#abab39997bb04b5cd70a666187e1bb39a", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRVector3d.html#ad14ebb647cc1c81e3a3a267ec286c7ac", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRVector3d.html#ab33ae8c8c2b72418d0348afc10572759", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRVector3d.html#a7b00e5c1292c1c9801e640c91dd164d7", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRVector3d.html#a86b1ca3569f7ef4e622e00fe65efc7dc", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRVector3d.html#ab82dce4879cf40f2028bf800e41507ea", null ],
     [ "size", "classMR_1_1Const__Vector__MRVector3d.html#a95718dc97c7d81580793aca1ad5e36ac", null ],
     [ "this[nuint i]", "classMR_1_1Const__Vector__MRVector3d.html#aa87e27d88c6ff76fc3f438cdfa06ba10", null ],
     [ "vec", "classMR_1_1Const__Vector__MRVector3d.html#add76a66374b89352995af745f168cdd1", null ]

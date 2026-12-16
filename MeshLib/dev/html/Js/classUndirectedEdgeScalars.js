@@ -27,8 +27,6 @@ var classUndirectedEdgeScalars =
     [ "index", "classUndirectedEdgeScalars.html#ada3400e3f25dc901eefe20642b1aaa9a", null ],
     [ "index_mut", "classUndirectedEdgeScalars.html#a5d439997a137db6fb61dde3de4b35fe4", null ],
     [ "max_size", "classUndirectedEdgeScalars.html#ae6a2149dff1dbdde9157a76b37e1e793", null ],
-    [ "opEqual", "classUndirectedEdgeScalars.html#a3573c58a5567a2d1e187e588e6c44966", null ],
-    [ "opNotEqual", "classUndirectedEdgeScalars.html#af2e602e47d99a3a02df7f8e4d3dd0bc5", null ],
     [ "pop_back", "classUndirectedEdgeScalars.html#adaceb81a2341dbcd7eca5291781f5380", null ],
     [ "push_back", "classUndirectedEdgeScalars.html#ad214358b5c136ec808dbf7c873fc7190", null ],
     [ "push_back_float_rvalue_ref", "classUndirectedEdgeScalars.html#adee7ca8545a802342d514a87288e4f27", null ],

@@ -188,9 +188,6 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga657d26a239d539e1b8fcf11eb6dae516"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the number of set bits in given blocks; uses the popcnt instruction on x86-64 CPUs having it  <br /></td></tr>
 <tr class="memitem:gacfd51356fbcb71948b1ef3f058ac75c7" id="r_gacfd51356fbcb71948b1ef3f058ac75c7"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacfd51356fbcb71948b1ef3f058ac75c7">MR::heapBytes</a> (const <a class="el" href="classMR_1_1BitSet.html">BitSet</a> &amp;bs)</td></tr>
 <tr class="memdesc:gacfd51356fbcb71948b1ef3f058ac75c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the amount of memory given <a class="el" href="classMR_1_1BitSet.html">BitSet</a> occupies on heap  <br /></td></tr>
-<tr class="memitem:ga4369afee04806dc72d3e0bca2ddaa0ec" id="r_ga4369afee04806dc72d3e0bca2ddaa0ec"><td class="memTemplParams" colspan="2">template&lt;typename T, typename U&gt; </td></tr>
-<tr class="memitem:ga4369afee04806dc72d3e0bca2ddaa0ec template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4369afee04806dc72d3e0bca2ddaa0ec">MR::operator==</a> (const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; T &gt; &amp;a, const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; U &gt; &amp;b)=delete</td></tr>
-<tr class="memdesc:ga4369afee04806dc72d3e0bca2ddaa0ec"><td class="mdescLeft">&#160;</td><td class="mdescRight">prohibit comparison of unrelated sets  <br /></td></tr>
 <tr class="memitem:gaca9e6bd2b2457e272996c41e32320995" id="r_gaca9e6bd2b2457e272996c41e32320995"><td class="memTemplParams" colspan="2">template&lt;typename I&gt; </td></tr>
 <tr class="memitem:gaca9e6bd2b2457e272996c41e32320995 template"><td class="memItemLeft" align="right" valign="top">std::function&lt; bool(I)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaca9e6bd2b2457e272996c41e32320995">MR::makePredicate</a> (const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; I &gt; *bitset)</td></tr>
 <tr class="memitem:ga3057a729a683a6a8a6b4f097a0094d58" id="r_ga3057a729a683a6a8a6b4f097a0094d58"><td class="memTemplParams" colspan="2">template&lt;typename I&gt; </td></tr>
@@ -2217,41 +2214,6 @@ template&lt;typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRBitSet_8h.html">MRMesh/MRBitSet.h</a>&gt;</code></p>
-
-</div>
-</div>
-<a id="ga4369afee04806dc72d3e0bca2ddaa0ec" name="ga4369afee04806dc72d3e0bca2ddaa0ec"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4369afee04806dc72d3e0bca2ddaa0ec">&#9670;&#160;</a></span>operator==()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<div class="memtemplate">
-template&lt;typename T, typename U&gt; </div>
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void MR::operator== </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; T &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; U &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel delete">delete</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRBitSet_8h.html">MRMesh/MRBitSet.h</a>&gt;</code></p>
-
-<p>prohibit comparison of unrelated sets </p>
 
 </div>
 </div>

@@ -162,8 +162,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0b0d1c886d90d9eae88fc693017e4e1b" id="r_a0b0d1c886d90d9eae88fc693017e4e1b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b0d1c886d90d9eae88fc693017e4e1b">eigens</a> (eigenvectors:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Matrix4f.html">meshlib::Matrix4f</a> &gt;) const -&gt; <a class="el" href="structmeshlib_1_1Vector4f.html">meshlib::Vector4f</a></td></tr>
 <tr class="memitem:a446d28ebec916166be72c617bec42184" id="r_a446d28ebec916166be72c617bec42184"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a446d28ebec916166be72c617bec42184">pseudoinverse</a> (tol:Option&lt; f32 &gt;, rank:Option&lt;&amp;mut core::ffi::c_int &gt;) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix4f.html">meshlib::SymMatrix4f</a> &gt;</td></tr>
 <tr class="memitem:a52f8edf0da6851c5c7dbee994e159e0c" id="r_a52f8edf0da6851c5c7dbee994e159e0c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52f8edf0da6851c5c7dbee994e159e0c">solve_ldlt</a> (b:&amp;<a class="el" href="structmeshlib_1_1Vector4f.html">meshlib::Vector4f</a>) const -&gt; <a class="el" href="structmeshlib_1_1Vector4f.html">meshlib::Vector4f</a></td></tr>
-<tr class="memitem:ae6b9e339d3aef427cbc02de22265a4e8" id="r_ae6b9e339d3aef427cbc02de22265a4e8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6b9e339d3aef427cbc02de22265a4e8">op_equal</a> (_1:&amp;<a class="el" href="structmeshlib_1_1SymMatrix4f.html">meshlib::SymMatrix4f</a>) const -&gt; bool</td></tr>
-<tr class="memitem:a12e7ec2f4134c60b151ec752a1fe97c9" id="r_a12e7ec2f4134c60b151ec752a1fe97c9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12e7ec2f4134c60b151ec752a1fe97c9">op_not_equal</a> (_1:&amp;<a class="el" href="structmeshlib_1_1SymMatrix4f.html">meshlib::SymMatrix4f</a>) const -&gt; bool</td></tr>
 <tr class="memitem:a691c971587463554b2499b9172c5f5a8" id="r_a691c971587463554b2499b9172c5f5a8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a691c971587463554b2499b9172c5f5a8">xx</a> () const -&gt; &amp;f32</td></tr>
 <tr class="memitem:add8b449d5a18155e6088b941781cbdb4" id="r_add8b449d5a18155e6088b941781cbdb4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add8b449d5a18155e6088b941781cbdb4">xx_mut</a> () -&gt; &amp;mut f32</td></tr>
 <tr class="memitem:a43fabff7880bfe1d051d3f8efb5d2b40" id="r_a43fabff7880bfe1d051d3f8efb5d2b40"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43fabff7880bfe1d051d3f8efb5d2b40">set_xx</a> (value:f32)</td></tr>
@@ -429,44 +427,6 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>computes the squared norm of the matrix, which is equal to the sum of 16 squared elements Generated from method <span class="tt">MR::SymMatrix4f::normSq</span>.</p>
 <p>Calls <span class="tt">MR_SymMatrix4f_normSq()</span>. </p>
-
-</div>
-</div>
-<a id="ae6b9e339d3aef427cbc02de22265a4e8" name="ae6b9e339d3aef427cbc02de22265a4e8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae6b9e339d3aef427cbc02de22265a4e8">&#9670;&#160;</a></span>op_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::SymMatrix4f::op_equal </td>
-          <td>(</td>
-          <td class="paramtype">_1:&amp;<a class="el" href="structmeshlib_1_1SymMatrix4f.html">meshlib::SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::SymMatrix4f::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_SymMatrix4f()</span>. </p>
-
-</div>
-</div>
-<a id="a12e7ec2f4134c60b151ec752a1fe97c9" name="a12e7ec2f4134c60b151ec752a1fe97c9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a12e7ec2f4134c60b151ec752a1fe97c9">&#9670;&#160;</a></span>op_not_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::SymMatrix4f::op_not_equal </td>
-          <td>(</td>
-          <td class="paramtype">_1:&amp;<a class="el" href="structmeshlib_1_1SymMatrix4f.html">meshlib::SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::SymMatrix4f::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_SymMatrix4f()</span>. </p>
 
 </div>
 </div>

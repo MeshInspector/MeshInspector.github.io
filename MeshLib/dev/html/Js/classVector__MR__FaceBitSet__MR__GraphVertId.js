@@ -27,8 +27,6 @@ var classVector__MR__FaceBitSet__MR__GraphVertId =
     [ "index", "classVector__MR__FaceBitSet__MR__GraphVertId.html#ac61299ce77bd67adee87bfcdbe7d526e", null ],
     [ "index_mut", "classVector__MR__FaceBitSet__MR__GraphVertId.html#a187044d286ac420c266aa13453fa0c77", null ],
     [ "max_size", "classVector__MR__FaceBitSet__MR__GraphVertId.html#a03f5f3bb9597450224447c463da835b3", null ],
-    [ "opEqual", "classVector__MR__FaceBitSet__MR__GraphVertId.html#a7811f5cc10dd9ea5cc2399b1684e2af3", null ],
-    [ "opNotEqual", "classVector__MR__FaceBitSet__MR__GraphVertId.html#a84081c86573847e2639bbe61e83a0faa", null ],
     [ "pop_back", "classVector__MR__FaceBitSet__MR__GraphVertId.html#a9cd750f3c30f3637afc2317acee66e5d", null ],
     [ "push_back", "classVector__MR__FaceBitSet__MR__GraphVertId.html#a25f495de9b93c8a388df79d641015649", null ],
     [ "push_back_MR_FaceBitSet_rvalue_ref", "classVector__MR__FaceBitSet__MR__GraphVertId.html#a46600cdc1039370575ab1d184a81cf43", null ],

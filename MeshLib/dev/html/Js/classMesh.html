@@ -206,8 +206,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac9dd3c35de206444abe8cd305ac2543f" id="r_ac9dd3c35de206444abe8cd305ac2543f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMeshProjectionResult.html">MeshProjectionResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9dd3c35de206444abe8cd305ac2543f">findClosestPoint</a> (<a class="el" href="classVector3f.html">Vector3f</a> point, number maxDistSq, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> region, <a class="el" href="classAffineXf3f.html">AffineXf3f</a> xf)</td></tr>
 <tr class="memitem:a6247837c4179af8e8e9bc073d78cb29b" id="r_a6247837c4179af8e8e9bc073d78cb29b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6247837c4179af8e8e9bc073d78cb29b">findClosestPoint</a> (<a class="el" href="classVector3f.html">Vector3f</a> point, <a class="el" href="classMeshProjectionResult.html">MeshProjectionResult</a> res, number maxDistSq, <a class="el" href="classFaceBitSet.html">FaceBitSet</a> region, <a class="el" href="classAffineXf3f.html">AffineXf3f</a> xf)</td></tr>
 <tr class="memitem:a30e4699a3cfa4a1b924d29e68a743314" id="r_a30e4699a3cfa4a1b924d29e68a743314"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMesh.html">Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a30e4699a3cfa4a1b924d29e68a743314">assignFromAnother</a> (<a class="el" href="classMesh.html">Mesh</a> _other)</td></tr>
-<tr class="memitem:a140f8b2ca2b86ecefe1fb1e1793e64a3" id="r_a140f8b2ca2b86ecefe1fb1e1793e64a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a140f8b2ca2b86ecefe1fb1e1793e64a3">opEqual</a> (<a class="el" href="classMesh.html">Mesh</a> b)</td></tr>
-<tr class="memitem:adaf46b2599fc4bf12c1b170636386f5b" id="r_adaf46b2599fc4bf12c1b170636386f5b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adaf46b2599fc4bf12c1b170636386f5b">opNotEqual</a> (<a class="el" href="classMesh.html">Mesh</a> b)</td></tr>
 <tr class="memitem:adfd85e24cda904c987607ddb959d8886" id="r_adfd85e24cda904c987607ddb959d8886"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVector3f.html">Vector3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfd85e24cda904c987607ddb959d8886">orgPnt</a> (<a class="el" href="classEdgeId.html">EdgeId</a> e)</td></tr>
 <tr class="memitem:a2a3d0e3bf6a92cbe49bd591aa294eb6c" id="r_a2a3d0e3bf6a92cbe49bd591aa294eb6c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVector3f.html">Vector3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a3d0e3bf6a92cbe49bd591aa294eb6c">destPnt</a> (<a class="el" href="classEdgeId.html">EdgeId</a> e)</td></tr>
 <tr class="memitem:a6e47158f933f9f68ade2fd94a9b0e058" id="r_a6e47158f933f9f68ade2fd94a9b0e058"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVector3f.html">Vector3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e47158f933f9f68ade2fd94a9b0e058">edgeVector</a> (<a class="el" href="classEdgeId.html">EdgeId</a> e)</td></tr>
@@ -3127,44 +3125,6 @@ Calls <span class="tt">MR_Mesh_calcFastWindingNumber()</span>. <span class="tt">
 </div><div class="memdoc">
 <p>computes normal in a vertex using sum of directed areas of neighboring triangles Generated from method <span class="tt">MR::Mesh::normal</span>.</p>
 <p>Calls <span class="tt">MR_Mesh_normal_MR_VertId()</span>. </p>
-
-</div>
-</div>
-<a id="a140f8b2ca2b86ecefe1fb1e1793e64a3" name="a140f8b2ca2b86ecefe1fb1e1793e64a3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a140f8b2ca2b86ecefe1fb1e1793e64a3">&#9670;&#160;</a></span>opEqual()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> Mesh::opEqual </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classMesh.html">Mesh</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>compare that two meshes are exactly the same Generated from method <span class="tt">MR::Mesh::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_Mesh()</span>. </p>
-
-</div>
-</div>
-<a id="adaf46b2599fc4bf12c1b170636386f5b" name="adaf46b2599fc4bf12c1b170636386f5b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adaf46b2599fc4bf12c1b170636386f5b">&#9670;&#160;</a></span>opNotEqual()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> Mesh::opNotEqual </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classMesh.html">Mesh</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>compare that two meshes are exactly the same Generated from method <span class="tt">MR::Mesh::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_Mesh()</span>. </p>
 
 </div>
 </div>

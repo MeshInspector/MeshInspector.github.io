@@ -340,6 +340,9 @@ Friends</h2></td></tr>
 <tr class="memitem:a03f7f60a4bd9a3fd672762bfc49de1de" id="r_a03f7f60a4bd9a3fd672762bfc49de1de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a03f7f60a4bd9a3fd672762bfc49de1de">operator^</a> (<a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a> &amp;&amp;a, <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a> &amp;&amp;b)</td></tr>
 <tr class="memitem:adafc6d03292110a420ff5a573904203f" id="r_adafc6d03292110a420ff5a573904203f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adafc6d03292110a420ff5a573904203f">operator==</a> (const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a> &amp;a, const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a> &amp;b)</td></tr>
 <tr class="memdesc:adafc6d03292110a420ff5a573904203f"><td class="mdescLeft">&#160;</td><td class="mdescRight">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)  <br /></td></tr>
+<tr class="memitem:ab8af98cc9c3dd8c9097f39e085cf56e1" id="r_ab8af98cc9c3dd8c9097f39e085cf56e1"><td class="memTemplParams" colspan="2">template&lt;typename U&gt; </td></tr>
+<tr class="memitem:ab8af98cc9c3dd8c9097f39e085cf56e1 template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8af98cc9c3dd8c9097f39e085cf56e1">operator==</a> (const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a> &amp;a, const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; U &gt; &amp;b)=delete</td></tr>
+<tr class="memdesc:ab8af98cc9c3dd8c9097f39e085cf56e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">prohibit comparison of unrelated sets  <br /></td></tr>
 <tr class="memitem:a22ffb958a85152f0295cc15ba9c0a679" id="r_a22ffb958a85152f0295cc15ba9c0a679"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22ffb958a85152f0295cc15ba9c0a679">begin</a> (const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a> &amp;a)</td></tr>
 <tr class="memitem:a1faf4caaa8366fa45c46d14100057546" id="r_a1faf4caaa8366fa45c46d14100057546"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1faf4caaa8366fa45c46d14100057546">end</a> (const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a> &amp;)</td></tr>
 </table><table class="memberdecls">
@@ -1924,7 +1927,7 @@ template&lt;typename I&gt; </div>
 </div>
 </div>
 <a id="adafc6d03292110a420ff5a573904203f" name="adafc6d03292110a420ff5a573904203f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adafc6d03292110a420ff5a573904203f">&#9670;&#160;</a></span>operator==</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#adafc6d03292110a420ff5a573904203f">&#9670;&#160;</a></span>operator== <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1953,6 +1956,41 @@ template&lt;typename I&gt; </div>
 </div><div class="memdoc">
 
 <p>compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off) </p>
+
+</div>
+</div>
+<a id="ab8af98cc9c3dd8c9097f39e085cf56e1" name="ab8af98cc9c3dd8c9097f39e085cf56e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8af98cc9c3dd8c9097f39e085cf56e1">&#9670;&#160;</a></span>operator== <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename I&gt; </div>
+<div class="memtemplate">
+template&lt;typename U&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; I &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1TypedBitSet.html">TypedBitSet</a>&lt; U &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>prohibit comparison of unrelated sets </p>
 
 </div>
 </div>

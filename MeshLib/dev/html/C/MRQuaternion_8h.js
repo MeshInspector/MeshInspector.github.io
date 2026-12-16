@@ -2,8 +2,12 @@ var MRQuaternion_8h =
 [
     [ "MR_Quaterniond", "MRQuaternion_8h.html#a46224412b1d436a24cc62290192d2f64", null ],
     [ "MR_Quaternionf", "MRQuaternion_8h.html#a7d61257588f96f298110e27049265256", null ],
+    [ "MR_equal_MR_Quaterniond", "MRQuaternion_8h.html#afa9c46badfaeb23871f5512d3a3728d7", null ],
+    [ "MR_equal_MR_Quaternionf", "MRQuaternion_8h.html#a239eac794c76871d766346af94c2d337", null ],
     [ "MR_neg_MR_Quaterniond", "MRQuaternion_8h.html#a3245d3046a6ab1ea8c9e9f454437de66", null ],
     [ "MR_neg_MR_Quaternionf", "MRQuaternion_8h.html#ada97871650b69fd591cd6c812d2c5e2b", null ],
+    [ "MR_not_equal_MR_Quaterniond", "MRQuaternion_8h.html#a267d35ae2b4f6a26fd654d7fb1b35b8c", null ],
+    [ "MR_not_equal_MR_Quaternionf", "MRQuaternion_8h.html#ad4608f7af27fa4be68e3d3728bc1a9b7", null ],
     [ "MR_Quaterniond_angle", "MRQuaternion_8h.html#a7eded5f9bca551b5726c3fd14b15275f", null ],
     [ "MR_Quaterniond_AssignFromAnother", "MRQuaternion_8h.html#a2c4c0e152f3121849f18b231017d4b5e", null ],
     [ "MR_Quaterniond_axis", "MRQuaternion_8h.html#ae81a325c3fbf783faf827ee86ac50cb1", null ],

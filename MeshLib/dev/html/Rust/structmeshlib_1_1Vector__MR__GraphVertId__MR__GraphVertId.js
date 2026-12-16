@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId =
     [ "index", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#acaf2676fc886ceb358c2c3dac712c924", null ],
     [ "index_mut", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#aa7ca58973f2856d786bd7f9d1cb1658a", null ],
     [ "max_size", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#a0758fa95b90560a99b45bb5a57c86a63", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#ae1ca016193c474e4ee3c4ba64a8e57fd", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#adce050eb034b2124f0c7571014ddbd37", null ],
     [ "pop_back", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#a1e01b8ee50aae53b7cc0b4766a76c91d", null ],
     [ "push_back_const_mr_graph_vert_id_ref", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#ac7eeb341b1ed9a99913b07fe2df3a162", null ],
     [ "push_back_mr_graph_vert_id_rvalue_ref", "structmeshlib_1_1Vector__MR__GraphVertId__MR__GraphVertId.html#acbb0a077222811243499a7e9f03e1bfc", null ],

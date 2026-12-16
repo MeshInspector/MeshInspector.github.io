@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__MR__Line3d =
     [ "index", "structmeshlib_1_1Vector__MR__Line3d.html#ab9ef99158ca035b4bd979233aefb2b20", null ],
     [ "index_mut", "structmeshlib_1_1Vector__MR__Line3d.html#a95e8e9262e3fb12df2ff1c1b07ef1f2f", null ],
     [ "max_size", "structmeshlib_1_1Vector__MR__Line3d.html#a7a1e6c88c9bb103ee3cab04ce8bb7611", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__MR__Line3d.html#a6e035eb3aa1d0b2ae3bea63aef97186c", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__MR__Line3d.html#ae94c43ac59549471a174cb8cec78f34d", null ],
     [ "pop_back", "structmeshlib_1_1Vector__MR__Line3d.html#a84ce16e296cb0b61e3e1ef3dfecec4cd", null ],
     [ "push_back_const_mr_line3d_ref", "structmeshlib_1_1Vector__MR__Line3d.html#a69a1e0fa946d30fe3d3a835552d62eff", null ],
     [ "push_back_mr_line3d_rvalue_ref", "structmeshlib_1_1Vector__MR__Line3d.html#a7678ad5eb19cfa530c30c86f3118a920", null ],

@@ -20,8 +20,6 @@ var structmeshlib_1_1SimpleVolumeMinMaxU16 =
     [ "max_mut", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#af73369ffd3a468a2fc352b41c20e13e5", null ],
     [ "min", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#afe74e98d27603da91487acf784c2e143", null ],
     [ "min_mut", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#ac8425f8a85cf2772491c8260ebb57122", null ],
-    [ "op_equal_mr_box_unsigned_short", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#a1f31b27b26ae00bccade18e5a2ac9879", null ],
-    [ "op_not_equal_mr_box_unsigned_short", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#adc473b0d65846664a907bcfed7161d47", null ],
     [ "set_data", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#a260baea89b601c178eb242f648557101", null ],
     [ "set_dims", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#a7a4f8d6c082155e50a77016802e08fb7", null ],
     [ "set_max", "structmeshlib_1_1SimpleVolumeMinMaxU16.html#a0480a1c9dd9ef895123596874c24d4f5", null ],

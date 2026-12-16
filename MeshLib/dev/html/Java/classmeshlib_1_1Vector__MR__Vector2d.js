@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__Vector2d =
     [ "index", "classmeshlib_1_1Vector__MR__Vector2d.html#ac1249381250d6756adf71dc87b89b81d", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__Vector2d.html#a803bb28d50ae48526d738d8a066e7013", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__Vector2d.html#a1c86bdb2cac4ebe769334c2a3dbe7f2a", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__Vector2d.html#afd7c3b4deb1f99211d1baf674059a937", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__Vector2d.html#ad5a9e6add7c244376fab921d036e020f", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__Vector2d.html#a6cb0b69bfc22705f2d4d08931287330e", null ],
     [ "push_back_const_MR_Vector2d_ref", "classmeshlib_1_1Vector__MR__Vector2d.html#a0fc3447018f269d582f3409bbfe34d70", null ],
     [ "push_back_MR_Vector2d_rvalue_ref", "classmeshlib_1_1Vector__MR__Vector2d.html#a8a7cf9bd2580a7ef4c25de0866192cd6", null ],

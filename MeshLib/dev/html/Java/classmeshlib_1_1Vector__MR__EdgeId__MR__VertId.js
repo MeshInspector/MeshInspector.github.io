@@ -27,8 +27,6 @@ var classmeshlib_1_1Vector__MR__EdgeId__MR__VertId =
     [ "index", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#aa67b1ab91061a7e95e01fb4e1aa2c9b8", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a83f96e58e38831580a41444c6e08f98a", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a87070c16cadf91c8898ed7d0592979ce", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a67f89402d03570cc38557f138595c21f", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a5ffa695791116b3fe834f28bf1f6990a", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a72cd0ff4fad7fc8e54b2b6964414f323", null ],
     [ "push_back_const_MR_EdgeId_ref", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a14016edb94393b7c9012b93ba89020f3", null ],
     [ "push_back_MR_EdgeId_rvalue_ref", "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a4c5fa65ef139ff8b8ead4e36163d6a90", null ],

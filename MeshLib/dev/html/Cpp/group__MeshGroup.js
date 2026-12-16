@@ -96,7 +96,6 @@ var group__MeshGroup =
       [ "normal", "structMR_1_1Mesh.html#a129593cd8a305c93e60d945df893d20a", null ],
       [ "normal", "structMR_1_1Mesh.html#acc0ceb8ed258ca42cf125638c6940594", null ],
       [ "normal", "structMR_1_1Mesh.html#aff330955f978300560fd33b43cd77cdd", null ],
-      [ "operator==", "structMR_1_1Mesh.html#ad566edd8a184ac216a12a07e9f9270eb", null ],
       [ "orgPnt", "structMR_1_1Mesh.html#a5fab8c28312fa8c3ac69c2f63d345f20", null ],
       [ "pack", "structMR_1_1Mesh.html#a3aab49091b051347cde5a30a3f9ccbcc", null ],
       [ "pack", "structMR_1_1Mesh.html#a195c509bc89bff7c15ae4f20a0659b36", null ],
@@ -134,6 +133,7 @@ var group__MeshGroup =
       [ "updateCachesAfterSplits", "structMR_1_1Mesh.html#a09a97bb00b1eac52db441f32170cbcc6", null ],
       [ "volume", "structMR_1_1Mesh.html#ae844a3412483056be32f892b104dac40", null ],
       [ "zeroUnusedPoints", "structMR_1_1Mesh.html#ab19cc6268005d386aff0e95b2b04fa9d", null ],
+      [ "operator==", "structMR_1_1Mesh.html#a3a2306a495417c8e41e334243747d368", null ],
       [ "points", "structMR_1_1Mesh.html#a9c8ead50efe2f8a111848b488f0a6aca", null ],
       [ "topology", "structMR_1_1Mesh.html#a91b13898794821d7f88845ebaa6cc1c4", null ]
     ] ],
@@ -255,7 +255,6 @@ var group__MeshGroup =
       [ "nextLeftBd", "group__GeneralGroup.html#ga2f2136ea7f300f8a7a02cc34b58ca035", null ],
       [ "numValidFaces", "group__GeneralGroup.html#ga94378f70606fda1a41eb0605de0c8cbe", null ],
       [ "numValidVerts", "group__GeneralGroup.html#ga720c7a299f00a1e717e4bd34ce86591f", null ],
-      [ "operator==", "group__GeneralGroup.html#gadaf57d8b41c5f38c2bf17310ac1d8b78", null ],
       [ "org", "group__GeneralGroup.html#ga730ccabca6bf4811fd6b7a2a87bdce13", null ],
       [ "pack", "group__GeneralGroup.html#gae238666eb2f609cc8a9b422099f3e918", null ],
       [ "pack", "group__GeneralGroup.html#gab1293a17064e703cfa337e675d61d8b4", null ],
@@ -289,7 +288,8 @@ var group__MeshGroup =
       [ "vertResizeWithReserve", "group__GeneralGroup.html#ga676ee0e9bb8167837e4106baff616102", null ],
       [ "vertSize", "group__GeneralGroup.html#ga2b16ab4e052fe4ad4ff4a7dd1ac4c01f", null ],
       [ "write", "group__GeneralGroup.html#ga81f80fe1150711ff7445416be04b9133", null ],
-      [ "MeshTopologyDiff", "group__GeneralGroup.html#gac9dd8ac8bb48edc727dfda0f73d714da", null ]
+      [ "MeshTopologyDiff", "group__GeneralGroup.html#gac9dd8ac8bb48edc727dfda0f73d714da", null ],
+      [ "operator==", "group__GeneralGroup.html#gaf515f0bc9a99da68d660a0e943e6827b", null ]
     ] ],
     [ "MR::MeshTriPointT< T >", "structMR_1_1MeshTriPointT.html", [
       [ "MeshTriPointT", "group__GeneralGroup.html#gaf5920342e2fe4a483ff939dbead55353", null ],
@@ -308,8 +308,8 @@ var group__MeshGroup =
       [ "lnext", "group__GeneralGroup.html#gaed7bba6040f4e009539d6675f03dcffd", null ],
       [ "onEdge", "group__GeneralGroup.html#ga2eee1f1139183a8b24e0262dc699e341", null ],
       [ "operator bool", "group__GeneralGroup.html#ga9ddcf2e4e0e675d813b05ef4fca319a2", null ],
-      [ "operator==", "group__GeneralGroup.html#ga0a37658bddeb046596dd8b3a8ea5c57c", null ],
       [ "valid", "group__GeneralGroup.html#ga6de2f0520ee0205cf8eda1b3c4c32111", null ],
+      [ "operator==", "group__GeneralGroup.html#ga05ff048f6df0c272937a27aee0b9acd8", null ],
       [ "bary", "group__GeneralGroup.html#gaa720cdcbdf0ca2c1fc5f9698da729fa3", null ],
       [ "e", "group__GeneralGroup.html#ga2a9d2efbff266a891a2aa84b3dddf136", null ]
     ] ]

@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__PixelId__MR__PixelId =
     [ "index", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#a906e1c3aac64b8c81e8bd053c7dc92d1", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#a61e654473f9df214c6481a57f5b8f3ff", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#aa80252bb26ec7927360b21455a6a4030", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#a0f970a1ff900963bd15e29618d7d60cb", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#aee8ca673dc07c3f1d5de4d934a18ecf4", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#a9b0faa7971b45ac09a89773b5a047e34", null ],
     [ "push_back_const_MR_PixelId_ref", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#aee111ac9fcc8c40d13923e17cd1f3fed", null ],
     [ "push_back_MR_PixelId_rvalue_ref", "classmeshlib_1_1Vector__MR__PixelId__MR__PixelId.html#ac521a60fc5e4f0434b637627feab8ee5", null ],

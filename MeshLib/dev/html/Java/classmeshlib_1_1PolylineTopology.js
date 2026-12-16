@@ -41,8 +41,6 @@ var classmeshlib_1_1PolylineTopology =
     [ "makePolyline", "classmeshlib_1_1PolylineTopology.html#aaf21f67fb94ac4a63e6bc9d09782fa62", null ],
     [ "next", "classmeshlib_1_1PolylineTopology.html#a273eee9c6d65a312d95830c322d71349", null ],
     [ "numValidVerts", "classmeshlib_1_1PolylineTopology.html#ab85acaeab2226603216c59b125c3b9cf", null ],
-    [ "opEqual", "classmeshlib_1_1PolylineTopology.html#a7af2262ce44953adb574c0363ef1dbfe", null ],
-    [ "opNotEqual", "classmeshlib_1_1PolylineTopology.html#a85cab5337533a8fb9e2bd33145387ae2", null ],
     [ "org", "classmeshlib_1_1PolylineTopology.html#a938fa5ed54cb32049c2cf7fada224ae1", null ],
     [ "pack", "classmeshlib_1_1PolylineTopology.html#a427c370ea07b8c115b3ed4618dd08f35", null ],
     [ "read", "classmeshlib_1_1PolylineTopology.html#a6c8118ec2f2dfbdbf970012967a1ba18", null ],

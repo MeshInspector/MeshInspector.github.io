@@ -26,8 +26,6 @@ var classmeshlib_1_1Edges =
     [ "index", "classmeshlib_1_1Edges.html#afc90aa7ecf4cf638b7ce8941134e61ad", null ],
     [ "index_mut", "classmeshlib_1_1Edges.html#a85be19cae57f56d5d3fe46971ceeb393", null ],
     [ "max_size", "classmeshlib_1_1Edges.html#a49079eaafc55f9c2bbbba86b8bb47699", null ],
-    [ "opEqual", "classmeshlib_1_1Edges.html#ae17808983f31d5e145479921ff102a40", null ],
-    [ "opNotEqual", "classmeshlib_1_1Edges.html#ad27f049523564bbe9968d2a8c51fa914", null ],
     [ "pop_back", "classmeshlib_1_1Edges.html#ad2ccfaea1a5147925f961598b1684c5b", null ],
     [ "push_back_const_std_array_MR_VertId_2_ref", "classmeshlib_1_1Edges.html#ad40bd30313a3e85ae47b1bca6d4a0115", null ],
     [ "push_back_std_array_MR_VertId_2_rvalue_ref", "classmeshlib_1_1Edges.html#ae0b97377facdcc93b915380f679d8f64", null ],

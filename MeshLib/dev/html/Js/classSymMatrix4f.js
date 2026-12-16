@@ -8,8 +8,6 @@ var classSymMatrix4f =
     [ "eigens", "classSymMatrix4f.html#a523295bfebc727f1e315faa30fefbf66", null ],
     [ "mul_assign", "classSymMatrix4f.html#a32581197c4decc71c81c3cf0ad7d42d5", null ],
     [ "normSq", "classSymMatrix4f.html#ad76c23de14c40764f6243ed886b599c5", null ],
-    [ "opEqual", "classSymMatrix4f.html#af9c7cfe9e5489ca2771f9111a9236fdb", null ],
-    [ "opNotEqual", "classSymMatrix4f.html#a6a08e2e57ed9d8990070316db34360e5", null ],
     [ "pseudoinverse", "classSymMatrix4f.html#a8e4655915693e2e0890200ae741287bc", null ],
     [ "solveLDLT", "classSymMatrix4f.html#a98ac81fcf8909d28e293fc1b41f5caec", null ],
     [ "sub_assign", "classSymMatrix4f.html#abf9b18b2e2e43fee98e58ee0558f4a9e", null ],

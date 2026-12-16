@@ -19,8 +19,6 @@ var classmeshlib_1_1SimpleVolumeMinMaxU16 =
     [ "intersects", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#add9ef6e72187cb51cb449841c7da86d7", null ],
     [ "max", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#ac2419734acd6beadade01bdd083901c9", null ],
     [ "min", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#aa64c0ef03e5a49b4b6a57ba7cba04d0b", null ],
-    [ "opEqual", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#acf2ed17515ee92aa0cdd680499c49d87", null ],
-    [ "opNotEqual", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#ad9f23a9bfb4c5b2147ba9eccab546190", null ],
     [ "setData", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#a495945fb9deed269fc3baa2d45dc5ad5", null ],
     [ "setDims", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#a216f990bb4f314defc5c68fe58cd2eb3", null ],
     [ "setMax", "classmeshlib_1_1SimpleVolumeMinMaxU16.html#ae5a37a29c254fa605226648b44542212", null ],

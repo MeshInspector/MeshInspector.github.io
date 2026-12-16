@@ -26,8 +26,6 @@ var classmeshlib_1_1VertColors =
     [ "index", "classmeshlib_1_1VertColors.html#a19f8397197d292a13a48fedce48a841e", null ],
     [ "index_mut", "classmeshlib_1_1VertColors.html#ac21d3189e90510227c1a46b667412fc9", null ],
     [ "max_size", "classmeshlib_1_1VertColors.html#acb58351e6ec516f518dfc87ff2d66407", null ],
-    [ "opEqual", "classmeshlib_1_1VertColors.html#ab9b63e7f5056c12a7ece44c69176792a", null ],
-    [ "opNotEqual", "classmeshlib_1_1VertColors.html#ae81e2fc0e778a01c149b5ceb4df14807", null ],
     [ "pop_back", "classmeshlib_1_1VertColors.html#af177f79b549672ecc7a8afd1f872fec4", null ],
     [ "push_back_const_MR_Color_ref", "classmeshlib_1_1VertColors.html#af9df028c7704503cfb56e437cb9bc8d2", null ],
     [ "push_back_MR_Color_rvalue_ref", "classmeshlib_1_1VertColors.html#abc795e909ac2bd808420eaff4792050c", null ],

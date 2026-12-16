@@ -56,6 +56,7 @@ var classMR_1_1TypedBitSet =
     [ "operator-", "classMR_1_1TypedBitSet.html#a5c12d2b38ae2d0cc432992afdaa37ebf", null ],
     [ "operator-", "classMR_1_1TypedBitSet.html#a88e0df9899e14d07800c48cddc1c7551", null ],
     [ "operator==", "classMR_1_1TypedBitSet.html#adafc6d03292110a420ff5a573904203f", null ],
+    [ "operator==", "classMR_1_1TypedBitSet.html#ab8af98cc9c3dd8c9097f39e085cf56e1", null ],
     [ "operator^", "classMR_1_1TypedBitSet.html#a9a6311d580354711cb0ba92d6491c58d", null ],
     [ "operator^", "classMR_1_1TypedBitSet.html#a45b03be2ff39ce8ca4e1e908c7b74176", null ],
     [ "operator^", "classMR_1_1TypedBitSet.html#aabe9361a2741b55ec29aea0d5ff6797b", null ],

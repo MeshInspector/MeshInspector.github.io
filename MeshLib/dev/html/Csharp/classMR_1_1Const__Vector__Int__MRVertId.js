@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__Int__MRVertId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__Int__MRVertId.html#a39c7724a479ae64d1d025aec092e10b4", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__Int__MRVertId.html#aa8a656536497ba98b455fdb57ccb6dce", null ],
     [ "maxSize", "classMR_1_1Const__Vector__Int__MRVertId.html#a2fe876ed6f4d2f143257443d6b8be8d4", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__Int__MRVertId.html#abe7fdfdc9ed56ec56114f3ad49f731ed", null ],
-    [ "operator==", "classMR_1_1Const__Vector__Int__MRVertId.html#a6995a8c917b52012972d22e78470b64d", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__Int__MRVertId.html#a76fa5ef72f45bafb31c59657aed0926e", null ],
+    [ "operator==", "classMR_1_1Const__Vector__Int__MRVertId.html#abc0f508f9c1dfe0b151d24c90d02555a", null ],
     [ "size", "classMR_1_1Const__Vector__Int__MRVertId.html#a144f0b52961d558c05cc1279176e740f", null ],
     [ "this[MR.VertId i]", "classMR_1_1Const__Vector__Int__MRVertId.html#afa9c22877cc9135089f07141a163ad3f", null ],
     [ "vec", "classMR_1_1Const__Vector__Int__MRVertId.html#ad183de677e537630716adc727c457b06", null ]

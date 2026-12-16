@@ -21,8 +21,6 @@ var structmeshlib_1_1VertScalars =
     [ "index", "structmeshlib_1_1VertScalars.html#aeca58a2e8b2accbc6a7c79d797bee14c", null ],
     [ "index_mut", "structmeshlib_1_1VertScalars.html#a31b502e6543cc106d48ea8296be62e8f", null ],
     [ "max_size", "structmeshlib_1_1VertScalars.html#aa84897818eaf1386b5030b352681cada", null ],
-    [ "op_equal", "structmeshlib_1_1VertScalars.html#aefdb50620dfc9d5c2e1e6bb22b43453c", null ],
-    [ "op_not_equal", "structmeshlib_1_1VertScalars.html#a932608bdc6867b71db49d5c1299093b9", null ],
     [ "pop_back", "structmeshlib_1_1VertScalars.html#a5d61bcc9ce1d5089786126204a698e93", null ],
     [ "push_back_const_float_ref", "structmeshlib_1_1VertScalars.html#acc81e7244446d86c4d980de3ae80fcfb", null ],
     [ "push_back_float_rvalue_ref", "structmeshlib_1_1VertScalars.html#a6b6b9f75ab684f66c4c35670194ec65e", null ],

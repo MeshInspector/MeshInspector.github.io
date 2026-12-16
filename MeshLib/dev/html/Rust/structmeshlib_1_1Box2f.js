@@ -18,8 +18,6 @@ var structmeshlib_1_1Box2f =
     [ "intersect", "structmeshlib_1_1Box2f.html#aab3e1b8cd55a748ad13b03731cc566ef", null ],
     [ "intersection", "structmeshlib_1_1Box2f.html#a15cf11973b0c609b41c41faacdfa936c", null ],
     [ "intersects", "structmeshlib_1_1Box2f.html#af8e98e4372a0d76b31eee035243dee99", null ],
-    [ "op_equal", "structmeshlib_1_1Box2f.html#a19882303cf07c22f7e88e63219fcfc34", null ],
-    [ "op_not_equal", "structmeshlib_1_1Box2f.html#a552fb6c40bac4c453802cfb34b8b983d", null ],
     [ "size", "structmeshlib_1_1Box2f.html#aab1bb0fa719588a3ce51419a44fafc6d", null ],
     [ "valid", "structmeshlib_1_1Box2f.html#a58aaf909facca62fefc66fe91975cc73", null ],
     [ "volume", "structmeshlib_1_1Box2f.html#a8c7e22f049e8cd1374583fe56126e8af", null ],

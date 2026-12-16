@@ -1,5 +1,15 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1Pdf_1_1Cell_1_1Empty.html":[9,0,0,19,105],
+"structMR_1_1Pdf_1_1ImageParams.html":[9,0,0,19,103],
+"structMR_1_1Pdf_1_1PaletteRowStats.html":[9,0,0,19,102],
+"structMR_1_1Pdf_1_1TextCellParams.html":[9,0,0,19,107],
+"structMR_1_1Pdf_1_1TextParams.html":[9,0,0,19,101],
+"structMR_1_1PickPointManager_1_1ObjectState.html":[9,0,0,19,680],
+"structMR_1_1PickPointManager_1_1Params.html":[9,0,0,19,678],
+"structMR_1_1PickPointManager_1_1WidgetHistoryAction.html":[9,0,0,19,679],
+"structMR_1_1PlanarTriangulation_1_1BaseOutlineParameters.html":[9,0,0,19,112],
+"structMR_1_1PlanarTriangulation_1_1IntersectionInfo.html":[9,0,0,19,110],
 "structMR_1_1PlanarTriangulation_1_1IntersectionsMap.html":[9,0,0,19,111],
 "structMR_1_1PlanarTriangulation_1_1OutlineParameters.html":[9,0,0,19,113],
 "structMR_1_1PlanarTriangulation_1_1TriangulationParameters.html":[9,0,0,19,114],
@@ -75,7 +85,7 @@ var NAVTREEINDEX72 =
 "structMR_1_1PointsLoad_1_1PointsLoader.html#a799a24a6bd721d10d31a02b8b1e918f7":[9,0,2,0,1,22,3,1],
 "structMR_1_1PointsProjectionResult.html":[9,0,0,1,32],
 "structMR_1_1PointsProjectionResult.html#a3b974a4c082686d4963d597b5533c340":[9,0,0,1,32,1],
-"structMR_1_1PointsProjectionResult.html#aac972c9152f1d040824f6ce8998b7cf7":[9,0,0,1,32,0],
+"structMR_1_1PointsProjectionResult.html#abddad1179450e39ff25d8aa08cfd0aac":[9,0,0,1,32,0],
 "structMR_1_1PointsProjectionResult.html#ac5592bc916da0b017f4e3a254bad34f7":[9,0,0,1,32,2],
 "structMR_1_1PointsSave_1_1CtmSavePointsOptions.html":[9,0,0,19,95],
 "structMR_1_1PointsSave_1_1PointsSaver.html":[9,0,1,0,1,38,1],
@@ -239,15 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#abf07d782a0a31f0db97e477e25b49e2e":[9,0,1,0,1,41,6,5],
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#abf07d782a0a31f0db97e477e25b49e2e":[9,0,2,0,1,25,6,5],
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#ad8e3fb110ada89a4b39b81fb9bed702c":[9,0,1,0,1,41,6,1],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#ad8e3fb110ada89a4b39b81fb9bed702c":[9,0,2,0,1,25,6,1],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#af3b83f35ee51eebabbc1f5ffcc7d818c":[9,0,1,0,1,41,6,6],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#af3b83f35ee51eebabbc1f5ffcc7d818c":[9,0,2,0,1,25,6,6],
-"structMR_1_1PythonViewer_1_1ViewerSetup.html":[9,0,1,0,1,41,7],
-"structMR_1_1PythonViewer_1_1ViewerSetup.html":[9,0,2,0,1,25,7],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html":[9,0,1,0,1,41,9],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html":[9,0,2,0,1,25,9],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a0a4c297eea63d2aee1c571c8a38d2026":[9,0,1,0,1,41,9,1],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a0a4c297eea63d2aee1c571c8a38d2026":[9,0,2,0,1,25,9,1],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,1,0,1,41,9,0],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,2,0,1,25,9,0]
+"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#ad8e3fb110ada89a4b39b81fb9bed702c":[9,0,2,0,1,25,6,1]
 };

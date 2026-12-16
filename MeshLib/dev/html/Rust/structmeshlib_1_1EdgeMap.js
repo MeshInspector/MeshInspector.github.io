@@ -21,8 +21,6 @@ var structmeshlib_1_1EdgeMap =
     [ "index", "structmeshlib_1_1EdgeMap.html#adeb1b385d8aca6da853bca816da08396", null ],
     [ "index_mut", "structmeshlib_1_1EdgeMap.html#acd9b16f97589d137c00c7e4a839d384e", null ],
     [ "max_size", "structmeshlib_1_1EdgeMap.html#ac598c353c7737fd574be60500111bd4d", null ],
-    [ "op_equal", "structmeshlib_1_1EdgeMap.html#a8009b2682c36a16b905ad39b8a218487", null ],
-    [ "op_not_equal", "structmeshlib_1_1EdgeMap.html#a223c6c887565c021f53f5241cf5799c0", null ],
     [ "pop_back", "structmeshlib_1_1EdgeMap.html#aad8675e2ca8695489a8546716f9fab76", null ],
     [ "push_back_const_mr_edge_id_ref", "structmeshlib_1_1EdgeMap.html#ae1c53ccf40a962731f76fed522311443", null ],
     [ "push_back_mr_edge_id_rvalue_ref", "structmeshlib_1_1EdgeMap.html#aaeb33861688b4e3e467e6b7f6b31a12a", null ],

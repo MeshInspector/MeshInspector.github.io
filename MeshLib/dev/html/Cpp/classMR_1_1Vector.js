@@ -54,8 +54,6 @@ var classMR_1_1Vector =
     [ "insert", "group__GeneralGroup.html#gaeb7ea4968a9b0d58f3dd9de77e4e90b5", null ],
     [ "insert", "group__GeneralGroup.html#ga642efae11639ad5a14ba999b52f33e37", null ],
     [ "max_size", "group__GeneralGroup.html#gae3158ed964751c2b65e7a8530072595f", null ],
-    [ "operator!=", "group__GeneralGroup.html#gac5c00fac45f66fdeeb2b2e78c8171be7", null ],
-    [ "operator==", "group__GeneralGroup.html#ga30a5afd270e8b522b8afc3783134a1a5", null ],
     [ "operator[]", "group__GeneralGroup.html#ga3a03ee463d5f6122ac940a592ac9ec88", null ],
     [ "operator[]", "group__GeneralGroup.html#ga8b3429bd5756af47e08186ebef6acd7e", null ],
     [ "pop_back", "group__GeneralGroup.html#ga06fae7c424bf43fc3c4cbbf624496400", null ],
@@ -80,5 +78,7 @@ var classMR_1_1Vector =
     [ "end", "group__GeneralGroup.html#ga546288f79fb8f648623d2ea940a51b46", null ],
     [ "erase", "group__GeneralGroup.html#ga8c2e93b711eddcfa2968de09e80ecc5f", null ],
     [ "erase_if", "group__GeneralGroup.html#gaa2665ee5582f0ec7746d4ea8b53331df", null ],
+    [ "operator!=", "group__GeneralGroup.html#gae46ad0d04e82adad56d33036cb25d35b", null ],
+    [ "operator==", "group__GeneralGroup.html#ga3c0498fec3046f477a2399a21ab921ff", null ],
     [ "vec", "group__GeneralGroup.html#ga4f7a2f9faaf3fc1092d3cefa8e1cc7ce", null ]
 ];

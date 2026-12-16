@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRVarEdgeTri =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRVarEdgeTri.html#af71faeed1cce9f15920735af4354010b", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRVarEdgeTri.html#a3996d504042ce320a03230622f91306d", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRVarEdgeTri.html#afdc66e9c183f864266fdc712f5e09b6f", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRVarEdgeTri.html#ab4fb601d674fec6940571601f0ac63ec", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRVarEdgeTri.html#af8cf6863b4fe18eec39c97763ed9d157", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRVarEdgeTri.html#a722208bf06c19855a025e947c6c51772", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRVarEdgeTri.html#a323de8454c5a5be7e26e7d7f43f14d29", null ],
     [ "size", "classMR_1_1Const__Vector__MRVarEdgeTri.html#a2191c4add5232253c5db8f58faffeb08", null ],
     [ "this[nuint i]", "classMR_1_1Const__Vector__MRVarEdgeTri.html#a529a2cce18f799fffb00b70f005bcce9", null ],
     [ "vec", "classMR_1_1Const__Vector__MRVarEdgeTri.html#abf858ae6f5d8739f8510943714179ed6", null ]

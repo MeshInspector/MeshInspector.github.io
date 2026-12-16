@@ -27,8 +27,6 @@ var classVoxelScalars =
     [ "index", "classVoxelScalars.html#a222e62f28aff1899f8199131545a33aa", null ],
     [ "index_mut", "classVoxelScalars.html#a9feb3b3579e3e88ff7cdff2fa06751b0", null ],
     [ "max_size", "classVoxelScalars.html#a2b8d1ae77b5d7dba65598d606bd89e1f", null ],
-    [ "opEqual", "classVoxelScalars.html#a6e1114f313bb18408ee534a511c968a0", null ],
-    [ "opNotEqual", "classVoxelScalars.html#ad0b6882ba0914177eeead33f0dfca083", null ],
     [ "pop_back", "classVoxelScalars.html#acff312897f67e50d1262ad284df3877b", null ],
     [ "push_back", "classVoxelScalars.html#a7ae68536aa99fdea2cb7ad5ee3ce5188", null ],
     [ "push_back_float_rvalue_ref", "classVoxelScalars.html#a9a5b7e975f9d45cf42744d857cd76d0f", null ],

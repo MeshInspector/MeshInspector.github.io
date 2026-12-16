@@ -27,8 +27,6 @@ var classVector__MR__VertId__MR__EdgeId =
     [ "index", "classVector__MR__VertId__MR__EdgeId.html#a17ccd56012b7c78fa4c3e1832ab05c38", null ],
     [ "index_mut", "classVector__MR__VertId__MR__EdgeId.html#a2af0842b5feae8a2a06a4d8602b4bef2", null ],
     [ "max_size", "classVector__MR__VertId__MR__EdgeId.html#a8c6938cceb328812acef7c79655d9296", null ],
-    [ "opEqual", "classVector__MR__VertId__MR__EdgeId.html#a27c7be3ecf07d4047be5cbb484c96b7a", null ],
-    [ "opNotEqual", "classVector__MR__VertId__MR__EdgeId.html#a56be6cdb7731c13c93aca7c829a2dbc2", null ],
     [ "pop_back", "classVector__MR__VertId__MR__EdgeId.html#a6a0c00e82d7835bcd9b219a46d53a763", null ],
     [ "push_back", "classVector__MR__VertId__MR__EdgeId.html#ae09251c8cee2f87d9d66234ac265faf3", null ],
     [ "push_back_MR_VertId_rvalue_ref", "classVector__MR__VertId__MR__EdgeId.html#a8e4d29b0addc9822221ac5a32c4b21f0", null ],

@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRPixelId__MRPixelId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#afdb1a3706c9bcdab0064c757b96fa545", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#aa4ef2f4a4cd6bc37faf2b2a8e35258fa", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a79f69d6f1ec1a28fd12493dee32d0ee1", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a74a3726beadb889aca9a1dad07f3c1eb", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a30f32d226d479adeff41de6afb3f3b38", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#aaf95ae8e7603d20b732f603ca9ab1681", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a071d1870cabdc19a2fa88326ba61afa4", null ],
     [ "size", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#afab177f60a48c4b4085d9cef27933c9a", null ],
     [ "this[MR.PixelId i]", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a580110aca048d1161a5bd07e5f5da018", null ],
     [ "vec", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#aea474554d08c4c1ce9a911ef2b8bf508", null ]

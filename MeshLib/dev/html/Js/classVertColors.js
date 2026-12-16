@@ -27,8 +27,6 @@ var classVertColors =
     [ "index", "classVertColors.html#aa7d11732259d0b2a092dfefab65c3c95", null ],
     [ "index_mut", "classVertColors.html#ac3350f20bb12eabac9aaf2be9b1cb57e", null ],
     [ "max_size", "classVertColors.html#a1c27e66b4853492b12436d29e2926ea6", null ],
-    [ "opEqual", "classVertColors.html#a64362eb912080d1e0866ee94f8764287", null ],
-    [ "opNotEqual", "classVertColors.html#adae965d43be678d96e7c0943f0a864ad", null ],
     [ "pop_back", "classVertColors.html#af8367f983db05f72181f428612c8bd7d", null ],
     [ "push_back", "classVertColors.html#a57f21d0609f97ee91b6feb38f3431bb2", null ],
     [ "push_back_MR_Color_rvalue_ref", "classVertColors.html#a5a8bf5cb4b01c74d86938f002125ab74", null ],

@@ -21,8 +21,8 @@ var classMR_1_1Const__FaceScalars =
     [ "GetEnumerator", "classMR_1_1Const__FaceScalars.html#a20b425a7f98e00bd67c2c31ec951b624", null ],
     [ "heapBytes", "classMR_1_1Const__FaceScalars.html#a5ed1ca927e555148111375801b8e7005", null ],
     [ "maxSize", "classMR_1_1Const__FaceScalars.html#ab95ea2d798643107565e9bfc0f2c40f9", null ],
-    [ "operator!=", "classMR_1_1Const__FaceScalars.html#a7c6c1cce96ec8d18e03334842f03692d", null ],
-    [ "operator==", "classMR_1_1Const__FaceScalars.html#abb020408dbf31a1468511e3584ed6590", null ],
+    [ "operator!=", "classMR_1_1Const__FaceScalars.html#a7d5ea9c5e199cdcc61c1569e24456a4f", null ],
+    [ "operator==", "classMR_1_1Const__FaceScalars.html#aaa1a868d51888bd6cf67e0e542db97ae", null ],
     [ "size", "classMR_1_1Const__FaceScalars.html#a903e4b34b4d62f6347eaaabad2e06001", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__FaceScalars.html#a3b51e3b679f8363f96938e19dc6a2fc9", null ],
     [ "vec", "classMR_1_1Const__FaceScalars.html#a97d8c251108ba4838bc19c6eacdb0649", null ]

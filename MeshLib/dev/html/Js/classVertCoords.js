@@ -27,8 +27,6 @@ var classVertCoords =
     [ "index", "classVertCoords.html#af32e0c94d40d7f35ef272f35a578a95a", null ],
     [ "index_mut", "classVertCoords.html#ad00e14663cc82d86e03eab349af471e0", null ],
     [ "max_size", "classVertCoords.html#ac8cdbf9607789dd263ea5aa19466aa89", null ],
-    [ "opEqual", "classVertCoords.html#a7ee2e6f80dfc8ddaab5dd453bc07c1af", null ],
-    [ "opNotEqual", "classVertCoords.html#a3970303972350ba1d2b4033762be34fd", null ],
     [ "pop_back", "classVertCoords.html#a03e881410497376fed7dac7c72390264", null ],
     [ "push_back", "classVertCoords.html#a4fe7db382c44eaaf45aadd58c32961d9", null ],
     [ "push_back_MR_Vector3f_rvalue_ref", "classVertCoords.html#ab54ad64451b8dd1712ef0e174c004fc0", null ],

@@ -6,8 +6,6 @@ var classEdgeSegment =
     [ "assignFromAnother", "classEdgeSegment.html#a4a35bf6cc8b5a3dd4838fd2dd3f199f9", null ],
     [ "edgePointA", "classEdgeSegment.html#ad29409cda9c3478e1edbe1468f191dcb", null ],
     [ "edgePointB", "classEdgeSegment.html#a54511a32ac9aa802648bf4c1e7153a0d", null ],
-    [ "opEqual", "classEdgeSegment.html#a303018cb4b99308727f28ff284c87314", null ],
-    [ "opNotEqual", "classEdgeSegment.html#afe7dd7aa2b09711c700b828eee22c620", null ],
     [ "sym", "classEdgeSegment.html#a8ea5017499ff1c621932290a48e81c0d", null ],
     [ "valid", "classEdgeSegment.html#a2a0fcbed92c9330c5a0099a33048ca99", null ],
     [ "a", "classEdgeSegment.html#a6bb20c3e456d8dc20bb2866d517cd8e1", null ],

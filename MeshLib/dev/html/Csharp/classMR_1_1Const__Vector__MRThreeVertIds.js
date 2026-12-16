@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRThreeVertIds =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRThreeVertIds.html#a6194e788f7c3373dd4cde5b6e3d9f50f", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRThreeVertIds.html#a0d9a85484ba25dddc1340e2f1b9e1140", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRThreeVertIds.html#aacfa677a7ced28c3840e179e85100986", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRThreeVertIds.html#affad135c511314a1cd3b6770fb3e9dac", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRThreeVertIds.html#aac56571ad5c12f6c1292dc881b19dc96", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRThreeVertIds.html#afacc85c89dca10af674bb4ba8afda0b3", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRThreeVertIds.html#a01f55559b8cff091463f4edd169b07aa", null ],
     [ "size", "classMR_1_1Const__Vector__MRThreeVertIds.html#a61f2cac51bc95845acc4a72cf54f3ba9", null ],
     [ "this[nuint i]", "classMR_1_1Const__Vector__MRThreeVertIds.html#aa5aec9991a3ed5b12c1e5dfa1bb337d3", null ],
     [ "vec", "classMR_1_1Const__Vector__MRThreeVertIds.html#a237c60164daa529ff72c88e0980ee641", null ]

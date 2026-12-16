@@ -119,8 +119,6 @@ var classMeshTopology =
     [ "nextLeftBd", "classMeshTopology.html#ae97d1391fb4a6d58ad082950ac2e4c66", null ],
     [ "numValidFaces", "classMeshTopology.html#a17bfd5964d2e4f3b8da447ae49863dc8", null ],
     [ "numValidVerts", "classMeshTopology.html#aca49204d020dc907b95b2b94a7c3b428", null ],
-    [ "opEqual", "classMeshTopology.html#ae9684d18874162c37f206ceaa6b8897c", null ],
-    [ "opNotEqual", "classMeshTopology.html#a78098789f338fae440887458505b4838", null ],
     [ "org", "classMeshTopology.html#a96e42187536a76ec6c039df4e16a6ebd", null ],
     [ "pack", "classMeshTopology.html#a0f25ce3887665890d7acb32b004e65b4", null ],
     [ "pack", "classMeshTopology.html#a46e2f6d74af06553eaf3032e8234e2db", null ],

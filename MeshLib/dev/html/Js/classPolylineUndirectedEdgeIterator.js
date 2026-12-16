@@ -6,6 +6,6 @@ var classPolylineUndirectedEdgeIterator =
     [ "assignFromAnother", "classPolylineUndirectedEdgeIterator.html#ab0d776f05bdf99427c285d30915ef469", null ],
     [ "opIncr", "classPolylineUndirectedEdgeIterator.html#a1c654cf19c97380d8ea254dd3af6c863", null ],
     [ "opMul", "classPolylineUndirectedEdgeIterator.html#a5d05e75509666296d5b6c2f9adc6dcb0", null ],
-    [ "opEqual", "classPolylineUndirectedEdgeIterator.html#a522f037f1c4da86a189dc9dc6f6f27be", null ],
-    [ "opEqual_MR_PolylineUndirectedEdgeIterator", "classPolylineUndirectedEdgeIterator.html#a0d0fabb25047dcf991878a80d401dd75", null ]
+    [ "undirectedEdges", "classPolylineUndirectedEdgeIterator.html#afcb4d1622f0ca18310da2b8244946680", null ],
+    [ "undirectedEdges_MR_PolylineTopology", "classPolylineUndirectedEdgeIterator.html#ae21d1a2eeae2d70e9c5db528b1650937", null ]
 ];

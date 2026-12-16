@@ -1,6 +1,6 @@
 var structMR_1_1RibbonMenuUIConfig =
 [
-    [ "operator==", "group__GeneralGroup.html#gab79facceed1e2c0b1f3a9daddcb6548e", null ],
+    [ "operator==", "group__GeneralGroup.html#gabc863877771934ae42fdbf2bb382cb5a", null ],
     [ "alwaysDrawModalMessages", "group__GeneralGroup.html#ga65c90202ee4079d7fb5cf481b5c38f37", null ],
     [ "alwaysDrawProgressBar", "group__GeneralGroup.html#gaccb7d86aee1fe08fdc47335f019e0d15", null ],
     [ "centerRibbonItems", "group__GeneralGroup.html#ga859a05b1d76e85de81ee694b3b0dd341", null ],

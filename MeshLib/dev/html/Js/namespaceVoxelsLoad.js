@@ -50,5 +50,7 @@ var namespaceVoxelsLoad =
     [ "loadDicomsFolderAsVdb", "namespaceVoxelsLoad.html#a12a9a294e8d697571c0e4c900ae1969a", null ],
     [ "loadDicomsFolderTreeAsVdb", "namespaceVoxelsLoad.html#a251d528f312ee6d5894fb41c3b0d718e", null ],
     [ "loadRasterFolder", "namespaceVoxelsLoad.html#ad51de797fe53ac23d296ef4e5d4cdba2", null ],
-    [ "makeObjectVoxelsFromDicomFolder", "namespaceVoxelsLoad.html#a852c975c72332cf5ee3cec548f25c216", null ]
+    [ "makeObjectVoxelsFromDicomFolder", "namespaceVoxelsLoad.html#a852c975c72332cf5ee3cec548f25c216", null ],
+    [ "opEqual", "namespaceVoxelsLoad.html#a83ec07fdf38adbe9911f6faf75335efc", null ],
+    [ "opNotEqual", "namespaceVoxelsLoad.html#a5f302c2d48f97877159361e9bf901fff", null ]
 ];

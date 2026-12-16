@@ -38,8 +38,6 @@ var structmeshlib_1_1PolylineTopology =
     [ "make_polyline", "structmeshlib_1_1PolylineTopology.html#a64861a2cb160a904f53f1718fd44f71b", null ],
     [ "next", "structmeshlib_1_1PolylineTopology.html#a2c9f076929657517c6cd0329925b8758", null ],
     [ "num_valid_verts", "structmeshlib_1_1PolylineTopology.html#ad12bcdf00cf3eaaf81d26141bec8aceb", null ],
-    [ "op_equal", "structmeshlib_1_1PolylineTopology.html#a86aa1d65d389b7e0d7d13309f90c6e2f", null ],
-    [ "op_not_equal", "structmeshlib_1_1PolylineTopology.html#a07aa511cf694af0e5e68ef867c5ac7ac", null ],
     [ "org", "structmeshlib_1_1PolylineTopology.html#a616a5e510eef1eba8e17d14c41f6100c", null ],
     [ "pack", "structmeshlib_1_1PolylineTopology.html#a52d490f9565426fa8e0a80e71b3fba11", null ],
     [ "read", "structmeshlib_1_1PolylineTopology.html#a60f00a42827cf0428f7d1fc248aa93e9", null ],

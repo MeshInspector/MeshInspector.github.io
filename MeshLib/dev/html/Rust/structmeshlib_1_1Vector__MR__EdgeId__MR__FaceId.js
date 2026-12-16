@@ -22,8 +22,6 @@ var structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId =
     [ "index", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#a4bfad9eff804ca960016c58ba8a4e26e", null ],
     [ "index_mut", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#a57db38cf331a9409274d837015d83910", null ],
     [ "max_size", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#ac05e8a2e81765032bc957bf8793e19d3", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#af5686d881adf843d00638fb36ca5054c", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#a58ee9a266294451d84d63f811b8e1d08", null ],
     [ "pop_back", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#a428c0197442e57faf3ae7e92f918587f", null ],
     [ "push_back_const_mr_edge_id_ref", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#af169c4c5a38d56887e7872f6ad02d318", null ],
     [ "push_back_mr_edge_id_rvalue_ref", "structmeshlib_1_1Vector__MR__EdgeId__MR__FaceId.html#aa29dd419e53a006fbc7d0f71f0d5f2c8", null ],

@@ -10,8 +10,6 @@ var classViewportProperty__unsigned__char =
     [ "get_2", "classViewportProperty__unsigned__char.html#afddcfa107a40ac0274960bb50c832967", null ],
     [ "get_mut", "classViewportProperty__unsigned__char.html#a4fddfc0e1cd25d8b1c99f98abf99640c", null ],
     [ "index", "classViewportProperty__unsigned__char.html#aa1ae0bd49d84bba1813f67f5ec22c1ba", null ],
-    [ "opEqual", "classViewportProperty__unsigned__char.html#aba3cdcb4c3ee6b794429c9579490fc20", null ],
-    [ "opNotEqual", "classViewportProperty__unsigned__char.html#ab23217382c95a4afe915cdf6ac6a3b78", null ],
     [ "reset", "classViewportProperty__unsigned__char.html#ad686f8bd4e9b82e70d5d1715855c5958", null ],
     [ "reset", "classViewportProperty__unsigned__char.html#ac8c23c868addda2d90bd9a1892af492a", null ],
     [ "reset_0", "classViewportProperty__unsigned__char.html#a7a1751220e729572e53c6b2c1c314c79", null ],

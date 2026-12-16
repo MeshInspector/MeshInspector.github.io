@@ -10,8 +10,6 @@ var classViewportProperty__MR__Color =
     [ "get_2", "classViewportProperty__MR__Color.html#a33c769fb9b6b3c493cff3fc2d506cb06", null ],
     [ "get_mut", "classViewportProperty__MR__Color.html#a00e378d1bb0c3b149f59fd6fbcfb8980", null ],
     [ "index", "classViewportProperty__MR__Color.html#a9ad715cf45a0c076f741b7e65678d3fe", null ],
-    [ "opEqual", "classViewportProperty__MR__Color.html#a22103790c2a5527ae1f351ef44630fcc", null ],
-    [ "opNotEqual", "classViewportProperty__MR__Color.html#a3c4c8f373003e211dfe387539ccbb92b", null ],
     [ "reset", "classViewportProperty__MR__Color.html#a2888d644c84b9369ef31259dd66fd0f5", null ],
     [ "reset", "classViewportProperty__MR__Color.html#a3b2b276984ea4e2c96d4af86332bcf71", null ],
     [ "reset_0", "classViewportProperty__MR__Color.html#aeddd060114d8f844cd0731e244dfe9a3", null ],

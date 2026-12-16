@@ -21,8 +21,6 @@ var structmeshlib_1_1EdgeScalars =
     [ "index", "structmeshlib_1_1EdgeScalars.html#adb471b8aae3b6ae0512d783644e335db", null ],
     [ "index_mut", "structmeshlib_1_1EdgeScalars.html#afaa9454caeb7b9bd20ff41b4b2c5d143", null ],
     [ "max_size", "structmeshlib_1_1EdgeScalars.html#ad7b4a6034da328f20f2a97c32ac8f0d3", null ],
-    [ "op_equal", "structmeshlib_1_1EdgeScalars.html#a2d0400b32c28248b0188a4e24fa4b198", null ],
-    [ "op_not_equal", "structmeshlib_1_1EdgeScalars.html#a8e5be8887f84c870f0b07b1a0bf7c033", null ],
     [ "pop_back", "structmeshlib_1_1EdgeScalars.html#a1231034aea48d6674a3069ce23517e9c", null ],
     [ "push_back_const_float_ref", "structmeshlib_1_1EdgeScalars.html#a5945ceb28ac44627bcc77ce678794385", null ],
     [ "push_back_float_rvalue_ref", "structmeshlib_1_1EdgeScalars.html#a71a5e29f6fd8cf217028119a64a04889", null ],

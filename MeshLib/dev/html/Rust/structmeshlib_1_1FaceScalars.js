@@ -21,8 +21,6 @@ var structmeshlib_1_1FaceScalars =
     [ "index", "structmeshlib_1_1FaceScalars.html#a8f2907e44ea777b108a753d483838e5d", null ],
     [ "index_mut", "structmeshlib_1_1FaceScalars.html#aa52e30315460d93c995fec11d0a5058b", null ],
     [ "max_size", "structmeshlib_1_1FaceScalars.html#afc6ce48789c9a3c8855ad1976143949d", null ],
-    [ "op_equal", "structmeshlib_1_1FaceScalars.html#adecc68e3c9e065668e2a9dbd5502cf1a", null ],
-    [ "op_not_equal", "structmeshlib_1_1FaceScalars.html#ad217e74bab0727112728fbfadef7d40b", null ],
     [ "pop_back", "structmeshlib_1_1FaceScalars.html#a9091f3ca3226d0d1781f430d109a2156", null ],
     [ "push_back_const_float_ref", "structmeshlib_1_1FaceScalars.html#a9016d03f020f4a2c8311713086fe1419", null ],
     [ "push_back_float_rvalue_ref", "structmeshlib_1_1FaceScalars.html#a9bd9be82f7c28cb1d0a65856a70ed598", null ],

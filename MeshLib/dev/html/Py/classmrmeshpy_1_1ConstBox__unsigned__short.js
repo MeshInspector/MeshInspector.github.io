@@ -1,9 +1,9 @@
 var classmrmeshpy_1_1ConstBox__unsigned__short =
 [
     [ "__init__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#a904d15d4a8a70db7b9282d0a3e8536c9", null ],
-    [ "__eq__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#a4600b515dde15bbb1ea78c742a642ba0", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#a16a52667d5a45ab2fbeff627cb233b70", null ],
     [ "__getitem__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#ae9d693a2ddcf9a718ff93e2c8c81f315", null ],
-    [ "__ne__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#a1977df974162f6f96ca7bf1a5edf14d0", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#a48efe6245541651116ef41416828c6ec", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#ae9cd9a895904d63ef41579004c0fd681", null ],
     [ "__rlshift__", "classmrmeshpy_1_1ConstBox__unsigned__short.html#ab34570cabbdc5d750851274378e0102d", null ],
     [ "center", "classmrmeshpy_1_1ConstBox__unsigned__short.html#abbe8c51c20d0fbd7fbb4329f984f70a6", null ],

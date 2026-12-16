@@ -18,7 +18,6 @@ var MRBitSet_8h =
     [ "MR::operator&", "group__BasicGroup.html#ga4383c7ccfb257c9434fe3e9e0b59a27b", null ],
     [ "MR::operator-", "group__BasicGroup.html#ga8775497b971463da8be7dcc606d9111d", null ],
     [ "MR::operator-", "group__BasicGroup.html#ga042aeb0c2011b3bc175a13e96a447a5f", null ],
-    [ "MR::operator==", "group__BasicGroup.html#ga4369afee04806dc72d3e0bca2ddaa0ec", null ],
     [ "MR::operator^", "group__BasicGroup.html#gab65fc0a0c66c90fa6083ac0e22b80fb8", null ],
     [ "MR::operator^", "group__BasicGroup.html#ga054c0d78bc29f3e36e9b94be0db4e09b", null ],
     [ "MR::operator^", "group__BasicGroup.html#gad92b327a09afadd59cc057b5be345f42", null ],

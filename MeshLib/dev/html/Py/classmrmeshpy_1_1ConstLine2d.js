@@ -2,6 +2,8 @@ var classmrmeshpy_1_1ConstLine2d =
 [
     [ "__init__", "classmrmeshpy_1_1ConstLine2d.html#ad0b83470b344bd33a933f8fb2529a7e5", null ],
     [ "__call__", "classmrmeshpy_1_1ConstLine2d.html#a6d919d83056049dbfcec791d680af45e", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstLine2d.html#a0d7e375bf87da25b2019eeb83105c288", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstLine2d.html#adb1de7c2e5d6341bf8c172c75ede7285", null ],
     [ "__neg__", "classmrmeshpy_1_1ConstLine2d.html#af68f5a6633d6a50e88cdfa19900a6bd1", null ],
     [ "__pos__", "classmrmeshpy_1_1ConstLine2d.html#a354ef16c3b81d3f92869ca437973fabb", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstLine2d.html#aaacce2499c80095407b369fd85487a3c", null ],

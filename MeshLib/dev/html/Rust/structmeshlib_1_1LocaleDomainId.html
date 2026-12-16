@@ -152,9 +152,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4b86a1adcdad9470c2d76311f796ccee" id="r_a4b86a1adcdad9470c2d76311f796ccee"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b86a1adcdad9470c2d76311f796ccee">convert_to_bool</a> () const -&gt; bool</td></tr>
 <tr class="memitem:a075372d1da835eff4a085e344723e649" id="r_a075372d1da835eff4a085e344723e649"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a075372d1da835eff4a085e344723e649">valid</a> () const -&gt; bool</td></tr>
 <tr class="memitem:a55a3c87af48a3678e4ec2b96b5fa03ae" id="r_a55a3c87af48a3678e4ec2b96b5fa03ae"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55a3c87af48a3678e4ec2b96b5fa03ae">get</a> () -&gt; &amp;mut core::ffi::c_int</td></tr>
-<tr class="memitem:ab038ed70185fe070e27eb44581b1821a" id="r_ab038ed70185fe070e27eb44581b1821a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab038ed70185fe070e27eb44581b1821a">op_equal</a> (b:meshlib::LocaleDomainId) const -&gt; bool</td></tr>
-<tr class="memitem:aa965b154a7a8775940bc89884d855759" id="r_aa965b154a7a8775940bc89884d855759"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa965b154a7a8775940bc89884d855759">op_not_equal</a> (b:meshlib::LocaleDomainId) const -&gt; bool</td></tr>
-<tr class="memitem:a082eac96dbc9a9108ef7a30fd53e8ece" id="r_a082eac96dbc9a9108ef7a30fd53e8ece"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a082eac96dbc9a9108ef7a30fd53e8ece">op_less</a> (b:meshlib::LocaleDomainId) const -&gt; bool</td></tr>
 <tr class="memitem:ab46064ca5d9435401493139f4757a9af" id="r_ab46064ca5d9435401493139f4757a9af"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab46064ca5d9435401493139f4757a9af">op_decr</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1LocaleDomainId.html">meshlib::LocaleDomainId</a></td></tr>
 <tr class="memitem:af2b7a2c78d8e8980c3fbd5f12073c5b5" id="r_af2b7a2c78d8e8980c3fbd5f12073c5b5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2b7a2c78d8e8980c3fbd5f12073c5b5">op_incr</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1LocaleDomainId.html">meshlib::LocaleDomainId</a></td></tr>
 <tr class="memitem:a26fa95f08e10ab2baf7d93bfbf168549" id="r_a26fa95f08e10ab2baf7d93bfbf168549"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26fa95f08e10ab2baf7d93bfbf168549">op_post_decr</a> () -&gt; <a class="el" href="structmeshlib_1_1LocaleDomainId.html">meshlib::LocaleDomainId</a></td></tr>
@@ -352,25 +349,6 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ab038ed70185fe070e27eb44581b1821a" name="ab038ed70185fe070e27eb44581b1821a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab038ed70185fe070e27eb44581b1821a">&#9670;&#160;</a></span>op_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::LocaleDomainId::op_equal </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::LocaleDomainId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::LocaleDomainId::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_LocaleDomainId()</span>. </p>
-
-</div>
-</div>
 <a id="af2b7a2c78d8e8980c3fbd5f12073c5b5" name="af2b7a2c78d8e8980c3fbd5f12073c5b5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af2b7a2c78d8e8980c3fbd5f12073c5b5">&#9670;&#160;</a></span>op_incr()</h2>
 
@@ -387,44 +365,6 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::LocaleDomainId::operator++</span>.</p>
 <p>Calls <span class="tt">MR_incr_MR_LocaleDomainId()</span>. </p>
-
-</div>
-</div>
-<a id="a082eac96dbc9a9108ef7a30fd53e8ece" name="a082eac96dbc9a9108ef7a30fd53e8ece"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a082eac96dbc9a9108ef7a30fd53e8ece">&#9670;&#160;</a></span>op_less()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::LocaleDomainId::op_less </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::LocaleDomainId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::LocaleDomainId::operator&lt;</span>.</p>
-<p>Calls <span class="tt">MR_less_MR_LocaleDomainId()</span>. </p>
-
-</div>
-</div>
-<a id="aa965b154a7a8775940bc89884d855759" name="aa965b154a7a8775940bc89884d855759"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa965b154a7a8775940bc89884d855759">&#9670;&#160;</a></span>op_not_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::LocaleDomainId::op_not_equal </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::LocaleDomainId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::LocaleDomainId::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_LocaleDomainId()</span>. </p>
 
 </div>
 </div>

@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__VarEdgeTri =
     [ "index", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a2e612b220469ca588115c946a3cb47e5", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a125e62900376de9db5c614453bcf1e21", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a6f869ce5cf84d9afbc651952e373a2c5", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#ab3c31bf509b10691ab093da2194e413b", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a30e50228d45cf006dd6e45c0667678be", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a1ebc256eff4d1974e36083a0cb5362af", null ],
     [ "push_back_const_MR_VarEdgeTri_ref", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a2898ddb2a4ef8a27365d7ab09e39b178", null ],
     [ "push_back_MR_VarEdgeTri_rvalue_ref", "classmeshlib_1_1Vector__MR__VarEdgeTri.html#acd8f8951d933ee02461b3e37626f1fa3", null ],

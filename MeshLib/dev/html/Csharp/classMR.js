@@ -4353,7 +4353,6 @@ var classMR =
     [ "trimWithPlane", "classMR.html#a447626383c56402e9a2783bafd93ce4a", null ],
     [ "triPoint", "classMR.html#ade012a7721ade10a8202cc5ca724acc0", null ],
     [ "undirectedEdges", "classMR.html#af80fc9878313c38c7eec7af256c43f2d", null ],
-    [ "undirectedEdges", "classMR.html#a5828f4f5cf5ad19829e46c298247217a", null ],
     [ "uniteComponents", "classMR.html#a858731ee0af6cf25ba6bffa06b3a0e67", null ],
     [ "uniteLocalTriangulations", "classMR.html#a8f5b68535263363612a8079666e0b101", null ],
     [ "uniteManyMeshes", "classMR.html#a71e54351f0d90ce77cfac47643214cd4", null ],
@@ -4393,5 +4392,6 @@ var classMR =
     [ "fromSameTriangle", "classMR.html#a81da99b61b4a57fd9176bac92b0507d2", null ],
     [ "fromSameTriangle", "classMR.html#a5c6d177e3cac9e0e0bab9b8c83d99fca", null ],
     [ "fromSameTriangle", "classMR.html#a850a2064fa3c92e73ff78e630eb2b642", null ],
-    [ "fromSameTriangle", "classMR.html#a9f963ccae761f7f43b1582f56897f852", null ]
+    [ "fromSameTriangle", "classMR.html#a9f963ccae761f7f43b1582f56897f852", null ],
+    [ "undirectedEdges", "classMR.html#a499d989412a21ebef141e84a8e8d4221", null ]
 ];

@@ -27,8 +27,6 @@ var classVector__std__filesystem__path__MR__TextureId =
     [ "index", "classVector__std__filesystem__path__MR__TextureId.html#aafc3364aa93130c7b4f273dede7c25d3", null ],
     [ "index_mut", "classVector__std__filesystem__path__MR__TextureId.html#ae1d2037ff360c0f3dca2b855c42e38b0", null ],
     [ "max_size", "classVector__std__filesystem__path__MR__TextureId.html#a8314b81f7441b7f554b11616f0af014a", null ],
-    [ "opEqual", "classVector__std__filesystem__path__MR__TextureId.html#a7c6d059d40d5cbda3aadf0d7e9cb4a1f", null ],
-    [ "opNotEqual", "classVector__std__filesystem__path__MR__TextureId.html#ac4e17413a8a4e24a706d24ec23f3b566", null ],
     [ "pop_back", "classVector__std__filesystem__path__MR__TextureId.html#afbf3f26da3d7ce8b33bdb9a1ac6e1f0a", null ],
     [ "push_back", "classVector__std__filesystem__path__MR__TextureId.html#a99b2db31f6618491bd3791656cf86324", null ],
     [ "push_back_std_filesystem_path_rvalue_ref", "classVector__std__filesystem__path__MR__TextureId.html#acb9549e31741dd144df0a9c4aaa41260", null ],

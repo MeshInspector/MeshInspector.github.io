@@ -19,8 +19,6 @@ var classMeshTriPointd =
     [ "isBd", "classMeshTriPointd.html#a85c8b2924bbe331531e6a66fcc459037", null ],
     [ "lnext", "classMeshTriPointd.html#ae59a9c48303a86ae317113f64fd5c8c2", null ],
     [ "onEdge", "classMeshTriPointd.html#abc08132fb0cf150e168f5b90b51f0364", null ],
-    [ "opEqual", "classMeshTriPointd.html#a53ad61b25f3e30e447046f299202fa8a", null ],
-    [ "opNotEqual", "classMeshTriPointd.html#a949f95a6dbe8ae24ec6f5ecd55385bc7", null ],
     [ "valid", "classMeshTriPointd.html#a3c25d9a398fc99c43507a1f20b5b3f25", null ],
     [ "bary", "classMeshTriPointd.html#a0b4269f515a8394ffcfe4fb25500c928", null ],
     [ "e", "classMeshTriPointd.html#ac15567338d0da54d998d3760f7276466", null ]

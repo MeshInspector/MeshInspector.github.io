@@ -27,8 +27,6 @@ var classTriCornerUVCoords =
     [ "index", "classTriCornerUVCoords.html#a6420678d3fb546ac1e3c3f81a5618649", null ],
     [ "index_mut", "classTriCornerUVCoords.html#a9a1d5743f9b3b14118acf5cad743ef2e", null ],
     [ "max_size", "classTriCornerUVCoords.html#a0c16340ea38445d8da43877cf3e7ae11", null ],
-    [ "opEqual", "classTriCornerUVCoords.html#addb42d483fc8eb35b3d5b2a2211ae2c9", null ],
-    [ "opNotEqual", "classTriCornerUVCoords.html#a68226ba2a1ccaab72d5505de14c533e0", null ],
     [ "pop_back", "classTriCornerUVCoords.html#a4739c6b0597b729ee28aae89ab6a814c", null ],
     [ "push_back", "classTriCornerUVCoords.html#a3b4b44fa6bb8879ccec52636a938b988", null ],
     [ "push_back_std_array_MR_Vector2f_3_rvalue_ref", "classTriCornerUVCoords.html#a3fefb8a6687039df8bc74d91b24d2714", null ],

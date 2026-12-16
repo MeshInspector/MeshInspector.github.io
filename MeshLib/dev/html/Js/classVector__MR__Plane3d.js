@@ -27,8 +27,6 @@ var classVector__MR__Plane3d =
     [ "index", "classVector__MR__Plane3d.html#ae698c878ca406b4994c03b6693947625", null ],
     [ "index_mut", "classVector__MR__Plane3d.html#ac42f77daff836c015d8c01994bd4f603", null ],
     [ "max_size", "classVector__MR__Plane3d.html#ae4ec74965325cd447360b26a3f9bace5", null ],
-    [ "opEqual", "classVector__MR__Plane3d.html#a311062260dbe88dbee935e1ab07f7be5", null ],
-    [ "opNotEqual", "classVector__MR__Plane3d.html#adae4eab38c67157d43053088abe498bd", null ],
     [ "pop_back", "classVector__MR__Plane3d.html#ac0929f286a48691ed62cc921af2547d4", null ],
     [ "push_back", "classVector__MR__Plane3d.html#ad94f3b99345bd759d8b5f44b9486d74f", null ],
     [ "push_back_MR_Plane3d_rvalue_ref", "classVector__MR__Plane3d.html#a3ab75b7c2b8edf322c8ad667be74f19b", null ],

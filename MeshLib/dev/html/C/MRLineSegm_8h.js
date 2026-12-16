@@ -6,6 +6,10 @@ var MRLineSegm_8h =
     [ "MR_doSegmentLineIntersect_MR_Vector2f", "MRLineSegm_8h.html#a7657c64289bd289e1da76d7e1e0ec461", null ],
     [ "MR_doSegmentsIntersect_MR_Vector2d", "MRLineSegm_8h.html#a501bcebc30a7a96b3a8075c30dbc864f", null ],
     [ "MR_doSegmentsIntersect_MR_Vector2f", "MRLineSegm_8h.html#acddc390665da482b99470d9853a26e93", null ],
+    [ "MR_equal_MR_LineSegm2d", "MRLineSegm_8h.html#a7b1da61e9eda18c88ec8ad714609ea3e", null ],
+    [ "MR_equal_MR_LineSegm2f", "MRLineSegm_8h.html#a2e507c66e755104aa39ffd2ba8cf00a2", null ],
+    [ "MR_equal_MR_LineSegm3d", "MRLineSegm_8h.html#a0684ae61d747b0b6905b8d683f791f00", null ],
+    [ "MR_equal_MR_LineSegm3f", "MRLineSegm_8h.html#acdfc913d1745d4d0504051dadcb47b71", null ],
     [ "MR_LineSegm2d_AssignFromAnother", "MRLineSegm_8h.html#a09f1349941472a94981a8933d9c067a5", null ],
     [ "MR_LineSegm2d_call", "MRLineSegm_8h.html#a6ff94eab5d3a7c65812fe047a4b78545", null ],
     [ "MR_LineSegm2d_Construct", "MRLineSegm_8h.html#aeabb595f40c93921a5b3e0b8f2a5a8ae", null ],
@@ -81,5 +85,9 @@ var MRLineSegm_8h =
     [ "MR_LineSegm3f_OffsetMutablePtr", "MRLineSegm_8h.html#a4c3d6206fe8b3a4e5573a0d8fcc08e32", null ],
     [ "MR_LineSegm3f_OffsetPtr", "MRLineSegm_8h.html#a49e9fc7c6003e46fb0435a1cda957175", null ],
     [ "MR_LineSegm3f_Set_a", "MRLineSegm_8h.html#a2f7022ce228345a3fbd77d9d81b1c37e", null ],
-    [ "MR_LineSegm3f_Set_b", "MRLineSegm_8h.html#a6e1c64d7e8f03367f1875a6cda0eeb2b", null ]
+    [ "MR_LineSegm3f_Set_b", "MRLineSegm_8h.html#a6e1c64d7e8f03367f1875a6cda0eeb2b", null ],
+    [ "MR_not_equal_MR_LineSegm2d", "MRLineSegm_8h.html#a5f5ad9fc8467bf46efbfedb62cf13bff", null ],
+    [ "MR_not_equal_MR_LineSegm2f", "MRLineSegm_8h.html#a145fb389a7b5dde8c3f9b3f7b9033137", null ],
+    [ "MR_not_equal_MR_LineSegm3d", "MRLineSegm_8h.html#a98d8618164a64d2015c66cbfc9fa8bad", null ],
+    [ "MR_not_equal_MR_LineSegm3f", "MRLineSegm_8h.html#a30de0d9db7112377a683ad9b661c6556", null ]
 ];

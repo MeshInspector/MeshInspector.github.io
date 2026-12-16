@@ -27,8 +27,6 @@ var classUndirectedEdgeMap =
     [ "index", "classUndirectedEdgeMap.html#a93cdd0569ebcda3f1468260328c4a51a", null ],
     [ "index_mut", "classUndirectedEdgeMap.html#a8a20344a71709933e8fa9f33e983dea9", null ],
     [ "max_size", "classUndirectedEdgeMap.html#aa11908f9d3d7baf051aefd811270b8a3", null ],
-    [ "opEqual", "classUndirectedEdgeMap.html#a73c4635c95c8ff05f57fb2af7e06fb1c", null ],
-    [ "opNotEqual", "classUndirectedEdgeMap.html#aaef08b4fa63a4c712360642aa12dd944", null ],
     [ "pop_back", "classUndirectedEdgeMap.html#a89acc66eb96108fcdd2b63c8b1e0be30", null ],
     [ "push_back", "classUndirectedEdgeMap.html#ad4e1f22a38aa0ccc136f1a7fe60708be", null ],
     [ "push_back_MR_UndirectedEdgeId_rvalue_ref", "classUndirectedEdgeMap.html#a0870bf31f651385f5cce0ec05f6ca781", null ],

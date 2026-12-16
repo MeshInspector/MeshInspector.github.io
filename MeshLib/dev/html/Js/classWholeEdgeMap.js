@@ -27,8 +27,6 @@ var classWholeEdgeMap =
     [ "index", "classWholeEdgeMap.html#a2639fb6ef591f81273acdb50ba708c15", null ],
     [ "index_mut", "classWholeEdgeMap.html#a588c821227102405b7230d00646284f9", null ],
     [ "max_size", "classWholeEdgeMap.html#a3bbb7b6ab44219dc37680c594d9a24ba", null ],
-    [ "opEqual", "classWholeEdgeMap.html#afe2edee4c6388504813b431c4945c155", null ],
-    [ "opNotEqual", "classWholeEdgeMap.html#a6648a8b9c850076f51a4554ecf1e8b8c", null ],
     [ "pop_back", "classWholeEdgeMap.html#acf890a7d6ba6eab8c1d13a432c565f8d", null ],
     [ "push_back", "classWholeEdgeMap.html#a01e39dafa8248cbb28cbbc083aafbe4a", null ],
     [ "push_back_MR_EdgeId_rvalue_ref", "classWholeEdgeMap.html#a8385f496818ff287280ba7ec54997075", null ],

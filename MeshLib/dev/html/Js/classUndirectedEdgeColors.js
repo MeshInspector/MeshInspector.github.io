@@ -27,8 +27,6 @@ var classUndirectedEdgeColors =
     [ "index", "classUndirectedEdgeColors.html#af014d1cd80cec8aec41387d44b80d4b4", null ],
     [ "index_mut", "classUndirectedEdgeColors.html#ad452093d50418fda77af33886c89f1bc", null ],
     [ "max_size", "classUndirectedEdgeColors.html#a754296406e46510d4315c8be1e43f54e", null ],
-    [ "opEqual", "classUndirectedEdgeColors.html#a113a94e94de4501c14f16074c8bc5764", null ],
-    [ "opNotEqual", "classUndirectedEdgeColors.html#ae96fdd230ea773327ee3c11cf325359e", null ],
     [ "pop_back", "classUndirectedEdgeColors.html#a9ce8ca708e3a842e302ce12f6b7e5b47", null ],
     [ "push_back", "classUndirectedEdgeColors.html#ab4ba960a3e24c0f850851fb8e6e7589c", null ],
     [ "push_back_MR_Color_rvalue_ref", "classUndirectedEdgeColors.html#a09951463fdad4ecbfcc68dbf7c71562c", null ],

@@ -27,8 +27,6 @@ var classEdgeMap =
     [ "index", "classEdgeMap.html#a7115d6d596deb6e4f0c6a595cdc40a17", null ],
     [ "index_mut", "classEdgeMap.html#a95dc6ddccce8de2d9fb3d84ec1a0b472", null ],
     [ "max_size", "classEdgeMap.html#a5ba2331dfa83a20fa1140d39f981e846", null ],
-    [ "opEqual", "classEdgeMap.html#a4c3352bcbec59b548fa4665863f57105", null ],
-    [ "opNotEqual", "classEdgeMap.html#a3b4b731c8c54a42719a2d6f148fb86b0", null ],
     [ "pop_back", "classEdgeMap.html#a8c387274e6191895d050f1e189355ac4", null ],
     [ "push_back", "classEdgeMap.html#adaf010058fae248f14793e2318b7bca2", null ],
     [ "push_back_MR_EdgeId_rvalue_ref", "classEdgeMap.html#a5f60a6197a14b4fb0b8bfb347a6ca45a", null ],

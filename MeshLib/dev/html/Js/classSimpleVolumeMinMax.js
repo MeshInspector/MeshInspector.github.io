@@ -14,8 +14,6 @@ var classSimpleVolumeMinMax =
     [ "intersect", "classSimpleVolumeMinMax.html#adb8ab03f24d371dd5f80f31c96293359", null ],
     [ "intersection", "classSimpleVolumeMinMax.html#afbc23389db4676fdeb60bcb7cd288af6", null ],
     [ "intersects", "classSimpleVolumeMinMax.html#a6f358864227a7c9be4e9cd19703bbf0f", null ],
-    [ "opEqual", "classSimpleVolumeMinMax.html#afafec4b1bd84649036bdc6c711fe4c31", null ],
-    [ "opNotEqual", "classSimpleVolumeMinMax.html#ae93a5dcb1960f96fc23a887b90223ecd", null ],
     [ "size", "classSimpleVolumeMinMax.html#aae67274ceac9462d53fbf3fa89e676de", null ],
     [ "upcastToBox1f", "classSimpleVolumeMinMax.html#a092112e8db4733ade4f6ca25b60a549d", null ],
     [ "upcastToSimpleVolume", "classSimpleVolumeMinMax.html#a5614ebab04c350eabd9c7b1929f5f439", null ],

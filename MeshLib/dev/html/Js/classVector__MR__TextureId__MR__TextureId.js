@@ -27,8 +27,6 @@ var classVector__MR__TextureId__MR__TextureId =
     [ "index", "classVector__MR__TextureId__MR__TextureId.html#aab42ebcfc231ddd917d88d7c1c2f6504", null ],
     [ "index_mut", "classVector__MR__TextureId__MR__TextureId.html#ae92a35a12b43f4bec92731c899b7e02a", null ],
     [ "max_size", "classVector__MR__TextureId__MR__TextureId.html#a1162e27fd04cf19b1b79ad5198193d58", null ],
-    [ "opEqual", "classVector__MR__TextureId__MR__TextureId.html#a9f43738b24b3ed7a5775292f4893ab79", null ],
-    [ "opNotEqual", "classVector__MR__TextureId__MR__TextureId.html#a5aeeabc227ed96c73cec5f4b7e36141f", null ],
     [ "pop_back", "classVector__MR__TextureId__MR__TextureId.html#af29c48123706a67771c6c28a765f7842", null ],
     [ "push_back", "classVector__MR__TextureId__MR__TextureId.html#ad8e06cfb347a34e7092fa3da21f88141", null ],
     [ "push_back_MR_TextureId_rvalue_ref", "classVector__MR__TextureId__MR__TextureId.html#a89d950780fd6d733f51f745695649f54", null ],

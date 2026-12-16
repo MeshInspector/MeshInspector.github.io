@@ -21,8 +21,6 @@ var structmeshlib_1_1Edges =
     [ "index", "structmeshlib_1_1Edges.html#a94021e1bbf570665f9c83caccf18de5a", null ],
     [ "index_mut", "structmeshlib_1_1Edges.html#ab53ae1bb2200bd74b65340991c09522e", null ],
     [ "max_size", "structmeshlib_1_1Edges.html#aa24c13f2b7f50c70604c8bb86e40550e", null ],
-    [ "op_equal", "structmeshlib_1_1Edges.html#ae2508decfd0380b96f7217e9a93c3d0e", null ],
-    [ "op_not_equal", "structmeshlib_1_1Edges.html#a574623f4dcaae58ebcda172e15918dee", null ],
     [ "pop_back", "structmeshlib_1_1Edges.html#a0be9825f40cbe941f2584072b462f869", null ],
     [ "push_back_const_std_array_mr_vert_id_2_ref", "structmeshlib_1_1Edges.html#a8e380afbdded3223bbbbc55058e5a34a", null ],
     [ "push_back_std_array_mr_vert_id_2_rvalue_ref", "structmeshlib_1_1Edges.html#a2f57a09b6723a4886dd1fb54efd6f82b", null ],

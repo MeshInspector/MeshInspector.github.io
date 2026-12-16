@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRTextureId__MRTextureId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#a5d72af84015d55ee0cf688439ea910b6", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#a1578f56289db03b86bfdb44d2b086d6c", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#aa6003cf1c805d39cd6dee670706c9347", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#abf852a0b3100dadd8a44a03af7236631", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#a661d3699723859bcd7d61c6c62842fef", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#a895384a81dfb71b5dd7c599d161cd7c7", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#a5501c1ece7a802f4b4c2c213afc4e589", null ],
     [ "size", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#ada458adec6763f3a2955d8f35b5f4139", null ],
     [ "this[MR.TextureId i]", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#a4b04978a22f91ee8d30e1dcf8c2be703", null ],
     [ "vec", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html#ac2323605ebf985e1cb9059f5c170b0b6", null ]

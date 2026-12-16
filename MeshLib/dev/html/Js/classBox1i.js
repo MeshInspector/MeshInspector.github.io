@@ -27,8 +27,6 @@ var classBox1i =
     [ "intersect", "classBox1i.html#abdbc555ede1598b9b9fb6dc7a82ffe5f", null ],
     [ "intersection", "classBox1i.html#a6964711bc0bd004a3053c467daf5e3ce", null ],
     [ "intersects", "classBox1i.html#a7e2ebfe0a09957281e3934711b885e3c", null ],
-    [ "opEqual", "classBox1i.html#a4c412c59a3e4c70ac88d255bc98fd157", null ],
-    [ "opNotEqual", "classBox1i.html#af2759326271a3c5aad4abbf3a5339ada", null ],
     [ "size", "classBox1i.html#a003883bbe0c9744674749011959dc216", null ],
     [ "valid", "classBox1i.html#a132fd7bb34ba31680a6ae1b90d56440a", null ],
     [ "volume", "classBox1i.html#a426140ffa64751c2babf5b34f14bc1a0", null ],

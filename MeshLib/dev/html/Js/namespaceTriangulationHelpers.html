@@ -154,6 +154,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:a050e0ebb8702196fe7cf45151052c925"><td class="mdescLeft">&#160;</td><td class="mdescRight">Finds at most given number of neighbors of v (v excluded)  <br /></td></tr>
 <tr class="memitem:a6291a85d4fbd57499d515082e2c01847" id="r_a6291a85d4fbd57499d515082e2c01847"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6291a85d4fbd57499d515082e2c01847">filterNeighbors</a> (<a class="el" href="classVertCoords.html">VertCoords</a> orientedNormals, <a class="el" href="classVertBitSet.html">VertBitSet</a> untrustedNormals, <a class="el" href="classVertId.html">VertId</a> v, <a class="el" href="classstd__vector__MR__VertId.html">std_vector_MR_VertId</a> neighbors)</td></tr>
 <tr class="memdesc:a6291a85d4fbd57499d515082e2c01847"><td class="mdescLeft">&#160;</td><td class="mdescRight">Filter neighbors with crossing normals.  <br /></td></tr>
+<tr class="memitem:ab5ae4f6bbc97e1751cfbd2a742344dbe" id="r_ab5ae4f6bbc97e1751cfbd2a742344dbe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5ae4f6bbc97e1751cfbd2a742344dbe">opLess</a> (<a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a> a, <a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a> b)</td></tr>
+<tr class="memitem:a20bf3463754d9300a0d32312d22d56ae" id="r_a20bf3463754d9300a0d32312d22d56ae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20bf3463754d9300a0d32312d22d56ae">opEqual</a> (<a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a> a, <a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a> b)</td></tr>
+<tr class="memitem:a9dbd18cacbfdfeaccac9db44bf2d80db" id="r_a9dbd18cacbfdfeaccac9db44bf2d80db"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9dbd18cacbfdfeaccac9db44bf2d80db">opNotEqual</a> (<a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a> a, <a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a> b)</td></tr>
 <tr class="memitem:a84428135afded236c1a45a0b405ec7fa" id="r_a84428135afded236c1a45a0b405ec7fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84428135afded236c1a45a0b405ec7fa">buildLocalTriangulation</a> (<a class="el" href="classPointCloud.html">PointCloud</a> cloud, <a class="el" href="classVertId.html">VertId</a> v, <a class="el" href="classTriangulationHelpers_1_1Settings.html">TriangulationHelpers::Settings</a> settings, <a class="el" href="classTriangulationHelpers_1_1TriangulatedFanData.html">TriangulationHelpers::TriangulatedFanData</a> fanData)</td></tr>
 <tr class="memitem:a6ffbbb861595ea10f18f41e8f23cc6c6" id="r_a6ffbbb861595ea10f18f41e8f23cc6c6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__optional__std__vector__MR__SomeLocalTriangulations.html">std_optional_std_vector_MR_SomeLocalTriangulations</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ffbbb861595ea10f18f41e8f23cc6c6">buildLocalTriangulations</a> (<a class="el" href="classPointCloud.html">PointCloud</a> cloud, <a class="el" href="classTriangulationHelpers_1_1Settings.html">TriangulationHelpers::Settings</a> settings, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
 <tr class="memitem:afbb6951f6e27fd454723523469143c3e" id="r_afbb6951f6e27fd454723523469143c3e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__optional__MR__AllLocalTriangulations.html">std_optional_MR_AllLocalTriangulations</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afbb6951f6e27fd454723523469143c3e">buildUnitedLocalTriangulations</a> (<a class="el" href="classPointCloud.html">PointCloud</a> cloud, <a class="el" href="classTriangulationHelpers_1_1Settings.html">TriangulationHelpers::Settings</a> settings, <a class="el" href="classstd__function__bool__from__float.html">std_function_bool_from_float</a> progress)</td></tr>
@@ -444,6 +447,75 @@ Functions</h2></td></tr>
 <dl class="section return"><dt>Returns</dt><dd>true if vertex is boundary, false otherwise</dd></dl>
 <p>Generated from function <span class="tt">MR::TriangulationHelpers::isBoundaryPoint</span>.</p>
 <p>Calls <span class="tt">MR_TriangulationHelpers_isBoundaryPoint()</span>. </p>
+
+</div>
+</div>
+<a id="a20bf3463754d9300a0d32312d22d56ae" name="a20bf3463754d9300a0d32312d22d56ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20bf3463754d9300a0d32312d22d56ae">&#9670;&#160;</a></span>opEqual()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> TriangulationHelpers::opEqual </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::TriangulationHelpers::operator==</span>.</p>
+<p>Calls <span class="tt">MR_equal_MR_TriangulationHelpers_FanOptimizerQueueElement()</span>. </p>
+
+</div>
+</div>
+<a id="ab5ae4f6bbc97e1751cfbd2a742344dbe" name="ab5ae4f6bbc97e1751cfbd2a742344dbe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5ae4f6bbc97e1751cfbd2a742344dbe">&#9670;&#160;</a></span>opLess()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> TriangulationHelpers::opLess </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::TriangulationHelpers::operator&lt;</span>.</p>
+<p>Calls <span class="tt">MR_less_MR_TriangulationHelpers_FanOptimizerQueueElement()</span>. </p>
+
+</div>
+</div>
+<a id="a9dbd18cacbfdfeaccac9db44bf2d80db" name="a9dbd18cacbfdfeaccac9db44bf2d80db"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9dbd18cacbfdfeaccac9db44bf2d80db">&#9670;&#160;</a></span>opNotEqual()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> TriangulationHelpers::opNotEqual </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classTriangulationHelpers_1_1FanOptimizerQueueElement.html">TriangulationHelpers::FanOptimizerQueueElement</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::TriangulationHelpers::operator!=</span>.</p>
+<p>Calls <span class="tt">MR_not_equal_MR_TriangulationHelpers_FanOptimizerQueueElement()</span>. </p>
 
 </div>
 </div>

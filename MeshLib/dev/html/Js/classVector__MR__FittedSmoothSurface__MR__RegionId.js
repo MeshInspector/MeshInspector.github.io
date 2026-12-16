@@ -27,8 +27,6 @@ var classVector__MR__FittedSmoothSurface__MR__RegionId =
     [ "index", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#ac11326e93e142f09e38ea8ca37545769", null ],
     [ "index_mut", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#a790f23f2b39e984af0f6bf684393c943", null ],
     [ "max_size", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#acb1cb59c3f345b5797a5ae55f6868a10", null ],
-    [ "opEqual", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#a1d5193099c52cd42586e10fac3b25c92", null ],
-    [ "opNotEqual", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#ae8d6c86c4fb4775e3bdce63739cbcbdf", null ],
     [ "pop_back", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#a5fd8b337f859d3cdef4d1e33d1379a95", null ],
     [ "push_back", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#a7086fe3a63ca3d66c3610ac6abbb53b0", null ],
     [ "push_back_MR_FittedSmoothSurface_rvalue_ref", "classVector__MR__FittedSmoothSurface__MR__RegionId.html#a63bd34d67cb1fe4eb9e4ca9e02579121", null ],

@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#ac6b873fe86c415f0d49340a57c675470", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a67242b5b081d48e61860db9ed8b668d0", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a503b0e94fa4022b507ed9ad56d690263", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#ab20fbb91b9e29dd3e2c3049c3b39ea4e", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a82ea29d02b51ab6c635cd525c78cb043", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#ab96457bb7d68fde99ae666ce57ed8fb0", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#acaa35a0c7c5ef3696a556d49fc65ec19", null ],
     [ "size", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#abe5f05e8d630887a783172877c7be838", null ],
     [ "this[MR.GraphVertId i]", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a5662d62046f36d0e63426e99aaa2c500", null ],
     [ "vec", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#af3e253aa311c87498d6b4ee471404fc0", null ]

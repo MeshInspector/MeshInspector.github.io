@@ -27,8 +27,6 @@ var classVertScalars =
     [ "index", "classVertScalars.html#a0270a1f10e218a4a12fb2e5b429120b8", null ],
     [ "index_mut", "classVertScalars.html#a5644f61ec2314795bd102e564c75eac4", null ],
     [ "max_size", "classVertScalars.html#ab676fd48cddbe4590f3981da01c0f47a", null ],
-    [ "opEqual", "classVertScalars.html#a1e0ef411d7a52755b7df00cfdb54b52c", null ],
-    [ "opNotEqual", "classVertScalars.html#a011deb855537ec4cd83b754674493e8a", null ],
     [ "pop_back", "classVertScalars.html#a6834e12b603b69176c55421c20410794", null ],
     [ "push_back", "classVertScalars.html#a140cdd68f864d0226dabac4ed9939a96", null ],
     [ "push_back_float_rvalue_ref", "classVertScalars.html#a3f25a99976ce1e8b8405a33fdd411122", null ],

@@ -11,5 +11,8 @@ var namespaceTriangulationHelpers =
     [ "findNeighborsInBall", "namespaceTriangulationHelpers.html#a154f1ce1529afbaf361a0c3e009b8791", null ],
     [ "findNumNeighbors", "namespaceTriangulationHelpers.html#a050e0ebb8702196fe7cf45151052c925", null ],
     [ "isBoundaryPoint", "namespaceTriangulationHelpers.html#ae94632a358b81927ad129616070c7f31", null ],
+    [ "opEqual", "namespaceTriangulationHelpers.html#a20bf3463754d9300a0d32312d22d56ae", null ],
+    [ "opLess", "namespaceTriangulationHelpers.html#ab5ae4f6bbc97e1751cfbd2a742344dbe", null ],
+    [ "opNotEqual", "namespaceTriangulationHelpers.html#a9dbd18cacbfdfeaccac9db44bf2d80db", null ],
     [ "updateNeighborsRadius", "namespaceTriangulationHelpers.html#af120e10054f57ce618bf20d966a5889f", null ]
 ];

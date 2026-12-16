@@ -26,8 +26,6 @@ var classmeshlib_1_1VertMap =
     [ "index", "classmeshlib_1_1VertMap.html#a48515bdb033664d7607580d5dd202329", null ],
     [ "index_mut", "classmeshlib_1_1VertMap.html#a1499a005e7f871da29ade3c4909bfa66", null ],
     [ "max_size", "classmeshlib_1_1VertMap.html#a9ce8fa2892c8783142b56b6152a4c500", null ],
-    [ "opEqual", "classmeshlib_1_1VertMap.html#af54b61e7cc1a7d87915d4aaf38094053", null ],
-    [ "opNotEqual", "classmeshlib_1_1VertMap.html#a6de286a48863b60b300d59119b563a74", null ],
     [ "pop_back", "classmeshlib_1_1VertMap.html#ab236619668017dde299e99703aa54d5d", null ],
     [ "push_back_const_MR_VertId_ref", "classmeshlib_1_1VertMap.html#af354abe8faae7b1ceb0dabd801caec1f", null ],
     [ "push_back_MR_VertId_rvalue_ref", "classmeshlib_1_1VertMap.html#a011e5b89a5ae33ae154b7e8e46b267dc", null ],

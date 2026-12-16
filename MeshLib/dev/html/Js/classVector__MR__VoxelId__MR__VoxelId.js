@@ -27,8 +27,6 @@ var classVector__MR__VoxelId__MR__VoxelId =
     [ "index", "classVector__MR__VoxelId__MR__VoxelId.html#afa58f8383abf30e04ea5e1943bd6e836", null ],
     [ "index_mut", "classVector__MR__VoxelId__MR__VoxelId.html#a57959df26f30d9200972ba3fd9a010b8", null ],
     [ "max_size", "classVector__MR__VoxelId__MR__VoxelId.html#aa759f4a96e9ea25d662967d3effbe70e", null ],
-    [ "opEqual", "classVector__MR__VoxelId__MR__VoxelId.html#a7c30c5d450af115a9cfa613dde9cfc7f", null ],
-    [ "opNotEqual", "classVector__MR__VoxelId__MR__VoxelId.html#a5f341d87143a4a800f2d744dd194e6d5", null ],
     [ "pop_back", "classVector__MR__VoxelId__MR__VoxelId.html#a9d9d4f8a7edf287f2b480ee1586c5783", null ],
     [ "push_back", "classVector__MR__VoxelId__MR__VoxelId.html#a7f4e37d1b789542f0e016a962bd70a35", null ],
     [ "push_back_MR_VoxelId_rvalue_ref", "classVector__MR__VoxelId__MR__VoxelId.html#a8dbed0d09ba5f33c6144e0457c6a1972", null ],

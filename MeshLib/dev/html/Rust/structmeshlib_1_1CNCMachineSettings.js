@@ -6,8 +6,6 @@ var structmeshlib_1_1CNCMachineSettings =
     [ "get_rotation_axis", "structmeshlib_1_1CNCMachineSettings.html#a5021e87532e369a295bb8f42ce3cc74f", null ],
     [ "get_rotation_limits", "structmeshlib_1_1CNCMachineSettings.html#a97e86603ba4e335f18650f12b8cf9aa8", null ],
     [ "get_rotation_order", "structmeshlib_1_1CNCMachineSettings.html#aa67f3efb2754cb594da142dddbab7f57", null ],
-    [ "op_equal", "structmeshlib_1_1CNCMachineSettings.html#a42769b0c076bcbae953fee0e0b2236af", null ],
-    [ "op_not_equal", "structmeshlib_1_1CNCMachineSettings.html#a31cffd6aa4a0e6d260a1602f15514452", null ],
     [ "set_feedrate_idle", "structmeshlib_1_1CNCMachineSettings.html#afbdb3fd407f84a51d220ab929c49887d", null ],
     [ "set_home_position", "structmeshlib_1_1CNCMachineSettings.html#a9923f86b6a62b660e2762a063a0fc31b", null ],
     [ "set_rotation_axis", "structmeshlib_1_1CNCMachineSettings.html#ae9c7ce74d693f565a0d778996b4b69b1", null ],

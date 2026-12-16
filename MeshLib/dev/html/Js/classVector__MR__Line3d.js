@@ -27,8 +27,6 @@ var classVector__MR__Line3d =
     [ "index", "classVector__MR__Line3d.html#aeb490a9487898de673831e9f7128b67e", null ],
     [ "index_mut", "classVector__MR__Line3d.html#a6e2fe229218865a968dbf24333b22d13", null ],
     [ "max_size", "classVector__MR__Line3d.html#a7528df86e66b1c9392e659614dcaae88", null ],
-    [ "opEqual", "classVector__MR__Line3d.html#ac81b4c960c35f72df5d04408c76d65ff", null ],
-    [ "opNotEqual", "classVector__MR__Line3d.html#a10f85d592c79f3469120cfd818654f64", null ],
     [ "pop_back", "classVector__MR__Line3d.html#a17a249f8eb2b298c36baa143caa923cb", null ],
     [ "push_back", "classVector__MR__Line3d.html#a205c8abfbc699521c71f4ba157fa3533", null ],
     [ "push_back_MR_Line3d_rvalue_ref", "classVector__MR__Line3d.html#ab6eb86797820979d95a96b1393b8ba81", null ],

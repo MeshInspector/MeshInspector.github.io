@@ -13,12 +13,12 @@ var classMR_1_1CNCMachineSettings =
     [ "getRotationLimits", "group__GeneralGroup.html#gae1ae1c8b922440cabdf5040ab6344c46", null ],
     [ "getRotationOrder", "group__GeneralGroup.html#gac0c13922a14bfc3a6a3a9add38676b04", null ],
     [ "loadFromJson", "group__GeneralGroup.html#gaba12a3656ff9917b57e05ff69286af64", null ],
-    [ "operator!=", "group__GeneralGroup.html#ga0bbceb8d92b2fa4d3b6ef276385f4859", null ],
-    [ "operator==", "group__GeneralGroup.html#ga25e8983ad44914045326621d9d950b5d", null ],
     [ "saveToJson", "group__GeneralGroup.html#ga93b72268ca2fc8327768a6650adb6ff1", null ],
     [ "setFeedrateIdle", "group__GeneralGroup.html#ga7f8f67aa74dd08ad6e89563cdada3b2f", null ],
     [ "setHomePosition", "group__GeneralGroup.html#gaeec12ba988b385f03ee2ab59df0bdd18", null ],
     [ "setRotationAxis", "group__GeneralGroup.html#gab0c174a2f36a533ce629dca7cf6e6eac", null ],
     [ "setRotationLimits", "group__GeneralGroup.html#gabbbfa47c944c1612a9b3fbbeb424a204", null ],
-    [ "setRotationOrder", "group__GeneralGroup.html#ga9f9240fae66c1ffd476ce6f4a0ac2c78", null ]
+    [ "setRotationOrder", "group__GeneralGroup.html#ga9f9240fae66c1ffd476ce6f4a0ac2c78", null ],
+    [ "operator!=", "group__GeneralGroup.html#ga6d3e9f63f0e69f15a86169029232e184", null ],
+    [ "operator==", "group__GeneralGroup.html#ga00d22dfa3412136ef53bbd31268c47d0", null ]
 ];
