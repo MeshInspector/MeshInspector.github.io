@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a83a8c1b7bafb5d236eece0d9818eb4c9":[9,3,0,0,0,726,1,0],
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a871ba8450c0ac2766ab66c7ceeaf03b4":[9,3,0,0,0,726,1,8],
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#ace91659bab4c9661013af8b42fb29754":[9,3,0,0,0,726,1,9],
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#ada1bed71d0bc092278fc104ed739038c":[9,3,0,0,0,726,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "classMR_1_1Const__Parabolaf.html#a4898c09f5201b14cfc2d1dc0b459b2ac":[9,3,0,0,0,752,14],
 "classMR_1_1Const__Parabolaf.html#a5951ec64710211f40b13d2a4cae6b793":[9,3,0,0,0,752,7],
 "classMR_1_1Const__Parabolaf.html#a795833b2e045913289248fba24a3332c":[9,3,0,0,0,752,12],
-"classMR_1_1Const__Parabolaf.html#a99f2badf236b04c2dd6b93074043ea84":[9,3,0,0,0,752,9],
-"classMR_1_1Const__Parabolaf.html#ab38adfb52cc128fea353f332a7a03b73":[9,3,0,0,0,752,8]
+"classMR_1_1Const__Parabolaf.html#a99f2badf236b04c2dd6b93074043ea84":[9,3,0,0,0,752,9]
 };

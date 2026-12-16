@@ -1,5 +1,6 @@
 var NAVTREEINDEX88 =
 {
+"classMR_1_1Const__SymMatrix4i.html#a0f149b71d2eb4b3ba4feef7966f39eb5":[9,3,0,0,0,929,30],
 "classMR_1_1Const__SymMatrix4i.html#a130adce043179e3eac0b49d3f9b7cdb8":[9,3,0,0,0,929,24],
 "classMR_1_1Const__SymMatrix4i.html#a14d490b6be6391eda730d546d8a171b8":[9,3,0,0,0,929,25],
 "classMR_1_1Const__SymMatrix4i.html#a161e4156d8820ac1a2b741f948cee354":[9,3,0,0,0,929,26],
@@ -248,6 +249,5 @@ var NAVTREEINDEX88 =
 "classMR_1_1Const__TextureBitSet.html#aeafd4a7df703d0683da85071de5cba4f":[9,3,0,0,0,936,48],
 "classMR_1_1Const__TextureBitSet.html#af1ba773128a628b15e47260796ad63b0":[9,3,0,0,0,936,44],
 "classMR_1_1Const__TextureBitSet.html#af26837d9245a0dba421cb1e505d4e736":[9,3,0,0,0,936,38],
-"classMR_1_1Const__TextureBitSet.html#af7ca7cd775b2746b75414289de8c7765":[9,3,0,0,0,936,31],
-"classMR_1_1Const__TexturePerFace.html":[9,3,0,0,0,937]
+"classMR_1_1Const__TextureBitSet.html#af7ca7cd775b2746b75414289de8c7765":[9,3,0,0,0,936,31]
 };

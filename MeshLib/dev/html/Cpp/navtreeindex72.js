@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PlyLoadParams.html":[9,0,0,19,478],
+"structMR_1_1PointAndDistance.html":[9,0,0,19,183],
 "structMR_1_1PointCloud.html":[9,0,0,12,0],
 "structMR_1_1PointCloud.html#a050308043ec1ab0b5b1170e045463514":[9,0,0,12,0,20],
 "structMR_1_1PointCloud.html#a0da05bf74b7157037f314c884ab018b4":[9,0,0,12,0,23],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#adcc0756733bd804cfc80bd3ea8cb6088":[9,0,2,0,1,25,9,2],
 "structMR_1_1QuadraticForm.html":[9,0,0,0,26],
 "structMR_1_1QuadraticForm.html":[9,0,0,19,518],
-"structMR_1_1Quaternion.html":[9,0,0,0,27],
-"structMR_1_1Quaternion.html":[9,0,0,19,519],
-"structMR_1_1RangeSize.html":[9,0,0,19,925]
+"structMR_1_1Quaternion.html":[9,0,0,0,27]
 };

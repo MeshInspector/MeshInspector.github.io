@@ -1,5 +1,7 @@
 var NAVTREEINDEX161 =
 {
+"std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#a62235fa677b48169bf2b9c1642f776e0":[9,2,2,0,0,0,0,2,156,3],
+"std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#a6b8cdec19b6941bfadbb92c054a49c63":[9,2,2,0,0,0,0,2,156,6],
 "std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#a8dfa18db06b06269c664b3e51d427f57":[9,2,2,0,0,0,0,2,156,2],
 "std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#aa5ea4771bca40a9a68ebe2afe4dd5f9a":[9,2,2,0,0,0,0,2,156,1],
 "std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#aafec4840e3eb3b8c9a57149fcf8db3af":[9,2,2,0,0,0,0,2,156,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX161 =
 "std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h.html#a6da1b6028e4dccd5d53d1f1e5af86819":[9,2,2,0,0,0,0,2,188,2],
 "std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h.html#a7879a8aed11c9574169ad6d45ad2369b":[9,2,2,0,0,0,0,2,188,7],
 "std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h.html#a80ecd9d3f2bb83d817f73210939a4e68":[9,2,2,0,0,0,0,2,188,0],
-"std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h.html#a82db64a3832f91042ea9bf02cab9c3ea":[9,2,2,0,0,0,0,2,188,11],
-"std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h.html#ab84d002a0c337c14925f54724ba666f5":[9,2,2,0,0,0,0,2,188,10],
-"std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h.html#acf48a78656fabe684430b2a8bc4f7c79":[9,2,2,0,0,0,0,2,188,13]
+"std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h.html#a82db64a3832f91042ea9bf02cab9c3ea":[9,2,2,0,0,0,0,2,188,11]
 };

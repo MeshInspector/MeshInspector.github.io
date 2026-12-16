@@ -1,5 +1,7 @@
 var NAVTREEINDEX193 =
 {
+"std__vector__MR__PointsLoad__NamedCloud_8h.html#afcb3713d66b58791f079e490be3360c8":[9,2,2,0,0,0,0,2,545,3],
+"std__vector__MR__PointsLoad__NamedCloud_8h_source.html":[9,2,2,0,0,0,0,2,545],
 "std__vector__MR__PointsProjectionResult_8h.html":[9,2,2,0,0,0,0,2,546],
 "std__vector__MR__PointsProjectionResult_8h.html#a03ed90b57e4c3eb7f78d1a70f9a819c0":[9,2,2,0,0,0,0,2,546,6],
 "std__vector__MR__PointsProjectionResult_8h.html#a1b628d5c281ced2369a80e2f17ff3f81":[9,2,2,0,0,0,0,2,546,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX193 =
 "std__vector__MR__SomeLocalTriangulations_8h.html#a360296c7e782d1a717c2faf8fb9746f9":[9,2,2,0,0,0,0,2,554,18],
 "std__vector__MR__SomeLocalTriangulations_8h.html#a52fee381c80b54f417dd18cb2013e12c":[9,2,2,0,0,0,0,2,554,3],
 "std__vector__MR__SomeLocalTriangulations_8h.html#a545197e5363748570fa9dcf2b5da5cb1":[9,2,2,0,0,0,0,2,554,24],
-"std__vector__MR__SomeLocalTriangulations_8h.html#a617c78a24f119efa19e59192ebd85c94":[9,2,2,0,0,0,0,2,554,17],
-"std__vector__MR__SomeLocalTriangulations_8h.html#a617eb966936b261621880561084db3d1":[9,2,2,0,0,0,0,2,554,19],
-"std__vector__MR__SomeLocalTriangulations_8h.html#a63c922d5221368d7a2316bafe20e5b00":[9,2,2,0,0,0,0,2,554,6]
+"std__vector__MR__SomeLocalTriangulations_8h.html#a617c78a24f119efa19e59192ebd85c94":[9,2,2,0,0,0,0,2,554,17]
 };

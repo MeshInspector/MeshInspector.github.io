@@ -158,6 +158,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a661b59156190dc256d20acdaec8ad436" id="r_a661b59156190dc256d20acdaec8ad436"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classGcodeProcessor__MoveAction.html">GcodeProcessor_MoveAction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a661b59156190dc256d20acdaec8ad436">processLine</a> (string line, <a class="el" href="classstd__vector__MR__GcodeProcessor__Command.html">std_vector_MR_GcodeProcessor_Command</a> externalStorage)</td></tr>
 <tr class="memitem:abec6e7f610d51c777d45e38395d7464e" id="r_abec6e7f610d51c777d45e38395d7464e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abec6e7f610d51c777d45e38395d7464e">setCNCMachineSettings</a> (<a class="el" href="classCNCMachineSettings.html">CNCMachineSettings</a> settings)</td></tr>
 <tr class="memitem:a7f6a3e1fdc1bdcd1680f14ba4e42ffec" id="r_a7f6a3e1fdc1bdcd1680f14ba4e42ffec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classCNCMachineSettings.html">CNCMachineSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f6a3e1fdc1bdcd1680f14ba4e42ffec">getCNCMachineSettings</a> ()</td></tr>
+<tr class="memitem:a79054d3072ac5862893de326285011f5" id="r_a79054d3072ac5862893de326285011f5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79054d3072ac5862893de326285011f5">setMaxChordDeviation</a> (number maxChordDeviation)</td></tr>
+<tr class="memitem:a261ed2dcaeb481f09f1574598f07b4ad" id="r_a261ed2dcaeb481f09f1574598f07b4ad"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a261ed2dcaeb481f09f1574598f07b4ad">getMaxChordDeviation</a> ()</td></tr>
 <tr class="inherit_header pub_methods_classCppObject"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classCppObject')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classCppObject.html">CppObject</a></td></tr>
 <tr class="memitem:a844238da7582c79edba29c4d3815e0a8 inherit pub_methods_classCppObject" id="r_a844238da7582c79edba29c4d3815e0a8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCppObject.html#a844238da7582c79edba29c4d3815e0a8">CppObject</a> (number ptr, function destroy, unknown owner)</td></tr>
 <tr class="memitem:a5d2f2ec68a560add80ca5cee6429537d inherit pub_methods_classCppObject" id="r_a5d2f2ec68a560add80ca5cee6429537d"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classCppObject.html#a5d2f2ec68a560add80ca5cee6429537d">rawPointer</a> ()</td></tr>
@@ -243,6 +245,25 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::GcodeProcessor::getCNCMachineSettings</span>.</p>
 <p>Calls <span class="tt">MR_GcodeProcessor_getCNCMachineSettings()</span>. </p>
+
+</div>
+</div>
+<a id="a261ed2dcaeb481f09f1574598f07b4ad" name="a261ed2dcaeb481f09f1574598f07b4ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a261ed2dcaeb481f09f1574598f07b4ad">&#9670;&#160;</a></span>getMaxChordDeviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">number GcodeProcessor::getMaxChordDeviation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GcodeProcessor::getMaxChordDeviation</span>.</p>
+<p>Calls <span class="tt">MR_GcodeProcessor_getMaxChordDeviation()</span>. </p>
 
 </div>
 </div>
@@ -347,6 +368,25 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>set g-code source Generated from method <span class="tt">MR::GcodeProcessor::setGcodeSource</span>.</p>
 <p>Calls <span class="tt">MR_GcodeProcessor_setGcodeSource()</span>. </p>
+
+</div>
+</div>
+<a id="a79054d3072ac5862893de326285011f5" name="a79054d3072ac5862893de326285011f5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79054d3072ac5862893de326285011f5">&#9670;&#160;</a></span>setMaxChordDeviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void GcodeProcessor::setMaxChordDeviation </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>maxChordDeviation</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the max distance of the sampled path from the true path of an arc or of a move turning the tool; 0, the default, samples them in fixed steps instead: 6 degrees of an arc, from 10 to 60 steps, and 20 steps of a turning move Generated from method <span class="tt">MR::GcodeProcessor::setMaxChordDeviation</span>.</p>
+<p>Calls <span class="tt">MR_GcodeProcessor_setMaxChordDeviation()</span>. </p>
 
 </div>
 </div>

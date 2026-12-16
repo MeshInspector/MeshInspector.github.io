@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1FindProjectionOnPointsSettings.html#ad8f6c40c1465fcd41082510e2022e694":[9,0,0,1,33,5],
+"structMR_1_1FitBSplineSurfaceToMeshSettings.html":[9,0,0,19,284],
 "structMR_1_1FitBoxParams.html":[9,0,0,19,643],
 "structMR_1_1FitDataParams.html":[9,0,0,19,642],
 "structMR_1_1FitSmoothSurfacesSettings.html":[9,0,0,19,399],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#a275878227f6987b781fd73d3741d8a6d":[9,0,1,0,1,18,9,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#a275878227f6987b781fd73d3741d8a6d":[9,0,2,0,1,7,9,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#ae57c16098d513998573613bc01be95d3":[9,0,1,0,1,18,9,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#ae57c16098d513998573613bc01be95d3":[9,0,2,0,1,7,9,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html":[9,0,1,0,1,18,9,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html":[9,0,2,0,1,7,9,0]
+"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#ae57c16098d513998573613bc01be95d3":[9,0,2,0,1,7,9,2]
 };

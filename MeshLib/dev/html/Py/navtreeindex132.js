@@ -1,5 +1,7 @@
 var NAVTREEINDEX132 =
 {
+"classmrmeshpy_1_1Features_1_1AlignParams.html":[9,1,1,0,1,1608,1],
+"classmrmeshpy_1_1Features_1_1AlignParams.html#a18ad171a9e1a35e9b5372ed28e9efd77":[9,1,0,0,2,1608,1,6],
 "classmrmeshpy_1_1Features_1_1AlignParams.html#a18ad171a9e1a35e9b5372ed28e9efd77":[9,1,1,0,1,1608,1,6],
 "classmrmeshpy_1_1Features_1_1AlignParams.html#a21c5bad73f71de1b3ecc6c23cccfe628":[9,1,0,0,2,1608,1,2],
 "classmrmeshpy_1_1Features_1_1AlignParams.html#a21c5bad73f71de1b3ecc6c23cccfe628":[9,1,1,0,1,1608,1,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX132 =
 "classmrmeshpy_1_1Features_1_1MeasureResult_1_1Angle.html#ab419114bbda7bb5fb89bcc9b8d731240":[9,1,1,0,1,1608,6,0,0],
 "classmrmeshpy_1_1Features_1_1MeasureResult_1_1Angle.html#ae2ac7e23e6b9a83cc02b970372ca10e7":[9,1,0,0,2,1608,6,0,12],
 "classmrmeshpy_1_1Features_1_1MeasureResult_1_1Angle.html#ae2ac7e23e6b9a83cc02b970372ca10e7":[9,1,1,0,1,1608,6,0,12],
-"classmrmeshpy_1_1Features_1_1MeasureResult_1_1BasicPart.html":[9,1,0,0,2,1608,6,1],
-"classmrmeshpy_1_1Features_1_1MeasureResult_1_1BasicPart.html":[9,1,1,0,1,1608,6,1],
-"classmrmeshpy_1_1Features_1_1MeasureResult_1_1BasicPart.html#a179727ff75746e79bfa48c8f87a3d07b":[9,1,0,0,2,1608,6,1,3]
+"classmrmeshpy_1_1Features_1_1MeasureResult_1_1BasicPart.html":[9,1,0,0,2,1608,6,1]
 };

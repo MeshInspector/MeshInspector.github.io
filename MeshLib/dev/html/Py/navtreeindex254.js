@@ -1,5 +1,9 @@
 var NAVTREEINDEX254 =
 {
+"classmrviewerpy_1_1ConstViewportFitDataParams.html#a891c4bf8456111523a277f56134114c9":[9,1,1,0,2,11,2],
+"classmrviewerpy_1_1ConstViewportFitDataParams.html#a9e564513e5a80d145a8b4e3f2cc68516":[9,1,0,0,3,11,3],
+"classmrviewerpy_1_1ConstViewportFitDataParams.html#a9e564513e5a80d145a8b4e3f2cc68516":[9,1,1,0,2,11,3],
+"classmrviewerpy_1_1ConstViewportFitDataParams.html#aa6541a5545f3b5f486bc7b19d04bcef7":[9,1,0,0,3,11,0],
 "classmrviewerpy_1_1ConstViewportFitDataParams.html#aa6541a5545f3b5f486bc7b19d04bcef7":[9,1,1,0,2,11,0],
 "classmrviewerpy_1_1ConstViewportFitDataParams.html#aba835a11c4f3ddb5798236cdddc70287":[9,1,0,0,3,11,1],
 "classmrviewerpy_1_1ConstViewportFitDataParams.html#aba835a11c4f3ddb5798236cdddc70287":[9,1,1,0,2,11,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX254 =
 "classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html":[9,1,1,0,2,16],
 "classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a0cf1a653af265e17a71a81a3af8ba5c9":[9,1,0,0,3,16,7],
 "classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a0cf1a653af265e17a71a81a3af8ba5c9":[9,1,1,0,2,16,7],
-"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a1019c46e0aaa01144df0d9030dd89dba":[9,1,0,0,3,16,5],
-"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a1019c46e0aaa01144df0d9030dd89dba":[9,1,1,0,2,16,5],
-"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a19e4359b164ff65ac4c22ddd50e10b1d":[9,1,0,0,3,16,4],
-"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a19e4359b164ff65ac4c22ddd50e10b1d":[9,1,1,0,2,16,4],
-"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a282ae4321b4dcafbef9d710160aaeefb":[9,1,0,0,3,16,0]
+"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a1019c46e0aaa01144df0d9030dd89dba":[9,1,0,0,3,16,5]
 };

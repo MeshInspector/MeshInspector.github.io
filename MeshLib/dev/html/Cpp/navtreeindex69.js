@@ -1,5 +1,7 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html":[9,0,1,0,1,18,9,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html":[9,0,2,0,1,7,9,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html#a4bffbd994362942f69eb09e7e455e883":[9,0,1,0,1,18,9,0,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html#a4bffbd994362942f69eb09e7e455e883":[9,0,2,0,1,7,9,0,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Stipple_1_1Segment.html#a5dd25c864ad33b95fc71a3f2143422b2":[9,0,1,0,1,18,9,0,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1MarkedContour3f.html":[9,0,0,19,355],
 "structMR_1_1MarkedVoxelSlice_1_1Mark.html":[9,0,0,19,657],
 "structMR_1_1MarkedVoxelSlice_1_1Parameters.html":[9,0,0,19,658],
-"structMR_1_1Matrix.html":[9,0,0,0,7,0],
-"structMR_1_1Matrix.html#a2ad7f900e6b01f0617767997c6b9b640":[9,0,0,0,7,0,1],
-"structMR_1_1Matrix.html#a354da291fab3037516b4802e24177529":[9,0,0,0,7,0,13]
+"structMR_1_1Matrix.html":[9,0,0,0,7,0]
 };

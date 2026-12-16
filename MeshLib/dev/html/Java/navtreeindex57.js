@@ -1,5 +1,9 @@
 var NAVTREEINDEX57 =
 {
+"classmeshlib_1_1GeodesicPathApprox.html#ada01e76b62bf1c2985306b20bc479923":[9,6,1,0,0,478,1],
+"classmeshlib_1_1GeodesicPathApprox.html#af2eb763be4371d91f507922a3b947d21":[9,6,0,0,0,478,3],
+"classmeshlib_1_1GeodesicPathApprox.html#af2eb763be4371d91f507922a3b947d21":[9,6,1,0,0,478,3],
+"classmeshlib_1_1GlobalRegistrationParams.html":[9,6,0,0,0,479],
 "classmeshlib_1_1GlobalRegistrationParams.html":[9,6,1,0,0,479],
 "classmeshlib_1_1GlobalRegistrationParams.html#a0f9267f01084dc87d2b648b71022d555":[9,6,0,0,0,479,9],
 "classmeshlib_1_1GlobalRegistrationParams.html#a0f9267f01084dc87d2b648b71022d555":[9,6,1,0,0,479,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX57 =
 "classmeshlib_1_1GraphEdgeId.html#a6129f9dd4c9998bc500d5595a5884d1e":[9,6,1,0,0,484,1],
 "classmeshlib_1_1GraphEdgeId.html#a6fd3b8b5fc9809f491a1786bc0004dcc":[9,6,0,0,0,484,19],
 "classmeshlib_1_1GraphEdgeId.html#a6fd3b8b5fc9809f491a1786bc0004dcc":[9,6,1,0,0,484,19],
-"classmeshlib_1_1GraphEdgeId.html#a772b757ee98fa865bc66623eba8cfe5e":[9,6,0,0,0,484,4],
-"classmeshlib_1_1GraphEdgeId.html#a772b757ee98fa865bc66623eba8cfe5e":[9,6,1,0,0,484,4],
-"classmeshlib_1_1GraphEdgeId.html#a7c9938975caeaa6eb8d74a1c09e4fe04":[9,6,0,0,0,484,9],
-"classmeshlib_1_1GraphEdgeId.html#a7c9938975caeaa6eb8d74a1c09e4fe04":[9,6,1,0,0,484,9],
-"classmeshlib_1_1GraphEdgeId.html#a81b27f3184194134c8ad63f274f79b57":[9,6,0,0,0,484,7]
+"classmeshlib_1_1GraphEdgeId.html#a772b757ee98fa865bc66623eba8cfe5e":[9,6,0,0,0,484,4]
 };

@@ -59,6 +59,7 @@ var MRGcodeProcessor_8h =
     [ "MR_GcodeProcessor_Destroy", "MRGcodeProcessor_8h.html#abaf30df52ba876c881bb653cbe6964f1", null ],
     [ "MR_GcodeProcessor_DestroyArray", "MRGcodeProcessor_8h.html#abac4181b28fdca43bf3ef5290512bd41", null ],
     [ "MR_GcodeProcessor_getCNCMachineSettings", "MRGcodeProcessor_8h.html#ae4fe0b445d71cd97762ec01f2ffcba39", null ],
+    [ "MR_GcodeProcessor_getMaxChordDeviation", "MRGcodeProcessor_8h.html#a4c48b3313f40e6e12390908329accfe1", null ],
     [ "MR_GcodeProcessor_MoveAction_AssignFromAnother", "MRGcodeProcessor_8h.html#a2de5320a5531ee05b909d21e33e2642f", null ],
     [ "MR_GcodeProcessor_MoveAction_ConstructFrom", "MRGcodeProcessor_8h.html#a56f07d4e457f88af34a01ab46d4ae472", null ],
     [ "MR_GcodeProcessor_MoveAction_ConstructFromAnother", "MRGcodeProcessor_8h.html#a67debab6b04345e7cdbb944fc6a2d550", null ],
@@ -88,5 +89,6 @@ var MRGcodeProcessor_8h =
     [ "MR_GcodeProcessor_processSource", "MRGcodeProcessor_8h.html#a2df4de6272f064e30be7602f421524d4", null ],
     [ "MR_GcodeProcessor_reset", "MRGcodeProcessor_8h.html#ac566fdeb3a6cc051ef035a26ab7f7037", null ],
     [ "MR_GcodeProcessor_setCNCMachineSettings", "MRGcodeProcessor_8h.html#a8657b028cb5285bc9998833d4f4e7592", null ],
-    [ "MR_GcodeProcessor_setGcodeSource", "MRGcodeProcessor_8h.html#af10f3887b1d812306d3229481d2a862a", null ]
+    [ "MR_GcodeProcessor_setGcodeSource", "MRGcodeProcessor_8h.html#af10f3887b1d812306d3229481d2a862a", null ],
+    [ "MR_GcodeProcessor_setMaxChordDeviation", "MRGcodeProcessor_8h.html#a734f242e8dbf28fc087c8031acbf5160", null ]
 ];

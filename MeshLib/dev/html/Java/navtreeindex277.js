@@ -1,5 +1,9 @@
 var NAVTREEINDEX277 =
 {
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#ac4eb9c69b534da8a8745936896f7e1c4":[9,6,1,0,0,1501,5],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#ac614be43c9bdbe68babdde0c67666a67":[9,6,0,0,0,1501,3],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#ac614be43c9bdbe68babdde0c67666a67":[9,6,1,0,0,1501,3],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#adab2eef1bf9ab25f94386c1f65853a4a":[9,6,0,0,0,1501,8],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#adab2eef1bf9ab25f94386c1f65853a4a":[9,6,1,0,0,1501,8],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#ae0138bada1a3942d0a22d1dce909432f":[9,6,0,0,0,1501,15],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__BasicUiRenderTask.html#ae0138bada1a3942d0a22d1dce909432f":[9,6,1,0,0,1501,15],
@@ -245,9 +249,5 @@ var NAVTREEINDEX277 =
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#ae55bc3d3e1a0467d19300e4fd7f42869":[9,6,1,0,0,1506,20],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#af5aaad9aa159eb21fadd36279e2699a9":[9,6,0,0,0,1506,12],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#af5aaad9aa159eb21fadd36279e2699a9":[9,6,1,0,0,1506,12],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#afd115904af2a3014611b0210d218960a":[9,6,0,0,0,1506,4],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#afd115904af2a3014611b0210d218960a":[9,6,1,0,0,1506,4],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html":[9,6,0,0,0,1507],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html":[9,6,1,0,0,1507],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a00d10185e2f00979674752f3241a1cc9":[9,6,0,0,0,1507,10]
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#afd115904af2a3014611b0210d218960a":[9,6,0,0,0,1506,4]
 };

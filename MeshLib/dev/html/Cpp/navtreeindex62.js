@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"group__TriangleIntersectionGroup.html#gaeed5ed30fa651d9e8908b1c86b1a77b9":[9,0,0,0,10,10],
+"group__TriangleIntersectionGroup.html#gaf5c17228b0533759ec08bc5a2c3e45ae":[9,0,0,0,10,17],
 "group__TriangleIntersectionGroup.html#gaffaaca67b2b029641abd64350b3c1959":[9,0,0,0,10,13],
 "group__TriangulationHelpersGroup.html":[9,0,0,13,0],
 "group__TriangulationHelpersGroup.html#ga379ef6cfbe1df486c3b9baf10d186c0b":[9,0,0,13,0,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "namespaceMR_1_1Cuda.html":[9,0,0,19,0],
 "namespaceMR_1_1Cuda.html#a04cf73f7f9c5731fdea9ed41bc1bc3f4":[9,0,1,0,1,2,18],
 "namespaceMR_1_1Cuda.html#a18cd3f61f3590cde11bf06fbdff1be00":[9,0,1,0,1,2,15],
-"namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e":[9,0,1,0,1,2,30],
-"namespaceMR_1_1Cuda.html#a518aa53914e3bb16cdf627eb08d4ac87":[9,0,1,0,1,2,19],
-"namespaceMR_1_1Cuda.html#a6106fe731ffbd58df4cb622680f388ca":[9,0,1,0,1,2,8]
+"namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e":[9,0,1,0,1,2,30]
 };

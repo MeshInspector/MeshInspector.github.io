@@ -1,5 +1,6 @@
 var NAVTREEINDEX106 =
 {
+"classMR_1_1Const__ZlibParams.html#ae289d948f6bf45b0e77772bd97025187":[9,3,0,0,0,1133,7],
 "classMR_1_1Const__ZlibParams.html#ae5a708384ef399208914a13c92ea0a50":[9,3,0,0,0,1133,2],
 "classMR_1_1ConstantCuspParams.html":[9,3,0,0,0,1134],
 "classMR_1_1ConstantCuspParams.html#a01536f453eaad46e6b08e49e61fa7f47":[9,3,0,0,0,1134,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX106 =
 "classMR_1_1Cuda_1_1DeviceInfo.html#a9dcf7d9665e6c2d45916da5113c251e1":[9,3,0,0,0,1212,8,5],
 "classMR_1_1Cuda_1_1DeviceInfo.html#ab0a6ea6e7061c6a14634460fa70c8005":[9,3,0,0,0,1212,8,1],
 "classMR_1_1Cuda_1_1DeviceInfo.html#ab35c9dee8495ac2455d6d75f392255fd":[9,3,0,0,0,1212,8,10],
-"classMR_1_1Cuda_1_1DeviceInfo.html#aba5ae83b343db2eeb372973667274531":[9,3,0,0,0,1212,8,3],
-"classMR_1_1Cuda_1_1DeviceInfo.html#ac07825ad78f2c701aebae62cd191f08a":[9,3,0,0,0,1212,8,7]
+"classMR_1_1Cuda_1_1DeviceInfo.html#aba5ae83b343db2eeb372973667274531":[9,3,0,0,0,1212,8,3]
 };

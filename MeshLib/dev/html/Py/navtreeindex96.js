@@ -1,5 +1,7 @@
 var NAVTREEINDEX96 =
 {
+"classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag__Vector3__float__float.html#af96b134b4316458179c30cd42b59c583":[9,1,1,0,1,256,1],
+"classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html":[9,1,0,0,2,253],
 "classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html":[9,1,1,0,1,253],
 "classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html#a40d6c4b52c363098169787c7eb69045f":[9,1,0,0,2,253,1],
 "classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html#a40d6c4b52c363098169787c7eb69045f":[9,1,1,0,1,253,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX96 =
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__GraphVertTag__Id__GraphVertTag__phmap__Hash_5d9b103a83ef784907a1d12f34c23d18.html#a27582e5f4145e2fd84da180ead3ccd63":[9,1,1,0,1,273,4],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__GraphVertTag__Id__GraphVertTag__phmap__Hash_5d9b103a83ef784907a1d12f34c23d18.html#a41eb10c2846d3c328f3098b88eed3828":[9,1,0,0,2,273,6],
 "classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__GraphVertTag__Id__GraphVertTag__phmap__Hash_5d9b103a83ef784907a1d12f34c23d18.html#a41eb10c2846d3c328f3098b88eed3828":[9,1,1,0,1,273,6],
-"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__GraphVertTag__Id__GraphVertTag__phmap__Hash_5d9b103a83ef784907a1d12f34c23d18.html#a4d138507168ea7bee867c01c1b91488e":[9,1,0,0,2,273,2],
-"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__GraphVertTag__Id__GraphVertTag__phmap__Hash_5d9b103a83ef784907a1d12f34c23d18.html#a4d138507168ea7bee867c01c1b91488e":[9,1,1,0,1,273,2],
-"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__GraphVertTag__Id__GraphVertTag__phmap__Hash_5d9b103a83ef784907a1d12f34c23d18.html#a5c49f7ef76b2105571c6a7c49ab67fce":[9,1,0,0,2,273,9]
+"classmrmeshpy_1_1Const__phmap__flat__hash__map__Id__GraphVertTag__Id__GraphVertTag__phmap__Hash_5d9b103a83ef784907a1d12f34c23d18.html#a4d138507168ea7bee867c01c1b91488e":[9,1,0,0,2,273,2]
 };

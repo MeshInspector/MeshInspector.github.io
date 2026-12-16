@@ -5219,6 +5219,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga312584cee1beba19ccf7a52a380504e1" id="r_ga312584cee1beba19ccf7a52a380504e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga312584cee1beba19ccf7a52a380504e1">MR::GcodeProcessor::setCNCMachineSettings</a> (const <a class="el" href="classMR_1_1CNCMachineSettings.html">CNCMachineSettings</a> &amp;settings)</td></tr>
 <tr class="memdesc:ga312584cee1beba19ccf7a52a380504e1"><td class="mdescLeft">&#160;</td><td class="mdescRight">settings  <br /></td></tr>
 <tr class="memitem:ga3d142a8122850941639d6ac3b62e425c" id="r_ga3d142a8122850941639d6ac3b62e425c"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classMR_1_1CNCMachineSettings.html">CNCMachineSettings</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3d142a8122850941639d6ac3b62e425c">MR::GcodeProcessor::getCNCMachineSettings</a> ()</td></tr>
+<tr class="memitem:ga8e0fdf058da3a628d54a5b934ecdcecb" id="r_ga8e0fdf058da3a628d54a5b934ecdcecb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8e0fdf058da3a628d54a5b934ecdcecb">MR::GcodeProcessor::setMaxChordDeviation</a> (float maxChordDeviation)</td></tr>
+<tr class="memitem:ga4c9c4dcd5bd54378943306d4709e7876" id="r_ga4c9c4dcd5bd54378943306d4709e7876"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4c9c4dcd5bd54378943306d4709e7876">MR::GcodeProcessor::getMaxChordDeviation</a> () const</td></tr>
 <tr class="memitem:ga57f201c07d8a9aee027911668d5c9f8b" id="r_ga57f201c07d8a9aee027911668d5c9f8b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaeeffe9dd1229206b5db549f61cbad105">VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga57f201c07d8a9aee027911668d5c9f8b">MR::Graph::EndVertices::otherEnd</a> (<a class="el" href="#gaeeffe9dd1229206b5db549f61cbad105">VertId</a> a) const</td></tr>
 <tr class="memdesc:ga57f201c07d8a9aee027911668d5c9f8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">v0 &lt; v1  <br /></td></tr>
 <tr class="memitem:gacdf8c4e8411247e361733ddd467cd8bb" id="r_gacdf8c4e8411247e361733ddd467cd8bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacdf8c4e8411247e361733ddd467cd8bb">MR::Graph::EndVertices::replaceEnd</a> (<a class="el" href="#gaeeffe9dd1229206b5db549f61cbad105">VertId</a> what, <a class="el" href="#gaeeffe9dd1229206b5db549f61cbad105">VertId</a> with)</td></tr>
@@ -96688,6 +96690,33 @@ template&lt;typename K, typename V&gt; </div>
 
 </div>
 </div>
+<a id="ga4c9c4dcd5bd54378943306d4709e7876" name="ga4c9c4dcd5bd54378943306d4709e7876"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4c9c4dcd5bd54378943306d4709e7876">&#9670;&#160;</a></span>getMaxChordDeviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::GcodeProcessor::getMaxChordDeviation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRGcodeProcessor_8h.html">MRMesh/MRGcodeProcessor.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga0ab66f347a644c7bf99dd4bd405b5489" name="ga0ab66f347a644c7bf99dd4bd405b5489"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga0ab66f347a644c7bf99dd4bd405b5489">&#9670;&#160;</a></span>getMaxItemCount()</h2>
 
@@ -181889,6 +181918,34 @@ template&lt;typename K, typename V&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMarkedVoxelSlice_8h.html">MRViewer/MRMarkedVoxelSlice.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga8e0fdf058da3a628d54a5b934ecdcecb" name="ga8e0fdf058da3a628d54a5b934ecdcecb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8e0fdf058da3a628d54a5b934ecdcecb">&#9670;&#160;</a></span>setMaxChordDeviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::GcodeProcessor::setMaxChordDeviation </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxChordDeviation</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRGcodeProcessor_8h.html">MRMesh/MRGcodeProcessor.h</a>&gt;</code></p>
+<p>the max distance of the sampled path from the true path of an arc or of a move turning the tool; 0, the default, samples them in fixed steps instead: 6 degrees of an arc, from 10 to 60 steps, and 20 steps of a turning move </p>
 
 </div>
 </div>

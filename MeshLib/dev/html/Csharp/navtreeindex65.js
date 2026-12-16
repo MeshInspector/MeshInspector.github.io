@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"classMR_1_1Const__NoCtor__Uint64T.html#ac8a145624f09f1498a30c60341697270":[9,3,0,0,0,686,2],
 "classMR_1_1Const__NoCtor__UnsignedChar.html":[9,3,0,0,0,687],
 "classMR_1_1Const__NoCtor__UnsignedChar.html#a0975b1727430e0412a42a333cfd9cff9":[9,3,0,0,0,687,1],
 "classMR_1_1Const__NoCtor__UnsignedChar.html#a2f7d19d2d67622dcedecc2f41a20b304":[9,3,0,0,0,687,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "classMR_1_1Const__NoDefInit__MRVoxelId.html#aba82585af44b18c81e2d2145f82bbb55":[9,3,0,0,0,702,4],
 "classMR_1_1Const__NoDefInit__MRVoxelId.html#ac095c0f671a7a4d823dad81f83ed102f":[9,3,0,0,0,702,3],
 "classMR_1_1Const__NoDefInit__MRVoxelId.html#ac6f559613f23a5465efdb26687cef862":[9,3,0,0,0,702,14],
-"classMR_1_1Const__NoDefInit__MRVoxelId.html#ade85874ad0e904334dc989e91ecf00f9":[9,3,0,0,0,702,9],
-"classMR_1_1Const__NoInit.html":[9,3,0,0,0,704]
+"classMR_1_1Const__NoDefInit__MRVoxelId.html#ade85874ad0e904334dc989e91ecf00f9":[9,3,0,0,0,702,9]
 };

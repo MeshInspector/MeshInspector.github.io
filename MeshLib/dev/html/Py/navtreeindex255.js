@@ -1,5 +1,9 @@
 var NAVTREEINDEX255 =
 {
+"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a1019c46e0aaa01144df0d9030dd89dba":[9,1,1,0,2,16,5],
+"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a19e4359b164ff65ac4c22ddd50e10b1d":[9,1,0,0,3,16,4],
+"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a19e4359b164ff65ac4c22ddd50e10b1d":[9,1,1,0,2,16,4],
+"classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a282ae4321b4dcafbef9d710160aaeefb":[9,1,0,0,3,16,0],
 "classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a282ae4321b4dcafbef9d710160aaeefb":[9,1,1,0,2,16,0],
 "classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a2a36e53b36ab87e82add0968f38b259f":[9,1,0,0,3,16,8],
 "classmrviewerpy_1_1std__vector__PythonViewer__UiEntry.html#a2a36e53b36ab87e82add0968f38b259f":[9,1,1,0,2,16,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX255 =
 "namespacemrmeshnumpy.html#ae8872a7ca9f09ca99c4a20a698532df5":[9,1,0,0,1,8],
 "namespacemrmeshnumpy.html#aeb7b419ae251bec22795136e7e1b63f6":[9,1,0,0,1,17],
 "namespacemrmeshnumpy.html#afcef0e62a701539ab3eccfd15999f2e9":[9,1,0,0,1,4],
-"namespacemrmeshpy.html":[9,1,0,0,2],
-"namespacemrmeshpy.html#a00014959eb9857e2baea754333731dae":[9,1,0,0,2,4436],
-"namespacemrmeshpy.html#a00177440a420cbe621c950294c20b4e9":[9,1,0,0,2,4524],
-"namespacemrmeshpy.html#a001b5f1c258693d979f58f40e02baa37":[9,1,0,0,2,6359],
-"namespacemrmeshpy.html#a002f7b05d4f55c09b583d65abaa51ded":[9,1,0,0,2,4204]
+"namespacemrmeshpy.html":[9,1,0,0,2]
 };

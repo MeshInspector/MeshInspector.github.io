@@ -1,5 +1,6 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1Cuda_1_1DeviceInfo.html#ac07825ad78f2c701aebae62cd191f08a":[9,3,0,0,0,1212,8,7],
 "classMR_1_1Cuda_1_1DeviceInfo.html#aeeee0b7998b6a346da8d2b9b690e88a2":[9,3,0,0,0,1212,8,9],
 "classMR_1_1Cuda_1_1DeviceInfo.html#af397eafc978a888df0fb3a95af799086":[9,3,0,0,0,1212,8,2],
 "classMR_1_1Cuda_1_1FastWindingNumber.html":[9,3,0,0,0,1212,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1DecimateSettings.html#a112b89ae894d191a8da473e6372dc580":[9,3,0,0,0,1226,21],
 "classMR_1_1DecimateSettings.html#a16b4d617cafe84f89524e6812152959f":[9,3,0,0,0,1226,22],
 "classMR_1_1DecimateSettings.html#a16e2b385576be940e0d85ed5666209be":[9,3,0,0,0,1226,27],
-"classMR_1_1DecimateSettings.html#a1895e45baef40c594f71539eee3ef9fb":[9,3,0,0,0,1226,9],
-"classMR_1_1DecimateSettings.html#a193a618670d11e983f53b8bbb475dc82":[9,3,0,0,0,1226,14]
+"classMR_1_1DecimateSettings.html#a1895e45baef40c594f71539eee3ef9fb":[9,3,0,0,0,1226,9]
 };

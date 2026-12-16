@@ -1,5 +1,7 @@
 var NAVTREEINDEX51 =
 {
+"classmrmeshpy_1_1ConstNodeBitSet.html#a195725d224672c3101ee7ccbcfee180c":[9,1,1,0,1,1041,18],
+"classmrmeshpy_1_1ConstNodeBitSet.html#a20560eb55a04d1200cec1402ee9c519e":[9,1,0,0,2,1041,4],
 "classmrmeshpy_1_1ConstNodeBitSet.html#a20560eb55a04d1200cec1402ee9c519e":[9,1,1,0,1,1041,4],
 "classmrmeshpy_1_1ConstNodeBitSet.html#a250c4bc748a9be5408ed0cd290cd6914":[9,1,0,0,2,1041,2],
 "classmrmeshpy_1_1ConstNodeBitSet.html#a250c4bc748a9be5408ed0cd290cd6914":[9,1,1,0,1,1041,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX51 =
 "classmrmeshpy_1_1ConstObjTreeTraits.html":[9,1,1,0,1,1091],
 "classmrmeshpy_1_1ConstObjTreeTraits.html#a72a82d5ede6f7f8f274edf25e2bdd5dd":[9,1,0,0,2,1091,0],
 "classmrmeshpy_1_1ConstObjTreeTraits.html#a72a82d5ede6f7f8f274edf25e2bdd5dd":[9,1,1,0,1,1091,0],
-"classmrmeshpy_1_1ConstObjVertId.html":[9,1,0,0,2,1092],
-"classmrmeshpy_1_1ConstObjVertId.html":[9,1,1,0,1,1092],
-"classmrmeshpy_1_1ConstObjVertId.html#a3c889c42f9de90bcb0304816600df294":[9,1,0,0,2,1092,2]
+"classmrmeshpy_1_1ConstObjVertId.html":[9,1,0,0,2,1092]
 };

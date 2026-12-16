@@ -1,5 +1,7 @@
 var NAVTREEINDEX67 =
 {
+"classPolylineProjectionResult3Arg.html#a530b4686bcff3382349a3cfa76cbcdb9":[9,4,1,0,742,4],
+"classPolylineProjectionResult3Arg.html#a6dccf00384e0fd9a10daa856115fa6e5":[9,4,1,0,742,9],
 "classPolylineProjectionResult3Arg.html#a899ebc0bc23a3f93c48d87b6068791a2":[9,4,1,0,742,6],
 "classPolylineProjectionResult3Arg.html#a8d1d02e40e30230dc64d532f3d0a0f2d":[9,4,1,0,742,7],
 "classPolylineProjectionResult3Arg.html#a988ecae0ab4d52456d4d37954c43f640":[9,4,1,0,742,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX67 =
 "classPositionVertsSmoothlyParams.html#a68e51d85edf348c6688a5ea4a5e459cf":[9,4,1,0,768,6],
 "classPositionVertsSmoothlyParams.html#a74520048560569c3518474664db1d9ef":[9,4,1,0,768,1],
 "classPositionVertsSmoothlyParams.html#a8efa58e04fd2e66ae503e41cfe80f10d":[9,4,1,0,768,7],
-"classPositionVertsSmoothlyParams.html#a94f7b159214711c1dab8dc43a6498644":[9,4,1,0,768,4],
-"classPositionVertsSmoothlyParams.html#aa200992e4f0d28166c4092f078993ef3":[9,4,1,0,768,3],
-"classPositionedText.html":[9,4,1,0,767]
+"classPositionVertsSmoothlyParams.html#a94f7b159214711c1dab8dc43a6498644":[9,4,1,0,768,4]
 };

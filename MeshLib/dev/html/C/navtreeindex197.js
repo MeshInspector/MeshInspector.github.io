@@ -1,5 +1,7 @@
 var NAVTREEINDEX197 =
 {
+"std__vector__MR__VertBitSet_8h.html#a53cb3d6cc6c904f32c5f4adf5819405a":[9,2,2,0,0,0,0,2,579,11],
+"std__vector__MR__VertBitSet_8h.html#a66c902e0ed8d8b27fbf2f00f2d3b17f7":[9,2,2,0,0,0,0,2,579,10],
 "std__vector__MR__VertBitSet_8h.html#a67bf72c58aecbd6d00ec4d8d649cca22":[9,2,2,0,0,0,0,2,579,18],
 "std__vector__MR__VertBitSet_8h.html#a72eb843794993ae965d68d1f8a5fc239":[9,2,2,0,0,0,0,2,579,22],
 "std__vector__MR__VertBitSet_8h.html#a75103bda646ce670c1b3a3101739f628":[9,2,2,0,0,0,0,2,579,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX197 =
 "std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8h.html#a98f81dfe568f0a8fc2da697b5610d155":[9,2,2,0,0,0,0,2,587,1],
 "std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8h.html#aa1f69b493403b16f3e85c348a0cb6aea":[9,2,2,0,0,0,0,2,587,12],
 "std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8h.html#aa9993098b22673390d26fa25c0c27071":[9,2,2,0,0,0,0,2,587,24],
-"std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8h.html#aab2836d951edf59e9f50d1df8692f121":[9,2,2,0,0,0,0,2,587,14],
-"std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8h.html#aabe0275002f127b6f0d64c8ce2dcc501":[9,2,2,0,0,0,0,2,587,16],
-"std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8h.html#ac07d73732288a1d367df22489ed6d0ec":[9,2,2,0,0,0,0,2,587,25]
+"std__vector__MR__WatershedGraph__BdInfo__MR__Allocator__MR__WatershedGraph__BdInfo_8h.html#aab2836d951edf59e9f50d1df8692f121":[9,2,2,0,0,0,0,2,587,14]
 };

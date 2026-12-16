@@ -1,5 +1,9 @@
 var NAVTREEINDEX229 =
 {
+"classmrmeshpy_1_1WholeEdgeBMap.html#af2c34a3549b70b2899c5451f5f3d90ee":[9,1,1,0,1,2742,2],
+"classmrmeshpy_1_1WholeEdgeBMap.html#afcc04917f140eedf26c1b982ece23b1b":[9,1,0,0,2,2742,0],
+"classmrmeshpy_1_1WholeEdgeBMap.html#afcc04917f140eedf26c1b982ece23b1b":[9,1,1,0,1,2742,0],
+"classmrmeshpy_1_1WholeEdgeMap.html":[9,1,0,0,2,2743],
 "classmrmeshpy_1_1WholeEdgeMap.html":[9,1,1,0,1,2743],
 "classmrmeshpy_1_1WholeEdgeMap.html#a00e6dd39b712363c4a6b8cbf05401cdd":[9,1,0,0,2,2743,23],
 "classmrmeshpy_1_1WholeEdgeMap.html#a00e6dd39b712363c4a6b8cbf05401cdd":[9,1,1,0,1,2743,23],
@@ -245,9 +249,5 @@ var NAVTREEINDEX229 =
 "classmrmeshpy_1_1func__CurvePoint__from__float.html":[9,1,1,0,1,1659],
 "classmrmeshpy_1_1func__CurvePoint__from__float.html#a8c2eefa3cf0827fd64c35786e9630f5d":[9,1,0,0,2,1659,0],
 "classmrmeshpy_1_1func__CurvePoint__from__float.html#a8c2eefa3cf0827fd64c35786e9630f5d":[9,1,1,0,1,1659,0],
-"classmrmeshpy_1_1func__MeshOrPoints__ProjectionResult__from__Vector3__float.html":[9,1,0,0,2,1674],
-"classmrmeshpy_1_1func__MeshOrPoints__ProjectionResult__from__Vector3__float.html":[9,1,1,0,1,1674],
-"classmrmeshpy_1_1func__MeshOrPoints__ProjectionResult__from__Vector3__float.html#a415a22d07048900d5c3aa326c39cee9e":[9,1,0,0,2,1674,0],
-"classmrmeshpy_1_1func__MeshOrPoints__ProjectionResult__from__Vector3__float.html#a415a22d07048900d5c3aa326c39cee9e":[9,1,1,0,1,1674,0],
-"classmrmeshpy_1_1func__MeshTriPointT__float__from__unsigned__long.html":[9,1,0,0,2,1675]
+"classmrmeshpy_1_1func__MeshOrPoints__ProjectionResult__from__Vector3__float.html":[9,1,0,0,2,1674]
 };

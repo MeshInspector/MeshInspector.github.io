@@ -1,5 +1,7 @@
 var NAVTREEINDEX55 =
 {
+"classmrmeshpy_1_1ConstObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#a24c74c3bb3ad0b3ef9ee0e2219f872ac":[9,1,1,0,1,1080,1,2,0],
+"classmrmeshpy_1_1ConstObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#ae437a363e954b9a4c9b2329faf274a95":[9,1,0,0,2,1080,1,2,1],
 "classmrmeshpy_1_1ConstObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#ae437a363e954b9a4c9b2329faf274a95":[9,1,1,0,1,1080,1,2,1],
 "classmrmeshpy_1_1ConstOffsetContourIndex.html":[9,1,0,0,2,1093],
 "classmrmeshpy_1_1ConstOffsetContourIndex.html":[9,1,1,0,1,1093],
@@ -247,7 +249,5 @@ var NAVTREEINDEX55 =
 "classmrmeshpy_1_1ConstParabolaf.html#ab5c4460c3c79e0d08ca1952c9ca1e7d8":[9,1,1,0,1,1109,6],
 "classmrmeshpy_1_1ConstPartMapping.html":[9,1,0,0,2,1114],
 "classmrmeshpy_1_1ConstPartMapping.html":[9,1,1,0,1,1114],
-"classmrmeshpy_1_1ConstPartMapping.html#a8cc0039381c31a2dfad3b4154f60c295":[9,1,0,0,2,1114,5],
-"classmrmeshpy_1_1ConstPartMapping.html#a8cc0039381c31a2dfad3b4154f60c295":[9,1,1,0,1,1114,5],
-"classmrmeshpy_1_1ConstPartMapping.html#a9d3cd826b6c94a4317d69aceb5b32b54":[9,1,0,0,2,1114,0]
+"classmrmeshpy_1_1ConstPartMapping.html#a8cc0039381c31a2dfad3b4154f60c295":[9,1,0,0,2,1114,5]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX167 =
 {
+"std__pair__MR__DistanceMap__MR__DistanceMap_8h.html#a6d603bc1976b9885ade757a558f5f8ef":[9,2,2,0,0,0,0,2,295,10],
+"std__pair__MR__DistanceMap__MR__DistanceMap_8h.html#a713142aba9555e860328592be0db2342":[9,2,2,0,0,0,0,2,295,11],
 "std__pair__MR__DistanceMap__MR__DistanceMap_8h.html#a8b2ac3e90a5d94cc2a19c9317da11e6a":[9,2,2,0,0,0,0,2,295,12],
 "std__pair__MR__DistanceMap__MR__DistanceMap_8h.html#aaee0a656d2fc901e8a3796cfbcd3dffb":[9,2,2,0,0,0,0,2,295,8],
 "std__pair__MR__DistanceMap__MR__DistanceMap_8h.html#ace3309b23e7d6ff41803d4902e0d025c":[9,2,2,0,0,0,0,2,295,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX167 =
 "std__pair__MR__VertId__MR__VertId_8h.html#acaf4f1938928fac90744413180db5f42":[9,2,2,0,0,0,0,2,312,9],
 "std__pair__MR__VertId__MR__VertId_8h.html#af784ff808206e84a92e2baa46169e5af":[9,2,2,0,0,0,0,2,312,3],
 "std__pair__MR__VertId__MR__VertId_8h_source.html":[9,2,2,0,0,0,0,2,312],
-"std__pair__MR__VertId__bool_8h.html":[9,2,2,0,0,0,0,2,310],
-"std__pair__MR__VertId__bool_8h.html#a44b09893e77b4ae4c73c6c90576acd9e":[9,2,2,0,0,0,0,2,310,11],
-"std__pair__MR__VertId__bool_8h.html#a6c4b23031f961d1a188501deab86ee68":[9,2,2,0,0,0,0,2,310,12]
+"std__pair__MR__VertId__bool_8h.html":[9,2,2,0,0,0,0,2,310]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1PointsSave.html#a356417aed0685b9e9741744f7b357eba":[9,0,1,0,1,38,2],
+"namespaceMR_1_1PolylineComponents.html":[9,0,0,19,16],
 "namespaceMR_1_1ProgressBar.html":[9,0,0,19,28],
 "namespaceMR_1_1PythonViewer.html":[9,0,1,0,1,41],
 "namespaceMR_1_1PythonViewer.html#a07559aa1161470058562a9e588df4bd7":[9,0,1,0,1,41,48],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "namespaceMR_1_1VoxelsSave.html#a867d99fb48150c6bfcbe17cfdace59f6":[9,0,1,0,1,58,5],
 "namespaceMR_1_1VoxelsSave.html#a8dfc94b0369f1092754d0946e0918817":[9,0,1,0,1,58,22],
 "namespaceMR_1_1VoxelsSave.html#ac8ab65dc423aa7859ba112a305fcaabf":[9,0,1,0,1,58,16],
-"namespaceMR_1_1VoxelsSave.html#aca5f59835f2efa7a8c951100ff32aef3":[9,0,1,0,1,58,18],
-"namespaceMR_1_1VoxelsSave.html#ace76e677d22f184c1690891c1f7f1733":[9,0,1,0,1,58,17],
-"namespaceMR_1_1VoxelsSave.html#adab85b9bc199dbc4168a30c1aaec5c67":[9,0,1,0,1,58,3]
+"namespaceMR_1_1VoxelsSave.html#aca5f59835f2efa7a8c951100ff32aef3":[9,0,1,0,1,58,18]
 };

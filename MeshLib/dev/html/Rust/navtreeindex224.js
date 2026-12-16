@@ -1,5 +1,9 @@
 var NAVTREEINDEX224 =
 {
+"structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3da08a965a4a063591a9db3c317974b37.html#a890b3f59df920bd6891f45b3a01974b0":[9,5,0,0,0,1345,1],
+"structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3da08a965a4a063591a9db3c317974b37.html#a890b3f59df920bd6891f45b3a01974b0":[9,5,1,0,0,1332,1],
+"structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3da08a965a4a063591a9db3c317974b37.html#a9e92d929323b5a768ac3e4ab24e3db71":[9,5,0,0,0,1345,4],
+"structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3da08a965a4a063591a9db3c317974b37.html#a9e92d929323b5a768ac3e4ab24e3db71":[9,5,1,0,0,1332,4],
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3da08a965a4a063591a9db3c317974b37.html#aa8ace439dffd54f61aa770a32c2c7570":[9,5,0,0,0,1345,7],
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3da08a965a4a063591a9db3c317974b37.html#aa8ace439dffd54f61aa770a32c2c7570":[9,5,1,0,0,1332,7],
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3da08a965a4a063591a9db3c317974b37.html#aaa910fcefd794ff11b1f8067ca2f84f3":[9,5,0,0,0,1345,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX224 =
 "structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a11c087cbfe23a5742b4b7022b6fb895a":[9,5,0,0,0,1351,1],
 "structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a11c087cbfe23a5742b4b7022b6fb895a":[9,5,1,0,0,1338,1],
 "structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a1c54cafdc9b2f1117d2d65bc6a870353":[9,5,0,0,0,1351,7],
-"structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a1c54cafdc9b2f1117d2d65bc6a870353":[9,5,1,0,0,1338,7],
-"structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a20fb756f8db8252a583f816e263c6e2d":[9,5,0,0,0,1351,17],
-"structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a20fb756f8db8252a583f816e263c6e2d":[9,5,1,0,0,1338,17],
-"structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a354a4ec1a604837207e302859a413187":[9,5,0,0,0,1351,12],
-"structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a354a4ec1a604837207e302859a413187":[9,5,1,0,0,1338,12]
+"structmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a1c54cafdc9b2f1117d2d65bc6a870353":[9,5,1,0,0,1338,7]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX278 =
 {
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#afd115904af2a3014611b0210d218960a":[9,6,1,0,0,1506,4],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html":[9,6,0,0,0,1507],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html":[9,6,1,0,0,1507],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a00d10185e2f00979674752f3241a1cc9":[9,6,0,0,0,1507,10],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a00d10185e2f00979674752f3241a1cc9":[9,6,1,0,0,1507,10],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a229d635e4c6a323e675d1b40cb0f6ed3":[9,6,0,0,0,1507,11],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#a229d635e4c6a323e675d1b40cb0f6ed3":[9,6,1,0,0,1507,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX278 =
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a0a0d76acd6cf404efed3951de0339cb7":[9,6,1,0,0,1512,13],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a161ac7edb99ceb53a3f59b361cb15722":[9,6,0,0,0,1512,0],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a161ac7edb99ceb53a3f59b361cb15722":[9,6,1,0,0,1512,0],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a165330beedfc1c3d299810fb1617ffce":[9,6,0,0,0,1512,9],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a165330beedfc1c3d299810fb1617ffce":[9,6,1,0,0,1512,9],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a19b5e33e87a7a0b31c33a8e62437d3ed":[9,6,0,0,0,1512,19],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a19b5e33e87a7a0b31c33a8e62437d3ed":[9,6,1,0,0,1512,19],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a1bcf9de5d9f2910345826740b79e0304":[9,6,0,0,0,1512,18]
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a165330beedfc1c3d299810fb1617ffce":[9,6,0,0,0,1512,9]
 };

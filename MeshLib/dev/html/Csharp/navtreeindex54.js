@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"classMR_1_1Const__Histogram.html#a6a52d7336064ca8a80a3a9e004a2d928":[9,3,0,0,0,521,9],
 "classMR_1_1Const__Histogram.html#a6bb5bb77542db95a8979432ca76d232d":[9,3,0,0,0,521,11],
 "classMR_1_1Const__Histogram.html#a6c633fdedbea206c676a0817ac914d05":[9,3,0,0,0,521,0],
 "classMR_1_1Const__Histogram.html#a8db32f527e807d9124b48c62b39ece8e":[9,3,0,0,0,521,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html#a04c7dd7a17322664fe0edd1cbe0c7f08":[9,3,0,0,0,534,6],
 "classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html#a0c77ed5e155c5a26ddc2385fd2fd540c":[9,3,0,0,0,534,1],
 "classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html#a2706b0bdf2b3356e1eeffe3fd4a97442":[9,3,0,0,0,534,10],
-"classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html#a2f92b812acf482b553913a8f6c9c92b7":[9,3,0,0,0,534,13],
-"classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html#a3297461cc5259aa365dad80025923269":[9,3,0,0,0,534,7]
+"classMR_1_1Const__Id__MRSurfaceDistanceStartTag.html#a2f92b812acf482b553913a8f6c9c92b7":[9,3,0,0,0,534,13]
 };

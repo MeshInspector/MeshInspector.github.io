@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1Quaternion.html":[9,0,0,19,519],
+"structMR_1_1RangeSize.html":[9,0,0,19,925],
 "structMR_1_1Raster.html":[9,0,0,17,0,1],
 "structMR_1_1Raster.html#aba67d13f8d3fadd9281c8893af3b1eba":[9,0,0,17,0,1,0],
 "structMR_1_1Raster.html#afcb38dc34e0fdeda6a61ed5b5a99ac0e":[9,0,0,17,0,1,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1TouchEndListener.html":[9,0,0,19,860],
 "structMR_1_1TouchMoveListener.html":[9,0,0,19,859],
 "structMR_1_1TouchStartListener.html":[9,0,0,19,858],
-"structMR_1_1TouchpadParameters.html":[9,0,0,19,814],
-"structMR_1_1TouchpadRotateGestureBeginListener.html":[9,0,0,19,864],
-"structMR_1_1TouchpadRotateGestureEndListener.html":[9,0,0,19,866]
+"structMR_1_1TouchpadParameters.html":[9,0,0,19,814]
 };

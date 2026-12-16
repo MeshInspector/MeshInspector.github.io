@@ -1,5 +1,7 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1AABBTreeWideLeafTri.html#a86b01732b348d440a65beb320b746a73":[9,0,0,1,1,3],
+"structMR_1_1AABBTreeWideLeafTri.html#aea731797b5d548fefe31b3359ead6228":[9,0,0,1,1,2],
 "structMR_1_1AffineXf.html":[9,0,0,0,14],
 "structMR_1_1AffineXf.html":[9,0,0,19,122],
 "structMR_1_1AllLocalTriangulations.html":[9,0,0,19,351],
@@ -247,7 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1DecimateSettings.html#a320a08e8abf402aa6a0dae956ad9be0e":[9,0,0,10,0,19],
 "structMR_1_1DecimateSettings.html#a38bbdf3c479e6edea3b93ca7a7b52084":[9,0,0,10,0,10],
 "structMR_1_1DecimateSettings.html#a5901e72dc3fd85459f38318a894afbbd":[9,0,0,10,0,22],
-"structMR_1_1DecimateSettings.html#a5c38997b3f0df2d9e534bf87f530cdd7":[9,0,0,10,0,33],
-"structMR_1_1DecimateSettings.html#a5c45e6bbbd754a83383dc12b0564c009":[9,0,0,10,0,21],
-"structMR_1_1DecimateSettings.html#a5ec13d6be73db6e77b404aea2c0d3371":[9,0,0,10,0,8]
+"structMR_1_1DecimateSettings.html#a5c38997b3f0df2d9e534bf87f530cdd7":[9,0,0,10,0,33]
 };

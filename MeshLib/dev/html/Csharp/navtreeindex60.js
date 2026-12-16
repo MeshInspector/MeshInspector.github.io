@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"classMR_1_1Const__MeshApproxRelaxParams.html#a15c0ae3510e802be27e6ed06ceb98821":[9,3,0,0,0,613,13],
 "classMR_1_1Const__MeshApproxRelaxParams.html#a15f715af7e447605a5c445948c753185":[9,3,0,0,0,613,7],
 "classMR_1_1Const__MeshApproxRelaxParams.html#a17c740a8b88a11ca922f48213febeff8":[9,3,0,0,0,613,5],
 "classMR_1_1Const__MeshApproxRelaxParams.html#a2831cd4e25d817b6fba80f3e0bcb5ecd":[9,3,0,0,0,613,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#a927d30d602c2ea0ad215ac3967b5c22b":[9,3,0,0,0,626,14],
 "classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#a98be78b0eca38463dc15dff6349aeac6":[9,3,0,0,0,626,16],
 "classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#a9a558f7b3cb049352db5e2c76a76654d":[9,3,0,0,0,626,18],
-"classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#a9b20153e5b3cb0916f7747522293b9d9":[9,3,0,0,0,626,23],
-"classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#a9bd05d84ee182f81f38fe7acbc4b694b":[9,3,0,0,0,626,11]
+"classMR_1_1Const__MeshOnVoxelsT__ConstMRMesh__MRVdbVolume.html#a9b20153e5b3cb0916f7747522293b9d9":[9,3,0,0,0,626,23]
 };

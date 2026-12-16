@@ -160,6 +160,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab52e3e5be52a49a764f6b8a90fbe10d6" id="r_ab52e3e5be52a49a764f6b8a90fbe10d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1GcodeProcessor__MoveAction.html">meshlib.GcodeProcessor_MoveAction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab52e3e5be52a49a764f6b8a90fbe10d6">processLine</a> (java.lang.String line, <a class="el" href="classmeshlib_1_1std__vector__MR__GcodeProcessor__Command.html">meshlib.std_vector_MR_GcodeProcessor_Command</a> externalStorage)</td></tr>
 <tr class="memitem:aece9ecd98708c492f0c2a9b8d7e726bd" id="r_aece9ecd98708c492f0c2a9b8d7e726bd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aece9ecd98708c492f0c2a9b8d7e726bd">setCNCMachineSettings</a> (<a class="el" href="classmeshlib_1_1CNCMachineSettings.html">meshlib.CNCMachineSettings</a> settings)</td></tr>
 <tr class="memitem:a2a575f57c2501127cf957ba8aeceb1b0" id="r_a2a575f57c2501127cf957ba8aeceb1b0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1CNCMachineSettings.html">meshlib.CNCMachineSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2a575f57c2501127cf957ba8aeceb1b0">getCNCMachineSettings</a> ()</td></tr>
+<tr class="memitem:a1181ae158d8f159191a0b2eee4745dad" id="r_a1181ae158d8f159191a0b2eee4745dad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1181ae158d8f159191a0b2eee4745dad">setMaxChordDeviation</a> (float maxChordDeviation)</td></tr>
+<tr class="memitem:ae927a17ba0e17ebb0bb3f24b9739add0" id="r_ae927a17ba0e17ebb0bb3f24b9739add0"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae927a17ba0e17ebb0bb3f24b9739add0">getMaxChordDeviation</a> ()</td></tr>
 <tr class="inherit_header pub_methods_classmeshlib_1_1CppObject"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classmeshlib_1_1CppObject')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classmeshlib_1_1CppObject.html">meshlib.CppObject</a></td></tr>
 <tr class="memitem:a50e9c0c04aa6405ed71f1f41a882a450 inherit pub_methods_classmeshlib_1_1CppObject" id="r_a50e9c0c04aa6405ed71f1f41a882a450"><td class="memItemLeft" align="right" valign="top">final java.lang.foreign.MemorySegment&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmeshlib_1_1CppObject.html#a50e9c0c04aa6405ed71f1f41a882a450">rawPointer</a> ()</td></tr>
 <tr class="memitem:a13a1dffc41acfd1d81b88c42f47ecd36 inherit pub_methods_classmeshlib_1_1CppObject" id="r_a13a1dffc41acfd1d81b88c42f47ecd36"><td class="memItemLeft" align="right" valign="top">final boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmeshlib_1_1CppObject.html#a13a1dffc41acfd1d81b88c42f47ecd36">isOwned</a> ()</td></tr>
@@ -279,6 +281,25 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="ae927a17ba0e17ebb0bb3f24b9739add0" name="ae927a17ba0e17ebb0bb3f24b9739add0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae927a17ba0e17ebb0bb3f24b9739add0">&#9670;&#160;</a></span>getMaxChordDeviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float meshlib.GcodeProcessor.getMaxChordDeviation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GcodeProcessor::getMaxChordDeviation</span>.</p>
+<p>Calls <span class="tt">MR_GcodeProcessor_getMaxChordDeviation()</span>. </p>
+
+</div>
+</div>
 <a id="ab52e3e5be52a49a764f6b8a90fbe10d6" name="ab52e3e5be52a49a764f6b8a90fbe10d6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab52e3e5be52a49a764f6b8a90fbe10d6">&#9670;&#160;</a></span>processLine()</h2>
 
@@ -380,6 +401,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>set g-code source Generated from method <span class="tt">MR::GcodeProcessor::setGcodeSource</span>.</p>
 <p>Calls <span class="tt">MR_GcodeProcessor_setGcodeSource()</span>. </p>
+
+</div>
+</div>
+<a id="a1181ae158d8f159191a0b2eee4745dad" name="a1181ae158d8f159191a0b2eee4745dad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1181ae158d8f159191a0b2eee4745dad">&#9670;&#160;</a></span>setMaxChordDeviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.GcodeProcessor.setMaxChordDeviation </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxChordDeviation</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the max distance of the sampled path from the true path of an arc or of a move turning the tool; 0, the default, samples them in fixed steps instead: 6 degrees of an arc, from 10 to 60 steps, and 20 steps of a turning move Generated from method <span class="tt">MR::GcodeProcessor::setMaxChordDeviation</span>.</p>
+<p>Calls <span class="tt">MR_GcodeProcessor_setMaxChordDeviation()</span>. </p>
 
 </div>
 </div>

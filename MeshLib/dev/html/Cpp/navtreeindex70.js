@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1Matrix.html#a2ad7f900e6b01f0617767997c6b9b640":[9,0,0,0,7,0,1],
+"structMR_1_1Matrix.html#a354da291fab3037516b4802e24177529":[9,0,0,0,7,0,13],
 "structMR_1_1Matrix.html#a72f839037b43011a56b0f8624c2df0dd":[9,0,0,0,7,0,4],
 "structMR_1_1Matrix.html#a76e03ab6e259da469989ca91e6c1dd3d":[9,0,0,0,7,0,2],
 "structMR_1_1Matrix.html#a806891030ce95bf1c8f30915a0068e98":[9,0,0,0,7,0,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1MeshBuilder_1_1VertInfo.html":[9,0,0,19,590],
 "structMR_1_1MeshBuilder_1_1VertSpan.html":[9,0,0,19,369],
 "structMR_1_1MeshBuilder_1_1VertTri.html":[9,0,0,19,591],
-"structMR_1_1MeshBuilder_1_1equalVector3f.html":[9,0,0,19,319],
-"structMR_1_1MeshComponents_1_1ComponentsFaces.html":[9,0,0,18,0,2],
-"structMR_1_1MeshComponents_1_1ComponentsFaces.html#a2b36ec65ea208c6bcb8335207d59ff97":[9,0,0,18,0,2,0]
+"structMR_1_1MeshBuilder_1_1equalVector3f.html":[9,0,0,19,319]
 };

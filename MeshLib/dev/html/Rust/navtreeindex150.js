@@ -1,5 +1,9 @@
 var NAVTREEINDEX150 =
 {
+"structmeshlib_1_1Vector3b.html#a807e9dc3b0daa68dc8143df66e030e16":[9,5,0,0,0,1623,5],
+"structmeshlib_1_1Vector3b.html#a807e9dc3b0daa68dc8143df66e030e16":[9,5,1,0,0,1610,5],
+"structmeshlib_1_1Vector3b.html#a95365ac622ed1906f7d82e1bba430a03":[9,5,0,0,0,1623,3],
+"structmeshlib_1_1Vector3b.html#a95365ac622ed1906f7d82e1bba430a03":[9,5,1,0,0,1610,3],
 "structmeshlib_1_1Vector3d.html":[9,5,0,0,0,1624],
 "structmeshlib_1_1Vector3d.html":[9,5,1,0,0,1611],
 "structmeshlib_1_1Vector3d.html#a2b5b2d7da53e5c921ec6d3d2c76a1410":[9,5,0,0,0,1624,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX150 =
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a1edc7b3b0b649833246e82b590c87fdf":[9,5,0,0,0,1645,19],
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a1edc7b3b0b649833246e82b590c87fdf":[9,5,1,0,0,1632,19],
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a1f35a61edf0418876edee4768136d013":[9,5,0,0,0,1645,15],
-"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a1f35a61edf0418876edee4768136d013":[9,5,1,0,0,1632,15],
-"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a21c54c4751066b6a36472039dc584399":[9,5,0,0,0,1645,20],
-"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a21c54c4751066b6a36472039dc584399":[9,5,1,0,0,1632,20],
-"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a2581086d1491295f2d2113a6a3d05fba":[9,5,0,0,0,1645,25],
-"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a2581086d1491295f2d2113a6a3d05fba":[9,5,1,0,0,1632,25]
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a1f35a61edf0418876edee4768136d013":[9,5,1,0,0,1632,15]
 };

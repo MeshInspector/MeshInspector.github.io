@@ -159,6 +159,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:adcd5d9909d3bd196751596456d231085" id="r_adcd5d9909d3bd196751596456d231085"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcd5d9909d3bd196751596456d231085">process_line</a> (line:&amp;str, externalStorage:&amp;mut <a class="el" href="structmeshlib_1_1std__vector__MR__GcodeProcessor__Command.html">meshlib::std_vector_MR_GcodeProcessor_Command</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1GcodeProcessor__MoveAction.html">meshlib::GcodeProcessor_MoveAction</a> &gt;</td></tr>
 <tr class="memitem:a494ecf8d169ee979378b976aacbb4f22" id="r_a494ecf8d169ee979378b976aacbb4f22"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a494ecf8d169ee979378b976aacbb4f22">set_cnc_machine_settings</a> (settings:&amp;<a class="el" href="structmeshlib_1_1CNCMachineSettings.html">meshlib::CNCMachineSettings</a>)</td></tr>
 <tr class="memitem:a7de180ac8a12515721c68f271b005348" id="r_a7de180ac8a12515721c68f271b005348"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7de180ac8a12515721c68f271b005348">get_cnc_machine_settings</a> () -&gt; &amp;<a class="el" href="structmeshlib_1_1CNCMachineSettings.html">meshlib::CNCMachineSettings</a></td></tr>
+<tr class="memitem:aff4aa8634f6bd49f3fdae142f443ebd7" id="r_aff4aa8634f6bd49f3fdae142f443ebd7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff4aa8634f6bd49f3fdae142f443ebd7">set_max_chord_deviation</a> (maxChordDeviation:f32)</td></tr>
+<tr class="memitem:ac20228dd14d029cb3bc3313bf3366049" id="r_ac20228dd14d029cb3bc3313bf3366049"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac20228dd14d029cb3bc3313bf3366049">get_max_chord_deviation</a> () const -&gt; f32</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -235,6 +237,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::GcodeProcessor::getCNCMachineSettings</span>.</p>
 <p>Calls <span class="tt">MR_GcodeProcessor_getCNCMachineSettings()</span>. </p>
+
+</div>
+</div>
+<a id="ac20228dd14d029cb3bc3313bf3366049" name="ac20228dd14d029cb3bc3313bf3366049"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac20228dd14d029cb3bc3313bf3366049">&#9670;&#160;</a></span>get_max_chord_deviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::GcodeProcessor::get_max_chord_deviation </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  f32</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::GcodeProcessor::getMaxChordDeviation</span>.</p>
+<p>Calls <span class="tt">MR_GcodeProcessor_getMaxChordDeviation()</span>. </p>
 
 </div>
 </div>
@@ -366,6 +387,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>set g-code source Generated from method <span class="tt">MR::GcodeProcessor::setGcodeSource</span>.</p>
 <p>Calls <span class="tt">MR_GcodeProcessor_setGcodeSource()</span>. </p>
+
+</div>
+</div>
+<a id="aff4aa8634f6bd49f3fdae142f443ebd7" name="aff4aa8634f6bd49f3fdae142f443ebd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff4aa8634f6bd49f3fdae142f443ebd7">&#9670;&#160;</a></span>set_max_chord_deviation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::GcodeProcessor::set_max_chord_deviation </td>
+          <td>(</td>
+          <td class="paramtype">maxChordDeviation:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the max distance of the sampled path from the true path of an arc or of a move turning the tool; 0, the default, samples them in fixed steps instead: 6 degrees of an arc, from 10 to 60 steps, and 20 steps of a turning move Generated from method <span class="tt">MR::GcodeProcessor::setMaxChordDeviation</span>.</p>
+<p>Calls <span class="tt">MR_GcodeProcessor_setMaxChordDeviation()</span>. </p>
 
 </div>
 </div>

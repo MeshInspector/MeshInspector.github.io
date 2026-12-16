@@ -1,5 +1,7 @@
 var NAVTREEINDEX79 =
 {
+"classUndirEdgeColorMapAggregator.html#aa2abe7c7936a681cb8b016eb96d1a57a":[9,4,1,0,1459,4],
+"classUndirEdgeColorMapAggregator.html#ab8f9205d9e1425e34bc47873fa1ece97":[9,4,1,0,1459,5],
 "classUndirEdgeColorMapAggregator.html#ad6a387c5a39c1496af9ab9bf5868b2bf":[9,4,1,0,1459,7],
 "classUndirEdgeColorMapAggregator.html#ad784256935f0ba17224fd58e96a23e9f":[9,4,1,0,1459,0],
 "classUndirEdgeColorMapAggregator.html#ae8d4ddf0ab7762f675023b223dba035a":[9,4,1,0,1459,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX79 =
 "classUndirectedEdgeMap.html#a972acf0ffc56993d1cd63da3f5a638ab":[9,4,1,0,1455,39],
 "classUndirectedEdgeMap.html#a98e5e9140083840386ac4b6578ec335b":[9,4,1,0,1455,0],
 "classUndirectedEdgeMap.html#aa11908f9d3d7baf051aefd811270b8a3":[9,4,1,0,1455,26],
-"classUndirectedEdgeMap.html#aaa1eddfbe98de32aa609a8d07591f71d":[9,4,1,0,1455,48],
-"classUndirectedEdgeMap.html#aab40b938b3206f793387e597089f0956":[9,4,1,0,1455,4],
-"classUndirectedEdgeMap.html#aab6b2688e08d4f5185bb5d4462a221c8":[9,4,1,0,1455,15]
+"classUndirectedEdgeMap.html#aaa1eddfbe98de32aa609a8d07591f71d":[9,4,1,0,1455,48]
 };

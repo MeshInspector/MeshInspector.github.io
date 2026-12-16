@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"classmrmeshpy_1_1ConstTriCornerUVCoords.html#ab933b14be634a75cee42bde000bf2ee2":[9,1,1,0,1,1302,4],
+"classmrmeshpy_1_1ConstTriCornerUVCoords.html#abc2a2560fffb6a1531df05fa1d8f5abe":[9,1,0,0,2,1302,0],
 "classmrmeshpy_1_1ConstTriCornerUVCoords.html#abc2a2560fffb6a1531df05fa1d8f5abe":[9,1,1,0,1,1302,0],
 "classmrmeshpy_1_1ConstTriCornerUVCoords.html#ac4001b08094009e81443c9312545a628":[9,1,0,0,2,1302,7],
 "classmrmeshpy_1_1ConstTriCornerUVCoords.html#ac4001b08094009e81443c9312545a628":[9,1,1,0,1,1302,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "classmrmeshpy_1_1ConstTrimWithPlaneParams.html#a5f9e212060992190a192819317c40d2b":[9,1,1,0,1,1307,2],
 "classmrmeshpy_1_1ConstTrimWithPlaneParams.html#a9de99a0dba2486a344df275023fee757":[9,1,0,0,2,1307,3],
 "classmrmeshpy_1_1ConstTrimWithPlaneParams.html#a9de99a0dba2486a344df275023fee757":[9,1,1,0,1,1307,3],
-"classmrmeshpy_1_1ConstTrimWithPlaneParams.html#af4948af9dbb914344a5684ef23275ccd":[9,1,0,0,2,1307,0],
-"classmrmeshpy_1_1ConstTrimWithPlaneParams.html#af4948af9dbb914344a5684ef23275ccd":[9,1,1,0,1,1307,0],
-"classmrmeshpy_1_1ConstTrivialMetricToPenalty.html":[9,1,0,0,2,1314]
+"classmrmeshpy_1_1ConstTrimWithPlaneParams.html#af4948af9dbb914344a5684ef23275ccd":[9,1,0,0,2,1307,0]
 };

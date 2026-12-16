@@ -1,5 +1,9 @@
 var NAVTREEINDEX288 =
 {
+"std__optional__std__string_8java.html":[9,6,2,0,0,1,0,0,1147],
+"std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8java.html":[9,6,2,0,0,1,0,0,1148],
+"std__optional__std__vector__MR__ObjVertId_8java.html":[9,6,2,0,0,1,0,0,1149],
+"std__optional__std__vector__MR__SomeLocalTriangulations_8java.html":[9,6,2,0,0,1,0,0,1150],
 "std__optional__std__vector__std__string_8java.html":[9,6,2,0,0,1,0,0,1151],
 "std__ostream_8java.html":[9,6,2,0,0,1,0,0,1152],
 "std__pair__MR__DistanceMap__MR__DistanceMap_8java.html":[9,6,2,0,0,1,0,0,1181],
@@ -245,9 +249,5 @@ var NAVTREEINDEX288 =
 "std__vector__MR__LineSegm3f_8java.html":[9,6,2,0,0,1,0,0,1404],
 "std__vector__MR__MeshBuilder__MeshPiece_8java.html":[9,6,2,0,0,1,0,0,1407],
 "std__vector__MR__MeshBuilder__VertDuplication_8java.html":[9,6,2,0,0,1,0,0,1408],
-"std__vector__MR__MeshBuilder__VertSpan__MR__Allocator__MR__MeshBuilder__VertSpan_8java.html":[9,6,2,0,0,1,0,0,1409],
-"std__vector__MR__MeshIntersectionResult_8java.html":[9,6,2,0,0,1,0,0,1410],
-"std__vector__MR__MeshLoad__NamedMesh_8java.html":[9,6,2,0,0,1,0,0,1411],
-"std__vector__MR__MeshOrPointsXf__MR__Allocator__MR__MeshOrPointsXf_8java.html":[9,6,2,0,0,1,0,0,1412],
-"std__vector__MR__MeshProjectionResult_8java.html":[9,6,2,0,0,1,0,0,1413]
+"std__vector__MR__MeshBuilder__VertSpan__MR__Allocator__MR__MeshBuilder__VertSpan_8java.html":[9,6,2,0,0,1,0,0,1409]
 };

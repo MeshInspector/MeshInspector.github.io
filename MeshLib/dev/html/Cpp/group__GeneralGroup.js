@@ -1948,11 +1948,13 @@ var group__GeneralGroup =
       [ "BaseAction2f", "group__GeneralGroup.html#ga02000ae4305a16e7aca1e6e09bb7e25a", null ],
       [ "BaseAction3f", "group__GeneralGroup.html#ga88ffeb0a2dcab67b585df870268d537d", null ],
       [ "getCNCMachineSettings", "group__GeneralGroup.html#ga3d142a8122850941639d6ac3b62e425c", null ],
+      [ "getMaxChordDeviation", "group__GeneralGroup.html#ga4c9c4dcd5bd54378943306d4709e7876", null ],
       [ "processLine", "group__GeneralGroup.html#gaf9d3821f5999c61b5577a1224611e68c", null ],
       [ "processSource", "group__GeneralGroup.html#ga13d46f271c407f554a7ee95de2aa6820", null ],
       [ "reset", "group__GeneralGroup.html#gaac3c3659ce152745f2daae131d72fa66", null ],
       [ "setCNCMachineSettings", "group__GeneralGroup.html#ga312584cee1beba19ccf7a52a380504e1", null ],
-      [ "setGcodeSource", "group__GeneralGroup.html#gaa4177911717e7b17f59c1e5c3fca9e7c", null ]
+      [ "setGcodeSource", "group__GeneralGroup.html#gaa4177911717e7b17f59c1e5c3fca9e7c", null ],
+      [ "setMaxChordDeviation", "group__GeneralGroup.html#ga8e0fdf058da3a628d54a5b934ecdcecb", null ]
     ] ],
     [ "MR::GcodeProcessor::BaseAction< Vec >", "structMR_1_1GcodeProcessor_1_1BaseAction.html", [
       [ "path", "group__GeneralGroup.html#ga3c7b474aeb8051a9fb1afb927f011f45", null ],
@@ -13532,6 +13534,7 @@ var group__GeneralGroup =
     [ "MR::MarkedVoxelSlice::getMask", "group__GeneralGroup.html#ga72c959e4d508236259fcf2ac2777a909", null ],
     [ "MR::Histogram::getMax", "group__GeneralGroup.html#gaf9aa6fd5d961ef9d8be749d04462bb20", null ],
     [ "MR::MarkedVoxelSlice::getMax", "group__GeneralGroup.html#ga737cb9282dabaf2d7912815736d7da37", null ],
+    [ "MR::GcodeProcessor::getMaxChordDeviation", "group__GeneralGroup.html#ga4c9c4dcd5bd54378943306d4709e7876", null ],
     [ "MR::Toolbar::getMaxItemCount", "group__GeneralGroup.html#ga0ab66f347a644c7bf99dd4bd405b5489", null ],
     [ "MR::Palette::getMaxLabelCount", "group__GeneralGroup.html#gaac2f10d3bcd0ce1b15c3468e8bf9327f", null ],
     [ "MR::ObjectPointsHolder::getMaxRenderingPoints", "group__GeneralGroup.html#ga77683714ded8bf8235f76f466b05ff53", null ],
@@ -16540,6 +16543,7 @@ var group__GeneralGroup =
     [ "MR::MarkedVoxelSlice::setMark", "group__GeneralGroup.html#ga86a746a3d208f9b05419acf8e15d0bf1", null ],
     [ "MR::MarkedVoxelSlice::setMask", "group__GeneralGroup.html#ga520c3e0654e16a1e5d2abeae4b4c8115", null ],
     [ "MR::MarkedVoxelSlice::setMax", "group__GeneralGroup.html#gaf725ffcc60939034b1746e896cfbe394", null ],
+    [ "MR::GcodeProcessor::setMaxChordDeviation", "group__GeneralGroup.html#ga8e0fdf058da3a628d54a5b934ecdcecb", null ],
     [ "MR::Toolbar::setMaxItemCount", "group__GeneralGroup.html#ga914add34afdb7a807157d39de024b404", null ],
     [ "MR::Palette::setMaxLabelCount", "group__GeneralGroup.html#ga202678374555d512ddfe9899707c8391", null ],
     [ "MR::ObjectPointsHolder::setMaxRenderingPoints", "group__GeneralGroup.html#ga001da3dc52da578f811cb94d08b1e711", null ],
