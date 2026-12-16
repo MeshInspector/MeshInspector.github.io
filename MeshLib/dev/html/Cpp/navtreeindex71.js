@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1MeshBuilder_1_1VertInfo.html":[9,0,0,19,586],
 "structMR_1_1MeshBuilder_1_1VertSpan.html":[9,0,0,19,368],
 "structMR_1_1MeshBuilder_1_1VertTri.html":[9,0,0,19,587],
 "structMR_1_1MeshBuilder_1_1equalVector3f.html":[9,0,0,19,318],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1PickPointManager_1_1WidgetHistoryAction.html":[9,0,0,19,679],
 "structMR_1_1PlanarTriangulation_1_1BaseOutlineParameters.html":[9,0,0,19,112],
 "structMR_1_1PlanarTriangulation_1_1IntersectionInfo.html":[9,0,0,19,110],
-"structMR_1_1PlanarTriangulation_1_1IntersectionsMap.html":[9,0,0,19,111],
-"structMR_1_1PlanarTriangulation_1_1OutlineParameters.html":[9,0,0,19,113]
+"structMR_1_1PlanarTriangulation_1_1IntersectionsMap.html":[9,0,0,19,111]
 };

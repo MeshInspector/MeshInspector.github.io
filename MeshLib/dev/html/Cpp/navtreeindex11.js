@@ -1,5 +1,6 @@
 var NAVTREEINDEX11 =
 {
+"classMR_1_1PointAccumulator.html#abc82278b6dd69adc4db77b65f21cb83b":[9,0,0,0,1,0,1],
 "classMR_1_1PointAccumulator.html#abde5585425cd0f74dd93a2a1cfb67169":[9,0,0,0,1,0,13],
 "classMR_1_1PointAccumulator.html#abee9287110bb3322c9323fa6a5898906":[9,0,0,0,1,0,11],
 "classMR_1_1PointAccumulator.html#ae7e14ea378a05b402a29ac117a0fde6a":[9,0,0,0,1,0,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX11 =
 "classMR_1_1RenderObjectBuffer.html":[9,0,0,19,706],
 "classMR_1_1RenderObjectCombinator.html":[9,0,0,19,336],
 "classMR_1_1RenderPointObject.html":[9,0,0,19,710],
-"classMR_1_1RenderPointsObject.html":[9,0,0,19,716],
-"classMR_1_1RenderRadiusObject.html":[9,0,0,19,712]
+"classMR_1_1RenderPointsObject.html":[9,0,0,19,716]
 };

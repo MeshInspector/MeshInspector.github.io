@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"namespaceMR_1_1BitSetParallel.html#af4a0068863f28241227f58920910e265":[9,0,1,0,1,1,12],
 "namespaceMR_1_1Cuda.html":[9,0,0,19,0],
 "namespaceMR_1_1Cuda.html#a04cf73f7f9c5731fdea9ed41bc1bc3f4":[9,0,1,0,1,2,18],
 "namespaceMR_1_1Cuda.html#a18cd3f61f3590cde11bf06fbdff1be00":[9,0,1,0,1,2,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1PointsLoad.html":[9,0,0,19,3],
 "namespaceMR_1_1PointsLoad.html#a01b4e00f4add2695b9e1a518880a315a":[9,0,1,0,1,37,32],
 "namespaceMR_1_1PointsLoad.html#a0f81139db68679c906d09ff033071478":[9,0,1,0,1,37,5],
-"namespaceMR_1_1PointsLoad.html#a2375d8a5796d1b39ee7f5f90ef0c6649":[9,0,1,0,1,37,14],
-"namespaceMR_1_1PointsLoad.html#a4e26659cfe9947e314c23ec7aed1a859":[9,0,1,0,1,37,29]
+"namespaceMR_1_1PointsLoad.html#a2375d8a5796d1b39ee7f5f90ef0c6649":[9,0,1,0,1,37,14]
 };

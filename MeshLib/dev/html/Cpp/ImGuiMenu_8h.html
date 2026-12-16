@@ -133,6 +133,7 @@ $(function(){initNavTree('ImGuiMenu_8h.html','',''); });
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#namespaces">Namespaces</a> &#124;
+<a href="#typedef-members">Typedefs</a> &#124;
 <a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a>  </div>
   <div class="headertitle"><div class="title">ImGuiMenu.h File Reference</div></div>
@@ -172,6 +173,11 @@ Namespaces</h2></td></tr>
 <tr class="memitem:MR" id="r_MR"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR.html">MR</a></td></tr>
 <tr class="memdesc:namespaceMR"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only strictly necessary for the bindings (to make <span class="tt"><a class="el" href="structMR_1_1MeshIntersectionResult.html" title="the intersection point (proj stores intersected face and global coordinates) with its position on the...">MR::MeshIntersectionResult</a></span> a complete type). <br /></td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Typedefs</h2></td></tr>
+<tr class="memitem:ga8fb0904bc55082a8597b007fafc49d62" id="r_ga8fb0904bc55082a8597b007fafc49d62"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga8fb0904bc55082a8597b007fafc49d62">MR::ImGuiPlatformWindowCreateFun</a> = void ( * )( GLFWwindow* window )</td></tr>
+<tr class="memdesc:ga8fb0904bc55082a8597b007fafc49d62"><td class="mdescLeft">&#160;</td><td class="mdescRight">called right after <a class="el" href="namespaceImGui.html">ImGui</a> creates the GLFW window of a secondary viewport and sets the window's GLFW callbacks, while the window is hidden and its OpenGL context is current  <br /></td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
 <tr class="memitem:ga08fcff6c599b446c2e39ef49b4f62fc0" id="r_ga08fcff6c599b446c2e39ef49b4f62fc0"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga08fcff6c599b446c2e39ef49b4f62fc0">MR::SelectedTypesMask</a> { <br />
@@ -193,6 +199,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:gaf47bd4d66fa353bf995946804d75af4f"><td class="mdescLeft">&#160;</td><td class="mdescRight">call if you want <a class="el" href="namespaceImGui.html">ImGui</a> to take event if this key is pressed (to prevent scene reaction on key press)  <br /></td></tr>
 <tr class="memitem:ga82c81a65b2203662fea9340627bdf921" id="r_ga82c81a65b2203662fea9340627bdf921"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga82c81a65b2203662fea9340627bdf921">MR::isKeyEventReserved</a> (ImGuiKey key)</td></tr>
 <tr class="memdesc:ga82c81a65b2203662fea9340627bdf921"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if reserveKeyEvent was called for this key in the last frame  <br /></td></tr>
+<tr class="memitem:ga71dbdfd5d9ff80707099fa628ff5b9ff" id="r_ga71dbdfd5d9ff80707099fa628ff5b9ff"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga8fb0904bc55082a8597b007fafc49d62">ImGuiPlatformWindowCreateFun</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga71dbdfd5d9ff80707099fa628ff5b9ff">MR::setImGuiPlatformWindowCreateCallback</a> (<a class="el" href="group__GeneralGroup.html#ga8fb0904bc55082a8597b007fafc49d62">ImGuiPlatformWindowCreateFun</a> callback)</td></tr>
+<tr class="memdesc:ga71dbdfd5d9ff80707099fa628ff5b9ff"><td class="mdescLeft">&#160;</td><td class="mdescRight">sets the function called for each GLFW window <a class="el" href="namespaceImGui.html">ImGui</a> creates for a secondary viewport, nullptr removes it; returns the previously set function  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->
