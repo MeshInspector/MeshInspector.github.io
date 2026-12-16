@@ -1,5 +1,11 @@
 var NAVTREEINDEX30 =
 {
+"classDoubleOffsetSettings.html#afb4801cc792e3e10d0483518f5b738a4":[9,4,1,0,254,8],
+"classDracoSaveOptions.html":[9,4,1,0,255],
+"classDracoSaveOptions.html#a061d985ee73c00b44694cbebd744a096":[9,4,1,0,255,5],
+"classDracoSaveOptions.html#a179211eae50c7ae89f648307a7fb6456":[9,4,1,0,255,17],
+"classDracoSaveOptions.html#a1e5210d12f48e66baa221a56edad9ff4":[9,4,1,0,255,15],
+"classDracoSaveOptions.html#a39631291336d58d91bf1394c75a459ff":[9,4,1,0,255,13],
 "classDracoSaveOptions.html#a56620cd6ebfa1b08988743fce0c0c366":[9,4,1,0,255,0],
 "classDracoSaveOptions.html#a5d48165f6735affbf28670fce9c2fa2c":[9,4,1,0,255,6],
 "classDracoSaveOptions.html#a65ae1c3f08f378af231efda7fa698b00":[9,4,1,0,255,10],
@@ -243,11 +249,5 @@ var NAVTREEINDEX30 =
 "classEdgeMap.html#ad7e851b57b7a8a48114bd02dddc9ba5d":[9,4,1,0,261,44],
 "classEdgeMap.html#adaf010058fae248f14793e2318b7bca2":[9,4,1,0,261,30],
 "classEdgeMap.html#aeb3f43a32c2ead8583abb4083533ae61":[9,4,1,0,261,17],
-"classEdgeMap.html#af8f622f2e33e0ab436572045ab9973ed":[9,4,1,0,261,22],
-"classEdgeMap.html#afe0828e81264e7fa270f4b2f5f37c4b9":[9,4,1,0,261,11],
-"classEdgePathsAStarBuilder.html":[9,4,1,0,262],
-"classEdgePathsAStarBuilder.html#a20ba86bb31b38f68e80566128a6fb1e7":[9,4,1,0,262,2],
-"classEdgePathsAStarBuilder.html#a21cbef511416c94b609a3f1905796dd7":[9,4,1,0,262,13],
-"classEdgePathsAStarBuilder.html#a2ef510b87ecb5230526430c4700b3210":[9,4,1,0,262,0],
-"classEdgePathsAStarBuilder.html#a43a068663454bdea278ebd0dba8f9f5b":[9,4,1,0,262,11]
+"classEdgeMap.html#af8f622f2e33e0ab436572045ab9973ed":[9,4,1,0,261,22]
 };

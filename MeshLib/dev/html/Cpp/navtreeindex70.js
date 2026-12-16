@@ -1,5 +1,11 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1MapOrHashMap.html":[9,0,0,19,354],
+"structMR_1_1MarchingCubesParams.html":[9,0,0,19,909],
+"structMR_1_1MarkedContour3f.html":[9,0,0,19,355],
+"structMR_1_1MarkedVoxelSlice_1_1Mark.html":[9,0,0,19,657],
+"structMR_1_1MarkedVoxelSlice_1_1Parameters.html":[9,0,0,19,658],
+"structMR_1_1Matrix.html":[9,0,0,0,7,0],
 "structMR_1_1Matrix.html#a2ad7f900e6b01f0617767997c6b9b640":[9,0,0,0,7,0,1],
 "structMR_1_1Matrix.html#a354da291fab3037516b4802e24177529":[9,0,0,0,7,0,13],
 "structMR_1_1Matrix.html#a72f839037b43011a56b0f8624c2df0dd":[9,0,0,0,7,0,4],
@@ -109,7 +115,7 @@ var NAVTREEINDEX70 =
 "structMR_1_1MenuItemInfo.html":[9,0,0,19,746],
 "structMR_1_1MenuItemShortcut.html":[9,0,0,19,745],
 "structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4],
-"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,960],
+"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,961],
 "structMR_1_1Mesh.html":[9,0,0,7,1],
 "structMR_1_1Mesh.html#a017bf9ba11329c4596f14d33cbc8a654":[9,0,0,7,1,97],
 "structMR_1_1Mesh.html#a029d8d453e90f13a14ae22b25a71db47":[9,0,0,7,1,28],
@@ -243,11 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1MeshAttributesToUpdate.html":[9,0,0,19,362],
 "structMR_1_1MeshBuilder_1_1BuildSettings.html":[9,0,0,19,368],
 "structMR_1_1MeshBuilder_1_1MeshPiece.html":[9,0,0,19,365],
-"structMR_1_1MeshBuilder_1_1Triangle.html":[9,0,0,19,367],
-"structMR_1_1MeshBuilder_1_1UniteCloseParams.html":[9,0,0,19,366],
-"structMR_1_1MeshBuilder_1_1VertDuplication.html":[9,0,0,19,589],
-"structMR_1_1MeshBuilder_1_1VertInfo.html":[9,0,0,19,590],
-"structMR_1_1MeshBuilder_1_1VertSpan.html":[9,0,0,19,369],
-"structMR_1_1MeshBuilder_1_1VertTri.html":[9,0,0,19,591],
-"structMR_1_1MeshBuilder_1_1equalVector3f.html":[9,0,0,19,319]
+"structMR_1_1MeshBuilder_1_1Triangle.html":[9,0,0,19,367]
 };

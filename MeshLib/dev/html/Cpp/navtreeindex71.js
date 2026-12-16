@@ -1,5 +1,11 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1MeshBuilder_1_1UniteCloseParams.html":[9,0,0,19,366],
+"structMR_1_1MeshBuilder_1_1VertDuplication.html":[9,0,0,19,589],
+"structMR_1_1MeshBuilder_1_1VertInfo.html":[9,0,0,19,590],
+"structMR_1_1MeshBuilder_1_1VertSpan.html":[9,0,0,19,369],
+"structMR_1_1MeshBuilder_1_1VertTri.html":[9,0,0,19,591],
+"structMR_1_1MeshBuilder_1_1equalVector3f.html":[9,0,0,19,319],
 "structMR_1_1MeshComponents_1_1ComponentsFaces.html":[9,0,0,18,0,2],
 "structMR_1_1MeshComponents_1_1ComponentsFaces.html#a2b36ec65ea208c6bcb8335207d59ff97":[9,0,0,18,0,2,0],
 "structMR_1_1MeshComponents_1_1ComponentsFaces.html#a6cad6fd63d8202e80b707dcf96fd9968":[9,0,0,18,0,2,1],
@@ -111,7 +117,7 @@ var NAVTREEINDEX71 =
 "structMR_1_1MeshToDistanceMapParams.html#aee9b39f6d40e82b31a7ac6661925c1f1":[9,0,0,5,3,4],
 "structMR_1_1MeshToDistanceMapParams.html#af2eb0fe8049e968df27f68d2950bff6c":[9,0,0,5,3,5],
 "structMR_1_1MeshToDistanceVolumeParams.html":[9,0,0,19,911],
-"structMR_1_1MeshToVolumeParams.html":[9,0,0,19,953],
+"structMR_1_1MeshToVolumeParams.html":[9,0,0,19,954],
 "structMR_1_1MeshTriPointT.html":[9,0,0,7,3],
 "structMR_1_1MeshTriPointT.html":[9,0,0,19,410],
 "structMR_1_1MeshVoxelsConverter.html":[9,0,0,19,900],
@@ -243,11 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1PickPointManager_1_1ObjectState.html":[9,0,0,19,684],
 "structMR_1_1PickPointManager_1_1Params.html":[9,0,0,19,682],
 "structMR_1_1PickPointManager_1_1WidgetHistoryAction.html":[9,0,0,19,683],
-"structMR_1_1PlanarTriangulation_1_1BaseOutlineParameters.html":[9,0,0,19,113],
-"structMR_1_1PlanarTriangulation_1_1IntersectionInfo.html":[9,0,0,19,111],
-"structMR_1_1PlanarTriangulation_1_1IntersectionsMap.html":[9,0,0,19,112],
-"structMR_1_1PlanarTriangulation_1_1OutlineParameters.html":[9,0,0,19,114],
-"structMR_1_1PlanarTriangulation_1_1TriangulationParameters.html":[9,0,0,19,115],
-"structMR_1_1Plane3.html":[9,0,0,0,24],
-"structMR_1_1Plane3.html":[9,0,0,19,476]
+"structMR_1_1PlanarTriangulation_1_1BaseOutlineParameters.html":[9,0,0,19,113]
 };

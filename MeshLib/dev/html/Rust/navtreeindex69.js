@@ -1,5 +1,12 @@
 var NAVTREEINDEX69 =
 {
+"structmeshlib_1_1InSphereTesterSoS.html#aa72fd7acca88cc8044e9c0b36e689fc4":[9,5,0,0,0,521,7],
+"structmeshlib_1_1InSphereTesterSoS.html#aa72fd7acca88cc8044e9c0b36e689fc4":[9,5,1,0,0,508,7],
+"structmeshlib_1_1InSphereTesterSoS.html#ad2aa76732a69377e8e80ddcfc2e15827":[9,5,0,0,0,521,2],
+"structmeshlib_1_1InSphereTesterSoS.html#ad2aa76732a69377e8e80ddcfc2e15827":[9,5,1,0,0,508,2],
+"structmeshlib_1_1InSphereTesterSoS.html#ae6795557bee5026d2e7513386ad96e0a":[9,5,0,0,0,521,4],
+"structmeshlib_1_1InSphereTesterSoS.html#ae6795557bee5026d2e7513386ad96e0a":[9,5,1,0,0,508,4],
+"structmeshlib_1_1InSphereTester__double.html":[9,5,0,0,0,518],
 "structmeshlib_1_1InSphereTester__double.html":[9,5,1,0,0,505],
 "structmeshlib_1_1InSphereTester__double.html#a8db13159af736cdd164a8e80007857c9":[9,5,0,0,0,518,0],
 "structmeshlib_1_1InSphereTester__double.html#a8db13159af736cdd164a8e80007857c9":[9,5,1,0,0,505,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX69 =
 "structmeshlib_1_1IntersectionPrecomputes__float.html#a2c38843520e4a4bfda6ae34815f3faca":[9,5,0,0,0,526,15],
 "structmeshlib_1_1IntersectionPrecomputes__float.html#a2c38843520e4a4bfda6ae34815f3faca":[9,5,1,0,0,513,15],
 "structmeshlib_1_1IntersectionPrecomputes__float.html#a468fc52c1a80ed3affe95e81a5ce451c":[9,5,0,0,0,526,2],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a468fc52c1a80ed3affe95e81a5ce451c":[9,5,1,0,0,513,2],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a5630ab09d4383955a5f2dd249a8de236":[9,5,0,0,0,526,12],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a5630ab09d4383955a5f2dd249a8de236":[9,5,1,0,0,513,12],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a5c3e45ff5acf3853ff7e8daba9d019d0":[9,5,0,0,0,526,3],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a5c3e45ff5acf3853ff7e8daba9d019d0":[9,5,1,0,0,513,3],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a636e70468ac5c737bd556dccaa79ef99":[9,5,0,0,0,526,10],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a636e70468ac5c737bd556dccaa79ef99":[9,5,1,0,0,513,10],
-"structmeshlib_1_1IntersectionPrecomputes__float.html#a70b3721704c1b0b580ad3dcc9f62b2a2":[9,5,0,0,0,526,5]
+"structmeshlib_1_1IntersectionPrecomputes__float.html#a468fc52c1a80ed3affe95e81a5ce451c":[9,5,1,0,0,513,2]
 };

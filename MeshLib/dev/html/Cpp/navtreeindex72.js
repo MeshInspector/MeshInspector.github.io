@@ -1,5 +1,11 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PlanarTriangulation_1_1IntersectionInfo.html":[9,0,0,19,111],
+"structMR_1_1PlanarTriangulation_1_1IntersectionsMap.html":[9,0,0,19,112],
+"structMR_1_1PlanarTriangulation_1_1OutlineParameters.html":[9,0,0,19,114],
+"structMR_1_1PlanarTriangulation_1_1TriangulationParameters.html":[9,0,0,19,115],
+"structMR_1_1Plane3.html":[9,0,0,0,24],
+"structMR_1_1Plane3.html":[9,0,0,19,476],
 "structMR_1_1PlyLoadParams.html":[9,0,0,19,478],
 "structMR_1_1PointAndDistance.html":[9,0,0,19,183],
 "structMR_1_1PointCloud.html":[9,0,0,12,0],
@@ -180,7 +186,7 @@ var NAVTREEINDEX72 =
 "structMR_1_1PreciseVertCoord.html":[9,0,0,19,506],
 "structMR_1_1PreciseVertCoords.html":[9,0,0,19,511],
 "structMR_1_1PreciseVertCoords2.html":[9,0,0,19,507],
-"structMR_1_1ProgressInterrupter.html":[9,0,0,19,957],
+"structMR_1_1ProgressInterrupter.html":[9,0,0,19,958],
 "structMR_1_1ProjectAttributeParams.html":[9,0,0,19,517],
 "structMR_1_1ProvidesViewportWidget_1_1ViewportWidgetInterface.html":[9,0,0,19,54],
 "structMR_1_1PythonViewer_1_1UiEntry.html":[9,0,1,0,1,41,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html":[9,0,2,0,1,25,9],
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a0a4c297eea63d2aee1c571c8a38d2026":[9,0,1,0,1,41,9,1],
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a0a4c297eea63d2aee1c571c8a38d2026":[9,0,2,0,1,25,9,1],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,1,0,1,41,9,0],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,2,0,1,25,9,0],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#adcc0756733bd804cfc80bd3ea8cb6088":[9,0,1,0,1,41,9,2],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#adcc0756733bd804cfc80bd3ea8cb6088":[9,0,2,0,1,25,9,2],
-"structMR_1_1QuadraticForm.html":[9,0,0,0,26],
-"structMR_1_1QuadraticForm.html":[9,0,0,19,518],
-"structMR_1_1Quaternion.html":[9,0,0,0,27]
+"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,1,0,1,41,9,0]
 };

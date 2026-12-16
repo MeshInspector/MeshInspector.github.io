@@ -1,5 +1,12 @@
 var NAVTREEINDEX39 =
 {
+"structmeshlib_1_1Color.html#ae681e926c27f02ab41f0f963b441906f":[9,5,0,0,0,210,12],
+"structmeshlib_1_1Color.html#ae681e926c27f02ab41f0f963b441906f":[9,5,1,0,0,197,12],
+"structmeshlib_1_1Color.html#aea57d97c1f911cc85e4c1a192e63158d":[9,5,0,0,0,210,1],
+"structmeshlib_1_1Color.html#aea57d97c1f911cc85e4c1a192e63158d":[9,5,1,0,0,197,1],
+"structmeshlib_1_1Color.html#afb142d9996e676e3b9ea81b3cac68a45":[9,5,0,0,0,210,2],
+"structmeshlib_1_1Color.html#afb142d9996e676e3b9ea81b3cac68a45":[9,5,1,0,0,197,2],
+"structmeshlib_1_1ColorMapAggregator__MR__FaceTag__AggregateMode.html":[9,5,0,0,0,212],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__AggregateMode.html":[9,5,1,0,0,199],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html":[9,5,0,0,0,213],
 "structmeshlib_1_1ColorMapAggregator__MR__FaceTag__PartialColorMap.html":[9,5,1,0,0,200],
@@ -242,12 +249,5 @@ var NAVTREEINDEX39 =
 "structmeshlib_1_1Cone3ApproximationParams.html#a209a9fe7ec64ff4561127b6e02061754":[9,5,0,0,0,224,12],
 "structmeshlib_1_1Cone3ApproximationParams.html#a209a9fe7ec64ff4561127b6e02061754":[9,5,1,0,0,211,12],
 "structmeshlib_1_1Cone3ApproximationParams.html#a3ca2781bc01c1824bfdb143a3b8c1fc1":[9,5,0,0,0,224,0],
-"structmeshlib_1_1Cone3ApproximationParams.html#a3ca2781bc01c1824bfdb143a3b8c1fc1":[9,5,1,0,0,211,0],
-"structmeshlib_1_1Cone3ApproximationParams.html#a89681845c71da43d6a95042ce75989c3":[9,5,0,0,0,224,7],
-"structmeshlib_1_1Cone3ApproximationParams.html#a89681845c71da43d6a95042ce75989c3":[9,5,1,0,0,211,7],
-"structmeshlib_1_1Cone3ApproximationParams.html#a961db11c1cbfd2a07a0d6b0167b0237b":[9,5,0,0,0,224,2],
-"structmeshlib_1_1Cone3ApproximationParams.html#a961db11c1cbfd2a07a0d6b0167b0237b":[9,5,1,0,0,211,2],
-"structmeshlib_1_1Cone3ApproximationParams.html#a9a67aa2bd10a24630aedeb0184d597e1":[9,5,0,0,0,224,9],
-"structmeshlib_1_1Cone3ApproximationParams.html#a9a67aa2bd10a24630aedeb0184d597e1":[9,5,1,0,0,211,9],
-"structmeshlib_1_1Cone3ApproximationParams.html#ac317e43e251c703fbcbe5598926da946":[9,5,0,0,0,224,1]
+"structmeshlib_1_1Cone3ApproximationParams.html#a3ca2781bc01c1824bfdb143a3b8c1fc1":[9,5,1,0,0,211,0]
 };

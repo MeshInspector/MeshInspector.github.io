@@ -1,5 +1,11 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1FindProjectionOnPointsSettings.html":[9,0,0,1,33],
+"structMR_1_1FindProjectionOnPointsSettings.html#a33ab001af75b70c47485278f07082bd5":[9,0,0,1,33,1],
+"structMR_1_1FindProjectionOnPointsSettings.html#a3f9c60f79369db701c3869e757686217":[9,0,0,1,33,4],
+"structMR_1_1FindProjectionOnPointsSettings.html#a41d849f8892e4ddc754d38672dde5152":[9,0,0,1,33,2],
+"structMR_1_1FindProjectionOnPointsSettings.html#a51086d69676631deb69313f75b2d8379":[9,0,0,1,33,3],
+"structMR_1_1FindProjectionOnPointsSettings.html#aa4d8d3a3b0dac4b24f0e182945040220":[9,0,0,1,33,0],
 "structMR_1_1FindProjectionOnPointsSettings.html#ad8f6c40c1465fcd41082510e2022e694":[9,0,0,1,33,5],
 "structMR_1_1FitBSplineSurfaceToMeshSettings.html":[9,0,0,19,284],
 "structMR_1_1FitBoxParams.html":[9,0,0,19,643],
@@ -53,7 +59,7 @@ var NAVTREEINDEX68 =
 "structMR_1_1GlobalRegistrationResult.html":[9,0,0,19,295],
 "structMR_1_1Graph_1_1EndVertices.html":[9,0,0,19,297],
 "structMR_1_1GridSettings.html":[9,0,0,19,300],
-"structMR_1_1GridToMeshSettings.html":[9,0,0,19,954],
+"structMR_1_1GridToMeshSettings.html":[9,0,0,19,955],
 "structMR_1_1Heap_1_1Element.html":[9,0,0,3,7,0],
 "structMR_1_1Heap_1_1Element.html":[9,0,0,19,386,0],
 "structMR_1_1Heap_1_1Element.html#a7bd4aa28de0c5142c7149308ec9da563":[9,0,0,3,7,0,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,1,0,1,18,8,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,2,0,1,7,8,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,1,0,1,18,8,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,2,0,1,7,8,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html":[9,0,1,0,1,18,9],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html":[9,0,2,0,1,7,9],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#a275878227f6987b781fd73d3741d8a6d":[9,0,1,0,1,18,9,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#a275878227f6987b781fd73d3741d8a6d":[9,0,2,0,1,7,9,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#ae57c16098d513998573613bc01be95d3":[9,0,1,0,1,18,9,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#ae57c16098d513998573613bc01be95d3":[9,0,2,0,1,7,9,2]
+"structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,2,0,1,7,8,0]
 };

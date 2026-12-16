@@ -2439,6 +2439,9 @@ var hierarchy =
       [ "MR.Const_ToolPathResult", "classMR_1_1Const__ToolPathResult.html", [
         [ "MR.ToolPathResult", "classMR_1_1ToolPathResult.html", null ]
       ] ],
+      [ "MR.Const_ToolPathSample", "classMR_1_1Const__ToolPathSample.html", [
+        [ "MR.ToolPathSample", "classMR_1_1ToolPathSample.html", null ]
+      ] ],
       [ "MR.Const_Torus3d", "classMR_1_1Const__Torus3d.html", [
         [ "MR.Torus3d", "classMR_1_1Torus3d.html", null ]
       ] ],
@@ -2759,6 +2762,9 @@ var hierarchy =
       ] ],
       [ "MR.Const_Vector_MRThreeVertIds", "classMR_1_1Const__Vector__MRThreeVertIds.html", [
         [ "MR.Vector_MRThreeVertIds", "classMR_1_1Vector__MRThreeVertIds.html", null ]
+      ] ],
+      [ "MR.Const_Vector_MRToolPathSample", "classMR_1_1Const__Vector__MRToolPathSample.html", [
+        [ "MR.Vector_MRToolPathSample", "classMR_1_1Vector__MRToolPathSample.html", null ]
       ] ],
       [ "MR.Const_Vector_MRVarEdgeTri", "classMR_1_1Const__Vector__MRVarEdgeTri.html", [
         [ "MR.Vector_MRVarEdgeTri", "classMR_1_1Vector__MRVarEdgeTri.html", null ]
@@ -3464,6 +3470,7 @@ var hierarchy =
       [ "MR.Const_Vector_MRRegionId_MRRegionId", "classMR_1_1Const__Vector__MRRegionId__MRRegionId.html", null ],
       [ "MR.Const_Vector_MRTextureId_MRTextureId", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html", null ],
       [ "MR.Const_Vector_MRThreeVertIds", "classMR_1_1Const__Vector__MRThreeVertIds.html", null ],
+      [ "MR.Const_Vector_MRToolPathSample", "classMR_1_1Const__Vector__MRToolPathSample.html", null ],
       [ "MR.Const_Vector_MRVarEdgeTri", "classMR_1_1Const__Vector__MRVarEdgeTri.html", null ],
       [ "MR.Const_Vector_MRVector2d", "classMR_1_1Const__Vector__MRVector2d.html", null ],
       [ "MR.Const_Vector_MRVector2d_MRVertId", "classMR_1_1Const__Vector__MRVector2d__MRVertId.html", null ],
@@ -3574,6 +3581,7 @@ var hierarchy =
       [ "MR.Vector_MRRegionId_MRRegionId", "classMR_1_1Vector__MRRegionId__MRRegionId.html", null ],
       [ "MR.Vector_MRTextureId_MRTextureId", "classMR_1_1Vector__MRTextureId__MRTextureId.html", null ],
       [ "MR.Vector_MRThreeVertIds", "classMR_1_1Vector__MRThreeVertIds.html", null ],
+      [ "MR.Vector_MRToolPathSample", "classMR_1_1Vector__MRToolPathSample.html", null ],
       [ "MR.Vector_MRVarEdgeTri", "classMR_1_1Vector__MRVarEdgeTri.html", null ],
       [ "MR.Vector_MRVector2d", "classMR_1_1Vector__MRVector2d.html", null ],
       [ "MR.Vector_MRVector2d_MRVertId", "classMR_1_1Vector__MRVector2d__MRVertId.html", null ],
@@ -4778,6 +4786,7 @@ var hierarchy =
       [ "MR.Const_TiffSaveSettings", "classMR_1_1Const__TiffSaveSettings.html", null ],
       [ "MR.Const_ToolPathParams", "classMR_1_1Const__ToolPathParams.html", null ],
       [ "MR.Const_ToolPathResult", "classMR_1_1Const__ToolPathResult.html", null ],
+      [ "MR.Const_ToolPathSample", "classMR_1_1Const__ToolPathSample.html", null ],
       [ "MR.Const_Torus3d", "classMR_1_1Const__Torus3d.html", null ],
       [ "MR.Const_Torus3f", "classMR_1_1Const__Torus3f.html", null ],
       [ "MR.Const_TransformVdbVolumeResult", "classMR_1_1Const__TransformVdbVolumeResult.html", null ],
@@ -4885,6 +4894,7 @@ var hierarchy =
       [ "MR.Const_Vector_MRRegionId_MRRegionId", "classMR_1_1Const__Vector__MRRegionId__MRRegionId.html", null ],
       [ "MR.Const_Vector_MRTextureId_MRTextureId", "classMR_1_1Const__Vector__MRTextureId__MRTextureId.html", null ],
       [ "MR.Const_Vector_MRThreeVertIds", "classMR_1_1Const__Vector__MRThreeVertIds.html", null ],
+      [ "MR.Const_Vector_MRToolPathSample", "classMR_1_1Const__Vector__MRToolPathSample.html", null ],
       [ "MR.Const_Vector_MRVarEdgeTri", "classMR_1_1Const__Vector__MRVarEdgeTri.html", null ],
       [ "MR.Const_Vector_MRVector2d", "classMR_1_1Const__Vector__MRVector2d.html", null ],
       [ "MR.Const_Vector_MRVector2d_MRVertId", "classMR_1_1Const__Vector__MRVector2d__MRVertId.html", null ],

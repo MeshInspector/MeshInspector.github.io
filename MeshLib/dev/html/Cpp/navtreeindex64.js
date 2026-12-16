@@ -1,5 +1,11 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1PointsLoad.html#a2375d8a5796d1b39ee7f5f90ef0c6649":[9,0,1,0,1,37,14],
+"namespaceMR_1_1PointsLoad.html#a4e26659cfe9947e314c23ec7aed1a859":[9,0,1,0,1,37,29],
+"namespaceMR_1_1PointsLoad.html#a74d1bdfae49f008619b4a62372672501":[9,0,1,0,1,37,15],
+"namespaceMR_1_1PointsLoad.html#acaeabf1d4cced15a0961b626a6e9b868":[9,0,1,0,1,37,4],
+"namespaceMR_1_1PointsSave.html":[9,0,0,19,4],
+"namespaceMR_1_1PointsSave.html#a1c0d45a07ed1828ee0d1190c6ca69cab":[9,0,1,0,1,38,3],
 "namespaceMR_1_1PointsSave.html#a356417aed0685b9e9741744f7b357eba":[9,0,1,0,1,38,2],
 "namespaceMR_1_1PolylineComponents.html":[9,0,0,19,16],
 "namespaceMR_1_1ProgressBar.html":[9,0,0,19,28],
@@ -243,11 +249,5 @@ var NAVTREEINDEX64 =
 "namespaceMR_1_1VoxelsSave.html#a46dba753c5d67dafa8e2ea47c0078657":[9,0,1,0,1,58,13],
 "namespaceMR_1_1VoxelsSave.html#a4761dc821789e8835fef765b78772f70":[9,0,1,0,1,58,6],
 "namespaceMR_1_1VoxelsSave.html#a506f7db9c23f93fe5586a3494d704abe":[9,0,1,0,1,58,23],
-"namespaceMR_1_1VoxelsSave.html#a5289196c605171ac3410bbe845a26176":[9,0,1,0,1,58,1],
-"namespaceMR_1_1VoxelsSave.html#a56ebe06547e21b86384b5c3a557b9aa2":[9,0,1,0,1,58,7],
-"namespaceMR_1_1VoxelsSave.html#a718554fb1f1670650b40d39ce9a22541":[9,0,1,0,1,58,15],
-"namespaceMR_1_1VoxelsSave.html#a867d99fb48150c6bfcbe17cfdace59f6":[9,0,1,0,1,58,5],
-"namespaceMR_1_1VoxelsSave.html#a8dfc94b0369f1092754d0946e0918817":[9,0,1,0,1,58,22],
-"namespaceMR_1_1VoxelsSave.html#ac8ab65dc423aa7859ba112a305fcaabf":[9,0,1,0,1,58,16],
-"namespaceMR_1_1VoxelsSave.html#aca5f59835f2efa7a8c951100ff32aef3":[9,0,1,0,1,58,18]
+"namespaceMR_1_1VoxelsSave.html#a5289196c605171ac3410bbe845a26176":[9,0,1,0,1,58,1]
 };

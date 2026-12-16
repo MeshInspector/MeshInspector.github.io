@@ -1,5 +1,12 @@
 var NAVTREEINDEX26 =
 {
+"structmeshlib_1_1BMap__MR__VertId__size__t.html#a3fa4b8e5346537de9bac5256ccfe08f6":[9,5,0,0,0,107,2],
+"structmeshlib_1_1BMap__MR__VertId__size__t.html#a3fa4b8e5346537de9bac5256ccfe08f6":[9,5,1,0,0,94,2],
+"structmeshlib_1_1BMap__MR__VertId__size__t.html#a6b3e885d3c638701ed62622b25d0e9e6":[9,5,0,0,0,107,0],
+"structmeshlib_1_1BMap__MR__VertId__size__t.html#a6b3e885d3c638701ed62622b25d0e9e6":[9,5,1,0,0,94,0],
+"structmeshlib_1_1BMap__MR__VertId__size__t.html#a724a8ca2b2afd74c6c51aaadc55e984e":[9,5,0,0,0,107,3],
+"structmeshlib_1_1BMap__MR__VertId__size__t.html#a724a8ca2b2afd74c6c51aaadc55e984e":[9,5,1,0,0,94,3],
+"structmeshlib_1_1BMap__MR__VertId__size__t.html#ab17a24566a46f027f997e1f64de20db4":[9,5,0,0,0,107,6],
 "structmeshlib_1_1BMap__MR__VertId__size__t.html#ab17a24566a46f027f997e1f64de20db4":[9,5,1,0,0,94,6],
 "structmeshlib_1_1BMap__MR__VertId__size__t.html#abdd31d7c85cfd98de541f2b90982a0e2":[9,5,0,0,0,107,4],
 "structmeshlib_1_1BMap__MR__VertId__size__t.html#abdd31d7c85cfd98de541f2b90982a0e2":[9,5,1,0,0,94,4],
@@ -242,12 +249,5 @@ var NAVTREEINDEX26 =
 "structmeshlib_1_1BallPivotCandidate.html":[9,5,0,0,0,79],
 "structmeshlib_1_1BallPivotCandidate.html":[9,5,1,0,0,66],
 "structmeshlib_1_1BallPivotCandidate.html#a581e84b131420b3aaf07586fc0c16678":[9,5,0,0,0,79,2],
-"structmeshlib_1_1BallPivotCandidate.html#a581e84b131420b3aaf07586fc0c16678":[9,5,1,0,0,66,2],
-"structmeshlib_1_1BallPivotCandidate.html#a6cfc168049d9f178434aeda6c477ba3f":[9,5,0,0,0,79,0],
-"structmeshlib_1_1BallPivotCandidate.html#a6cfc168049d9f178434aeda6c477ba3f":[9,5,1,0,0,66,0],
-"structmeshlib_1_1BallPivotCandidate.html#a839ef778c6eac73ddd7d18f6300f2fe6":[9,5,0,0,0,79,5],
-"structmeshlib_1_1BallPivotCandidate.html#a839ef778c6eac73ddd7d18f6300f2fe6":[9,5,1,0,0,66,5],
-"structmeshlib_1_1BallPivotCandidate.html#a889421b500bfe893384397e9f09fdb02":[9,5,0,0,0,79,4],
-"structmeshlib_1_1BallPivotCandidate.html#a889421b500bfe893384397e9f09fdb02":[9,5,1,0,0,66,4],
-"structmeshlib_1_1BallPivotCandidate.html#a8c8ab74ca425f81bb2f0d83f05626f30":[9,5,0,0,0,79,3]
+"structmeshlib_1_1BallPivotCandidate.html#a581e84b131420b3aaf07586fc0c16678":[9,5,1,0,0,66,2]
 };

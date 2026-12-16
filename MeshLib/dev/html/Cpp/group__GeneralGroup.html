@@ -1469,6 +1469,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">A single G-code move command.  <a href="structMR_1_1GCommand.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AToolPathResult" id="r_MR_3A_3AToolPathResult"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1ToolPathResult.html">MR::ToolPathResult</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Result of a tool path computation.  <a href="structMR_1_1ToolPathResult.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MR_3A_3AToolPathSample" id="r_MR_3A_3AToolPathSample"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1ToolPathSample.html">MR::ToolPathSample</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tool position on a tool path, either at a path vertex or at a refresh moment.  <a href="structMR_1_1ToolPathSample.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AMeshToVolumeParams" id="r_MR_3A_3AMeshToVolumeParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MeshToVolumeParams.html">MR::MeshToVolumeParams</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Parameters structure for meshToVolume function.  <a href="structMR_1_1MeshToVolumeParams.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AGridToMeshSettings" id="r_MR_3A_3AGridToMeshSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1GridToMeshSettings.html">MR::GridToMeshSettings</a></td></tr>
@@ -12465,6 +12467,8 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:ga405417619889942a3d17e4a353f80a8c" id="r_ga405417619889942a3d17e4a353f80a8c"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="classMR_1_1ObjectGcode.html">ObjectGcode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga405417619889942a3d17e4a353f80a8c">MR::exportToolPathToGCode</a> (const std::vector&lt; <a class="el" href="structMR_1_1GCommand.html">GCommand</a> &gt; &amp;commands)</td></tr>
 <tr class="memitem:ga6209e9d14f32919cc6a9a9d7cd2e93ca" id="r_ga6209e9d14f32919cc6a9a9d7cd2e93ca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6209e9d14f32919cc6a9a9d7cd2e93ca">MR::interpolateLines</a> (std::vector&lt; <a class="el" href="structMR_1_1GCommand.html">GCommand</a> &gt; &amp;commands, const <a class="el" href="structMR_1_1LineInterpolationParams.html">LineInterpolationParams</a> &amp;params, <a class="el" href="#ga05195fdcf0d1d90b73a5d24b11150005">Axis</a> axis)</td></tr>
 <tr class="memitem:gad92ea78439f58b683c4580b4100a379d" id="r_gad92ea78439f58b683c4580b4100a379d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad92ea78439f58b683c4580b4100a379d">MR::interpolateArcs</a> (std::vector&lt; <a class="el" href="structMR_1_1GCommand.html">GCommand</a> &gt; &amp;commands, const <a class="el" href="structMR_1_1ArcInterpolationParams.html">ArcInterpolationParams</a> &amp;params, <a class="el" href="#ga05195fdcf0d1d90b73a5d24b11150005">Axis</a> axis)</td></tr>
+<tr class="memitem:ga5c560d8524ab18b23d135ead15bee592" id="r_ga5c560d8524ab18b23d135ead15bee592"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1ToolPathSample.html">ToolPathSample</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5c560d8524ab18b23d135ead15bee592">MR::sampleToolPathByTime</a> (const <a class="el" href="#ga19c0568c2b8f7fe1df67adc9cf370bc0">Contour3f</a> &amp;path, float feedrate, float refreshRate)</td></tr>
+<tr class="memitem:ga7733ea0acbbe2a6075f3061eb753e2b3" id="r_ga7733ea0acbbe2a6075f3061eb753e2b3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1ToolPathSample.html">ToolPathSample</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7733ea0acbbe2a6075f3061eb753e2b3">MR::sampleGcodeByTime</a> (const std::vector&lt; <a class="el" href="structMR_1_1GcodeProcessor_1_1MoveAction.html">GcodeProcessor::MoveAction</a> &gt; &amp;actions, float refreshRate)</td></tr>
 <tr class="memitem:ga2e5a76df228902b02d151b1955e2ed3b" id="r_ga2e5a76df228902b02d151b1955e2ed3b"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2e5a76df228902b02d151b1955e2ed3b">MR::smoothSelection</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const FaceBitSet &amp;region, float expandOffset, float shrinkOffset)</td></tr>
 <tr class="memitem:ga4a5a5572b6bfd680678650c3da0badcd" id="r_ga4a5a5572b6bfd680678650c3da0badcd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4a5a5572b6bfd680678650c3da0badcd">MR::meshToLevelSet</a> (const MeshPart &amp;mp, const AffineXf3f &amp;xf, const Vector3f &amp;voxelSize, float surfaceOffset=3, <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> cb={})</td></tr>
 <tr class="memitem:gad6792f245ad7c79f45f2e51da0703d8e" id="r_gad6792f245ad7c79f45f2e51da0703d8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad6792f245ad7c79f45f2e51da0703d8e">MR::meshToDistanceField</a> (const MeshPart &amp;mp, const AffineXf3f &amp;xf, const Vector3f &amp;voxelSize, float surfaceOffset=3, <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> cb={})</td></tr>
@@ -16054,6 +16058,13 @@ Variables</h2></td></tr>
 <tr class="memdesc:ga98b818ec1b422fbe35f5efd57ff37a44"><td class="mdescLeft">&#160;</td><td class="mdescRight">selected region projected from the original mesh to the offset  <br /></td></tr>
 <tr class="memitem:ga327bcaceb046cef6859ddc1293a47e35" id="r_ga327bcaceb046cef6859ddc1293a47e35"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structMR_1_1GCommand.html">GCommand</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga327bcaceb046cef6859ddc1293a47e35">MR::ToolPathResult::commands</a></td></tr>
 <tr class="memdesc:ga327bcaceb046cef6859ddc1293a47e35"><td class="mdescLeft">&#160;</td><td class="mdescRight">contains type of movement and its feed  <br /></td></tr>
+<tr class="memitem:ga1268bd3a7d74674a07212eef20b60e5d" id="r_ga1268bd3a7d74674a07212eef20b60e5d"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1268bd3a7d74674a07212eef20b60e5d">MR::ToolPathSample::point</a></td></tr>
+<tr class="memitem:gae9336f434a95c46ccfec29609ebab4bf" id="r_gae9336f434a95c46ccfec29609ebab4bf"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae9336f434a95c46ccfec29609ebab4bf">MR::ToolPathSample::time</a> = 0</td></tr>
+<tr class="memdesc:gae9336f434a95c46ccfec29609ebab4bf"><td class="mdescLeft">&#160;</td><td class="mdescRight">seconds since the start of the travel  <br /></td></tr>
+<tr class="memitem:gab07e9f35a61798e22ed91fda4c815ac3" id="r_gab07e9f35a61798e22ed91fda4c815ac3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab07e9f35a61798e22ed91fda4c815ac3">MR::ToolPathSample::refresh</a> = false</td></tr>
+<tr class="memdesc:gab07e9f35a61798e22ed91fda4c815ac3"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether the tool is at <span class="tt">point</span> at a refresh moment, or <span class="tt">point</span> is only a path vertex  <br /></td></tr>
+<tr class="memitem:gae81ab65c262abb1430b67a42be45b109" id="r_gae81ab65c262abb1430b67a42be45b109"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae81ab65c262abb1430b67a42be45b109">MR::ToolPathSample::toolDirection</a> = Vector3f::plusZ()</td></tr>
+<tr class="memdesc:gae81ab65c262abb1430b67a42be45b109"><td class="mdescLeft">&#160;</td><td class="mdescRight">the direction of the tool axis; +Z from sampleToolPathByTime  <br /></td></tr>
 <tr class="memitem:ga7eb94a27012d5cf106c21b228b6c8c2a" id="r_ga7eb94a27012d5cf106c21b228b6c8c2a"><td class="memItemLeft" align="right" valign="top">enum <a class="el" href="#ga47dacbc5ca80bd9591ffea69c43b022e">MR::MeshToVolumeParams::Type</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7eb94a27012d5cf106c21b228b6c8c2a">MR::MeshToVolumeParams::Unsigned</a></td></tr>
 <tr class="memitem:ga9453e71b6c68cba5c643d8c233b4e12e" id="r_ga9453e71b6c68cba5c643d8c233b4e12e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9453e71b6c68cba5c643d8c233b4e12e">MR::MeshToVolumeParams::surfaceOffset</a> { 3.0 }</td></tr>
 <tr class="memitem:ga51905e2ab88ac1c4d53c11ed65896ce9" id="r_ga51905e2ab88ac1c4d53c11ed65896ce9"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga51905e2ab88ac1c4d53c11ed65896ce9">MR::MeshToVolumeParams::voxelSize</a> = Vector3f::diagonal( 1.0f )</td></tr>
@@ -171918,6 +171929,43 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga7733ea0acbbe2a6075f3061eb753e2b3" name="ga7733ea0acbbe2a6075f3061eb753e2b3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7733ea0acbbe2a6075f3061eb753e2b3">&#9670;&#160;</a></span>sampleGcodeByTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1ToolPathSample.html">ToolPathSample</a> &gt; MR::sampleGcodeByTime </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="structMR_1_1GcodeProcessor_1_1MoveAction.html">GcodeProcessor::MoveAction</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>actions</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>refreshRate</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRToolPath_8h.html">MRVoxels/MRToolPath.h</a>&gt;</code></p>
+<p>Samples the tool moving along the paths of <span class="tt">actions</span>, idle ones included, each at its positive <span class="tt">feedrate</span>, as sampleToolPathByTime does, its direction turning along the great circle between the <span class="tt">toolDirection</span>s of consecutive path points; a path starting exactly where the previous one ends gives no second sample of that point. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">refreshRate</td><td>refreshes per second </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
 <a id="ga387e788e5a4960ee13fb9d57cefc5c3d" name="ga387e788e5a4960ee13fb9d57cefc5c3d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga387e788e5a4960ee13fb9d57cefc5c3d">&#9670;&#160;</a></span>sampleHalfSphere()</h2>
 
@@ -172000,6 +172048,49 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRICP_8h.html">MRMesh/MRICP.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga5c560d8524ab18b23d135ead15bee592" name="ga5c560d8524ab18b23d135ead15bee592"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5c560d8524ab18b23d135ead15bee592">&#9670;&#160;</a></span>sampleToolPathByTime()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1ToolPathSample.html">ToolPathSample</a> &gt; MR::sampleToolPathByTime </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ga19c0568c2b8f7fe1df67adc9cf370bc0">Contour3f</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>path</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>feedrate</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>refreshRate</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRToolPath_8h.html">MRVoxels/MRToolPath.h</a>&gt;</code></p>
+<p>Samples the tool moving along <span class="tt">path</span> from its front at constant <span class="tt">feedrate</span>, in the order of travel: every path vertex and the position at every refresh moment k / refreshRate seconds; a refresh at a vertex gives one sample with <span class="tt">refresh</span> set. </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">feedrate</td><td>positive speed in path length units per minute, as in the G-code F word </td></tr>
+    <tr><td class="paramname">refreshRate</td><td>refreshes per second </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
@@ -242824,7 +242915,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="gaaadfbfcace0b2432aceeaf49637c711f" name="gaaadfbfcace0b2432aceeaf49637c711f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaaadfbfcace0b2432aceeaf49637c711f">&#9670;&#160;</a></span>point <span class="overload">[1/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaaadfbfcace0b2432aceeaf49637c711f">&#9670;&#160;</a></span>point <span class="overload">[1/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242838,7 +242929,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="ga31bfc9564520f8ef69c0c112375278fb" name="ga31bfc9564520f8ef69c0c112375278fb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga31bfc9564520f8ef69c0c112375278fb">&#9670;&#160;</a></span>point <span class="overload">[2/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga31bfc9564520f8ef69c0c112375278fb">&#9670;&#160;</a></span>point <span class="overload">[2/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242854,7 +242945,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="ga975a5de8766c9ee7093fa82c4620f049" name="ga975a5de8766c9ee7093fa82c4620f049"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga975a5de8766c9ee7093fa82c4620f049">&#9670;&#160;</a></span>point <span class="overload">[3/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga975a5de8766c9ee7093fa82c4620f049">&#9670;&#160;</a></span>point <span class="overload">[3/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242870,7 +242961,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="ga8ee455f370bca112fa98cf9f81a2e3ad" name="ga8ee455f370bca112fa98cf9f81a2e3ad"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8ee455f370bca112fa98cf9f81a2e3ad">&#9670;&#160;</a></span>point <span class="overload">[4/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8ee455f370bca112fa98cf9f81a2e3ad">&#9670;&#160;</a></span>point <span class="overload">[4/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242886,7 +242977,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="gab99d125d3a34811d275a4d95aefe82f4" name="gab99d125d3a34811d275a4d95aefe82f4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab99d125d3a34811d275a4d95aefe82f4">&#9670;&#160;</a></span>point <span class="overload">[5/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab99d125d3a34811d275a4d95aefe82f4">&#9670;&#160;</a></span>point <span class="overload">[5/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242903,7 +242994,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="gac96e5a8845f39132130d9eddc3454385" name="gac96e5a8845f39132130d9eddc3454385"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac96e5a8845f39132130d9eddc3454385">&#9670;&#160;</a></span>point <span class="overload">[6/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac96e5a8845f39132130d9eddc3454385">&#9670;&#160;</a></span>point <span class="overload">[6/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242917,7 +243008,7 @@ template&lt;UnitEnum E&gt; </div>
 </div>
 </div>
 <a id="ga7bcbbabe3659dea6e3ae51bd43e4aee4" name="ga7bcbbabe3659dea6e3ae51bd43e4aee4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7bcbbabe3659dea6e3ae51bd43e4aee4">&#9670;&#160;</a></span>point <span class="overload">[7/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7bcbbabe3659dea6e3ae51bd43e4aee4">&#9670;&#160;</a></span>point <span class="overload">[7/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -242930,8 +243021,22 @@ template&lt;UnitEnum E&gt; </div>
 
 </div>
 </div>
+<a id="ga1268bd3a7d74674a07212eef20b60e5d" name="ga1268bd3a7d74674a07212eef20b60e5d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1268bd3a7d74674a07212eef20b60e5d">&#9670;&#160;</a></span>point <span class="overload">[8/9]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3f MR::ToolPathSample::point</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="gaf55c401102e507d9640c49fce0276911" name="gaf55c401102e507d9640c49fce0276911"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf55c401102e507d9640c49fce0276911">&#9670;&#160;</a></span>point <span class="overload">[8/8]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf55c401102e507d9640c49fce0276911">&#9670;&#160;</a></span>point <span class="overload">[9/9]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -245723,7 +245828,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gac5fc320edee1d79c0c459926f8a80fef" name="gac5fc320edee1d79c0c459926f8a80fef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac5fc320edee1d79c0c459926f8a80fef">&#9670;&#160;</a></span>refresh</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac5fc320edee1d79c0c459926f8a80fef">&#9670;&#160;</a></span>refresh <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -245733,6 +245838,22 @@ template&lt;typename V&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="gab07e9f35a61798e22ed91fda4c815ac3" name="gab07e9f35a61798e22ed91fda4c815ac3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab07e9f35a61798e22ed91fda4c815ac3">&#9670;&#160;</a></span>refresh <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::ToolPathSample::refresh = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>whether the tool is at <span class="tt">point</span> at a refresh moment, or <span class="tt">point</span> is only a path vertex </p>
 
 </div>
 </div>
@@ -252283,6 +252404,22 @@ template&lt;UnitEnum E&gt; </div>
 
 </div>
 </div>
+<a id="gae9336f434a95c46ccfec29609ebab4bf" name="gae9336f434a95c46ccfec29609ebab4bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae9336f434a95c46ccfec29609ebab4bf">&#9670;&#160;</a></span>time</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">double MR::ToolPathSample::time = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>seconds since the start of the travel </p>
+
+</div>
+</div>
 <a id="ga159f176371b35f8ce6477406c5eb94be" name="ga159f176371b35f8ce6477406c5eb94be"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga159f176371b35f8ce6477406c5eb94be">&#9670;&#160;</a></span>timer</h2>
 
@@ -252492,7 +252629,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3d704b08012c57fec93ba58808ee3421" name="ga3d704b08012c57fec93ba58808ee3421"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3d704b08012c57fec93ba58808ee3421">&#9670;&#160;</a></span>toolDirection</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3d704b08012c57fec93ba58808ee3421">&#9670;&#160;</a></span>toolDirection <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -252502,6 +252639,22 @@ template&lt;typename T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="gae81ab65c262abb1430b67a42be45b109" name="gae81ab65c262abb1430b67a42be45b109"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gae81ab65c262abb1430b67a42be45b109">&#9670;&#160;</a></span>toolDirection <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3f MR::ToolPathSample::toolDirection = Vector3f::plusZ()</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the direction of the tool axis; +Z from sampleToolPathByTime </p>
 
 </div>
 </div>

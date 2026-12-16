@@ -1,5 +1,12 @@
 var NAVTREEINDEX128 =
 {
+"structmeshlib_1_1SegmPointf.html#a3db592597c0f3f7da62ede60510d76b3":[9,5,1,0,0,920,8],
+"structmeshlib_1_1SegmPointf.html#a4311ef59892531dc7f7e24c978a7fb0c":[9,5,0,0,0,933,2],
+"structmeshlib_1_1SegmPointf.html#a4311ef59892531dc7f7e24c978a7fb0c":[9,5,1,0,0,920,2],
+"structmeshlib_1_1SegmPointf.html#a676c54644875b0d9a72a3686d0c2f2a9":[9,5,0,0,0,933,6],
+"structmeshlib_1_1SegmPointf.html#a676c54644875b0d9a72a3686d0c2f2a9":[9,5,1,0,0,920,6],
+"structmeshlib_1_1SegmPointf.html#a69594aba940274863ccd4a48f8e1e78e":[9,5,0,0,0,933,11],
+"structmeshlib_1_1SegmPointf.html#a69594aba940274863ccd4a48f8e1e78e":[9,5,1,0,0,920,11],
 "structmeshlib_1_1SegmPointf.html#a78e5dd655cfb1238429466634402f607":[9,5,0,0,0,933,7],
 "structmeshlib_1_1SegmPointf.html#a78e5dd655cfb1238429466634402f607":[9,5,1,0,0,920,7],
 "structmeshlib_1_1SegmPointf.html#a9b2e76cb794857b03fc2e44f99aee0a4":[9,5,0,0,0,933,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX128 =
 "structmeshlib_1_1SharpOffsetParameters.html#a20ab1d028f257f769eaf20c00c46b9fb":[9,5,1,0,0,936,45],
 "structmeshlib_1_1SharpOffsetParameters.html#a276e51dfc36ecbf2993dee012f994504":[9,5,0,0,0,949,23],
 "structmeshlib_1_1SharpOffsetParameters.html#a276e51dfc36ecbf2993dee012f994504":[9,5,1,0,0,936,23],
-"structmeshlib_1_1SharpOffsetParameters.html#a2789f281014288793289e9a771c7ced1":[9,5,0,0,0,949,0],
-"structmeshlib_1_1SharpOffsetParameters.html#a2789f281014288793289e9a771c7ced1":[9,5,1,0,0,936,0],
-"structmeshlib_1_1SharpOffsetParameters.html#a2a9f0ee89b5fad14231e2b9c2b216256":[9,5,0,0,0,949,10],
-"structmeshlib_1_1SharpOffsetParameters.html#a2a9f0ee89b5fad14231e2b9c2b216256":[9,5,1,0,0,936,10],
-"structmeshlib_1_1SharpOffsetParameters.html#a3f16edf977d783caac6fb12c9d5e35af":[9,5,0,0,0,949,39],
-"structmeshlib_1_1SharpOffsetParameters.html#a3f16edf977d783caac6fb12c9d5e35af":[9,5,1,0,0,936,39],
-"structmeshlib_1_1SharpOffsetParameters.html#a4430fd4f84bb0f643779dc96b24892a7":[9,5,0,0,0,949,14],
-"structmeshlib_1_1SharpOffsetParameters.html#a4430fd4f84bb0f643779dc96b24892a7":[9,5,1,0,0,936,14]
+"structmeshlib_1_1SharpOffsetParameters.html#a2789f281014288793289e9a771c7ced1":[9,5,0,0,0,949,0]
 };

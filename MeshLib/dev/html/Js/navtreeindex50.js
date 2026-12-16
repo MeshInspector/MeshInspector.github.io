@@ -1,5 +1,11 @@
 var NAVTREEINDEX50 =
 {
+"classMeshTriPointd.html#add2a6fa471e284b3016bec4ad5e695e5":[9,4,1,0,588,7],
+"classMeshTriPointd.html#ae59a9c48303a86ae317113f64fd5c8c2":[9,4,1,0,588,17],
+"classMeshTriPointd.html#aef8f4588f41b3dc2dd86d505c8b20b0e":[9,4,1,0,588,3],
+"classMeshTriPointd.html#af5de2080877a51cf6460e98ad6362997":[9,4,1,0,588,4],
+"classMeshTriPointd.html#afa05ab6c00d09489ba3bea5a9a2eda31":[9,4,1,0,588,2],
+"classMeshVertPart.html":[9,4,1,0,589],
 "classMeshVertPart.html#a0a752537987413a8bfbb1aa7e72ddc29":[9,4,1,0,589,1],
 "classMeshVertPart.html#a13c59ac8de51dd20d1086b24c8676107":[9,4,1,0,589,4],
 "classMeshVertPart.html#a8b306c925420673dab9c9332679aa400":[9,4,1,0,589,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX50 =
 "classNesting_1_1BoxNestingOptions.html#adbb5f233b7c3072fdcddb6a22a971747":[9,4,0,0,19,1,12],
 "classNesting_1_1BoxNestingOptions.html#adbb5f233b7c3072fdcddb6a22a971747":[9,4,1,0,7,1,12],
 "classNesting_1_1BoxNestingOptions.html#af637aa625b8478bdc748cc86a1ed97aa":[9,4,0,0,19,1,1],
-"classNesting_1_1BoxNestingOptions.html#af637aa625b8478bdc748cc86a1ed97aa":[9,4,1,0,7,1,1],
-"classNesting_1_1BoxNestingOptions.html#af80d416a19f8788904ce88ef6889de1e":[9,4,0,0,19,1,5],
-"classNesting_1_1BoxNestingOptions.html#af80d416a19f8788904ce88ef6889de1e":[9,4,1,0,7,1,5],
-"classNesting_1_1BoxNestingParams.html":[9,4,0,0,19,2],
-"classNesting_1_1BoxNestingParams.html":[9,4,1,0,7,2],
-"classNesting_1_1BoxNestingParams.html#a0b2ec93b50077115ce3bb88577e186a1":[9,4,0,0,19,2,2],
-"classNesting_1_1BoxNestingParams.html#a0b2ec93b50077115ce3bb88577e186a1":[9,4,1,0,7,2,2]
+"classNesting_1_1BoxNestingOptions.html#af637aa625b8478bdc748cc86a1ed97aa":[9,4,1,0,7,1,1]
 };

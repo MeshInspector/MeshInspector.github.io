@@ -9513,6 +9513,12 @@ var group__GeneralGroup =
       [ "modifiedMesh", "group__GeneralGroup.html#gae495a5fc24540b7eaf1210872ac5fb3e", null ],
       [ "modifiedRegion", "group__GeneralGroup.html#ga98b818ec1b422fbe35f5efd57ff37a44", null ]
     ] ],
+    [ "MR::ToolPathSample", "structMR_1_1ToolPathSample.html", [
+      [ "point", "group__GeneralGroup.html#ga1268bd3a7d74674a07212eef20b60e5d", null ],
+      [ "refresh", "group__GeneralGroup.html#gab07e9f35a61798e22ed91fda4c815ac3", null ],
+      [ "time", "group__GeneralGroup.html#gae9336f434a95c46ccfec29609ebab4bf", null ],
+      [ "toolDirection", "group__GeneralGroup.html#gae81ab65c262abb1430b67a42be45b109", null ]
+    ] ],
     [ "MR::MeshToVolumeParams", "structMR_1_1MeshToVolumeParams.html", [
       [ "Type", "group__GeneralGroup.html#ga47dacbc5ca80bd9591ffea69c43b022e", [
         [ "Signed", "group__GeneralGroup.html#gga47dacbc5ca80bd9591ffea69c43b022ea71fed0c3428bf1a2e19af257c4bac379", null ],
@@ -16175,9 +16181,11 @@ var group__GeneralGroup =
     [ "MR::Image::sampleBilinear", "group__GeneralGroup.html#ga61aafc98effb8b85541f02ac00261308", null ],
     [ "MR::Image::sampleDiscrete", "group__GeneralGroup.html#gad83d5b5ea3120019001615b0a50525d0", null ],
     [ "MR::ICP::sampleFltPoints", "group__GeneralGroup.html#gab34beaf329dc6198fe7d028dd9ddccbe", null ],
+    [ "MR::sampleGcodeByTime", "group__GeneralGroup.html#ga7733ea0acbbe2a6075f3061eb753e2b3", null ],
     [ "MR::sampleHalfSphere", "group__GeneralGroup.html#ga387e788e5a4960ee13fb9d57cefc5c3d", null ],
     [ "MR::ICP::samplePoints", "group__GeneralGroup.html#ga64b2b6e88452dd7ef588e0f2533beeee", null ],
     [ "MR::ICP::sampleRefPoints", "group__GeneralGroup.html#gafc0b8391f6d7cff0770e87055906cf2c", null ],
+    [ "MR::sampleToolPathByTime", "group__GeneralGroup.html#ga5c560d8524ab18b23d135ead15bee592", null ],
     [ "MR::sampleVertexColor", "group__GeneralGroup.html#ga3d51a6426ec702d816828da6e6660c9e", null ],
     [ "MR::sampleVertexColors", "group__GeneralGroup.html#gad43e808664575f49147711c1ad69534d", null ],
     [ "MR::IViewerSettingsManager::saveBool", "group__GeneralGroup.html#gaa41a37036651e7f0cb04a0d4b65d106d", null ],
@@ -19327,6 +19335,7 @@ var group__GeneralGroup =
     [ "MR::PointOnObject::point", "group__GeneralGroup.html#gab99d125d3a34811d275a4d95aefe82f4", null ],
     [ "MR::RenderDimensions::PointParams::point", "group__GeneralGroup.html#gac96e5a8845f39132130d9eddc3454385", null ],
     [ "MR::RenderNameObject::Task::point", "group__GeneralGroup.html#ga7bcbbabe3659dea6e3ae51bd43e4aee4", null ],
+    [ "MR::ToolPathSample::point", "group__GeneralGroup.html#ga1268bd3a7d74674a07212eef20b60e5d", null ],
     [ "MR::Viewport::PickRenderObjectParams::point", "group__GeneralGroup.html#gaf55c401102e507d9640c49fce0276911", null ],
     [ "MR::RenderNameObject::Task::point2", "group__GeneralGroup.html#ga3000f727b32a23379d6c293f059be327", null ],
     [ "MR::Features::MeasureResult::Angle::pointA", "group__GeneralGroup.html#ga104e267ea283036c060f8d2f3ad3cfc0", null ],
@@ -19496,6 +19505,7 @@ var group__GeneralGroup =
     [ "MR::ObjectComparableWithReference::ComparableProperty::referenceValue", "group__GeneralGroup.html#ga27219918674f15345809979f639c640e", null ],
     [ "MR::RenderDimensions::LengthParams::referenceValue", "group__GeneralGroup.html#gade03109e8c66cf64f9294907c780b525", null ],
     [ "MR::BindVertexAttribArraySettings::refresh", "group__GeneralGroup.html#gac5fc320edee1d79c0c459926f8a80fef", null ],
+    [ "MR::ToolPathSample::refresh", "group__GeneralGroup.html#gab07e9f35a61798e22ed91fda4c815ac3", null ],
     [ "MR::MeshProjectionParameters::refXf", "group__GeneralGroup.html#ga758389fe44297258e47fdd1ef104916b", null ],
     [ "MR::CompensateRadiusParams::region", "group__GeneralGroup.html#ga79fd0b044bab7c845859903f9e5da95b", null ],
     [ "MR::DecimatePolylineSettings::region", "group__GeneralGroup.html#gadce38a07b8b04db0fe998e792e4a6e34", null ],
@@ -19882,6 +19892,7 @@ var group__GeneralGroup =
     [ "MR::UnitToStringParams::thousandsSeparatorFrac", "group__GeneralGroup.html#gac05c469a00e9e986895d9f12d7ffd44b", null ],
     [ "MR::CommandLoop::Command::threadId", "group__GeneralGroup.html#ga47ada2edb409f0b00f3de9839c8cade1", null ],
     [ "MR::RangeSize::tile", "group__GeneralGroup.html#ga8d9671c602785383a783dc97504805ec", null ],
+    [ "MR::ToolPathSample::time", "group__GeneralGroup.html#gae9336f434a95c46ccfec29609ebab4bf", null ],
     [ "MR::RibbonNotifier::NotificationWithTimer::timer", "group__GeneralGroup.html#ga159f176371b35f8ce6477406c5eb94be", null ],
     [ "MR::MeshFromVoxelsPostProcessingParams::tinyEdgeLength", "group__GeneralGroup.html#ga3a49bffc03d6fbcb0a6205cc05c89873", null ],
     [ "MR::RebuildMeshSettings::tinyEdgeLength", "group__GeneralGroup.html#gac305c46895a7bfd2a0af7ccfe1b5cb2e", null ],
@@ -19897,6 +19908,7 @@ var group__GeneralGroup =
     [ "MR::RenderDimensions::LengthParams::tolerance", "group__GeneralGroup.html#gaedc03a31de4a9eba015f5f1f99f93c11", null ],
     [ "MR::RenderDimensions::PointParams::tolerance", "group__GeneralGroup.html#ga3f121ad1c8bf6dae5c94c8fd8db92f3b", null ],
     [ "MR::GcodeProcessor::MoveAction::toolDirection", "group__GeneralGroup.html#ga3d704b08012c57fec93ba58808ee3421", null ],
+    [ "MR::ToolPathSample::toolDirection", "group__GeneralGroup.html#gae81ab65c262abb1430b67a42be45b109", null ],
     [ "MR::ComputeSweptVolumeParameters::toolMesh", "group__GeneralGroup.html#gaa31ab5fc3b9d49a142a4879771d70f71", null ],
     [ "MR::ToolPathParams::toolpathExpansion", "group__GeneralGroup.html#ga0d4192d981068245917713cf59362f80", null ],
     [ "MR::CompensateRadiusParams::toolRadius", "group__GeneralGroup.html#gae42deb31a3f4aa352b4df19396131a28", null ],

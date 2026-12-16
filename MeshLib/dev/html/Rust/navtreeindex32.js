@@ -1,5 +1,12 @@
 var NAVTREEINDEX32 =
 {
+"structmeshlib_1_1Box3i64.html#a09a4e96523f7c3a97412ca78cc43b8bc":[9,5,0,0,0,129,14],
+"structmeshlib_1_1Box3i64.html#a09a4e96523f7c3a97412ca78cc43b8bc":[9,5,1,0,0,116,14],
+"structmeshlib_1_1Box3i64.html#a0dc694db831ea545ddf3f7c6224b1f83":[9,5,0,0,0,129,19],
+"structmeshlib_1_1Box3i64.html#a0dc694db831ea545ddf3f7c6224b1f83":[9,5,1,0,0,116,19],
+"structmeshlib_1_1Box3i64.html#a138deee385bebda76e1a913ea0e7c991":[9,5,0,0,0,129,21],
+"structmeshlib_1_1Box3i64.html#a138deee385bebda76e1a913ea0e7c991":[9,5,1,0,0,116,21],
+"structmeshlib_1_1Box3i64.html#a186058a9b00637eec93789af192d7ba4":[9,5,0,0,0,129,9],
 "structmeshlib_1_1Box3i64.html#a186058a9b00637eec93789af192d7ba4":[9,5,1,0,0,116,9],
 "structmeshlib_1_1Box3i64.html#a24999a379cd2752fd4996e95c21731b8":[9,5,0,0,0,129,3],
 "structmeshlib_1_1Box3i64.html#a24999a379cd2752fd4996e95c21731b8":[9,5,1,0,0,116,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX32 =
 "structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#a4555e0dbeb2a6592a40f548ccced1e3d":[9,5,0,0,0,141,9],
 "structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#a4555e0dbeb2a6592a40f548ccced1e3d":[9,5,1,0,0,128,9],
 "structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#a640923520dc993c4ad21fe0436d54ba0":[9,5,0,0,0,141,5],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#a640923520dc993c4ad21fe0436d54ba0":[9,5,1,0,0,128,5],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#a87c9578c29a0bed239e5b1c808d43ef4":[9,5,0,0,0,141,2],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#a87c9578c29a0bed239e5b1c808d43ef4":[9,5,1,0,0,128,2],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#aadc0789943944e3ff3900a3f07968e5c":[9,5,0,0,0,141,4],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#aadc0789943944e3ff3900a3f07968e5c":[9,5,1,0,0,128,4],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#ac674d8719238bb4b6485106667dc0100":[9,5,0,0,0,141,8],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#ac674d8719238bb4b6485106667dc0100":[9,5,1,0,0,128,8],
-"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#ac8c33878e88ab095e3e5a0e62a47fe82":[9,5,0,0,0,141,1]
+"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#a640923520dc993c4ad21fe0436d54ba0":[9,5,1,0,0,128,5]
 };

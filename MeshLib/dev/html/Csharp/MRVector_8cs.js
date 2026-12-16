@@ -199,6 +199,8 @@ var MRVector_8cs =
     [ "MR.Vector_MRVoxelId_MRVoxelId", "classMR_1_1Vector__MRVoxelId__MRVoxelId.html", "classMR_1_1Vector__MRVoxelId__MRVoxelId" ],
     [ "MR.Const_Vector_MRObjId_MRVoxelId", "classMR_1_1Const__Vector__MRObjId__MRVoxelId.html", "classMR_1_1Const__Vector__MRObjId__MRVoxelId" ],
     [ "MR.Vector_MRObjId_MRVoxelId", "classMR_1_1Vector__MRObjId__MRVoxelId.html", "classMR_1_1Vector__MRObjId__MRVoxelId" ],
+    [ "MR.Const_Vector_MRToolPathSample", "classMR_1_1Const__Vector__MRToolPathSample.html", "classMR_1_1Const__Vector__MRToolPathSample" ],
+    [ "MR.Vector_MRToolPathSample", "classMR_1_1Vector__MRToolPathSample.html", "classMR_1_1Vector__MRToolPathSample" ],
     [ "MR.Const_Vector_MRPixelId_MRPixelId", "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html", "classMR_1_1Const__Vector__MRPixelId__MRPixelId" ],
     [ "MR.Vector_MRPixelId_MRPixelId", "classMR_1_1Vector__MRPixelId__MRPixelId.html", "classMR_1_1Vector__MRPixelId__MRPixelId" ],
     [ "MR.Const_Vector_MRRegionId_MRRegionId", "classMR_1_1Const__Vector__MRRegionId__MRRegionId.html", "classMR_1_1Const__Vector__MRRegionId__MRRegionId" ],

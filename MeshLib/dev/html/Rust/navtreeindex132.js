@@ -1,5 +1,12 @@
 var NAVTREEINDEX132 =
 {
+"structmeshlib_1_1SortIntersectionsData.html#ab1b65966f0b1433d510684f1d19302a2":[9,5,1,0,0,958,1],
+"structmeshlib_1_1SortIntersectionsData.html#ad2136a7ea5a3398e4a3e99ca94c5139a":[9,5,0,0,0,971,12],
+"structmeshlib_1_1SortIntersectionsData.html#ad2136a7ea5a3398e4a3e99ca94c5139a":[9,5,1,0,0,958,12],
+"structmeshlib_1_1SortIntersectionsData.html#af0371d315517a3258a95aa4789cbb1fd":[9,5,0,0,0,971,0],
+"structmeshlib_1_1SortIntersectionsData.html#af0371d315517a3258a95aa4789cbb1fd":[9,5,1,0,0,958,0],
+"structmeshlib_1_1SortIntersectionsData.html#af9dd15579a0a760a4b79d3b8249e889e":[9,5,0,0,0,971,6],
+"structmeshlib_1_1SortIntersectionsData.html#af9dd15579a0a760a4b79d3b8249e889e":[9,5,1,0,0,958,6],
 "structmeshlib_1_1SpacingSettings.html":[9,5,0,0,0,972],
 "structmeshlib_1_1SpacingSettings.html":[9,5,1,0,0,959],
 "structmeshlib_1_1SpacingSettings.html#a11acd40696542b3c1cf01ace510e1bf4":[9,5,0,0,0,972,13],
@@ -242,12 +249,5 @@ var NAVTREEINDEX132 =
 "structmeshlib_1_1SphereObject.html#a58f5c33f16f23915d354087ffa851ff2":[9,5,1,0,0,964,63],
 "structmeshlib_1_1SphereObject.html#a59a4a2f404730a8fa763eb981e9439b7":[9,5,0,0,0,977,49],
 "structmeshlib_1_1SphereObject.html#a59a4a2f404730a8fa763eb981e9439b7":[9,5,1,0,0,964,49],
-"structmeshlib_1_1SphereObject.html#a5a082b25218a0841b224a60ed97c0a7b":[9,5,0,0,0,977,67],
-"structmeshlib_1_1SphereObject.html#a5a082b25218a0841b224a60ed97c0a7b":[9,5,1,0,0,964,67],
-"structmeshlib_1_1SphereObject.html#a5a77bb267bac6c2fee8a1da5e85afd44":[9,5,0,0,0,977,97],
-"structmeshlib_1_1SphereObject.html#a5a77bb267bac6c2fee8a1da5e85afd44":[9,5,1,0,0,964,97],
-"structmeshlib_1_1SphereObject.html#a5de7529d627852884b27b86aabb79fbc":[9,5,0,0,0,977,19],
-"structmeshlib_1_1SphereObject.html#a5de7529d627852884b27b86aabb79fbc":[9,5,1,0,0,964,19],
-"structmeshlib_1_1SphereObject.html#a5e1c7661dc3648ec0010b5841e72813c":[9,5,0,0,0,977,53],
-"structmeshlib_1_1SphereObject.html#a5e1c7661dc3648ec0010b5841e72813c":[9,5,1,0,0,964,53]
+"structmeshlib_1_1SphereObject.html#a5a082b25218a0841b224a60ed97c0a7b":[9,5,0,0,0,977,67]
 };

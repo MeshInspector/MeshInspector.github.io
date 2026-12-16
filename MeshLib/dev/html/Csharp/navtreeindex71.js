@@ -1,5 +1,11 @@
 var NAVTREEINDEX71 =
 {
+"classMR_1_1Const__ObjectPointsHolder.html#a6efc918ef416bd5d5abb7da29457d5b8":[9,3,0,0,0,724,0],
+"classMR_1_1Const__ObjectPointsHolder.html#a74f96bdd231511df4baa93278a7452db":[9,3,0,0,0,724,28],
+"classMR_1_1Const__ObjectPointsHolder.html#a752d0046355c3551f441a675389829c6":[9,3,0,0,0,724,39],
+"classMR_1_1Const__ObjectPointsHolder.html#a7567d8550a5f8a5fc5ed6a3fc4163025":[9,3,0,0,0,724,58],
+"classMR_1_1Const__ObjectPointsHolder.html#a762a0d51db54a9e6eb75068acbeaa36e":[9,3,0,0,0,724,82],
+"classMR_1_1Const__ObjectPointsHolder.html#a7847b808973c1f8c9cd80225345d6caf":[9,3,0,0,0,724,38],
 "classMR_1_1Const__ObjectPointsHolder.html#a7a3d6ecf21d29cf7f680c071fddb37aa":[9,3,0,0,0,724,77],
 "classMR_1_1Const__ObjectPointsHolder.html#a825ac00b1443a95e60758768fd51b9d7":[9,3,0,0,0,724,83],
 "classMR_1_1Const__ObjectPointsHolder.html#a87f7c8a0e87e2d8bfe860c1b99e6fdeb":[9,3,0,0,0,724,53],
@@ -243,11 +249,5 @@ var NAVTREEINDEX71 =
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html":[9,3,0,0,0,726,1],
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a0d62893a761f1cc6d203b28cee492c09":[9,3,0,0,0,726,1,11],
 "classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a1d9adb7601ec746d036db9217fcb8fa9":[9,3,0,0,0,726,1,4],
-"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a23ed1780ad8cf795b2f4330a5cfb5bda":[9,3,0,0,0,726,1,13],
-"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a2790caab546a781e4ecedb059ce4ea79":[9,3,0,0,0,726,1,10],
-"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a30b6e167b2f053fefbce2c97a21d576e":[9,3,0,0,0,726,1,1],
-"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a4ee35597f66ff35e91ca8952ee0f001f":[9,3,0,0,0,726,1,12],
-"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a5bd14f8ceece5ef4d5006a44948ddca3":[9,3,0,0,0,726,1,6],
-"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a695831386e937befb275f01aef1c453f":[9,3,0,0,0,726,1,5],
-"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a80848da59c8a9f68ea1cf36d0522af51":[9,3,0,0,0,726,1,2]
+"classMR_1_1Const__ObjectVoxels_1_1VolumeRenderingParams.html#a23ed1780ad8cf795b2f4330a5cfb5bda":[9,3,0,0,0,726,1,13]
 };

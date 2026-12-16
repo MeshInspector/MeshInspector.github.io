@@ -1,5 +1,7 @@
 var NAVTREEINDEX125 =
 {
+"classmeshlib_1_1ReduceTotalAngleParams.html#aeb88b51bef7c87fb874cb6cfa7a6f54d":[9,6,1,0,0,908,2],
+"classmeshlib_1_1RefineParameters.html":[9,6,0,0,0,909],
 "classmeshlib_1_1RefineParameters.html":[9,6,1,0,0,909],
 "classmeshlib_1_1RefineParameters.html#a048f0d3034fea85b6bee812ff728bfca":[9,6,0,0,0,909,15],
 "classmeshlib_1_1RefineParameters.html#a048f0d3034fea85b6bee812ff728bfca":[9,6,1,0,0,909,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX125 =
 "classmeshlib_1_1RelaxApproxType.html#aec14e040fca6b4c5a6122c228ae48234":[9,6,1,0,0,913,4],
 "classmeshlib_1_1RelaxApproxType.html#afdfab0c43390b33a1fed37218309b04a":[9,6,0,0,0,913,1],
 "classmeshlib_1_1RelaxApproxType.html#afdfab0c43390b33a1fed37218309b04a":[9,6,1,0,0,913,1],
-"classmeshlib_1_1RelaxParams.html":[9,6,0,0,0,914],
-"classmeshlib_1_1RelaxParams.html":[9,6,1,0,0,914],
-"classmeshlib_1_1RelaxParams.html#a102a7d46dadb4a6c3fc614df05917ef6":[9,6,0,0,0,914,9]
+"classmeshlib_1_1RelaxParams.html":[9,6,0,0,0,914]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX27 =
 {
+"structmeshlib_1_1BallPivotCandidate.html#a6cfc168049d9f178434aeda6c477ba3f":[9,5,0,0,0,79,0],
+"structmeshlib_1_1BallPivotCandidate.html#a6cfc168049d9f178434aeda6c477ba3f":[9,5,1,0,0,66,0],
+"structmeshlib_1_1BallPivotCandidate.html#a839ef778c6eac73ddd7d18f6300f2fe6":[9,5,0,0,0,79,5],
+"structmeshlib_1_1BallPivotCandidate.html#a839ef778c6eac73ddd7d18f6300f2fe6":[9,5,1,0,0,66,5],
+"structmeshlib_1_1BallPivotCandidate.html#a889421b500bfe893384397e9f09fdb02":[9,5,0,0,0,79,4],
+"structmeshlib_1_1BallPivotCandidate.html#a889421b500bfe893384397e9f09fdb02":[9,5,1,0,0,66,4],
+"structmeshlib_1_1BallPivotCandidate.html#a8c8ab74ca425f81bb2f0d83f05626f30":[9,5,0,0,0,79,3],
 "structmeshlib_1_1BallPivotCandidate.html#a8c8ab74ca425f81bb2f0d83f05626f30":[9,5,1,0,0,66,3],
 "structmeshlib_1_1BallPivotCandidate.html#aef925a3674b87a9cd574cf2a5f7c07ce":[9,5,0,0,0,79,1],
 "structmeshlib_1_1BallPivotCandidate.html#aef925a3674b87a9cd574cf2a5f7c07ce":[9,5,1,0,0,66,1],
@@ -242,12 +249,5 @@ var NAVTREEINDEX27 =
 "structmeshlib_1_1BendTextAlongCurveParams.html#aa136ed781c0e373e474ddc454d01b6de":[9,5,0,0,0,91,5],
 "structmeshlib_1_1BendTextAlongCurveParams.html#aa136ed781c0e373e474ddc454d01b6de":[9,5,1,0,0,78,5],
 "structmeshlib_1_1BendTextAlongCurveParams.html#aa86cdca05e833289284ede781e8d0acd":[9,5,0,0,0,91,11],
-"structmeshlib_1_1BendTextAlongCurveParams.html#aa86cdca05e833289284ede781e8d0acd":[9,5,1,0,0,78,11],
-"structmeshlib_1_1BendTextAlongCurveParams.html#aa9da2205baab1c89c51c666c80921481":[9,5,0,0,0,91,12],
-"structmeshlib_1_1BendTextAlongCurveParams.html#aa9da2205baab1c89c51c666c80921481":[9,5,1,0,0,78,12],
-"structmeshlib_1_1BendTextAlongCurveParams.html#aafb323302a1fb1a82193165b193fcd6c":[9,5,0,0,0,91,4],
-"structmeshlib_1_1BendTextAlongCurveParams.html#aafb323302a1fb1a82193165b193fcd6c":[9,5,1,0,0,78,4],
-"structmeshlib_1_1BendTextAlongCurveParams.html#abf7cc8134fc4be04b0905357434c0c29":[9,5,0,0,0,91,2],
-"structmeshlib_1_1BendTextAlongCurveParams.html#abf7cc8134fc4be04b0905357434c0c29":[9,5,1,0,0,78,2],
-"structmeshlib_1_1BendTextAlongCurveParams.html#ac8cf3ad2f298fb0724514eb44046bc92":[9,5,0,0,0,91,19]
+"structmeshlib_1_1BendTextAlongCurveParams.html#aa86cdca05e833289284ede781e8d0acd":[9,5,1,0,0,78,11]
 };

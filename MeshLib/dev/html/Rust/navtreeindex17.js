@@ -1,5 +1,11 @@
 var NAVTREEINDEX17 =
 {
+"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8rs.html":[9,5,2,0,0,1,3,210],
+"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref_8rs.html":[9,5,2,0,0,1,3,211],
+"std__function__void__from__MR__VertId_8rs.html":[9,5,2,0,0,1,3,212],
+"std__function__void__from__MR__VertId__const__MR__Vector3f__ref_8rs.html":[9,5,2,0,0,1,3,213],
+"std__function__void__from__const__MR__EdgePoint__ref_8rs.html":[9,5,2,0,0,1,3,190],
+"std__function__void__from__const__MR__Features__SubfeatureInfo__ref_8rs.html":[9,5,2,0,0,1,3,191],
 "std__function__void__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref__MR__ObjId__r____f9dd_8rs.html":[9,5,2,0,0,1,3,192],
 "std__function__void__from__const__std__filesystem__path__ref_8rs.html":[9,5,2,0,0,1,3,193],
 "std__function__void__from__const__std__variant__float__MR__Vector3f__ref__MR__FeatureObject__ptr__MR__Viewp____37af_8rs.html":[9,5,2,0,0,1,3,194],
@@ -243,11 +249,5 @@ var NAVTREEINDEX17 =
 "std__vector__MR__AlphaShapeNei__MR__Allocator__MR__AlphaShapeNei_8rs.html":[9,5,2,0,0,1,3,458],
 "std__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate_8rs.html":[9,5,2,0,0,1,3,459],
 "std__vector__MR__Box3f_8rs.html":[9,5,2,0,0,1,3,460],
-"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8rs.html":[9,5,2,0,0,1,3,461],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8rs.html":[9,5,2,0,0,1,3,462],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__Allocator__MR__Boxe____2d69_8rs.html":[9,5,2,0,0,1,3,463],
-"std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits_8rs.html":[9,5,2,0,0,1,3,464],
-"std__vector__MR__CNCMachineSettings__RotationAxisName_8rs.html":[9,5,2,0,0,1,3,465],
-"std__vector__MR__Color_8rs.html":[9,5,2,0,0,1,3,466],
-"std__vector__MR__Color__MR__Allocator__MR__Color_8rs.html":[9,5,2,0,0,1,3,467]
+"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8rs.html":[9,5,2,0,0,1,3,461]
 };

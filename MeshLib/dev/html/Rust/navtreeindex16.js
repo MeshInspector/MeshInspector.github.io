@@ -1,5 +1,11 @@
 var NAVTREEINDEX16 =
 {
+"namespacemeshlib_1_1points__load.html#a7c1559103286f735487c395c0b58bb64":[9,5,0,0,0,25,3],
+"namespacemeshlib_1_1points__load.html#a7d968cca6f80b51a629d6bdbe77d3cf3":[9,5,0,0,0,25,15],
+"namespacemeshlib_1_1points__load.html#a8118eae332fbde6d347d4f4a31d4f684":[9,5,0,0,0,25,21],
+"namespacemeshlib_1_1points__load.html#a82d308316714a1db1c63c864bb0e229f":[9,5,0,0,0,25,10],
+"namespacemeshlib_1_1points__load.html#a88711a120c1599a08e71039fc336f03d":[9,5,0,0,0,25,28],
+"namespacemeshlib_1_1points__load.html#a88ff19c63c8f84bcb9cf95ef5fe943b4":[9,5,0,0,0,25,8],
 "namespacemeshlib_1_1points__load.html#aab8da810684db62974d1a423231ed58b":[9,5,0,0,0,25,18],
 "namespacemeshlib_1_1points__load.html#ad6f082889f94371b4fb0687fc5f67cff":[9,5,0,0,0,25,11],
 "namespacemeshlib_1_1points__load.html#ae046272a31f5e51eb907bd399ee96357":[9,5,0,0,0,25,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX16 =
 "std__function__void__from__MR__SceneLoad__Result_8rs.html":[9,5,2,0,0,1,3,206],
 "std__function__void__from__MR__SignDetectionMode_8rs.html":[9,5,2,0,0,1,3,207],
 "std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float_8rs.html":[9,5,2,0,0,1,3,208],
-"std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8rs.html":[9,5,2,0,0,1,3,209],
-"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8rs.html":[9,5,2,0,0,1,3,210],
-"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref_8rs.html":[9,5,2,0,0,1,3,211],
-"std__function__void__from__MR__VertId_8rs.html":[9,5,2,0,0,1,3,212],
-"std__function__void__from__MR__VertId__const__MR__Vector3f__ref_8rs.html":[9,5,2,0,0,1,3,213],
-"std__function__void__from__const__MR__EdgePoint__ref_8rs.html":[9,5,2,0,0,1,3,190],
-"std__function__void__from__const__MR__Features__SubfeatureInfo__ref_8rs.html":[9,5,2,0,0,1,3,191]
+"std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8rs.html":[9,5,2,0,0,1,3,209]
 };

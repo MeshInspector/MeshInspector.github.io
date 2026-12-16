@@ -1,5 +1,11 @@
 var NAVTREEINDEX63 =
 {
+"namespaceMR_1_1BitSetParallel.html#ac886c0876beae880356ab560e584b63e":[9,0,1,0,1,1,2],
+"namespaceMR_1_1BitSetParallel.html#af4a0068863f28241227f58920910e265":[9,0,1,0,1,1,12],
+"namespaceMR_1_1Cuda.html":[9,0,0,19,0],
+"namespaceMR_1_1Cuda.html#a04cf73f7f9c5731fdea9ed41bc1bc3f4":[9,0,1,0,1,2,18],
+"namespaceMR_1_1Cuda.html#a18cd3f61f3590cde11bf06fbdff1be00":[9,0,1,0,1,2,15],
+"namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e":[9,0,1,0,1,2,30],
 "namespaceMR_1_1Cuda.html#a518aa53914e3bb16cdf627eb08d4ac87":[9,0,1,0,1,2,19],
 "namespaceMR_1_1Cuda.html#a6106fe731ffbd58df4cb622680f388ca":[9,0,1,0,1,2,8],
 "namespaceMR_1_1Cuda.html#a7427a8aeb5b9fcda2cc9c666c6308d85":[9,0,1,0,1,2,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1PointCloudComponents.html":[9,0,1,0,1,36],
 "namespaceMR_1_1PointsLoad.html":[9,0,0,19,3],
 "namespaceMR_1_1PointsLoad.html#a01b4e00f4add2695b9e1a518880a315a":[9,0,1,0,1,37,32],
-"namespaceMR_1_1PointsLoad.html#a0f81139db68679c906d09ff033071478":[9,0,1,0,1,37,5],
-"namespaceMR_1_1PointsLoad.html#a2375d8a5796d1b39ee7f5f90ef0c6649":[9,0,1,0,1,37,14],
-"namespaceMR_1_1PointsLoad.html#a4e26659cfe9947e314c23ec7aed1a859":[9,0,1,0,1,37,29],
-"namespaceMR_1_1PointsLoad.html#a74d1bdfae49f008619b4a62372672501":[9,0,1,0,1,37,15],
-"namespaceMR_1_1PointsLoad.html#acaeabf1d4cced15a0961b626a6e9b868":[9,0,1,0,1,37,4],
-"namespaceMR_1_1PointsSave.html":[9,0,0,19,4],
-"namespaceMR_1_1PointsSave.html#a1c0d45a07ed1828ee0d1190c6ca69cab":[9,0,1,0,1,38,3]
+"namespaceMR_1_1PointsLoad.html#a0f81139db68679c906d09ff033071478":[9,0,1,0,1,37,5]
 };

@@ -1,5 +1,12 @@
 var NAVTREEINDEX51 =
 {
+"structmeshlib_1_1DoubleOffsetSettings.html#a412fab22e8005748b367ee0c5c3c7118":[9,5,0,0,0,293,11],
+"structmeshlib_1_1DoubleOffsetSettings.html#a412fab22e8005748b367ee0c5c3c7118":[9,5,1,0,0,280,11],
+"structmeshlib_1_1DoubleOffsetSettings.html#a4744021252b567cfc32a8f3b65ddb9f0":[9,5,0,0,0,293,14],
+"structmeshlib_1_1DoubleOffsetSettings.html#a4744021252b567cfc32a8f3b65ddb9f0":[9,5,1,0,0,280,14],
+"structmeshlib_1_1DoubleOffsetSettings.html#a4c40fa297b47f3be61f81a620a06d999":[9,5,0,0,0,293,20],
+"structmeshlib_1_1DoubleOffsetSettings.html#a4c40fa297b47f3be61f81a620a06d999":[9,5,1,0,0,280,20],
+"structmeshlib_1_1DoubleOffsetSettings.html#a50461292251705a89292adedf05ca700":[9,5,0,0,0,293,15],
 "structmeshlib_1_1DoubleOffsetSettings.html#a50461292251705a89292adedf05ca700":[9,5,1,0,0,280,15],
 "structmeshlib_1_1DoubleOffsetSettings.html#a64c59d7f1880627c27072d8763d98ff3":[9,5,0,0,0,293,23],
 "structmeshlib_1_1DoubleOffsetSettings.html#a64c59d7f1880627c27072d8763d98ff3":[9,5,1,0,0,280,23],
@@ -242,12 +249,5 @@ var NAVTREEINDEX51 =
 "structmeshlib_1_1EdgeBitSet.html#a85897dae61553e805e1a711930420792":[9,5,0,0,0,295,50],
 "structmeshlib_1_1EdgeBitSet.html#a85897dae61553e805e1a711930420792":[9,5,1,0,0,282,50],
 "structmeshlib_1_1EdgeBitSet.html#a89c53279e3653bc7ad59a51d676c14db":[9,5,0,0,0,295,38],
-"structmeshlib_1_1EdgeBitSet.html#a89c53279e3653bc7ad59a51d676c14db":[9,5,1,0,0,282,38],
-"structmeshlib_1_1EdgeBitSet.html#a8d25feb3f7e3d7668648056aa137d1df":[9,5,0,0,0,295,24],
-"structmeshlib_1_1EdgeBitSet.html#a8d25feb3f7e3d7668648056aa137d1df":[9,5,1,0,0,282,24],
-"structmeshlib_1_1EdgeBitSet.html#a90476922e722779cf5a42f6778040f49":[9,5,0,0,0,295,53],
-"structmeshlib_1_1EdgeBitSet.html#a90476922e722779cf5a42f6778040f49":[9,5,1,0,0,282,53],
-"structmeshlib_1_1EdgeBitSet.html#a91cc57958b5128d9978d63294234decb":[9,5,0,0,0,295,7],
-"structmeshlib_1_1EdgeBitSet.html#a91cc57958b5128d9978d63294234decb":[9,5,1,0,0,282,7],
-"structmeshlib_1_1EdgeBitSet.html#a92592c86e12dd0a3a6a92dc6a8aa85c5":[9,5,0,0,0,295,19]
+"structmeshlib_1_1EdgeBitSet.html#a89c53279e3653bc7ad59a51d676c14db":[9,5,1,0,0,282,38]
 };

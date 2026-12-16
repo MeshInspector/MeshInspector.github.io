@@ -556,6 +556,7 @@ var dir_042e8820f32b9b083191255bb15f9784 =
     [ "std_vector_MR_SomeLocalTriangulations.rs", "std__vector__MR__SomeLocalTriangulations_8rs.html", "std__vector__MR__SomeLocalTriangulations_8rs" ],
     [ "std_vector_MR_TextureId_MR_Allocator_MR_TextureId.rs", "std__vector__MR__TextureId__MR__Allocator__MR__TextureId_8rs.html", "std__vector__MR__TextureId__MR__Allocator__MR__TextureId_8rs" ],
     [ "std_vector_MR_ThreeVertIds_MR_Allocator_MR_ThreeVertIds.rs", "std__vector__MR__ThreeVertIds__MR__Allocator__MR__ThreeVertIds_8rs.html", "std__vector__MR__ThreeVertIds__MR__Allocator__MR__ThreeVertIds_8rs" ],
+    [ "std_vector_MR_ToolPathSample_MR_Allocator_MR_ToolPathSample.rs", "std__vector__MR__ToolPathSample__MR__Allocator__MR__ToolPathSample_8rs.html", "std__vector__MR__ToolPathSample__MR__Allocator__MR__ToolPathSample_8rs" ],
     [ "std_vector_MR_TriPointf.rs", "std__vector__MR__TriPointf_8rs.html", "std__vector__MR__TriPointf_8rs" ],
     [ "std_vector_MR_UndirectedEdgeBitSet.rs", "std__vector__MR__UndirectedEdgeBitSet_8rs.html", "std__vector__MR__UndirectedEdgeBitSet_8rs" ],
     [ "std_vector_MR_UndirectedEdgeId.rs", "std__vector__MR__UndirectedEdgeId_8rs.html", "std__vector__MR__UndirectedEdgeId_8rs" ],

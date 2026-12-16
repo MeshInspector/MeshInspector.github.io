@@ -1,5 +1,11 @@
 var NAVTREEINDEX26 =
 {
+"classConeObject.html#a68e4312889cf3cf28213ce320d1edaf6":[9,4,1,0,197,57],
+"classConeObject.html#a6b48320dce46359a2aabdce41d7659b2":[9,4,1,0,197,86],
+"classConeObject.html#a6badeb44bbd992c559b778024ddd97b5":[9,4,1,0,197,134],
+"classConeObject.html#a6f795432896ceeec8b302b085844dc3f":[9,4,1,0,197,15],
+"classConeObject.html#a70078c3e4a91fce4a325ed830f30b737":[9,4,1,0,197,96],
+"classConeObject.html#a7031560d12bc2b0b8f4e6d600c9b9c2b":[9,4,1,0,197,67],
 "classConeObject.html#a7098bae0b5e8fad793cb005b4104c70d":[9,4,1,0,197,10],
 "classConeObject.html#a76418101a0a6e7bdc4b27ff5ef15d182":[9,4,1,0,197,0],
 "classConeObject.html#a7940a00a27979de4a94ff1101c4e6b86":[9,4,1,0,197,106],
@@ -243,11 +249,5 @@ var NAVTREEINDEX26 =
 "classCurvePoint.html#acb31ca4832e9584a807a5b00848eadf8":[9,4,1,0,217,4],
 "classCutAroundVertSetsParams.html":[9,4,1,0,218],
 "classCutAroundVertSetsParams.html#a476c171a479550340b3eeb32554f6770":[9,4,1,0,218,4],
-"classCutAroundVertSetsParams.html#a5254779126956cba5e4f2b1a3a269bc4":[9,4,1,0,218,0],
-"classCutAroundVertSetsParams.html#a63ca58feebf9dab394f8888e68f60b95":[9,4,1,0,218,3],
-"classCutAroundVertSetsParams.html#a739ad11cc53b2489c79ef6aac2ff524d":[9,4,1,0,218,2],
-"classCutAroundVertSetsParams.html#a987c1e15110707536d838a26d7a8ff93":[9,4,1,0,218,5],
-"classCutAroundVertSetsParams.html#a9adf9d8e4123ab0f29d5a7a9e7e84878":[9,4,1,0,218,1],
-"classCutByProjectionSettings.html":[9,4,1,0,219],
-"classCutByProjectionSettings.html#a396f274b9f30847af7ed9598d468d939":[9,4,1,0,219,1]
+"classCutAroundVertSetsParams.html#a5254779126956cba5e4f2b1a3a269bc4":[9,4,1,0,218,0]
 };

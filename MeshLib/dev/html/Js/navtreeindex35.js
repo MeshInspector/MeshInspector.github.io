@@ -1,5 +1,11 @@
 var NAVTREEINDEX35 =
 {
+"classFeatures_1_1MeasureResult__Angle.html#a4d199022914616f5c03d56042f0c65fd":[9,4,0,0,3,5,8],
+"classFeatures_1_1MeasureResult__Angle.html#a4d199022914616f5c03d56042f0c65fd":[9,4,1,0,0,5,8],
+"classFeatures_1_1MeasureResult__Angle.html#a4d8dbc457a5a2affec35fe5ccc736f65":[9,4,0,0,3,5,7],
+"classFeatures_1_1MeasureResult__Angle.html#a4d8dbc457a5a2affec35fe5ccc736f65":[9,4,1,0,0,5,7],
+"classFeatures_1_1MeasureResult__Angle.html#a6afdfe2e72af40251d05632b085560bc":[9,4,0,0,3,5,4],
+"classFeatures_1_1MeasureResult__Angle.html#a6afdfe2e72af40251d05632b085560bc":[9,4,1,0,0,5,4],
 "classFeatures_1_1MeasureResult__Angle.html#a8db1879a84911c45de11ab4696559413":[9,4,0,0,3,5,12],
 "classFeatures_1_1MeasureResult__Angle.html#a8db1879a84911c45de11ab4696559413":[9,4,1,0,0,5,12],
 "classFeatures_1_1MeasureResult__Angle.html#aa6b82d870d080f74c709b77c15947a1a":[9,4,0,0,3,5,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX35 =
 "classFewSmallest__MR__PointsProjectionResult.html#abf2bb8636f7ff08b57af7596a2ac8403":[9,4,1,0,383,6],
 "classFewSmallest__MR__PointsProjectionResult.html#ad1b4566a3ed945f3a103c0a75b135a63":[9,4,1,0,383,2],
 "classFewSmallest__MR__PointsProjectionResult.html#ad82e9d2b963590c317b919e32fbb06b3":[9,4,1,0,383,1],
-"classFewSmallest__MR__PointsProjectionResult.html#ae2a8b3e8d930ac9aade7913896cab88d":[9,4,1,0,383,7],
-"classFewSmallest__MR__PointsProjectionResult.html#afbbd55e94face6e10f1c8464a3cd47b9":[9,4,1,0,383,9],
-"classFillHoleItem.html":[9,4,1,0,384],
-"classFillHoleItem.html#a0d87fb7c7d52065592a6f101d2946b90":[9,4,1,0,384,5],
-"classFillHoleItem.html#a4ddf277a023099751f07b5391e4a62e4":[9,4,1,0,384,2],
-"classFillHoleItem.html#a70e1068a4a121211787701418b8375b7":[9,4,1,0,384,3],
-"classFillHoleItem.html#a73b1b4e64ec905699e2f5dbfff278ef5":[9,4,1,0,384,1]
+"classFewSmallest__MR__PointsProjectionResult.html#ae2a8b3e8d930ac9aade7913896cab88d":[9,4,1,0,383,7]
 };

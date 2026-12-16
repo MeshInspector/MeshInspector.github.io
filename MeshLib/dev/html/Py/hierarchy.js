@@ -978,6 +978,9 @@ var hierarchy =
     [ "mrmeshpy.Const_std_vector_tl_expected_VoxelsLoad_DicomVolumeT_VoxelsVolumeMinMax_Vector_float_Id_VoxelTag_std_string", "classmrmeshpy_1_1Const__std__vector__tl__expected__VoxelsLoad__DicomVolumeT__VoxelsVolumeMinMax_18e015048ac853b51ec8e72a67da0178.html", [
       [ "mrmeshpy.std_vector_tl_expected_VoxelsLoad_DicomVolumeT_VoxelsVolumeMinMax_Vector_float_Id_VoxelTag_std_string", "classmrmeshpy_1_1std__vector__tl__expected__VoxelsLoad__DicomVolumeT__VoxelsVolumeMinMax__Vectorc2b5eef6e9807f5f11e1e4080000f5ad.html", null ]
     ] ],
+    [ "mrmeshpy.Const_std_vector_ToolPathSample_Allocator_ToolPathSample", "classmrmeshpy_1_1Const__std__vector__ToolPathSample__Allocator__ToolPathSample.html", [
+      [ "mrmeshpy.std_vector_ToolPathSample_Allocator_ToolPathSample", "classmrmeshpy_1_1std__vector__ToolPathSample__Allocator__ToolPathSample.html", null ]
+    ] ],
     [ "mrmeshpy.Const_std_vector_TriPoint_float", "classmrmeshpy_1_1Const__std__vector__TriPoint__float.html", [
       [ "mrmeshpy.std_vector_TriPoint_float", "classmrmeshpy_1_1std__vector__TriPoint__float.html", null ]
     ] ],
@@ -4046,6 +4049,9 @@ var hierarchy =
     [ "mrmeshpy.ConstToolPathResult", "classmrmeshpy_1_1ConstToolPathResult.html", [
       [ "mrmeshpy.ToolPathResult", "classmrmeshpy_1_1ToolPathResult.html", null ]
     ] ],
+    [ "mrmeshpy.ConstToolPathSample", "classmrmeshpy_1_1ConstToolPathSample.html", [
+      [ "mrmeshpy.ToolPathSample", "classmrmeshpy_1_1ToolPathSample.html", null ]
+    ] ],
     [ "mrmeshpy.ConstTorus3d", "classmrmeshpy_1_1ConstTorus3d.html", [
       [ "mrmeshpy.Torus3d", "classmrmeshpy_1_1Torus3d.html", null ]
     ] ],
@@ -4452,6 +4458,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstVector_ThreeVertIds", "classmrmeshpy_1_1ConstVector__ThreeVertIds.html", [
       [ "mrmeshpy.Vector_ThreeVertIds", "classmrmeshpy_1_1Vector__ThreeVertIds.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstVector_ToolPathSample", "classmrmeshpy_1_1ConstVector__ToolPathSample.html", [
+      [ "mrmeshpy.Vector_ToolPathSample", "classmrmeshpy_1_1Vector__ToolPathSample.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_unsigned_long", "classmrmeshpy_1_1ConstVector__unsigned__long.html", [
       [ "mrmeshpy.Vector_unsigned_long", "classmrmeshpy_1_1Vector__unsigned__long.html", null ]

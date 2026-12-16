@@ -1,5 +1,7 @@
 var NAVTREEINDEX13 =
 {
+"classmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#ab9b16c8840a389c88c5c873ce51b1f86":[9,6,1,0,0,97,7],
+"classmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#ad3ee241ddb57f658a0c29338f6352989":[9,6,0,0,0,97,5],
 "classmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#ad3ee241ddb57f658a0c29338f6352989":[9,6,1,0,0,97,5],
 "classmeshlib_1_1BMap__MR__GraphVertId__MR__GraphVertId.html":[9,6,0,0,0,98],
 "classmeshlib_1_1BMap__MR__GraphVertId__MR__GraphVertId.html":[9,6,1,0,0,98],
@@ -247,7 +249,5 @@ var NAVTREEINDEX13 =
 "classmeshlib_1_1BSplineCurve.html#ada52e2a48136d5217f835f3ad4b5bc26":[9,6,1,0,0,135,1],
 "classmeshlib_1_1BSplineCurve.html#ae03839df5a088c22499e1962f0d23434":[9,6,0,0,0,135,9],
 "classmeshlib_1_1BSplineCurve.html#ae03839df5a088c22499e1962f0d23434":[9,6,1,0,0,135,9],
-"classmeshlib_1_1BSplineCurve.html#ae4ae33c7e65fa38e8680f094cd7e7e59":[9,6,0,0,0,135,3],
-"classmeshlib_1_1BSplineCurve.html#ae4ae33c7e65fa38e8680f094cd7e7e59":[9,6,1,0,0,135,3],
-"classmeshlib_1_1BSplineSurface.html":[9,6,0,0,0,136]
+"classmeshlib_1_1BSplineCurve.html#ae4ae33c7e65fa38e8680f094cd7e7e59":[9,6,0,0,0,135,3]
 };

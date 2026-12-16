@@ -1,5 +1,12 @@
 var NAVTREEINDEX47 =
 {
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a3dc855cb095c036d5ac28a4121adf7f8":[9,5,0,0,0,268,27],
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a3dc855cb095c036d5ac28a4121adf7f8":[9,5,1,0,0,255,27],
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a4897b9d3e5a22aaa8d2a41da3d7eaf14":[9,5,0,0,0,268,2],
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a4897b9d3e5a22aaa8d2a41da3d7eaf14":[9,5,1,0,0,255,2],
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a491c0ecc6bcf1ab2458b7c944d5fd5c1":[9,5,0,0,0,268,1],
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a491c0ecc6bcf1ab2458b7c944d5fd5c1":[9,5,1,0,0,255,1],
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a52187db351a6103ad14029380dc8297c":[9,5,0,0,0,268,21],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a52187db351a6103ad14029380dc8297c":[9,5,1,0,0,255,21],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a57034492a53bb49f83b432592316cd73":[9,5,0,0,0,268,28],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a57034492a53bb49f83b432592316cd73":[9,5,1,0,0,255,28],
@@ -242,12 +249,5 @@ var NAVTREEINDEX47 =
 "structmeshlib_1_1Dipoles.html#a8f8a1fd66690537286e7a76073c85a42":[9,5,0,0,0,277,22],
 "structmeshlib_1_1Dipoles.html#a8f8a1fd66690537286e7a76073c85a42":[9,5,1,0,0,264,22],
 "structmeshlib_1_1Dipoles.html#aa10e3bebf9c7bb42091e901015c1448c":[9,5,0,0,0,277,7],
-"structmeshlib_1_1Dipoles.html#aa10e3bebf9c7bb42091e901015c1448c":[9,5,1,0,0,264,7],
-"structmeshlib_1_1Dipoles.html#aa93edc1caece2e51e36df07e3fd36904":[9,5,0,0,0,277,21],
-"structmeshlib_1_1Dipoles.html#aa93edc1caece2e51e36df07e3fd36904":[9,5,1,0,0,264,21],
-"structmeshlib_1_1Dipoles.html#ab63f5e3f0080040c70aef21189ab0946":[9,5,0,0,0,277,19],
-"structmeshlib_1_1Dipoles.html#ab63f5e3f0080040c70aef21189ab0946":[9,5,1,0,0,264,19],
-"structmeshlib_1_1Dipoles.html#aba2405da2ee1c80beae332637eeb5788":[9,5,0,0,0,277,33],
-"structmeshlib_1_1Dipoles.html#aba2405da2ee1c80beae332637eeb5788":[9,5,1,0,0,264,33],
-"structmeshlib_1_1Dipoles.html#ac0ffad4e3a4726b18bc6cc448a984f09":[9,5,0,0,0,277,14]
+"structmeshlib_1_1Dipoles.html#aa10e3bebf9c7bb42091e901015c1448c":[9,5,1,0,0,264,7]
 };

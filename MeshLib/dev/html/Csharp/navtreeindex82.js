@@ -1,5 +1,11 @@
 var NAVTREEINDEX82 =
 {
+"classMR_1_1Const__SceneColors.html#abaf33cb95903e48ca9ad647f0b83ef52":[9,3,0,0,0,857,3],
+"classMR_1_1Const__SceneRoot.html":[9,3,0,0,0,858],
+"classMR_1_1Const__SceneRoot.html#a2b2175e1d03432c4b9255b2f1b7e838b":[9,3,0,0,0,858,10],
+"classMR_1_1Const__SceneRoot.html#a2e5a7ca4311cf1c6d0f682f09fa7bfd2":[9,3,0,0,0,858,0],
+"classMR_1_1Const__SceneRoot.html#a3044ef7fc264bb3a23af54f2b33a5732":[9,3,0,0,0,858,8],
+"classMR_1_1Const__SceneRoot.html#a467b753f8ccc607759ed54d226a45f96":[9,3,0,0,0,858,1],
 "classMR_1_1Const__SceneRoot.html#a46b4423872a1825ce7578e68f7dbbec3":[9,3,0,0,0,858,7],
 "classMR_1_1Const__SceneRoot.html#a7825147bcf141ee050fa6e6a333bfcc2":[9,3,0,0,0,858,2],
 "classMR_1_1Const__SceneRoot.html#ada178e2811b9e32760d4758f3a3af417":[9,3,0,0,0,858,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX82 =
 "classMR_1_1Const__SetBitIteratorT__MRGraphVertBitSet.html#af1b11447b42e9f5cd8297694cb1c051d":[9,3,0,0,0,868,13],
 "classMR_1_1Const__SetBitIteratorT__MRGraphVertBitSet.html#aff8e3e311321ca48e8ab02e869c91b81":[9,3,0,0,0,868,12],
 "classMR_1_1Const__SetBitIteratorT__MRGraphVertBitSet.html#affa2178c123901f734b6c02bdd6ac79b":[9,3,0,0,0,868,0],
-"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html":[9,3,0,0,0,869],
-"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#a1d5f7ecebfaf3223dda256d731adc55d":[9,3,0,0,0,869,11],
-"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#a267f4ce3b4d7a01a521af92418341eb5":[9,3,0,0,0,869,7],
-"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#a2a7ed7cf5593a70301e10a9f553864f1":[9,3,0,0,0,869,13],
-"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#a366330ecad48d076ced2868fec2a6393":[9,3,0,0,0,869,12],
-"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#a37e6bbe1a02c56ccde1170418c606c94":[9,3,0,0,0,869,8],
-"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html#a6f66099bab5af672b9db9014249073fb":[9,3,0,0,0,869,3]
+"classMR_1_1Const__SetBitIteratorT__MRNodeBitSet.html":[9,3,0,0,0,869]
 };

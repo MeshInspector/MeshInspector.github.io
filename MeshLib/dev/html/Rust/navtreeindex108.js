@@ -1,5 +1,12 @@
 var NAVTREEINDEX108 =
 {
+"structmeshlib_1_1OffsetContoursOrigins.html#a699ca89b871067ff8262f60974429233":[9,5,0,0,0,763,20],
+"structmeshlib_1_1OffsetContoursOrigins.html#a699ca89b871067ff8262f60974429233":[9,5,1,0,0,750,20],
+"structmeshlib_1_1OffsetContoursOrigins.html#a73c3a3f98b4aeb33814a956e23d3ca50":[9,5,0,0,0,763,15],
+"structmeshlib_1_1OffsetContoursOrigins.html#a73c3a3f98b4aeb33814a956e23d3ca50":[9,5,1,0,0,750,15],
+"structmeshlib_1_1OffsetContoursOrigins.html#a7f70da16a4ca3a958ea54c6023de4575":[9,5,0,0,0,763,17],
+"structmeshlib_1_1OffsetContoursOrigins.html#a7f70da16a4ca3a958ea54c6023de4575":[9,5,1,0,0,750,17],
+"structmeshlib_1_1OffsetContoursOrigins.html#a8fb9295d3a0450672535314f317022eb":[9,5,0,0,0,763,12],
 "structmeshlib_1_1OffsetContoursOrigins.html#a8fb9295d3a0450672535314f317022eb":[9,5,1,0,0,750,12],
 "structmeshlib_1_1OffsetContoursOrigins.html#aa3c5a306c19a3a1bfd98fb0a81d93cc6":[9,5,0,0,0,763,18],
 "structmeshlib_1_1OffsetContoursOrigins.html#aa3c5a306c19a3a1bfd98fb0a81d93cc6":[9,5,1,0,0,750,18],
@@ -242,12 +249,5 @@ var NAVTREEINDEX108 =
 "structmeshlib_1_1OutlierParams.html#af174bb72398d58ca2ffd14732437801b":[9,5,0,0,0,780,5],
 "structmeshlib_1_1OutlierParams.html#af174bb72398d58ca2ffd14732437801b":[9,5,1,0,0,767,5],
 "structmeshlib_1_1OutlierTypeMask.html":[9,5,0,0,0,782],
-"structmeshlib_1_1OutlierTypeMask.html":[9,5,1,0,0,769],
-"structmeshlib_1_1OutliersDetector.html":[9,5,0,0,0,781],
-"structmeshlib_1_1OutliersDetector.html":[9,5,1,0,0,768],
-"structmeshlib_1_1OutliersDetector.html#a14f5eb88b44df9739762435c523a6327":[9,5,0,0,0,781,4],
-"structmeshlib_1_1OutliersDetector.html#a14f5eb88b44df9739762435c523a6327":[9,5,1,0,0,768,4],
-"structmeshlib_1_1OutliersDetector.html#a40e1a3287eb56fbff9e839e805aaf9b5":[9,5,0,0,0,781,5],
-"structmeshlib_1_1OutliersDetector.html#a40e1a3287eb56fbff9e839e805aaf9b5":[9,5,1,0,0,768,5],
-"structmeshlib_1_1OutliersDetector.html#a75b960539949c4bba03b01744c7ab828":[9,5,0,0,0,781,2]
+"structmeshlib_1_1OutlierTypeMask.html":[9,5,1,0,0,769]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX123 =
 {
+"classmeshlib_1_1Quaternionf.html#ab678094ca308db37bcf4b1c778c39de7":[9,6,1,0,0,899,15],
+"classmeshlib_1_1Quaternionf.html#ac117a2c08d50cbdc8c61de0919f13edf":[9,6,0,0,0,899,20],
 "classmeshlib_1_1Quaternionf.html#ac117a2c08d50cbdc8c61de0919f13edf":[9,6,1,0,0,899,20],
 "classmeshlib_1_1Quaternionf.html#ae7e66ae73093e3b100e26e51edf95f9e":[9,6,0,0,0,899,16],
 "classmeshlib_1_1Quaternionf.html#ae7e66ae73093e3b100e26e51edf95f9e":[9,6,1,0,0,899,16],
@@ -247,7 +249,5 @@ var NAVTREEINDEX123 =
 "classmeshlib_1_1RadiusMeasurementObject.html#aeeb48141f7beee52cddb8996d79880d0":[9,6,1,0,0,900,52],
 "classmeshlib_1_1RadiusMeasurementObject.html#af634f0f9d6c5ec4ed8060beadd5c17c2":[9,6,0,0,0,900,46],
 "classmeshlib_1_1RadiusMeasurementObject.html#af634f0f9d6c5ec4ed8060beadd5c17c2":[9,6,1,0,0,900,46],
-"classmeshlib_1_1RadiusMeasurementObject.html#af79846b9e978efd0ca1458706eddaf83":[9,6,0,0,0,900,41],
-"classmeshlib_1_1RadiusMeasurementObject.html#af79846b9e978efd0ca1458706eddaf83":[9,6,1,0,0,900,41],
-"classmeshlib_1_1RadiusMeasurementObject.html#afaad80704ca386413198695c3c3d5b7c":[9,6,0,0,0,900,90]
+"classmeshlib_1_1RadiusMeasurementObject.html#af79846b9e978efd0ca1458706eddaf83":[9,6,0,0,0,900,41]
 };

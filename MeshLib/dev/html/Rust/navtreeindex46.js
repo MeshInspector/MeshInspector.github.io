@@ -1,5 +1,12 @@
 var NAVTREEINDEX46 =
 {
+"structmeshlib_1_1DecimateSettings.html#a4ce7faf9cdfae3b218f97d2fecbc9468":[9,5,0,0,0,264,103],
+"structmeshlib_1_1DecimateSettings.html#a4ce7faf9cdfae3b218f97d2fecbc9468":[9,5,1,0,0,251,103],
+"structmeshlib_1_1DecimateSettings.html#a4ddee3072e7c80da7b5e69cace0e3338":[9,5,0,0,0,264,2],
+"structmeshlib_1_1DecimateSettings.html#a4ddee3072e7c80da7b5e69cace0e3338":[9,5,1,0,0,251,2],
+"structmeshlib_1_1DecimateSettings.html#a513587bb2889de7b36c8e0b324e7c100":[9,5,0,0,0,264,34],
+"structmeshlib_1_1DecimateSettings.html#a513587bb2889de7b36c8e0b324e7c100":[9,5,1,0,0,251,34],
+"structmeshlib_1_1DecimateSettings.html#a57304ce652984c350522e6e9128557fb":[9,5,0,0,0,264,9],
 "structmeshlib_1_1DecimateSettings.html#a57304ce652984c350522e6e9128557fb":[9,5,1,0,0,251,9],
 "structmeshlib_1_1DecimateSettings.html#a58a4e43212aa416cbb454f4aa87248b0":[9,5,0,0,0,264,5],
 "structmeshlib_1_1DecimateSettings.html#a58a4e43212aa416cbb454f4aa87248b0":[9,5,1,0,0,251,5],
@@ -242,12 +249,5 @@ var NAVTREEINDEX46 =
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a2fbb2b3161c74303f6abdfb9ad8a1178":[9,5,0,0,0,268,29],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a2fbb2b3161c74303f6abdfb9ad8a1178":[9,5,1,0,0,255,29],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a346fb3d5e5fbc27669cfceafa83d42bc":[9,5,0,0,0,268,6],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a346fb3d5e5fbc27669cfceafa83d42bc":[9,5,1,0,0,255,6],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a3dc855cb095c036d5ac28a4121adf7f8":[9,5,0,0,0,268,27],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a3dc855cb095c036d5ac28a4121adf7f8":[9,5,1,0,0,255,27],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a4897b9d3e5a22aaa8d2a41da3d7eaf14":[9,5,0,0,0,268,2],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a4897b9d3e5a22aaa8d2a41da3d7eaf14":[9,5,1,0,0,255,2],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a491c0ecc6bcf1ab2458b7c944d5fd5c1":[9,5,0,0,0,268,1],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a491c0ecc6bcf1ab2458b7c944d5fd5c1":[9,5,1,0,0,255,1],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a52187db351a6103ad14029380dc8297c":[9,5,0,0,0,268,21]
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a346fb3d5e5fbc27669cfceafa83d42bc":[9,5,1,0,0,255,6]
 };
