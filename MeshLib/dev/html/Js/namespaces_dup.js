@@ -54,7 +54,8 @@ var namespaces_dup =
       [ "fromSvg", "namespaceImageLoad.html#ae3a3724f1491693b8f7b0f3ba380f025", null ],
       [ "fromSvg", "namespaceImageLoad.html#ab6b7e30020e63fd1015defc7a1f895dd", null ],
       [ "fromSvg_2", "namespaceImageLoad.html#a53d4a24cf844d76ec45c7182e3b90d16", null ],
-      [ "fromSvg_3", "namespaceImageLoad.html#a7ec0fdd4ecd3450bdba12268eeb605b1", null ]
+      [ "fromSvg_3", "namespaceImageLoad.html#a7ec0fdd4ecd3450bdba12268eeb605b1", null ],
+      [ "getSvgViewBoxSize", "namespaceImageLoad.html#a126cefe3e6077e8808713370f75a3167", null ]
     ] ],
     [ "ImageSave", "namespaceImageSave.html", [
       [ "toAnySupportedFormat", "namespaceImageSave.html#a16d7a8fe7a86089b3fb2a710bd676a5e", null ],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX112 =
 {
+"MRTriDist_8h.html#af966555282314e2ed4ee2f4df1a87666":[9,2,2,0,0,0,0,1,375,32],
+"MRTriDist_8h.html#afceaf70f569ecd1ebfbaec2f4ba6596c":[9,2,2,0,0,0,0,1,375,74],
 "MRTriDist_8h.html#afd6d06b10127708c8fcf14f05845c8a2":[9,2,2,0,0,0,0,1,375,88],
 "MRTriDist_8h.html#aff8074c7074ad22b54924ae612bf7e09":[9,2,2,0,0,0,0,1,375,28],
 "MRTriDist_8h_source.html":[9,2,2,0,0,0,0,1,375],
@@ -247,7 +249,5 @@ var NAVTREEINDEX112 =
 "MRTunnelDetector_8h.html#a2bca0ab7c30515c0f5913937ca4252ce":[9,2,2,0,0,0,0,1,381,9],
 "MRTunnelDetector_8h.html#a4dad0ca0a9a163fd21a399d88944f8f0":[9,2,2,0,0,0,0,1,381,28],
 "MRTunnelDetector_8h.html#a54a96fd4dd1fe998cc1b6ccf15985f25":[9,2,2,0,0,0,0,1,381,27],
-"MRTunnelDetector_8h.html#a6873f2c8883a429f9f720eea25a9345e":[9,2,2,0,0,0,0,1,381,37],
-"MRTunnelDetector_8h.html#a69c51f1b2e49fad5c89d56d966597de5":[9,2,2,0,0,0,0,1,381,41],
-"MRTunnelDetector_8h.html#a6bd7e301e1dc23c2371a26a41050136d":[9,2,2,0,0,0,0,1,381,20]
+"MRTunnelDetector_8h.html#a6873f2c8883a429f9f720eea25a9345e":[9,2,2,0,0,0,0,1,381,37]
 };

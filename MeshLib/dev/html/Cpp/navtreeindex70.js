@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1MarchingCubesParams.html":[9,0,0,19,905],
 "structMR_1_1MarkedContour3f.html":[9,0,0,19,354],
 "structMR_1_1MarkedVoxelSlice_1_1Mark.html":[9,0,0,19,653],
 "structMR_1_1MarkedVoxelSlice_1_1Parameters.html":[9,0,0,19,654],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1MeshBuilder_1_1BuildSettings.html":[9,0,0,19,367],
 "structMR_1_1MeshBuilder_1_1MeshPiece.html":[9,0,0,19,364],
 "structMR_1_1MeshBuilder_1_1Triangle.html":[9,0,0,19,366],
-"structMR_1_1MeshBuilder_1_1UniteCloseParams.html":[9,0,0,19,365],
-"structMR_1_1MeshBuilder_1_1VertDuplication.html":[9,0,0,19,585]
+"structMR_1_1MeshBuilder_1_1UniteCloseParams.html":[9,0,0,19,365]
 };

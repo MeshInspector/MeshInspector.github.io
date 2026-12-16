@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DecimateSettings.html#a2f6ca4e4f21750ae6d21f4d0c4376dca":[9,0,0,10,0,1],
 "structMR_1_1DecimateSettings.html#a320a08e8abf402aa6a0dae956ad9be0e":[9,0,0,10,0,19],
 "structMR_1_1DecimateSettings.html#a38bbdf3c479e6edea3b93ca7a7b52084":[9,0,0,10,0,10],
 "structMR_1_1DecimateSettings.html#a5901e72dc3fd85459f38318a894afbbd":[9,0,0,10,0,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1FindOutliersParams.html":[9,0,0,19,459],
 "structMR_1_1FindOverhangsSettings.html":[9,0,0,19,391],
 "structMR_1_1FindOverlappingSettings.html":[9,0,0,19,460],
-"structMR_1_1FindProjectionOnPointsSettings.html":[9,0,0,1,33],
-"structMR_1_1FindProjectionOnPointsSettings.html#a33ab001af75b70c47485278f07082bd5":[9,0,0,1,33,1]
+"structMR_1_1FindProjectionOnPointsSettings.html":[9,0,0,1,33]
 };

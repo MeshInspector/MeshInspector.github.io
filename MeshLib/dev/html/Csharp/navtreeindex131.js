@@ -1,5 +1,6 @@
 var NAVTREEINDEX131 =
 {
+"classMR_1_1PointMeasurementObject.html#a3683688a410827cdcc71f862f7506694":[9,3,0,0,0,1551,34],
 "classMR_1_1PointMeasurementObject.html#a45644e045ac1b52c92a521ddb048740d":[9,3,0,0,0,1551,15],
 "classMR_1_1PointMeasurementObject.html#a4b17e229ea4497399bc58069ee9f2056":[9,3,0,0,0,1551,47],
 "classMR_1_1PointMeasurementObject.html#a4bb1bd23405400496d3eb5e7661b7c56":[9,3,0,0,0,1551,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX131 =
 "classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#ae7fda897351dc126b1ef9e646d7d67ac":[9,3,0,0,0,1558,1,3],
 "classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#ae8e9b9ae95bf180f20d713ed3b593771":[9,3,0,0,0,1558,1,6],
 "classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#afeda136e1295cb21abf48fc0e6e94b07":[9,3,0,0,0,1558,1,0],
-"classMR_1_1PointsLoad_1_1Const__NamedCloud.html":[9,3,0,0,0,1558,2],
-"classMR_1_1PointsLoad_1_1Const__NamedCloud.html#a273ecf9454b81a493b2179fe623f7898":[9,3,0,0,0,1558,2,2]
+"classMR_1_1PointsLoad_1_1Const__NamedCloud.html":[9,3,0,0,0,1558,2]
 };

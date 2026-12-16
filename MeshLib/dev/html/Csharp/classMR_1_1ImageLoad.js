@@ -8,5 +8,6 @@ var classMR_1_1ImageLoad =
     [ "fromPng", "classMR_1_1ImageLoad.html#a7cb8d2013ef28608cca6f70b1fd0f771", null ],
     [ "fromSvg", "classMR_1_1ImageLoad.html#a7d3440e78d68c20222bce0ffde34b208", null ],
     [ "fromSvg", "classMR_1_1ImageLoad.html#acab3da718a8d66c757841f412c733119", null ],
-    [ "fromTiff", "classMR_1_1ImageLoad.html#a74c98160927bc8cc7f5d5b065db7b147", null ]
+    [ "fromTiff", "classMR_1_1ImageLoad.html#a74c98160927bc8cc7f5d5b065db7b147", null ],
+    [ "getSvgViewBoxSize", "classMR_1_1ImageLoad.html#a86f75b5b9b564e86c23e4edc6d4cb997", null ]
 ];

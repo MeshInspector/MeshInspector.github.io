@@ -42,6 +42,7 @@ var dir_042e8820f32b9b083191255bb15f9784 =
     [ "expected_MR_UndirectedEdgeBitSet_std_string.rs", "expected__MR__UndirectedEdgeBitSet__std__string_8rs.html", "expected__MR__UndirectedEdgeBitSet__std__string_8rs" ],
     [ "expected_MR_UnionFind_MR_VertId_std_string.rs", "expected__MR__UnionFind__MR__VertId__std__string_8rs.html", "expected__MR__UnionFind__MR__VertId__std__string_8rs" ],
     [ "expected_MR_VdbVolume_std_string.rs", "expected__MR__VdbVolume__std__string_8rs.html", "expected__MR__VdbVolume__std__string_8rs" ],
+    [ "expected_MR_Vector2f_std_string.rs", "expected__MR__Vector2f__std__string_8rs.html", "expected__MR__Vector2f__std__string_8rs" ],
     [ "expected_MR_Vector3i_std_string.rs", "expected__MR__Vector3i__std__string_8rs.html", "expected__MR__Vector3i__std__string_8rs" ],
     [ "expected_MR_Vector_MR_AffineXf3f_MR_ObjId_std_string.rs", "expected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string_8rs.html", "expected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string_8rs" ],
     [ "expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string.rs", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8rs.html", "expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string_8rs" ],

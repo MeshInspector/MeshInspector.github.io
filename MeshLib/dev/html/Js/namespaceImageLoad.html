@@ -146,6 +146,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a53d4a24cf844d76ec45c7182e3b90d16" id="r_a53d4a24cf844d76ec45c7182e3b90d16"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classImage.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53d4a24cf844d76ec45c7182e3b90d16">fromSvg_2</a> (string file, <a class="el" href="classVector2i.html">Vector2i</a> resolution)</td></tr>
 <tr class="memdesc:a53d4a24cf844d76ec45c7182e3b90d16"><td class="mdescLeft">&#160;</td><td class="mdescRight">rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons  <br /></td></tr>
 <tr class="memitem:a7ec0fdd4ecd3450bdba12268eeb605b1" id="r_a7ec0fdd4ecd3450bdba12268eeb605b1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classImage.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ec0fdd4ecd3450bdba12268eeb605b1">fromSvg_3</a> (number data, number size, <a class="el" href="classVector2i.html">Vector2i</a> resolution)</td></tr>
+<tr class="memitem:a126cefe3e6077e8808713370f75a3167" id="r_a126cefe3e6077e8808713370f75a3167"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVector2f.html">Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a126cefe3e6077e8808713370f75a3167">getSvgViewBoxSize</a> (number data, number size)</td></tr>
 <tr class="memitem:a28158481c041f843b18637f8dffef6af" id="r_a28158481c041f843b18637f8dffef6af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classImage.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28158481c041f843b18637f8dffef6af">fromAnySupportedFormat</a> (string path)</td></tr>
 <tr class="memitem:a88b2d4382d400a811fe7de456415c3d3" id="r_a88b2d4382d400a811fe7de456415c3d3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classImage.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88b2d4382d400a811fe7de456415c3d3">fromJpeg</a> (string path, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> ignoreDecompressErrors)</td></tr>
 <tr class="memitem:a657f2dd84532170044877a3eb3140592" id="r_a657f2dd84532170044877a3eb3140592"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classImage.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a657f2dd84532170044877a3eb3140592">fromJpeg</a> (<a class="el" href="classstd__istream.html">std_istream</a> in_, <a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> ignoreDecompressErrors)</td></tr>
@@ -513,6 +514,29 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from function <span class="tt">MR::ImageLoad::fromSvg</span>.</p>
 <p>Calls <span class="tt">MR_ImageLoad_fromSvg_3()</span>. The C++ function returns <span class="tt">expected&lt;MR::Image, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
+
+</div>
+</div>
+<a id="a126cefe3e6077e8808713370f75a3167" name="a126cefe3e6077e8808713370f75a3167"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a126cefe3e6077e8808713370f75a3167">&#9670;&#160;</a></span>getSvgViewBoxSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classVector2f.html">Vector2f</a> ImageLoad::getSvgViewBoxSize </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the size of the view box of .SVG data, or its width and height without a view box; fromSvg fits it in the image keeping its aspect ratio Generated from function <span class="tt">MR::ImageLoad::getSvgViewBoxSize</span>.</p>
+<p>Calls <span class="tt">MR_ImageLoad_getSvgViewBoxSize()</span>. The C++ function returns <span class="tt">expected&lt;MR::Vector2f, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
 </div>

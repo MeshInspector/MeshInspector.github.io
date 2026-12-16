@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1FindProjectionOnPointsSettings.html#a33ab001af75b70c47485278f07082bd5":[9,0,0,1,33,1],
 "structMR_1_1FindProjectionOnPointsSettings.html#a3f9c60f79369db701c3869e757686217":[9,0,0,1,33,4],
 "structMR_1_1FindProjectionOnPointsSettings.html#a41d849f8892e4ddc754d38672dde5152":[9,0,0,1,33,2],
 "structMR_1_1FindProjectionOnPointsSettings.html#a51086d69676631deb69313f75b2d8379":[9,0,0,1,33,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#adc882bf59a1455b3ac5391416ed0c55b":[9,0,2,0,1,7,8,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,1,0,1,18,8,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html#af8b700f89714d976e55426b9ae9a67b9":[9,0,2,0,1,7,8,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html":[9,0,1,0,1,18,9],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html":[9,0,2,0,1,7,9]
+"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html":[9,0,1,0,1,18,9]
 };

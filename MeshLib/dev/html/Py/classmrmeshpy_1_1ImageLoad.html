@@ -148,6 +148,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ab0eb510799a540c93a43cbe9bef19939" id="r_ab0eb510799a540c93a43cbe9bef19939"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0eb510799a540c93a43cbe9bef19939">fromSvg</a> (os.PathLike|str|bytes file, <a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a> resolution)</td></tr>
 <tr class="memitem:ac5c6e21c5eb545e16bcf96b8784e85a8" id="r_ac5c6e21c5eb545e16bcf96b8784e85a8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5c6e21c5eb545e16bcf96b8784e85a8">fromSvg</a> (str data, int size, <a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a> resolution)</td></tr>
 <tr class="memitem:a560338db41efa83ccc52a12ad3a1b7c5" id="r_a560338db41efa83ccc52a12ad3a1b7c5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a560338db41efa83ccc52a12ad3a1b7c5">fromTiff</a> (os.PathLike|str|bytes path)</td></tr>
+<tr class="memitem:aab691b21c4dc1670178a1f462c9477af" id="r_aab691b21c4dc1670178a1f462c9477af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector2f.html">Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab691b21c4dc1670178a1f462c9477af">getSvgViewBoxSize</a> (str data, int size)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">This is a namespace.
@@ -415,6 +416,36 @@ and holes that FreeType's stroker may leave in strokes of closed paths and polyg
 <pre class="fragment">loads the first image of a .tiff file: libtiff decodes the formats it supports,
 the others are loaded by RasterLoad::fromTiff and converted by convertRasterToImage;
 the colors are not multiplied by alpha unless the file stores them so (associated alpha)
+</pre> 
+</div>
+</div>
+<a id="aab691b21c4dc1670178a1f462c9477af" name="aab691b21c4dc1670178a1f462c9477af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab691b21c4dc1670178a1f462c9477af">&#9670;&#160;</a></span>getSvgViewBoxSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classmrmeshpy_1_1Vector2f.html">Vector2f</a> mrmeshpy.ImageLoad.getSvgViewBoxSize </td>
+          <td>(</td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">returns the size of the view box of .SVG data, or its width and height without a view box; fromSvg fits it in the image keeping its aspect ratio
 </pre> 
 </div>
 </div>

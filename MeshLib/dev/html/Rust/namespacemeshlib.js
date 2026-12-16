@@ -40,7 +40,8 @@ var namespacemeshlib =
       [ "from_png_std_istream", "namespacemeshlib_1_1image__load.html#a28e264ed399fc0a8c33221568a1e9dda", null ],
       [ "from_svg_2", "namespacemeshlib_1_1image__load.html#ac84a5dd9f8c124338ed07080ce7b4d54", null ],
       [ "from_svg_3", "namespacemeshlib_1_1image__load.html#af869e3546e70594d2eb4eee3e2cb447d", null ],
-      [ "from_tiff", "namespacemeshlib_1_1image__load.html#a101f92eb708ea737bef78fce5798e416", null ]
+      [ "from_tiff", "namespacemeshlib_1_1image__load.html#a101f92eb708ea737bef78fce5798e416", null ],
+      [ "get_svg_view_box_size", "namespacemeshlib_1_1image__load.html#ae0f3da5a6788b1ef60bf5f4ee97e82b0", null ]
     ] ],
     [ "image_save", "namespacemeshlib_1_1image__save.html", [
       [ "to_any_supported_format", "namespacemeshlib_1_1image__save.html#a51adb5e5b0409242a537fd9b20db4c45", null ],
@@ -439,6 +440,7 @@ var namespacemeshlib =
     [ "expected_MR_UndirectedEdgeBitSet_std_string", "structmeshlib_1_1expected__MR__UndirectedEdgeBitSet__std__string.html", "structmeshlib_1_1expected__MR__UndirectedEdgeBitSet__std__string" ],
     [ "expected_MR_UnionFind_MR_VertId_std_string", "structmeshlib_1_1expected__MR__UnionFind__MR__VertId__std__string.html", "structmeshlib_1_1expected__MR__UnionFind__MR__VertId__std__string" ],
     [ "expected_MR_VdbVolume_std_string", "structmeshlib_1_1expected__MR__VdbVolume__std__string.html", "structmeshlib_1_1expected__MR__VdbVolume__std__string" ],
+    [ "expected_MR_Vector2f_std_string", "structmeshlib_1_1expected__MR__Vector2f__std__string.html", "structmeshlib_1_1expected__MR__Vector2f__std__string" ],
     [ "expected_MR_Vector3i_std_string", "structmeshlib_1_1expected__MR__Vector3i__std__string.html", "structmeshlib_1_1expected__MR__Vector3i__std__string" ],
     [ "expected_MR_Vector_MR_AffineXf3f_MR_ObjId_std_string", "structmeshlib_1_1expected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html", "structmeshlib_1_1expected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string" ],
     [ "expected_MR_Vector_MR_FittedSmoothSurface_MR_RegionId_std_string", "structmeshlib_1_1expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html", "structmeshlib_1_1expected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string" ],

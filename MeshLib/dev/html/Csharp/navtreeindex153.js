@@ -1,5 +1,6 @@
 var NAVTREEINDEX153 =
 {
+"classMR_1_1VertPathInfo.html":[9,3,0,0,0,1877],
 "classMR_1_1VertPathInfo.html#a463666a9efad1dff3747430203b148e5":[9,3,0,0,0,1877,5],
 "classMR_1_1VertPathInfo.html#a840312fb2466652448d24f4fe812e795":[9,3,0,0,0,1877,4],
 "classMR_1_1VertPathInfo.html#a89b9c440de50f31f6e4fe0aa196e1226":[9,3,0,0,0,1877,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX153 =
 "classMR_1_1VoxelLocation.html#affb2b57503ac3e10c48ed5f6fd912b1f":[9,3,0,0,0,1894,6],
 "classMR_1_1VoxelMetricParameters.html":[9,3,0,0,0,1895],
 "classMR_1_1VoxelMetricParameters.html#a0d4973d573ade7a285c710049ca42f1c":[9,3,0,0,0,1895,9],
-"classMR_1_1VoxelMetricParameters.html#a240cdee4d23eea612d6c1b00907afcd4":[9,3,0,0,0,1895,4],
-"classMR_1_1VoxelMetricParameters.html#a4291965aee52e1768148f13542bafc88":[9,3,0,0,0,1895,7]
+"classMR_1_1VoxelMetricParameters.html#a240cdee4d23eea612d6c1b00907afcd4":[9,3,0,0,0,1895,4]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX45 =
 {
+"structmeshlib_1_1DecimateSettings.html#a4ddee3072e7c80da7b5e69cace0e3338":[9,5,1,0,0,245,2],
+"structmeshlib_1_1DecimateSettings.html#a513587bb2889de7b36c8e0b324e7c100":[9,5,0,0,0,258,34],
 "structmeshlib_1_1DecimateSettings.html#a513587bb2889de7b36c8e0b324e7c100":[9,5,1,0,0,245,34],
 "structmeshlib_1_1DecimateSettings.html#a57304ce652984c350522e6e9128557fb":[9,5,0,0,0,258,9],
 "structmeshlib_1_1DecimateSettings.html#a57304ce652984c350522e6e9128557fb":[9,5,1,0,0,245,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX45 =
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a346fb3d5e5fbc27669cfceafa83d42bc":[9,5,1,0,0,249,6],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a3dc855cb095c036d5ac28a4121adf7f8":[9,5,0,0,0,262,27],
 "structmeshlib_1_1DenoiseViaNormalsSettings.html#a3dc855cb095c036d5ac28a4121adf7f8":[9,5,1,0,0,249,27],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a4897b9d3e5a22aaa8d2a41da3d7eaf14":[9,5,0,0,0,262,2],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a4897b9d3e5a22aaa8d2a41da3d7eaf14":[9,5,1,0,0,249,2],
-"structmeshlib_1_1DenoiseViaNormalsSettings.html#a491c0ecc6bcf1ab2458b7c944d5fd5c1":[9,5,0,0,0,262,1]
+"structmeshlib_1_1DenoiseViaNormalsSettings.html#a4897b9d3e5a22aaa8d2a41da3d7eaf14":[9,5,0,0,0,262,2]
 };

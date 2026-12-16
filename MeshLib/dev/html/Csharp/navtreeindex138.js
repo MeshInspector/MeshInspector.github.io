@@ -1,5 +1,6 @@
 var NAVTREEINDEX138 =
 {
+"classMR_1_1SmoothCameraMeshDepthSettings.html#ae3570886ee6a23f29381416c0891d249":[9,3,0,0,0,1682,7],
 "classMR_1_1SmoothCameraMeshDepthSettings.html#ae3adae5d2f97d0c2fd1565bdb3fedfcf":[9,3,0,0,0,1682,4],
 "classMR_1_1SmoothCameraMeshDepthSettings.html#ae5963eaca20822aba3ac686005be7def":[9,3,0,0,0,1682,9],
 "classMR_1_1SmoothCameraMeshDepthSettings.html#af645e2d2c3bb9d09e0907e76249f9346":[9,3,0,0,0,1682,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX138 =
 "classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#a97d04a117d6d49dd1c7fc9cc3e59ddcd":[9,3,0,0,0,1695,4,2],
 "classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#aa21e1f81cef7cc9f7507cd20fd69a00e":[9,3,0,0,0,1695,4,11],
 "classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#ace112ee2636b4c56f8018ec4b1f807d9":[9,3,0,0,0,1695,4,4],
-"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#ae287341475fb4c6cf9f8ba294a5624d6":[9,3,0,0,0,1695,4,0],
-"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#ae6d939d19e60def089133853e31f0706":[9,3,0,0,0,1695,4,10]
+"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#ae287341475fb4c6cf9f8ba294a5624d6":[9,3,0,0,0,1695,4,0]
 };

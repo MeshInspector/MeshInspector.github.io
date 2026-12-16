@@ -1,5 +1,6 @@
 var NAVTREEINDEX154 =
 {
+"classMR_1_1VoxelMetricParameters.html#a4291965aee52e1768148f13542bafc88":[9,3,0,0,0,1895,7],
 "classMR_1_1VoxelMetricParameters.html#a48e010382668ad8037696c2c5869864d":[9,3,0,0,0,1895,3],
 "classMR_1_1VoxelMetricParameters.html#a992674cb5a777678b13b932cea40603e":[9,3,0,0,0,1895,8],
 "classMR_1_1VoxelMetricParameters.html#a9cae0d5c1d0dc11ee35e8c152b8987dd":[9,3,0,0,0,1895,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX154 =
 "classMR_1_1VoxelsSave_1_1SavingSettings.html#ae211ac06c46860c4303e9529b49d2695":[9,3,0,0,0,1898,1,2],
 "classMR_1_1VoxelsVolumeAccessor__MRVdbVolume.html":[9,3,0,0,0,1900],
 "classMR_1_1VoxelsVolumeAccessor__MRVdbVolume.html#a7bff504077adb587b46f7bcd1608c145":[9,3,0,0,0,1900,2],
-"classMR_1_1VoxelsVolumeAccessor__MRVdbVolume.html#a89728558ee11710ee83ddcc322715944":[9,3,0,0,0,1900,4],
-"classMR_1_1VoxelsVolumeAccessor__MRVdbVolume.html#a9c1dd73b01fc7e98f9c2b9f797f7212a":[9,3,0,0,0,1900,0]
+"classMR_1_1VoxelsVolumeAccessor__MRVdbVolume.html#a89728558ee11710ee83ddcc322715944":[9,3,0,0,0,1900,4]
 };

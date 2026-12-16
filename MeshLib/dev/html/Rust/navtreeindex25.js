@@ -1,5 +1,7 @@
 var NAVTREEINDEX25 =
 {
+"structmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a6ee16444d5bc23f9c08b17e547f2c2d9":[9,5,1,0,0,83,0],
+"structmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a818e98263f198b21f7abd5391393e19b":[9,5,0,0,0,96,6],
 "structmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a818e98263f198b21f7abd5391393e19b":[9,5,1,0,0,83,6],
 "structmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#aa4c9ec344952070408af0a4add0279ce":[9,5,0,0,0,96,2],
 "structmeshlib_1_1BMap__MR__GraphEdgeId__MR__GraphEdgeId.html#aa4c9ec344952070408af0a4add0279ce":[9,5,1,0,0,83,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX25 =
 "structmeshlib_1_1BSplineSurfaceFitSettings.html#a239e3481fd6af4b844d5901533678de7":[9,5,1,0,0,121,8],
 "structmeshlib_1_1BSplineSurfaceFitSettings.html#a4632e6f839d2b94859c8f96c56a7f662":[9,5,0,0,0,134,7],
 "structmeshlib_1_1BSplineSurfaceFitSettings.html#a4632e6f839d2b94859c8f96c56a7f662":[9,5,1,0,0,121,7],
-"structmeshlib_1_1BSplineSurfaceFitSettings.html#a673afc182f634cda49aa8d032acf5f18":[9,5,0,0,0,134,10],
-"structmeshlib_1_1BSplineSurfaceFitSettings.html#a673afc182f634cda49aa8d032acf5f18":[9,5,1,0,0,121,10],
-"structmeshlib_1_1BSplineSurfaceFitSettings.html#a739b112d9fc8a93d4e8c2ebef6ce1480":[9,5,0,0,0,134,4]
+"structmeshlib_1_1BSplineSurfaceFitSettings.html#a673afc182f634cda49aa8d032acf5f18":[9,5,0,0,0,134,10]
 };

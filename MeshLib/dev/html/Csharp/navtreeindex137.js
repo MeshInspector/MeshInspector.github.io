@@ -1,5 +1,6 @@
 var NAVTREEINDEX137 =
 {
+"classMR_1_1SetBitIteratorT__MRObjBitSet.html":[9,3,0,0,0,1658],
 "classMR_1_1SetBitIteratorT__MRObjBitSet.html#a10be95cfdb66ea13723475c76ab34d54":[9,3,0,0,0,1658,4],
 "classMR_1_1SetBitIteratorT__MRObjBitSet.html#a2c0bb2a85a78267fc691eee1181e6c71":[9,3,0,0,0,1658,3],
 "classMR_1_1SetBitIteratorT__MRObjBitSet.html#a3f53cba6365a2377c61b9026c18e7c0f":[9,3,0,0,0,1658,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX137 =
 "classMR_1_1SmoothCameraMeshDepthSettings.html#a3d71f3be77a6c29356290f48784bb533":[9,3,0,0,0,1682,8],
 "classMR_1_1SmoothCameraMeshDepthSettings.html#a54e7a63926da8b769150a6acca1ac9fb":[9,3,0,0,0,1682,6],
 "classMR_1_1SmoothCameraMeshDepthSettings.html#a87ef6aee4c6ba282c37c8e0fe728c379":[9,3,0,0,0,1682,1],
-"classMR_1_1SmoothCameraMeshDepthSettings.html#ad00cb67303857ff121dc50715ca263d8":[9,3,0,0,0,1682,3],
-"classMR_1_1SmoothCameraMeshDepthSettings.html#ae3570886ee6a23f29381416c0891d249":[9,3,0,0,0,1682,7]
+"classMR_1_1SmoothCameraMeshDepthSettings.html#ad00cb67303857ff121dc50715ca263d8":[9,3,0,0,0,1682,3]
 };

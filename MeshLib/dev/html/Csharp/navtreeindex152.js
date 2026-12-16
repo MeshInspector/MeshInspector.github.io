@@ -1,5 +1,6 @@
 var NAVTREEINDEX152 =
 {
+"classMR_1_1Vector__UnsignedShort__MRVoxelId.html#a66f26359d0280b011a5bcdf8796058e9":[9,3,0,0,0,1864,18],
 "classMR_1_1Vector__UnsignedShort__MRVoxelId.html#a729c7bde135f0f1a01142fe93debdd85":[9,3,0,0,0,1864,19],
 "classMR_1_1Vector__UnsignedShort__MRVoxelId.html#a9b98ec247c0b657301095c6f85bc6b78":[9,3,0,0,0,1864,0],
 "classMR_1_1Vector__UnsignedShort__MRVoxelId.html#a9d592d9b9f08bc2d047c6a277744b196":[9,3,0,0,0,1864,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX152 =
 "classMR_1_1VertMap.html#ad53c789e4db665e498ae93d31e205733":[9,3,0,0,0,1876,18],
 "classMR_1_1VertMap.html#adce266a41ea8546cf9a3cf6d6e044444":[9,3,0,0,0,1876,23],
 "classMR_1_1VertMap.html#ae7db78a497f2338764dfb0fa50d8724f":[9,3,0,0,0,1876,5],
-"classMR_1_1VertMap.html#af8c7ac7c55c6939d31e84869f22112d4":[9,3,0,0,0,1876,22],
-"classMR_1_1VertPathInfo.html":[9,3,0,0,0,1877]
+"classMR_1_1VertMap.html#af8c7ac7c55c6939d31e84869f22112d4":[9,3,0,0,0,1876,22]
 };

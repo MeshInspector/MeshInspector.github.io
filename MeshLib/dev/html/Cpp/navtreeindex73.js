@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#adcc0756733bd804cfc80bd3ea8cb6088":[9,0,1,0,1,41,9,2],
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#adcc0756733bd804cfc80bd3ea8cb6088":[9,0,2,0,1,25,9,2],
 "structMR_1_1QuadraticForm.html":[9,0,0,0,26],
 "structMR_1_1QuadraticForm.html":[9,0,0,19,514],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1TimeRecord.html#aefc29a1b393cb4e47eec9c964a56b8f9":[9,0,0,3,14,3],
 "structMR_1_1ToolPathParams.html":[9,0,0,19,943],
 "structMR_1_1ToolPathResult.html":[9,0,0,19,948],
-"structMR_1_1ToolPathSample.html":[9,0,0,19,949],
-"structMR_1_1Torus3.html":[9,0,0,0,30]
+"structMR_1_1ToolPathSample.html":[9,0,0,19,949]
 };

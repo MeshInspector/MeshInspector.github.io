@@ -1,5 +1,6 @@
 var NAVTREEINDEX144 =
 {
+"classMR_1_1UnitInfo.html#a93de24e4e60b6fcad23581c0f6878e64":[9,3,0,0,0,1778,2],
 "classMR_1_1UnitInfo.html#ae151fc98f81abb8509bb879ceec87cb7":[9,3,0,0,0,1778,4],
 "classMR_1_1UnitInfo.html#af78ba14b8817c3c8e1e0189e7925b192":[9,3,0,0,0,1778,1],
 "classMR_1_1UniteManyMeshesParams.html":[9,3,0,0,0,1776],
@@ -248,6 +249,5 @@ var NAVTREEINDEX144 =
 "classMR_1_1Vector__Int__MRRegionId.html#aff4794624a1ea1eb1f41496dca0b850e":[9,3,0,0,0,1804,13],
 "classMR_1_1Vector__Int__MRVertId.html":[9,3,0,0,0,1805],
 "classMR_1_1Vector__Int__MRVertId.html#a087dbb2a50ac392e0c6b37a4b6ba1099":[9,3,0,0,0,1805,0],
-"classMR_1_1Vector__Int__MRVertId.html#a0f35db0763ae96e4e95a5af2b860a358":[9,3,0,0,0,1805,7],
-"classMR_1_1Vector__Int__MRVertId.html#a11f3c65275f5d93d481a56c616940707":[9,3,0,0,0,1805,20]
+"classMR_1_1Vector__Int__MRVertId.html#a0f35db0763ae96e4e95a5af2b860a358":[9,3,0,0,0,1805,7]
 };

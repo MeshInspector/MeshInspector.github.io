@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1PlanarTriangulation_1_1IntersectionsMap.html":[9,0,0,19,111],
 "structMR_1_1PlanarTriangulation_1_1OutlineParameters.html":[9,0,0,19,113],
 "structMR_1_1PlanarTriangulation_1_1TriangulationParameters.html":[9,0,0,19,114],
 "structMR_1_1Plane3.html":[9,0,0,0,24],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a0a4c297eea63d2aee1c571c8a38d2026":[9,0,1,0,1,41,9,1],
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a0a4c297eea63d2aee1c571c8a38d2026":[9,0,2,0,1,25,9,1],
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,1,0,1,41,9,0],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,2,0,1,25,9,0],
-"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#adcc0756733bd804cfc80bd3ea8cb6088":[9,0,1,0,1,41,9,2]
+"structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#a5af950b39b3e1fad7b16696d790cfc61":[9,0,2,0,1,25,9,0]
 };

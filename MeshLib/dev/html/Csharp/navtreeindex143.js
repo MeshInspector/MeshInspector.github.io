@@ -1,5 +1,6 @@
 var NAVTREEINDEX143 =
 {
+"classMR_1_1UndirectedEdge2RegionMap.html":[9,3,0,0,0,1761],
 "classMR_1_1UndirectedEdge2RegionMap.html#a00f5e0a4f435cdd9e369d846fc5ae758":[9,3,0,0,0,1761,14],
 "classMR_1_1UndirectedEdge2RegionMap.html#a07ede41cf6460396fa3b7ad6e89295d1":[9,3,0,0,0,1761,17],
 "classMR_1_1UndirectedEdge2RegionMap.html#a0e3b21a7a0d669be247a4db77e7a9d5a":[9,3,0,0,0,1761,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX143 =
 "classMR_1_1UnitInfo.html#a1637ead20036b222ecac4e1eed91a28e":[9,3,0,0,0,1778,0],
 "classMR_1_1UnitInfo.html#a489aadb3380b279ee9a2a9aebc48672d":[9,3,0,0,0,1778,3],
 "classMR_1_1UnitInfo.html#a641aa8d26c3573a243e60e413fb85ced":[9,3,0,0,0,1778,5],
-"classMR_1_1UnitInfo.html#a710c96c6df2553e98848e1e6350ff5ab":[9,3,0,0,0,1778,6],
-"classMR_1_1UnitInfo.html#a93de24e4e60b6fcad23581c0f6878e64":[9,3,0,0,0,1778,2]
+"classMR_1_1UnitInfo.html#a710c96c6df2553e98848e1e6350ff5ab":[9,3,0,0,0,1778,6]
 };

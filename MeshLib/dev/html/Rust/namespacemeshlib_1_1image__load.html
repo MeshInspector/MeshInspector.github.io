@@ -146,6 +146,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ac84a5dd9f8c124338ed07080ce7b4d54" id="r_ac84a5dd9f8c124338ed07080ce7b4d54"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac84a5dd9f8c124338ed07080ce7b4d54">from_svg_2</a> (file:&amp;str, resolution:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 <tr class="memdesc:ac84a5dd9f8c124338ed07080ce7b4d54"><td class="mdescLeft">&#160;</td><td class="mdescRight">rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons  <br /></td></tr>
 <tr class="memitem:af869e3546e70594d2eb4eee3e2cb447d" id="r_af869e3546e70594d2eb4eee3e2cb447d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af869e3546e70594d2eb4eee3e2cb447d">from_svg_3</a> (data:Option&lt;&amp;core::ffi::c_char &gt;, size:usize, resolution:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
+<tr class="memitem:ae0f3da5a6788b1ef60bf5f4ee97e82b0" id="r_ae0f3da5a6788b1ef60bf5f4ee97e82b0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0f3da5a6788b1ef60bf5f4ee97e82b0">get_svg_view_box_size</a> (data:Option&lt;&amp;core::ffi::c_char &gt;, size:usize) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Vector2f__std__string.html">meshlib::expected_MR_Vector2f_std_string</a> &gt;</td></tr>
 <tr class="memitem:a101f92eb708ea737bef78fce5798e416" id="r_a101f92eb708ea737bef78fce5798e416"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a101f92eb708ea737bef78fce5798e416">from_tiff</a> (path:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 <tr class="memitem:a633a8962feb296a3b46a917291934a3d" id="r_a633a8962feb296a3b46a917291934a3d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a633a8962feb296a3b46a917291934a3d">from_any_supported_format</a> (path:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Image__std__string.html">meshlib::expected_MR_Image_std_string</a> &gt;</td></tr>
 </table>
@@ -355,6 +356,29 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>loads the first image of a .tiff file: libtiff decodes the formats it supports, the others are loaded by RasterLoad::fromTiff and converted by convertRasterToImage; the colors are not multiplied by alpha unless the file stores them so (associated alpha) Generated from function <span class="tt">MR::ImageLoad::fromTiff</span>.</p>
 <p>Calls <span class="tt">MR_ImageLoad_fromTiff()</span>. </p>
+
+</div>
+</div>
+<a id="ae0f3da5a6788b1ef60bf5f4ee97e82b0" name="ae0f3da5a6788b1ef60bf5f4ee97e82b0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0f3da5a6788b1ef60bf5f4ee97e82b0">&#9670;&#160;</a></span>get_svg_view_box_size()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::image_load::get_svg_view_box_size </td>
+          <td>(</td>
+          <td class="paramtype">data:Option&lt;&amp;core::ffi::c_char &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size:usize</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Vector2f__std__string.html">meshlib::expected_MR_Vector2f_std_string</a> &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns the size of the view box of .SVG data, or its width and height without a view box; fromSvg fits it in the image keeping its aspect ratio Generated from function <span class="tt">MR::ImageLoad::getSvgViewBoxSize</span>.</p>
+<p>Calls <span class="tt">MR_ImageLoad_getSvgViewBoxSize()</span>. </p>
 
 </div>
 </div>

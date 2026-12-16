@@ -220,18 +220,18 @@ var NAVTREEINDEX =
 "group__RasterGroup.html#ga2f4fb39b502b222d66837b2708dc93c2",
 "group__TriangleIntersectionGroup.html#gab7bfc61216e86c7e985c25378fcc7bdb",
 "namespaceMR_1_1BitSetParallel.html#af4a0068863f28241227f58920910e265",
-"namespaceMR_1_1PointsLoad.html#a4e26659cfe9947e314c23ec7aed1a859",
-"namespaceMR_1_1VoxelsSave.html#a718554fb1f1670650b40d39ce9a22541",
-"structMR_1_1AABBTreeWideLeafTri.html",
-"structMR_1_1DecimateSettings.html#a320a08e8abf402aa6a0dae956ad9be0e",
-"structMR_1_1FindProjectionOnPointsSettings.html#a3f9c60f79369db701c3869e757686217",
-"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html#a275878227f6987b781fd73d3741d8a6d",
-"structMR_1_1MarkedContour3f.html",
-"structMR_1_1MeshBuilder_1_1VertInfo.html",
-"structMR_1_1PlanarTriangulation_1_1OutlineParameters.html",
+"namespaceMR_1_1PointsLoad.html#a2375d8a5796d1b39ee7f5f90ef0c6649",
+"namespaceMR_1_1VoxelsSave.html#a56ebe06547e21b86384b5c3a557b9aa2",
+"structMR_1_1AABBTreeTraits.html#af377f5f1d8b11732a56ec00544ed4c2e",
+"structMR_1_1DecimateSettings.html#a2f6ca4e4f21750ae6d21f4d0c4376dca",
+"structMR_1_1FindProjectionOnPointsSettings.html#a33ab001af75b70c47485278f07082bd5",
+"structMR_1_1ImGuiMeasurementIndicators_1_1Stipple.html",
+"structMR_1_1MarchingCubesParams.html",
+"structMR_1_1MeshBuilder_1_1VertDuplication.html",
+"structMR_1_1PlanarTriangulation_1_1IntersectionsMap.html",
 "structMR_1_1PythonViewer_1_1ViewportFitDataParams.html#adcc0756733bd804cfc80bd3ea8cb6088",
 "structMR_1_1Torus3.html",
-"structMR_1_1Vector2.html"
+"structMR_1_1VarEdgeTri_1_1FlaggedTri.html#aa5ab2cbeb1b2f73ba9d3a268be384ace"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

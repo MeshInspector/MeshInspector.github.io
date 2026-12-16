@@ -148,6 +148,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:afb8d07ef8f46b4e1149dda78574a75d2" id="r_afb8d07ef8f46b4e1149dda78574a75d2"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Image.html">meshlib.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb8d07ef8f46b4e1149dda78574a75d2">fromSvg</a> (java.lang.String file, <a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a> resolution)</td></tr>
 <tr class="memdesc:afb8d07ef8f46b4e1149dda78574a75d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons  <br /></td></tr>
 <tr class="memitem:a93d8ec99f154ed9f2c51bec6f61dc114" id="r_a93d8ec99f154ed9f2c51bec6f61dc114"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Image.html">meshlib.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93d8ec99f154ed9f2c51bec6f61dc114">fromSvg</a> (java.lang.Byte data, long size, <a class="el" href="classmeshlib_1_1Vector2i.html">meshlib.Vector2i</a> resolution)</td></tr>
+<tr class="memitem:a5fd85449a26a13e3b772c11634cd37fb" id="r_a5fd85449a26a13e3b772c11634cd37fb"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Vector2f.html">meshlib.Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5fd85449a26a13e3b772c11634cd37fb">getSvgViewBoxSize</a> (java.lang.Byte data, long size)</td></tr>
 <tr class="memitem:afd5e91cec142f0c90c9317b1c3438038" id="r_afd5e91cec142f0c90c9317b1c3438038"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Image.html">meshlib.Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afd5e91cec142f0c90c9317b1c3438038">fromTiff</a> (java.lang.String path)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -430,6 +431,37 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>loads the first image of a .tiff file: libtiff decodes the formats it supports, the others are loaded by RasterLoad::fromTiff and converted by convertRasterToImage; the colors are not multiplied by alpha unless the file stores them so (associated alpha) Generated from function <span class="tt">MR::ImageLoad::fromTiff</span>.</p>
 <p>Calls <span class="tt">MR_ImageLoad_fromTiff()</span>. The C++ function returns <span class="tt">expected&lt;MR::Image, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
+
+</div>
+</div>
+<a id="a5fd85449a26a13e3b772c11634cd37fb" name="a5fd85449a26a13e3b772c11634cd37fb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5fd85449a26a13e3b772c11634cd37fb">&#9670;&#160;</a></span>getSvgViewBoxSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1Vector2f.html">meshlib.Vector2f</a> meshlib.imageload.Functions.getSvgViewBoxSize </td>
+          <td>(</td>
+          <td class="paramtype">java.lang.Byte</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">long</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>returns the size of the view box of .SVG data, or its width and height without a view box; fromSvg fits it in the image keeping its aspect ratio Generated from function <span class="tt">MR::ImageLoad::getSvgViewBoxSize</span>.</p>
+<p>Calls <span class="tt">MR_ImageLoad_getSvgViewBoxSize()</span>. The C++ function returns <span class="tt">expected&lt;MR::Vector2f, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
 </div>
