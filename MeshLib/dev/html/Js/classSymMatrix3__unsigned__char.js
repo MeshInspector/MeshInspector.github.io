@@ -3,6 +3,7 @@ var classSymMatrix3__unsigned__char =
     [ "SymMatrix3_unsigned_char", "classSymMatrix3__unsigned__char.html#a472f3d4cf7c2fdad32f20c6783768c3c", null ],
     [ "SymMatrix3_unsigned_char", "classSymMatrix3__unsigned__char.html#a0a65f377208e338fd0fe53582becf241", null ],
     [ "add_assign", "classSymMatrix3__unsigned__char.html#ad13a5a90af33d754ab4db4385f4333e0", null ],
+    [ "adjugate", "classSymMatrix3__unsigned__char.html#a2ac176295b6e9da567d7d3c7e9ff263f", null ],
     [ "assignFromAnother", "classSymMatrix3__unsigned__char.html#a6ed853a962ae6cea312e4afd47d9f306", null ],
     [ "det", "classSymMatrix3__unsigned__char.html#a67cce02463e9a1e0862c7872088cd765", null ],
     [ "div_assign", "classSymMatrix3__unsigned__char.html#aa444b142c4e614922cbcd0ff0a477947", null ],

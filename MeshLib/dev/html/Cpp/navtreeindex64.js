@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1Nesting.html":[9,0,0,19,7],
+"namespaceMR_1_1ObjectLoad.html":[9,0,1,0,1,32],
 "namespaceMR_1_1ObjectLoad.html#a19c3bb2545005ca4c70a6243f3fd7a21":[9,0,1,0,1,32,0],
 "namespaceMR_1_1ObjectSave.html":[9,0,0,19,18],
 "namespaceMR_1_1ObjectSave.html#a04cd611d4176bd7db5a7ca47e17c8f91":[9,0,1,0,1,33,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "namespaceMR_1_1VoxelsLoad.html#ac95950f875729ac15c011d99d4624d96":[9,0,1,0,1,57,4],
 "namespaceMR_1_1VoxelsLoad.html#ad303045560cb427689099a6b7fd25789":[9,0,1,0,1,57,20],
 "namespaceMR_1_1VoxelsLoad.html#ae42a24cac2267bb02933d82f3153182a":[9,0,1,0,1,57,13],
-"namespaceMR_1_1VoxelsLoad.html#ae7deee923701fff28170b2bc76c893ac":[9,0,1,0,1,57,33],
-"namespaceMR_1_1VoxelsSave.html":[9,0,0,2,20,0],
-"namespaceMR_1_1VoxelsSave.html":[9,0,0,19,38]
+"namespaceMR_1_1VoxelsLoad.html#ae7deee923701fff28170b2bc76c893ac":[9,0,1,0,1,57,33]
 };

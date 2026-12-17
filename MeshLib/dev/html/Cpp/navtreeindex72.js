@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1Pdf_1_1Cell.html":[9,0,0,19,104],
+"structMR_1_1Pdf_1_1CellCustomParams.html":[9,0,0,19,106],
 "structMR_1_1Pdf_1_1Cell_1_1Empty.html":[9,0,0,19,105],
 "structMR_1_1Pdf_1_1ImageParams.html":[9,0,0,19,103],
 "structMR_1_1Pdf_1_1PaletteRowStats.html":[9,0,0,19,102],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#a8d09c9c867b7a352f8a8928ee9bb7e3c":[9,0,1,0,1,41,6,3],
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#a8d09c9c867b7a352f8a8928ee9bb7e3c":[9,0,2,0,1,25,6,3],
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#abf07d782a0a31f0db97e477e25b49e2e":[9,0,1,0,1,41,6,5],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#abf07d782a0a31f0db97e477e25b49e2e":[9,0,2,0,1,25,6,5],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#ad8e3fb110ada89a4b39b81fb9bed702c":[9,0,1,0,1,41,6,1],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#ad8e3fb110ada89a4b39b81fb9bed702c":[9,0,2,0,1,25,6,1]
+"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#abf07d782a0a31f0db97e477e25b49e2e":[9,0,2,0,1,25,6,5]
 };

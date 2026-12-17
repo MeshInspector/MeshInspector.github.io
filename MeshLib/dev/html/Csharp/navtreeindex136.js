@@ -1,5 +1,16 @@
 var NAVTREEINDEX136 =
 {
+"classMR_1_1RigidScaleXf3f.html#a5ecd1e9e1f305dbcfd58bbe00639574c":[9,3,0,0,0,1635,6],
+"classMR_1_1RigidScaleXf3f.html#a8a31b12e756d9dbfaaca0377af9a29dd":[9,3,0,0,0,1635,1],
+"classMR_1_1RigidScaleXf3f.html#abdb8701aef14dafbc5cd7305d5147d47":[9,3,0,0,0,1635,4],
+"classMR_1_1RigidScaleXf3f.html#ad41dc504cec2c59a7774d7ed794f2868":[9,3,0,0,0,1635,7],
+"classMR_1_1RigidScaleXf3f.html#ad75ad45c452853bd129755ed8525129d":[9,3,0,0,0,1635,2],
+"classMR_1_1RigidXf3d.html":[9,3,0,0,0,1636],
+"classMR_1_1RigidXf3d.html#a08df89e8624b41fd8e403fb225a3a958":[9,3,0,0,0,1636,4],
+"classMR_1_1RigidXf3d.html#a2304c013b8e8af3832c1874b3680cdb4":[9,3,0,0,0,1636,5],
+"classMR_1_1RigidXf3d.html#a3c8e8b45eb1c73ba5af601c8a87224ce":[9,3,0,0,0,1636,0],
+"classMR_1_1RigidXf3d.html#a508355edb55e0ce05f997dcfc9e4c9e0":[9,3,0,0,0,1636,2],
+"classMR_1_1RigidXf3d.html#a99a4e99b7981cc1991d5ed104fa00531":[9,3,0,0,0,1636,1],
 "classMR_1_1RigidXf3d.html#a9d337b903903cc5153386efdc677cbd1":[9,3,0,0,0,1636,6],
 "classMR_1_1RigidXf3d.html#ac5610aac0f8f6d1ff7736a636e2bdfb6":[9,3,0,0,0,1636,3],
 "classMR_1_1RigidXf3f.html":[9,3,0,0,0,1637],
@@ -238,16 +249,5 @@ var NAVTREEINDEX136 =
 "classMR_1_1SelfIntersections_1_1Settings.html#a33587e0f3e2a390c18b3621bd5978499":[9,3,0,0,0,1652,1,0],
 "classMR_1_1SelfIntersections_1_1Settings.html#a3a8f4708faf69d4208911c7172dc10d8":[9,3,0,0,0,1652,1,2],
 "classMR_1_1SelfIntersections_1_1Settings.html#a3f1808353d0c3fb3fd149c5be4bb393b":[9,3,0,0,0,1652,1,7],
-"classMR_1_1SelfIntersections_1_1Settings.html#a6a7b75403982314efbe4f9e584d400d3":[9,3,0,0,0,1652,1,14],
-"classMR_1_1SelfIntersections_1_1Settings.html#a6e5a85060f4a93f4ab049665769d8700":[9,3,0,0,0,1652,1,1],
-"classMR_1_1SelfIntersections_1_1Settings.html#ab5d37ca0ef1d537761afc2ef1ff6541f":[9,3,0,0,0,1652,1,5],
-"classMR_1_1SelfIntersections_1_1Settings.html#ab8a2c7ac0472dc2fd4da37c26eafd4a1":[9,3,0,0,0,1652,1,11],
-"classMR_1_1SelfIntersections_1_1Settings.html#ac257e2fb2a2cff1d12140c1ed50022fd":[9,3,0,0,0,1652,1,9],
-"classMR_1_1SelfIntersections_1_1Settings.html#ac993fa3cd74d0cef09e91c0108e51d30":[9,3,0,0,0,1652,1,4],
-"classMR_1_1SelfIntersections_1_1Settings.html#aca027ac4e4873596c80ec488fe3bc2b9":[9,3,0,0,0,1652,1,8],
-"classMR_1_1SelfIntersections_1_1Settings.html#ad326fc06b312696b7da1f414334445cc":[9,3,0,0,0,1652,1,10],
-"classMR_1_1SelfIntersections_1_1Settings.html#ad7465e182463e34befdd374819b08e2c":[9,3,0,0,0,1652,1,12],
-"classMR_1_1SelfIntersections_1_1Settings.html#aec99a28a17b6b1eb0dd0939ae2f96d60":[9,3,0,0,0,1652,1,6],
-"classMR_1_1SelfIntersections_1_1Settings.html#aef2e41a1aa236f2510cd5add2c1d89f4":[9,3,0,0,0,1652,1,13],
-"classMR_1_1SeparationPointStorage.html":[9,3,0,0,0,1653]
+"classMR_1_1SelfIntersections_1_1Settings.html#a6a7b75403982314efbe4f9e584d400d3":[9,3,0,0,0,1652,1,14]
 };

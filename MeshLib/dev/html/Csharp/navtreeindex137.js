@@ -1,5 +1,16 @@
 var NAVTREEINDEX137 =
 {
+"classMR_1_1SelfIntersections_1_1Settings.html#a6e5a85060f4a93f4ab049665769d8700":[9,3,0,0,0,1652,1,1],
+"classMR_1_1SelfIntersections_1_1Settings.html#ab5d37ca0ef1d537761afc2ef1ff6541f":[9,3,0,0,0,1652,1,5],
+"classMR_1_1SelfIntersections_1_1Settings.html#ab8a2c7ac0472dc2fd4da37c26eafd4a1":[9,3,0,0,0,1652,1,11],
+"classMR_1_1SelfIntersections_1_1Settings.html#ac257e2fb2a2cff1d12140c1ed50022fd":[9,3,0,0,0,1652,1,9],
+"classMR_1_1SelfIntersections_1_1Settings.html#ac993fa3cd74d0cef09e91c0108e51d30":[9,3,0,0,0,1652,1,4],
+"classMR_1_1SelfIntersections_1_1Settings.html#aca027ac4e4873596c80ec488fe3bc2b9":[9,3,0,0,0,1652,1,8],
+"classMR_1_1SelfIntersections_1_1Settings.html#ad326fc06b312696b7da1f414334445cc":[9,3,0,0,0,1652,1,10],
+"classMR_1_1SelfIntersections_1_1Settings.html#ad7465e182463e34befdd374819b08e2c":[9,3,0,0,0,1652,1,12],
+"classMR_1_1SelfIntersections_1_1Settings.html#aec99a28a17b6b1eb0dd0939ae2f96d60":[9,3,0,0,0,1652,1,6],
+"classMR_1_1SelfIntersections_1_1Settings.html#aef2e41a1aa236f2510cd5add2c1d89f4":[9,3,0,0,0,1652,1,13],
+"classMR_1_1SeparationPointStorage.html":[9,3,0,0,0,1653],
 "classMR_1_1SeparationPointStorage.html#a0b5d2e9b5571d12624ca842f19e870ca":[9,3,0,0,0,1653,2],
 "classMR_1_1SeparationPointStorage.html#a3f9724cd5a1a2baba78dd4a3208a7de7":[9,3,0,0,0,1653,3],
 "classMR_1_1SeparationPointStorage.html#a44379384872f03c70ac2642b5856cac5":[9,3,0,0,0,1653,4],
@@ -238,16 +249,5 @@ var NAVTREEINDEX137 =
 "classMR_1_1SimpleVolumeMinMaxU16.html#a21248d3d5cb2c6ab1f27b5fd46e4184b":[9,3,0,0,0,1677,4],
 "classMR_1_1SimpleVolumeMinMaxU16.html#a2e110ce530967d9ebf8768c19f0bb2dc":[9,3,0,0,0,1677,3],
 "classMR_1_1SimpleVolumeMinMaxU16.html#a35aec0cd59065ab05ccff493f4d95094":[9,3,0,0,0,1677,2],
-"classMR_1_1SimpleVolumeMinMaxU16.html#a457605d7ddf8a8702fd9d467e43d66ec":[9,3,0,0,0,1677,6],
-"classMR_1_1SimpleVolumeMinMaxU16.html#a47a7be706a36e96fb2d26cc9c049afca":[9,3,0,0,0,1677,11],
-"classMR_1_1SimpleVolumeMinMaxU16.html#a69c55af1b2425fc2e906863c5616e748":[9,3,0,0,0,1677,7],
-"classMR_1_1SimpleVolumeMinMaxU16.html#a72f9f6095594e5fb799e277141368464":[9,3,0,0,0,1677,10],
-"classMR_1_1SimpleVolumeMinMaxU16.html#a8298ab9645c4d40ec2c2a672682fd121":[9,3,0,0,0,1677,9],
-"classMR_1_1SimpleVolumeMinMaxU16.html#aaf18ad50cae9f1e115f9e45836163a96":[9,3,0,0,0,1677,1],
-"classMR_1_1SimpleVolumeMinMaxU16.html#ad0547476b4eb7a5a8eaca23f06990b41":[9,3,0,0,0,1677,12],
-"classMR_1_1SimpleVolumeMinMaxU16.html#ae5c63c09034fe96fd9a19bd3a3aa6ae8":[9,3,0,0,0,1677,5],
-"classMR_1_1SimpleVolumeU16.html":[9,3,0,0,0,1678],
-"classMR_1_1SimpleVolumeU16.html#a0a125c36aacc3a723a0e2626e185edd6":[9,3,0,0,0,1678,7],
-"classMR_1_1SimpleVolumeU16.html#a175bd9fcd1e00f552f0412dbd02442b6":[9,3,0,0,0,1678,0],
-"classMR_1_1SimpleVolumeU16.html#a26888335ab871cb587e8561304a8694b":[9,3,0,0,0,1678,5]
+"classMR_1_1SimpleVolumeMinMaxU16.html#a457605d7ddf8a8702fd9d467e43d66ec":[9,3,0,0,0,1677,6]
 };

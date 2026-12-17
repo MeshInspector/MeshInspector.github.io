@@ -1,5 +1,16 @@
 var NAVTREEINDEX177 =
 {
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a1250786631c2caa79e348a2813f67ee6":[9,2,2,0,0,0,0,2,458,10],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a1c4edaf5ca12becf3274f22b30a11d47":[9,2,2,0,0,0,0,2,458,25],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a2592c68f5a493d2dd9860eacb0a3e29c":[9,2,2,0,0,0,0,2,458,14],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a304dcb51b01e3f063f990f674c6681be":[9,2,2,0,0,0,0,2,458,8],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a45f7b67f13057bae72c98ceea7ebbfbc":[9,2,2,0,0,0,0,2,458,9],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a5085e49488664b6d3ed9d76d20b15481":[9,2,2,0,0,0,0,2,458,24],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a5fab63b244ffeedeff92173df678940c":[9,2,2,0,0,0,0,2,458,22],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a6125f0d68fad8e139cd494befbc3e5ea":[9,2,2,0,0,0,0,2,458,6],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a6dc529464d88ecb189dc442f9811f2d6":[9,2,2,0,0,0,0,2,458,17],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a6f2a145ed7e0662b2b64fa1855d5a2d4":[9,2,2,0,0,0,0,2,458,26],
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a71c2a21a87b6f1818aa6df0c4f75cd52":[9,2,2,0,0,0,0,2,458,3],
 "std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a749aeff7273b4f1c979570681c52b4ee":[9,2,2,0,0,0,0,2,458,28],
 "std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a7bc9761ba3a322725c925b20e5537b60":[9,2,2,0,0,0,0,2,458,19],
 "std__vector__MR__CNCMachineSettings__RotationAxisName_8h.html#a83a422399e8fcd0e99630f7a26da55be":[9,2,2,0,0,0,0,2,458,13],
@@ -238,16 +249,5 @@ var NAVTREEINDEX177 =
 "std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a4e7569aba307bce0774e678aee2c95d6":[9,2,2,0,0,0,0,2,466,6],
 "std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a5bd15851376b7cd3a0ca5a78a469b944":[9,2,2,0,0,0,0,2,466,23],
 "std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a624b7c651a1171a3db57fe1cce108862":[9,2,2,0,0,0,0,2,466,16],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a629882e98f4918fc9cd401304a7d7ff0":[9,2,2,0,0,0,0,2,466,2],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a74a87dc544ac985ede01a8c87c2642aa":[9,2,2,0,0,0,0,2,466,20],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a74e6d41ca1b71a177f42afa9e2b741cd":[9,2,2,0,0,0,0,2,466,15],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a74e9050950ac4ed76538a20dbe195803":[9,2,2,0,0,0,0,2,466,5],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a7935f91030709a9d37de0e565764e622":[9,2,2,0,0,0,0,2,466,4],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a7a0c78a0d60d1ba72f35faf5f7825217":[9,2,2,0,0,0,0,2,466,28],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a86ce9e2567022ed998a99f748629c4d2":[9,2,2,0,0,0,0,2,466,0],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a87337fa662abfd1d2b7e201ca8b11fe4":[9,2,2,0,0,0,0,2,466,3],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a91cce9ea876a4e4d8a11c9453fdbb91c":[9,2,2,0,0,0,0,2,466,10],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#aa5d878fd23547264e2f4bfc0599b16b9":[9,2,2,0,0,0,0,2,466,8],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#aacef197c28602555501436295e0b9035":[9,2,2,0,0,0,0,2,466,9],
-"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#abb9aa0c63338cabf42651913da54f9ab":[9,2,2,0,0,0,0,2,466,27]
+"std__vector__MR__EdgeId__MR__Allocator__MR__EdgeId_8h.html#a629882e98f4918fc9cd401304a7d7ff0":[9,2,2,0,0,0,0,2,466,2]
 };

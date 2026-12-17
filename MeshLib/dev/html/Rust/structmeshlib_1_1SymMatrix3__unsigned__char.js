@@ -1,6 +1,7 @@
 var structmeshlib_1_1SymMatrix3__unsigned__char =
 [
     [ "add_assign", "structmeshlib_1_1SymMatrix3__unsigned__char.html#a5d071b60b9cdd67a88a7be0c35266e04", null ],
+    [ "adjugate", "structmeshlib_1_1SymMatrix3__unsigned__char.html#a2fdd987690b7f06c27d778311f4a86d7", null ],
     [ "assign_from_another", "structmeshlib_1_1SymMatrix3__unsigned__char.html#a7b9c29a6cb58a4021a6c4bd8da98677c", null ],
     [ "det", "structmeshlib_1_1SymMatrix3__unsigned__char.html#a807aece22e229d9960ef93d606cd5f8d", null ],
     [ "div_assign", "structmeshlib_1_1SymMatrix3__unsigned__char.html#a50c555f93aa22dfc22849f661169f512", null ],

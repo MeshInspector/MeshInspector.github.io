@@ -154,6 +154,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af9e3b750aaaf5e1398aa247c9850c9bf" id="r_af9e3b750aaaf5e1398aa247c9850c9bf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9e3b750aaaf5e1398aa247c9850c9bf">__eq__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstSymMatrix2d.html">ConstSymMatrix2d</a> b)</td></tr>
 <tr class="memitem:a045eb1a868244009df4f721869fa4339" id="r_a045eb1a868244009df4f721869fa4339"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a045eb1a868244009df4f721869fa4339">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a2c003f85c7654ae353c6b420138b4d09" id="r_a2c003f85c7654ae353c6b420138b4d09"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c003f85c7654ae353c6b420138b4d09">__ne__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstSymMatrix2d.html">ConstSymMatrix2d</a> b)</td></tr>
+<tr class="memitem:a725bd178c1b48a41772f50198bc236d7" id="r_a725bd178c1b48a41772f50198bc236d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1SymMatrix2d.html">SymMatrix2d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a725bd178c1b48a41772f50198bc236d7">adjugate</a> (self)</td></tr>
 <tr class="memitem:adc91928710f8bbe49e65ea1679922261" id="r_adc91928710f8bbe49e65ea1679922261"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adc91928710f8bbe49e65ea1679922261">det</a> (self)</td></tr>
 <tr class="memitem:a4a70784d66affaa270e9df340d2dc68a" id="r_a4a70784d66affaa270e9df340d2dc68a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector2d.html">Vector2d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a70784d66affaa270e9df340d2dc68a">eigens</a> (self, <a class="el" href="classmrmeshpy_1_1Matrix2d.html">Matrix2d</a> eigenvectors=None)</td></tr>
 <tr class="memitem:a6f9eba8c10668fa2f4b56eb05264daad" id="r_a6f9eba8c10668fa2f4b56eb05264daad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector2d.html">Vector2d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f9eba8c10668fa2f4b56eb05264daad">eigenvector</a> (self, float eigenvalue)</td></tr>
@@ -261,6 +262,25 @@ Implicit copy constructor.
       </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="a725bd178c1b48a41772f50198bc236d7" name="a725bd178c1b48a41772f50198bc236d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a725bd178c1b48a41772f50198bc236d7">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classmrmeshpy_1_1SymMatrix2d.html">SymMatrix2d</a> mrmeshpy.ConstSymMatrix2d.adjugate </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix, and exists for degenerate matrix as well;
+to solve a linear system, ( 1 / det() ) * ( adjugate() * b ) is faster than inverse() * b
+</pre> 
 </div>
 </div>
 <a id="adc91928710f8bbe49e65ea1679922261" name="adc91928710f8bbe49e65ea1679922261"></a>

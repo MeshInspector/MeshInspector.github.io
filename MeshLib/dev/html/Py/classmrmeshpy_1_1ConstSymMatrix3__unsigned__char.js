@@ -3,6 +3,7 @@ var classmrmeshpy_1_1ConstSymMatrix3__unsigned__char =
     [ "__init__", "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#ae69e22fd2d6eef8dbd519c6ee32f5479", null ],
     [ "__eq__", "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a8b3aa64359bdc32dfe0929ed6b5cfdb4", null ],
     [ "__ne__", "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a67895d4192556c9dd15d01dd9c3df2c7", null ],
+    [ "adjugate", "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a6ccc2ddd07b323983b57854bca7cb321", null ],
     [ "det", "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#ae3e1da23c5a0c2644e2d675ce4a54caa", null ],
     [ "inverse", "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a56bb001feabfd2106613f1e8320a3492", null ],
     [ "inverse", "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a9ddb4d89a42cf01fccca189e2454bae6", null ],

@@ -1,5 +1,16 @@
 var NAVTREEINDEX103 =
 {
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#a9744ae3662b9cdc2ed5c8002e1139644":[9,3,0,0,0,1145,4,12],
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#a9b9eebd20ff03af9f494ea0ae9908464":[9,3,0,0,0,1145,4,3],
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#aadf9d89f98b255d7b0501aa5b0344602":[9,3,0,0,0,1145,4,14],
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#abf43d863bf5b11bf6bf78289fb2541b8":[9,3,0,0,0,1145,4,9],
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#acea2bcfcb228b18b76b351b5bb14aeeb":[9,3,0,0,0,1145,4,11],
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#ad65e93c7c7a96b8a5e16356072669f9e":[9,3,0,0,0,1145,4,17],
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#ade3d5d9be9aab929d5ad4c107a57b806":[9,3,0,0,0,1145,4,6],
+"classMR_1_1Cuda_1_1Const__DeviceInfo.html#afe9bc644839a9e9c9642e58b6505c338":[9,3,0,0,0,1145,4,8],
+"classMR_1_1Cuda_1_1Const__FastWindingNumber.html":[9,3,0,0,0,1145,5],
+"classMR_1_1Cuda_1_1Const__FastWindingNumber.html#a3a84cd0c9c042ec036fba52342887df1":[9,3,0,0,0,1145,5,8],
+"classMR_1_1Cuda_1_1Const__FastWindingNumber.html#a406819eebb587a9d258b2c2bd675b002":[9,3,0,0,0,1145,5,2],
 "classMR_1_1Cuda_1_1Const__FastWindingNumber.html#a84b967dcde89c86b6974ac4047f6b246":[9,3,0,0,0,1145,5,1],
 "classMR_1_1Cuda_1_1Const__FastWindingNumber.html#a96bc630e34eaf73bb679aa6a8135a2f4":[9,3,0,0,0,1145,5,0],
 "classMR_1_1Cuda_1_1Const__FastWindingNumber.html#a9a0cb5360925ec45cc6c004587e1fe4a":[9,3,0,0,0,1145,5,3],
@@ -238,16 +249,5 @@ var NAVTREEINDEX103 =
 "classMR_1_1DecimatePolylineSettings__MRVector2f.html":[9,3,0,0,0,1156],
 "classMR_1_1DecimatePolylineSettings__MRVector2f.html#a091322056865ca6e2db6e05f31ef02d6":[9,3,0,0,0,1156,4],
 "classMR_1_1DecimatePolylineSettings__MRVector2f.html#a0e134506a5044ff2d17926e673f20aef":[9,3,0,0,0,1156,8],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a133cf8a04c1fc6fde4e87f0ec3cd0c37":[9,3,0,0,0,1156,11],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a2559b6eed510406317ae45c8c6c229bd":[9,3,0,0,0,1156,6],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a2bcfc0595393ab797145d7dc8b9a4fd3":[9,3,0,0,0,1156,0],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a5911008bde3042e75c6b5e5f8beaa711":[9,3,0,0,0,1156,13],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a63f609f1311dd5e2b400bfb71458cd30":[9,3,0,0,0,1156,5],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a8005a11cbf87cdf5f029f7399e592513":[9,3,0,0,0,1156,10],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a86e3ba9c065b871d771933789324a94f":[9,3,0,0,0,1156,12],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a8e8fb4a04fb6db015b16c4e657b857fc":[9,3,0,0,0,1156,15],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a9c9f1f420981e4c2cba1f7d339dc3625":[9,3,0,0,0,1156,2],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a9f4212263545464b6517c614684657c7":[9,3,0,0,0,1156,14],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#ab6010aa81701c87eb89077abe5c8dbc6":[9,3,0,0,0,1156,1],
-"classMR_1_1DecimatePolylineSettings__MRVector2f.html#ad3ec9ec4184d5450a936e19e8e99edb1":[9,3,0,0,0,1156,7]
+"classMR_1_1DecimatePolylineSettings__MRVector2f.html#a133cf8a04c1fc6fde4e87f0ec3cd0c37":[9,3,0,0,0,1156,11]
 };

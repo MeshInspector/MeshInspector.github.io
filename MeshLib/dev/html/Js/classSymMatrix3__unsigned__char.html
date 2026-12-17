@@ -159,6 +159,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae356fa2d6bfc252185dd58c6e919b140" id="r_ae356fa2d6bfc252185dd58c6e919b140"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae356fa2d6bfc252185dd58c6e919b140">trace</a> ()</td></tr>
 <tr class="memitem:ac52c57c50eb7a7b5529ab5fe2729169c" id="r_ac52c57c50eb7a7b5529ab5fe2729169c"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac52c57c50eb7a7b5529ab5fe2729169c">normSq</a> ()</td></tr>
 <tr class="memitem:a67cce02463e9a1e0862c7872088cd765" id="r_a67cce02463e9a1e0862c7872088cd765"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67cce02463e9a1e0862c7872088cd765">det</a> ()</td></tr>
+<tr class="memitem:a2ac176295b6e9da567d7d3c7e9ff263f" id="r_a2ac176295b6e9da567d7d3c7e9ff263f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3__unsigned__char.html">SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2ac176295b6e9da567d7d3c7e9ff263f">adjugate</a> ()</td></tr>
 <tr class="memitem:a371dc86baa2e6f97a223a94f1913a103" id="r_a371dc86baa2e6f97a223a94f1913a103"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3__unsigned__char.html">SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a371dc86baa2e6f97a223a94f1913a103">inverse_0</a> ()</td></tr>
 <tr class="memitem:abecc9b93de3f18571a65c00d2cb66adc" id="r_abecc9b93de3f18571a65c00d2cb66adc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3__unsigned__char.html">SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abecc9b93de3f18571a65c00d2cb66adc">inverse_1</a> (number <a class="el" href="#a67cce02463e9a1e0862c7872088cd765">det</a>)</td></tr>
 <tr class="memitem:ad13a5a90af33d754ab4db4385f4333e0" id="r_ad13a5a90af33d754ab4db4385f4333e0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3__unsigned__char.html">SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad13a5a90af33d754ab4db4385f4333e0">add_assign</a> (<a class="el" href="classSymMatrix3__unsigned__char.html">SymMatrix3_unsigned_char</a> b)</td></tr>
@@ -245,6 +246,25 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SymMatrix3&lt;unsigned char&gt;::operator+=</span>. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_SymMatrix3_unsigned_char_add_assign()</span>. </p>
+
+</div>
+</div>
+<a id="a2ac176295b6e9da567d7d3c7e9ff263f" name="a2ac176295b6e9da567d7d3c7e9ff263f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2ac176295b6e9da567d7d3c7e9ff263f">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSymMatrix3__unsigned__char.html">SymMatrix3_unsigned_char</a> SymMatrix3_unsigned_char::adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes adjugate matrix, which is equal to <a class="el" href="#a67cce02463e9a1e0862c7872088cd765">det()</a> * <a class="el" href="#ac1c50ce00dbb65b6bd05e442ac676c24">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a67cce02463e9a1e0862c7872088cd765">det()</a> ) * ( <a class="el" href="#a2ac176295b6e9da567d7d3c7e9ff263f">adjugate()</a> * b ) is faster than <a class="el" href="#ac1c50ce00dbb65b6bd05e442ac676c24">inverse()</a> * b Generated from method <span class="tt">MR::SymMatrix3&lt;unsigned char&gt;::adjugate</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix3_unsigned_char_adjugate()</span>. </p>
 
 </div>
 </div>

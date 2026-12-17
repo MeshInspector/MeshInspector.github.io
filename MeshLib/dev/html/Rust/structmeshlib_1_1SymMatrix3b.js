@@ -1,6 +1,7 @@
 var structmeshlib_1_1SymMatrix3b =
 [
     [ "add_assign", "structmeshlib_1_1SymMatrix3b.html#a712dd8e672bee2822cfd3afda9f1f00a", null ],
+    [ "adjugate", "structmeshlib_1_1SymMatrix3b.html#a25cc38b55abdc4cb406cd313640fe326", null ],
     [ "assign_from_another", "structmeshlib_1_1SymMatrix3b.html#ac8fd20d9647f43973c30a29b66f4642a", null ],
     [ "det", "structmeshlib_1_1SymMatrix3b.html#a57428363d5082ba930af044e7f40d24f", null ],
     [ "div_assign", "structmeshlib_1_1SymMatrix3b.html#ab7f486e0739db0c066bc92d34258da9b", null ],

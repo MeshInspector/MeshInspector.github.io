@@ -174,6 +174,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:abaad29f7b87a961935b427ea7809456f"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated from method <span class="tt"><a class="el" href="#abaad29f7b87a961935b427ea7809456f" title="computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated fr...">MR.SymMatrix3i.normSq</a></span>.  <br /></td></tr>
 <tr class="memitem:a7f9c7562c5f037bf916f2a08e72c66f2" id="r_a7f9c7562c5f037bf916f2a08e72c66f2"><td class="memItemLeft" align="right" valign="top">unsafe int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f9c7562c5f037bf916f2a08e72c66f2">det</a> ()</td></tr>
 <tr class="memdesc:a7f9c7562c5f037bf916f2a08e72c66f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes determinant of the matrix Generated from method <span class="tt"><a class="el" href="#a7f9c7562c5f037bf916f2a08e72c66f2" title="computes determinant of the matrix Generated from method MR.SymMatrix3i.det.">MR.SymMatrix3i.det</a></span>.  <br /></td></tr>
+<tr class="memitem:aaaa4a13accbbd644b5bcb02861301e1e" id="r_aaaa4a13accbbd644b5bcb02861301e1e"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3i.html">MR.SymMatrix3i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaaa4a13accbbd644b5bcb02861301e1e">adjugate</a> ()</td></tr>
+<tr class="memdesc:aaaa4a13accbbd644b5bcb02861301e1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes adjugate matrix, which is equal to <a class="el" href="#a7f9c7562c5f037bf916f2a08e72c66f2" title="computes determinant of the matrix Generated from method MR.SymMatrix3i.det.">det()</a> * <a class="el" href="#a7a07e63a458dd2e5d6e3162d399ac368" title="computes inverse matrix Generated from method MR.SymMatrix3i.inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a7f9c7562c5f037bf916f2a08e72c66f2" title="computes determinant of the matrix Generated from method MR.SymMatrix3i.det.">det()</a> ) * ( <a class="el" href="#aaaa4a13accbbd644b5bcb02861301e1e" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#a7a07e63a458dd2e5d6e3162d399ac368" title="computes inverse matrix Generated from method MR.SymMatrix3i.inverse.">inverse()</a> * b Generated from method <span class="tt"><a class="el" href="#aaaa4a13accbbd644b5bcb02861301e1e" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">MR.SymMatrix3i.adjugate</a></span>.  <br /></td></tr>
 <tr class="memitem:a7a07e63a458dd2e5d6e3162d399ac368" id="r_a7a07e63a458dd2e5d6e3162d399ac368"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3i.html">MR.SymMatrix3i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a07e63a458dd2e5d6e3162d399ac368">inverse</a> ()</td></tr>
 <tr class="memdesc:a7a07e63a458dd2e5d6e3162d399ac368"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix Generated from method <span class="tt"><a class="el" href="#a7a07e63a458dd2e5d6e3162d399ac368" title="computes inverse matrix Generated from method MR.SymMatrix3i.inverse.">MR.SymMatrix3i.inverse</a></span>.  <br /></td></tr>
 <tr class="memitem:aa7c016f2b604a43fd17f73f4489bd04f" id="r_aa7c016f2b604a43fd17f73f4489bd04f"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3i.html">MR.SymMatrix3i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa7c016f2b604a43fd17f73f4489bd04f">inverse</a> (int <a class="el" href="#a7f9c7562c5f037bf916f2a08e72c66f2">det</a>)</td></tr>
@@ -304,6 +306,33 @@ Properties</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="aaaa4a13accbbd644b5bcb02861301e1e" name="aaaa4a13accbbd644b5bcb02861301e1e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaaa4a13accbbd644b5bcb02861301e1e">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1SymMatrix3i.html">MR.SymMatrix3i</a> MR.Const_SymMatrix3i.adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>computes adjugate matrix, which is equal to <a class="el" href="#a7f9c7562c5f037bf916f2a08e72c66f2" title="computes determinant of the matrix Generated from method MR.SymMatrix3i.det.">det()</a> * <a class="el" href="#a7a07e63a458dd2e5d6e3162d399ac368" title="computes inverse matrix Generated from method MR.SymMatrix3i.inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a7f9c7562c5f037bf916f2a08e72c66f2" title="computes determinant of the matrix Generated from method MR.SymMatrix3i.det.">det()</a> ) * ( <a class="el" href="#aaaa4a13accbbd644b5bcb02861301e1e" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#a7a07e63a458dd2e5d6e3162d399ac368" title="computes inverse matrix Generated from method MR.SymMatrix3i.inverse.">inverse()</a> * b Generated from method <span class="tt"><a class="el" href="#aaaa4a13accbbd644b5bcb02861301e1e" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">MR.SymMatrix3i.adjugate</a></span>. </p>
+
+</div>
+</div>
 <a id="a7f9c7562c5f037bf916f2a08e72c66f2" name="a7f9c7562c5f037bf916f2a08e72c66f2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7f9c7562c5f037bf916f2a08e72c66f2">&#9670;&#160;</a></span>det()</h2>
 

@@ -159,6 +159,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a405d46eece81865234b087690808211e" id="r_a405d46eece81865234b087690808211e"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a405d46eece81865234b087690808211e">trace</a> ()</td></tr>
 <tr class="memitem:af876cf2320e8457d6ddd35ce947b229e" id="r_af876cf2320e8457d6ddd35ce947b229e"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af876cf2320e8457d6ddd35ce947b229e">normSq</a> ()</td></tr>
 <tr class="memitem:aef7c502ddf0037259ca58c281fc15c53" id="r_aef7c502ddf0037259ca58c281fc15c53"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef7c502ddf0037259ca58c281fc15c53">det</a> ()</td></tr>
+<tr class="memitem:aee4e26aa2c08e9bedfb220fc5a94646f" id="r_aee4e26aa2c08e9bedfb220fc5a94646f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3d.html">SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee4e26aa2c08e9bedfb220fc5a94646f">adjugate</a> ()</td></tr>
 <tr class="memitem:ac819886d1ce16f8418d41b0e78025a2a" id="r_ac819886d1ce16f8418d41b0e78025a2a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3d.html">SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac819886d1ce16f8418d41b0e78025a2a">inverse_0</a> ()</td></tr>
 <tr class="memitem:a9248ed69dcbc21e4925dc6079cf30aaf" id="r_a9248ed69dcbc21e4925dc6079cf30aaf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3d.html">SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9248ed69dcbc21e4925dc6079cf30aaf">inverse_1</a> (number <a class="el" href="#aef7c502ddf0037259ca58c281fc15c53">det</a>)</td></tr>
 <tr class="memitem:a3f2d573fb639d116725120abeb4a2c5a" id="r_a3f2d573fb639d116725120abeb4a2c5a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classSymMatrix3d.html">SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f2d573fb639d116725120abeb4a2c5a">add_assign</a> (<a class="el" href="classSymMatrix3d.html">SymMatrix3d</a> b)</td></tr>
@@ -249,6 +250,25 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SymMatrix3d::operator+=</span>. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_SymMatrix3d_add_assign()</span>. </p>
+
+</div>
+</div>
+<a id="aee4e26aa2c08e9bedfb220fc5a94646f" name="aee4e26aa2c08e9bedfb220fc5a94646f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee4e26aa2c08e9bedfb220fc5a94646f">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classSymMatrix3d.html">SymMatrix3d</a> SymMatrix3d::adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes adjugate matrix, which is equal to <a class="el" href="#aef7c502ddf0037259ca58c281fc15c53">det()</a> * <a class="el" href="#af520a0de496980e67eddeb7dfbfb428c">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#aef7c502ddf0037259ca58c281fc15c53">det()</a> ) * ( <a class="el" href="#aee4e26aa2c08e9bedfb220fc5a94646f">adjugate()</a> * b ) is faster than <a class="el" href="#af520a0de496980e67eddeb7dfbfb428c">inverse()</a> * b Generated from method <span class="tt">MR::SymMatrix3d::adjugate</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix3d_adjugate()</span>. </p>
 
 </div>
 </div>

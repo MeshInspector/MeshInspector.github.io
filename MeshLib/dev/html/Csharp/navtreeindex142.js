@@ -1,5 +1,16 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1TriTriDistanceResult__Float.html#a4f7f9c65d23b941309a54cf75315209f":[9,3,0,0,0,1754,9],
+"classMR_1_1TriTriDistanceResult__Float.html#a5961d1bd790a173bb905add1f1e0ad09":[9,3,0,0,0,1754,5],
+"classMR_1_1TriTriDistanceResult__Float.html#a7c5379c3fac97bcb9198da6fcc4708df":[9,3,0,0,0,1754,7],
+"classMR_1_1TriTriDistanceResult__Float.html#a8c20946bb1e11c6c4e35597b38e92f7d":[9,3,0,0,0,1754,0],
+"classMR_1_1TriTriDistanceResult__Float.html#a8fd1cd4be5c6c45dbfe07b29f77a3e2f":[9,3,0,0,0,1754,1],
+"classMR_1_1TriTriDistanceResult__Float.html#aba07788978c21c52f799bc3dc2d517b7":[9,3,0,0,0,1754,10],
+"classMR_1_1TriTriDistanceResult__Float.html#ae549cc5137f72f7ec2e6e5852cd3c3ef":[9,3,0,0,0,1754,4],
+"classMR_1_1TriTriDistanceResult__Float.html#aeb49ceabcf37d294b93a281720a8fccc":[9,3,0,0,0,1754,3],
+"classMR_1_1TriangleSegmentIntersectResult.html":[9,3,0,0,0,1738],
+"classMR_1_1TriangleSegmentIntersectResult.html#a0c96d53bbe456c72fa0469b3e923f7a7":[9,3,0,0,0,1738,0],
+"classMR_1_1TriangleSegmentIntersectResult.html#a14ac2e42bae791ee30debfbaaa2beab4":[9,3,0,0,0,1738,1],
 "classMR_1_1TriangleSegmentIntersectResult.html#a1c6e54e441f21e59136d679043c5ab3f":[9,3,0,0,0,1738,3],
 "classMR_1_1TriangleSegmentIntersectResult.html#a4b5510afb50fbe36a5156783bd780e23":[9,3,0,0,0,1738,4],
 "classMR_1_1TriangleSegmentIntersectResult.html#a6b71c9879583219fa589ab475fc677f0":[9,3,0,0,0,1738,5],
@@ -238,16 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#a8dbe789b7c1182d6c5aea0cdbbba16e7":[9,3,0,0,0,1758,25],
 "classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#a8f14d3ca32aa8ef10bf0d794202aa4fa":[9,3,0,0,0,1758,28],
 "classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#a8f5cf7d2c5947493bac1bb998a4255f2":[9,3,0,0,0,1758,36],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#a90cbb2ae736b0b6c4ed4a699747b4bea":[9,3,0,0,0,1758,31],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#a986f12c01585ca16d0d03c4eee81aae9":[9,3,0,0,0,1758,20],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#aaeb18a672773d4f3d341ecbd1c5d995d":[9,3,0,0,0,1758,38],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ab6877e6d1d3bbcb487bbea25e116e9fc":[9,3,0,0,0,1758,16],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ac5b4d97376e0f34f1c77092a894d08b0":[9,3,0,0,0,1758,4],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#acb64cb46f43473e749e5c14dd22d130d":[9,3,0,0,0,1758,35],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ad066a1d5409247f4b9a311096d76226e":[9,3,0,0,0,1758,7],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ad517ff6ab98475fc220d1a5eade714da":[9,3,0,0,0,1758,14],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ad54c84653e6d058ff1295ae79cea04c9":[9,3,0,0,0,1758,6],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ad86eafbb4594284da14c8e2e47caee64":[9,3,0,0,0,1758,5],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ad9b034c26ba6a3ded262e660fc0c313d":[9,3,0,0,0,1758,27],
-"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#ada62cf544e34267749acd38edef1275f":[9,3,0,0,0,1758,3]
+"classMR_1_1TypedBitSet__MRIdMRICPElemtTag.html#a90cbb2ae736b0b6c4ed4a699747b4bea":[9,3,0,0,0,1758,31]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1Mesh.html#afac77c3e7c3aec5919f862904c857621":[9,0,0,7,1,92],
+"structMR_1_1Mesh.html#afd3563494ce9b9a0cf5a7e4346606961":[9,0,0,7,1,29],
 "structMR_1_1Mesh.html#afd59cf617a2a73ead7947a41e275fed6":[9,0,0,7,1,35],
 "structMR_1_1Mesh.html#aff330955f978300560fd33b43cd77cdd":[9,0,0,7,1,85],
 "structMR_1_1MeshApproxRelaxParams.html":[9,0,0,9,6,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1Parallel_1_1CallWithTLS.html":[9,0,0,19,464],
 "structMR_1_1Parallel_1_1CallWithTLSMaker.html":[9,0,0,19,465],
 "structMR_1_1PartMapping.html":[9,0,0,19,469],
-"structMR_1_1PdfParameters.html":[9,0,0,19,99],
-"structMR_1_1Pdf_1_1Cell.html":[9,0,0,19,104],
-"structMR_1_1Pdf_1_1CellCustomParams.html":[9,0,0,19,106]
+"structMR_1_1PdfParameters.html":[9,0,0,19,99]
 };

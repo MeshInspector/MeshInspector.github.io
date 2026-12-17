@@ -174,6 +174,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ae797dda41f3508d5adacae72419d2fd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated from method <span class="tt">MR::SymMatrix3&amp;lt;unsigned char&amp;gt;<a class="el" href="#ae797dda41f3508d5adacae72419d2fd0" title="computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated fr...">normSq</a></span>.  <br /></td></tr>
 <tr class="memitem:aa969012e820af8f7f848568ee54dc406" id="r_aa969012e820af8f7f848568ee54dc406"><td class="memItemLeft" align="right" valign="top">unsafe byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa969012e820af8f7f848568ee54dc406">det</a> ()</td></tr>
 <tr class="memdesc:aa969012e820af8f7f848568ee54dc406"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes determinant of the matrix Generated from method <span class="tt">MR::SymMatrix3&amp;lt;unsigned char&amp;gt;<a class="el" href="#aa969012e820af8f7f848568ee54dc406" title="computes determinant of the matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;det.">det</a></span>.  <br /></td></tr>
+<tr class="memitem:a6a39c2098ef5fdf916acb1e523d335bb" id="r_a6a39c2098ef5fdf916acb1e523d335bb"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3__UnsignedChar.html">MR.SymMatrix3_UnsignedChar</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a39c2098ef5fdf916acb1e523d335bb">adjugate</a> ()</td></tr>
+<tr class="memdesc:a6a39c2098ef5fdf916acb1e523d335bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes adjugate matrix, which is equal to <a class="el" href="#aa969012e820af8f7f848568ee54dc406" title="computes determinant of the matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;det.">det()</a> * <a class="el" href="#a110f0313dff0113b125cd23933a43f62" title="computes inverse matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#aa969012e820af8f7f848568ee54dc406" title="computes determinant of the matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;det.">det()</a> ) * ( <a class="el" href="#a6a39c2098ef5fdf916acb1e523d335bb" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#a110f0313dff0113b125cd23933a43f62" title="computes inverse matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;inverse.">inverse()</a> * b Generated from method <span class="tt">MR::SymMatrix3&amp;lt;unsigned char&amp;gt;<a class="el" href="#a6a39c2098ef5fdf916acb1e523d335bb" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate</a></span>.  <br /></td></tr>
 <tr class="memitem:a110f0313dff0113b125cd23933a43f62" id="r_a110f0313dff0113b125cd23933a43f62"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3__UnsignedChar.html">MR.SymMatrix3_UnsignedChar</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a110f0313dff0113b125cd23933a43f62">inverse</a> ()</td></tr>
 <tr class="memdesc:a110f0313dff0113b125cd23933a43f62"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix Generated from method <span class="tt">MR::SymMatrix3&amp;lt;unsigned char&amp;gt;<a class="el" href="#a110f0313dff0113b125cd23933a43f62" title="computes inverse matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;inverse.">inverse</a></span>.  <br /></td></tr>
 <tr class="memitem:afb39d76d9da7e5e9707cbbfdc235c6a0" id="r_afb39d76d9da7e5e9707cbbfdc235c6a0"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3__UnsignedChar.html">MR.SymMatrix3_UnsignedChar</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb39d76d9da7e5e9707cbbfdc235c6a0">inverse</a> (byte <a class="el" href="#aa969012e820af8f7f848568ee54dc406">det</a>)</td></tr>
@@ -304,6 +306,33 @@ Properties</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a6a39c2098ef5fdf916acb1e523d335bb" name="a6a39c2098ef5fdf916acb1e523d335bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a39c2098ef5fdf916acb1e523d335bb">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1SymMatrix3__UnsignedChar.html">MR.SymMatrix3_UnsignedChar</a> MR.Const_SymMatrix3_UnsignedChar.adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>computes adjugate matrix, which is equal to <a class="el" href="#aa969012e820af8f7f848568ee54dc406" title="computes determinant of the matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;det.">det()</a> * <a class="el" href="#a110f0313dff0113b125cd23933a43f62" title="computes inverse matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#aa969012e820af8f7f848568ee54dc406" title="computes determinant of the matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;det.">det()</a> ) * ( <a class="el" href="#a6a39c2098ef5fdf916acb1e523d335bb" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#a110f0313dff0113b125cd23933a43f62" title="computes inverse matrix Generated from method MR.SymMatrix3&lt;unsigned char&gt;inverse.">inverse()</a> * b Generated from method <span class="tt">MR::SymMatrix3&amp;lt;unsigned char&amp;gt;<a class="el" href="#a6a39c2098ef5fdf916acb1e523d335bb" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate</a></span>. </p>
+
+</div>
+</div>
 <a id="aa969012e820af8f7f848568ee54dc406" name="aa969012e820af8f7f848568ee54dc406"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa969012e820af8f7f848568ee54dc406">&#9670;&#160;</a></span>det()</h2>
 

@@ -1,5 +1,16 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1EmbeddedStructureParameters.html#a23c1d0313b51fa09aa031998efd5b730":[9,3,0,0,0,1205,5],
+"classMR_1_1EmbeddedStructureParameters.html#a41614ef4ba74554412790186c323a4b2":[9,3,0,0,0,1205,6],
+"classMR_1_1EmbeddedStructureParameters.html#a59754e4b92856fbd47a861d8deaf424d":[9,3,0,0,0,1205,4],
+"classMR_1_1EmbeddedStructureParameters.html#a818d22956351a84971bc89c159383f15":[9,3,0,0,0,1205,7],
+"classMR_1_1EmbeddedStructureParameters.html#a89965186ff8c0eb1d8be87d6716c0b09":[9,3,0,0,0,1205,9],
+"classMR_1_1EmbeddedStructureParameters.html#a8aab7cac34585a5b6eeefef6d7f3d0fe":[9,3,0,0,0,1205,0],
+"classMR_1_1EmbeddedStructureParameters.html#a8f4f05d2ccd372680a731598bc2205fc":[9,3,0,0,0,1205,8],
+"classMR_1_1EmbeddedStructureParameters.html#aaaa62bbd2fd422ec831786bd5b2440b5":[9,3,0,0,0,1205,1],
+"classMR_1_1EmbeddedStructureParameters.html#ac09be6aa745a228d7d075dd941039fc0":[9,3,0,0,0,1205,2],
+"classMR_1_1EmbeddedStructureParameters.html#ad485383e40a0fb97816cef6078fff5eb":[9,3,0,0,0,1205,3],
+"classMR_1_1EmbeddedStructureParameters.html#ae5b8fac3ca18fefa250604327019fb46":[9,3,0,0,0,1205,10],
 "classMR_1_1EmbeddedStructureParameters.html#af92cd819d25e7dbf9d47d1cdf37714a0":[9,3,0,0,0,1205,11],
 "classMR_1_1EndMillCutter.html":[9,3,0,0,0,1206],
 "classMR_1_1EndMillCutter.html#a0f55ee8934569f4a625f5c55c8a7daaa":[9,3,0,0,0,1206,8],
@@ -238,16 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1FaceNormals.html#a276c8705a0ea7c0d2e7b7a9d121cdda6":[9,3,0,0,0,1222,15],
 "classMR_1_1FaceNormals.html#a31f8db4aa41bc5a9c5eac52e6edc5466":[9,3,0,0,0,1222,11],
 "classMR_1_1FaceNormals.html#a494662b896678e9ebc86adc96619d3d5":[9,3,0,0,0,1222,3],
-"classMR_1_1FaceNormals.html#a4f060368f7f86493a01869b73b16ea0e":[9,3,0,0,0,1222,2],
-"classMR_1_1FaceNormals.html#a54f2d94563d800e7df3dff6834aaa756":[9,3,0,0,0,1222,19],
-"classMR_1_1FaceNormals.html#a5673d360a2bd1bc7dd17552e4d6beed6":[9,3,0,0,0,1222,10],
-"classMR_1_1FaceNormals.html#a5ebc07ffd813b6e2817945fbab877e4e":[9,3,0,0,0,1222,6],
-"classMR_1_1FaceNormals.html#a60d9530d711d29dfc805089a98fcb078":[9,3,0,0,0,1222,7],
-"classMR_1_1FaceNormals.html#a6281390dade3e2670c3cf321d568428f":[9,3,0,0,0,1222,18],
-"classMR_1_1FaceNormals.html#a6cf5c7c0ff6ea6aef4633e766dba29d0":[9,3,0,0,0,1222,27],
-"classMR_1_1FaceNormals.html#a7232281273dfad4701fc4b24cf922e35":[9,3,0,0,0,1222,14],
-"classMR_1_1FaceNormals.html#a74a23180f5757b3918ef8bc9f4bc07b5":[9,3,0,0,0,1222,1],
-"classMR_1_1FaceNormals.html#a7ba5bd6e7d3ebc78d1c385d33cdc1157":[9,3,0,0,0,1222,20],
-"classMR_1_1FaceNormals.html#a89efd4265b3134d7ed73e9473af0239d":[9,3,0,0,0,1222,5],
-"classMR_1_1FaceNormals.html#a8bc58b260b4180427827dca17aac0592":[9,3,0,0,0,1222,22]
+"classMR_1_1FaceNormals.html#a4f060368f7f86493a01869b73b16ea0e":[9,3,0,0,0,1222,2]
 };

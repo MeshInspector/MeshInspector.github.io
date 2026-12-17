@@ -1,5 +1,7 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1VarEdgeTri.html#a33184180e0f7658211800f7ad3720833":[9,0,0,1,22,5],
+"structMR_1_1VarEdgeTri.html#a40285e5911c3efc0fdba9474bce8129a":[9,0,0,1,22,10],
 "structMR_1_1VarEdgeTri.html#a7e194421f8812f823a6c74651da3a676":[9,0,0,1,22,9],
 "structMR_1_1VarEdgeTri.html#a8e7c3895e3226b4e74de73d21cd4c4ad":[9,0,0,1,22,8],
 "structMR_1_1VarEdgeTri.html#a959f88d5011716b91abacd8e5b6d357c":[9,0,0,1,22,3],

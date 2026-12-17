@@ -1,5 +1,16 @@
 var NAVTREEINDEX76 =
 {
+"classTorus3d.html#ad344527ee9ad62fef445820ffdd8252f":[9,4,1,0,1377,5],
+"classTorus3d.html#aedc881bf42c0c641a40cb07b4ed5f13b":[9,4,1,0,1377,10],
+"classTorus3d.html#afcced642e2341dfe6b7f3d7fe300f4fe":[9,4,1,0,1377,1],
+"classTorus3d.html#afd72a718a33d00440892860b0427cf31":[9,4,1,0,1377,11],
+"classTorus3f.html":[9,4,1,0,1378],
+"classTorus3f.html#a0100ee4e156181a7bc02375e3ef60dd0":[9,4,1,0,1378,3],
+"classTorus3f.html#a0a3d777ebcb6577228b2f58584ea8d13":[9,4,1,0,1378,8],
+"classTorus3f.html#a2cabf136c339fb3f9e98685ebb6c4eae":[9,4,1,0,1378,5],
+"classTorus3f.html#a48a82aea8223e9a3e934832b6175ed53":[9,4,1,0,1378,4],
+"classTorus3f.html#a4d650b2dd64db8f52b09fff14a634204":[9,4,1,0,1378,9],
+"classTorus3f.html#a4ff93c0d192c79b33571cb77b2d8e0ad":[9,4,1,0,1378,7],
 "classTorus3f.html#a6502bedd352cb8ca80bb2d4223907a22":[9,4,1,0,1378,1],
 "classTorus3f.html#a7f451163345ce78367f6d8bad8d05f78":[9,4,1,0,1378,6],
 "classTorus3f.html#ab423ad6918fc01d3b2ee581e44822af8":[9,4,1,0,1378,11],
@@ -238,16 +249,5 @@ var NAVTREEINDEX76 =
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html":[9,4,0,0,33,0],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html":[9,4,1,0,18,0],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a0b849ca1bf0d835976525a9ce59e06ff":[9,4,0,0,33,0,3],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a0b849ca1bf0d835976525a9ce59e06ff":[9,4,1,0,18,0,3],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a0ced7291ab4acad14475bc817c03f92e":[9,4,0,0,33,0,9],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a0ced7291ab4acad14475bc817c03f92e":[9,4,1,0,18,0,9],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a1493054de3ce425e707e9b13efc74556":[9,4,0,0,33,0,7],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a1493054de3ce425e707e9b13efc74556":[9,4,1,0,18,0,7],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a2ccbd7cd6d39281ac3340f6bab3cc21d":[9,4,0,0,33,0,4],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a2ccbd7cd6d39281ac3340f6bab3cc21d":[9,4,1,0,18,0,4],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a30394b4be1675fb752a94f35fde0255b":[9,4,0,0,33,0,6],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a30394b4be1675fb752a94f35fde0255b":[9,4,1,0,18,0,6],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a3de4a2ea8027f0d401187894812ad66f":[9,4,0,0,33,0,1],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a3de4a2ea8027f0d401187894812ad66f":[9,4,1,0,18,0,1],
-"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a58ea4d3eb75c9c6d3f76923471d953ed":[9,4,0,0,33,0,8]
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a0b849ca1bf0d835976525a9ce59e06ff":[9,4,1,0,18,0,3]
 };

@@ -1,5 +1,16 @@
 var NAVTREEINDEX112 =
 {
+"MRTriDist_8h.html#af4a420083aca6a4790c6d8606ca0e2d0":[9,2,2,0,0,0,0,1,375,16],
+"MRTriDist_8h.html#af8d2bd188d4b62c5ba3a70050c34696e":[9,2,2,0,0,0,0,1,375,87],
+"MRTriDist_8h.html#af966555282314e2ed4ee2f4df1a87666":[9,2,2,0,0,0,0,1,375,32],
+"MRTriDist_8h.html#afceaf70f569ecd1ebfbaec2f4ba6596c":[9,2,2,0,0,0,0,1,375,74],
+"MRTriDist_8h.html#afd6d06b10127708c8fcf14f05845c8a2":[9,2,2,0,0,0,0,1,375,88],
+"MRTriDist_8h.html#aff8074c7074ad22b54924ae612bf7e09":[9,2,2,0,0,0,0,1,375,28],
+"MRTriDist_8h_source.html":[9,2,2,0,0,0,0,1,375],
+"MRTriMath_8h.html":[9,2,2,0,0,0,0,1,376],
+"MRTriMath_8h.html#a00f7dfd8474c498e9cd344c8e1de4049":[9,2,2,0,0,0,0,1,376,22],
+"MRTriMath_8h.html#a104283ad714ac0a1774f0efeec3f8e82":[9,2,2,0,0,0,0,1,376,75],
+"MRTriMath_8h.html#a160380c99319cdff0db131b2e2c1673c":[9,2,2,0,0,0,0,1,376,46],
 "MRTriMath_8h.html#a17f148cec8326f9b897ee74fcc3ce8e7":[9,2,2,0,0,0,0,1,376,41],
 "MRTriMath_8h.html#a1b1fd73504fc9b85b78114974893b2ca":[9,2,2,0,0,0,0,1,376,3],
 "MRTriMath_8h.html#a1c5f10d17f5b70bfd272bd676fbf9d07":[9,2,2,0,0,0,0,1,376,37],
@@ -238,16 +249,5 @@ var NAVTREEINDEX112 =
 "MRTunnelDetector_8h.html#a1ab3a3b417424770b909ef7ac3611c94":[9,2,2,0,0,0,0,1,381,4],
 "MRTunnelDetector_8h.html#a1b4d82534ba1351d5345de2593a86fa2":[9,2,2,0,0,0,0,1,381,22],
 "MRTunnelDetector_8h.html#a2bca0ab7c30515c0f5913937ca4252ce":[9,2,2,0,0,0,0,1,381,9],
-"MRTunnelDetector_8h.html#a4dad0ca0a9a163fd21a399d88944f8f0":[9,2,2,0,0,0,0,1,381,28],
-"MRTunnelDetector_8h.html#a54a96fd4dd1fe998cc1b6ccf15985f25":[9,2,2,0,0,0,0,1,381,27],
-"MRTunnelDetector_8h.html#a6873f2c8883a429f9f720eea25a9345e":[9,2,2,0,0,0,0,1,381,37],
-"MRTunnelDetector_8h.html#a69c51f1b2e49fad5c89d56d966597de5":[9,2,2,0,0,0,0,1,381,41],
-"MRTunnelDetector_8h.html#a6bd7e301e1dc23c2371a26a41050136d":[9,2,2,0,0,0,0,1,381,20],
-"MRTunnelDetector_8h.html#a71bd0ffe91779c7d6d94b7af56fbfbf8":[9,2,2,0,0,0,0,1,381,13],
-"MRTunnelDetector_8h.html#a723bd6eb2335bc7580bdebec8eef4348":[9,2,2,0,0,0,0,1,381,32],
-"MRTunnelDetector_8h.html#a7c41a031ed46e5faadd827bc89e1d664":[9,2,2,0,0,0,0,1,381,24],
-"MRTunnelDetector_8h.html#a87ee07077bf488adeea22a4f67593490":[9,2,2,0,0,0,0,1,381,36],
-"MRTunnelDetector_8h.html#a882085d7d896daf49a4f01589227bd1e":[9,2,2,0,0,0,0,1,381,39],
-"MRTunnelDetector_8h.html#aa1eb7e94c86e5dd20f717918805ad185":[9,2,2,0,0,0,0,1,381,38],
-"MRTunnelDetector_8h.html#aa31062931ee87d0e05d90adc28fb54ca":[9,2,2,0,0,0,0,1,381,29]
+"MRTunnelDetector_8h.html#a4dad0ca0a9a163fd21a399d88944f8f0":[9,2,2,0,0,0,0,1,381,28]
 };

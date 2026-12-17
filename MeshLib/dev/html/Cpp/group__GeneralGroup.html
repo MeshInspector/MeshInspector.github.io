@@ -8236,6 +8236,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:gac088520c9f121e179524c9eb9b86ff3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the squared norm of the matrix, which is equal to the sum of 4 squared elements  <br /></td></tr>
 <tr class="memitem:ga9c194918f3cde06811faecbb15daad9c" id="r_ga9c194918f3cde06811faecbb15daad9c"><td class="memItemLeft" align="right" valign="top">constexpr T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9c194918f3cde06811faecbb15daad9c">MR::SymMatrix2&lt; T &gt;::det</a> () const noexcept</td></tr>
 <tr class="memdesc:ga9c194918f3cde06811faecbb15daad9c"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes determinant of the matrix  <br /></td></tr>
+<tr class="memitem:gac5227209e4f54f518467aa98118d0590" id="r_gac5227209e4f54f518467aa98118d0590"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structMR_1_1SymMatrix2.html">SymMatrix2</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac5227209e4f54f518467aa98118d0590">MR::SymMatrix2&lt; T &gt;::adjugate</a> () const noexcept</td></tr>
 <tr class="memitem:ga175876ca220ae2820662151e1024e232" id="r_ga175876ca220ae2820662151e1024e232"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structMR_1_1SymMatrix2.html">SymMatrix2</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga175876ca220ae2820662151e1024e232">MR::SymMatrix2&lt; T &gt;::inverse</a> () const noexcept</td></tr>
 <tr class="memdesc:ga175876ca220ae2820662151e1024e232"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix  <br /></td></tr>
 <tr class="memitem:ga4ec338b96049194a96390245466b6a46" id="r_ga4ec338b96049194a96390245466b6a46"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structMR_1_1SymMatrix2.html">SymMatrix2</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4ec338b96049194a96390245466b6a46">MR::SymMatrix2&lt; T &gt;::inverse</a> (T <a class="el" href="#ga9c194918f3cde06811faecbb15daad9c">det</a>) const noexcept</td></tr>
@@ -8261,6 +8262,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:ga8d70252193181da8d5d1a8cd1393d59d"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the squared norm of the matrix, which is equal to the sum of 9 squared elements  <br /></td></tr>
 <tr class="memitem:ga2e918619ba379fad0f391438ef143b82" id="r_ga2e918619ba379fad0f391438ef143b82"><td class="memItemLeft" align="right" valign="top">constexpr T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2e918619ba379fad0f391438ef143b82">MR::SymMatrix3&lt; T &gt;::det</a> () const noexcept</td></tr>
 <tr class="memdesc:ga2e918619ba379fad0f391438ef143b82"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes determinant of the matrix  <br /></td></tr>
+<tr class="memitem:ga8b19b9855c8c408a0fc43225c76d8eb0" id="r_ga8b19b9855c8c408a0fc43225c76d8eb0"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structMR_1_1SymMatrix3.html">SymMatrix3</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8b19b9855c8c408a0fc43225c76d8eb0">MR::SymMatrix3&lt; T &gt;::adjugate</a> () const noexcept</td></tr>
 <tr class="memitem:gae429d9d10243a2e9b7e1446ed7235c36" id="r_gae429d9d10243a2e9b7e1446ed7235c36"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structMR_1_1SymMatrix3.html">SymMatrix3</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae429d9d10243a2e9b7e1446ed7235c36">MR::SymMatrix3&lt; T &gt;::inverse</a> () const noexcept</td></tr>
 <tr class="memdesc:gae429d9d10243a2e9b7e1446ed7235c36"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix  <br /></td></tr>
 <tr class="memitem:gaac8fe52f2316a4d0bc9fe09739a230ef" id="r_gaac8fe52f2316a4d0bc9fe09739a230ef"><td class="memItemLeft" align="right" valign="top">constexpr <a class="el" href="structMR_1_1SymMatrix3.html">SymMatrix3</a>&lt; T &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaac8fe52f2316a4d0bc9fe09739a230ef">MR::SymMatrix3&lt; T &gt;::inverse</a> (T <a class="el" href="#ga2e918619ba379fad0f391438ef143b82">det</a>) const noexcept</td></tr>
@@ -34519,6 +34521,66 @@ template&lt;class MetricToPenalty&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRPolylineTopology_8h.html">MRMesh/MRPolylineTopology.h</a>&gt;</code></p>
 
 <p>creates new vert-id not associated with any edge yet </p>
+
+</div>
+</div>
+<a id="gac5227209e4f54f518467aa98118d0590" name="gac5227209e4f54f518467aa98118d0590"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac5227209e4f54f518467aa98118d0590">&#9670;&#160;</a></span>adjugate() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1SymMatrix2.html">SymMatrix2</a>&lt; T &gt; <a class="el" href="structMR_1_1SymMatrix2.html">MR::SymMatrix2</a>&lt; T &gt;::adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSymMatrix2_8h.html">MRMesh/MRSymMatrix2.h</a>&gt;</code></p>
+<p>computes adjugate matrix, which is equal to <a class="el" href="#ga9c194918f3cde06811faecbb15daad9c" title="computes determinant of the matrix">det()</a> * <a class="el" href="#ga175876ca220ae2820662151e1024e232" title="computes inverse matrix">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#ga9c194918f3cde06811faecbb15daad9c" title="computes determinant of the matrix">det()</a> ) * ( <a class="el" href="#gac5227209e4f54f518467aa98118d0590">adjugate()</a> * b ) is faster than <a class="el" href="#ga175876ca220ae2820662151e1024e232" title="computes inverse matrix">inverse()</a> * b </p>
+
+</div>
+</div>
+<a id="ga8b19b9855c8c408a0fc43225c76d8eb0" name="ga8b19b9855c8c408a0fc43225c76d8eb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8b19b9855c8c408a0fc43225c76d8eb0">&#9670;&#160;</a></span>adjugate() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename T&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1SymMatrix3.html">SymMatrix3</a>&lt; T &gt; <a class="el" href="structMR_1_1SymMatrix3.html">MR::SymMatrix3</a>&lt; T &gt;::adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel constexpr">constexpr</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSymMatrix3_8h.html">MRMesh/MRSymMatrix3.h</a>&gt;</code></p>
+<p>computes adjugate matrix, which is equal to <a class="el" href="#ga2e918619ba379fad0f391438ef143b82" title="computes determinant of the matrix">det()</a> * <a class="el" href="#gae429d9d10243a2e9b7e1446ed7235c36" title="computes inverse matrix">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#ga2e918619ba379fad0f391438ef143b82" title="computes determinant of the matrix">det()</a> ) * ( <a class="el" href="#ga8b19b9855c8c408a0fc43225c76d8eb0">adjugate()</a> * b ) is faster than <a class="el" href="#gae429d9d10243a2e9b7e1446ed7235c36" title="computes inverse matrix">inverse()</a> * b </p>
 
 </div>
 </div>

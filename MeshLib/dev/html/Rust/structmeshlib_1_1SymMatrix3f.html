@@ -156,6 +156,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad994078205796b36fd062f302499704d" id="r_ad994078205796b36fd062f302499704d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad994078205796b36fd062f302499704d">trace</a> () const -&gt; f32</td></tr>
 <tr class="memitem:aa9da7e922b24ff313ccc4980c9a51954" id="r_aa9da7e922b24ff313ccc4980c9a51954"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9da7e922b24ff313ccc4980c9a51954">norm_sq</a> () const -&gt; f32</td></tr>
 <tr class="memitem:add1f4839ff5d677ffdbb99d51790e59c" id="r_add1f4839ff5d677ffdbb99d51790e59c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add1f4839ff5d677ffdbb99d51790e59c">det</a> () const -&gt; f32</td></tr>
+<tr class="memitem:a8dd4bc4beb23173c8d8678af1ea9e4dc" id="r_a8dd4bc4beb23173c8d8678af1ea9e4dc"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dd4bc4beb23173c8d8678af1ea9e4dc">adjugate</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix3f.html">meshlib::SymMatrix3f</a> &gt;</td></tr>
 <tr class="memitem:a33e6d2a33513860833a4a5b1da86563a" id="r_a33e6d2a33513860833a4a5b1da86563a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a33e6d2a33513860833a4a5b1da86563a">inverse_0</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix3f.html">meshlib::SymMatrix3f</a> &gt;</td></tr>
 <tr class="memitem:a1991ffddc7ea725d01b21ed16a2e6834" id="r_a1991ffddc7ea725d01b21ed16a2e6834"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1991ffddc7ea725d01b21ed16a2e6834">inverse_1</a> (det:f32) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix3f.html">meshlib::SymMatrix3f</a> &gt;</td></tr>
 <tr class="memitem:ae4ca92dd5474c1d4a403ef615a0d792e" id="r_ae4ca92dd5474c1d4a403ef615a0d792e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4ca92dd5474c1d4a403ef615a0d792e">add_assign</a> (b:&amp;<a class="el" href="structmeshlib_1_1SymMatrix3f.html">meshlib::SymMatrix3f</a>) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1SymMatrix3f.html">meshlib::SymMatrix3f</a></td></tr>
@@ -216,6 +217,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SymMatrix3f::operator+=</span>.</p>
 <p>Calls <span class="tt">MR_SymMatrix3f_add_assign()</span>. The reference to this object might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a8dd4bc4beb23173c8d8678af1ea9e4dc" name="a8dd4bc4beb23173c8d8678af1ea9e4dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dd4bc4beb23173c8d8678af1ea9e4dc">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::SymMatrix3f::adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix3f.html">meshlib::SymMatrix3f</a> &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes adjugate matrix, which is equal to <a class="el" href="#add1f4839ff5d677ffdbb99d51790e59c">det()</a> * inverse() for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#add1f4839ff5d677ffdbb99d51790e59c">det()</a> ) * ( <a class="el" href="#a8dd4bc4beb23173c8d8678af1ea9e4dc">adjugate()</a> * b ) is faster than inverse() * b Generated from method <span class="tt">MR::SymMatrix3f::adjugate</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix3f_adjugate()</span>. </p>
 
 </div>
 </div>

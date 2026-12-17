@@ -3,6 +3,7 @@ var classSymMatrix3i =
     [ "SymMatrix3i", "classSymMatrix3i.html#a26c5c7baef875ba391e5337b570735dd", null ],
     [ "SymMatrix3i", "classSymMatrix3i.html#a2f994a2ef01f362da12e8287837e30d1", null ],
     [ "add_assign", "classSymMatrix3i.html#afdb0bb66662be9dc205e3d7fcd7e821a", null ],
+    [ "adjugate", "classSymMatrix3i.html#a629c360c08b30c937e252ccf59049b93", null ],
     [ "assignFromAnother", "classSymMatrix3i.html#a798c6616d5f1b30820b191ac97dd19dd", null ],
     [ "det", "classSymMatrix3i.html#a1d2a10416149b4439b6f1a0d32300a8c", null ],
     [ "div_assign", "classSymMatrix3i.html#ada2f5530a74c08ba561ffadfc08c873f", null ],

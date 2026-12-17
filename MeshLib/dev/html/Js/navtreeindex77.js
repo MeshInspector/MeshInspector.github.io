@@ -1,5 +1,16 @@
 var NAVTREEINDEX77 =
 {
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a0ced7291ab4acad14475bc817c03f92e":[9,4,0,0,33,0,9],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a0ced7291ab4acad14475bc817c03f92e":[9,4,1,0,18,0,9],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a1493054de3ce425e707e9b13efc74556":[9,4,0,0,33,0,7],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a1493054de3ce425e707e9b13efc74556":[9,4,1,0,18,0,7],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a2ccbd7cd6d39281ac3340f6bab3cc21d":[9,4,0,0,33,0,4],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a2ccbd7cd6d39281ac3340f6bab3cc21d":[9,4,1,0,18,0,4],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a30394b4be1675fb752a94f35fde0255b":[9,4,0,0,33,0,6],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a30394b4be1675fb752a94f35fde0255b":[9,4,1,0,18,0,6],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a3de4a2ea8027f0d401187894812ad66f":[9,4,0,0,33,0,1],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a3de4a2ea8027f0d401187894812ad66f":[9,4,1,0,18,0,1],
+"classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a58ea4d3eb75c9c6d3f76923471d953ed":[9,4,0,0,33,0,8],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a58ea4d3eb75c9c6d3f76923471d953ed":[9,4,1,0,18,0,8],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a685a15a19003e726848fb451f182f46b":[9,4,0,0,33,0,0],
 "classTriangulationHelpers_1_1FanOptimizerQueueElement.html#a685a15a19003e726848fb451f182f46b":[9,4,1,0,18,0,0],
@@ -238,16 +249,5 @@ var NAVTREEINDEX77 =
 "classUndirectedEdge2RegionMap.html#a51b931331bfa3c1eb7b7c1cd7b0aa8d4":[9,4,1,0,1404,29],
 "classUndirectedEdge2RegionMap.html#a5554b9f77f15b7f132e388ec8608b86a":[9,4,1,0,1404,22],
 "classUndirectedEdge2RegionMap.html#a57611a9625667d2fdffccde0cd7500f2":[9,4,1,0,1404,8],
-"classUndirectedEdge2RegionMap.html#a693f09eccfac6503b189236a907e4729":[9,4,1,0,1404,13],
-"classUndirectedEdge2RegionMap.html#a6fa6ea5ea6a07518cc99a22f55c3a584":[9,4,1,0,1404,43],
-"classUndirectedEdge2RegionMap.html#a70c8fc20207f404031a35855f4878d7e":[9,4,1,0,1404,25],
-"classUndirectedEdge2RegionMap.html#a73d74b335feb2ef30656ca43bac7722e":[9,4,1,0,1404,12],
-"classUndirectedEdge2RegionMap.html#a75cc3a05e3f2e9d24f031f2404e67250":[9,4,1,0,1404,42],
-"classUndirectedEdge2RegionMap.html#a76927c02f3a8260b44c0904ef2783e52":[9,4,1,0,1404,4],
-"classUndirectedEdge2RegionMap.html#a7963bb7e9240e9ebb3bcc742a1170631":[9,4,1,0,1404,3],
-"classUndirectedEdge2RegionMap.html#a7eb8971e264ff143c2b44613696f3540":[9,4,1,0,1404,44],
-"classUndirectedEdge2RegionMap.html#a87faa560c5c04f482bccf00c0d800924":[9,4,1,0,1404,2],
-"classUndirectedEdge2RegionMap.html#a8ae9648d34fc425046366c788522d31a":[9,4,1,0,1404,0],
-"classUndirectedEdge2RegionMap.html#a95f59924f249e714770b62cf5195dce3":[9,4,1,0,1404,1],
-"classUndirectedEdge2RegionMap.html#a98cc5e682598a1abad2ea490dced5d33":[9,4,1,0,1404,39]
+"classUndirectedEdge2RegionMap.html#a693f09eccfac6503b189236a907e4729":[9,4,1,0,1404,13]
 };

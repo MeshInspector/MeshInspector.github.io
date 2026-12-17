@@ -3,6 +3,7 @@ var structMR_1_1SymMatrix2 =
     [ "ValueType", "group__GeneralGroup.html#ga2508bdc607f557d33ec49ff959cf1a3d", null ],
     [ "SymMatrix2", "group__GeneralGroup.html#ga0d7b116cb57858e0b068a33b81aed7a7", null ],
     [ "SymMatrix2", "group__GeneralGroup.html#gaa8f1ff6e1f39c591d1ca7dd6c12baa91", null ],
+    [ "adjugate", "group__GeneralGroup.html#gac5227209e4f54f518467aa98118d0590", null ],
     [ "det", "group__GeneralGroup.html#ga9c194918f3cde06811faecbb15daad9c", null ],
     [ "eigens", "group__GeneralGroup.html#ga60e49e5bc0d3433cc7f57f72dd639257", null ],
     [ "eigenvector", "group__GeneralGroup.html#ga3f11254bd96f9ca0ab9b93bcb11a7506", null ],

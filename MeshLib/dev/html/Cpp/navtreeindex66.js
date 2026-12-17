@@ -1,5 +1,7 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1AABBTreeSimdBoxes.html#a4a6b3ea100c4ca894c401a0a8a1e3b5c":[9,0,0,1,14,3],
+"structMR_1_1AABBTreeSimdBoxes.html#a53ffb8aa335e5ed5f5645b4c44e0c226":[9,0,0,1,14,6],
 "structMR_1_1AABBTreeSimdBoxes.html#a8f58905b98190b37b90dffdc8c9e1415":[9,0,0,1,14,5],
 "structMR_1_1AABBTreeSimdBoxes.html#aeec05e9fa42cd33f513fabc51cd563c4":[9,0,0,1,14,1],
 "structMR_1_1AABBTreeSimdNode.html":[9,0,0,1,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1CutMeshResult.html":[9,0,0,8,5],
 "structMR_1_1CutMeshResult.html":[9,0,0,19,201],
 "structMR_1_1DecimatePolylineResult.html":[9,0,0,19,489],
-"structMR_1_1DecimatePolylineSettings.html":[9,0,0,10,4],
-"structMR_1_1DecimatePolylineSettings.html":[9,0,0,19,488],
-"structMR_1_1DecimateResult.html":[9,0,0,10,1]
+"structMR_1_1DecimatePolylineSettings.html":[9,0,0,10,4]
 };

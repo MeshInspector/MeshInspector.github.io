@@ -158,6 +158,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0b455697e411a1825841e930fdff913e" id="r_a0b455697e411a1825841e930fdff913e"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b455697e411a1825841e930fdff913e">trace</a> ()</td></tr>
 <tr class="memitem:a19c85c5ce51eb697fc7bdfa3af747610" id="r_a19c85c5ce51eb697fc7bdfa3af747610"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19c85c5ce51eb697fc7bdfa3af747610">normSq</a> ()</td></tr>
 <tr class="memitem:a4b284a243142e7a4e842dc121bef1e72" id="r_a4b284a243142e7a4e842dc121bef1e72"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b284a243142e7a4e842dc121bef1e72">det</a> ()</td></tr>
+<tr class="memitem:a323a6e2764705b7f10998a08b7dd1304" id="r_a323a6e2764705b7f10998a08b7dd1304"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix2b.html">meshlib.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a323a6e2764705b7f10998a08b7dd1304">adjugate</a> ()</td></tr>
 <tr class="memitem:acbcbd88794f7bc1634dcc162f709aca2" id="r_acbcbd88794f7bc1634dcc162f709aca2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix2b.html">meshlib.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acbcbd88794f7bc1634dcc162f709aca2">inverse</a> ()</td></tr>
 <tr class="memitem:a1db0d52ca030adb230ce768e4f7e8ed9" id="r_a1db0d52ca030adb230ce768e4f7e8ed9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix2b.html">meshlib.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1db0d52ca030adb230ce768e4f7e8ed9">inverse</a> (boolean <a class="el" href="#a4b284a243142e7a4e842dc121bef1e72">det</a>)</td></tr>
 <tr class="memitem:af13e85cb7fd8aabdac2146e7c907afb7" id="r_af13e85cb7fd8aabdac2146e7c907afb7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix2b.html">meshlib.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af13e85cb7fd8aabdac2146e7c907afb7">add_assign</a> (<a class="el" href="classmeshlib_1_1SymMatrix2b.html">meshlib.SymMatrix2b</a> b)</td></tr>
@@ -272,6 +273,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SymMatrix2b::operator+=</span>. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_SymMatrix2b_add_assign()</span>. </p>
+
+</div>
+</div>
+<a id="a323a6e2764705b7f10998a08b7dd1304" name="a323a6e2764705b7f10998a08b7dd1304"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a323a6e2764705b7f10998a08b7dd1304">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1SymMatrix2b.html">meshlib.SymMatrix2b</a> meshlib.SymMatrix2b.adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes adjugate matrix, which is equal to <a class="el" href="#a4b284a243142e7a4e842dc121bef1e72">det()</a> * <a class="el" href="#acbcbd88794f7bc1634dcc162f709aca2">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a4b284a243142e7a4e842dc121bef1e72">det()</a> ) * ( <a class="el" href="#a323a6e2764705b7f10998a08b7dd1304">adjugate()</a> * b ) is faster than <a class="el" href="#acbcbd88794f7bc1634dcc162f709aca2">inverse()</a> * b Generated from method <span class="tt">MR::SymMatrix2b::adjugate</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix2b_adjugate()</span>. </p>
 
 </div>
 </div>
