@@ -3784,6 +3784,7 @@ var namespaceMR =
     [ "sum", "group__GeneralGroup.html#ga9daf64aad4fef868e611ff192efae554", null ],
     [ "sumAngles", "group__GeneralGroup.html#ga21ec71439a9a24f6acf0d3d610a9ffbe", null ],
     [ "sumAt", "group__GeneralGroup.html#gaa13755aec0b01f413e7b38c41ef3c838", null ],
+    [ "sumMinValue", "group__GeneralGroup.html#ga7722c99024ca614ca00f539f5bfc167e", null ],
     [ "surfaceLineToClosedMeshContour", "group__BooleanGroup.html#ga3a22b60786ebca45162b3cdc5d713ff0", null ],
     [ "surfaceLineToMeshContour", "group__BooleanGroup.html#ga7fed136c28333b302ad4ead34092388d", null ],
     [ "surfaceLineToMeshContour", "group__BooleanGroup.html#ga2e24ce065ef7d94e723ba08376773c39", null ],

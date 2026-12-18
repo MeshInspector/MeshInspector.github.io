@@ -1,5 +1,6 @@
 var NAVTREEINDEX137 =
 {
+"classMR_1_1SelfIntersections_1_1Settings.html#a6a7b75403982314efbe4f9e584d400d3":[9,3,0,0,0,1652,1,14],
 "classMR_1_1SelfIntersections_1_1Settings.html#a6e5a85060f4a93f4ab049665769d8700":[9,3,0,0,0,1652,1,1],
 "classMR_1_1SelfIntersections_1_1Settings.html#ab5d37ca0ef1d537761afc2ef1ff6541f":[9,3,0,0,0,1652,1,5],
 "classMR_1_1SelfIntersections_1_1Settings.html#ab8a2c7ac0472dc2fd4da37c26eafd4a1":[9,3,0,0,0,1652,1,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX137 =
 "classMR_1_1SimpleVolumeMinMaxU16.html#a1f602347fc50113add668e246fc91397":[9,3,0,0,0,1677,8],
 "classMR_1_1SimpleVolumeMinMaxU16.html#a21248d3d5cb2c6ab1f27b5fd46e4184b":[9,3,0,0,0,1677,4],
 "classMR_1_1SimpleVolumeMinMaxU16.html#a2e110ce530967d9ebf8768c19f0bb2dc":[9,3,0,0,0,1677,3],
-"classMR_1_1SimpleVolumeMinMaxU16.html#a35aec0cd59065ab05ccff493f4d95094":[9,3,0,0,0,1677,2],
-"classMR_1_1SimpleVolumeMinMaxU16.html#a457605d7ddf8a8702fd9d467e43d66ec":[9,3,0,0,0,1677,6]
+"classMR_1_1SimpleVolumeMinMaxU16.html#a35aec0cd59065ab05ccff493f4d95094":[9,3,0,0,0,1677,2]
 };

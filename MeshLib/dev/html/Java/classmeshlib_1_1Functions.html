@@ -3450,6 +3450,7 @@ Related Symbols</h2></td></tr>
 <tr class="memitem:a3da2a94241a56c374f316ff9bfe1e6b8" id="r_a3da2a94241a56c374f316ff9bfe1e6b8"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3da2a94241a56c374f316ff9bfe1e6b8">fromSameTriangle_float_MR_EdgePoint_rvalue_ref</a> (<a class="el" href="classmeshlib_1_1MeshTopology.html">meshlib.MeshTopology</a> topology, <a class="el" href="classmeshlib_1_1EdgePoint.html">meshlib.EdgePoint</a> a, <a class="el" href="classmeshlib_1_1EdgePoint.html">meshlib.EdgePoint</a> b)</td></tr>
 <tr class="memitem:a0b6b7933fdf578dc38581874e1a5d5e2" id="r_a0b6b7933fdf578dc38581874e1a5d5e2"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b6b7933fdf578dc38581874e1a5d5e2">fromSameTriangle_double_MR_EdgePointd_rvalue_ref</a> (<a class="el" href="classmeshlib_1_1MeshTopology.html">meshlib.MeshTopology</a> topology, <a class="el" href="classmeshlib_1_1EdgePointd.html">meshlib.EdgePointd</a> a, <a class="el" href="classmeshlib_1_1EdgePointd.html">meshlib.EdgePointd</a> b)</td></tr>
 <tr class="memitem:ab4a01f9c5d7ec0029da317870c8cb00d" id="r_ab4a01f9c5d7ec0029da317870c8cb00d"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1IteratorRange__MR__PolylineUndirectedEdgeIterator.html">meshlib.IteratorRange_MR_PolylineUndirectedEdgeIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4a01f9c5d7ec0029da317870c8cb00d">undirectedEdges</a> (<a class="el" href="classmeshlib_1_1PolylineTopology.html">meshlib.PolylineTopology</a> topology)</td></tr>
+<tr class="memitem:a7c74d7d2de28e99034941021e82256ad" id="r_a7c74d7d2de28e99034941021e82256ad"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c74d7d2de28e99034941021e82256ad">sumMinValue</a> (<a class="el" href="classmeshlib_1_1QuadraticForm3f.html">meshlib.QuadraticForm3f</a> q0, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> x0, <a class="el" href="classmeshlib_1_1QuadraticForm3f.html">meshlib.QuadraticForm3f</a> q1, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> x1)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>The free functions of this namespace. </p>
@@ -108492,6 +108493,48 @@ After</div></div>
 <p>if true a.e and b.e are updated to have that triangle on the left</p>
 <p>Generated from function <span class="tt">MR::fromSameTriangle&lt;float&gt;</span>.</p>
 <p>Calls <span class="tt">MR_fromSameTriangle_float_MR_EdgePoint_rvalue_ref()</span>. </p>
+
+</div>
+</div>
+<a id="a7c74d7d2de28e99034941021e82256ad" name="a7c74d7d2de28e99034941021e82256ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c74d7d2de28e99034941021e82256ad">&#9670;&#160;</a></span>sumMinValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float sumMinValue </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1QuadraticForm3f.html">meshlib.QuadraticForm3f</a></td>          <td class="paramname"><span class="paramname"><em>q0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>x0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1QuadraticForm3f.html">meshlib.QuadraticForm3f</a></td>          <td class="paramname"><span class="paramname"><em>q1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>x1</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>given two quadratic forms with points where they reach minima, computes only the minimal value of the sum quadratic form, faster than sum( q0, x0, q1, x1 ).first.c; for a nearly singular sum the result can be slightly larger than that of sum() due to regularization</p>
+<p>Generated from function <span class="tt">MR::sumMinValue</span>.</p>
+<p>Calls <span class="tt">MR_sumMinValue()</span>. </p>
 
 </div>
 </div>

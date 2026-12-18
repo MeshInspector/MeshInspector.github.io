@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"classMR_1_1Const__Quaterniond.html#a4aaa6135fdf9d94d70d2f5648416cd80":[9,3,0,0,0,800,28],
 "classMR_1_1Const__Quaterniond.html#a4c367ab10b2c544e52c3cf3c72f0db67":[9,3,0,0,0,800,20],
 "classMR_1_1Const__Quaterniond.html#a54dd00f0650eac6b07301f327d2f6191":[9,3,0,0,0,800,37],
 "classMR_1_1Const__Quaterniond.html#a5d340899e0410e620b0414f6cb962bd2":[9,3,0,0,0,800,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "classMR_1_1Const__RectIndexer.html#a537808d3e1f384d6ec76b3218aa44785":[9,3,0,0,0,808,7],
 "classMR_1_1Const__RectIndexer.html#a581841d98cf522d7c6f7f2176c17b854":[9,3,0,0,0,808,8],
 "classMR_1_1Const__RectIndexer.html#a67c578125e474c01b81e1c3383c2f547":[9,3,0,0,0,808,11],
-"classMR_1_1Const__RectIndexer.html#a6d4e623e14c523ea8c84a9d27f42a84c":[9,3,0,0,0,808,13],
-"classMR_1_1Const__RectIndexer.html#a8bacb9ff18447d680441a6880ddb0b9e":[9,3,0,0,0,808,3]
+"classMR_1_1Const__RectIndexer.html#a6d4e623e14c523ea8c84a9d27f42a84c":[9,3,0,0,0,808,13]
 };

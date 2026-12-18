@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"classMR_1_1Const__GeodesicPath.html#a00fea748b8f95df3f68d5e8c3fdcd969":[9,3,0,0,0,498,3],
 "classMR_1_1Const__GeodesicPath.html#a1c5369f2c6e90a2acc1add69da2d2709":[9,3,0,0,0,498,8],
 "classMR_1_1Const__GeodesicPath.html#a1e33d1ccd63e690ba4cad14240d27c8f":[9,3,0,0,0,498,9],
 "classMR_1_1Const__GeodesicPath.html#a513fa9ae6041ed2925d0f9924aa6bdc6":[9,3,0,0,0,498,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "classMR_1_1Const__HexPalette.html#a6a6101ab6c3bcc1ee011a0f62f0f16d3":[9,3,0,0,0,506,7],
 "classMR_1_1Const__HexPalette.html#a6bbacb9b41fc6272ac1415967d0b31f2":[9,3,0,0,0,506,6],
 "classMR_1_1Const__HexPalette.html#a9e1c31e72902f3df0a88729d1198f616":[9,3,0,0,0,506,10],
-"classMR_1_1Const__HexPalette.html#ac39deffe19a8ea8ac056f41261caeb01":[9,3,0,0,0,506,2],
-"classMR_1_1Const__HexPalette.html#acee358678bda1df8f179a99dc1985deb":[9,3,0,0,0,506,1]
+"classMR_1_1Const__HexPalette.html#ac39deffe19a8ea8ac056f41261caeb01":[9,3,0,0,0,506,2]
 };

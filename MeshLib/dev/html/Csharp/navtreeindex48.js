@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"classMR_1_1Const__FaceBMap.html#a63be60a68e4582818d0b8e2bb48011f9":[9,3,0,0,0,451,3],
 "classMR_1_1Const__FaceBMap.html#a875f18b321953850d79705b7c13ac26d":[9,3,0,0,0,451,2],
 "classMR_1_1Const__FaceBMap.html#a8b478be92528d3903ffa93bb14ade9a5":[9,3,0,0,0,451,1],
 "classMR_1_1Const__FaceBMap.html#aaa64573cd2d1b5732470395c14530ece":[9,3,0,0,0,451,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "classMR_1_1Const__FaceSetBitIterator.html#ad27b633532e76b6a117fa2757d80526e":[9,3,0,0,0,460,8],
 "classMR_1_1Const__FaceSetBitIterator.html#ad39bdaea0f16a47e068bad9f7584b0e8":[9,3,0,0,0,460,7],
 "classMR_1_1Const__FaceSetBitIterator.html#af1cd5d8b7958dd62ac5603e09017baee":[9,3,0,0,0,460,10],
-"classMR_1_1Const__FaceSoup.html":[9,3,0,0,0,461],
-"classMR_1_1Const__FaceSoup.html#a35a83ef2ce2b31f74c9d2d354c81b88d":[9,3,0,0,0,461,2]
+"classMR_1_1Const__FaceSoup.html":[9,3,0,0,0,461]
 };

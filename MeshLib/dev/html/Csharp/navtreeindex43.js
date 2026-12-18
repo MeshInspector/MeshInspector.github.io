@@ -1,5 +1,6 @@
 var NAVTREEINDEX43 =
 {
+"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a291ef843561b93081443b2c9822f1969":[9,3,0,0,0,396,1],
 "classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a2a9aff3bb1491a252196fdee0ae49e0c":[9,3,0,0,0,396,15],
 "classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a50725341b22a133d2dcc3e699b306e4d":[9,3,0,0,0,396,2],
 "classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a619a28ea718c12b58e561709a197b28f":[9,3,0,0,0,396,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX43 =
 "classMR_1_1Const__DetectTunnelSettings.html":[9,3,0,0,0,406],
 "classMR_1_1Const__DetectTunnelSettings.html#a0737c551d3269516b8f9b3b7f3edbb37":[9,3,0,0,0,406,13],
 "classMR_1_1Const__DetectTunnelSettings.html#a18e2285bd2c1399cdcd56d626e8adea8":[9,3,0,0,0,406,2],
-"classMR_1_1Const__DetectTunnelSettings.html#a23ca5acec6cab648236e11673641d0f6":[9,3,0,0,0,406,9],
-"classMR_1_1Const__DetectTunnelSettings.html#a31dab23f121bc06485333a192e6e9043":[9,3,0,0,0,406,1]
+"classMR_1_1Const__DetectTunnelSettings.html#a23ca5acec6cab648236e11673641d0f6":[9,3,0,0,0,406,9]
 };

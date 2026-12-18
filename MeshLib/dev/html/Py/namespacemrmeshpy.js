@@ -4475,6 +4475,7 @@ var namespacemrmeshpy =
     [ "subprogress", "namespacemrmeshpy.html#a7c4efe6095211ab4e3e242cf0d338a7d", null ],
     [ "suggestVoxelSize", "namespacemrmeshpy.html#a86dc00a1c61fbe117aa2af59b5bfbe64", null ],
     [ "sumAngles", "namespacemrmeshpy.html#a094d2a23d1c40b7867de181db51b5ec4", null ],
+    [ "sumMinValue", "namespacemrmeshpy.html#aaa0b02dd82a6c40d5079962c166de524", null ],
     [ "surfaceLineToClosedMeshContour", "namespacemrmeshpy.html#a196a5750e601285db1998eeca3882792", null ],
     [ "surfaceLineToMeshContour", "namespacemrmeshpy.html#a6e4684f4b4cd6fb365b90655d1198f88", null ],
     [ "surfaceNormal", "namespacemrmeshpy.html#ae610e343414627fe51031510fcca9ccf", null ],

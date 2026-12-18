@@ -1,5 +1,6 @@
 var NAVTREEINDEX128 =
 {
+"classMR_1_1ObjectPointsHolder.html#ae046ab67aa359f65a36a705cd20d18de":[9,3,0,0,0,1495,1],
 "classMR_1_1ObjectPointsHolder.html#ae45cc575ca50be72986f3398229d5f48":[9,3,0,0,0,1495,42],
 "classMR_1_1ObjectPointsHolder.html#ae7717ca2af49a50841bcccfb89f10668":[9,3,0,0,0,1495,36],
 "classMR_1_1ObjectPointsHolder.html#ae8ed72b6fe3707cf4efc499e9ba2bbac":[9,3,0,0,0,1495,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX128 =
 "classMR_1_1OpenVdbFloatGrid.html#ae73a1bc0af44c763b4dbf8a0fe5101d0":[9,3,0,0,0,1519,0],
 "classMR_1_1OriginAndDimensions.html":[9,3,0,0,0,1520],
 "classMR_1_1OriginAndDimensions.html#a59f10e04f33255c90c7d43e712a92375":[9,3,0,0,0,1520,0],
-"classMR_1_1OriginAndDimensions.html#a6f680a9e80a2e203ce4cf1ea4f955ccd":[9,3,0,0,0,1520,1],
-"classMR_1_1OriginAndDimensions.html#a717027bbd21463475511e1bf79e16041":[9,3,0,0,0,1520,2]
+"classMR_1_1OriginAndDimensions.html#a6f680a9e80a2e203ce4cf1ea4f955ccd":[9,3,0,0,0,1520,1]
 };

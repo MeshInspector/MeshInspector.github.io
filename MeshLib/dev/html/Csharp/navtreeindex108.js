@@ -1,5 +1,6 @@
 var NAVTREEINDEX108 =
 {
+"classMR_1_1FaceNormals.html#a4f060368f7f86493a01869b73b16ea0e":[9,3,0,0,0,1222,2],
 "classMR_1_1FaceNormals.html#a54f2d94563d800e7df3dff6834aaa756":[9,3,0,0,0,1222,19],
 "classMR_1_1FaceNormals.html#a5673d360a2bd1bc7dd17552e4d6beed6":[9,3,0,0,0,1222,10],
 "classMR_1_1FaceNormals.html#a5ebc07ffd813b6e2817945fbab877e4e":[9,3,0,0,0,1222,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX108 =
 "classMR_1_1Features_1_1Const__AlignParams.html#a5800417fb694342f8e84bd4dbb13ea12":[9,3,0,0,0,1233,3,6],
 "classMR_1_1Features_1_1Const__AlignParams.html#a60bb7263a54b8a197bc2537ac397b143":[9,3,0,0,0,1233,3,11],
 "classMR_1_1Features_1_1Const__AlignParams.html#a8dc7f9a6df44c53f9a22b33d9fe2f8c2":[9,3,0,0,0,1233,3,14],
-"classMR_1_1Features_1_1Const__AlignParams.html#aa3cd1da76870adc5da915b01f0174573":[9,3,0,0,0,1233,3,12],
-"classMR_1_1Features_1_1Const__AlignParams.html#abb4913e1bfbf3bded117f1757fee28b7":[9,3,0,0,0,1233,3,8]
+"classMR_1_1Features_1_1Const__AlignParams.html#aa3cd1da76870adc5da915b01f0174573":[9,3,0,0,0,1233,3,12]
 };

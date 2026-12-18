@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"classMR_1_1PlanarTriangulation_1_1Const__BaseOutlineParameters.html#a46e103cdbcd89b627b32681baeac61b1":[9,3,0,0,0,1538,1,7],
 "classMR_1_1PlanarTriangulation_1_1Const__BaseOutlineParameters.html#a60dd2d0c60a7a4a2fa2c94b338f850f2":[9,3,0,0,0,1538,1,4],
 "classMR_1_1PlanarTriangulation_1_1Const__BaseOutlineParameters.html#a71036f0e83e936da506018455b64a346":[9,3,0,0,0,1538,1,0],
 "classMR_1_1PlanarTriangulation_1_1Const__BaseOutlineParameters.html#aa73706a18abd34f1ae707c072017b8de":[9,3,0,0,0,1538,1,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "classMR_1_1PointCloud.html#acaaa9294839523cc4fdc93532c24f40a":[9,3,0,0,0,1546,13],
 "classMR_1_1PointCloud.html#aee9b6dc6ffe24907b217ec92c3d62f4c":[9,3,0,0,0,1546,9],
 "classMR_1_1PointCloud.html#af08107665be27af8046957156640f884":[9,3,0,0,0,1546,16],
-"classMR_1_1PointCloud.html#af2ae8e74aea3d8821752b3e915182b4d":[9,3,0,0,0,1546,15],
-"classMR_1_1PointCloudApproxRelaxParams.html":[9,3,0,0,0,1547]
+"classMR_1_1PointCloud.html#af2ae8e74aea3d8821752b3e915182b4d":[9,3,0,0,0,1546,15]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"namespaceMR_1_1VoxelsLoad.html#ae7deee923701fff28170b2bc76c893ac":[9,0,1,0,1,57,33],
 "namespaceMR_1_1VoxelsSave.html":[9,0,0,2,20,0],
 "namespaceMR_1_1VoxelsSave.html":[9,0,0,19,38],
 "namespaceMR_1_1VoxelsSave.html#a0f33f9e03ac1292f300799e260c153be":[9,0,1,0,1,58,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structMR_1_1AABBTreePoints_1_1Point.html#a75824d74d5ccd55a0440bf75f7d19077":[9,0,0,1,9,0,1],
 "structMR_1_1AABBTreeSimdBoxes.html":[9,0,0,1,14],
 "structMR_1_1AABBTreeSimdBoxes.html#a0aed33867313c5d4db760486e1ef3c98":[9,0,0,1,14,4],
-"structMR_1_1AABBTreeSimdBoxes.html#a26bd72a119239fc07e419db0864d639b":[9,0,0,1,14,2],
-"structMR_1_1AABBTreeSimdBoxes.html#a3cb6a5348ab89401cdebba81d5fdc19b":[9,0,0,1,14,0]
+"structMR_1_1AABBTreeSimdBoxes.html#a26bd72a119239fc07e419db0864d639b":[9,0,0,1,14,2]
 };

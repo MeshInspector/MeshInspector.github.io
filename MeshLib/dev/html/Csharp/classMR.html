@@ -13110,6 +13110,8 @@ Related Symbols</h2></td></tr>
 <tr class="memdesc:a9f963ccae761f7f43b1582f56897f852"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if points a and b are located on a boundary of the same triangle;  <br /></td></tr>
 <tr class="memitem:a499d989412a21ebef141e84a8e8d4221" id="r_a499d989412a21ebef141e84a8e8d4221"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1IteratorRange__MRPolylineUndirectedEdgeIterator.html">MR.IteratorRange_MRPolylineUndirectedEdgeIterator</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a499d989412a21ebef141e84a8e8d4221">undirectedEdges</a> (<a class="el" href="classMR_1_1Const__PolylineTopology.html">MR.Const_PolylineTopology</a> topology)</td></tr>
 <tr class="memdesc:a499d989412a21ebef141e84a8e8d4221"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt"><a class="el" href="#af80fc9878313c38c7eec7af256c43f2d" title="Generated from function MR.undirectedEdges.">MR.undirectedEdges</a></span>.  <br /></td></tr>
+<tr class="memitem:a60de4b8c90231b920e30487204205345" id="r_a60de4b8c90231b920e30487204205345"><td class="memItemLeft" align="right" valign="top">static unsafe float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60de4b8c90231b920e30487204205345">sumMinValue</a> (<a class="el" href="classMR_1_1Const__QuadraticForm3f.html">MR.Const_QuadraticForm3f</a> q0, in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a> x0, <a class="el" href="classMR_1_1Const__QuadraticForm3f.html">MR.Const_QuadraticForm3f</a> q1, in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a> x1)</td></tr>
+<tr class="memdesc:a60de4b8c90231b920e30487204205345"><td class="mdescLeft">&#160;</td><td class="mdescRight">given two quadratic forms with points where they reach minima, computes only the minimal value of the sum quadratic form, faster than sum( q0, x0, q1, x1 ).first.c; for a nearly singular sum the result can be slightly larger than that of sum() due to regularizationGenerated from function <span class="tt"><a class="el" href="#a60de4b8c90231b920e30487204205345" title="given two quadratic forms with points where they reach minima, computes only the minimal value of the...">MR.sumMinValue</a></span>.  <br /></td></tr>
 </table>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Member Enumeration Documentation</h2>
 <a id="a26510111e54c3ec0cf6367dc91c7c0f4" name="a26510111e54c3ec0cf6367dc91c7c0f4"></a>
@@ -83456,6 +83458,47 @@ default metric: ComplexStitchMetric. </p>
 
 </div>
 </div>
+<a id="a60de4b8c90231b920e30487204205345" name="a60de4b8c90231b920e30487204205345"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60de4b8c90231b920e30487204205345">&#9670;&#160;</a></span>sumMinValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe float sumMinValue </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__QuadraticForm3f.html">MR.Const_QuadraticForm3f</a></td>          <td class="paramname"><span class="paramname"><em>q0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>x0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__QuadraticForm3f.html">MR.Const_QuadraticForm3f</a></td>          <td class="paramname"><span class="paramname"><em>q1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector3f.html">MR.Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>x1</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>given two quadratic forms with points where they reach minima, computes only the minimal value of the sum quadratic form, faster than sum( q0, x0, q1, x1 ).first.c; for a nearly singular sum the result can be slightly larger than that of sum() due to regularizationGenerated from function <span class="tt"><a class="el" href="#a60de4b8c90231b920e30487204205345" title="given two quadratic forms with points where they reach minima, computes only the minimal value of the...">MR.sumMinValue</a></span>. </p>
+
+</div>
+</div>
 <a id="a499d989412a21ebef141e84a8e8d4221" name="a499d989412a21ebef141e84a8e8d4221"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a499d989412a21ebef141e84a8e8d4221">&#9670;&#160;</a></span>undirectedEdges()</h2>
 
@@ -83656,6 +83699,7 @@ default metric: ComplexStitchMetric. </p>
 <li><a class="el" href="MRProgressReadWrite_8cs.html">MRProgressReadWrite.cs</a></li>
 <li><a class="el" href="MRProjectionMeshAttribute_8cs.html">MRProjectionMeshAttribute.cs</a></li>
 <li><a class="el" href="MRProtectedRun_8cs.html">MRProtectedRun.cs</a></li>
+<li><a class="el" href="MRQuadraticForm_8cs.html">MRQuadraticForm.cs</a></li>
 <li><a class="el" href="MRRadiusCompensation_8cs.html">MRRadiusCompensation.cs</a></li>
 <li><a class="el" href="MRRaster_8cs.html">MRRaster.cs</a></li>
 <li><a class="el" href="MRRectIndexer_8cs.html">MRRectIndexer.cs</a></li>

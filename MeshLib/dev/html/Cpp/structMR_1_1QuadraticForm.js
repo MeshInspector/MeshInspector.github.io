@@ -10,6 +10,7 @@ var structMR_1_1QuadraticForm =
     [ "eval", "group__GeneralGroup.html#gab0c3bc061463b886469241c7c3b17cd2", null ],
     [ "sum", "group__GeneralGroup.html#ga9daf64aad4fef868e611ff192efae554", null ],
     [ "sumAt", "group__GeneralGroup.html#gaa13755aec0b01f413e7b38c41ef3c838", null ],
+    [ "sumMinValue", "group__GeneralGroup.html#ga7722c99024ca614ca00f539f5bfc167e", null ],
     [ "A", "group__GeneralGroup.html#gaaa0e315bd432a25ff55c9f30b926ffda", null ],
     [ "c", "group__GeneralGroup.html#ga0b59f3e15f491ff0d64f1121a8b0a463", null ]
 ];

@@ -1,5 +1,6 @@
 var NAVTREEINDEX62 =
 {
+"group__SurfacePathSubgroup.html#ggaf2c93aa0da8a9748d23340f32349a8b8a8462b58246e70e5c83e5b939a9332cb5":[9,0,0,15,3,3,1],
 "group__SurfacePathSubgroup.html#ggaf2c93aa0da8a9748d23340f32349a8b8aad309ea76f6bf055e7b62a3dd200631f":[9,0,0,15,3,3,0],
 "group__TriangleIntersectionGroup.html":[9,0,0,0,10],
 "group__TriangleIntersectionGroup.html#ga07dcacdb0aa89291cef5c6fa101029a0":[9,0,0,0,10,8],
@@ -240,7 +241,7 @@ var NAVTREEINDEX62 =
 "namespaceMR.html#a94d7093d57cb27ac9abdfb241ddb6bc0":[9,0,1,0,1,1103],
 "namespaceMR.html#a9e77619da9231f0a8ee9ca39edfbaf11":[9,0,1,0,1,2606],
 "namespaceMR.html#abfcc71f6bb4d87d3836dcda7d9ba95f4":[9,0,1,0,1,1857],
-"namespaceMR.html#aca010840c751d4c7b1a30bcd55fe5cdd":[9,0,1,0,1,3303],
+"namespaceMR.html#aca010840c751d4c7b1a30bcd55fe5cdd":[9,0,1,0,1,3304],
 "namespaceMR.html#ad4dfa128e6464eb302c8d400b7e50ddb":[9,0,1,0,1,1862],
 "namespaceMR.html#af57a9e992da58c4255497330494f5790":[9,0,1,0,1,2605],
 "namespaceMR.html#aff8cb6ce953b99bf48c104f5b3c3b1ee":[9,0,1,0,1,2912],
@@ -248,6 +249,5 @@ var NAVTREEINDEX62 =
 "namespaceMR_1_1AsyncObjectLoad.html#a00566fda9bf4c9254ac5d2d9ffe7208d":[9,0,1,0,1,0,1],
 "namespaceMR_1_1AsyncObjectLoad.html#a5be8803f8be8c57d2ec98589759c0507":[9,0,1,0,1,0,0],
 "namespaceMR_1_1BitSetParallel.html":[9,0,0,3,1],
-"namespaceMR_1_1BitSetParallel.html#a171e1b4c596f99a5ac789f4ec19c22d3":[9,0,1,0,1,1,8],
-"namespaceMR_1_1BitSetParallel.html#a364f6c3c44118bfca1b525a51dd54626":[9,0,1,0,1,1,5]
+"namespaceMR_1_1BitSetParallel.html#a171e1b4c596f99a5ac789f4ec19c22d3":[9,0,1,0,1,1,8]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX154 =
 {
+"classMR_1_1VoxelBitSet.html":[9,3,0,0,0,1892],
 "classMR_1_1VoxelBitSet.html#a03fb70ad5a6a7097025da473f579f813":[9,3,0,0,0,1892,33],
 "classMR_1_1VoxelBitSet.html#a0e6d9e63fd820f011128ae68335a4bdb":[9,3,0,0,0,1892,1],
 "classMR_1_1VoxelBitSet.html#a0fd100d4a9c240e755699c34a4177e83":[9,3,0,0,0,1892,24],
@@ -248,6 +249,5 @@ var NAVTREEINDEX154 =
 "classMR_1_1VoxelsLoad_1_1RawParameters.html#a3f1d91f9ad394baeb077d4cd628166c3":[9,3,0,0,0,1897,9,0],
 "classMR_1_1VoxelsLoad_1_1RawParameters.html#a49eb1823e120a7ced25208994cf115b8":[9,3,0,0,0,1897,9,2],
 "classMR_1_1VoxelsLoad_1_1RawParameters.html#a8f1bfe9e25a971d65fc4e867455056ca":[9,3,0,0,0,1897,9,7],
-"classMR_1_1VoxelsLoad_1_1RawParameters.html#a95bc4dcd84ffc9ddc8a05d3fb1b9931c":[9,3,0,0,0,1897,9,4],
-"classMR_1_1VoxelsLoad_1_1RawParameters.html#a9aa7ab9c5fe499bc6b2fb4aba9338977":[9,3,0,0,0,1897,9,8]
+"classMR_1_1VoxelsLoad_1_1RawParameters.html#a95bc4dcd84ffc9ddc8a05d3fb1b9931c":[9,3,0,0,0,1897,9,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"classMR_1_1Const__RectIndexer.html#a8bacb9ff18447d680441a6880ddb0b9e":[9,3,0,0,0,808,3],
 "classMR_1_1Const__RectIndexer.html#a96202ab6f3211bb76ca47f6088a697c6":[9,3,0,0,0,808,6],
 "classMR_1_1Const__RectIndexer.html#ad90b89acea7e050f9e4cbe596c6b5cf4":[9,3,0,0,0,808,0],
 "classMR_1_1Const__RectIndexer.html#ae647ed717117bb9380e31d68cddf5f43":[9,3,0,0,0,808,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "classMR_1_1Const__RigidXfRansacParams.html#a4f0e9a446b40615457f18135e6fd9c01":[9,3,0,0,0,820,14],
 "classMR_1_1Const__RigidXfRansacParams.html#a69d552f44121ea76886b65ad422f35ad":[9,3,0,0,0,820,1],
 "classMR_1_1Const__RigidXfRansacParams.html#a6ffa458d5cf5c3857db71621bf824d04":[9,3,0,0,0,820,3],
-"classMR_1_1Const__RigidXfRansacParams.html#a75966051e70264fa6ca9f69d79b3efd3":[9,3,0,0,0,820,21],
-"classMR_1_1Const__RigidXfRansacParams.html#a78e88bc7fad87206383da09314462008":[9,3,0,0,0,820,10]
+"classMR_1_1Const__RigidXfRansacParams.html#a75966051e70264fa6ca9f69d79b3efd3":[9,3,0,0,0,820,21]
 };

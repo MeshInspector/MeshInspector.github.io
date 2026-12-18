@@ -4393,5 +4393,6 @@ var classMR =
     [ "fromSameTriangle", "classMR.html#a5c6d177e3cac9e0e0bab9b8c83d99fca", null ],
     [ "fromSameTriangle", "classMR.html#a850a2064fa3c92e73ff78e630eb2b642", null ],
     [ "fromSameTriangle", "classMR.html#a9f963ccae761f7f43b1582f56897f852", null ],
+    [ "sumMinValue", "classMR.html#a60de4b8c90231b920e30487204205345", null ],
     [ "undirectedEdges", "classMR.html#a499d989412a21ebef141e84a8e8d4221", null ]
 ];

@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"classMR_1_1GridSettings.html":[9,3,0,0,0,1275],
 "classMR_1_1GridSettings.html#a09629deb2da7ea8ff2a9d5024ac5d174":[9,3,0,0,0,1275,0],
 "classMR_1_1GridSettings.html#a3897347fab1d2c2c4adcf17d43cd8379":[9,3,0,0,0,1275,1],
 "classMR_1_1GridSettings.html#a4fda8dbc58d607f18a13cbcc7709693f":[9,3,0,0,0,1275,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "classMR_1_1InSphere.html#a2fb148f40bd4fecb861d4e3c8c949b1f":[9,3,0,0,0,1302,5],
 "classMR_1_1InSphere.html#a47055619d13c41add0bd1433e3c09172":[9,3,0,0,0,1302,0],
 "classMR_1_1InSphere.html#a4a93401e26dcea1bc7d36ef55291c4cd":[9,3,0,0,0,1302,7],
-"classMR_1_1InSphere.html#a573cdde56a90782301d82dcd71297315":[9,3,0,0,0,1302,3],
-"classMR_1_1InSphere.html#a5a90bfe23a17815e20853a8a35251426":[9,3,0,0,0,1302,2]
+"classMR_1_1InSphere.html#a573cdde56a90782301d82dcd71297315":[9,3,0,0,0,1302,3]
 };

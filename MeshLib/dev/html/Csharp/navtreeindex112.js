@@ -1,5 +1,6 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1FloatGrid.html#a257924363d792111ac7310ae12feced0":[9,3,0,0,0,1254,11],
 "classMR_1_1FloatGrid.html#a2c07f68326379451da8685382eebb1a3":[9,3,0,0,0,1254,8],
 "classMR_1_1FloatGrid.html#a3b9fcac59566358e4146b23c43957b0c":[9,3,0,0,0,1254,3],
 "classMR_1_1FloatGrid.html#a4bc4e2189f0f6cfaf69b60a4bfc178f1":[9,3,0,0,0,1254,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1GraphVertBitSet.html#adeacc264f90f93b392640ba4f9e27e70":[9,3,0,0,0,1273,22],
 "classMR_1_1GraphVertBitSet.html#ae90e1379ecf592287b61c267763a8200":[9,3,0,0,0,1273,36],
 "classMR_1_1GraphVertBitSet.html#aea47cb80961bdee39897918f0afab5a0":[9,3,0,0,0,1273,12],
-"classMR_1_1GraphVertBitSet.html#af7069d44bc69184a621cc360f07a287c":[9,3,0,0,0,1273,11],
-"classMR_1_1GridSettings.html":[9,3,0,0,0,1275]
+"classMR_1_1GraphVertBitSet.html#af7069d44bc69184a621cc360f07a287c":[9,3,0,0,0,1273,11]
 };

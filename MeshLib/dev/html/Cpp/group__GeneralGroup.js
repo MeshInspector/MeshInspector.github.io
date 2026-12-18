@@ -4570,6 +4570,7 @@ var group__GeneralGroup =
       [ "eval", "group__GeneralGroup.html#gab0c3bc061463b886469241c7c3b17cd2", null ],
       [ "sum", "group__GeneralGroup.html#ga9daf64aad4fef868e611ff192efae554", null ],
       [ "sumAt", "group__GeneralGroup.html#gaa13755aec0b01f413e7b38c41ef3c838", null ],
+      [ "sumMinValue", "group__GeneralGroup.html#ga7722c99024ca614ca00f539f5bfc167e", null ],
       [ "A", "group__GeneralGroup.html#gaaa0e315bd432a25ff55c9f30b926ffda", null ],
       [ "c", "group__GeneralGroup.html#ga0b59f3e15f491ff0d64f1121a8b0a463", null ]
     ] ],
@@ -16998,6 +16999,7 @@ var group__GeneralGroup =
     [ "MR::QuadraticForm::sum", "group__GeneralGroup.html#ga9daf64aad4fef868e611ff192efae554", null ],
     [ "MR::sumAngles", "group__GeneralGroup.html#ga21ec71439a9a24f6acf0d3d610a9ffbe", null ],
     [ "MR::QuadraticForm::sumAt", "group__GeneralGroup.html#gaa13755aec0b01f413e7b38c41ef3c838", null ],
+    [ "MR::QuadraticForm::sumMinValue", "group__GeneralGroup.html#ga7722c99024ca614ca00f539f5bfc167e", null ],
     [ "MR::AddVisualProperties::supportsVisualizeProperty", "group__GeneralGroup.html#ga06796f32f035d58e6a320f35f1845cf1", null ],
     [ "MR::FeatureObject::supportsVisualizeProperty", "group__GeneralGroup.html#ga1d7c652c37a6b927d972791b26e34b0f", null ],
     [ "MR::ObjectLinesHolder::supportsVisualizeProperty", "group__GeneralGroup.html#ga8c79f230dde0e7630a36eea3f0b0e462", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"classMR_1_1Const__DetectTunnelSettings.html#a31dab23f121bc06485333a192e6e9043":[9,3,0,0,0,406,1],
 "classMR_1_1Const__DetectTunnelSettings.html#a3d081cc3ab7a41d1780d7105603c200e":[9,3,0,0,0,406,14],
 "classMR_1_1Const__DetectTunnelSettings.html#a4561ab8596153cdf3890d5f815c1797c":[9,3,0,0,0,406,7],
 "classMR_1_1Const__DetectTunnelSettings.html#a599301ceb9bf7a765bc429da174cc6a5":[9,3,0,0,0,406,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "classMR_1_1Const__DistanceMeasurementObject.html#a8e71ba0968e9bdf3da2ae918e0c5866c":[9,3,0,0,0,417,81],
 "classMR_1_1Const__DistanceMeasurementObject.html#a8fee6fe00254d3c9f589b22a2f16e930":[9,3,0,0,0,417,52],
 "classMR_1_1Const__DistanceMeasurementObject.html#a8ffdf22e5f7eb587a26b7367ec75344f":[9,3,0,0,0,417,25],
-"classMR_1_1Const__DistanceMeasurementObject.html#a90456d2cc99a5ad64500d8b34a198ba1":[9,3,0,0,0,417,23],
-"classMR_1_1Const__DistanceMeasurementObject.html#a90fdce171ccda9c3f8f47778ef3c6b28":[9,3,0,0,0,417,33]
+"classMR_1_1Const__DistanceMeasurementObject.html#a90456d2cc99a5ad64500d8b34a198ba1":[9,3,0,0,0,417,23]
 };

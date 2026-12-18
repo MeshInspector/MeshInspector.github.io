@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1DecimatePolylineSettings.html":[9,0,0,10,4],
 "structMR_1_1DecimatePolylineSettings.html":[9,0,0,19,488],
 "structMR_1_1DecimateResult.html":[9,0,0,10,1],
 "structMR_1_1DecimateResult.html#a0150f587c1f6e81b22cf7cf1194daedd":[9,0,0,10,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#ab212b169498c626b1686c8bd5897e773":[9,0,1,0,1,8,1,1,2],
 "structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#ab212b169498c626b1686c8bd5897e773":[9,0,2,0,1,4,1,1,2],
 "structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#aceded37dcd711c7cd1f2aed01f5e21a6":[9,0,1,0,1,8,1,1,0],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#aceded37dcd711c7cd1f2aed01f5e21a6":[9,0,2,0,1,4,1,1,0],
-"structMR_1_1FindDisorientationParams.html":[9,0,0,9,4,2]
+"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#aceded37dcd711c7cd1f2aed01f5e21a6":[9,0,2,0,1,4,1,1,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX89 =
 {
+"classMR_1_1Const__TriTriDistanceResult__Double.html#a367309598da4e8da455f4d40e792f94f":[9,3,0,0,0,929,13],
 "classMR_1_1Const__TriTriDistanceResult__Double.html#a3ed4637ede0c62f4533be367270b395e":[9,3,0,0,0,929,12],
 "classMR_1_1Const__TriTriDistanceResult__Double.html#a51afaa6357ed4606648673bc8e21c1d0":[9,3,0,0,0,929,19],
 "classMR_1_1Const__TriTriDistanceResult__Double.html#a71704f06b596c93d8fa16ba462f30ce8":[9,3,0,0,0,929,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__UiRenderParams.html#ad6aa54affa08367f439fae04d01ff56c":[9,3,0,0,0,936,6],
 "classMR_1_1Const__UiRenderParams.html#adb1058e161b5e4b69a5fa19178bb906f":[9,3,0,0,0,936,10],
 "classMR_1_1Const__UiRenderParams.html#ae4852596a280281eff4d90966060daeb":[9,3,0,0,0,936,4],
-"classMR_1_1Const__UiRenderParams.html#afeed344b045b2afe7accd804f5aa9bb6":[9,3,0,0,0,936,0],
-"classMR_1_1Const__UndirEdgeColorMapAggregator.html":[9,3,0,0,0,946]
+"classMR_1_1Const__UiRenderParams.html#afeed344b045b2afe7accd804f5aa9bb6":[9,3,0,0,0,936,0]
 };

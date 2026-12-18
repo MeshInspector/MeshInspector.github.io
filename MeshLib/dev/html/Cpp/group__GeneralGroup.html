@@ -12456,6 +12456,7 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:ga9daf64aad4fef868e611ff192efae554" id="r_ga9daf64aad4fef868e611ff192efae554"><td class="memTemplParams" colspan="2">template&lt;typename V&gt; </td></tr>
 <tr class="memitem:ga9daf64aad4fef868e611ff192efae554 template"><td class="memItemLeft" align="right" valign="top">std::pair&lt; <a class="el" href="structMR_1_1QuadraticForm.html">QuadraticForm</a>&lt; V &gt;, V &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9daf64aad4fef868e611ff192efae554">sum</a> (const <a class="el" href="structMR_1_1QuadraticForm.html">QuadraticForm</a>&lt; V &gt; &amp;q0, const V &amp;x0, const <a class="el" href="structMR_1_1QuadraticForm.html">QuadraticForm</a>&lt; V &gt; &amp;q1, const V &amp;x1, bool minAmong01=false)</td></tr>
 <tr class="memdesc:ga9daf64aad4fef868e611ff192efae554"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true then the minimum is selected only between points x0 and x1  <br /></td></tr>
+<tr class="memitem:ga7722c99024ca614ca00f539f5bfc167e" id="r_ga7722c99024ca614ca00f539f5bfc167e"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7722c99024ca614ca00f539f5bfc167e">sumMinValue</a> (const QuadraticForm3f &amp;q0, const Vector3f &amp;x0, const QuadraticForm3f &amp;q1, const Vector3f &amp;x1)</td></tr>
 <tr class="memitem:gaa13755aec0b01f413e7b38c41ef3c838" id="r_gaa13755aec0b01f413e7b38c41ef3c838"><td class="memTemplParams" colspan="2">template&lt;typename V&gt; </td></tr>
 <tr class="memitem:gaa13755aec0b01f413e7b38c41ef3c838 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1QuadraticForm.html">QuadraticForm</a>&lt; V &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa13755aec0b01f413e7b38c41ef3c838">sumAt</a> (const <a class="el" href="structMR_1_1QuadraticForm.html">QuadraticForm</a>&lt; V &gt; &amp;q0, const V &amp;x0, const <a class="el" href="structMR_1_1QuadraticForm.html">QuadraticForm</a>&lt; V &gt; &amp;q1, const V &amp;x1, const V &amp;pos)</td></tr>
 </table><table class="memberdecls">
@@ -193993,6 +193994,48 @@ template&lt;typename V&gt; </div>
 </table>
 </div><div class="memdoc">
 <p>given two quadratic forms with points where they reach minima, computes sum quadratic form and the point (pos) </p>
+
+</div>
+</div>
+<a id="ga7722c99024ca614ca00f539f5bfc167e" name="ga7722c99024ca614ca00f539f5bfc167e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7722c99024ca614ca00f539f5bfc167e">&#9670;&#160;</a></span>sumMinValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename V&gt; </div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float sumMinValue </td>
+          <td>(</td>
+          <td class="paramtype">const QuadraticForm3f &amp;</td>          <td class="paramname"><span class="paramname"><em>q0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>x0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const QuadraticForm3f &amp;</td>          <td class="paramname"><span class="paramname"><em>q1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>x1</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel related">related</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>given two quadratic forms with points where they reach minima, computes only the minimal value of the sum quadratic form, faster than sum( q0, x0, q1, x1 ).first.c; for a nearly singular sum the result can be slightly larger than that of <a class="el" href="#ga9daf64aad4fef868e611ff192efae554" title="if true then the minimum is selected only between points x0 and x1">sum()</a> due to regularization </p>
 
 </div>
 </div>

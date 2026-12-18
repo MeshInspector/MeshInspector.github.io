@@ -4618,6 +4618,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a7c4efe6095211ab4e3e242cf0d338a7d" id="r_a7c4efe6095211ab4e3e242cf0d338a7d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1func__bool__from__float.html">func_bool_from_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c4efe6095211ab4e3e242cf0d338a7d">subprogress</a> (<a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a> cb, int index, int count)</td></tr>
 <tr class="memitem:a86dc00a1c61fbe117aa2af59b5bfbe64" id="r_a86dc00a1c61fbe117aa2af59b5bfbe64"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86dc00a1c61fbe117aa2af59b5bfbe64">suggestVoxelSize</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshPart.html">ConstMeshPart</a> mp, float approxNumVoxels)</td></tr>
 <tr class="memitem:a094d2a23d1c40b7867de181db51b5ec4" id="r_a094d2a23d1c40b7867de181db51b5ec4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a094d2a23d1c40b7867de181db51b5ec4">sumAngles</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstVertCoords.html">ConstVertCoords</a> points, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> v, <a class="el" href="classmrmeshpy_1_1bool__output.html">bool_output</a> outBoundaryVert=None)</td></tr>
+<tr class="memitem:aaa0b02dd82a6c40d5079962c166de524" id="r_aaa0b02dd82a6c40d5079962c166de524"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa0b02dd82a6c40d5079962c166de524">sumMinValue</a> (<a class="el" href="classmrmeshpy_1_1ConstQuadraticForm3f.html">ConstQuadraticForm3f</a> q0, <a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a> x0, <a class="el" href="classmrmeshpy_1_1ConstQuadraticForm3f.html">ConstQuadraticForm3f</a> q1, <a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a> x1)</td></tr>
 <tr class="memitem:a196a5750e601285db1998eeca3882792" id="r_a196a5750e601285db1998eeca3882792"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1OneMeshContour.html">OneMeshContour</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a196a5750e601285db1998eeca3882792">surfaceLineToClosedMeshContour</a> (<a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a> mesh, <a class="el" href="classmrmeshpy_1_1Const__std__vector__MeshTriPointT__float.html">Const_std_vector_MeshTriPointT_float</a> surfaceLine, <a class="el" href="classmrmeshpy_1_1ConstSearchPathSettings.html">ConstSearchPathSettings</a> searchSettings=..., <a class="el" href="classmrmeshpy_1_1std__vector__int.html">std_vector_int</a> pivotIndices=None)</td></tr>
 <tr class="memitem:a6e4684f4b4cd6fb365b90655d1198f88" id="r_a6e4684f4b4cd6fb365b90655d1198f88"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1OneMeshContour.html">OneMeshContour</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e4684f4b4cd6fb365b90655d1198f88">surfaceLineToMeshContour</a> (<a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a> mesh, <a class="el" href="classmrmeshpy_1_1Const__std__vector__MeshTriPointT__float.html">Const_std_vector_MeshTriPointT_float</a> surfaceLine, <a class="el" href="classmrmeshpy_1_1ConstSearchPathSettings.html">ConstSearchPathSettings</a> searchSettings=..., <a class="el" href="classmrmeshpy_1_1std__vector__int.html">std_vector_int</a> pivotIndices=None)</td></tr>
 <tr class="memitem:ae610e343414627fe51031510fcca9ccf" id="r_ae610e343414627fe51031510fcca9ccf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector3d.html">Vector3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae610e343414627fe51031510fcca9ccf">surfaceNormal</a> (<a class="el" href="classmrmeshpy_1_1Const__std__variant__Plane3__double__Cylinder3__double__Cone3__double__Sphere__188ba82d2cddbb8c7a136e4ad7450c63.html">Const_std_variant_Plane3_double_Cylinder3_double_Cone3_double_Sphere_Vector3_double_Torus3_double_std_shared_ptr_FittedBSplineSurface_const</a> s, <a class="el" href="classmrmeshpy_1_1ConstVector3d.html">ConstVector3d</a> p)</td></tr>
@@ -53340,6 +53341,41 @@ the AABB tree of the mesh (if any) is updated instead of being invalidated
       </table>
 </div><div class="memdoc">
 <pre class="fragment">computes the sum of triangle angles at given vertex; optionally returns whether the vertex is on boundary
+</pre> 
+</div>
+</div>
+<a id="aaa0b02dd82a6c40d5079962c166de524" name="aaa0b02dd82a6c40d5079962c166de524"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaa0b02dd82a6c40d5079962c166de524">&#9670;&#160;</a></span>sumMinValue()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> float mrmeshpy.sumMinValue </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstQuadraticForm3f.html">ConstQuadraticForm3f</a></td>          <td class="paramname"><span class="paramname"><em>q0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a></td>          <td class="paramname"><span class="paramname"><em>x0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstQuadraticForm3f.html">ConstQuadraticForm3f</a></td>          <td class="paramname"><span class="paramname"><em>q1</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a></td>          <td class="paramname"><span class="paramname"><em>x1</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">given two quadratic forms with points where they reach minima,
+computes only the minimal value of the sum quadratic form, faster than sum( q0, x0, q1, x1 ).first.c;
+for a nearly singular sum the result can be slightly larger than that of sum() due to regularization
+\\related QuadraticForm
 </pre> 
 </div>
 </div>
