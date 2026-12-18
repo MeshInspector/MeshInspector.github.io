@@ -52,7 +52,7 @@ var searchData=
   ['controlstability_49',['controlStability',['../classSplineSettings.html#aa0e050b3dcd36ee0cbe7b12677556043',1,'SplineSettings']]],
   ['conversionfactor_50',['conversionFactor',['../classUnitInfo.html#af2360fb60a65097c9fe367b61a1e83c9',1,'UnitInfo']]],
   ['converter_51',['converter',['../classSortIntersectionsData.html#aa5d4fb790eaa4efaf3785338564dff28',1,'SortIntersectionsData']]],
-  ['converters_52',['converters',['../classBooleanInternalParameters.html#a924d09b0f3bb5aa71c14f13a0f099ae7',1,'BooleanInternalParameters']]],
+  ['converters_52',['converters',['../classBooleanInternalParameters.html#a924d09b0f3bb5aa71c14f13a0f099ae7',1,'BooleanInternalParameters::converters'],['../classBooleanParameters.html#aac37145c955d990e917b662e3cfae361',1,'BooleanParameters::converters']]],
   ['convexfactor_53',['convexFactor',['../classDihedralAngleProcessParams.html#a0a769ecaab779b9cfc0e7c219a65f1b0',1,'DihedralAngleProcessParams']]],
   ['coord_54',['coord',['../classAABBTreePoints__Point.html#a4ff700426f9d4d30870c3961608cb21f',1,'AABBTreePoints_Point']]],
   ['coordinate_55',['coordinate',['../classOneMeshIntersection.html#ab23011215a07e096cf5f83ad2a13ecb7',1,'OneMeshIntersection']]],

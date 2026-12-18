@@ -1,5 +1,8 @@
 var NAVTREEINDEX70 =
 {
+"classRigidXf3d.html#acebe40dd5be505d75850707e34040b53":[9,4,1,0,772,2],
+"classRigidXf3d.html#af52a6b23cce674c86de2ea7cfeb5467f":[9,4,1,0,772,7],
+"classRigidXf3d.html#af86f5806fb84b39db1fdfde0728626d0":[9,4,1,0,772,0],
 "classRigidXf3f.html":[9,4,1,0,773],
 "classRigidXf3f.html#a09db63cd82bce7aa93ae6bdeb219720f":[9,4,1,0,773,0],
 "classRigidXf3f.html#a1f02bf3dde223b03895387a15c13f59b":[9,4,1,0,773,4],
@@ -246,8 +249,5 @@ var NAVTREEINDEX70 =
 "classSelfIntersections_1_1Settings.html#ac3a6d90d3cf2165992f0440919524a28":[9,4,0,0,32,0,10],
 "classSelfIntersections_1_1Settings.html#ac3a6d90d3cf2165992f0440919524a28":[9,4,1,0,17,0,10],
 "classSelfIntersections_1_1Settings.html#ac4a43f391a38fcd8f917100f83103030":[9,4,0,0,32,0,3],
-"classSelfIntersections_1_1Settings.html#ac4a43f391a38fcd8f917100f83103030":[9,4,1,0,17,0,3],
-"classSelfIntersections_1_1Settings.html#af1b1c678bd0c31e26a5255332276e38e":[9,4,0,0,32,0,6],
-"classSelfIntersections_1_1Settings.html#af1b1c678bd0c31e26a5255332276e38e":[9,4,1,0,17,0,6],
-"classSeparationPointStorage.html":[9,4,1,0,787]
+"classSelfIntersections_1_1Settings.html#ac4a43f391a38fcd8f917100f83103030":[9,4,1,0,17,0,3]
 };

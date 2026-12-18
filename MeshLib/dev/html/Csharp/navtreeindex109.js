@@ -1,5 +1,10 @@
 var NAVTREEINDEX109 =
 {
+"classMR_1_1Features_1_1AlignParams.html#a3d8deba7fa9e9c884febd9458f5fe5f1":[9,3,0,0,0,1233,1,10],
+"classMR_1_1Features_1_1AlignParams.html#a5942f2440d3b8f4c71e086da05fb476a":[9,3,0,0,0,1233,1,8],
+"classMR_1_1Features_1_1AlignParams.html#a65a19b0b2c66038f234cef449ae854ae":[9,3,0,0,0,1233,1,1],
+"classMR_1_1Features_1_1AlignParams.html#a749ea5e6622f0b9c453dc90e0da349df":[9,3,0,0,0,1233,1,2],
+"classMR_1_1Features_1_1AlignParams.html#a9d4ba0318833d4bc838b72e0570621a9":[9,3,0,0,0,1233,1,0],
 "classMR_1_1Features_1_1AlignParams.html#ac57882ffa5c066f18f5a59800e679798":[9,3,0,0,0,1233,1,3],
 "classMR_1_1Features_1_1AlignParams.html#acd6e3d17f11f3e61bac65924e2505e82":[9,3,0,0,0,1233,1,9],
 "classMR_1_1Features_1_1AlignParams.html#af72c5c209b0bcb8884ae6d0eae9ce240":[9,3,0,0,0,1233,1,7],
@@ -244,10 +249,5 @@ var NAVTREEINDEX109 =
 "classMR_1_1Features_1_1SubfeatureInfo.html#ad833d153aeb65c2dc8c9db5e7c004b7c":[9,3,0,0,0,1233,8,0],
 "classMR_1_1Features_1_1SubfeatureInfo.html#af6bec536f0468082e34df145001d0424":[9,3,0,0,0,1233,8,5],
 "classMR_1_1Features_1_1Traits.html":[9,3,0,0,0,1233,9],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRFeaturesPrimitivesConeSegment.html":[9,3,0,0,0,1233,9,0],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRFeaturesPrimitivesConeSegment.html#a3875036840f4df85150c3e819c64f69a":[9,3,0,0,0,1233,9,0,2],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRFeaturesPrimitivesConeSegment.html#a8b7977a89fb978461237b5630ecf1bda":[9,3,0,0,0,1233,9,0,3],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRFeaturesPrimitivesConeSegment.html#ab65a54ff8646b27d240765849c204442":[9,3,0,0,0,1233,9,0,1],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRFeaturesPrimitivesConeSegment.html#acd5f7f55cc962e270236c334db54f54a":[9,3,0,0,0,1233,9,0,0],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRSphere3f.html":[9,3,0,0,0,1233,9,1]
+"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRFeaturesPrimitivesConeSegment.html":[9,3,0,0,0,1233,9,0]
 };

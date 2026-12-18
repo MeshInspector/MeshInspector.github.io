@@ -1,5 +1,13 @@
 var NAVTREEINDEX149 =
 {
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#adcf38be4b1959974ae1e202c6628c9aa":[9,5,0,0,0,1594,12],
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#adcf38be4b1959974ae1e202c6628c9aa":[9,5,1,0,0,1581,12],
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ade31eb787196bfcdf4f8b4d47ee97de1":[9,5,0,0,0,1594,32],
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ade31eb787196bfcdf4f8b4d47ee97de1":[9,5,1,0,0,1581,32],
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#aded2e3dc121fe6f90af80cda7223d000":[9,5,0,0,0,1594,16],
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#aded2e3dc121fe6f90af80cda7223d000":[9,5,1,0,0,1581,16],
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ae0422801201d06068a7067ea600cd5d1":[9,5,0,0,0,1594,26],
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ae0422801201d06068a7067ea600cd5d1":[9,5,1,0,0,1581,26],
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__ObjTreeTraits__MR__NodeId.html":[9,5,0,0,0,1595],
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__ObjTreeTraits__MR__NodeId.html":[9,5,1,0,0,1582],
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__ObjTreeTraits__MR__NodeId.html#a1d307d6b18731fa8e43f3ae77443fe51":[9,5,0,0,0,1595,35],
@@ -241,13 +249,5 @@ var NAVTREEINDEX149 =
 "structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a3a4307fa43145675554ebb70f320a601":[9,5,0,0,0,1598,30],
 "structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a3a4307fa43145675554ebb70f320a601":[9,5,1,0,0,1585,30],
 "structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a4868049f01ee40b85eff4791e78e365a":[9,5,0,0,0,1598,26],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a4868049f01ee40b85eff4791e78e365a":[9,5,1,0,0,1585,26],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a4a213b6c5a6d25cc186b50f11c4506da":[9,5,0,0,0,1598,8],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a4a213b6c5a6d25cc186b50f11c4506da":[9,5,1,0,0,1585,8],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a521e163e82e72370c9b7c86e9046b1f5":[9,5,0,0,0,1598,27],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a521e163e82e72370c9b7c86e9046b1f5":[9,5,1,0,0,1585,27],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a59086e80fbe0f48977193ea89c7246b1":[9,5,0,0,0,1598,31],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a59086e80fbe0f48977193ea89c7246b1":[9,5,1,0,0,1585,31],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a639a1e8b676f968c9bd3a4c609a131fe":[9,5,0,0,0,1598,11],
-"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a639a1e8b676f968c9bd3a4c609a131fe":[9,5,1,0,0,1585,11]
+"structmeshlib_1_1Vector__MR__AlphaShapeNei.html#a4868049f01ee40b85eff4791e78e365a":[9,5,1,0,0,1585,26]
 };

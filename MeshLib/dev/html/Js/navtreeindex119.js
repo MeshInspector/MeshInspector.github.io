@@ -1,5 +1,8 @@
 var NAVTREEINDEX119 =
 {
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a5fc205d3ac85ceba3db673a7bf87ac46":[9,4,1,0,1146,22],
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a71967e030a38720f5ea6467dc1c08332":[9,4,1,0,1146,28],
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a836da34cb5e38805c7caeb3cf494270c":[9,4,1,0,1146,3],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a8b6241fde220edc9243fabc6476368c9":[9,4,1,0,1146,2],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a997d5894062874811b7c93d91608fccc":[9,4,1,0,1146,9],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#aa231dcd618d9d083bcbe09433a8aae98":[9,4,1,0,1146,26],
@@ -246,8 +249,5 @@ var NAVTREEINDEX119 =
 "classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#acd155d19ec1b27d1899c10d6bdfe7994":[9,4,1,0,1167,4],
 "classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#ad79f2005edf4fb94c8d1d90038dec0f9":[9,4,1,0,1167,13],
 "classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#aea5b928060bcde2da3adef5ce2e53b6d":[9,4,1,0,1167,17],
-"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#aef4d0f6f12df2f4577a87125f6902d7a":[9,4,1,0,1167,5],
-"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#af0a005f5da351a7a8ffd743140d023f0":[9,4,1,0,1167,7],
-"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#af19925f47bf20eecce3c16852008f6d2":[9,4,1,0,1167,19],
-"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#affb9276e34c8a1f5fcdbc61da94ad45b":[9,4,1,0,1167,8]
+"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#aef4d0f6f12df2f4577a87125f6902d7a":[9,4,1,0,1167,5]
 };

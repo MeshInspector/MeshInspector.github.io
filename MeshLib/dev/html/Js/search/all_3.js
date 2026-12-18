@@ -463,7 +463,7 @@ var searchData=
   ['convertcontourto3f_5fstd_5fvector_5fmr_5fvector3f_460',['convertContourTo3f_std_vector_MR_Vector3f',['../__all_8d_8mts.html#af202c2a23cada7cf93277ba52686972e',1,'_all.d.mts']]],
   ['convertdistancemaptoimage_461',['convertDistanceMapToImage',['../__all_8d_8mts.html#aaeecbb0c65560d319f45392387f84827',1,'_all.d.mts']]],
   ['converter_462',['converter',['../classSortIntersectionsData.html#aa5d4fb790eaa4efaf3785338564dff28',1,'SortIntersectionsData']]],
-  ['converters_463',['converters',['../classBooleanInternalParameters.html#a924d09b0f3bb5aa71c14f13a0f099ae7',1,'BooleanInternalParameters']]],
+  ['converters_463',['converters',['../classBooleanInternalParameters.html#a924d09b0f3bb5aa71c14f13a0f099ae7',1,'BooleanInternalParameters::converters'],['../classBooleanParameters.html#aac37145c955d990e917b662e3cfae361',1,'BooleanParameters::converters']]],
   ['convertimagetodistancemap_464',['convertImageToDistanceMap',['../__all_8d_8mts.html#afeda8dd2c88b8762ef7e1a6cb709cbb1',1,'_all.d.mts']]],
   ['convertintfloatallverts_465',['convertIntFloatAllVerts',['../__all_8d_8mts.html#a477d7699b2a9ddeb16716411f1fffa9a',1,'_all.d.mts']]],
   ['convertmeshtripointssurfaceoffsettomeshcontours_466',['convertMeshTriPointsSurfaceOffsetToMeshContours',['../index_8d_8mts.html#aee76e84d19ba52030d5414599759bb6b',1,'convertMeshTriPointsSurfaceOffsetToMeshContours(Mesh mesh, std_vector_MR_MeshTriPoint surfaceLine, number offset, SearchPathSettings searchSettings):&#160;index.d.mts'],['../index_8d_8mts.html#a9e4dd838b2790761636e5348ea04bdcb',1,'convertMeshTriPointsSurfaceOffsetToMeshContours(Mesh mesh, std_vector_MR_MeshTriPoint surfaceLine, std_function_float_from_int offsetAtPoint, SearchPathSettings searchSettings):&#160;index.d.mts']]],

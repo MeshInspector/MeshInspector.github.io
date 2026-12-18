@@ -1,5 +1,13 @@
 var NAVTREEINDEX69 =
 {
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a66f574053ffdefefdab79933a0c7ead4":[9,5,1,0,0,501,2],
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a6dcb7fb218dca211bd705aff6b5800cf":[9,5,0,0,0,514,15],
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a6dcb7fb218dca211bd705aff6b5800cf":[9,5,1,0,0,501,15],
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a7af09487bc6dbcc52b4a3f5ecf585f9c":[9,5,0,0,0,514,1],
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a7af09487bc6dbcc52b4a3f5ecf585f9c":[9,5,1,0,0,501,1],
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#aa8dee9578c1eff2f853b9f4bdd131d74":[9,5,0,0,0,514,13],
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#aa8dee9578c1eff2f853b9f4bdd131d74":[9,5,1,0,0,501,13],
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#aa95ce9761b20e646613f67c00bcaa745":[9,5,0,0,0,514,11],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#aa95ce9761b20e646613f67c00bcaa745":[9,5,1,0,0,501,11],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#abb3f8975663583b4e7bb51146de7c28a":[9,5,0,0,0,514,16],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#abb3f8975663583b4e7bb51146de7c28a":[9,5,1,0,0,501,16],
@@ -241,13 +249,5 @@ var NAVTREEINDEX69 =
 "structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab71136ecae29d48ca019bc6bc2d95886":[9,5,1,0,0,523,6],
 "structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab8fe78d220b66f22cbfbf36433f376a6":[9,5,0,0,0,536,4],
 "structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab8fe78d220b66f22cbfbf36433f376a6":[9,5,1,0,0,523,4],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#acb97035d6d5deeb9a14e63a8ef5b843d":[9,5,0,0,0,536,2],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#acb97035d6d5deeb9a14e63a8ef5b843d":[9,5,1,0,0,523,2],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#adea064f0adff305ee6c3b0197ceef94a":[9,5,0,0,0,536,3],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#adea064f0adff305ee6c3b0197ceef94a":[9,5,1,0,0,523,3],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameOrigin.html":[9,5,0,0,0,537],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameOrigin.html":[9,5,1,0,0,524],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameOrigin.html#a393d908fdce28f17545a238180a4e27c":[9,5,0,0,0,537,5],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameOrigin.html#a393d908fdce28f17545a238180a4e27c":[9,5,1,0,0,524,5],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameOrigin.html#a6c10f0ff6ed70972fb1ced4276f123a9":[9,5,0,0,0,537,2]
+"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#acb97035d6d5deeb9a14e63a8ef5b843d":[9,5,0,0,0,536,2]
 };

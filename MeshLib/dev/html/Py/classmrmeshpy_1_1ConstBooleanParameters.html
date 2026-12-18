@@ -152,6 +152,7 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstBooleanParameters.html','','clas
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a403fafbf42f3148f3abd8183449855dd" id="r_a403fafbf42f3148f3abd8183449855dd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a403fafbf42f3148f3abd8183449855dd">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a66c5b8addb007b937b2399a1061edbb0" id="r_a66c5b8addb007b937b2399a1061edbb0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66c5b8addb007b937b2399a1061edbb0">cb</a> (self)</td></tr>
+<tr class="memitem:a67c838f51dc97febd3b73a847a2ba83e" id="r_a67c838f51dc97febd3b73a847a2ba83e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1CoordinateConverters.html">CoordinateConverters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67c838f51dc97febd3b73a847a2ba83e">converters</a> (self)</td></tr>
 <tr class="memitem:adca70603573821f1c2df55e06ac44be3" id="r_adca70603573821f1c2df55e06ac44be3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adca70603573821f1c2df55e06ac44be3">forceCut</a> (self)</td></tr>
 <tr class="memitem:a0de2c23ce1490cba68c85707b680e2d4" id="r_a0de2c23ce1490cba68c85707b680e2d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1BooleanResultMapper.html">BooleanResultMapper</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0de2c23ce1490cba68c85707b680e2d4">mapper</a> (self)</td></tr>
 <tr class="memitem:a8e375f3e71d258e17d85745dbb6ddd5e" id="r_a8e375f3e71d258e17d85745dbb6ddd5e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8e375f3e71d258e17d85745dbb6ddd5e">mergeAllNonIntersectingComponents</a> (self)</td></tr>
@@ -162,7 +163,8 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-static-attribs" class="groupheader"><a id="pro-static-attribs" name="pro-static-attribs"></a>
 Static Protected Attributes</h2></td></tr>
-<tr class="memitem:ad87f3695301d3515fc167fc482e89a54" id="r_ad87f3695301d3515fc167fc482e89a54"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad87f3695301d3515fc167fc482e89a54">_offsetof_cb</a> = 48</td></tr>
+<tr class="memitem:ad87f3695301d3515fc167fc482e89a54" id="r_ad87f3695301d3515fc167fc482e89a54"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad87f3695301d3515fc167fc482e89a54">_offsetof_cb</a> = 56</td></tr>
+<tr class="memitem:a4879bc1b913ecfd5a2c487cfc4a22c18" id="r_a4879bc1b913ecfd5a2c487cfc4a22c18"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4879bc1b913ecfd5a2c487cfc4a22c18">_offsetof_converters</a> = 48</td></tr>
 <tr class="memitem:a3e281de585fa2fdccd37a6fb2107cad6" id="r_a3e281de585fa2fdccd37a6fb2107cad6"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e281de585fa2fdccd37a6fb2107cad6">_offsetof_forceCut</a> = 41</td></tr>
 <tr class="memitem:a6e3090caddc2577381c2e9ace0ddab08" id="r_a6e3090caddc2577381c2e9ace0ddab08"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e3090caddc2577381c2e9ace0ddab08">_offsetof_mapper</a> = 8</td></tr>
 <tr class="memitem:a7c3f841130e8d6900ead2b5a50331563" id="r_a7c3f841130e8d6900ead2b5a50331563"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c3f841130e8d6900ead2b5a50331563">_offsetof_mergeAllNonIntersectingComponents</a> = 40</td></tr>
@@ -209,7 +211,7 @@ Overloaded function.
 
 Implicit copy constructor.
 
-3. __init__(self: meshlib.mrmeshpy.ConstBooleanParameters, rigidB2A: meshlib.mrmeshpy.ConstAffineXf3f, mapper: meshlib.mrmeshpy.BooleanResultMapper, outPreCutA: meshlib.mrmeshpy.BooleanPreCutResult, outPreCutB: meshlib.mrmeshpy.BooleanPreCutResult, outCutEdges: meshlib.mrmeshpy.std_vector_std_vector_Id_EdgeTag, mergeAllNonIntersectingComponents: bool, forceCut: bool, cb: meshlib.mrmeshpy.Const_func_bool_from_float) -&gt; None
+3. __init__(self: meshlib.mrmeshpy.ConstBooleanParameters, rigidB2A: meshlib.mrmeshpy.ConstAffineXf3f, mapper: meshlib.mrmeshpy.BooleanResultMapper, outPreCutA: meshlib.mrmeshpy.BooleanPreCutResult, outPreCutB: meshlib.mrmeshpy.BooleanPreCutResult, outCutEdges: meshlib.mrmeshpy.std_vector_std_vector_Id_EdgeTag, mergeAllNonIntersectingComponents: bool, forceCut: bool, converters: meshlib.mrmeshpy.ConstCoordinateConverters, cb: meshlib.mrmeshpy.Const_func_bool_from_float) -&gt; None
 
 Implicit aggregate constructor.
 
@@ -234,6 +236,29 @@ Implicit aggregate constructor.
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#ad3fad0357932dcf70f142528bbfbd3a6">mrmeshpy.BooleanParameters</a>, and <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#a49e58ecf16313f5740f7eb7accea8002">mrmeshpy.BooleanParameters</a>.</p>
+
+</div>
+</div>
+<a id="a67c838f51dc97febd3b73a847a2ba83e" name="a67c838f51dc97febd3b73a847a2ba83e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a67c838f51dc97febd3b73a847a2ba83e">&#9670;&#160;</a></span>converters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classmrmeshpy_1_1CoordinateConverters.html">CoordinateConverters</a> mrmeshpy.ConstBooleanParameters.converters </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">Optional float-to-int converters in the space of mesh `A`, see getCoordinateConverters;
+by default they are made for the common box of both meshes; the vertices of the result are rounded to their integer grid,
+so a chain of booleans with the same converters does not move the vertices already rounded by the previous booleans;
+returns an error if a mesh is out of the integer range of the converters
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#a2ebd1500cc5e0a163666201bba2c116b">mrmeshpy.BooleanParameters</a>, and <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#a2f4534ad6d0f0f0658ec49cfaa5d2b40">mrmeshpy.BooleanParameters</a>.</p>
 
 </div>
 </div>
@@ -391,7 +416,29 @@ if set merge all non-intersecting components
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typing mrmeshpy.ConstBooleanParameters._offsetof_cb = 48</td>
+          <td class="memname">typing mrmeshpy.ConstBooleanParameters._offsetof_cb = 56</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4879bc1b913ecfd5a2c487cfc4a22c18" name="a4879bc1b913ecfd5a2c487cfc4a22c18"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4879bc1b913ecfd5a2c487cfc4a22c18">&#9670;&#160;</a></span>_offsetof_converters</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">typing mrmeshpy.ConstBooleanParameters._offsetof_converters = 48</td>
         </tr>
       </table>
   </td>

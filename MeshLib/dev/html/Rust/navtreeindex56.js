@@ -1,5 +1,13 @@
 var NAVTREEINDEX56 =
 {
+"structmeshlib_1_1FaceBitSet.html#a0a1d6bb0ab9ad13a1d6ddb02266df76c":[9,5,1,0,0,389,21],
+"structmeshlib_1_1FaceBitSet.html#a0ca5b573c4c601d98a4124d39107ad7d":[9,5,0,0,0,402,15],
+"structmeshlib_1_1FaceBitSet.html#a0ca5b573c4c601d98a4124d39107ad7d":[9,5,1,0,0,389,15],
+"structmeshlib_1_1FaceBitSet.html#a1170ccb4fec06796d53946e69a70bcb3":[9,5,0,0,0,402,33],
+"structmeshlib_1_1FaceBitSet.html#a1170ccb4fec06796d53946e69a70bcb3":[9,5,1,0,0,389,33],
+"structmeshlib_1_1FaceBitSet.html#a140a073f282ddc3c13f1c6ec0f7771d8":[9,5,0,0,0,402,44],
+"structmeshlib_1_1FaceBitSet.html#a140a073f282ddc3c13f1c6ec0f7771d8":[9,5,1,0,0,389,44],
+"structmeshlib_1_1FaceBitSet.html#a1946a7648db987ed01f7d71462b774d8":[9,5,0,0,0,402,52],
 "structmeshlib_1_1FaceBitSet.html#a1946a7648db987ed01f7d71462b774d8":[9,5,1,0,0,389,52],
 "structmeshlib_1_1FaceBitSet.html#a1a0f789df1effd1ab367f22820281542":[9,5,0,0,0,402,26],
 "structmeshlib_1_1FaceBitSet.html#a1a0f789df1effd1ab367f22820281542":[9,5,1,0,0,389,26],
@@ -241,13 +249,5 @@ var NAVTREEINDEX56 =
 "structmeshlib_1_1FaceDistancesSettings.html#a785ecade5af5bc488b810ee6a86845f0":[9,5,1,0,0,393,9],
 "structmeshlib_1_1FaceDistancesSettings.html#a9df193d569d8bbe968f896cf78c9a9e1":[9,5,0,0,0,406,0],
 "structmeshlib_1_1FaceDistancesSettings.html#a9df193d569d8bbe968f896cf78c9a9e1":[9,5,1,0,0,393,0],
-"structmeshlib_1_1FaceDistancesSettings.html#ac662d5b3b77d59361063161c524aaa84":[9,5,0,0,0,406,4],
-"structmeshlib_1_1FaceDistancesSettings.html#ac662d5b3b77d59361063161c524aaa84":[9,5,1,0,0,393,4],
-"structmeshlib_1_1FaceDistancesSettings__OutputFaceValues.html":[9,5,0,0,0,407],
-"structmeshlib_1_1FaceDistancesSettings__OutputFaceValues.html":[9,5,1,0,0,394],
-"structmeshlib_1_1FaceFace.html":[9,5,0,0,0,408],
-"structmeshlib_1_1FaceFace.html":[9,5,1,0,0,395],
-"structmeshlib_1_1FaceFace.html#a23a6bbc9c58491ad5e87d983007c3291":[9,5,0,0,0,408,2],
-"structmeshlib_1_1FaceFace.html#a23a6bbc9c58491ad5e87d983007c3291":[9,5,1,0,0,395,2],
-"structmeshlib_1_1FaceFace.html#a5fc052a77026521f1b911b7161f7ed46":[9,5,0,0,0,408,5]
+"structmeshlib_1_1FaceDistancesSettings.html#ac662d5b3b77d59361063161c524aaa84":[9,5,0,0,0,406,4]
 };

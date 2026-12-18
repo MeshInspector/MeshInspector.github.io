@@ -1,5 +1,11 @@
 var NAVTREEINDEX177 =
 {
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#afc1144032d4fc1610cab3ac00c78986c":[9,1,0,0,2,2096,13],
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#afc1144032d4fc1610cab3ac00c78986c":[9,1,1,0,1,2096,13],
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#afc304e46ecd87100ea82676b6c2a7707":[9,1,0,0,2,2096,25],
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#afc304e46ecd87100ea82676b6c2a7707":[9,1,1,0,1,2096,25],
+"classmrmeshpy_1_1ShellVertexInfo.html":[9,1,0,0,2,2098],
+"classmrmeshpy_1_1ShellVertexInfo.html":[9,1,1,0,1,2098],
 "classmrmeshpy_1_1ShellVertexInfo.html#a21430aef6dbe2062c076e1d22d4ef605":[9,1,0,0,2,2098,7],
 "classmrmeshpy_1_1ShellVertexInfo.html#a21430aef6dbe2062c076e1d22d4ef605":[9,1,1,0,1,2098,7],
 "classmrmeshpy_1_1ShellVertexInfo.html#a366d62d1f90ced72e9c243c37cce93ac":[9,1,0,0,2,2098,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX177 =
 "classmrmeshpy_1_1SliceInfoBase.html#a0b5d54c5e214c4b4808bcdb53585e9f6":[9,1,0,0,2,2115,6],
 "classmrmeshpy_1_1SliceInfoBase.html#a0b5d54c5e214c4b4808bcdb53585e9f6":[9,1,1,0,1,2115,6],
 "classmrmeshpy_1_1SliceInfoBase.html#a0cd0c41135a316f4d59f102459c57e37":[9,1,0,0,2,2115,0],
-"classmrmeshpy_1_1SliceInfoBase.html#a0cd0c41135a316f4d59f102459c57e37":[9,1,1,0,1,2115,0],
-"classmrmeshpy_1_1SliceInfoBase.html#a0f6442fad5ae3e55de6365d3d55bcbba":[9,1,0,0,2,2115,2],
-"classmrmeshpy_1_1SliceInfoBase.html#a0f6442fad5ae3e55de6365d3d55bcbba":[9,1,1,0,1,2115,2],
-"classmrmeshpy_1_1SliceInfoBase.html#a491ebba055fcc48dfa267cd87251aa7b":[9,1,0,0,2,2115,3],
-"classmrmeshpy_1_1SliceInfoBase.html#a491ebba055fcc48dfa267cd87251aa7b":[9,1,1,0,1,2115,3],
-"classmrmeshpy_1_1SliceInfoBase.html#a58acd2a99f05107e7dd7344cc5970b55":[9,1,0,0,2,2115,8],
-"classmrmeshpy_1_1SliceInfoBase.html#a58acd2a99f05107e7dd7344cc5970b55":[9,1,1,0,1,2115,8]
+"classmrmeshpy_1_1SliceInfoBase.html#a0cd0c41135a316f4d59f102459c57e37":[9,1,1,0,1,2115,0]
 };

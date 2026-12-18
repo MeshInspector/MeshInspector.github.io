@@ -1,5 +1,9 @@
 var NAVTREEINDEX38 =
 {
+"classmeshlib_1_1Dipoles.html#a05cb85c66a1066abef6eec32ef752b20":[9,6,1,0,0,274,20],
+"classmeshlib_1_1Dipoles.html#a0d966a0506d339af25d81c72e8506931":[9,6,0,0,0,274,16],
+"classmeshlib_1_1Dipoles.html#a0d966a0506d339af25d81c72e8506931":[9,6,1,0,0,274,16],
+"classmeshlib_1_1Dipoles.html#a0ec1261e41885f8eec0ccc529ab4b5f1":[9,6,0,0,0,274,34],
 "classmeshlib_1_1Dipoles.html#a0ec1261e41885f8eec0ccc529ab4b5f1":[9,6,1,0,0,274,34],
 "classmeshlib_1_1Dipoles.html#a0fb87f03974e2138cae2723f67e17dae":[9,6,0,0,0,274,31],
 "classmeshlib_1_1Dipoles.html#a0fb87f03974e2138cae2723f67e17dae":[9,6,1,0,0,274,31],
@@ -245,9 +249,5 @@ var NAVTREEINDEX38 =
 "classmeshlib_1_1DistanceMap.html#a9d138fd599dd70d866a0742c51d3a222":[9,6,1,0,0,279,20],
 "classmeshlib_1_1DistanceMap.html#aa87636396fa16f07aa197b89bdb01c2d":[9,6,0,0,0,279,33],
 "classmeshlib_1_1DistanceMap.html#aa87636396fa16f07aa197b89bdb01c2d":[9,6,1,0,0,279,33],
-"classmeshlib_1_1DistanceMap.html#aaede86653562bef7389a0cf6b0d8b426":[9,6,0,0,0,279,28],
-"classmeshlib_1_1DistanceMap.html#aaede86653562bef7389a0cf6b0d8b426":[9,6,1,0,0,279,28],
-"classmeshlib_1_1DistanceMap.html#aafdcfa9c805b26df2286f624449cfbb0":[9,6,0,0,0,279,29],
-"classmeshlib_1_1DistanceMap.html#aafdcfa9c805b26df2286f624449cfbb0":[9,6,1,0,0,279,29],
-"classmeshlib_1_1DistanceMap.html#ab036f8d6797680327820c691900b2215":[9,6,0,0,0,279,12]
+"classmeshlib_1_1DistanceMap.html#aaede86653562bef7389a0cf6b0d8b426":[9,6,0,0,0,279,28]
 };

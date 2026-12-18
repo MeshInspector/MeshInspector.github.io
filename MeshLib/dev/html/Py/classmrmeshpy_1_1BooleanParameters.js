@@ -2,10 +2,12 @@ var classmrmeshpy_1_1BooleanParameters =
 [
     [ "__init__", "classmrmeshpy_1_1BooleanParameters.html#abb7637baaf4c83e462e120dffee7c8bd", null ],
     [ "__init__", "classmrmeshpy_1_1BooleanParameters.html#a5844f4c3f17fc47e3963d66a28462aea", null ],
-    [ "__init__", "classmrmeshpy_1_1BooleanParameters.html#acfdf4c9f84b9c659152cf5069d880ecd", null ],
+    [ "__init__", "classmrmeshpy_1_1BooleanParameters.html#a67c804bdcade1d991fc2a89cc619af5a", null ],
     [ "assign", "classmrmeshpy_1_1BooleanParameters.html#a252efea7855c2cb6f78f3178c4ff7126", null ],
     [ "cb", "classmrmeshpy_1_1BooleanParameters.html#ad3fad0357932dcf70f142528bbfbd3a6", null ],
     [ "cb", "classmrmeshpy_1_1BooleanParameters.html#a49e58ecf16313f5740f7eb7accea8002", null ],
+    [ "converters", "classmrmeshpy_1_1BooleanParameters.html#a2ebd1500cc5e0a163666201bba2c116b", null ],
+    [ "converters", "classmrmeshpy_1_1BooleanParameters.html#a2f4534ad6d0f0f0658ec49cfaa5d2b40", null ],
     [ "forceCut", "classmrmeshpy_1_1BooleanParameters.html#a5591696eca8c5c1d9e5f38283650c42a", null ],
     [ "forceCut", "classmrmeshpy_1_1BooleanParameters.html#a07313501e3867f65e768cb2b9ac7684b", null ],
     [ "mapper", "classmrmeshpy_1_1BooleanParameters.html#ab0100a9afee8b0b98d5e8281ec9c3796", null ],

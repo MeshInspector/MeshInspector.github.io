@@ -1,5 +1,13 @@
 var NAVTREEINDEX57 =
 {
+"structmeshlib_1_1FaceDistancesSettings.html#ac662d5b3b77d59361063161c524aaa84":[9,5,1,0,0,393,4],
+"structmeshlib_1_1FaceDistancesSettings__OutputFaceValues.html":[9,5,0,0,0,407],
+"structmeshlib_1_1FaceDistancesSettings__OutputFaceValues.html":[9,5,1,0,0,394],
+"structmeshlib_1_1FaceFace.html":[9,5,0,0,0,408],
+"structmeshlib_1_1FaceFace.html":[9,5,1,0,0,395],
+"structmeshlib_1_1FaceFace.html#a23a6bbc9c58491ad5e87d983007c3291":[9,5,0,0,0,408,2],
+"structmeshlib_1_1FaceFace.html#a23a6bbc9c58491ad5e87d983007c3291":[9,5,1,0,0,395,2],
+"structmeshlib_1_1FaceFace.html#a5fc052a77026521f1b911b7161f7ed46":[9,5,0,0,0,408,5],
 "structmeshlib_1_1FaceFace.html#a5fc052a77026521f1b911b7161f7ed46":[9,5,1,0,0,395,5],
 "structmeshlib_1_1FaceFace.html#aa02af54c741e1bc16c6a6e58850db6d9":[9,5,0,0,0,408,0],
 "structmeshlib_1_1FaceFace.html#aa02af54c741e1bc16c6a6e58850db6d9":[9,5,1,0,0,395,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX57 =
 "structmeshlib_1_1FaceScalars.html#a8c7cd1d75887d299d1d4f03350c7da46":[9,5,1,0,0,400,13],
 "structmeshlib_1_1FaceScalars.html#a8e68a92c4f23c97492741c286f654074":[9,5,0,0,0,413,12],
 "structmeshlib_1_1FaceScalars.html#a8e68a92c4f23c97492741c286f654074":[9,5,1,0,0,400,12],
-"structmeshlib_1_1FaceScalars.html#a8f2907e44ea777b108a753d483838e5d":[9,5,0,0,0,413,18],
-"structmeshlib_1_1FaceScalars.html#a8f2907e44ea777b108a753d483838e5d":[9,5,1,0,0,400,18],
-"structmeshlib_1_1FaceScalars.html#a9016d03f020f4a2c8311713086fe1419":[9,5,0,0,0,413,22],
-"structmeshlib_1_1FaceScalars.html#a9016d03f020f4a2c8311713086fe1419":[9,5,1,0,0,400,22],
-"structmeshlib_1_1FaceScalars.html#a9091f3ca3226d0d1781f430d109a2156":[9,5,0,0,0,413,21],
-"structmeshlib_1_1FaceScalars.html#a9091f3ca3226d0d1781f430d109a2156":[9,5,1,0,0,400,21],
-"structmeshlib_1_1FaceScalars.html#a98731f76c3832b65a38c63f9b3662f99":[9,5,0,0,0,413,6],
-"structmeshlib_1_1FaceScalars.html#a98731f76c3832b65a38c63f9b3662f99":[9,5,1,0,0,400,6],
-"structmeshlib_1_1FaceScalars.html#a99af3a52f05ad11d231453f108bcc104":[9,5,0,0,0,413,33]
+"structmeshlib_1_1FaceScalars.html#a8f2907e44ea777b108a753d483838e5d":[9,5,0,0,0,413,18]
 };

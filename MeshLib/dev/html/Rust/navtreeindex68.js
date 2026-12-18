@@ -1,5 +1,13 @@
 var NAVTREEINDEX68 =
 {
+"structmeshlib_1_1ImproveSamplingSettings.html":[9,5,1,0,0,490],
+"structmeshlib_1_1ImproveSamplingSettings.html#a00ba5e203fb52102126afbb7f090f6d0":[9,5,0,0,0,503,4],
+"structmeshlib_1_1ImproveSamplingSettings.html#a00ba5e203fb52102126afbb7f090f6d0":[9,5,1,0,0,490,4],
+"structmeshlib_1_1ImproveSamplingSettings.html#a17daf94f88011916d75990c00c1c58d2":[9,5,0,0,0,503,8],
+"structmeshlib_1_1ImproveSamplingSettings.html#a17daf94f88011916d75990c00c1c58d2":[9,5,1,0,0,490,8],
+"structmeshlib_1_1ImproveSamplingSettings.html#a3b5ba14e22e6921f7927378f3f8e83b5":[9,5,0,0,0,503,23],
+"structmeshlib_1_1ImproveSamplingSettings.html#a3b5ba14e22e6921f7927378f3f8e83b5":[9,5,1,0,0,490,23],
+"structmeshlib_1_1ImproveSamplingSettings.html#a4dec390ceb3ca41fdea6ae63aea39eed":[9,5,0,0,0,503,9],
 "structmeshlib_1_1ImproveSamplingSettings.html#a4dec390ceb3ca41fdea6ae63aea39eed":[9,5,1,0,0,490,9],
 "structmeshlib_1_1ImproveSamplingSettings.html#a4eccb36ec0d904711096b90c066ca6e0":[9,5,0,0,0,503,22],
 "structmeshlib_1_1ImproveSamplingSettings.html#a4eccb36ec0d904711096b90c066ca6e0":[9,5,1,0,0,490,22],
@@ -241,13 +249,5 @@ var NAVTREEINDEX68 =
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a5b80bf365adb1963ca58acaea98be398":[9,5,1,0,0,501,6],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a5d868d85bea9d5a2c2243735c09406f6":[9,5,0,0,0,514,12],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a5d868d85bea9d5a2c2243735c09406f6":[9,5,1,0,0,501,12],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a66f574053ffdefefdab79933a0c7ead4":[9,5,0,0,0,514,2],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a66f574053ffdefefdab79933a0c7ead4":[9,5,1,0,0,501,2],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a6dcb7fb218dca211bd705aff6b5800cf":[9,5,0,0,0,514,15],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a6dcb7fb218dca211bd705aff6b5800cf":[9,5,1,0,0,501,15],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a7af09487bc6dbcc52b4a3f5ecf585f9c":[9,5,0,0,0,514,1],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a7af09487bc6dbcc52b4a3f5ecf585f9c":[9,5,1,0,0,501,1],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#aa8dee9578c1eff2f853b9f4bdd131d74":[9,5,0,0,0,514,13],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#aa8dee9578c1eff2f853b9f4bdd131d74":[9,5,1,0,0,501,13],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#aa95ce9761b20e646613f67c00bcaa745":[9,5,0,0,0,514,11]
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a66f574053ffdefefdab79933a0c7ead4":[9,5,0,0,0,514,2]
 };

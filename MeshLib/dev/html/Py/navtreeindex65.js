@@ -1,5 +1,11 @@
 var NAVTREEINDEX65 =
 {
+"classmrmeshpy_1_1ConstStitchHolesNicelySettings.html":[9,1,0,0,2,1209],
+"classmrmeshpy_1_1ConstStitchHolesNicelySettings.html":[9,1,1,0,1,1209],
+"classmrmeshpy_1_1ConstStitchHolesNicelySettings.html#a1cbda066efa0606beca43247f0cce0bd":[9,1,0,0,2,1209,2],
+"classmrmeshpy_1_1ConstStitchHolesNicelySettings.html#a1cbda066efa0606beca43247f0cce0bd":[9,1,1,0,1,1209,2],
+"classmrmeshpy_1_1ConstStitchHolesNicelySettings.html#a3946011562f13f1b0fef46f662878097":[9,1,0,0,2,1209,6],
+"classmrmeshpy_1_1ConstStitchHolesNicelySettings.html#a3946011562f13f1b0fef46f662878097":[9,1,1,0,1,1209,6],
 "classmrmeshpy_1_1ConstStitchHolesNicelySettings.html#a4d22530bb8d8ded7481900f8b9ad3a96":[9,1,0,0,2,1209,5],
 "classmrmeshpy_1_1ConstStitchHolesNicelySettings.html#a4d22530bb8d8ded7481900f8b9ad3a96":[9,1,1,0,1,1209,5],
 "classmrmeshpy_1_1ConstStitchHolesNicelySettings.html#a72bd16b6852893941dca6a4327314fff":[9,1,0,0,2,1209,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX65 =
 "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a67895d4192556c9dd15d01dd9c3df2c7":[9,1,0,0,2,1220,2],
 "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a67895d4192556c9dd15d01dd9c3df2c7":[9,1,1,0,1,1220,2],
 "classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a6ccc2ddd07b323983b57854bca7cb321":[9,1,0,0,2,1220,3],
-"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a6ccc2ddd07b323983b57854bca7cb321":[9,1,1,0,1,1220,3],
-"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a8b3aa64359bdc32dfe0929ed6b5cfdb4":[9,1,0,0,2,1220,1],
-"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a8b3aa64359bdc32dfe0929ed6b5cfdb4":[9,1,1,0,1,1220,1],
-"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a98e20d3c0cc80965b80e78cbc802eb1b":[9,1,0,0,2,1220,14],
-"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a98e20d3c0cc80965b80e78cbc802eb1b":[9,1,1,0,1,1220,14],
-"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a9ddb4d89a42cf01fccca189e2454bae6":[9,1,0,0,2,1220,6],
-"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a9ddb4d89a42cf01fccca189e2454bae6":[9,1,1,0,1,1220,6]
+"classmrmeshpy_1_1ConstSymMatrix3__unsigned__char.html#a6ccc2ddd07b323983b57854bca7cb321":[9,1,1,0,1,1220,3]
 };

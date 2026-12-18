@@ -1,5 +1,11 @@
 var NAVTREEINDEX71 =
 {
+"classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#afa01abee2d5cace6cbb0b39555a593ce":[9,1,0,0,2,1275,23],
+"classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#afa01abee2d5cace6cbb0b39555a593ce":[9,1,1,0,1,1275,23],
+"classmrmeshpy_1_1ConstUndirectedEdgeColors.html":[9,1,0,0,2,1277],
+"classmrmeshpy_1_1ConstUndirectedEdgeColors.html":[9,1,1,0,1,1277],
+"classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a2413cbc11b4e863a546432dc8193d803":[9,1,0,0,2,1277,1],
+"classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a2413cbc11b4e863a546432dc8193d803":[9,1,1,0,1,1277,1],
 "classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a32222c7615c5e17b9f35800ef0717d90":[9,1,0,0,2,1277,8],
 "classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a32222c7615c5e17b9f35800ef0717d90":[9,1,1,0,1,1277,8],
 "classmrmeshpy_1_1ConstUndirectedEdgeColors.html#a4c1cb9eddd054bc352a1855acf228d38":[9,1,0,0,2,1277,10],
@@ -243,11 +249,5 @@ var NAVTREEINDEX71 =
 "classmrmeshpy_1_1ConstUnorientedTriangle.html#a679b7ed5b3119917c2f2d03fc5ff5366":[9,1,0,0,2,1291,6],
 "classmrmeshpy_1_1ConstUnorientedTriangle.html#a679b7ed5b3119917c2f2d03fc5ff5366":[9,1,1,0,1,1291,6],
 "classmrmeshpy_1_1ConstUnorientedTriangle.html#aa3c5b480170ae4a57101600653cf3ae0":[9,1,0,0,2,1291,5],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#aa3c5b480170ae4a57101600653cf3ae0":[9,1,1,0,1,1291,5],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#af293822eda33d1b341723bf1e4b4b58b":[9,1,0,0,2,1291,3],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#af293822eda33d1b341723bf1e4b4b58b":[9,1,1,0,1,1291,3],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#afd6833d4af86edda9865a0d31beecea2":[9,1,0,0,2,1291,0],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#afd6833d4af86edda9865a0d31beecea2":[9,1,1,0,1,1291,0],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#afe555808e88ae4c89dac54b730b85cf6":[9,1,0,0,2,1291,4],
-"classmrmeshpy_1_1ConstUnorientedTriangle.html#afe555808e88ae4c89dac54b730b85cf6":[9,1,1,0,1,1291,4]
+"classmrmeshpy_1_1ConstUnorientedTriangle.html#aa3c5b480170ae4a57101600653cf3ae0":[9,1,1,0,1,1291,5]
 };

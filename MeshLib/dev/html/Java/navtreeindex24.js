@@ -1,5 +1,9 @@
 var NAVTREEINDEX24 =
 {
+"classmeshlib_1_1ChangVoxelSelectionAction.html#a42028ae100681033aae8da58f0627418":[9,6,1,0,0,196,1],
+"classmeshlib_1_1ChangVoxelSelectionAction.html#a64fce7dd30720b8f9daf9cae063237a1":[9,6,0,0,0,196,7],
+"classmeshlib_1_1ChangVoxelSelectionAction.html#a64fce7dd30720b8f9daf9cae063237a1":[9,6,1,0,0,196,7],
+"classmeshlib_1_1ChangVoxelSelectionAction.html#a74c4e4e25c2c73542b0deecab518a7bd":[9,6,0,0,0,196,5],
 "classmeshlib_1_1ChangVoxelSelectionAction.html#a74c4e4e25c2c73542b0deecab518a7bd":[9,6,1,0,0,196,5],
 "classmeshlib_1_1ChangVoxelSelectionAction.html#ab472bf95cfa945edbf8ebecbfcd7d43e":[9,6,0,0,0,196,4],
 "classmeshlib_1_1ChangVoxelSelectionAction.html#ab472bf95cfa945edbf8ebecbfcd7d43e":[9,6,1,0,0,196,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX24 =
 "classmeshlib_1_1ChangeMeshFaceSelectionAction.html#ae9105a7f1b9868c1b5577ccfd79bd0ef":[9,6,1,0,0,167,1],
 "classmeshlib_1_1ChangeMeshPointsAction.html":[9,6,0,0,0,168],
 "classmeshlib_1_1ChangeMeshPointsAction.html":[9,6,1,0,0,168],
-"classmeshlib_1_1ChangeMeshPointsAction.html#a12ad921e115770e9595bae3b4f31af88":[9,6,0,0,0,168,8],
-"classmeshlib_1_1ChangeMeshPointsAction.html#a12ad921e115770e9595bae3b4f31af88":[9,6,1,0,0,168,8],
-"classmeshlib_1_1ChangeMeshPointsAction.html#a190bd5cc31a295248f8b1d6f3a759840":[9,6,0,0,0,168,4],
-"classmeshlib_1_1ChangeMeshPointsAction.html#a190bd5cc31a295248f8b1d6f3a759840":[9,6,1,0,0,168,4],
-"classmeshlib_1_1ChangeMeshPointsAction.html#a2671205c143f915d4e53aa3086ca9b80":[9,6,0,0,0,168,5]
+"classmeshlib_1_1ChangeMeshPointsAction.html#a12ad921e115770e9595bae3b4f31af88":[9,6,0,0,0,168,8]
 };

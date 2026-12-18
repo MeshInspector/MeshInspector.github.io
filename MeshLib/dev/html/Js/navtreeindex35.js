@@ -1,5 +1,8 @@
 var NAVTREEINDEX35 =
 {
+"classFeatureObject.html#a9eac3767b7ecdf1bb0fa5668cca9e682":[9,4,1,0,375,104],
+"classFeatureObject.html#a9fefcaed2d2ea6a6641586345f9a2173":[9,4,1,0,375,70],
+"classFeatureObject.html#aa00b7cfff9167984e00314151c1df956":[9,4,1,0,375,4],
 "classFeatureObject.html#aa0775aeb3f81fba53e47bd40923bd40b":[9,4,1,0,375,42],
 "classFeatureObject.html#aa0f3170782f271dfdacc8ae30fbd2cf4":[9,4,1,0,375,86],
 "classFeatureObject.html#aa36ee4c282abd92ea097334ba48a0d0a":[9,4,1,0,375,128],
@@ -246,8 +249,5 @@ var NAVTREEINDEX35 =
 "classFeatures_1_1Primitives_1_1ConeSegment.html#aee2d4b555b5973b10d06e10a49c72c67":[9,4,1,0,0,0,0,5],
 "classFeatures_1_1Primitives_1_1ConeSegment.html#afb4b5e8c5c7d4b6b1c7eaa3a2f2788e6":[9,4,0,0,3,0,0,15],
 "classFeatures_1_1Primitives_1_1ConeSegment.html#afb4b5e8c5c7d4b6b1c7eaa3a2f2788e6":[9,4,1,0,0,0,0,15],
-"classFeatures_1_1Primitives_1_1Plane.html":[9,4,0,0,3,0,1],
-"classFeatures_1_1Primitives_1_1Plane.html":[9,4,1,0,0,0,1],
-"classFeatures_1_1Primitives_1_1Plane.html#a06c7b06cb703b42a029b659da3285bb3":[9,4,0,0,3,0,1,7],
-"classFeatures_1_1Primitives_1_1Plane.html#a06c7b06cb703b42a029b659da3285bb3":[9,4,1,0,0,0,1,7]
+"classFeatures_1_1Primitives_1_1Plane.html":[9,4,0,0,3,0,1]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX135 =
 {
+"classMR_1_1Quaternionf.html#a733dc7c51429998b18bda3783c0f5720":[9,3,0,0,0,1616,2],
+"classMR_1_1Quaternionf.html#a7e353f8d18f2672c96a412a8667cc258":[9,3,0,0,0,1616,0],
+"classMR_1_1Quaternionf.html#a89d5d6557140c2bfbe647bb7687daf1f":[9,3,0,0,0,1616,6],
+"classMR_1_1Quaternionf.html#aa3b5180256e698ab23cbbe1108db7608":[9,3,0,0,0,1616,14],
+"classMR_1_1Quaternionf.html#aaa82bd5bb0a317e941b5b6cd292b17f2":[9,3,0,0,0,1616,4],
 "classMR_1_1Quaternionf.html#ab1a919c14244077ed44ac7b458ae5060":[9,3,0,0,0,1616,15],
 "classMR_1_1Quaternionf.html#ab8292b981d0b4697b9cbc6d5e44b604a":[9,3,0,0,0,1616,16],
 "classMR_1_1Quaternionf.html#abb24a7c6daaab950f7e699df2dcd7a9c":[9,3,0,0,0,1616,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX135 =
 "classMR_1_1RelaxParams.html#ab63b0c054897c1b08f7e126ae1794748":[9,3,0,0,0,1631,4],
 "classMR_1_1RelaxParams.html#acd9b062a072a30f445c56768f6b39797":[9,3,0,0,0,1631,2],
 "classMR_1_1RelaxParams.html#ae949db566df3a3532f3bebfa7dfcd11c":[9,3,0,0,0,1631,7],
-"classMR_1_1RelaxParams.html#aee56e0ad9adf25e0edb5e544f46857fc":[9,3,0,0,0,1631,1],
-"classMR_1_1RemeshSettings.html":[9,3,0,0,0,1632],
-"classMR_1_1RemeshSettings.html#a080cb6be1d1b401e316862291d62b3e9":[9,3,0,0,0,1632,14],
-"classMR_1_1RemeshSettings.html#a1410b041495d56bc3e616e34105e54d3":[9,3,0,0,0,1632,4],
-"classMR_1_1RemeshSettings.html#a1e54e7c58f6a61255a7ce70d49fe62dc":[9,3,0,0,0,1632,8],
-"classMR_1_1RemeshSettings.html#a29dd5f95d7806750d40e89020792465a":[9,3,0,0,0,1632,7]
+"classMR_1_1RelaxParams.html#aee56e0ad9adf25e0edb5e544f46857fc":[9,3,0,0,0,1631,1]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX46 =
 {
+"structmeshlib_1_1DecimateResult.html":[9,5,1,0,0,244],
+"structmeshlib_1_1DecimateResult.html#a07f71affcbe500db330e2a9210aa1c9d":[9,5,0,0,0,257,6],
+"structmeshlib_1_1DecimateResult.html#a07f71affcbe500db330e2a9210aa1c9d":[9,5,1,0,0,244,6],
+"structmeshlib_1_1DecimateResult.html#a0a4f0bee895c5419a8f00a24af1fcf67":[9,5,0,0,0,257,11],
+"structmeshlib_1_1DecimateResult.html#a0a4f0bee895c5419a8f00a24af1fcf67":[9,5,1,0,0,244,11],
+"structmeshlib_1_1DecimateResult.html#a127b6d815ed06a79bcf89d0176cb4551":[9,5,0,0,0,257,2],
+"structmeshlib_1_1DecimateResult.html#a127b6d815ed06a79bcf89d0176cb4551":[9,5,1,0,0,244,2],
+"structmeshlib_1_1DecimateResult.html#a3fe27090e1118443c2ecb101ab298179":[9,5,0,0,0,257,10],
 "structmeshlib_1_1DecimateResult.html#a3fe27090e1118443c2ecb101ab298179":[9,5,1,0,0,244,10],
 "structmeshlib_1_1DecimateResult.html#a5e7de5b3c56794146ed6c8a4d3bf0ed9":[9,5,0,0,0,257,9],
 "structmeshlib_1_1DecimateResult.html#a5e7de5b3c56794146ed6c8a4d3bf0ed9":[9,5,1,0,0,244,9],
@@ -241,13 +249,5 @@ var NAVTREEINDEX46 =
 "structmeshlib_1_1DeloneFlipsCache.html#a2a6811276f154642f63e68984911c4b3":[9,5,1,0,0,247,9],
 "structmeshlib_1_1DeloneFlipsCache.html#a321d5ebcd8545bca7f28ea98d877462e":[9,5,0,0,0,260,0],
 "structmeshlib_1_1DeloneFlipsCache.html#a321d5ebcd8545bca7f28ea98d877462e":[9,5,1,0,0,247,0],
-"structmeshlib_1_1DeloneFlipsCache.html#a338e44885b5763b154a88248d59557cd":[9,5,0,0,0,260,3],
-"structmeshlib_1_1DeloneFlipsCache.html#a338e44885b5763b154a88248d59557cd":[9,5,1,0,0,247,3],
-"structmeshlib_1_1DeloneFlipsCache.html#a42d4ff61a3180207e303500bfa738a4b":[9,5,0,0,0,260,2],
-"structmeshlib_1_1DeloneFlipsCache.html#a42d4ff61a3180207e303500bfa738a4b":[9,5,1,0,0,247,2],
-"structmeshlib_1_1DeloneFlipsCache.html#a6ce08c466847ed82c0fac9b95983ad79":[9,5,0,0,0,260,1],
-"structmeshlib_1_1DeloneFlipsCache.html#a6ce08c466847ed82c0fac9b95983ad79":[9,5,1,0,0,247,1],
-"structmeshlib_1_1DeloneFlipsCache.html#a6d2e7a262076dd725b043d0245cc6f6d":[9,5,0,0,0,260,7],
-"structmeshlib_1_1DeloneFlipsCache.html#a6d2e7a262076dd725b043d0245cc6f6d":[9,5,1,0,0,247,7],
-"structmeshlib_1_1DeloneFlipsCache.html#a79431453bf2da63cf102ff2ee79dc76f":[9,5,0,0,0,260,11]
+"structmeshlib_1_1DeloneFlipsCache.html#a338e44885b5763b154a88248d59557cd":[9,5,0,0,0,260,3]
 };

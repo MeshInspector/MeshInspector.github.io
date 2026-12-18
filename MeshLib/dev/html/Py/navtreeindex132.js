@@ -1,5 +1,11 @@
 var NAVTREEINDEX132 =
 {
+"classmrmeshpy_1_1FittedSmoothSurface.html#ac022ffa4a34f32d314a4b7ece4472c6f":[9,1,0,0,2,1549,6],
+"classmrmeshpy_1_1FittedSmoothSurface.html#ac022ffa4a34f32d314a4b7ece4472c6f":[9,1,1,0,1,1549,6],
+"classmrmeshpy_1_1FittedSmoothSurface.html#ade46a070651b6b2740a3d3aae344ff47":[9,1,0,0,2,1549,5],
+"classmrmeshpy_1_1FittedSmoothSurface.html#ade46a070651b6b2740a3d3aae344ff47":[9,1,1,0,1,1549,5],
+"classmrmeshpy_1_1FittedSmoothSurface.html#ae75b650c862ec7fa1b5cb0208209aa69":[9,1,0,0,2,1549,1],
+"classmrmeshpy_1_1FittedSmoothSurface.html#ae75b650c862ec7fa1b5cb0208209aa69":[9,1,1,0,1,1549,1],
 "classmrmeshpy_1_1FixCreasesParams.html":[9,1,0,0,2,1550],
 "classmrmeshpy_1_1FixCreasesParams.html":[9,1,1,0,1,1550],
 "classmrmeshpy_1_1FixCreasesParams.html#a20ed74f8822c61a2229409bb39f0c055":[9,1,0,0,2,1550,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX132 =
 "classmrmeshpy_1_1FlowAggregator.html":[9,1,0,0,2,1557],
 "classmrmeshpy_1_1FlowAggregator.html":[9,1,1,0,1,1557],
 "classmrmeshpy_1_1FlowAggregator.html#a376e94f018dad2019c21304fb922bed1":[9,1,0,0,2,1557,3],
-"classmrmeshpy_1_1FlowAggregator.html#a376e94f018dad2019c21304fb922bed1":[9,1,1,0,1,1557,3],
-"classmrmeshpy_1_1FlowAggregator.html#af9516f50cc125e8b60fd5040781befa5":[9,1,0,0,2,1557,2],
-"classmrmeshpy_1_1FlowAggregator.html#af9516f50cc125e8b60fd5040781befa5":[9,1,1,0,1,1557,2],
-"classmrmeshpy_1_1FlowAggregator_1_1ConstFlows.html":[9,1,0,0,2,1557,0],
-"classmrmeshpy_1_1FlowAggregator_1_1ConstFlows.html":[9,1,1,0,1,1557,0],
-"classmrmeshpy_1_1FlowAggregator_1_1ConstFlows.html#a484bfb1bf7a0851f9811f41d37e1b608":[9,1,0,0,2,1557,0,2],
-"classmrmeshpy_1_1FlowAggregator_1_1ConstFlows.html#a484bfb1bf7a0851f9811f41d37e1b608":[9,1,1,0,1,1557,0,2]
+"classmrmeshpy_1_1FlowAggregator.html#a376e94f018dad2019c21304fb922bed1":[9,1,1,0,1,1557,3]
 };

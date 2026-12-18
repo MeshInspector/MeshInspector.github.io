@@ -1,5 +1,10 @@
 var NAVTREEINDEX136 =
 {
+"classMR_1_1RemeshSettings.html":[9,3,0,0,0,1632],
+"classMR_1_1RemeshSettings.html#a080cb6be1d1b401e316862291d62b3e9":[9,3,0,0,0,1632,14],
+"classMR_1_1RemeshSettings.html#a1410b041495d56bc3e616e34105e54d3":[9,3,0,0,0,1632,4],
+"classMR_1_1RemeshSettings.html#a1e54e7c58f6a61255a7ce70d49fe62dc":[9,3,0,0,0,1632,8],
+"classMR_1_1RemeshSettings.html#a29dd5f95d7806750d40e89020792465a":[9,3,0,0,0,1632,7],
 "classMR_1_1RemeshSettings.html#a4988f45d0845680c492db7a1ab546f7f":[9,3,0,0,0,1632,15],
 "classMR_1_1RemeshSettings.html#a4a6b57a51515f6901d862d9de703f739":[9,3,0,0,0,1632,22],
 "classMR_1_1RemeshSettings.html#a4f2c8225746fce47bdebd0ffd0182f28":[9,3,0,0,0,1632,20],
@@ -244,10 +249,5 @@ var NAVTREEINDEX136 =
 "classMR_1_1SegmPointf.html#a6de84c5cde260a14e743e152a1a5d565":[9,3,0,0,0,1651,5],
 "classMR_1_1SegmPointf.html#a79626bfaba80b32c76e0d3b24bd2ebba":[9,3,0,0,0,1651,0],
 "classMR_1_1SegmPointf.html#a915c2f3f92f96e2cd214ac9aa6e597b8":[9,3,0,0,0,1651,3],
-"classMR_1_1SegmPointf.html#a9cd1fcf1878d6daeda23d7e2c5870323":[9,3,0,0,0,1651,4],
-"classMR_1_1SegmPointf.html#aaa814d1b0c9279af10a35e4e1bd5bfe5":[9,3,0,0,0,1651,7],
-"classMR_1_1SegmPointf.html#ae4ed9cb284cee2c143d002de2b00b178":[9,3,0,0,0,1651,6],
-"classMR_1_1SegmPointf.html#af85f0e8bf729561fa0d2691a93a576ce":[9,3,0,0,0,1651,1],
-"classMR_1_1SegmentSegmentIntersectResult.html":[9,3,0,0,0,1649],
-"classMR_1_1SegmentSegmentIntersectResult.html#a037e445b43a25df4786ae917027ab074":[9,3,0,0,0,1649,1]
+"classMR_1_1SegmPointf.html#a9cd1fcf1878d6daeda23d7e2c5870323":[9,3,0,0,0,1651,4]
 };

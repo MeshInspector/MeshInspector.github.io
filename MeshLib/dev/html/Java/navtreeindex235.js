@@ -1,5 +1,9 @@
 var NAVTREEINDEX235 =
 {
+"classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#a99a460a69e428ebafb22c73f96a4fd87":[9,6,1,0,0,1325,5],
+"classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#aad1e4139fb50005813625d839163bf53":[9,6,0,0,0,1325,8],
+"classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#aad1e4139fb50005813625d839163bf53":[9,6,1,0,0,1325,8],
+"classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#ab6326982bc559ca08cb794e2196ba62e":[9,6,0,0,0,1325,2],
 "classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#ab6326982bc559ca08cb794e2196ba62e":[9,6,1,0,0,1325,2],
 "classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#abb652914949aaec3b213b6a1afd7cfb1":[9,6,0,0,0,1325,11],
 "classmeshlib_1_1std__vector__MR__Dipole__MR__Allocator__MR__Dipole.html#abb652914949aaec3b213b6a1afd7cfb1":[9,6,1,0,0,1325,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX235 =
 "classmeshlib_1_1std__vector__MR__EdgePoint.html#a7f811718bb3a03d32113a3b753ad7c76":[9,6,1,0,0,1330,18],
 "classmeshlib_1_1std__vector__MR__EdgePoint.html#a8ebd1b44b7426b0a6680c921f7692e42":[9,6,0,0,0,1330,4],
 "classmeshlib_1_1std__vector__MR__EdgePoint.html#a8ebd1b44b7426b0a6680c921f7692e42":[9,6,1,0,0,1330,4],
-"classmeshlib_1_1std__vector__MR__EdgePoint.html#a9ac15425103c6bbfe46c24a031692e4c":[9,6,0,0,0,1330,14],
-"classmeshlib_1_1std__vector__MR__EdgePoint.html#a9ac15425103c6bbfe46c24a031692e4c":[9,6,1,0,0,1330,14],
-"classmeshlib_1_1std__vector__MR__EdgePoint.html#aaffea922aa494f0780c914845bd7574b":[9,6,0,0,0,1330,10],
-"classmeshlib_1_1std__vector__MR__EdgePoint.html#aaffea922aa494f0780c914845bd7574b":[9,6,1,0,0,1330,10],
-"classmeshlib_1_1std__vector__MR__EdgePoint.html#ab4790d962918ba3562480c2b4d014f19":[9,6,0,0,0,1330,5]
+"classmeshlib_1_1std__vector__MR__EdgePoint.html#a9ac15425103c6bbfe46c24a031692e4c":[9,6,0,0,0,1330,14]
 };

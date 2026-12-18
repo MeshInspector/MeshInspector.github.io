@@ -1,5 +1,10 @@
 var NAVTREEINDEX94 =
 {
+"classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a087e368ffda657a5b9d0f102c7d32d5b":[9,3,0,0,0,979,2],
+"classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a0b0450429f62a6fa8868c142c803d046":[9,3,0,0,0,979,0],
+"classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a503b0e94fa4022b507ed9ad56d690263":[9,3,0,0,0,979,20],
+"classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a50a41e3e9b8e406d7ab2ac5e99167444":[9,3,0,0,0,979,13],
+"classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a54f7e0bc06e07bdcc489d3ce62e62e60":[9,3,0,0,0,979,9],
 "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a54fa58bb769fe3478b7fe15146ad62ff":[9,3,0,0,0,979,8],
 "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a5662d62046f36d0e63426e99aaa2c500":[9,3,0,0,0,979,24],
 "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html#a663a2c82653ac3f50dff1b4934f33d7a":[9,3,0,0,0,979,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX94 =
 "classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#a8a27507cecedb7134e20cd792ef4562b":[9,3,0,0,0,988,19],
 "classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#a91f8a1ba7b99a5e6771ea2dbeb25966e":[9,3,0,0,0,988,12],
 "classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#a9b11defeb8c52cfa3f06ebb22419405d":[9,3,0,0,0,988,3],
-"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#aab71131f4f65e395c9d1e8b4efd72411":[9,3,0,0,0,988,5],
-"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#ab1683d3cef5c23087bb1f7e4e067b731":[9,3,0,0,0,988,2],
-"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#abcbadc66cf09051d83fe575ca31acb53":[9,3,0,0,0,988,18],
-"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#ac50b51cb45fd2cedf2cbd37749ad0b58":[9,3,0,0,0,988,10],
-"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#ae5964e61c6997824afc340f5470aeeb6":[9,3,0,0,0,988,7],
-"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#af17ff7d7f5d95523f33593bfb0268c92":[9,3,0,0,0,988,16]
+"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#aab71131f4f65e395c9d1e8b4efd72411":[9,3,0,0,0,988,5]
 };

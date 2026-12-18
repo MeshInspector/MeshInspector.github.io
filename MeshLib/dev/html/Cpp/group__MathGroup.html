@@ -245,6 +245,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga1d477d2bd0d97e5a7ee1a9b3e62d06cc"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates converter from Vector3f to Vector3i in <a class="el" href="structMR_1_1Box.html" title="Box given by its min- and max- corners.">Box</a> range (int diapason is mapped to box range)  <br /></td></tr>
 <tr class="memitem:ga5daf9fc7ddf6a348c4194b8582821c82" id="r_ga5daf9fc7ddf6a348c4194b8582821c82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1ConvertToFloatVector.html">ConvertToFloatVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5daf9fc7ddf6a348c4194b8582821c82">MR::getToFloatConverter</a> (const Box3d &amp;box)</td></tr>
 <tr class="memdesc:ga5daf9fc7ddf6a348c4194b8582821c82"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates converter from Vector3i to Vector3f in <a class="el" href="structMR_1_1Box.html" title="Box given by its min- and max- corners.">Box</a> range (int diapason is mapped to box range)  <br /></td></tr>
+<tr class="memitem:gaa9379af6a209794492edcd3689b233c2" id="r_gaa9379af6a209794492edcd3689b233c2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1CoordinateConverters.html">CoordinateConverters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa9379af6a209794492edcd3689b233c2">MR::getCoordinateConverters</a> (const Box3d &amp;box)</td></tr>
+<tr class="memdesc:gaa9379af6a209794492edcd3689b233c2"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates both converters of getToIntConverter and getToFloatConverter for the box  <br /></td></tr>
+<tr class="memitem:ga35774c3acf567cf255ac45fb5506d4d3" id="r_ga35774c3acf567cf255ac45fb5506d4d3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga35774c3acf567cf255ac45fb5506d4d3">MR::isInIntRange</a> (const <a class="el" href="structMR_1_1ConvertToIntVector.html">ConvertToIntVector</a> &amp;conv, const Box3d &amp;box)</td></tr>
 <tr class="memitem:ga39e5dd8c133fbb356e478051d5923e8b" id="r_ga39e5dd8c133fbb356e478051d5923e8b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3i, VertId &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga39e5dd8c133fbb356e478051d5923e8b">MR::computeIntCoords</a> (const <a class="el" href="structMR_1_1ConvertToIntVector.html">ConvertToIntVector</a> &amp;conv, const VertCoords &amp;points, const VertBitSet *valid=nullptr)</td></tr>
 <tr class="memitem:gabad3bcfedc022e24fc08968b846a21b5" id="r_gabad3bcfedc022e24fc08968b846a21b5"><td class="memItemLeft" align="right" valign="top">VertCoords&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabad3bcfedc022e24fc08968b846a21b5">MR::computeFloatCoords</a> (const <a class="el" href="structMR_1_1ConvertToFloatVector.html">ConvertToFloatVector</a> &amp;conv, const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; Vector3i, VertId &gt; &amp;intCoords, const VertBitSet *valid=nullptr)</td></tr>
 <tr class="memitem:ga4a25b52ef9a47a48d91540efe6f61bcd" id="r_ga4a25b52ef9a47a48d91540efe6f61bcd"><td class="memItemLeft" align="right" valign="top">std::optional&lt; Vector3i &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4a25b52ef9a47a48d91540efe6f61bcd">MR::findTwoSegmentsIntersection</a> (const Vector3i &amp;ai, const Vector3i &amp;bi, const Vector3i &amp;ci, const Vector3i &amp;di)</td></tr>
@@ -1315,6 +1318,35 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="gaa9379af6a209794492edcd3689b233c2" name="gaa9379af6a209794492edcd3689b233c2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa9379af6a209794492edcd3689b233c2">&#9670;&#160;</a></span>getCoordinateConverters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1CoordinateConverters.html">CoordinateConverters</a> MR::getCoordinateConverters </td>
+          <td>(</td>
+          <td class="paramtype">const Box3d &amp;</td>          <td class="paramname"><span class="paramname"><em>box</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPrecisePredicates3_8h.html">MRMesh/MRPrecisePredicates3.h</a>&gt;</code></p>
+
+<p>creates both converters of getToIntConverter and getToFloatConverter for the box </p>
+
+</div>
+</div>
 <a id="ga5daf9fc7ddf6a348c4194b8582821c82" name="ga5daf9fc7ddf6a348c4194b8582821c82"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga5daf9fc7ddf6a348c4194b8582821c82">&#9670;&#160;</a></span>getToFloatConverter()</h2>
 
@@ -1503,6 +1535,38 @@ template&lt;typename T&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRInSphere_8h.html">MRMesh/MRInSphere.h</a>&gt;</code></p>
 <p>checks whether the point D is strictly inside the sphere of radius sqrt(rSq) passing via points A, B, C, whose center is located on the positive side of plane ABC (in the half-space pointed at by cross( b - a, c - a ) from the plane); returns OnSphere when D is exactly on the sphere; cyclic permutations of (A, B, C) do not change the result, a swap of two of them selects the mirror sphere; rSq must be given in the same integer grid units as the point coordinates </p>
+
+</div>
+</div>
+<a id="ga35774c3acf567cf255ac45fb5506d4d3" name="ga35774c3acf567cf255ac45fb5506d4d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga35774c3acf567cf255ac45fb5506d4d3">&#9670;&#160;</a></span>isInIntRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::isInIntRange </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1ConvertToIntVector.html">ConvertToIntVector</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>conv</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Box3d &amp;</td>          <td class="paramname"><span class="paramname"><em>box</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPrecisePredicates3_8h.html">MRMesh/MRPrecisePredicates3.h</a>&gt;</code></p>
+<p>returns true if the converter maps all points of the box within the integer range of getToIntConverter, where the differences of any two integer points do not overflow </p>
 
 </div>
 </div>

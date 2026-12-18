@@ -1,5 +1,11 @@
 var NAVTREEINDEX60 =
 {
+"classmrmeshpy_1_1ConstPolynomial__float__4.html#a555f448cae95cbf2c4fe35895421f4dd":[9,1,0,0,2,1126,4],
+"classmrmeshpy_1_1ConstPolynomial__float__4.html#a555f448cae95cbf2c4fe35895421f4dd":[9,1,1,0,1,1126,4],
+"classmrmeshpy_1_1ConstPolynomial__float__4.html#a83a1fd4a7c572e2c29dfcd9abf2cd694":[9,1,0,0,2,1126,2],
+"classmrmeshpy_1_1ConstPolynomial__float__4.html#a83a1fd4a7c572e2c29dfcd9abf2cd694":[9,1,1,0,1,1126,2],
+"classmrmeshpy_1_1ConstPolynomial__float__4.html#a9a77b11b215312b949b5ecb2985028fe":[9,1,0,0,2,1126,1],
+"classmrmeshpy_1_1ConstPolynomial__float__4.html#a9a77b11b215312b949b5ecb2985028fe":[9,1,1,0,1,1126,1],
 "classmrmeshpy_1_1ConstPolynomial__float__4.html#af3e09dc41c56bad21e3a44556d6d59c7":[9,1,0,0,2,1126,0],
 "classmrmeshpy_1_1ConstPolynomial__float__4.html#af3e09dc41c56bad21e3a44556d6d59c7":[9,1,1,0,1,1126,0],
 "classmrmeshpy_1_1ConstPolynomial__float__5.html":[9,1,0,0,2,1127],
@@ -243,11 +249,5 @@ var NAVTREEINDEX60 =
 "classmrmeshpy_1_1ConstQuaternionf.html#ae4626b34c7262a15abd3e24f607420d5":[9,1,0,0,2,1145,7],
 "classmrmeshpy_1_1ConstQuaternionf.html#ae4626b34c7262a15abd3e24f607420d5":[9,1,1,0,1,1145,7],
 "classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,0,0,2,1145,6],
-"classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,1,0,1,1145,6],
-"classmrmeshpy_1_1ConstRadiusMeasurementObject.html":[9,1,0,0,2,1146],
-"classmrmeshpy_1_1ConstRadiusMeasurementObject.html":[9,1,1,0,1,1146],
-"classmrmeshpy_1_1ConstRadiusMeasurementObject.html#a03882c45fad024932885fb3b39f5e43c":[9,1,0,0,2,1146,6],
-"classmrmeshpy_1_1ConstRadiusMeasurementObject.html#a03882c45fad024932885fb3b39f5e43c":[9,1,1,0,1,1146,6],
-"classmrmeshpy_1_1ConstRadiusMeasurementObject.html#a1146ab1754c0a4d153dfa0885774c9bc":[9,1,0,0,2,1146,7],
-"classmrmeshpy_1_1ConstRadiusMeasurementObject.html#a1146ab1754c0a4d153dfa0885774c9bc":[9,1,1,0,1,1146,7]
+"classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,1,0,1,1145,6]
 };

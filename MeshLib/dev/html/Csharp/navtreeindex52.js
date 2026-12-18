@@ -1,5 +1,10 @@
 var NAVTREEINDEX52 =
 {
+"classMR_1_1Const__GeneralOffsetParameters.html#ab4edc22bbde164f8518804c27805c458":[9,3,0,0,0,497,5],
+"classMR_1_1Const__GeneralOffsetParameters.html#ab9cb2d6be21aa773b4715f1ce7e50829":[9,3,0,0,0,497,36],
+"classMR_1_1Const__GeneralOffsetParameters.html#abd640d792f728ecd7ec9ecdb460af415":[9,3,0,0,0,497,22],
+"classMR_1_1Const__GeneralOffsetParameters.html#abe5fc4112cc92ccc25342e6696476141":[9,3,0,0,0,497,31],
+"classMR_1_1Const__GeneralOffsetParameters.html#ac18a7f660c63a66cc6cb1c00f8e6f072":[9,3,0,0,0,497,2],
 "classMR_1_1Const__GeneralOffsetParameters.html#ac62711ebe07268883fa200a47c447d86":[9,3,0,0,0,497,1],
 "classMR_1_1Const__GeneralOffsetParameters.html#acc6c5a67cb3232afaae42bf390aa4f02":[9,3,0,0,0,497,27],
 "classMR_1_1Const__GeneralOffsetParameters.html#aed08fcfa33f634d1b5ef520f8c75f2f7":[9,3,0,0,0,497,30],
@@ -244,10 +249,5 @@ var NAVTREEINDEX52 =
 "classMR_1_1Const__GridToMeshSettings.html#aa76b3dd0cd754117ae459d1c2748fb6e":[9,3,0,0,0,505,0],
 "classMR_1_1Const__GridToMeshSettings.html#aad733f4ad8fc5a4610f8092c8c08a955":[9,3,0,0,0,505,15],
 "classMR_1_1Const__GridToMeshSettings.html#ab1bc4b28f5fe6720e67d85b8182487c8":[9,3,0,0,0,505,17],
-"classMR_1_1Const__GridToMeshSettings.html#aba37b34e9e2701e89ee0ce8849938e5c":[9,3,0,0,0,505,16],
-"classMR_1_1Const__GridToMeshSettings.html#abb323f21758d7f380f617d9187ea613e":[9,3,0,0,0,505,1],
-"classMR_1_1Const__GridToMeshSettings.html#ad8a1876c7f4d9dbc85cafab1b7711683":[9,3,0,0,0,505,13],
-"classMR_1_1Const__HexPalette.html":[9,3,0,0,0,506],
-"classMR_1_1Const__HexPalette.html#a12a43f94a6f1ed2486854ad3360b2974":[9,3,0,0,0,506,0],
-"classMR_1_1Const__HexPalette.html#a208957c6cbd587f046563555f9fb9490":[9,3,0,0,0,506,12]
+"classMR_1_1Const__GridToMeshSettings.html#aba37b34e9e2701e89ee0ce8849938e5c":[9,3,0,0,0,505,16]
 };

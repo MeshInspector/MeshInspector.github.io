@@ -1,12 +1,13 @@
 var classMR_1_1Const__BooleanParameters =
 [
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a84af1285c9c6b172671e3395b43a748d", null ],
-    [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a71d2aba81520308e62f0d684e4fa84fa", null ],
+    [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a79ff97014403772ad5b8247cfbe2d15d", null ],
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#aa1377f5596351060da051955fe4acace", null ],
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a7038e1c78c04b3f1f7463995fb35d883", null ],
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a903e9afb3baf29d1d912187feafeb257", null ],
     [ "Dispose", "classMR_1_1Const__BooleanParameters.html#a0d49c03181c7d456c66ad1bd8660b9a5", null ],
     [ "Dispose", "classMR_1_1Const__BooleanParameters.html#ade0406a0823f8259ed65e73debf27e90", null ],
+    [ "__ptr_storage_converters", "classMR_1_1Const__BooleanParameters.html#ad73543a7893a631adff6c69ae655e622", null ],
     [ "__ptr_storage_mapper", "classMR_1_1Const__BooleanParameters.html#a305fa6160305cc350000887dbd40bc72", null ],
     [ "__ptr_storage_outCutEdges", "classMR_1_1Const__BooleanParameters.html#a20bc5c9d7393db5cbf5611568933caa7", null ],
     [ "__ptr_storage_outPreCutA", "classMR_1_1Const__BooleanParameters.html#a811874598d3aa5653e1e5e98137e9ccf", null ],
@@ -15,6 +16,7 @@ var classMR_1_1Const__BooleanParameters =
     [ "__ref_storage_forceCut", "classMR_1_1Const__BooleanParameters.html#aa8f83d5677725993f5bd4d9cbe925f01", null ],
     [ "__ref_storage_mergeAllNonIntersectingComponents", "classMR_1_1Const__BooleanParameters.html#a4f60ab28241cf77aaaa9cf84c543b042", null ],
     [ "cb", "classMR_1_1Const__BooleanParameters.html#a9021771f553f67aca73675626d69fd93", null ],
+    [ "converters", "classMR_1_1Const__BooleanParameters.html#ad066532e0bc6b54cb6af8f63cb05f0c4", null ],
     [ "forceCut", "classMR_1_1Const__BooleanParameters.html#aaa6bfefe3c35b2f73859c22b3df15888", null ],
     [ "mapper", "classMR_1_1Const__BooleanParameters.html#a73cda92bbefd42098a063b11bf151810", null ],
     [ "mergeAllNonIntersectingComponents", "classMR_1_1Const__BooleanParameters.html#aca7f5816d9695eb36d624b9cb9bf7437", null ],

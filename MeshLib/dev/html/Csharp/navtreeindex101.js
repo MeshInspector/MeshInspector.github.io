@@ -1,5 +1,10 @@
 var NAVTREEINDEX101 =
 {
+"classMR_1_1Const__VoxelBitSet.html#a9d05f8d2e985c865e75ced4f2d0ba583":[9,3,0,0,0,1050,30],
+"classMR_1_1Const__VoxelBitSet.html#aa2c5918d769527a4c08da27c30f98f65":[9,3,0,0,0,1050,31],
+"classMR_1_1Const__VoxelBitSet.html#aa4904c54395e4fc4e625cf5f47a3e88e":[9,3,0,0,0,1050,3],
+"classMR_1_1Const__VoxelBitSet.html#aa6ad64b223509d34e004aefcedb1be24":[9,3,0,0,0,1050,51],
+"classMR_1_1Const__VoxelBitSet.html#ab20da7ccacb06ac967af88b4bb4e9e73":[9,3,0,0,0,1050,14],
 "classMR_1_1Const__VoxelBitSet.html#ab8053d2f32db9c9420b1b3f142d6191a":[9,3,0,0,0,1050,34],
 "classMR_1_1Const__VoxelBitSet.html#ac40eb06611a776d848eb5a818ab424e5":[9,3,0,0,0,1050,7],
 "classMR_1_1Const__VoxelBitSet.html#ad33ef3d8c9f1ef898275c678c15ae3c0":[9,3,0,0,0,1050,12],
@@ -244,10 +249,5 @@ var NAVTREEINDEX101 =
 "classMR_1_1Const__WholeEdgeBMap.html#a7ed6e203af84fa6f92fac69e631cfeac":[9,3,0,0,0,1061,7],
 "classMR_1_1Const__WholeEdgeBMap.html#a974b8d9f3310469134ced39cd1333afe":[9,3,0,0,0,1061,1],
 "classMR_1_1Const__WholeEdgeBMap.html#a9da526cd866f49b96d110e03f45802c1":[9,3,0,0,0,1061,0],
-"classMR_1_1Const__WholeEdgeBMap.html#a9f6cf80173b4419953c5e9d4f343bcca":[9,3,0,0,0,1061,6],
-"classMR_1_1Const__WholeEdgeBMap.html#adabb3cc50978a9a8225f01332f5c1c16":[9,3,0,0,0,1061,4],
-"classMR_1_1Const__WholeEdgeMap.html":[9,3,0,0,0,1062],
-"classMR_1_1Const__WholeEdgeMap.html#a131fba26df9a7ea9c93b5bf05db7d81b":[9,3,0,0,0,1062,3],
-"classMR_1_1Const__WholeEdgeMap.html#a2a967d3df8ac4f16987d3537ea638bbd":[9,3,0,0,0,1062,23],
-"classMR_1_1Const__WholeEdgeMap.html#a3665808e7b59fb294949b9fdd066c5ff":[9,3,0,0,0,1062,4]
+"classMR_1_1Const__WholeEdgeBMap.html#a9f6cf80173b4419953c5e9d4f343bcca":[9,3,0,0,0,1061,6]
 };

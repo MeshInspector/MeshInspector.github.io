@@ -1,5 +1,11 @@
 var NAVTREEINDEX53 =
 {
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#a9cbba5539ef1a60eb45ddbeca76c567a":[9,1,0,0,2,1031,0],
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#a9cbba5539ef1a60eb45ddbeca76c567a":[9,1,1,0,1,1031,0],
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#ab9b7a8c3eed9d507bfefee98ae8dea18":[9,1,0,0,2,1031,15],
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#ab9b7a8c3eed9d507bfefee98ae8dea18":[9,1,1,0,1,1031,15],
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#ac456827b017c2b3047953f6b993ed9d1":[9,1,0,0,2,1031,9],
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#ac456827b017c2b3047953f6b993ed9d1":[9,1,1,0,1,1031,9],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#acbc645ee728521b73102e5c54da8e9f4":[9,1,0,0,2,1031,20],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#acbc645ee728521b73102e5c54da8e9f4":[9,1,1,0,1,1031,20],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#acd47fcdc64ff15afd3423325c548c2bd":[9,1,0,0,2,1031,19],
@@ -243,11 +249,5 @@ var NAVTREEINDEX53 =
 "classmrmeshpy_1_1ConstOffsetContoursParams_1_1CornerType.html#ac11ef6cdf78ace9219c42dd089234e68":[9,1,0,0,2,1048,0,1],
 "classmrmeshpy_1_1ConstOffsetContoursParams_1_1CornerType.html#ac11ef6cdf78ace9219c42dd089234e68":[9,1,1,0,1,1048,0,1],
 "classmrmeshpy_1_1ConstOffsetContoursParams_1_1CornerType.html#ad4cb2d3b14d848483ece56b2a5c192c2":[9,1,0,0,2,1048,0,0],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1CornerType.html#ad4cb2d3b14d848483ece56b2a5c192c2":[9,1,1,0,1,1048,0,0],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html":[9,1,0,0,2,1048,1],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html":[9,1,1,0,1,1048,1],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a132775eac2a92990b8709304c2f8b3aa":[9,1,0,0,2,1048,1,0],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a132775eac2a92990b8709304c2f8b3aa":[9,1,1,0,1,1048,1,0],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a2bef1a62694233e0570b3ccaf535abdd":[9,1,0,0,2,1048,1,2],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a2bef1a62694233e0570b3ccaf535abdd":[9,1,1,0,1,1048,1,2]
+"classmrmeshpy_1_1ConstOffsetContoursParams_1_1CornerType.html#ad4cb2d3b14d848483ece56b2a5c192c2":[9,1,1,0,1,1048,0,0]
 };

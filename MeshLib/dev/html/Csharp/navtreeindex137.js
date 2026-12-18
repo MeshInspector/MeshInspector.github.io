@@ -1,5 +1,10 @@
 var NAVTREEINDEX137 =
 {
+"classMR_1_1SegmPointf.html#aaa814d1b0c9279af10a35e4e1bd5bfe5":[9,3,0,0,0,1651,7],
+"classMR_1_1SegmPointf.html#ae4ed9cb284cee2c143d002de2b00b178":[9,3,0,0,0,1651,6],
+"classMR_1_1SegmPointf.html#af85f0e8bf729561fa0d2691a93a576ce":[9,3,0,0,0,1651,1],
+"classMR_1_1SegmentSegmentIntersectResult.html":[9,3,0,0,0,1649],
+"classMR_1_1SegmentSegmentIntersectResult.html#a037e445b43a25df4786ae917027ab074":[9,3,0,0,0,1649,1],
 "classMR_1_1SegmentSegmentIntersectResult.html#a0ff2a0a9a2026cf4b2672b703114087e":[9,3,0,0,0,1649,2],
 "classMR_1_1SegmentSegmentIntersectResult.html#a1e1c6a65a5c4a4451ed275a811605a6e":[9,3,0,0,0,1649,6],
 "classMR_1_1SegmentSegmentIntersectResult.html#a2c9b1d1ea6389bab021b16bca4135c2f":[9,3,0,0,0,1649,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX137 =
 "classMR_1_1SimpleBinaryVolume.html#af9321f5d2c6f2e7c269d1f45926107d5":[9,3,0,0,0,1671,4],
 "classMR_1_1SimpleSegmentBdData.html":[9,3,0,0,0,1672],
 "classMR_1_1SimpleSegmentBdData.html#a0a10d05e16258c178cad1e776a6a4080":[9,3,0,0,0,1672,7],
-"classMR_1_1SimpleSegmentBdData.html#a1eb5ab75574f5973d31831a5d6204cbf":[9,3,0,0,0,1672,1],
-"classMR_1_1SimpleSegmentBdData.html#a373e130a68c329634ff304cb616e1463":[9,3,0,0,0,1672,6],
-"classMR_1_1SimpleSegmentBdData.html#a5d4f75c5a7523cc2e81a8a562746617d":[9,3,0,0,0,1672,2],
-"classMR_1_1SimpleSegmentBdData.html#a5ea75420fc77e35761219c224287fa69":[9,3,0,0,0,1672,0],
-"classMR_1_1SimpleSegmentBdData.html#a7adeb4236809adf64e42cfd6f8ec04a3":[9,3,0,0,0,1672,4],
-"classMR_1_1SimpleSegmentBdData.html#ace3501789d9f5e6758e580b10d859a43":[9,3,0,0,0,1672,5]
+"classMR_1_1SimpleSegmentBdData.html#a1eb5ab75574f5973d31831a5d6204cbf":[9,3,0,0,0,1672,1]
 };

@@ -265,7 +265,7 @@ var searchData=
   ['set_5fcontrol_5fstability_262',['set_control_stability',['../structmeshlib_1_1SplineSettings.html#a3d6b6d71e7fbb19458b7d73e75d357e1',1,'meshlib::SplineSettings']]],
   ['set_5fconversion_5ffactor_263',['set_conversion_factor',['../structmeshlib_1_1UnitInfo.html#a08fbda675173b6e2d2553fbfab64a030',1,'meshlib::UnitInfo']]],
   ['set_5fconverter_264',['set_converter',['../structmeshlib_1_1SortIntersectionsData.html#a895e0505c342a3bb82b6ebaaf02a7302',1,'meshlib::SortIntersectionsData']]],
-  ['set_5fconverters_265',['set_converters',['../structmeshlib_1_1BooleanInternalParameters.html#a125a4793f2c8a03d6839e4845086d7b8',1,'meshlib::BooleanInternalParameters']]],
+  ['set_5fconverters_265',['set_converters',['../structmeshlib_1_1BooleanInternalParameters.html#a125a4793f2c8a03d6839e4845086d7b8',1,'meshlib::BooleanInternalParameters::set_converters()'],['../structmeshlib_1_1BooleanParameters.html#a191ade1e582b35f9a998230778d47375',1,'meshlib::BooleanParameters::set_converters()']]],
   ['set_5fconvex_5ffactor_266',['set_convex_factor',['../structmeshlib_1_1DihedralAngleProcessParams.html#af61b70cb3a6ca8fa4176868c51780d4e',1,'meshlib::DihedralAngleProcessParams']]],
   ['set_5fcoord_267',['set_coord',['../structmeshlib_1_1AABBTreePoints__Point.html#a2905653f991d2e3917a50ac6b4f815ce',1,'meshlib::AABBTreePoints_Point']]],
   ['set_5fcoordinate_268',['set_coordinate',['../structmeshlib_1_1OneMeshIntersection.html#a258c61212c59027db68c02bc73a0b3d2',1,'meshlib::OneMeshIntersection']]],

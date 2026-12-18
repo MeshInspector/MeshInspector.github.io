@@ -11346,6 +11346,10 @@ do not really keeps volume but tries hard  <br /></td></tr>
 <tr class="memdesc:a1921d12c84dd8d6f609054608fbc7c82"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates converter from <a class="el" href="structMR_1_1Vector3f.html" title="Generated from class MR.Vector3f. This is the by-value version of the struct.">Vector3f</a> to <a class="el" href="structMR_1_1Vector3i.html" title="Generated from class MR.Vector3i. This is the by-value version of the struct.">Vector3i</a> in Box range (int diapason is mapped to box range) Generated from function <span class="tt"><a class="el" href="#a1921d12c84dd8d6f609054608fbc7c82" title="creates converter from Vector3f to Vector3i in Box range (int diapason is mapped to box range) Genera...">MR.getToIntConverter</a></span>.  <br /></td></tr>
 <tr class="memitem:a069b66525f0bd744a981a331e7a89513" id="r_a069b66525f0bd744a981a331e7a89513"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1ConvertToFloatVector.html">MR.ConvertToFloatVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a069b66525f0bd744a981a331e7a89513">getToFloatConverter</a> (in <a class="el" href="structMR_1_1Box3d.html">MR.Box3d</a> box)</td></tr>
 <tr class="memdesc:a069b66525f0bd744a981a331e7a89513"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates converter from <a class="el" href="structMR_1_1Vector3i.html" title="Generated from class MR.Vector3i. This is the by-value version of the struct.">Vector3i</a> to <a class="el" href="structMR_1_1Vector3f.html" title="Generated from class MR.Vector3f. This is the by-value version of the struct.">Vector3f</a> in Box range (int diapason is mapped to box range) Generated from function <span class="tt"><a class="el" href="#a069b66525f0bd744a981a331e7a89513" title="creates converter from Vector3i to Vector3f in Box range (int diapason is mapped to box range) Genera...">MR.getToFloatConverter</a></span>.  <br /></td></tr>
+<tr class="memitem:a9ca5014c3d0ca8b0dd9deddb5eebe2bb" id="r_a9ca5014c3d0ca8b0dd9deddb5eebe2bb"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1CoordinateConverters.html">MR.CoordinateConverters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ca5014c3d0ca8b0dd9deddb5eebe2bb">getCoordinateConverters</a> (in <a class="el" href="structMR_1_1Box3d.html">MR.Box3d</a> box)</td></tr>
+<tr class="memdesc:a9ca5014c3d0ca8b0dd9deddb5eebe2bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">creates both converters of getToIntConverter and getToFloatConverter for the box Generated from function <span class="tt"><a class="el" href="#a9ca5014c3d0ca8b0dd9deddb5eebe2bb" title="creates both converters of getToIntConverter and getToFloatConverter for the box Generated from funct...">MR.getCoordinateConverters</a></span>.  <br /></td></tr>
+<tr class="memitem:a2e2064e12695c9429a4af4b8bb739dcf" id="r_a2e2064e12695c9429a4af4b8bb739dcf"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e2064e12695c9429a4af4b8bb739dcf">isInIntRange</a> (<a class="el" href="classMR_1_1Const__ConvertToIntVector.html">MR.Const_ConvertToIntVector</a> conv, in <a class="el" href="structMR_1_1Box3d.html">MR.Box3d</a> box)</td></tr>
+<tr class="memdesc:a2e2064e12695c9429a4af4b8bb739dcf"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the converter maps all points of the box within the integer range of getToIntConverter, where the differences of any two integer points do not overflow Generated from function <span class="tt"><a class="el" href="#a2e2064e12695c9429a4af4b8bb739dcf" title="returns true if the converter maps all points of the box within the integer range of getToIntConverte...">MR.isInIntRange</a></span>.  <br /></td></tr>
 <tr class="memitem:af6147109a6b34189232f741a0f8f8d39" id="r_af6147109a6b34189232f741a0f8f8d39"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Vector__MRVector3i__MRVertId.html">MR.Vector_MRVector3i_MRVertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af6147109a6b34189232f741a0f8f8d39">computeIntCoords</a> (<a class="el" href="classMR_1_1Const__ConvertToIntVector.html">MR.Const_ConvertToIntVector</a> conv, <a class="el" href="classMR_1_1Const__VertCoords.html">MR.Const_VertCoords</a> points, <a class="el" href="classMR_1_1Const__VertBitSet.html">MR.Const_VertBitSet</a>? valid=null)</td></tr>
 <tr class="memdesc:af6147109a6b34189232f741a0f8f8d39"><td class="mdescLeft">&#160;</td><td class="mdescRight">converts given points into integer coordinates in parallel  <br /></td></tr>
 <tr class="memitem:ad55ef072e0ff043883e05497366d51d5" id="r_ad55ef072e0ff043883e05497366d51d5"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1VertCoords.html">MR.VertCoords</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad55ef072e0ff043883e05497366d51d5">computeFloatCoords</a> (<a class="el" href="classMR_1_1Const__ConvertToFloatVector.html">MR.Const_ConvertToFloatVector</a> conv, <a class="el" href="classMR_1_1Const__Vector__MRVector3i__MRVertId.html">MR.Const_Vector_MRVector3i_MRVertId</a> intCoords, <a class="el" href="classMR_1_1Const__VertBitSet.html">MR.Const_VertBitSet</a>? valid=null)</td></tr>
@@ -56669,6 +56673,33 @@ edgeMetric is proportional to ( 1 - dihedralAngleCos ) It is unitless. Generated
 
 </div>
 </div>
+<a id="a9ca5014c3d0ca8b0dd9deddb5eebe2bb" name="a9ca5014c3d0ca8b0dd9deddb5eebe2bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ca5014c3d0ca8b0dd9deddb5eebe2bb">&#9670;&#160;</a></span>getCoordinateConverters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1CoordinateConverters.html">MR.CoordinateConverters</a> MR.getCoordinateConverters </td>
+          <td>(</td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Box3d.html">MR.Box3d</a></td>          <td class="paramname"><span class="paramname"><em>box</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>creates both converters of getToIntConverter and getToFloatConverter for the box Generated from function <span class="tt"><a class="el" href="#a9ca5014c3d0ca8b0dd9deddb5eebe2bb" title="creates both converters of getToIntConverter and getToFloatConverter for the box Generated from funct...">MR.getCoordinateConverters</a></span>. </p>
+
+</div>
+</div>
 <a id="a23679d1d1b5c203b5390187639bcf579" name="a23679d1d1b5c203b5390187639bcf579"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a23679d1d1b5c203b5390187639bcf579">&#9670;&#160;</a></span>getCpuId()</h2>
 
@@ -62621,6 +62652,37 @@ All new faces should be parallel to given direction It is measured in squared le
 <li>every edge in the loop does not have left face,</li>
 <li>next/prev edges in the loop are related as follows: next = topology.prev( prev.sym() ) if the function returns true, then any edge from the loop passed to <a class="el" href="#a62bc429ce182f953c2f0db902be80f4d">fillHole</a> will fill the same hole Generated from function <span class="tt"><a class="el" href="#aaf41aa6eedb3581448c50f528aa4b88d" title="returns true if given loop is a boundary of one hole in given mesh topology:">MR.isHoleBd</a></span>. </li>
 </ul>
+
+</div>
+</div>
+<a id="a2e2064e12695c9429a4af4b8bb739dcf" name="a2e2064e12695c9429a4af4b8bb739dcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2e2064e12695c9429a4af4b8bb739dcf">&#9670;&#160;</a></span>isInIntRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.isInIntRange </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__ConvertToIntVector.html">MR.Const_ConvertToIntVector</a></td>          <td class="paramname"><span class="paramname"><em>conv</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Box3d.html">MR.Box3d</a></td>          <td class="paramname"><span class="paramname"><em>box</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns true if the converter maps all points of the box within the integer range of getToIntConverter, where the differences of any two integer points do not overflow Generated from function <span class="tt"><a class="el" href="#a2e2064e12695c9429a4af4b8bb739dcf" title="returns true if the converter maps all points of the box within the integer range of getToIntConverte...">MR.isInIntRange</a></span>. </p>
 
 </div>
 </div>

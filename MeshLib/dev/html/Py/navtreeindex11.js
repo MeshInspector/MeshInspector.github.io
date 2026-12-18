@@ -1,5 +1,9 @@
 var NAVTREEINDEX11 =
 {
+"classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a66c28d150ad2bde941b5e47aa77ae1c1":[9,1,0,0,2,135,2],
+"classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a66c28d150ad2bde941b5e47aa77ae1c1":[9,1,1,0,1,135,2],
+"classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a732d6820296777a2fa1ca95f04f40ac7":[9,1,0,0,2,135,1],
+"classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a732d6820296777a2fa1ca95f04f40ac7":[9,1,1,0,1,135,1],
 "classmrmeshpy_1_1ChangeOnePointInPolylineAction.html":[9,1,0,0,2,136],
 "classmrmeshpy_1_1ChangeOnePointInPolylineAction.html":[9,1,1,0,1,136],
 "classmrmeshpy_1_1ChangeOnePointInPolylineAction.html#aa83d7a51470a79caf53e39a4e035c8d6":[9,1,0,0,2,136,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX11 =
 "classmrmeshpy_1_1Color.html#af4dfdeb48f310906ac1678281cc86530":[9,1,0,0,2,160,5],
 "classmrmeshpy_1_1Color.html#af4dfdeb48f310906ac1678281cc86530":[9,1,1,0,1,160,5],
 "classmrmeshpy_1_1Color.html#afc7085078a507d660571af6402f26532":[9,1,0,0,2,160,8],
-"classmrmeshpy_1_1Color.html#afc7085078a507d660571af6402f26532":[9,1,1,0,1,160,8],
-"classmrmeshpy_1_1ColorMapAggregator__FaceTag__AggregateMode.html":[9,1,0,0,2,162],
-"classmrmeshpy_1_1ColorMapAggregator__FaceTag__AggregateMode.html":[9,1,1,0,1,162],
-"classmrmeshpy_1_1ColorMapAggregator__FaceTag__AggregateMode.html#a2b53779049f235821fec4d4310a77f73":[9,1,0,0,2,162,0],
-"classmrmeshpy_1_1ColorMapAggregator__FaceTag__AggregateMode.html#a2b53779049f235821fec4d4310a77f73":[9,1,1,0,1,162,0]
+"classmrmeshpy_1_1Color.html#afc7085078a507d660571af6402f26532":[9,1,1,0,1,160,8]
 };

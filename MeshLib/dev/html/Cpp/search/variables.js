@@ -2081,7 +2081,7 @@ var searchData=
   ['controlstability_192',['controlStability',['../group__GeneralGroup.html#ga7f3e029be9ca17a1b73f53ca166fe2ca',1,'MR::SplineSettings']]],
   ['conversionfactor_193',['conversionFactor',['../group__GeneralGroup.html#ga817300ad70b64d411504a08283c57df8',1,'MR::UnitInfo']]],
   ['converter_194',['converter',['../group__GeneralGroup.html#ga4799d62c8691f94b44fc3c7f3a77bbe4',1,'MR::SortIntersectionsData']]],
-  ['converters_195',['converters',['../structMR_1_1BooleanInternalParameters.html#a7da1159b62dcc2dd1738885c6e2865bd',1,'MR::BooleanInternalParameters']]],
+  ['converters_195',['converters',['../structMR_1_1BooleanInternalParameters.html#a7da1159b62dcc2dd1738885c6e2865bd',1,'MR::BooleanInternalParameters::converters'],['../structMR_1_1BooleanParameters.html#af0184d40956de52e2980ba432ac14f76',1,'MR::BooleanParameters::converters']]],
   ['convexfactor_196',['convexFactor',['../group__GeneralGroup.html#gac5be006d2871232ebdac4d91e32d1264',1,'MR::DihedralAngleProcessParams']]],
   ['coord_197',['coord',['../structMR_1_1AABBTreePoints_1_1Point.html#a14a9b34e597a6b504acd6c3ee97e12be',1,'MR::AABBTreePoints::Point']]],
   ['coordinate_198',['coordinate',['../group__GeneralGroup.html#gab8b3439c1559deb1b278b9d5c8c2c14d',1,'MR::OneMeshIntersection']]],

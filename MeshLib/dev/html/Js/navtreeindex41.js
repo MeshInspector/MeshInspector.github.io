@@ -1,5 +1,8 @@
 var NAVTREEINDEX41 =
 {
+"classIntersectionPrecomputes__float.html#af7753983e53f7817c3ef46c3ed300f40":[9,4,1,0,457,0],
+"classIntrinsicDeloneSettings.html":[9,4,1,0,459],
+"classIntrinsicDeloneSettings.html#a0f5b262f68cddbfa1d39222796961326":[9,4,1,0,459,3],
 "classIntrinsicDeloneSettings.html#a157fb5f62d4afbe61c47568dd30ab1e0":[9,4,1,0,459,4],
 "classIntrinsicDeloneSettings.html#a433f8d91b4e255dd6876357c23a3d1d8":[9,4,1,0,459,1],
 "classIntrinsicDeloneSettings.html#a80248f754a2c84be79ffd8a7e5de70f2":[9,4,1,0,459,7],
@@ -246,8 +249,5 @@ var NAVTREEINDEX41 =
 "classLineObject.html#a5ed3778181782782847a5d8d4b60c773":[9,4,1,0,487,57],
 "classLineObject.html#a60836fd7b7a36a5f32bcaf48ef4c98f3":[9,4,1,0,487,30],
 "classLineObject.html#a60c9f2e5a4e7a7853be3b74f8a4ee25c":[9,4,1,0,487,2],
-"classLineObject.html#a62eab85fbefc9d0e0c0a48a11fd357d3":[9,4,1,0,487,56],
-"classLineObject.html#a64149410e4248047b5013887a9aaaf59":[9,4,1,0,487,22],
-"classLineObject.html#a64a12b5da6010d0c05147e17750773bf":[9,4,1,0,487,118],
-"classLineObject.html#a64e718a513b684cfaa596c852f10801b":[9,4,1,0,487,82]
+"classLineObject.html#a62eab85fbefc9d0e0c0a48a11fd357d3":[9,4,1,0,487,56]
 };

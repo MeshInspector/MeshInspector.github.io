@@ -2,6 +2,7 @@ var classmrmeshpy_1_1ConstBooleanParameters =
 [
     [ "__init__", "classmrmeshpy_1_1ConstBooleanParameters.html#a403fafbf42f3148f3abd8183449855dd", null ],
     [ "cb", "classmrmeshpy_1_1ConstBooleanParameters.html#a66c5b8addb007b937b2399a1061edbb0", null ],
+    [ "converters", "classmrmeshpy_1_1ConstBooleanParameters.html#a67c838f51dc97febd3b73a847a2ba83e", null ],
     [ "forceCut", "classmrmeshpy_1_1ConstBooleanParameters.html#adca70603573821f1c2df55e06ac44be3", null ],
     [ "mapper", "classmrmeshpy_1_1ConstBooleanParameters.html#a0de2c23ce1490cba68c85707b680e2d4", null ],
     [ "mergeAllNonIntersectingComponents", "classmrmeshpy_1_1ConstBooleanParameters.html#a8e375f3e71d258e17d85745dbb6ddd5e", null ],

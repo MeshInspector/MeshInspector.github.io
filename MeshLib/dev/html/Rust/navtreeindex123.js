@@ -1,5 +1,13 @@
 var NAVTREEINDEX123 =
 {
+"structmeshlib_1_1RefineParameters.html#a3a32cb669bcdb610d9339cddbee5c0ca":[9,5,0,0,0,872,14],
+"structmeshlib_1_1RefineParameters.html#a3a32cb669bcdb610d9339cddbee5c0ca":[9,5,1,0,0,859,14],
+"structmeshlib_1_1RefineParameters.html#a4754e4be91821f3f842f4c579b6dace4":[9,5,0,0,0,872,4],
+"structmeshlib_1_1RefineParameters.html#a4754e4be91821f3f842f4c579b6dace4":[9,5,1,0,0,859,4],
+"structmeshlib_1_1RefineParameters.html#a564527e7d40271fb0ba9cfa7d6ba305e":[9,5,0,0,0,872,11],
+"structmeshlib_1_1RefineParameters.html#a564527e7d40271fb0ba9cfa7d6ba305e":[9,5,1,0,0,859,11],
+"structmeshlib_1_1RefineParameters.html#a69dcf746e2d85b89ed4e47dd2a203ca9":[9,5,0,0,0,872,12],
+"structmeshlib_1_1RefineParameters.html#a69dcf746e2d85b89ed4e47dd2a203ca9":[9,5,1,0,0,859,12],
 "structmeshlib_1_1RefineParameters.html#a784f21d2453d8a5d18ca53603185c367":[9,5,0,0,0,872,7],
 "structmeshlib_1_1RefineParameters.html#a784f21d2453d8a5d18ca53603185c367":[9,5,1,0,0,859,7],
 "structmeshlib_1_1RefineParameters.html#a7e8c23b6aa8a7b2b4d84ae790a0a0cfa":[9,5,0,0,0,872,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX123 =
 "structmeshlib_1_1RelaxParams.html#af18ebe33610bbb1f39aff543292ddc8a":[9,5,0,0,0,877,14],
 "structmeshlib_1_1RelaxParams.html#af18ebe33610bbb1f39aff543292ddc8a":[9,5,1,0,0,864,14],
 "structmeshlib_1_1RememberShape.html":[9,5,0,0,0,878],
-"structmeshlib_1_1RememberShape.html":[9,5,1,0,0,865],
-"structmeshlib_1_1RemeshSettings.html":[9,5,0,0,0,879],
-"structmeshlib_1_1RemeshSettings.html":[9,5,1,0,0,866],
-"structmeshlib_1_1RemeshSettings.html#a01ec975d33a0dc25a295f0c0d6f68d34":[9,5,0,0,0,879,23],
-"structmeshlib_1_1RemeshSettings.html#a01ec975d33a0dc25a295f0c0d6f68d34":[9,5,1,0,0,866,23],
-"structmeshlib_1_1RemeshSettings.html#a0b16357dd52d06600a7a406c420ef950":[9,5,0,0,0,879,5],
-"structmeshlib_1_1RemeshSettings.html#a0b16357dd52d06600a7a406c420ef950":[9,5,1,0,0,866,5],
-"structmeshlib_1_1RemeshSettings.html#a0b1a8b45c1cca5c1773e13f1e6230bcd":[9,5,0,0,0,879,38],
-"structmeshlib_1_1RemeshSettings.html#a0b1a8b45c1cca5c1773e13f1e6230bcd":[9,5,1,0,0,866,38]
+"structmeshlib_1_1RememberShape.html":[9,5,1,0,0,865]
 };

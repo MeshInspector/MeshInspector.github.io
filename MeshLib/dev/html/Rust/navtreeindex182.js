@@ -1,5 +1,13 @@
 var NAVTREEINDEX182 =
 {
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#aef010da7607b38348655f19d966854d0":[9,5,0,0,0,3,7,4],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#aef010da7607b38348655f19d966854d0":[9,5,1,0,0,1,7,4],
+"structmeshlib_1_1features_1_1MeasureResult__Status.html":[9,5,0,0,0,3,8],
+"structmeshlib_1_1features_1_1MeasureResult__Status.html":[9,5,1,0,0,1,8],
+"structmeshlib_1_1features_1_1SubfeatureInfo.html":[9,5,0,0,0,3,9],
+"structmeshlib_1_1features_1_1SubfeatureInfo.html":[9,5,1,0,0,1,9],
+"structmeshlib_1_1features_1_1SubfeatureInfo.html#a13fc9b634c8106cdcb9e8694272301f8":[9,5,0,0,0,3,9,4],
+"structmeshlib_1_1features_1_1SubfeatureInfo.html#a13fc9b634c8106cdcb9e8694272301f8":[9,5,1,0,0,1,9,4],
 "structmeshlib_1_1features_1_1SubfeatureInfo.html#a4620a24dfbd6dc3e1f817bf24d2b205e":[9,5,0,0,0,3,9,7],
 "structmeshlib_1_1features_1_1SubfeatureInfo.html#a4620a24dfbd6dc3e1f817bf24d2b205e":[9,5,1,0,0,1,9,7],
 "structmeshlib_1_1features_1_1SubfeatureInfo.html#a5cb267b8297b4ef5c5799b953f18cf77":[9,5,0,0,0,3,9,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX182 =
 "structmeshlib_1_1fix__undercuts_1_1FindParams.html#a3d70e667e31f9edbc136f89bb7336fea":[9,5,0,0,0,5,1,4],
 "structmeshlib_1_1fix__undercuts_1_1FindParams.html#a3d70e667e31f9edbc136f89bb7336fea":[9,5,1,0,0,3,1,4],
 "structmeshlib_1_1fix__undercuts_1_1FindParams.html#a91589fe1005cfc736f25f22be12a0680":[9,5,0,0,0,5,1,1],
-"structmeshlib_1_1fix__undercuts_1_1FindParams.html#a91589fe1005cfc736f25f22be12a0680":[9,5,1,0,0,3,1,1],
-"structmeshlib_1_1fix__undercuts_1_1FindParams.html#ae1fe2e4cb70d83e3f4ada8a1b236d8ce":[9,5,0,0,0,5,1,3],
-"structmeshlib_1_1fix__undercuts_1_1FindParams.html#ae1fe2e4cb70d83e3f4ada8a1b236d8ce":[9,5,1,0,0,3,1,3],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html":[9,5,0,0,0,5,2],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html":[9,5,1,0,0,3,2],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html#a0d82ec209c5e1e206f0c11170d4d2ba2":[9,5,0,0,0,5,2,1],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html#a0d82ec209c5e1e206f0c11170d4d2ba2":[9,5,1,0,0,3,2,1],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html#a28625c2989b5cd54ff5834813561f965":[9,5,0,0,0,5,2,0],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html#a28625c2989b5cd54ff5834813561f965":[9,5,1,0,0,3,2,0]
+"structmeshlib_1_1fix__undercuts_1_1FindParams.html#a91589fe1005cfc736f25f22be12a0680":[9,5,1,0,0,3,1,1]
 };

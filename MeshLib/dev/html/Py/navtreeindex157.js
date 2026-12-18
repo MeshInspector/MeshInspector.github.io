@@ -1,5 +1,11 @@
 var NAVTREEINDEX157 =
 {
+"classmrmeshpy_1_1NodeBitSet.html#ae56b0a5684eeebea6bf58fb4eb4d83e6":[9,1,0,0,2,1856,11],
+"classmrmeshpy_1_1NodeBitSet.html#ae56b0a5684eeebea6bf58fb4eb4d83e6":[9,1,1,0,1,1856,11],
+"classmrmeshpy_1_1NodeBitSet.html#af6c815a34a987cecb8134cf9e26405ab":[9,1,0,0,2,1856,2],
+"classmrmeshpy_1_1NodeBitSet.html#af6c815a34a987cecb8134cf9e26405ab":[9,1,1,0,1,1856,2],
+"classmrmeshpy_1_1NodeId.html":[9,1,0,0,2,1870],
+"classmrmeshpy_1_1NodeId.html":[9,1,1,0,1,1870],
 "classmrmeshpy_1_1NodeId.html#a099a77c2ffe1a2e8cb64fb003d51ab66":[9,1,0,0,2,1870,7],
 "classmrmeshpy_1_1NodeId.html#a099a77c2ffe1a2e8cb64fb003d51ab66":[9,1,1,0,1,1870,7],
 "classmrmeshpy_1_1NodeId.html#a179cc673373baf8ff35ad7ded4545226":[9,1,0,0,2,1870,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX157 =
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,0,0,2,1905,3],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,1,0,1,1905,3],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,0,0,2,1905,1],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,1,0,1,1905,1],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html":[9,1,0,0,2,1906],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html":[9,1,1,0,1,1906],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#a33ead78e387059d92f11ef82e01b47c3":[9,1,0,0,2,1906,0],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#a33ead78e387059d92f11ef82e01b47c3":[9,1,0,0,2,1906,2],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#a33ead78e387059d92f11ef82e01b47c3":[9,1,1,0,1,1906,0],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#a33ead78e387059d92f11ef82e01b47c3":[9,1,1,0,1,1906,2]
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,1,0,1,1905,1]
 };

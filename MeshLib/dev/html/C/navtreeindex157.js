@@ -1,5 +1,10 @@
 var NAVTREEINDEX157 =
 {
+"std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8h.html#ab20e8f79e43851a900c2624b5d73b29f":[9,2,2,0,0,0,0,2,206,6],
+"std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8h.html#acc3ddcd83e744322de1b8e4d4fd146d6":[9,2,2,0,0,0,0,2,206,12],
+"std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8h.html#ad604d537314dde6f64117db85928034d":[9,2,2,0,0,0,0,2,206,1],
+"std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8h.html#add99c5fbc5af88e7985a688a0bd5568a":[9,2,2,0,0,0,0,2,206,3],
+"std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8h.html#adf5a3f25806c1b76f55e5f8bd7dc2e06":[9,2,2,0,0,0,0,2,206,7],
 "std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float_8h_source.html":[9,2,2,0,0,0,0,2,206],
 "std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html":[9,2,2,0,0,0,0,2,207],
 "std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#a00f1539d0bcaa3ec749b6f57d76c9fd2":[9,2,2,0,0,0,0,2,207,8],
@@ -244,10 +249,5 @@ var NAVTREEINDEX157 =
 "std__optional__MR__Box1f_8h.html#adc34392d3f4fa0142924f63d325d93ba":[9,2,2,0,0,0,0,2,215,3],
 "std__optional__MR__Box1f_8h.html#ae3436d2ccaa91c139f21b1a98eacdecc":[9,2,2,0,0,0,0,2,215,8],
 "std__optional__MR__Box1f_8h.html#af619bb63e7b03b24687386c9f96a47cf":[9,2,2,0,0,0,0,2,215,6],
-"std__optional__MR__Box1f_8h.html#af61db614d091a7095a4e536afbfd0075":[9,2,2,0,0,0,0,2,215,11],
-"std__optional__MR__Box1f_8h.html#afbc77cd6582b12bd91d6dfb61a30070c":[9,2,2,0,0,0,0,2,215,9],
-"std__optional__MR__Box1f_8h_source.html":[9,2,2,0,0,0,0,2,215],
-"std__optional__MR__Color_8h.html":[9,2,2,0,0,0,0,2,218],
-"std__optional__MR__Color_8h.html#a0856409d74e81bf00fb6f509727fb0ca":[9,2,2,0,0,0,0,2,218,5],
-"std__optional__MR__Color_8h.html#a1053b793ecee645c5bfa75944ce0f175":[9,2,2,0,0,0,0,2,218,1]
+"std__optional__MR__Box1f_8h.html#af61db614d091a7095a4e536afbfd0075":[9,2,2,0,0,0,0,2,215,11]
 };

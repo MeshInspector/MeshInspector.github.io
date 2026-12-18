@@ -1,5 +1,13 @@
 var NAVTREEINDEX118 =
 {
+"structmeshlib_1_1PolylineSubdivideSettings.html#ac7c8b76d4976cb7c6900b0dbd9ecbe9c":[9,5,1,0,0,807,4],
+"structmeshlib_1_1PolylineSubdivideSettings.html#ad41961b18ca9442edab5cab6c3911868":[9,5,0,0,0,820,22],
+"structmeshlib_1_1PolylineSubdivideSettings.html#ad41961b18ca9442edab5cab6c3911868":[9,5,1,0,0,807,22],
+"structmeshlib_1_1PolylineSubdivideSettings.html#ade324a82f723f128ba3359824e136cd3":[9,5,0,0,0,820,6],
+"structmeshlib_1_1PolylineSubdivideSettings.html#ade324a82f723f128ba3359824e136cd3":[9,5,1,0,0,807,6],
+"structmeshlib_1_1PolylineSubdivideSettings.html#aed6e516cbbb58a2d45a6e7315841b3c2":[9,5,0,0,0,820,7],
+"structmeshlib_1_1PolylineSubdivideSettings.html#aed6e516cbbb58a2d45a6e7315841b3c2":[9,5,1,0,0,807,7],
+"structmeshlib_1_1PolylineSubdivideSettings.html#af71bb3af10a3f22fe81dcc378447e45d":[9,5,0,0,0,820,11],
 "structmeshlib_1_1PolylineSubdivideSettings.html#af71bb3af10a3f22fe81dcc378447e45d":[9,5,1,0,0,807,11],
 "structmeshlib_1_1PolylineSubdivideSettings.html#af9b322fe79f436dede97966493645c3c":[9,5,0,0,0,820,20],
 "structmeshlib_1_1PolylineSubdivideSettings.html#af9b322fe79f436dede97966493645c3c":[9,5,1,0,0,807,20],
@@ -175,7 +183,7 @@ var NAVTREEINDEX118 =
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#a524104fe078d3d9c604e42cb75065808":[9,5,1,0,0,813,0],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#aac600165f7ea03e55a079ed8deeb506e":[9,5,0,0,0,826,2],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#aac600165f7ea03e55a079ed8deeb506e":[9,5,1,0,0,813,2],
-"structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,0,0,0,4848],
+"structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,0,0,0,4850],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,0,0,0,826,3],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,1,0,0,813,3],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#adb833d595f2bbcfdc44a2a600819efd7":[9,5,0,0,0,826,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX118 =
 "structmeshlib_1_1Polynomial__double__2.html#a27139d94184bf93a7060f4d4de62bda1":[9,5,0,0,0,829,1],
 "structmeshlib_1_1Polynomial__double__2.html#a27139d94184bf93a7060f4d4de62bda1":[9,5,1,0,0,816,1],
 "structmeshlib_1_1Polynomial__double__2.html#aa8f690ade32a443e7715bd9cbc1f1c7e":[9,5,0,0,0,829,2],
-"structmeshlib_1_1Polynomial__double__2.html#aa8f690ade32a443e7715bd9cbc1f1c7e":[9,5,1,0,0,816,2],
-"structmeshlib_1_1Polynomial__double__2.html#ae097476a43b45cce43eeb2ebf46583be":[9,5,0,0,0,829,3],
-"structmeshlib_1_1Polynomial__double__2.html#ae097476a43b45cce43eeb2ebf46583be":[9,5,1,0,0,816,3],
-"structmeshlib_1_1Polynomial__double__2.html#ae57b8fa54ad81b0319d71b1ba83924ef":[9,5,0,0,0,829,0],
-"structmeshlib_1_1Polynomial__double__2.html#ae57b8fa54ad81b0319d71b1ba83924ef":[9,5,1,0,0,816,0],
-"structmeshlib_1_1Polynomial__double__3.html":[9,5,0,0,0,830],
-"structmeshlib_1_1Polynomial__double__3.html":[9,5,1,0,0,817],
-"structmeshlib_1_1Polynomial__double__3.html#a075d3f335ea208bdbde2a636e1ebb9f4":[9,5,0,0,0,830,1],
-"structmeshlib_1_1Polynomial__double__3.html#a075d3f335ea208bdbde2a636e1ebb9f4":[9,5,1,0,0,817,1]
+"structmeshlib_1_1Polynomial__double__2.html#aa8f690ade32a443e7715bd9cbc1f1c7e":[9,5,1,0,0,816,2]
 };

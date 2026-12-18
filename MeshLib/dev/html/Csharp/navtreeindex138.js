@@ -1,5 +1,10 @@
 var NAVTREEINDEX138 =
 {
+"classMR_1_1SimpleSegmentBdData.html#a373e130a68c329634ff304cb616e1463":[9,3,0,0,0,1672,6],
+"classMR_1_1SimpleSegmentBdData.html#a5d4f75c5a7523cc2e81a8a562746617d":[9,3,0,0,0,1672,2],
+"classMR_1_1SimpleSegmentBdData.html#a5ea75420fc77e35761219c224287fa69":[9,3,0,0,0,1672,0],
+"classMR_1_1SimpleSegmentBdData.html#a7adeb4236809adf64e42cfd6f8ec04a3":[9,3,0,0,0,1672,4],
+"classMR_1_1SimpleSegmentBdData.html#ace3501789d9f5e6758e580b10d859a43":[9,3,0,0,0,1672,5],
 "classMR_1_1SimpleSegmentBdData.html#afe9e7abc817cda4e9e2317663b7c9732":[9,3,0,0,0,1672,3],
 "classMR_1_1SimpleSegmentData.html":[9,3,0,0,0,1673],
 "classMR_1_1SimpleSegmentData.html#a07f4ee7af6b4ee773e46dac9994c7c23":[9,3,0,0,0,1673,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX138 =
 "classMR_1_1SphereParams.html":[9,3,0,0,0,1692],
 "classMR_1_1SphereParams.html#a2ca6bbf3a073011a91f4c2d24540469e":[9,3,0,0,0,1692,2],
 "classMR_1_1SphereParams.html#a448e2507fd5f069eecdf425248f6c7d2":[9,3,0,0,0,1692,3],
-"classMR_1_1SphereParams.html#a60d7d64c0b306eb4ec9c4b677810f559":[9,3,0,0,0,1692,4],
-"classMR_1_1SphereParams.html#a8042c6f50892664aa0d6d9c960795538":[9,3,0,0,0,1692,0],
-"classMR_1_1SphereParams.html#a864ca269d0529133c7529cb2bd401d15":[9,3,0,0,0,1692,1],
-"classMR_1_1SphereParams.html#aa747c618b6742d28442e778ad3b77fed":[9,3,0,0,0,1692,6],
-"classMR_1_1SphereParams.html#ac5519c5d749e655d17b47d00149d8411":[9,3,0,0,0,1692,5],
-"classMR_1_1SplineSettings.html":[9,3,0,0,0,1693]
+"classMR_1_1SphereParams.html#a60d7d64c0b306eb4ec9c4b677810f559":[9,3,0,0,0,1692,4]
 };
