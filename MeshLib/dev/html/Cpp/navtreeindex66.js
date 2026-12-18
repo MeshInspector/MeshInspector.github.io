@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1AABBTreeChildEncoding.html":[9,0,0,1,5],
 "structMR_1_1AABBTreeNode.html":[9,0,0,1,6],
 "structMR_1_1AABBTreeNode.html#a0286485d67d37c6d4f76d7d1f43d13d0":[9,0,0,1,6,1],
 "structMR_1_1AABBTreeNode.html#a17304ef8e7e0d4062245a747fa45840e":[9,0,0,1,6,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1ContoursDistanceMapOptions.html#ad970162a0cd7b031b6f1394f856f5ba0":[9,0,0,5,2,6],
 "structMR_1_1ContoursDistanceMapOptions.html#ada938644fd6754f567016b529b5f7340":[9,0,0,5,2,1],
 "structMR_1_1ContoursMeshAlignParams.html":[9,0,0,19,126],
-"structMR_1_1ConvertToFloatVector.html":[9,0,0,19,510],
-"structMR_1_1ConvertToIntVector.html":[9,0,0,19,509]
+"structMR_1_1ConvertToFloatVector.html":[9,0,0,19,510]
 };

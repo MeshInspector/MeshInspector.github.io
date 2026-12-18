@@ -60,6 +60,7 @@ var group__FillHoleGroup =
     [ "MR::getPlanarHoleFillPlan", "group__FillHoleGroup.html#gab4e906065f3b0aa3aed470a174eac48c", null ],
     [ "MR::getPlanarHoleFillPlans", "group__FillHoleGroup.html#gaa4f6f304ac87174ff7ad7b84c9c8400e", null ],
     [ "MR::getPlanarHoleFillPlansWithCallback", "group__FillHoleGroup.html#ga3c9dda42a6a503259d8ebba8819b514c", null ],
+    [ "MR::getPlanarHoleFillPlansWithCallback", "group__FillHoleGroup.html#ga05af130965ad32be516a5e8deb52bc8c", null ],
     [ "MR::getPlaneFillMetric", "group__FillHoleGroup.html#ga4a6a9b162031e7a619eb316d702a3b0e", null ],
     [ "MR::getPlaneNormalizedFillMetric", "group__FillHoleGroup.html#gad478d95fcd3c6794e0da1bb6c814c0ea", null ],
     [ "MR::getUniversalMetric", "group__FillHoleGroup.html#gaf752f0a8245805123dc73f5c6a1088b7", null ],

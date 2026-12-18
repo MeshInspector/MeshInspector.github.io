@@ -17,6 +17,7 @@ var MRMeshFillHole_8h =
     [ "MR::getPlanarHoleFillPlan", "group__FillHoleGroup.html#gab4e906065f3b0aa3aed470a174eac48c", null ],
     [ "MR::getPlanarHoleFillPlans", "group__FillHoleGroup.html#gaa4f6f304ac87174ff7ad7b84c9c8400e", null ],
     [ "MR::getPlanarHoleFillPlansWithCallback", "group__FillHoleGroup.html#ga3c9dda42a6a503259d8ebba8819b514c", null ],
+    [ "MR::getPlanarHoleFillPlansWithCallback", "group__FillHoleGroup.html#ga05af130965ad32be516a5e8deb52bc8c", null ],
     [ "MR::isFillingMultipleEdgeFree", "group__FillHoleGroup.html#ga4ac05f89e820abf374a81235ddda0750", null ],
     [ "MR::isHoleBd", "group__FillHoleGroup.html#ga3e708a001bfa14982547301df2e42e83", null ],
     [ "MR::makeBridge", "group__FillHoleGroup.html#gab3e60c9de18875e78ea96106adbacc8a", null ],

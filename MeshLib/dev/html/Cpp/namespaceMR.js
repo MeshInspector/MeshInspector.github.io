@@ -2909,6 +2909,7 @@ var namespaceMR =
     [ "getPlanarHoleFillPlan", "group__FillHoleGroup.html#gab4e906065f3b0aa3aed470a174eac48c", null ],
     [ "getPlanarHoleFillPlans", "group__FillHoleGroup.html#gaa4f6f304ac87174ff7ad7b84c9c8400e", null ],
     [ "getPlanarHoleFillPlansWithCallback", "group__FillHoleGroup.html#ga3c9dda42a6a503259d8ebba8819b514c", null ],
+    [ "getPlanarHoleFillPlansWithCallback", "group__FillHoleGroup.html#ga05af130965ad32be516a5e8deb52bc8c", null ],
     [ "getPlane3d", "group__GeneralGroup.html#ga7e053d01e48eccedc38a9207e28c8e67", null ],
     [ "getPlane3f", "group__GeneralGroup.html#ga4a34e9aa74662ddd5bcd88eba7a7d234", null ],
     [ "getPlaneFillMetric", "group__FillHoleGroup.html#ga4a6a9b162031e7a619eb316d702a3b0e", null ],
