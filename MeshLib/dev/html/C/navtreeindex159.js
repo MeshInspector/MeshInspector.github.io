@@ -1,5 +1,6 @@
 var NAVTREEINDEX159 =
 {
+"std__optional__MR__ObjectMeshData_8h.html#a55ef8dd5e219546a4db9c639cd619c10":[9,2,2,0,0,0,0,2,235,3],
 "std__optional__MR__ObjectMeshData_8h.html#a721a50f7de891eed4c58b5910b334f3a":[9,2,2,0,0,0,0,2,235,0],
 "std__optional__MR__ObjectMeshData_8h.html#a79fd7b8cc6d329ae95a0875d73786995":[9,2,2,0,0,0,0,2,235,7],
 "std__optional__MR__ObjectMeshData_8h.html#a7a125bca14f744f8c6f8b05b55e30430":[9,2,2,0,0,0,0,2,235,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX159 =
 "std__optional__MR__Vector3i_8h.html#aeff71fd0bc57b05a8e6a8258320a94f8":[9,2,2,0,0,0,0,2,251,4],
 "std__optional__MR__Vector3i_8h.html#af5322688014d450768c47fd950300909":[9,2,2,0,0,0,0,2,251,7],
 "std__optional__MR__Vector3i_8h.html#af85e3ecf316deb844b213c5601b12877":[9,2,2,0,0,0,0,2,251,1],
-"std__optional__MR__Vector3i_8h_source.html":[9,2,2,0,0,0,0,2,251],
-"std__optional__MR__VertBitSet_8h.html":[9,2,2,0,0,0,0,2,252]
+"std__optional__MR__Vector3i_8h_source.html":[9,2,2,0,0,0,0,2,251]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX42 =
 {
+"classMR_1_1Const__CubicBezierCurve3d.html#a25cb7d5b300c7b928373fa266c34362f":[9,3,0,0,0,384,0],
 "classMR_1_1Const__CubicBezierCurve3d.html#a2d3ee19a0a679451bf1a96487be9f090":[9,3,0,0,0,384,2],
 "classMR_1_1Const__CubicBezierCurve3d.html#a760e37d52a7005ab570b8a18469d4861":[9,3,0,0,0,384,4],
 "classMR_1_1Const__CubicBezierCurve3d.html#a8782f3b3d25bd58a906751b7194ecc83":[9,3,0,0,0,384,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX42 =
 "classMR_1_1Const__DecimatePolylineResult.html#aab00612441e530d0f28783b5d692b6df":[9,3,0,0,0,395,5],
 "classMR_1_1Const__DecimatePolylineResult.html#ab86f810b7a756ea293d06ead7890cab0":[9,3,0,0,0,395,3],
 "classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html":[9,3,0,0,0,396],
-"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a00892b47f3b77ae855b895b4fe0fc6ea":[9,3,0,0,0,396,18],
-"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a0b7d4297eb966914c3ab41421afcfb54":[9,3,0,0,0,396,22]
+"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a00892b47f3b77ae855b895b4fe0fc6ea":[9,3,0,0,0,396,18]
 };

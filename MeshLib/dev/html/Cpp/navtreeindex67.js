@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1CurvePoint.html":[9,0,0,19,203],
 "structMR_1_1CustomButtonParameters.html":[9,0,0,19,719],
 "structMR_1_1CutAroundVertSetsParams.html":[9,0,0,19,205],
 "structMR_1_1CutByProjectionSettings.html":[9,0,0,19,202],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html":[9,0,2,0,1,4,1,0],
 "structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a23e21cd3fa7230a5847e45b9d3d9c99a":[9,0,1,0,1,8,1,0,0],
 "structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a23e21cd3fa7230a5847e45b9d3d9c99a":[9,0,2,0,1,4,1,0,0],
-"structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a6124f92134e89389bcb88b08b0a0ca1b":[9,0,1,0,1,8,1,0,1],
-"structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a6124f92134e89389bcb88b08b0a0ca1b":[9,0,2,0,1,4,1,0,1]
+"structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a6124f92134e89389bcb88b08b0a0ca1b":[9,0,1,0,1,8,1,0,1]
 };

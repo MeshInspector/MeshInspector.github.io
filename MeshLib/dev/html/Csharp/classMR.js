@@ -4220,6 +4220,7 @@ var classMR =
     [ "same", "classMR.html#aa35bae920fd7d141c12e52111ce599cd", null ],
     [ "same", "classMR.html#a4f48c0f5cfa1a838b1857f3aa5d421d1", null ],
     [ "same", "classMR.html#a84fee0f0269737a81785ae059ffaa014", null ],
+    [ "sameBoundary", "classMR.html#a1e25da23949084c0df3f80193d47c143", null ],
     [ "sampleGcodeByTime", "classMR.html#a3364c09cad509f8db1743e5ecd8fdc65", null ],
     [ "sampleHalfSphere", "classMR.html#a311934c7866322cde555668d43870ae4", null ],
     [ "sampleToolPathByTime", "classMR.html#a47293baac8a78245c9f84b88d2fa851e", null ],

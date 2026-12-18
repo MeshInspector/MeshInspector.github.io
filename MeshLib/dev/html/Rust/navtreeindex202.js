@@ -1,5 +1,6 @@
 var NAVTREEINDEX202 =
 {
+"structmeshlib_1_1std__shared__ptr__MR__ChangeColoringType.html#aebe57aef9fc26d84c4e6d90dbf97a906":[9,5,1,0,0,1160,2],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeColoringType.html#aed8d914fb855a99b01ce79ae6578e4ff":[9,5,0,0,0,1173,3],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeColoringType.html#aed8d914fb855a99b01ce79ae6578e4ff":[9,5,1,0,0,1160,3],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeColoringType.html#aee5f072aca435d7d1efe55fa5f04c2d8":[9,5,0,0,0,1173,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX202 =
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#af44a8c43f2a8ad5b239b1e25a773a774":[9,5,1,0,0,1171,1],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshPointsAction.html":[9,5,0,0,0,1185],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshPointsAction.html":[9,5,1,0,0,1172],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshPointsAction.html#a2e8c2befe6703897a0a8c2b89fd716c8":[9,5,0,0,0,1185,2],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshPointsAction.html#a2e8c2befe6703897a0a8c2b89fd716c8":[9,5,1,0,0,1172,2]
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshPointsAction.html#a2e8c2befe6703897a0a8c2b89fd716c8":[9,5,0,0,0,1185,2]
 };

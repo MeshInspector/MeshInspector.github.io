@@ -1,5 +1,6 @@
 var NAVTREEINDEX131 =
 {
+"classstd__vector__MR__Vector3i.html#a4c449efdaeacffb0dac09ad5e5e056a7":[9,4,1,0,1280,14],
 "classstd__vector__MR__Vector3i.html#a53a13ba608314487bede6fcfe7674c4f":[9,4,1,0,1280,16],
 "classstd__vector__MR__Vector3i.html#a608f175023310d5ce68b42651911462a":[9,4,1,0,1280,21],
 "classstd__vector__MR__Vector3i.html#a6b5257dda6376f7a949989300852d2b3":[9,4,1,0,1280,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX131 =
 "classstd__vector__MR__VoxelBitSet.html#a2d3945b5cb767b924e2db417a75391ed":[9,4,1,0,1290,17],
 "classstd__vector__MR__VoxelBitSet.html#a3aaa32c9b6253197fb2238814be1b0e1":[9,4,1,0,1290,18],
 "classstd__vector__MR__VoxelBitSet.html#a4914ff67c0d9249fd14669d5f62dcc1a":[9,4,1,0,1290,9],
-"classstd__vector__MR__VoxelBitSet.html#a4d9dec7a112c590890ca80eb50b39f35":[9,4,1,0,1290,10],
-"classstd__vector__MR__VoxelBitSet.html#a4ed26c028127856c27af44d97e2ace50":[9,4,1,0,1290,15]
+"classstd__vector__MR__VoxelBitSet.html#a4d9dec7a112c590890ca80eb50b39f35":[9,4,1,0,1290,10]
 };

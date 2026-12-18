@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1TextMeshAlignParams.html":[9,0,0,19,598],
 "structMR_1_1ThickenParams.html":[9,0,0,19,448],
 "structMR_1_1ThreadRootTimeRecord.html":[9,0,0,3,15],
 "structMR_1_1ThreadRootTimeRecord.html#a3e5ba8456a90bb0fad95117f932b88b7":[9,0,0,3,15,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UndirectedEdgeUndirectedEdge.html#a76340cad705f0262c4adba8d2e051524":[9,0,0,1,17,0],
 "structMR_1_1UndirectedEdgeUndirectedEdge.html#aaf55dde37dfa59f981e1bc41ee3ac74a":[9,0,0,1,17,3],
 "structMR_1_1UndirectedEdgeUndirectedEdge.html#afc38d24da2e811fd6d7ae9a05045b2d0":[9,0,0,1,17,1],
-"structMR_1_1UniformSamplingSettings.html":[9,0,0,19,567],
-"structMR_1_1UniquePtr.html":[9,0,0,19,570]
+"structMR_1_1UniformSamplingSettings.html":[9,0,0,19,567]
 };

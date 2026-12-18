@@ -1,5 +1,6 @@
 var NAVTREEINDEX25 =
 {
+"classChangeSceneObjectsOrder.html#a1ed13e9d33a64eb6327d222186ee9e0d":[9,4,1,0,164,0],
 "classChangeSceneObjectsOrder.html#a396ac6f7d7dd7b22716dd8c5988d83d2":[9,4,1,0,164,5],
 "classChangeSceneObjectsOrder.html#a45f156357c35603fe6fff99ef170a7aa":[9,4,1,0,164,2],
 "classChangeSceneObjectsOrder.html#a844dd44f8d5e21be0bc5b54e381bd04c":[9,4,1,0,164,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX25 =
 "classColorMapAggregator__MR__FaceTag__PartialColorMap.html#ad429241d61fecb353e987320cb74e1ce":[9,4,1,0,179,5],
 "classColorMapAggregator__MR__FaceTag__PartialColorMap.html#aef204af47d0a18d918ff4b54755ab5c0":[9,4,1,0,179,1],
 "classColorMapAggregator__MR__FaceTag__PartialColorMap.html#af115a75fc44ceaf773e41d4c12202f5d":[9,4,1,0,179,3],
-"classColorMapAggregator__MR__UndirectedEdgeTag__PartialColorMap.html":[9,4,1,0,180],
-"classColorMapAggregator__MR__UndirectedEdgeTag__PartialColorMap.html#a0473908cc6f2befa6c3bd856239995ed":[9,4,1,0,180,2]
+"classColorMapAggregator__MR__UndirectedEdgeTag__PartialColorMap.html":[9,4,1,0,180]
 };

@@ -10199,6 +10199,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a181368416536931a6072d942d0353438"><td class="mdescLeft">&#160;</td><td class="mdescRight">converts all vertices of the mesh first in integer-coordinates, and then back in float-coordinates; this is necessary to avoid small self-intersections near newly introduced vertices on cut-contours; this actually sligntly moves only small perentage of vertices near x=0 or y=0 or z=0 planes, where float-precision is higher than int-precision; newly introduced vertices on cut-contours are also converted, but we expected that they remain unchanged due to idempotent property of the conversion Generated from function <span class="tt"><a class="el" href="#a181368416536931a6072d942d0353438" title="converts all vertices of the mesh first in integer-coordinates, and then back in float-coordinates; t...">MR.convertIntFloatAllVerts</a></span>.  <br /></td></tr>
 <tr class="memitem:ad29f8f9047cd986f316b90af7cc09c25" id="r_ad29f8f9047cd986f316b90af7cc09c25"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad29f8f9047cd986f316b90af7cc09c25">straightenBoundary</a> (<a class="el" href="classMR_1_1Mesh.html">MR.Mesh</a> mesh, <a class="el" href="structMR_1_1EdgeId.html">MR.EdgeId</a> bd, float minNeiNormalsDot, float maxTriAspectRatio, <a class="el" href="classMR_1_1FaceBitSet.html">MR.FaceBitSet</a>? newFaces=null)</td></tr>
 <tr class="memdesc:ad29f8f9047cd986f316b90af7cc09c25"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds triangles along the boundary to straighten it;  <br /></td></tr>
+<tr class="memitem:a1e25da23949084c0df3f80193d47c143" id="r_a1e25da23949084c0df3f80193d47c143"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e25da23949084c0df3f80193d47c143">sameBoundary</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> a, <a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> b)</td></tr>
+<tr class="memdesc:a1e25da23949084c0df3f80193d47c143"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if two meshes have exactly the same boundary: every boundary edge of one mesh has a boundary edge in the other mesh with the same coordinates of origin and destination and with the hole on the same side; ids of vertices and edges, and the triangles not touching the boundary can be different Generated from function <span class="tt"><a class="el" href="#a1e25da23949084c0df3f80193d47c143" title="returns true if two meshes have exactly the same boundary: every boundary edge of one mesh has a boun...">MR.sameBoundary</a></span>.  <br /></td></tr>
 <tr class="memitem:a2bc76946246b05ff9eb28007b1965e1d" id="r_a2bc76946246b05ff9eb28007b1965e1d"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_MRFaceFace&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2bc76946246b05ff9eb28007b1965e1d">findCollidingTriangles</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> a, <a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> b, <a class="el" href="structMR_1_1AffineXf3f.html">MR.AffineXf3f</a>? rigidB2A=null, bool? firstIntersectionOnly=null)</td></tr>
 <tr class="memdesc:a2bc76946246b05ff9eb28007b1965e1d"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds all pairs of colliding triangles from two meshes or two mesh regions  <br /></td></tr>
 <tr class="memitem:a1978d5611d354465f185c478e53a7427" id="r_a1978d5611d354465f185c478e53a7427"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Pair_MRFaceBitSet_MRFaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1978d5611d354465f185c478e53a7427">findCollidingTriangleBitsets</a> (<a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> a, <a class="el" href="classMR_1_1Const__MeshPart.html">MR.Const_MeshPart</a> b, <a class="el" href="structMR_1_1AffineXf3f.html">MR.AffineXf3f</a>? rigidB2A=null)</td></tr>
@@ -76938,6 +76940,37 @@ do not really keeps volume but tries hard </p>
 </div><div class="memdoc">
 
 <p>returns true if two points are equal considering different representations Generated from function <span class="tt"><a class="el" href="#aa04021a5d2d15697aba0e68b0b45adfb" title="returns true if two edge-points are equal considering different representations Generated from functi...">MR.same</a>&amp;lt;double&amp;gt;</span>. </p>
+
+</div>
+</div>
+<a id="a1e25da23949084c0df3f80193d47c143" name="a1e25da23949084c0df3f80193d47c143"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1e25da23949084c0df3f80193d47c143">&#9670;&#160;</a></span>sameBoundary()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.sameBoundary </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns true if two meshes have exactly the same boundary: every boundary edge of one mesh has a boundary edge in the other mesh with the same coordinates of origin and destination and with the hole on the same side; ids of vertices and edges, and the triangles not touching the boundary can be different Generated from function <span class="tt"><a class="el" href="#a1e25da23949084c0df3f80193d47c143" title="returns true if two meshes have exactly the same boundary: every boundary edge of one mesh has a boun...">MR.sameBoundary</a></span>. </p>
 
 </div>
 </div>

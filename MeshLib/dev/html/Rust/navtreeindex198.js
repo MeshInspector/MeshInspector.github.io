@@ -1,5 +1,6 @@
 var NAVTREEINDEX198 =
 {
+"structmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a568eb90b3c37a25e859b814962005025":[9,5,1,0,0,1071,4],
 "structmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#ad8e5d44d6cc913aed2f8fe5f93705af5":[9,5,0,0,0,1084,2],
 "structmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#ad8e5d44d6cc913aed2f8fe5f93705af5":[9,5,1,0,0,1071,2],
 "structmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#adaaf5f7fc5ca6ba0ce9c5998dbf1cef7":[9,5,0,0,0,1084,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX198 =
 "structmeshlib_1_1std__optional__std__string.html#aea7d4978434369bd8b47e844aae4f839":[9,5,1,0,0,1089,1],
 "structmeshlib_1_1std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegmen14d0aa78fd53a4bc43910324e7f01cde.html":[9,5,0,0,0,1103],
 "structmeshlib_1_1std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegmen14d0aa78fd53a4bc43910324e7f01cde.html":[9,5,1,0,0,1090],
-"structmeshlib_1_1std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegmen14d0aa78fd53a4bc43910324e7f01cde.html#a1facf79b1833f8f5de90a82e35abc2cc":[9,5,0,0,0,1103,1],
-"structmeshlib_1_1std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegmen14d0aa78fd53a4bc43910324e7f01cde.html#a1facf79b1833f8f5de90a82e35abc2cc":[9,5,1,0,0,1090,1]
+"structmeshlib_1_1std__optional__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegmen14d0aa78fd53a4bc43910324e7f01cde.html#a1facf79b1833f8f5de90a82e35abc2cc":[9,5,0,0,0,1103,1]
 };

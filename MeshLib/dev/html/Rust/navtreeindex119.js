@@ -1,5 +1,6 @@
 var NAVTREEINDEX119 =
 {
+"structmeshlib_1_1Polynomial__double__3.html#a81b4f79162923626015e1e555981f096":[9,5,1,0,0,817,0],
 "structmeshlib_1_1Polynomial__double__3.html#ab22a331af5fa54515b5b8400c5124231":[9,5,0,0,0,830,3],
 "structmeshlib_1_1Polynomial__double__3.html#ab22a331af5fa54515b5b8400c5124231":[9,5,1,0,0,817,3],
 "structmeshlib_1_1Polynomial__double__3.html#ad93c5bda9bcb1f51e751b374c6226046":[9,5,0,0,0,830,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX119 =
 "structmeshlib_1_1PreciseVertCoords2.html#a7e6ba47d16629411d414245763b13c63":[9,5,1,0,0,838,6],
 "structmeshlib_1_1PreciseVertCoords2.html#a801d61f268c10dad7f0f2ad0633f8329":[9,5,0,0,0,851,0],
 "structmeshlib_1_1PreciseVertCoords2.html#a801d61f268c10dad7f0f2ad0633f8329":[9,5,1,0,0,838,0],
-"structmeshlib_1_1PreciseVertCoords2.html#aaa929cce68775174cc33dc73dcdb9f07":[9,5,0,0,0,851,3],
-"structmeshlib_1_1PreciseVertCoords2.html#aaa929cce68775174cc33dc73dcdb9f07":[9,5,1,0,0,838,3]
+"structmeshlib_1_1PreciseVertCoords2.html#aaa929cce68775174cc33dc73dcdb9f07":[9,5,0,0,0,851,3]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX143 =
 {
+"classMR_1_1TrivialMetricToPenalty.html":[9,3,0,0,0,1755],
 "classMR_1_1TrivialMetricToPenalty.html#a3bf50067170df2dde31d51c67c5027f3":[9,3,0,0,0,1755,0],
 "classMR_1_1TrivialMetricToPenalty.html#a4733fe60e96fbfac00659287575f5317":[9,3,0,0,0,1755,1],
 "classMR_1_1TrivialMetricToPenalty.html#a4f4f59add88cf4a2cc7b4ba2dc58f65e":[9,3,0,0,0,1755,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX143 =
 "classMR_1_1UndirectedEdgeMap.html#adaef3fc5122d2959f1120894423117e2":[9,3,0,0,0,1767,26],
 "classMR_1_1UndirectedEdgeMap.html#ae42f0f14b8f89940cb22a2d0c74d846c":[9,3,0,0,0,1767,5],
 "classMR_1_1UndirectedEdgeMap.html#af66fd154c7a2f0a328447c4a3cbfa63b":[9,3,0,0,0,1767,11],
-"classMR_1_1UndirectedEdgeScalars.html":[9,3,0,0,0,1768],
-"classMR_1_1UndirectedEdgeScalars.html#a0469c8ac5592a6217259af6e4060705d":[9,3,0,0,0,1768,20]
+"classMR_1_1UndirectedEdgeScalars.html":[9,3,0,0,0,1768]
 };

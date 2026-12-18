@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"classMR_1_1Const__BSplineSurface.html#a2356b81cc7e3d719fa58d0fb73bab9bb":[9,3,0,0,0,295,7],
 "classMR_1_1Const__BSplineSurface.html#a442558ededc612466ad535f04f293234":[9,3,0,0,0,295,12],
 "classMR_1_1Const__BSplineSurface.html#a4cce3c8339b46925632e9d70643d00b2":[9,3,0,0,0,295,10],
 "classMR_1_1Const__BSplineSurface.html#a514a17a5a0eb9aaf6b8effdd81b1aaa3":[9,3,0,0,0,295,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "classMR_1_1Const__BendTextAlongCurveParams.html#a1a218beb7e80376fbbd44f34d994da47":[9,3,0,0,0,268,21],
 "classMR_1_1Const__BendTextAlongCurveParams.html#a2137aebdfaf30d6d2cd5c8c19857ca18":[9,3,0,0,0,268,5],
 "classMR_1_1Const__BendTextAlongCurveParams.html#a23542c1560734440eb30aa037911032d":[9,3,0,0,0,268,18],
-"classMR_1_1Const__BendTextAlongCurveParams.html#a291e4fa6750d3befb40c3f2927f953d1":[9,3,0,0,0,268,9],
-"classMR_1_1Const__BendTextAlongCurveParams.html#a29f7322bd5e9b6dda989e5d192ed5fd9":[9,3,0,0,0,268,11]
+"classMR_1_1Const__BendTextAlongCurveParams.html#a291e4fa6750d3befb40c3f2927f953d1":[9,3,0,0,0,268,9]
 };

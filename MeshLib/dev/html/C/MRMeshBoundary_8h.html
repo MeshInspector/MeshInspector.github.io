@@ -137,14 +137,38 @@ $(function(){initNavTree('MRMeshBoundary_8h.html','',''); });
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="MRId_8h_source.html">MRCMesh/MRId.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
+<code>#include &lt;stdbool.h&gt;</code><br />
 </div>
 <p><a href="MRMeshBoundary_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ae8d71acb80f41e9d227b8c18de7d9025" id="r_ae8d71acb80f41e9d227b8c18de7d9025"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8d71acb80f41e9d227b8c18de7d9025">MR_straightenBoundary</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> bd, float minNeiNormalsDot, float maxTriAspectRatio, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *newFaces)</td></tr>
+<tr class="memitem:ab68d3053aa4a8e365da89cad440f3c08" id="r_ab68d3053aa4a8e365da89cad440f3c08"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab68d3053aa4a8e365da89cad440f3c08">MR_sameBoundary</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *a, const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *b)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="ab68d3053aa4a8e365da89cad440f3c08" name="ab68d3053aa4a8e365da89cad440f3c08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab68d3053aa4a8e365da89cad440f3c08">&#9670;&#160;</a></span>MR_sameBoundary()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_sameBoundary </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns true if two meshes have exactly the same boundary: every boundary edge of one mesh has a boundary edge in the other mesh with the same coordinates of origin and destination and with the hole on the same side; ids of vertices and edges, and the triangles not touching the boundary can be different Generated from function <span class="tt">MR::sameBoundary</span>. Parameter <span class="tt">a</span> can not be null. It is a single object. Parameter <span class="tt">b</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
 <a id="ae8d71acb80f41e9d227b8c18de7d9025" name="ae8d71acb80f41e9d227b8c18de7d9025"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae8d71acb80f41e9d227b8c18de7d9025">&#9670;&#160;</a></span>MR_straightenBoundary()</h2>
 

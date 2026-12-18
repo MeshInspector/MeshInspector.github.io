@@ -4811,6 +4811,7 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.same", "namespacemrmeshpy.html#a98910bf4e0f9aff3063b2334225fe339", null ],
     [ "mrmeshpy.same", "namespacemrmeshpy.html#a9b4e94dc2e0df114451b72d0429dcd46", null ],
     [ "mrmeshpy.same", "namespacemrmeshpy.html#a16dbe1b4f5a67a9674dc3ffe84a56dd1", null ],
+    [ "mrmeshpy.sameBoundary", "namespacemrmeshpy.html#a4820bb80e9332dccdbfd5d5a682856b4", null ],
     [ "mrmeshpy.sampleGcodeByTime", "namespacemrmeshpy.html#a6847f7c76465337e82e29d8ec152433d", null ],
     [ "mrmeshpy.sampleHalfSphere", "namespacemrmeshpy.html#a59b37b772661d1867a2d9e29d3ec2fad", null ],
     [ "mrmeshpy.sampleToolPathByTime", "namespacemrmeshpy.html#a0d8f515e8715e692356a3c9e1db6ea5c", null ],

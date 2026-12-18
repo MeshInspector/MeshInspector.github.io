@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"structmeshlib_1_1EdgePoint.html#adea4cab3a6bfa356570129dfbe74877c":[9,5,0,0,0,300,0],
 "structmeshlib_1_1EdgePoint.html#adea4cab3a6bfa356570129dfbe74877c":[9,5,1,0,0,287,0],
 "structmeshlib_1_1EdgePoint.html#ae3c97289c85269ac9ec134a80beb769f":[9,5,0,0,0,300,2],
 "structmeshlib_1_1EdgePoint.html#ae3c97289c85269ac9ec134a80beb769f":[9,5,1,0,0,287,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "structmeshlib_1_1Edges.html#a57d5347b8bf9d1b4d979cb5c41612e07":[9,5,0,0,0,303,11],
 "structmeshlib_1_1Edges.html#a57d5347b8bf9d1b4d979cb5c41612e07":[9,5,1,0,0,290,11],
 "structmeshlib_1_1Edges.html#a677761771970433fc3d74b406482d2b5":[9,5,0,0,0,303,0],
-"structmeshlib_1_1Edges.html#a677761771970433fc3d74b406482d2b5":[9,5,1,0,0,290,0],
-"structmeshlib_1_1Edges.html#a69c63f35d99c48507f326cfaf1a6c76c":[9,5,0,0,0,303,29]
+"structmeshlib_1_1Edges.html#a677761771970433fc3d74b406482d2b5":[9,5,1,0,0,290,0]
 };

@@ -4519,6 +4519,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a98910bf4e0f9aff3063b2334225fe339" id="r_a98910bf4e0f9aff3063b2334225fe339"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98910bf4e0f9aff3063b2334225fe339">same</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstEdgePointd.html">ConstEdgePointd</a> lhs, <a class="el" href="classmrmeshpy_1_1ConstEdgePointd.html">ConstEdgePointd</a> rhs)</td></tr>
 <tr class="memitem:a9b4e94dc2e0df114451b72d0429dcd46" id="r_a9b4e94dc2e0df114451b72d0429dcd46"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b4e94dc2e0df114451b72d0429dcd46">same</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstMeshTriPoint.html">ConstMeshTriPoint</a> lhs, <a class="el" href="classmrmeshpy_1_1ConstMeshTriPoint.html">ConstMeshTriPoint</a> rhs)</td></tr>
 <tr class="memitem:a16dbe1b4f5a67a9674dc3ffe84a56dd1" id="r_a16dbe1b4f5a67a9674dc3ffe84a56dd1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16dbe1b4f5a67a9674dc3ffe84a56dd1">same</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstMeshTriPointd.html">ConstMeshTriPointd</a> lhs, <a class="el" href="classmrmeshpy_1_1ConstMeshTriPointd.html">ConstMeshTriPointd</a> rhs)</td></tr>
+<tr class="memitem:a4820bb80e9332dccdbfd5d5a682856b4" id="r_a4820bb80e9332dccdbfd5d5a682856b4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4820bb80e9332dccdbfd5d5a682856b4">sameBoundary</a> (<a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a> a, <a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a> b)</td></tr>
 <tr class="memitem:a6847f7c76465337e82e29d8ec152433d" id="r_a6847f7c76465337e82e29d8ec152433d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector__ToolPathSample.html">Vector_ToolPathSample</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6847f7c76465337e82e29d8ec152433d">sampleGcodeByTime</a> (<a class="el" href="classmrmeshpy_1_1Const__std__vector__GcodeProcessor__MoveAction.html">Const_std_vector_GcodeProcessor_MoveAction</a> actions, float refreshRate)</td></tr>
 <tr class="memitem:a59b37b772661d1867a2d9e29d3ec2fad" id="r_a59b37b772661d1867a2d9e29d3ec2fad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1std__vector__Vector3__float.html">std_vector_Vector3_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59b37b772661d1867a2d9e29d3ec2fad">sampleHalfSphere</a> ()</td></tr>
 <tr class="memitem:a0d8f515e8715e692356a3c9e1db6ea5c" id="r_a0d8f515e8715e692356a3c9e1db6ea5c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector__ToolPathSample.html">Vector_ToolPathSample</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d8f515e8715e692356a3c9e1db6ea5c">sampleToolPathByTime</a> (<a class="el" href="classmrmeshpy_1_1Const__std__vector__Vector3__float.html">Const_std_vector_Vector3_float</a> path, float feedrate, float refreshRate)</td></tr>
@@ -50630,6 +50631,30 @@ making the opposite directed edge path
       </table>
 </div><div class="memdoc">
 <pre class="fragment">returns true if two points are equal considering different representations
+</pre> 
+</div>
+</div>
+<a id="a4820bb80e9332dccdbfd5d5a682856b4" name="a4820bb80e9332dccdbfd5d5a682856b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4820bb80e9332dccdbfd5d5a682856b4">&#9670;&#160;</a></span>sameBoundary()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.sameBoundary </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstMesh.html">ConstMesh</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns true if two meshes have exactly the same boundary: every boundary edge of one mesh has a boundary edge in the other mesh
+with the same coordinates of origin and destination and with the hole on the same side;
+ids of vertices and edges, and the triangles not touching the boundary can be different
 </pre> 
 </div>
 </div>

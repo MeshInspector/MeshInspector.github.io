@@ -1,5 +1,6 @@
 var NAVTREEINDEX156 =
 {
+"classMR_1_1WeightedShell_1_1ParametersMetric.html#ac84edd9957b85c5628d8227863afb45a":[9,3,0,0,0,1904,6,9],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#aed23b668a2f6acf1cbcb446ce2c047c6":[9,3,0,0,0,1904,6,8],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#afe986ada87964990d7046bc7312d2a42":[9,3,0,0,0,1904,6,4],
 "classMR_1_1WeightedShell_1_1ParametersRegions.html":[9,3,0,0,0,1904,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX156 =
 "structMR_1_1AffineXf2d.html#afd9cfdd565477cfb5e850a9fd3b21160":[9,3,0,0,0,18,18],
 "structMR_1_1AffineXf2f.html":[9,3,0,0,0,19],
 "structMR_1_1AffineXf2f.html#a09ecafda96da81fdd292134d3319c974":[9,3,0,0,0,19,5],
-"structMR_1_1AffineXf2f.html#a35348136d1d8db3f39aac33a2b826edd":[9,3,0,0,0,19,9],
-"structMR_1_1AffineXf2f.html#a3740ad4aa8232f9bfbeac2c8ca329603":[9,3,0,0,0,19,13]
+"structMR_1_1AffineXf2f.html#a35348136d1d8db3f39aac33a2b826edd":[9,3,0,0,0,19,9]
 };

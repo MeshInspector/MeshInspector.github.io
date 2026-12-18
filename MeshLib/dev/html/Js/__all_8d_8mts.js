@@ -5711,6 +5711,7 @@ var __all_8d_8mts =
     [ "same_double_MR_MeshTriPointd", "__all_8d_8mts.html#ae595fb00953abef27254b2894e3a369d", null ],
     [ "same_float_MR_EdgePoint", "__all_8d_8mts.html#a88399155e32f25be340ded76699ede6d", null ],
     [ "same_float_MR_MeshTriPoint", "__all_8d_8mts.html#a420cf448674d93ba677eecc46ae62244", null ],
+    [ "sameBoundary", "__all_8d_8mts.html#a8e1579676207e1ffeb3286aa311acd5f", null ],
     [ "sampleGcodeByTime", "__all_8d_8mts.html#a6f009d74442526236fe3e85a386ba6ef", null ],
     [ "sampleHalfSphere", "__all_8d_8mts.html#ae7c86c4bebbc5bff0306753dcaa9ff62", null ],
     [ "sampleToolPathByTime", "__all_8d_8mts.html#a0be77eee2f8751c1873b71d77338e762", null ],

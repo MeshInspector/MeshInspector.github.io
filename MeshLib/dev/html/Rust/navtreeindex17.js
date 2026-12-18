@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"namespacemeshlib_1_1mesh__save.html#aaa14b47b814a161fba6d22f95f4df1cf":[9,5,0,0,0,18,26],
 "namespacemeshlib_1_1mesh__save.html#aadd38e4c385297c52a7c8bdcf8549ce2":[9,5,0,0,0,18,45],
 "namespacemeshlib_1_1mesh__save.html#abb56d1003aec1c4a20b9516c9636bd0e":[9,5,0,0,0,18,11],
 "namespacemeshlib_1_1mesh__save.html#ac090a26673af2c00c914cad5e3ee2d78":[9,5,0,0,0,18,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "std__function__MR__Pdf__CellCustomParams__from__int__int__const__std__string__ref_8rs.html":[9,5,2,0,0,1,3,170],
 "std__function__MR__ProcessOneResult__from__const__MR__Vector3f__ref__MR__FaceId__const__MR__Vector3f__ref______9fe8_8rs.html":[9,5,2,0,0,1,3,176],
 "std__function__MR__Processing__from__MR__FaceId__MR__Ball3f__ref_8rs.html":[9,5,2,0,0,1,3,175],
-"std__function__MR__Processing__from__const__MR__EdgePoint__ref__double__double__ref__double__ref_8rs.html":[9,5,2,0,0,1,3,171],
-"std__function__MR__Processing__from__const__MR__EdgePoint__ref__float__float__ref__float__ref_8rs.html":[9,5,2,0,0,1,3,172]
+"std__function__MR__Processing__from__const__MR__EdgePoint__ref__double__double__ref__double__ref_8rs.html":[9,5,2,0,0,1,3,171]
 };

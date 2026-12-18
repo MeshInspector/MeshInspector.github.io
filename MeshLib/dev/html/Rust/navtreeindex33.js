@@ -1,5 +1,6 @@
 var NAVTREEINDEX33 =
 {
+"structmeshlib_1_1Box3i64.html#a9af05c552386c4a9bfdc2f20a0c46c69":[9,5,0,0,0,127,2],
 "structmeshlib_1_1Box3i64.html#a9af05c552386c4a9bfdc2f20a0c46c69":[9,5,1,0,0,114,2],
 "structmeshlib_1_1Box3i64.html#a9e2002a4c67acfa5b4f277e0d80f2bcb":[9,5,0,0,0,127,4],
 "structmeshlib_1_1Box3i64.html#a9e2002a4c67acfa5b4f277e0d80f2bcb":[9,5,1,0,0,114,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX33 =
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ad1180a81dce800bfc7d156c8e6ff02b0":[9,5,0,0,0,139,7],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ad1180a81dce800bfc7d156c8e6ff02b0":[9,5,1,0,0,126,7],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ad81c002db6ec8b08c938ac6621655750":[9,5,0,0,0,139,1],
-"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ad81c002db6ec8b08c938ac6621655750":[9,5,1,0,0,126,1],
-"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ae9afdbe5fcf5188c34412dc5f058ef45":[9,5,0,0,0,139,11]
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ad81c002db6ec8b08c938ac6621655750":[9,5,1,0,0,126,1]
 };

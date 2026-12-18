@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"classFaceMap.html#a7caaeedbbe368830eae355bccb88264a":[9,4,1,0,366,27],
 "classFaceMap.html#a88427a0c9c920f01093f875caacc8ef8":[9,4,1,0,366,22],
 "classFaceMap.html#a8d6cecc343fa46eebabcc64940886a49":[9,4,1,0,366,14],
 "classFaceMap.html#a8e8c2a41eceeac1e0b9ec30e20103296":[9,4,1,0,366,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "classFeatureObject.html#a9eac3767b7ecdf1bb0fa5668cca9e682":[9,4,1,0,375,104],
 "classFeatureObject.html#a9fefcaed2d2ea6a6641586345f9a2173":[9,4,1,0,375,70],
 "classFeatureObject.html#aa00b7cfff9167984e00314151c1df956":[9,4,1,0,375,4],
-"classFeatureObject.html#aa0775aeb3f81fba53e47bd40923bd40b":[9,4,1,0,375,42],
-"classFeatureObject.html#aa0f3170782f271dfdacc8ae30fbd2cf4":[9,4,1,0,375,86]
+"classFeatureObject.html#aa0775aeb3f81fba53e47bd40923bd40b":[9,4,1,0,375,42]
 };

@@ -4792,6 +4792,7 @@ var namespacemeshlib =
     [ "round_to_int_float", "namespacemeshlib.html#ab47fa3feee9b4aea73024bdaecbe037b", null ],
     [ "round_to_precision_double", "namespacemeshlib.html#a36511139e08c15450661ae8affd00358", null ],
     [ "round_to_precision_float", "namespacemeshlib.html#aed30a23892567dbd6c129f414ce224e6", null ],
+    [ "same_boundary", "namespacemeshlib.html#a76b0c83b869eb7cc356f88b4f319f18d", null ],
     [ "same_double_mr_edge_pointd", "namespacemeshlib.html#a3fb5b0f92dfd33fea88b2d26b8d4d5b5", null ],
     [ "same_double_mr_mesh_tri_pointd", "namespacemeshlib.html#a02fae80beee1b8e562dffd8a0e212345", null ],
     [ "same_float_mr_edge_point", "namespacemeshlib.html#ac023a366709024cbe51213e907c6d9da", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"classMR_1_1Const__HexPalette.html#a37849e703ec0552bf16917fec8732e33":[9,3,0,0,0,506,5],
 "classMR_1_1Const__HexPalette.html#a455051de08390cdd8f472239848b43fe":[9,3,0,0,0,506,13],
 "classMR_1_1Const__HexPalette.html#a45c5fa803bbf82571ec46388f7722f7e":[9,3,0,0,0,506,3],
 "classMR_1_1Const__HexPalette.html#a5a6a49175ea03c46b326b3da504d181b":[9,3,0,0,0,506,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "classMR_1_1Const__Id__MRICPElemtTag.html#a23ffbcdb4c865cd78ee8cd4978494882":[9,3,0,0,0,519,15],
 "classMR_1_1Const__Id__MRICPElemtTag.html#a25fc71dba6488c6befd1e604e82dad9f":[9,3,0,0,0,519,17],
 "classMR_1_1Const__Id__MRICPElemtTag.html#a32a2e4ec397e99c38fe9b679dbf2ccce":[9,3,0,0,0,519,8],
-"classMR_1_1Const__Id__MRICPElemtTag.html#a3974fc1d32391521efc8b768e47068fc":[9,3,0,0,0,519,1],
-"classMR_1_1Const__Id__MRICPElemtTag.html#a3e057315892adb5c9948d4dad82cb127":[9,3,0,0,0,519,0]
+"classMR_1_1Const__Id__MRICPElemtTag.html#a3974fc1d32391521efc8b768e47068fc":[9,3,0,0,0,519,1]
 };

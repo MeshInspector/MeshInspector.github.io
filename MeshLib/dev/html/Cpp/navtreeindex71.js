@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1Mesh.html#adbf2e3f4d7d5486dcfac998c96935dd3":[9,0,0,7,1,110],
 "structMR_1_1Mesh.html#adf6b179f19958a616e38f83bdc825800":[9,0,0,7,1,55],
 "structMR_1_1Mesh.html#adfaba95b93f425370fa574cb62812f41":[9,0,0,7,1,32],
 "structMR_1_1Mesh.html#ae349efd004dd70f615996b96d1007b7b":[9,0,0,7,1,30],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1OutlierParams.html":[9,0,0,19,457],
 "structMR_1_1OutputFlows.html":[9,0,0,19,123],
 "structMR_1_1PackMapping.html":[9,0,0,19,155],
-"structMR_1_1Palette_1_1Label.html":[9,0,0,19,673],
-"structMR_1_1Palette_1_1Parameters.html":[9,0,0,19,674]
+"structMR_1_1Palette_1_1Label.html":[9,0,0,19,673]
 };

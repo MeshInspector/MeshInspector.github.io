@@ -1,5 +1,6 @@
 var NAVTREEINDEX42 =
 {
+"classLineObject.html#a651d163510d82a77065d548285f6fc7b":[9,4,1,0,487,16],
 "classLineObject.html#a6823e60bbc9b6f511aff5a8ed8505f7e":[9,4,1,0,487,79],
 "classLineObject.html#a6b01adb031ae328b1d84beb707f27a12":[9,4,1,0,487,128],
 "classLineObject.html#a6b77838c4e758bb4b554ab03a73cc1ff":[9,4,1,0,487,58],
@@ -248,6 +249,5 @@ var NAVTREEINDEX42 =
 "classMapOrHashMap__MR__EdgeId__MR__EdgeId.html#a3a68ed2efad84cec9cbba43f590fcc3a":[9,4,1,0,504,6],
 "classMapOrHashMap__MR__EdgeId__MR__EdgeId.html#a3d4aa86942b44f7fcec2892044208fed":[9,4,1,0,504,1],
 "classMapOrHashMap__MR__EdgeId__MR__EdgeId.html#a64be98b68a394aa9d65cc9381097d69d":[9,4,1,0,504,0],
-"classMapOrHashMap__MR__EdgeId__MR__EdgeId.html#a8f3c69d1400bb35f6e7a74aa162af3cb":[9,4,1,0,504,11],
-"classMapOrHashMap__MR__EdgeId__MR__EdgeId.html#a92117b0946f20ae9b490186d4153effe":[9,4,1,0,504,13]
+"classMapOrHashMap__MR__EdgeId__MR__EdgeId.html#a8f3c69d1400bb35f6e7a74aa162af3cb":[9,4,1,0,504,11]
 };

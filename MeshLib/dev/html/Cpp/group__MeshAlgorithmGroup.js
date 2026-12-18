@@ -45,6 +45,7 @@ var group__MeshAlgorithmGroup =
     [ "MR::isCoveredByVertices", "group__MeshAlgorithmGroup.html#ga7999ef1bb11a163c7d4d19232694b037", null ],
     [ "MR::meshToDensePointCloud", "group__MeshAlgorithmGroup.html#ga1b34cefe32e8fd4e623da084831b0846", null ],
     [ "MR::meshToPointCloud", "group__MeshAlgorithmGroup.html#ga2d7563f4b05501158a133d1e52731cc0", null ],
+    [ "MR::sameBoundary", "group__MeshAlgorithmGroup.html#gaf9b494db787312fd4b1d5f58b8a7036d", null ],
     [ "MR::shrinkwrap", "group__MeshAlgorithmGroup.html#gab7d2c48bfaa0dc31cdbf3e73901a79b4", null ],
     [ "MR::straightenBoundary", "group__MeshAlgorithmGroup.html#ga85f120484f51a420267e45c05af90e90", null ]
 ];

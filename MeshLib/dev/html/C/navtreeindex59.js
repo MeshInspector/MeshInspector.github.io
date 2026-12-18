@@ -114,7 +114,8 @@ var NAVTREEINDEX59 =
 "MRMeshBoolean_8h.html#affe39944da6240765d4ed4eafb5cf446":[9,2,2,0,0,0,0,1,175,34],
 "MRMeshBoolean_8h_source.html":[9,2,2,0,0,0,0,1,175],
 "MRMeshBoundary_8h.html":[9,2,2,0,0,0,0,1,177],
-"MRMeshBoundary_8h.html#ae8d71acb80f41e9d227b8c18de7d9025":[9,2,2,0,0,0,0,1,177,0],
+"MRMeshBoundary_8h.html#ab68d3053aa4a8e365da89cad440f3c08":[9,2,2,0,0,0,0,1,177,0],
+"MRMeshBoundary_8h.html#ae8d71acb80f41e9d227b8c18de7d9025":[9,2,2,0,0,0,0,1,177,1],
 "MRMeshBoundary_8h_source.html":[9,2,2,0,0,0,0,1,177],
 "MRMeshBuilderTypes_8h.html":[9,2,2,0,0,0,0,1,179],
 "MRMeshBuilderTypes_8h.html#a045d8f8d868fe39bb18c71d2e30026e2":[9,2,2,0,0,0,0,1,179,42],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "MRMeshCollidePrecise_8h.html#a1adf1cc0134f115803d309be75818cda":[9,2,2,0,0,0,0,1,181,34],
 "MRMeshCollidePrecise_8h.html#a1de155042d59ccbecfbdd8a52cdfcdc7":[9,2,2,0,0,0,0,1,181,20],
 "MRMeshCollidePrecise_8h.html#a1f8df77e7973eb69cb7d44ed53decaea":[9,2,2,0,0,0,0,1,181,30],
-"MRMeshCollidePrecise_8h.html#a20d94d655105a2359d70f5df4a633e8a":[9,2,2,0,0,0,0,1,181,6],
-"MRMeshCollidePrecise_8h.html#a2a9f36df908c37c6b3701e8680ca68a2":[9,2,2,0,0,0,0,1,181,5]
+"MRMeshCollidePrecise_8h.html#a20d94d655105a2359d70f5df4a633e8a":[9,2,2,0,0,0,0,1,181,6]
 };

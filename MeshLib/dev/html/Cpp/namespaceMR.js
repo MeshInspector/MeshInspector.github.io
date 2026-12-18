@@ -3629,6 +3629,7 @@ var namespaceMR =
     [ "roundToPrecision", "group__BasicGroup.html#gacad07973c51ce633d7a0fa104399db99", null ],
     [ "roundToPrecision", "group__BasicGroup.html#ga13a3902f4af22aaa5fcd0817f8d925fd", null ],
     [ "same", "group__GeneralGroup.html#ga3b15caf456e5957f1d1a548142e66641", null ],
+    [ "sameBoundary", "group__MeshAlgorithmGroup.html#gaf9b494db787312fd4b1d5f58b8a7036d", null ],
     [ "sampleGcodeByTime", "group__GeneralGroup.html#ga7733ea0acbbe2a6075f3061eb753e2b3", null ],
     [ "sampleHalfSphere", "group__GeneralGroup.html#ga387e788e5a4960ee13fb9d57cefc5c3d", null ],
     [ "sampleToolPathByTime", "group__GeneralGroup.html#ga5c560d8524ab18b23d135ead15bee592", null ],

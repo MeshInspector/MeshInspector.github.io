@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"classNormalsToPoints__ISolver.html":[9,4,1,0,620],
 "classNormalsToPoints__ISolver.html#a15163bb8d6c770dfae1260114c6e1dff":[9,4,1,0,620,1],
 "classNormalsToPoints__ISolver.html#a8224f6b6af67637cf90253bb1536e844":[9,4,1,0,620,0],
 "classNumSum.html":[9,4,1,0,621],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "classObject.html#a85172cb8d3fe622195a3cfe9e1d463fa":[9,4,1,0,623,28],
 "classObject.html#a86a0764513fe69d88161142cc093f39c":[9,4,1,0,623,40],
 "classObject.html#a8c523185581306b2df6aba71e7e0a498":[9,4,1,0,623,41],
-"classObject.html#a9910dff05ebd1aa106bd29aad0d6f965":[9,4,1,0,623,5],
-"classObject.html#a9a30acfc3cae448f74e9396e39720e9b":[9,4,1,0,623,32]
+"classObject.html#a9910dff05ebd1aa106bd29aad0d6f965":[9,4,1,0,623,5]
 };

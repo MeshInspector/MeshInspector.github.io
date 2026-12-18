@@ -1,5 +1,6 @@
 var NAVTREEINDEX216 =
 {
+"structmeshlib_1_1std__vector__MR__DistanceMap.html#a9a9174ca46c3d0de6e8871f8f4c53e26":[9,5,1,0,0,1302,15],
 "structmeshlib_1_1std__vector__MR__DistanceMap.html#ad0cb7ca9a6c2b5632f7b319732c2baa5":[9,5,0,0,0,1315,13],
 "structmeshlib_1_1std__vector__MR__DistanceMap.html#ad0cb7ca9a6c2b5632f7b319732c2baa5":[9,5,1,0,0,1302,13],
 "structmeshlib_1_1std__vector__MR__DistanceMap.html#adcd6e8af45ddc7c5c8ec1a8fe88eac72":[9,5,0,0,0,1315,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX216 =
 "structmeshlib_1_1std__vector__MR__EdgeSegment.html#a5145e68662b38b96b4955ff0acb8f398":[9,5,1,0,0,1308,15],
 "structmeshlib_1_1std__vector__MR__EdgeSegment.html#a5e081b1361bde24e94b4b6bbd4fd2c45":[9,5,0,0,0,1321,12],
 "structmeshlib_1_1std__vector__MR__EdgeSegment.html#a5e081b1361bde24e94b4b6bbd4fd2c45":[9,5,1,0,0,1308,12],
-"structmeshlib_1_1std__vector__MR__EdgeSegment.html#a69a72e32854bdb653e11cd32ca5cfac7":[9,5,0,0,0,1321,0],
-"structmeshlib_1_1std__vector__MR__EdgeSegment.html#a69a72e32854bdb653e11cd32ca5cfac7":[9,5,1,0,0,1308,0]
+"structmeshlib_1_1std__vector__MR__EdgeSegment.html#a69a72e32854bdb653e11cd32ca5cfac7":[9,5,0,0,0,1321,0]
 };

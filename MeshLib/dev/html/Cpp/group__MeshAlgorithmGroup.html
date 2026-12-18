@@ -161,6 +161,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ga85f120484f51a420267e45c05af90e90" id="r_ga85f120484f51a420267e45c05af90e90"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga85f120484f51a420267e45c05af90e90">MR::straightenBoundary</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, EdgeId bd, float minNeiNormalsDot, float maxTriAspectRatio, FaceBitSet *newFaces=nullptr)</td></tr>
+<tr class="memitem:gaf9b494db787312fd4b1d5f58b8a7036d" id="r_gaf9b494db787312fd4b1d5f58b8a7036d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf9b494db787312fd4b1d5f58b8a7036d">MR::sameBoundary</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;a, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;b)</td></tr>
 <tr class="memitem:ga2d7563f4b05501158a133d1e52731cc0" id="r_ga2d7563f4b05501158a133d1e52731cc0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1PointCloud.html">PointCloud</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2d7563f4b05501158a133d1e52731cc0">MR::meshToPointCloud</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, <a class="el" href="group__GeneralGroup.html#gae8cccc75b39074c044cb7ece46ea677f">VertNormalsMode</a> normals=<a class="el" href="group__GeneralGroup.html#ggae8cccc75b39074c044cb7ece46ea677fa10aa938500345421e5e8faad0279137b">VertNormalsMode::AreaWeighted</a>, const VertBitSet *verts=nullptr)</td></tr>
 <tr class="memitem:ga1b34cefe32e8fd4e623da084831b0846" id="r_ga1b34cefe32e8fd4e623da084831b0846"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1b34cefe32e8fd4e623da084831b0846">MR::meshToDensePointCloud</a> (const MeshPart &amp;mp, float radius, <a class="el" href="group__GeneralGroup.html#gae8cccc75b39074c044cb7ece46ea677f">VertNormalsMode</a> normals=<a class="el" href="group__GeneralGroup.html#ggae8cccc75b39074c044cb7ece46ea677fa10aa938500345421e5e8faad0279137b">VertNormalsMode::AreaWeighted</a>, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb={})</td></tr>
 <tr class="memitem:ga7999ef1bb11a163c7d4d19232694b037" id="r_ga7999ef1bb11a163c7d4d19232694b037"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7999ef1bb11a163c7d4d19232694b037">MR::isCoveredByVertices</a> (const MeshPart &amp;mp, float radius)</td></tr>
@@ -325,6 +326,38 @@ Functions</h2></td></tr>
 
 <p><code>#include &lt;<a class="el" href="MRMeshToPointCloud_8h.html">MRMesh/MRMeshToPointCloud.h</a>&gt;</code></p>
 <p>converts the mesh vertices (or only given ones) in a point cloud with the same vertex ids </p>
+
+</div>
+</div>
+<a id="gaf9b494db787312fd4b1d5f58b8a7036d" name="gaf9b494db787312fd4b1d5f58b8a7036d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf9b494db787312fd4b1d5f58b8a7036d">&#9670;&#160;</a></span>sameBoundary()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::sameBoundary </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshBoundary_8h.html">MRMesh/MRMeshBoundary.h</a>&gt;</code></p>
+<p>returns true if two meshes have exactly the same boundary: every boundary edge of one mesh has a boundary edge in the other mesh with the same coordinates of origin and destination and with the hole on the same side; ids of vertices and edges, and the triangles not touching the boundary can be different </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX174 =
 {
+"structmeshlib_1_1WeightedVertexd.html#aa988173fa0e3576fad9d69d2059de7b9":[9,5,1,0,0,1686,2],
 "structmeshlib_1_1WeightedVertexd.html#abe0b4d178b938ca3768750390653a47f":[9,5,0,0,0,1699,0],
 "structmeshlib_1_1WeightedVertexd.html#abe0b4d178b938ca3768750390653a47f":[9,5,1,0,0,1686,0],
 "structmeshlib_1_1WeightedVertexd.html#ac15957d0c7cc9dc929c8d93f7ad91218":[9,5,0,0,0,1699,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX174 =
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#ab767ad22d2719bce44556fec549f2b7f":[9,5,1,0,0,0,2,14],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#abba0f8d855e537ebb17c82a388d0f62f":[9,5,0,0,0,0,2,5],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#abba0f8d855e537ebb17c82a388d0f62f":[9,5,1,0,0,0,2,5],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#abdc93ea2b137cc9eafa5bd395e708752":[9,5,0,0,0,0,2,15],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#abdc93ea2b137cc9eafa5bd395e708752":[9,5,1,0,0,0,2,15]
+"structmeshlib_1_1cuda_1_1DeviceInfo.html#abdc93ea2b137cc9eafa5bd395e708752":[9,5,0,0,0,0,2,15]
 };

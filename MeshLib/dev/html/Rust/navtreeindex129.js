@@ -1,5 +1,6 @@
 var NAVTREEINDEX129 =
 {
+"structmeshlib_1_1SimpleVolumeMinMax.html#a52f5bcabcd839cb4e590e7904a3dcffa":[9,5,1,0,0,920,5],
 "structmeshlib_1_1SimpleVolumeMinMax.html#a5395edf14f434ae0c5ebcdddfc608d5c":[9,5,0,0,0,933,0],
 "structmeshlib_1_1SimpleVolumeMinMax.html#a5395edf14f434ae0c5ebcdddfc608d5c":[9,5,1,0,0,920,0],
 "structmeshlib_1_1SimpleVolumeMinMax.html#a54855423fe0ee68d6f851e6aba8d1999":[9,5,0,0,0,933,33],
@@ -248,6 +249,5 @@ var NAVTREEINDEX129 =
 "structmeshlib_1_1SmoothCameraMeshDepthSettings.html#ab7517504bccf85b6dbdf93f1e753eaeb":[9,5,1,0,0,927,10],
 "structmeshlib_1_1SmoothCameraMeshDepthSettings.html#abb4f6786b4bc8c5a2c81aa7197d55e8a":[9,5,0,0,0,940,0],
 "structmeshlib_1_1SmoothCameraMeshDepthSettings.html#abb4f6786b4bc8c5a2c81aa7197d55e8a":[9,5,1,0,0,927,0],
-"structmeshlib_1_1SmoothCameraMeshDepthSettings.html#ae2f2e3e474a7b3c0c626b92e987520d2":[9,5,0,0,0,940,6],
-"structmeshlib_1_1SmoothCameraMeshDepthSettings.html#ae2f2e3e474a7b3c0c626b92e987520d2":[9,5,1,0,0,927,6]
+"structmeshlib_1_1SmoothCameraMeshDepthSettings.html#ae2f2e3e474a7b3c0c626b92e987520d2":[9,5,0,0,0,940,6]
 };

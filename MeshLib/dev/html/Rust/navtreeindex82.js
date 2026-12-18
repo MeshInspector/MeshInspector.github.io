@@ -1,5 +1,6 @@
 var NAVTREEINDEX82 =
 {
+"structmeshlib_1_1MeshOnVoxelsT__const__MR__Mesh__MR__SimpleVolumeMinMax.html#afd37582d435f6144b1a1302393799e91":[9,5,0,0,0,618,7],
 "structmeshlib_1_1MeshOnVoxelsT__const__MR__Mesh__MR__SimpleVolumeMinMax.html#afd37582d435f6144b1a1302393799e91":[9,5,1,0,0,605,7],
 "structmeshlib_1_1MeshOnVoxelsT__const__MR__Mesh__MR__VdbVolume.html":[9,5,0,0,0,619],
 "structmeshlib_1_1MeshOnVoxelsT__const__MR__Mesh__MR__VdbVolume.html":[9,5,1,0,0,606],
@@ -248,6 +249,5 @@ var NAVTREEINDEX82 =
 "structmeshlib_1_1MeshPoint.html#a7179a0dec81a30e0191443768ca69c39":[9,5,0,0,0,630,7],
 "structmeshlib_1_1MeshPoint.html#a7179a0dec81a30e0191443768ca69c39":[9,5,1,0,0,617,7],
 "structmeshlib_1_1MeshPoint.html#a760b411bc077e1b3d82db274cfeb5226":[9,5,0,0,0,630,12],
-"structmeshlib_1_1MeshPoint.html#a760b411bc077e1b3d82db274cfeb5226":[9,5,1,0,0,617,12],
-"structmeshlib_1_1MeshPoint.html#a7be94483676ea2a5a125cb3b477a2718":[9,5,0,0,0,630,5]
+"structmeshlib_1_1MeshPoint.html#a760b411bc077e1b3d82db274cfeb5226":[9,5,1,0,0,617,12]
 };
