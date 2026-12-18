@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"classObjectVoxels.html#afede9486f195b5fc970a730e1f0842eb":[9,4,1,0,642,186],
 "classObjectVoxels__VolumeRenderingParams.html":[9,4,1,0,643],
 "classObjectVoxels__VolumeRenderingParams.html#a0544f4db35853f8ef4e0d385b00a96c1":[9,4,1,0,643,12],
 "classObjectVoxels__VolumeRenderingParams.html#a3e0647f823ec4178b6e62892eba6810d":[9,4,1,0,643,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "classPixelBitSet.html":[9,4,1,0,678],
 "classPixelBitSet.html#a02e95b195052feb6a0698d02c25123f1":[9,4,1,0,678,18],
 "classPixelBitSet.html#a08fddfb67dacc975cb017d6caf454315":[9,4,1,0,678,34],
-"classPixelBitSet.html#a0a8a0b2ac7ccd38ab6edef64eeb79eb5":[9,4,1,0,678,36],
-"classPixelBitSet.html#a0b56832c1ea567af4544b737d004bb50":[9,4,1,0,678,6]
+"classPixelBitSet.html#a0a8a0b2ac7ccd38ab6edef64eeb79eb5":[9,4,1,0,678,36]
 };

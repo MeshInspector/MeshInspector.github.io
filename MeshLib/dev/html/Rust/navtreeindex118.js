@@ -1,5 +1,6 @@
 var NAVTREEINDEX118 =
 {
+"structmeshlib_1_1PolylineSubdivideSettings.html#af71bb3af10a3f22fe81dcc378447e45d":[9,5,1,0,0,807,11],
 "structmeshlib_1_1PolylineSubdivideSettings.html#af9b322fe79f436dede97966493645c3c":[9,5,0,0,0,820,20],
 "structmeshlib_1_1PolylineSubdivideSettings.html#af9b322fe79f436dede97966493645c3c":[9,5,1,0,0,807,20],
 "structmeshlib_1_1PolylineSubdivideSettings.html#afb7495acf95115d80f2452b751b8b0ae":[9,5,0,0,0,820,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX118 =
 "structmeshlib_1_1Polynomial__double__3.html":[9,5,0,0,0,830],
 "structmeshlib_1_1Polynomial__double__3.html":[9,5,1,0,0,817],
 "structmeshlib_1_1Polynomial__double__3.html#a075d3f335ea208bdbde2a636e1ebb9f4":[9,5,0,0,0,830,1],
-"structmeshlib_1_1Polynomial__double__3.html#a075d3f335ea208bdbde2a636e1ebb9f4":[9,5,1,0,0,817,1],
-"structmeshlib_1_1Polynomial__double__3.html#a81b4f79162923626015e1e555981f096":[9,5,0,0,0,830,0]
+"structmeshlib_1_1Polynomial__double__3.html#a075d3f335ea208bdbde2a636e1ebb9f4":[9,5,1,0,0,817,1]
 };

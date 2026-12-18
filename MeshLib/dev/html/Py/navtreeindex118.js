@@ -1,5 +1,6 @@
 var NAVTREEINDEX118 =
 {
+"classmrmeshpy_1_1DecimateSettings.html#ade342b6b63db228857a0929387665379":[9,1,0,0,2,1447,50],
 "classmrmeshpy_1_1DecimateSettings.html#ade342b6b63db228857a0929387665379":[9,1,1,0,1,1447,50],
 "classmrmeshpy_1_1DecimateSettings.html#adedd7b2c4a722f70c406137a76d6e076":[9,1,0,0,2,1447,26],
 "classmrmeshpy_1_1DecimateSettings.html#adedd7b2c4a722f70c406137a76d6e076":[9,1,1,0,1,1447,26],
@@ -248,6 +249,5 @@ var NAVTREEINDEX118 =
 "classmrmeshpy_1_1DetectTunnelSettings.html#ae7545134a25b35222ffb06adb589b56f":[9,1,0,0,2,1456,11],
 "classmrmeshpy_1_1DetectTunnelSettings.html#ae7545134a25b35222ffb06adb589b56f":[9,1,1,0,1,1456,11],
 "classmrmeshpy_1_1DetectTunnelSettings.html#ae91060c41c254aa10739d96b18c5b8be":[9,1,0,0,2,1456,13],
-"classmrmeshpy_1_1DetectTunnelSettings.html#ae91060c41c254aa10739d96b18c5b8be":[9,1,1,0,1,1456,13],
-"classmrmeshpy_1_1DetectTunnelSettings.html#aeaafe0839a6317a6a5893315c22418a4":[9,1,0,0,2,1456,5]
+"classmrmeshpy_1_1DetectTunnelSettings.html#ae91060c41c254aa10739d96b18c5b8be":[9,1,1,0,1,1456,13]
 };

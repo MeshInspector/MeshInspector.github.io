@@ -1,5 +1,6 @@
 var NAVTREEINDEX166 =
 {
+"std__shared__ptr__MR__ChangeObjectAction_8h.html#aaf92f3826f62084f791c496ac9c4bc46":[9,2,2,0,0,0,0,2,342,2],
 "std__shared__ptr__MR__ChangeObjectAction_8h.html#ab20e4148187a610313b96e10159b74e1":[9,2,2,0,0,0,0,2,342,20],
 "std__shared__ptr__MR__ChangeObjectAction_8h.html#ab5f7c1b1bd7e4ef7b999705f624be86f":[9,2,2,0,0,0,0,2,342,0],
 "std__shared__ptr__MR__ChangeObjectAction_8h.html#ac0e8b1af8c137f9585636ee023fd7f8a":[9,2,2,0,0,0,0,2,342,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX166 =
 "std__shared__ptr__MR__ChangePointPointSelectionAction_8h.html#af97cdc90ecb1063f85bdee3ccc442163":[9,2,2,0,0,0,0,2,352,10],
 "std__shared__ptr__MR__ChangePointPointSelectionAction_8h.html#afd9f2dcf61139f77a77db52ad7084048":[9,2,2,0,0,0,0,2,352,9],
 "std__shared__ptr__MR__ChangePointPointSelectionAction_8h_source.html":[9,2,2,0,0,0,0,2,352],
-"std__shared__ptr__MR__ChangePolylineAction_8h.html":[9,2,2,0,0,0,0,2,353],
-"std__shared__ptr__MR__ChangePolylineAction_8h.html#a00e757058bbc47ca245234775c26a110":[9,2,2,0,0,0,0,2,353,15]
+"std__shared__ptr__MR__ChangePolylineAction_8h.html":[9,2,2,0,0,0,0,2,353]
 };

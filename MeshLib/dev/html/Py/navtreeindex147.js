@@ -1,5 +1,6 @@
 var NAVTREEINDEX147 =
 {
+"classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#afd4d27f9585050a8e3a75f3e4ba4f694":[9,1,0,0,2,1789,4,1],
 "classmrmeshpy_1_1MeshBuilder_1_1ConstTriangle.html#afd4d27f9585050a8e3a75f3e4ba4f694":[9,1,1,0,1,1789,4,1],
 "classmrmeshpy_1_1MeshBuilder_1_1ConstUniteCloseParams.html":[9,1,0,0,2,1789,5],
 "classmrmeshpy_1_1MeshBuilder_1_1ConstUniteCloseParams.html":[9,1,1,0,1,1789,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX147 =
 "classmrmeshpy_1_1MeshComponents_1_1ComponentsFaces.html#a3a8e0806f8ea2d55337b82f92d748bcd":[9,1,0,0,2,1790,0,5],
 "classmrmeshpy_1_1MeshComponents_1_1ComponentsFaces.html#a3a8e0806f8ea2d55337b82f92d748bcd":[9,1,1,0,1,1790,0,5],
 "classmrmeshpy_1_1MeshComponents_1_1ComponentsFaces.html#a4129a2efc69f616167f3dba50d39cfc4":[9,1,0,0,2,1790,0,3],
-"classmrmeshpy_1_1MeshComponents_1_1ComponentsFaces.html#a4129a2efc69f616167f3dba50d39cfc4":[9,1,1,0,1,1790,0,3],
-"classmrmeshpy_1_1MeshComponents_1_1ComponentsFaces.html#a537b2d15aba1f97cd31925e833f4b67d":[9,1,0,0,2,1790,0,7]
+"classmrmeshpy_1_1MeshComponents_1_1ComponentsFaces.html#a4129a2efc69f616167f3dba50d39cfc4":[9,1,1,0,1,1790,0,3]
 };

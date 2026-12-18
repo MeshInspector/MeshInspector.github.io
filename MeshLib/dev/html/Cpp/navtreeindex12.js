@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"classMR_1_1RenderNameObject.html":[9,0,0,19,715],
 "classMR_1_1RenderObjectBuffer.html":[9,0,0,19,706],
 "classMR_1_1RenderObjectCombinator.html":[9,0,0,19,336],
 "classMR_1_1RenderPointObject.html":[9,0,0,19,710],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "classMR_1_1TypedBitSet.html#a56718438dc2893dac6d917709a0af6aa":[9,0,0,3,4,42],
 "classMR_1_1TypedBitSet.html#a5c12d2b38ae2d0cc432992afdaa37ebf":[9,0,0,3,4,57],
 "classMR_1_1TypedBitSet.html#a5c4d68692d26dadcd38ce27e9dc7c6e8":[9,0,0,3,4,38],
-"classMR_1_1TypedBitSet.html#a5e98a6921676543e769cbc42e1d08110":[9,0,0,3,4,43],
-"classMR_1_1TypedBitSet.html#a68171098d647c6f4bce72bdded8ed1e2":[9,0,0,3,4,10]
+"classMR_1_1TypedBitSet.html#a5e98a6921676543e769cbc42e1d08110":[9,0,0,3,4,43]
 };

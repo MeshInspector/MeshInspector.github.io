@@ -1,5 +1,6 @@
 var NAVTREEINDEX10 =
 {
+"classMR_1_1MeshOnVoxelsT.html#a11e86fffc23f0249974ea8afce2f6a52":[9,0,0,16,1,1,6],
 "classMR_1_1MeshOnVoxelsT.html#a29875bbb25aa6021a264a34721ca973b":[9,0,0,16,1,1,2],
 "classMR_1_1MeshOnVoxelsT.html#a326aaf9c3f045fdf2b9af91c702d3eb1":[9,0,0,16,1,1,14],
 "classMR_1_1MeshOnVoxelsT.html#a50006155a0a971894c72740d18f5cb53":[9,0,0,16,1,1,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX10 =
 "classMR_1_1PointAccumulator.html#a1796a9a708940c023b28e492508dbc64":[9,0,0,0,1,0,5],
 "classMR_1_1PointAccumulator.html#a2f5614b00ab9f0a3e993de5c7762aed4":[9,0,0,0,1,0,0],
 "classMR_1_1PointAccumulator.html#a33e732c4dbfd1cb17c360cbc838f461c":[9,0,0,0,1,0,3],
-"classMR_1_1PointAccumulator.html#a3bbfe3a2dafb965a1e58b1ebede9744f":[9,0,0,0,1,0,7],
-"classMR_1_1PointAccumulator.html#a629602337391d01befbec1b5ee3fa00c":[9,0,0,0,1,0,2]
+"classMR_1_1PointAccumulator.html#a3bbfe3a2dafb965a1e58b1ebede9744f":[9,0,0,0,1,0,7]
 };

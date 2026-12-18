@@ -1,5 +1,6 @@
 var NAVTREEINDEX124 =
 {
+"classmeshlib_1_1SaveSettings.html#a81946e8843fa25cc2a41f85938080d5c":[9,6,1,0,0,900,16],
 "classmeshlib_1_1SaveSettings.html#a85022dab3c443614ab108474e4e6aa11":[9,6,0,0,0,900,11],
 "classmeshlib_1_1SaveSettings.html#a85022dab3c443614ab108474e4e6aa11":[9,6,1,0,0,900,11],
 "classmeshlib_1_1SaveSettings.html#a8543bb3fcc3fb9e832a873476beedc03":[9,6,0,0,0,900,32],
@@ -248,6 +249,5 @@ var NAVTREEINDEX124 =
 "classmeshlib_1_1SceneSettings__ShadingMode.html#a5d370b05d01aaa4443e0e4088c4530d4":[9,6,1,0,0,910,2],
 "classmeshlib_1_1SceneSettings__ShadingMode.html#ae24d9b33f278f9c877fdabce62300ec7":[9,6,0,0,0,910,1],
 "classmeshlib_1_1SceneSettings__ShadingMode.html#ae24d9b33f278f9c877fdabce62300ec7":[9,6,1,0,0,910,1],
-"classmeshlib_1_1SceneSettings__StringType.html":[9,6,0,0,0,911],
-"classmeshlib_1_1SceneSettings__StringType.html":[9,6,1,0,0,911]
+"classmeshlib_1_1SceneSettings__StringType.html":[9,6,0,0,0,911]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX116 =
 {
+"classmrmeshpy_1_1CubicBezierCurve2d.html#a0011b437bd2068dd3996634359aeae9c":[9,1,0,0,2,1429,1],
 "classmrmeshpy_1_1CubicBezierCurve2d.html#a0011b437bd2068dd3996634359aeae9c":[9,1,1,0,1,1429,1],
 "classmrmeshpy_1_1CubicBezierCurve2d.html#a0ac7b2692c7e8e053bbffe7574a4981b":[9,1,0,0,2,1429,2],
 "classmrmeshpy_1_1CubicBezierCurve2d.html#a0ac7b2692c7e8e053bbffe7574a4981b":[9,1,1,0,1,1429,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX116 =
 "classmrmeshpy_1_1DecimatePolylineResult.html#aeb5e482cbeb1c43dc0bd680ae8871c62":[9,1,0,0,2,1443,3],
 "classmrmeshpy_1_1DecimatePolylineResult.html#aeb5e482cbeb1c43dc0bd680ae8871c62":[9,1,1,0,1,1443,3],
 "classmrmeshpy_1_1DecimatePolylineResult.html#aebd6a5d97460cd2621c69014b1b69965":[9,1,0,0,2,1443,7],
-"classmrmeshpy_1_1DecimatePolylineResult.html#aebd6a5d97460cd2621c69014b1b69965":[9,1,1,0,1,1443,7],
-"classmrmeshpy_1_1DecimatePolylineSettings__Vector2f.html":[9,1,0,0,2,1444]
+"classmrmeshpy_1_1DecimatePolylineResult.html#aebd6a5d97460cd2621c69014b1b69965":[9,1,1,0,1,1443,7]
 };

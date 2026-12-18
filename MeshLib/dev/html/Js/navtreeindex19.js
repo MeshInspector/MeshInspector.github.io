@@ -1,5 +1,6 @@
 var NAVTREEINDEX19 =
 {
+"classBMap__MR__Id__MR__ICPElemtTag__MR__Id__MR__ICPElemtTag.html#ad584628085c91d923ac372072a661c23":[9,4,1,0,76,0],
 "classBMap__MR__Id__MR__ICPElemtTag__MR__Id__MR__ICPElemtTag.html#ae73f13fd6fbbc706d9aea947a9ec5c00":[9,4,1,0,76,5],
 "classBMap__MR__Id__MR__ICPElemtTag__MR__Id__MR__ICPElemtTag.html#af39a136b10cff6ba7a10a38898aab0a0":[9,4,1,0,76,3],
 "classBMap__MR__NodeId__MR__NodeId.html":[9,4,1,0,77],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "classBendTextAlongCurveParams.html#a55ea82d5bedf2057bfeeebc79c2f512d":[9,4,1,0,68,5],
 "classBendTextAlongCurveParams.html#a6188bf3b29683473f03c8481949bc47b":[9,4,1,0,68,2],
 "classBendTextAlongCurveParams.html#a6ed7086476793dc77090d2198cf17156":[9,4,1,0,68,7],
-"classBendTextAlongCurveParams.html#a8bfe328c98fc640cafcb04fa21b283d2":[9,4,1,0,68,4],
-"classBendTextAlongCurveParams.html#a98ef1dc994150f3835d95ac6bb208bf9":[9,4,1,0,68,11]
+"classBendTextAlongCurveParams.html#a8bfe328c98fc640cafcb04fa21b283d2":[9,4,1,0,68,4]
 };

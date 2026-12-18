@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"MRLevelOfDetails_8h.html":[9,2,2,0,0,0,0,1,151],
 "MRLevelOfDetails_8h.html#ae3a0f308b9244dc5030ec02bb494d60c":[9,2,2,0,0,0,0,1,151,0],
 "MRLevelOfDetails_8h_source.html":[9,2,2,0,0,0,0,1,151],
 "MRLineObject_8h.html":[9,2,2,0,0,0,0,1,153],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "MRLineSegm_8h.html#ab2282d4818b9126bc7c9b1728fc29c25":[9,2,2,0,0,0,0,1,154,61],
 "MRLineSegm_8h.html#ab96cd68541eb30e8aac8af83d4b5564f":[9,2,2,0,0,0,0,1,154,20],
 "MRLineSegm_8h.html#abd3e265ec936dc016e8bf64f47f68fcf":[9,2,2,0,0,0,0,1,154,67],
-"MRLineSegm_8h.html#ac27e2daad959ca5b4a74f600eda88d23":[9,2,2,0,0,0,0,1,154,32],
-"MRLineSegm_8h.html#ac635bdef395f4977b00fb787034c5aab":[9,2,2,0,0,0,0,1,154,73]
+"MRLineSegm_8h.html#ac27e2daad959ca5b4a74f600eda88d23":[9,2,2,0,0,0,0,1,154,32]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX177 =
 {
+"classmrmeshpy_1_1ShellVertexInfo.html#a21430aef6dbe2062c076e1d22d4ef605":[9,1,0,0,2,2098,7],
 "classmrmeshpy_1_1ShellVertexInfo.html#a21430aef6dbe2062c076e1d22d4ef605":[9,1,1,0,1,2098,7],
 "classmrmeshpy_1_1ShellVertexInfo.html#a366d62d1f90ced72e9c243c37cce93ac":[9,1,0,0,2,2098,9],
 "classmrmeshpy_1_1ShellVertexInfo.html#a366d62d1f90ced72e9c243c37cce93ac":[9,1,1,0,1,2098,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX177 =
 "classmrmeshpy_1_1SliceInfoBase.html#a491ebba055fcc48dfa267cd87251aa7b":[9,1,0,0,2,2115,3],
 "classmrmeshpy_1_1SliceInfoBase.html#a491ebba055fcc48dfa267cd87251aa7b":[9,1,1,0,1,2115,3],
 "classmrmeshpy_1_1SliceInfoBase.html#a58acd2a99f05107e7dd7344cc5970b55":[9,1,0,0,2,2115,8],
-"classmrmeshpy_1_1SliceInfoBase.html#a58acd2a99f05107e7dd7344cc5970b55":[9,1,1,0,1,2115,8],
-"classmrmeshpy_1_1SliceInfoBase.html#a6a1d7206c6bf50e5a0b3e095a176b5fe":[9,1,0,0,2,2115,5]
+"classmrmeshpy_1_1SliceInfoBase.html#a58acd2a99f05107e7dd7344cc5970b55":[9,1,1,0,1,2115,8]
 };

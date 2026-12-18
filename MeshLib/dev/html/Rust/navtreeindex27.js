@@ -1,5 +1,6 @@
 var NAVTREEINDEX27 =
 {
+"structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a533ec4f7b3cb25823439bd9c629ea5e6":[9,5,1,0,0,90,3],
 "structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a6f227948888f38575ee8891060d4c959":[9,5,0,0,0,103,5],
 "structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a6f227948888f38575ee8891060d4c959":[9,5,1,0,0,90,5],
 "structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a94fe12a2cd57df1affb9f132eebc341e":[9,5,0,0,0,103,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX27 =
 "structmeshlib_1_1Ball3d.html#a34a0f63d518e3418adc978f48305413f":[9,5,1,0,0,64,0],
 "structmeshlib_1_1Ball3d.html#a3e05b4c7943fb4b62d916db1992c2aa1":[9,5,0,0,0,77,5],
 "structmeshlib_1_1Ball3d.html#a3e05b4c7943fb4b62d916db1992c2aa1":[9,5,1,0,0,64,5],
-"structmeshlib_1_1Ball3d.html#a5e0fc64dd8702d038e53e716543a2b50":[9,5,0,0,0,77,6],
-"structmeshlib_1_1Ball3d.html#a5e0fc64dd8702d038e53e716543a2b50":[9,5,1,0,0,64,6]
+"structmeshlib_1_1Ball3d.html#a5e0fc64dd8702d038e53e716543a2b50":[9,5,0,0,0,77,6]
 };

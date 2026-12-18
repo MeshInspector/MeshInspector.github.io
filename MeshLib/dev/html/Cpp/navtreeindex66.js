@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1AABBTreeNode.html#a469e81976a96eb65cbae42aebe1a7bc4":[9,0,0,1,6,2],
 "structMR_1_1AABBTreeNode.html#a5c90c7ee746d8e3f67062655f733dea0":[9,0,0,1,6,4],
 "structMR_1_1AABBTreeNode.html#aa27862e8db20e0df70b99484c093d43d":[9,0,0,1,6,3],
 "structMR_1_1AABBTreeNode.html#af92cbed18c9ddfbf28d0e86385fc6e01":[9,0,0,1,6,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1CornerControllerObject_1_1PickedIds.html":[9,0,0,19,885],
 "structMR_1_1CubicBezierCurve.html":[9,0,0,19,142],
 "structMR_1_1Cuda_1_1DeviceInfo.html":[9,0,0,19,89],
-"structMR_1_1CursorEntranceListener.html":[9,0,0,19,870],
-"structMR_1_1CurveFunc.html":[9,0,0,19,204]
+"structMR_1_1CursorEntranceListener.html":[9,0,0,19,870]
 };

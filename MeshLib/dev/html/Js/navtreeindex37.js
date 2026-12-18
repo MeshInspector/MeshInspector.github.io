@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classFindDisorientationParams.html#ab32a2f394c8c20005601618dd8097b4e":[9,4,1,0,385,6],
 "classFindDisorientationParams.html#ac9af7ee222052af07158e37601fd7cf9":[9,4,1,0,385,5],
 "classFindDisorientationParams.html#af1e3eb7c6c203fbcf343412507a9ec12":[9,4,1,0,385,4],
 "classFindInnerShellSettings.html":[9,4,1,0,386],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classFreeFormDeformer.html#a08b8aaf455429217a79046694b8c612e":[9,4,1,0,403,2],
 "classFreeFormDeformer.html#a0b8f52f31a0bbb847d90fc552c9737c5":[9,4,1,0,403,3],
 "classFreeFormDeformer.html#a1a871f4165d6d93a5d0c79000cb3180a":[9,4,1,0,403,4],
-"classFreeFormDeformer.html#a448c926e160baf8a7c7ae700bdf7e725":[9,4,1,0,403,11],
-"classFreeFormDeformer.html#a62909692272ec6b8f3b3b0174a286ec3":[9,4,1,0,403,9]
+"classFreeFormDeformer.html#a448c926e160baf8a7c7ae700bdf7e725":[9,4,1,0,403,11]
 };

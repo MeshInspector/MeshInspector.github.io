@@ -1,5 +1,6 @@
 var NAVTREEINDEX150 =
 {
+"classmrmeshpy_1_1MeshOnVoxelsT__Mesh__SimpleVolumeMinMax.html#a24d2ff7c03ed7212060376fa2ecc16e1":[9,1,0,0,2,1806,1],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__SimpleVolumeMinMax.html#a24d2ff7c03ed7212060376fa2ecc16e1":[9,1,1,0,1,1806,1],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__SimpleVolumeMinMax.html#a3f7e7707ed936354186fcc8ccee7fa4f":[9,1,0,0,2,1806,2],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__SimpleVolumeMinMax.html#a3f7e7707ed936354186fcc8ccee7fa4f":[9,1,1,0,1,1806,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX150 =
 "classmrmeshpy_1_1MeshPointAndDistance.html":[9,1,0,0,2,1815],
 "classmrmeshpy_1_1MeshPointAndDistance.html":[9,1,1,0,1,1815],
 "classmrmeshpy_1_1MeshPointAndDistance.html#a0609528793dd1618b51af515f7eeb5ee":[9,1,0,0,2,1815,9],
-"classmrmeshpy_1_1MeshPointAndDistance.html#a0609528793dd1618b51af515f7eeb5ee":[9,1,1,0,1,1815,9],
-"classmrmeshpy_1_1MeshPointAndDistance.html#a0df7f1a824816b770aeb56e73efa0d39":[9,1,0,0,2,1815,10]
+"classmrmeshpy_1_1MeshPointAndDistance.html#a0609528793dd1618b51af515f7eeb5ee":[9,1,1,0,1,1815,9]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX197 =
 {
+"std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#ac3538336d950eb409fcb456d124b2222":[9,2,2,0,0,0,0,2,614,26],
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#ace443b67e9da517d2ad827c2b972a012":[9,2,2,0,0,0,0,2,614,17],
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#af126f510b7b420d1d7258c1534b2b6ee":[9,2,2,0,0,0,0,2,614,2],
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#af18cf2a629539686aacaf821d346a0c6":[9,2,2,0,0,0,0,2,614,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX197 =
 "structMR__AffineXf2d.html":[9,2,1,0,1],
 "structMR__AffineXf2d.html#a0acc68a4affe70ccd8e72d213aad30e0":[9,2,1,0,1,1],
 "structMR__AffineXf2d.html#a3e061e6c1dcc9acf8f45987b46f9b6f6":[9,2,1,0,1,0],
-"structMR__AffineXf2f.html":[9,2,1,0,2],
-"structMR__AffineXf2f.html#a3cfd4b41ae73512694193b79ea04cd9c":[9,2,1,0,2,1]
+"structMR__AffineXf2f.html":[9,2,1,0,2]
 };

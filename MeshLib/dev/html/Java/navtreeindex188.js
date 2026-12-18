@@ -1,5 +1,6 @@
 var NAVTREEINDEX188 =
 {
+"classmeshlib_1_1features_1_1MeasureResult__Distance.html#a55cfdce5ab273aff0939a494ca0805a0":[9,6,1,0,0,3,8,13],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a59b93f89983c209f05031fdcfe37cc96":[9,6,0,0,0,3,8,8],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a59b93f89983c209f05031fdcfe37cc96":[9,6,1,0,0,3,8,8],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a60370e1842bdd54a73a685c237c84536":[9,6,0,0,0,3,8,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX188 =
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html":[9,6,1,0,0,3,1,8],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a53bac78552ebf863cfb65c2ec26101e9":[9,6,0,0,0,3,1,8,0],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a53bac78552ebf863cfb65c2ec26101e9":[9,6,1,0,0,3,1,8,0],
-"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a67a3e7cba2089f5de5785b6e2737c792":[9,6,0,0,0,3,1,8,3],
-"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a67a3e7cba2089f5de5785b6e2737c792":[9,6,1,0,0,3,1,8,3]
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a67a3e7cba2089f5de5785b6e2737c792":[9,6,0,0,0,3,1,8,3]
 };

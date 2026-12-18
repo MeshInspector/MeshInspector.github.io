@@ -1,5 +1,6 @@
 var NAVTREEINDEX160 =
 {
+"std__optional__MR__Vector3i_8h_source.html":[9,2,2,0,0,0,0,2,251],
 "std__optional__MR__VertBitSet_8h.html":[9,2,2,0,0,0,0,2,252],
 "std__optional__MR__VertBitSet_8h.html#a04cdcac0c2a4d40afc29a70042863eaf":[9,2,2,0,0,0,0,2,252,2],
 "std__optional__MR__VertBitSet_8h.html#a23941825f26b49d0619aed489ada01ef":[9,2,2,0,0,0,0,2,252,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX160 =
 "std__pair__MR__FaceBitSet__int_8h.html#a4a0620c28e9be47b06d68169c11036e3":[9,2,2,0,0,0,0,2,292,2],
 "std__pair__MR__FaceBitSet__int_8h.html#a5afd743f6f3b09e74fa8f342d4bf1e93":[9,2,2,0,0,0,0,2,292,5],
 "std__pair__MR__FaceBitSet__int_8h.html#a6ba66eccf19d6a58f4f5a9a560100c7e":[9,2,2,0,0,0,0,2,292,3],
-"std__pair__MR__FaceBitSet__int_8h.html#a82fe345d6a81b59a6defda817ec3cea1":[9,2,2,0,0,0,0,2,292,6],
-"std__pair__MR__FaceBitSet__int_8h.html#a9786f451e29f02169325921c0d8c4984":[9,2,2,0,0,0,0,2,292,12]
+"std__pair__MR__FaceBitSet__int_8h.html#a82fe345d6a81b59a6defda817ec3cea1":[9,2,2,0,0,0,0,2,292,6]
 };

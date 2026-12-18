@@ -1,5 +1,6 @@
 var NAVTREEINDEX97 =
 {
+"classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a7efbbebae03ae64e6799c04b6d849b3b":[9,1,0,0,2,328,1],
 "classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a7efbbebae03ae64e6799c04b6d849b3b":[9,1,1,0,1,328,1],
 "classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#aa35945d4bc2717cc9bbe4154d8c32922":[9,1,0,0,2,328,3],
 "classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#aa35945d4bc2717cc9bbe4154d8c32922":[9,1,1,0,1,328,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX97 =
 "classmrmeshpy_1_1Const__std__vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box__Vector2_c02098727ba5c0235d1ab476c82c9a39.html":[9,1,0,0,2,345],
 "classmrmeshpy_1_1Const__std__vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box__Vector2_c02098727ba5c0235d1ab476c82c9a39.html":[9,1,1,0,1,345],
 "classmrmeshpy_1_1Const__std__vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box__Vector2_c02098727ba5c0235d1ab476c82c9a39.html#a334e020b6215fe212401a65022b5811b":[9,1,0,0,2,345,1],
-"classmrmeshpy_1_1Const__std__vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box__Vector2_c02098727ba5c0235d1ab476c82c9a39.html#a334e020b6215fe212401a65022b5811b":[9,1,1,0,1,345,1],
-"classmrmeshpy_1_1Const__std__vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box__Vector2_c02098727ba5c0235d1ab476c82c9a39.html#a38d0ac8a0a5ed6f90f3e2544b2fb66be":[9,1,0,0,2,345,3]
+"classmrmeshpy_1_1Const__std__vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box__Vector2_c02098727ba5c0235d1ab476c82c9a39.html#a334e020b6215fe212401a65022b5811b":[9,1,1,0,1,345,1]
 };

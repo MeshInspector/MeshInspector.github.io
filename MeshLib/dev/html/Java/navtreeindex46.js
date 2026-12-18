@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"classmeshlib_1_1EnumNeihbourVertices.html#af4377cb35440c64c82a1c7ce3bbc6550":[9,6,1,0,0,319,3],
 "classmeshlib_1_1ExtraFormatSettings.html":[9,6,0,0,0,403],
 "classmeshlib_1_1ExtraFormatSettings.html":[9,6,1,0,0,403],
 "classmeshlib_1_1ExtraFormatSettings.html#a86bd2d510b3006ebdc9f84f4b3a987ec":[9,6,0,0,0,403,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "classmeshlib_1_1FaceBitSet.html#adad03e3c939bbae51a738892ab9ed3ca":[9,6,1,0,0,406,60],
 "classmeshlib_1_1FaceBitSet.html#add76b194df9a69e663843e338a0bc07c":[9,6,0,0,0,406,66],
 "classmeshlib_1_1FaceBitSet.html#add76b194df9a69e663843e338a0bc07c":[9,6,1,0,0,406,66],
-"classmeshlib_1_1FaceBitSet.html#adf44a1a10f89b0165aa1cf674ed4c07c":[9,6,0,0,0,406,29],
-"classmeshlib_1_1FaceBitSet.html#adf44a1a10f89b0165aa1cf674ed4c07c":[9,6,1,0,0,406,29]
+"classmeshlib_1_1FaceBitSet.html#adf44a1a10f89b0165aa1cf674ed4c07c":[9,6,0,0,0,406,29]
 };

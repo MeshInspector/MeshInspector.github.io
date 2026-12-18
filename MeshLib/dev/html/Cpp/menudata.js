@@ -83,6 +83,7 @@ var menudata={children:[
 {text:"Open Dicom Files",url:"../ExampleDicomFiles.html"}]}]},
 {text:"Switching from Other Libraries",url:"../SwitchingFromOtherLibraries.html"},
 {text:"Package Overview",url:"../PackageOverview.html",children:[
+{text:"Repository Structure",url:"../RepositoryStructure.html"},
 {text:"File Format Support",url:"../FileFormatSupport.html"},
 {text:"Mesh Structure",url:"../MeshStructureOverview.html"},
 {text:"Basic Math Types",url:"../BasicMathTypesOverview.html"},

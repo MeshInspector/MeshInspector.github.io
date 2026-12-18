@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#ac2aa7e36b90a453589a694001bd16dd5":[9,6,1,0,0,430,8],
 "classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#ac8782071ada59c2528cae682668eedab":[9,6,0,0,0,430,13],
 "classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#ac8782071ada59c2528cae682668eedab":[9,6,1,0,0,430,13],
 "classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#af376263fdeff3cc207e04c88317c325b":[9,6,0,0,0,430,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "classmeshlib_1_1FindInnerShellSettings.html#a7cb8fbfa5875b3fc7bcdcb837493b3a7":[9,6,1,0,0,442,5],
 "classmeshlib_1_1FindInnerShellSettings.html#a97eda15a99f57046e155b9af8ee36d24":[9,6,0,0,0,442,12],
 "classmeshlib_1_1FindInnerShellSettings.html#a97eda15a99f57046e155b9af8ee36d24":[9,6,1,0,0,442,12],
-"classmeshlib_1_1FindInnerShellSettings.html#aa219030b17faca50673de823a5875bf0":[9,6,0,0,0,442,8],
-"classmeshlib_1_1FindInnerShellSettings.html#aa219030b17faca50673de823a5875bf0":[9,6,1,0,0,442,8]
+"classmeshlib_1_1FindInnerShellSettings.html#aa219030b17faca50673de823a5875bf0":[9,6,0,0,0,442,8]
 };

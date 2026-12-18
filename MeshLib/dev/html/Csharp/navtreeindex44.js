@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"classMR_1_1Const__DentalId.html#ae0732cde233bdf3b145feaedb8c64cbd":[9,3,0,0,0,405,5],
 "classMR_1_1Const__DentalId.html#aebd2b3bd85b8dc9fbd2de60fba633393":[9,3,0,0,0,405,2],
 "classMR_1_1Const__DetectTunnelSettings.html":[9,3,0,0,0,406],
 "classMR_1_1Const__DetectTunnelSettings.html#a0737c551d3269516b8f9b3b7f3edbb37":[9,3,0,0,0,406,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "classMR_1_1Const__DistanceMeasurementObject.html#a7edf359d0164972133e9e738b2aba07d":[9,3,0,0,0,417,1],
 "classMR_1_1Const__DistanceMeasurementObject.html#a84b4845df6a2280c825365ebb7fa0dfe":[9,3,0,0,0,417,29],
 "classMR_1_1Const__DistanceMeasurementObject.html#a84f554fb3303edb31a6caae4b9bc08fc":[9,3,0,0,0,417,85],
-"classMR_1_1Const__DistanceMeasurementObject.html#a893f751bfcdd24e0da198170d74a1a86":[9,3,0,0,0,417,5],
-"classMR_1_1Const__DistanceMeasurementObject.html#a8b048928b81c5958f158d432f0406cd8":[9,3,0,0,0,417,76]
+"classMR_1_1Const__DistanceMeasurementObject.html#a893f751bfcdd24e0da198170d74a1a86":[9,3,0,0,0,417,5]
 };

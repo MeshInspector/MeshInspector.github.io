@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"classIntrinsicDeloneSettings.html#a157fb5f62d4afbe61c47568dd30ab1e0":[9,4,1,0,459,4],
 "classIntrinsicDeloneSettings.html#a433f8d91b4e255dd6876357c23a3d1d8":[9,4,1,0,459,1],
 "classIntrinsicDeloneSettings.html#a80248f754a2c84be79ffd8a7e5de70f2":[9,4,1,0,459,7],
 "classIntrinsicDeloneSettings.html#ab70d3faff1c384fa3cc1eb3087e0bc87":[9,4,1,0,459,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "classLineObject.html#a62eab85fbefc9d0e0c0a48a11fd357d3":[9,4,1,0,487,56],
 "classLineObject.html#a64149410e4248047b5013887a9aaaf59":[9,4,1,0,487,22],
 "classLineObject.html#a64a12b5da6010d0c05147e17750773bf":[9,4,1,0,487,118],
-"classLineObject.html#a64e718a513b684cfaa596c852f10801b":[9,4,1,0,487,82],
-"classLineObject.html#a6511792deb47575098f207f7a6bf0c28":[9,4,1,0,487,139]
+"classLineObject.html#a64e718a513b684cfaa596c852f10801b":[9,4,1,0,487,82]
 };

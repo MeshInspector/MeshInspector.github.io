@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"classMR_1_1ChangeMeshUVCoordsAction.html#aa8f2ca30bbf02500362d5bc387ecbcf8":[9,0,0,4,5,5],
 "classMR_1_1ChangeMeshUVCoordsAction.html#aff9496937d0c0fddbd3ed701edb82ab5":[9,0,0,4,5,1],
 "classMR_1_1ChangeNameAction.html":[9,0,0,4,12],
 "classMR_1_1ChangeNameAction.html":[9,0,0,19,164],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "classMR_1_1EnumNeihbourFaces.html":[9,0,0,19,235],
 "classMR_1_1EnumNeihbourVertices.html":[9,0,0,19,234],
 "classMR_1_1ExtraFormatSettings.html":[9,0,0,19,97],
-"classMR_1_1FastInSphereTesterSoS.html":[9,0,0,19,326],
-"classMR_1_1FastInt.html":[9,0,0,0,5,1]
+"classMR_1_1FastInSphereTesterSoS.html":[9,0,0,19,326]
 };

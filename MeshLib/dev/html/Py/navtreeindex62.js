@@ -1,5 +1,6 @@
 var NAVTREEINDEX62 =
 {
+"classmrmeshpy_1_1ConstRelaxParams.html#ad3b2f4b1e3c27eafe0e13dfce41e06f4":[9,1,0,0,2,1158,3],
 "classmrmeshpy_1_1ConstRelaxParams.html#ad3b2f4b1e3c27eafe0e13dfce41e06f4":[9,1,1,0,1,1158,3],
 "classmrmeshpy_1_1ConstRemeshSettings.html":[9,1,0,0,2,1159],
 "classmrmeshpy_1_1ConstRemeshSettings.html":[9,1,1,0,1,1159],
@@ -248,6 +249,5 @@ var NAVTREEINDEX62 =
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#a685423e75a46b6a27ede1897a765fd65":[9,1,0,0,2,1172,3,0],
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#a685423e75a46b6a27ede1897a765fd65":[9,1,1,0,1,1172,3,0],
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#ad7ab55f1c7c7293fd3a46a9df04582df":[9,1,0,0,2,1172,3,1],
-"classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#ad7ab55f1c7c7293fd3a46a9df04582df":[9,1,1,0,1,1172,3,1],
-"classmrmeshpy_1_1ConstSearchPathSettings.html":[9,1,0,0,2,1173]
+"classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#ad7ab55f1c7c7293fd3a46a9df04582df":[9,1,1,0,1,1172,3,1]
 };

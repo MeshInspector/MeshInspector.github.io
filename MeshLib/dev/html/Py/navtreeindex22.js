@@ -1,5 +1,6 @@
 var NAVTREEINDEX22 =
 {
+"classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html#a7cb4712072d5253a3fe5f41e7b3f1ab9":[9,1,0,0,2,625,7],
 "classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html#a7cb4712072d5253a3fe5f41e7b3f1ab9":[9,1,1,0,1,625,7],
 "classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html#a88cd3d87f5f606260da132404251f473":[9,1,0,0,2,625,2],
 "classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html#a88cd3d87f5f606260da132404251f473":[9,1,1,0,1,625,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX22 =
 "classmrmeshpy_1_1ConstChangeObjectSelectedAction.html#a2d69a6dd6249e43767fd497fd87c88fa":[9,1,0,0,2,647,1],
 "classmrmeshpy_1_1ConstChangeObjectSelectedAction.html#a2d69a6dd6249e43767fd497fd87c88fa":[9,1,1,0,1,647,1],
 "classmrmeshpy_1_1ConstChangeObjectSelectedAction.html#a54d7c4f4555187dee8e1f2ef1b78201b":[9,1,0,0,2,647,2],
-"classmrmeshpy_1_1ConstChangeObjectSelectedAction.html#a54d7c4f4555187dee8e1f2ef1b78201b":[9,1,1,0,1,647,2],
-"classmrmeshpy_1_1ConstChangeObjectSelectedAction.html#ac59560ad7689ce7b126603d0e09df082":[9,1,0,0,2,647,0]
+"classmrmeshpy_1_1ConstChangeObjectSelectedAction.html#a54d7c4f4555187dee8e1f2ef1b78201b":[9,1,1,0,1,647,2]
 };

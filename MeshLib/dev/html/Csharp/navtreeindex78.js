@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"classMR_1_1Const__QuadricApprox.html#a93c989cdb323f8ccac9deca6c858e6ae":[9,3,0,0,0,799,0],
 "classMR_1_1Const__QuadricApprox.html#aa315cc9b32d1baebaf91ce6da71bda6c":[9,3,0,0,0,799,3],
 "classMR_1_1Const__QuadricApprox.html#ae97dfe73581667b5aff662ca04254668":[9,3,0,0,0,799,4],
 "classMR_1_1Const__QuadricApprox.html#af130c605fb7e84030a2dd23902b8d2be":[9,3,0,0,0,799,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "classMR_1_1Const__RebuildMeshSettings.html#ad7bd02e0f2d36576ba2be661aea63623":[9,3,0,0,0,807,6],
 "classMR_1_1Const__RebuildMeshSettings.html#ae5b3c217119689ffc14f195118911bef":[9,3,0,0,0,807,31],
 "classMR_1_1Const__RebuildMeshSettings.html#aec4c63a419507dc47d38d67d6c28347f":[9,3,0,0,0,807,27],
-"classMR_1_1Const__RebuildMeshSettings.html#af83058aaa4f1bf0fe1fab1dba5b3cb95":[9,3,0,0,0,807,30],
-"classMR_1_1Const__RectIndexer.html":[9,3,0,0,0,808]
+"classMR_1_1Const__RebuildMeshSettings.html#af83058aaa4f1bf0fe1fab1dba5b3cb95":[9,3,0,0,0,807,30]
 };

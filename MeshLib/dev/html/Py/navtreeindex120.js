@@ -1,5 +1,6 @@
 var NAVTREEINDEX120 =
 {
+"classmrmeshpy_1_1DistanceMapLoadSettings.html#aae14d26d6133d9898f183778c94b8735":[9,1,0,0,2,1467,2],
 "classmrmeshpy_1_1DistanceMapLoadSettings.html#aae14d26d6133d9898f183778c94b8735":[9,1,1,0,1,1467,2],
 "classmrmeshpy_1_1DistanceMapLoadSettings.html#acd4c0359efdf18a7cf2a322ad6082fdb":[9,1,0,0,2,1467,5],
 "classmrmeshpy_1_1DistanceMapLoadSettings.html#acd4c0359efdf18a7cf2a322ad6082fdb":[9,1,1,0,1,1467,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX120 =
 "classmrmeshpy_1_1DoubleOffsetSettings.html#a5699ae1da4553b1dd3e9278094e3f7a0":[9,1,0,0,2,1478,19],
 "classmrmeshpy_1_1DoubleOffsetSettings.html#a5699ae1da4553b1dd3e9278094e3f7a0":[9,1,1,0,1,1478,19],
 "classmrmeshpy_1_1DoubleOffsetSettings.html#a5ad21e06dfb2b1b3d3d5100094bb7ccb":[9,1,0,0,2,1478,16],
-"classmrmeshpy_1_1DoubleOffsetSettings.html#a5ad21e06dfb2b1b3d3d5100094bb7ccb":[9,1,1,0,1,1478,16],
-"classmrmeshpy_1_1DoubleOffsetSettings.html#a76247fef0c83c8c76eb6d39d32daf3ec":[9,1,0,0,2,1478,0]
+"classmrmeshpy_1_1DoubleOffsetSettings.html#a5ad21e06dfb2b1b3d3d5100094bb7ccb":[9,1,1,0,1,1478,16]
 };

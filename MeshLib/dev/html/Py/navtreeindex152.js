@@ -1,5 +1,6 @@
 var NAVTREEINDEX152 =
 {
+"classmrmeshpy_1_1MeshToDistanceMapParams.html#aaf9e0f9a5a0735270339c89e1f9dfbf6":[9,1,0,0,2,1823,18],
 "classmrmeshpy_1_1MeshToDistanceMapParams.html#aaf9e0f9a5a0735270339c89e1f9dfbf6":[9,1,1,0,1,1823,18],
 "classmrmeshpy_1_1MeshToDistanceMapParams.html#ab472749f129507dee6b79359f5725472":[9,1,0,0,2,1823,3],
 "classmrmeshpy_1_1MeshToDistanceMapParams.html#ab472749f129507dee6b79359f5725472":[9,1,1,0,1,1823,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX152 =
 "classmrmeshpy_1_1MeshVoxelsConverter.html":[9,1,0,0,2,1832],
 "classmrmeshpy_1_1MeshVoxelsConverter.html":[9,1,1,0,1,1832],
 "classmrmeshpy_1_1MeshVoxelsConverter.html#a20d1703a5ad1cfb0fd78ea927648368e":[9,1,0,0,2,1832,1],
-"classmrmeshpy_1_1MeshVoxelsConverter.html#a20d1703a5ad1cfb0fd78ea927648368e":[9,1,1,0,1,1832,1],
-"classmrmeshpy_1_1MeshVoxelsConverter.html#a4644780ca72cffd9942370584d6ec1ec":[9,1,0,0,2,1832,8]
+"classmrmeshpy_1_1MeshVoxelsConverter.html#a20d1703a5ad1cfb0fd78ea927648368e":[9,1,1,0,1,1832,1]
 };

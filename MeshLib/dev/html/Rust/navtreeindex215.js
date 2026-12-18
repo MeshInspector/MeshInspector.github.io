@@ -1,5 +1,6 @@
 var NAVTREEINDEX215 =
 {
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#a0a2710187f92028099d9107ec53154c0":[9,5,0,0,0,1310,21],
 "structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#a0a2710187f92028099d9107ec53154c0":[9,5,1,0,0,1297,21],
 "structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#a16995588c37ea99856b38a77d1524c96":[9,5,0,0,0,1310,2],
 "structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#a16995588c37ea99856b38a77d1524c96":[9,5,1,0,0,1297,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX215 =
 "structmeshlib_1_1std__vector__MR__DistanceMap.html#a8beaf71c8387c087b8d58af00d82e1d2":[9,5,0,0,0,1315,1],
 "structmeshlib_1_1std__vector__MR__DistanceMap.html#a8beaf71c8387c087b8d58af00d82e1d2":[9,5,1,0,0,1302,1],
 "structmeshlib_1_1std__vector__MR__DistanceMap.html#a902646e9f9187f2fbecda034b12f6e49":[9,5,0,0,0,1315,14],
-"structmeshlib_1_1std__vector__MR__DistanceMap.html#a902646e9f9187f2fbecda034b12f6e49":[9,5,1,0,0,1302,14],
-"structmeshlib_1_1std__vector__MR__DistanceMap.html#a9a9174ca46c3d0de6e8871f8f4c53e26":[9,5,0,0,0,1315,15]
+"structmeshlib_1_1std__vector__MR__DistanceMap.html#a902646e9f9187f2fbecda034b12f6e49":[9,5,1,0,0,1302,14]
 };

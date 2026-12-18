@@ -1,5 +1,6 @@
 var NAVTREEINDEX176 =
 {
+"classmrmeshpy_1_1SegmentSegmentIntersectResult.html#a90ff2609f5bf88e9589b868674fa8121":[9,1,0,0,2,2090,7],
 "classmrmeshpy_1_1SegmentSegmentIntersectResult.html#a90ff2609f5bf88e9589b868674fa8121":[9,1,1,0,1,2090,7],
 "classmrmeshpy_1_1SelfIntersections.html":[9,1,0,0,2,2093],
 "classmrmeshpy_1_1SelfIntersections.html":[9,1,1,0,1,2093],
@@ -248,6 +249,5 @@ var NAVTREEINDEX176 =
 "classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#afc304e46ecd87100ea82676b6c2a7707":[9,1,0,0,2,2096,25],
 "classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#afc304e46ecd87100ea82676b6c2a7707":[9,1,1,0,1,2096,25],
 "classmrmeshpy_1_1ShellVertexInfo.html":[9,1,0,0,2,2098],
-"classmrmeshpy_1_1ShellVertexInfo.html":[9,1,1,0,1,2098],
-"classmrmeshpy_1_1ShellVertexInfo.html#a21430aef6dbe2062c076e1d22d4ef605":[9,1,0,0,2,2098,7]
+"classmrmeshpy_1_1ShellVertexInfo.html":[9,1,1,0,1,2098]
 };

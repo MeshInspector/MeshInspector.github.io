@@ -1,5 +1,6 @@
 var NAVTREEINDEX95 =
 {
+"classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#af1a57f98e0354e060621cb1e3bf10d07":[9,3,0,0,0,988,8],
 "classMR_1_1Const__Vector__MRMeshBuilderVertSpan__MRFaceId.html#af229f28e52554ebf0135323c3b6de286":[9,3,0,0,0,988,0],
 "classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html":[9,3,0,0,0,989],
 "classMR_1_1Const__Vector__MRMeshOrPointsXf__MRObjId.html#a1d8ba1d3d29fa77eb1ecfcf9a71165a5":[9,3,0,0,0,989,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX95 =
 "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a0e0e0f51c13c9583dc5fdeb5678bf850":[9,3,0,0,0,999,10],
 "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a1fa51761a1cbed0013c235187622c83a":[9,3,0,0,0,999,3],
 "classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a2b7a0e1650043acb5628d5a945ea3569":[9,3,0,0,0,999,11],
-"classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a2c1e89e8b4f5c60fca7c6cb57cde05d7":[9,3,0,0,0,999,2],
-"classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a474b1556900ec1333afa505c0cec3525":[9,3,0,0,0,999,15]
+"classMR_1_1Const__Vector__MRPixelId__MRPixelId.html#a2c1e89e8b4f5c60fca7c6cb57cde05d7":[9,3,0,0,0,999,2]
 };

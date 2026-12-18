@@ -1,5 +1,6 @@
 var NAVTREEINDEX158 =
 {
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#a4ea7c9dc4e5aff5cf742b2b2cd49e4cd":[9,1,0,0,2,1906,3],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#a4ea7c9dc4e5aff5cf742b2b2cd49e4cd":[9,1,1,0,1,1906,3],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#afe00c9653e8d70f5dd643c25583d3672":[9,1,0,0,2,1906,1],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#afe00c9653e8d70f5dd643c25583d3672":[9,1,1,0,1,1906,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX158 =
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparisonReferenceValue.html":[9,1,0,0,2,1881,4],
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparisonReferenceValue.html":[9,1,1,0,1,1881,4],
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparisonReferenceValue.html#a281f28449969da6f60f6474c3e8e8367":[9,1,0,0,2,1881,4,0],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparisonReferenceValue.html#a281f28449969da6f60f6474c3e8e8367":[9,1,1,0,1,1881,4,0],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparisonReferenceValue.html#a78411ca9053e43cb46495453247ef047":[9,1,0,0,2,1881,4,2]
+"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparisonReferenceValue.html#a281f28449969da6f60f6474c3e8e8367":[9,1,1,0,1,1881,4,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"MRObjectMeshHolder_8h_source.html":[9,0,3,0,7,292],
 "MRObjectMesh_8h.html":[9,0,3,0,7,290],
 "MRObjectMesh_8h_source.html":[9,0,3,0,7,290],
 "MRObjectPointsHistory_8h.html":[9,0,3,0,11,67],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "MRRegularMapMesher_8h.html":[9,0,3,0,7,383],
 "MRRegularMapMesher_8h_source.html":[9,0,3,0,7,383],
 "MRRelaxParams_8h.html":[9,0,3,0,7,384],
-"MRRelaxParams_8h_source.html":[9,0,3,0,7,384],
-"MRRenderClickableRect_8h.html":[9,0,3,0,11,79]
+"MRRelaxParams_8h_source.html":[9,0,3,0,7,384]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX87 =
 {
+"structmeshlib_1_1MovementBuildBodyParams.html#aaaecc5a1337b7ee329c7fa390bc68a05":[9,5,1,0,0,641,1],
 "structmeshlib_1_1MovementBuildBodyParams.html#ab15cf48988b10854a21486aa22e72847":[9,5,0,0,0,654,18],
 "structmeshlib_1_1MovementBuildBodyParams.html#ab15cf48988b10854a21486aa22e72847":[9,5,1,0,0,641,18],
 "structmeshlib_1_1MovementBuildBodyParams.html#ab9817d5ce6f2fcfdb04e43d062f72f17":[9,5,0,0,0,654,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX87 =
 "structmeshlib_1_1NarrowNeckSegmentPolicy.html#aa063f3e296bd98759b5d2238e1540d5e":[9,5,1,0,0,654,6],
 "structmeshlib_1_1NarrowNeckSegmentPolicy.html#acb365509b7824d3b4168f1bd2c10a1d6":[9,5,0,0,0,667,7],
 "structmeshlib_1_1NarrowNeckSegmentPolicy.html#acb365509b7824d3b4168f1bd2c10a1d6":[9,5,1,0,0,654,7],
-"structmeshlib_1_1NarrowNeckSegmentPolicy.html#ad0304e231c71578e59b694545cbcb796":[9,5,0,0,0,667,10],
-"structmeshlib_1_1NarrowNeckSegmentPolicy.html#ad0304e231c71578e59b694545cbcb796":[9,5,1,0,0,654,10]
+"structmeshlib_1_1NarrowNeckSegmentPolicy.html#ad0304e231c71578e59b694545cbcb796":[9,5,0,0,0,667,10]
 };

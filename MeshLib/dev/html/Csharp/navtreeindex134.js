@@ -1,5 +1,6 @@
 var NAVTREEINDEX134 =
 {
+"classMR_1_1PolylineTraits__MRVector3f.html":[9,3,0,0,0,1584],
 "classMR_1_1PolylineTraits__MRVector3f.html#a52fbb1322fe17948bdd9f2e920f8c245":[9,3,0,0,0,1584,3],
 "classMR_1_1PolylineTraits__MRVector3f.html#a856b624fc1c880798887fac8fa7638b8":[9,3,0,0,0,1584,2],
 "classMR_1_1PolylineTraits__MRVector3f.html#aa7da9e476658176d53ee1a7adee6cd71":[9,3,0,0,0,1584,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX134 =
 "classMR_1_1Quaternionf.html#a7e353f8d18f2672c96a412a8667cc258":[9,3,0,0,0,1616,0],
 "classMR_1_1Quaternionf.html#a89d5d6557140c2bfbe647bb7687daf1f":[9,3,0,0,0,1616,6],
 "classMR_1_1Quaternionf.html#aa3b5180256e698ab23cbbe1108db7608":[9,3,0,0,0,1616,14],
-"classMR_1_1Quaternionf.html#aaa82bd5bb0a317e941b5b6cd292b17f2":[9,3,0,0,0,1616,4],
-"classMR_1_1Quaternionf.html#ab1a919c14244077ed44ac7b458ae5060":[9,3,0,0,0,1616,15]
+"classMR_1_1Quaternionf.html#aaa82bd5bb0a317e941b5b6cd292b17f2":[9,3,0,0,0,1616,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX121 =
 {
+"classmrmeshpy_1_1DoubleOffsetSettings.html#a76247fef0c83c8c76eb6d39d32daf3ec":[9,1,0,0,2,1478,0],
 "classmrmeshpy_1_1DoubleOffsetSettings.html#a76247fef0c83c8c76eb6d39d32daf3ec":[9,1,1,0,1,1478,0],
 "classmrmeshpy_1_1DoubleOffsetSettings.html#aa9840d319979d87496f28a3162824a95":[9,1,0,0,2,1478,14],
 "classmrmeshpy_1_1DoubleOffsetSettings.html#aa9840d319979d87496f28a3162824a95":[9,1,1,0,1,1478,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX121 =
 "classmrmeshpy_1_1EdgeMap.html#a379670e2fa3f9875c0f2682192656764":[9,1,0,0,2,1485,32],
 "classmrmeshpy_1_1EdgeMap.html#a379670e2fa3f9875c0f2682192656764":[9,1,1,0,1,1485,32],
 "classmrmeshpy_1_1EdgeMap.html#a3e53399b4167b36f6d0e895bee3d5ce5":[9,1,0,0,2,1485,18],
-"classmrmeshpy_1_1EdgeMap.html#a3e53399b4167b36f6d0e895bee3d5ce5":[9,1,1,0,1,1485,18],
-"classmrmeshpy_1_1EdgeMap.html#a4474da46514da58e8b276a6f3739eebe":[9,1,0,0,2,1485,20]
+"classmrmeshpy_1_1EdgeMap.html#a3e53399b4167b36f6d0e895bee3d5ce5":[9,1,1,0,1,1485,18]
 };

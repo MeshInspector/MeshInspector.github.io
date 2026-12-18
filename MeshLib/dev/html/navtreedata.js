@@ -91,6 +91,7 @@ var NAVTREE =
     ] ],
     [ "Switching from Other Libraries", "SwitchingFromOtherLibraries.html", null ],
     [ "Package Overview", "PackageOverview.html", [
+      [ "Repository Structure", "RepositoryStructure.html", null ],
       [ "File Format Support", "FileFormatSupport.html", null ],
       [ "Mesh Structure", "MeshStructureOverview.html", null ],
       [ "Basic Math Types", "BasicMathTypesOverview.html", null ],

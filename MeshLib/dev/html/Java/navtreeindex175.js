@@ -1,5 +1,6 @@
 var NAVTREEINDEX175 =
 {
+"classmeshlib_1_1VisualObject.html#a69ee1ea0ec95868f77f4009b64f80e6d":[9,6,1,0,0,1690,46],
 "classmeshlib_1_1VisualObject.html#a6ef945ddab52eb1ff52af9af8987e90e":[9,6,0,0,0,1690,27],
 "classmeshlib_1_1VisualObject.html#a6ef945ddab52eb1ff52af9af8987e90e":[9,6,1,0,0,1690,27],
 "classmeshlib_1_1VisualObject.html#a70242a49819790d0caf97a9bf6a89a2f":[9,6,0,0,0,1690,94],
@@ -248,6 +249,5 @@ var NAVTREEINDEX175 =
 "classmeshlib_1_1VolumeSegmenter__SeedType.html#a463211b14193ea8853899ee4ac04b5a9":[9,6,1,0,0,1694,0],
 "classmeshlib_1_1VolumeSegmenter__SeedType.html#a7ca98c2c3a09f0eba3b36607736f8b80":[9,6,0,0,0,1694,2],
 "classmeshlib_1_1VolumeSegmenter__SeedType.html#a7ca98c2c3a09f0eba3b36607736f8b80":[9,6,1,0,0,1694,2],
-"classmeshlib_1_1VolumeToMeshByPartsSettings.html":[9,6,0,0,0,1695],
-"classmeshlib_1_1VolumeToMeshByPartsSettings.html":[9,6,1,0,0,1695]
+"classmeshlib_1_1VolumeToMeshByPartsSettings.html":[9,6,0,0,0,1695]
 };

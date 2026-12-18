@@ -1,5 +1,6 @@
 var NAVTREEINDEX103 =
 {
+"MRSegmPoint_8h.html#a1280b37763fd00e2888efa33023a44a2":[9,2,2,0,0,0,0,1,342,23],
 "MRSegmPoint_8h.html#a158ec587de854d646019446e408a9349":[9,2,2,0,0,0,0,1,342,10],
 "MRSegmPoint_8h.html#a1ac5d00c09f323453c23f00b83a761c1":[9,2,2,0,0,0,0,1,342,15],
 "MRSegmPoint_8h.html#a1b55fbf90b155ec8b9da545b61864093":[9,2,2,0,0,0,0,1,342,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX103 =
 "MRSimpleSegmentPolicy_8h.html#abb40226d837b2de68a1abbfde5e88356":[9,2,2,0,0,0,0,1,348,21],
 "MRSimpleSegmentPolicy_8h.html#abb9c8f0b88ca0be35a5e3bd63625c3ae":[9,2,2,0,0,0,0,1,348,8],
 "MRSimpleSegmentPolicy_8h.html#ac1d7c45d49b243648c965914494082ab":[9,2,2,0,0,0,0,1,348,2],
-"MRSimpleSegmentPolicy_8h.html#aca1110ef63ef3c1fc3be6fb8a31eafc0":[9,2,2,0,0,0,0,1,348,19],
-"MRSimpleSegmentPolicy_8h.html#ad83d6f08ccd0fd1b59c473a74be61d6d":[9,2,2,0,0,0,0,1,348,4]
+"MRSimpleSegmentPolicy_8h.html#aca1110ef63ef3c1fc3be6fb8a31eafc0":[9,2,2,0,0,0,0,1,348,19]
 };

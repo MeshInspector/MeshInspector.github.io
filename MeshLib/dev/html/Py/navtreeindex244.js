@@ -1,5 +1,6 @@
 var NAVTREEINDEX244 =
 {
+"namespacemrmeshnumpy.html#a8061ef09e244bae9e8c906fc244f2e15":[9,1,0,0,1,10],
 "namespacemrmeshnumpy.html#a99acb9582fb6b8f20b4c8352a9943d6b":[9,1,0,0,1,5],
 "namespacemrmeshnumpy.html#a9ab34520eda955b5edee5a5499b1fc61":[9,1,0,0,1,21],
 "namespacemrmeshnumpy.html#aa4d8fc71f2a588f44e2e4f1750a818d3":[9,1,0,0,1,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX244 =
 "namespacemrmeshpy.html#a0fb7aecfb293f4bb4749e576b118eced":[9,1,0,0,2,5777],
 "namespacemrmeshpy.html#a0fb9d6a4ba4ae4280950a724cfe2f0b5":[9,1,0,0,2,3678],
 "namespacemrmeshpy.html#a0fbadc24f1f808c006e4240424d43318":[9,1,0,0,2,6164],
-"namespacemrmeshpy.html#a0fbe30392f3dfa1dc1d64bbdabe0d5bc":[9,1,0,0,2,5994],
-"namespacemrmeshpy.html#a0fbe6ae6c9f7c2cff126a8c5ae0e92f7":[9,1,0,0,2,3204]
+"namespacemrmeshpy.html#a0fbe30392f3dfa1dc1d64bbdabe0d5bc":[9,1,0,0,2,5994]
 };

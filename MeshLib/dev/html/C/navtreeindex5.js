@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"MRAddVisualPropertiesMixin_8h.html#afdc4997c99ff074f95cd88c3eaad43c3":[9,2,2,0,0,0,0,1,9,426],
 "MRAddVisualPropertiesMixin_8h.html#afdc654168452c5a99c55231c99887bb0":[9,2,2,0,0,0,0,1,9,101],
 "MRAddVisualPropertiesMixin_8h.html#aff4dead1d3d0647f8ba70b659165b096":[9,2,2,0,0,0,0,1,9,98],
 "MRAddVisualPropertiesMixin_8h.html#aff7005f02d21fae423c8f0c0c0bd8682":[9,2,2,0,0,0,0,1,9,123],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "MRAlignTextToMesh_8h.html#a3f12725e7bb5f1f331fd2e64a6527135":[9,2,2,0,0,0,0,3,0,63],
 "MRAlignTextToMesh_8h.html#a404539f8536212fd638fdd36900c6e9f":[9,2,2,0,0,0,0,3,0,54],
 "MRAlignTextToMesh_8h.html#a42825d853fa1714587cddb7046c73b68":[9,2,2,0,0,0,0,3,0,59],
-"MRAlignTextToMesh_8h.html#a45a23ac5c4a21224c65a4f0a6141ad45":[9,2,2,0,0,0,0,3,0,5],
-"MRAlignTextToMesh_8h.html#a470e2900accc86712d31ad41734f48ef":[9,2,2,0,0,0,0,3,0,82]
+"MRAlignTextToMesh_8h.html#a45a23ac5c4a21224c65a4f0a6141ad45":[9,2,2,0,0,0,0,3,0,5]
 };

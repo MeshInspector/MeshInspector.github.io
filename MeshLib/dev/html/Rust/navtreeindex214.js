@@ -1,5 +1,6 @@
 var NAVTREEINDEX214 =
 {
+"structmeshlib_1_1std__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a66969dd2ef8c45f36d2450edfe125c39":[9,5,0,0,0,1304,13],
 "structmeshlib_1_1std__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a66969dd2ef8c45f36d2450edfe125c39":[9,5,1,0,0,1291,13],
 "structmeshlib_1_1std__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a6d806a5ddfca00e7f645048596ec9032":[9,5,0,0,0,1304,8],
 "structmeshlib_1_1std__vector__MR__BallPivotCandidate__MR__Allocator__MR__BallPivotCandidate.html#a6d806a5ddfca00e7f645048596ec9032":[9,5,1,0,0,1291,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX214 =
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits.html#af866e9af7fd764773293385eef02c983":[9,5,0,0,0,1309,19],
 "structmeshlib_1_1std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits.html#af866e9af7fd764773293385eef02c983":[9,5,1,0,0,1296,19],
 "structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html":[9,5,0,0,0,1310],
-"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html":[9,5,1,0,0,1297],
-"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#a0a2710187f92028099d9107ec53154c0":[9,5,0,0,0,1310,21]
+"structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html":[9,5,1,0,0,1297]
 };

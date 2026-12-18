@@ -1,5 +1,6 @@
 var NAVTREEINDEX171 =
 {
+"structmeshlib_1_1VisualObject.html#a497c90af123fb8ba211895ec3ce0921b":[9,5,0,0,0,1677,88],
 "structmeshlib_1_1VisualObject.html#a497c90af123fb8ba211895ec3ce0921b":[9,5,1,0,0,1664,88],
 "structmeshlib_1_1VisualObject.html#a498ac5d6e44ceed996c73eca64b9b8e3":[9,5,0,0,0,1677,69],
 "structmeshlib_1_1VisualObject.html#a498ac5d6e44ceed996c73eca64b9b8e3":[9,5,1,0,0,1664,69],
@@ -248,6 +249,5 @@ var NAVTREEINDEX171 =
 "structmeshlib_1_1VolumeUnit.html":[9,5,0,0,0,1683],
 "structmeshlib_1_1VolumeUnit.html":[9,5,1,0,0,1670],
 "structmeshlib_1_1VoxelBitSet.html":[9,5,0,0,0,1684],
-"structmeshlib_1_1VoxelBitSet.html":[9,5,1,0,0,1671],
-"structmeshlib_1_1VoxelBitSet.html#a0518b08273dd7a1e5b3e0b3c642bf034":[9,5,0,0,0,1684,60]
+"structmeshlib_1_1VoxelBitSet.html":[9,5,1,0,0,1671]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX131 =
 {
+"classmrmeshpy_1_1FindInnerShellSettings.html#a4a874ed2051cb41ed9dbe909eab69630":[9,1,0,0,2,1541,5],
 "classmrmeshpy_1_1FindInnerShellSettings.html#a4a874ed2051cb41ed9dbe909eab69630":[9,1,1,0,1,1541,5],
 "classmrmeshpy_1_1FindInnerShellSettings.html#a53682dde2ec7e535084094d4c12ec6d6":[9,1,0,0,2,1541,1],
 "classmrmeshpy_1_1FindInnerShellSettings.html#a53682dde2ec7e535084094d4c12ec6d6":[9,1,1,0,1,1541,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX131 =
 "classmrmeshpy_1_1FittedSmoothSurface.html#ade46a070651b6b2740a3d3aae344ff47":[9,1,0,0,2,1549,5],
 "classmrmeshpy_1_1FittedSmoothSurface.html#ade46a070651b6b2740a3d3aae344ff47":[9,1,1,0,1,1549,5],
 "classmrmeshpy_1_1FittedSmoothSurface.html#ae75b650c862ec7fa1b5cb0208209aa69":[9,1,0,0,2,1549,1],
-"classmrmeshpy_1_1FittedSmoothSurface.html#ae75b650c862ec7fa1b5cb0208209aa69":[9,1,1,0,1,1549,1],
-"classmrmeshpy_1_1FixCreasesParams.html":[9,1,0,0,2,1550]
+"classmrmeshpy_1_1FittedSmoothSurface.html#ae75b650c862ec7fa1b5cb0208209aa69":[9,1,1,0,1,1549,1]
 };

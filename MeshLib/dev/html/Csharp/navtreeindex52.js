@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"classMR_1_1Const__GeneralOffsetParameters.html#ac62711ebe07268883fa200a47c447d86":[9,3,0,0,0,497,1],
 "classMR_1_1Const__GeneralOffsetParameters.html#acc6c5a67cb3232afaae42bf390aa4f02":[9,3,0,0,0,497,27],
 "classMR_1_1Const__GeneralOffsetParameters.html#aed08fcfa33f634d1b5ef520f8c75f2f7":[9,3,0,0,0,497,30],
 "classMR_1_1Const__GeneralOffsetParameters.html#af36ffc2bc8d00f14115894f123c78c70":[9,3,0,0,0,497,40],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "classMR_1_1Const__GridToMeshSettings.html#ad8a1876c7f4d9dbc85cafab1b7711683":[9,3,0,0,0,505,13],
 "classMR_1_1Const__HexPalette.html":[9,3,0,0,0,506],
 "classMR_1_1Const__HexPalette.html#a12a43f94a6f1ed2486854ad3360b2974":[9,3,0,0,0,506,0],
-"classMR_1_1Const__HexPalette.html#a208957c6cbd587f046563555f9fb9490":[9,3,0,0,0,506,12],
-"classMR_1_1Const__HexPalette.html#a341e6f42c911164db8b9a5e22399b115":[9,3,0,0,0,506,8]
+"classMR_1_1Const__HexPalette.html#a208957c6cbd587f046563555f9fb9490":[9,3,0,0,0,506,12]
 };

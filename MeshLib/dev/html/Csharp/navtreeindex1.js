@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"MRInTreePathBuilder_8cs.html":[9,3,1,0,0,0,2,143],
 "MRInnerShell_8cs.html":[9,3,1,0,0,0,2,137],
 "MRIntersectionContour_8cs.html":[9,3,1,0,0,0,2,140],
 "MRIntersectionPrecomputes2_8cs.html":[9,3,1,0,0,0,2,142],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "MRSymbolMesh_8cs.html":[9,3,1,0,0,0,3,3],
 "MRSystemPath_8cs.html":[9,3,1,0,0,0,2,367],
 "MRSystem_8cs.html":[9,3,1,0,0,0,2,366],
-"MRTeethMaskToDirectionVolume_8cs.html":[9,3,1,0,0,0,4,24],
-"MRTelemetry_8cs.html":[9,3,1,0,0,0,2,368]
+"MRTeethMaskToDirectionVolume_8cs.html":[9,3,1,0,0,0,4,24]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX127 =
 {
+"structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#a2ff3ac5f86aee80b102916c0d8e15df3":[9,5,0,0,0,913,3],
 "structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#a2ff3ac5f86aee80b102916c0d8e15df3":[9,5,1,0,0,900,3],
 "structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#a602a42a85904deceb1e8bb062c0e1ed5":[9,5,0,0,0,913,0],
 "structmeshlib_1_1SetBitIteratorT__MR__PixelBitSet.html#a602a42a85904deceb1e8bb062c0e1ed5":[9,5,1,0,0,900,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX127 =
 "structmeshlib_1_1ShellVertexInfo.html#a3ac08457456c8bbb58393b0cc8ebca5e":[9,5,0,0,0,921,7],
 "structmeshlib_1_1ShellVertexInfo.html#a3ac08457456c8bbb58393b0cc8ebca5e":[9,5,1,0,0,908,7],
 "structmeshlib_1_1ShellVertexInfo.html#a6013eee9ebe3c29cfe966dcc0d441041":[9,5,0,0,0,921,0],
-"structmeshlib_1_1ShellVertexInfo.html#a6013eee9ebe3c29cfe966dcc0d441041":[9,5,1,0,0,908,0],
-"structmeshlib_1_1ShellVertexInfo.html#a60b909aab3bd52cc3a78bf32d49c6cab":[9,5,0,0,0,921,4]
+"structmeshlib_1_1ShellVertexInfo.html#a6013eee9ebe3c29cfe966dcc0d441041":[9,5,1,0,0,908,0]
 };

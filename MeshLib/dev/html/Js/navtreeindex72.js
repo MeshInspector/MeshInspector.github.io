@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"classSimpleVolumeMinMax.html#aa0aa782dd7c3d556351e8740f7495db4":[9,4,1,0,811,18],
 "classSimpleVolumeMinMax.html#aa57bf8a992b7c43b677c3a4741dc73b5":[9,4,1,0,811,4],
 "classSimpleVolumeMinMax.html#aae67274ceac9462d53fbf3fa89e676de":[9,4,1,0,811,14],
 "classSimpleVolumeMinMax.html#aba3fc1a8c1a6b8331cf5482289cb9d53":[9,4,1,0,811,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "classSphereObject.html#ab28e59e9635465446a69fefde5a35c0b":[9,4,1,0,826,34],
 "classSphereObject.html#ab2e5fe3353c41a09ec30d6b3ba9537e2":[9,4,1,0,826,70],
 "classSphereObject.html#ab2f0f3cc4df6f3c54a9d2f1cc1600c43":[9,4,1,0,826,7],
-"classSphereObject.html#ab3233f306a2e36cfcb95f9166286b8b8":[9,4,1,0,826,66],
-"classSphereObject.html#ab418fa893eed7ea729b507c859e1e462":[9,4,1,0,826,30]
+"classSphereObject.html#ab3233f306a2e36cfcb95f9166286b8b8":[9,4,1,0,826,66]
 };

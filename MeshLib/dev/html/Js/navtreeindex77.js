@@ -1,5 +1,6 @@
 var NAVTREEINDEX77 =
 {
+"classTriangulation.html#a2355841ad182eab0eb43408426a1d5fc":[9,4,1,0,1384,23],
 "classTriangulation.html#a3476e46f1272460957c3040fd24e39e4":[9,4,1,0,1384,41],
 "classTriangulation.html#a34fa37d892ee4c42dbaa2595c2764437":[9,4,1,0,1384,8],
 "classTriangulation.html#a35a11390ce36188eb991ed726c49814b":[9,4,1,0,1384,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX77 =
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#af9c8f403f5be18cbe5797d8f72906b44":[9,4,1,0,1401,85],
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#afaeb47ce1153cc7674bbce6639a3f174":[9,4,1,0,1401,71],
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#afc2b54a181e8b1d2db28f5a1833573dd":[9,4,1,0,1401,39],
-"classUiRenderManager.html":[9,4,1,0,1402],
-"classUiRenderManager.html#a5f35f15eaadc672478ba7f1acac8d5ea":[9,4,1,0,1402,0]
+"classUiRenderManager.html":[9,4,1,0,1402]
 };

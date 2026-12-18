@@ -1,5 +1,6 @@
 var NAVTREEINDEX132 =
 {
+"classmeshlib_1_1SubdivideSettings.html#a8b2ea474a89971d93ec4d17796539561":[9,6,1,0,0,1489,1],
 "classmeshlib_1_1SubdivideSettings.html#a8c04de5cfd0b66a659eb04187fc3da19":[9,6,0,0,0,1489,2],
 "classmeshlib_1_1SubdivideSettings.html#a8c04de5cfd0b66a659eb04187fc3da19":[9,6,1,0,0,1489,2],
 "classmeshlib_1_1SubdivideSettings.html#a91571505c7bd5e09cdb71daff5d5cc70":[9,6,0,0,0,1489,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX132 =
 "classmeshlib_1_1SymMatrix2i.html#a92f70b894a40ba00576763df6623776c":[9,6,1,0,0,1495,17],
 "classmeshlib_1_1SymMatrix2i.html#aaa23519e9a184967aed9cdb096a6e0ac":[9,6,0,0,0,1495,1],
 "classmeshlib_1_1SymMatrix2i.html#aaa23519e9a184967aed9cdb096a6e0ac":[9,6,1,0,0,1495,1],
-"classmeshlib_1_1SymMatrix2i.html#ac179da842436529687c45e1d9002631c":[9,6,0,0,0,1495,4],
-"classmeshlib_1_1SymMatrix2i.html#ac179da842436529687c45e1d9002631c":[9,6,1,0,0,1495,4]
+"classmeshlib_1_1SymMatrix2i.html#ac179da842436529687c45e1d9002631c":[9,6,0,0,0,1495,4]
 };

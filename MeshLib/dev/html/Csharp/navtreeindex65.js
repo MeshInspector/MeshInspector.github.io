@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"classMR_1_1Const__ObjBitSet.html#a2bd5accf64574e3d7612831e2a69fc73":[9,3,0,0,0,676,2],
 "classMR_1_1Const__ObjBitSet.html#a30d4a695bf3166ee12b37d2b3ad7c632":[9,3,0,0,0,676,9],
 "classMR_1_1Const__ObjBitSet.html#a36e6b6f50b30cc01d7ea523583b9cf81":[9,3,0,0,0,676,7],
 "classMR_1_1Const__ObjBitSet.html#a3ce5fee738be5a3f4753e2a521520054":[9,3,0,0,0,676,36],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "classMR_1_1Const__ObjectComparableWithReference_1_1Const__ComparisonTolerance.html#aaea46fe923d18a6dd11d425ada2df36a":[9,3,0,0,0,679,5,1],
 "classMR_1_1Const__ObjectComparableWithReference_1_1Const__ComparisonTolerance.html#ad37c409aa44c3492a4424fa32b18be29":[9,3,0,0,0,679,5,9],
 "classMR_1_1Const__ObjectDistanceMap.html":[9,3,0,0,0,680],
-"classMR_1_1Const__ObjectDistanceMap.html#a0a4596f669ed52fa23c8b4bce1521202":[9,3,0,0,0,680,14],
-"classMR_1_1Const__ObjectDistanceMap.html#a0e18f245bc4631643db8227178a0c37c":[9,3,0,0,0,680,22]
+"classMR_1_1Const__ObjectDistanceMap.html#a0a4596f669ed52fa23c8b4bce1521202":[9,3,0,0,0,680,14]
 };

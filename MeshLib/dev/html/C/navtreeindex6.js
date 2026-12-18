@@ -1,5 +1,6 @@
 var NAVTREEINDEX6 =
 {
+"MRAlignTextToMesh_8h.html#a470e2900accc86712d31ad41734f48ef":[9,2,2,0,0,0,0,3,0,82],
 "MRAlignTextToMesh_8h.html#a47851414c3b4941bfebf4cd48ec37f37":[9,2,2,0,0,0,0,3,0,28],
 "MRAlignTextToMesh_8h.html#a48c2a5ff40aeaa8596fefba36d43c319":[9,2,2,0,0,0,0,3,0,33],
 "MRAlignTextToMesh_8h.html#a4e4139eb41b059a7f9415a4d3f8ed503":[9,2,2,0,0,0,0,3,0,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX6 =
 "MRAngleMeasurementObject_8h.html#a61799a527bc046033642fdcb37c80900":[9,2,2,0,0,0,0,1,14,12],
 "MRAngleMeasurementObject_8h.html#a63249ecb8cac2e93f2d886700031a1ad":[9,2,2,0,0,0,0,1,14,96],
 "MRAngleMeasurementObject_8h.html#a67b382a33c4e504c5b4d4c15b162a890":[9,2,2,0,0,0,0,1,14,125],
-"MRAngleMeasurementObject_8h.html#a6a8ea7b2276556a6c0edf227eed06c12":[9,2,2,0,0,0,0,1,14,143],
-"MRAngleMeasurementObject_8h.html#a6c4715eb335f70f60b96e19f3464f8a5":[9,2,2,0,0,0,0,1,14,83]
+"MRAngleMeasurementObject_8h.html#a6a8ea7b2276556a6c0edf227eed06c12":[9,2,2,0,0,0,0,1,14,143]
 };

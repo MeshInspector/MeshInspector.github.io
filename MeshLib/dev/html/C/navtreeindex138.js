@@ -1,5 +1,6 @@
 var NAVTREEINDEX138 =
 {
+"MRVisualObject_8h.html#a7c9c3dcf3a2c7adcf3d9bcccacfedccc":[9,2,2,0,0,0,0,1,398,141],
 "MRVisualObject_8h.html#a7e36a0e9545af8c4db1a2b1ceac1c25b":[9,2,2,0,0,0,0,1,398,220],
 "MRVisualObject_8h.html#a7e63faccebe5f8fbcb8fee76a9fa068b":[9,2,2,0,0,0,0,1,398,152],
 "MRVisualObject_8h.html#a7eef0db7069de5c25622316601114600":[9,2,2,0,0,0,0,1,398,201],
@@ -248,6 +249,5 @@ var NAVTREEINDEX138 =
 "MRVoxelPath_8h.html#a7f04f4877eaa882ec67a835d49c6e2e6":[9,2,2,0,0,0,0,4,32,22],
 "MRVoxelPath_8h.html#a81d540d51b5d671fe0b6755cccf702ce":[9,2,2,0,0,0,0,4,32,21],
 "MRVoxelPath_8h.html#a8feb1f1c1e42780a2ecce6f9eed7769a":[9,2,2,0,0,0,0,4,32,23],
-"MRVoxelPath_8h.html#a934c621e5a83b8ef45e5178c340c0263":[9,2,2,0,0,0,0,4,32,7],
-"MRVoxelPath_8h.html#a96ee7cced57b4c4aa4aeb6e54ee731e6":[9,2,2,0,0,0,0,4,32,35]
+"MRVoxelPath_8h.html#a934c621e5a83b8ef45e5178c340c0263":[9,2,2,0,0,0,0,4,32,7]
 };

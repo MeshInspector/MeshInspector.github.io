@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"MRBoxNesting_8h.html#ad6f085a53bca21811b61caf5ab0c2ced":[9,2,2,0,0,0,0,1,30,48],
 "MRBoxNesting_8h.html#ad8a6c7ea63d46c3295fd6457d60b2fd3":[9,2,2,0,0,0,0,1,30,82],
 "MRBoxNesting_8h.html#adb802b802234048181d3be8b23ad66be":[9,2,2,0,0,0,0,1,30,41],
 "MRBoxNesting_8h.html#adb8e5f36b7272bf8090b94c872f4fcc2":[9,2,2,0,0,0,0,1,30,83],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "MRBox_8h.html#a7d60220c4d67f592d851e87560772208":[9,2,2,0,0,0,0,1,29,75],
 "MRBox_8h.html#a7e2a0ec0f95610e58597b25dd88593db":[9,2,2,0,0,0,0,1,29,451],
 "MRBox_8h.html#a7f23787af44a7f56e2f3db55ea5734b9":[9,2,2,0,0,0,0,1,29,260],
-"MRBox_8h.html#a7f3fec8a671b86940708b005625981ef":[9,2,2,0,0,0,0,1,29,350],
-"MRBox_8h.html#a7f41689226ce479f743b5dd8d902b191":[9,2,2,0,0,0,0,1,29,168]
+"MRBox_8h.html#a7f3fec8a671b86940708b005625981ef":[9,2,2,0,0,0,0,1,29,350]
 };

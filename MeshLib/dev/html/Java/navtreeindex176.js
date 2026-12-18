@@ -1,5 +1,6 @@
 var NAVTREEINDEX176 =
 {
+"classmeshlib_1_1VolumeToMeshByPartsSettings.html":[9,6,1,0,0,1695],
 "classmeshlib_1_1VolumeToMeshByPartsSettings.html#a038a26037df384c9d9b7e46fc695c547":[9,6,0,0,0,1695,0],
 "classmeshlib_1_1VolumeToMeshByPartsSettings.html#a038a26037df384c9d9b7e46fc695c547":[9,6,1,0,0,1695,0],
 "classmeshlib_1_1VolumeToMeshByPartsSettings.html#a1ed2ccb0bf28bda8d22b2fce7ed75585":[9,6,0,0,0,1695,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX176 =
 "classmeshlib_1_1VoxelLocation.html#ac1d5072eefbea1254f28e964068c2b65":[9,6,1,0,0,1700,2],
 "classmeshlib_1_1VoxelMetricParameters.html":[9,6,0,0,0,1701],
 "classmeshlib_1_1VoxelMetricParameters.html":[9,6,1,0,0,1701],
-"classmeshlib_1_1VoxelMetricParameters.html#a0f4f834e8632833bceff75c7eb10a0a6":[9,6,0,0,0,1701,11],
-"classmeshlib_1_1VoxelMetricParameters.html#a0f4f834e8632833bceff75c7eb10a0a6":[9,6,1,0,0,1701,11]
+"classmeshlib_1_1VoxelMetricParameters.html#a0f4f834e8632833bceff75c7eb10a0a6":[9,6,0,0,0,1701,11]
 };

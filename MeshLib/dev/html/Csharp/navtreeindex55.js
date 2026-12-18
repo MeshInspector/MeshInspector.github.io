@@ -1,5 +1,6 @@
 var NAVTREEINDEX55 =
 {
+"classMR_1_1Const__IntersectionPrecomputes__Float.html#a850f9ebe6b7ba9e795f4f3591f53970e":[9,3,0,0,0,538,2],
 "classMR_1_1Const__IntersectionPrecomputes__Float.html#a8d9e99b6f2f3e02fc0934c56930314e8":[9,3,0,0,0,538,18],
 "classMR_1_1Const__IntersectionPrecomputes__Float.html#aa13a2ee737c807ca667a1a1febba9b59":[9,3,0,0,0,538,8],
 "classMR_1_1Const__IntersectionPrecomputes__Float.html#aa8e8c2cea7b9f61d5fc2f887d87e0f4f":[9,3,0,0,0,538,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX55 =
 "classMR_1_1Const__Line3d.html#ae718237708c3664f2278ec6b80aac257":[9,3,0,0,0,562,2],
 "classMR_1_1Const__Line3d.html#ae871d62ff116897f67e72239ec843b81":[9,3,0,0,0,562,7],
 "classMR_1_1Const__Line3d.html#aee4f67c6a33065304ced2bd8b260d8a8":[9,3,0,0,0,562,11],
-"classMR_1_1Const__Line3d.html#afc6631103c940177b8390c9330e9de5f":[9,3,0,0,0,562,4],
-"classMR_1_1Const__Line3f.html":[9,3,0,0,0,563]
+"classMR_1_1Const__Line3d.html#afc6631103c940177b8390c9330e9de5f":[9,3,0,0,0,562,4]
 };

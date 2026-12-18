@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"classmeshlib_1_1PolylineProjectionResult3.html#ae875754fe3b07f726c25b6b1ad87aeb2":[9,6,1,0,0,826,11],
 "classmeshlib_1_1PolylineProjectionResult3.html#afe852ba757ba720b4839e973ec10cc00":[9,6,0,0,0,826,6],
 "classmeshlib_1_1PolylineProjectionResult3.html#afe852ba757ba720b4839e973ec10cc00":[9,6,1,0,0,826,6],
 "classmeshlib_1_1PolylineProjectionResult3Arg.html":[9,6,0,0,0,827],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "classmeshlib_1_1PolylineTopology.html#aca520d2825fe6ec6fb7600fe1d9c8ab7":[9,6,1,0,0,831,35],
 "classmeshlib_1_1PolylineTopology.html#ad1898ddcb5814e6871c9200935e0d90e":[9,6,0,0,0,831,1],
 "classmeshlib_1_1PolylineTopology.html#ad1898ddcb5814e6871c9200935e0d90e":[9,6,1,0,0,831,1],
-"classmeshlib_1_1PolylineTopology.html#ad22bf4032bc139aad31fe294f0c6e7ba":[9,6,0,0,0,831,11],
-"classmeshlib_1_1PolylineTopology.html#ad22bf4032bc139aad31fe294f0c6e7ba":[9,6,1,0,0,831,11]
+"classmeshlib_1_1PolylineTopology.html#ad22bf4032bc139aad31fe294f0c6e7ba":[9,6,0,0,0,831,11]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"classQuadraticForm2f.html#aefa3e0a5eac64ec9518d16f031ca8c49":[9,4,1,0,749,10],
 "classQuadraticForm3d.html":[9,4,1,0,750],
 "classQuadraticForm3d.html#a01d64363b7be59b180f39c18bed1e32a":[9,4,1,0,750,9],
 "classQuadraticForm3d.html#a03b1b5eb23759c6cfc9f485bf88c49e8":[9,4,1,0,750,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "classRasterSaveSettings.html#a25276c4b852f58e01f345cf5838fe774":[9,4,1,0,759,0],
 "classRasterSaveSettings.html#a278ad79a5c24c4ccadd1df9a2050eca9":[9,4,1,0,759,2],
 "classRasterSaveSettings.html#a5578367fc68d9c27db74c94c4ffe3af8":[9,4,1,0,759,3],
-"classRasterSaveSettings.html#a56afb2da28a79fe49d6ddc37aa0d406e":[9,4,1,0,759,1],
-"classRasterSaveSettings.html#acd9dc050afa6aca8341948f811f58b74":[9,4,1,0,759,5]
+"classRasterSaveSettings.html#a56afb2da28a79fe49d6ddc37aa0d406e":[9,4,1,0,759,1]
 };

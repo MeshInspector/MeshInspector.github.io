@@ -1,5 +1,6 @@
 var NAVTREEINDEX178 =
 {
+"classmrmeshpy_1_1SliceInfoBase.html#a6a1d7206c6bf50e5a0b3e095a176b5fe":[9,1,0,0,2,2115,5],
 "classmrmeshpy_1_1SliceInfoBase.html#a6a1d7206c6bf50e5a0b3e095a176b5fe":[9,1,1,0,1,2115,5],
 "classmrmeshpy_1_1SliceInfoBase.html#a750581ddd520d01a1c0cd6834853ab2d":[9,1,0,0,2,2115,1],
 "classmrmeshpy_1_1SliceInfoBase.html#a750581ddd520d01a1c0cd6834853ab2d":[9,1,1,0,1,2115,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX178 =
 "classmrmeshpy_1_1Src2TgtMaps.html":[9,1,0,0,2,2129],
 "classmrmeshpy_1_1Src2TgtMaps.html":[9,1,1,0,1,2129],
 "classmrmeshpy_1_1Src2TgtMaps.html#a3ae824875881b132e3cbf1fcf69abf70":[9,1,0,0,2,2129,0],
-"classmrmeshpy_1_1Src2TgtMaps.html#a3ae824875881b132e3cbf1fcf69abf70":[9,1,1,0,1,2129,0],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html":[9,1,0,0,2,2374]
+"classmrmeshpy_1_1Src2TgtMaps.html#a3ae824875881b132e3cbf1fcf69abf70":[9,1,1,0,1,2129,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX120 =
 {
+"structmeshlib_1_1PreciseVertCoords2.html#aaa929cce68775174cc33dc73dcdb9f07":[9,5,0,0,0,851,3],
 "structmeshlib_1_1PreciseVertCoords2.html#aaa929cce68775174cc33dc73dcdb9f07":[9,5,1,0,0,838,3],
 "structmeshlib_1_1PreciseVertCoords2.html#ab1c2781ef532c3de7202c278370b5cea":[9,5,0,0,0,851,4],
 "structmeshlib_1_1PreciseVertCoords2.html#ab1c2781ef532c3de7202c278370b5cea":[9,5,1,0,0,838,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX120 =
 "structmeshlib_1_1Quaternionf.html#aabd2d3008f22bbdb848adf09d5f8fd64":[9,5,0,0,0,862,8],
 "structmeshlib_1_1Quaternionf.html#aabd2d3008f22bbdb848adf09d5f8fd64":[9,5,1,0,0,849,8],
 "structmeshlib_1_1Quaternionf.html#aae3257e90ab064a23019382c3394dcd6":[9,5,0,0,0,862,9],
-"structmeshlib_1_1Quaternionf.html#aae3257e90ab064a23019382c3394dcd6":[9,5,1,0,0,849,9],
-"structmeshlib_1_1Quaternionf.html#abaaacf071b27e300f00237ff3b186e4f":[9,5,0,0,0,862,26]
+"structmeshlib_1_1Quaternionf.html#aae3257e90ab064a23019382c3394dcd6":[9,5,1,0,0,849,9]
 };

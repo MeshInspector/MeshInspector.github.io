@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"MRClipboard_8h_source.html":[9,0,3,0,11,12],
 "MRCloseVertices_8h.html":[9,0,3,0,7,65],
 "MRCloseVertices_8h_source.html":[9,0,3,0,7,65],
 "MRClosestPointInTriangle_8h.html":[9,0,3,0,7,63],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "MRFloatGridComponents_8h_source.html":[9,0,3,0,12,11],
 "MRFloatGrid_8h.html":[9,0,3,0,12,10],
 "MRFloatGrid_8h_source.html":[9,0,3,0,12,10],
-"MRFrameCounter_8h.html":[9,0,3,0,11,29],
-"MRFrameCounter_8h_source.html":[9,0,3,0,11,29]
+"MRFrameCounter_8h.html":[9,0,3,0,11,29]
 };

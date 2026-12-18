@@ -1,5 +1,6 @@
 var NAVTREEINDEX30 =
 {
+"MRContoursStitch_8h_source.html":[9,2,2,0,0,0,0,1,67],
 "MRConvexHull_8h.html":[9,2,2,0,0,0,0,1,68],
 "MRConvexHull_8h.html#a5d06a16d6aac7eafa827eadcc7e29e58":[9,2,2,0,0,0,0,1,68,0],
 "MRConvexHull_8h.html#ad8b198da792834bf81f5b6133dcb04be":[9,2,2,0,0,0,0,1,68,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX30 =
 "MRCudaFastWindingNumber_8h.html#ac603b14f0824468d3b74f2e55ce2a6dd":[9,2,2,0,0,1,0,0,4,22],
 "MRCudaFastWindingNumber_8h.html#accd5ea5539bc6dce1d6fc1c254a8add8":[9,2,2,0,0,1,0,0,4,26],
 "MRCudaFastWindingNumber_8h.html#add859e58225ba11dbc6e984daed4e01d":[9,2,2,0,0,1,0,0,4,2],
-"MRCudaFastWindingNumber_8h.html#ae7d28c176a6a47cf05980315aea8cb1d":[9,2,2,0,0,1,0,0,4,14],
-"MRCudaFastWindingNumber_8h.html#aed0a320e11c3d45b599a796d163f2a01":[9,2,2,0,0,1,0,0,4,24]
+"MRCudaFastWindingNumber_8h.html#ae7d28c176a6a47cf05980315aea8cb1d":[9,2,2,0,0,1,0,0,4,14]
 };

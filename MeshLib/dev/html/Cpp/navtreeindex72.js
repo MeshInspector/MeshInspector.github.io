@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1Palette_1_1Label.html":[9,0,0,19,673],
 "structMR_1_1Palette_1_1Parameters.html":[9,0,0,19,674],
 "structMR_1_1Parabola.html":[9,0,0,19,461],
 "structMR_1_1ParallelProgressReporter_1_1PerTaskReporter.html":[9,0,0,19,468],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PythonViewer_1_1UiValueUint.html#a931eebdddec22b03c1c47de17079a2ec":[9,0,2,0,1,25,4,0],
 "structMR_1_1PythonViewer_1_1UiValueUint.html#afb633abc19957b2eb768677b41277bd9":[9,0,1,0,1,41,4,2],
 "structMR_1_1PythonViewer_1_1UiValueUint.html#afb633abc19957b2eb768677b41277bd9":[9,0,2,0,1,25,4,2],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html":[9,0,1,0,1,41,6],
-"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html":[9,0,2,0,1,25,6]
+"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html":[9,0,1,0,1,41,6]
 };

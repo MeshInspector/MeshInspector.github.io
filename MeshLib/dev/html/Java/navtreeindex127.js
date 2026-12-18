@@ -1,5 +1,6 @@
 var NAVTREEINDEX127 =
 {
+"classmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af908daf84b092d4518fb18c82dd5f0ec":[9,6,1,0,0,929,5],
 "classmeshlib_1_1ShellVertexInfo.html":[9,6,0,0,0,931],
 "classmeshlib_1_1ShellVertexInfo.html":[9,6,1,0,0,931],
 "classmeshlib_1_1ShellVertexInfo.html#a0e7423d698dac585e02ee641c084e024":[9,6,0,0,0,931,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX127 =
 "classmeshlib_1_1SimpleSegmentPolicy.html#ac8d1ba5cb342eba7d5148d9dd73e0897":[9,6,1,0,0,941,5],
 "classmeshlib_1_1SimpleSegmentPolicy.html#af22cbd1ffbac306f1de7479c3f5dd65f":[9,6,0,0,0,941,6],
 "classmeshlib_1_1SimpleSegmentPolicy.html#af22cbd1ffbac306f1de7479c3f5dd65f":[9,6,1,0,0,941,6],
-"classmeshlib_1_1SimpleSegmentPolicy.html#afab80cfe1c75c093db6c1dfb373940b7":[9,6,0,0,0,941,0],
-"classmeshlib_1_1SimpleSegmentPolicy.html#afab80cfe1c75c093db6c1dfb373940b7":[9,6,1,0,0,941,0]
+"classmeshlib_1_1SimpleSegmentPolicy.html#afab80cfe1c75c093db6c1dfb373940b7":[9,6,0,0,0,941,0]
 };

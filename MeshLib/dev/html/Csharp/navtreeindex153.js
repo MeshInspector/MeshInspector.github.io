@@ -1,5 +1,6 @@
 var NAVTREEINDEX153 =
 {
+"classMR_1_1VertColors.html#af75260f95b50d85f739731c8b53d2ee6":[9,3,0,0,0,1870,1],
 "classMR_1_1VertCoords.html":[9,3,0,0,0,1871],
 "classMR_1_1VertCoords.html#a06fbd4c0fbdac0e8a5ba29fbe3587bca":[9,3,0,0,0,1871,6],
 "classMR_1_1VertCoords.html#a071f4992f0b8f19e38ed4a84eddac978":[9,3,0,0,0,1871,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX153 =
 "classMR_1_1VisualObject.html#a689308ec3168eee5219db570fdfc6470":[9,3,0,0,0,1887,25],
 "classMR_1_1VisualObject.html#a6e94ee14d2bcd77125ea0ecd8c29d76b":[9,3,0,0,0,1887,23],
 "classMR_1_1VisualObject.html#a7b75dbdc0cab5ea6477bda438bbe3dde":[9,3,0,0,0,1887,36],
-"classMR_1_1VisualObject.html#a7d860d71a5f1753ea1a38df4fd0abe3e":[9,3,0,0,0,1887,8],
-"classMR_1_1VisualObject.html#a91279b48634b1f195ed634c86c401d02":[9,3,0,0,0,1887,3]
+"classMR_1_1VisualObject.html#a7d860d71a5f1753ea1a38df4fd0abe3e":[9,3,0,0,0,1887,8]
 };

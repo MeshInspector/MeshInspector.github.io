@@ -1,5 +1,6 @@
 var NAVTREEINDEX25 =
 {
+"MRChangeSelectionAction_8h.html#a4e93f981167447298ca85baafcc5a41c":[9,2,2,0,0,0,0,1,47,61],
 "MRChangeSelectionAction_8h.html#a5427bc9a4d6497a2be7ed8786efce7fb":[9,2,2,0,0,0,0,1,47,5],
 "MRChangeSelectionAction_8h.html#a56d0ba56e874cf93823c4aedfba28e04":[9,2,2,0,0,0,0,1,47,20],
 "MRChangeSelectionAction_8h.html#a5f9d383e5174938ab0eb16b24c666ae4":[9,2,2,0,0,0,0,1,47,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX25 =
 "MRCircleObject_8h.html#a01b01d7369afd08ef5e240e75b813617":[9,2,2,0,0,0,0,1,50,29],
 "MRCircleObject_8h.html#a033cb1f1f8b4bb1984c0a03c864b92ca":[9,2,2,0,0,0,0,1,50,125],
 "MRCircleObject_8h.html#a041295911677b50561fc9731b0c6c21d":[9,2,2,0,0,0,0,1,50,106],
-"MRCircleObject_8h.html#a04a1a14d8f4b6c7aa6e89993fd912fa7":[9,2,2,0,0,0,0,1,50,88],
-"MRCircleObject_8h.html#a05962fd650db7b55d1fe067ceca401bd":[9,2,2,0,0,0,0,1,50,36]
+"MRCircleObject_8h.html#a04a1a14d8f4b6c7aa6e89993fd912fa7":[9,2,2,0,0,0,0,1,50,88]
 };

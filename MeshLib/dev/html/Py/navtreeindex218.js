@@ -1,5 +1,6 @@
 var NAVTREEINDEX218 =
 {
+"classmrmeshpy_1_1WholeEdgeBMap.html#a316d49036e3a04845a6c57a186c22032":[9,1,0,0,2,2594,1],
 "classmrmeshpy_1_1WholeEdgeBMap.html#a316d49036e3a04845a6c57a186c22032":[9,1,1,0,1,2594,1],
 "classmrmeshpy_1_1WholeEdgeBMap.html#a8ebeac004082352e7242b86843e5ad7d":[9,1,0,0,2,2594,3],
 "classmrmeshpy_1_1WholeEdgeBMap.html#a8ebeac004082352e7242b86843e5ad7d":[9,1,1,0,1,2594,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX218 =
 "classmrmeshpy_1_1func__Processing__from__EdgePointT__float__double__double__double.html":[9,1,0,0,2,1595],
 "classmrmeshpy_1_1func__Processing__from__EdgePointT__float__double__double__double.html":[9,1,1,0,1,1595],
 "classmrmeshpy_1_1func__Processing__from__EdgePointT__float__double__double__double.html#ad3013da5ca34f60dd44b8f7762cb507a":[9,1,0,0,2,1595,0],
-"classmrmeshpy_1_1func__Processing__from__EdgePointT__float__double__double__double.html#ad3013da5ca34f60dd44b8f7762cb507a":[9,1,1,0,1,1595,0],
-"classmrmeshpy_1_1func__Processing__from__EdgePointT__float__float__float__float.html":[9,1,0,0,2,1596]
+"classmrmeshpy_1_1func__Processing__from__EdgePointT__float__double__double__double.html#ad3013da5ca34f60dd44b8f7762cb507a":[9,1,1,0,1,1595,0]
 };

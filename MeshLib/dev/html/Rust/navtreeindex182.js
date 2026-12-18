@@ -1,5 +1,6 @@
 var NAVTREEINDEX182 =
 {
+"structmeshlib_1_1features_1_1SubfeatureInfo.html#a4620a24dfbd6dc3e1f817bf24d2b205e":[9,5,0,0,0,3,9,7],
 "structmeshlib_1_1features_1_1SubfeatureInfo.html#a4620a24dfbd6dc3e1f817bf24d2b205e":[9,5,1,0,0,1,9,7],
 "structmeshlib_1_1features_1_1SubfeatureInfo.html#a5cb267b8297b4ef5c5799b953f18cf77":[9,5,0,0,0,3,9,0],
 "structmeshlib_1_1features_1_1SubfeatureInfo.html#a5cb267b8297b4ef5c5799b953f18cf77":[9,5,1,0,0,1,9,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX182 =
 "structmeshlib_1_1fix__undercuts_1_1FixParams.html#a0d82ec209c5e1e206f0c11170d4d2ba2":[9,5,0,0,0,5,2,1],
 "structmeshlib_1_1fix__undercuts_1_1FixParams.html#a0d82ec209c5e1e206f0c11170d4d2ba2":[9,5,1,0,0,3,2,1],
 "structmeshlib_1_1fix__undercuts_1_1FixParams.html#a28625c2989b5cd54ff5834813561f965":[9,5,0,0,0,5,2,0],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html#a28625c2989b5cd54ff5834813561f965":[9,5,1,0,0,3,2,0],
-"structmeshlib_1_1fix__undercuts_1_1FixParams.html#a2f400269781f4ac9704a3de0d6520033":[9,5,0,0,0,5,2,4]
+"structmeshlib_1_1fix__undercuts_1_1FixParams.html#a28625c2989b5cd54ff5834813561f965":[9,5,1,0,0,3,2,0]
 };

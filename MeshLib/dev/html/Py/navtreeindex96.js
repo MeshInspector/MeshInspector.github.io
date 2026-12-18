@@ -1,5 +1,6 @@
 var NAVTREEINDEX96 =
 {
+"classmrmeshpy_1_1Const__std__optional__Vector2__float.html":[9,1,0,0,2,315],
 "classmrmeshpy_1_1Const__std__optional__Vector2__float.html":[9,1,1,0,1,315],
 "classmrmeshpy_1_1Const__std__optional__Vector2__float.html#a1e9ad4751c608a785ed75bd5e7d62e7d":[9,1,0,0,2,315,2],
 "classmrmeshpy_1_1Const__std__optional__Vector2__float.html#a1e9ad4751c608a785ed75bd5e7d62e7d":[9,1,1,0,1,315,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX96 =
 "classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a24455c47d10ca6961f8469ce948ca01f":[9,1,0,0,2,328,5],
 "classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a24455c47d10ca6961f8469ce948ca01f":[9,1,1,0,1,328,5],
 "classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a354c89d1eae198256761450d48c6318c":[9,1,0,0,2,328,2],
-"classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a354c89d1eae198256761450d48c6318c":[9,1,1,0,1,328,2],
-"classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a7efbbebae03ae64e6799c04b6d849b3b":[9,1,0,0,2,328,1]
+"classmrmeshpy_1_1Const__std__variant__std__monostate__MeshTriPointT__float__EdgePointT__float__Id__VertTag.html#a354c89d1eae198256761450d48c6318c":[9,1,1,0,1,328,2]
 };

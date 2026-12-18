@@ -1,5 +1,6 @@
 var NAVTREEINDEX189 =
 {
+"classmrmeshpy_1_1UndirectedEdgeColors.html":[9,1,0,0,2,2446],
 "classmrmeshpy_1_1UndirectedEdgeColors.html":[9,1,1,0,1,2446],
 "classmrmeshpy_1_1UndirectedEdgeColors.html#a0058d1414d6a69b6b9d65e50d67025cc":[9,1,0,0,2,2446,25],
 "classmrmeshpy_1_1UndirectedEdgeColors.html#a0058d1414d6a69b6b9d65e50d67025cc":[9,1,1,0,1,2446,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX189 =
 "classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html#a0afb0143faf521458d18ce75ed1e1e02":[9,1,0,0,2,2451,7],
 "classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html#a0afb0143faf521458d18ce75ed1e1e02":[9,1,1,0,1,2451,7],
 "classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html#a2e290f7b3a0a9f57d80688e6d8175a8b":[9,1,0,0,2,2451,3],
-"classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html#a2e290f7b3a0a9f57d80688e6d8175a8b":[9,1,1,0,1,2451,3],
-"classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html#a42da710c84c7256f1343a6d57584dc9e":[9,1,0,0,2,2451,1]
+"classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html#a2e290f7b3a0a9f57d80688e6d8175a8b":[9,1,1,0,1,2451,3]
 };

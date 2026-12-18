@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ab89fa021b4ebfccf2f62b61807167289":[9,0,1,0,1,18,7,9],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ab89fa021b4ebfccf2f62b61807167289":[9,0,2,0,1,7,7,9],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ac173b81667fc1830f91171c481c03b2e":[9,0,1,0,1,18,7,23],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ac173b81667fc1830f91171c481c03b2e":[9,0,2,0,1,7,7,23],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1Line3Mesh.html#aa5ec1978556ce126db464bc744212937":[9,0,0,1,26,2],
 "structMR_1_1LineInterpolationParams.html":[9,0,0,19,945],
 "structMR_1_1LineSegm.html":[9,0,0,19,342],
-"structMR_1_1LinesLoadSettings.html":[9,0,0,19,343],
-"structMR_1_1LinesLoad_1_1LinesLoader.html":[9,0,1,0,1,20,0]
+"structMR_1_1LinesLoadSettings.html":[9,0,0,19,343]
 };

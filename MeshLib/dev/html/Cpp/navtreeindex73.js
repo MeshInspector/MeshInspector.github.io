@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PythonViewer_1_1ViewerLaunchParams.html":[9,0,2,0,1,25,6],
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#a44084ad5c0496fb96c5cfd0cf43c28c1":[9,0,1,0,1,41,6,0],
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#a44084ad5c0496fb96c5cfd0cf43c28c1":[9,0,2,0,1,25,6,0],
 "structMR_1_1PythonViewer_1_1ViewerLaunchParams.html#a500239dbfdfdad3136aa7e361bc1ae6d":[9,0,1,0,1,41,6,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SymbolMeshParams.html":[9,0,0,19,603],
 "structMR_1_1SystemMemory.html":[9,0,0,19,552],
 "structMR_1_1TbbTaskArenaAndGroup.html":[9,0,0,19,554],
-"structMR_1_1TeethMaskToDirectionVolumeConvertor_1_1ProcessResult.html":[9,0,0,19,940],
-"structMR_1_1TerminalVertex.html":[9,0,0,19,221]
+"structMR_1_1TeethMaskToDirectionVolumeConvertor_1_1ProcessResult.html":[9,0,0,19,940]
 };

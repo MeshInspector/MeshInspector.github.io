@@ -1,5 +1,6 @@
 var NAVTREEINDEX187 =
 {
+"classmeshlib_1_1expected__std__vector__std__string__std__string.html#a91b341382023a9962c29ec58df78936d":[9,6,1,0,0,398,1],
 "classmeshlib_1_1expected__std__vector__std__vector__MR__EdgeId__std__string.html":[9,6,0,0,0,399],
 "classmeshlib_1_1expected__std__vector__std__vector__MR__EdgeId__std__string.html":[9,6,1,0,0,399],
 "classmeshlib_1_1expected__std__vector__std__vector__MR__EdgeId__std__string.html#a1419837e8603a870c5c14dbf7fa5ef0a":[9,6,0,0,0,399,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX187 =
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a15f47d0165998306513658a6d400f452":[9,6,1,0,0,3,8,0],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a44a301c4ef56943875a993d2cbb84347":[9,6,0,0,0,3,8,14],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a44a301c4ef56943875a993d2cbb84347":[9,6,1,0,0,3,8,14],
-"classmeshlib_1_1features_1_1MeasureResult__Distance.html#a55cfdce5ab273aff0939a494ca0805a0":[9,6,0,0,0,3,8,13],
-"classmeshlib_1_1features_1_1MeasureResult__Distance.html#a55cfdce5ab273aff0939a494ca0805a0":[9,6,1,0,0,3,8,13]
+"classmeshlib_1_1features_1_1MeasureResult__Distance.html#a55cfdce5ab273aff0939a494ca0805a0":[9,6,0,0,0,3,8,13]
 };

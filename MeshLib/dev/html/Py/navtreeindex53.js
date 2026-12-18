@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"classmrmeshpy_1_1ConstObjectPointsHolder.html#acbc645ee728521b73102e5c54da8e9f4":[9,1,0,0,2,1031,20],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#acbc645ee728521b73102e5c54da8e9f4":[9,1,1,0,1,1031,20],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#acd47fcdc64ff15afd3423325c548c2bd":[9,1,0,0,2,1031,19],
 "classmrmeshpy_1_1ConstObjectPointsHolder.html#acd47fcdc64ff15afd3423325c548c2bd":[9,1,1,0,1,1031,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a132775eac2a92990b8709304c2f8b3aa":[9,1,0,0,2,1048,1,0],
 "classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a132775eac2a92990b8709304c2f8b3aa":[9,1,1,0,1,1048,1,0],
 "classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a2bef1a62694233e0570b3ccaf535abdd":[9,1,0,0,2,1048,1,2],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a2bef1a62694233e0570b3ccaf535abdd":[9,1,1,0,1,1048,1,2],
-"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a6cdc6ae45d7bf98afa0c7b8ba71eea94":[9,1,0,0,2,1048,1,1]
+"classmrmeshpy_1_1ConstOffsetContoursParams_1_1EndType.html#a2bef1a62694233e0570b3ccaf535abdd":[9,1,1,0,1,1048,1,2]
 };
