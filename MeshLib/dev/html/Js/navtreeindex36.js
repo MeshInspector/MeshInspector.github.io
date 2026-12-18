@@ -1,5 +1,17 @@
 var NAVTREEINDEX36 =
 {
+"classFeatures_1_1Primitives_1_1Plane.html#a29406181dad66001b44dff780efc3a2b":[9,4,0,0,3,0,1,3],
+"classFeatures_1_1Primitives_1_1Plane.html#a29406181dad66001b44dff780efc3a2b":[9,4,1,0,0,0,1,3],
+"classFeatures_1_1Primitives_1_1Plane.html#a5ba8749b7436c6dfffb5ff2a2ff1b6f0":[9,4,0,0,3,0,1,4],
+"classFeatures_1_1Primitives_1_1Plane.html#a5ba8749b7436c6dfffb5ff2a2ff1b6f0":[9,4,1,0,0,0,1,4],
+"classFeatures_1_1Primitives_1_1Plane.html#aae4d209fe27edb6ef92670a8b99ac9c3":[9,4,0,0,3,0,1,5],
+"classFeatures_1_1Primitives_1_1Plane.html#aae4d209fe27edb6ef92670a8b99ac9c3":[9,4,1,0,0,0,1,5],
+"classFeatures_1_1Primitives_1_1Plane.html#ad1d40ae7839331020f361151d99933f3":[9,4,0,0,3,0,1,2],
+"classFeatures_1_1Primitives_1_1Plane.html#ad1d40ae7839331020f361151d99933f3":[9,4,1,0,0,0,1,2],
+"classFeatures_1_1Primitives_1_1Plane.html#ad39c712d9f13cfb6cebc3b0fb029b62e":[9,4,0,0,3,0,1,1],
+"classFeatures_1_1Primitives_1_1Plane.html#ad39c712d9f13cfb6cebc3b0fb029b62e":[9,4,1,0,0,0,1,1],
+"classFeatures_1_1Primitives_1_1Plane.html#ad60798c845860f99768eee5fb0507cae":[9,4,0,0,3,0,1,0],
+"classFeatures_1_1Primitives_1_1Plane.html#ad60798c845860f99768eee5fb0507cae":[9,4,1,0,0,0,1,0],
 "classFeatures_1_1SubfeatureInfo.html":[9,4,0,0,3,8],
 "classFeatures_1_1SubfeatureInfo.html":[9,4,1,0,0,8],
 "classFeatures_1_1SubfeatureInfo.html#a46cc21e143dffc43de2ea84a92faf0f2":[9,4,0,0,3,8,3],
@@ -237,17 +249,5 @@ var NAVTREEINDEX36 =
 "classFindDisorientationParams.html#a3d14707beca2afdc500bac7347715f79":[9,4,1,0,385,1],
 "classFindDisorientationParams.html#a5add151c9d86c451fcc38c5b66de8042":[9,4,1,0,385,0],
 "classFindDisorientationParams.html#ab32a2f394c8c20005601618dd8097b4e":[9,4,1,0,385,6],
-"classFindDisorientationParams.html#ac9af7ee222052af07158e37601fd7cf9":[9,4,1,0,385,5],
-"classFindDisorientationParams.html#af1e3eb7c6c203fbcf343412507a9ec12":[9,4,1,0,385,4],
-"classFindInnerShellSettings.html":[9,4,1,0,386],
-"classFindInnerShellSettings.html#a09f7a416351d8e69003dfa0097b6bbc1":[9,4,1,0,386,0],
-"classFindInnerShellSettings.html#a4d5a93f4a75d3999bfe9bd9252479c8b":[9,4,1,0,386,1],
-"classFindInnerShellSettings.html#a7b6fcef2a8c434c0190f16a201f44636":[9,4,1,0,386,5],
-"classFindInnerShellSettings.html#a937d7cf6819abc84e42fd229812697c1":[9,4,1,0,386,6],
-"classFindInnerShellSettings.html#ae68c827af5f20d33340655126a5c9a9e":[9,4,1,0,386,4],
-"classFindInnerShellSettings.html#af1612eb2ffd38466ad464db09fc1ebae":[9,4,1,0,386,2],
-"classFindInnerShellSettings.html#af5abc4342fa091db2a2dac5a86863186":[9,4,1,0,386,7],
-"classFindInnerShellSettings.html#af6313e99d97e7cb7a7179043099d6265":[9,4,1,0,386,8],
-"classFindInnerShellSettings.html#afbe871cc66c53ddd5337f7c78c0d3fc3":[9,4,1,0,386,3],
-"classFindOutliersParams.html":[9,4,1,0,387]
+"classFindDisorientationParams.html#ac9af7ee222052af07158e37601fd7cf9":[9,4,1,0,385,5]
 };

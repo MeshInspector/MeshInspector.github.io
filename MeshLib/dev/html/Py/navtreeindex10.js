@@ -1,5 +1,11 @@
 var NAVTREEINDEX10 =
 {
+"classmrmeshpy_1_1BypassDirection.html#ada4528996bbefc08d8fb7dfd316c9c4c":[9,1,1,0,1,110,0],
+"classmrmeshpy_1_1BypassDirection.html#adf338ceab29dcb566811e9f1c96a3966":[9,1,0,0,2,110,2],
+"classmrmeshpy_1_1BypassDirection.html#adf338ceab29dcb566811e9f1c96a3966":[9,1,1,0,1,110,2],
+"classmrmeshpy_1_1CNCMachineSettings.html":[9,1,0,0,2,159],
+"classmrmeshpy_1_1CNCMachineSettings.html":[9,1,1,0,1,159],
+"classmrmeshpy_1_1CNCMachineSettings.html#a10a172088283ddfaa1577d62b2387170":[9,1,0,0,2,159,2],
 "classmrmeshpy_1_1CNCMachineSettings.html#a10a172088283ddfaa1577d62b2387170":[9,1,1,0,1,159,2],
 "classmrmeshpy_1_1CNCMachineSettings.html#a49aabe0cdd4f8f7a4b383fb8114d82f4":[9,1,0,0,2,159,6],
 "classmrmeshpy_1_1CNCMachineSettings.html#a49aabe0cdd4f8f7a4b383fb8114d82f4":[9,1,1,0,1,159,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX10 =
 "classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a66c28d150ad2bde941b5e47aa77ae1c1":[9,1,1,0,1,135,2],
 "classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a732d6820296777a2fa1ca95f04f40ac7":[9,1,0,0,2,135,1],
 "classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a732d6820296777a2fa1ca95f04f40ac7":[9,1,1,0,1,135,1],
-"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html":[9,1,0,0,2,136],
-"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html":[9,1,1,0,1,136],
-"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html#aa83d7a51470a79caf53e39a4e035c8d6":[9,1,0,0,2,136,1],
-"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html#aa83d7a51470a79caf53e39a4e035c8d6":[9,1,1,0,1,136,1],
-"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html#ab3e16037eeebb58a5f4fe1feddc835e7":[9,1,0,0,2,136,0],
-"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html#ab3e16037eeebb58a5f4fe1feddc835e7":[9,1,1,0,1,136,0],
-"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html#adf54e1a8ddb50fb95b6d3c06dcbf0b44":[9,1,0,0,2,136,2]
+"classmrmeshpy_1_1ChangeOnePointInPolylineAction.html":[9,1,0,0,2,136]
 };

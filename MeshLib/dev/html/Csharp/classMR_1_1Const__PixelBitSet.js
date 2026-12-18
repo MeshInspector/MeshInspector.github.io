@@ -9,6 +9,7 @@ var classMR_1_1Const__PixelBitSet =
     [ "Const_PixelBitSet", "classMR_1_1Const__PixelBitSet.html#a13cb6d17452ac9f60bbb6af70cc92c2e", null ],
     [ "all", "classMR_1_1Const__PixelBitSet.html#ad7876f8d71944001b81e87209e8c0f91", null ],
     [ "any", "classMR_1_1Const__PixelBitSet.html#a88d1d780165b80100ef48fe2a53c029e", null ],
+    [ "atomicTest", "classMR_1_1Const__PixelBitSet.html#a9a2e2ad0110c96085bfc8b0d7b11ecff", null ],
     [ "backId", "classMR_1_1Const__PixelBitSet.html#a1e9f579a594daa7cd9c6db5d1292ddf7", null ],
     [ "beginId", "classMR_1_1Const__PixelBitSet.html#ab7869348ae43d4b8134c8e8fd2d4c87b", null ],
     [ "bits", "classMR_1_1Const__PixelBitSet.html#ab6107f674de23c5ae015b3410d5e52c5", null ],

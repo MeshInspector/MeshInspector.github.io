@@ -9,6 +9,7 @@ var classMR_1_1Const__TextureBitSet =
     [ "Const_TextureBitSet", "classMR_1_1Const__TextureBitSet.html#ab3bb834c5249471e629b2e9637f3338c", null ],
     [ "all", "classMR_1_1Const__TextureBitSet.html#a7301a973ba56ff90100c490cc8dc6e43", null ],
     [ "any", "classMR_1_1Const__TextureBitSet.html#a48154cd072810460adbd87ec00b22a1f", null ],
+    [ "atomicTest", "classMR_1_1Const__TextureBitSet.html#a9d449c72152f56d501aedd8ea48f909e", null ],
     [ "backId", "classMR_1_1Const__TextureBitSet.html#a90dd968d1d5226e9af58828722c7414a", null ],
     [ "beginId", "classMR_1_1Const__TextureBitSet.html#a446dfbcdb9c0d38bb5d8bcf79d2c10ed", null ],
     [ "bits", "classMR_1_1Const__TextureBitSet.html#aa37484c2b0ffecaed3fb4b9e2f505bed", null ],

@@ -1,5 +1,13 @@
 var NAVTREEINDEX66 =
 {
+"structMR_1_1AABBTreeNode.html#aa27862e8db20e0df70b99484c093d43d":[9,0,0,1,6,3],
+"structMR_1_1AABBTreeNode.html#af92cbed18c9ddfbf28d0e86385fc6e01":[9,0,0,1,6,0],
+"structMR_1_1AABBTreePoints_1_1Point.html":[9,0,0,1,9,0],
+"structMR_1_1AABBTreePoints_1_1Point.html#a14a9b34e597a6b504acd6c3ee97e12be":[9,0,0,1,9,0,0],
+"structMR_1_1AABBTreePoints_1_1Point.html#a75824d74d5ccd55a0440bf75f7d19077":[9,0,0,1,9,0,1],
+"structMR_1_1AABBTreeSimdBoxes.html":[9,0,0,1,14],
+"structMR_1_1AABBTreeSimdBoxes.html#a0aed33867313c5d4db760486e1ef3c98":[9,0,0,1,14,4],
+"structMR_1_1AABBTreeSimdBoxes.html#a26bd72a119239fc07e419db0864d639b":[9,0,0,1,14,2],
 "structMR_1_1AABBTreeSimdBoxes.html#a3cb6a5348ab89401cdebba81d5fdc19b":[9,0,0,1,14,0],
 "structMR_1_1AABBTreeSimdBoxes.html#a4a6b3ea100c4ca894c401a0a8a1e3b5c":[9,0,0,1,14,3],
 "structMR_1_1AABBTreeSimdBoxes.html#a53ffb8aa335e5ed5f5645b4c44e0c226":[9,0,0,1,14,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1Cuda_1_1DeviceInfo.html":[9,0,0,19,89],
 "structMR_1_1CursorEntranceListener.html":[9,0,0,19,870],
 "structMR_1_1CurveFunc.html":[9,0,0,19,204],
-"structMR_1_1CurvePoint.html":[9,0,0,19,203],
-"structMR_1_1CustomButtonParameters.html":[9,0,0,19,719],
-"structMR_1_1CutAroundVertSetsParams.html":[9,0,0,19,205],
-"structMR_1_1CutByProjectionSettings.html":[9,0,0,19,202],
-"structMR_1_1CutMeshParameters.html":[9,0,0,8,4],
-"structMR_1_1CutMeshParameters.html":[9,0,0,19,200],
-"structMR_1_1CutMeshResult.html":[9,0,0,8,5],
-"structMR_1_1CutMeshResult.html":[9,0,0,19,201],
-"structMR_1_1DecimatePolylineResult.html":[9,0,0,19,489]
+"structMR_1_1CurvePoint.html":[9,0,0,19,203]
 };

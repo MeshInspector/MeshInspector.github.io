@@ -181,6 +181,12 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ab368a8bf6d535f3d763387f8f17a4d36"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#ab368a8bf6d535f3d763387f8f17a4d36" title="Generated from method MR.GraphEdgeBitSet.setBits.">MR.GraphEdgeBitSet.setBits</a></span>.  <br /></td></tr>
 <tr class="memitem:aa711d115984c70353adbfd087a60442d" id="r_aa711d115984c70353adbfd087a60442d"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa711d115984c70353adbfd087a60442d">atomicTestSet</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n)</td></tr>
 <tr class="memdesc:aa711d115984c70353adbfd087a60442d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#aa711d115984c70353adbfd087a60442d" title="Generated from method MR.GraphEdgeBitSet.atomicTestSet.">MR.GraphEdgeBitSet.atomicTestSet</a></span>.  <br /></td></tr>
+<tr class="memitem:a1b2bb343ffc7faaa66e85f870f2a0bc4" id="r_a1b2bb343ffc7faaa66e85f870f2a0bc4"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1b2bb343ffc7faaa66e85f870f2a0bc4">atomicTestReset</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n)</td></tr>
+<tr class="memdesc:a1b2bb343ffc7faaa66e85f870f2a0bc4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a1b2bb343ffc7faaa66e85f870f2a0bc4" title="Generated from method MR.GraphEdgeBitSet.atomicTestReset.">MR.GraphEdgeBitSet.atomicTestReset</a></span>.  <br /></td></tr>
+<tr class="memitem:a4caea1df55db8a96a518f14e10fc0fc6" id="r_a4caea1df55db8a96a518f14e10fc0fc6"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4caea1df55db8a96a518f14e10fc0fc6">atomicTestSetQuick</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n)</td></tr>
+<tr class="memdesc:a4caea1df55db8a96a518f14e10fc0fc6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a4caea1df55db8a96a518f14e10fc0fc6" title="Generated from method MR.GraphEdgeBitSet.atomicTestSetQuick.">MR.GraphEdgeBitSet.atomicTestSetQuick</a></span>.  <br /></td></tr>
+<tr class="memitem:ae1fd989dc59fdcbac55eaf33f7d74496" id="r_ae1fd989dc59fdcbac55eaf33f7d74496"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1fd989dc59fdcbac55eaf33f7d74496">atomicTestResetQuick</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n)</td></tr>
+<tr class="memdesc:ae1fd989dc59fdcbac55eaf33f7d74496"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#ae1fd989dc59fdcbac55eaf33f7d74496" title="Generated from method MR.GraphEdgeBitSet.atomicTestResetQuick.">MR.GraphEdgeBitSet.atomicTestResetQuick</a></span>.  <br /></td></tr>
 <tr class="memitem:aeec647626265c1244086db3b004ea778" id="r_aeec647626265c1244086db3b004ea778"><td class="memItemLeft" align="right" valign="top">unsafe ulong&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aeec647626265c1244086db3b004ea778">atomicTestSetBits</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n, ulong <a class="el" href="classMR_1_1Const__GraphEdgeBitSet.html#ac3a5ced45b3cd8b75d42429c192ced60">bits</a>)</td></tr>
 <tr class="memdesc:aeec647626265c1244086db3b004ea778"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#aeec647626265c1244086db3b004ea778" title="Generated from method MR.GraphEdgeBitSet.atomicTestSetBits.">MR.GraphEdgeBitSet.atomicTestSetBits</a></span>.  <br /></td></tr>
 <tr class="memitem:ad756e57550e8070b67e9b71b50423b14" id="r_ad756e57550e8070b67e9b71b50423b14"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1GraphEdgeBitSet.html">MR.GraphEdgeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad756e57550e8070b67e9b71b50423b14">reset</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n, nuint len)</td></tr>
@@ -248,6 +254,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:ac17230951a550deb2c4ea481e3c54fa3 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet"><td class="mdescLeft">&#160;</td><td class="mdescRight">copies all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="#a9982678446b39c4fb864a8829e0d79f9" title="Constructs an empty (default-constructed) instance.">MR.GraphEdgeBitSet.GraphEdgeBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:a185bbfcb1540bd6b2817f78dbb9768a4 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet" id="r_a185bbfcb1540bd6b2817f78dbb9768a4"><td class="memItemLeft" align="right" valign="top">unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Const__GraphEdgeBitSet.html#a185bbfcb1540bd6b2817f78dbb9768a4">Const_GraphEdgeBitSet</a> (MR.Misc._Moved&lt; <a class="el" href="classMR_1_1BitSet.html">MR.BitSet</a> &gt; src)</td></tr>
 <tr class="memdesc:a185bbfcb1540bd6b2817f78dbb9768a4 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="#a9982678446b39c4fb864a8829e0d79f9" title="Constructs an empty (default-constructed) instance.">MR.GraphEdgeBitSet.GraphEdgeBitSet</a></span>.  <br /></td></tr>
+<tr class="memitem:aa56e7f56f4727ed0df3ce682070cdd88 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet" id="r_aa56e7f56f4727ed0df3ce682070cdd88"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Const__GraphEdgeBitSet.html#aa56e7f56f4727ed0df3ce682070cdd88">atomicTest</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n)</td></tr>
+<tr class="memdesc:aa56e7f56f4727ed0df3ce682070cdd88 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="classMR_1_1Const__GraphEdgeBitSet.html#aa56e7f56f4727ed0df3ce682070cdd88" title="Generated from method MR.GraphEdgeBitSet.atomicTest.">MR.GraphEdgeBitSet.atomicTest</a></span>.  <br /></td></tr>
 <tr class="memitem:a581585fb20989f802780109247727cb1 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet" id="r_a581585fb20989f802780109247727cb1"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Const__GraphEdgeBitSet.html#a581585fb20989f802780109247727cb1">test</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n)</td></tr>
 <tr class="memdesc:a581585fb20989f802780109247727cb1 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="classMR_1_1Const__GraphEdgeBitSet.html#a581585fb20989f802780109247727cb1" title="Generated from method MR.GraphEdgeBitSet.test.">MR.GraphEdgeBitSet.test</a></span>.  <br /></td></tr>
 <tr class="memitem:af20fade55952817829b4f79065dc86a2 inherit pub_methods_classMR_1_1Const__GraphEdgeBitSet" id="r_af20fade55952817829b4f79065dc86a2"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Const__GraphEdgeBitSet.html#af20fade55952817829b4f79065dc86a2">countInRange</a> (<a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a> n, nuint len)</td></tr>
@@ -567,6 +575,60 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a1b2bb343ffc7faaa66e85f870f2a0bc4" name="a1b2bb343ffc7faaa66e85f870f2a0bc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1b2bb343ffc7faaa66e85f870f2a0bc4">&#9670;&#160;</a></span>atomicTestReset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.GraphEdgeBitSet.atomicTestReset </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a1b2bb343ffc7faaa66e85f870f2a0bc4" title="Generated from method MR.GraphEdgeBitSet.atomicTestReset.">MR.GraphEdgeBitSet.atomicTestReset</a></span>. </p>
+
+</div>
+</div>
+<a id="ae1fd989dc59fdcbac55eaf33f7d74496" name="ae1fd989dc59fdcbac55eaf33f7d74496"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1fd989dc59fdcbac55eaf33f7d74496">&#9670;&#160;</a></span>atomicTestResetQuick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.GraphEdgeBitSet.atomicTestResetQuick </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#ae1fd989dc59fdcbac55eaf33f7d74496" title="Generated from method MR.GraphEdgeBitSet.atomicTestResetQuick.">MR.GraphEdgeBitSet.atomicTestResetQuick</a></span>. </p>
+
+</div>
+</div>
 <a id="aa711d115984c70353adbfd087a60442d" name="aa711d115984c70353adbfd087a60442d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa711d115984c70353adbfd087a60442d">&#9670;&#160;</a></span>atomicTestSet()</h2>
 
@@ -622,6 +684,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Generated from method <span class="tt"><a class="el" href="#aeec647626265c1244086db3b004ea778" title="Generated from method MR.GraphEdgeBitSet.atomicTestSetBits.">MR.GraphEdgeBitSet.atomicTestSetBits</a></span>. </p>
+
+</div>
+</div>
+<a id="a4caea1df55db8a96a518f14e10fc0fc6" name="a4caea1df55db8a96a518f14e10fc0fc6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4caea1df55db8a96a518f14e10fc0fc6">&#9670;&#160;</a></span>atomicTestSetQuick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.GraphEdgeBitSet.atomicTestSetQuick </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1GraphEdgeId.html">MR.GraphEdgeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a4caea1df55db8a96a518f14e10fc0fc6" title="Generated from method MR.GraphEdgeBitSet.atomicTestSetQuick.">MR.GraphEdgeBitSet.atomicTestSetQuick</a></span>. </p>
 
 </div>
 </div>

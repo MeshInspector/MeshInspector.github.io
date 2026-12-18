@@ -1,5 +1,13 @@
 var NAVTREEINDEX48 =
 {
+"structmeshlib_1_1Dipole.html#a29ffb8eb701ce2513a1812e4c67ce17c":[9,5,1,0,0,257,8],
+"structmeshlib_1_1Dipole.html#a3d261dc589dca2248f04d6b98cad4df9":[9,5,0,0,0,270,9],
+"structmeshlib_1_1Dipole.html#a3d261dc589dca2248f04d6b98cad4df9":[9,5,1,0,0,257,9],
+"structmeshlib_1_1Dipole.html#a463e12e64d5ffe88339e892aebc871c9":[9,5,0,0,0,270,3],
+"structmeshlib_1_1Dipole.html#a463e12e64d5ffe88339e892aebc871c9":[9,5,1,0,0,257,3],
+"structmeshlib_1_1Dipole.html#a493ba985d5972d2463fbfcb18f26b1a9":[9,5,0,0,0,270,4],
+"structmeshlib_1_1Dipole.html#a493ba985d5972d2463fbfcb18f26b1a9":[9,5,1,0,0,257,4],
+"structmeshlib_1_1Dipole.html#a5f3e24d8c665d2815415507abf4f6b4e":[9,5,0,0,0,270,6],
 "structmeshlib_1_1Dipole.html#a5f3e24d8c665d2815415507abf4f6b4e":[9,5,1,0,0,257,6],
 "structmeshlib_1_1Dipole.html#a78f2a227e60e8b3114415d0c66c6c86c":[9,5,0,0,0,270,7],
 "structmeshlib_1_1Dipole.html#a78f2a227e60e8b3114415d0c66c6c86c":[9,5,1,0,0,257,7],
@@ -241,13 +249,5 @@ var NAVTREEINDEX48 =
 "structmeshlib_1_1DistanceMap.html#a9f10182f45df596e8929fe1e06d08c9f":[9,5,1,0,0,263,15],
 "structmeshlib_1_1DistanceMap.html#a9f8eb3bc6eb7ebb7841248047c93358f":[9,5,0,0,0,276,22],
 "structmeshlib_1_1DistanceMap.html#a9f8eb3bc6eb7ebb7841248047c93358f":[9,5,1,0,0,263,22],
-"structmeshlib_1_1DistanceMap.html#aa7d3170e5f888ff355d94e3cf0213f68":[9,5,0,0,0,276,37],
-"structmeshlib_1_1DistanceMap.html#aa7d3170e5f888ff355d94e3cf0213f68":[9,5,1,0,0,263,37],
-"structmeshlib_1_1DistanceMap.html#aa8c2e0fc870b5f67d51e7eabb4cbd582":[9,5,0,0,0,276,25],
-"structmeshlib_1_1DistanceMap.html#aa8c2e0fc870b5f67d51e7eabb4cbd582":[9,5,1,0,0,263,25],
-"structmeshlib_1_1DistanceMap.html#abf00df85de31fc93fe50a1ebccfba2cc":[9,5,0,0,0,276,39],
-"structmeshlib_1_1DistanceMap.html#abf00df85de31fc93fe50a1ebccfba2cc":[9,5,1,0,0,263,39],
-"structmeshlib_1_1DistanceMap.html#ac7e41e4eddd64c68a8e1305f03418b9c":[9,5,0,0,0,276,20],
-"structmeshlib_1_1DistanceMap.html#ac7e41e4eddd64c68a8e1305f03418b9c":[9,5,1,0,0,263,20],
-"structmeshlib_1_1DistanceMap.html#ac927528c6745ec8cbc1d992302ef3574":[9,5,0,0,0,276,32]
+"structmeshlib_1_1DistanceMap.html#aa7d3170e5f888ff355d94e3cf0213f68":[9,5,0,0,0,276,37]
 };

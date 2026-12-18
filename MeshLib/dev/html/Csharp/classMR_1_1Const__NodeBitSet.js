@@ -9,6 +9,7 @@ var classMR_1_1Const__NodeBitSet =
     [ "Const_NodeBitSet", "classMR_1_1Const__NodeBitSet.html#a228b66daccf83665477be65b8834b48a", null ],
     [ "all", "classMR_1_1Const__NodeBitSet.html#ae0887d690565d963eb0d88154e1e5b87", null ],
     [ "any", "classMR_1_1Const__NodeBitSet.html#ab1ee5b0c11ce0bb0ac46eab1e9033eac", null ],
+    [ "atomicTest", "classMR_1_1Const__NodeBitSet.html#a6aa9f5459a7fc12a212c48ffa6a1e171", null ],
     [ "backId", "classMR_1_1Const__NodeBitSet.html#a59c7e657f053395401dead4ce239883b", null ],
     [ "beginId", "classMR_1_1Const__NodeBitSet.html#a34cacce80b9ee6e25b112a81ffb309c3", null ],
     [ "bits", "classMR_1_1Const__NodeBitSet.html#a0adb29e1364a153e3b7e1a01d4b661ac", null ],

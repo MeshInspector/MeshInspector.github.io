@@ -1,5 +1,9 @@
 var NAVTREEINDEX43 =
 {
+"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a123e4a18412cd2ed82f1fe3c3791f569":[9,3,0,0,0,396,16],
+"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a1337c01eef025d8a976beaed1d408f7e":[9,3,0,0,0,396,4],
+"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a18f5bbc70627b4b39261e648c4fc3f8c":[9,3,0,0,0,396,5],
+"classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a1e9a0f68a0363126462b8c0a5bc22a0d":[9,3,0,0,0,396,12],
 "classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a291ef843561b93081443b2c9822f1969":[9,3,0,0,0,396,1],
 "classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a2a9aff3bb1491a252196fdee0ae49e0c":[9,3,0,0,0,396,15],
 "classMR_1_1Const__DecimatePolylineSettings__MRVector2f.html#a50725341b22a133d2dcc3e699b306e4d":[9,3,0,0,0,396,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX43 =
 "classMR_1_1Const__DentalId.html#ace85e85ada2e87fab234bc005d057fde":[9,3,0,0,0,405,1],
 "classMR_1_1Const__DentalId.html#ad6bf0ca3e010897376b36f75530c7100":[9,3,0,0,0,405,12],
 "classMR_1_1Const__DentalId.html#ae0732cde233bdf3b145feaedb8c64cbd":[9,3,0,0,0,405,5],
-"classMR_1_1Const__DentalId.html#aebd2b3bd85b8dc9fbd2de60fba633393":[9,3,0,0,0,405,2],
-"classMR_1_1Const__DetectTunnelSettings.html":[9,3,0,0,0,406],
-"classMR_1_1Const__DetectTunnelSettings.html#a0737c551d3269516b8f9b3b7f3edbb37":[9,3,0,0,0,406,13],
-"classMR_1_1Const__DetectTunnelSettings.html#a18e2285bd2c1399cdcd56d626e8adea8":[9,3,0,0,0,406,2],
-"classMR_1_1Const__DetectTunnelSettings.html#a23ca5acec6cab648236e11673641d0f6":[9,3,0,0,0,406,9]
+"classMR_1_1Const__DentalId.html#aebd2b3bd85b8dc9fbd2de60fba633393":[9,3,0,0,0,405,2]
 };

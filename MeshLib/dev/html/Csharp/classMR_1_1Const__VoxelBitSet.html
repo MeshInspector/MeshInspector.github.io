@@ -178,6 +178,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7b23807a440ef0e2fb6d182ca1c9156d"><td class="mdescLeft">&#160;</td><td class="mdescRight">copies all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1VoxelBitSet.html#a30bb3168a3fd49a53ebffb13d2fae585" title="Constructs an empty (default-constructed) instance.">MR.VoxelBitSet.VoxelBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:aecf0157d4010483222a2a9d98d65c8eb" id="r_aecf0157d4010483222a2a9d98d65c8eb"><td class="memItemLeft" align="right" valign="top">unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aecf0157d4010483222a2a9d98d65c8eb">Const_VoxelBitSet</a> (MR.Misc._Moved&lt; <a class="el" href="classMR_1_1BitSet.html">MR.BitSet</a> &gt; src)</td></tr>
 <tr class="memdesc:aecf0157d4010483222a2a9d98d65c8eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1VoxelBitSet.html#a30bb3168a3fd49a53ebffb13d2fae585" title="Constructs an empty (default-constructed) instance.">MR.VoxelBitSet.VoxelBitSet</a></span>.  <br /></td></tr>
+<tr class="memitem:a071783726a7d902e5b9514a09aca7d65" id="r_a071783726a7d902e5b9514a09aca7d65"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a071783726a7d902e5b9514a09aca7d65">atomicTest</a> (<a class="el" href="structMR_1_1VoxelId.html">MR.VoxelId</a> n)</td></tr>
+<tr class="memdesc:a071783726a7d902e5b9514a09aca7d65"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a071783726a7d902e5b9514a09aca7d65" title="Generated from method MR.VoxelBitSet.atomicTest.">MR.VoxelBitSet.atomicTest</a></span>.  <br /></td></tr>
 <tr class="memitem:a3edd01d406fdf330a1ecb4ef530f9e39" id="r_a3edd01d406fdf330a1ecb4ef530f9e39"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3edd01d406fdf330a1ecb4ef530f9e39">test</a> (<a class="el" href="structMR_1_1VoxelId.html">MR.VoxelId</a> n)</td></tr>
 <tr class="memdesc:a3edd01d406fdf330a1ecb4ef530f9e39"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a3edd01d406fdf330a1ecb4ef530f9e39" title="Generated from method MR.VoxelBitSet.test.">MR.VoxelBitSet.test</a></span>.  <br /></td></tr>
 <tr class="memitem:afff9aa405e56aaa491b5d0354d807a87" id="r_afff9aa405e56aaa491b5d0354d807a87"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afff9aa405e56aaa491b5d0354d807a87">countInRange</a> (<a class="el" href="structMR_1_1VoxelId.html">MR.VoxelId</a> n, nuint len)</td></tr>
@@ -522,6 +524,33 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>returns true if at least one bits in this container is set Generated from method <span class="tt"><a class="el" href="#a7990fa54eb68a014ab2f2859f18237c9" title="returns true if at least one bits in this container is set Generated from method MR....">MR.VoxelBitSet.any</a></span>. </p>
+
+</div>
+</div>
+<a id="a071783726a7d902e5b9514a09aca7d65" name="a071783726a7d902e5b9514a09aca7d65"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a071783726a7d902e5b9514a09aca7d65">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_VoxelBitSet.atomicTest </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1VoxelId.html">MR.VoxelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a071783726a7d902e5b9514a09aca7d65" title="Generated from method MR.VoxelBitSet.atomicTest.">MR.VoxelBitSet.atomicTest</a></span>. </p>
 
 </div>
 </div>

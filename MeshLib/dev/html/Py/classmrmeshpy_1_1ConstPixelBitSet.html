@@ -160,6 +160,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4bd272c9fc3b719e1b16a3f3d1178345" id="r_a4bd272c9fc3b719e1b16a3f3d1178345"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bd272c9fc3b719e1b16a3f3d1178345">__repr__</a> (self)</td></tr>
 <tr class="memitem:ac23f706b872c6d1ed1b73ab04b79b6fc" id="r_ac23f706b872c6d1ed1b73ab04b79b6fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1PixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac23f706b872c6d1ed1b73ab04b79b6fc">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a> b)</td></tr>
 <tr class="memitem:a7df749686116c65fde637adb8dd6c330" id="r_a7df749686116c65fde637adb8dd6c330"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1PixelBitSet.html">PixelBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7df749686116c65fde637adb8dd6c330">__xor__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html">ConstPixelBitSet</a> b)</td></tr>
+<tr class="memitem:afc227a676a422acd1884d0cf4b7f853a" id="r_afc227a676a422acd1884d0cf4b7f853a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc227a676a422acd1884d0cf4b7f853a">atomicTest</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelId.html">ConstPixelId</a> n)</td></tr>
 <tr class="memitem:a264f18df38ce1491f6e7220b65c7759b" id="r_a264f18df38ce1491f6e7220b65c7759b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1PixelId.html">PixelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a264f18df38ce1491f6e7220b65c7759b">backId</a> (self)</td></tr>
 <tr class="memitem:a2b604c6b897ceddbb072aa8a42d4f2ae" id="r_a2b604c6b897ceddbb072aa8a42d4f2ae"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b604c6b897ceddbb072aa8a42d4f2ae">countInRange</a> (self, <a class="el" href="classmrmeshpy_1_1ConstPixelId.html">ConstPixelId</a> n, int len)</td></tr>
 <tr class="memitem:a04f00baed6bb114f588cbdc0b4ed0b53" id="r_a04f00baed6bb114f588cbdc0b4ed0b53"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1PixelId.html">PixelId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04f00baed6bb114f588cbdc0b4ed0b53">endId</a> (self)</td></tr>
@@ -430,6 +431,31 @@ Implicit copy constructor.
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="afc227a676a422acd1884d0cf4b7f853a" name="afc227a676a422acd1884d0cf4b7f853a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afc227a676a422acd1884d0cf4b7f853a">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstPixelBitSet.atomicTest </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstPixelId.html">ConstPixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns n-th bit (false if n is beyond the size, as in test); unlike test, it is safe to call simultaneously with atomic modifications
+of any bits of the same bitset from other threads, provided no other modification of the bitset (including resizing) is performed in parallel
+</pre> 
+<p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a733a890749c4438b7454ef704ff0b9fc">mrmeshpy.ConstBitSet</a>.</p>
 
 </div>
 </div>

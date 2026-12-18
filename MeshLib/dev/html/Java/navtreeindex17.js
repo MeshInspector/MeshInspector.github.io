@@ -1,5 +1,13 @@
 var NAVTREEINDEX17 =
 {
+"classmeshlib_1_1BooleanResult.html#a87f04a7936f4ce063275bee3230c0497":[9,6,0,0,0,112,18],
+"classmeshlib_1_1BooleanResult.html#a87f04a7936f4ce063275bee3230c0497":[9,6,1,0,0,112,18],
+"classmeshlib_1_1BooleanResult.html#a904ad5806e0c9f947dca6155297a8cc2":[9,6,0,0,0,112,15],
+"classmeshlib_1_1BooleanResult.html#a904ad5806e0c9f947dca6155297a8cc2":[9,6,1,0,0,112,15],
+"classmeshlib_1_1BooleanResult.html#a92e769bb59e879a73e00243ea73da665":[9,6,0,0,0,112,2],
+"classmeshlib_1_1BooleanResult.html#a92e769bb59e879a73e00243ea73da665":[9,6,1,0,0,112,2],
+"classmeshlib_1_1BooleanResult.html#a9f6e8445d833889283bca203fec64d3e":[9,6,0,0,0,112,14],
+"classmeshlib_1_1BooleanResult.html#a9f6e8445d833889283bca203fec64d3e":[9,6,1,0,0,112,14],
 "classmeshlib_1_1BooleanResult.html#abb19cec20ca4f2ba9524b95e26178aa7":[9,6,0,0,0,112,7],
 "classmeshlib_1_1BooleanResult.html#abb19cec20ca4f2ba9524b95e26178aa7":[9,6,1,0,0,112,7],
 "classmeshlib_1_1BooleanResult.html#ac6cbb77f2d3e83fbd0236ae4bb67108e":[9,6,0,0,0,112,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX17 =
 "classmeshlib_1_1Box1i.html":[9,6,0,0,0,119],
 "classmeshlib_1_1Box1i.html":[9,6,1,0,0,119],
 "classmeshlib_1_1Box1i.html#a03f23f00111bcb0c43c1d343fe991985":[9,6,0,0,0,119,15],
-"classmeshlib_1_1Box1i.html#a03f23f00111bcb0c43c1d343fe991985":[9,6,1,0,0,119,15],
-"classmeshlib_1_1Box1i.html#a05b3d7bd726bb0ea5c4e596e83ed738a":[9,6,0,0,0,119,2],
-"classmeshlib_1_1Box1i.html#a05b3d7bd726bb0ea5c4e596e83ed738a":[9,6,1,0,0,119,2],
-"classmeshlib_1_1Box1i.html#a0ccde1c4cf78e2aaa13084ca364acdfb":[9,6,0,0,0,119,10],
-"classmeshlib_1_1Box1i.html#a0ccde1c4cf78e2aaa13084ca364acdfb":[9,6,1,0,0,119,10],
-"classmeshlib_1_1Box1i.html#a1130601b3c5f44e4e5d5d8ceb74e869a":[9,6,0,0,0,119,7],
-"classmeshlib_1_1Box1i.html#a1130601b3c5f44e4e5d5d8ceb74e869a":[9,6,1,0,0,119,7],
-"classmeshlib_1_1Box1i.html#a12f9a5b96267263fc37224508e208498":[9,6,0,0,0,119,18],
-"classmeshlib_1_1Box1i.html#a12f9a5b96267263fc37224508e208498":[9,6,1,0,0,119,18]
+"classmeshlib_1_1Box1i.html#a03f23f00111bcb0c43c1d343fe991985":[9,6,1,0,0,119,15]
 };

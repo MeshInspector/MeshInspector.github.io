@@ -1,5 +1,13 @@
 var NAVTREEINDEX36 =
 {
+"classmeshlib_1_1DecimateResult.html#a8510c8b971e89eebb5ab428c4e52994c":[9,6,0,0,0,260,9],
+"classmeshlib_1_1DecimateResult.html#a8510c8b971e89eebb5ab428c4e52994c":[9,6,1,0,0,260,9],
+"classmeshlib_1_1DecimateResult.html#a8be580ed5371e82130d7bec51d7c39c1":[9,6,0,0,0,260,2],
+"classmeshlib_1_1DecimateResult.html#a8be580ed5371e82130d7bec51d7c39c1":[9,6,1,0,0,260,2],
+"classmeshlib_1_1DecimateResult.html#a96d77555b8d85a1b73ace3fcd571605c":[9,6,0,0,0,260,4],
+"classmeshlib_1_1DecimateResult.html#a96d77555b8d85a1b73ace3fcd571605c":[9,6,1,0,0,260,4],
+"classmeshlib_1_1DecimateResult.html#aa24bff495bc68011f9035ff69cfb42a7":[9,6,0,0,0,260,10],
+"classmeshlib_1_1DecimateResult.html#aa24bff495bc68011f9035ff69cfb42a7":[9,6,1,0,0,260,10],
 "classmeshlib_1_1DecimateResult.html#acd9ebab18b499a8b07a70026352e26aa":[9,6,0,0,0,260,7],
 "classmeshlib_1_1DecimateResult.html#acd9ebab18b499a8b07a70026352e26aa":[9,6,1,0,0,260,7],
 "classmeshlib_1_1DecimateResult.html#ad7f210670cf3a86d6bbcb360fb8b2b41":[9,6,0,0,0,260,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX36 =
 "classmeshlib_1_1DeloneSettings.html#aba8ce7c759868b2cec78652d7ba8b1d8":[9,6,0,0,0,264,2],
 "classmeshlib_1_1DeloneSettings.html#aba8ce7c759868b2cec78652d7ba8b1d8":[9,6,1,0,0,264,2],
 "classmeshlib_1_1DeloneSettings.html#abedc0f4a71f90dc0525c1cd2a377ae2b":[9,6,0,0,0,264,14],
-"classmeshlib_1_1DeloneSettings.html#abedc0f4a71f90dc0525c1cd2a377ae2b":[9,6,1,0,0,264,14],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html":[9,6,0,0,0,265],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html":[9,6,1,0,0,265],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html#a1e64a45dffa2232c0a648e8a7105794e":[9,6,0,0,0,265,3],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html#a1e64a45dffa2232c0a648e8a7105794e":[9,6,1,0,0,265,3],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3249c8dd8f2f70bcadbac68fae636b00":[9,6,0,0,0,265,10],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3249c8dd8f2f70bcadbac68fae636b00":[9,6,1,0,0,265,10],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3fdba0ba156f8b94dbefc3f370de3a14":[9,6,0,0,0,265,18],
-"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3fdba0ba156f8b94dbefc3f370de3a14":[9,6,1,0,0,265,18]
+"classmeshlib_1_1DeloneSettings.html#abedc0f4a71f90dc0525c1cd2a377ae2b":[9,6,1,0,0,264,14]
 };

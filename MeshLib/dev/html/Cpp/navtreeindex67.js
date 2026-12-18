@@ -1,5 +1,13 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1CustomButtonParameters.html":[9,0,0,19,719],
+"structMR_1_1CutAroundVertSetsParams.html":[9,0,0,19,205],
+"structMR_1_1CutByProjectionSettings.html":[9,0,0,19,202],
+"structMR_1_1CutMeshParameters.html":[9,0,0,8,4],
+"structMR_1_1CutMeshParameters.html":[9,0,0,19,200],
+"structMR_1_1CutMeshResult.html":[9,0,0,8,5],
+"structMR_1_1CutMeshResult.html":[9,0,0,19,201],
+"structMR_1_1DecimatePolylineResult.html":[9,0,0,19,489],
 "structMR_1_1DecimatePolylineSettings.html":[9,0,0,10,4],
 "structMR_1_1DecimatePolylineSettings.html":[9,0,0,19,488],
 "structMR_1_1DecimateResult.html":[9,0,0,10,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a23e21cd3fa7230a5847e45b9d3d9c99a":[9,0,1,0,1,8,1,0,0],
 "structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a23e21cd3fa7230a5847e45b9d3d9c99a":[9,0,2,0,1,4,1,0,0],
 "structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a6124f92134e89389bcb88b08b0a0ca1b":[9,0,1,0,1,8,1,0,1],
-"structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a6124f92134e89389bcb88b08b0a0ca1b":[9,0,2,0,1,4,1,0,1],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html":[9,0,1,0,1,8,1,1],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html":[9,0,2,0,1,4,1,1],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#a99c86ed6bab979519ec1b5ce2410ee6c":[9,0,1,0,1,8,1,1,1],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#a99c86ed6bab979519ec1b5ce2410ee6c":[9,0,2,0,1,4,1,1,1],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#ab212b169498c626b1686c8bd5897e773":[9,0,1,0,1,8,1,1,2],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#ab212b169498c626b1686c8bd5897e773":[9,0,2,0,1,4,1,1,2],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#aceded37dcd711c7cd1f2aed01f5e21a6":[9,0,1,0,1,8,1,1,0],
-"structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html#aceded37dcd711c7cd1f2aed01f5e21a6":[9,0,2,0,1,4,1,1,0]
+"structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html#a6124f92134e89389bcb88b08b0a0ca1b":[9,0,2,0,1,4,1,0,1]
 };

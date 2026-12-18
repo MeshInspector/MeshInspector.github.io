@@ -161,6 +161,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6422bdd6581be928041c4d6be63b84bf" id="r_a6422bdd6581be928041c4d6be63b84bf"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6422bdd6581be928041c4d6be63b84bf">__repr__</a> (self)</td></tr>
 <tr class="memitem:a680516b867b6cc47e2a8b1f8e418c98f" id="r_a680516b867b6cc47e2a8b1f8e418c98f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html">TypedBitSet_Id_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a680516b867b6cc47e2a8b1f8e418c98f">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstTypedBitSet__Id__ICPElemtTag.html">ConstTypedBitSet_Id_ICPElemtTag</a> b)</td></tr>
 <tr class="memitem:a82a04b48dda1895ba56053e1e158c37e" id="r_a82a04b48dda1895ba56053e1e158c37e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html">TypedBitSet_Id_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82a04b48dda1895ba56053e1e158c37e">__xor__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstTypedBitSet__Id__ICPElemtTag.html">ConstTypedBitSet_Id_ICPElemtTag</a> b)</td></tr>
+<tr class="memitem:a434c6c210c56a4a4ad4714a9e05916b5" id="r_a434c6c210c56a4a4ad4714a9e05916b5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a434c6c210c56a4a4ad4714a9e05916b5">atomicTest</a> (self, <a class="el" href="classmrmeshpy_1_1ConstId__ICPElemtTag.html">ConstId_ICPElemtTag</a> n)</td></tr>
 <tr class="memitem:a34340dd18c621c0f5feddee5355aed56" id="r_a34340dd18c621c0f5feddee5355aed56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Id__ICPElemtTag.html">Id_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a34340dd18c621c0f5feddee5355aed56">backId</a> (self)</td></tr>
 <tr class="memitem:ac6074248352cc2521666a9c5c67b2462" id="r_ac6074248352cc2521666a9c5c67b2462"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6074248352cc2521666a9c5c67b2462">countInRange</a> (self, <a class="el" href="classmrmeshpy_1_1ConstId__ICPElemtTag.html">ConstId_ICPElemtTag</a> n, int len)</td></tr>
 <tr class="memitem:a0b648cf51e4f858e9d827f3656a9ad11" id="r_a0b648cf51e4f858e9d827f3656a9ad11"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Id__ICPElemtTag.html">Id_ICPElemtTag</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b648cf51e4f858e9d827f3656a9ad11">endId</a> (self)</td></tr>
@@ -436,6 +437,31 @@ Implicit copy constructor.
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a434c6c210c56a4a4ad4714a9e05916b5" name="a434c6c210c56a4a4ad4714a9e05916b5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a434c6c210c56a4a4ad4714a9e05916b5">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstTypedBitSet_Id_ICPElemtTag.atomicTest </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstId__ICPElemtTag.html">ConstId_ICPElemtTag</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns n-th bit (false if n is beyond the size, as in test); unlike test, it is safe to call simultaneously with atomic modifications
+of any bits of the same bitset from other threads, provided no other modification of the bitset (including resizing) is performed in parallel
+</pre> 
+<p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a733a890749c4438b7454ef704ff0b9fc">mrmeshpy.ConstBitSet</a>.</p>
 
 </div>
 </div>

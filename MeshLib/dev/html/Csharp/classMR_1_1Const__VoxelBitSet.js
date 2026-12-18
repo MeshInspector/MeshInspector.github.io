@@ -9,6 +9,7 @@ var classMR_1_1Const__VoxelBitSet =
     [ "Const_VoxelBitSet", "classMR_1_1Const__VoxelBitSet.html#aecf0157d4010483222a2a9d98d65c8eb", null ],
     [ "all", "classMR_1_1Const__VoxelBitSet.html#ac40eb06611a776d848eb5a818ab424e5", null ],
     [ "any", "classMR_1_1Const__VoxelBitSet.html#a7990fa54eb68a014ab2f2859f18237c9", null ],
+    [ "atomicTest", "classMR_1_1Const__VoxelBitSet.html#a071783726a7d902e5b9514a09aca7d65", null ],
     [ "backId", "classMR_1_1Const__VoxelBitSet.html#a3968fc495ebe87e9151f58a3e3af0a38", null ],
     [ "beginId", "classMR_1_1Const__VoxelBitSet.html#a6e8ebe5b180f20f6b95b2e31aa60d209", null ],
     [ "bits", "classMR_1_1Const__VoxelBitSet.html#ad33ef3d8c9f1ef898275c678c15ae3c0", null ],

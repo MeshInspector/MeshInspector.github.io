@@ -9,6 +9,7 @@ var classMR_1_1Const__FaceBitSet =
     [ "Const_FaceBitSet", "classMR_1_1Const__FaceBitSet.html#ac9c64df64662c5957967f337f36dec94", null ],
     [ "all", "classMR_1_1Const__FaceBitSet.html#afc4976d3e3a6050d291a171adc5e42d5", null ],
     [ "any", "classMR_1_1Const__FaceBitSet.html#a1f60a55267a3ea429f204cbebbc35768", null ],
+    [ "atomicTest", "classMR_1_1Const__FaceBitSet.html#a9b8a2a4e678973d8a291f301f60356af", null ],
     [ "backId", "classMR_1_1Const__FaceBitSet.html#ad0d4c923ae24f4b8d5ad50a0e702fbe2", null ],
     [ "beginId", "classMR_1_1Const__FaceBitSet.html#ad73089d90dcaae9dfc3131d928af340e", null ],
     [ "bits", "classMR_1_1Const__FaceBitSet.html#af86aba05c9e1aa4b6aeac8bdecb6d0f1", null ],

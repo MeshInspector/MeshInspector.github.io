@@ -158,7 +158,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae5b0c9a0f74162b54ed2158d45ebc53f" id="r_ae5b0c9a0f74162b54ed2158d45ebc53f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5b0c9a0f74162b54ed2158d45ebc53f">set_bit</a> (n:meshlib::VoxelId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VoxelBitSet.html">meshlib::VoxelBitSet</a></td></tr>
 <tr class="memitem:ae748d0dbf330749a58cae370be1d7218" id="r_ae748d0dbf330749a58cae370be1d7218"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae748d0dbf330749a58cae370be1d7218">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VoxelBitSet.html">meshlib::VoxelBitSet</a></td></tr>
 <tr class="memitem:a08ab938fb22282f7fa63113f07185df5" id="r_a08ab938fb22282f7fa63113f07185df5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a08ab938fb22282f7fa63113f07185df5">set_bits</a> (n:meshlib::VoxelId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VoxelBitSet.html">meshlib::VoxelBitSet</a></td></tr>
+<tr class="memitem:a23de79cf4ec3247c1d40ea649edc0f94" id="r_a23de79cf4ec3247c1d40ea649edc0f94"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23de79cf4ec3247c1d40ea649edc0f94">atomic_test</a> (n:meshlib::VoxelId) const -&gt; bool</td></tr>
 <tr class="memitem:a64c1918bd20ebb2029792b7f8b875e85" id="r_a64c1918bd20ebb2029792b7f8b875e85"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64c1918bd20ebb2029792b7f8b875e85">atomic_test_set</a> (n:meshlib::VoxelId) -&gt; bool</td></tr>
+<tr class="memitem:a45fc03ca6bbf5620b98b37847bd596e2" id="r_a45fc03ca6bbf5620b98b37847bd596e2"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a45fc03ca6bbf5620b98b37847bd596e2">atomic_test_reset</a> (n:meshlib::VoxelId) -&gt; bool</td></tr>
+<tr class="memitem:ade3518f26d9b9381a825f30fcea28ac1" id="r_ade3518f26d9b9381a825f30fcea28ac1"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade3518f26d9b9381a825f30fcea28ac1">atomic_test_set_quick</a> (n:meshlib::VoxelId) -&gt; bool</td></tr>
+<tr class="memitem:a2d872f6c53be457e8b6709b8220e994d" id="r_a2d872f6c53be457e8b6709b8220e994d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d872f6c53be457e8b6709b8220e994d">atomic_test_reset_quick</a> (n:meshlib::VoxelId) -&gt; bool</td></tr>
 <tr class="memitem:abb415999d653ba2a1eb7ccb69d206239" id="r_abb415999d653ba2a1eb7ccb69d206239"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb415999d653ba2a1eb7ccb69d206239">atomic_test_set_bits</a> (n:meshlib::VoxelId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:afdbcf85a2a1d3d636305cfea722032dc" id="r_afdbcf85a2a1d3d636305cfea722032dc"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdbcf85a2a1d3d636305cfea722032dc">reset_2</a> (n:meshlib::VoxelId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VoxelBitSet.html">meshlib::VoxelBitSet</a></td></tr>
 <tr class="memitem:a3bbe17e7e403008c3d59133a2e05338d" id="r_a3bbe17e7e403008c3d59133a2e05338d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3bbe17e7e403008c3d59133a2e05338d">reset_1</a> (n:meshlib::VoxelId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1VoxelBitSet.html">meshlib::VoxelBitSet</a></td></tr>
@@ -296,6 +300,63 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a23de79cf4ec3247c1d40ea649edc0f94" name="a23de79cf4ec3247c1d40ea649edc0f94"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23de79cf4ec3247c1d40ea649edc0f94">&#9670;&#160;</a></span>atomic_test()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::VoxelBitSet::atomic_test </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::VoxelId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::atomicTest</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_atomicTest()</span>. </p>
+
+</div>
+</div>
+<a id="a45fc03ca6bbf5620b98b37847bd596e2" name="a45fc03ca6bbf5620b98b37847bd596e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a45fc03ca6bbf5620b98b37847bd596e2">&#9670;&#160;</a></span>atomic_test_reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::VoxelBitSet::atomic_test_reset </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::VoxelId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::atomicTestReset</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_atomicTestReset()</span>. </p>
+
+</div>
+</div>
+<a id="a2d872f6c53be457e8b6709b8220e994d" name="a2d872f6c53be457e8b6709b8220e994d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d872f6c53be457e8b6709b8220e994d">&#9670;&#160;</a></span>atomic_test_reset_quick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::VoxelBitSet::atomic_test_reset_quick </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::VoxelId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::atomicTestResetQuick</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_atomicTestResetQuick()</span>. </p>
+
+</div>
+</div>
 <a id="a64c1918bd20ebb2029792b7f8b875e85" name="a64c1918bd20ebb2029792b7f8b875e85"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a64c1918bd20ebb2029792b7f8b875e85">&#9670;&#160;</a></span>atomic_test_set()</h2>
 
@@ -335,6 +396,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::VoxelBitSet::atomicTestSetBits</span>.</p>
 <p>Calls <span class="tt">MR_VoxelBitSet_atomicTestSetBits()</span>. </p>
+
+</div>
+</div>
+<a id="ade3518f26d9b9381a825f30fcea28ac1" name="ade3518f26d9b9381a825f30fcea28ac1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade3518f26d9b9381a825f30fcea28ac1">&#9670;&#160;</a></span>atomic_test_set_quick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::VoxelBitSet::atomic_test_set_quick </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::VoxelId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelBitSet::atomicTestSetQuick</span>.</p>
+<p>Calls <span class="tt">MR_VoxelBitSet_atomicTestSetQuick()</span>. </p>
 
 </div>
 </div>

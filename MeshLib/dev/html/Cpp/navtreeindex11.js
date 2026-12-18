@@ -1,5 +1,9 @@
 var NAVTREEINDEX11 =
 {
+"classMR_1_1PointAccumulator.html#a7514ac6107ebe4077c548746882a7d2d":[9,0,0,0,1,0,14],
+"classMR_1_1PointAccumulator.html#a76f014e7c1b047ba9484d985a82af311":[9,0,0,0,1,0,6],
+"classMR_1_1PointAccumulator.html#a9b02d2de72ea2ff4e66cff4c8f79c86c":[9,0,0,0,1,0,8],
+"classMR_1_1PointAccumulator.html#aad17a38d5f453335fb9084a5ef19acc7":[9,0,0,0,1,0,12],
 "classMR_1_1PointAccumulator.html#abc82278b6dd69adc4db77b65f21cb83b":[9,0,0,0,1,0,1],
 "classMR_1_1PointAccumulator.html#abde5585425cd0f74dd93a2a1cfb67169":[9,0,0,0,1,0,13],
 "classMR_1_1PointAccumulator.html#abee9287110bb3322c9323fa6a5898906":[9,0,0,0,1,0,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX11 =
 "classMR_1_1RenderLabelObject.html":[9,0,0,19,708],
 "classMR_1_1RenderLinesObject.html":[9,0,0,19,709],
 "classMR_1_1RenderMeshObject.html":[9,0,0,19,714],
-"classMR_1_1RenderNameObject.html":[9,0,0,19,715],
-"classMR_1_1RenderObjectBuffer.html":[9,0,0,19,706],
-"classMR_1_1RenderObjectCombinator.html":[9,0,0,19,336],
-"classMR_1_1RenderPointObject.html":[9,0,0,19,710],
-"classMR_1_1RenderPointsObject.html":[9,0,0,19,716]
+"classMR_1_1RenderNameObject.html":[9,0,0,19,715]
 };

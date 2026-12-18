@@ -158,7 +158,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3dbe7c52830f69acc7e88d115c4cb17e" id="r_a3dbe7c52830f69acc7e88d115c4cb17e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3dbe7c52830f69acc7e88d115c4cb17e">set_bit</a> (n:meshlib::FaceId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a></td></tr>
 <tr class="memitem:a91d0c0a4e17615939517882792ba92f7" id="r_a91d0c0a4e17615939517882792ba92f7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91d0c0a4e17615939517882792ba92f7">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a></td></tr>
 <tr class="memitem:a5ce35efa889b52068c8d385ecac7f032" id="r_a5ce35efa889b52068c8d385ecac7f032"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ce35efa889b52068c8d385ecac7f032">set_bits</a> (n:meshlib::FaceId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a></td></tr>
+<tr class="memitem:a98f3ea3b710ab962598295590db6fb54" id="r_a98f3ea3b710ab962598295590db6fb54"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98f3ea3b710ab962598295590db6fb54">atomic_test</a> (n:meshlib::FaceId) const -&gt; bool</td></tr>
 <tr class="memitem:ae75ea65657e7848479fe6a10bcdec3e1" id="r_ae75ea65657e7848479fe6a10bcdec3e1"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae75ea65657e7848479fe6a10bcdec3e1">atomic_test_set</a> (n:meshlib::FaceId) -&gt; bool</td></tr>
+<tr class="memitem:a954a3b9c6a7ecd6863a3465395f68aa9" id="r_a954a3b9c6a7ecd6863a3465395f68aa9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a954a3b9c6a7ecd6863a3465395f68aa9">atomic_test_reset</a> (n:meshlib::FaceId) -&gt; bool</td></tr>
+<tr class="memitem:a61b4e494cf0b2ec6ab1cb1f700031b45" id="r_a61b4e494cf0b2ec6ab1cb1f700031b45"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61b4e494cf0b2ec6ab1cb1f700031b45">atomic_test_set_quick</a> (n:meshlib::FaceId) -&gt; bool</td></tr>
+<tr class="memitem:a305e8cfb9e85eef5b6045ad2438a5cf5" id="r_a305e8cfb9e85eef5b6045ad2438a5cf5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a305e8cfb9e85eef5b6045ad2438a5cf5">atomic_test_reset_quick</a> (n:meshlib::FaceId) -&gt; bool</td></tr>
 <tr class="memitem:a8f680a075ad44f680fc476297b613985" id="r_a8f680a075ad44f680fc476297b613985"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f680a075ad44f680fc476297b613985">atomic_test_set_bits</a> (n:meshlib::FaceId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:a9c03b39088d2853ef28c689ef66b6340" id="r_a9c03b39088d2853ef28c689ef66b6340"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c03b39088d2853ef28c689ef66b6340">reset_2</a> (n:meshlib::FaceId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a></td></tr>
 <tr class="memitem:aabb814b6b272cc3e6851649eeafbca91" id="r_aabb814b6b272cc3e6851649eeafbca91"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aabb814b6b272cc3e6851649eeafbca91">reset_1</a> (n:meshlib::FaceId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a></td></tr>
@@ -296,6 +300,63 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a98f3ea3b710ab962598295590db6fb54" name="a98f3ea3b710ab962598295590db6fb54"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98f3ea3b710ab962598295590db6fb54">&#9670;&#160;</a></span>atomic_test()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::FaceBitSet::atomic_test </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::FaceId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::FaceBitSet::atomicTest</span>.</p>
+<p>Calls <span class="tt">MR_FaceBitSet_atomicTest()</span>. </p>
+
+</div>
+</div>
+<a id="a954a3b9c6a7ecd6863a3465395f68aa9" name="a954a3b9c6a7ecd6863a3465395f68aa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a954a3b9c6a7ecd6863a3465395f68aa9">&#9670;&#160;</a></span>atomic_test_reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::FaceBitSet::atomic_test_reset </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::FaceId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::FaceBitSet::atomicTestReset</span>.</p>
+<p>Calls <span class="tt">MR_FaceBitSet_atomicTestReset()</span>. </p>
+
+</div>
+</div>
+<a id="a305e8cfb9e85eef5b6045ad2438a5cf5" name="a305e8cfb9e85eef5b6045ad2438a5cf5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a305e8cfb9e85eef5b6045ad2438a5cf5">&#9670;&#160;</a></span>atomic_test_reset_quick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::FaceBitSet::atomic_test_reset_quick </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::FaceId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::FaceBitSet::atomicTestResetQuick</span>.</p>
+<p>Calls <span class="tt">MR_FaceBitSet_atomicTestResetQuick()</span>. </p>
+
+</div>
+</div>
 <a id="ae75ea65657e7848479fe6a10bcdec3e1" name="ae75ea65657e7848479fe6a10bcdec3e1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae75ea65657e7848479fe6a10bcdec3e1">&#9670;&#160;</a></span>atomic_test_set()</h2>
 
@@ -335,6 +396,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::FaceBitSet::atomicTestSetBits</span>.</p>
 <p>Calls <span class="tt">MR_FaceBitSet_atomicTestSetBits()</span>. </p>
+
+</div>
+</div>
+<a id="a61b4e494cf0b2ec6ab1cb1f700031b45" name="a61b4e494cf0b2ec6ab1cb1f700031b45"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a61b4e494cf0b2ec6ab1cb1f700031b45">&#9670;&#160;</a></span>atomic_test_set_quick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::FaceBitSet::atomic_test_set_quick </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::FaceId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::FaceBitSet::atomicTestSetQuick</span>.</p>
+<p>Calls <span class="tt">MR_FaceBitSet_atomicTestSetQuick()</span>. </p>
 
 </div>
 </div>

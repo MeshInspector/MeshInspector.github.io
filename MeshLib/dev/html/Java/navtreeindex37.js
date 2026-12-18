@@ -1,5 +1,13 @@
 var NAVTREEINDEX37 =
 {
+"classmeshlib_1_1DenoiseViaNormalsSettings.html":[9,6,0,0,0,265],
+"classmeshlib_1_1DenoiseViaNormalsSettings.html":[9,6,1,0,0,265],
+"classmeshlib_1_1DenoiseViaNormalsSettings.html#a1e64a45dffa2232c0a648e8a7105794e":[9,6,0,0,0,265,3],
+"classmeshlib_1_1DenoiseViaNormalsSettings.html#a1e64a45dffa2232c0a648e8a7105794e":[9,6,1,0,0,265,3],
+"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3249c8dd8f2f70bcadbac68fae636b00":[9,6,0,0,0,265,10],
+"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3249c8dd8f2f70bcadbac68fae636b00":[9,6,1,0,0,265,10],
+"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3fdba0ba156f8b94dbefc3f370de3a14":[9,6,0,0,0,265,18],
+"classmeshlib_1_1DenoiseViaNormalsSettings.html#a3fdba0ba156f8b94dbefc3f370de3a14":[9,6,1,0,0,265,18],
 "classmeshlib_1_1DenoiseViaNormalsSettings.html#a504b80953dcb38507cb71d175833e161":[9,6,0,0,0,265,7],
 "classmeshlib_1_1DenoiseViaNormalsSettings.html#a504b80953dcb38507cb71d175833e161":[9,6,1,0,0,265,7],
 "classmeshlib_1_1DenoiseViaNormalsSettings.html#a535ef9889e9292b66b2040f0c1113920":[9,6,0,0,0,265,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX37 =
 "classmeshlib_1_1Dipoles.html#a0d966a0506d339af25d81c72e8506931":[9,6,0,0,0,274,16],
 "classmeshlib_1_1Dipoles.html#a0d966a0506d339af25d81c72e8506931":[9,6,1,0,0,274,16],
 "classmeshlib_1_1Dipoles.html#a0ec1261e41885f8eec0ccc529ab4b5f1":[9,6,0,0,0,274,34],
-"classmeshlib_1_1Dipoles.html#a0ec1261e41885f8eec0ccc529ab4b5f1":[9,6,1,0,0,274,34],
-"classmeshlib_1_1Dipoles.html#a0fb87f03974e2138cae2723f67e17dae":[9,6,0,0,0,274,31],
-"classmeshlib_1_1Dipoles.html#a0fb87f03974e2138cae2723f67e17dae":[9,6,1,0,0,274,31],
-"classmeshlib_1_1Dipoles.html#a254234b1ffcbb2a155dd7185a6225290":[9,6,0,0,0,274,18],
-"classmeshlib_1_1Dipoles.html#a254234b1ffcbb2a155dd7185a6225290":[9,6,1,0,0,274,18],
-"classmeshlib_1_1Dipoles.html#a26ed868cd0eec0facafeb25f2c65e701":[9,6,0,0,0,274,32],
-"classmeshlib_1_1Dipoles.html#a26ed868cd0eec0facafeb25f2c65e701":[9,6,1,0,0,274,32],
-"classmeshlib_1_1Dipoles.html#a2c7cfd1763ec6e415b2add6ab24ec554":[9,6,0,0,0,274,38],
-"classmeshlib_1_1Dipoles.html#a2c7cfd1763ec6e415b2add6ab24ec554":[9,6,1,0,0,274,38]
+"classmeshlib_1_1Dipoles.html#a0ec1261e41885f8eec0ccc529ab4b5f1":[9,6,1,0,0,274,34]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1UnitInfo.html":[9,0,0,19,575],
+"structMR_1_1UnitToStringParams.html":[9,0,0,19,823],
+"structMR_1_1UniteManyMeshesParams.html":[9,0,0,19,573],
+"structMR_1_1UniteMeshNormalizationParams.html":[9,0,0,19,574],
+"structMR_1_1UnorientedTriangle.html":[9,0,0,19,576],
+"structMR_1_1VacantElements.html":[9,0,0,19,399],
+"structMR_1_1VarEdgeTri.html":[9,0,0,1,22],
+"structMR_1_1VarEdgeTri.html#a0b24a1fdcebee2cef32bf0884f9625fc":[9,0,0,1,22,6],
 "structMR_1_1VarEdgeTri.html#a2845a94e12c71150e5cc22e2c03a027d":[9,0,0,1,22,4],
 "structMR_1_1VarEdgeTri.html#a33184180e0f7658211800f7ad3720833":[9,0,0,1,22,5],
 "structMR_1_1VarEdgeTri.html#a40285e5911c3efc0fdba9474bce8129a":[9,0,0,1,22,10],
@@ -241,7 +249,5 @@ var NAVTREEINDEX75 =
 "structWasm_1_1TypedArrayValType_3_01uint32__t_01_4.html#a8aeb7f8f8881d26f5fbed7b8f64604a3":[9,0,2,0,2,6,0],
 "structWasm_1_1TypedArrayValType_3_01uint8__t_01_4.html":[9,0,1,0,3,7],
 "structWasm_1_1TypedArrayValType_3_01uint8__t_01_4.html":[9,0,2,0,2,7],
-"structWasm_1_1TypedArrayValType_3_01uint8__t_01_4.html#af1f7d02ee1de5ba0f9980457c80db195":[9,0,1,0,3,7,0],
-"structWasm_1_1TypedArrayValType_3_01uint8__t_01_4.html#af1f7d02ee1de5ba0f9980457c80db195":[9,0,2,0,2,7,0],
-"topics.html":[9,0,0]
+"structWasm_1_1TypedArrayValType_3_01uint8__t_01_4.html#af1f7d02ee1de5ba0f9980457c80db195":[9,0,1,0,3,7,0]
 };

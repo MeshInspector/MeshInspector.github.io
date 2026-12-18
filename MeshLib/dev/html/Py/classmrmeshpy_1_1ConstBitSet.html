@@ -182,6 +182,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ad8cf1e2e65c2002c470d3aef6c1afcdf" id="r_ad8cf1e2e65c2002c470d3aef6c1afcdf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1BitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8cf1e2e65c2002c470d3aef6c1afcdf">__xor__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstBitSet.html">ConstBitSet</a> b)</td></tr>
 <tr class="memitem:ac3285bec3fce1a73402703ab805b2c9f" id="r_ac3285bec3fce1a73402703ab805b2c9f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3285bec3fce1a73402703ab805b2c9f">all</a> (self)</td></tr>
 <tr class="memitem:ab01873a580089e89e47dbf4fc4ba5946" id="r_ab01873a580089e89e47dbf4fc4ba5946"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab01873a580089e89e47dbf4fc4ba5946">any</a> (self)</td></tr>
+<tr class="memitem:a733a890749c4438b7454ef704ff0b9fc" id="r_a733a890749c4438b7454ef704ff0b9fc"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a733a890749c4438b7454ef704ff0b9fc">atomicTest</a> (self, int n)</td></tr>
 <tr class="memitem:abbada4f2b243195b311ed2fa101f04ab" id="r_abbada4f2b243195b311ed2fa101f04ab"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abbada4f2b243195b311ed2fa101f04ab">backId</a> (self)</td></tr>
 <tr class="memitem:abf8755df28a25377500ec6d8aa57683d" id="r_abf8755df28a25377500ec6d8aa57683d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Const__std__vector__unsigned__long__Allocator__unsigned__long.html">Const_std_vector_unsigned_long_Allocator_unsigned_long</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf8755df28a25377500ec6d8aa57683d">bits</a> (self)</td></tr>
 <tr class="memitem:aa3d69fac4afa395fe0419e7ee2ca700e" id="r_aa3d69fac4afa395fe0419e7ee2ca700e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3d69fac4afa395fe0419e7ee2ca700e">capacity</a> (self)</td></tr>
@@ -485,6 +486,31 @@ Implicit copy constructor.
 </div><div class="memdoc">
 <pre class="fragment">returns true if at least one bits in this container is set
 </pre> 
+</div>
+</div>
+<a id="a733a890749c4438b7454ef704ff0b9fc" name="a733a890749c4438b7454ef704ff0b9fc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a733a890749c4438b7454ef704ff0b9fc">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstBitSet.atomicTest </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns n-th bit (false if n is beyond the size, as in test); unlike test, it is safe to call simultaneously with atomic modifications
+of any bits of the same bitset from other threads, provided no other modification of the bitset (including resizing) is performed in parallel
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1ConstEdgeBitSet.html#a7df6a299171b9231c40b08632a174fb1">mrmeshpy.ConstEdgeBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstFaceBitSet.html#a6a723bac28b7c9f10e3a2805abd7a2b7">mrmeshpy.ConstFaceBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstGraphEdgeBitSet.html#a12ef420acb102eaf0632306e645d5109">mrmeshpy.ConstGraphEdgeBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstGraphVertBitSet.html#ab7fa131c140239c4dfafaf27971e7860">mrmeshpy.ConstGraphVertBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html#a09c4a696ed5fb404000d9c98f2452d9b">mrmeshpy.ConstNodeBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstObjBitSet.html#a3663cf1d10bcf1e4dd1c96eb55474976">mrmeshpy.ConstObjBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstPixelBitSet.html#afc227a676a422acd1884d0cf4b7f853a">mrmeshpy.ConstPixelBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstRegionBitSet.html#a524ce41b59412aec3bf759fe9092e249">mrmeshpy.ConstRegionBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstTextureBitSet.html#a65709d2facf4bb8d6176e5231290a628">mrmeshpy.ConstTextureBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstTypedBitSet__Id__ICPElemtTag.html#a434c6c210c56a4a4ad4714a9e05916b5">mrmeshpy.ConstTypedBitSet_Id_ICPElemtTag</a>, <a class="el" href="classmrmeshpy_1_1ConstUndirectedEdgeBitSet.html#a707e7aa722856d026473a96d50991e6a">mrmeshpy.ConstUndirectedEdgeBitSet</a>, <a class="el" href="classmrmeshpy_1_1ConstVertBitSet.html#ad60bf3849f39d1864633722ea9663328">mrmeshpy.ConstVertBitSet</a>, and <a class="el" href="classmrmeshpy_1_1ConstVoxelBitSet.html#acb67d887b9080eb32e413a13a7c8baf3">mrmeshpy.ConstVoxelBitSet</a>.</p>
+
 </div>
 </div>
 <a id="abbada4f2b243195b311ed2fa101f04ab" name="abbada4f2b243195b311ed2fa101f04ab"></a>

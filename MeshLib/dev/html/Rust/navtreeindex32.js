@@ -1,5 +1,13 @@
 var NAVTREEINDEX32 =
 {
+"structmeshlib_1_1Box2i.html#a6a1ba1f6063c3da597299844f19da93a":[9,5,1,0,0,109,13],
+"structmeshlib_1_1Box2i.html#a6f2fb05012923fe0249a848846561142":[9,5,0,0,0,122,7],
+"structmeshlib_1_1Box2i.html#a6f2fb05012923fe0249a848846561142":[9,5,1,0,0,109,7],
+"structmeshlib_1_1Box2i.html#a72dd9795cc86df60cfb0a69610acabbe":[9,5,0,0,0,122,0],
+"structmeshlib_1_1Box2i.html#a72dd9795cc86df60cfb0a69610acabbe":[9,5,1,0,0,109,0],
+"structmeshlib_1_1Box2i.html#a76b0d78001f040a5249ab7137eb61d91":[9,5,0,0,0,122,1],
+"structmeshlib_1_1Box2i.html#a76b0d78001f040a5249ab7137eb61d91":[9,5,1,0,0,109,1],
+"structmeshlib_1_1Box2i.html#a8abd5d286743ffaa2761e12568259d93":[9,5,0,0,0,122,18],
 "structmeshlib_1_1Box2i.html#a8abd5d286743ffaa2761e12568259d93":[9,5,1,0,0,109,18],
 "structmeshlib_1_1Box2i.html#a9c86a5c19221df149d55c821c2baf8fc":[9,5,0,0,0,122,14],
 "structmeshlib_1_1Box2i.html#a9c86a5c19221df149d55c821c2baf8fc":[9,5,1,0,0,109,14],
@@ -241,13 +249,5 @@ var NAVTREEINDEX32 =
 "structmeshlib_1_1Box3i64.html#a719928cdda8a123155e42a9a618326bc":[9,5,1,0,0,114,13],
 "structmeshlib_1_1Box3i64.html#a7eb840d681965adbc597ac12c13f6772":[9,5,0,0,0,127,1],
 "structmeshlib_1_1Box3i64.html#a7eb840d681965adbc597ac12c13f6772":[9,5,1,0,0,114,1],
-"structmeshlib_1_1Box3i64.html#a9af05c552386c4a9bfdc2f20a0c46c69":[9,5,0,0,0,127,2],
-"structmeshlib_1_1Box3i64.html#a9af05c552386c4a9bfdc2f20a0c46c69":[9,5,1,0,0,114,2],
-"structmeshlib_1_1Box3i64.html#a9e2002a4c67acfa5b4f277e0d80f2bcb":[9,5,0,0,0,127,4],
-"structmeshlib_1_1Box3i64.html#a9e2002a4c67acfa5b4f277e0d80f2bcb":[9,5,1,0,0,114,4],
-"structmeshlib_1_1Box3i64.html#aa21fc09292e6e47aaa475bf2c6467de1":[9,5,0,0,0,127,11],
-"structmeshlib_1_1Box3i64.html#aa21fc09292e6e47aaa475bf2c6467de1":[9,5,1,0,0,114,11],
-"structmeshlib_1_1Box3i64.html#aaec5f88145865d452334dd6aae27db9c":[9,5,0,0,0,127,6],
-"structmeshlib_1_1Box3i64.html#aaec5f88145865d452334dd6aae27db9c":[9,5,1,0,0,114,6],
-"structmeshlib_1_1Box3i64.html#acc11ae93f198cedaf1e67d9a4ffdfdf2":[9,5,0,0,0,127,10]
+"structmeshlib_1_1Box3i64.html#a9af05c552386c4a9bfdc2f20a0c46c69":[9,5,0,0,0,127,2]
 };

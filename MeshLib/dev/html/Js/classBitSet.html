@@ -184,7 +184,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a32834cecd30868fa4f5b8800a6476925" id="r_a32834cecd30868fa4f5b8800a6476925"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32834cecd30868fa4f5b8800a6476925">set_bit</a> (number n)</td></tr>
 <tr class="memitem:a50e32f9ae122cf9c86db970943b6d44c" id="r_a50e32f9ae122cf9c86db970943b6d44c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50e32f9ae122cf9c86db970943b6d44c">set_all</a> ()</td></tr>
 <tr class="memitem:ad0bd6b3815751fd5c4e75a15f0766441" id="r_ad0bd6b3815751fd5c4e75a15f0766441"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0bd6b3815751fd5c4e75a15f0766441">setBits</a> (number n, number <a class="el" href="#a774bdf15fedd1a3b53698eaa11d9b038">bits</a>)</td></tr>
+<tr class="memitem:a8a5e353735800055e0d08b24dae67008" id="r_a8a5e353735800055e0d08b24dae67008"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a5e353735800055e0d08b24dae67008">atomicTest</a> (number n)</td></tr>
 <tr class="memitem:afb1cef955ccdacd2c8ac7bd8c5751dd3" id="r_afb1cef955ccdacd2c8ac7bd8c5751dd3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb1cef955ccdacd2c8ac7bd8c5751dd3">atomicTestSet</a> (number n)</td></tr>
+<tr class="memitem:abfb87d8695e27bc908b772645788dc29" id="r_abfb87d8695e27bc908b772645788dc29"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfb87d8695e27bc908b772645788dc29">atomicTestReset</a> (number n)</td></tr>
+<tr class="memitem:aea7e81bea92407acee09232c6768f84c" id="r_aea7e81bea92407acee09232c6768f84c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aea7e81bea92407acee09232c6768f84c">atomicTestSetQuick</a> (number n)</td></tr>
+<tr class="memitem:a7b8c8725eca982418355a2aaf306a9ab" id="r_a7b8c8725eca982418355a2aaf306a9ab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b8c8725eca982418355a2aaf306a9ab">atomicTestResetQuick</a> (number n)</td></tr>
 <tr class="memitem:a5e1babb6612d6b45a058cac1210028d3" id="r_a5e1babb6612d6b45a058cac1210028d3"><td class="memItemLeft" align="right" valign="top">bigint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e1babb6612d6b45a058cac1210028d3">atomicTestSetBits</a> (number n, number <a class="el" href="#a774bdf15fedd1a3b53698eaa11d9b038">bits</a>)</td></tr>
 <tr class="memitem:a9ac2230a0fad6ae682e382e57a95c7d8" id="r_a9ac2230a0fad6ae682e382e57a95c7d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ac2230a0fad6ae682e382e57a95c7d8">reset_2</a> (number n, number len)</td></tr>
 <tr class="memitem:a2cb6bec6974177cb96ef60c2036ab30e" id="r_a2cb6bec6974177cb96ef60c2036ab30e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classBitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2cb6bec6974177cb96ef60c2036ab30e">reset_1</a> (number n)</td></tr>
@@ -363,6 +367,63 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a8a5e353735800055e0d08b24dae67008" name="a8a5e353735800055e0d08b24dae67008"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a5e353735800055e0d08b24dae67008">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> BitSet::atomicTest </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns n-th bit (false if n is beyond the size, as in test); unlike test, it is safe to call simultaneously with atomic modifications of any bits of the same bitset from other threads, provided no other modification of the bitset (including resizing) is performed in parallel Generated from method <span class="tt">MR::BitSet::atomicTest</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_atomicTest()</span>. </p>
+
+</div>
+</div>
+<a id="abfb87d8695e27bc908b772645788dc29" name="abfb87d8695e27bc908b772645788dc29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfb87d8695e27bc908b772645788dc29">&#9670;&#160;</a></span>atomicTestReset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> BitSet::atomicTestReset </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>resets n-th bit and returns its previous value (false if n is beyond the size, as in reset); it is safe to call simultaneously from several threads for any bits of the same bitset, also together with atomicTestSet, provided no other modification of the bitset (including resizing) is performed in parallel Generated from method <span class="tt">MR::BitSet::atomicTestReset</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_atomicTestReset()</span>. </p>
+
+</div>
+</div>
+<a id="a7b8c8725eca982418355a2aaf306a9ab" name="a7b8c8725eca982418355a2aaf306a9ab"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7b8c8725eca982418355a2aaf306a9ab">&#9670;&#160;</a></span>atomicTestResetQuick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> BitSet::atomicTestResetQuick </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same as atomicTestReset, but first reads the bit and does not write if it is not set; faster if the bit is often not set, and slightly slower otherwise Generated from method <span class="tt">MR::BitSet::atomicTestResetQuick</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_atomicTestResetQuick()</span>. </p>
+
+</div>
+</div>
 <a id="afb1cef955ccdacd2c8ac7bd8c5751dd3" name="afb1cef955ccdacd2c8ac7bd8c5751dd3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afb1cef955ccdacd2c8ac7bd8c5751dd3">&#9670;&#160;</a></span>atomicTestSet()</h2>
 
@@ -402,6 +463,25 @@ Static Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>sets several bits located in one block by one atomic operation: bit (n+i) is set if i-th bit of <code class="param">bits</code> is set; returns the previous values of these bits in the same form (i-th bit of the result is the previous value of bit (n+i)); all set bits of <code class="param">bits</code> must correspond to the bits of the same block as n-th bit, and be within the size of the bitset; it is safe to call simultaneously from several threads for any bits of the same bitset, provided no other modification of the bitset (including resizing) is performed in parallel Generated from method <span class="tt">MR::BitSet::atomicTestSetBits</span>.</p>
 <p>Calls <span class="tt">MR_BitSet_atomicTestSetBits()</span>. </p>
+
+</div>
+</div>
+<a id="aea7e81bea92407acee09232c6768f84c" name="aea7e81bea92407acee09232c6768f84c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea7e81bea92407acee09232c6768f84c">&#9670;&#160;</a></span>atomicTestSetQuick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a> BitSet::atomicTestSetQuick </td>
+          <td>(</td>
+          <td class="paramtype">number</td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same as atomicTestSet, but first reads the bit and does not write if it is already set; faster if the bit is often set already, and slightly slower otherwise Generated from method <span class="tt">MR::BitSet::atomicTestSetQuick</span>.</p>
+<p>Calls <span class="tt">MR_BitSet_atomicTestSetQuick()</span>. </p>
 
 </div>
 </div>

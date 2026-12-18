@@ -178,6 +178,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a3603f738545c509d1d92e6ce6904926e"><td class="mdescLeft">&#160;</td><td class="mdescRight">copies all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1PixelBitSet.html#a53055a7810b228297c473a39619b5934" title="Constructs an empty (default-constructed) instance.">MR.PixelBitSet.PixelBitSet</a></span>.  <br /></td></tr>
 <tr class="memitem:a13cb6d17452ac9f60bbb6af70cc92c2e" id="r_a13cb6d17452ac9f60bbb6af70cc92c2e"><td class="memItemLeft" align="right" valign="top">unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13cb6d17452ac9f60bbb6af70cc92c2e">Const_PixelBitSet</a> (MR.Misc._Moved&lt; <a class="el" href="classMR_1_1BitSet.html">MR.BitSet</a> &gt; src)</td></tr>
 <tr class="memdesc:a13cb6d17452ac9f60bbb6af70cc92c2e"><td class="mdescLeft">&#160;</td><td class="mdescRight">moves all bits from another <a class="el" href="classMR_1_1BitSet.html" title="std.vector&lt;bool&gt; like container (random-access, size_t - index type, bool - value type) with all bits...">BitSet</a> (or a descending class, e.g. <span class="tt">TypedBitSet&amp;lt;U&amp;gt;</span>) Generated from constructor <span class="tt"><a class="el" href="classMR_1_1PixelBitSet.html#a53055a7810b228297c473a39619b5934" title="Constructs an empty (default-constructed) instance.">MR.PixelBitSet.PixelBitSet</a></span>.  <br /></td></tr>
+<tr class="memitem:a9a2e2ad0110c96085bfc8b0d7b11ecff" id="r_a9a2e2ad0110c96085bfc8b0d7b11ecff"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a2e2ad0110c96085bfc8b0d7b11ecff">atomicTest</a> (<a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a> n)</td></tr>
+<tr class="memdesc:a9a2e2ad0110c96085bfc8b0d7b11ecff"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a9a2e2ad0110c96085bfc8b0d7b11ecff" title="Generated from method MR.PixelBitSet.atomicTest.">MR.PixelBitSet.atomicTest</a></span>.  <br /></td></tr>
 <tr class="memitem:a05e94795f4b03b7c76e8581b46585122" id="r_a05e94795f4b03b7c76e8581b46585122"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05e94795f4b03b7c76e8581b46585122">test</a> (<a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a> n)</td></tr>
 <tr class="memdesc:a05e94795f4b03b7c76e8581b46585122"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a05e94795f4b03b7c76e8581b46585122" title="Generated from method MR.PixelBitSet.test.">MR.PixelBitSet.test</a></span>.  <br /></td></tr>
 <tr class="memitem:af8a85ad419f0e5f832a357d3647edeaa" id="r_af8a85ad419f0e5f832a357d3647edeaa"><td class="memItemLeft" align="right" valign="top">unsafe nuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8a85ad419f0e5f832a357d3647edeaa">countInRange</a> (<a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a> n, nuint len)</td></tr>
@@ -522,6 +524,33 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>returns true if at least one bits in this container is set Generated from method <span class="tt"><a class="el" href="#a88d1d780165b80100ef48fe2a53c029e" title="returns true if at least one bits in this container is set Generated from method MR....">MR.PixelBitSet.any</a></span>. </p>
+
+</div>
+</div>
+<a id="a9a2e2ad0110c96085bfc8b0d7b11ecff" name="a9a2e2ad0110c96085bfc8b0d7b11ecff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a2e2ad0110c96085bfc8b0d7b11ecff">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_PixelBitSet.atomicTest </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1PixelId.html">MR.PixelId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a9a2e2ad0110c96085bfc8b0d7b11ecff" title="Generated from method MR.PixelBitSet.atomicTest.">MR.PixelBitSet.atomicTest</a></span>. </p>
 
 </div>
 </div>

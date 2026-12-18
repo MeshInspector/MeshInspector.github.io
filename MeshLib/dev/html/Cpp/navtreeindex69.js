@@ -1,5 +1,13 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ac173b81667fc1830f91171c481c03b2e":[9,0,1,0,1,18,7,23],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ac173b81667fc1830f91171c481c03b2e":[9,0,2,0,1,7,7,23],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ac3054d46cfaedba6b0a499eb9384d17a":[9,0,1,0,1,18,7,17],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ac3054d46cfaedba6b0a499eb9384d17a":[9,0,2,0,1,7,7,17],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ad04c636cdbdb7063ebc7ef960c282848":[9,0,1,0,1,18,7,5],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#ad04c636cdbdb7063ebc7ef960c282848":[9,0,2,0,1,7,7,5],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#af0499c1167b1f999c50abcda597a5133":[9,0,1,0,1,18,7,13],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#af0499c1167b1f999c50abcda597a5133":[9,0,2,0,1,7,7,13],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#af359c4c5fd8028e39166af8ee8b23736":[9,0,1,0,1,18,7,21],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#af359c4c5fd8028e39166af8ee8b23736":[9,0,2,0,1,7,7,21],
 "structMR_1_1ImGuiMeasurementIndicators_1_1PreparedCurve.html":[9,0,1,0,1,18,8],
@@ -241,13 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1LineSegm.html":[9,0,0,19,342],
 "structMR_1_1LinesLoadSettings.html":[9,0,0,19,343],
 "structMR_1_1LinesLoad_1_1LinesLoader.html":[9,0,1,0,1,20,0],
-"structMR_1_1LinesLoad_1_1LinesLoader.html":[9,0,2,0,1,8,0],
-"structMR_1_1LinesLoad_1_1LinesLoader.html#a6a9ab889c0e193730868448ce28334e3":[9,0,1,0,1,20,0,0],
-"structMR_1_1LinesLoad_1_1LinesLoader.html#a6a9ab889c0e193730868448ce28334e3":[9,0,2,0,1,8,0,0],
-"structMR_1_1LinesLoad_1_1LinesLoader.html#a826687e61ead645d166e147717449224":[9,0,1,0,1,20,0,1],
-"structMR_1_1LinesLoad_1_1LinesLoader.html#a826687e61ead645d166e147717449224":[9,0,2,0,1,8,0,1],
-"structMR_1_1LinesSave_1_1LinesSaver.html":[9,0,1,0,1,21,0],
-"structMR_1_1LinesSave_1_1LinesSaver.html":[9,0,2,0,1,9,0],
-"structMR_1_1LinesSave_1_1LinesSaver.html#a735f5d3f3d96af8932f3ed31b33b2054":[9,0,1,0,1,21,0,1],
-"structMR_1_1LinesSave_1_1LinesSaver.html#a735f5d3f3d96af8932f3ed31b33b2054":[9,0,2,0,1,9,0,1]
+"structMR_1_1LinesLoad_1_1LinesLoader.html":[9,0,2,0,1,8,0]
 };

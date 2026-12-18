@@ -9,6 +9,7 @@ var classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag =
     [ "Const_TypedBitSet_MRIdMRICPElemtTag", "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#a2b8282f1e377e3fb2a40cd2f4eda299e", null ],
     [ "all", "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#ad72dd5810910eb861e816f8d0f1b95fe", null ],
     [ "any", "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#a9790e216ed69a8e9070570deca51e55e", null ],
+    [ "atomicTest", "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#aeb6b611c7bad451a52553b68b72347ac", null ],
     [ "backId", "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#a5db68dfc518388f2a2eba527ab0c694e", null ],
     [ "beginId", "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#a176bbdb0b668b0c380d9e2914b517e01", null ],
     [ "bits", "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#aec2b0b6b2181ef207a7e06f57f9000aa", null ],

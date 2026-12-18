@@ -158,7 +158,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4586f7b148a27865620dd5aabac6b18e" id="r_a4586f7b148a27865620dd5aabac6b18e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4586f7b148a27865620dd5aabac6b18e">set_bit</a> (n:meshlib::TextureId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1TextureBitSet.html">meshlib::TextureBitSet</a></td></tr>
 <tr class="memitem:a51cf3e69e2c75952083717756741e693" id="r_a51cf3e69e2c75952083717756741e693"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51cf3e69e2c75952083717756741e693">set_all</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1TextureBitSet.html">meshlib::TextureBitSet</a></td></tr>
 <tr class="memitem:a29d32c133d3190dfd70fcca0c0e4c1e7" id="r_a29d32c133d3190dfd70fcca0c0e4c1e7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29d32c133d3190dfd70fcca0c0e4c1e7">set_bits</a> (n:meshlib::TextureId, bits:u64) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1TextureBitSet.html">meshlib::TextureBitSet</a></td></tr>
+<tr class="memitem:ac208dc0730f698faa24d41b9f630f44c" id="r_ac208dc0730f698faa24d41b9f630f44c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac208dc0730f698faa24d41b9f630f44c">atomic_test</a> (n:meshlib::TextureId) const -&gt; bool</td></tr>
 <tr class="memitem:ac561cba2fef0881193a8767888932328" id="r_ac561cba2fef0881193a8767888932328"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac561cba2fef0881193a8767888932328">atomic_test_set</a> (n:meshlib::TextureId) -&gt; bool</td></tr>
+<tr class="memitem:a2838f0b13b13113dcb717d39443d646e" id="r_a2838f0b13b13113dcb717d39443d646e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2838f0b13b13113dcb717d39443d646e">atomic_test_reset</a> (n:meshlib::TextureId) -&gt; bool</td></tr>
+<tr class="memitem:a5df8c6b1c0b38b9f6e5bc0b657998803" id="r_a5df8c6b1c0b38b9f6e5bc0b657998803"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5df8c6b1c0b38b9f6e5bc0b657998803">atomic_test_set_quick</a> (n:meshlib::TextureId) -&gt; bool</td></tr>
+<tr class="memitem:a43025d35957c43241ac1be9fb4834084" id="r_a43025d35957c43241ac1be9fb4834084"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43025d35957c43241ac1be9fb4834084">atomic_test_reset_quick</a> (n:meshlib::TextureId) -&gt; bool</td></tr>
 <tr class="memitem:ae3e5c90c8a1cef9e06b01f79f281e651" id="r_ae3e5c90c8a1cef9e06b01f79f281e651"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3e5c90c8a1cef9e06b01f79f281e651">atomic_test_set_bits</a> (n:meshlib::TextureId, bits:u64) -&gt; u64</td></tr>
 <tr class="memitem:ad187b470efa78a33eaffe9631812ef06" id="r_ad187b470efa78a33eaffe9631812ef06"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad187b470efa78a33eaffe9631812ef06">reset_2</a> (n:meshlib::TextureId, len:usize) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1TextureBitSet.html">meshlib::TextureBitSet</a></td></tr>
 <tr class="memitem:aed3f510ee6ce50bc574c8150c4f3a491" id="r_aed3f510ee6ce50bc574c8150c4f3a491"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed3f510ee6ce50bc574c8150c4f3a491">reset_1</a> (n:meshlib::TextureId) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1TextureBitSet.html">meshlib::TextureBitSet</a></td></tr>
@@ -296,6 +300,63 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ac208dc0730f698faa24d41b9f630f44c" name="ac208dc0730f698faa24d41b9f630f44c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac208dc0730f698faa24d41b9f630f44c">&#9670;&#160;</a></span>atomic_test()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::TextureBitSet::atomic_test </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::TextureId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TextureBitSet::atomicTest</span>.</p>
+<p>Calls <span class="tt">MR_TextureBitSet_atomicTest()</span>. </p>
+
+</div>
+</div>
+<a id="a2838f0b13b13113dcb717d39443d646e" name="a2838f0b13b13113dcb717d39443d646e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2838f0b13b13113dcb717d39443d646e">&#9670;&#160;</a></span>atomic_test_reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::TextureBitSet::atomic_test_reset </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::TextureId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TextureBitSet::atomicTestReset</span>.</p>
+<p>Calls <span class="tt">MR_TextureBitSet_atomicTestReset()</span>. </p>
+
+</div>
+</div>
+<a id="a43025d35957c43241ac1be9fb4834084" name="a43025d35957c43241ac1be9fb4834084"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43025d35957c43241ac1be9fb4834084">&#9670;&#160;</a></span>atomic_test_reset_quick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::TextureBitSet::atomic_test_reset_quick </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::TextureId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TextureBitSet::atomicTestResetQuick</span>.</p>
+<p>Calls <span class="tt">MR_TextureBitSet_atomicTestResetQuick()</span>. </p>
+
+</div>
+</div>
 <a id="ac561cba2fef0881193a8767888932328" name="ac561cba2fef0881193a8767888932328"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac561cba2fef0881193a8767888932328">&#9670;&#160;</a></span>atomic_test_set()</h2>
 
@@ -335,6 +396,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::TextureBitSet::atomicTestSetBits</span>.</p>
 <p>Calls <span class="tt">MR_TextureBitSet_atomicTestSetBits()</span>. </p>
+
+</div>
+</div>
+<a id="a5df8c6b1c0b38b9f6e5bc0b657998803" name="a5df8c6b1c0b38b9f6e5bc0b657998803"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5df8c6b1c0b38b9f6e5bc0b657998803">&#9670;&#160;</a></span>atomic_test_set_quick()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::TextureBitSet::atomic_test_set_quick </td>
+          <td>(</td>
+          <td class="paramtype">n:meshlib::TextureId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TextureBitSet::atomicTestSetQuick</span>.</p>
+<p>Calls <span class="tt">MR_TextureBitSet_atomicTestSetQuick()</span>. </p>
 
 </div>
 </div>

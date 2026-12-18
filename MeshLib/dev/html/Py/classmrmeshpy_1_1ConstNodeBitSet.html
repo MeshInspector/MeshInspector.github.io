@@ -160,6 +160,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a20560eb55a04d1200cec1402ee9c519e" id="r_a20560eb55a04d1200cec1402ee9c519e"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20560eb55a04d1200cec1402ee9c519e">__repr__</a> (self)</td></tr>
 <tr class="memitem:aec5d60be95d990fbdd8e678106da91a9" id="r_aec5d60be95d990fbdd8e678106da91a9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec5d60be95d990fbdd8e678106da91a9">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
 <tr class="memitem:ae95bf6b9e05ab392844a60512ca75b3b" id="r_ae95bf6b9e05ab392844a60512ca75b3b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeBitSet.html">NodeBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae95bf6b9e05ab392844a60512ca75b3b">__xor__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeBitSet.html">ConstNodeBitSet</a> b)</td></tr>
+<tr class="memitem:a09c4a696ed5fb404000d9c98f2452d9b" id="r_a09c4a696ed5fb404000d9c98f2452d9b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09c4a696ed5fb404000d9c98f2452d9b">atomicTest</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeId.html">ConstNodeId</a> n)</td></tr>
 <tr class="memitem:ac7fa5cb3ac87f064f4d53991b394fb5e" id="r_ac7fa5cb3ac87f064f4d53991b394fb5e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeId.html">NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7fa5cb3ac87f064f4d53991b394fb5e">backId</a> (self)</td></tr>
 <tr class="memitem:a0079c88aea8552423301c1cb53e87a89" id="r_a0079c88aea8552423301c1cb53e87a89"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0079c88aea8552423301c1cb53e87a89">countInRange</a> (self, <a class="el" href="classmrmeshpy_1_1ConstNodeId.html">ConstNodeId</a> n, int len)</td></tr>
 <tr class="memitem:a2621c441b5ba29678e9bd6a4ee33e1eb" id="r_a2621c441b5ba29678e9bd6a4ee33e1eb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1NodeId.html">NodeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2621c441b5ba29678e9bd6a4ee33e1eb">endId</a> (self)</td></tr>
@@ -430,6 +431,31 @@ Implicit copy constructor.
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="a09c4a696ed5fb404000d9c98f2452d9b" name="a09c4a696ed5fb404000d9c98f2452d9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a09c4a696ed5fb404000d9c98f2452d9b">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstNodeBitSet.atomicTest </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstNodeId.html">ConstNodeId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns n-th bit (false if n is beyond the size, as in test); unlike test, it is safe to call simultaneously with atomic modifications
+of any bits of the same bitset from other threads, provided no other modification of the bitset (including resizing) is performed in parallel
+</pre> 
+<p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a733a890749c4438b7454ef704ff0b9fc">mrmeshpy.ConstBitSet</a>.</p>
 
 </div>
 </div>

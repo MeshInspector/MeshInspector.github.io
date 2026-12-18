@@ -1,5 +1,13 @@
 var NAVTREEINDEX20 =
 {
+"classmeshlib_1_1Box3f.html#aeddb656a7daf156f48b300cb8ac86dc2":[9,6,0,0,0,126,0],
+"classmeshlib_1_1Box3f.html#aeddb656a7daf156f48b300cb8ac86dc2":[9,6,1,0,0,126,0],
+"classmeshlib_1_1Box3f.html#af041c86686c520d71e01400e20563e3c":[9,6,0,0,0,126,21],
+"classmeshlib_1_1Box3f.html#af041c86686c520d71e01400e20563e3c":[9,6,1,0,0,126,21],
+"classmeshlib_1_1Box3f.html#af10f11dfb94fe2d786906683e724242e":[9,6,0,0,0,126,1],
+"classmeshlib_1_1Box3f.html#af10f11dfb94fe2d786906683e724242e":[9,6,1,0,0,126,1],
+"classmeshlib_1_1Box3f.html#af1c5a261202964d306f9281da9ac43aa":[9,6,0,0,0,126,13],
+"classmeshlib_1_1Box3f.html#af1c5a261202964d306f9281da9ac43aa":[9,6,1,0,0,126,13],
 "classmeshlib_1_1Box3i.html":[9,6,0,0,0,127],
 "classmeshlib_1_1Box3i.html":[9,6,1,0,0,127],
 "classmeshlib_1_1Box3i.html#a107991cd30b2973a26d960cfd116371c":[9,6,0,0,0,127,14],
@@ -241,13 +249,5 @@ var NAVTREEINDEX20 =
 "classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a1be0544ba9c487ed6cfae302f271c314":[9,6,0,0,0,132,0],
 "classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a1be0544ba9c487ed6cfae302f271c314":[9,6,1,0,0,132,0],
 "classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a25db9f1a41dec08b811ca4cfb4f0a3b8":[9,6,0,0,0,132,3],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a25db9f1a41dec08b811ca4cfb4f0a3b8":[9,6,1,0,0,132,3],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a4bbb3aa1e4c82ef4d3e6da8ec52047ad":[9,6,0,0,0,132,8],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a4bbb3aa1e4c82ef4d3e6da8ec52047ad":[9,6,1,0,0,132,8],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a5f999d7a92c77bb5986fb2d1129beb6b":[9,6,0,0,0,132,1],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a5f999d7a92c77bb5986fb2d1129beb6b":[9,6,1,0,0,132,1],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a7fd97a522fc31d20b8f8f64012e2f583":[9,6,0,0,0,132,7],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a7fd97a522fc31d20b8f8f64012e2f583":[9,6,1,0,0,132,7],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a8ed46cb5ff555eebf9e7977e423e6d39":[9,6,0,0,0,132,4],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a8ed46cb5ff555eebf9e7977e423e6d39":[9,6,1,0,0,132,4]
+"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a25db9f1a41dec08b811ca4cfb4f0a3b8":[9,6,1,0,0,132,3]
 };

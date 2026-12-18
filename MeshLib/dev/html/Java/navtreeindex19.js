@@ -1,5 +1,13 @@
 var NAVTREEINDEX19 =
 {
+"classmeshlib_1_1Box2f.html#afbfce4e35f6167f8e534a8f83fa312a8":[9,6,0,0,0,122,30],
+"classmeshlib_1_1Box2f.html#afbfce4e35f6167f8e534a8f83fa312a8":[9,6,1,0,0,122,30],
+"classmeshlib_1_1Box2i.html":[9,6,0,0,0,123],
+"classmeshlib_1_1Box2i.html":[9,6,1,0,0,123],
+"classmeshlib_1_1Box2i.html#a02b377535af625b69979f7a12f6b4acb":[9,6,0,0,0,123,30],
+"classmeshlib_1_1Box2i.html#a02b377535af625b69979f7a12f6b4acb":[9,6,1,0,0,123,30],
+"classmeshlib_1_1Box2i.html#a089afcfd53920f2bc362a1231a495904":[9,6,0,0,0,123,25],
+"classmeshlib_1_1Box2i.html#a089afcfd53920f2bc362a1231a495904":[9,6,1,0,0,123,25],
 "classmeshlib_1_1Box2i.html#a174f4804240bc7671759e68201a9a9fc":[9,6,0,0,0,123,20],
 "classmeshlib_1_1Box2i.html#a174f4804240bc7671759e68201a9a9fc":[9,6,1,0,0,123,20],
 "classmeshlib_1_1Box2i.html#a1eb1815b67cd40c1527b2b5228a2518f":[9,6,0,0,0,123,21],
@@ -241,13 +249,5 @@ var NAVTREEINDEX19 =
 "classmeshlib_1_1Box3f.html#ae3340850a0f709d93972b8fcfe1fd9c9":[9,6,0,0,0,126,20],
 "classmeshlib_1_1Box3f.html#ae3340850a0f709d93972b8fcfe1fd9c9":[9,6,1,0,0,126,20],
 "classmeshlib_1_1Box3f.html#ae9a65b7bad2b25da8ed97ffcb317a415":[9,6,0,0,0,126,10],
-"classmeshlib_1_1Box3f.html#ae9a65b7bad2b25da8ed97ffcb317a415":[9,6,1,0,0,126,10],
-"classmeshlib_1_1Box3f.html#aeddb656a7daf156f48b300cb8ac86dc2":[9,6,0,0,0,126,0],
-"classmeshlib_1_1Box3f.html#aeddb656a7daf156f48b300cb8ac86dc2":[9,6,1,0,0,126,0],
-"classmeshlib_1_1Box3f.html#af041c86686c520d71e01400e20563e3c":[9,6,0,0,0,126,21],
-"classmeshlib_1_1Box3f.html#af041c86686c520d71e01400e20563e3c":[9,6,1,0,0,126,21],
-"classmeshlib_1_1Box3f.html#af10f11dfb94fe2d786906683e724242e":[9,6,0,0,0,126,1],
-"classmeshlib_1_1Box3f.html#af10f11dfb94fe2d786906683e724242e":[9,6,1,0,0,126,1],
-"classmeshlib_1_1Box3f.html#af1c5a261202964d306f9281da9ac43aa":[9,6,0,0,0,126,13],
-"classmeshlib_1_1Box3f.html#af1c5a261202964d306f9281da9ac43aa":[9,6,1,0,0,126,13]
+"classmeshlib_1_1Box3f.html#ae9a65b7bad2b25da8ed97ffcb317a415":[9,6,1,0,0,126,10]
 };

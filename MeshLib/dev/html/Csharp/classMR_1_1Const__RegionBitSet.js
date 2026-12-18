@@ -9,6 +9,7 @@ var classMR_1_1Const__RegionBitSet =
     [ "Const_RegionBitSet", "classMR_1_1Const__RegionBitSet.html#af4bf1fabe9cb8268e859078478549c97", null ],
     [ "all", "classMR_1_1Const__RegionBitSet.html#a269d7cc8e2643674c0ff1f735fc03559", null ],
     [ "any", "classMR_1_1Const__RegionBitSet.html#a7ecd331884ca877abb1abbef7b791976", null ],
+    [ "atomicTest", "classMR_1_1Const__RegionBitSet.html#aadde32c7363d89b45f21cb3263f4bb43", null ],
     [ "backId", "classMR_1_1Const__RegionBitSet.html#a0c0524355539723bd0df2d6a35eaa3cf", null ],
     [ "beginId", "classMR_1_1Const__RegionBitSet.html#af91d44a1fd700ab600b5de8fd9f139a1", null ],
     [ "bits", "classMR_1_1Const__RegionBitSet.html#aad1e4bbbc4b905fd58c260676b48a3bd", null ],
