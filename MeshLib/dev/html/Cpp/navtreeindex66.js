@@ -1,5 +1,7 @@
 var NAVTREEINDEX66 =
 {
+"structImGui_1_1SavedWindowPosParams.html#ae153555ca0fe067806fd161a5eafe2f6":[9,0,1,0,0,3,0],
+"structImGui_1_1SavedWindowPosParams.html#ae153555ca0fe067806fd161a5eafe2f6":[9,0,2,0,0,3,0],
 "structMR_1_1AABBTreeChildEncoding.html":[9,0,0,1,5],
 "structMR_1_1AABBTreeNode.html":[9,0,0,1,6],
 "structMR_1_1AABBTreeNode.html#a0286485d67d37c6d4f76d7d1f43d13d0":[9,0,0,1,6,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1ContoursDistanceMapOptions.html#ab4eb6c6f113595f62886ed7e689760ae":[9,0,0,5,2,5],
 "structMR_1_1ContoursDistanceMapOptions.html#abaa6a767d5ebd7c04e839e485898634f":[9,0,0,5,2,3],
 "structMR_1_1ContoursDistanceMapOptions.html#ad970162a0cd7b031b6f1394f856f5ba0":[9,0,0,5,2,6],
-"structMR_1_1ContoursDistanceMapOptions.html#ada938644fd6754f567016b529b5f7340":[9,0,0,5,2,1],
-"structMR_1_1ContoursMeshAlignParams.html":[9,0,0,19,126],
-"structMR_1_1ConvertToFloatVector.html":[9,0,0,19,510]
+"structMR_1_1ContoursDistanceMapOptions.html#ada938644fd6754f567016b529b5f7340":[9,0,0,5,2,1]
 };

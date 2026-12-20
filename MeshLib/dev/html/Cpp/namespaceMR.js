@@ -3985,6 +3985,7 @@ var namespaceMR =
     [ "cBigIconSize", "group__GeneralGroup.html#gaacf3fd20b13de2d01250f5bda9173581", null ],
     [ "cButtonPadding", "group__GeneralGroup.html#gaaded4cd4767b56cafcef761970128104", null ],
     [ "cCheckboxPadding", "group__GeneralGroup.html#ga136b0ce6a3406a0d3b4e6a152e51247a", null ],
+    [ "cDeclaresUint64Key", "group__GeneralGroup.html#ga6f56b01dea934634f30d94512465b2bf", null ],
     [ "cDefaultFontSize", "group__GeneralGroup.html#ga9c921093c85c2da2608e2dfbac0456d1", null ],
     [ "cDefaultInnerSpacing", "group__GeneralGroup.html#ga830a2da862354c816887a7862a190ce1", null ],
     [ "cDefaultItemSpacing", "group__GeneralGroup.html#gae0f25876ce272b7da3ae953cd1469376", null ],
