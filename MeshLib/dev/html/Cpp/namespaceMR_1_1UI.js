@@ -30,6 +30,8 @@ var namespaceMR_1_1UI =
       [ "RainbowRect", "group__GeneralGroup.html#gga0a816a5d6ff63a4668d7a9b26bb0aaf6a5f623490490b088611156df973163f7f", null ],
       [ "Count", "group__GeneralGroup.html#gga0a816a5d6ff63a4668d7a9b26bb0aaf6ae93f994f01c537c4e2f7d8528c3eb5e9", null ]
     ] ],
+    [ "alignCheckBoxToControl", "group__GeneralGroup.html#ga73d27771eda049080828fe81de2fb54f", null ],
+    [ "alignCheckBoxToFramePadding", "group__GeneralGroup.html#ga21b62667d80165f685effa24cb237e2a", null ],
     [ "alignTextToButton", "group__GeneralGroup.html#gaa2a7445893c79401607de9a52a62a7d1", null ],
     [ "alignTextToCheckBox", "group__GeneralGroup.html#gae32b665c63449b0aa55f9462116b138e", null ],
     [ "alignTextToControl", "group__GeneralGroup.html#gad0d6065df69d3b45a0bb703a08ed5824", null ],

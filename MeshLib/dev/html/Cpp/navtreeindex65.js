@@ -1,5 +1,7 @@
 var NAVTREEINDEX65 =
 {
+"namespaceMR_1_1VoxelsLoad.html":[9,0,0,2,19,0],
+"namespaceMR_1_1VoxelsLoad.html":[9,0,0,19,37],
 "namespaceMR_1_1VoxelsLoad.html#a1679273711f98deaa8bb82cf59834512":[9,0,1,0,1,57,10],
 "namespaceMR_1_1VoxelsLoad.html#a255028947dcc30bbf215b5da697a7e96":[9,0,1,0,1,57,22],
 "namespaceMR_1_1VoxelsLoad.html#a2b3126db75b88eeee5be2e16619f48be":[9,0,1,0,1,57,32],
@@ -247,7 +249,5 @@ var NAVTREEINDEX65 =
 "structImGui_1_1MultiDragRes.html#adb7b2a2769c456894115e619b520e720":[9,0,1,0,0,2,2],
 "structImGui_1_1MultiDragRes.html#adb7b2a2769c456894115e619b520e720":[9,0,2,0,0,2,2],
 "structImGui_1_1SavedWindowPosParams.html":[9,0,1,0,0,3],
-"structImGui_1_1SavedWindowPosParams.html":[9,0,2,0,0,3],
-"structImGui_1_1SavedWindowPosParams.html#a9d92babd36fa8c3689b01e4759f1c777":[9,0,1,0,0,3,1],
-"structImGui_1_1SavedWindowPosParams.html#a9d92babd36fa8c3689b01e4759f1c777":[9,0,2,0,0,3,1]
+"structImGui_1_1SavedWindowPosParams.html":[9,0,2,0,0,3]
 };

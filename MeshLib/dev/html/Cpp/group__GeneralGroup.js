@@ -11530,6 +11530,8 @@ var group__GeneralGroup =
     [ "MR::AffineXf< Vector3< float > >", "group__GeneralGroup.html#ga7b2bc3d0ad1ddc7a028fcf106039bbf7", null ],
     [ "MR::ColorMapAggregator::aggregate", "group__GeneralGroup.html#ga266bfe77b1216a794ea433184f88e16f", null ],
     [ "MR::Features::align", "group__GeneralGroup.html#ga58f5367f9a8fe53352757b9c0b0e10fe", null ],
+    [ "MR::UI::alignCheckBoxToControl", "group__GeneralGroup.html#ga73d27771eda049080828fe81de2fb54f", null ],
+    [ "MR::UI::alignCheckBoxToFramePadding", "group__GeneralGroup.html#ga21b62667d80165f685effa24cb237e2a", null ],
     [ "MR::alignContoursToMesh", "group__GeneralGroup.html#ga619ceff20b592c254a41645fbe14fa4e", null ],
     [ "MR::UI::alignTextToButton", "group__GeneralGroup.html#gaa2a7445893c79401607de9a52a62a7d1", null ],
     [ "MR::UI::alignTextToCheckBox", "group__GeneralGroup.html#gae32b665c63449b0aa55f9462116b138e", null ],

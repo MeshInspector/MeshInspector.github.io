@@ -11273,6 +11273,9 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memdesc:gae32b665c63449b0aa55f9462116b138e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specialization of <a class="el" href="#gacc10795315e96496e8a1fcd4d7858352">alignTextToFramePadding</a> for <a class="el" href="#ga5eb9e7cf777d1d49bb4ff9014d5c2ecc">UI::checkbox</a>.  <br /></td></tr>
 <tr class="memitem:gaa2a7445893c79401607de9a52a62a7d1" id="r_gaa2a7445893c79401607de9a52a62a7d1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa2a7445893c79401607de9a52a62a7d1">MR::UI::alignTextToButton</a> ()</td></tr>
 <tr class="memdesc:gaa2a7445893c79401607de9a52a62a7d1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specialization of <a class="el" href="#gacc10795315e96496e8a1fcd4d7858352">alignTextToFramePadding</a> for <a class="el" href="#ga51bbdede216ec98a179b1d79c7778424">UI::button</a> with default height.  <br /></td></tr>
+<tr class="memitem:ga21b62667d80165f685effa24cb237e2a" id="r_ga21b62667d80165f685effa24cb237e2a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga21b62667d80165f685effa24cb237e2a">MR::UI::alignCheckBoxToFramePadding</a> (float padding)</td></tr>
+<tr class="memitem:ga73d27771eda049080828fe81de2fb54f" id="r_ga73d27771eda049080828fe81de2fb54f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga73d27771eda049080828fe81de2fb54f">MR::UI::alignCheckBoxToControl</a> (float controlHeight)</td></tr>
+<tr class="memdesc:ga73d27771eda049080828fe81de2fb54f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same as <a class="el" href="#ga21b62667d80165f685effa24cb237e2a">alignCheckBoxToFramePadding</a>, but takes the full control height.  <br /></td></tr>
 <tr class="memitem:ga637238a58e24b49026d735227b16bad9" id="r_ga637238a58e24b49026d735227b16bad9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga637238a58e24b49026d735227b16bad9">MR::UI::highlightWindowArea</a> (const ImVec2 &amp;min={-1.0f, -1.0f}, const ImVec2 &amp;max={ -1.0f, -1.0f })</td></tr>
 <tr class="memitem:gad4225a9395aba6680bfe4c48f8091ee5" id="r_gad4225a9395aba6680bfe4c48f8091ee5"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad4225a9395aba6680bfe4c48f8091ee5">MR::UI::CustomConfigModalSettings::popupName</a> () const</td></tr>
 <tr class="memdesc:gad4225a9395aba6680bfe4c48f8091ee5"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns accumulated name of the popup  <br /></td></tr>
@@ -34786,6 +34789,47 @@ template&lt;typename Tag&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRFeatures_8h.html">MRMesh/MRFeatures.h</a>&gt;</code></p>
 <p>Returns the rigid transformation in world space that moves the moving features onto the fixed ones. The <span class="tt">primary</span> pair is matched exactly: planes are seated against each other, axes (line, circle, cylinder, cone) become coaxial with coinciding centers, points (point, sphere) coincide; see <span class="tt"><a class="el" href="structMR_1_1Features_1_1AlignParams.html">AlignParams</a></span> for the rest. </p>
+
+</div>
+</div>
+<a id="ga73d27771eda049080828fe81de2fb54f" name="ga73d27771eda049080828fe81de2fb54f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga73d27771eda049080828fe81de2fb54f">&#9670;&#160;</a></span>alignCheckBoxToControl()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::UI::alignCheckBoxToControl </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>controlHeight</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRUIStyle_8h.html">MRViewer/MRUIStyle.h</a>&gt;</code></p>
+
+<p>Same as <a class="el" href="#ga21b62667d80165f685effa24cb237e2a">alignCheckBoxToFramePadding</a>, but takes the full control height. </p>
+
+</div>
+</div>
+<a id="ga21b62667d80165f685effa24cb237e2a" name="ga21b62667d80165f685effa24cb237e2a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga21b62667d80165f685effa24cb237e2a">&#9670;&#160;</a></span>alignCheckBoxToFramePadding()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::UI::alignCheckBoxToFramePadding </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>padding</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRUIStyle_8h.html">MRViewer/MRUIStyle.h</a>&gt;</code></p>
+<p>Call right before <a class="el" href="#ga5eb9e7cf777d1d49bb4ff9014d5c2ecc">UI::checkbox</a> to center it vertically on a line with a control of the given frame padding: the line gets at least that control's height, and the items after the checkbox (with ImGui::SameLine()) stay aligned to the line's top, not to the shifted checkbox Sample usage: <a class="el" href="#ga21b62667d80165f685effa24cb237e2a">UI::alignCheckBoxToFramePadding</a>( ImGui::GetStyle().FramePadding.y ); <a class="el" href="#ga5eb9e7cf777d1d49bb4ff9014d5c2ecc" title="draw gradient checkbox">UI::checkbox</a>( "Enable", &amp;enabled ); ImGui::SameLine(); <a class="el" href="#ga7164936f126dc1678e8ee461b926adec">UI::drag&lt;NoUnit&gt;</a>( "Value", value ); /// the control we align to </p>
 
 </div>
 </div>
