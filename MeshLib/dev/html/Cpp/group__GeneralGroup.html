@@ -12794,7 +12794,6 @@ Variables</h2></td></tr>
 <tr class="memitem:ga1d44ed6247b64a9007baa4bbbf2903aa" id="r_ga1d44ed6247b64a9007baa4bbbf2903aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt; UndirectedEdgeId, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1d44ed6247b64a9007baa4bbbf2903aa">MR::NewEdgesMap::map</a></td></tr>
 <tr class="memitem:ga3aaef62dde9c7e4727195071089e409f" id="r_ga3aaef62dde9c7e4727195071089e409f"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1SortIntersectionsData.html">SortIntersectionsData</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3aaef62dde9c7e4727195071089e409f">MR::CutMeshParameters::sortData</a> {nullptr}</td></tr>
 <tr class="memitem:ga75222f670fe00aaef7a945b8ccbb3ea9" id="r_ga75222f670fe00aaef7a945b8ccbb3ea9"><td class="memItemLeft" align="right" valign="top">FaceMap *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga75222f670fe00aaef7a945b8ccbb3ea9">MR::CutMeshParameters::new2OldMap</a> {nullptr}</td></tr>
-<tr class="memdesc:ga75222f670fe00aaef7a945b8ccbb3ea9"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is optional output - map from newly generated faces to old faces (N-1)  <br /></td></tr>
 <tr class="memitem:ga50cdc033923c50b23668a35a7b9e0e27" id="r_ga50cdc033923c50b23668a35a7b9e0e27"><td class="memItemLeft" align="right" valign="top">enum <a class="el" href="#gaeff0ac5efee98dc8fae00a68075ed50f">MR::CutMeshParameters::FillPart</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga50cdc033923c50b23668a35a7b9e0e27">MR::CutMeshParameters::Both</a></td></tr>
 <tr class="memitem:ga4c3c99dc26d25d555e9ebf6c6dfc5cbf" id="r_ga4c3c99dc26d25d555e9ebf6c6dfc5cbf"><td class="memItemLeft" align="right" valign="top">enum <a class="el" href="#gae51d141aa40e0f91506f4921b6797a33">MR::CutMeshParameters::ForceFill</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4c3c99dc26d25d555e9ebf6c6dfc5cbf">MR::CutMeshParameters::None</a></td></tr>
 <tr class="memitem:gae4b1e4cc599311ec4eaa5e0d7f90518b" id="r_gae4b1e4cc599311ec4eaa5e0d7f90518b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1NewEdgesMap.html">NewEdgesMap</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae4b1e4cc599311ec4eaa5e0d7f90518b">MR::CutMeshParameters::new2oldEdgesMap</a> { nullptr }</td></tr>
@@ -237019,8 +237018,7 @@ template&lt;typename A, typename B&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>This is optional output - map from newly generated faces to old faces (N-1) </p>
+<p>This is optional output - map from newly generated faces to old faces (N-1); it has an entry for every face id of the cut mesh: old faces map to themselves, and the ids deleted before the cut are invalid </p>
 
 </div>
 </div>
