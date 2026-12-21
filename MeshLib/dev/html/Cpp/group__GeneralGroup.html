@@ -134955,8 +134955,8 @@ template&lt;typename T, typename C, typename D, D M, typename MaxDeg = std::inte
 
 <p><code>#include &lt;<a class="el" href="MRSparsePolynomial_8h.html">MRMesh/MRSparsePolynomial.h</a>&gt;</code></p>
 <p>computes the product of two polynomials, converting every coefficient into type T before multiplication; e.g. T=<a class="el" href="classMR_1_1Int128Mul256.html">Int128Mul256</a> multiplies <a class="el" href="namespaceMR.html#a626821a3551ab1b67dc553a092bd0a2f">FastInt128</a> coefficients without overflow into a polynomial with <a class="el" href="group__HighPrecisionGroup.html#ga03afccb56b1bcb89b74a55f6cac19618">FastInt256</a> coefficients; an integer maxDeg drops the terms of larger degrees too, while by default only M bounds the degrees, at compile time </p>
-<p>a cap at run time may keep few of all the products, which are not reserved then</p>
 <p>M is the only cap at compile time</p>
+<p>the exact number of the products not above the cap, so the result is allocated once</p>
 <p>no conversion (and no copy of a big integer) if the coefficients have type T already</p>
 
 </div>
