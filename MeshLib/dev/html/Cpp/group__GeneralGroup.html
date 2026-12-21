@@ -9353,7 +9353,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gadceb2e7dc3e951be7d6c80eb72cb226c" id="r_gadceb2e7dc3e951be7d6c80eb72cb226c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadceb2e7dc3e951be7d6c80eb72cb226c">MR::CommandLoop::appendCommand</a> (<a class="el" href="#ga517bdd4c876165f0896a0780d5fea918">CommandFunc</a> func, <a class="el" href="#ga2e4318196fd48b27b617c07eb35bbe39">StartPosition</a> state=<a class="el" href="#gga2e4318196fd48b27b617c07eb35bbe39a336fdcdf66db98b7bcd1fd9c7c2dbeba">StartPosition::BeforeWindowAppear</a>)</td></tr>
 <tr class="memitem:ga202b8c94e30555c39d1b5ce85573b7cd" id="r_ga202b8c94e30555c39d1b5ce85573b7cd"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga202b8c94e30555c39d1b5ce85573b7cd">MR::CommandLoop::runCommandFromGUIThread</a> (<a class="el" href="#ga517bdd4c876165f0896a0780d5fea918">CommandFunc</a> func, std::optional&lt; std::chrono::milliseconds &gt; startTimeout={})</td></tr>
 <tr class="memitem:ga608f3b3e1415777cf598629aa0b73681" id="r_ga608f3b3e1415777cf598629aa0b73681"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga608f3b3e1415777cf598629aa0b73681">MR::CommandLoop::processCommands</a> ()</td></tr>
-<tr class="memdesc:ga608f3b3e1415777cf598629aa0b73681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Execute all commands from loop.  <br /></td></tr>
+<tr class="memdesc:ga608f3b3e1415777cf598629aa0b73681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executes all commands whose start position is reached, including the ones appended meanwhile.  <br /></td></tr>
 <tr class="memitem:gabec31583bb5d143380b58dd16e6c0f70" id="r_gabec31583bb5d143380b58dd16e6c0f70"><td class="memItemLeft" align="right" valign="top">static std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabec31583bb5d143380b58dd16e6c0f70">MR::CommandLoop::lastProcessTime</a> ()</td></tr>
 <tr class="memitem:ga42865b58d6d71d73a87b0633e0b623f2" id="r_ga42865b58d6d71d73a87b0633e0b623f2"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga42865b58d6d71d73a87b0633e0b623f2">MR::CommandLoop::empty</a> ()</td></tr>
 <tr class="memdesc:ga42865b58d6d71d73a87b0633e0b623f2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Return true if loop is empty.  <br /></td></tr>
@@ -158833,7 +158833,7 @@ template&lt;typename T, typename P&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRCommandLoop_8h.html">MRViewer/MRCommandLoop.h</a>&gt;</code></p>
 
-<p>Execute all commands from loop. </p>
+<p>Executes all commands whose start position is reached, including the ones appended meanwhile. </p>
 
 </div>
 </div>
