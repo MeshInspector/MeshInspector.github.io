@@ -1,5 +1,7 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a71c5fbbf63729c0ca109e02507b73f7c":[9,0,2,0,1,7,7,10],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a7d12a250d3482201dab55d16f5b3e96c":[9,0,1,0,1,18,7,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a7d12a250d3482201dab55d16f5b3e96c":[9,0,2,0,1,7,7,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a8a1c146ca3e43adede8f2fb9c453dbe9":[9,0,1,0,1,18,7,24],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a8a1c146ca3e43adede8f2fb9c453dbe9":[9,0,2,0,1,7,7,24],
@@ -247,7 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1KeyRepeatListener.html":[9,0,0,19,843],
 "structMR_1_1KeyUpListener.html":[9,0,0,19,841],
 "structMR_1_1Laplacian_1_1Attractor.html":[9,0,0,19,339],
-"structMR_1_1LaunchParams.html":[9,0,0,19,826],
-"structMR_1_1Line.html":[9,0,0,0,23],
-"structMR_1_1Line.html":[9,0,0,19,340]
+"structMR_1_1LaunchParams.html":[9,0,0,19,826]
 };

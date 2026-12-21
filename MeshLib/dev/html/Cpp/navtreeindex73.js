@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PythonViewer_1_1UiValueString.html#aade37b10bc2534fd2bac8dbc6a187d5f":[9,0,1,0,1,41,3,1],
+"structMR_1_1PythonViewer_1_1UiValueString.html#aade37b10bc2534fd2bac8dbc6a187d5f":[9,0,2,0,1,25,3,1],
 "structMR_1_1PythonViewer_1_1UiValueUint.html":[9,0,1,0,1,41,4],
 "structMR_1_1PythonViewer_1_1UiValueUint.html":[9,0,2,0,1,25,4],
 "structMR_1_1PythonViewer_1_1UiValueUint.html#a4c2014f4123048e8f920905d9707589e":[9,0,1,0,1,41,4,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SubdivideSettings.html#afcfc1a9eeddefe49c96b100fce1be413":[9,0,0,9,7,0,13],
 "structMR_1_1SubdivideSettings.html#aff0af54aeab721522fe62a3eab94a74d":[9,0,0,9,7,0,7],
 "structMR_1_1SurfaceManipulationWidget_1_1PickedVertData.html":[9,0,0,19,801],
-"structMR_1_1SurfaceManipulationWidget_1_1Settings.html":[9,0,0,19,800],
-"structMR_1_1SurfacePointWidget_1_1Parameters.html":[9,0,0,19,803],
-"structMR_1_1SymMatrix2.html":[9,0,0,0,7,4]
+"structMR_1_1SurfaceManipulationWidget_1_1Settings.html":[9,0,0,19,800]
 };
