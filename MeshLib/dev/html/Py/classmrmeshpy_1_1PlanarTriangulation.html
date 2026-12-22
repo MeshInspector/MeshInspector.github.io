@@ -260,7 +260,8 @@ this is the sweep-line triangulation stopped right after monotonation
        cut along contours (the parts between the contours that cross its sides, and both sides of every island), since an edge
        taken both ways adds zero winding
 @param normal the orientation the region is monotone around, see \\ref triangulateDisjointContours
-@return std::nullopt if the loops intersect or a chord would land in a face instead of a hole, so that
+@return std::nullopt if the loops intersect, their edges go around a vertex in another order than in \\p mesh (as edges along one line can),
+        or a chord would land in a face instead of a hole, so that
         the caller can fall back on filling every loop separately; otherwise a plan with numTris == 0
         for \\ref executeHoleFillPlan, which then only adds edges (empty if already monotone, a no-op).
         Validate it with \\ref isFillingMultipleEdgeFree, since a chord may duplicate an off-loop mesh edge
