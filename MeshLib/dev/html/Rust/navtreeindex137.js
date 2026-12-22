@@ -1,5 +1,6 @@
 var NAVTREEINDEX137 =
 {
+"structmeshlib_1_1SymMatrix4i64.html#a440d418757fe68c899ef470999c4496c":[9,5,1,0,0,1483,25],
 "structmeshlib_1_1SymMatrix4i64.html#a5075d224996dfe81c198397b269ed159":[9,5,0,0,0,1496,33],
 "structmeshlib_1_1SymMatrix4i64.html#a5075d224996dfe81c198397b269ed159":[9,5,1,0,0,1483,33],
 "structmeshlib_1_1SymMatrix4i64.html#a52570e5b5e835779c648de90e4fabed1":[9,5,0,0,0,1496,34],
@@ -248,6 +249,5 @@ var NAVTREEINDEX137 =
 "structmeshlib_1_1TextMeshAlignParams.html#acb39011bb0c830496840d7ace290e55c":[9,5,1,0,0,1491,7],
 "structmeshlib_1_1TextMeshAlignParams.html#acf8fe22af958a0d7bf269a1b67aa901b":[9,5,0,0,0,1504,28],
 "structmeshlib_1_1TextMeshAlignParams.html#acf8fe22af958a0d7bf269a1b67aa901b":[9,5,1,0,0,1491,28],
-"structmeshlib_1_1TextMeshAlignParams.html#ad39da6a6e6f0b3da4e3681936425c57e":[9,5,0,0,0,1504,21],
-"structmeshlib_1_1TextMeshAlignParams.html#ad39da6a6e6f0b3da4e3681936425c57e":[9,5,1,0,0,1491,21]
+"structmeshlib_1_1TextMeshAlignParams.html#ad39da6a6e6f0b3da4e3681936425c57e":[9,5,0,0,0,1504,21]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"classexpected__MR__DistanceMap__std__string.html":[9,4,1,0,279],
 "classexpected__MR__DistanceMap__std__string.html#a02f41155b6679b57ed64c43ee487a026":[9,4,1,0,279,3],
 "classexpected__MR__DistanceMap__std__string.html#a1bc338f84a111d1b1705fda418a0741e":[9,4,1,0,279,5],
 "classexpected__MR__DistanceMap__std__string.html#a23b9c76508de29c3546bbc7dd896f0ea":[9,4,1,0,279,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "classexpected__MR__RasterInfo__std__string.html#a901adc842090fead3c3da36c6f184fa9":[9,4,1,0,304,6],
 "classexpected__MR__RasterInfo__std__string.html#accb6a8580551bd6082513938147786fd":[9,4,1,0,304,0],
 "classexpected__MR__RasterInfo__std__string.html#ad432de059f68cdf45089cb82badefa78":[9,4,1,0,304,8],
-"classexpected__MR__RasterInfo__std__string.html#afdd653d69a31b1eb82aae8f718d470e1":[9,4,1,0,304,4],
-"classexpected__MR__Raster__std__string.html":[9,4,1,0,303]
+"classexpected__MR__RasterInfo__std__string.html#afdd653d69a31b1eb82aae8f718d470e1":[9,4,1,0,304,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX29 =
 {
+"structmeshlib_1_1BendTextAlongCurveParams.html#a95ed98b81b7568617dc50be74c4951fe":[9,5,0,0,0,90,7],
 "structmeshlib_1_1BendTextAlongCurveParams.html#a95ed98b81b7568617dc50be74c4951fe":[9,5,1,0,0,77,7],
 "structmeshlib_1_1BendTextAlongCurveParams.html#a982e0af6ac5229446c2209ea84e9fd66":[9,5,0,0,0,90,24],
 "structmeshlib_1_1BendTextAlongCurveParams.html#a982e0af6ac5229446c2209ea84e9fd66":[9,5,1,0,0,77,24],
@@ -248,6 +249,5 @@ var NAVTREEINDEX29 =
 "structmeshlib_1_1BooleanParameters.html#a74846c0be96d5733e6fc269aa33d27ad":[9,5,0,0,0,109,7],
 "structmeshlib_1_1BooleanParameters.html#a74846c0be96d5733e6fc269aa33d27ad":[9,5,1,0,0,96,7],
 "structmeshlib_1_1BooleanParameters.html#a75bd0babea2295a06dadd4ce6645e678":[9,5,0,0,0,109,19],
-"structmeshlib_1_1BooleanParameters.html#a75bd0babea2295a06dadd4ce6645e678":[9,5,1,0,0,96,19],
-"structmeshlib_1_1BooleanParameters.html#a8768d15f17f731cbdfa5b1fdfa7170b6":[9,5,0,0,0,109,15]
+"structmeshlib_1_1BooleanParameters.html#a75bd0babea2295a06dadd4ce6645e678":[9,5,1,0,0,96,19]
 };

@@ -41,12 +41,13 @@ var menudata={children:[
 {text:"Support Generator Tool using C++",url:"SupportGeneratorTutorial.html"}]},
 {text:"Examples",url:"Examples.html",children:[
 {text:"C++ Application Based on MeshLib",url:"Examples.html#CppApplication",children:[
-{text:"Application Based on MeshLib",url:"BasedApplication.html"}]},
+{text:"C++ Application Based on MeshLib",url:"BasedApplication.html"}]},
 {text:"General Samples",url:"Examples.html#GeneralExamples",children:[
 {text:"Mesh Load and Save",url:"ExampleMeshLoadSave.html"},
 {text:"Export Raw Triangles",url:"ExampleMeshExport.html"},
 {text:"Mesh Modification",url:"ExampleMeshModification.html"},
 {text:"Mesh Boolean",url:"ExampleMeshBoolean.html"},
+{text:"Boolean Benchmark",url:"ExampleBooleanBenchmark.html"},
 {text:"Mesh Decimate",url:"ExampleMeshDecimate.html"},
 {text:"Mesh Offset",url:"ExampleMeshOffset.html"},
 {text:"Mesh Weighted Offset",url:"ExampleMeshOffsetWeighted.html"},

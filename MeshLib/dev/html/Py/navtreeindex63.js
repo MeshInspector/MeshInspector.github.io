@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html":[9,1,1,0,1,1172,3],
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#a60d790a692851954eee463c0398b1d83":[9,1,0,0,2,1172,3,2],
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#a60d790a692851954eee463c0398b1d83":[9,1,1,0,1,1172,3,2],
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html#a685423e75a46b6a27ede1897a765fd65":[9,1,0,0,2,1172,3,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#ad425a0ce5eb71eff6c93c1671a6edcb2":[9,1,1,0,1,1188,2],
 "classmrmeshpy_1_1ConstSimpleVolume.html":[9,1,0,0,2,1189],
 "classmrmeshpy_1_1ConstSimpleVolume.html":[9,1,1,0,1,1189],
-"classmrmeshpy_1_1ConstSimpleVolume.html#a2edc237732d27014ef141b3be534bb64":[9,1,0,0,2,1189,1],
-"classmrmeshpy_1_1ConstSimpleVolume.html#a2edc237732d27014ef141b3be534bb64":[9,1,1,0,1,1189,1]
+"classmrmeshpy_1_1ConstSimpleVolume.html#a2edc237732d27014ef141b3be534bb64":[9,1,0,0,2,1189,1]
 };

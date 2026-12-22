@@ -1,5 +1,6 @@
 var NAVTREEINDEX97 =
 {
+"classWatershedGraph__BasinInfo.html#a36766287564b472f32e9112f5b5feb95":[9,4,1,0,1547,2],
 "classWatershedGraph__BasinInfo.html#a86654e99e2ba09f4f13fca8a0fc57aac":[9,4,1,0,1547,6],
 "classWatershedGraph__BasinInfo.html#a895a763be96065e79f4926c22fde5a68":[9,4,1,0,1547,11],
 "classWatershedGraph__BasinInfo.html#aa8c5e4d4b0df1efc1a3e1bcad361c6c2":[9,4,1,0,1547,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX97 =
 "classexpected__MR__CurveFunc__std__string.html#ac32cabf421c65ad6ce6de8e89ccd65a6":[9,4,1,0,278,7],
 "classexpected__MR__CurveFunc__std__string.html#af2f509aba648bf14aeac88aae0660496":[9,4,1,0,278,5],
 "classexpected__MR__CurveFunc__std__string.html#af7834a454827f22bafdce052d501e2dc":[9,4,1,0,278,8],
-"classexpected__MR__CurveFunc__std__string.html#afa92810fc6a45b8c8bee1a22fcdc0d61":[9,4,1,0,278,3],
-"classexpected__MR__DistanceMap__std__string.html":[9,4,1,0,279]
+"classexpected__MR__CurveFunc__std__string.html#afa92810fc6a45b8c8bee1a22fcdc0d61":[9,4,1,0,278,3]
 };

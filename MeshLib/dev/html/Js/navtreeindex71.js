@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"classSelfIntersections_1_1Settings.html#ac4a43f391a38fcd8f917100f83103030":[9,4,1,0,17,0,3],
 "classSelfIntersections_1_1Settings.html#af1b1c678bd0c31e26a5255332276e38e":[9,4,0,0,32,0,6],
 "classSelfIntersections_1_1Settings.html#af1b1c678bd0c31e26a5255332276e38e":[9,4,1,0,17,0,6],
 "classSeparationPointStorage.html":[9,4,1,0,787],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "classSimpleVolumeMinMax.html#a3598c5c28d8c5ef0588c4a51d99a0bcb":[9,4,1,0,811,19],
 "classSimpleVolumeMinMax.html#a41992aaa2e38ba53667a02bdbac4dd84":[9,4,1,0,811,2],
 "classSimpleVolumeMinMax.html#a5614ebab04c350eabd9c7b1929f5f439":[9,4,1,0,811,16],
-"classSimpleVolumeMinMax.html#a6f358864227a7c9be4e9cd19703bbf0f":[9,4,1,0,811,13],
-"classSimpleVolumeMinMax.html#a8aaebabb8c97384e7cbe726a71927c62":[9,4,1,0,811,10]
+"classSimpleVolumeMinMax.html#a6f358864227a7c9be4e9cd19703bbf0f":[9,4,1,0,811,13]
 };

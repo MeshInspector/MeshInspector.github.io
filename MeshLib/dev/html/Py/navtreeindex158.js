@@ -1,5 +1,6 @@
 var NAVTREEINDEX158 =
 {
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,1,0,1,1905,1],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html":[9,1,0,0,2,1906],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html":[9,1,1,0,1,1906],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html#a33ead78e387059d92f11ef82e01b47c3":[9,1,0,0,2,1906,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX158 =
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html":[9,1,1,0,1,1881,3],
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a51d16ee97d3991c972ddd54d383013d6":[9,1,0,0,2,1881,3,2],
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a51d16ee97d3991c972ddd54d383013d6":[9,1,1,0,1,1881,3,2],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a91a496f54b295d9202b3b01c2466da21":[9,1,0,0,2,1881,3,0],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a91a496f54b295d9202b3b01c2466da21":[9,1,1,0,1,1881,3,0]
+"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a91a496f54b295d9202b3b01c2466da21":[9,1,0,0,2,1881,3,0]
 };

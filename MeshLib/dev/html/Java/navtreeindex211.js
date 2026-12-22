@@ -1,5 +1,6 @@
 var NAVTREEINDEX211 =
 {
+"classmeshlib_1_1std__optional__MR__VertBitSet.html#aa3de7b538cc9db2b53c1c90b79e28f16":[9,6,0,0,0,1108,4],
 "classmeshlib_1_1std__optional__MR__VertBitSet.html#aa3de7b538cc9db2b53c1c90b79e28f16":[9,6,1,0,0,1108,4],
 "classmeshlib_1_1std__optional__MR__VertBitSet.html#aaa3d746164e1c38f31d25f6ac7480e91":[9,6,0,0,0,1108,7],
 "classmeshlib_1_1std__optional__MR__VertBitSet.html#aaa3d746164e1c38f31d25f6ac7480e91":[9,6,1,0,0,1108,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX211 =
 "classmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#a564958b363d45cdd50d2450c3a7f5087":[9,6,0,0,0,1146,1],
 "classmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#a564958b363d45cdd50d2450c3a7f5087":[9,6,1,0,0,1146,1],
 "classmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#a57ab628ab5e2f4f656a381a54da353b3":[9,6,0,0,0,1146,2],
-"classmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#a57ab628ab5e2f4f656a381a54da353b3":[9,6,1,0,0,1146,2],
-"classmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#ab4da3cca9386f2b1bc2d2d66f9d808b1":[9,6,0,0,0,1146,4]
+"classmeshlib_1_1std__pair__MR__DistanceMap__MR__DistanceMap.html#a57ab628ab5e2f4f656a381a54da353b3":[9,6,1,0,0,1146,2]
 };

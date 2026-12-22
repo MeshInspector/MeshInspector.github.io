@@ -1,5 +1,6 @@
 var NAVTREEINDEX78 =
 {
+"classTypedBitSet__MR__Id__MR__ICPElemtTag.html#af9c8f403f5be18cbe5797d8f72906b44":[9,4,1,0,1401,85],
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#afaeb47ce1153cc7674bbce6639a3f174":[9,4,1,0,1401,71],
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#afc2b54a181e8b1d2db28f5a1833573dd":[9,4,1,0,1401,39],
 "classUiRenderManager.html":[9,4,1,0,1402],
@@ -248,6 +249,5 @@ var NAVTREEINDEX78 =
 "classUndirectedEdgeIterator.html#abb9422841ebc6bee078df0917d99b52c":[9,4,1,0,1409,1],
 "classUndirectedEdgeMap.html":[9,4,1,0,1410],
 "classUndirectedEdgeMap.html#a06da95a8becc132a668fb50f94610e1c":[9,4,1,0,1410,7],
-"classUndirectedEdgeMap.html#a0870bf31f651385f5cce0ec05f6ca781":[9,4,1,0,1410,29],
-"classUndirectedEdgeMap.html#a0886fa7358f722799f528272e86a74dc":[9,4,1,0,1410,42]
+"classUndirectedEdgeMap.html#a0870bf31f651385f5cce0ec05f6ca781":[9,4,1,0,1410,29]
 };

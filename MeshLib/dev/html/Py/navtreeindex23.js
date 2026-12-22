@@ -1,5 +1,6 @@
 var NAVTREEINDEX23 =
 {
+"classmrmeshpy_1_1ConstChangeObjectColorAction_1_1Type.html#a70d1cd0ad6c82b25430fddcd4eb79100":[9,1,1,0,1,646,0,2],
 "classmrmeshpy_1_1ConstChangeObjectSelectedAction.html":[9,1,0,0,2,647],
 "classmrmeshpy_1_1ConstChangeObjectSelectedAction.html":[9,1,1,0,1,647],
 "classmrmeshpy_1_1ConstChangeObjectSelectedAction.html#a2d69a6dd6249e43767fd497fd87c88fa":[9,1,0,0,2,647,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX23 =
 "classmrmeshpy_1_1ConstColor.html#a06607b1422f6f23f4ddce8d56710405c":[9,1,1,0,1,675,11],
 "classmrmeshpy_1_1ConstColor.html#a0e6d0d9849321c2d32c1e64b8d9a4a5c":[9,1,0,0,2,675,1],
 "classmrmeshpy_1_1ConstColor.html#a0e6d0d9849321c2d32c1e64b8d9a4a5c":[9,1,1,0,1,675,1],
-"classmrmeshpy_1_1ConstColor.html#a12f841a3be2db121b5deadbe32eb6529":[9,1,0,0,2,675,14],
-"classmrmeshpy_1_1ConstColor.html#a12f841a3be2db121b5deadbe32eb6529":[9,1,1,0,1,675,14]
+"classmrmeshpy_1_1ConstColor.html#a12f841a3be2db121b5deadbe32eb6529":[9,1,0,0,2,675,14]
 };

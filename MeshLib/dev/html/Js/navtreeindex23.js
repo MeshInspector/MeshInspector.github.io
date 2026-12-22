@@ -1,5 +1,6 @@
 var NAVTREEINDEX23 =
 {
+"classBuffer__MR__GraphVertId__MR__GraphVertId.html#ab370876b2b8169ae7bf5196a14404e15":[9,4,1,0,117,7],
 "classBuffer__MR__GraphVertId__MR__GraphVertId.html#acd8854142986f7c0c6dc509651e24ed6":[9,4,1,0,117,14],
 "classBuffer__MR__GraphVertId__MR__GraphVertId.html#aeae877aeabe0157879c012568d4e39d2":[9,4,1,0,117,11],
 "classBuffer__MR__GraphVertId__MR__GraphVertId.html#af36349292c487e947136270eb463ab29":[9,4,1,0,117,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX23 =
 "classChangeColoringType.html#a997b9c8c5527efff952024c136a12101":[9,4,1,0,131,5],
 "classChangeColoringType.html#aaf7c97a6aaba6ed90c82e26040d82891":[9,4,1,0,131,3],
 "classChangeColoringType.html#af4198184eb79ab4c7caa3f7735b542ee":[9,4,1,0,131,4],
-"classChangeDualMarchingCubesAction.html":[9,4,1,0,132],
-"classChangeDualMarchingCubesAction.html#a049ab484a6253e1b7c09221f1af3a0b0":[9,4,1,0,132,1]
+"classChangeDualMarchingCubesAction.html":[9,4,1,0,132]
 };

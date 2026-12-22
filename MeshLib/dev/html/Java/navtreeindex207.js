@@ -1,5 +1,6 @@
 var NAVTREEINDEX207 =
 {
+"classmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html":[9,6,0,0,0,1060],
 "classmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html":[9,6,1,0,0,1060],
 "classmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html#a1988dbd15501cdc0536961c9cd6fb3ca":[9,6,0,0,0,1060,2],
 "classmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html#a1988dbd15501cdc0536961c9cd6fb3ca":[9,6,1,0,0,1060,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX207 =
 "classmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a78dda1a78d8c7128bea35ef17b770056":[9,6,0,0,0,1070,3],
 "classmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a78dda1a78d8c7128bea35ef17b770056":[9,6,1,0,0,1070,3],
 "classmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a8893dca3f9ddf66877f80ab5fcc65c79":[9,6,0,0,0,1070,7],
-"classmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a8893dca3f9ddf66877f80ab5fcc65c79":[9,6,1,0,0,1070,7],
-"classmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a91ac797f893679004d5c955146f11ed8":[9,6,0,0,0,1070,4]
+"classmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a8893dca3f9ddf66877f80ab5fcc65c79":[9,6,1,0,0,1070,7]
 };

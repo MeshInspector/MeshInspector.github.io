@@ -1,5 +1,6 @@
 var NAVTREEINDEX148 =
 {
+"structmeshlib_1_1Vector4__unsigned__char.html#ad7bedf647d4a9ca4ffab666f81eb3684":[9,5,1,0,0,1568,0],
 "structmeshlib_1_1Vector4__unsigned__char.html#ae3d3ec902c46ab3ece7ffc844c337aca":[9,5,0,0,0,1581,7],
 "structmeshlib_1_1Vector4__unsigned__char.html#ae3d3ec902c46ab3ece7ffc844c337aca":[9,5,1,0,0,1568,7],
 "structmeshlib_1_1Vector4__unsigned__char.html#af69174978d749fac30ae78a102ba4708":[9,5,0,0,0,1581,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX148 =
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ac9badd107f8180f214b60807acba2af0":[9,5,1,0,0,1581,8],
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#acc7816004a0f211b4d8f5d9d8376c752":[9,5,0,0,0,1594,33],
 "structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#acc7816004a0f211b4d8f5d9d8376c752":[9,5,1,0,0,1581,33],
-"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ad6f54abd7d71c49cc66cc31c158bc406":[9,5,0,0,0,1594,20],
-"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ad6f54abd7d71c49cc66cc31c158bc406":[9,5,1,0,0,1581,20]
+"structmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__NodeId.html#ad6f54abd7d71c49cc66cc31c158bc406":[9,5,0,0,0,1594,20]
 };

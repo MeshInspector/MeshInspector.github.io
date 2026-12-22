@@ -1,5 +1,6 @@
 var NAVTREEINDEX274 =
 {
+"std__shared__ptr__MR__ObjectGcode_8java.html":[9,6,2,0,0,1,0,0,1252],
 "std__shared__ptr__MR__ObjectLabel_8java.html":[9,6,2,0,0,1,0,0,1253],
 "std__shared__ptr__MR__ObjectLinesHolder_8java.html":[9,6,2,0,0,1,0,0,1255],
 "std__shared__ptr__MR__ObjectLines_8java.html":[9,6,2,0,0,1,0,0,1254],

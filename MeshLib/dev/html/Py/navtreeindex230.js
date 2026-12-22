@@ -1,5 +1,6 @@
 var NAVTREEINDEX230 =
 {
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#afbbc1ac0764ae210692a69b3e8586952":[9,1,1,0,1,2262,4],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html":[9,1,0,0,2,2263],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html":[9,1,1,0,1,2263],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#a20e03e821742b24f02c6804136dbbca1":[9,1,0,0,2,2263,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX230 =
 "classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a2843a4544a8839fb4b6bf861b23fa125":[9,1,1,0,1,2271,6],
 "classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a34b2aea88b525e86853cc777347e335e":[9,1,0,0,2,2271,9],
 "classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a34b2aea88b525e86853cc777347e335e":[9,1,1,0,1,2271,9],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a42e99520f81f8efc918b15be7e51839c":[9,1,0,0,2,2271,4],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a42e99520f81f8efc918b15be7e51839c":[9,1,1,0,1,2271,4]
+"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html#a42e99520f81f8efc918b15be7e51839c":[9,1,0,0,2,2271,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX27 =
 {
+"MRClosestWeightedPoint_8h.html#a6d444fb6c5d7cef22e1e5e8841ebc75a":[9,2,2,0,0,0,0,1,52,46],
 "MRClosestWeightedPoint_8h.html#a7136d915eb86c9d1d72eec1c79593e95":[9,2,2,0,0,0,0,1,52,104],
 "MRClosestWeightedPoint_8h.html#a73ae54a14b775e305de9ae8747d593fd":[9,2,2,0,0,0,0,1,52,83],
 "MRClosestWeightedPoint_8h.html#a74171afa18d8e8b3d0b4521beeb66140":[9,2,2,0,0,0,0,1,52,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX27 =
 "MRColor_8h.html#ae7a61b92eff9719efc0541fd661a15bf":[9,2,2,0,0,0,0,1,56,12],
 "MRColor_8h.html#aeaabef7358072522a188043eb3ade318":[9,2,2,0,0,0,0,1,56,37],
 "MRColor_8h.html#af6cb833bab82da01ea7bc2534cb9ce02":[9,2,2,0,0,0,0,1,56,18],
-"MRColor_8h_source.html":[9,2,2,0,0,0,0,1,56],
-"MRCombinedHistoryAction_8h.html":[9,2,2,0,0,0,0,1,58]
+"MRColor_8h_source.html":[9,2,2,0,0,0,0,1,56]
 };

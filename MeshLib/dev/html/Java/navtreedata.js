@@ -45,13 +45,14 @@ var NAVTREE =
     ] ],
     [ "Examples", "../Examples.html", [
       [ "C++ Application Based on MeshLib", "../Examples.html#CppApplication", [
-        [ "Application Based on MeshLib", "../BasedApplication.html", null ]
+        [ "C++ Application Based on MeshLib", "../BasedApplication.html", null ]
       ] ],
       [ "General Samples", "../Examples.html#GeneralExamples", [
         [ "Mesh Load and Save", "../ExampleMeshLoadSave.html", null ],
         [ "Export Raw Triangles", "../ExampleMeshExport.html", null ],
         [ "Mesh Modification", "../ExampleMeshModification.html", null ],
         [ "Mesh Boolean", "../ExampleMeshBoolean.html", null ],
+        [ "Boolean Benchmark", "../ExampleBooleanBenchmark.html", null ],
         [ "Mesh Decimate", "../ExampleMeshDecimate.html", null ],
         [ "Mesh Offset", "../ExampleMeshOffset.html", null ],
         [ "Mesh Weighted Offset", "../ExampleMeshOffsetWeighted.html", null ],
@@ -137,10 +138,10 @@ var NAVTREE =
 var NAVTREEINDEX =
 [
 "../APIPage.html",
-"ChangeSceneAction__Type_8java.html",
-"IPointPairs_8java.html",
-"ObjectTagEventDispatcher_8java.html",
-"SymMatrix2i64_8java.html",
+"ChangeSceneAction_8java.html",
+"IOFilter_8java.html",
+"ObjectSelectivityType_8java.html",
+"SymMatrix2f_8java.html",
 "classmeshlib_1_1AABBTree.html",
 "classmeshlib_1_1AABBTreeNode__MR__ObjTreeTraits.html#a1f9e34d99431276ef3bf89188766d165",
 "classmeshlib_1_1AABBTreeWideLeafTri.html#a4745f9f747d412bcabec91b4a77dbd66",
@@ -409,8 +410,8 @@ var NAVTREEINDEX =
 "classmeshlib_1_1weightedshell_1_1ParametersRegions.html#a247cc0b00304b0a4ec75e3b90055a31e",
 "functions_vars.html",
 "interfacemeshlib_1_1std__function__std__string_1_1Fn.html",
-"std__function__MR__Processing__from__const__MR__EdgePoint__ref__float__float__ref__float__ref_8java.html",
-"std__shared__ptr__MR__ObjectLabel_8java.html"
+"std__function__MR__Processing__from__const__MR__EdgePoint__ref__double__double__ref__double__ref_8java.html",
+"std__shared__ptr__MR__ObjectGcode_8java.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

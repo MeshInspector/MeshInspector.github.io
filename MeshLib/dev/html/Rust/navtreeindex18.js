@@ -1,5 +1,6 @@
 var NAVTREEINDEX18 =
 {
+"std__function__MR__Pdf__CellCustomParams__from__int__int__const__std__string__ref_8rs.html":[9,5,2,0,0,1,3,170],
 "std__function__MR__ProcessOneResult__from__const__MR__Vector3f__ref__MR__FaceId__const__MR__Vector3f__ref______9fe8_8rs.html":[9,5,2,0,0,1,3,176],
 "std__function__MR__Processing__from__MR__FaceId__MR__Ball3f__ref_8rs.html":[9,5,2,0,0,1,3,175],
 "std__function__MR__Processing__from__const__MR__EdgePoint__ref__double__double__ref__double__ref_8rs.html":[9,5,2,0,0,1,3,171],
@@ -248,6 +249,5 @@ var NAVTREEINDEX18 =
 "std__shared__ptr__MR__ObjectChildrenHolder_8rs.html":[9,5,2,0,0,1,3,386],
 "std__shared__ptr__MR__ObjectComparableWithReference_8rs.html":[9,5,2,0,0,1,3,387],
 "std__shared__ptr__MR__ObjectDistanceMap_8rs.html":[9,5,2,0,0,1,3,388],
-"std__shared__ptr__MR__ObjectGcode_8rs.html":[9,5,2,0,0,1,3,389],
-"std__shared__ptr__MR__ObjectLabel_8rs.html":[9,5,2,0,0,1,3,390]
+"std__shared__ptr__MR__ObjectGcode_8rs.html":[9,5,2,0,0,1,3,389]
 };

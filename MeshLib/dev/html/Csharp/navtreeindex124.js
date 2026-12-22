@@ -1,5 +1,6 @@
 var NAVTREEINDEX124 =
 {
+"classMR_1_1NoDefInit__MRGraphEdgeId.html#a92e21cc427c472ec4a7eb0b02af28f14":[9,3,0,0,0,1462,8],
 "classMR_1_1NoDefInit__MRGraphEdgeId.html#aaa69138ef4de93b9833a717f12ae4ccb":[9,3,0,0,0,1462,0],
 "classMR_1_1NoDefInit__MRGraphEdgeId.html#ac586d21c43f3ccd32dbea3bee42072eb":[9,3,0,0,0,1462,7],
 "classMR_1_1NoDefInit__MRGraphEdgeId.html#adceb0591aadd384e7c9307e0c8e448f6":[9,3,0,0,0,1462,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX124 =
 "classMR_1_1ObjKindTraits__MRFeaturesObjectKindCircle.html":[9,3,0,0,0,1501],
 "classMR_1_1ObjKindTraits__MRFeaturesObjectKindCircle.html#a175a1ac53ec6d6aae1d5754cb52ce1b2":[9,3,0,0,0,1501,3],
 "classMR_1_1ObjKindTraits__MRFeaturesObjectKindCircle.html#a7c1eef0903255cd018404f49286f93de":[9,3,0,0,0,1501,0],
-"classMR_1_1ObjKindTraits__MRFeaturesObjectKindCircle.html#a8ebe657c5f0b964b415c94057ccf1fc9":[9,3,0,0,0,1501,2],
-"classMR_1_1ObjKindTraits__MRFeaturesObjectKindCircle.html#ade60d974af7b1507de1cff8db243e85e":[9,3,0,0,0,1501,1]
+"classMR_1_1ObjKindTraits__MRFeaturesObjectKindCircle.html#a8ebe657c5f0b964b415c94057ccf1fc9":[9,3,0,0,0,1501,2]
 };

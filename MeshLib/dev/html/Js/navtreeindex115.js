@@ -1,5 +1,6 @@
 var NAVTREEINDEX115 =
 {
+"classstd__shared__ptr__MR__DistanceMap.html":[9,4,1,0,1090],
 "classstd__shared__ptr__MR__DistanceMap.html#a0c980546864ac6e326578a4e74676a45":[9,4,1,0,1090,8],
 "classstd__shared__ptr__MR__DistanceMap.html#a14b8d857218314fc9972adb993891fff":[9,4,1,0,1090,3],
 "classstd__shared__ptr__MR__DistanceMap.html#a2697dacc7172a63995826e60046468a4":[9,4,1,0,1090,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX115 =
 "classstd__shared__ptr__MR__Nesting__IBoxNestingPriority.html#a7ad37b869dd803dc5019d9b7628baa01":[9,4,1,0,1105,2],
 "classstd__shared__ptr__MR__Nesting__IBoxNestingPriority.html#a7ad37b869dd803dc5019d9b7628baa01":[9,4,1,0,1105,3],
 "classstd__shared__ptr__MR__Nesting__IBoxNestingPriority.html#a912cd4c3680e1fcf5584b67cba78fa25":[9,4,1,0,1105,7],
-"classstd__shared__ptr__MR__Nesting__IBoxNestingPriority.html#a93688345f0b9b552f19343738209763d":[9,4,1,0,1105,5],
-"classstd__shared__ptr__MR__Nesting__IBoxNestingPriority.html#aa414aefcf3c0bf8a39b81ab564facb49":[9,4,1,0,1105,10]
+"classstd__shared__ptr__MR__Nesting__IBoxNestingPriority.html#a93688345f0b9b552f19343738209763d":[9,4,1,0,1105,5]
 };

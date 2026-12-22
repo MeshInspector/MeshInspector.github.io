@@ -1,5 +1,6 @@
 var NAVTREEINDEX199 =
 {
+"structmeshlib_1_1std__optional__std__string.html#a0e58268801a2e2d3f515f4bd7b54d368":[9,5,1,0,0,1089,3],
 "structmeshlib_1_1std__optional__std__string.html#a36a13ea3257671d1d076f6ef8cbf128b":[9,5,0,0,0,1102,0],
 "structmeshlib_1_1std__optional__std__string.html#a36a13ea3257671d1d076f6ef8cbf128b":[9,5,1,0,0,1089,0],
 "structmeshlib_1_1std__optional__std__string.html#a8d4c48b3ca2eb246feddf7357dc531fc":[9,5,0,0,0,1102,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX199 =
 "structmeshlib_1_1std__pair__MR__VertId__MR__VertId.html#aca9788ff472787077a0bf714f2755b23":[9,5,1,0,0,1138,1],
 "structmeshlib_1_1std__pair__MR__VertId__MR__VertId.html#ad723089dcb5adfe5e69d0215142f56e4":[9,5,0,0,0,1151,0],
 "structmeshlib_1_1std__pair__MR__VertId__MR__VertId.html#ad723089dcb5adfe5e69d0215142f56e4":[9,5,1,0,0,1138,0],
-"structmeshlib_1_1std__pair__MR__VertId__bool.html":[9,5,0,0,0,1149],
-"structmeshlib_1_1std__pair__MR__VertId__bool.html":[9,5,1,0,0,1136]
+"structmeshlib_1_1std__pair__MR__VertId__bool.html":[9,5,0,0,0,1149]
 };

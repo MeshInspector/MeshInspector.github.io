@@ -1,5 +1,6 @@
 var NAVTREEINDEX103 =
 {
+"MRSceneSettings_8h_source.html":[9,2,2,0,0,0,0,1,340],
 "MRSegmPoint_8h.html":[9,2,2,0,0,0,0,1,342],
 "MRSegmPoint_8h.html#a0035133af66b9b6f91c2eabf9f6a4432":[9,2,2,0,0,0,0,1,342,35],
 "MRSegmPoint_8h.html#a007859ad1020a3b630176f108927c36c":[9,2,2,0,0,0,0,1,342,28],
@@ -248,6 +249,5 @@ var NAVTREEINDEX103 =
 "MRSimpleSegmentPolicy_8h.html#aa5988b0f265973feeed1d7084938ffb6":[9,2,2,0,0,0,0,1,348,6],
 "MRSimpleSegmentPolicy_8h.html#aaa5b34bd56e0a9921189823cd5d38010":[9,2,2,0,0,0,0,1,348,20],
 "MRSimpleSegmentPolicy_8h.html#aad84e5c9a9881a997140f8b51ba40e19":[9,2,2,0,0,0,0,1,348,24],
-"MRSimpleSegmentPolicy_8h.html#aadbf6ad4daa15040b8a05a65c64e487d":[9,2,2,0,0,0,0,1,348,38],
-"MRSimpleSegmentPolicy_8h.html#aae1a1e6be85abee36cd4ad196a100df1":[9,2,2,0,0,0,0,1,348,33]
+"MRSimpleSegmentPolicy_8h.html#aadbf6ad4daa15040b8a05a65c64e487d":[9,2,2,0,0,0,0,1,348,38]
 };

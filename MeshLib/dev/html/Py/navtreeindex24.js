@@ -1,5 +1,6 @@
 var NAVTREEINDEX24 =
 {
+"classmrmeshpy_1_1ConstColor.html#a12f841a3be2db121b5deadbe32eb6529":[9,1,1,0,1,675,14],
 "classmrmeshpy_1_1ConstColor.html#a26b80099adc32bfe167db0e5a7a438c8":[9,1,0,0,2,675,9],
 "classmrmeshpy_1_1ConstColor.html#a26b80099adc32bfe167db0e5a7a438c8":[9,1,1,0,1,675,9],
 "classmrmeshpy_1_1ConstColor.html#a2d78965579dea001943632f5be42a407":[9,1,0,0,2,675,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX24 =
 "classmrmeshpy_1_1ConstContourToDistanceMapParams.html#a98a895e21e27e9c7a3c234fed765e188":[9,1,1,0,1,694,0],
 "classmrmeshpy_1_1ConstContourToDistanceMapParams.html#a9c4a09a0949de5258e2ab25c4c40604d":[9,1,0,0,2,694,3],
 "classmrmeshpy_1_1ConstContourToDistanceMapParams.html#a9c4a09a0949de5258e2ab25c4c40604d":[9,1,1,0,1,694,3],
-"classmrmeshpy_1_1ConstContourToDistanceMapParams.html#ad7f8d06d31e6010572fe38b04a746dd6":[9,1,0,0,2,694,1],
-"classmrmeshpy_1_1ConstContourToDistanceMapParams.html#ad7f8d06d31e6010572fe38b04a746dd6":[9,1,1,0,1,694,1]
+"classmrmeshpy_1_1ConstContourToDistanceMapParams.html#ad7f8d06d31e6010572fe38b04a746dd6":[9,1,0,0,2,694,1]
 };

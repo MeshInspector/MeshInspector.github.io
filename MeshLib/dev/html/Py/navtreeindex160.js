@@ -1,5 +1,6 @@
 var NAVTREEINDEX160 =
 {
+"classmrmeshpy_1_1ObjectMeshHolder.html#adb8f3fc045dc651019192163a6e80347":[9,1,1,0,1,1890,44],
 "classmrmeshpy_1_1ObjectMeshHolder.html#ade5de590ffef8b984464f0ef838b72c3":[9,1,0,0,2,1890,35],
 "classmrmeshpy_1_1ObjectMeshHolder.html#ade5de590ffef8b984464f0ef838b72c3":[9,1,1,0,1,1890,35],
 "classmrmeshpy_1_1ObjectMeshHolder.html#ae0814c2c450dc71340ad2c63febe9a71":[9,1,0,0,2,1890,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX160 =
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html":[9,1,1,0,1,1897,1,2],
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#aa9843d2db8dace1b63f646d2a1089782":[9,1,0,0,2,1897,1,2,0],
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#aa9843d2db8dace1b63f646d2a1089782":[9,1,1,0,1,1897,1,2,0],
-"classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#ab2b618ac17fe1a67e93d7b4e461def91":[9,1,0,0,2,1897,1,2,1],
-"classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#ab2b618ac17fe1a67e93d7b4e461def91":[9,1,1,0,1,1897,1,2,1]
+"classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#ab2b618ac17fe1a67e93d7b4e461def91":[9,1,0,0,2,1897,1,2,1]
 };

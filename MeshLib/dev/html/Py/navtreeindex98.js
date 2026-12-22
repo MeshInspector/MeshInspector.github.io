@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"classmrmeshpy_1_1Const__std__vector__Box__Vector3__float__Allocator__Box__Vector3__float.html#acb51a96dd9d31b75dc0885dd3f802c90":[9,1,1,0,1,344,0],
 "classmrmeshpy_1_1Const__std__vector__Box__Vector3__float__Allocator__Box__Vector3__float.html#addb63c62bba95fd9ecb8556dc43b910c":[9,1,0,0,2,344,7],
 "classmrmeshpy_1_1Const__std__vector__Box__Vector3__float__Allocator__Box__Vector3__float.html#addb63c62bba95fd9ecb8556dc43b910c":[9,1,1,0,1,344,7],
 "classmrmeshpy_1_1Const__std__vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box__Vector2_c02098727ba5c0235d1ab476c82c9a39.html":[9,1,0,0,2,345],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "classmrmeshpy_1_1Const__std__vector__EdgeSegmentT__float.html#a1e4029d39f36b7e6c9da3f31bcd08858":[9,1,1,0,1,359,11],
 "classmrmeshpy_1_1Const__std__vector__EdgeSegmentT__float.html#a327bd6b73636f9cae7f6d43bbf714ab6":[9,1,0,0,2,359,10],
 "classmrmeshpy_1_1Const__std__vector__EdgeSegmentT__float.html#a327bd6b73636f9cae7f6d43bbf714ab6":[9,1,1,0,1,359,10],
-"classmrmeshpy_1_1Const__std__vector__EdgeSegmentT__float.html#a5497e29335dae63b4f02b3f89fb10e66":[9,1,0,0,2,359,8],
-"classmrmeshpy_1_1Const__std__vector__EdgeSegmentT__float.html#a5497e29335dae63b4f02b3f89fb10e66":[9,1,1,0,1,359,8]
+"classmrmeshpy_1_1Const__std__vector__EdgeSegmentT__float.html#a5497e29335dae63b4f02b3f89fb10e66":[9,1,0,0,2,359,8]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1TriPointd.html#a059a93bd92686b9f2f25fbfe870617df":[9,3,0,0,0,1749,9],
 "classMR_1_1TriPointd.html#a153570704c94990c92c9fd7c551ef8a0":[9,3,0,0,0,1749,0],
 "classMR_1_1TriPointd.html#a4f4deb01e24d5afcc36f75392ae429a4":[9,3,0,0,0,1749,3],
 "classMR_1_1TriPointd.html#a7e8e87f0f49e0a15cc473cdedbc81319":[9,3,0,0,0,1749,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1TrimOptionalOutput.html#afa871c191fe28441b862264070a4116f":[9,3,0,0,0,1747,1],
 "classMR_1_1TrimWithPlaneParams.html":[9,3,0,0,0,1748],
 "classMR_1_1TrimWithPlaneParams.html#a1456d7a08c4946124be679c913730858":[9,3,0,0,0,1748,3],
-"classMR_1_1TrimWithPlaneParams.html#a15226809745221df4286466804cf1936":[9,3,0,0,0,1748,5],
-"classMR_1_1TrimWithPlaneParams.html#a219020ab2b983b93484a0aad01dce02d":[9,3,0,0,0,1748,2]
+"classMR_1_1TrimWithPlaneParams.html#a15226809745221df4286466804cf1936":[9,3,0,0,0,1748,5]
 };

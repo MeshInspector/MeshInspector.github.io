@@ -45,13 +45,14 @@ var NAVTREE =
     ] ],
     [ "Examples", "Examples.html", [
       [ "C++ Application Based on MeshLib", "Examples.html#CppApplication", [
-        [ "Application Based on MeshLib", "BasedApplication.html", null ]
+        [ "C++ Application Based on MeshLib", "BasedApplication.html", null ]
       ] ],
       [ "General Samples", "Examples.html#GeneralExamples", [
         [ "Mesh Load and Save", "ExampleMeshLoadSave.html", null ],
         [ "Export Raw Triangles", "ExampleMeshExport.html", null ],
         [ "Mesh Modification", "ExampleMeshModification.html", null ],
         [ "Mesh Boolean", "ExampleMeshBoolean.html", null ],
+        [ "Boolean Benchmark", "ExampleBooleanBenchmark.html", null ],
         [ "Mesh Decimate", "ExampleMeshDecimate.html", null ],
         [ "Mesh Offset", "ExampleMeshOffset.html", null ],
         [ "Mesh Weighted Offset", "ExampleMeshOffsetWeighted.html", null ],

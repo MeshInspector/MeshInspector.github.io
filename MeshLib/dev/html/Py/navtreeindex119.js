@@ -1,5 +1,6 @@
 var NAVTREEINDEX119 =
 {
+"classmrmeshpy_1_1DetectTunnelSettings.html#ab3bbd9006e057ab30aea650edd04ff17":[9,1,1,0,1,1456,15],
 "classmrmeshpy_1_1DetectTunnelSettings.html#abae1388d40047094fc6f5ebf31ffa28c":[9,1,0,0,2,1456,16],
 "classmrmeshpy_1_1DetectTunnelSettings.html#abae1388d40047094fc6f5ebf31ffa28c":[9,1,1,0,1,1456,16],
 "classmrmeshpy_1_1DetectTunnelSettings.html#ae7545134a25b35222ffb06adb589b56f":[9,1,0,0,2,1456,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX119 =
 "classmrmeshpy_1_1DistanceMap.html#af82e99083918b62aa7c98c1019aa7467":[9,1,1,0,1,1465,20],
 "classmrmeshpy_1_1DistanceMapLoad.html":[9,1,0,0,2,1466],
 "classmrmeshpy_1_1DistanceMapLoad.html":[9,1,1,0,1,1466],
-"classmrmeshpy_1_1DistanceMapLoadSettings.html":[9,1,0,0,2,1467],
-"classmrmeshpy_1_1DistanceMapLoadSettings.html":[9,1,1,0,1,1467]
+"classmrmeshpy_1_1DistanceMapLoadSettings.html":[9,1,0,0,2,1467]
 };

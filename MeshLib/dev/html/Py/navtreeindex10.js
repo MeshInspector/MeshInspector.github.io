@@ -1,5 +1,6 @@
 var NAVTREEINDEX10 =
 {
+"classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#adcc66dca2300d03c54d0375dc2490aa7":[9,1,1,0,1,109,1],
 "classmrmeshpy_1_1BypassDirection.html":[9,1,0,0,2,110],
 "classmrmeshpy_1_1BypassDirection.html":[9,1,1,0,1,110],
 "classmrmeshpy_1_1BypassDirection.html#a7ae16f31d87b9cb175a70aaacff5777b":[9,1,0,0,2,110,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX10 =
 "classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#ac4289d4881c9bae91212cbb6e21fdc93":[9,1,1,0,1,134,2],
 "classmrmeshpy_1_1ChangeOnePointInCloudAction.html":[9,1,0,0,2,135],
 "classmrmeshpy_1_1ChangeOnePointInCloudAction.html":[9,1,1,0,1,135],
-"classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a20ddcd97b11e5ea3b12f6d0561af4552":[9,1,0,0,2,135,0],
-"classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a20ddcd97b11e5ea3b12f6d0561af4552":[9,1,1,0,1,135,0]
+"classmrmeshpy_1_1ChangeOnePointInCloudAction.html#a20ddcd97b11e5ea3b12f6d0561af4552":[9,1,0,0,2,135,0]
 };

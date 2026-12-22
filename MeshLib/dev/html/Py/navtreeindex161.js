@@ -1,5 +1,6 @@
 var NAVTREEINDEX161 =
 {
+"classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#ab2b618ac17fe1a67e93d7b4e461def91":[9,1,1,0,1,1897,1,2,1],
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#afa9e57166432ae8b568ac86125c0942f":[9,1,0,0,2,1897,1,2,2],
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1ShadingType.html#afa9e57166432ae8b568ac86125c0942f":[9,1,1,0,1,1897,1,2,2],
 "classmrmeshpy_1_1OffsetContourIndex.html":[9,1,0,0,2,1910],
@@ -248,6 +249,5 @@ var NAVTREEINDEX161 =
 "classmrmeshpy_1_1OriginAndDimensions.html#a044abdec755526c647f124e12f7b4460":[9,1,1,0,1,1921,4],
 "classmrmeshpy_1_1OriginAndDimensions.html#a1e9563430ad8649619a25f824384606f":[9,1,0,0,2,1921,6],
 "classmrmeshpy_1_1OriginAndDimensions.html#a1e9563430ad8649619a25f824384606f":[9,1,1,0,1,1921,6],
-"classmrmeshpy_1_1OriginAndDimensions.html#a2fd1b6fc62d2d65aa9cf92f4bf311e42":[9,1,0,0,2,1921,0],
-"classmrmeshpy_1_1OriginAndDimensions.html#a2fd1b6fc62d2d65aa9cf92f4bf311e42":[9,1,1,0,1,1921,0]
+"classmrmeshpy_1_1OriginAndDimensions.html#a2fd1b6fc62d2d65aa9cf92f4bf311e42":[9,1,0,0,2,1921,0]
 };

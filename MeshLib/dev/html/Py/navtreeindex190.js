@@ -1,5 +1,6 @@
 var NAVTREEINDEX190 =
 {
+"classmrmeshpy_1_1UndirectedEdgeScalars.html#af9140a3639fbd3630d48c6e12d75f792":[9,1,1,0,1,2450,12],
 "classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html":[9,1,0,0,2,2451],
 "classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html":[9,1,1,0,1,2451],
 "classmrmeshpy_1_1UndirectedEdgeUndirectedEdge.html#a0afb0143faf521458d18ce75ed1e1e02":[9,1,0,0,2,2451,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX190 =
 "classmrmeshpy_1_1VarEdgeTri.html#a240d968666ff13ff56531a0cc9ea43b9":[9,1,1,0,1,2464,8],
 "classmrmeshpy_1_1VarEdgeTri.html#a65bf8d4d502bd015659fa2886935a3ca":[9,1,0,0,2,2464,6],
 "classmrmeshpy_1_1VarEdgeTri.html#a65bf8d4d502bd015659fa2886935a3ca":[9,1,1,0,1,2464,6],
-"classmrmeshpy_1_1VarEdgeTri.html#a85a164ae35e704686ede52bc6f3a5a35":[9,1,0,0,2,2464,5],
-"classmrmeshpy_1_1VarEdgeTri.html#a85a164ae35e704686ede52bc6f3a5a35":[9,1,1,0,1,2464,5]
+"classmrmeshpy_1_1VarEdgeTri.html#a85a164ae35e704686ede52bc6f3a5a35":[9,1,0,0,2,2464,5]
 };

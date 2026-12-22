@@ -1,5 +1,6 @@
 var NAVTREEINDEX119 =
 {
+"classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a57d8e7193e0e280fca204f8665d87292":[9,4,1,0,1146,23],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a5fc205d3ac85ceba3db673a7bf87ac46":[9,4,1,0,1146,22],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a71967e030a38720f5ea6467dc1c08332":[9,4,1,0,1146,28],
 "classstd__variant__MR__Polynomial__double__0__MR__Polynomial__double__1__MR__Polynomial__double_355f2085f539f0809e9ed719c9982a1e.html#a836da34cb5e38805c7caeb3cf494270c":[9,4,1,0,1146,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX119 =
 "classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#acacc1751d93ccc4927873356bca4cff0":[9,4,1,0,1167,9],
 "classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#acd155d19ec1b27d1899c10d6bdfe7994":[9,4,1,0,1167,4],
 "classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#ad79f2005edf4fb94c8d1d90038dec0f9":[9,4,1,0,1167,13],
-"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#aea5b928060bcde2da3adef5ce2e53b6d":[9,4,1,0,1167,17],
-"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#aef4d0f6f12df2f4577a87125f6902d7a":[9,4,1,0,1167,5]
+"classstd__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri.html#aea5b928060bcde2da3adef5ce2e53b6d":[9,4,1,0,1167,17]
 };

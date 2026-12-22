@@ -1,5 +1,6 @@
 var NAVTREEINDEX171 =
 {
+"classmrmeshpy_1_1PreciseVertCoords2.html#aa19ecdac39ddfb445b86285b69fe0c4e":[9,1,1,0,1,2039,7],
 "classmrmeshpy_1_1PreciseVertCoords2.html#ab6037f0b02ce1595f65da32d44b6d844":[9,1,0,0,2,2039,2],
 "classmrmeshpy_1_1PreciseVertCoords2.html#ab6037f0b02ce1595f65da32d44b6d844":[9,1,1,0,1,2039,2],
 "classmrmeshpy_1_1PreciseVertCoords2.html#aff10de931231b205d69d71d7ad4624f5":[9,1,0,0,2,2039,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX171 =
 "classmrmeshpy_1_1Quaternionf.html#af8c6d4ea2195b3a440c6dc8ba0137514":[9,1,1,0,1,2050,0],
 "classmrmeshpy_1_1RadiusMeasurementObject.html":[9,1,0,0,2,2051],
 "classmrmeshpy_1_1RadiusMeasurementObject.html":[9,1,1,0,1,2051],
-"classmrmeshpy_1_1RadiusMeasurementObject.html#a5be60db33e04f50a12e04cdb21705bf8":[9,1,0,0,2,2051,6],
-"classmrmeshpy_1_1RadiusMeasurementObject.html#a5be60db33e04f50a12e04cdb21705bf8":[9,1,1,0,1,2051,6]
+"classmrmeshpy_1_1RadiusMeasurementObject.html#a5be60db33e04f50a12e04cdb21705bf8":[9,1,0,0,2,2051,6]
 };

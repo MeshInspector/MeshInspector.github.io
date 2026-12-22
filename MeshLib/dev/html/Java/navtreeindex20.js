@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"classmeshlib_1_1Box3f.html#ad9e79ed376dc30f5f1949f2da3b34524":[9,6,0,0,0,126,28],
 "classmeshlib_1_1Box3f.html#ad9e79ed376dc30f5f1949f2da3b34524":[9,6,1,0,0,126,28],
 "classmeshlib_1_1Box3f.html#ae3340850a0f709d93972b8fcfe1fd9c9":[9,6,0,0,0,126,20],
 "classmeshlib_1_1Box3f.html#ae3340850a0f709d93972b8fcfe1fd9c9":[9,6,1,0,0,126,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html":[9,6,0,0,0,132],
 "classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html":[9,6,1,0,0,132],
 "classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a0f1bb1faf3131a7494afa40329ad5f17":[9,6,0,0,0,132,5],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a0f1bb1faf3131a7494afa40329ad5f17":[9,6,1,0,0,132,5],
-"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a14a429ba43fa11f5cbab445c93e852c5":[9,6,0,0,0,132,2]
+"classmeshlib_1_1BoxedLeaf__MR__ObjTreeTraits.html#a0f1bb1faf3131a7494afa40329ad5f17":[9,6,1,0,0,132,5]
 };

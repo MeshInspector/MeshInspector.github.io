@@ -1,5 +1,6 @@
 var NAVTREEINDEX189 =
 {
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html":[9,6,0,0,0,3,1,8],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html":[9,6,1,0,0,3,1,8],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a53bac78552ebf863cfb65c2ec26101e9":[9,6,0,0,0,3,1,8,0],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Sphere3f.html#a53bac78552ebf863cfb65c2ec26101e9":[9,6,1,0,0,3,1,8,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX189 =
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ab173af5356ceaaaed2e6069099292c3f":[9,6,0,0,0,5,4,0],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ab173af5356ceaaaed2e6069099292c3f":[9,6,1,0,0,5,4,0],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac2a0cddfad0111f76d156c32d6b347c2":[9,6,0,0,0,5,4,9],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac2a0cddfad0111f76d156c32d6b347c2":[9,6,1,0,0,5,4,9],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac7742ddd0e66871d1ce583f900461f09":[9,6,0,0,0,5,4,12]
+"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#ac2a0cddfad0111f76d156c32d6b347c2":[9,6,1,0,0,5,4,9]
 };

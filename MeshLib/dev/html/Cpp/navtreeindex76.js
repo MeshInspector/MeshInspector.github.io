@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"structWasm_1_1TypedArrayName_3_01uint32__t_01_4.html":[9,0,2,0,2,2],
 "structWasm_1_1TypedArrayName_3_01uint8__t_01_4.html":[9,0,1,0,3,3],
 "structWasm_1_1TypedArrayName_3_01uint8__t_01_4.html":[9,0,2,0,2,3],
 "structWasm_1_1TypedArrayValType.html":[9,0,1,0,3,4],

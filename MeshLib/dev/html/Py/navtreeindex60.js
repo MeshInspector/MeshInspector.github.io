@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"classmrmeshpy_1_1ConstPolynomial__float__4.html#a12194027f65cedfa83162005ea526174":[9,1,1,0,1,1126,3],
 "classmrmeshpy_1_1ConstPolynomial__float__4.html#a555f448cae95cbf2c4fe35895421f4dd":[9,1,0,0,2,1126,4],
 "classmrmeshpy_1_1ConstPolynomial__float__4.html#a555f448cae95cbf2c4fe35895421f4dd":[9,1,1,0,1,1126,4],
 "classmrmeshpy_1_1ConstPolynomial__float__4.html#a83a1fd4a7c572e2c29dfcd9abf2cd694":[9,1,0,0,2,1126,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "classmrmeshpy_1_1ConstQuaternionf.html#adbcc6bc19587bb2253340e6ef4e33d61":[9,1,1,0,1,1145,1],
 "classmrmeshpy_1_1ConstQuaternionf.html#ae4626b34c7262a15abd3e24f607420d5":[9,1,0,0,2,1145,7],
 "classmrmeshpy_1_1ConstQuaternionf.html#ae4626b34c7262a15abd3e24f607420d5":[9,1,1,0,1,1145,7],
-"classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,0,0,2,1145,6],
-"classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,1,0,1,1145,6]
+"classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,0,0,2,1145,6]
 };

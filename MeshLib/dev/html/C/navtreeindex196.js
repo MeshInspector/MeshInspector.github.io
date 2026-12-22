@@ -1,5 +1,6 @@
 var NAVTREEINDEX196 =
 {
+"std__vector__std__shared__ptr__MR__VisualObject_8h.html#aec22540b543d6de6636d75408828889a":[9,2,2,0,0,0,0,2,606,3],
 "std__vector__std__shared__ptr__MR__VisualObject_8h.html#affc0e7758a9efea9de56a5c56eb2a546":[9,2,2,0,0,0,0,2,606,24],
 "std__vector__std__shared__ptr__MR__VisualObject_8h_source.html":[9,2,2,0,0,0,0,2,606],
 "std__vector__std__shared__ptr__const__MR__Object_8h.html":[9,2,2,0,0,0,0,2,593],
@@ -248,6 +249,5 @@ var NAVTREEINDEX196 =
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a7e1d1881348e34e691eedcb7d16acde2":[9,2,2,0,0,0,0,2,614,16],
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a82241b191faf0cedb954758ecddf5bf4":[9,2,2,0,0,0,0,2,614,20],
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a825eaecc9688340843dda559dd046bd8":[9,2,2,0,0,0,0,2,614,15],
-"std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a82ca27543a40137989fe98e9f543fee7":[9,2,2,0,0,0,0,2,614,3],
-"std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a987aabbdc3b50f33f949a6bebe658e2b":[9,2,2,0,0,0,0,2,614,4]
+"std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a82ca27543a40137989fe98e9f543fee7":[9,2,2,0,0,0,0,2,614,3]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX270 =
 {
+"classmeshlib_1_1weightedshell_1_1ParametersRegions.html#a247cc0b00304b0a4ec75e3b90055a31e":[9,6,0,0,0,36,4,5],
 "classmeshlib_1_1weightedshell_1_1ParametersRegions.html#a247cc0b00304b0a4ec75e3b90055a31e":[9,6,1,0,0,36,4,5],
 "classmeshlib_1_1weightedshell_1_1ParametersRegions.html#a2cb50ea57794d0d73e5169e0d87df63d":[9,6,0,0,0,36,4,18],
 "classmeshlib_1_1weightedshell_1_1ParametersRegions.html#a2cb50ea57794d0d73e5169e0d87df63d":[9,6,1,0,0,36,4,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX270 =
 "functions_s.html":[9,6,1,3,0,18],
 "functions_t.html":[9,6,1,3,0,19],
 "functions_u.html":[9,6,1,3,0,20],
-"functions_v.html":[9,6,1,3,0,21],
-"functions_vars.html":[9,6,1,3,2]
+"functions_v.html":[9,6,1,3,0,21]
 };

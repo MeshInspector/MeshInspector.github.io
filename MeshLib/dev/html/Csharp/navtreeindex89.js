@@ -1,5 +1,6 @@
 var NAVTREEINDEX89 =
 {
+"classMR_1_1Const__TriTriDistanceParams__Double.html#aabde8fce002929ee6c2832beb2f9498d":[9,3,0,0,0,927,7],
 "classMR_1_1Const__TriTriDistanceParams__Double.html#ae46ea985499e88d6e1709f58ff262386":[9,3,0,0,0,927,11],
 "classMR_1_1Const__TriTriDistanceParams__Double.html#af2c9756d50601f3936133d00715945c3":[9,3,0,0,0,927,2],
 "classMR_1_1Const__TriTriDistanceParams__Float.html":[9,3,0,0,0,928],
@@ -248,6 +249,5 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#af7ac8802062859a044bd8d6901739aae":[9,3,0,0,0,934,43],
 "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#af7e550c94f68e0a60a1e7a8d1c7ae99a":[9,3,0,0,0,934,15],
 "classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#afe9cb0ee13c249be9262e97391548cd3":[9,3,0,0,0,934,13],
-"classMR_1_1Const__UiRenderManager.html":[9,3,0,0,0,935],
-"classMR_1_1Const__UiRenderManager.html#a15f3271c53d6c45188df4d4cbba79231":[9,3,0,0,0,935,3]
+"classMR_1_1Const__UiRenderManager.html":[9,3,0,0,0,935]
 };

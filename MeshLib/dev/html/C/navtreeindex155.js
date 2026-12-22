@@ -1,5 +1,6 @@
 var NAVTREEINDEX155 =
 {
+"std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#ad8ea70ae8a3ac5856cee9764851ac084":[9,2,2,0,0,0,0,2,156,9],
 "std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#ae71aa36df5be958dea6eda7b94851b4d":[9,2,2,0,0,0,0,2,156,10],
 "std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#aec8d58051ee27b9bc9acd39fb6fd1ec8":[9,2,2,0,0,0,0,2,156,5],
 "std__function__expected__void__std__string__from__MR__VoxelScalars__rvalue__ref__const__MR__Vector3i__ref______1ddf_8h.html#afe6cc9b52bfc95ac337810da50c0ca64":[9,2,2,0,0,0,0,2,156,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX155 =
 "std__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitiv____dc87_8h_source.html":[9,2,2,0,0,0,0,2,186],
 "std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html":[9,2,2,0,0,0,0,2,185],
 "std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a06901d49790b70c590b26956c5d928e1":[9,2,2,0,0,0,0,2,185,14],
-"std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a0b44b5a89786841efb1b228eee5e7866":[9,2,2,0,0,0,0,2,185,5],
-"std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a13c183be8407c647c31b107461902388":[9,2,2,0,0,0,0,2,185,8]
+"std__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId_8h.html#a0b44b5a89786841efb1b228eee5e7866":[9,2,2,0,0,0,0,2,185,5]
 };

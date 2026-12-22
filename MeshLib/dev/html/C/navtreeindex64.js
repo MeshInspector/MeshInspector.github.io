@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"MRMeshIntersect_8h.html#ad2074178900ba722ffd1ba204a040c87":[9,2,2,0,0,0,0,1,195,80],
 "MRMeshIntersect_8h.html#ad381562c9cc529292a56328b9a5548ea":[9,2,2,0,0,0,0,1,195,95],
 "MRMeshIntersect_8h.html#ad71ab9d3f7f51ca8a01845d5fed7ed84":[9,2,2,0,0,0,0,1,195,12],
 "MRMeshIntersect_8h.html#ad9c26bee412652224cc52498fbcde583":[9,2,2,0,0,0,0,1,195,119],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "MRMeshMath_8h.html#a840a6b5307471b2dc8b558d73528531c":[9,2,2,0,0,0,0,1,199,45],
 "MRMeshMath_8h.html#a85c7b4657ad8f86ae63f77f47546ebcc":[9,2,2,0,0,0,0,1,199,68],
 "MRMeshMath_8h.html#a8a0268bb0d254737669cf5b72c75a7b9":[9,2,2,0,0,0,0,1,199,36],
-"MRMeshMath_8h.html#a8d2293a481d09178a7890cbe3e8e25e2":[9,2,2,0,0,0,0,1,199,51],
-"MRMeshMath_8h.html#a8ea891e80dfeb948f4d734fe20b8e5a9":[9,2,2,0,0,0,0,1,199,33]
+"MRMeshMath_8h.html#a8d2293a481d09178a7890cbe3e8e25e2":[9,2,2,0,0,0,0,1,199,51]
 };

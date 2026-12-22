@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structmeshlib_1_1ImproveSamplingSettings.html":[9,5,0,0,0,503],
 "structmeshlib_1_1ImproveSamplingSettings.html":[9,5,1,0,0,490],
 "structmeshlib_1_1ImproveSamplingSettings.html#a00ba5e203fb52102126afbb7f090f6d0":[9,5,0,0,0,503,4],
 "structmeshlib_1_1ImproveSamplingSettings.html#a00ba5e203fb52102126afbb7f090f6d0":[9,5,1,0,0,490,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a5b80bf365adb1963ca58acaea98be398":[9,5,0,0,0,514,6],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a5b80bf365adb1963ca58acaea98be398":[9,5,1,0,0,501,6],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a5d868d85bea9d5a2c2243735c09406f6":[9,5,0,0,0,514,12],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a5d868d85bea9d5a2c2243735c09406f6":[9,5,1,0,0,501,12],
-"structmeshlib_1_1IntersectionPrecomputes2__double.html#a66f574053ffdefefdab79933a0c7ead4":[9,5,0,0,0,514,2]
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a5d868d85bea9d5a2c2243735c09406f6":[9,5,1,0,0,501,12]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classmrmeshpy_1_1ConstInSphereTester__double.html#ae6ece3423b5c2183fd4a90718754ffdd":[9,1,1,0,1,848,1],
 "classmrmeshpy_1_1ConstInSphereTester__float.html":[9,1,0,0,2,849],
 "classmrmeshpy_1_1ConstInSphereTester__float.html":[9,1,1,0,1,849],
 "classmrmeshpy_1_1ConstInSphereTester__float.html#a831d1a933baa750fd0a3e17da83ae7a6":[9,1,0,0,2,849,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classmrmeshpy_1_1ConstLaplacian_1_1ConstAttractor.html#a867c2b0ba34dac57bd5edb76c00adb76":[9,1,1,0,1,877,1,3],
 "classmrmeshpy_1_1ConstLaplacian_1_1ConstAttractor.html#a97027ca56f56675d328c8753331d22d0":[9,1,0,0,2,877,1,2],
 "classmrmeshpy_1_1ConstLaplacian_1_1ConstAttractor.html#a97027ca56f56675d328c8753331d22d0":[9,1,1,0,1,877,1,2],
-"classmrmeshpy_1_1ConstLaplacian_1_1ConstAttractor.html#ad2744e7d7450ac33598cabd458e49a3b":[9,1,0,0,2,877,1,0],
-"classmrmeshpy_1_1ConstLaplacian_1_1ConstAttractor.html#ad2744e7d7450ac33598cabd458e49a3b":[9,1,1,0,1,877,1,0]
+"classmrmeshpy_1_1ConstLaplacian_1_1ConstAttractor.html#ad2744e7d7450ac33598cabd458e49a3b":[9,1,0,0,2,877,1,0]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX94 =
 {
+"MRPolylineDecimate_8h.html#a46794944e754d85335a609c04309cf62":[9,2,2,0,0,0,0,1,297,37],
 "MRPolylineDecimate_8h.html#a4c9ee4667bb92375867b9c12cd173050":[9,2,2,0,0,0,0,1,297,81],
 "MRPolylineDecimate_8h.html#a4cccfb55bed08b84e2fb1ba176a9873c":[9,2,2,0,0,0,0,1,297,9],
 "MRPolylineDecimate_8h.html#a4d0e091d72b7ff8b51822c7c37ffeb82":[9,2,2,0,0,0,0,1,297,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX94 =
 "MRPolylineSubdivide_8h.html#a27cdfe2e12a517ece3fba33a3ce66e8c":[9,2,2,0,0,0,0,1,301,7],
 "MRPolylineSubdivide_8h.html#a2aaa3fff21de2c1ac8e2c8ab44bff6fd":[9,2,2,0,0,0,0,1,301,30],
 "MRPolylineSubdivide_8h.html#a2cf84abc7844c1d8e7108d0f25608885":[9,2,2,0,0,0,0,1,301,9],
-"MRPolylineSubdivide_8h.html#a3b9d9333a7758f663c781dda939ea407":[9,2,2,0,0,0,0,1,301,18],
-"MRPolylineSubdivide_8h.html#a3bcdd9d9d27ca2f5eaee6e322392b117":[9,2,2,0,0,0,0,1,301,28]
+"MRPolylineSubdivide_8h.html#a3b9d9333a7758f663c781dda939ea407":[9,2,2,0,0,0,0,1,301,18]
 };

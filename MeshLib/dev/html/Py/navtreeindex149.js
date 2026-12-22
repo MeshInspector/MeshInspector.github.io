@@ -1,5 +1,6 @@
 var NAVTREEINDEX149 =
 {
+"classmrmeshpy_1_1MeshLoadSettings.html#aeb32fb47b42c9961edabb158c2af7bf3":[9,1,1,0,1,1796,11],
 "classmrmeshpy_1_1MeshLoad_1_1ConstNamedMesh.html":[9,1,0,0,2,1795,0],
 "classmrmeshpy_1_1MeshLoad_1_1ConstNamedMesh.html":[9,1,1,0,1,1795,0],
 "classmrmeshpy_1_1MeshLoad_1_1ConstNamedMesh.html#a0e8b20d9a2c2a5c6e6a1e0b31c36fa01":[9,1,0,0,2,1795,0,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX149 =
 "classmrmeshpy_1_1MeshNormals.html#af708092b88754c503c9687b3864a803c":[9,1,1,0,1,1801,2],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html":[9,1,0,0,2,1805],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html":[9,1,1,0,1,1805],
-"classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html#a72dfac6c9c54d988468e395b261b872e":[9,1,0,0,2,1805,2],
-"classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html#a72dfac6c9c54d988468e395b261b872e":[9,1,1,0,1,1805,2]
+"classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html#a72dfac6c9c54d988468e395b261b872e":[9,1,0,0,2,1805,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"classMR_1_1Const__EdgeBitSet.html#a7214eee87d3e8630f999531e4ccae115":[9,3,0,0,0,425,35],
 "classMR_1_1Const__EdgeBitSet.html#a73f60cdd1c22089f48e107b53684852a":[9,3,0,0,0,425,33],
 "classMR_1_1Const__EdgeBitSet.html#a791aa1b6ac4940b330ef065147d7d453":[9,3,0,0,0,425,51],
 "classMR_1_1Const__EdgeBitSet.html#a7fa044344ba0d648a7d0dfb20410299f":[9,3,0,0,0,425,30],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "classMR_1_1Const__EdgePointd.html#a89e7c55573a12aa4466dfb0331fa7e4b":[9,3,0,0,0,434,5],
 "classMR_1_1Const__EdgePointd.html#a94f2c9ac1989077c112c8441b20dad0c":[9,3,0,0,0,434,22],
 "classMR_1_1Const__EdgePointd.html#a95b314ec2076eb1dfa117eb670526100":[9,3,0,0,0,434,7],
-"classMR_1_1Const__EdgePointd.html#a9cf5f6c9a9c9aa00a172bf3687616035":[9,3,0,0,0,434,6],
-"classMR_1_1Const__EdgePointd.html#a9d7de384b7a1ee6c96e96fe2e686cae2":[9,3,0,0,0,434,20]
+"classMR_1_1Const__EdgePointd.html#a9cf5f6c9a9c9aa00a172bf3687616035":[9,3,0,0,0,434,6]
 };

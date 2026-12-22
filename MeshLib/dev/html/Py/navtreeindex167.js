@@ -1,5 +1,6 @@
 var NAVTREEINDEX167 =
 {
+"classmrmeshpy_1_1PointsLoadSettings.html#aa656a7c5c32aaececf0f0eb22f45c0f3":[9,1,1,0,1,1989,11],
 "classmrmeshpy_1_1PointsLoadSettings.html#aa87b5cec52b2ff2d39ea2bdaebafa574":[9,1,0,0,2,1989,3],
 "classmrmeshpy_1_1PointsLoadSettings.html#aa87b5cec52b2ff2d39ea2bdaebafa574":[9,1,1,0,1,1989,3],
 "classmrmeshpy_1_1PointsLoadSettings.html#aceea537c4a29b3f60745c39ef91af12e":[9,1,0,0,2,1989,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX167 =
 "classmrmeshpy_1_1PointsToMeshProjector.html#af158e92dd9c3e5a55fa915d9c4db03e4":[9,1,1,0,1,1995,1],
 "classmrmeshpy_1_1PointsVisualizePropertyType.html":[9,1,0,0,2,1996],
 "classmrmeshpy_1_1PointsVisualizePropertyType.html":[9,1,1,0,1,1996],
-"classmrmeshpy_1_1PointsVisualizePropertyType.html#a15fced53093caf966e2239904b4dce75":[9,1,0,0,2,1996,2],
-"classmrmeshpy_1_1PointsVisualizePropertyType.html#a15fced53093caf966e2239904b4dce75":[9,1,1,0,1,1996,2]
+"classmrmeshpy_1_1PointsVisualizePropertyType.html#a15fced53093caf966e2239904b4dce75":[9,1,0,0,2,1996,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX179 =
 {
+"classmrmeshpy_1_1SplineSettings.html#adb7a9379b779951afedf7af8a36b25a2":[9,1,1,0,1,2128,0],
 "classmrmeshpy_1_1SplineSettings.html#ae578f145c50ce31fca81dc64e286bad5":[9,1,0,0,2,2128,7],
 "classmrmeshpy_1_1SplineSettings.html#ae578f145c50ce31fca81dc64e286bad5":[9,1,1,0,1,2128,7],
 "classmrmeshpy_1_1Src2TgtMaps.html":[9,1,0,0,2,2129],
@@ -248,6 +249,5 @@ var NAVTREEINDEX179 =
 "classmrmeshpy_1_1SymMatrix2d.html#a6ae7ae7bcfc0cda5c86c08a32f8c6c79":[9,1,1,0,1,2381,9],
 "classmrmeshpy_1_1SymMatrix2d.html#a73850a08b3d9158037056a8fec74ef84":[9,1,0,0,2,2381,1],
 "classmrmeshpy_1_1SymMatrix2d.html#a73850a08b3d9158037056a8fec74ef84":[9,1,1,0,1,2381,1],
-"classmrmeshpy_1_1SymMatrix2d.html#a87fd37bd9a7a8a942abc6ecd16a72864":[9,1,0,0,2,2381,3],
-"classmrmeshpy_1_1SymMatrix2d.html#a87fd37bd9a7a8a942abc6ecd16a72864":[9,1,1,0,1,2381,3]
+"classmrmeshpy_1_1SymMatrix2d.html#a87fd37bd9a7a8a942abc6ecd16a72864":[9,1,0,0,2,2381,3]
 };

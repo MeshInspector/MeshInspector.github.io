@@ -1,5 +1,6 @@
 var NAVTREEINDEX154 =
 {
+"classmrmeshpy_1_1MultiRayMeshIntersectResult.html#ae90b49edebc556954976a65bc3ea7b9b":[9,1,1,0,1,1843,8],
 "classmrmeshpy_1_1MultiRayMeshIntersectResult.html#aecec89ea6398a64e6a24dc993903f7dd":[9,1,0,0,2,1843,13],
 "classmrmeshpy_1_1MultiRayMeshIntersectResult.html#aecec89ea6398a64e6a24dc993903f7dd":[9,1,1,0,1,1843,13],
 "classmrmeshpy_1_1MultiRayMeshIntersectResult.html#af79088e15bbac0e952ae731f80b11f69":[9,1,0,0,2,1843,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX154 =
 "classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#ace6322874879ee9e2aa33d6bf59a744c":[9,1,1,0,1,1852,2,1],
 "classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#ad26c2f18b81172043d02caa56b154142":[9,1,0,0,2,1852,2,7],
 "classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#ad26c2f18b81172043d02caa56b154142":[9,1,1,0,1,1852,2,7],
-"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingCorner.html":[9,1,0,0,2,1852,3],
-"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingCorner.html":[9,1,1,0,1,1852,3]
+"classmrmeshpy_1_1Nesting_1_1ConstBoxNestingCorner.html":[9,1,0,0,2,1852,3]
 };

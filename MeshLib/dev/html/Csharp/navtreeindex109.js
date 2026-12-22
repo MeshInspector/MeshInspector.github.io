@@ -1,5 +1,6 @@
 var NAVTREEINDEX109 =
 {
+"classMR_1_1Features_1_1AlignParams.html":[9,3,0,0,0,1233,1],
 "classMR_1_1Features_1_1AlignParams.html#a3d8deba7fa9e9c884febd9458f5fe5f1":[9,3,0,0,0,1233,1,10],
 "classMR_1_1Features_1_1AlignParams.html#a5942f2440d3b8f4c71e086da05fb476a":[9,3,0,0,0,1233,1,8],
 "classMR_1_1Features_1_1AlignParams.html#a65a19b0b2c66038f234cef449ae854ae":[9,3,0,0,0,1233,1,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX109 =
 "classMR_1_1Features_1_1SubfeatureInfo.html#ad7e64904888a46e50cd5658ddd230371":[9,3,0,0,0,1233,8,8],
 "classMR_1_1Features_1_1SubfeatureInfo.html#ad833d153aeb65c2dc8c9db5e7c004b7c":[9,3,0,0,0,1233,8,0],
 "classMR_1_1Features_1_1SubfeatureInfo.html#af6bec536f0468082e34df145001d0424":[9,3,0,0,0,1233,8,5],
-"classMR_1_1Features_1_1Traits.html":[9,3,0,0,0,1233,9],
-"classMR_1_1Features_1_1Traits_1_1Binary__MRFeaturesPrimitivesConeSegment__MRFeaturesPrimitivesConeSegment.html":[9,3,0,0,0,1233,9,0]
+"classMR_1_1Features_1_1Traits.html":[9,3,0,0,0,1233,9]
 };

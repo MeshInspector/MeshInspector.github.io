@@ -1,5 +1,6 @@
 var NAVTREEINDEX197 =
 {
+"structmeshlib_1_1std__optional__MR__Box1f.html#ac0caae1c9f1b69fc22e2dd5e4b602590":[9,5,1,0,0,1047,4],
 "structmeshlib_1_1std__optional__MR__Box1f.html#af83954a7a495ad9f5c19b548ea0e8e1f":[9,5,0,0,0,1060,1],
 "structmeshlib_1_1std__optional__MR__Box1f.html#af83954a7a495ad9f5c19b548ea0e8e1f":[9,5,1,0,0,1047,1],
 "structmeshlib_1_1std__optional__MR__Color.html":[9,5,0,0,0,1063],
@@ -248,6 +249,5 @@ var NAVTREEINDEX197 =
 "structmeshlib_1_1std__optional__MR__PointCloud.html#a0e8b0c87151e810adba18fcceaa513c8":[9,5,1,0,0,1070,3],
 "structmeshlib_1_1std__optional__MR__PointCloud.html#aac63d822762d5d9a556d8ff16119e94a":[9,5,0,0,0,1083,4],
 "structmeshlib_1_1std__optional__MR__PointCloud.html#aac63d822762d5d9a556d8ff16119e94a":[9,5,1,0,0,1070,4],
-"structmeshlib_1_1std__optional__MR__PointCloud.html#ad729d7c44202c319798d3d944539809a":[9,5,0,0,0,1083,2],
-"structmeshlib_1_1std__optional__MR__PointCloud.html#ad729d7c44202c319798d3d944539809a":[9,5,1,0,0,1070,2]
+"structmeshlib_1_1std__optional__MR__PointCloud.html#ad729d7c44202c319798d3d944539809a":[9,5,0,0,0,1083,2]
 };

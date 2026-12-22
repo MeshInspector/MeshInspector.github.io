@@ -1,5 +1,6 @@
 var NAVTREEINDEX26 =
 {
+"structmeshlib_1_1AngleMeasurementObject.html#a98e871f7533719caf9ae6d2814e5a401":[9,5,0,0,0,65,51],
 "structmeshlib_1_1AngleMeasurementObject.html#a98e871f7533719caf9ae6d2814e5a401":[9,5,1,0,0,52,51],
 "structmeshlib_1_1AngleMeasurementObject.html#a9ae2fedb05cb20e12aac01259d28516f":[9,5,0,0,0,65,91],
 "structmeshlib_1_1AngleMeasurementObject.html#a9ae2fedb05cb20e12aac01259d28516f":[9,5,1,0,0,52,91],
@@ -248,6 +249,5 @@ var NAVTREEINDEX26 =
 "structmeshlib_1_1BMap__MR__RegionId__MR__RegionId.html#af232dbb5d878f449f0adc032f1dce0ab":[9,5,0,0,0,102,2],
 "structmeshlib_1_1BMap__MR__RegionId__MR__RegionId.html#af232dbb5d878f449f0adc032f1dce0ab":[9,5,1,0,0,89,2],
 "structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html":[9,5,0,0,0,103],
-"structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html":[9,5,1,0,0,90],
-"structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a17ba8f16164d9b7334e495126551fa3f":[9,5,0,0,0,103,1]
+"structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html":[9,5,1,0,0,90]
 };

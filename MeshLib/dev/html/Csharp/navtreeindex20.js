@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"classMR_1_1ChangeMeshEdgeSelectionAction.html#af7bcc388743a21c455c0964fcf8b5938":[9,3,0,0,0,178,2],
 "classMR_1_1ChangeMeshFaceSelectionAction.html":[9,3,0,0,0,179],
 "classMR_1_1ChangeMeshFaceSelectionAction.html#a1b29a5d063cd9bd2eca85cb1a201e4a0":[9,3,0,0,0,179,5],
 "classMR_1_1ChangeMeshFaceSelectionAction.html#a841d36a666d101dba90f3c3a99d48dc7":[9,3,0,0,0,179,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "classMR_1_1ChunkIterator.html#a0e78dcb7eeb8852cc2e209e795484080":[9,3,0,0,0,208,3],
 "classMR_1_1ChunkIterator.html#a2389f7471d9d5251c69ecbdacaf4b737":[9,3,0,0,0,208,7],
 "classMR_1_1ChunkIterator.html#a61c979c805ab76bfe37b0f3927d6131d":[9,3,0,0,0,208,4],
-"classMR_1_1ChunkIterator.html#a72041c80d35fac7683eac6612c33dc35":[9,3,0,0,0,208,1],
-"classMR_1_1ChunkIterator.html#a89195ad72edb152536dcd8994e3d0890":[9,3,0,0,0,208,8]
+"classMR_1_1ChunkIterator.html#a72041c80d35fac7683eac6612c33dc35":[9,3,0,0,0,208,1]
 };

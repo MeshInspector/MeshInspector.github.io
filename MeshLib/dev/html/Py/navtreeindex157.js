@@ -1,5 +1,6 @@
 var NAVTREEINDEX157 =
 {
+"classmrmeshpy_1_1NodeBitSet.html#ad43491c6ae578af46e14a8e96a3b1363":[9,1,1,0,1,1856,24],
 "classmrmeshpy_1_1NodeBitSet.html#ae56b0a5684eeebea6bf58fb4eb4d83e6":[9,1,0,0,2,1856,11],
 "classmrmeshpy_1_1NodeBitSet.html#ae56b0a5684eeebea6bf58fb4eb4d83e6":[9,1,1,0,1,1856,11],
 "classmrmeshpy_1_1NodeBitSet.html#af6c815a34a987cecb8134cf9e26405ab":[9,1,0,0,2,1856,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX157 =
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,1,0,1,1905,2],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,0,0,2,1905,3],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,1,0,1,1905,3],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,0,0,2,1905,1],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,1,0,1,1905,1]
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,0,0,2,1905,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX163 =
 {
+"std__pair__double__int_8h.html#aadb2fb917cac7ee6bb16d8a27f701cf4":[9,2,2,0,0,0,0,2,285,13],
 "std__pair__double__int_8h.html#ab92f8343d05f278dae3d1d8e87d45f06":[9,2,2,0,0,0,0,2,285,10],
 "std__pair__double__int_8h.html#acceb9d05bdf6fecfda3a8dd955cd79ac":[9,2,2,0,0,0,0,2,285,1],
 "std__pair__double__int_8h.html#ad0fce124a218309fc917cb30005a33a0":[9,2,2,0,0,0,0,2,285,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX163 =
 "std__shared__ptr__MR__AngleMeasurementObject_8h.html#aa6b7337eec518c017e65d6d87ceeb7d7":[9,2,2,0,0,0,0,2,322,8],
 "std__shared__ptr__MR__AngleMeasurementObject_8h.html#aad3388cdda6a0ebe619880bf6a16f2ea":[9,2,2,0,0,0,0,2,322,17],
 "std__shared__ptr__MR__AngleMeasurementObject_8h.html#aaec75330a2e4fdf512933065b0c4f7a3":[9,2,2,0,0,0,0,2,322,12],
-"std__shared__ptr__MR__AngleMeasurementObject_8h.html#ab24ef99579266f6890aaa5e1c48ba9e1":[9,2,2,0,0,0,0,2,322,3],
-"std__shared__ptr__MR__AngleMeasurementObject_8h.html#abfda687cf507af9910fc8e0fd48da859":[9,2,2,0,0,0,0,2,322,15]
+"std__shared__ptr__MR__AngleMeasurementObject_8h.html#ab24ef99579266f6890aaa5e1c48ba9e1":[9,2,2,0,0,0,0,2,322,3]
 };

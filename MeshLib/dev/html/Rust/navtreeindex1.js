@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"MRIdentifyVertices_8rs.html":[9,5,2,0,0,1,2,132],
 "MRImageLoad_8rs.html":[9,5,2,0,0,1,2,134],
 "MRImageSave_8rs.html":[9,5,2,0,0,1,2,135],
 "MRImageTransform_8rs.html":[9,5,2,0,0,1,2,136],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "MRSurfacePath_8rs.html":[9,5,2,0,0,1,2,362],
 "MRSurroundingContour_8rs.html":[9,5,2,0,0,1,2,363],
 "MRSvg_8rs.html":[9,5,2,0,0,1,1,14],
-"MRSweptVolume_8rs.html":[9,5,2,0,0,1,5,24],
-"MRSymMatrix2_8rs.html":[9,5,2,0,0,1,2,364]
+"MRSweptVolume_8rs.html":[9,5,2,0,0,1,5,24]
 };

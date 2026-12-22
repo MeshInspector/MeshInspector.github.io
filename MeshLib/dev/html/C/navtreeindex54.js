@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"MRMapOrHashMap_8h.html#a0906c84ac84227ac0d8853bd4ad34d6d":[9,2,2,0,0,0,0,1,166,81],
 "MRMapOrHashMap_8h.html#a0946478689288b24c23ac1e2fefe4b42":[9,2,2,0,0,0,0,1,166,113],
 "MRMapOrHashMap_8h.html#a0b652cadc9d313228b584f300726e063":[9,2,2,0,0,0,0,1,166,75],
 "MRMapOrHashMap_8h.html#a0b81428f65a6616a3f9c7272e2a09a5b":[9,2,2,0,0,0,0,1,166,44],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "MRMatrix2_8h.html#a0b0267b743fb048bba3b608858b3d65f":[9,2,2,0,0,0,0,1,169,134],
 "MRMatrix2_8h.html#a0ef0c9bde9ddf5e36692d7e0e02baece":[9,2,2,0,0,0,0,1,169,101],
 "MRMatrix2_8h.html#a0f3126c5ed1148d3a8b0796de047ad4b":[9,2,2,0,0,0,0,1,169,144],
-"MRMatrix2_8h.html#a107820627c157c0250666f322d28fc85":[9,2,2,0,0,0,0,1,169,31],
-"MRMatrix2_8h.html#a10d7589e5f4cc39c838f8e2713e3fb60":[9,2,2,0,0,0,0,1,169,158]
+"MRMatrix2_8h.html#a107820627c157c0250666f322d28fc85":[9,2,2,0,0,0,0,1,169,31]
 };

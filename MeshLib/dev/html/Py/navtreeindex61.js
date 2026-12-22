@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,1,0,1,1145,6],
 "classmrmeshpy_1_1ConstRadiusMeasurementObject.html":[9,1,0,0,2,1146],
 "classmrmeshpy_1_1ConstRadiusMeasurementObject.html":[9,1,1,0,1,1146],
 "classmrmeshpy_1_1ConstRadiusMeasurementObject.html#a03882c45fad024932885fb3b39f5e43c":[9,1,0,0,2,1146,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "classmrmeshpy_1_1ConstRelaxParams.html#a05a46d79e1c3ea73a47b3ee824d82c7a":[9,1,1,0,1,1158,4],
 "classmrmeshpy_1_1ConstRelaxParams.html#a4ad2187010ac8d99a1d19f01166a2c1e":[9,1,0,0,2,1158,2],
 "classmrmeshpy_1_1ConstRelaxParams.html#a4ad2187010ac8d99a1d19f01166a2c1e":[9,1,1,0,1,1158,2],
-"classmrmeshpy_1_1ConstRelaxParams.html#a57113ca8a26dfd11c45537ca691f52ea":[9,1,0,0,2,1158,1],
-"classmrmeshpy_1_1ConstRelaxParams.html#a57113ca8a26dfd11c45537ca691f52ea":[9,1,1,0,1,1158,1]
+"classmrmeshpy_1_1ConstRelaxParams.html#a57113ca8a26dfd11c45537ca691f52ea":[9,1,0,0,2,1158,1]
 };

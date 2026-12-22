@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SubdivideSettings.html#aff0af54aeab721522fe62a3eab94a74d":[9,0,0,9,7,0,7],
 "structMR_1_1SurfaceManipulationWidget_1_1PickedVertData.html":[9,0,0,19,801],
 "structMR_1_1SurfaceManipulationWidget_1_1Settings.html":[9,0,0,19,800],
 "structMR_1_1SurfacePointWidget_1_1Parameters.html":[9,0,0,19,803],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html":[9,0,1,0,1,54,2,1,0],
 "structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html":[9,0,2,0,1,35,0,1,0],
 "structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html#a2b990620883498579ca16a0128629999":[9,0,1,0,1,54,2,1,0,1],
-"structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html#a2b990620883498579ca16a0128629999":[9,0,2,0,1,35,0,1,0,1],
-"structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html#a6d87be1e6ad27cb40fc167743a714714":[9,0,1,0,1,54,2,1,0,0]
+"structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html#a2b990620883498579ca16a0128629999":[9,0,2,0,1,35,0,1,0,1]
 };
