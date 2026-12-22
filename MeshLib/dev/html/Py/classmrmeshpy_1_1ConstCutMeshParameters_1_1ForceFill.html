@@ -177,7 +177,7 @@ Static Protected Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">Members:
 
-  None : if bad faces occur, nothing is filled
+  None : if bad faces occur, nothing is filled, and the mesh can get unused face ids, mapped to old faces in \\ref CutMeshParameters::new2OldMap
 
   All : bad faces are filled too, but their triangulation can be bad (may have self-intersections or tunnels)
 

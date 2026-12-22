@@ -516,7 +516,7 @@ MR::surfaceLineToClosedMeshContour MR::surfacePathsToMeshContours Generated from
 <p>This enum defines the MR::cutMesh behaviour in case bad faces occur: basically MR::cutMesh removes all faces which contours pass through, adds new edges to topology and fills all removed parts</p>
 <dl class="section note"><dt>Note</dt><dd>Bad faces here mean faces where contours have intersections and cannot be cut and filled in a good way </dd></dl>
 <table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad88711e195698407258d2d46c2a03394afa6fde0595c530e4d65c99b2297f1de9" name="ad88711e195698407258d2d46c2a03394afa6fde0595c530e4d65c99b2297f1de9"></a>MR_CutMeshParameters_ForceFill_None&#160;</td><td class="fielddoc"><p>if bad faces occur, nothing is filled </p>
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ad88711e195698407258d2d46c2a03394afa6fde0595c530e4d65c99b2297f1de9" name="ad88711e195698407258d2d46c2a03394afa6fde0595c530e4d65c99b2297f1de9"></a>MR_CutMeshParameters_ForceFill_None&#160;</td><td class="fielddoc"><p>if bad faces occur, nothing is filled, and the mesh can get unused face ids, mapped to old faces in CutMeshParameters::new2OldMap </p>
 <p>bad faces are filled too, but their triangulation can be bad (may have self-intersections or tunnels) </p>
 </td></tr>
 <tr><td class="fieldname"><a id="ad88711e195698407258d2d46c2a03394a75d3acb4c28b6624872c1f30ef2aa1f9" name="ad88711e195698407258d2d46c2a03394a75d3acb4c28b6624872c1f30ef2aa1f9"></a>MR_CutMeshParameters_ForceFill_All&#160;</td><td class="fielddoc"></td></tr>
