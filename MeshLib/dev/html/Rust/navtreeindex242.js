@@ -1,5 +1,17 @@
 var NAVTREEINDEX242 =
 {
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#adfc47f9c5d5d04425b22d4a7619bdb5b":[9,5,1,0,0,1443,4],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#ae97dc16ed2babc529e5dbf7c7127c64c":[9,5,0,0,0,1456,16],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#ae97dc16ed2babc529e5dbf7c7127c64c":[9,5,1,0,0,1443,16],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#aef80176c28873415ea0d8a65902979c0":[9,5,0,0,0,1456,15],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#aef80176c28873415ea0d8a65902979c0":[9,5,1,0,0,1443,15],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#afa68c06581f9d660486e00e5e5507f95":[9,5,0,0,0,1456,17],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#afa68c06581f9d660486e00e5e5507f95":[9,5,1,0,0,1443,17],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html":[9,5,0,0,0,1457],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html":[9,5,1,0,0,1444],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a03724deb7c5c4c923ae82d6e93423039":[9,5,0,0,0,1457,1],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a03724deb7c5c4c923ae82d6e93423039":[9,5,1,0,0,1444,1],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a172597a94c0864926ea50fc6e742eb4a":[9,5,0,0,0,1457,9],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a172597a94c0864926ea50fc6e742eb4a":[9,5,1,0,0,1444,9],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a187276a988bab96560f232cfece1c8ba":[9,5,0,0,0,1457,19],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a187276a988bab96560f232cfece1c8ba":[9,5,1,0,0,1444,19],
@@ -237,17 +249,5 @@ var NAVTREEINDEX242 =
 "structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#a9fd1655d198b621b8914f81aa73bd34f":[9,5,1,0,0,1448,11],
 "structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#aa74861286c07cc1c622af37c2654dedf":[9,5,0,0,0,1461,6],
 "structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#aa74861286c07cc1c622af37c2654dedf":[9,5,1,0,0,1448,6],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#ab27cc242ff6de73d46aa4e03bddc86ef":[9,5,0,0,0,1461,4],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#ab27cc242ff6de73d46aa4e03bddc86ef":[9,5,1,0,0,1448,4],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#abc3b9f667ab51150a87461b8504ab83e":[9,5,0,0,0,1461,2],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#abc3b9f667ab51150a87461b8504ab83e":[9,5,1,0,0,1448,2],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#abf8eaca2e1d29372fa2403961acd10f1":[9,5,0,0,0,1461,10],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#abf8eaca2e1d29372fa2403961acd10f1":[9,5,1,0,0,1448,10],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#ad66ad8650749068f2b83ad75d3242e45":[9,5,0,0,0,1461,14],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#ad66ad8650749068f2b83ad75d3242e45":[9,5,1,0,0,1448,14],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#ae4a4d1bb6378b2b4d04a28b993c2dcc5":[9,5,0,0,0,1461,17],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#ae4a4d1bb6378b2b4d04a28b993c2dcc5":[9,5,1,0,0,1448,17],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html":[9,5,0,0,0,1462],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html":[9,5,1,0,0,1449],
-"structmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a142cc0fab76af69be37cfabcd8281e92":[9,5,0,0,0,1462,19]
+"structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html#ab27cc242ff6de73d46aa4e03bddc86ef":[9,5,0,0,0,1461,4]
 };

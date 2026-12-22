@@ -1,5 +1,11 @@
 var NAVTREEINDEX174 =
 {
+"std__shared__ptr__void_8h.html#a3e84803e8438eefe26bfaad30ca07ce2":[9,2,2,0,0,0,0,2,417,0],
+"std__shared__ptr__void_8h.html#a4058fff40b43d1e3047fc56d51306aa3":[9,2,2,0,0,0,0,2,417,8],
+"std__shared__ptr__void_8h.html#a4a07b06870ed7da70bc91f611113c329":[9,2,2,0,0,0,0,2,417,3],
+"std__shared__ptr__void_8h.html#a5d41092592c9244ae3def780febb5ed3":[9,2,2,0,0,0,0,2,417,1],
+"std__shared__ptr__void_8h.html#a6628c5218ffd8637a79775c4a00ed177":[9,2,2,0,0,0,0,2,417,13],
+"std__shared__ptr__void_8h.html#a78f8322e1a0ac643d250cacac65cbe94":[9,2,2,0,0,0,0,2,417,14],
 "std__shared__ptr__void_8h.html#a8fd05bf26bb1054fd9513f7980550764":[9,2,2,0,0,0,0,2,417,15],
 "std__shared__ptr__void_8h.html#a9b028c8e3496dfc6086fd42b05da3f02":[9,2,2,0,0,0,0,2,417,12],
 "std__shared__ptr__void_8h.html#aaf9bc92e63c8d6cdc0c1d361da36320e":[9,2,2,0,0,0,0,2,417,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX174 =
 "std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h_source.html":[9,2,2,0,0,0,0,2,428],
 "std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html":[9,2,2,0,0,0,0,2,429],
 "std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a2ea1d218896becd884ca7caacd61dca9":[9,2,2,0,0,0,0,2,429,4],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a40550c06785d5415704b3d6870716687":[9,2,2,0,0,0,0,2,429,1],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a5fb29ee9d1bc8816d16ba5664449747f":[9,2,2,0,0,0,0,2,429,8],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a620a10224c6b323263fae596eeb84293":[9,2,2,0,0,0,0,2,429,2],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a840b43bfb0b0bc1f79f85d74d804abcf":[9,2,2,0,0,0,0,2,429,10],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a86178d00dcd11bd42af169545ef7e265":[9,2,2,0,0,0,0,2,429,7],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a87754a3801b178372e49f292cf3f15fc":[9,2,2,0,0,0,0,2,429,18],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a9069243c4242692251b352f0bde963e6":[9,2,2,0,0,0,0,2,429,9]
+"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a40550c06785d5415704b3d6870716687":[9,2,2,0,0,0,0,2,429,1]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX69 =
 {
+"classRasterLoadSettings.html#acb55b1c8cbc642ff592ed703bb247378":[9,4,1,0,758,1],
+"classRasterLoadSettings.html#ad2e8bbce443bc3b4d14cdb3bbffa6fc5":[9,4,1,0,758,4],
+"classRasterLoadSettings.html#adfac9de7f4b953ced78e7f703e557dfd":[9,4,1,0,758,2],
+"classRasterSaveSettings.html":[9,4,1,0,759],
 "classRasterSaveSettings.html#a25276c4b852f58e01f345cf5838fe774":[9,4,1,0,759,0],
 "classRasterSaveSettings.html#a278ad79a5c24c4ccadd1df9a2050eca9":[9,4,1,0,759,2],
 "classRasterSaveSettings.html#a5578367fc68d9c27db74c94c4ffe3af8":[9,4,1,0,759,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX69 =
 "classRigidScaleXf3f.html#a8ab1208e8d53dd3bc128d0b8daa097cb":[9,4,1,0,771,2],
 "classRigidScaleXf3f.html#ab4cb37e3a67e0daf70843ac6f04724f0":[9,4,1,0,771,0],
 "classRigidScaleXf3f.html#ad327d7405d76abdf610b032ffba9c5ab":[9,4,1,0,771,6],
-"classRigidXf3d.html":[9,4,1,0,772],
-"classRigidXf3d.html#a1cc7994140e5223eda10d581312e6485":[9,4,1,0,772,3],
-"classRigidXf3d.html#a5b37033776eb53701faa5767f0f956b9":[9,4,1,0,772,1],
-"classRigidXf3d.html#a67f985cc7857485f5fd2b389d0007d87":[9,4,1,0,772,4],
-"classRigidXf3d.html#a6f055d89be7e1465f7c5142f38dfd56a":[9,4,1,0,772,6]
+"classRigidXf3d.html":[9,4,1,0,772]
 };

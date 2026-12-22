@@ -1,5 +1,17 @@
 var NAVTREEINDEX171 =
 {
+"classmrmeshpy_1_1PreciseVertCoords2.html":[9,1,1,0,1,2039],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a3ec8d8252daeef02d22ddd886679a6cb":[9,1,0,0,2,2039,1],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a3ec8d8252daeef02d22ddd886679a6cb":[9,1,1,0,1,2039,1],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a505886592d461b4b8fcc1bb3a872a54a":[9,1,0,0,2,2039,0],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a505886592d461b4b8fcc1bb3a872a54a":[9,1,1,0,1,2039,0],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a5eea5f90fb078a7b672b13a8dda27731":[9,1,0,0,2,2039,3],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a5eea5f90fb078a7b672b13a8dda27731":[9,1,1,0,1,2039,3],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a76b1fbfd3029c7cd71457cf7277e26ec":[9,1,0,0,2,2039,4],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a76b1fbfd3029c7cd71457cf7277e26ec":[9,1,1,0,1,2039,4],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a7d09303d26d6c0cbc9516c0068f001d6":[9,1,0,0,2,2039,5],
+"classmrmeshpy_1_1PreciseVertCoords2.html#a7d09303d26d6c0cbc9516c0068f001d6":[9,1,1,0,1,2039,5],
+"classmrmeshpy_1_1PreciseVertCoords2.html#aa19ecdac39ddfb445b86285b69fe0c4e":[9,1,0,0,2,2039,7],
 "classmrmeshpy_1_1PreciseVertCoords2.html#aa19ecdac39ddfb445b86285b69fe0c4e":[9,1,1,0,1,2039,7],
 "classmrmeshpy_1_1PreciseVertCoords2.html#ab6037f0b02ce1595f65da32d44b6d844":[9,1,0,0,2,2039,2],
 "classmrmeshpy_1_1PreciseVertCoords2.html#ab6037f0b02ce1595f65da32d44b6d844":[9,1,1,0,1,2039,2],
@@ -237,17 +249,5 @@ var NAVTREEINDEX171 =
 "classmrmeshpy_1_1Quaternionf.html#aa1528f8754efb93d1eb443191c59768f":[9,1,1,0,1,2050,17],
 "classmrmeshpy_1_1Quaternionf.html#ab0c9225f2e3a5f425f4898a3f4ab5c59":[9,1,0,0,2,2050,8],
 "classmrmeshpy_1_1Quaternionf.html#ab0c9225f2e3a5f425f4898a3f4ab5c59":[9,1,1,0,1,2050,8],
-"classmrmeshpy_1_1Quaternionf.html#abd3aa663b7167ad91a233dc2961999e3":[9,1,0,0,2,2050,1],
-"classmrmeshpy_1_1Quaternionf.html#abd3aa663b7167ad91a233dc2961999e3":[9,1,1,0,1,2050,1],
-"classmrmeshpy_1_1Quaternionf.html#adb4cdff7f446f7a0d7ebbdd50dea25ec":[9,1,0,0,2,2050,4],
-"classmrmeshpy_1_1Quaternionf.html#adb4cdff7f446f7a0d7ebbdd50dea25ec":[9,1,1,0,1,2050,4],
-"classmrmeshpy_1_1Quaternionf.html#addb79b2f79d2f6d4c2846644232640fd":[9,1,0,0,2,2050,7],
-"classmrmeshpy_1_1Quaternionf.html#addb79b2f79d2f6d4c2846644232640fd":[9,1,1,0,1,2050,7],
-"classmrmeshpy_1_1Quaternionf.html#af0f94cdbf79e65dabbd6820aee9d30b3":[9,1,0,0,2,2050,6],
-"classmrmeshpy_1_1Quaternionf.html#af0f94cdbf79e65dabbd6820aee9d30b3":[9,1,1,0,1,2050,6],
-"classmrmeshpy_1_1Quaternionf.html#af8c6d4ea2195b3a440c6dc8ba0137514":[9,1,0,0,2,2050,0],
-"classmrmeshpy_1_1Quaternionf.html#af8c6d4ea2195b3a440c6dc8ba0137514":[9,1,1,0,1,2050,0],
-"classmrmeshpy_1_1RadiusMeasurementObject.html":[9,1,0,0,2,2051],
-"classmrmeshpy_1_1RadiusMeasurementObject.html":[9,1,1,0,1,2051],
-"classmrmeshpy_1_1RadiusMeasurementObject.html#a5be60db33e04f50a12e04cdb21705bf8":[9,1,0,0,2,2051,6]
+"classmrmeshpy_1_1Quaternionf.html#abd3aa663b7167ad91a233dc2961999e3":[9,1,0,0,2,2050,1]
 };

@@ -1,5 +1,17 @@
 var NAVTREEINDEX157 =
 {
+"classmrmeshpy_1_1NodeBitSet.html#a928180a872987ea37fddbd4194117144":[9,1,1,0,1,1856,6],
+"classmrmeshpy_1_1NodeBitSet.html#a9d27217ea7094090b6fd26d1d837026a":[9,1,0,0,2,1856,17],
+"classmrmeshpy_1_1NodeBitSet.html#a9d27217ea7094090b6fd26d1d837026a":[9,1,1,0,1,1856,17],
+"classmrmeshpy_1_1NodeBitSet.html#ab208cc66579bc0adb0ada85a9c943d28":[9,1,0,0,2,1856,14],
+"classmrmeshpy_1_1NodeBitSet.html#ab208cc66579bc0adb0ada85a9c943d28":[9,1,1,0,1,1856,14],
+"classmrmeshpy_1_1NodeBitSet.html#abe0bf43218af1074844d1f8a104ba16d":[9,1,0,0,2,1856,13],
+"classmrmeshpy_1_1NodeBitSet.html#abe0bf43218af1074844d1f8a104ba16d":[9,1,1,0,1,1856,13],
+"classmrmeshpy_1_1NodeBitSet.html#acfd93051bb655dcacd181fff7788301a":[9,1,0,0,2,1856,27],
+"classmrmeshpy_1_1NodeBitSet.html#acfd93051bb655dcacd181fff7788301a":[9,1,1,0,1,1856,27],
+"classmrmeshpy_1_1NodeBitSet.html#ad0242e2ce61eb26cb112f2425d561030":[9,1,0,0,2,1856,26],
+"classmrmeshpy_1_1NodeBitSet.html#ad0242e2ce61eb26cb112f2425d561030":[9,1,1,0,1,1856,26],
+"classmrmeshpy_1_1NodeBitSet.html#ad43491c6ae578af46e14a8e96a3b1363":[9,1,0,0,2,1856,24],
 "classmrmeshpy_1_1NodeBitSet.html#ad43491c6ae578af46e14a8e96a3b1363":[9,1,1,0,1,1856,24],
 "classmrmeshpy_1_1NodeBitSet.html#ae56b0a5684eeebea6bf58fb4eb4d83e6":[9,1,0,0,2,1856,11],
 "classmrmeshpy_1_1NodeBitSet.html#ae56b0a5684eeebea6bf58fb4eb4d83e6":[9,1,1,0,1,1856,11],
@@ -237,17 +249,5 @@ var NAVTREEINDEX157 =
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a33488a70e3b6eed474e41896e862a7fc":[9,1,0,0,2,1904,2],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a33488a70e3b6eed474e41896e862a7fc":[9,1,1,0,1,1904,0],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a33488a70e3b6eed474e41896e862a7fc":[9,1,1,0,1,1904,2],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a439bf80d7f77e7e417ad85cc90bb1dc3":[9,1,0,0,2,1904,1],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a439bf80d7f77e7e417ad85cc90bb1dc3":[9,1,1,0,1,1904,1],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a881ba597cfe4b238338da1a2e77ca364":[9,1,0,0,2,1904,3],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a881ba597cfe4b238338da1a2e77ca364":[9,1,1,0,1,1904,3],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html":[9,1,0,0,2,1905],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html":[9,1,1,0,1,1905],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,0,0,2,1905,0],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,0,0,2,1905,2],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,1,0,1,1905,0],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,1,0,1,1905,2],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,0,0,2,1905,3],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,1,0,1,1905,3],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,0,0,2,1905,1]
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a439bf80d7f77e7e417ad85cc90bb1dc3":[9,1,0,0,2,1904,1]
 };

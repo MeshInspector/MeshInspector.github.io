@@ -1,5 +1,13 @@
 var NAVTREEINDEX210 =
 {
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a71be9f144551bad9837511b22ddfc84c":[9,6,0,0,0,1095,7],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a71be9f144551bad9837511b22ddfc84c":[9,6,1,0,0,1095,7],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#aa11b4d82b895d6d34499d50709d25dde":[9,6,0,0,0,1095,3],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#aa11b4d82b895d6d34499d50709d25dde":[9,6,1,0,0,1095,3],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#aa397059e2845c76f63bea3d693521eae":[9,6,0,0,0,1095,4],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#aa397059e2845c76f63bea3d693521eae":[9,6,1,0,0,1095,4],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#ac82d64c5f5f334c85eea6b1be39d48df":[9,6,0,0,0,1095,5],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#ac82d64c5f5f334c85eea6b1be39d48df":[9,6,1,0,0,1095,5],
 "classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#acc5ebbc8978daca68555412041a0e513":[9,6,0,0,0,1095,8],
 "classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#acc5ebbc8978daca68555412041a0e513":[9,6,1,0,0,1095,8],
 "classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#ada116570aed3099051beae3dd46c28b1":[9,6,0,0,0,1095,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX210 =
 "classmeshlib_1_1std__optional__MR__Vector3i.html#ac0f9a333ac6c2412944045a553505485":[9,6,0,0,0,1107,6],
 "classmeshlib_1_1std__optional__MR__Vector3i.html#ac0f9a333ac6c2412944045a553505485":[9,6,1,0,0,1107,6],
 "classmeshlib_1_1std__optional__MR__Vector3i.html#ac73cf849f173cf4e31af1dba1d48e973":[9,6,0,0,0,1107,1],
-"classmeshlib_1_1std__optional__MR__Vector3i.html#ac73cf849f173cf4e31af1dba1d48e973":[9,6,1,0,0,1107,1],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html":[9,6,0,0,0,1108],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html":[9,6,1,0,0,1108],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#a401b17868343b12d82111af34366acfe":[9,6,0,0,0,1108,8],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#a401b17868343b12d82111af34366acfe":[9,6,1,0,0,1108,8],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#a40fda90b8a7395456e3b11ecd44f1449":[9,6,0,0,0,1108,1],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#a40fda90b8a7395456e3b11ecd44f1449":[9,6,1,0,0,1108,1],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#a841d0d176b834b19cddc75cfc6ecfe81":[9,6,0,0,0,1108,0],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html#a841d0d176b834b19cddc75cfc6ecfe81":[9,6,1,0,0,1108,0]
+"classmeshlib_1_1std__optional__MR__Vector3i.html#ac73cf849f173cf4e31af1dba1d48e973":[9,6,1,0,0,1107,1]
 };

@@ -1,5 +1,17 @@
 var NAVTREEINDEX158 =
 {
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a439bf80d7f77e7e417ad85cc90bb1dc3":[9,1,1,0,1,1904,1],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a881ba597cfe4b238338da1a2e77ca364":[9,1,0,0,2,1904,3],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a881ba597cfe4b238338da1a2e77ca364":[9,1,1,0,1,1904,3],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html":[9,1,0,0,2,1905],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html":[9,1,1,0,1,1905],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,0,0,2,1905,0],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,0,0,2,1905,2],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,1,0,1,1905,0],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a896f44cfefedf48a251effb47eb4950d":[9,1,1,0,1,1905,2],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,0,0,2,1905,3],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#a92ebd1b540630fbfa9ce789e8edec65b":[9,1,1,0,1,1905,3],
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,0,0,2,1905,1],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Point.html#aced1e911269ad67dd1554d23e94c41c0":[9,1,1,0,1,1905,1],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html":[9,1,0,0,2,1906],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Sphere.html":[9,1,1,0,1,1906],
@@ -237,17 +249,5 @@ var NAVTREEINDEX158 =
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#a575837257fe60de3e02ec4d442a58eca":[9,1,1,0,1,1881,2,4],
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#aa2a73d6c231bf9863b3dd2d92c52b802":[9,1,0,0,2,1881,2,1],
 "classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#aa2a73d6c231bf9863b3dd2d92c52b802":[9,1,1,0,1,1881,2,1],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#aa507b3406445eab6f16b03aeb96b20ff":[9,1,0,0,2,1881,2,2],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#aa507b3406445eab6f16b03aeb96b20ff":[9,1,1,0,1,1881,2,2],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#aa7ae4471e6beb884f834a6cefd466f63":[9,1,0,0,2,1881,2,7],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#aa7ae4471e6beb884f834a6cefd466f63":[9,1,1,0,1,1881,2,7],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#af4a3ca7a8eaf84bcdfc061d997ffe89d":[9,1,0,0,2,1881,2,0],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#af4a3ca7a8eaf84bcdfc061d997ffe89d":[9,1,1,0,1,1881,2,0],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#af65ae036aa26c078086ec0dde6246410":[9,1,0,0,2,1881,2,5],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#af65ae036aa26c078086ec0dde6246410":[9,1,1,0,1,1881,2,5],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html":[9,1,0,0,2,1881,3],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html":[9,1,1,0,1,1881,3],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a51d16ee97d3991c972ddd54d383013d6":[9,1,0,0,2,1881,3,2],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a51d16ee97d3991c972ddd54d383013d6":[9,1,1,0,1,1881,3,2],
-"classmrmeshpy_1_1ObjectComparableWithReference_1_1ConstComparableProperty.html#a91a496f54b295d9202b3b01c2466da21":[9,1,0,0,2,1881,3,0]
+"classmrmeshpy_1_1ObjectComparableWithReference_1_1ComparisonTolerance.html#aa507b3406445eab6f16b03aeb96b20ff":[9,1,0,0,2,1881,2,2]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX97 =
 {
+"classWatershedGraph__BasinInfo.html#a13ff3b074620f708857e0623667d35e6":[9,4,1,0,1547,14],
+"classWatershedGraph__BasinInfo.html#a2a194dcbef74c2d94d25b5078b3c6102":[9,4,1,0,1547,0],
+"classWatershedGraph__BasinInfo.html#a2edff4487e222b53314a62c106d82ae4":[9,4,1,0,1547,7],
+"classWatershedGraph__BasinInfo.html#a3089378fea62e8d2d1484933ea1f5074":[9,4,1,0,1547,4],
 "classWatershedGraph__BasinInfo.html#a36766287564b472f32e9112f5b5feb95":[9,4,1,0,1547,2],
 "classWatershedGraph__BasinInfo.html#a86654e99e2ba09f4f13fca8a0fc57aac":[9,4,1,0,1547,6],
 "classWatershedGraph__BasinInfo.html#a895a763be96065e79f4926c22fde5a68":[9,4,1,0,1547,11],
@@ -245,9 +249,5 @@ var NAVTREEINDEX97 =
 "classexpected__MR__CurveFunc__std__string.html#a3e8bf1b62041f6b5281ae75f2cbd4d71":[9,4,1,0,278,1],
 "classexpected__MR__CurveFunc__std__string.html#a59ce925767894090b698523ffc792557":[9,4,1,0,278,0],
 "classexpected__MR__CurveFunc__std__string.html#a72a9552cef9b656508ce4aac081f44aa":[9,4,1,0,278,2],
-"classexpected__MR__CurveFunc__std__string.html#aac31fde8b3855536ed9d7c0635135d98":[9,4,1,0,278,6],
-"classexpected__MR__CurveFunc__std__string.html#ac32cabf421c65ad6ce6de8e89ccd65a6":[9,4,1,0,278,7],
-"classexpected__MR__CurveFunc__std__string.html#af2f509aba648bf14aeac88aae0660496":[9,4,1,0,278,5],
-"classexpected__MR__CurveFunc__std__string.html#af7834a454827f22bafdce052d501e2dc":[9,4,1,0,278,8],
-"classexpected__MR__CurveFunc__std__string.html#afa92810fc6a45b8c8bee1a22fcdc0d61":[9,4,1,0,278,3]
+"classexpected__MR__CurveFunc__std__string.html#aac31fde8b3855536ed9d7c0635135d98":[9,4,1,0,278,6]
 };

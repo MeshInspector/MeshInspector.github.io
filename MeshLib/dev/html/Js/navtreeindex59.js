@@ -1,5 +1,9 @@
 var NAVTREEINDEX59 =
 {
+"classObjectPoints.html#a2bb67f4cfaaa30b3779dba1212822846":[9,4,1,0,639,75],
+"classObjectPoints.html#a2d3a25c7be53bf3856fedac343752f23":[9,4,1,0,639,23],
+"classObjectPoints.html#a2ff27dfb21754f08d6748e5b7a4b6389":[9,4,1,0,639,71],
+"classObjectPoints.html#a3306db1917d5cc5555634269d44c628d":[9,4,1,0,639,33],
 "classObjectPoints.html#a39f0083f357621533bbe39e28ddeb57b":[9,4,1,0,639,123],
 "classObjectPoints.html#a39fe564824be11d0f368f3353bfd909e":[9,4,1,0,639,55],
 "classObjectPoints.html#a3a2bfe33f21a8c9185eff2e74372862d":[9,4,1,0,639,32],
@@ -245,9 +249,5 @@ var NAVTREEINDEX59 =
 "classObjectPointsHolder.html#afde2232ea2a67864925805034c857935":[9,4,1,0,640,23],
 "classObjectPointsHolder.html#afe2653757309a395f53bbf61e30b2241":[9,4,1,0,640,72],
 "classObjectPointsHolder.html#afe674383a2b98db7a96d6875493d0011":[9,4,1,0,640,114],
-"classObjectPointsHolder.html#affd200fe3d282c8aff37cc4c04711800":[9,4,1,0,640,18],
-"classObjectSave_1_1Settings.html":[9,4,0,0,20,0],
-"classObjectSave_1_1Settings.html":[9,4,1,0,8,0],
-"classObjectSave_1_1Settings.html#a55fc7ed254df110d86d6a5d2b8a3c7da":[9,4,0,0,20,0,4],
-"classObjectSave_1_1Settings.html#a55fc7ed254df110d86d6a5d2b8a3c7da":[9,4,1,0,8,0,4]
+"classObjectPointsHolder.html#affd200fe3d282c8aff37cc4c04711800":[9,4,1,0,640,18]
 };

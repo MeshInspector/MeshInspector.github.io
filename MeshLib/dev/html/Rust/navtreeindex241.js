@@ -1,5 +1,17 @@
 var NAVTREEINDEX241 =
 {
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ace15fa2ac2d887b3aaefd597e36eed78":[9,5,1,0,0,1437,14],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ae394c87c1b9fe525077abb5d8de2c4b0":[9,5,0,0,0,1450,8],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ae394c87c1b9fe525077abb5d8de2c4b0":[9,5,1,0,0,1437,8],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectDistanceMap.html#aeda1c6fc0fefcfb7ff28f6b2f1627025":[9,5,0,0,0,1450,0],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectDistanceMap.html#aeda1c6fc0fefcfb7ff28f6b2f1627025":[9,5,1,0,0,1437,0],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html":[9,5,0,0,0,1451],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html":[9,5,1,0,0,1438],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a04e7aba1d509d15130d9df09f07c077c":[9,5,0,0,0,1451,6],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a04e7aba1d509d15130d9df09f07c077c":[9,5,1,0,0,1438,6],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a0e3cf627c7d86c2e8dc2d9a83dbfd7b4":[9,5,0,0,0,1451,5],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a0e3cf627c7d86c2e8dc2d9a83dbfd7b4":[9,5,1,0,0,1438,5],
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a1b062e4bb60103b24a55fe7796cdb99a":[9,5,0,0,0,1451,9],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a1b062e4bb60103b24a55fe7796cdb99a":[9,5,1,0,0,1438,9],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a26c7edacd847eb64e717c3a87c39dbe3":[9,5,0,0,0,1451,12],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLines.html#a26c7edacd847eb64e717c3a87c39dbe3":[9,5,1,0,0,1438,12],
@@ -237,17 +249,5 @@ var NAVTREEINDEX241 =
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#ab840eef2bbafee764e8cec3fb9ea341e":[9,5,1,0,0,1443,12],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#acec16947365a0204812852d243f973e2":[9,5,0,0,0,1456,7],
 "structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#acec16947365a0204812852d243f973e2":[9,5,1,0,0,1443,7],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#adfc47f9c5d5d04425b22d4a7619bdb5b":[9,5,0,0,0,1456,4],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#adfc47f9c5d5d04425b22d4a7619bdb5b":[9,5,1,0,0,1443,4],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#ae97dc16ed2babc529e5dbf7c7127c64c":[9,5,0,0,0,1456,16],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#ae97dc16ed2babc529e5dbf7c7127c64c":[9,5,1,0,0,1443,16],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#aef80176c28873415ea0d8a65902979c0":[9,5,0,0,0,1456,15],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#aef80176c28873415ea0d8a65902979c0":[9,5,1,0,0,1443,15],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#afa68c06581f9d660486e00e5e5507f95":[9,5,0,0,0,1456,17],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#afa68c06581f9d660486e00e5e5507f95":[9,5,1,0,0,1443,17],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html":[9,5,0,0,0,1457],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html":[9,5,1,0,0,1444],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a03724deb7c5c4c923ae82d6e93423039":[9,5,0,0,0,1457,1],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a03724deb7c5c4c923ae82d6e93423039":[9,5,1,0,0,1444,1],
-"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#a172597a94c0864926ea50fc6e742eb4a":[9,5,0,0,0,1457,9]
+"structmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectPointsHolder.html#adfc47f9c5d5d04425b22d4a7619bdb5b":[9,5,0,0,0,1456,4]
 };

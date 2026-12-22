@@ -1,5 +1,11 @@
 var NAVTREEINDEX134 =
 {
+"classMR_1_1PolylineTopology.html#aada718491c4a108c20816a6232e7a8fb":[9,3,0,0,0,1581,25],
+"classMR_1_1PolylineTopology.html#acc90a082b163f53ba81785b2ab187bb0":[9,3,0,0,0,1581,14],
+"classMR_1_1PolylineTopology.html#ae3272c5e65afda3009d6c952038b2479":[9,3,0,0,0,1581,15],
+"classMR_1_1PolylineTopology.html#ae5dc1a01d4d16febb475d1ee5ee66e4c":[9,3,0,0,0,1581,5],
+"classMR_1_1PolylineTopology.html#ae8cacc2daf025a7f8d691acb41db4287":[9,3,0,0,0,1581,3],
+"classMR_1_1PolylineTopology.html#aefd33bef44faf2f0f2220876fb77f267":[9,3,0,0,0,1581,17],
 "classMR_1_1PolylineTopology.html#af834302c4e4f32a56fcd5758077dbc06":[9,3,0,0,0,1581,1],
 "classMR_1_1PolylineTraits__MRVector2f.html":[9,3,0,0,0,1583],
 "classMR_1_1PolylineTraits__MRVector2f.html#a0d62023527ff795358b0b4db9490c85d":[9,3,0,0,0,1583,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX134 =
 "classMR_1_1Quaterniond.html#acfb3e3e4a5b71f9823f40b7471bf97ad":[9,3,0,0,0,1615,12],
 "classMR_1_1Quaterniond.html#ae16549e53f8aa016b3d78fef21fa0489":[9,3,0,0,0,1615,15],
 "classMR_1_1Quaterniond.html#af45a7888d342e7b1a7a6d9a61a226974":[9,3,0,0,0,1615,7],
-"classMR_1_1Quaternionf.html":[9,3,0,0,0,1616],
-"classMR_1_1Quaternionf.html#a1400ed3736d1f675bde151d8c624d310":[9,3,0,0,0,1616,5],
-"classMR_1_1Quaternionf.html#a14e55dab896e3c214bf9f93a2bb17aec":[9,3,0,0,0,1616,9],
-"classMR_1_1Quaternionf.html#a1c71ef6bdee5037714588390f70a211a":[9,3,0,0,0,1616,12],
-"classMR_1_1Quaternionf.html#a1c8eb5a31f7c3065dbae7281fa403fac":[9,3,0,0,0,1616,13],
-"classMR_1_1Quaternionf.html#a3eac6b68243a34c8a66e0e1d3ed461f1":[9,3,0,0,0,1616,7],
-"classMR_1_1Quaternionf.html#a4bdcbddd11f2cdd7a3c2cc06ca4ce545":[9,3,0,0,0,1616,8]
+"classMR_1_1Quaternionf.html":[9,3,0,0,0,1616]
 };

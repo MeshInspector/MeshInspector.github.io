@@ -1,5 +1,9 @@
 var NAVTREEINDEX99 =
 {
+"classexpected__MR__RasterInfo__std__string.html#a901adc842090fead3c3da36c6f184fa9":[9,4,1,0,304,6],
+"classexpected__MR__RasterInfo__std__string.html#accb6a8580551bd6082513938147786fd":[9,4,1,0,304,0],
+"classexpected__MR__RasterInfo__std__string.html#ad432de059f68cdf45089cb82badefa78":[9,4,1,0,304,8],
+"classexpected__MR__RasterInfo__std__string.html#afdd653d69a31b1eb82aae8f718d470e1":[9,4,1,0,304,4],
 "classexpected__MR__Raster__std__string.html":[9,4,1,0,303],
 "classexpected__MR__Raster__std__string.html#a05eade6ac41d26e7210e24d0fae8ebe2":[9,4,1,0,303,3],
 "classexpected__MR__Raster__std__string.html#a1b1dbe74b81072bccd4a6bd5e094ddd9":[9,4,1,0,303,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX99 =
 "classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a43331374714d32242bd4251152c43ecd":[9,4,1,0,329,0],
 "classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a813f864c991c24b86996bf2aac9662c1":[9,4,1,0,329,1],
 "classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a82afbc280222329184ae1ee7d8d46b80":[9,4,1,0,329,3],
-"classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a84c07d4fce37507df2b38697facb9c8f":[9,4,1,0,329,8],
-"classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aade2f0b78f28dee7fa4fb06239f05b75":[9,4,1,0,329,5],
-"classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aaecba03e586a392feafde021c09d1899":[9,4,1,0,329,2],
-"classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#abb6a1cf850b94ec1e4c0c7cb9f168b09":[9,4,1,0,329,7],
-"classexpected__MR__VoxelsLoad__DicomVolume__std__string.html":[9,4,1,0,328]
+"classexpected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a84c07d4fce37507df2b38697facb9c8f":[9,4,1,0,329,8]
 };

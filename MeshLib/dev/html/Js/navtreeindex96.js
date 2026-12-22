@@ -1,5 +1,9 @@
 var NAVTREEINDEX96 =
 {
+"classVoxelBitSet.html#ad8fa7db8d07d6b19042762d3c8be57c3":[9,4,1,0,1537,65],
+"classVoxelBitSet.html#add68116f73c06571d3ed05a167266c7a":[9,4,1,0,1537,39],
+"classVoxelBitSet.html#ae0e1021c51b32766285291396689ce5d":[9,4,1,0,1537,77],
+"classVoxelBitSet.html#ae2a851047f2fc31e8c43fd8af0d022cf":[9,4,1,0,1537,79],
 "classVoxelBitSet.html#ae3130ce1b2aa65c9f6a9bed835fe87bc":[9,4,1,0,1537,73],
 "classVoxelBitSet.html#ae507d01b57dcc8340c7bafd49b38aa09":[9,4,1,0,1537,44],
 "classVoxelBitSet.html#ae670779e90ae5814d1b730a9b34abe1c":[9,4,1,0,1537,47],
@@ -245,9 +249,5 @@ var NAVTREEINDEX96 =
 "classWatershedGraph.html#af5a161a5f8e96dafd0307fdd092f2eaf":[9,4,1,0,1546,3],
 "classWatershedGraph.html#afa65e40b3512618f7fa3693f71722144":[9,4,1,0,1546,5],
 "classWatershedGraph.html#afa71f25beacca87684ae82be4a3789a2":[9,4,1,0,1546,6],
-"classWatershedGraph__BasinInfo.html":[9,4,1,0,1547],
-"classWatershedGraph__BasinInfo.html#a13ff3b074620f708857e0623667d35e6":[9,4,1,0,1547,14],
-"classWatershedGraph__BasinInfo.html#a2a194dcbef74c2d94d25b5078b3c6102":[9,4,1,0,1547,0],
-"classWatershedGraph__BasinInfo.html#a2edff4487e222b53314a62c106d82ae4":[9,4,1,0,1547,7],
-"classWatershedGraph__BasinInfo.html#a3089378fea62e8d2d1484933ea1f5074":[9,4,1,0,1547,4]
+"classWatershedGraph__BasinInfo.html":[9,4,1,0,1547]
 };

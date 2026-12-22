@@ -1,5 +1,11 @@
 var NAVTREEINDEX176 =
 {
+"std__vector__MR__AABBTreePoints__Point_8h.html#a8b47bab79a322fe5e87230a2aec24d3c":[9,2,2,0,0,0,0,2,447,0],
+"std__vector__MR__AABBTreePoints__Point_8h.html#a9a2e5a9e7bb45968d682431ca944b759":[9,2,2,0,0,0,0,2,447,1],
+"std__vector__MR__AABBTreePoints__Point_8h.html#a9c378c22fc38e1e1904bc96acb3f964a":[9,2,2,0,0,0,0,2,447,13],
+"std__vector__MR__AABBTreePoints__Point_8h.html#ab32864c61a4ab0ad8cfc03e0ef4174c2":[9,2,2,0,0,0,0,2,447,17],
+"std__vector__MR__AABBTreePoints__Point_8h.html#abf62cbb12b9ff93cfc4a0483b21b04ca":[9,2,2,0,0,0,0,2,447,25],
+"std__vector__MR__AABBTreePoints__Point_8h.html#ac26cdb4687a92fd59f7bc9920235f54a":[9,2,2,0,0,0,0,2,447,19],
 "std__vector__MR__AABBTreePoints__Point_8h.html#ac64ba63bab4fc9736ebe73baf92401c3":[9,2,2,0,0,0,0,2,447,14],
 "std__vector__MR__AABBTreePoints__Point_8h.html#ac727dedc2538bc3df221730424c3fd06":[9,2,2,0,0,0,0,2,447,26],
 "std__vector__MR__AABBTreePoints__Point_8h.html#acbf075f325aecbd2a3bc7ffecc37b155":[9,2,2,0,0,0,0,2,447,9],
@@ -243,11 +249,5 @@ var NAVTREEINDEX176 =
 "std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#a74cc72a85ead3da66222ac97d3c25e10":[9,2,2,0,0,0,0,2,455,0],
 "std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#a7bc2f6a8221d67d7adf8da769de1bb98":[9,2,2,0,0,0,0,2,455,8],
 "std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#a94aad569975f02290a4f672edea49655":[9,2,2,0,0,0,0,2,455,17],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#a9914b0d013745551a01a4a3bb4c07951":[9,2,2,0,0,0,0,2,455,22],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#aa4d10fa2a8218d31750c73630c1787a6":[9,2,2,0,0,0,0,2,455,20],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#acaae56786b100d2bb4a45f3683fd9a16":[9,2,2,0,0,0,0,2,455,21],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#ad3131ec3f5cb6f0ee3f917967b0713c8":[9,2,2,0,0,0,0,2,455,18],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#ad6c7d90060dd30bfad93038be5b486b2":[9,2,2,0,0,0,0,2,455,5],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#addb654c77ba3db4f012940fb4445e12f":[9,2,2,0,0,0,0,2,455,4],
-"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#ae424ad31c8583759bd0d28adfd839b24":[9,2,2,0,0,0,0,2,455,15]
+"std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__Boxe____27ab_8h.html#a9914b0d013745551a01a4a3bb4c07951":[9,2,2,0,0,0,0,2,455,22]
 };

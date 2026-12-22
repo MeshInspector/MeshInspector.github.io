@@ -1,5 +1,11 @@
 var NAVTREEINDEX156 =
 {
+"classMR_1_1WeightedShell_1_1ParametersBase.html#a7d539e61c82d4b0011f6b7d4d9685812":[9,3,0,0,0,1904,5,6],
+"classMR_1_1WeightedShell_1_1ParametersBase.html#a9a9a8b0e72bb74a95f0ecc1af2dc3367":[9,3,0,0,0,1904,5,8],
+"classMR_1_1WeightedShell_1_1ParametersBase.html#ab6267f2ded7c77a959e8a2e9039cccea":[9,3,0,0,0,1904,5,1],
+"classMR_1_1WeightedShell_1_1ParametersBase.html#af05a6c82bbe36efac22fd6c6b5e16de0":[9,3,0,0,0,1904,5,2],
+"classMR_1_1WeightedShell_1_1ParametersMetric.html":[9,3,0,0,0,1904,6],
+"classMR_1_1WeightedShell_1_1ParametersMetric.html#a02a917f5d71a4830cfb1f5dd88a7e3b0":[9,3,0,0,0,1904,6,0],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#a234ab3be02af78a6207eb59b456719dd":[9,3,0,0,0,1904,6,2],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#a4ada3a35f14b03bba83920f726f39ca4":[9,3,0,0,0,1904,6,6],
 "classMR_1_1WeightedShell_1_1ParametersMetric.html#a7de848ed9ad5d6bb182ec2f87885856f":[9,3,0,0,0,1904,6,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX156 =
 "structMR_1_1AffineXf2d.html#a4f3d531c0a0f3975b1f9404ae4a649dd":[9,3,0,0,0,18,23],
 "structMR_1_1AffineXf2d.html#a5394f73af112fa4db98597194627c600":[9,3,0,0,0,18,14],
 "structMR_1_1AffineXf2d.html#a620584910d49ed7e9696fd74eb41e321":[9,3,0,0,0,18,16],
-"structMR_1_1AffineXf2d.html#a7729607c5bdfef35d8db9e3f66a000b8":[9,3,0,0,0,18,7],
-"structMR_1_1AffineXf2d.html#a7ce75e040700b211da4cf69b53e47ad0":[9,3,0,0,0,18,5],
-"structMR_1_1AffineXf2d.html#a7d5458f3186a35a40277162382ddd86d":[9,3,0,0,0,18,19],
-"structMR_1_1AffineXf2d.html#a9959646ea69c2c464d5114ee592c5d5e":[9,3,0,0,0,18,6],
-"structMR_1_1AffineXf2d.html#ab54ee0f9d3a6e5c8beb5db30492e81b6":[9,3,0,0,0,18,15],
-"structMR_1_1AffineXf2d.html#aba548907e3c93666efd31d5ef358b75e":[9,3,0,0,0,18,1],
-"structMR_1_1AffineXf2d.html#abb5f244e96ccdc9209273625a94a39f1":[9,3,0,0,0,18,20]
+"structMR_1_1AffineXf2d.html#a7729607c5bdfef35d8db9e3f66a000b8":[9,3,0,0,0,18,7]
 };

@@ -12503,6 +12503,9 @@ Variables</h2></td></tr>
 <tr class="memitem:gab78cb7930d69ef6f6248ec6771a773a1" id="r_gab78cb7930d69ef6f6248ec6771a773a1"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab78cb7930d69ef6f6248ec6771a773a1">MR::Nesting::Nesting3mfParams::zStep</a> = 1.0f</td></tr>
 <tr class="memdesc:gab78cb7930d69ef6f6248ec6771a773a1"><td class="mdescLeft">&#160;</td><td class="mdescRight">slicing step  <br /></td></tr>
 <tr class="memitem:gaf3032d52bc7a38384a85315c9e82a4e6" id="r_gaf3032d52bc7a38384a85315c9e82a4e6"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf3032d52bc7a38384a85315c9e82a4e6">MR::Nesting::Nesting3mfParams::decimateMaxError</a> = 0.f</td></tr>
+<tr class="memitem:gabb22cc9c9ea8fa00f040fe5bcf5d025b" id="r_gabb22cc9c9ea8fa00f040fe5bcf5d025b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabb22cc9c9ea8fa00f040fe5bcf5d025b">MR::Nesting::Nesting3mfParams::fullMeshes</a> = false</td></tr>
+<tr class="memitem:ga5dc219f25fd9d1d50cccb62c90e01382" id="r_ga5dc219f25fd9d1d50cccb62c90e01382"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5dc219f25fd9d1d50cccb62c90e01382">MR::Nesting::Nesting3mfParams::decimateFullMeshes</a> = false</td></tr>
+<tr class="memdesc:ga5dc219f25fd9d1d50cccb62c90e01382"><td class="mdescLeft">&#160;</td><td class="mdescRight">if fullMeshes, whether the saved meshes are decimated with decimateMaxError  <br /></td></tr>
 <tr class="memitem:ga179f55d3f02d33ecd0972fef9d8bad3b" id="r_ga179f55d3f02d33ecd0972fef9d8bad3b"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1Image.html">Image</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga179f55d3f02d33ecd0972fef9d8bad3b">MR::Nesting::Nesting3mfParams::image</a> = nullptr</td></tr>
 <tr class="memdesc:ga179f55d3f02d33ecd0972fef9d8bad3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional image of all meshes in nest  <br /></td></tr>
 <tr class="memitem:ga036d39a1112ad2e6876d17be6e55e04b" id="r_ga036d39a1112ad2e6876d17be6e55e04b"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structMR_1_1Image.html">Image</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga036d39a1112ad2e6876d17be6e55e04b">MR::Nesting::Nesting3mfParams::meshImages</a> { nullptr }</td></tr>
@@ -224153,6 +224156,22 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga5dc219f25fd9d1d50cccb62c90e01382" name="ga5dc219f25fd9d1d50cccb62c90e01382"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5dc219f25fd9d1d50cccb62c90e01382">&#9670;&#160;</a></span>decimateFullMeshes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::Nesting::Nesting3mfParams::decimateFullMeshes = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if fullMeshes, whether the saved meshes are decimated with decimateMaxError </p>
+
+</div>
+</div>
 <a id="gaf3032d52bc7a38384a85315c9e82a4e6" name="gaf3032d52bc7a38384a85315c9e82a4e6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaf3032d52bc7a38384a85315c9e82a4e6">&#9670;&#160;</a></span>decimateMaxError</h2>
 
@@ -229004,6 +229023,21 @@ not recommended in most cases </dd></dl>
 </div><div class="memdoc">
 
 <p>mesh vertex on the boundary of full basin and the other where it overflows </p>
+
+</div>
+</div>
+<a id="gabb22cc9c9ea8fa00f040fe5bcf5d025b" name="gabb22cc9c9ea8fa00f040fe5bcf5d025b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb22cc9c9ea8fa00f040fe5bcf5d025b">&#9670;&#160;</a></span>fullMeshes</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::Nesting::Nesting3mfParams::fullMeshes = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>false - the mesh of each object is its bounding box, so only the slices give its shape; true - the mesh of each object is the nested mesh itself </p>
 
 </div>
 </div>

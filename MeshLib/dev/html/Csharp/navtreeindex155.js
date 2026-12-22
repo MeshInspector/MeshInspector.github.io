@@ -1,5 +1,11 @@
 var NAVTREEINDEX155 =
 {
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a90603d32b4d2f1c0d53d658c1f82ff53":[9,3,0,0,0,1897,3,5],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#aba689b9b98504d41a06ea91aafbe1ab0":[9,3,0,0,0,1897,3,4],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#abf6c1f13e9e9f7a605a2cfd02a103bb9":[9,3,0,0,0,1897,3,3],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#aea94ff613da658ba097aebf40f87e370":[9,3,0,0,0,1897,3,2],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#aeba25060561095e117f738c43eb4aeec":[9,3,0,0,0,1897,3,10],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#af11e445c392983a3575dec72a21b3fad":[9,3,0,0,0,1897,3,9],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#af3246b142ad4f21dc2bc9a9d51d774ad":[9,3,0,0,0,1897,3,6],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#af92521e4398af377d7e4be6c690c4ca0":[9,3,0,0,0,1897,3,11],
 "classMR_1_1VoxelsLoad_1_1Const__RawParameters.html":[9,3,0,0,0,1897,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX155 =
 "classMR_1_1WeightedShell_1_1ParametersBase.html#a488cdd7058f30cb127c7c859ec92df3b":[9,3,0,0,0,1904,5,5],
 "classMR_1_1WeightedShell_1_1ParametersBase.html#a6bf14ad3436535e394f2094d049cac08":[9,3,0,0,0,1904,5,0],
 "classMR_1_1WeightedShell_1_1ParametersBase.html#a6f22d6d3a4e93b126d07995814fe7f9b":[9,3,0,0,0,1904,5,7],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a76f371ba4ee6c8f6db954f9afe97643b":[9,3,0,0,0,1904,5,3],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a7d539e61c82d4b0011f6b7d4d9685812":[9,3,0,0,0,1904,5,6],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a9a9a8b0e72bb74a95f0ecc1af2dc3367":[9,3,0,0,0,1904,5,8],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#ab6267f2ded7c77a959e8a2e9039cccea":[9,3,0,0,0,1904,5,1],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#af05a6c82bbe36efac22fd6c6b5e16de0":[9,3,0,0,0,1904,5,2],
-"classMR_1_1WeightedShell_1_1ParametersMetric.html":[9,3,0,0,0,1904,6],
-"classMR_1_1WeightedShell_1_1ParametersMetric.html#a02a917f5d71a4830cfb1f5dd88a7e3b0":[9,3,0,0,0,1904,6,0]
+"classMR_1_1WeightedShell_1_1ParametersBase.html#a76f371ba4ee6c8f6db954f9afe97643b":[9,3,0,0,0,1904,5,3]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SubdivideSettings.html#af4c50e1143edfb7886c734be3226ff9d":[9,0,0,9,7,0,11],
+"structMR_1_1SubdivideSettings.html#afcfc1a9eeddefe49c96b100fce1be413":[9,0,0,9,7,0,13],
 "structMR_1_1SubdivideSettings.html#aff0af54aeab721522fe62a3eab94a74d":[9,0,0,9,7,0,7],
 "structMR_1_1SurfaceManipulationWidget_1_1PickedVertData.html":[9,0,0,19,801],
 "structMR_1_1SurfaceManipulationWidget_1_1Settings.html":[9,0,0,19,800],
@@ -247,7 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1TestEngine_1_1ValueEntry_1_1Value_3_01T_01_4.html#ae87e1750cabd4b10198e82ed353eb4f1":[9,0,1,0,1,54,2,7,1,1],
 "structMR_1_1UI_1_1TestEngine_1_1ValueEntry_1_1Value_3_01T_01_4.html#ae87e1750cabd4b10198e82ed353eb4f1":[9,0,2,0,1,35,0,7,1,1],
 "structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html":[9,0,1,0,1,54,2,1,0],
-"structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html":[9,0,2,0,1,35,0,1,0],
-"structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html#a2b990620883498579ca16a0128629999":[9,0,1,0,1,54,2,1,0,1],
-"structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html#a2b990620883498579ca16a0128629999":[9,0,2,0,1,35,0,1,0,1]
+"structMR_1_1UI_1_1TestEngine_1_1detail_1_1BoundedValue.html":[9,0,2,0,1,35,0,1,0]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX128 =
 {
+"classMR_1_1ObjectPointsHolder.html#a020549937de7904cbdba95b63fb17a11":[9,3,0,0,0,1495,5],
+"classMR_1_1ObjectPointsHolder.html#a09137708e4a0c1a56f8961df9eee1cfa":[9,3,0,0,0,1495,20],
+"classMR_1_1ObjectPointsHolder.html#a0f66af3fe6f261873d1e83662a408e59":[9,3,0,0,0,1495,21],
+"classMR_1_1ObjectPointsHolder.html#a1344337a3017ea86839e58bfa0d9a15c":[9,3,0,0,0,1495,60],
+"classMR_1_1ObjectPointsHolder.html#a136aed65420bbf372d008e39133b3e02":[9,3,0,0,0,1495,45],
+"classMR_1_1ObjectPointsHolder.html#a165bcfe88aac4863bd9aa2df769dbf1b":[9,3,0,0,0,1495,49],
 "classMR_1_1ObjectPointsHolder.html#a190781202af001ce20eb094dd8db70fb":[9,3,0,0,0,1495,30],
 "classMR_1_1ObjectPointsHolder.html#a1a0eb7b01c367644a0d157eb93681892":[9,3,0,0,0,1495,59],
 "classMR_1_1ObjectPointsHolder.html#a1b7fd4a3593f4ada7f567b9b2e17a64f":[9,3,0,0,0,1495,27],
@@ -243,11 +249,5 @@ var NAVTREEINDEX128 =
 "classMR_1_1OffsetParameters.html#a4563b83d83b6f1e6c00cd0e675e14f1b":[9,3,0,0,0,1515,1],
 "classMR_1_1OffsetParameters.html#a5b485b22763e65075494699cef2066b4":[9,3,0,0,0,1515,7],
 "classMR_1_1OffsetParameters.html#a6a4565b7c3bd1751752417aa56bcb010":[9,3,0,0,0,1515,2],
-"classMR_1_1OffsetParameters.html#a70d9f573eadce16d095cd67fd67f8e9a":[9,3,0,0,0,1515,0],
-"classMR_1_1OffsetParameters.html#a7c089360b553e7e031fa498d6db9a39b":[9,3,0,0,0,1515,8],
-"classMR_1_1OffsetParameters.html#a8bdbf80a715a2d91964d41ae583ce5ca":[9,3,0,0,0,1515,12],
-"classMR_1_1OffsetParameters.html#a926b3a0734a5e83932a2351a44f6c1bb":[9,3,0,0,0,1515,9],
-"classMR_1_1OffsetParameters.html#a95db8c8a28a5c29246f8c5303c0c5bb0":[9,3,0,0,0,1515,10],
-"classMR_1_1OffsetParameters.html#aa78070e191992f767afbbcc91dc0ceb3":[9,3,0,0,0,1515,4],
-"classMR_1_1OffsetParameters.html#ad59db04bd83db6829320e54ed757148c":[9,3,0,0,0,1515,11]
+"classMR_1_1OffsetParameters.html#a70d9f573eadce16d095cd67fd67f8e9a":[9,3,0,0,0,1515,0]
 };
