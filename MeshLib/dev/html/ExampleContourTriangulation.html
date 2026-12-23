@@ -157,7 +157,8 @@ $(function(){initNavTree('ExampleContourTriangulation.html','',''); });
 <div class="line">        std::cerr &lt;&lt; imageLoadRes.error() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">        <span class="keywordflow">return</span> 1; <span class="comment">// error while loading file</span></div>
 <div class="line">    }</div>
-<div class="line">    <span class="keyword">auto</span> dmRes = <a class="code hl_functionRef" href="./Cpp/group__DistanceMapGroup.html#gae5873b0d32e494a0e4eb9c14a39f9b1b">MR::convertImageToDistanceMap</a>( *imageLoadRes );</div>
+<div class="line">    <span class="comment">// zero threshold keeps black pixels valid, otherwise the iso-lines would be open near them, and only closed contours can be triangulated</span></div>
+<div class="line">    <span class="keyword">auto</span> dmRes = <a class="code hl_functionRef" href="./Cpp/group__DistanceMapGroup.html#gae5873b0d32e494a0e4eb9c14a39f9b1b">MR::convertImageToDistanceMap</a>( *imageLoadRes, 0.0f );</div>
 <div class="line">    <span class="keywordflow">if</span> ( !dmRes.has_value() )</div>
 <div class="line">    {</div>
 <div class="line">        std::cerr &lt;&lt; dmRes.error() &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
@@ -193,7 +194,8 @@ $(function(){initNavTree('ExampleContourTriangulation.html','',''); });
 <li><b class="tab-title">Python</b> <div class="fragment"><div class="line"><span class="keyword">from</span> meshlib <span class="keyword">import</span> mrmeshpy <span class="keyword">as</span> mm</div>
 <div class="line"><span class="keyword">from</span> pathlib <span class="keyword">import</span> Path</div>
 <div class="line"> </div>
-<div class="line">dm = mm.loadDistanceMapFromImage(<span class="stringliteral">&quot;logo.jpg&quot;</span>) <span class="comment"># load image</span></div>
+<div class="line"><span class="comment"># load image; zero threshold keeps black pixels valid, otherwise the iso-lines would be open near them, and only closed contours can be triangulated</span></div>
+<div class="line">dm = mm.loadDistanceMapFromImage(<span class="stringliteral">&quot;logo.jpg&quot;</span>, threshold=0)</div>
 <div class="line">pl2 = mm.distanceMapTo2DIsoPolyline(dm, 210) <span class="comment"># make iso lines from image</span></div>
 <div class="line">logo_mesh = mm.PlanarTriangulation.triangulateContours(pl2.contours()) <span class="comment"># triangulate isolines</span></div>
 <div class="line"> </div>
@@ -228,7 +230,8 @@ $(function(){initNavTree('ExampleContourTriangulation.html','',''); });
 <div class="line">        <span class="keywordflow">goto</span> fail_load; <span class="comment">// error while loading file</span></div>
 <div class="line">    }</div>
 <div class="line"> </div>
-<div class="line">    MR_expected_MR_DistanceMap_std_string* dmRes = MR_convertImageToDistanceMap( image, NULL, NULL );</div>
+<div class="line">    <span class="comment">// zero threshold keeps black pixels valid, otherwise the iso-lines would be open near them, and only closed contours can be triangulated</span></div>
+<div class="line">    MR_expected_MR_DistanceMap_std_string* dmRes = MR_convertImageToDistanceMap( image, &amp;(<span class="keywordtype">float</span>){0.0f}, NULL );</div>
 <div class="line">    MR_DistanceMap* dm = MR_expected_MR_DistanceMap_std_string_value_mut( dmRes );</div>
 <div class="line">    <span class="keywordflow">if</span> ( !dm )</div>
 <div class="line">    {</div>
@@ -268,7 +271,8 @@ $(function(){initNavTree('ExampleContourTriangulation.html','',''); });
 <div class="line">    {</div>
 <div class="line">        <span class="comment">// load image as distance map</span></div>
 <div class="line">        var image = <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.<a class="code hl_namespaceRef" href="./Cpp/namespaceMR_1_1ImageLoad.html">ImageLoad</a>.fromAnySupportedFormat(<span class="stringliteral">&quot;logo.jpg&quot;</span>);</div>
-<div class="line">        var dm = <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.convertImageToDistanceMap(image);</div>
+<div class="line">        <span class="comment">// zero threshold keeps black pixels valid, otherwise the iso-lines would be open near them, and only closed contours can be triangulated</span></div>
+<div class="line">        var dm = <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.convertImageToDistanceMap(image, 0.0f);</div>
 <div class="line"> </div>
 <div class="line">        var pl2 = <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.distanceMapTo2DIsoPolyline(dm, 210.0f);</div>
 <div class="line">        var triangulationRes = <a class="code hl_namespaceRef" href="./Cpp/namespaceMR.html">MR</a>.<a class="code hl_namespaceRef" href="./Cpp/namespaceMR_1_1PlanarTriangulation.html">PlanarTriangulation</a>.triangulateContours(pl2.contours());</div>
@@ -285,7 +289,8 @@ $(function(){initNavTree('ExampleContourTriangulation.html','',''); });
 <div class="line">{</div>
 <div class="line">    // load image as distance map</div>
 <div class="line">    let image = meshlib::image_load::from_any_supported_format(&quot;logo.jpg&quot;).into_result()?;</div>
-<div class="line">    let dm = meshlib::convert_image_to_distance_map(&amp;image, None, None).into_result()?;</div>
+<div class="line">    // zero threshold keeps black pixels valid, otherwise the iso-lines would be open near them, and only closed contours can be triangulated</div>
+<div class="line">    let dm = meshlib::convert_image_to_distance_map(&amp;image, Some(0.0), None).into_result()?;</div>
 <div class="line"> </div>
 <div class="line">    let pl2 = meshlib::distance_map_to2_d_iso_polyline(&amp;dm, 210.0);</div>
 <div class="line">    let triangulation_res = meshlib::planar_triangulation::triangulate_contours_std_vector_std_vector_mr_vector2f(&amp;pl2.contours(None), None);</div>
@@ -309,7 +314,8 @@ $(function(){initNavTree('ExampleContourTriangulation.html','',''); });
 <div class="line">        <span class="comment">// load image as distance map</span></div>
 <div class="line">        <span class="comment">// An error is thrown as `UnexpectedResultException`.</span></div>
 <div class="line">        Image image = meshlib.imageload.Functions.fromAnySupportedFormat(<span class="stringliteral">&quot;logo.jpg&quot;</span>);</div>
-<div class="line">        DistanceMap dm = Functions.convertImageToDistanceMap(image, <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
+<div class="line">        <span class="comment">// zero threshold keeps black pixels valid, otherwise the iso-lines would be open near them, and only closed contours can be triangulated</span></div>
+<div class="line">        DistanceMap dm = Functions.convertImageToDistanceMap(image, 0.0f, <span class="keyword">null</span>);</div>
 <div class="line"> </div>
 <div class="line">        Polyline2 pl2 = Functions.distanceMapTo2DIsoPolyline(dm, 210.0f);</div>
 <div class="line">        Mesh triangulationRes = meshlib.planartriangulation.Functions.triangulateContours(pl2.contours(<span class="keyword">null</span>), <span class="keyword">null</span>);</div>

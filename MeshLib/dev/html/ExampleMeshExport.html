@@ -165,7 +165,21 @@ $(function(){initNavTree('ExampleMeshExport.html','',''); });
 <div class="ttc" id="agroup__GeneralGroup_html_gaf6739310dc9f9e21c461819ea47dc086"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a></div><div class="ttdeci">const std::shared_ptr&lt; const Mesh &gt; &amp; mesh() const</div></div>
 <div class="ttc" id="astructMR_1_1Mesh_html"><div class="ttname"><a href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a></div></div>
 </div><!-- fragment --></li>
-<li><b class="tab-title">Python</b> See a more relevant example: <a class="el" href="ExampleNumpy.html">Using Numpy</a></li>
+<li><b class="tab-title">Python</b> <div class="fragment"><div class="line"><span class="keyword">from</span> meshlib <span class="keyword">import</span> mrmeshnumpy, mrmeshpy</div>
+<div class="line"> </div>
+<div class="line"><span class="comment"># create some mesh</span></div>
+<div class="line">mesh = mrmeshpy.makeCube()</div>
+<div class="line"> </div>
+<div class="line"><span class="comment"># all point coordinates, as a float array of shape (number of points, 3)</span></div>
+<div class="line">points = mrmeshnumpy.getNumpyVerts(mesh)</div>
+<div class="line"> </div>
+<div class="line"><span class="comment"># vertices of all triangles, as an integer array of shape (number of triangles, 3) with indices into the points array;</span></div>
+<div class="line"><span class="comment"># rows of deleted triangles are zeros, call mesh.pack() before getting points and triangles to avoid them</span></div>
+<div class="line">triangles = mrmeshnumpy.getNumpyFaces(mesh.topology)</div>
+<div class="line"> </div>
+<div class="line"><span class="comment"># TODO: export in your format</span></div>
+<div class="line">print(f<span class="stringliteral">&quot;{len(points)} vertices, {len(triangles)} triangles&quot;</span>)</div>
+</div><!-- fragment --> See also: <a class="el" href="ExampleNumpy.html">Using Numpy</a></li>
 <li><b class="tab-title">C</b> <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;MRCMesh/MRCube.h&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;MRCMesh/MRMesh.h&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;MRCMesh/MRMeshTopology.h&gt;</span></div>
