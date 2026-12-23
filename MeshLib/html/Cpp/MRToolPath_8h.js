@@ -23,5 +23,7 @@ var MRToolPath_8h =
     [ "MR::interpolateArcs", "group__GeneralGroup.html#gad92ea78439f58b683c4580b4100a379d", null ],
     [ "MR::interpolateLines", "group__GeneralGroup.html#ga6209e9d14f32919cc6a9a9d7cd2e93ca", null ],
     [ "MR::lacingToolPath", "group__GeneralGroup.html#ga4ace8f8e8e272418344b22a43ceb26e8", null ],
+    [ "MR::sampleGcodeByTime", "group__GeneralGroup.html#ga7733ea0acbbe2a6075f3061eb753e2b3", null ],
+    [ "MR::sampleToolPathByTime", "group__GeneralGroup.html#ga5c560d8524ab18b23d135ead15bee592", null ],
     [ "MR::smoothSelection", "group__GeneralGroup.html#ga2e5a76df228902b02d151b1955e2ed3b", null ]
 ];

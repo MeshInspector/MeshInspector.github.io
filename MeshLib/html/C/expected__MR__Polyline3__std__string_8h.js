@@ -8,6 +8,7 @@ var expected__MR__Polyline3__std__string_8h =
     [ "MR_expected_MR_Polyline3_std_string_DestroyArray", "expected__MR__Polyline3__std__string_8h.html#ad321099ddbb28cad471cb7821033cdb4", null ],
     [ "MR_expected_MR_Polyline3_std_string_error", "expected__MR__Polyline3__std__string_8h.html#a4eee081dc92a6672f94267dc0e97e5ce", null ],
     [ "MR_expected_MR_Polyline3_std_string_error_mut", "expected__MR__Polyline3__std__string_8h.html#a0f821730ecaeb1a058f811a78402fe45", null ],
+    [ "MR_expected_MR_Polyline3_std_string_FromError", "expected__MR__Polyline3__std__string_8h.html#a8b121f17324dfef32e44e98d74ec2879", null ],
     [ "MR_expected_MR_Polyline3_std_string_OffsetMutablePtr", "expected__MR__Polyline3__std__string_8h.html#a04522506ea9e30dd8742a11372d81cc6", null ],
     [ "MR_expected_MR_Polyline3_std_string_OffsetPtr", "expected__MR__Polyline3__std__string_8h.html#af9c8afeefa5b50620e3e0d392b105697", null ],
     [ "MR_expected_MR_Polyline3_std_string_success", "expected__MR__Polyline3__std__string_8h.html#a41f39e885aa4393f548f7f756a02c244", null ],

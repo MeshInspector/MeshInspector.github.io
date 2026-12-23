@@ -4,7 +4,6 @@ var MRVisualObject_8rs =
     [ "meshlib::VisualizeMaskType", "structmeshlib_1_1VisualizeMaskType.html", null ],
     [ "meshlib::AnyVisualizeMaskEnum", "structmeshlib_1_1AnyVisualizeMaskEnum.html", "structmeshlib_1_1AnyVisualizeMaskEnum" ],
     [ "meshlib::Dirty", "structmeshlib_1_1Dirty.html", "structmeshlib_1_1Dirty" ],
-    [ "meshlib::IsVisualizeMaskEnum_MR_AnyVisualizeMaskEnum", "structmeshlib_1_1IsVisualizeMaskEnum__MR__AnyVisualizeMaskEnum.html", "structmeshlib_1_1IsVisualizeMaskEnum__MR__AnyVisualizeMaskEnum" ],
     [ "meshlib::IsVisualizeMaskEnum_MR_DimensionsVisualizePropertyType", "structmeshlib_1_1IsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType.html", "structmeshlib_1_1IsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType" ],
     [ "meshlib::IsVisualizeMaskEnum_MR_FeatureVisualizePropertyType", "structmeshlib_1_1IsVisualizeMaskEnum__MR__FeatureVisualizePropertyType.html", "structmeshlib_1_1IsVisualizeMaskEnum__MR__FeatureVisualizePropertyType" ],
     [ "meshlib::IsVisualizeMaskEnum_MR_LabelVisualizePropertyType", "structmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html", "structmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType" ],

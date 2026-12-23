@@ -23,7 +23,7 @@
 <meta name="generator" content="Doxygen 1.14.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="description" content="Mesh decimation with MeshLib: reduce the triangle count of a mesh while keeping its shape, with code in C++, Python, C, C# and JavaScript."/>
-<title>MeshLib Documentation: Mesh Decimation</title>
+<title>MeshLib Documentation: Mesh Decimate</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -131,7 +131,7 @@ $(function(){initNavTree('ExampleMeshDecimate.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">Mesh Decimation </div></div>
+  <div class="headertitle"><div class="title">Mesh Decimate </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2examples_2MeshDecimate"></a></p>
@@ -345,9 +345,9 @@ $(function(){initNavTree('ExampleMeshDecimate.html','',''); });
 <img src="decimate_after.png" alt=""/>
 </div>
 </li>
-<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import createMeshLib from &#39;@meshinspector/meshlib&#39;;</div>
+<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import * as ml from &#39;@meshinspector/meshlib&#39;;</div>
 <div class="line"> </div>
-<div class="line">const ml = await createMeshLib();</div>
+<div class="line">await ml.init();</div>
 <div class="line"> </div>
 <div class="line">// Load mesh</div>
 <div class="line">using mesh = ml.MeshLoad.fromAnySupportedFormat(&#39;mesh.stl&#39;);</div>
@@ -371,7 +371,7 @@ $(function(){initNavTree('ExampleMeshDecimate.html','',''); });
 <div class="line">ml.decimateMesh(mesh, settings);</div>
 <div class="line"> </div>
 <div class="line">// Save result</div>
-<div class="line">ml.MeshSave.toAnySupportedFormat(mesh, &#39;decimated_mesh.stl&#39;);</div>
+<div class="line">ml.MeshSave.toAnySupportedFormat(mesh, &#39;decimatedMesh.stl&#39;);</div>
 </div><!-- fragment -->   <dl class="section note"><dt>Note</dt><dd>The <span class="tt">using</span> declaration requires Node.js 24+ or a modern browser. On older runtimes, call <span class="tt">.delete()</span> on each object instead (see <a class="el" href="MeshLibJsSetupGuide.html#JsMemoryManagement">Memory Management</a> in the JavaScript Setup Guide).  </dd></dl>
 Source mesh <div class="image">
 <img src="decimate_before.png" alt=""/>

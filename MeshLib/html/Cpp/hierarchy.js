@@ -20,6 +20,8 @@ var hierarchy =
     [ "MR::AABBTreeWideLeafTri", "structMR_1_1AABBTreeWideLeafTri.html", null ],
     [ "MR::SpaceMouse::Action", "structMR_1_1SpaceMouse_1_1Action.html", null ],
     [ "MR::AffineXf< V >", "structMR_1_1AffineXf.html", null ],
+    [ "MR::Features::AlignPair", "structMR_1_1Features_1_1AlignPair.html", null ],
+    [ "MR::Features::AlignParams", "structMR_1_1Features_1_1AlignParams.html", null ],
     [ "MR::AllLocalTriangulations", "structMR_1_1AllLocalTriangulations.html", null ],
     [ "MR::Allocator< T >", "structMR_1_1Allocator.html", null ],
     [ "MR::AlphaShapeData", "structMR_1_1AlphaShapeData.html", null ],
@@ -194,6 +196,9 @@ var hierarchy =
     [ "MR::Nesting::BoxNestingCorner", "structMR_1_1Nesting_1_1BoxNestingCorner.html", null ],
     [ "MR::Nesting::BoxNestingOptions", "structMR_1_1Nesting_1_1BoxNestingOptions.html", null ],
     [ "MR::Nesting::BoxNestingParams", "structMR_1_1Nesting_1_1BoxNestingParams.html", null ],
+    [ "MR::BSplineCurve", "structMR_1_1BSplineCurve.html", null ],
+    [ "MR::BSplineSurface", "structMR_1_1BSplineSurface.html", null ],
+    [ "MR::BSplineSurfaceFitSettings", "structMR_1_1BSplineSurfaceFitSettings.html", null ],
     [ "MR::Buffer< V, I >", "classMR_1_1Buffer.html", null ],
     [ "MR::MeshBuilder::BuildSettings", "structMR_1_1MeshBuilder_1_1BuildSettings.html", null ],
     [ "MR::UI::ButtonCustomizationParams", "structMR_1_1UI_1_1ButtonCustomizationParams.html", null ],
@@ -201,6 +206,7 @@ var hierarchy =
     [ "MR::UI::ButtonIconCustomizationParams", "structMR_1_1UI_1_1ButtonIconCustomizationParams.html", null ],
     [ "MR::RibbonButtonDrawer::ButtonItemWidth", "structMR_1_1RibbonButtonDrawer_1_1ButtonItemWidth.html", null ],
     [ "MR::UI::CachedTextSize", "structMR_1_1UI_1_1CachedTextSize.html", null ],
+    [ "MR::CacheLinePriorityQueue< T, P >", "classMR_1_1CacheLinePriorityQueue.html", null ],
     [ "MR::Parallel::CallSimply", "structMR_1_1Parallel_1_1CallSimply.html", null ],
     [ "MR::Parallel::CallSimplyMaker", "structMR_1_1Parallel_1_1CallSimplyMaker.html", null ],
     [ "MR::Parallel::CallWithTLS< T >", "structMR_1_1Parallel_1_1CallWithTLS.html", null ],
@@ -284,6 +290,9 @@ var hierarchy =
       ] ],
       [ "MR::MultiListener< DragStartListener, DragListener, DragEndListener, NameTagClickListener >", "structMR_1_1MultiListener.html", [
         [ "MR::PlaneWidget", "classMR_1_1PlaneWidget.html", null ]
+      ] ],
+      [ "MR::MultiListener< DragStartListener, DragListener, DragEndListener, MouseClickListener >", "structMR_1_1MultiListener.html", [
+        [ "MR::RayWidget", "classMR_1_1RayWidget.html", null ]
       ] ],
       [ "MR::MultiListener< PreDrawListener >", "structMR_1_1MultiListener.html", [
         [ "MR::ResetSceneMenuItem", "classMR_1_1ResetSceneMenuItem.html", null ]
@@ -447,6 +456,7 @@ var hierarchy =
     [ "MR::FillHoleMetric", "structMR_1_1FillHoleMetric.html", null ],
     [ "MR::FillHoleNicelySettings", "structMR_1_1FillHoleNicelySettings.html", null ],
     [ "MR::FillHoleParams", "structMR_1_1FillHoleParams.html", null ],
+    [ "MR::FillPlanarHoleParams", "structMR_1_1FillPlanarHoleParams.html", null ],
     [ "MR::FindDisorientationParams", "structMR_1_1FindDisorientationParams.html", null ],
     [ "MR::UI::RectAllocator::FindFreeRectResult", "structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html", null ],
     [ "MR::FindInnerShellSettings", "structMR_1_1FindInnerShellSettings.html", null ],
@@ -455,6 +465,10 @@ var hierarchy =
     [ "MR::FindOverlappingSettings", "structMR_1_1FindOverlappingSettings.html", null ],
     [ "MR::FixUndercuts::FindParams", "structMR_1_1FixUndercuts_1_1FindParams.html", null ],
     [ "MR::FindProjectionOnPointsSettings", "structMR_1_1FindProjectionOnPointsSettings.html", null ],
+    [ "MR::FitBSplineSurfaceToMeshSettings", "structMR_1_1FitBSplineSurfaceToMeshSettings.html", null ],
+    [ "MR::FitSmoothSurfacesSettings", "structMR_1_1FitSmoothSurfacesSettings.html", null ],
+    [ "MR::FittedBSplineSurface", "structMR_1_1FittedBSplineSurface.html", null ],
+    [ "MR::FittedSmoothSurface", "structMR_1_1FittedSmoothSurface.html", null ],
     [ "MR::FixCreasesParams", "structMR_1_1FixCreasesParams.html", null ],
     [ "MR::FixMeshDegeneraciesParams", "structMR_1_1FixMeshDegeneraciesParams.html", null ],
     [ "MR::FixUndercuts::FixParams", "structMR_1_1FixUndercuts_1_1FixParams.html", null ],
@@ -731,6 +745,7 @@ var hierarchy =
       [ "MR::RenderResetDirtyComponent", "classMR_1_1RenderResetDirtyComponent.html", null ],
       [ "MR::RenderVolumeObject", "classMR_1_1RenderVolumeObject.html", null ]
     ] ],
+    [ "MR::IScannerBackend", "classMR_1_1IScannerBackend.html", null ],
     [ "MR::ISceneSelectionChange", "classMR_1_1ISceneSelectionChange.html", [
       [ "MR::SceneSelectionChangeClose", "classMR_1_1SceneSelectionChangeClose.html", null ],
       [ "MR::SceneSelectionChangeRestart", "classMR_1_1SceneSelectionChangeRestart.html", null ],
@@ -861,9 +876,6 @@ var hierarchy =
     [ "MR::MeshAttributesToUpdate", "structMR_1_1MeshAttributesToUpdate.html", null ],
     [ "MR::MeshDiff", "classMR_1_1MeshDiff.html", null ],
     [ "MR::MeshFromVoxelsPostProcessingParams", "structMR_1_1MeshFromVoxelsPostProcessingParams.html", null ],
-    [ "MR::MeshIntersectionResult", "structMR_1_1MeshIntersectionResult.html", [
-      [ "MR::MultiMeshIntersectionResult", "structMR_1_1MultiMeshIntersectionResult.html", null ]
-    ] ],
     [ "MR::MeshLoad::MeshLoader", "structMR_1_1MeshLoad_1_1MeshLoader.html", null ],
     [ "MR::MeshLoadSettings", "structMR_1_1MeshLoadSettings.html", null ],
     [ "MR::MeshMeshConverter", "structMR_1_1MeshMeshConverter.html", null ],
@@ -874,17 +886,19 @@ var hierarchy =
     [ "MR::MeshOrPoints", "classMR_1_1MeshOrPoints.html", null ],
     [ "MR::MeshOrPointsObject", "classMR_1_1MeshOrPointsObject.html", null ],
     [ "MR::MeshOrPointsXf", "structMR_1_1MeshOrPointsXf.html", null ],
+    [ "MR::MeshPartBoundaryMetrics", "structMR_1_1MeshPartBoundaryMetrics.html", null ],
+    [ "MR::MeshPartTopologyMetrics", "structMR_1_1MeshPartTopologyMetrics.html", null ],
     [ "MR::MeshBuilder::MeshPiece", "structMR_1_1MeshBuilder_1_1MeshPiece.html", null ],
     [ "MR::MeshPoint", "structMR_1_1MeshPoint.html", null ],
     [ "MR::MeshPointAndDistance", "structMR_1_1MeshPointAndDistance.html", null ],
     [ "MR::MeshProjectionParameters", "structMR_1_1MeshProjectionParameters.html", [
       [ "MR::ShrinkwrapParameters", "structMR_1_1ShrinkwrapParameters.html", null ]
     ] ],
-    [ "MR::MeshProjectionResult", "structMR_1_1MeshProjectionResult.html", null ],
     [ "MR::MeshProjectionTransforms", "structMR_1_1MeshProjectionTransforms.html", null ],
     [ "MR::MeshRegion< RegionTag >", "structMR_1_1MeshRegion.html", null ],
     [ "MR::MeshSave::MeshSaver", "structMR_1_1MeshSave_1_1MeshSaver.html", null ],
     [ "MR::MeshSave::MeshSaverCapabilities", "structMR_1_1MeshSave_1_1MeshSaverCapabilities.html", null ],
+    [ "MR::MeshSegmenter< Policy >", "classMR_1_1MeshSegmenter.html", null ],
     [ "MR::MeshToDirectionVolumeParams", "structMR_1_1MeshToDirectionVolumeParams.html", null ],
     [ "MR::MeshToDistanceMapParams", "structMR_1_1MeshToDistanceMapParams.html", null ],
     [ "MR::MeshToDistanceVolumeParams", "structMR_1_1MeshToDistanceVolumeParams.html", null ],
@@ -920,6 +934,8 @@ var hierarchy =
     [ "MR::PointsLoad::NamedCloud", "structMR_1_1PointsLoad_1_1NamedCloud.html", null ],
     [ "MR::MeshLoad::NamedMesh", "structMR_1_1MeshLoad_1_1NamedMesh.html", null ],
     [ "MR::MeshSave::NamedXfMesh", "structMR_1_1MeshSave_1_1NamedXfMesh.html", null ],
+    [ "MR::NarrowConnectionsSettings", "structMR_1_1NarrowConnectionsSettings.html", null ],
+    [ "MR::NarrowNeckSegmentPolicy", "structMR_1_1NarrowNeckSegmentPolicy.html", null ],
     [ "MR::Nesting::Nesting3mfParams", "structMR_1_1Nesting_1_1Nesting3mfParams.html", null ],
     [ "MR::Nesting::NestingBaseParams", "structMR_1_1Nesting_1_1NestingBaseParams.html", null ],
     [ "MR::Nesting::NestingResult", "structMR_1_1Nesting_1_1NestingResult.html", null ],
@@ -1084,6 +1100,13 @@ var hierarchy =
     [ "MR::detail::PointDegree", "structMR_1_1detail_1_1PointDegree.html", null ],
     [ "MR::PointInAllSpaces", "structMR_1_1PointInAllSpaces.html", null ],
     [ "MR::PointOnFace", "structMR_1_1PointOnFace.html", null ],
+    [ "MR::PointOnFaceBary", "structMR_1_1PointOnFaceBary.html", [
+      [ "MR::MeshIntersectionResult", "structMR_1_1MeshIntersectionResult.html", [
+        [ "MR::MultiMeshIntersectionResult", "structMR_1_1MultiMeshIntersectionResult.html", null ]
+      ] ],
+      [ "MR::MeshProjectionResult", "structMR_1_1MeshProjectionResult.html", null ],
+      [ "MR::SignedDistanceToMeshResult", "structMR_1_1SignedDistanceToMeshResult.html", null ]
+    ] ],
     [ "MR::PointOnObject", "structMR_1_1PointOnObject.html", null ],
     [ "MR::RenderDimensions::PointParams", "structMR_1_1RenderDimensions_1_1PointParams.html", null ],
     [ "MR::PointsLoad::PointsLoader", "structMR_1_1PointsLoad_1_1PointsLoader.html", null ],
@@ -1098,6 +1121,7 @@ var hierarchy =
     [ "MR::Cuda::Polyline3DataHolder", "classMR_1_1Cuda_1_1Polyline3DataHolder.html", null ],
     [ "MR::PolylineIntersectionResult2", "structMR_1_1PolylineIntersectionResult2.html", null ],
     [ "MR::PolylineMaker", "structMR_1_1PolylineMaker.html", null ],
+    [ "MR::PolylinePolylineDistanceResult", "structMR_1_1PolylinePolylineDistanceResult.html", null ],
     [ "MR::PolylineProjectionResult< V >", "structMR_1_1PolylineProjectionResult.html", null ],
     [ "PolylineProjectionResult3", null, [
       [ "MR::PolylineProjectionResult3Arg", "structMR_1_1PolylineProjectionResult3Arg.html", null ]
@@ -1117,6 +1141,7 @@ var hierarchy =
     [ "MR::PositionVertsSmoothlyParams", "structMR_1_1PositionVertsSmoothlyParams.html", null ],
     [ "MR::PrecipitationSimulator", "classMR_1_1PrecipitationSimulator.html", null ],
     [ "MR::PreciseCutPoint", "structMR_1_1PreciseCutPoint.html", null ],
+    [ "MR::PreciseSweepPoint2", "structMR_1_1PreciseSweepPoint2.html", null ],
     [ "MR::PreciseVertCoord", "structMR_1_1PreciseVertCoord.html", null ],
     [ "MR::PreciseVertCoords", "structMR_1_1PreciseVertCoords.html", null ],
     [ "MR::PreciseVertCoords2", "structMR_1_1PreciseVertCoords2.html", null ],
@@ -1133,6 +1158,7 @@ var hierarchy =
     [ "MR::QuadricApprox", "classMR_1_1QuadricApprox.html", null ],
     [ "MR::QuadTextureVertexObject", "classMR_1_1QuadTextureVertexObject.html", null ],
     [ "MR::Quaternion< T >", "structMR_1_1Quaternion.html", null ],
+    [ "MR::Queue< T >", "classMR_1_1Queue.html", null ],
     [ "MR::UI::RadioButtonOrModifierState", "structMR_1_1UI_1_1RadioButtonOrModifierState.html", null ],
     [ "MR::RenderDimensions::RadiusParams", "structMR_1_1RenderDimensions_1_1RadiusParams.html", null ],
     [ "MR::RangeCounter< TreeT >", "classMR_1_1RangeCounter.html", null ],
@@ -1234,6 +1260,9 @@ var hierarchy =
     ] ],
     [ "MR::VoxelsSave::SavingSettings", "structMR_1_1VoxelsSave_1_1SavingSettings.html", null ],
     [ "MR::ViewportGL::ScaledPickRes", "structMR_1_1ViewportGL_1_1ScaledPickRes.html", null ],
+    [ "MR::ScannerBackendAdder", "classMR_1_1ScannerBackendAdder.html", null ],
+    [ "MR::ScannerCapabilities", "structMR_1_1ScannerCapabilities.html", null ],
+    [ "MR::ScannerLiveFrame", "structMR_1_1ScannerLiveFrame.html", null ],
     [ "MR::SceneCache", "classMR_1_1SceneCache.html", null ],
     [ "MR::SceneColors", "structMR_1_1SceneColors.html", null ],
     [ "MR::SceneObjectsListDrawer", "classMR_1_1SceneObjectsListDrawer.html", [
@@ -1284,8 +1313,10 @@ var hierarchy =
       [ "MR::Signal< void(uint32_t mask)>", "structMR_1_1Signal.html", null ],
       [ "MR::Signal< T >", "structMR_1_1Signal.html", null ]
     ] ],
-    [ "MR::SignedDistanceToMeshResult", "structMR_1_1SignedDistanceToMeshResult.html", null ],
     [ "MR::SignedProduct< A, B >", "structMR_1_1SignedProduct.html", null ],
+    [ "MR::SimpleSegmentBdData", "structMR_1_1SimpleSegmentBdData.html", null ],
+    [ "MR::SimpleSegmentData", "structMR_1_1SimpleSegmentData.html", null ],
+    [ "MR::SimpleSegmentPolicy", "structMR_1_1SimpleSegmentPolicy.html", null ],
     [ "MR::SimpleTimeRecord", "structMR_1_1SimpleTimeRecord.html", [
       [ "MR::TimeRecord", "structMR_1_1TimeRecord.html", [
         [ "MR::ThreadRootTimeRecord", "structMR_1_1ThreadRootTimeRecord.html", null ]
@@ -1363,6 +1394,9 @@ var hierarchy =
       [ "MR::ConstantCuspParams", "structMR_1_1ConstantCuspParams.html", null ]
     ] ],
     [ "MR::ToolPathResult", "structMR_1_1ToolPathResult.html", null ],
+    [ "MR::ToolPathSample", "structMR_1_1ToolPathSample.html", null ],
+    [ "MR::CacheLinePriorityQueue< T, P >::TopPath", "structMR_1_1CacheLinePriorityQueue_1_1TopPath.html", null ],
+    [ "MR::Torus3< T >", "structMR_1_1Torus3.html", null ],
     [ "MR::TouchpadParameters", "structMR_1_1TouchpadParameters.html", null ],
     [ "MR::TransformedMesh", "structMR_1_1TransformedMesh.html", null ],
     [ "MR::TransformVdbVolumeResult", "structMR_1_1TransformVdbVolumeResult.html", null ],
@@ -1408,7 +1442,6 @@ var hierarchy =
     [ "Wasm::TypedArrayValType< uint8_t >", "structWasm_1_1TypedArrayValType_3_01uint8__t_01_4.html", null ],
     [ "MR::UI::TestEngine::Control::TypedEntry", "structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html", null ],
     [ "MR::TypedFlatTree", "structMR_1_1TypedFlatTree.html", null ],
-    [ "MR::detail::AffineXf3f::TypeOrPlaceholder< T, typename >", "structMR_1_1detail_1_1AffineXf3f_1_1TypeOrPlaceholder.html", null ],
     [ "MR::PythonViewer::UiEntry", "structMR_1_1PythonViewer_1_1UiEntry.html", null ],
     [ "MR::UiRenderManager", "structMR_1_1UiRenderManager.html", [
       [ "MR::ImGuiMenu::UiRenderManagerImpl", "classMR_1_1ImGuiMenu_1_1UiRenderManagerImpl.html", null ]
@@ -1457,8 +1490,6 @@ var hierarchy =
     [ "MR::Vector2< T >", "structMR_1_1Vector2.html", null ],
     [ "MR::Vector3< T >", "structMR_1_1Vector3.html", null ],
     [ "MR::Vector4< T >", "structMR_1_1Vector4.html", null ],
-    [ "MR::detail::AffineXf3f::VectorElemType< T >", "structMR_1_1detail_1_1AffineXf3f_1_1VectorElemType.html", null ],
-    [ "MR::detail::AffineXf3f::VectorElemType< T< U > >", "structMR_1_1detail_1_1AffineXf3f_1_1VectorElemType_3_01T_3_01U_01_4_01_4.html", null ],
     [ "MR::VectorTraits< T >", "structMR_1_1VectorTraits.html", null ],
     [ "MR::VectorTraits< ImVec2 >", "structMR_1_1VectorTraits_3_01ImVec2_01_4.html", null ],
     [ "MR::VectorTraits< ImVec4 >", "structMR_1_1VectorTraits_3_01ImVec4_01_4.html", null ],
@@ -1497,6 +1528,7 @@ var hierarchy =
     [ "MR::ViewportIterator", "classMR_1_1ViewportIterator.html", null ],
     [ "MR::ViewportMask", "classMR_1_1ViewportMask.html", null ],
     [ "MR::ViewportPointsWithColors", "structMR_1_1ViewportPointsWithColors.html", null ],
+    [ "MR::ImGuiMenu::ViewportPositions", "structMR_1_1ImGuiMenu_1_1ViewportPositions.html", null ],
     [ "MR::ViewportProperty< T >", "classMR_1_1ViewportProperty.html", null ],
     [ "MR::ProvidesViewportWidget::ViewportWidgetInterface", "structMR_1_1ProvidesViewportWidget_1_1ViewportWidgetInterface.html", null ],
     [ "MR::VisualObjectTag", "structMR_1_1VisualObjectTag.html", null ],

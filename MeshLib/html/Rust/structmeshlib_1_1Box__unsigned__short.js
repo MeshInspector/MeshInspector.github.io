@@ -23,8 +23,6 @@ var structmeshlib_1_1Box__unsigned__short =
     [ "max_mut", "structmeshlib_1_1Box__unsigned__short.html#aab0165c7f124c2c364ade53e0510c42a", null ],
     [ "min", "structmeshlib_1_1Box__unsigned__short.html#ae789da075028c43bd43808e38238571a", null ],
     [ "min_mut", "structmeshlib_1_1Box__unsigned__short.html#a8525a1fff21ce48634fdef602c90df0b", null ],
-    [ "op_equal", "structmeshlib_1_1Box__unsigned__short.html#a90da42c87c8f5665cad9dbc208d28f60", null ],
-    [ "op_not_equal", "structmeshlib_1_1Box__unsigned__short.html#a8e1b6a1da041c39b841a837d6b159666", null ],
     [ "set_max", "structmeshlib_1_1Box__unsigned__short.html#ae7ff54c72b4e1aa0dba2fb1b4832c91f", null ],
     [ "set_min", "structmeshlib_1_1Box__unsigned__short.html#a7e4c4908863cd672b90b78c174db35db", null ],
     [ "size", "structmeshlib_1_1Box__unsigned__short.html#a9c11e87133651a9b28048683b81f0863", null ],

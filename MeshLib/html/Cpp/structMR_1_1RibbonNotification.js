@@ -1,7 +1,7 @@
 var structMR_1_1RibbonNotification =
 [
     [ "OnButtonClick", "group__GeneralGroup.html#ga22ab6a5e3459fed757c4443f8d3ad51a", null ],
-    [ "operator==", "group__GeneralGroup.html#gaa700fd6a10257ff9d1efe1d00dcb64dc", null ],
+    [ "operator==", "group__GeneralGroup.html#gabd89988cf6292e564b6fe2d8c8a784ec", null ],
     [ "buttonName", "group__GeneralGroup.html#ga156a1963010372c4c838def5344897ab", null ],
     [ "header", "group__GeneralGroup.html#gae5f28ba6936128a2d39825de578e9bb2", null ],
     [ "lifeTimeSec", "group__GeneralGroup.html#ga9f52a5c95f7b36adb01f422c470f7362", null ],

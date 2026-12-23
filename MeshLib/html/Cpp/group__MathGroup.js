@@ -36,6 +36,26 @@ var group__MathGroup =
       [ "addPoint", "group__GeneralGroup.html#ga4c491c30846d6d6051ac64bc66374e9f", null ],
       [ "calcBestCoefficients", "group__GeneralGroup.html#gab4c7110c71267480e00a1c55e9d226dc", null ]
     ] ],
+    [ "MR::BSplineCurve", "structMR_1_1BSplineCurve.html", [
+      [ "eval", "group__GeneralGroup.html#gae004d8338ee2bdc0309a7b67fbc445db", null ],
+      [ "valid", "group__GeneralGroup.html#ga94930b2b823f3201a063943a02e44fe4", null ],
+      [ "controlPoints", "group__GeneralGroup.html#ga1a1aca4d3fc3e8625b46c7657717b01a", null ],
+      [ "degree", "group__GeneralGroup.html#ga62ada1a3caa42fcfefa7b4e5569953d9", null ],
+      [ "knots", "group__GeneralGroup.html#gae4261ff7920587dc62f230552f159516", null ]
+    ] ],
+    [ "MR::BSplineSurface", "structMR_1_1BSplineSurface.html", [
+      [ "eval", "group__GeneralGroup.html#gac9057922d6a5b0644bd53d0bec2c0268", null ],
+      [ "normal", "group__GeneralGroup.html#gae2eed7b7d086b0de1e7448cf166bbb6b", null ],
+      [ "numU", "group__GeneralGroup.html#gaede12fbda3f5371067a089b9e533160d", null ],
+      [ "numV", "group__GeneralGroup.html#gab270d22e19d735bf4758e854008e40f5", null ],
+      [ "project", "group__GeneralGroup.html#ga2876b81d0f0ccfb26581ad04199ae942", null ],
+      [ "valid", "group__GeneralGroup.html#gad84059e7e6bffb1b53f2bcddb6af040f", null ],
+      [ "controlPoints", "group__GeneralGroup.html#ga1492c77f1e790eae9ba74f4e06f25810", null ],
+      [ "degreeU", "group__GeneralGroup.html#ga9e2ba9e700272218ca9e32d120764465", null ],
+      [ "degreeV", "group__GeneralGroup.html#gad4408f067488b5f45ee3dc3544f62f9b", null ],
+      [ "knotsU", "group__GeneralGroup.html#ga955e7080ab955a2739c0a529cff31b61", null ],
+      [ "knotsV", "group__GeneralGroup.html#ga3936298b74e8e281898ca035cb044494", null ]
+    ] ],
     [ "MR::PreciseCutPoint", "structMR_1_1PreciseCutPoint.html", [
       [ "isCrossing", "structMR_1_1PreciseCutPoint.html#a9e387bdf21acfb67f979c94f79db10e4", null ],
       [ "isVertex", "structMR_1_1PreciseCutPoint.html#a38110f3393d6264ef6ef771ef5c9f01b", null ],
@@ -72,6 +92,16 @@ var group__MathGroup =
       [ "contains", "group__GeneralGroup.html#ga5d54da8e42492b766a660eef3f7d8489", null ],
       [ "corner", "group__GeneralGroup.html#gaf59c75ab8e961b02d3bb5a6230b6f3ce", null ]
     ] ],
+    [ "MR::FittedBSplineSurface", "structMR_1_1FittedBSplineSurface.html", [
+      [ "buildGrid", "group__GeneralGroup.html#gaa4c57b8fd82ce41fabcc0f1a4d1d4c20", null ],
+      [ "distanceSq", "group__GeneralGroup.html#ga300744bcd71c0e976d9d4073f0a30c5b", null ],
+      [ "gridUV", "group__GeneralGroup.html#gada310c2d3870f434a4c4e462f2e75722", null ],
+      [ "project", "group__GeneralGroup.html#ga75ea90d9ab05cfb231182a35c18cc6e2", null ],
+      [ "grid", "group__GeneralGroup.html#gac8f40bf6463b47d519a48005bd00d784", null ],
+      [ "gridSize", "group__GeneralGroup.html#ga29eb363e2ae4322df3b73ad877e5a093", null ],
+      [ "maxError", "group__GeneralGroup.html#ga81cc49739904574917315248ac638555", null ],
+      [ "surface", "group__GeneralGroup.html#gad168b88cdab00c57da91d64f62d027e9", null ]
+    ] ],
     [ "MR::Histogram", "classMR_1_1Histogram.html", [
       [ "Histogram", "group__GeneralGroup.html#gaba207b56824356ab7f80254c5fd34819", null ],
       [ "Histogram", "group__GeneralGroup.html#gad5ea2693d9db6b1e3a7b67617c339db0", null ],
@@ -97,6 +127,7 @@ var group__MathGroup =
       [ "project", "group__GeneralGroup.html#gad80390a7c278a694e5d5be75f7679025", null ],
       [ "projectionParam", "group__GeneralGroup.html#ga289a29dc24e0a37b072a5464a94f22ba", null ],
       [ "operator<<", "group__GeneralGroup.html#ga5dc2100d7d78aa2c5c2326d5f29e3e07", null ],
+      [ "operator==", "group__GeneralGroup.html#ga9e26f390ed407d1f6e7170b23f1afe9b", null ],
       [ "operator>>", "group__GeneralGroup.html#ga09331d1e71d783057a83633c1da58c96", null ],
       [ "transformed", "group__GeneralGroup.html#gac37f58d4c89d15f57d79214d25d5bf27", null ],
       [ "d", "group__GeneralGroup.html#ga8b3c7d000e9148d5f14f3c7d0325c95b", null ],
@@ -112,7 +143,9 @@ var group__MathGroup =
       [ "operator-", "group__GeneralGroup.html#gad931841bd9391994b3b9a9669c546b86", null ],
       [ "project", "group__GeneralGroup.html#ga3c50c85a67a6ef9fa20e8e11efbd2ac2", null ],
       [ "invTransformed", "group__GeneralGroup.html#gab78bbcb21e57f07de12885121b3e2177", null ],
+      [ "operator!=", "group__GeneralGroup.html#ga251192053894e1f7ca1dc65d3e2f6c33", null ],
       [ "operator<<", "group__GeneralGroup.html#ga660d42a0a09a1477d3fbb1ac428188e0", null ],
+      [ "operator==", "group__GeneralGroup.html#ga73002d2777569bb5714381502bbc748a", null ],
       [ "operator>>", "group__GeneralGroup.html#ga84c56d25f3536d14b427958fe273b1d9", null ],
       [ "transformed", "group__GeneralGroup.html#ga38c8491b1563ae8fbbfe5666645cecc5", null ],
       [ "d", "group__GeneralGroup.html#gaa721053621e7ed2a54dc3f05081f7c04", null ],
@@ -133,6 +166,7 @@ var group__MathGroup =
       [ "eval", "group__GeneralGroup.html#gab0c3bc061463b886469241c7c3b17cd2", null ],
       [ "sum", "group__GeneralGroup.html#ga9daf64aad4fef868e611ff192efae554", null ],
       [ "sumAt", "group__GeneralGroup.html#gaa13755aec0b01f413e7b38c41ef3c838", null ],
+      [ "sumMinValue", "group__GeneralGroup.html#ga7722c99024ca614ca00f539f5bfc167e", null ],
       [ "A", "group__GeneralGroup.html#gaaa0e315bd432a25ff55c9f30b926ffda", null ],
       [ "c", "group__GeneralGroup.html#ga0b59f3e15f491ff0d64f1121a8b0a463", null ]
     ] ],
@@ -160,7 +194,9 @@ var group__MathGroup =
       [ "dot", "group__GeneralGroup.html#ga24a478c9463275d440061899c3630a32", null ],
       [ "getCanonicalQuaternions", "group__GeneralGroup.html#ga7e3a85611c622741c25fb2e88d485908", null ],
       [ "getClosestCanonicalQuaternion", "group__GeneralGroup.html#gab2b1ae64873308ff0f9efd8dbcffcde6", null ],
+      [ "operator!=", "group__GeneralGroup.html#gaa2d244b872628b9705d3fc3c585e7a50", null ],
       [ "operator*", "group__GeneralGroup.html#ga0267d5aee3f765c24fb3f40ad811f9b4", null ],
+      [ "operator==", "group__GeneralGroup.html#gad1b15febceba9cbc562f99d1bc9de2c5", null ],
       [ "orthonormalized", "group__GeneralGroup.html#ga425f39c2e989a446889597e5692a0416", null ],
       [ "orthonormalized", "group__GeneralGroup.html#ga30209c5b86e5874a13aef73306c7c037", null ],
       [ "slerp", "group__GeneralGroup.html#gadb5df4281ceff5b0f0e031a7102a9a9e", null ],
@@ -177,9 +213,9 @@ var group__MathGroup =
       [ "inVertex", "group__GeneralGroup.html#ga4d16443dbd1634455999b2b461f8a720", null ],
       [ "operator T", "group__GeneralGroup.html#ga87266fccf15374e6dc7587544c028d63", null ],
       [ "operator T&", "group__GeneralGroup.html#gad9eb72a4d4775622305ebd86274183c9", null ],
-      [ "operator==", "group__GeneralGroup.html#ga58b2183bd06afd657f4427bec04ded35", null ],
-      [ "operator==", "group__GeneralGroup.html#ga6dd9ffde5068ad5458d52af3e1c33617", null ],
       [ "sym", "group__GeneralGroup.html#gaa8dd11ef62ac9009f3b27a0dc5371bcc", null ],
+      [ "operator==", "group__GeneralGroup.html#gadad3b8526b1eafad6353ba847cb75f7e", null ],
+      [ "operator==", "group__GeneralGroup.html#ga32ae20313884236dfbbaf292642ba285", null ],
       [ "a", "group__GeneralGroup.html#ga5473b25338c8b8b27c9d38f2b6bb8f89", null ]
     ] ],
     [ "MR::Sphere< V >", "structMR_1_1Sphere.html", [
@@ -194,6 +230,20 @@ var group__MathGroup =
       [ "center", "group__GeneralGroup.html#gac761a3c59ab76b111bb301d71558d5a7", null ],
       [ "radius", "group__GeneralGroup.html#gac91793706fe6273028dbecc98e540b1b", null ]
     ] ],
+    [ "MR::Torus3< T >", "structMR_1_1Torus3.html", [
+      [ "Torus3", "group__GeneralGroup.html#gae9f3286f7105595c3fbe9aad1e30edb1", null ],
+      [ "Torus3", "group__GeneralGroup.html#ga7de5e3c58d094d54285c6540ddb5f786", null ],
+      [ "Torus3", "group__GeneralGroup.html#ga29d1c28bb3a0b32f4b4bf40316258883", null ],
+      [ "distance", "group__GeneralGroup.html#gaf6b544e9909456d933baf0cd9c123875", null ],
+      [ "normal", "group__GeneralGroup.html#ga5f16b5d10d493533dbea96ef88607207", null ],
+      [ "project", "group__GeneralGroup.html#ga4c0f0fb98193d9450e86fcf97e970179", null ],
+      [ "tubeCenter", "group__GeneralGroup.html#gaf2e451f66768e75a4ab84408ab78c4ad", null ],
+      [ "operator==", "group__GeneralGroup.html#ga0c85dfdc4899e19025336e46615fd382", null ],
+      [ "axis", "group__GeneralGroup.html#gaf3eb094e10bfbc8fb054dddc61f33a95", null ],
+      [ "center", "group__GeneralGroup.html#ga4c193ceb1c1b939cfc64830a76720585", null ],
+      [ "majorRadius", "group__GeneralGroup.html#gaf68e126cbf2ed80c04d3994cf36fa52a", null ],
+      [ "minorRadius", "group__GeneralGroup.html#gac6d05f3dfb927669f805eddc65b339ad", null ]
+    ] ],
     [ "MR::TriPoint< T >", "structMR_1_1TriPoint.html", [
       [ "TriPoint", "group__GeneralGroup.html#ga173bd5baa937f72d4e42901d913f3ff3", null ],
       [ "TriPoint", "group__GeneralGroup.html#gab5b9f73c3a043a47d8d279a89d744c5d", null ],
@@ -205,8 +255,8 @@ var group__MathGroup =
       [ "inVertex", "group__GeneralGroup.html#ga4d5a222417a7c162c44bb932b91cdd7a", null ],
       [ "lnext", "group__GeneralGroup.html#ga02506879ef28b9372cf1868c17a808da", null ],
       [ "onEdge", "group__GeneralGroup.html#ga8cc175bbb2037eebe6e8f2ced01a4b10", null ],
-      [ "operator==", "group__GeneralGroup.html#gaaebb5e3d0837bb5c59e39b23498ccaa2", null ],
       [ "operator<<", "group__GeneralGroup.html#ga49b96d931ecbe6f88e3b838a6347d14e", null ],
+      [ "operator==", "group__GeneralGroup.html#ga52e5de9d2e6917452c539254ee4c40ba", null ],
       [ "operator>>", "group__GeneralGroup.html#gaae0ca13e381c0da0a32ffd38d5f8c346", null ],
       [ "a", "group__GeneralGroup.html#ga8b3c5d2f52bedd379a12737883685b69", null ],
       [ "b", "group__GeneralGroup.html#ga7ad9a3fd75d2c4414e75599a4eb0d497", null ]
@@ -220,6 +270,7 @@ var group__MathGroup =
       [ "MR::InSphereResult::OnSphere", "group__MathGroup.html#gga924383ee24cd4b41824111cdf4cd50b2afafb7f61d461ef0a67d555f97ee39e52", null ],
       [ "MR::InSphereResult::Inside", "group__MathGroup.html#gga924383ee24cd4b41824111cdf4cd50b2a9b6d3000134648fc9f1e71094ae0847d", null ]
     ] ],
+    [ "MR::atan2", "group__MathGroup.html#ga143795a9ddcc943e6415bfae0ca114dd", null ],
     [ "MR::ccwAroundLine", "group__MathGroup.html#gaa25e42c5c1a4ba6b998eb518b9dacafe", null ],
     [ "MR::ccwAroundLine", "group__MathGroup.html#ga55fa84104f9667699a40034291a40723", null ],
     [ "MR::circumcircleDiameter", "group__MathGroup.html#gaba44f8d705d9bc1b98f635bdabe488ae", null ],
@@ -245,11 +296,13 @@ var group__MathGroup =
     [ "MR::fromEigen", "group__MathGroup.html#gad9b8ea723d950187f862ce89900a7534", null ],
     [ "MR::fromEigen", "group__MathGroup.html#ga3a19f42616def07ddf8bbf9e7dfff991", null ],
     [ "MR::fromEigen", "group__MathGroup.html#ga628c148ec917a4f0bf1398a814476dde", null ],
+    [ "MR::getCoordinateConverters", "group__MathGroup.html#gaa9379af6a209794492edcd3689b233c2", null ],
     [ "MR::getToFloatConverter", "group__MathGroup.html#ga5daf9fc7ddf6a348c4194b8582821c82", null ],
     [ "MR::getToIntConverter", "group__MathGroup.html#ga1d477d2bd0d97e5a7ee1a9b3e62d06cc", null ],
     [ "MR::inSphere", "group__MathGroup.html#gae96ef04bcc2364c6964eca4beee9dc5a", null ],
     [ "MR::inSphere", "group__MathGroup.html#ga0eb39a15fe5bf2158dde853e2ab1f4b5", null ],
     [ "MR::inSphere", "group__MathGroup.html#ga83d8be0f4efe6c9cba3f28d3deab2279", null ],
+    [ "MR::isInIntRange", "group__MathGroup.html#ga35774c3acf567cf255ac45fb5506d4d3", null ],
     [ "MR::lookAt", "group__MathGroup.html#ga9ae923a2855ed035b5d5f74b3162c0da", null ],
     [ "MR::makeRigidXf", "group__MathGroup.html#ga9a3e0f5e3441afd311bdaca50e3edf16", null ],
     [ "MR::mincircleDiameterSq", "group__MathGroup.html#ga4d722517a95582901be4599a6042e273", null ],

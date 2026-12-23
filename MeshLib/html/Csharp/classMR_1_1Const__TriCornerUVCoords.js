@@ -21,8 +21,8 @@ var classMR_1_1Const__TriCornerUVCoords =
     [ "GetEnumerator", "classMR_1_1Const__TriCornerUVCoords.html#a8a1fc592b4f7b52abcf2a693d1c1fd79", null ],
     [ "heapBytes", "classMR_1_1Const__TriCornerUVCoords.html#a02fb73653c2523b0618678e12896cf31", null ],
     [ "maxSize", "classMR_1_1Const__TriCornerUVCoords.html#acc3d95594de6c5d4bae5300cf7f05fe1", null ],
-    [ "operator!=", "classMR_1_1Const__TriCornerUVCoords.html#add192d2dc00fd65fe7381cb4726f95b5", null ],
-    [ "operator==", "classMR_1_1Const__TriCornerUVCoords.html#a759ff63a7d9732f5096d88bf2046b963", null ],
+    [ "operator!=", "classMR_1_1Const__TriCornerUVCoords.html#a2a911d36308f47d623144ab1bdf0e6b7", null ],
+    [ "operator==", "classMR_1_1Const__TriCornerUVCoords.html#afa863571b1733b94ff969e2b6ae7f48d", null ],
     [ "size", "classMR_1_1Const__TriCornerUVCoords.html#aa750f784ff4fdd07f87e8b22e3071ba4", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__TriCornerUVCoords.html#a5b88ce7a3ebcc67c003b1e109c5b41b8", null ],
     [ "vec", "classMR_1_1Const__TriCornerUVCoords.html#a7905a5a9ffc4173cb1ab1232897b5ff5", null ]

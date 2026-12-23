@@ -239,9 +239,6 @@ construct from rotation matrix and translation vector
 
 4. __init__(self: meshlib.mrmeshpy.ConstMatrix4d, xf: meshlib.mrmeshpy.ConstAffineXf3d) -&gt; None
 
-Currently `AffineXf3&lt;long long&gt;` doesn't seem to compile, so we disable this constructor for `Matrix4&lt;long long&gt;`, because otherwise
-mrbind instantiates the entire `AffineXf3&lt;long long&gt;` and chokes on it.
-
 5. __init__(self: meshlib.mrmeshpy.ConstMatrix4d, arg0: meshlib.mrmeshpy.Matrix4d) -&gt; None
 
 Implicit copy constructor.

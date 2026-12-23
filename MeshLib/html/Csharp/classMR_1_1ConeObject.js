@@ -8,6 +8,7 @@ var classMR_1_1ConeObject =
     [ "addTag", "classMR_1_1ConeObject.html#a2bf56cade6dc7b4d4628fdaf8ea9c094", null ],
     [ "applyScale", "classMR_1_1ConeObject.html#a4ecdf99b192c1e31d1f832791aea5a33", null ],
     [ "assign", "classMR_1_1ConeObject.html#aad57afa1d888adf2401e3e99aab39695", null ],
+    [ "changeLengthUnits", "classMR_1_1ConeObject.html#a93da77fa5740e2bfc7c0afeb60ff58c1", null ],
     [ "copyAllSolidColors", "classMR_1_1ConeObject.html#a7283378f9f0284196477aac9dcf0d070", null ],
     [ "detachFromParent", "classMR_1_1ConeObject.html#a5f3e81c0c534c82bff76cc0adaf96053", null ],
     [ "operator ConeObject", "classMR_1_1ConeObject.html#afbd922a78f61969011c78eac87c241cd", null ],

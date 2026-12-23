@@ -10,7 +10,11 @@ var classmrmeshpy_1_1ObjBitSet =
     [ "__isub__", "classmrmeshpy_1_1ObjBitSet.html#a3bd86c093497a64245d696cb6e68c624", null ],
     [ "__ixor__", "classmrmeshpy_1_1ObjBitSet.html#af1e786708e7cdfd0feca829aaddd750b", null ],
     [ "assign", "classmrmeshpy_1_1ObjBitSet.html#a429a9e73c3d8b8a826689648f9d69243", null ],
+    [ "atomicTestReset", "classmrmeshpy_1_1ObjBitSet.html#a07c882554c2e4c94c50370a65cc4d40f", null ],
+    [ "atomicTestResetQuick", "classmrmeshpy_1_1ObjBitSet.html#afd1e38f1cc51d42dbc0fc3666b0cd0a2", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1ObjBitSet.html#ab1257d1183c7383a3e2aa1d2d4fb41c6", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1ObjBitSet.html#a04501b13ab672373f3f75c2ad4878a7e", null ],
+    [ "atomicTestSetQuick", "classmrmeshpy_1_1ObjBitSet.html#a57417fa7f21950f73b1d205b957d71e7", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1ObjBitSet.html#a2e67190d54e25dc13b570f36f545e1ca", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1ObjBitSet.html#a8436ff0acb4bd83734ecc1911cd12376", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1ObjBitSet.html#afc3ca83ecd9ac4fd556e4f24eea2cf92", null ],
@@ -24,6 +28,7 @@ var classmrmeshpy_1_1ObjBitSet =
     [ "set", "classmrmeshpy_1_1ObjBitSet.html#a7515770babe81c6ac06c10ed8bed5671", null ],
     [ "set", "classmrmeshpy_1_1ObjBitSet.html#a768cb07962738c6d5edda3a2696a7ce2", null ],
     [ "set", "classmrmeshpy_1_1ObjBitSet.html#aa5682deee30fee86d22c833a69f2933f", null ],
+    [ "setBits", "classmrmeshpy_1_1ObjBitSet.html#abd768c427065aa6647134ece17b90f0b", null ],
     [ "subtract", "classmrmeshpy_1_1ObjBitSet.html#a1860304ddd75e396d6ac9aceaffec7d3", null ],
     [ "test_set", "classmrmeshpy_1_1ObjBitSet.html#a96467fe60e364ebbd8c98533a22b8605", null ]
 ];

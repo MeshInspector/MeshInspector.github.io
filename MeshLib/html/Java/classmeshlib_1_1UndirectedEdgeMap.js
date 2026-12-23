@@ -26,8 +26,6 @@ var classmeshlib_1_1UndirectedEdgeMap =
     [ "index", "classmeshlib_1_1UndirectedEdgeMap.html#a7716b5ebcd1bcb57ea42b59d1129ec73", null ],
     [ "index_mut", "classmeshlib_1_1UndirectedEdgeMap.html#a37d8402f90a8a8187806bb0665b64a6f", null ],
     [ "max_size", "classmeshlib_1_1UndirectedEdgeMap.html#a302d0f3764169d2e9aad339cd128ba77", null ],
-    [ "opEqual", "classmeshlib_1_1UndirectedEdgeMap.html#a1183b2d729d31bcdd20dbb1882320100", null ],
-    [ "opNotEqual", "classmeshlib_1_1UndirectedEdgeMap.html#a01581b9c5cbef40215416bde3ced620d", null ],
     [ "pop_back", "classmeshlib_1_1UndirectedEdgeMap.html#adec6166617360e7ec042ce9d32d586ed", null ],
     [ "push_back_const_MR_UndirectedEdgeId_ref", "classmeshlib_1_1UndirectedEdgeMap.html#a2cf8c21e7191a3419d774c8c8db1bfe7", null ],
     [ "push_back_MR_UndirectedEdgeId_rvalue_ref", "classmeshlib_1_1UndirectedEdgeMap.html#a9b04b2a8ed52ab23ed2581cfb8b86c7b", null ],

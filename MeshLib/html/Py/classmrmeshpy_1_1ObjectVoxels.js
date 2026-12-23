@@ -4,6 +4,7 @@ var classmrmeshpy_1_1ObjectVoxels =
     [ "VolumeRenderingParams", "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams.html", "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams" ],
     [ "__init__", "classmrmeshpy_1_1ObjectVoxels.html#a88addf3f7eac5ac0fecfa218fa66c699", null ],
     [ "applyScale", "classmrmeshpy_1_1ObjectVoxels.html#a0f2396ca6aa5443528ecc9dc38fa9461", null ],
+    [ "changeLengthUnits", "classmrmeshpy_1_1ObjectVoxels.html#a15ba9016eb7f79832a0aab531a59924f", null ],
     [ "construct", "classmrmeshpy_1_1ObjectVoxels.html#a94974e414470a02aa51086de668ea38d", null ],
     [ "construct", "classmrmeshpy_1_1ObjectVoxels.html#a7bec4b8ecac3a630e5d2b99838dac609", null ],
     [ "construct", "classmrmeshpy_1_1ObjectVoxels.html#afdee9228bf9eaa432d3b4f67fd6f6de5", null ],

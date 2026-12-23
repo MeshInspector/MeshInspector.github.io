@@ -8,6 +8,7 @@ var classMR_1_1ObjectVoxels =
     [ "addTexture", "classMR_1_1ObjectVoxels.html#a0f5a2003f87d55b7ab2d5dad9085dd07", null ],
     [ "applyScale", "classMR_1_1ObjectVoxels.html#a13e160ed71d95f8d98dbbe266004a355", null ],
     [ "assign", "classMR_1_1ObjectVoxels.html#a7d7ba1490d733ab1c422364744826086", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectVoxels.html#a0af223d539d506548eb0702c80a3fc13", null ],
     [ "clearAncillaryTexture", "classMR_1_1ObjectVoxels.html#a4fd43601ab313a7d1e487b6e193459d6", null ],
     [ "construct", "classMR_1_1ObjectVoxels.html#a432cb2f602b4ce1e2e5f74f20eb60a3a", null ],
     [ "construct", "classMR_1_1ObjectVoxels.html#a2240b24cf28b12200e928d36ca76d2d5", null ],

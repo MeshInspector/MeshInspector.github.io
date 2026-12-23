@@ -11,6 +11,7 @@ var MRPointMeasurementObject_8h =
     [ "MR_PointMeasurementObject_addTag", "MRPointMeasurementObject_8h.html#a9bd94f5e62bfb2b89bc0b2929e5f182f", null ],
     [ "MR_PointMeasurementObject_applyScale", "MRPointMeasurementObject_8h.html#a2689d472932f6a91a3c622d613357d43", null ],
     [ "MR_PointMeasurementObject_AssignFromAnother", "MRPointMeasurementObject_8h.html#afd0c404ab0d834b5986d39184f8cd580", null ],
+    [ "MR_PointMeasurementObject_changeLengthUnits", "MRPointMeasurementObject_8h.html#aeece498f29c0fa1a9ba09abc245bd48c", null ],
     [ "MR_PointMeasurementObject_className", "MRPointMeasurementObject_8h.html#af79c098c606c0cbdd858693cb8bbcafc", null ],
     [ "MR_PointMeasurementObject_classNameInPlural", "MRPointMeasurementObject_8h.html#a5e22cebb127b8bc377676ec72e8cad44", null ],
     [ "MR_PointMeasurementObject_clone", "MRPointMeasurementObject_8h.html#aef625a31440d763dd208448a6f4938a8", null ],

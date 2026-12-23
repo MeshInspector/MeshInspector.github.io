@@ -177,6 +177,8 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a8dd90272d3ec3777515fe794c018d8eb" id="r_a8dd90272d3ec3777515fe794c018d8eb"><td class="memItemLeft" align="right" valign="top">static unsafe implicit&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dd90272d3ec3777515fe794c018d8eb">operator bool</a> (<a class="el" href="classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html">MR.Const_Expected_MRCudaDeviceInfo_StdString</a> _this)</td></tr>
 <tr class="memdesc:a8dd90272d3ec3777515fe794c018d8eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if this instance represents success, or false if it represents an error.  <br /></td></tr>
+<tr class="memitem:ae15007d63f46f451fbd25040357fc546" id="r_ae15007d63f46f451fbd25040357fc546"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Cuda_1_1DeviceInfo.html">MR.Cuda.DeviceInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae15007d63f46f451fbd25040357fc546">fromError</a> (string <a class="el" href="#a15d1ac1d0efdcee2b671a21eab170dcb">error</a>)</td></tr>
+<tr class="memdesc:ae15007d63f46f451fbd25040357fc546"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an instance representing an error, storing a copy of <span class="tt">error</span>.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -368,6 +370,33 @@ Protected Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>If this instance represents an error, returns the stored <span class="tt">std::string</span>. Otherwise null. </p>
+
+</div>
+</div>
+<a id="ae15007d63f46f451fbd25040357fc546" name="ae15007d63f46f451fbd25040357fc546"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae15007d63f46f451fbd25040357fc546">&#9670;&#160;</a></span>fromError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1Cuda_1_1DeviceInfo.html">MR.Cuda.DeviceInfo</a> MR.Const_Expected_MRCudaDeviceInfo_StdString.fromError </td>
+          <td>(</td>
+          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Constructs an instance representing an error, storing a copy of <span class="tt">error</span>. </p>
 
 </div>
 </div>

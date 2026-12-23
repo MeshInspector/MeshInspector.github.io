@@ -1,7 +1,7 @@
 var MRFixUndercuts_8h =
 [
     [ "MR::FixUndercuts::UndercutMetric", "group__GeneralGroup.html#gafb7dbf2667211aa9d31565ef2d4ad13d", null ],
-    [ "MR::FixUndercuts::distMapImproveDirection", "group__GeneralGroup.html#ga67e5936c7a3c257eea85691aa3ba8635", null ],
+    [ "MR::FixUndercuts::distMapImproveDirection", "group__GeneralGroup.html#gaf2d000ef722219e091436fa8a8de624d", null ],
     [ "MR::FixUndercuts::find", "group__GeneralGroup.html#gaf19f137e2e41335e593696e154fa6adb", null ],
     [ "MR::FixUndercuts::find", "group__GeneralGroup.html#gaa80cdac437945976360f5329eb4d81a1", null ],
     [ "MR::FixUndercuts::findUndercuts", "group__GeneralGroup.html#ga4e59ddd618a55f0366ea10c448687229", null ],
@@ -12,6 +12,6 @@ var MRFixUndercuts_8h =
     [ "MR::FixUndercuts::fixUndercuts", "group__GeneralGroup.html#ga9882603ee75d42ea11a995043e83f779", null ],
     [ "MR::FixUndercuts::getUndercutAreaMetric", "group__GeneralGroup.html#gafd0f3743555a716efc72e912b027a9a4", null ],
     [ "MR::FixUndercuts::getUndercutAreaProjectionMetric", "group__GeneralGroup.html#ga4a31713485aaf559be4ecdccf4d8b4fe", null ],
-    [ "MR::FixUndercuts::improveDirection", "group__GeneralGroup.html#ga4efe9f995f5277a0688fc4655de76048", null ],
+    [ "MR::FixUndercuts::improveDirection", "group__GeneralGroup.html#gab283fd7a2c87b8ed4cd185f742f87fb0", null ],
     [ "MR::FixUndercuts::scoreUndercuts", "group__GeneralGroup.html#gaa2c153fcb18670d6adbee61e19332f61", null ]
 ];

@@ -146,8 +146,9 @@ $(function(){initNavTree('structMR_1_1DecimateSettings.html','','structMR_1_1Dec
 Public Attributes</h2></td></tr>
 <tr class="memitem:a7b024d2a905ecd6515a263ec20d35dc6" id="r_a7b024d2a905ecd6515a263ec20d35dc6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__DecimateGroup.html#ga216960c15f7b00558ab28053967a9615">DecimateStrategy</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b024d2a905ecd6515a263ec20d35dc6">strategy</a> = <a class="el" href="group__DecimateGroup.html#gga216960c15f7b00558ab28053967a9615a0aa99bb1752ad6d876e337cc13f70098">DecimateStrategy::MinimizeError</a></td></tr>
 <tr class="memitem:ab97888b6d597260226ade61b4e542ef0" id="r_ab97888b6d597260226ade61b4e542ef0"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab97888b6d597260226ade61b4e542ef0">maxError</a> = FLT_MAX</td></tr>
-<tr class="memitem:ac98cbfa367475605fa88982f55dc9a61" id="r_ac98cbfa367475605fa88982f55dc9a61"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac98cbfa367475605fa88982f55dc9a61">maxEdgeLen</a> = FLT_MAX</td></tr>
-<tr class="memdesc:ac98cbfa367475605fa88982f55dc9a61"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximal possible edge length created during decimation.  <br /></td></tr>
+<tr class="memitem:a8aa766a585699916998d60287d04347a" id="r_a8aa766a585699916998d60287d04347a"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8aa766a585699916998d60287d04347a">maxCollapsibleEdgeLen</a> = FLT_MAX</td></tr>
+<tr class="memitem:a036751c17a3653da4c23ceb2185f3f89" id="r_a036751c17a3653da4c23ceb2185f3f89"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a036751c17a3653da4c23ceb2185f3f89">maxEdgeLenAfterCollapse</a> = FLT_MAX</td></tr>
+<tr class="memdesc:a036751c17a3653da4c23ceb2185f3f89"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximal possible edge length created during decimation.  <br /></td></tr>
 <tr class="memitem:a5ec13d6be73db6e77b404aea2c0d3371" id="r_a5ec13d6be73db6e77b404aea2c0d3371"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ec13d6be73db6e77b404aea2c0d3371">maxBdShift</a> = FLT_MAX</td></tr>
 <tr class="memdesc:a5ec13d6be73db6e77b404aea2c0d3371"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximal shift of a boundary during one edge collapse.  <br /></td></tr>
 <tr class="memitem:af1fd605860fa7a20931506008f29daa9" id="r_af1fd605860fa7a20931506008f29daa9"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1fd605860fa7a20931506008f29daa9">maxTriangleAspectRatio</a> = 20</td></tr>
@@ -156,7 +157,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a83cf18a566f0fa10cc6421ddcc2487e6" id="r_a83cf18a566f0fa10cc6421ddcc2487e6"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83cf18a566f0fa10cc6421ddcc2487e6">preventNormalFlips</a> = true</td></tr>
 <tr class="memitem:ac0e97c22838e162343661fd588f7a326" id="r_ac0e97c22838e162343661fd588f7a326"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0e97c22838e162343661fd588f7a326">tinyEdgeLength</a> = -1</td></tr>
 <tr class="memdesc:ac0e97c22838e162343661fd588f7a326"><td class="mdescLeft">&#160;</td><td class="mdescRight">edges not longer than this value will be collapsed even if it results in appearance of a triangle with high aspect ratio  <br /></td></tr>
-<tr class="memitem:ab8a313e9caff73dd179f03a9c7b80baa" id="r_ab8a313e9caff73dd179f03a9c7b80baa"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8a313e9caff73dd179f03a9c7b80baa">stabilizer</a> = 0.001f</td></tr>
+<tr class="memitem:ab8a313e9caff73dd179f03a9c7b80baa" id="r_ab8a313e9caff73dd179f03a9c7b80baa"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8a313e9caff73dd179f03a9c7b80baa">stabilizer</a> = 1e-6f</td></tr>
 <tr class="memitem:a2f6ca4e4f21750ae6d21f4d0c4376dca" id="r_a2f6ca4e4f21750ae6d21f4d0c4376dca"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f6ca4e4f21750ae6d21f4d0c4376dca">angleWeightedDistToPlane</a> = false</td></tr>
 <tr class="memitem:ac4cfcdf2807788f5914a0640372d4a07" id="r_ac4cfcdf2807788f5914a0640372d4a07"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4cfcdf2807788f5914a0640372d4a07">optimizeVertexPos</a> = true</td></tr>
 <tr class="memitem:abb741e47d580e75e37b13adcad8a362e" id="r_abb741e47d580e75e37b13adcad8a362e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb741e47d580e75e37b13adcad8a362e">maxDeletedVertices</a> = INT_MAX</td></tr>
@@ -337,6 +338,21 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a8aa766a585699916998d60287d04347a" name="a8aa766a585699916998d60287d04347a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8aa766a585699916998d60287d04347a">&#9670;&#160;</a></span>maxCollapsibleEdgeLen</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::DecimateSettings::maxCollapsibleEdgeLen = FLT_MAX</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>an edge longer than this value is not collapsed (but can be flipped); <a class="el" href="group__DecimateGroup.html#gga216960c15f7b00558ab28053967a9615a701726fb0205943f4567e09bcebd0552" title="the next edge to collapse will be the shortest one">DecimateStrategy::ShortestEdgeFirst</a> collapses edges in the order of their length, so it stops the decimation </p>
+
+</div>
+</div>
 <a id="a38bbdf3c479e6edea3b93ca7a7b52084" name="a38bbdf3c479e6edea3b93ca7a7b52084"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a38bbdf3c479e6edea3b93ca7a7b52084">&#9670;&#160;</a></span>maxDeletedFaces</h2>
 
@@ -369,14 +385,14 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ac98cbfa367475605fa88982f55dc9a61" name="ac98cbfa367475605fa88982f55dc9a61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac98cbfa367475605fa88982f55dc9a61">&#9670;&#160;</a></span>maxEdgeLen</h2>
+<a id="a036751c17a3653da4c23ceb2185f3f89" name="a036751c17a3653da4c23ceb2185f3f89"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a036751c17a3653da4c23ceb2185f3f89">&#9670;&#160;</a></span>maxEdgeLenAfterCollapse</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float MR::DecimateSettings::maxEdgeLen = FLT_MAX</td>
+          <td class="memname">float MR::DecimateSettings::maxEdgeLenAfterCollapse = FLT_MAX</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -396,7 +412,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>for <a class="el" href="group__DecimateGroup.html#gga216960c15f7b00558ab28053967a9615a0aa99bb1752ad6d876e337cc13f70098" title="the next edge to collapse will be the one that introduced minimal error to the surface">DecimateStrategy::MinimizeError</a>: stop the decimation as soon as the estimated distance deviation from the original mesh is more than this value for <a class="el" href="group__DecimateGroup.html#gga216960c15f7b00558ab28053967a9615a701726fb0205943f4567e09bcebd0552" title="the next edge to collapse will be the shortest one">DecimateStrategy::ShortestEdgeFirst</a> only: stop the decimation as soon as the shortest edge in the mesh is greater than this value </p>
+<p>an edge is not collapsed if the estimated distance deviation from the original mesh would be more than this value; <a class="el" href="group__DecimateGroup.html#gga216960c15f7b00558ab28053967a9615a0aa99bb1752ad6d876e337cc13f70098" title="the next edge to collapse will be the one that introduced minimal error to the surface">DecimateStrategy::MinimizeError</a> collapses edges in the order of their deviation, so it stops the decimation </p>
 
 </div>
 </div>
@@ -611,11 +627,11 @@ Public Attributes</h2></td></tr>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float MR::DecimateSettings::stabilizer = 0.001f</td>
+          <td class="memname">float MR::DecimateSettings::stabilizer = 1e-6f</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Small stabilizer is important to achieve good results on completely planar mesh parts, if your mesh is not-planer everywhere, then you can set it to zero </p>
+<p>Small stabilizer is important to achieve good results on completely planar mesh parts, if your mesh is not-planer everywhere, then you can set it to zero; larger values make triangles more regular, but increase the error of decimated mesh and stop decimation earlier by maxError </p>
 
 </div>
 </div>

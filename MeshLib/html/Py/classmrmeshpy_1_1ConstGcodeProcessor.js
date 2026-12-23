@@ -8,5 +8,6 @@ var classmrmeshpy_1_1ConstGcodeProcessor =
     [ "ConstCommand", "classmrmeshpy_1_1ConstGcodeProcessor_1_1ConstCommand.html", "classmrmeshpy_1_1ConstGcodeProcessor_1_1ConstCommand" ],
     [ "ConstMoveAction", "classmrmeshpy_1_1ConstGcodeProcessor_1_1ConstMoveAction.html", "classmrmeshpy_1_1ConstGcodeProcessor_1_1ConstMoveAction" ],
     [ "MoveAction", "classmrmeshpy_1_1ConstGcodeProcessor_1_1MoveAction.html", "classmrmeshpy_1_1ConstGcodeProcessor_1_1MoveAction" ],
-    [ "__init__", "classmrmeshpy_1_1ConstGcodeProcessor.html#a271b6e82cb9745a979ab4568206196c8", null ]
+    [ "__init__", "classmrmeshpy_1_1ConstGcodeProcessor.html#a271b6e82cb9745a979ab4568206196c8", null ],
+    [ "getMaxChordDeviation", "classmrmeshpy_1_1ConstGcodeProcessor.html#aa3fc5a30fdb04cac9094a4cd52302163", null ]
 ];

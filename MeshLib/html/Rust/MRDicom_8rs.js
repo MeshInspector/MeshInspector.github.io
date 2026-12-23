@@ -16,6 +16,8 @@ var MRDicom_8rs =
     [ "meshlib::voxels_load::load_dicoms_folder_as_vdb", "namespacemeshlib_1_1voxels__load.html#a6b083e1a59aa41a0726ec89103c5be4d", null ],
     [ "meshlib::voxels_load::load_dicoms_folder_tree_as_vdb", "namespacemeshlib_1_1voxels__load.html#a9ac8fa90785c9e9e8fd0a75038d23ac0", null ],
     [ "meshlib::voxels_load::make_object_voxels_from_dicom_folder", "namespacemeshlib_1_1voxels__load.html#a5219f22d3fb9bfc4e25c794df9b2497d", null ],
+    [ "meshlib::voxels_load::op_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum", "namespacemeshlib_1_1voxels__load.html#a6d1a0eb7b94bbb0fd1b6be7da58fb9c5", null ],
+    [ "meshlib::voxels_load::op_not_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum", "namespacemeshlib_1_1voxels__load.html#a511f515114c757138f10a2d726f395f8", null ],
     [ "meshlib::voxels_save::to_dicom", "namespacemeshlib_1_1voxels__save.html#a6738e569079df3bd8b439e7618eb206c", null ],
     [ "meshlib::voxels_save::to_dicom_unsigned_short", "namespacemeshlib_1_1voxels__save.html#a7f87db1fac0fd0518a851f05a7ee36cd", null ]
 ];

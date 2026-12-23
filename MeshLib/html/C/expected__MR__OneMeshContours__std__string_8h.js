@@ -8,6 +8,7 @@ var expected__MR__OneMeshContours__std__string_8h =
     [ "MR_expected_MR_OneMeshContours_std_string_DestroyArray", "expected__MR__OneMeshContours__std__string_8h.html#aff743c419adb963ea9fb3809037aa32b", null ],
     [ "MR_expected_MR_OneMeshContours_std_string_error", "expected__MR__OneMeshContours__std__string_8h.html#a57158f5608ff9da6560645bea9de692f", null ],
     [ "MR_expected_MR_OneMeshContours_std_string_error_mut", "expected__MR__OneMeshContours__std__string_8h.html#a261c59cfb69f393f21f5c093ff6fbec0", null ],
+    [ "MR_expected_MR_OneMeshContours_std_string_FromError", "expected__MR__OneMeshContours__std__string_8h.html#ae0fa50345be1f2f9f480a4a6f20d56ef", null ],
     [ "MR_expected_MR_OneMeshContours_std_string_OffsetMutablePtr", "expected__MR__OneMeshContours__std__string_8h.html#acfd6ad27a4e7459c532dadefbd30a76d", null ],
     [ "MR_expected_MR_OneMeshContours_std_string_OffsetPtr", "expected__MR__OneMeshContours__std__string_8h.html#a77b410e3638599cf25bf7e64bcb12e80", null ],
     [ "MR_expected_MR_OneMeshContours_std_string_success", "expected__MR__OneMeshContours__std__string_8h.html#a8fa4f9aa54ea48885bb549a40dc1a057", null ],

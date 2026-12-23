@@ -18,6 +18,8 @@ var structMR_1_1Color =
     [ "operator[]", "group__GeneralGroup.html#ga30e8afba2ca683c433ab83718048a41e", null ],
     [ "operator[]", "group__GeneralGroup.html#ga3671d8320e6244266951f9a5ea6ef33e", null ],
     [ "scaledAlpha", "group__GeneralGroup.html#gab12a1e450b868138a87d0feb4f9e3d8b", null ],
+    [ "operator!=", "group__GeneralGroup.html#ga1b410354a852a9e3d8edf9c6122afb41", null ],
+    [ "operator==", "group__GeneralGroup.html#ga5c6f701832261d35c7cfdf4ae0fc53dd", null ],
     [ "a", "group__GeneralGroup.html#ga21c5ef511dcf3b636ce3f8a5fd699874", null ],
     [ "b", "group__GeneralGroup.html#gad69a83b856320cef2a9d1f2ef968dbfd", null ],
     [ "g", "group__GeneralGroup.html#ga88b7f7b16582811c68398fcb60488717", null ],

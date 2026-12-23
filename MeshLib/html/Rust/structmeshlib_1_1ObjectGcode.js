@@ -7,6 +7,7 @@ var structmeshlib_1_1ObjectGcode =
     [ "apply_scale", "structmeshlib_1_1ObjectGcode.html#afb802217589ff41e00f79cd0d453372c", null ],
     [ "assign_from_another", "structmeshlib_1_1ObjectGcode.html#aeeef4cc1b40b1a33cbcd5c7983745fb0", null ],
     [ "avg_edge_len", "structmeshlib_1_1ObjectGcode.html#ad4fbb4dbe344de3ca8c98ac5c909b475", null ],
+    [ "change_length_units", "structmeshlib_1_1ObjectGcode.html#a470418c118da423e8a18967261d05a20", null ],
     [ "class_name", "structmeshlib_1_1ObjectGcode.html#a41977a34539bf2aac34bd4e845dc0bf1", null ],
     [ "class_name_in_plural", "structmeshlib_1_1ObjectGcode.html#ad9eb4d067851c2d59d402fde71926d6c", null ],
     [ "clone", "structmeshlib_1_1ObjectGcode.html#a1b713f14f56f84dedb6e95de839cfe1d", null ],

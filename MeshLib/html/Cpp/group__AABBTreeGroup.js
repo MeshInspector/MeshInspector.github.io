@@ -143,14 +143,14 @@ var group__AABBTreeGroup =
     [ "MR::FaceFace", "structMR_1_1FaceFace.html", [
       [ "FaceFace", "structMR_1_1FaceFace.html#ac3a31b47e7baa47611ea150254a49fe3", null ],
       [ "FaceFace", "structMR_1_1FaceFace.html#a8e856ba4f380bb43a7a4efe0f1dc02bc", null ],
-      [ "operator<=>", "structMR_1_1FaceFace.html#a8c0ae6c21ae275e2d6d66235d4aa4a3f", null ],
+      [ "operator<=>", "structMR_1_1FaceFace.html#aac1640b55181a52faa6f79daa23d8a7c", null ],
       [ "aFace", "structMR_1_1FaceFace.html#aec8e3edd8159870a77814db603ba8c5d", null ],
       [ "bFace", "structMR_1_1FaceFace.html#aee3dbbcbddd14dd0707a78411581d0fc", null ]
     ] ],
     [ "MR::UndirectedEdgeUndirectedEdge", "structMR_1_1UndirectedEdgeUndirectedEdge.html", [
       [ "UndirectedEdgeUndirectedEdge", "structMR_1_1UndirectedEdgeUndirectedEdge.html#a76340cad705f0262c4adba8d2e051524", null ],
       [ "UndirectedEdgeUndirectedEdge", "structMR_1_1UndirectedEdgeUndirectedEdge.html#afc38d24da2e811fd6d7ae9a05045b2d0", null ],
-      [ "operator<=>", "structMR_1_1UndirectedEdgeUndirectedEdge.html#a86370e0ca44ce18760320f63faac8aa1", null ],
+      [ "operator<=>", "structMR_1_1UndirectedEdgeUndirectedEdge.html#a0bbf736a11dcfcc691c4825e8d3481d2", null ],
       [ "aUndirEdge", "structMR_1_1UndirectedEdgeUndirectedEdge.html#aaf55dde37dfa59f981e1bc41ee3ac74a", null ],
       [ "bUndirEdge", "structMR_1_1UndirectedEdgeUndirectedEdge.html#a535f1290920a2d84945d8cc8989397c6", null ]
     ] ],
@@ -187,12 +187,13 @@ var group__AABBTreeGroup =
     [ "MR::EdgeTri", "structMR_1_1EdgeTri.html", [
       [ "EdgeTri", "structMR_1_1EdgeTri.html#abc6f03d4ca7344789c80a99a10605739", null ],
       [ "EdgeTri", "structMR_1_1EdgeTri.html#a45de5d714a586bda433f476169bb81ef", null ],
+      [ "operator==", "structMR_1_1EdgeTri.html#affdb56016a7bee61b87abf125a27699f", null ],
       [ "edge", "structMR_1_1EdgeTri.html#a75d3cbfc185bb135fa0ecacfa0eea64e", null ],
       [ "tri", "structMR_1_1EdgeTri.html#ad73baa8260912b59b30536da0cb50318", null ]
     ] ],
     [ "MR::VarEdgeTri", "structMR_1_1VarEdgeTri.html", [
       [ "FlaggedTri", "structMR_1_1VarEdgeTri_1_1FlaggedTri.html", [
-        [ "operator==", "structMR_1_1VarEdgeTri_1_1FlaggedTri.html#a408a18646248d1d57deb6e7546ec9716", null ],
+        [ "operator==", "structMR_1_1VarEdgeTri_1_1FlaggedTri.html#a826d4c1aea6c5d15bbdeae04c7a7602a", null ],
         [ "face", "structMR_1_1VarEdgeTri_1_1FlaggedTri.html#aa5ab2cbeb1b2f73ba9d3a268be384ace", null ],
         [ "isEdgeATriB", "structMR_1_1VarEdgeTri_1_1FlaggedTri.html#a29688551fde640070c748b997eddb5ab", null ]
       ] ],
@@ -202,19 +203,14 @@ var group__AABBTreeGroup =
       [ "edgeTri", "structMR_1_1VarEdgeTri.html#a2845a94e12c71150e5cc22e2c03a027d", null ],
       [ "isEdgeATriB", "structMR_1_1VarEdgeTri.html#a33184180e0f7658211800f7ad3720833", null ],
       [ "operator bool", "structMR_1_1VarEdgeTri.html#a0b24a1fdcebee2cef32bf0884f9625fc", null ],
-      [ "operator==", "structMR_1_1VarEdgeTri.html#a5f818bf5f96cbe4b5c899d56e9185ce6", null ],
       [ "tri", "structMR_1_1VarEdgeTri.html#adf3bb4f9a10426c166bd866f89ddf797", null ],
       [ "valid", "structMR_1_1VarEdgeTri.html#a8e7c3895e3226b4e74de73d21cd4c4ad", null ],
+      [ "operator==", "structMR_1_1VarEdgeTri.html#a7e194421f8812f823a6c74651da3a676", null ],
       [ "edge", "structMR_1_1VarEdgeTri.html#a40285e5911c3efc0fdba9474bce8129a", null ],
       [ "flaggedTri", "structMR_1_1VarEdgeTri.html#a9ff04d23bee5568116250292fe986af6", null ]
     ] ],
     [ "MR::MeshIntersectionResult", "structMR_1_1MeshIntersectionResult.html", [
-      [ "mtp", "structMR_1_1MeshIntersectionResult.html#a2f22c8d64736c8e5ac4bf510fb2f81d2", null ],
-      [ "operator bool", "structMR_1_1MeshIntersectionResult.html#a35b9064f7ab7e270307559622c3ec903", null ],
-      [ "valid", "structMR_1_1MeshIntersectionResult.html#a2c138555d94fc9f1535b79ff5e8f7026", null ],
-      [ "distanceAlongLine", "structMR_1_1MeshIntersectionResult.html#a701e1414a45534a29d2ad1f7074c3c61", null ],
-      [ "proj", "structMR_1_1MeshIntersectionResult.html#a59e06434bac0180ffaac80a2fb3041d1", null ],
-      [ "tp", "structMR_1_1MeshIntersectionResult.html#a26f0999136b9f539503d0791ff949416", null ]
+      [ "distanceAlongLine", "structMR_1_1MeshIntersectionResult.html#a701e1414a45534a29d2ad1f7074c3c61", null ]
     ] ],
     [ "MR::MultiRayMeshIntersectResult", "structMR_1_1MultiRayMeshIntersectResult.html", [
       [ "intersectingRays", "structMR_1_1MultiRayMeshIntersectResult.html#a71a0fa75e778ec8d7c6e2a3f6b0a8090", null ],
@@ -234,36 +230,28 @@ var group__AABBTreeGroup =
       [ "tree", "structMR_1_1Line3Mesh.html#a993c546c36a0d4723de3bdaffd1d769e", null ]
     ] ],
     [ "MR::MeshMeshDistanceResult", "structMR_1_1MeshMeshDistanceResult.html", [
-      [ "a", "structMR_1_1MeshMeshDistanceResult.html#a8e4aaaa01afff658794e609f5abf4bf1", null ],
-      [ "b", "structMR_1_1MeshMeshDistanceResult.html#a25773dfd268367216094115d6c10cf7b", null ],
+      [ "a", "structMR_1_1MeshMeshDistanceResult.html#a87e9de71b7e4cbeeadb76cbcf36c1e44", null ],
+      [ "b", "structMR_1_1MeshMeshDistanceResult.html#afce10291bf5492e6841c05a4e532593e", null ],
       [ "distSq", "structMR_1_1MeshMeshDistanceResult.html#a31d5db7464e13bf1f300593e515875c9", null ]
     ] ],
     [ "MR::MeshMeshSignedDistanceResult", "structMR_1_1MeshMeshSignedDistanceResult.html", [
-      [ "a", "structMR_1_1MeshMeshSignedDistanceResult.html#abca10df1db5ac5efffea90d7308944cb", null ],
-      [ "b", "structMR_1_1MeshMeshSignedDistanceResult.html#aba6f94f778c8fe4136f3ffa11c4ac1cd", null ],
+      [ "a", "structMR_1_1MeshMeshSignedDistanceResult.html#a8d18023dea69e8b9e1c0e4164fc7cb5e", null ],
+      [ "b", "structMR_1_1MeshMeshSignedDistanceResult.html#a993607b8e7186a698e45b0205c6d2a0d", null ],
       [ "signedDist", "structMR_1_1MeshMeshSignedDistanceResult.html#abe11291a5f4afd550ef7697c23ba7410", null ],
       [ "status", "structMR_1_1MeshMeshSignedDistanceResult.html#a2dde76f179a4bcac69592b196d1b91ab", null ]
     ] ],
     [ "MR::MeshProjectionResult", "structMR_1_1MeshProjectionResult.html", [
-      [ "mtp", "structMR_1_1MeshProjectionResult.html#a2d7b31f3e95bcd0a90fff7de427515ba", null ],
-      [ "operator bool", "structMR_1_1MeshProjectionResult.html#a460580792489509aafec2325c8b07a2e", null ],
-      [ "valid", "structMR_1_1MeshProjectionResult.html#aad2307485f017b773541d0466cc30e9f", null ],
-      [ "distSq", "structMR_1_1MeshProjectionResult.html#a685a3370c122d23e376f36b0ebb9fa29", null ],
-      [ "proj", "structMR_1_1MeshProjectionResult.html#ad1465eeb2296933daf2de86872a2ba28", null ],
-      [ "tp", "structMR_1_1MeshProjectionResult.html#ac11c0d552e6caa90457a8fa25bb96d27", null ]
+      [ "distSq", "structMR_1_1MeshProjectionResult.html#a685a3370c122d23e376f36b0ebb9fa29", null ]
     ] ],
     [ "MR::MeshProjectionTransforms", "structMR_1_1MeshProjectionTransforms.html", [
       [ "nonRigidXfTree", "structMR_1_1MeshProjectionTransforms.html#ac7e30a3a60e0e50ecf202b7761b16e8d", null ],
       [ "rigidXfPoint", "structMR_1_1MeshProjectionTransforms.html#a8cbd1dfcea56dc62de55af9d1fd30497", null ]
     ] ],
     [ "MR::SignedDistanceToMeshResult", "structMR_1_1SignedDistanceToMeshResult.html", [
-      [ "mtp", "structMR_1_1SignedDistanceToMeshResult.html#a43bb5f1f087ebf3f22b722d5a5773906", null ],
-      [ "dist", "structMR_1_1SignedDistanceToMeshResult.html#ab2ab2feebc81103d19915755ccb48d23", null ],
-      [ "proj", "structMR_1_1SignedDistanceToMeshResult.html#adb459805ccfb452c3a5c82fe673bbfec", null ],
-      [ "tp", "structMR_1_1SignedDistanceToMeshResult.html#a1ccbfef160be96f8f7463778aba8f1a7", null ]
+      [ "dist", "structMR_1_1SignedDistanceToMeshResult.html#ab2ab2feebc81103d19915755ccb48d23", null ]
     ] ],
     [ "MR::PointsProjectionResult", "structMR_1_1PointsProjectionResult.html", [
-      [ "operator<=>", "structMR_1_1PointsProjectionResult.html#aac972c9152f1d040824f6ce8998b7cf7", null ],
+      [ "operator<=>", "structMR_1_1PointsProjectionResult.html#abddad1179450e39ff25d8aa08cfd0aac", null ],
       [ "distSq", "structMR_1_1PointsProjectionResult.html#a3b974a4c082686d4963d597b5533c340", null ],
       [ "vId", "structMR_1_1PointsProjectionResult.html#ac5592bc916da0b017f4e3a254bad34f7", null ]
     ] ],
@@ -395,6 +383,10 @@ var group__AABBTreeGroup =
     [ "MR::findEdgesInBall", "group__AABBTreeGroup.html#ga85e20053ebbe6ca6df0716626e180145", null ],
     [ "MR::findFewClosestPoints", "group__AABBTreeGroup.html#ga435f633cd74c790a6f22a06436182137", null ],
     [ "MR::findGridPointsInsidePolyline", "group__AABBTreeGroup.html#ga2702a14aa9e44b83e9a85d4d1aea1136", null ],
+    [ "MR::findHausdorffDistance", "group__AABBTreeGroup.html#ga720e6390f3e5c61726f157cf92bffe88", null ],
+    [ "MR::findHausdorffDistanceOneWay", "group__AABBTreeGroup.html#ga9eb4ad2bf7a4c3756b82b4c0500800f6", null ],
+    [ "MR::findMaxDistance", "group__AABBTreeGroup.html#gac1418cea3cfae0498b893084af69f48d", null ],
+    [ "MR::findMaxDistanceOneWay", "group__AABBTreeGroup.html#ga84b76aa3a6c0b2a0e72d57e41ed8fbf8", null ],
     [ "MR::findMaxDistanceSq", "group__AABBTreeGroup.html#ga45e61b0f865d15d2172777953f29b4b1", null ],
     [ "MR::findMaxDistanceSqOneWay", "group__AABBTreeGroup.html#ga27ff8608a418f39b18f07f8db69d07d4", null ],
     [ "MR::findMaxProjectionOnPolyline", "group__AABBTreeGroup.html#ga58d35b756f586caa1fd15e099ab23327", null ],
@@ -447,7 +439,6 @@ var group__AABBTreeGroup =
     [ "MR::makeAABBTreeNodeVec", "group__AABBTreeGroup.html#ga7f69eef56c20304d24a15cc76ef830a2", null ],
     [ "MR::multiRayMeshIntersect", "group__AABBTreeGroup.html#gac55c3d3c33053f0cfe8a2d4a19666c72", null ],
     [ "MR::multiRayMeshIntersect", "group__AABBTreeGroup.html#ga87aeb8640e329e1d56f8bb8ad5861a89", null ],
-    [ "MR::operator==", "group__AABBTreeGroup.html#ga8f7cfd40975f9648e9785f72d75ff92d", null ],
     [ "MR::planeMeshIntersect", "group__AABBTreeGroup.html#gab3103dea4a79b4a931499f8155dffd27", null ],
     [ "MR::planeMeshIntersect", "group__AABBTreeGroup.html#ga832764c6cc9e48dbef001e22786ddc99", null ],
     [ "MR::processCloseTriangles", "group__AABBTreeGroup.html#ga751dcb67fc6f5cf0f46116fcf9cefd9c", null ],

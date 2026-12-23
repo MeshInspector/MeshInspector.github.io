@@ -5,7 +5,7 @@ var MRPly_8h =
     [ "MR_std_filesystem_path", "MRPly_8h.html#a006d61fd2048bba5b5622d42cbe72526", null ],
     [ "MR_loadPly_std_istream_ref_MR_PlyLoadParams", "MRPly_8h.html#a777a590aa5f4a710289521723803cec1", null ],
     [ "MR_PlyLoadParams_AssignFromAnother", "MRPly_8h.html#a4e7bbb09741029f2ee2c0487aec86e0a", null ],
-    [ "MR_PlyLoadParams_ConstructFrom", "MRPly_8h.html#a555dcf9a192575c9063028046a9f5ffb", null ],
+    [ "MR_PlyLoadParams_ConstructFrom", "MRPly_8h.html#ab78ead303b00d0b811a5ddac6c179c50", null ],
     [ "MR_PlyLoadParams_ConstructFromAnother", "MRPly_8h.html#afbb847ee947f8bba89f05c66f71218ba", null ],
     [ "MR_PlyLoadParams_DefaultConstruct", "MRPly_8h.html#a1da464de0327c6f7de84f36ef69bbe38", null ],
     [ "MR_PlyLoadParams_DefaultConstructArray", "MRPly_8h.html#aa7f30a9836ce47486e9f66bc883618e0", null ],
@@ -22,6 +22,7 @@ var MRPly_8h =
     [ "MR_PlyLoadParams_Get_triCornerUvCoords", "MRPly_8h.html#abc3d81d64e06d8befe9520a8c6ec573a", null ],
     [ "MR_PlyLoadParams_Get_tris", "MRPly_8h.html#a048f163df939caa68b052f44dbdbc9ba", null ],
     [ "MR_PlyLoadParams_Get_uvCoords", "MRPly_8h.html#af65c9a054a78329f3176e0f6a42ba48a", null ],
+    [ "MR_PlyLoadParams_Get_xf", "MRPly_8h.html#a1e4ec336d7971990e58662aa21c39ceb", null ],
     [ "MR_PlyLoadParams_GetMutable_callback", "MRPly_8h.html#a3f38ee97acfd6271328eb0292eb03e41", null ],
     [ "MR_PlyLoadParams_GetMutable_colors", "MRPly_8h.html#a5ae5eda0ba4a14aa4e8cdd671c9d8711", null ],
     [ "MR_PlyLoadParams_GetMutable_dir", "MRPly_8h.html#a180089c7e3cce980f69e45f04c40307e", null ],
@@ -33,6 +34,7 @@ var MRPly_8h =
     [ "MR_PlyLoadParams_GetMutable_triCornerUvCoords", "MRPly_8h.html#a44fa1a46bec8a6e9aa7c09c54299f36a", null ],
     [ "MR_PlyLoadParams_GetMutable_tris", "MRPly_8h.html#a578f6cc2c27bc4bab92763e5fc64fcda", null ],
     [ "MR_PlyLoadParams_GetMutable_uvCoords", "MRPly_8h.html#a0511c27da8c694baefa2cceb8cde0121", null ],
+    [ "MR_PlyLoadParams_GetMutable_xf", "MRPly_8h.html#a2f54ad1fb32e26fc1b631af0def367e6", null ],
     [ "MR_PlyLoadParams_OffsetMutablePtr", "MRPly_8h.html#a420466bdf519d80a1d6f27d6c3cc4f48", null ],
     [ "MR_PlyLoadParams_OffsetPtr", "MRPly_8h.html#a38f9d7cc85bda33877b1871a4a378857", null ],
     [ "MR_PlyLoadParams_Set_callback", "MRPly_8h.html#a2c1052bf80643fc36eec7a74d88c5c4b", null ],
@@ -45,5 +47,6 @@ var MRPly_8h =
     [ "MR_PlyLoadParams_Set_texture", "MRPly_8h.html#a4f30f94875f27dbfd613c18bc0bbce45", null ],
     [ "MR_PlyLoadParams_Set_triCornerUvCoords", "MRPly_8h.html#a3680e63c5e6abe62fe04273ce798586b", null ],
     [ "MR_PlyLoadParams_Set_tris", "MRPly_8h.html#ad88d2ebc70e2d8fdbea007e4917291ca", null ],
-    [ "MR_PlyLoadParams_Set_uvCoords", "MRPly_8h.html#a86ef6c307a5bd622105204e74734cdd7", null ]
+    [ "MR_PlyLoadParams_Set_uvCoords", "MRPly_8h.html#a86ef6c307a5bd622105204e74734cdd7", null ],
+    [ "MR_PlyLoadParams_Set_xf", "MRPly_8h.html#ad9e2254ba1539f81ba0827e05fd5bde3", null ]
 ];

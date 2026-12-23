@@ -1,0 +1,26 @@
+var MRPolylineDistance_8h =
+[
+    [ "MR_PolylinePolylineDistanceResult", "MRPolylineDistance_8h.html#ae7c3ae37c43b214856d313b69277c4b8", null ],
+    [ "MR_findHausdorffDistance_polyline", "MRPolylineDistance_8h.html#ace804dc634c592aaf13c83f7d44def61", null ],
+    [ "MR_findHausdorffDistanceOneWay_polyline", "MRPolylineDistance_8h.html#a817fb26c5ee518b59d4241f49b21a974", null ],
+    [ "MR_findMaxDistance_polyline", "MRPolylineDistance_8h.html#a6881e3254ece31f0c7f695a7cf67df8b", null ],
+    [ "MR_findMaxDistanceOneWay_polyline", "MRPolylineDistance_8h.html#aa593004c114104eebe4fef56f298d244", null ],
+    [ "MR_PolylinePolylineDistanceResult_AssignFromAnother", "MRPolylineDistance_8h.html#a0e6732b8962b3580298a6e47e80d9e94", null ],
+    [ "MR_PolylinePolylineDistanceResult_ConstructFrom", "MRPolylineDistance_8h.html#a2eef7da607e2da0426f6ef3197adb71e", null ],
+    [ "MR_PolylinePolylineDistanceResult_ConstructFromAnother", "MRPolylineDistance_8h.html#a752e28f4f620c870176edd297cc1b401", null ],
+    [ "MR_PolylinePolylineDistanceResult_DefaultConstruct", "MRPolylineDistance_8h.html#a54f0ef75717b1bd49b69ffd84f60c811", null ],
+    [ "MR_PolylinePolylineDistanceResult_DefaultConstructArray", "MRPolylineDistance_8h.html#a39abab527d12d16f61a635a1920eeb22", null ],
+    [ "MR_PolylinePolylineDistanceResult_Destroy", "MRPolylineDistance_8h.html#a81427df8d5ba0aec668a2c19c3dbe54b", null ],
+    [ "MR_PolylinePolylineDistanceResult_DestroyArray", "MRPolylineDistance_8h.html#a9ed8d19d8837c0455171e97b5af74683", null ],
+    [ "MR_PolylinePolylineDistanceResult_Get_a", "MRPolylineDistance_8h.html#af6f9a25cb3e5fd26693ef0993c8d94de", null ],
+    [ "MR_PolylinePolylineDistanceResult_Get_b", "MRPolylineDistance_8h.html#ad9273b0dc91683b824f050764490b7d0", null ],
+    [ "MR_PolylinePolylineDistanceResult_Get_distSq", "MRPolylineDistance_8h.html#a40ce4234de445b74fca624259c197499", null ],
+    [ "MR_PolylinePolylineDistanceResult_GetMutable_a", "MRPolylineDistance_8h.html#a05b02aa5bf6a5002a02400cd57bd3f32", null ],
+    [ "MR_PolylinePolylineDistanceResult_GetMutable_b", "MRPolylineDistance_8h.html#a98373d4ed02726877a644608d4048757", null ],
+    [ "MR_PolylinePolylineDistanceResult_GetMutable_distSq", "MRPolylineDistance_8h.html#a7b8db197d25c8a41c430121eda096ec3", null ],
+    [ "MR_PolylinePolylineDistanceResult_OffsetMutablePtr", "MRPolylineDistance_8h.html#a96a74ef9085d6e2de9d4bbb895023d0a", null ],
+    [ "MR_PolylinePolylineDistanceResult_OffsetPtr", "MRPolylineDistance_8h.html#ae600c68ae0121d464518645fdd5b8c6e", null ],
+    [ "MR_PolylinePolylineDistanceResult_Set_a", "MRPolylineDistance_8h.html#a104de9555c923268ccfbf1ce37a6edb3", null ],
+    [ "MR_PolylinePolylineDistanceResult_Set_b", "MRPolylineDistance_8h.html#a7bf832beb35394d7da1a9c990ae1b166", null ],
+    [ "MR_PolylinePolylineDistanceResult_Set_distSq", "MRPolylineDistance_8h.html#a8e9b6db7d3f78e4f45030ec3db749f55", null ]
+];

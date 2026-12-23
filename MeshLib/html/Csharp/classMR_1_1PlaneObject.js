@@ -8,6 +8,7 @@ var classMR_1_1PlaneObject =
     [ "addTag", "classMR_1_1PlaneObject.html#ad375aedadee0297c78ebb6c9729911ff", null ],
     [ "applyScale", "classMR_1_1PlaneObject.html#a6415b2fd874251b918b15c1724c1be12", null ],
     [ "assign", "classMR_1_1PlaneObject.html#a4a781447008827b687d778f14f4af6c2", null ],
+    [ "changeLengthUnits", "classMR_1_1PlaneObject.html#a2a472ab320b326d5b1662e8dc4230ee7", null ],
     [ "copyAllSolidColors", "classMR_1_1PlaneObject.html#aac88660c37308bc023ec31bcd49f070f", null ],
     [ "detachFromParent", "classMR_1_1PlaneObject.html#a9ed3841dc4cd9386670b2e2291689028", null ],
     [ "operator MR.FeatureObject", "classMR_1_1PlaneObject.html#aa1c68e6cbd7f1c28f8a2343ca081807e", null ],

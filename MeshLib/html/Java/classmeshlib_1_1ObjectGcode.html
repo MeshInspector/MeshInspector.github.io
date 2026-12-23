@@ -253,6 +253,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a373f4f15fa1d6941de744ea56c0dbb30" id="r_a373f4f15fa1d6941de744ea56c0dbb30"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a373f4f15fa1d6941de744ea56c0dbb30">setXfsForAllViewports</a> (<a class="el" href="classmeshlib_1_1ViewportProperty__MR__AffineXf3f.html">meshlib.ViewportProperty_MR_AffineXf3f</a> <a class="el" href="#a2a9026154d09a34856e80938f627f73c">xf</a>)</td></tr>
 <tr class="memitem:ab63aeccdafe2c661e760b356dc66288c" id="r_ab63aeccdafe2c661e760b356dc66288c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab63aeccdafe2c661e760b356dc66288c">worldXf</a> (<a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id, <a class="el" href="classmeshlib_1_1bool__output.html">meshlib.bool_output</a> isDef)</td></tr>
 <tr class="memitem:a9f39ffbddf69fc62745c90beb7d6f390" id="r_a9f39ffbddf69fc62745c90beb7d6f390"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f39ffbddf69fc62745c90beb7d6f390">setWorldXf</a> (<a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> <a class="el" href="#a2a9026154d09a34856e80938f627f73c">xf</a>, <a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id)</td></tr>
+<tr class="memitem:a857d6bb08ca85f7d17cfe8f060a77f5c" id="r_a857d6bb08ca85f7d17cfe8f060a77f5c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a857d6bb08ca85f7d17cfe8f060a77f5c">changeLengthUnits</a> (float scaleFactor)</td></tr>
 <tr class="memitem:ae4513d6d8438ca1a4789841f9beed200" id="r_ae4513d6d8438ca1a4789841f9beed200"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4513d6d8438ca1a4789841f9beed200">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a53ce8e05958c445348793908728a0599" id="r_a53ce8e05958c445348793908728a0599"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53ce8e05958c445348793908728a0599">globalVisibility</a> (<a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a1867535632ed31cc2b9c7366aeeba9cf" id="r_a1867535632ed31cc2b9c7366aeeba9cf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1867535632ed31cc2b9c7366aeeba9cf">setGlobalVisibility</a> (boolean on, <a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
@@ -527,6 +528,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>returns cached average edge length Generated from method <span class="tt">MR::ObjectGcode::avgEdgeLen</span>.</p>
 <p>Calls <span class="tt">MR_ObjectGcode_avgEdgeLen()</span>. </p>
+
+</div>
+</div>
+<a id="a857d6bb08ca85f7d17cfe8f060a77f5c" name="a857d6bb08ca85f7d17cfe8f060a77f5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a857d6bb08ca85f7d17cfe8f060a77f5c">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.ObjectGcode.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::ObjectGcode::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectGcode_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

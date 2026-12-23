@@ -167,6 +167,7 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a0b7985b6de9ef08c8cdc5ddca0b944c5" id="r_a0b7985b6de9ef08c8cdc5ddca0b944c5"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b7985b6de9ef08c8cdc5ddca0b944c5">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__std__vector__MR__EdgePoint__MR__PathError.html">meshlib::expected_std_vector_MR_EdgePoint_MR_PathError</a> &gt;</td></tr>
 <tr class="memitem:a883d4813329e0e982465464b549320c3" id="r_a883d4813329e0e982465464b549320c3"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a883d4813329e0e982465464b549320c3">construct_from_another</a> (other:&amp;<a class="el" href="structmeshlib_1_1expected__std__vector__MR__EdgePoint__MR__PathError.html">meshlib::expected_std_vector_MR_EdgePoint_MR_PathError</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__std__vector__MR__EdgePoint__MR__PathError.html">meshlib::expected_std_vector_MR_EdgePoint_MR_PathError</a> &gt;</td></tr>
+<tr class="memitem:a2fffd171f43b127d8c1193862cf4426a" id="r_a2fffd171f43b127d8c1193862cf4426a"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2fffd171f43b127d8c1193862cf4426a">from_error</a> (error:meshlib::PathError) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__std__vector__MR__EdgePoint__MR__PathError.html">meshlib::expected_std_vector_MR_EdgePoint_MR_PathError</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppCopy"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppCopy')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppCopy.html">meshlib::CppCopy</a></td></tr>
@@ -295,6 +296,33 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>If this instance represents an error, returns the stored <span class="tt">MR::PathError</span>. Otherwise null. This version returns a mutable pointer.</p>
 <p>Calls <span class="tt">MR_expected_std_vector_MR_EdgePoint_MR_PathError_error_mut()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a2fffd171f43b127d8c1193862cf4426a" name="a2fffd171f43b127d8c1193862cf4426a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fffd171f43b127d8c1193862cf4426a">&#9670;&#160;</a></span>from_error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::expected_std_vector_MR_EdgePoint_MR_PathError::from_error </td>
+          <td>(</td>
+          <td class="paramtype">error:meshlib::PathError</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__std__vector__MR__EdgePoint__MR__PathError.html">meshlib::expected_std_vector_MR_EdgePoint_MR_PathError</a> &gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Constructs an instance representing an error, storing a copy of <span class="tt">error</span>.</p>
+<p>Calls <span class="tt">MR_expected_std_vector_MR_EdgePoint_MR_PathError_FromError()</span>. </p>
 
 </div>
 </div>

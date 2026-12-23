@@ -4,6 +4,7 @@ var structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisua
     [ "add_child_before", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#af984acac21d451f5830f56ff0b080051", null ],
     [ "add_tag", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aeafddb13b1abbdfd694e2eae1d67c22c", null ],
     [ "apply_scale", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ae181d023d758eb400ba75d4022a6ca77", null ],
+    [ "change_length_units", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#ade136d87caa2a208fb12e5c019ed8767", null ],
     [ "class_name", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a24a389b8fc12725313b97d6f05aa454c", null ],
     [ "class_name_in_plural", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a0d033a53fc8efdff0aa796d7ce6d8b9e", null ],
     [ "clone", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#a480559e773c598786c60d1d5cbb0ea19", null ],

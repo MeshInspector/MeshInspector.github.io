@@ -10,5 +10,6 @@ var classMR_1_1GcodeProcessor =
     [ "processSource", "classMR_1_1GcodeProcessor.html#a12c95d639d31d6f22c0fe0088e9d64f6", null ],
     [ "reset", "classMR_1_1GcodeProcessor.html#a7fb5dbc00deba46a6aa0bb7d7f1660c2", null ],
     [ "setCNCMachineSettings", "classMR_1_1GcodeProcessor.html#a3bceee0ebdb0e283f5dc1755fe4ce7ec", null ],
-    [ "setGcodeSource", "classMR_1_1GcodeProcessor.html#a70322c2f851219016153f202ee3b5b63", null ]
+    [ "setGcodeSource", "classMR_1_1GcodeProcessor.html#a70322c2f851219016153f202ee3b5b63", null ],
+    [ "setMaxChordDeviation", "classMR_1_1GcodeProcessor.html#a6e90cc7d80a2f5334d35a4aca8808819", null ]
 ];

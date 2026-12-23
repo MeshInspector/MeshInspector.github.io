@@ -21,8 +21,6 @@ var structmeshlib_1_1ObjMap =
     [ "index", "structmeshlib_1_1ObjMap.html#accb6754d3678826fc45917f2a6af3099", null ],
     [ "index_mut", "structmeshlib_1_1ObjMap.html#a8d7348575ee5e71f0cc2be99fd84dbe8", null ],
     [ "max_size", "structmeshlib_1_1ObjMap.html#acfefa5e70535d439f181134da0707b7d", null ],
-    [ "op_equal", "structmeshlib_1_1ObjMap.html#a7225005bfd73f97c130e06f31a254e50", null ],
-    [ "op_not_equal", "structmeshlib_1_1ObjMap.html#aae43f03825abe88a3690b3b1b189fda0", null ],
     [ "pop_back", "structmeshlib_1_1ObjMap.html#a6ee56b4444c828a396356c81c2438681", null ],
     [ "push_back_const_mr_obj_id_ref", "structmeshlib_1_1ObjMap.html#a8ab8250b15e5d83d592bdb1a50e8fa3e", null ],
     [ "push_back_mr_obj_id_rvalue_ref", "structmeshlib_1_1ObjMap.html#a71c868722a842804bd1d794d46022188", null ],

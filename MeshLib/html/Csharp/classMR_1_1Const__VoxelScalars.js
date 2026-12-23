@@ -21,8 +21,8 @@ var classMR_1_1Const__VoxelScalars =
     [ "GetEnumerator", "classMR_1_1Const__VoxelScalars.html#a270daaf60cd801f4740130646c270deb", null ],
     [ "heapBytes", "classMR_1_1Const__VoxelScalars.html#a36489aad267f87a84e5ba4b9a982ec40", null ],
     [ "maxSize", "classMR_1_1Const__VoxelScalars.html#a63aff046ad391fa39773b6b10f5b4e90", null ],
-    [ "operator!=", "classMR_1_1Const__VoxelScalars.html#a49ad52e76f7c71f5853904112e07f950", null ],
-    [ "operator==", "classMR_1_1Const__VoxelScalars.html#a34ab1e87ee16fdf09cd0cb842082baf9", null ],
+    [ "operator!=", "classMR_1_1Const__VoxelScalars.html#a2a6394a5c73de2cb793575a60b47d591", null ],
+    [ "operator==", "classMR_1_1Const__VoxelScalars.html#a85e94df532ce735b094448ec30b856d4", null ],
     [ "size", "classMR_1_1Const__VoxelScalars.html#a5f72eaada3ff807afc224bb2ef4eee95", null ],
     [ "this[MR.VoxelId i]", "classMR_1_1Const__VoxelScalars.html#a12b78c1ef72fea3900f8218cad9c7869", null ],
     [ "vec", "classMR_1_1Const__VoxelScalars.html#a55d4ea45f9d97657b0ee88748108c938", null ]

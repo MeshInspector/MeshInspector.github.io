@@ -5,6 +5,7 @@ var structmeshlib_1_1CircleObject =
     [ "add_tag", "structmeshlib_1_1CircleObject.html#ac68dd6499181c82d099c70b630d43274", null ],
     [ "apply_scale", "structmeshlib_1_1CircleObject.html#abdab3f2e8aaeb25fcf5a8dc24842be28", null ],
     [ "assign_from_another", "structmeshlib_1_1CircleObject.html#a47705bc3956d135ced5629bdd17d00c7", null ],
+    [ "change_length_units", "structmeshlib_1_1CircleObject.html#a6ce2ae65e1b19a917fd4c7c0e92274a4", null ],
     [ "class_name", "structmeshlib_1_1CircleObject.html#ab5ca319ae5f83c7555ea3bc1b7438ed6", null ],
     [ "class_name_in_plural", "structmeshlib_1_1CircleObject.html#a2ddad2e632a27d5d1be3c6dd296c5823", null ],
     [ "clone", "structmeshlib_1_1CircleObject.html#aac55e88d58ce4bfb4a38da12dcc03a4d", null ],

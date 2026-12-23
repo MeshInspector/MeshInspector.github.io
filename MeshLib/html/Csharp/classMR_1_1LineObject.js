@@ -8,6 +8,7 @@ var classMR_1_1LineObject =
     [ "addTag", "classMR_1_1LineObject.html#a175e396f157a355c023a086f568c33e1", null ],
     [ "applyScale", "classMR_1_1LineObject.html#a7a422ce39cdb1d85aaaf9678ca19f933", null ],
     [ "assign", "classMR_1_1LineObject.html#a51146e33dfd42bf63f39994c83e02b49", null ],
+    [ "changeLengthUnits", "classMR_1_1LineObject.html#a6caa72a1b57c576bbf75f3ded3b3c346", null ],
     [ "copyAllSolidColors", "classMR_1_1LineObject.html#a0752e0903224f382f1c099b77cef65c5", null ],
     [ "detachFromParent", "classMR_1_1LineObject.html#af7966393dd70e658a1e38e66440e5889", null ],
     [ "operator LineObject", "classMR_1_1LineObject.html#a6881902e7f72948c34268fbd1e85d32f", null ],

@@ -172,7 +172,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a6d44ef7264d5cb6ce8a5c0c22e47cbda"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes trace of the matrix Generated from method <span class="tt"><a class="el" href="#a6d44ef7264d5cb6ce8a5c0c22e47cbda" title="computes trace of the matrix Generated from method MR.SymMatrix4f.trace.">MR.SymMatrix4f.trace</a></span>.  <br /></td></tr>
 <tr class="memitem:a10c63014e70191432ca7946e4582addf" id="r_a10c63014e70191432ca7946e4582addf"><td class="memItemLeft" align="right" valign="top">unsafe float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10c63014e70191432ca7946e4582addf">normSq</a> ()</td></tr>
 <tr class="memdesc:a10c63014e70191432ca7946e4582addf"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the squared norm of the matrix, which is equal to the sum of 16 squared elements Generated from method <span class="tt"><a class="el" href="#a10c63014e70191432ca7946e4582addf" title="computes the squared norm of the matrix, which is equal to the sum of 16 squared elements Generated f...">MR.SymMatrix4f.normSq</a></span>.  <br /></td></tr>
-<tr class="memitem:a8fca4f7b639ad7a31acaed9176fc0bda" id="r_a8fca4f7b639ad7a31acaed9176fc0bda"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8fca4f7b639ad7a31acaed9176fc0bda">Equals</a> (<a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a>? _1)</td></tr>
+<tr class="memitem:a2c4ffc0d2ad019077e8f0d273b5daf00" id="r_a2c4ffc0d2ad019077e8f0d273b5daf00"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1Vector4f.html">MR.Vector4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c4ffc0d2ad019077e8f0d273b5daf00">eigens</a> (MR.Misc.InOut&lt; <a class="el" href="structMR_1_1Matrix4f.html">MR.Matrix4f</a> &gt;? eigenvectors=null)</td></tr>
+<tr class="memdesc:a2c4ffc0d2ad019077e8f0d273b5daf00"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corresponding unit eigenvectors in the rows of orthogonal matrix V, M*V^T = V^T*L; M = V^T*L*V Generated from method <span class="tt"><a class="el" href="#a2c4ffc0d2ad019077e8f0d273b5daf00" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">MR.SymMatrix4f.eigens</a></span>.  <br /></td></tr>
+<tr class="memitem:aed69b55db1f01e00a698e00b8e325b17" id="r_aed69b55db1f01e00a698e00b8e325b17"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix4f.html">MR.SymMatrix4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed69b55db1f01e00a698e00b8e325b17">pseudoinverse</a> (float? tol=null, MR.Misc.InOut&lt; int &gt;? rank=null)</td></tr>
+<tr class="memdesc:aed69b55db1f01e00a698e00b8e325b17"><td class="mdescLeft">&#160;</td><td class="mdescRight">for not-degenerate matrix returns just inverse matrix, otherwise returns degenerate matrix, which performs inversion on not-kernel subspace;  <br /></td></tr>
+<tr class="memitem:a860535efa05c8259de32d94d8179be2d" id="r_a860535efa05c8259de32d94d8179be2d"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1Vector4f.html">MR.Vector4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a860535efa05c8259de32d94d8179be2d">solveLDLT</a> (in <a class="el" href="structMR_1_1Vector4f.html">MR.Vector4f</a> b)</td></tr>
+<tr class="memdesc:a860535efa05c8259de32d94d8179be2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">solves M*x = b for positive definite M by LDL^T decomposition without pivoting, much faster than <a class="el" href="#a2c4ffc0d2ad019077e8f0d273b5daf00" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">eigens()</a> or <a class="el" href="#aed69b55db1f01e00a698e00b8e325b17" title="for not-degenerate matrix returns just inverse matrix, otherwise returns degenerate matrix,...">pseudoinverse()</a>; pivots that are not positive are skipped Generated from method <span class="tt"><a class="el" href="#a860535efa05c8259de32d94d8179be2d" title="solves M*x = b for positive definite M by LDL^T decomposition without pivoting, much faster than eige...">MR.SymMatrix4f.solveLDLT</a></span>.  <br /></td></tr>
+<tr class="memitem:ae88749a6f4cbb32bfed139e4d7780080" id="r_ae88749a6f4cbb32bfed139e4d7780080"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae88749a6f4cbb32bfed139e4d7780080">Equals</a> (<a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a>? _2)</td></tr>
 <tr class="memitem:a89e7fe7f7a2cd242520286d3c9259b50" id="r_a89e7fe7f7a2cd242520286d3c9259b50"><td class="memItemLeft" align="right" valign="top">override bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89e7fe7f7a2cd242520286d3c9259b50">Equals</a> (object? other)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
@@ -181,9 +187,9 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a6776165c838479f95d028c5e464323e8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a6776165c838479f95d028c5e464323e8" title="Generated from method MR.SymMatrix4f.identity.">MR.SymMatrix4f.identity</a></span>.  <br /></td></tr>
 <tr class="memitem:a92b9df306dedbfacde5260f446081907" id="r_a92b9df306dedbfacde5260f446081907"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1SymMatrix4f.html">MR.SymMatrix4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a92b9df306dedbfacde5260f446081907">diagonal</a> (float diagVal)</td></tr>
 <tr class="memdesc:a92b9df306dedbfacde5260f446081907"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a92b9df306dedbfacde5260f446081907" title="Generated from method MR.SymMatrix4f.diagonal.">MR.SymMatrix4f.diagonal</a></span>.  <br /></td></tr>
-<tr class="memitem:add347409013c0439fe218199289aa413" id="r_add347409013c0439fe218199289aa413"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add347409013c0439fe218199289aa413">operator==</a> (<a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _this, <a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _1)</td></tr>
-<tr class="memdesc:add347409013c0439fe218199289aa413"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::SymMatrix4f::operator==</span>.  <br /></td></tr>
-<tr class="memitem:a3d98ef159387ef496ab3b4797dc5edc5" id="r_a3d98ef159387ef496ab3b4797dc5edc5"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d98ef159387ef496ab3b4797dc5edc5">operator!=</a> (<a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _this, <a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _1)</td></tr>
+<tr class="memitem:a7558969db0f6e25191464c5877b0e198" id="r_a7558969db0f6e25191464c5877b0e198"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7558969db0f6e25191464c5877b0e198">operator==</a> (<a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _1, <a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _2)</td></tr>
+<tr class="memdesc:a7558969db0f6e25191464c5877b0e198"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator==</span>.  <br /></td></tr>
+<tr class="memitem:a3ddf9b4d61be86da34273e5dbe5af667" id="r_a3ddf9b4d61be86da34273e5dbe5af667"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ddf9b4d61be86da34273e5dbe5af667">operator!=</a> (<a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _1, <a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a> _2)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -387,8 +393,35 @@ Properties</h2></td></tr>
 
 </div>
 </div>
-<a id="a8fca4f7b639ad7a31acaed9176fc0bda" name="a8fca4f7b639ad7a31acaed9176fc0bda"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8fca4f7b639ad7a31acaed9176fc0bda">&#9670;&#160;</a></span>Equals() <span class="overload">[1/2]</span></h2>
+<a id="a2c4ffc0d2ad019077e8f0d273b5daf00" name="a2c4ffc0d2ad019077e8f0d273b5daf00"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c4ffc0d2ad019077e8f0d273b5daf00">&#9670;&#160;</a></span>eigens()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="structMR_1_1Vector4f.html">MR.Vector4f</a> MR.Const_SymMatrix4f.eigens </td>
+          <td>(</td>
+          <td class="paramtype">MR.Misc.InOut&lt; <a class="el" href="structMR_1_1Matrix4f.html">MR.Matrix4f</a> &gt;?</td>          <td class="paramname"><span class="paramname"><em>eigenvectors</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corresponding unit eigenvectors in the rows of orthogonal matrix V, M*V^T = V^T*L; M = V^T*L*V Generated from method <span class="tt"><a class="el" href="#a2c4ffc0d2ad019077e8f0d273b5daf00" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">MR.SymMatrix4f.eigens</a></span>. </p>
+
+</div>
+</div>
+<a id="ae88749a6f4cbb32bfed139e4d7780080" name="ae88749a6f4cbb32bfed139e4d7780080"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae88749a6f4cbb32bfed139e4d7780080">&#9670;&#160;</a></span>Equals() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -399,7 +432,7 @@ Properties</h2></td></tr>
         <tr>
           <td class="memname">bool MR.Const_SymMatrix4f.Equals </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a>?</td>          <td class="paramname"><span class="paramname"><em>_1</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a>?</td>          <td class="paramname"><span class="paramname"><em>_2</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -491,8 +524,8 @@ Properties</h2></td></tr>
 
 </div>
 </div>
-<a id="a3d98ef159387ef496ab3b4797dc5edc5" name="a3d98ef159387ef496ab3b4797dc5edc5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3d98ef159387ef496ab3b4797dc5edc5">&#9670;&#160;</a></span>operator!=()</h2>
+<a id="a3ddf9b4d61be86da34273e5dbe5af667" name="a3ddf9b4d61be86da34273e5dbe5af667"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3ddf9b4d61be86da34273e5dbe5af667">&#9670;&#160;</a></span>operator!=()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -503,12 +536,12 @@ Properties</h2></td></tr>
         <tr>
           <td class="memname">unsafe bool MR.Const_SymMatrix4f.operator!= </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_1</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_1</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_2</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -520,8 +553,8 @@ Properties</h2></td></tr>
 
 </div>
 </div>
-<a id="add347409013c0439fe218199289aa413" name="add347409013c0439fe218199289aa413"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#add347409013c0439fe218199289aa413">&#9670;&#160;</a></span>operator==()</h2>
+<a id="a7558969db0f6e25191464c5877b0e198" name="a7558969db0f6e25191464c5877b0e198"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7558969db0f6e25191464c5877b0e198">&#9670;&#160;</a></span>operator==()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -532,12 +565,12 @@ Properties</h2></td></tr>
         <tr>
           <td class="memname">unsafe bool MR.Const_SymMatrix4f.operator== </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_1</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_1</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix4f.html">MR.Const_SymMatrix4f</a></td>          <td class="paramname"><span class="paramname"><em>_2</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -547,7 +580,72 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>Generated from method <span class="tt">MR::SymMatrix4f::operator==</span>. </p>
+<p>Generated from function <span class="tt">MR::operator==</span>. </p>
+
+</div>
+</div>
+<a id="aed69b55db1f01e00a698e00b8e325b17" name="aed69b55db1f01e00a698e00b8e325b17"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aed69b55db1f01e00a698e00b8e325b17">&#9670;&#160;</a></span>pseudoinverse()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1SymMatrix4f.html">MR.SymMatrix4f</a> MR.Const_SymMatrix4f.pseudoinverse </td>
+          <td>(</td>
+          <td class="paramtype">float?</td>          <td class="paramname"><span class="paramname"><em>tol</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Misc.InOut&lt; int &gt;?</td>          <td class="paramname"><span class="paramname"><em>rank</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>for not-degenerate matrix returns just inverse matrix, otherwise returns degenerate matrix, which performs inversion on not-kernel subspace; </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tol</td><td>relative epsilon-tolerance for too small number detection </td></tr>
+    <tr><td class="paramname">rank</td><td>optional output for this matrix rank according to given tolerance Generated from method <span class="tt"><a class="el" href="#aed69b55db1f01e00a698e00b8e325b17" title="for not-degenerate matrix returns just inverse matrix, otherwise returns degenerate matrix,...">MR.SymMatrix4f.pseudoinverse</a></span>. Parameter <span class="tt">tol</span> defaults to <span class="tt">std::numeric_limits&amp;lt;float&amp;gt;::epsilon()</span>. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a860535efa05c8259de32d94d8179be2d" name="a860535efa05c8259de32d94d8179be2d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a860535efa05c8259de32d94d8179be2d">&#9670;&#160;</a></span>solveLDLT()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="structMR_1_1Vector4f.html">MR.Vector4f</a> MR.Const_SymMatrix4f.solveLDLT </td>
+          <td>(</td>
+          <td class="paramtype">in <a class="el" href="structMR_1_1Vector4f.html">MR.Vector4f</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>solves M*x = b for positive definite M by LDL^T decomposition without pivoting, much faster than <a class="el" href="#a2c4ffc0d2ad019077e8f0d273b5daf00" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">eigens()</a> or <a class="el" href="#aed69b55db1f01e00a698e00b8e325b17" title="for not-degenerate matrix returns just inverse matrix, otherwise returns degenerate matrix,...">pseudoinverse()</a>; pivots that are not positive are skipped Generated from method <span class="tt"><a class="el" href="#a860535efa05c8259de32d94d8179be2d" title="solves M*x = b for positive definite M by LDL^T decomposition without pivoting, much faster than eige...">MR.SymMatrix4f.solveLDLT</a></span>. </p>
 
 </div>
 </div>

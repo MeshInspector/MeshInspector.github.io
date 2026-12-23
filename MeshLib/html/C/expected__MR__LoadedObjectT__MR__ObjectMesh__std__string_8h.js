@@ -8,6 +8,7 @@ var expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h =
     [ "MR_expected_MR_LoadedObjectT_MR_ObjectMesh_std_string_DestroyArray", "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h.html#a61134adde5905e908a602263e60bda61", null ],
     [ "MR_expected_MR_LoadedObjectT_MR_ObjectMesh_std_string_error", "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h.html#ad12b6203c8db696d081e5a2f576556e8", null ],
     [ "MR_expected_MR_LoadedObjectT_MR_ObjectMesh_std_string_error_mut", "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h.html#a6cd55ae52c879ecec9a33ab60439eb47", null ],
+    [ "MR_expected_MR_LoadedObjectT_MR_ObjectMesh_std_string_FromError", "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h.html#a929321cd6fc3c4debc5b2b718a62f270", null ],
     [ "MR_expected_MR_LoadedObjectT_MR_ObjectMesh_std_string_OffsetMutablePtr", "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h.html#a76bb5ded3dda1e656a33a12b340589aa", null ],
     [ "MR_expected_MR_LoadedObjectT_MR_ObjectMesh_std_string_OffsetPtr", "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h.html#aa899dbf9be99a04cf41fa88df263a623", null ],
     [ "MR_expected_MR_LoadedObjectT_MR_ObjectMesh_std_string_success", "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8h.html#aca39e63055ed1c945eae4c598c38ab41", null ],

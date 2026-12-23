@@ -239,6 +239,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af46ff741d0e7371ab23a838a90785cb3" id="r_af46ff741d0e7371ab23a838a90785cb3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af46ff741d0e7371ab23a838a90785cb3">worldXf</a> (<a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id, <a class="el" href="classmeshlib_1_1bool__output.html">meshlib.bool_output</a> isDef)</td></tr>
 <tr class="memitem:a5e05d3c1d5a892f176944c7ec3e2db53" id="r_a5e05d3c1d5a892f176944c7ec3e2db53"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e05d3c1d5a892f176944c7ec3e2db53">setWorldXf</a> (<a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> <a class="el" href="#aebe216dc556cf4344525cb05c6275625">xf</a>, <a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id)</td></tr>
 <tr class="memitem:a3e9b2ff016a787c610d9c70fe60ffc99" id="r_a3e9b2ff016a787c610d9c70fe60ffc99"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e9b2ff016a787c610d9c70fe60ffc99">applyScale</a> (float scaleFactor)</td></tr>
+<tr class="memitem:a5000e83521b838349f187fc27fa5809f" id="r_a5000e83521b838349f187fc27fa5809f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5000e83521b838349f187fc27fa5809f">changeLengthUnits</a> (float scaleFactor)</td></tr>
 <tr class="memitem:a9653c0ab380a7d50a068fcdfe3822d78" id="r_a9653c0ab380a7d50a068fcdfe3822d78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9653c0ab380a7d50a068fcdfe3822d78">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:a15ef899001079f4722d47529736f5041" id="r_a15ef899001079f4722d47529736f5041"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a15ef899001079f4722d47529736f5041">globalVisibility</a> (<a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a938aedb5ab2f9ff35b911f8799609927" id="r_a938aedb5ab2f9ff35b911f8799609927"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a938aedb5ab2f9ff35b911f8799609927">setGlobalVisibility</a> (boolean on, <a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
@@ -484,6 +485,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::DistanceMeasurementObject::operator=</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_DistanceMeasurementObject_AssignFromAnother()</span>. </p>
+
+</div>
+</div>
+<a id="a5000e83521b838349f187fc27fa5809f" name="a5000e83521b838349f187fc27fa5809f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5000e83521b838349f187fc27fa5809f">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.DistanceMeasurementObject.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::DistanceMeasurementObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_DistanceMeasurementObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

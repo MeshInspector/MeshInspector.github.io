@@ -21,8 +21,8 @@ var classMR_1_1Const__Face2RegionMap =
     [ "GetEnumerator", "classMR_1_1Const__Face2RegionMap.html#aefef3b55559c37fa98768ef6b0403036", null ],
     [ "heapBytes", "classMR_1_1Const__Face2RegionMap.html#a53189d5478a8bb2ad5c965f2c6b70ba7", null ],
     [ "maxSize", "classMR_1_1Const__Face2RegionMap.html#a7bb705b2d57114132a1d6d9c0b66c20c", null ],
-    [ "operator!=", "classMR_1_1Const__Face2RegionMap.html#a89b51c877c6dda4b513002e5afa6784c", null ],
-    [ "operator==", "classMR_1_1Const__Face2RegionMap.html#acdc4c9544f902f7d42118b0da4e34520", null ],
+    [ "operator!=", "classMR_1_1Const__Face2RegionMap.html#a28b572184dce9aee70c2599ed6825ef8", null ],
+    [ "operator==", "classMR_1_1Const__Face2RegionMap.html#a28069fe8527ff217fbf8dd95c512670b", null ],
     [ "size", "classMR_1_1Const__Face2RegionMap.html#ae6a5e1aea37ed32780fef9ac5e9cf0db", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__Face2RegionMap.html#a600ee3393a142723c468f147f012cbf8", null ],
     [ "vec", "classMR_1_1Const__Face2RegionMap.html#a8cb974acfa534ece7843793f34cc0727", null ]

@@ -8,6 +8,7 @@ var expected__MR__CurveFunc__std__string_8h =
     [ "MR_expected_MR_CurveFunc_std_string_DestroyArray", "expected__MR__CurveFunc__std__string_8h.html#abc2c98c3cd11a14a4a4d1f9c5929dca5", null ],
     [ "MR_expected_MR_CurveFunc_std_string_error", "expected__MR__CurveFunc__std__string_8h.html#a4972f04b0db3a05d9fd7f82cb331f1d5", null ],
     [ "MR_expected_MR_CurveFunc_std_string_error_mut", "expected__MR__CurveFunc__std__string_8h.html#a85989ee549c689244ca6b1f23a0326ee", null ],
+    [ "MR_expected_MR_CurveFunc_std_string_FromError", "expected__MR__CurveFunc__std__string_8h.html#a19860d01eb217f025e6817c666da4b3d", null ],
     [ "MR_expected_MR_CurveFunc_std_string_OffsetMutablePtr", "expected__MR__CurveFunc__std__string_8h.html#a7ac785d13585504a213a4e39c7924617", null ],
     [ "MR_expected_MR_CurveFunc_std_string_OffsetPtr", "expected__MR__CurveFunc__std__string_8h.html#aef9454750e493ebc7d44afd1a9e7f29b", null ],
     [ "MR_expected_MR_CurveFunc_std_string_success", "expected__MR__CurveFunc__std__string_8h.html#ab9806e3068615e599d609e3ad63bdfff", null ],

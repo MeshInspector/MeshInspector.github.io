@@ -26,8 +26,6 @@ var classmeshlib_1_1VertScalars =
     [ "index", "classmeshlib_1_1VertScalars.html#ab61f53afb51ec086b57e54b625b9901e", null ],
     [ "index_mut", "classmeshlib_1_1VertScalars.html#a97c502f5fda9ded41674a303df63869f", null ],
     [ "max_size", "classmeshlib_1_1VertScalars.html#af030ae03a11c686e28adc4534087d41a", null ],
-    [ "opEqual", "classmeshlib_1_1VertScalars.html#aa1eac10ccc5f254702ab3eacdab69398", null ],
-    [ "opNotEqual", "classmeshlib_1_1VertScalars.html#a8c5aff0cc98d10f0804c0975ea05f94a", null ],
     [ "pop_back", "classmeshlib_1_1VertScalars.html#abcc26aea51122267d2396ded29c8220c", null ],
     [ "push_back_const_float_ref", "classmeshlib_1_1VertScalars.html#aba3714e2bac06be5df39e2c6083cee44", null ],
     [ "push_back_float_rvalue_ref", "classmeshlib_1_1VertScalars.html#a3113e4ff1a737daf04acb55d126cc4f6", null ],

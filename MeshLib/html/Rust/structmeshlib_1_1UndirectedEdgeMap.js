@@ -21,8 +21,6 @@ var structmeshlib_1_1UndirectedEdgeMap =
     [ "index", "structmeshlib_1_1UndirectedEdgeMap.html#acf66da98f3b7dceb1a7abf4e08fa870a", null ],
     [ "index_mut", "structmeshlib_1_1UndirectedEdgeMap.html#ae9d0d7e7eeedd52a286d2027167d1977", null ],
     [ "max_size", "structmeshlib_1_1UndirectedEdgeMap.html#a63b9b12bf0be317682c086028d24ca59", null ],
-    [ "op_equal", "structmeshlib_1_1UndirectedEdgeMap.html#adb5387b4905d3dd3e6eece9101978c21", null ],
-    [ "op_not_equal", "structmeshlib_1_1UndirectedEdgeMap.html#a88064583f344723f0ae39558bfb1dd01", null ],
     [ "pop_back", "structmeshlib_1_1UndirectedEdgeMap.html#acd874f465b45f194e41804e7780ce7cf", null ],
     [ "push_back_const_mr_undirected_edge_id_ref", "structmeshlib_1_1UndirectedEdgeMap.html#ad74eca69e66d2461bb3328a70e9c21bb", null ],
     [ "push_back_mr_undirected_edge_id_rvalue_ref", "structmeshlib_1_1UndirectedEdgeMap.html#a69c88933ef047ab4ac2b8ffc657992f7", null ],

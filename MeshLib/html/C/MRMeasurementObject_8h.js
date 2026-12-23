@@ -5,6 +5,7 @@ var MRMeasurementObject_8h =
     [ "MR_MeasurementObject_addTag", "MRMeasurementObject_8h.html#af9396ebb7864603d9ade7cc7b211331f", null ],
     [ "MR_MeasurementObject_applyScale", "MRMeasurementObject_8h.html#a9cfd7854394d600d9e428c84803442ea", null ],
     [ "MR_MeasurementObject_AssignFromAnother", "MRMeasurementObject_8h.html#a13c8b3862e36d417c276b65966632593", null ],
+    [ "MR_MeasurementObject_changeLengthUnits", "MRMeasurementObject_8h.html#a7835e4a7268d18558c2d217ff7c9abe4", null ],
     [ "MR_MeasurementObject_className", "MRMeasurementObject_8h.html#a672b68dce777ae144865cbdc9c73a524", null ],
     [ "MR_MeasurementObject_classNameInPlural", "MRMeasurementObject_8h.html#a93758fbac546387d9482e53c284839f2", null ],
     [ "MR_MeasurementObject_clone", "MRMeasurementObject_8h.html#a2411efe5245ba09e33e0add7ebd663f7", null ],

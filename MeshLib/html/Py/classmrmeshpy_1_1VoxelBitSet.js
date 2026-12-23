@@ -10,7 +10,11 @@ var classmrmeshpy_1_1VoxelBitSet =
     [ "__isub__", "classmrmeshpy_1_1VoxelBitSet.html#aa8a19f27b5b29ff6a273cff6be87fc14", null ],
     [ "__ixor__", "classmrmeshpy_1_1VoxelBitSet.html#a879c72bec063c158b5a99de93471eb5d", null ],
     [ "assign", "classmrmeshpy_1_1VoxelBitSet.html#a38f81d3462fa2ba9412cd519b89b2259", null ],
+    [ "atomicTestReset", "classmrmeshpy_1_1VoxelBitSet.html#a296f5529b72847a7800030accc2fdc03", null ],
+    [ "atomicTestResetQuick", "classmrmeshpy_1_1VoxelBitSet.html#aa9feb8425a29e7e68f53303a41028301", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1VoxelBitSet.html#af508b8cbafe2ec3568aee483763aeef6", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1VoxelBitSet.html#a103ecb9f858ff09b0ec4e756b966efdf", null ],
+    [ "atomicTestSetQuick", "classmrmeshpy_1_1VoxelBitSet.html#acf8f9cf5baa17c442d4bcbb40335b12f", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1VoxelBitSet.html#a6b11da41a488e8e9ffef36b84b5665cb", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1VoxelBitSet.html#a1d868cbbc1240f7457c4b602999427a4", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1VoxelBitSet.html#a117de2a5ec5966142a5d1a0953c8a24c", null ],
@@ -24,6 +28,7 @@ var classmrmeshpy_1_1VoxelBitSet =
     [ "set", "classmrmeshpy_1_1VoxelBitSet.html#a610d9eab25b42fda03cb84670010a49e", null ],
     [ "set", "classmrmeshpy_1_1VoxelBitSet.html#a48f82c71f0db7ae1aea9f0a9a64e106c", null ],
     [ "set", "classmrmeshpy_1_1VoxelBitSet.html#a1292a1388cdcc1481a9477294838b61e", null ],
+    [ "setBits", "classmrmeshpy_1_1VoxelBitSet.html#aaae5ee576a9e291405b0d02ed06c910c", null ],
     [ "subtract", "classmrmeshpy_1_1VoxelBitSet.html#ad785bf0a639bf937add3446c8a7d98a3", null ],
     [ "test_set", "classmrmeshpy_1_1VoxelBitSet.html#a040bfdb7910eabb2b88aae597c0cd6c2", null ]
 ];

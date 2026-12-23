@@ -5,6 +5,7 @@ var structmeshlib_1_1RadiusMeasurementObject =
     [ "add_tag", "structmeshlib_1_1RadiusMeasurementObject.html#ad4e94757beef8febaab6409afd7f86a4", null ],
     [ "apply_scale", "structmeshlib_1_1RadiusMeasurementObject.html#aada6dbff5ed6d072daaa81a9f5234f77", null ],
     [ "assign_from_another", "structmeshlib_1_1RadiusMeasurementObject.html#a8171da1a5570fd522f8118a4a792e40f", null ],
+    [ "change_length_units", "structmeshlib_1_1RadiusMeasurementObject.html#af4d3ad6144c1b3178c6217fb51ef7ac8", null ],
     [ "class_name", "structmeshlib_1_1RadiusMeasurementObject.html#ab9a3043af5002f3795d6617e92a0e656", null ],
     [ "class_name_in_plural", "structmeshlib_1_1RadiusMeasurementObject.html#a79080336d3b316e250c428573394d31f", null ],
     [ "clone", "structmeshlib_1_1RadiusMeasurementObject.html#a9672922dc0f3051561705bba77b7bb70", null ],

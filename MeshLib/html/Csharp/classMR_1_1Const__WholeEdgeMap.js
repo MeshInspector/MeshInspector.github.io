@@ -21,8 +21,8 @@ var classMR_1_1Const__WholeEdgeMap =
     [ "GetEnumerator", "classMR_1_1Const__WholeEdgeMap.html#aa44c24cbcdd3ab6d2d5d98c11c37e145", null ],
     [ "heapBytes", "classMR_1_1Const__WholeEdgeMap.html#acb4882e147aa6939a7fc363f5a781953", null ],
     [ "maxSize", "classMR_1_1Const__WholeEdgeMap.html#aa9c7bf058a519140a87248dd7cdf80af", null ],
-    [ "operator!=", "classMR_1_1Const__WholeEdgeMap.html#a18d54500ba6c35deec91ab4c70a9b320", null ],
-    [ "operator==", "classMR_1_1Const__WholeEdgeMap.html#a6cef7865d8131ba3f9e66db600f5b3f8", null ],
+    [ "operator!=", "classMR_1_1Const__WholeEdgeMap.html#aec1d6abaf5c59f52ab77bca966e84edb", null ],
+    [ "operator==", "classMR_1_1Const__WholeEdgeMap.html#a9c7030f193f1a26adc8d763aba5cd36f", null ],
     [ "size", "classMR_1_1Const__WholeEdgeMap.html#a2a967d3df8ac4f16987d3537ea638bbd", null ],
     [ "this[MR.UndirectedEdgeId i]", "classMR_1_1Const__WholeEdgeMap.html#a79b49f05759ce90af215181d10570c34", null ],
     [ "vec", "classMR_1_1Const__WholeEdgeMap.html#a8c9074f1d5f2f2f22e86002be4d88c2b", null ]

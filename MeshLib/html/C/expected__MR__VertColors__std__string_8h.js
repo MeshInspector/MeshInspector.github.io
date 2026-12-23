@@ -9,6 +9,7 @@ var expected__MR__VertColors__std__string_8h =
     [ "MR_expected_MR_VertColors_std_string_DestroyArray", "expected__MR__VertColors__std__string_8h.html#a3732131ca1630230f4aa7f7f1598ae4f", null ],
     [ "MR_expected_MR_VertColors_std_string_error", "expected__MR__VertColors__std__string_8h.html#ad34950bca1e3d47a413d0aebc5519a4a", null ],
     [ "MR_expected_MR_VertColors_std_string_error_mut", "expected__MR__VertColors__std__string_8h.html#a569d772589e30a2ce922d0395efc8e8e", null ],
+    [ "MR_expected_MR_VertColors_std_string_FromError", "expected__MR__VertColors__std__string_8h.html#a167d0a50bbf86dc17bc58f93be5eb59a", null ],
     [ "MR_expected_MR_VertColors_std_string_OffsetMutablePtr", "expected__MR__VertColors__std__string_8h.html#abcb0b68c4d7dafbd23a2bc909b2e083e", null ],
     [ "MR_expected_MR_VertColors_std_string_OffsetPtr", "expected__MR__VertColors__std__string_8h.html#a0980baf57ab9d9919b1ccabf8dd657ff", null ],
     [ "MR_expected_MR_VertColors_std_string_success", "expected__MR__VertColors__std__string_8h.html#a9333d5ee46b78d6ad9251121c54e8a79", null ],

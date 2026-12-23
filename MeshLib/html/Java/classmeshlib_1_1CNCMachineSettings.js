@@ -9,8 +9,6 @@ var classmeshlib_1_1CNCMachineSettings =
     [ "getRotationAxis", "classmeshlib_1_1CNCMachineSettings.html#a08503312c0402eafa51e5f484f8cb34a", null ],
     [ "getRotationLimits", "classmeshlib_1_1CNCMachineSettings.html#a2b6a0e71e842b51a34c14c652b8145fd", null ],
     [ "getRotationOrder", "classmeshlib_1_1CNCMachineSettings.html#a073b1374d18d37b5fda787a5a65160fb", null ],
-    [ "opEqual", "classmeshlib_1_1CNCMachineSettings.html#a288927e33fb56a17a57ba4ee2fc398a4", null ],
-    [ "opNotEqual", "classmeshlib_1_1CNCMachineSettings.html#a0af4e9090c2463f53c186593205ae2b1", null ],
     [ "setFeedrateIdle", "classmeshlib_1_1CNCMachineSettings.html#ada7ecebc266ecd4eef9cfd04ebf6286e", null ],
     [ "setHomePosition", "classmeshlib_1_1CNCMachineSettings.html#ae8e0fa56bc5b707f53454a330f337626", null ],
     [ "setRotationAxis", "classmeshlib_1_1CNCMachineSettings.html#a32e739f35b32043fd41b91e1188a5039", null ],

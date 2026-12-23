@@ -8,6 +8,7 @@ var classmeshlib_1_1ObjectPointsHolder =
     [ "addTag", "classmeshlib_1_1ObjectPointsHolder.html#af0c0cfb1880290e5905f238d4918615e", null ],
     [ "applyScale", "classmeshlib_1_1ObjectPointsHolder.html#adb5d192092a8e97d4190c3aa7885ea35", null ],
     [ "assignFromAnother", "classmeshlib_1_1ObjectPointsHolder.html#a52eefe1cc36fc1bf17268d1e0ebccd14", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1ObjectPointsHolder.html#ae6a7ce49c9ae5fc09f89b3d11a5702e7", null ],
     [ "className", "classmeshlib_1_1ObjectPointsHolder.html#a2149830bc2bb4580ab7caf1db67dbe22", null ],
     [ "classNameInPlural", "classmeshlib_1_1ObjectPointsHolder.html#ae530270b0a221b6cdeb7e3930248bfc9", null ],
     [ "clone_2", "classmeshlib_1_1ObjectPointsHolder.html#ac54e23775300c5c508b791cde315149f", null ],

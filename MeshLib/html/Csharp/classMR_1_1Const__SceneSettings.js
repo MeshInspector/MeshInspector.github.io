@@ -16,6 +16,7 @@ var classMR_1_1Const__SceneSettings =
       [ "FeaturePointSize", "classMR_1_1Const__SceneSettings.html#a341a9d682a0e78dfdfd496691a48e36dabaca4c96c2c2eb0beb55075d1dfb25ce", null ],
       [ "FeatureSubPointSize", "classMR_1_1Const__SceneSettings.html#a341a9d682a0e78dfdfd496691a48e36da42e73be4e6a3c410002eb381e9575f5b", null ],
       [ "AmbientCoefSelectedObj", "classMR_1_1Const__SceneSettings.html#a341a9d682a0e78dfdfd496691a48e36da8ac314a210ce649b6362765e85106c2a", null ],
+      [ "PointCloudPointSize", "classMR_1_1Const__SceneSettings.html#a341a9d682a0e78dfdfd496691a48e36da2c0d59b2c818390b86771bb7a9099147", null ],
       [ "Count", "classMR_1_1Const__SceneSettings.html#a341a9d682a0e78dfdfd496691a48e36dae93f994f01c537c4e2f7d8528c3eb5e9", null ]
     ] ],
     [ "ShadingMode", "classMR_1_1Const__SceneSettings.html#ab15c090ffcb727728253f63e2586b202", [
@@ -34,10 +35,12 @@ var classMR_1_1Const__SceneSettings =
     [ "get", "classMR_1_1Const__SceneSettings.html#a93cba51f238bd218e8b8f14a47cc4d12", null ],
     [ "getCNCMachineSettings", "classMR_1_1Const__SceneSettings.html#a6ef81598066fa1e41faec46f8c5e0132", null ],
     [ "getDefaultShadingMode", "classMR_1_1Const__SceneSettings.html#aaf0578659b9f3c0593c356b793eb0f33", null ],
+    [ "getUIScale", "classMR_1_1Const__SceneSettings.html#a4a695e88d0e0dede850f2216ffc4f4e2", null ],
     [ "reset", "classMR_1_1Const__SceneSettings.html#ab285e662cfa798bc223af09694a1b36a", null ],
     [ "set", "classMR_1_1Const__SceneSettings.html#a381163c488d8c158f329595b55629150", null ],
     [ "set", "classMR_1_1Const__SceneSettings.html#a389e0af5c2195f84bbb7ca29bc03b0db", null ],
     [ "set", "classMR_1_1Const__SceneSettings.html#a81c68504a5c83b1f8e0bb2cbb41524e1", null ],
     [ "setCNCMachineSettings", "classMR_1_1Const__SceneSettings.html#ab03b93807f22b06fa29ab562cbbe644a", null ],
-    [ "setDefaultShadingMode", "classMR_1_1Const__SceneSettings.html#a8995b958620e8d19417ac54baff76fdc", null ]
+    [ "setDefaultShadingMode", "classMR_1_1Const__SceneSettings.html#a8995b958620e8d19417ac54baff76fdc", null ],
+    [ "setUIScale", "classMR_1_1Const__SceneSettings.html#a41d9fb4cc5db1e6122ca85e7c286c742", null ]
 ];

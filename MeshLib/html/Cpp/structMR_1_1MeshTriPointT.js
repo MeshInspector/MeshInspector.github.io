@@ -16,8 +16,8 @@ var structMR_1_1MeshTriPointT =
     [ "lnext", "group__GeneralGroup.html#gaed7bba6040f4e009539d6675f03dcffd", null ],
     [ "onEdge", "group__GeneralGroup.html#ga2eee1f1139183a8b24e0262dc699e341", null ],
     [ "operator bool", "group__GeneralGroup.html#ga9ddcf2e4e0e675d813b05ef4fca319a2", null ],
-    [ "operator==", "group__GeneralGroup.html#ga0a37658bddeb046596dd8b3a8ea5c57c", null ],
     [ "valid", "group__GeneralGroup.html#ga6de2f0520ee0205cf8eda1b3c4c32111", null ],
+    [ "operator==", "group__GeneralGroup.html#ga05ff048f6df0c272937a27aee0b9acd8", null ],
     [ "bary", "group__GeneralGroup.html#gaa720cdcbdf0ca2c1fc5f9698da729fa3", null ],
     [ "e", "group__GeneralGroup.html#ga2a9d2efbff266a891a2aa84b3dddf136", null ]
 ];

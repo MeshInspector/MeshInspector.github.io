@@ -7,6 +7,7 @@ var classMR_1_1Cylinder3 =
     [ "center", "group__GeneralGroup.html#ga69c15d8609407d79671f321442db4645", null ],
     [ "direction", "group__GeneralGroup.html#ga73db02d177fabef0c760323da5251084", null ],
     [ "direction", "group__GeneralGroup.html#gad0a19bee1540de375bc6a6b7feb7973b", null ],
+    [ "operator==", "group__GeneralGroup.html#ga2159571cfd82a0f3fbe14144222b3b3c", null ],
     [ "length", "group__GeneralGroup.html#ga49761af205e8affe422e2ff23a49935b", null ],
     [ "mainAxis", "group__GeneralGroup.html#ga65afcbe0b70345dae107e699760f116d", null ],
     [ "radius", "group__GeneralGroup.html#ga1badba33dd4c2e2d83af7d18fdb2e605", null ]

@@ -161,8 +161,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac8388523fd6982893347fb39f29ac208" id="r_ac8388523fd6982893347fb39f29ac208"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8388523fd6982893347fb39f29ac208">sub_assign</a> (<a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a> b)</td></tr>
 <tr class="memitem:a6986adadb0271189a6a885dbd3448970" id="r_a6986adadb0271189a6a885dbd3448970"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6986adadb0271189a6a885dbd3448970">mul_assign</a> (double b)</td></tr>
 <tr class="memitem:a6ee57c403defbe67f4220eafd8e528c4" id="r_a6ee57c403defbe67f4220eafd8e528c4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ee57c403defbe67f4220eafd8e528c4">div_assign</a> (double b)</td></tr>
-<tr class="memitem:aa4904170acbb41d39ca9a71b6ed72071" id="r_aa4904170acbb41d39ca9a71b6ed72071"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4904170acbb41d39ca9a71b6ed72071">opEqual</a> (<a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a> _1)</td></tr>
-<tr class="memitem:a5da848c40b8539a48923f8b490bc5e09" id="r_a5da848c40b8539a48923f8b490bc5e09"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5da848c40b8539a48923f8b490bc5e09">opNotEqual</a> (<a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a> _1)</td></tr>
+<tr class="memitem:a02e7bfa19be5299b6836f907b3963c23" id="r_a02e7bfa19be5299b6836f907b3963c23"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Vector4d.html">meshlib.Vector4d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02e7bfa19be5299b6836f907b3963c23">eigens</a> (<a class="el" href="classmeshlib_1_1Matrix4d.html">meshlib.Matrix4d</a> eigenvectors)</td></tr>
+<tr class="memitem:a10d59e5634707c202e5e2629a51eeaf7" id="r_a10d59e5634707c202e5e2629a51eeaf7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10d59e5634707c202e5e2629a51eeaf7">pseudoinverse</a> (java.lang.Double tol, <a class="el" href="classmeshlib_1_1int__output.html">meshlib.int_output</a> rank)</td></tr>
+<tr class="memitem:a155dd780fb8a1006c34a3941c3c1faf9" id="r_a155dd780fb8a1006c34a3941c3c1faf9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Vector4d.html">meshlib.Vector4d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a155dd780fb8a1006c34a3941c3c1faf9">solveLDLT</a> (<a class="el" href="classmeshlib_1_1Vector4d.html">meshlib.Vector4d</a> b)</td></tr>
 <tr class="memitem:acb9cdc18d6fc10a99392cd219a2382ee" id="r_acb9cdc18d6fc10a99392cd219a2382ee"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acb9cdc18d6fc10a99392cd219a2382ee">xx</a> ()</td></tr>
 <tr class="memitem:ac952a804205685224133564565b36adc" id="r_ac952a804205685224133564565b36adc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac952a804205685224133564565b36adc">setXx</a> (double value)</td></tr>
 <tr class="memitem:a93deeec9fe196636850bb13ee1fcdbb6" id="r_a93deeec9fe196636850bb13ee1fcdbb6"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93deeec9fe196636850bb13ee1fcdbb6">xy</a> ()</td></tr>
@@ -353,6 +354,25 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a02e7bfa19be5299b6836f907b3963c23" name="a02e7bfa19be5299b6836f907b3963c23"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a02e7bfa19be5299b6836f907b3963c23">&#9670;&#160;</a></span>eigens()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1Vector4d.html">meshlib.Vector4d</a> meshlib.SymMatrix4d.eigens </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Matrix4d.html">meshlib.Matrix4d</a></td>          <td class="paramname"><span class="paramname"><em>eigenvectors</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corresponding unit eigenvectors in the rows of orthogonal matrix V, M*V^T = V^T*L; M = V^T*L*V Generated from method <span class="tt">MR::SymMatrix4d::eigens</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix4d_eigens()</span>. </p>
+
+</div>
+</div>
 <a id="a8aff364dadaf054b4fe23d70d9736f06" name="a8aff364dadaf054b4fe23d70d9736f06"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a8aff364dadaf054b4fe23d70d9736f06">&#9670;&#160;</a></span>identity()</h2>
 
@@ -418,41 +438,32 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
-<a id="aa4904170acbb41d39ca9a71b6ed72071" name="aa4904170acbb41d39ca9a71b6ed72071"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa4904170acbb41d39ca9a71b6ed72071">&#9670;&#160;</a></span>opEqual()</h2>
+<a id="a10d59e5634707c202e5e2629a51eeaf7" name="a10d59e5634707c202e5e2629a51eeaf7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10d59e5634707c202e5e2629a51eeaf7">&#9670;&#160;</a></span>pseudoinverse()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">boolean meshlib.SymMatrix4d.opEqual </td>
+          <td class="memname"><a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a> meshlib.SymMatrix4d.pseudoinverse </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a></td>          <td class="paramname"><span class="paramname"><em>_1</em></span></td><td>)</td>
-          <td></td>
+          <td class="paramtype">java.lang.Double</td>          <td class="paramname"><span class="paramname"><em>tol</em></span>, </td>
         </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::SymMatrix4d::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_SymMatrix4d()</span>. </p>
-
-</div>
-</div>
-<a id="a5da848c40b8539a48923f8b490bc5e09" name="a5da848c40b8539a48923f8b490bc5e09"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5da848c40b8539a48923f8b490bc5e09">&#9670;&#160;</a></span>opNotEqual()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
         <tr>
-          <td class="memname">boolean meshlib.SymMatrix4d.opNotEqual </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="classmeshlib_1_1SymMatrix4d.html">meshlib.SymMatrix4d</a></td>          <td class="paramname"><span class="paramname"><em>_1</em></span></td><td>)</td>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1int__output.html">meshlib.int_output</a></td>          <td class="paramname"><span class="paramname"><em>rank</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::SymMatrix4d::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_SymMatrix4d()</span>. </p>
+<p>for not-degenerate matrix returns just inverse matrix, otherwise returns degenerate matrix, which performs inversion on not-kernel subspace; </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">tol</td><td>relative epsilon-tolerance for too small number detection </td></tr>
+    <tr><td class="paramname">rank</td><td>optional output for this matrix rank according to given tolerance Generated from method <span class="tt">MR::SymMatrix4d::pseudoinverse</span>.</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Calls <span class="tt">MR_SymMatrix4d_pseudoinverse()</span>. </p>
 
 </div>
 </div>
@@ -643,6 +654,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>zero matrix by default Modifies a member variable of class <span class="tt">MR::SymMatrix4d</span> named <span class="tt">zz</span>.</p>
 <p>Calls <span class="tt">MR_SymMatrix4d_Set_zz()</span>. </p>
+
+</div>
+</div>
+<a id="a155dd780fb8a1006c34a3941c3c1faf9" name="a155dd780fb8a1006c34a3941c3c1faf9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a155dd780fb8a1006c34a3941c3c1faf9">&#9670;&#160;</a></span>solveLDLT()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1Vector4d.html">meshlib.Vector4d</a> meshlib.SymMatrix4d.solveLDLT </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Vector4d.html">meshlib.Vector4d</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>solves M*x = b for positive definite M by LDL^T decomposition without pivoting, much faster than <a class="el" href="#a02e7bfa19be5299b6836f907b3963c23">eigens()</a> or <a class="el" href="#a10d59e5634707c202e5e2629a51eeaf7">pseudoinverse()</a>; pivots that are not positive are skipped Generated from method <span class="tt">MR::SymMatrix4d::solveLDLT</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix4d_solveLDLT()</span>. </p>
 
 </div>
 </div>

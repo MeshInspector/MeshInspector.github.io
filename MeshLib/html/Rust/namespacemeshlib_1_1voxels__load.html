@@ -150,6 +150,8 @@ Classes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
+<tr class="memitem:a6d1a0eb7b94bbb0fd1b6be7da58fb9c5" id="r_a6d1a0eb7b94bbb0fd1b6be7da58fb9c5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d1a0eb7b94bbb0fd1b6be7da58fb9c5">op_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum</a> (a:&amp;<a class="el" href="structmeshlib_1_1voxels__load_1_1DicomStatus.html">meshlib::voxels_load::DicomStatus</a>, b:meshlib::voxels_load::DicomStatusEnum) -&gt; bool</td></tr>
+<tr class="memitem:a511f515114c757138f10a2d726f395f8" id="r_a511f515114c757138f10a2d726f395f8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a511f515114c757138f10a2d726f395f8">op_not_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum</a> (a:&amp;<a class="el" href="structmeshlib_1_1voxels__load_1_1DicomStatus.html">meshlib::voxels_load::DicomStatus</a>, b:meshlib::voxels_load::DicomStatusEnum) -&gt; bool</td></tr>
 <tr class="memitem:a2f454618331789ce1deeb1b33ea15280" id="r_a2f454618331789ce1deeb1b33ea15280"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f454618331789ce1deeb1b33ea15280">is_dicom_file</a> (path:&amp;str, seriesUid:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__string.html">meshlib::std_string</a> &gt;, dims:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1voxels__load_1_1DicomStatus.html">meshlib::voxels_load::DicomStatus</a> &gt;</td></tr>
 <tr class="memitem:a9ac7e526cf9107e5732568ce43deb6ed" id="r_a9ac7e526cf9107e5732568ce43deb6ed"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ac7e526cf9107e5732568ce43deb6ed">is_dicom_folder</a> (dirPath:&amp;str) -&gt; bool</td></tr>
 <tr class="memitem:a09258e46375c910944a5b9bb84860c69" id="r_a09258e46375c910944a5b9bb84860c69"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09258e46375c910944a5b9bb84860c69">find_dicom_folders_recursively</a> (path:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__vector__std__filesystem__path.html">meshlib::std_vector_std_filesystem_path</a> &gt;</td></tr>
@@ -197,7 +199,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>converts <a class="el" href="structmeshlib_1_1voxels__load_1_1DicomVolumeAsVdb.html">DicomVolumeAsVdb</a> in <a class="el" href="structmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a> Generated from function <span class="tt">MR::VoxelsLoad::createObjectVoxels</span>.</p>
+<p>converts <a class="el" href="structmeshlib_1_1voxels__load_1_1DicomVolumeAsVdb.html">DicomVolumeAsVdb</a> in <a class="el" href="structmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a> with voxel size and position in meters Generated from function <span class="tt">MR::VoxelsLoad::createObjectVoxels</span>.</p>
 <p>Calls <span class="tt">MR_VoxelsLoad_createObjectVoxels()</span>. </p>
 
 </div>
@@ -840,8 +842,54 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="structmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a> Generated from function <span class="tt">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</span>.</p>
+<p>Loads 3D volumetric data from dicom-files in given folder, and converts them into an <a class="el" href="structmeshlib_1_1ObjectVoxels.html">ObjectVoxels</a>; voxel size and position are in meters, as LoadedObjects::lengthUnit says Generated from function <span class="tt">MR::VoxelsLoad::makeObjectVoxelsFromDicomFolder</span>.</p>
 <p>Calls <span class="tt">MR_VoxelsLoad_makeObjectVoxelsFromDicomFolder()</span>. </p>
+
+</div>
+</div>
+<a id="a6d1a0eb7b94bbb0fd1b6be7da58fb9c5" name="a6d1a0eb7b94bbb0fd1b6be7da58fb9c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6d1a0eb7b94bbb0fd1b6be7da58fb9c5">&#9670;&#160;</a></span>op_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::voxels_load::op_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum </td>
+          <td>(</td>
+          <td class="paramtype">a:&amp;<a class="el" href="structmeshlib_1_1voxels__load_1_1DicomStatus.html">meshlib::voxels_load::DicomStatus</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">b:meshlib::voxels_load::DicomStatusEnum</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::VoxelsLoad::operator==</span>.</p>
+<p>Calls <span class="tt">MR_equal_MR_VoxelsLoad_DicomStatus_MR_VoxelsLoad_DicomStatusEnum()</span>. </p>
+
+</div>
+</div>
+<a id="a511f515114c757138f10a2d726f395f8" name="a511f515114c757138f10a2d726f395f8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a511f515114c757138f10a2d726f395f8">&#9670;&#160;</a></span>op_not_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::voxels_load::op_not_equal_mr_voxels_load_dicom_status_mr_voxels_load_dicom_status_enum </td>
+          <td>(</td>
+          <td class="paramtype">a:&amp;<a class="el" href="structmeshlib_1_1voxels__load_1_1DicomStatus.html">meshlib::voxels_load::DicomStatus</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">b:meshlib::voxels_load::DicomStatusEnum</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::VoxelsLoad::operator!=</span>.</p>
+<p>Calls <span class="tt">MR_not_equal_MR_VoxelsLoad_DicomStatus_MR_VoxelsLoad_DicomStatusEnum()</span>. </p>
 
 </div>
 </div>

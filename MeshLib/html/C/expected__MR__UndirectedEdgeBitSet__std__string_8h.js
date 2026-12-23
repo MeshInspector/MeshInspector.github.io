@@ -8,6 +8,7 @@ var expected__MR__UndirectedEdgeBitSet__std__string_8h =
     [ "MR_expected_MR_UndirectedEdgeBitSet_std_string_DestroyArray", "expected__MR__UndirectedEdgeBitSet__std__string_8h.html#a28b99efc4e455098ff7d659bd1585b82", null ],
     [ "MR_expected_MR_UndirectedEdgeBitSet_std_string_error", "expected__MR__UndirectedEdgeBitSet__std__string_8h.html#a69140af722c5e126a5dd69025e11c48d", null ],
     [ "MR_expected_MR_UndirectedEdgeBitSet_std_string_error_mut", "expected__MR__UndirectedEdgeBitSet__std__string_8h.html#aa1f89c3289cb7a5c15be1b43e5b88b1d", null ],
+    [ "MR_expected_MR_UndirectedEdgeBitSet_std_string_FromError", "expected__MR__UndirectedEdgeBitSet__std__string_8h.html#a84dc7d82a77501bcb8483bc3cd327d8b", null ],
     [ "MR_expected_MR_UndirectedEdgeBitSet_std_string_OffsetMutablePtr", "expected__MR__UndirectedEdgeBitSet__std__string_8h.html#a75fa3b82b473b1956c21dd9a2dd3440a", null ],
     [ "MR_expected_MR_UndirectedEdgeBitSet_std_string_OffsetPtr", "expected__MR__UndirectedEdgeBitSet__std__string_8h.html#ae92eba666aab1842ca6782fdd44b93c9", null ],
     [ "MR_expected_MR_UndirectedEdgeBitSet_std_string_success", "expected__MR__UndirectedEdgeBitSet__std__string_8h.html#afa00aea954e0eecdb9e0310973a54c72", null ],

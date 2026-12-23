@@ -23,7 +23,7 @@
 <meta name="generator" content="Doxygen 1.14.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="description" content="Modify meshes with MeshLib: relax, subdivide and transform a mesh in place. Code samples in C++, Python, C and JavaScript."/>
-<title>MeshLib Documentation: Mesh modification</title>
+<title>MeshLib Documentation: Mesh Modification</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -131,7 +131,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">Mesh modification </div></div>
+  <div class="headertitle"><div class="title">Mesh Modification </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2examples_2MeshModification"></a></p>
@@ -145,7 +145,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>()</div>
 <div class="line">{</div>
-<div class="line">    <a class="code hl_structRef" href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a> <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#ga638324ed49e28189a1c35cf398dc6a73">MR::makeTorus</a>();</div>
+<div class="line">    <a class="code hl_structRef" href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a> <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaed4ec2f46ef1b340aeb07c400c55357d">MR::makeTorus</a>();</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Relax mesh (5 iterations)</span></div>
 <div class="line">    <a class="code hl_functionRef" href="./Cpp/group__MeshRelaxGroup.html#gae33b27e64fe5ab346333589e6564abee">MR::relax</a>( <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a>, {{ .iterations = 5 }} );</div>
@@ -167,7 +167,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="ttc" id="aMRMeshSubdivide_8h_html"><div class="ttname"><a href="./Cpp/MRMeshSubdivide_8h.html">MRMeshSubdivide.h</a></div></div>
 <div class="ttc" id="aMRMesh_8h_html"><div class="ttname"><a href="./Cpp/MRMesh_8h.html">MRMesh.h</a></div></div>
 <div class="ttc" id="aMRTorus_8h_html"><div class="ttname"><a href="./Cpp/MRTorus_8h.html">MRTorus.h</a></div></div>
-<div class="ttc" id="agroup__GeneralGroup_html_ga638324ed49e28189a1c35cf398dc6a73"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#ga638324ed49e28189a1c35cf398dc6a73">MR::makeTorus</a></div><div class="ttdeci">Mesh makeTorus(float primaryRadius=1.0f, float secondaryRadius=0.1f, int primaryResolution=16, int secondaryResolution=16, std::vector&lt; Vector3f &gt; *points=nullptr)</div></div>
+<div class="ttc" id="agroup__GeneralGroup_html_gaed4ec2f46ef1b340aeb07c400c55357d"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaed4ec2f46ef1b340aeb07c400c55357d">MR::makeTorus</a></div><div class="ttdeci">Mesh makeTorus(float primaryRadius=1.0f, float secondaryRadius=0.1f, int primaryResolution=16, int secondaryResolution=16, std::vector&lt; Vector3f &gt; *points=nullptr, float profileAngle=0.0f)</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_gaf6739310dc9f9e21c461819ea47dc086"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a></div><div class="ttdeci">const std::shared_ptr&lt; const Mesh &gt; &amp; mesh() const</div></div>
 <div class="ttc" id="agroup__MeshRelaxGroup_html_gae33b27e64fe5ab346333589e6564abee"><div class="ttname"><a href="./Cpp/group__MeshRelaxGroup.html#gae33b27e64fe5ab346333589e6564abee">MR::relax</a></div><div class="ttdeci">bool relax(Mesh &amp;mesh, const MeshRelaxParams &amp;params={}, const ProgressCallback &amp;cb={})</div></div>
 <div class="ttc" id="agroup__MeshSubdivideGroup_html_gad5fa6e7eb325d6fac5aae27909ce7d8d"><div class="ttname"><a href="./Cpp/group__MeshSubdivideGroup.html#gad5fa6e7eb325d6fac5aae27909ce7d8d">MR::subdivideMesh</a></div><div class="ttdeci">int subdivideMesh(Mesh &amp;mesh, const SubdivideSettings &amp;settings={})</div></div>
@@ -206,7 +206,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line"> </div>
 <div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">void</span> )</div>
 <div class="line">{</div>
-<div class="line">    MR_Mesh* <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = MR_makeTorus( NULL, NULL, NULL, NULL, NULL );</div>
+<div class="line">    MR_Mesh* <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = MR_makeTorus( NULL, NULL, NULL, NULL, NULL, NULL );</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// Relax mesh (5 iterations)</span></div>
 <div class="line">    MR_MeshRelaxParams* meshRelaxParams = MR_MeshRelaxParams_DefaultConstruct();</div>
@@ -255,11 +255,11 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="ttc" id="anamespaceMR_html"><div class="ttname"><a href="./Cpp/namespaceMR.html">MR</a></div></div>
 <div class="ttc" id="astructMR_1_1MeshRelaxParams_html"><div class="ttname"><a href="./Cpp/structMR_1_1MeshRelaxParams.html">MR::MeshRelaxParams</a></div></div>
 </div><!-- fragment --></li>
-<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import createMeshLib from &#39;@meshinspector/meshlib&#39;;</div>
+<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import * as ml from &#39;@meshinspector/meshlib&#39;;</div>
 <div class="line"> </div>
-<div class="line">const ml = await createMeshLib();</div>
+<div class="line">await ml.init();</div>
 <div class="line"> </div>
-<div class="line">using mesh = ml.makeTorus(1.0, 0.1, 16, 16);</div>
+<div class="line">using mesh = ml.makeTorus();</div>
 <div class="line"> </div>
 <div class="line">// Relax mesh (5 iterations)</div>
 <div class="line">using relaxParams = new ml.MeshRelaxParams();</div>
@@ -272,8 +272,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line">ml.subdivideMesh(mesh, subdivideSettings);</div>
 <div class="line"> </div>
 <div class="line">// Rotate mesh</div>
-<div class="line">using rotation = ml.Matrix3f.rotation(ml.Vector3.plusZ(), Math.PI * 0.5);</div>
-<div class="line">using rotationXf = ml.AffineXf3f.linear(rotation);</div>
+<div class="line">const rotationXf = ml.AffineXf3f.linear(ml.Matrix3f.rotation(ml.Vector3f.plusZ(), Math.PI * 0.5));</div>
 <div class="line">mesh.transform(rotationXf);</div>
 </div><!-- fragment -->   <dl class="section note"><dt>Note</dt><dd>The <span class="tt">using</span> declaration requires Node.js 24+ or a modern browser. On older runtimes, call <span class="tt">.delete()</span> on each object instead (see <a class="el" href="MeshLibJsSetupGuide.html#JsMemoryManagement">Memory Management</a> in the JavaScript Setup Guide).  </dd></dl>
 </li>
@@ -281,7 +280,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line"> </div>
 <div class="line">fn main()</div>
 <div class="line">{</div>
-<div class="line">    let mut mesh = meshlib::make_torus(None, None, None, None, None);</div>
+<div class="line">    let mut mesh = meshlib::make_torus(None, None, None, None, None, None);</div>
 <div class="line"> </div>
 <div class="line">    // Relax mesh (5 iterations)</div>
 <div class="line">    let mut relax_params = MeshRelaxParams::new();</div>
@@ -311,7 +310,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line">{</div>
 <div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>(String[] args)</div>
 <div class="line">    {</div>
-<div class="line">        Mesh <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = Functions.makeTorus(<span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
+<div class="line">        Mesh <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = Functions.makeTorus(<span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
 <div class="line"> </div>
 <div class="line">        <span class="comment">// Relax mesh (5 iterations)</span></div>
 <div class="line">        MeshRelaxParams relaxParams = <span class="keyword">new</span> MeshRelaxParams();</div>

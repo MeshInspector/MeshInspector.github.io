@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId =
     [ "index", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#ac54ee662bc5fd2dc06c8b22163747fc4", null ],
     [ "index_mut", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#af3edb532e1b9622739900db6ad4c3545", null ],
     [ "max_size", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#a3d9978ae97623d32b70ab26b1f52d8c0", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#a17a3f956640cc773cc9fc9e51722130d", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#ad4f7a2555abac0aa08cb493fc25e44d0", null ],
     [ "pop_back", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#ae26341de43f084e08d2e250d8a49f189", null ],
     [ "push_back_const_mr_graph_edge_id_ref", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#a7e37a6f10906a17284dd7f215b0287ad", null ],
     [ "push_back_mr_graph_edge_id_rvalue_ref", "structmeshlib_1_1Vector__MR__GraphEdgeId__MR__GraphEdgeId.html#a4c565c064819061343dc9b9b7551b5d7", null ],

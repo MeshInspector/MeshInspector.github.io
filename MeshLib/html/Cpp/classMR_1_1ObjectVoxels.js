@@ -9,6 +9,7 @@ var classMR_1_1ObjectVoxels =
     [ "ObjectVoxels", "group__GeneralGroup.html#gaedfd1da83106d31ce40ca06201af7e99", null ],
     [ "activeVoxels", "group__GeneralGroup.html#gadedff1739acd543aa2f8914dcc8ca1e4", null ],
     [ "applyScale", "group__GeneralGroup.html#ga0e70ef55b8ceb030186bbb54665ac999", null ],
+    [ "changeLengthUnits", "group__GeneralGroup.html#gab0e67e8bc59f634b50756b7e982ee90b", null ],
     [ "className", "group__GeneralGroup.html#gaa0402c3a95f58c263dacb32b997a95aa", null ],
     [ "classNameInPlural", "group__GeneralGroup.html#ga07a8d2c3383e05788beb2de69718b514", null ],
     [ "clone", "group__GeneralGroup.html#gaac550200485fff9f9bb28ae6f3b9822d", null ],

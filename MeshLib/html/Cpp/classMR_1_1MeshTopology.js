@@ -117,17 +117,19 @@ var classMR_1_1MeshTopology =
     [ "nextLeftBd", "group__GeneralGroup.html#ga2f2136ea7f300f8a7a02cc34b58ca035", null ],
     [ "numValidFaces", "group__GeneralGroup.html#ga94378f70606fda1a41eb0605de0c8cbe", null ],
     [ "numValidVerts", "group__GeneralGroup.html#ga720c7a299f00a1e717e4bd34ce86591f", null ],
-    [ "operator==", "group__GeneralGroup.html#gadaf57d8b41c5f38c2bf17310ac1d8b78", null ],
     [ "org", "group__GeneralGroup.html#ga730ccabca6bf4811fd6b7a2a87bdce13", null ],
     [ "pack", "group__GeneralGroup.html#gae238666eb2f609cc8a9b422099f3e918", null ],
     [ "pack", "group__GeneralGroup.html#gab1293a17064e703cfa337e675d61d8b4", null ],
     [ "packMinMem", "group__GeneralGroup.html#ga209f41dfcfd5540a55a1e01f31fb65b9", null ],
     [ "preferEdges", "group__GeneralGroup.html#gabf2f3abf6b3d6899c61b6d9821d30a0a", null ],
     [ "prefetchEdge", "group__GeneralGroup.html#gae30c618fdcd682e48d422e2efd68788a", null ],
+    [ "prefetchFace", "group__GeneralGroup.html#ga74926042f35258037180d9312185dfaf", null ],
+    [ "prefetchVert", "group__GeneralGroup.html#gaa9414fb6fc87bf01083cb2b222b3869a", null ],
     [ "prev", "group__GeneralGroup.html#ga7b32ade5428d261aa511099eff6788c0", null ],
     [ "prevLeftBd", "group__GeneralGroup.html#gab4c4f7414e097980b6b0624fa7f0b5d9", null ],
     [ "read", "group__GeneralGroup.html#gae53000ef54becc9aaca40915c254c24f", null ],
     [ "resizeBeforeParallelAdd", "group__GeneralGroup.html#ga365a012f4cca05d6ad5abd4570b993cd", null ],
+    [ "resumeUpdatingValids", "group__GeneralGroup.html#gae5f0cb202e38d840082ab3aa6a00e820", null ],
     [ "right", "group__GeneralGroup.html#gad584643e2e3233eea5dbb51eab4b1ba0", null ],
     [ "rotateTriangles", "group__GeneralGroup.html#ga6e36bbc83e30c437d92e8d9253ae2a59", null ],
     [ "setLeft", "group__GeneralGroup.html#ga9d14ed95daaeb28bc7cab7f2046a13eb", null ],
@@ -150,5 +152,6 @@ var classMR_1_1MeshTopology =
     [ "vertResizeWithReserve", "group__GeneralGroup.html#ga676ee0e9bb8167837e4106baff616102", null ],
     [ "vertSize", "group__GeneralGroup.html#ga2b16ab4e052fe4ad4ff4a7dd1ac4c01f", null ],
     [ "write", "group__GeneralGroup.html#ga81f80fe1150711ff7445416be04b9133", null ],
-    [ "MeshTopologyDiff", "group__GeneralGroup.html#gac9dd8ac8bb48edc727dfda0f73d714da", null ]
+    [ "MeshTopologyDiff", "group__GeneralGroup.html#gac9dd8ac8bb48edc727dfda0f73d714da", null ],
+    [ "operator==", "group__GeneralGroup.html#gaf515f0bc9a99da68d660a0e943e6827b", null ]
 ];

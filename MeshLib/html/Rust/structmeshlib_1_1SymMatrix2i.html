@@ -156,6 +156,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a1fd1e8c71b9a72b5d08f82b8a1bfde6e" id="r_a1fd1e8c71b9a72b5d08f82b8a1bfde6e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1fd1e8c71b9a72b5d08f82b8a1bfde6e">trace</a> () const -&gt; core::ffi::c_int</td></tr>
 <tr class="memitem:a6f7a2da523746a16aaf3fa06c76100c2" id="r_a6f7a2da523746a16aaf3fa06c76100c2"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f7a2da523746a16aaf3fa06c76100c2">norm_sq</a> () const -&gt; core::ffi::c_int</td></tr>
 <tr class="memitem:a6c6fb10abf0cb6751b9c129a3650a36f" id="r_a6c6fb10abf0cb6751b9c129a3650a36f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c6fb10abf0cb6751b9c129a3650a36f">det</a> () const -&gt; core::ffi::c_int</td></tr>
+<tr class="memitem:ab0084225780b5b1c2a4824fd10b5895c" id="r_ab0084225780b5b1c2a4824fd10b5895c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0084225780b5b1c2a4824fd10b5895c">adjugate</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix2i.html">meshlib::SymMatrix2i</a> &gt;</td></tr>
 <tr class="memitem:a610b64f8b4139dd71562325b139dc94a" id="r_a610b64f8b4139dd71562325b139dc94a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a610b64f8b4139dd71562325b139dc94a">inverse_0</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix2i.html">meshlib::SymMatrix2i</a> &gt;</td></tr>
 <tr class="memitem:a12c2bc7239afedb6d89db78185baf15d" id="r_a12c2bc7239afedb6d89db78185baf15d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12c2bc7239afedb6d89db78185baf15d">inverse_1</a> (det:core::ffi::c_int) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix2i.html">meshlib::SymMatrix2i</a> &gt;</td></tr>
 <tr class="memitem:a3659c94343cff04fae26729e35c0dc76" id="r_a3659c94343cff04fae26729e35c0dc76"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3659c94343cff04fae26729e35c0dc76">add_assign</a> (b:&amp;<a class="el" href="structmeshlib_1_1SymMatrix2i.html">meshlib::SymMatrix2i</a>) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1SymMatrix2i.html">meshlib::SymMatrix2i</a></td></tr>
@@ -203,6 +204,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SymMatrix2i::operator+=</span>.</p>
 <p>Calls <span class="tt">MR_SymMatrix2i_add_assign()</span>. The reference to this object might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="ab0084225780b5b1c2a4824fd10b5895c" name="ab0084225780b5b1c2a4824fd10b5895c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0084225780b5b1c2a4824fd10b5895c">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::SymMatrix2i::adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1SymMatrix2i.html">meshlib::SymMatrix2i</a> &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes adjugate matrix, which is equal to <a class="el" href="#a6c6fb10abf0cb6751b9c129a3650a36f">det()</a> * inverse() for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a6c6fb10abf0cb6751b9c129a3650a36f">det()</a> ) * ( <a class="el" href="#ab0084225780b5b1c2a4824fd10b5895c">adjugate()</a> * b ) is faster than inverse() * b Generated from method <span class="tt">MR::SymMatrix2i::adjugate</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix2i_adjugate()</span>. </p>
 
 </div>
 </div>

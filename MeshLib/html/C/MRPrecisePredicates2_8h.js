@@ -1,6 +1,7 @@
 var MRPrecisePredicates2_8h =
 [
     [ "MR_CoordinateConverters2", "MRPrecisePredicates2_8h.html#aba207e8e2df9b894c2e8e525351c3e57", null ],
+    [ "MR_PreciseSweepPoint2", "MRPrecisePredicates2_8h.html#a3100535ec5dc668f3a7d8c6ee4c8138c", null ],
     [ "MR_PreciseVertCoord", "MRPrecisePredicates2_8h.html#a96f222289284f81c9dc9a06a0fede308", null ],
     [ "MR_PreciseVertCoords2", "MRPrecisePredicates2_8h.html#a7f08740567645d626828a48dafb9f103", null ],
     [ "MR_SegmentSegmentIntersectResult", "MRPrecisePredicates2_8h.html#aa14a93fd28ed5a76cd067e26194b2c5e", null ],
@@ -13,6 +14,7 @@ var MRPrecisePredicates2_8h =
     [ "MR_ccw_1_std_array_MR_PreciseVertCoords2_3", "MRPrecisePredicates2_8h.html#a68c7a7426f35371def9887b78a5fc177", null ],
     [ "MR_ccw_2", "MRPrecisePredicates2_8h.html#a327c58f5673799a3023018c10c69bff3", null ],
     [ "MR_ccw_3", "MRPrecisePredicates2_8h.html#ab8d6af3ff90982374a97f40550e54c40", null ],
+    [ "MR_ccwWithCrossings", "MRPrecisePredicates2_8h.html#a6d25da23d463b055a7551614996ce061", null ],
     [ "MR_CoordinateConverters2_AssignFromAnother", "MRPrecisePredicates2_8h.html#a37656167872aec2b5107bb0d0556a9f2", null ],
     [ "MR_CoordinateConverters2_ConstructFrom", "MRPrecisePredicates2_8h.html#ac0058d66773036cb37b1825c67470ee1", null ],
     [ "MR_CoordinateConverters2_ConstructFromAnother", "MRPrecisePredicates2_8h.html#aa8a9328ceaac62a6f3523f5756a66caf", null ],
@@ -36,6 +38,19 @@ var MRPrecisePredicates2_8h =
     [ "MR_inCircle_std_array_MR_PreciseVertCoords2_4", "MRPrecisePredicates2_8h.html#a51d8f2586cf66b0b0603103f2a93d140", null ],
     [ "MR_orientParaboloid3d_3", "MRPrecisePredicates2_8h.html#a15cac3428d4f738156a8815ac4e65038", null ],
     [ "MR_orientParaboloid3d_4", "MRPrecisePredicates2_8h.html#a789f6aee89fb59dbf146a61e53fec11a", null ],
+    [ "MR_PreciseSweepPoint2_AssignFromAnother", "MRPrecisePredicates2_8h.html#afd00d0988a922f3afdf87918920972e8", null ],
+    [ "MR_PreciseSweepPoint2_ConstructFrom", "MRPrecisePredicates2_8h.html#a48835aa50fb6aa8e0e7d33c2f745b7c1", null ],
+    [ "MR_PreciseSweepPoint2_ConstructFromAnother", "MRPrecisePredicates2_8h.html#a52e00bf52c8271dd7c939bad7995764b", null ],
+    [ "MR_PreciseSweepPoint2_DefaultConstruct", "MRPrecisePredicates2_8h.html#a3260694d92e0d034d5988526e7bbc544", null ],
+    [ "MR_PreciseSweepPoint2_DefaultConstructArray", "MRPrecisePredicates2_8h.html#a5d126b00bdb67f35abc6876b5c014028", null ],
+    [ "MR_PreciseSweepPoint2_Destroy", "MRPrecisePredicates2_8h.html#aa4353f918bff779d38832ef34d88b76c", null ],
+    [ "MR_PreciseSweepPoint2_DestroyArray", "MRPrecisePredicates2_8h.html#a6307df9fb1783804b2ee344a8928db96", null ],
+    [ "MR_PreciseSweepPoint2_Get_vs", "MRPrecisePredicates2_8h.html#abb3844f92e1135ff8a933cee9fcfbd8f", null ],
+    [ "MR_PreciseSweepPoint2_GetMutable_vs", "MRPrecisePredicates2_8h.html#a4b6d98a77f4b994ea570beea44738f1d", null ],
+    [ "MR_PreciseSweepPoint2_isCrossing", "MRPrecisePredicates2_8h.html#a4a22d73078b5ca20dc8a8a99a85f7146", null ],
+    [ "MR_PreciseSweepPoint2_OffsetMutablePtr", "MRPrecisePredicates2_8h.html#ae92ee0fcd771bba33db41bd010e3edf3", null ],
+    [ "MR_PreciseSweepPoint2_OffsetPtr", "MRPrecisePredicates2_8h.html#ab1e0171dac1eedd6344d09d076c9a43e", null ],
+    [ "MR_PreciseSweepPoint2_Set_vs", "MRPrecisePredicates2_8h.html#adc69b051e54722540ca70a43b415e3d4", null ],
     [ "MR_PreciseVertCoord_AssignFromAnother", "MRPrecisePredicates2_8h.html#a912314df1ee7102b93047421be7ccd29", null ],
     [ "MR_PreciseVertCoord_ConstructFrom", "MRPrecisePredicates2_8h.html#af47a6207f5a0a2195f7a04e8ef9a4cc5", null ],
     [ "MR_PreciseVertCoord_ConstructFromAnother", "MRPrecisePredicates2_8h.html#a8d5f5d32765d233a6e0fbe249fa91c2f", null ],
@@ -84,5 +99,6 @@ var MRPrecisePredicates2_8h =
     [ "MR_SegmentSegmentIntersectResult_Set_cIsLeftFromAB", "MRPrecisePredicates2_8h.html#abb51644e156eca864d96efbcd5f46aac", null ],
     [ "MR_SegmentSegmentIntersectResult_Set_doIntersect", "MRPrecisePredicates2_8h.html#adc590f8e9ac75a55cc583a9bc13bcd52", null ],
     [ "MR_smaller", "MRPrecisePredicates2_8h.html#a0fb8166b202665fc2edbc665ac84cff9", null ],
-    [ "MR_smaller2", "MRPrecisePredicates2_8h.html#a8cd1c085979249907322965c67615be4", null ]
+    [ "MR_smaller2", "MRPrecisePredicates2_8h.html#a8cd1c085979249907322965c67615be4", null ],
+    [ "MR_smallerX", "MRPrecisePredicates2_8h.html#a2050c1ddef8591ac1517cfd9892c3fbd", null ]
 ];

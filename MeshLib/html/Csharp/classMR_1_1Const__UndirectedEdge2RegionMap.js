@@ -21,8 +21,8 @@ var classMR_1_1Const__UndirectedEdge2RegionMap =
     [ "GetEnumerator", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a9a9cf0cfbcb34767b305c0ae509a3d88", null ],
     [ "heapBytes", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a5aa602ee18a6e61c313d77320497255c", null ],
     [ "maxSize", "classMR_1_1Const__UndirectedEdge2RegionMap.html#ad967104289fd70a812376774e0ff2344", null ],
-    [ "operator!=", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a7df04ebb06522a9113f489c50c7444f5", null ],
-    [ "operator==", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a77e734c87708256091b96a545c90e385", null ],
+    [ "operator!=", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a6acb85a3ada81c72a6c610da8f487c69", null ],
+    [ "operator==", "classMR_1_1Const__UndirectedEdge2RegionMap.html#acd203104430ed4b2d46733297df115d4", null ],
     [ "size", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a5927fb0e563d7c8855fa28adae369473", null ],
     [ "this[MR.UndirectedEdgeId i]", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a1d186c3b51b395dfc1b8e94df8b326c0", null ],
     [ "vec", "classMR_1_1Const__UndirectedEdge2RegionMap.html#a30f6b13bb0104acb095db78739028790", null ]

@@ -86,7 +86,6 @@ var structMR_1_1Mesh =
     [ "normal", "structMR_1_1Mesh.html#a129593cd8a305c93e60d945df893d20a", null ],
     [ "normal", "structMR_1_1Mesh.html#acc0ceb8ed258ca42cf125638c6940594", null ],
     [ "normal", "structMR_1_1Mesh.html#aff330955f978300560fd33b43cd77cdd", null ],
-    [ "operator==", "structMR_1_1Mesh.html#ad566edd8a184ac216a12a07e9f9270eb", null ],
     [ "orgPnt", "structMR_1_1Mesh.html#a5fab8c28312fa8c3ac69c2f63d345f20", null ],
     [ "pack", "structMR_1_1Mesh.html#a3aab49091b051347cde5a30a3f9ccbcc", null ],
     [ "pack", "structMR_1_1Mesh.html#a195c509bc89bff7c15ae4f20a0659b36", null ],
@@ -124,6 +123,7 @@ var structMR_1_1Mesh =
     [ "updateCachesAfterSplits", "structMR_1_1Mesh.html#a09a97bb00b1eac52db441f32170cbcc6", null ],
     [ "volume", "structMR_1_1Mesh.html#ae844a3412483056be32f892b104dac40", null ],
     [ "zeroUnusedPoints", "structMR_1_1Mesh.html#ab19cc6268005d386aff0e95b2b04fa9d", null ],
+    [ "operator==", "structMR_1_1Mesh.html#a3a2306a495417c8e41e334243747d368", null ],
     [ "points", "structMR_1_1Mesh.html#a9c8ead50efe2f8a111848b488f0a6aca", null ],
     [ "topology", "structMR_1_1Mesh.html#a91b13898794821d7f88845ebaa6cc1c4", null ]
 ];

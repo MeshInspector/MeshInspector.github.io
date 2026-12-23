@@ -21,8 +21,6 @@ var structmeshlib_1_1UndirectedEdge2RegionMap =
     [ "index", "structmeshlib_1_1UndirectedEdge2RegionMap.html#a3763443b9141ed7c639ad676903bd4d8", null ],
     [ "index_mut", "structmeshlib_1_1UndirectedEdge2RegionMap.html#a98cb508295c1a7685fa3fad4ca18bbf3", null ],
     [ "max_size", "structmeshlib_1_1UndirectedEdge2RegionMap.html#a1157ef312fb5a82ed12ba529dd033022", null ],
-    [ "op_equal", "structmeshlib_1_1UndirectedEdge2RegionMap.html#a186f06ff4caf36c7456ddf9a12a13f3e", null ],
-    [ "op_not_equal", "structmeshlib_1_1UndirectedEdge2RegionMap.html#aef01d27403f22b94ec04fbb98d9043a1", null ],
     [ "pop_back", "structmeshlib_1_1UndirectedEdge2RegionMap.html#a4cd1fcfa0ae4a5b95da84f5949111179", null ],
     [ "push_back_const_mr_region_id_ref", "structmeshlib_1_1UndirectedEdge2RegionMap.html#acf2ac432fae5e3dff6ae27855c742208", null ],
     [ "push_back_mr_region_id_rvalue_ref", "structmeshlib_1_1UndirectedEdge2RegionMap.html#a652cd24c60e6bd2aaec43969b775edc9", null ],

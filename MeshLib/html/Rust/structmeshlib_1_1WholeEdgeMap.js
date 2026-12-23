@@ -21,8 +21,6 @@ var structmeshlib_1_1WholeEdgeMap =
     [ "index", "structmeshlib_1_1WholeEdgeMap.html#a4eb25937a754280de68f5c2e5d8e1a3b", null ],
     [ "index_mut", "structmeshlib_1_1WholeEdgeMap.html#ad51b0560e84c3eab3a896e7fe1feb103", null ],
     [ "max_size", "structmeshlib_1_1WholeEdgeMap.html#aa51671e1409077df17b2c191e0441b9c", null ],
-    [ "op_equal", "structmeshlib_1_1WholeEdgeMap.html#a49ad178c3785c9516cb77d62e945d378", null ],
-    [ "op_not_equal", "structmeshlib_1_1WholeEdgeMap.html#a7179fac2b46e9dc26878212bcb925b81", null ],
     [ "pop_back", "structmeshlib_1_1WholeEdgeMap.html#a4fa1ad7e4649bf72d4c8d9bfe9a26f31", null ],
     [ "push_back_const_mr_edge_id_ref", "structmeshlib_1_1WholeEdgeMap.html#a732bf32a5058e44120965429512d087e", null ],
     [ "push_back_mr_edge_id_rvalue_ref", "structmeshlib_1_1WholeEdgeMap.html#a27665b78f8a3c0ae035943b41bfdd3e0", null ],

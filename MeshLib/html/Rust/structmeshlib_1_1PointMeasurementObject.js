@@ -5,6 +5,7 @@ var structmeshlib_1_1PointMeasurementObject =
     [ "add_tag", "structmeshlib_1_1PointMeasurementObject.html#ac476b8afa38d944e0d80d12e0c56ae3c", null ],
     [ "apply_scale", "structmeshlib_1_1PointMeasurementObject.html#ace66df08da1477ccceaaf3825b091d67", null ],
     [ "assign_from_another", "structmeshlib_1_1PointMeasurementObject.html#ad6b6ddf4f3fee8241d14825f725a5817", null ],
+    [ "change_length_units", "structmeshlib_1_1PointMeasurementObject.html#aa4188048fcb920a6fb0c3adbadd1e506", null ],
     [ "class_name", "structmeshlib_1_1PointMeasurementObject.html#adaf370f99b0da5793c17c5f6cc1a0946", null ],
     [ "class_name_in_plural", "structmeshlib_1_1PointMeasurementObject.html#a3951a84f151e2b235c5abf4876af548b", null ],
     [ "clone", "structmeshlib_1_1PointMeasurementObject.html#a1ee56f7244d36891c2c25da47cc790bc", null ],

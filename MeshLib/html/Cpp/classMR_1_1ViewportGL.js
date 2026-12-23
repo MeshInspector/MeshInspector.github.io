@@ -1,6 +1,5 @@
 var classMR_1_1ViewportGL =
 [
-    [ "BasePickResults", "group__GeneralGroup.html#ga28aa3f7360b6d73987f11ccc02b6a51e", null ],
     [ "GLfloat", "group__GeneralGroup.html#ga4324daf005894093aab00d0738fbd422", null ],
     [ "GLuint", "group__GeneralGroup.html#ga2a8a6c6953f39b7763a83def4e9f8ba5", null ],
     [ "PickResults", "group__GeneralGroup.html#ga79d22916ef4534d1503a4433e40d44c1", null ],

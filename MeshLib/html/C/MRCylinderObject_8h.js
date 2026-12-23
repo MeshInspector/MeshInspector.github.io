@@ -6,6 +6,7 @@ var MRCylinderObject_8h =
     [ "MR_CylinderObject_addTag", "MRCylinderObject_8h.html#ade43c6e7034781d0a6570088de96324a", null ],
     [ "MR_CylinderObject_applyScale", "MRCylinderObject_8h.html#aeaa6904a40724c7eac02da98f5552c52", null ],
     [ "MR_CylinderObject_AssignFromAnother", "MRCylinderObject_8h.html#a103ab74d245fc788169e9c407e8f493c", null ],
+    [ "MR_CylinderObject_changeLengthUnits", "MRCylinderObject_8h.html#abe5e6462e38476a50014a49ab26fca47", null ],
     [ "MR_CylinderObject_className", "MRCylinderObject_8h.html#aad07d6882ffdd0760272ed3ec5ec5414", null ],
     [ "MR_CylinderObject_classNameInPlural", "MRCylinderObject_8h.html#afa528993b34177b5d9151a920e0f4c46", null ],
     [ "MR_CylinderObject_clone", "MRCylinderObject_8h.html#ae0842f66a4d7da75b66488a22ad4cd31", null ],

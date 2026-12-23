@@ -212,7 +212,7 @@ Static Public Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<pre class="fragment">converts DicomVolumeAsVdb in ObjectVoxels
+<pre class="fragment">converts DicomVolumeAsVdb in ObjectVoxels with voxel size and position in meters
 </pre> 
 </div>
 </div>
@@ -1031,7 +1031,8 @@ that most files have, sorted by name; they must have the same RasterInfo, their 
   </tr>
 </table>
 </div><div class="memdoc">
-<pre class="fragment">Loads 3D volumetric data from dicom-files in given folder, and converts them into an ObjectVoxels
+<pre class="fragment">Loads 3D volumetric data from dicom-files in given folder, and converts them into an ObjectVoxels;
+voxel size and position are in meters, as LoadedObjects::lengthUnit says
 </pre> 
 </div>
 </div>

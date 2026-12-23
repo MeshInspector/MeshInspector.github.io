@@ -143,6 +143,8 @@ $(function(){initNavTree('MRFillContour_8h.html','',''); });
 Functions</h2></td></tr>
 <tr class="memitem:a7b0f6a976017544da34b674bbda4d275" id="r_a7b0f6a976017544da34b674bbda4d275"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7b0f6a976017544da34b674bbda4d275">MR_fillContourLeft_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *contour)</td></tr>
 <tr class="memitem:acc97cd125683225b3e6ff60720102cba" id="r_acc97cd125683225b3e6ff60720102cba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc97cd125683225b3e6ff60720102cba">MR_fillContourLeft_std_vector_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, const <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *contours)</td></tr>
+<tr class="memitem:a3e59e1d9a23df50c91cb6dbd70a7c987" id="r_a3e59e1d9a23df50c91cb6dbd70a7c987"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e59e1d9a23df50c91cb6dbd70a7c987">MR_fillContourLeftUpToArea_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *contour, double maxArea, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *ignoredFaces)</td></tr>
+<tr class="memitem:a397dc79b6af721cf99e1637dba0d6b82" id="r_a397dc79b6af721cf99e1637dba0d6b82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a397dc79b6af721cf99e1637dba0d6b82">MR_fillContourLeftUpToArea_std_vector_std_vector_MR_EdgeId</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *contours, double maxArea, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *ignoredFaces)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a7b0f6a976017544da34b674bbda4d275" name="a7b0f6a976017544da34b674bbda4d275"></a>
@@ -186,6 +188,87 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Generated from function <span class="tt">MR::fillContourLeft</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">contours</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRBitSet_8h.html#a4ebdc52390d331e5313d029ce55682ab" title="Destroys a heap-allocated instance of MR_FaceBitSet. Does nothing if the pointer is null.">MR_FaceBitSet_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a3e59e1d9a23df50c91cb6dbd70a7c987" name="a3e59e1d9a23df50c91cb6dbd70a7c987"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3e59e1d9a23df50c91cb6dbd70a7c987">&#9670;&#160;</a></span>MR_fillContourLeftUpToArea_std_vector_MR_EdgeId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double MR_fillContourLeftUpToArea_std_vector_MR_EdgeId </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRContoursStitch_8h.html#aa2cb99914308eb7429fd11738cf79483">MR_std_vector_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>contour</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>ignoredFaces</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same as fillContourLeft, but stops filling as soon as the area of filled faces exceeds <code class="param">maxArea</code>; </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">region</td><td>receives the filled faces: all faces to the left from the contour(s) if the returned area is not larger than <code class="param">maxArea</code>, otherwise a part of them (possibly all); its previous content is discarded, but its memory is reused </td></tr>
+    <tr><td class="paramname">ignoredFaces</td><td>are never filled, and the filling does not pass through them </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>the total area of the faces in <code class="param">region</code> Generated from function <span class="tt">MR::fillContourLeftUpToArea</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">contour</span> can not be null. It is a single object. Parameter <span class="tt">region</span> can not be null. It is a single object. Parameter <span class="tt">ignoredFaces</span> defaults to a null pointer in C++. </dd></dl>
+
+</div>
+</div>
+<a id="a397dc79b6af721cf99e1637dba0d6b82" name="a397dc79b6af721cf99e1637dba0d6b82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a397dc79b6af721cf99e1637dba0d6b82">&#9670;&#160;</a></span>MR_fillContourLeftUpToArea_std_vector_std_vector_MR_EdgeId()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> double MR_fillContourLeftUpToArea_std_vector_std_vector_MR_EdgeId </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>contours</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>maxArea</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>ignoredFaces</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from function <span class="tt">MR::fillContourLeftUpToArea</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">contours</span> can not be null. It is a single object. Parameter <span class="tt">region</span> can not be null. It is a single object. Parameter <span class="tt">ignoredFaces</span> defaults to a null pointer in C++. </p>
 
 </div>
 </div>

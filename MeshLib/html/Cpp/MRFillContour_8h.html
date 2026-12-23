@@ -137,18 +137,21 @@ $(function(){initNavTree('MRFillContour_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="MRMeshFwd_8h_source.html">MRMeshFwd.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MRBitSet_8h_source.html">MRBitSet.h</a>&quot;</code><br />
 </div>
 <p><a href="MRFillContour_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:MR" id="r_MR"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR.html">MR</a></td></tr>
-<tr class="memdesc:namespaceMR"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only strictly necessary for the bindings (to make <span class="tt"><a class="el" href="structMR_1_1MeshIntersectionResult.html">MR::MeshIntersectionResult</a></span> a complete type). <br /></td></tr>
+<tr class="memdesc:namespaceMR"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only strictly necessary for the bindings (to make <span class="tt"><a class="el" href="structMR_1_1MeshIntersectionResult.html" title="the intersection point (proj stores intersected face and global coordinates) with its position on the...">MR::MeshIntersectionResult</a></span> a complete type). <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ga6c8e79658ff0e0bfd4896980aaca5880" id="r_ga6c8e79658ff0e0bfd4896980aaca5880"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga6c8e79658ff0e0bfd4896980aaca5880">MR::fillContourLeft</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &amp;contour)</td></tr>
 <tr class="memitem:ga38f79649d26337fa1b8345a42f09bc6a" id="r_ga38f79649d26337fa1b8345a42f09bc6a"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga38f79649d26337fa1b8345a42f09bc6a">MR::fillContourLeft</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &gt; &amp;contours)</td></tr>
+<tr class="memitem:gaab42bd703b0b2e343a1cefa02188d05f" id="r_gaab42bd703b0b2e343a1cefa02188d05f"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gaab42bd703b0b2e343a1cefa02188d05f">MR::fillContourLeftUpToArea</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &amp;contour, double maxArea, FaceBitSet &amp;region, const FaceBitSet *ignoredFaces=nullptr)</td></tr>
+<tr class="memitem:gae5d229c000edadcec5698d70ba161ecb" id="r_gae5d229c000edadcec5698d70ba161ecb"><td class="memItemLeft" align="right" valign="top">double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gae5d229c000edadcec5698d70ba161ecb">MR::fillContourLeftUpToArea</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &gt; &amp;contours, double maxArea, FaceBitSet &amp;region, const FaceBitSet *ignoredFaces=nullptr)</td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

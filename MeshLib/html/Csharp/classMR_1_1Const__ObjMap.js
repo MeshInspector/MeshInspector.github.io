@@ -21,8 +21,8 @@ var classMR_1_1Const__ObjMap =
     [ "GetEnumerator", "classMR_1_1Const__ObjMap.html#a4cd6a63466f5572bd2ef695cbe6a94ec", null ],
     [ "heapBytes", "classMR_1_1Const__ObjMap.html#a8a9e63006173f066b64517d47d6c47b2", null ],
     [ "maxSize", "classMR_1_1Const__ObjMap.html#a40e59a87eb542f43a435887a6bcbb60b", null ],
-    [ "operator!=", "classMR_1_1Const__ObjMap.html#ab1d3a6f5da1067ead0bde8fdc24a591c", null ],
-    [ "operator==", "classMR_1_1Const__ObjMap.html#ad0509224daa290bfc5b2af16f8eba6ab", null ],
+    [ "operator!=", "classMR_1_1Const__ObjMap.html#a4d6d2059203e86a40bd410d5757fbe96", null ],
+    [ "operator==", "classMR_1_1Const__ObjMap.html#a3f0925f1d26354128bdb6ce06c839f1a", null ],
     [ "size", "classMR_1_1Const__ObjMap.html#a3c260aa25b54da19b6a28913442298fd", null ],
     [ "this[MR.ObjId i]", "classMR_1_1Const__ObjMap.html#ad0fb4fbb62aaaa22ddb6f8c2353138ce", null ],
     [ "vec", "classMR_1_1Const__ObjMap.html#a9a7086668ca3eea27f8061bc9c7ca4a2", null ]

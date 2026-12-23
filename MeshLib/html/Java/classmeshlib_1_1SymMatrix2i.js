@@ -4,6 +4,7 @@ var classmeshlib_1_1SymMatrix2i =
     [ "SymMatrix2i", "classmeshlib_1_1SymMatrix2i.html#aaa23519e9a184967aed9cdb096a6e0ac", null ],
     [ "SymMatrix2i", "classmeshlib_1_1SymMatrix2i.html#af1f1a4e01a05f85eec70c056629f7233", null ],
     [ "add_assign", "classmeshlib_1_1SymMatrix2i.html#a057b6bbd5bde453e15451beef7945cf7", null ],
+    [ "adjugate", "classmeshlib_1_1SymMatrix2i.html#ac179da842436529687c45e1d9002631c", null ],
     [ "assignFromAnother", "classmeshlib_1_1SymMatrix2i.html#a0ec4714e63623b56632f5c3b9964f6db", null ],
     [ "det", "classmeshlib_1_1SymMatrix2i.html#a734ff5d3c1bf762bf8818eb99652fee7", null ],
     [ "div_assign", "classmeshlib_1_1SymMatrix2i.html#ad8eaa28c52b2311cc2147df0e83b4b9b", null ],

@@ -10,9 +10,9 @@ var structMR_1_1ThreeVertIds =
     [ "data", "group__GeneralGroup.html#ga57b87b5c4793c29ab26c4273aa2e9ec1", null ],
     [ "end", "group__GeneralGroup.html#gaba135758c806dc92885c5864263deef0", null ],
     [ "end", "group__GeneralGroup.html#ga3030cca3462f7fa45e76fa531099103d", null ],
-    [ "operator<", "group__GeneralGroup.html#ga98a77cf95eeec5550e4c8fb63ec26583", null ],
-    [ "operator==", "group__GeneralGroup.html#gac75a97574a33c86b7430344e418038f9", null ],
     [ "operator[]", "group__GeneralGroup.html#gac1a44b2adb567a02f0d9fb32b7aeb7c0", null ],
     [ "operator[]", "group__GeneralGroup.html#gad96851cb689ace9d33ac0fcaacb73da8", null ],
+    [ "operator<", "group__GeneralGroup.html#ga2abc829c0d98048d2308a7420bf49b8b", null ],
+    [ "operator==", "group__GeneralGroup.html#ga089f9dc316b376bb8695b4011d207757", null ],
     [ "v", "group__GeneralGroup.html#ga19152db5beaa799910e7406a3781f849", null ]
 ];

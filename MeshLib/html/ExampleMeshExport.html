@@ -23,7 +23,7 @@
 <meta name="generator" content="Doxygen 1.14.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="description" content="Export the points and triangles of a mesh with MeshLib, for example to hand them to a renderer. Code samples in C++, Python, C, C# and JavaScript."/>
-<title>MeshLib Documentation: Mesh export</title>
+<title>MeshLib Documentation: Export Raw Triangles</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -131,7 +131,7 @@ $(function(){initNavTree('ExampleMeshExport.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">Mesh export </div></div>
+  <div class="headertitle"><div class="title">Export Raw Triangles </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2examples_2MeshExport"></a></p>
@@ -166,7 +166,7 @@ $(function(){initNavTree('ExampleMeshExport.html','',''); });
 <div class="ttc" id="agroup__GeneralGroup_html_gaf6739310dc9f9e21c461819ea47dc086"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a></div><div class="ttdeci">const std::shared_ptr&lt; const Mesh &gt; &amp; mesh() const</div></div>
 <div class="ttc" id="astructMR_1_1Mesh_html"><div class="ttname"><a href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a></div></div>
 </div><!-- fragment --></li>
-<li><b class="tab-title">Python</b> See a more relevant example: <a class="el" href="ExampleNumpy.html">Numpy support</a></li>
+<li><b class="tab-title">Python</b> See a more relevant example: <a class="el" href="ExampleNumpy.html">Using Numpy</a></li>
 <li><b class="tab-title">C</b> <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;MRCMesh/MRCube.h&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;MRCMesh/MRMesh.h&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;MRCMesh/MRMeshTopology.h&gt;</span></div>
@@ -227,21 +227,18 @@ $(function(){initNavTree('ExampleMeshExport.html','',''); });
 <div class="line">}</div>
 <div class="ttc" id="anamespaceMR_html"><div class="ttname"><a href="./Cpp/namespaceMR.html">MR</a></div></div>
 </div><!-- fragment --></li>
-<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import createMeshLib from &#39;@meshinspector/meshlib&#39;;</div>
+<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import * as ml from &#39;@meshinspector/meshlib&#39;;</div>
 <div class="line"> </div>
-<div class="line">const ml = await createMeshLib();</div>
+<div class="line">await ml.init();</div>
 <div class="line"> </div>
 <div class="line">// create some mesh</div>
-<div class="line">using mesh = ml.makeCube({ x: 1, y: 1, z: 1 }, { x: -0.5, y: -0.5, z: -0.5 });</div>
+<div class="line">using mesh = ml.makeCube(new ml.Vector3f(1, 1, 1), new ml.Vector3f(-0.5, -0.5, -0.5));</div>
 <div class="line"> </div>
 <div class="line">// all point coordinates, as a flat Float32Array of x, y, z triples</div>
-<div class="line">using points = mesh.points;</div>
-<div class="line">const vertexCoordinates = points.toArray();</div>
+<div class="line">const vertexCoordinates = mesh.points.toArray();</div>
 <div class="line"> </div>
-<div class="line">// triangle vertices, as a flat Uint32Array of triples of indices into the points array</div>
-<div class="line">using topology = mesh.topology;</div>
-<div class="line">using triangulation = topology.getTriangulation();</div>
-<div class="line">const vertexTriples = triangulation.toArray();</div>
+<div class="line">// triangle vertices, as a flat Int32Array of triples of indices into the points array</div>
+<div class="line">const vertexTriples = mesh.topology.getTriangulation().toArray();</div>
 <div class="line"> </div>
 <div class="line">// TODO: export in your format</div>
 <div class="line">console.log(`${vertexCoordinates.length / 3} vertices, ${vertexTriples.length / 3} triangles`);</div>

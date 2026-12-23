@@ -1,6 +1,8 @@
 var classmrmeshpy_1_1ConstCone3d =
 [
     [ "__init__", "classmrmeshpy_1_1ConstCone3d.html#aaa3fb1ea61d90e5a398459ecda1a93ff", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstCone3d.html#a8817dd0d4294d69cbf048e0ec6467e7e", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstCone3d.html#a264c85cad440994eb9dc87430f92492c", null ],
     [ "angle", "classmrmeshpy_1_1ConstCone3d.html#a289e02ebc402dcd13a9b32444027eea5", null ],
     [ "apex", "classmrmeshpy_1_1ConstCone3d.html#a1f7fe3db633cb547ba723b33e0a65961", null ],
     [ "axis", "classmrmeshpy_1_1ConstCone3d.html#a92a3e4276318049beb2ef010325c5297", null ],

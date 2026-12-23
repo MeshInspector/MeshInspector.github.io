@@ -175,7 +175,9 @@ Public Types</h2></td></tr>
 &#160;&#160;<a class="el" href="#a341a9d682a0e78dfdfd496691a48e36dabaca4c96c2c2eb0beb55075d1dfb25ce">FeaturePointSize</a> = 8
 , <a class="el" href="#a341a9d682a0e78dfdfd496691a48e36da42e73be4e6a3c410002eb381e9575f5b">FeatureSubPointSize</a> = 9
 , <a class="el" href="#a341a9d682a0e78dfdfd496691a48e36da8ac314a210ce649b6362765e85106c2a">AmbientCoefSelectedObj</a> = 10
-, <a class="el" href="#a341a9d682a0e78dfdfd496691a48e36dae93f994f01c537c4e2f7d8528c3eb5e9">Count</a> = 11
+, <a class="el" href="#a341a9d682a0e78dfdfd496691a48e36da2c0d59b2c818390b86771bb7a9099147">PointCloudPointSize</a> = 11
+, <br />
+&#160;&#160;<a class="el" href="#a341a9d682a0e78dfdfd496691a48e36dae93f994f01c537c4e2f7d8528c3eb5e9">Count</a> = 12
 <br />
  }</td></tr>
 <tr class="memitem:ab15c090ffcb727728253f63e2586b202" id="r_ab15c090ffcb727728253f63e2586b202"><td class="memItemLeft" align="right" valign="top">enum &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab15c090ffcb727728253f63e2586b202">ShadingMode</a> : int { <a class="el" href="#ab15c090ffcb727728253f63e2586b202a10c84306f5bb51fdad714b1f2f4463cf">AutoDetect</a> = 0
@@ -209,6 +211,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:aaf0578659b9f3c0593c356b793eb0f33"><td class="mdescLeft">&#160;</td><td class="mdescRight">Default shading mode for new mesh objects, or imported form files Tools may consider this setting when creating new meshes <span class="tt">AutoDetect</span>: choose depending of file format and mesh shape, fallback to smooth Generated from method <span class="tt"><a class="el" href="#aaf0578659b9f3c0593c356b793eb0f33" title="Default shading mode for new mesh objects, or imported form files Tools may consider this setting whe...">MR.SceneSettings.getDefaultShadingMode</a></span>.  <br /></td></tr>
 <tr class="memitem:a8995b958620e8d19417ac54baff76fdc" id="r_a8995b958620e8d19417ac54baff76fdc"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8995b958620e8d19417ac54baff76fdc">setDefaultShadingMode</a> (<a class="el" href="#ab15c090ffcb727728253f63e2586b202">MR.SceneSettings.ShadingMode</a> mode)</td></tr>
 <tr class="memdesc:a8995b958620e8d19417ac54baff76fdc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a8995b958620e8d19417ac54baff76fdc" title="Generated from method MR.SceneSettings.setDefaultShadingMode.">MR.SceneSettings.setDefaultShadingMode</a></span>.  <br /></td></tr>
+<tr class="memitem:a4a695e88d0e0dede850f2216ffc4f4e2" id="r_a4a695e88d0e0dede850f2216ffc4f4e2"><td class="memItemLeft" align="right" valign="top">static float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a695e88d0e0dede850f2216ffc4f4e2">getUIScale</a> ()</td></tr>
+<tr class="memdesc:a4a695e88d0e0dede850f2216ffc4f4e2"><td class="mdescLeft">&#160;</td><td class="mdescRight">scale of the user interface; pixel sizes of new objects (like PointCloudPointSize) are multiplied by it; it is set by the viewer and is not changed by <a class="el" href="#ab285e662cfa798bc223af09694a1b36a" title="Generated from method MR.SceneSettings.reset.">reset()</a> Generated from method <span class="tt"><a class="el" href="#a4a695e88d0e0dede850f2216ffc4f4e2" title="scale of the user interface; pixel sizes of new objects (like PointCloudPointSize) are multiplied by ...">MR.SceneSettings.getUIScale</a></span>.  <br /></td></tr>
+<tr class="memitem:a41d9fb4cc5db1e6122ca85e7c286c742" id="r_a41d9fb4cc5db1e6122ca85e7c286c742"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41d9fb4cc5db1e6122ca85e7c286c742">setUIScale</a> (float scale)</td></tr>
+<tr class="memdesc:a41d9fb4cc5db1e6122ca85e7c286c742"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a41d9fb4cc5db1e6122ca85e7c286c742" title="Generated from method MR.SceneSettings.setUIScale.">MR.SceneSettings.setUIScale</a></span>.  <br /></td></tr>
 <tr class="memitem:a6ef81598066fa1e41faec46f8c5e0132" id="r_a6ef81598066fa1e41faec46f8c5e0132"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1Const__CNCMachineSettings.html">MR.Const_CNCMachineSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ef81598066fa1e41faec46f8c5e0132">getCNCMachineSettings</a> ()</td></tr>
 <tr class="memdesc:a6ef81598066fa1e41faec46f8c5e0132"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a6ef81598066fa1e41faec46f8c5e0132" title="Generated from method MR.SceneSettings.getCNCMachineSettings.">MR.SceneSettings.getCNCMachineSettings</a></span>.  <br /></td></tr>
 <tr class="memitem:ab03b93807f22b06fa29ab562cbbe644a" id="r_ab03b93807f22b06fa29ab562cbbe644a"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab03b93807f22b06fa29ab562cbbe644a">setCNCMachineSettings</a> (<a class="el" href="classMR_1_1Const__CNCMachineSettings.html">MR.Const_CNCMachineSettings</a> settings)</td></tr>
@@ -260,6 +266,7 @@ Static Public Member Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="a341a9d682a0e78dfdfd496691a48e36dabaca4c96c2c2eb0beb55075d1dfb25ce" name="a341a9d682a0e78dfdfd496691a48e36dabaca4c96c2c2eb0beb55075d1dfb25ce"></a>FeaturePointSize&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a341a9d682a0e78dfdfd496691a48e36da42e73be4e6a3c410002eb381e9575f5b" name="a341a9d682a0e78dfdfd496691a48e36da42e73be4e6a3c410002eb381e9575f5b"></a>FeatureSubPointSize&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a341a9d682a0e78dfdfd496691a48e36da8ac314a210ce649b6362765e85106c2a" name="a341a9d682a0e78dfdfd496691a48e36da8ac314a210ce649b6362765e85106c2a"></a>AmbientCoefSelectedObj&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a341a9d682a0e78dfdfd496691a48e36da2c0d59b2c818390b86771bb7a9099147" name="a341a9d682a0e78dfdfd496691a48e36da2c0d59b2c818390b86771bb7a9099147"></a>PointCloudPointSize&#160;</td><td class="fielddoc"></td></tr>
 <tr><td class="fieldname"><a id="a341a9d682a0e78dfdfd496691a48e36dae93f994f01c537c4e2f7d8528c3eb5e9" name="a341a9d682a0e78dfdfd496691a48e36dae93f994f01c537c4e2f7d8528c3eb5e9"></a>Count&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
@@ -446,6 +453,33 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a4a695e88d0e0dede850f2216ffc4f4e2" name="a4a695e88d0e0dede850f2216ffc4f4e2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a695e88d0e0dede850f2216ffc4f4e2">&#9670;&#160;</a></span>getUIScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR.Const_SceneSettings.getUIScale </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>scale of the user interface; pixel sizes of new objects (like PointCloudPointSize) are multiplied by it; it is set by the viewer and is not changed by <a class="el" href="#ab285e662cfa798bc223af09694a1b36a" title="Generated from method MR.SceneSettings.reset.">reset()</a> Generated from method <span class="tt"><a class="el" href="#a4a695e88d0e0dede850f2216ffc4f4e2" title="scale of the user interface; pixel sizes of new objects (like PointCloudPointSize) are multiplied by ...">MR.SceneSettings.getUIScale</a></span>. </p>
+
+</div>
+</div>
 <a id="ab285e662cfa798bc223af09694a1b36a" name="ab285e662cfa798bc223af09694a1b36a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab285e662cfa798bc223af09694a1b36a">&#9670;&#160;</a></span>reset()</h2>
 
@@ -617,6 +651,33 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Generated from method <span class="tt"><a class="el" href="#a8995b958620e8d19417ac54baff76fdc" title="Generated from method MR.SceneSettings.setDefaultShadingMode.">MR.SceneSettings.setDefaultShadingMode</a></span>. </p>
+
+</div>
+</div>
+<a id="a41d9fb4cc5db1e6122ca85e7c286c742" name="a41d9fb4cc5db1e6122ca85e7c286c742"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41d9fb4cc5db1e6122ca85e7c286c742">&#9670;&#160;</a></span>setUIScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR.Const_SceneSettings.setUIScale </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scale</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a41d9fb4cc5db1e6122ca85e7c286c742" title="Generated from method MR.SceneSettings.setUIScale.">MR.SceneSettings.setUIScale</a></span>. </p>
 
 </div>
 </div>

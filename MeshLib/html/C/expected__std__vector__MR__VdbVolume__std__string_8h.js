@@ -10,6 +10,7 @@ var expected__std__vector__MR__VdbVolume__std__string_8h =
     [ "MR_expected_std_vector_MR_VdbVolume_std_string_DestroyArray", "expected__std__vector__MR__VdbVolume__std__string_8h.html#a32c1220fe693d5e64c78d126a7fec5cb", null ],
     [ "MR_expected_std_vector_MR_VdbVolume_std_string_error", "expected__std__vector__MR__VdbVolume__std__string_8h.html#a06af5c62c65f77013e0f8ded06b2c8d3", null ],
     [ "MR_expected_std_vector_MR_VdbVolume_std_string_error_mut", "expected__std__vector__MR__VdbVolume__std__string_8h.html#a089a85669848e4ea4abc9dff2f8ca50f", null ],
+    [ "MR_expected_std_vector_MR_VdbVolume_std_string_FromError", "expected__std__vector__MR__VdbVolume__std__string_8h.html#abd5b1c5d039aef4b04d265d717010abe", null ],
     [ "MR_expected_std_vector_MR_VdbVolume_std_string_OffsetMutablePtr", "expected__std__vector__MR__VdbVolume__std__string_8h.html#ac16b22f3b84ce8dd3ee72aca444df76d", null ],
     [ "MR_expected_std_vector_MR_VdbVolume_std_string_OffsetPtr", "expected__std__vector__MR__VdbVolume__std__string_8h.html#a49ea0e5140dc9890ed6172a3c8fc213a", null ],
     [ "MR_expected_std_vector_MR_VdbVolume_std_string_success", "expected__std__vector__MR__VdbVolume__std__string_8h.html#a6012679f629f979847efa692e2f15fd9", null ],

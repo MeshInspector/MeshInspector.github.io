@@ -26,8 +26,6 @@ var classmeshlib_1_1FaceMap =
     [ "index", "classmeshlib_1_1FaceMap.html#aacce03dc1057a27a8bc43f197635bb77", null ],
     [ "index_mut", "classmeshlib_1_1FaceMap.html#ae1f2fcb91ec6efb6c2edc2df794887f5", null ],
     [ "max_size", "classmeshlib_1_1FaceMap.html#ae7c2cbbdc4122ec4435bf21e0abcf53a", null ],
-    [ "opEqual", "classmeshlib_1_1FaceMap.html#a0f8e9687d2e412897700dde6c0a773e4", null ],
-    [ "opNotEqual", "classmeshlib_1_1FaceMap.html#a65e881ac7120ca3180775e097b6d2343", null ],
     [ "pop_back", "classmeshlib_1_1FaceMap.html#aa5d355cd1eab334dc38860630828952f", null ],
     [ "push_back_const_MR_FaceId_ref", "classmeshlib_1_1FaceMap.html#a18ad5b8e47c3a18b535f47e8029a3feb", null ],
     [ "push_back_MR_FaceId_rvalue_ref", "classmeshlib_1_1FaceMap.html#a68a9a38eee519156f923a4b3d991b246", null ],

@@ -239,6 +239,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aaf00445941a7a1f7e17021ebce1607bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">modifies xfs for all viewports at once Generated from method <span class="tt"><a class="el" href="#aaf00445941a7a1f7e17021ebce1607bd" title="modifies xfs for all viewports at once Generated from method MR.ObjectLabel.setXfsForAllViewports.">MR.ObjectLabel.setXfsForAllViewports</a></span>.  <br /></td></tr>
 <tr class="memitem:aa56aadbc3a5b6467b0cf4c48a6a3753c" id="r_aa56aadbc3a5b6467b0cf4c48a6a3753c"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa56aadbc3a5b6467b0cf4c48a6a3753c">setWorldXf</a> (in <a class="el" href="structMR_1_1AffineXf3f.html">MR.AffineXf3f</a> <a class="el" href="classMR_1_1Const__ObjectLabel.html#ae00ef3796515704f52cd2e78a933bf0f">xf</a>, MR._InOpt_ViewportId id=default)</td></tr>
 <tr class="memdesc:aa56aadbc3a5b6467b0cf4c48a6a3753c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#aa56aadbc3a5b6467b0cf4c48a6a3753c" title="Generated from method MR.ObjectLabel.setWorldXf. Parameter id defaults to {}.">MR.ObjectLabel.setWorldXf</a></span>. Parameter <span class="tt">id</span> defaults to <span class="tt">{}</span>.  <br /></td></tr>
+<tr class="memitem:aae8ea92e3bfbccad733d41a976205c8a" id="r_aae8ea92e3bfbccad733d41a976205c8a"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aae8ea92e3bfbccad733d41a976205c8a">changeLengthUnits</a> (float scaleFactor)</td></tr>
+<tr class="memdesc:aae8ea92e3bfbccad733d41a976205c8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt"><a class="el" href="#aae8ea92e3bfbccad733d41a976205c8a" title="converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales...">MR.ObjectLabel.changeLengthUnits</a></span>.  <br /></td></tr>
 <tr class="memitem:a4b26e6d2bfa4f1674c2a9a8d9ad6f9f5" id="r_a4b26e6d2bfa4f1674c2a9a8d9ad6f9f5"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b26e6d2bfa4f1674c2a9a8d9ad6f9f5">setGlobalVisibility</a> (bool on, <a class="el" href="classMR_1_1Const__ViewportMask.html">MR.Const_ViewportMask</a>? viewportMask=null)</td></tr>
 <tr class="memdesc:a4b26e6d2bfa4f1674c2a9a8d9ad6f9f5"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true sets all predecessors visible, otherwise sets this object invisible Generated from method <span class="tt"><a class="el" href="#a4b26e6d2bfa4f1674c2a9a8d9ad6f9f5" title="if true sets all predecessors visible, otherwise sets this object invisible Generated from method MR....">MR.ObjectLabel.setGlobalVisibility</a></span>. Parameter <span class="tt">viewportMask</span> defaults to <span class="tt"><a class="el" href="classMR_1_1Const__ViewportMask.html#a537f113917bfc93fc31db3ff7d2b4331" title="Generated from method MR.ViewportMask.any.">MR.ViewportMask.any()</a></span>.  <br /></td></tr>
 <tr class="memitem:ab864a25529d84e15b1f8263d38c27ab6" id="r_ab864a25529d84e15b1f8263d38c27ab6"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab864a25529d84e15b1f8263d38c27ab6">setLocked</a> (bool on)</td></tr>
@@ -656,6 +658,33 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Generated from method <span class="tt">MR::ObjectLabel::operator=</span>. </p>
+
+</div>
+</div>
+<a id="aae8ea92e3bfbccad733d41a976205c8a" name="aae8ea92e3bfbccad733d41a976205c8a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aae8ea92e3bfbccad733d41a976205c8a">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe void MR.ObjectLabel.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt"><a class="el" href="#aae8ea92e3bfbccad733d41a976205c8a" title="converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales...">MR.ObjectLabel.changeLengthUnits</a></span>. </p>
 
 </div>
 </div>

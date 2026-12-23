@@ -10,7 +10,11 @@ var classmrmeshpy_1_1TextureBitSet =
     [ "__isub__", "classmrmeshpy_1_1TextureBitSet.html#af441c48d93fdca1ad04f3c442b87722b", null ],
     [ "__ixor__", "classmrmeshpy_1_1TextureBitSet.html#a3e701ae943cdb9689603f214fd499ae0", null ],
     [ "assign", "classmrmeshpy_1_1TextureBitSet.html#abe190d50ca92ae33b96cf0a6060d2d95", null ],
+    [ "atomicTestReset", "classmrmeshpy_1_1TextureBitSet.html#aa7786cb25661d9cb4e2e131ad3bab4db", null ],
+    [ "atomicTestResetQuick", "classmrmeshpy_1_1TextureBitSet.html#adfb1d466a1e75c3a421ac5160d22c567", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1TextureBitSet.html#a74ab4c2ee3b7474db149ff605818eb11", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1TextureBitSet.html#aee74ab6ec3b627fe9925c287f785c769", null ],
+    [ "atomicTestSetQuick", "classmrmeshpy_1_1TextureBitSet.html#a079a14f6eed9d20f72e3208e7e481dec", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1TextureBitSet.html#ade16fdef9986dbb7ab00fd85a35778a6", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1TextureBitSet.html#a9a8f6c7045558d7657e7580dd22b483c", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1TextureBitSet.html#a4ee853c1b0fea9c937afb85321a3622e", null ],
@@ -24,6 +28,7 @@ var classmrmeshpy_1_1TextureBitSet =
     [ "set", "classmrmeshpy_1_1TextureBitSet.html#ad5238188ae4fd0b354709a0b687833ed", null ],
     [ "set", "classmrmeshpy_1_1TextureBitSet.html#a7a7ae3c884da76c9e493f9c285a9ddd3", null ],
     [ "set", "classmrmeshpy_1_1TextureBitSet.html#ab1863440209e526bd2500ad028663ada", null ],
+    [ "setBits", "classmrmeshpy_1_1TextureBitSet.html#ad9317a3505502f6102fdd7ba242ce0de", null ],
     [ "subtract", "classmrmeshpy_1_1TextureBitSet.html#a2ff8041c42db0b8ae8c353240bf98506", null ],
     [ "test_set", "classmrmeshpy_1_1TextureBitSet.html#a04bfc96d66569cb8a9d0d50e0ff91171", null ]
 ];

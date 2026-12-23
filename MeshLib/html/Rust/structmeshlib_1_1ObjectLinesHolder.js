@@ -6,6 +6,7 @@ var structmeshlib_1_1ObjectLinesHolder =
     [ "apply_scale", "structmeshlib_1_1ObjectLinesHolder.html#a6c9ea136b3784ad369275d58783bb107", null ],
     [ "assign_from_another", "structmeshlib_1_1ObjectLinesHolder.html#aa5e9fbf67efca72eda9b4e9aba17009b", null ],
     [ "avg_edge_len", "structmeshlib_1_1ObjectLinesHolder.html#a1ad326d670f2727c308f2a1b0a364d8a", null ],
+    [ "change_length_units", "structmeshlib_1_1ObjectLinesHolder.html#a4b2def2346c97e6f3a5eee42274ec73e", null ],
     [ "class_name", "structmeshlib_1_1ObjectLinesHolder.html#aaec3152255335ac010ce694d63e2fc5e", null ],
     [ "class_name_in_plural", "structmeshlib_1_1ObjectLinesHolder.html#a977a68133f893b531b8261add1857f34", null ],
     [ "clone", "structmeshlib_1_1ObjectLinesHolder.html#a0234f3c0d0c9036a84a2c2949950d9f5", null ],

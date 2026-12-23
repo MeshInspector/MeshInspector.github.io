@@ -182,13 +182,15 @@ Static Protected Attributes</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">Members:
 
-  None : if bad faces occur, nothing is filled
+  None : if bad faces occur, nothing is filled, and the mesh can get unused face ids, mapped to old faces in \\ref CutMeshParameters::new2OldMap
 
   All : bad faces are filled too, but their triangulation can be bad (may have self-intersections or tunnels)
 
-  SplitCrossings : as All, but with sortData the contours are first split where they cross in bad faces (see \\ref CutMeshResult::resultCut);
-where the split fails, as All: e.g. in a face where an open contour ends on a side of the face, or a contour segment ends
-at a mesh vertex that is not a corner of the triangle of the other mesh along the segment (unlike the fold vertices of selfBoolean)
+  SplitCrossings : as All, but the contours are first split where they cross in bad faces (see \\ref CutMeshResult::resultCut), found on the exact
+predicates consistent with the boolean with sortData, or on the float coordinates of the contours otherwise, whose rounding
+can miss or add a crossing near another point or edge; where the split fails, as All: e.g. in a face where an open contour ends on
+a side of the face, or, with sortData, a contour segment ends at a mesh vertex that is not a corner of the triangle
+of the other mesh along the segment (unlike the fold vertices of selfBoolean)
 </pre> </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a7ee0424032e41f6df1909f98e6b8c64f" name="a7ee0424032e41f6df1909f98e6b8c64f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a7ee0424032e41f6df1909f98e6b8c64f">&#9670;&#160;</a></span>__format__()</h2>

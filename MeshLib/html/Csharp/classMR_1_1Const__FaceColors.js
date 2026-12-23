@@ -21,8 +21,8 @@ var classMR_1_1Const__FaceColors =
     [ "GetEnumerator", "classMR_1_1Const__FaceColors.html#accc725f72862a0841fdf404a302be76c", null ],
     [ "heapBytes", "classMR_1_1Const__FaceColors.html#aacfa19c545850b2857e8884be9589425", null ],
     [ "maxSize", "classMR_1_1Const__FaceColors.html#a6bedec8925ecff37d133fdedb7b5eec6", null ],
-    [ "operator!=", "classMR_1_1Const__FaceColors.html#ac4e729c1b2b8405bd07352bd00bb149e", null ],
-    [ "operator==", "classMR_1_1Const__FaceColors.html#af200fdc2982fd5fe4a9a41444f9a3ac0", null ],
+    [ "operator!=", "classMR_1_1Const__FaceColors.html#a269360fbb779c7723569e3273e44c7f3", null ],
+    [ "operator==", "classMR_1_1Const__FaceColors.html#a8c86186593eec169dea5c05499367c38", null ],
     [ "size", "classMR_1_1Const__FaceColors.html#a42dc5cd3f5815ef4f91ea7a5e4c4edd8", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__FaceColors.html#a950f7dce4ebe36fd76ee7c397f9258dd", null ],
     [ "vec", "classMR_1_1Const__FaceColors.html#a4c7f33a1d9114fcbfe68e1f4d18cf1fe", null ]

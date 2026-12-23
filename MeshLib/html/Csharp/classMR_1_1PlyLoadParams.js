@@ -1,7 +1,7 @@
 var classMR_1_1PlyLoadParams =
 [
     [ "PlyLoadParams", "classMR_1_1PlyLoadParams.html#a85113be70f575948ee1e8c733070f18f", null ],
-    [ "PlyLoadParams", "classMR_1_1PlyLoadParams.html#afbf4b92bd5f2279ee9ab92dd293e35d7", null ],
+    [ "PlyLoadParams", "classMR_1_1PlyLoadParams.html#ac06ac8474058f4dd5c486f60471ed635", null ],
     [ "PlyLoadParams", "classMR_1_1PlyLoadParams.html#a2db581dbc04d57735301ebf7d941b12a", null ],
     [ "PlyLoadParams", "classMR_1_1PlyLoadParams.html#a70d681fd17e7210e83c4ed60de0b926a", null ],
     [ "PlyLoadParams", "classMR_1_1PlyLoadParams.html#a2e7fb64b1a53bbae49c9a5d516c8150a", null ],
@@ -16,5 +16,6 @@ var classMR_1_1PlyLoadParams =
     [ "texture", "classMR_1_1PlyLoadParams.html#a217010b6ffe6a5a2d4b93f4e9999272d", null ],
     [ "triCornerUvCoords", "classMR_1_1PlyLoadParams.html#a2a9908883dd810581fc95cd5df632359", null ],
     [ "tris", "classMR_1_1PlyLoadParams.html#a362d40db9b26e801a31dbff834210932", null ],
-    [ "uvCoords", "classMR_1_1PlyLoadParams.html#a776422082d0e0bcb6a90a3a2490ae88c", null ]
+    [ "uvCoords", "classMR_1_1PlyLoadParams.html#a776422082d0e0bcb6a90a3a2490ae88c", null ],
+    [ "xf", "classMR_1_1PlyLoadParams.html#aab1250d8605d3ce3d9766af593345b23", null ]
 ];

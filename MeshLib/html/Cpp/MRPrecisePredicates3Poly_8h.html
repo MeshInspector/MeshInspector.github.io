@@ -148,7 +148,6 @@ $(function(){initNavTree('MRPrecisePredicates3Poly_8h.html','',''); });
 <code>#include &lt;cassert&gt;</code><br />
 <code>#include &lt;limits&gt;</code><br />
 <code>#include &lt;type_traits&gt;</code><br />
-<code>#include &lt;vector&gt;</code><br />
 </div>
 <p><a href="MRPrecisePredicates3Poly_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -162,7 +161,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:MR" id="r_MR"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR.html">MR</a></td></tr>
-<tr class="memdesc:namespaceMR"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only strictly necessary for the bindings (to make <span class="tt"><a class="el" href="structMR_1_1MeshIntersectionResult.html">MR::MeshIntersectionResult</a></span> a complete type). <br /></td></tr>
+<tr class="memdesc:namespaceMR"><td class="mdescLeft">&#160;</td><td class="mdescRight">Only strictly necessary for the bindings (to make <span class="tt"><a class="el" href="structMR_1_1MeshIntersectionResult.html" title="the intersection point (proj stores intersected face and global coordinates) with its position on the...">MR::MeshIntersectionResult</a></span> a complete type). <br /></td></tr>
 <tr class="memitem:MR_3A_3Adetail" id="r_MR_3A_3Adetail"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1detail.html">MR::detail</a></td></tr>
 <tr class="memdesc:namespaceMR_1_1detail"><td class="mdescLeft">&#160;</td><td class="mdescRight">for internal use: namespace detail is not bound to other languages <br /></td></tr>
 </table><table class="memberdecls">
@@ -188,9 +187,9 @@ Variables</h2></td></tr>
 <tr class="memdesc:a82fcd377947914c7a39781e66672c4d8"><td class="mdescLeft">&#160;</td><td class="mdescRight">the largest number of points of one predicate that getPointDegrees and <a class="el" href="namespaceMR_1_1detail.html#a92c86287dc5036d235dd025e24861f4b" title="the stages of at most cMaxPerturbedPoints points, whose degrees the caller makes fit in int64">PerturbationStages</a> take by default  <br /></td></tr>
 <tr class="memitem:acba423b3c3de9931068347f0f0d091d2" id="r_acba423b3c3de9931068347f0f0d091d2"><td class="memItemLeft" align="right" valign="top">constexpr std::int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1detail.html#acba423b3c3de9931068347f0f0d091d2">MR::detail::cMaxPolyDAll</a> = std::numeric_limits&lt;std::int64_t&gt;::max()</td></tr>
 <tr class="memdesc:acba423b3c3de9931068347f0f0d091d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">the largest degree that no term exceeds: a polynomial with it keeps all its terms  <br /></td></tr>
-<tr class="memitem:aea8ae9fea302c32cf51613ff45883cbd" id="r_aea8ae9fea302c32cf51613ff45883cbd"><td class="memItemLeft" align="right" valign="top">constexpr std::int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1detail.html#aea8ae9fea302c32cf51613ff45883cbd">MR::detail::cMaxPolyDTriTri</a> = 15'943'959</td></tr>
+<tr class="memitem:aea8ae9fea302c32cf51613ff45883cbd" id="r_aea8ae9fea302c32cf51613ff45883cbd"><td class="memItemLeft" align="right" valign="top">constexpr std::int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1detail.html#aea8ae9fea302c32cf51613ff45883cbd">MR::detail::cMaxPolyDTriTri</a> = 16'121'196</td></tr>
 <tr class="memitem:aeae89a43c7822db7a7bc766ef2af245c" id="r_aeae89a43c7822db7a7bc766ef2af245c"><td class="memItemLeft" align="right" valign="top">constexpr std::int64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespaceMR_1_1detail.html#aeae89a43c7822db7a7bc766ef2af245c">MR::detail::cMaxPolyDTriPlane</a> = 430'486'893</td></tr>
-<tr class="memdesc:aeae89a43c7822db7a7bc766ef2af245c"><td class="mdescLeft">&#160;</td><td class="mdescRight">segmentIntersectionOrder  <br /></td></tr>
+<tr class="memdesc:aeae89a43c7822db7a7bc766ef2af245c"><td class="mdescLeft">&#160;</td><td class="mdescRight">segmentIntersectionOrder: the largest leading degree of nom in 8 million random degenerate calls  <br /></td></tr>
 </table>
 </div><!-- contents -->
 </div><!-- doc-content -->

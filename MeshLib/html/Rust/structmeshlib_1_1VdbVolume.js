@@ -20,8 +20,6 @@ var structmeshlib_1_1VdbVolume =
     [ "max_mut", "structmeshlib_1_1VdbVolume.html#a7912d0cda031fb0aa79eef2c63f8cfd6", null ],
     [ "min", "structmeshlib_1_1VdbVolume.html#a4bf32c244ef85cf02515b3a0983573ec", null ],
     [ "min_mut", "structmeshlib_1_1VdbVolume.html#a43aae9bfa77ea0ca2379b10eb8f63895", null ],
-    [ "op_equal_mr_box1f", "structmeshlib_1_1VdbVolume.html#a90d15138904ea46d674fb44959f7bdf4", null ],
-    [ "op_not_equal_mr_box1f", "structmeshlib_1_1VdbVolume.html#abe3c0206a838ee56caa47fbe64ebfc54", null ],
     [ "set_data", "structmeshlib_1_1VdbVolume.html#a28161194ac93d6d24eb84585c705f5ce", null ],
     [ "set_dims", "structmeshlib_1_1VdbVolume.html#ae844a688013a6e1773897445a4572f1a", null ],
     [ "set_max", "structmeshlib_1_1VdbVolume.html#a90c2246e83b4c0dcc2ad107be9c2a296", null ],

@@ -252,6 +252,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a61ea864043faaa4f3b138bb4e19b764c" id="r_a61ea864043faaa4f3b138bb4e19b764c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a61ea864043faaa4f3b138bb4e19b764c">world_xf</a> (id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;, isDef:Option&lt;&amp;mut bool &gt;) const -&gt; <a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a></td></tr>
 <tr class="memitem:ad35c3022644da8b134ea0c9863ef8319" id="r_ad35c3022644da8b134ea0c9863ef8319"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad35c3022644da8b134ea0c9863ef8319">set_world_xf</a> (xf:&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a>, id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;)</td></tr>
 <tr class="memitem:acbac040ff1309c43d07665a2fb0408d8" id="r_acbac040ff1309c43d07665a2fb0408d8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acbac040ff1309c43d07665a2fb0408d8">apply_scale</a> (scaleFactor:f32)</td></tr>
+<tr class="memitem:a1a5cad7b079d7932df05ad38616422e9" id="r_a1a5cad7b079d7932df05ad38616422e9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1a5cad7b079d7932df05ad38616422e9">change_length_units</a> (scaleFactor:f32)</td></tr>
 <tr class="memitem:a5a5c64ab2ec3cde4054ed2850c30f189" id="r_a5a5c64ab2ec3cde4054ed2850c30f189"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a5c64ab2ec3cde4054ed2850c30f189">global_visibility_mask</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;</td></tr>
 <tr class="memitem:a5537e4c883d772c390a165a3a3a69f1f" id="r_a5537e4c883d772c390a165a3a3a69f1f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5537e4c883d772c390a165a3a3a69f1f">global_visibility</a> (viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;) const -&gt; bool</td></tr>
 <tr class="memitem:a2f55024ccc6f152256330ded583ca743" id="r_a2f55024ccc6f152256330ded583ca743"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f55024ccc6f152256330ded583ca743">set_global_visibility</a> (on:bool, viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;)</td></tr>
@@ -450,6 +451,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>calculates normalized directions of X,Y axis of the plane and normal as Z Generated from method <span class="tt">MR::PlaneObject::calcLocalBasis</span>.</p>
 <p>Calls <span class="tt">MR_PlaneObject_calcLocalBasis()</span>. </p>
+
+</div>
+</div>
+<a id="a1a5cad7b079d7932df05ad38616422e9" name="a1a5cad7b079d7932df05ad38616422e9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1a5cad7b079d7932df05ad38616422e9">&#9670;&#160;</a></span>change_length_units()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::PlaneObject::change_length_units </td>
+          <td>(</td>
+          <td class="paramtype">scaleFactor:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::PlaneObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_PlaneObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

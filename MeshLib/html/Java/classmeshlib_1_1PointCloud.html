@@ -551,7 +551,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling) Generated from method <span class="tt">MR::PointCloud::getLexicographicalOrder</span>.</p>
+<p>returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling); the points with equal coordinates are ordered by their ids, so the result does not depend on the number of threads Generated from method <span class="tt">MR::PointCloud::getLexicographicalOrder</span>.</p>
 <p>Calls <span class="tt">MR_PointCloud_getLexicographicalOrder()</span>. </p>
 
 </div>

@@ -4,6 +4,7 @@ var structmeshlib_1_1FeatureObject =
     [ "add_child_before", "structmeshlib_1_1FeatureObject.html#aed24a8a7832f8534c065feda0e95b17a", null ],
     [ "add_tag", "structmeshlib_1_1FeatureObject.html#a02a7b7b6b9b40d2017262f88e680cb3a", null ],
     [ "apply_scale", "structmeshlib_1_1FeatureObject.html#afd5e8721d9b3405fb0c4de7a17da121d", null ],
+    [ "change_length_units", "structmeshlib_1_1FeatureObject.html#af0fdde67b4b162be8f7d18159a7d7e2c", null ],
     [ "class_name", "structmeshlib_1_1FeatureObject.html#a3226922243ba8d3fa7a7621b141730ad", null ],
     [ "class_name_in_plural", "structmeshlib_1_1FeatureObject.html#a8d5142c6cd75c3826fe61bf2c3859e05", null ],
     [ "clone", "structmeshlib_1_1FeatureObject.html#a3a2303799b2f8408bf3f03872fa2fe9b", null ],

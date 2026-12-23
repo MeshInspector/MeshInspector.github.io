@@ -21,8 +21,8 @@ var classMR_1_1Const__VertCoords =
     [ "GetEnumerator", "classMR_1_1Const__VertCoords.html#a565c5ba1cbc3e61a96bf3d62235fc2e5", null ],
     [ "heapBytes", "classMR_1_1Const__VertCoords.html#ab7db4900b18d8f2fb7f065f80a72c3d0", null ],
     [ "maxSize", "classMR_1_1Const__VertCoords.html#af703824548c261c38dea073f24a82aa9", null ],
-    [ "operator!=", "classMR_1_1Const__VertCoords.html#a81ebb18cc86624af36d88a256917add3", null ],
-    [ "operator==", "classMR_1_1Const__VertCoords.html#ad0283e95c8d83e7f84f4045134da811f", null ],
+    [ "operator!=", "classMR_1_1Const__VertCoords.html#a4b99c4cb55ff707b26c97bb779fb9cc3", null ],
+    [ "operator==", "classMR_1_1Const__VertCoords.html#a34f9e54e44b762f57ed4f4359f31cebe", null ],
     [ "size", "classMR_1_1Const__VertCoords.html#a7fc4d081ab3e09cf87f9d95e559ea724", null ],
     [ "this[MR.VertId i]", "classMR_1_1Const__VertCoords.html#a186755ae27511dd5832b6ba5ad6d2e33", null ],
     [ "vec", "classMR_1_1Const__VertCoords.html#ac997057773fa6ca24d481c764e30699a", null ]

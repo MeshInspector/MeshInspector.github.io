@@ -10,6 +10,7 @@ var expected__MR__SimpleVolume__std__string_8h =
     [ "MR_expected_MR_SimpleVolume_std_string_DestroyArray", "expected__MR__SimpleVolume__std__string_8h.html#a74d421b5fc1fd03aacfbf472bc5836e3", null ],
     [ "MR_expected_MR_SimpleVolume_std_string_error", "expected__MR__SimpleVolume__std__string_8h.html#a078d8171497d0e21cad566fec571f1de", null ],
     [ "MR_expected_MR_SimpleVolume_std_string_error_mut", "expected__MR__SimpleVolume__std__string_8h.html#a26e3ed4b0a8db3be8c4dbdc57fbdc73d", null ],
+    [ "MR_expected_MR_SimpleVolume_std_string_FromError", "expected__MR__SimpleVolume__std__string_8h.html#abcc3120a1fbed21931abe17f85c82e74", null ],
     [ "MR_expected_MR_SimpleVolume_std_string_OffsetMutablePtr", "expected__MR__SimpleVolume__std__string_8h.html#a1036547702c72c03e7ba85c722a24d58", null ],
     [ "MR_expected_MR_SimpleVolume_std_string_OffsetPtr", "expected__MR__SimpleVolume__std__string_8h.html#af6ee89f946febe76c7139821dd5e8216", null ],
     [ "MR_expected_MR_SimpleVolume_std_string_success", "expected__MR__SimpleVolume__std__string_8h.html#af378fd4d93da60b26c1a59955dd62e01", null ],

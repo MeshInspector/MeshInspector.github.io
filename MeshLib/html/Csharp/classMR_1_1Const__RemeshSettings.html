@@ -195,7 +195,7 @@ Protected Attributes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
 <tr class="memitem:a6c210030c43ee07be11340e7272abbd7" id="r_a6c210030c43ee07be11340e7272abbd7"><td class="memItemLeft" align="right" valign="top">unsafe float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c210030c43ee07be11340e7272abbd7">targetEdgeLen</a><code> [get]</code></td></tr>
-<tr class="memdesc:a6c210030c43ee07be11340e7272abbd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen  <br /></td></tr>
+<tr class="memdesc:a6c210030c43ee07be11340e7272abbd7"><td class="mdescLeft">&#160;</td><td class="mdescRight">the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen; the elimination keeps the estimated surface deviation below targetEdgeLen / 2, so regions curved tighter than about targetEdgeLen / 4 keep more and shorter edges  <br /></td></tr>
 <tr class="memitem:aa8888119eee95c23a3af0d9df1f52fb7" id="r_aa8888119eee95c23a3af0d9df1f52fb7"><td class="memItemLeft" align="right" valign="top">unsafe int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa8888119eee95c23a3af0d9df1f52fb7">maxEdgeSplits</a><code> [get]</code></td></tr>
 <tr class="memdesc:aa8888119eee95c23a3af0d9df1f52fb7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Maximum number of edge splits allowed during subdivision.  <br /></td></tr>
 <tr class="memitem:a432fe7473ba742b08d30ab1d08845fac" id="r_a432fe7473ba742b08d30ab1d08845fac"><td class="memItemLeft" align="right" valign="top">unsafe float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a432fe7473ba742b08d30ab1d08845fac">maxAngleChangeAfterFlip</a><code> [get]</code></td></tr>
@@ -1166,7 +1166,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen </p>
+<p>the algorithm will try to keep the length of all edges close to this value, splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen; the elimination keeps the estimated surface deviation below targetEdgeLen / 2, so regions curved tighter than about targetEdgeLen / 4 keep more and shorter edges </p>
 
 </div>
 </div>

@@ -26,8 +26,6 @@ var classmeshlib_1_1TriCornerUVCoords =
     [ "index", "classmeshlib_1_1TriCornerUVCoords.html#a6af0947f11ffd9b5849336d6e5d3255b", null ],
     [ "index_mut", "classmeshlib_1_1TriCornerUVCoords.html#ac682cfd9e67f7ff6b3ef45eb9bf977ec", null ],
     [ "max_size", "classmeshlib_1_1TriCornerUVCoords.html#aa1077ebc73f282352d7a058c351c679b", null ],
-    [ "opEqual", "classmeshlib_1_1TriCornerUVCoords.html#a038876b65d061a000bdddc36ab1306ed", null ],
-    [ "opNotEqual", "classmeshlib_1_1TriCornerUVCoords.html#a94835dc0d7fcc90417105ba9dcd3f3d8", null ],
     [ "pop_back", "classmeshlib_1_1TriCornerUVCoords.html#a7efd9bdace707d8b92d0700aa6d250e7", null ],
     [ "push_back_const_std_array_MR_Vector2f_3_ref", "classmeshlib_1_1TriCornerUVCoords.html#a5f5fb4a360ee22cce9783a9fddafbd5c", null ],
     [ "push_back_std_array_MR_Vector2f_3_rvalue_ref", "classmeshlib_1_1TriCornerUVCoords.html#a30a0f362ec5d1551117410d636842c9b", null ],

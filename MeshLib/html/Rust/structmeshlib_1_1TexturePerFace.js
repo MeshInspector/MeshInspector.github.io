@@ -21,8 +21,6 @@ var structmeshlib_1_1TexturePerFace =
     [ "index", "structmeshlib_1_1TexturePerFace.html#a1d8373a3100170433ca5bbfa777b86fa", null ],
     [ "index_mut", "structmeshlib_1_1TexturePerFace.html#a5250e2482157a603437cb120b1ef3921", null ],
     [ "max_size", "structmeshlib_1_1TexturePerFace.html#a0f13d7f56a7cd1c1d831d9193c177235", null ],
-    [ "op_equal", "structmeshlib_1_1TexturePerFace.html#ac878a37e5931d38bd5b9cfbd45203191", null ],
-    [ "op_not_equal", "structmeshlib_1_1TexturePerFace.html#ac31f3acb9dd4cabb2ee86ef596ca6584", null ],
     [ "pop_back", "structmeshlib_1_1TexturePerFace.html#a8db2993d660a387b5534940b33269f24", null ],
     [ "push_back_const_mr_texture_id_ref", "structmeshlib_1_1TexturePerFace.html#a47022e961a6975b866614fcd9de24a55", null ],
     [ "push_back_mr_texture_id_rvalue_ref", "structmeshlib_1_1TexturePerFace.html#a36e6065c038bc98986d5ff06e615b1c0", null ],

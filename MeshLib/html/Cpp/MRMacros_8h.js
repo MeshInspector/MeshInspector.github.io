@@ -16,6 +16,7 @@ var MRMacros_8h =
     [ "MR_LIFETIME_CAPTURE_BY_NESTED", "MRMacros_8h.html#abac943cb4e78c29b3a46edd18cffe800", null ],
     [ "MR_LIFETIMEBOUND", "MRMacros_8h.html#a5a14b15e367904df16d7473d4e5a33ea", null ],
     [ "MR_LIFETIMEBOUND_NESTED", "MRMacros_8h.html#ac4deec6386dbf5b5f121aaa2beb16cec", null ],
+    [ "MR_NO_INLINE", "MRMacros_8h.html#a77a3cff7b07ecb9c94126d1b4d7ed323", null ],
     [ "MR_NO_UNIQUE_ADDRESS", "MRMacros_8h.html#adc8a2290a0ad34bf18acb8498b4bb91a", null ],
     [ "MR_REQUIRES_IF_SUPPORTED", "MRMacros_8h.html#adb4b71f9ebce86e54868bd967010ebbb", null ],
     [ "MR_STR", "MRMacros_8h.html#ab8cb9281271220567c1359224e6ca5db", null ],

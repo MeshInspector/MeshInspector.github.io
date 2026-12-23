@@ -558,7 +558,9 @@ this does not affect the vertices moved on other stages of the processing
       </table>
 </div><div class="memdoc">
 <pre class="fragment">the algorithm will try to keep the length of all edges close to this value,
-splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen
+splitting the edges longer than targetEdgeLen, and then eliminating the edges shorter than targetEdgeLen;
+the elimination keeps the estimated surface deviation below targetEdgeLen / 2,
+so regions curved tighter than about targetEdgeLen / 4 keep more and shorter edges
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1RemeshSettings.html#a4d5801bbac1c769610d582e46234fb2f">mrmeshpy.RemeshSettings</a>, and <a class="el" href="classmrmeshpy_1_1RemeshSettings.html#ab121ee2b184bb503cd5dc7beb3d900c4">mrmeshpy.RemeshSettings</a>.</p>
 

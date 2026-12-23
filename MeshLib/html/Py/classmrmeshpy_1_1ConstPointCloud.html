@@ -387,7 +387,8 @@ if toWorld transformation is given then returns minimal bounding box in world sp
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling)
+<pre class="fragment">returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling);
+the points with equal coordinates are ordered by their ids, so the result does not depend on the number of threads
 </pre> 
 </div>
 </div>

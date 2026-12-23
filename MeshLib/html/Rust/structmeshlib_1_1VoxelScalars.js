@@ -21,8 +21,6 @@ var structmeshlib_1_1VoxelScalars =
     [ "index", "structmeshlib_1_1VoxelScalars.html#a41ca5e303cc6cd8e86eaee1537317b97", null ],
     [ "index_mut", "structmeshlib_1_1VoxelScalars.html#af0a6e706d02db7e10420654ddd2aa07d", null ],
     [ "max_size", "structmeshlib_1_1VoxelScalars.html#a76f1410595c9cca4d291bec834e052ba", null ],
-    [ "op_equal", "structmeshlib_1_1VoxelScalars.html#a63af45850794cd6e4e7cf5ee23d279ef", null ],
-    [ "op_not_equal", "structmeshlib_1_1VoxelScalars.html#a499e95109ff7cfb1485063765d9ddaba", null ],
     [ "pop_back", "structmeshlib_1_1VoxelScalars.html#a42fefaf7d5b3875bbcc5ad6621033162", null ],
     [ "push_back_const_float_ref", "structmeshlib_1_1VoxelScalars.html#ac5c3cfd7c0d26d8a3055b2333dae67ae", null ],
     [ "push_back_float_rvalue_ref", "structmeshlib_1_1VoxelScalars.html#adddf3ab989cbb8192b44a8e8fb84d860", null ],

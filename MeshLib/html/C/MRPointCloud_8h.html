@@ -652,7 +652,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling) Generated from method <span class="tt">MR::PointCloud::getLexicographicalOrder</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="std__vector__MR__VertId_8h.html#a4ad75866c529296adb4a07db5a087f16" title="Destroys a heap-allocated instance of MR_std_vector_MR_VertId. Does nothing if the pointer is null.">MR_std_vector_MR_VertId_Destroy()</a></span> to free it when you're done using it. </p>
+<p>returns all valid point ids sorted lexicographically by their coordinates (optimal for uniform sampling); the points with equal coordinates are ordered by their ids, so the result does not depend on the number of threads Generated from method <span class="tt">MR::PointCloud::getLexicographicalOrder</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="std__vector__MR__VertId_8h.html#a4ad75866c529296adb4a07db5a087f16" title="Destroys a heap-allocated instance of MR_std_vector_MR_VertId. Does nothing if the pointer is null.">MR_std_vector_MR_VertId_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>

@@ -8,6 +8,7 @@ var expected__MR__AffineXf3f__std__string_8h =
     [ "MR_expected_MR_AffineXf3f_std_string_DestroyArray", "expected__MR__AffineXf3f__std__string_8h.html#a19c53089ed4a92a8fd095052195869a2", null ],
     [ "MR_expected_MR_AffineXf3f_std_string_error", "expected__MR__AffineXf3f__std__string_8h.html#a93293699664166966667a8ceb158b626", null ],
     [ "MR_expected_MR_AffineXf3f_std_string_error_mut", "expected__MR__AffineXf3f__std__string_8h.html#a28cfbb13eec4068e734637ffd96cf121", null ],
+    [ "MR_expected_MR_AffineXf3f_std_string_FromError", "expected__MR__AffineXf3f__std__string_8h.html#a455930e6b7a841af5aad332989b18db0", null ],
     [ "MR_expected_MR_AffineXf3f_std_string_OffsetMutablePtr", "expected__MR__AffineXf3f__std__string_8h.html#aa60b8883759ddfedb3406898dc8a3556", null ],
     [ "MR_expected_MR_AffineXf3f_std_string_OffsetPtr", "expected__MR__AffineXf3f__std__string_8h.html#add7d3a26af5d595777dde9b13912517b", null ],
     [ "MR_expected_MR_AffineXf3f_std_string_success", "expected__MR__AffineXf3f__std__string_8h.html#a5cf487f26336244ef40e01950c3ee844", null ],

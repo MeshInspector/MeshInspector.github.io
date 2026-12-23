@@ -4,6 +4,7 @@ var classmeshlib_1_1SymMatrix3i64 =
     [ "SymMatrix3i64", "classmeshlib_1_1SymMatrix3i64.html#aad080cf351ae29ffaafb5bec28414120", null ],
     [ "SymMatrix3i64", "classmeshlib_1_1SymMatrix3i64.html#a8c0214426b96986e78f8c46ce5f4f798", null ],
     [ "add_assign", "classmeshlib_1_1SymMatrix3i64.html#a3da32701310c324d442371cfaabd7b1c", null ],
+    [ "adjugate", "classmeshlib_1_1SymMatrix3i64.html#aee1cc3b91574eb1412ca4fbf65ad1814", null ],
     [ "assignFromAnother", "classmeshlib_1_1SymMatrix3i64.html#a435696a6e2e3b483c51aafc21ac6cf95", null ],
     [ "det", "classmeshlib_1_1SymMatrix3i64.html#a50daa7947ac473098f0fc1fa9cbe7135", null ],
     [ "div_assign", "classmeshlib_1_1SymMatrix3i64.html#a8ac0762d8ea300cc17e07f8662a69ade", null ],

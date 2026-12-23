@@ -151,7 +151,7 @@ $(function(){initNavTree('classMR_1_1Const__SymMatrix2b.html','','classMR_1_1Con
  <div class="center">
   <img src="classMR_1_1Const__SymMatrix2b.png" usemap="#MR_2EConst_5FSymMatrix2b_map" alt=""/>
   <map id="MR_2EConst_5FSymMatrix2b_map" name="MR_2EConst_5FSymMatrix2b_map">
-<area href="classMR_1_1SymMatrix2b.html" title="symmetric 2x2 matrix Generated from class MR.SymMatrix2b. This is the non-const half of the class." alt="MR.SymMatrix2b" shape="rect" coords="78,112,225,136"/>
+<area href="classMR_1_1SymMatrix2b.html" title="symmetric 2x2 matrix Generated from class MR.SymMatrix2b. This is the non-const half of the class." alt="MR.SymMatrix2b" shape="rect" coords="157,112,304,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -174,10 +174,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:aaa68646ea4dc21d2ae246b924e5d1847"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the squared norm of the matrix, which is equal to the sum of 4 squared elements Generated from method <span class="tt"><a class="el" href="#aaa68646ea4dc21d2ae246b924e5d1847" title="computes the squared norm of the matrix, which is equal to the sum of 4 squared elements Generated fr...">MR.SymMatrix2b.normSq</a></span>.  <br /></td></tr>
 <tr class="memitem:a32fc9e69b11e61114494a6500f440312" id="r_a32fc9e69b11e61114494a6500f440312"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32fc9e69b11e61114494a6500f440312">det</a> ()</td></tr>
 <tr class="memdesc:a32fc9e69b11e61114494a6500f440312"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes determinant of the matrix Generated from method <span class="tt"><a class="el" href="#a32fc9e69b11e61114494a6500f440312" title="computes determinant of the matrix Generated from method MR.SymMatrix2b.det.">MR.SymMatrix2b.det</a></span>.  <br /></td></tr>
+<tr class="memitem:a5ae92704553cc5535b6ece31bc787171" id="r_a5ae92704553cc5535b6ece31bc787171"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix2b.html">MR.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ae92704553cc5535b6ece31bc787171">adjugate</a> ()</td></tr>
+<tr class="memdesc:a5ae92704553cc5535b6ece31bc787171"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes adjugate matrix, which is equal to <a class="el" href="#a32fc9e69b11e61114494a6500f440312" title="computes determinant of the matrix Generated from method MR.SymMatrix2b.det.">det()</a> * <a class="el" href="#a186ad53953a4797c285e394c39977cf2" title="computes inverse matrix Generated from method MR.SymMatrix2b.inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a32fc9e69b11e61114494a6500f440312" title="computes determinant of the matrix Generated from method MR.SymMatrix2b.det.">det()</a> ) * ( <a class="el" href="#a5ae92704553cc5535b6ece31bc787171" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#a186ad53953a4797c285e394c39977cf2" title="computes inverse matrix Generated from method MR.SymMatrix2b.inverse.">inverse()</a> * b Generated from method <span class="tt"><a class="el" href="#a5ae92704553cc5535b6ece31bc787171" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">MR.SymMatrix2b.adjugate</a></span>.  <br /></td></tr>
 <tr class="memitem:a186ad53953a4797c285e394c39977cf2" id="r_a186ad53953a4797c285e394c39977cf2"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix2b.html">MR.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a186ad53953a4797c285e394c39977cf2">inverse</a> ()</td></tr>
 <tr class="memdesc:a186ad53953a4797c285e394c39977cf2"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix Generated from method <span class="tt"><a class="el" href="#a186ad53953a4797c285e394c39977cf2" title="computes inverse matrix Generated from method MR.SymMatrix2b.inverse.">MR.SymMatrix2b.inverse</a></span>.  <br /></td></tr>
 <tr class="memitem:a6b966ee2da5bf5a7fb623fae88eeff13" id="r_a6b966ee2da5bf5a7fb623fae88eeff13"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix2b.html">MR.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b966ee2da5bf5a7fb623fae88eeff13">inverse</a> (bool <a class="el" href="#a32fc9e69b11e61114494a6500f440312">det</a>)</td></tr>
 <tr class="memdesc:a6b966ee2da5bf5a7fb623fae88eeff13"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix given determinant of this Generated from method <span class="tt"><a class="el" href="#a186ad53953a4797c285e394c39977cf2" title="computes inverse matrix Generated from method MR.SymMatrix2b.inverse.">MR.SymMatrix2b.inverse</a></span>.  <br /></td></tr>
+<tr class="memitem:a5ffaeaf2e0b89ecbaa5b76e8cbfe016c" id="r_a5ffaeaf2e0b89ecbaa5b76e8cbfe016c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ffaeaf2e0b89ecbaa5b76e8cbfe016c">Equals</a> (<a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a>? b)</td></tr>
+<tr class="memitem:a4c839596dce977d318ddca34e82b922d" id="r_a4c839596dce977d318ddca34e82b922d"><td class="memItemLeft" align="right" valign="top">override bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4c839596dce977d318ddca34e82b922d">Equals</a> (object? other)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -185,6 +189,9 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a45593f91532d4a6529351d84432f44d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a45593f91532d4a6529351d84432f44d9" title="Generated from method MR.SymMatrix2b.identity.">MR.SymMatrix2b.identity</a></span>.  <br /></td></tr>
 <tr class="memitem:ad30bd41f9404b5d5a51081a410f444b6" id="r_ad30bd41f9404b5d5a51081a410f444b6"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1SymMatrix2b.html">MR.SymMatrix2b</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad30bd41f9404b5d5a51081a410f444b6">diagonal</a> (bool diagVal)</td></tr>
 <tr class="memdesc:ad30bd41f9404b5d5a51081a410f444b6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#ad30bd41f9404b5d5a51081a410f444b6" title="Generated from method MR.SymMatrix2b.diagonal.">MR.SymMatrix2b.diagonal</a></span>.  <br /></td></tr>
+<tr class="memitem:ab2f30920c42b876c2bd49c861c1f05c4" id="r_ab2f30920c42b876c2bd49c861c1f05c4"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab2f30920c42b876c2bd49c861c1f05c4">operator==</a> (<a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a> a, <a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a> b)</td></tr>
+<tr class="memdesc:ab2f30920c42b876c2bd49c861c1f05c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator==</span>.  <br /></td></tr>
+<tr class="memitem:a7f174cb229871b5bc5b1b93453076632" id="r_a7f174cb229871b5bc5b1b93453076632"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f174cb229871b5bc5b1b93453076632">operator!=</a> (<a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a> a, <a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a> b)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -290,6 +297,33 @@ Properties</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a5ae92704553cc5535b6ece31bc787171" name="a5ae92704553cc5535b6ece31bc787171"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ae92704553cc5535b6ece31bc787171">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1SymMatrix2b.html">MR.SymMatrix2b</a> MR.Const_SymMatrix2b.adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>computes adjugate matrix, which is equal to <a class="el" href="#a32fc9e69b11e61114494a6500f440312" title="computes determinant of the matrix Generated from method MR.SymMatrix2b.det.">det()</a> * <a class="el" href="#a186ad53953a4797c285e394c39977cf2" title="computes inverse matrix Generated from method MR.SymMatrix2b.inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a32fc9e69b11e61114494a6500f440312" title="computes determinant of the matrix Generated from method MR.SymMatrix2b.det.">det()</a> ) * ( <a class="el" href="#a5ae92704553cc5535b6ece31bc787171" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#a186ad53953a4797c285e394c39977cf2" title="computes inverse matrix Generated from method MR.SymMatrix2b.inverse.">inverse()</a> * b Generated from method <span class="tt"><a class="el" href="#a5ae92704553cc5535b6ece31bc787171" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">MR.SymMatrix2b.adjugate</a></span>. </p>
+
+</div>
+</div>
 <a id="a32fc9e69b11e61114494a6500f440312" name="a32fc9e69b11e61114494a6500f440312"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a32fc9e69b11e61114494a6500f440312">&#9670;&#160;</a></span>det()</h2>
 
@@ -388,6 +422,56 @@ Properties</h2></td></tr>
   </td>
   <td class="mlabels-right">
 <span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel protected">protected</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a5ffaeaf2e0b89ecbaa5b76e8cbfe016c" name="a5ffaeaf2e0b89ecbaa5b76e8cbfe016c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5ffaeaf2e0b89ecbaa5b76e8cbfe016c">&#9670;&#160;</a></span>Equals() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR.Const_SymMatrix2b.Equals </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a>?</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4c839596dce977d318ddca34e82b922d" name="a4c839596dce977d318ddca34e82b922d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c839596dce977d318ddca34e82b922d">&#9670;&#160;</a></span>Equals() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override bool MR.Const_SymMatrix2b.Equals </td>
+          <td>(</td>
+          <td class="paramtype">object?</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
@@ -499,6 +583,66 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the squared norm of the matrix, which is equal to the sum of 4 squared elements Generated from method <span class="tt"><a class="el" href="#aaa68646ea4dc21d2ae246b924e5d1847" title="computes the squared norm of the matrix, which is equal to the sum of 4 squared elements Generated fr...">MR.SymMatrix2b.normSq</a></span>. </p>
+
+</div>
+</div>
+<a id="a7f174cb229871b5bc5b1b93453076632" name="a7f174cb229871b5bc5b1b93453076632"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f174cb229871b5bc5b1b93453076632">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_SymMatrix2b.operator!= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ab2f30920c42b876c2bd49c861c1f05c4" name="ab2f30920c42b876c2bd49c861c1f05c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab2f30920c42b876c2bd49c861c1f05c4">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_SymMatrix2b.operator== </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix2b.html">MR.Const_SymMatrix2b</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from function <span class="tt">MR::operator==</span>. </p>
 
 </div>
 </div>

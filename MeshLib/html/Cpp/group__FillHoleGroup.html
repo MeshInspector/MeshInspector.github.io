@@ -182,8 +182,12 @@ Functions</h2></td></tr>
 <tr class="memitem:ga4d08e81c1e94219012fdb2a30693f11d" id="r_ga4d08e81c1e94219012fdb2a30693f11d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4d08e81c1e94219012fdb2a30693f11d">MR::getHoleFillPlans</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const std::vector&lt; EdgeId &gt; &amp;holeRepresentativeEdges, const <a class="el" href="structMR_1_1FillHoleParams.html">FillHoleParams</a> &amp;params={})</td></tr>
 <tr class="memitem:gab4e906065f3b0aa3aed470a174eac48c" id="r_gab4e906065f3b0aa3aed470a174eac48c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab4e906065f3b0aa3aed470a174eac48c">MR::getPlanarHoleFillPlan</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, EdgeId e, bool allowSweptLine=true)</td></tr>
 <tr class="memitem:gaa4f6f304ac87174ff7ad7b84c9c8400e" id="r_gaa4f6f304ac87174ff7ad7b84c9c8400e"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa4f6f304ac87174ff7ad7b84c9c8400e">MR::getPlanarHoleFillPlans</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const std::vector&lt; EdgeId &gt; &amp;holeRepresentativeEdges)</td></tr>
+<tr class="memitem:ga3c9dda42a6a503259d8ebba8819b514c" id="r_ga3c9dda42a6a503259d8ebba8819b514c"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3c9dda42a6a503259d8ebba8819b514c">MR::getPlanarHoleFillPlansWithCallback</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const std::vector&lt; EdgeId &gt; &amp;holeRepresentativeEdges, <a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; void(size_t i, <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan)&gt; onPlan)</td></tr>
+<tr class="memitem:ga05af130965ad32be516a5e8deb52bc8c" id="r_ga05af130965ad32be516a5e8deb52bc8c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga05af130965ad32be516a5e8deb52bc8c">MR::getPlanarHoleFillPlansWithCallback</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; EdgeId &gt; &amp;holeRepresentativeEdges, <a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; void(size_t i, <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan)&gt; onPlan)</td></tr>
+<tr class="memdesc:ga05af130965ad32be516a5e8deb52bc8c"><td class="mdescLeft">&#160;</td><td class="mdescRight">the same for the holes in an <a class="el" href="classMR_1_1Vector.html" title="Vector&lt;T&gt; is indexed by size_t.">MR::Vector</a>, with the plans in one  <br /></td></tr>
 <tr class="memitem:ga9c0d16866c22ddd9f9a804ceaafa6def" id="r_ga9c0d16866c22ddd9f9a804ceaafa6def"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9c0d16866c22ddd9f9a804ceaafa6def">MR::executeHoleFillPlan</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, EdgeId a0, <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan, FaceBitSet *outNewFaces=nullptr)</td></tr>
 <tr class="memdesc:ga9c0d16866c22ddd9f9a804ceaafa6def"><td class="mdescLeft">&#160;</td><td class="mdescRight">quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole function)  <br /></td></tr>
+<tr class="memitem:ga25d763d6cef673b90a23396245de1562" id="r_ga25d763d6cef673b90a23396245de1562"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga25d763d6cef673b90a23396245de1562">MR::executeHoleFillPlanWithIds</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, EdgeId a0, <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan, <a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; EdgeId()&gt; newEdge, <a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; FaceId()&gt; newFace)</td></tr>
 <tr class="memitem:ga4ac05f89e820abf374a81235ddda0750" id="r_ga4ac05f89e820abf374a81235ddda0750"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4ac05f89e820abf374a81235ddda0750">MR::isFillingMultipleEdgeFree</a> (const <a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a> &amp;topology, const <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan)</td></tr>
 <tr class="memitem:ga4cf35e5d941d2017efa3dbf1d9ac0c2f" id="r_ga4cf35e5d941d2017efa3dbf1d9ac0c2f"><td class="memItemLeft" align="right" valign="top">VertId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4cf35e5d941d2017efa3dbf1d9ac0c2f">MR::fillHoleTrivially</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, EdgeId a, FaceBitSet *outNewFaces=nullptr)</td></tr>
 <tr class="memdesc:ga4cf35e5d941d2017efa3dbf1d9ac0c2f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Triangulates face of hole in mesh trivially<br  />
@@ -464,6 +468,45 @@ Variables</h2></td></tr>
 <p><code>#include &lt;<a class="el" href="MRMeshFillHole_8h.html">MRMesh/MRMeshFillHole.h</a>&gt;</code></p>
 
 <p>quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole function) </p>
+
+</div>
+</div>
+<a id="ga25d763d6cef673b90a23396245de1562" name="ga25d763d6cef673b90a23396245de1562"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga25d763d6cef673b90a23396245de1562">&#9670;&#160;</a></span>executeHoleFillPlanWithIds()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::executeHoleFillPlanWithIds </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">EdgeId</td>          <td class="paramname"><span class="paramname"><em>a0</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>plan</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; EdgeId()&gt;</td>          <td class="paramname"><span class="paramname"><em>newEdge</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; FaceId()&gt;</td>          <td class="paramname"><span class="paramname"><em>newFace</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshFillHole_8h.html">MRMesh/MRMeshFillHole.h</a>&gt;</code></p>
+<p>triangulates the face or hole to the left of (a0) given the plan (plan.numTris &gt; 0) as <a class="el" href="#ga9c0d16866c22ddd9f9a804ceaafa6def" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">executeHoleFillPlan()</a> does, but takes every new edge from newEdge() and every new face from newFace() in the order <a class="el" href="#ga9c0d16866c22ddd9f9a804ceaafa6def" title="quickly triangulates the face or hole to the left of (e) given the plan (quickly compared to fillHole...">executeHoleFillPlan()</a> makes them: plan.items.size() edges and plan.numTris - 1 faces (one more for a hole), which covers a triangle; a trivial fill (no items and plan.numTris &gt; 1, with a new vertex added to the mesh) takes plan.numTris edges instead; e.g. the ids made in advance by <a class="el" href="group__GeneralGroup.html#ga98e022526adede6f46516491ba7e7e6d">MeshTopology::makeEdges</a> and <a class="el" href="group__GeneralGroup.html#ga2a22972e251180aa6466d2ea6c6f6b80" title="explicitly increases the size of faces vector">MeshTopology::faceResize</a> let the plans with items of different faces be executed in parallel while the topology does not update its valid faces </p>
 
 </div>
 </div>
@@ -1079,6 +1122,81 @@ Simple metric minimizing edge length It is measured in length units. </p>
 
 <p><code>#include &lt;<a class="el" href="MRMeshFillHole_8h.html">MRMesh/MRMeshFillHole.h</a>&gt;</code></p>
 <p>prepares the plans how to triangulate the planar faces or holes, each given by a boundary edge (with filling target to the left), the plans are prepared in parallel with minimal memory allocation compared to manual calling of several <a class="el" href="#gab4e906065f3b0aa3aed470a174eac48c">getPlanarHoleFillPlan()</a>, but it can inefficient when some holes are very complex </p>
+
+</div>
+</div>
+<a id="ga3c9dda42a6a503259d8ebba8819b514c" name="ga3c9dda42a6a503259d8ebba8819b514c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3c9dda42a6a503259d8ebba8819b514c">&#9670;&#160;</a></span>getPlanarHoleFillPlansWithCallback() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt; MR::getPlanarHoleFillPlansWithCallback </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; EdgeId &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>holeRepresentativeEdges</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; void(size_t i, <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan)&gt;</td>          <td class="paramname"><span class="paramname"><em>onPlan</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshFillHole_8h.html">MRMesh/MRMeshFillHole.h</a>&gt;</code></p>
+<p>same as getPlanarHoleFillPlans, and calls onPlan( i, plan ) for every hole in the thread that made its plan, right after making it, while the hole is in the cache; the calls for different holes run concurrently, so onPlan must be thread-safe </p>
+
+</div>
+</div>
+<a id="ga05af130965ad32be516a5e8deb52bc8c" name="ga05af130965ad32be516a5e8deb52bc8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga05af130965ad32be516a5e8deb52bc8c">&#9670;&#160;</a></span>getPlanarHoleFillPlansWithCallback() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &gt; MR::getPlanarHoleFillPlansWithCallback </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; EdgeId &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>holeRepresentativeEdges</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1FunctionRef.html">FunctionRef</a>&lt; void(size_t i, <a class="el" href="structMR_1_1HoleFillPlan.html">HoleFillPlan</a> &amp;plan)&gt;</td>          <td class="paramname"><span class="paramname"><em>onPlan</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshFillHole_8h.html">MRMesh/MRMeshFillHole.h</a>&gt;</code></p>
+
+<p>the same for the holes in an <a class="el" href="classMR_1_1Vector.html" title="Vector&lt;T&gt; is indexed by size_t.">MR::Vector</a>, with the plans in one </p>
 
 </div>
 </div>

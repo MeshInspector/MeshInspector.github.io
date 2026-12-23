@@ -22,6 +22,7 @@ var MRDistanceMeasurementObject_8h =
     [ "MR_DistanceMeasurementObject_addTag", "MRDistanceMeasurementObject_8h.html#aca8bd786b9ac56b3026f93afbe153b9a", null ],
     [ "MR_DistanceMeasurementObject_applyScale", "MRDistanceMeasurementObject_8h.html#aeff113e8cd7071f3cd97834aaba9a25f", null ],
     [ "MR_DistanceMeasurementObject_AssignFromAnother", "MRDistanceMeasurementObject_8h.html#ace23cb7d6be40c2b2d6b1099683fcaed", null ],
+    [ "MR_DistanceMeasurementObject_changeLengthUnits", "MRDistanceMeasurementObject_8h.html#a29db80dbd56796bca11846c3adeec827", null ],
     [ "MR_DistanceMeasurementObject_className", "MRDistanceMeasurementObject_8h.html#a5eb389c6509ad5e6267dff71bbfbb6f5", null ],
     [ "MR_DistanceMeasurementObject_classNameInPlural", "MRDistanceMeasurementObject_8h.html#a26117f43b3dbb8ec8c3162d3cf3419ef", null ],
     [ "MR_DistanceMeasurementObject_clone", "MRDistanceMeasurementObject_8h.html#a6af8656ba8538bffa154e89bccfd9fec", null ],

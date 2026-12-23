@@ -223,7 +223,7 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Cut the mesh along the exact contours of its self-intersections (see selfBoolean) and keep only the largest by area part of every connected component; colliding components get united, and the holes that the contours reach are closed for the cut. The cut is made once and can leave degenerate faces and tiny self-intersections: call fixMeshDegeneracies after it, and repeat both if needed. Of the other settings only <span class="tt">callback</span> and <span class="tt">new2Old</span> are used </p>
+<p>Cut the mesh along the exact contours of its self-intersections (see selfBoolean) and keep only the part with the largest absolute volume of every connected component, or the largest by area if the component has holes not closed for the cut; colliding components get united (see <span class="tt">perComponent</span>), and the holes that the contours reach are closed for the cut. The cut is made once and can leave degenerate faces and tiny self-intersections: call fixMeshDegeneracies after it, and repeat both if needed. Of the other settings only <span class="tt">callback</span>, <span class="tt">new2Old</span> and <span class="tt">perComponent</span> are used </p>
 
 </div>
 </div>

@@ -14,7 +14,6 @@ var MRDistanceMap_8h =
     [ "MR_std_pair_size_t_size_t", "MRDistanceMap_8h.html#a50255f6b427b6473d6e0310e50fdd601", null ],
     [ "MR_std_vector_MR_UndirectedEdgeId", "MRDistanceMap_8h.html#a3858452ad05fe31eed3fac8955e9bd97", null ],
     [ "MR_std_vector_std_pair_size_t_size_t", "MRDistanceMap_8h.html#a46d1f27ac92bcf2c0edecf2fc77dd1c8", null ],
-    [ "MR_Vector2i", "MRDistanceMap_8h.html#ac9edad53c37cc631c9de4431e0ca2907", null ],
     [ "MR_ContoursDistanceMapOffset_OffsetType", "MRDistanceMap_8h.html#a7ee1d04e7837b8c167cd2cd5d68475ab", [
       [ "MR_ContoursDistanceMapOffset_OffsetType_Normal", "MRDistanceMap_8h.html#a7ee1d04e7837b8c167cd2cd5d68475aba56c1ba008c4ac90aae12e5edbe885830", null ],
       [ "MR_ContoursDistanceMapOffset_OffsetType_Shell", "MRDistanceMap_8h.html#a7ee1d04e7837b8c167cd2cd5d68475aba55db81eff0bb5e4b6ba10188cb10a178", null ]

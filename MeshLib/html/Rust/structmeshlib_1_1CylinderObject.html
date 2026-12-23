@@ -250,6 +250,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a7a4a8c7490f6a09ad9b0b7db40420a4f" id="r_a7a4a8c7490f6a09ad9b0b7db40420a4f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a4a8c7490f6a09ad9b0b7db40420a4f">world_xf</a> (id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;, isDef:Option&lt;&amp;mut bool &gt;) const -&gt; <a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a></td></tr>
 <tr class="memitem:af1065cf72a81dd6552d0d153803b8e47" id="r_af1065cf72a81dd6552d0d153803b8e47"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af1065cf72a81dd6552d0d153803b8e47">set_world_xf</a> (xf:&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a>, id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;)</td></tr>
 <tr class="memitem:a3ea27609fbc2f8548ca7d091ac49ffd2" id="r_a3ea27609fbc2f8548ca7d091ac49ffd2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3ea27609fbc2f8548ca7d091ac49ffd2">apply_scale</a> (scaleFactor:f32)</td></tr>
+<tr class="memitem:a48e145882194f597947f2ffb1d98d6d5" id="r_a48e145882194f597947f2ffb1d98d6d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48e145882194f597947f2ffb1d98d6d5">change_length_units</a> (scaleFactor:f32)</td></tr>
 <tr class="memitem:a6ba8e98089f65540321150ec57a76216" id="r_a6ba8e98089f65540321150ec57a76216"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ba8e98089f65540321150ec57a76216">global_visibility_mask</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;</td></tr>
 <tr class="memitem:ada7a8c25f1b524dc4668a07b4b6f271c" id="r_ada7a8c25f1b524dc4668a07b4b6f271c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada7a8c25f1b524dc4668a07b4b6f271c">global_visibility</a> (viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;) const -&gt; bool</td></tr>
 <tr class="memitem:a58699e60ab52ee0da48f27e1da29b312" id="r_a58699e60ab52ee0da48f27e1da29b312"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58699e60ab52ee0da48f27e1da29b312">set_global_visibility</a> (on:bool, viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;)</td></tr>
@@ -435,6 +436,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::CylinderObject::operator=</span>.</p>
 <p>Calls <span class="tt">MR_CylinderObject_AssignFromAnother()</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a48e145882194f597947f2ffb1d98d6d5" name="a48e145882194f597947f2ffb1d98d6d5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48e145882194f597947f2ffb1d98d6d5">&#9670;&#160;</a></span>change_length_units()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::CylinderObject::change_length_units </td>
+          <td>(</td>
+          <td class="paramtype">scaleFactor:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::CylinderObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_CylinderObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

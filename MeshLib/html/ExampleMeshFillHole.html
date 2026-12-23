@@ -23,7 +23,7 @@
 <meta name="generator" content="Doxygen 1.14.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
 <meta name="description" content="Fill holes in a mesh with MeshLib: find the hole boundaries and close them using a fill metric. Code in C++, Python, C, C# and JavaScript."/>
-<title>MeshLib Documentation: Filling Holes</title>
+<title>MeshLib Documentation: Mesh Fill Hole</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -131,7 +131,7 @@ $(function(){initNavTree('ExampleMeshFillHole.html','',''); });
 </div>
 
 <div><div class="header">
-  <div class="headertitle"><div class="title">Filling Holes </div></div>
+  <div class="headertitle"><div class="title">Mesh Fill Hole </div></div>
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2examples_2MeshFillHole"></a></p>
@@ -283,23 +283,21 @@ $(function(){initNavTree('ExampleMeshFillHole.html','',''); });
 <div class="ttc" id="anamespaceMR_1_1MeshSave_html"><div class="ttname"><a href="./Cpp/namespaceMR_1_1MeshSave.html">MR::MeshSave</a></div></div>
 <div class="ttc" id="anamespaceMR_html"><div class="ttname"><a href="./Cpp/namespaceMR.html">MR</a></div></div>
 </div><!-- fragment --></li>
-<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import createMeshLib from &#39;@meshinspector/meshlib&#39;;</div>
+<li><b class="tab-title">JavaScript</b> <div class="fragment"><div class="line">import * as ml from &#39;@meshinspector/meshlib&#39;;</div>
 <div class="line"> </div>
-<div class="line">const ml = await createMeshLib();</div>
+<div class="line">await ml.init();</div>
 <div class="line"> </div>
 <div class="line">// Load mesh</div>
 <div class="line">using mesh = ml.MeshLoad.fromAnySupportedFormat(&#39;mesh.stl&#39;);</div>
 <div class="line"> </div>
-<div class="line">// Find a single representative edge for each hole in the mesh</div>
-<div class="line">using topology = mesh.topology;</div>
-<div class="line">const holeEdges = topology.findHoleRepresentiveEdges();</div>
+<div class="line">// Find single edge for each hole in mesh</div>
+<div class="line">using holeEdges = mesh.topology.findHoleRepresentiveEdges();</div>
 <div class="line"> </div>
 <div class="line">// Setup filling parameters</div>
 <div class="line">using params = new ml.FillHoleParams();</div>
-<div class="line">using metric = ml.getUniversalMetric(mesh);</div>
-<div class="line">params.metric = metric;</div>
+<div class="line">params.metric = ml.getUniversalMetric(mesh);</div>
 <div class="line"> </div>
-<div class="line">// Fill all holes at once (ml.fillHole( mesh, edge, params ) fills a single hole)</div>
+<div class="line">// Fill all holes at once (ml.fillHole(mesh, edge, params) fills a single hole)</div>
 <div class="line">ml.fillHoles(mesh, holeEdges, params);</div>
 <div class="line"> </div>
 <div class="line">// Save result</div>

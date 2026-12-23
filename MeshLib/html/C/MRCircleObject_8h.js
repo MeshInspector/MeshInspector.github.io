@@ -6,6 +6,7 @@ var MRCircleObject_8h =
     [ "MR_CircleObject_addTag", "MRCircleObject_8h.html#a5a56b68a956623cafdbc80379491bf9e", null ],
     [ "MR_CircleObject_applyScale", "MRCircleObject_8h.html#a6e1f3d2dedfa9a4193357d7ef3b323f3", null ],
     [ "MR_CircleObject_AssignFromAnother", "MRCircleObject_8h.html#a4fc32cd31f4a7ed0a6e1ff497df82b31", null ],
+    [ "MR_CircleObject_changeLengthUnits", "MRCircleObject_8h.html#ab262e11a53e814072614bdac05b4e6c6", null ],
     [ "MR_CircleObject_className", "MRCircleObject_8h.html#a37b1b3de0f3b42995e096c012885e1dc", null ],
     [ "MR_CircleObject_classNameInPlural", "MRCircleObject_8h.html#a31d0c56984c07bea212d100574f05de7", null ],
     [ "MR_CircleObject_clone", "MRCircleObject_8h.html#a476ceb9e05fd79cad4e1c3d5f93b7964", null ],

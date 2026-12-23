@@ -174,6 +174,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6deb8097d7d41b120b81324fbf603f8d" id="r_a6deb8097d7d41b120b81324fbf603f8d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6deb8097d7d41b120b81324fbf603f8d">force_cut</a> () const -&gt; &amp;bool</td></tr>
 <tr class="memitem:a1e5b6a9ada7e9eb339751f26b2b86c8f" id="r_a1e5b6a9ada7e9eb339751f26b2b86c8f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e5b6a9ada7e9eb339751f26b2b86c8f">force_cut_mut</a> () -&gt; &amp;mut bool</td></tr>
 <tr class="memitem:a4946e01b8ed7f2eaf1fcec0818ea787e" id="r_a4946e01b8ed7f2eaf1fcec0818ea787e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4946e01b8ed7f2eaf1fcec0818ea787e">set_force_cut</a> (value:bool)</td></tr>
+<tr class="memitem:ae6ff15ba6c2a9f041dd549ca702dd3b7" id="r_ae6ff15ba6c2a9f041dd549ca702dd3b7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6ff15ba6c2a9f041dd549ca702dd3b7">converters</a> () const -&gt; *const *const meshlib::ffi::MR_CoordinateConverters</td></tr>
+<tr class="memitem:a4ae97838ccb2f0e77ef666589bb5b184" id="r_a4ae97838ccb2f0e77ef666589bb5b184"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ae97838ccb2f0e77ef666589bb5b184">converters_mut</a> () -&gt; *mut *const meshlib::ffi::MR_CoordinateConverters</td></tr>
+<tr class="memitem:a191ade1e582b35f9a998230778d47375" id="r_a191ade1e582b35f9a998230778d47375"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a191ade1e582b35f9a998230778d47375">set_converters</a> (value:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;)</td></tr>
 <tr class="memitem:ac63a879381fdadcdfdef5d2210e03d7a" id="r_ac63a879381fdadcdfdef5d2210e03d7a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac63a879381fdadcdfdef5d2210e03d7a">cb</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a></td></tr>
 <tr class="memitem:aa23f91762b9be02cd3d6fe64274c4f2a" id="r_aa23f91762b9be02cd3d6fe64274c4f2a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa23f91762b9be02cd3d6fe64274c4f2a">cb_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a></td></tr>
 <tr class="memitem:a75bd0babea2295a06dadd4ce6645e678" id="r_a75bd0babea2295a06dadd4ce6645e678"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75bd0babea2295a06dadd4ce6645e678">set_cb</a> (value:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>)</td></tr>
@@ -181,7 +184,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a8573f226ed271b9a6257110782cce80c" id="r_a8573f226ed271b9a6257110782cce80c"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8573f226ed271b9a6257110782cce80c">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
-<tr class="memitem:a23afc235c3abf7f91959c116cbe3673d" id="r_a23afc235c3abf7f91959c116cbe3673d"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a23afc235c3abf7f91959c116cbe3673d">construct_from</a> (rigidB2A:Option&lt;&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a> &gt;, mapper:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanResultMapper.html">meshlib::BooleanResultMapper</a> &gt;, outPreCutA:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outPreCutB:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outCutEdges:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a> &gt;, mergeAllNonIntersectingComponents:bool, forceCut:bool, cb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
+<tr class="memitem:a60614301ca348f130c6e66a267d0e2a7" id="r_a60614301ca348f130c6e66a267d0e2a7"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60614301ca348f130c6e66a267d0e2a7">construct_from</a> (rigidB2A:Option&lt;&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a> &gt;, mapper:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanResultMapper.html">meshlib::BooleanResultMapper</a> &gt;, outPreCutA:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outPreCutB:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outCutEdges:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a> &gt;, mergeAllNonIntersectingComponents:bool, forceCut:bool, converters:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;, cb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
 <tr class="memitem:aaf2607383161c4db888c999ecba23b56" id="r_aaf2607383161c4db888c999ecba23b56"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf2607383161c4db888c999ecba23b56">construct_from_another</a> (_other:&amp;<a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
@@ -246,8 +249,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a23afc235c3abf7f91959c116cbe3673d" name="a23afc235c3abf7f91959c116cbe3673d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a23afc235c3abf7f91959c116cbe3673d">&#9670;&#160;</a></span>construct_from()</h2>
+<a id="a60614301ca348f130c6e66a267d0e2a7" name="a60614301ca348f130c6e66a267d0e2a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60614301ca348f130c6e66a267d0e2a7">&#9670;&#160;</a></span>construct_from()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -293,6 +296,11 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">converters:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">cb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a></td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td>
         </tr>
       </table>
@@ -303,7 +311,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Constructs <span class="tt">MR::BooleanParameters</span> elementwise.</p>
-<p>Calls <span class="tt">MR_BooleanParameters_ConstructFrom()</span>. The reference to the parameter <span class="tt">rigidB2A</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">mapper</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">outPreCutA</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">outPreCutB</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">outCutEdges</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">cb</span> might be preserved in the constructed object. </p>
+<p>Calls <span class="tt">MR_BooleanParameters_ConstructFrom()</span>. The reference to the parameter <span class="tt">rigidB2A</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">mapper</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">outPreCutA</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">outPreCutB</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">outCutEdges</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">converters</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">cb</span> might be preserved in the constructed object. </p>
 
 </div>
 </div>
@@ -331,6 +339,44 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from constructor <span class="tt">MR::BooleanParameters::BooleanParameters</span>.</p>
 <p>Calls <span class="tt">MR_BooleanParameters_ConstructFromAnother()</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. </p>
+
+</div>
+</div>
+<a id="ae6ff15ba6c2a9f041dd549ca702dd3b7" name="ae6ff15ba6c2a9f041dd549ca702dd3b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6ff15ba6c2a9f041dd549ca702dd3b7">&#9670;&#160;</a></span>converters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::BooleanParameters::converters </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  *const *const meshlib::ffi::MR_CoordinateConverters</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Optional float-to-int converters in the space of mesh <span class="tt">A</span>, see getCoordinateConverters; by default they are made for the common box of both meshes; the vertices of the result are rounded to their integer grid, so a chain of booleans with the same converters does not move the vertices already rounded by the previous booleans; returns an error if a mesh is out of the integer range of the converters Returns a pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">converters</span>.</p>
+<p>Calls <span class="tt">MR_BooleanParameters_Get_converters()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a4ae97838ccb2f0e77ef666589bb5b184" name="a4ae97838ccb2f0e77ef666589bb5b184"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4ae97838ccb2f0e77ef666589bb5b184">&#9670;&#160;</a></span>converters_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::BooleanParameters::converters_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  *mut *const meshlib::ffi::MR_CoordinateConverters</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Optional float-to-int converters in the space of mesh <span class="tt">A</span>, see getCoordinateConverters; by default they are made for the common box of both meshes; the vertices of the result are rounded to their integer grid, so a chain of booleans with the same converters does not move the vertices already rounded by the previous booleans; returns an error if a mesh is out of the integer range of the converters Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">converters</span>.</p>
+<p>Calls <span class="tt">MR_BooleanParameters_GetMutable_converters()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -643,6 +689,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Modifies a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">cb</span>.</p>
 <p>Calls <span class="tt">MR_BooleanParameters_Set_cb()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">cb</span>. </p>
+
+</div>
+</div>
+<a id="a191ade1e582b35f9a998230778d47375" name="a191ade1e582b35f9a998230778d47375"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a191ade1e582b35f9a998230778d47375">&#9670;&#160;</a></span>set_converters()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::BooleanParameters::set_converters </td>
+          <td>(</td>
+          <td class="paramtype">value:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Optional float-to-int converters in the space of mesh <span class="tt">A</span>, see getCoordinateConverters; by default they are made for the common box of both meshes; the vertices of the result are rounded to their integer grid, so a chain of booleans with the same converters does not move the vertices already rounded by the previous booleans; returns an error if a mesh is out of the integer range of the converters Modifies a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">converters</span>.</p>
+<p>Calls <span class="tt">MR_BooleanParameters_Set_converters()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">converters</span>. </p>
 
 </div>
 </div>

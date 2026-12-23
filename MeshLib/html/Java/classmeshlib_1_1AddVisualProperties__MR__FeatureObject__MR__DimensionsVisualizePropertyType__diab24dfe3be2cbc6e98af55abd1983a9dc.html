@@ -243,6 +243,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ab0ef1d1362cfb50ac7baec8c7e29c63c" id="r_ab0ef1d1362cfb50ac7baec8c7e29c63c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0ef1d1362cfb50ac7baec8c7e29c63c">worldXf</a> (<a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id, <a class="el" href="classmeshlib_1_1bool__output.html">meshlib.bool_output</a> isDef)</td></tr>
 <tr class="memitem:a058164e4ef9d420f9355c78477f2e919" id="r_a058164e4ef9d420f9355c78477f2e919"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a058164e4ef9d420f9355c78477f2e919">setWorldXf</a> (<a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> <a class="el" href="#a1fa217e86a54607ea1998f00786daaeb">xf</a>, <a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id)</td></tr>
 <tr class="memitem:a97ecc5f51bca218575947222303f39e6" id="r_a97ecc5f51bca218575947222303f39e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97ecc5f51bca218575947222303f39e6">applyScale</a> (float scaleFactor)</td></tr>
+<tr class="memitem:abf65610ff25ae3a295ba0f3c29435852" id="r_abf65610ff25ae3a295ba0f3c29435852"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf65610ff25ae3a295ba0f3c29435852">changeLengthUnits</a> (float scaleFactor)</td></tr>
 <tr class="memitem:a6c7c6285fbf557c7a498621b184ea8b4" id="r_a6c7c6285fbf557c7a498621b184ea8b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c7c6285fbf557c7a498621b184ea8b4">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:ab4e05218d11793d0bfcbdc898a8b8957" id="r_ab4e05218d11793d0bfcbdc898a8b8957"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4e05218d11793d0bfcbdc898a8b8957">globalVisibility</a> (<a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a005cfa00ab2852b3d6666d14e6fd9f6a" id="r_a005cfa00ab2852b3d6666d14e6fd9f6a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a005cfa00ab2852b3d6666d14e6fd9f6a">setGlobalVisibility</a> (boolean on, <a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
@@ -425,6 +426,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>scale object size (all point positions) Generated from method <span class="tt">MR::AddVisualProperties&lt;MR::FeatureObject, MR::DimensionsVisualizePropertyType::diameter, MR::DimensionsVisualizePropertyType::angle, MR::DimensionsVisualizePropertyType::length&gt;::applyScale</span>.</p>
 <p>Calls <span class="tt">MR_AddVisualProperties_MR_FeatureObject_MR_DimensionsVisualizePropertyType_diameter_MR_DimensionsVisualizePropertyType_angle_MR_DimensionsVisualizePropertyType_length_applyScale()</span>. </p>
+
+</div>
+</div>
+<a id="abf65610ff25ae3a295ba0f3c29435852" name="abf65610ff25ae3a295ba0f3c29435852"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf65610ff25ae3a295ba0f3c29435852">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.AddVisualProperties_MR_FeatureObject_MR_DimensionsVisualizePropertyType_diameter_MR_DimensionsVisual__22cc3728.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::AddVisualProperties&lt;MR::FeatureObject, MR::DimensionsVisualizePropertyType::diameter, MR::DimensionsVisualizePropertyType::angle, MR::DimensionsVisualizePropertyType::length&gt;::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_AddVisualProperties_MR_FeatureObject_MR_DimensionsVisualizePropertyType_diameter_MR_DimensionsVisualizePropertyType_angle_MR_DimensionsVisualizePropertyType_length_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

@@ -16,5 +16,6 @@ var classmrmeshpy_1_1GcodeProcessor =
     [ "processSource", "classmrmeshpy_1_1GcodeProcessor.html#a61060e096102b2eb04bd9c17676c013a", null ],
     [ "reset", "classmrmeshpy_1_1GcodeProcessor.html#a855c0ba49c18b7d5bd1f7d3d0282ef54", null ],
     [ "setCNCMachineSettings", "classmrmeshpy_1_1GcodeProcessor.html#a7783e34102446845d00ee7bc3941df55", null ],
-    [ "setGcodeSource", "classmrmeshpy_1_1GcodeProcessor.html#ad88801402230e1c52d6c3b3788fb517d", null ]
+    [ "setGcodeSource", "classmrmeshpy_1_1GcodeProcessor.html#ad88801402230e1c52d6c3b3788fb517d", null ],
+    [ "setMaxChordDeviation", "classmrmeshpy_1_1GcodeProcessor.html#a6214f83070dc37ac48ecaf7c9dbb1287", null ]
 ];

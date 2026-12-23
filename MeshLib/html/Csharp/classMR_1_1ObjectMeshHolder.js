@@ -8,6 +8,7 @@ var classMR_1_1ObjectMeshHolder =
     [ "addTexture", "classMR_1_1ObjectMeshHolder.html#a9a8bfac5dc6e1db3c6eab77f221bef84", null ],
     [ "applyScale", "classMR_1_1ObjectMeshHolder.html#aa7df0afc461871049abd8e1e8e8b7d8e", null ],
     [ "assign", "classMR_1_1ObjectMeshHolder.html#a6480911d426956e4ca0a30837ca5a79f", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectMeshHolder.html#a41ad4c9aa6a1285acc7f59fe1745b800", null ],
     [ "clearAncillaryTexture", "classMR_1_1ObjectMeshHolder.html#a87cd9a0c3fa516fd9cdf7626069d04ef", null ],
     [ "copyAllSolidColors", "classMR_1_1ObjectMeshHolder.html#a8aa8a19cc451c3ad0c7a2fc6f5a18430", null ],
     [ "copyColors", "classMR_1_1ObjectMeshHolder.html#a99592bc26747bb4ac342e886f3762dcf", null ],

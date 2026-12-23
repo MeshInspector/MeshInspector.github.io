@@ -1,6 +1,8 @@
 var classmrmeshpy_1_1ConstPlane3f =
 [
     [ "__init__", "classmrmeshpy_1_1ConstPlane3f.html#a38a025f1c573f1e9d61829c1dcbc0604", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstPlane3f.html#a3ddac4878752ac84d40813a67d51dc99", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstPlane3f.html#aec94af48f4bdf3031e88f36cb53d37f1", null ],
     [ "__neg__", "classmrmeshpy_1_1ConstPlane3f.html#ab2b306afe6567746d20fa4c27ed36f75", null ],
     [ "__pos__", "classmrmeshpy_1_1ConstPlane3f.html#a34dd32c3b502c89e5e734c309b1481e0", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstPlane3f.html#ac1971ec2c570bd32d19b129283c1d6a4", null ],

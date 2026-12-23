@@ -10,6 +10,7 @@ var expected__MR__VoxelsLoad__RawParameters__std__string_8h =
     [ "MR_expected_MR_VoxelsLoad_RawParameters_std_string_DestroyArray", "expected__MR__VoxelsLoad__RawParameters__std__string_8h.html#aa907bb87c7f81d6b98e03105012d016a", null ],
     [ "MR_expected_MR_VoxelsLoad_RawParameters_std_string_error", "expected__MR__VoxelsLoad__RawParameters__std__string_8h.html#a5fd7ed07228d6730e0fc756cbded46d2", null ],
     [ "MR_expected_MR_VoxelsLoad_RawParameters_std_string_error_mut", "expected__MR__VoxelsLoad__RawParameters__std__string_8h.html#ab3f878e338738b942e19301954ca9a83", null ],
+    [ "MR_expected_MR_VoxelsLoad_RawParameters_std_string_FromError", "expected__MR__VoxelsLoad__RawParameters__std__string_8h.html#ad0eebb5994d205e5ee490c4722d4cd14", null ],
     [ "MR_expected_MR_VoxelsLoad_RawParameters_std_string_OffsetMutablePtr", "expected__MR__VoxelsLoad__RawParameters__std__string_8h.html#a779e5f52047794daac19fa6b2ceb56b3", null ],
     [ "MR_expected_MR_VoxelsLoad_RawParameters_std_string_OffsetPtr", "expected__MR__VoxelsLoad__RawParameters__std__string_8h.html#a270053800bb41252bf2872cb6f3bb04c", null ],
     [ "MR_expected_MR_VoxelsLoad_RawParameters_std_string_success", "expected__MR__VoxelsLoad__RawParameters__std__string_8h.html#a88d0a39231ee264a7fc0a504729979c4", null ],

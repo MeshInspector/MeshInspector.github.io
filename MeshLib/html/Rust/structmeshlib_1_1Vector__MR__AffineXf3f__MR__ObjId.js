@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId =
     [ "index", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a906cf8703664eacd7dba925a894e29e1", null ],
     [ "index_mut", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a543a16c3fec1c22f073be3e57e8a0fd2", null ],
     [ "max_size", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#ada0d420821f7ecf32239bd41b2972829", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a37709736a59e409f794a2b1750e81e0e", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#a7b7780fe286e685e2071bbc7193b852e", null ],
     [ "pop_back", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#aeafd49f613382356eaa4467a06172664", null ],
     [ "push_back_const_mr_affine_xf3f_ref", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#abb15706d2f25d69944ff1d8452d23ae8", null ],
     [ "push_back_mr_affine_xf3f_rvalue_ref", "structmeshlib_1_1Vector__MR__AffineXf3f__MR__ObjId.html#ad88e085501b6f03c42cd95770606b928", null ],

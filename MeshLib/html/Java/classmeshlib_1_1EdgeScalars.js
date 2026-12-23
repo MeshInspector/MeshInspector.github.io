@@ -26,8 +26,6 @@ var classmeshlib_1_1EdgeScalars =
     [ "index", "classmeshlib_1_1EdgeScalars.html#a59dc2816151de056a825c77445dedf52", null ],
     [ "index_mut", "classmeshlib_1_1EdgeScalars.html#a787c0d4dd64e2340cb7617419d2d008d", null ],
     [ "max_size", "classmeshlib_1_1EdgeScalars.html#ad3f559eedc5b062f32653bb1b4714f73", null ],
-    [ "opEqual", "classmeshlib_1_1EdgeScalars.html#a1e2389722a7aac3e4cedf23cf7430463", null ],
-    [ "opNotEqual", "classmeshlib_1_1EdgeScalars.html#ae3c0f3c40e76dacecf3cbf3aaa846b28", null ],
     [ "pop_back", "classmeshlib_1_1EdgeScalars.html#a0cd9538746f98418310072d867c6c74f", null ],
     [ "push_back_const_float_ref", "classmeshlib_1_1EdgeScalars.html#a1e580de3ee1cb7f847b7a2325d190e7f", null ],
     [ "push_back_float_rvalue_ref", "classmeshlib_1_1EdgeScalars.html#a803de214e4c8c9517b8c0fd96cc52987", null ],

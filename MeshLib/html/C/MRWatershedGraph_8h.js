@@ -2,6 +2,8 @@ var MRWatershedGraph_8h =
 [
     [ "MR_std_pair_MR_GraphEdgeId_float", "MRWatershedGraph_8h.html#ab889caeae0badb9df54c8b243b1f9597", null ],
     [ "MR_std_vector_MR_WatershedGraph_OverflowPoint", "MRWatershedGraph_8h.html#ab0e1be5d2b2761870a9995877c9657d8", null ],
+    [ "MR_WatershedGraph_BasinInfo", "MRWatershedGraph_8h.html#a9c7c2a4f5d98b95ad690a545b3e1560b", null ],
+    [ "MR_WatershedGraph_BdInfo", "MRWatershedGraph_8h.html#a569667c95a4e9d4d3a69fbf443462ec5", null ],
     [ "MR_WatershedGraph_OverflowPoint", "MRWatershedGraph_8h.html#a6368bf1bcb754ee217cd351a43ff6be8", null ],
     [ "MR_WatershedGraph_basinInfo", "MRWatershedGraph_8h.html#ad710d2c180aeaf62c081c4593a0699b5", null ],
     [ "MR_WatershedGraph_BasinInfo_amountTillOverflow", "MRWatershedGraph_8h.html#ade620a14c8323754d633270add957ed8", null ],

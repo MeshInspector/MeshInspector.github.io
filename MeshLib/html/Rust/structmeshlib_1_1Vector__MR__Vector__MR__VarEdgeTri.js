@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri =
     [ "index", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#acfe7607e5250ff533127b4eb8f11951a", null ],
     [ "index_mut", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#a1979727769a2b9ba684d5c6adba3010d", null ],
     [ "max_size", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#a6ed542ed5b38162cd959c142ece29ce7", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#a2d2b3fd2a1561006652a13e8e5e69163", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#affd6dd7e4eb40a85a9bd042d1107e4e9", null ],
     [ "pop_back", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#a65844aa59065f33e0de5ad84926dd202", null ],
     [ "push_back_const_mr_vector_mr_var_edge_tri_ref", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#a15b787e101e7bb3dcccf450149c68087", null ],
     [ "push_back_mr_vector_mr_var_edge_tri_rvalue_ref", "structmeshlib_1_1Vector__MR__Vector__MR__VarEdgeTri.html#ab9a9d1320ccb146cb715a818308b0a90", null ],

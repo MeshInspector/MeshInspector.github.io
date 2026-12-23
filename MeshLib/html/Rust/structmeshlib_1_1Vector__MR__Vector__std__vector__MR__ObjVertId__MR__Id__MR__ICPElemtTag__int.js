@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR_
     [ "index", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a08494d1cc5971f817c2a64d5f68e3670", null ],
     [ "index_mut", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a0c54ee07fd378b269cf08e6ec5d1b11b", null ],
     [ "max_size", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a79dbf5a12a7c98cf112f0cf771f55842", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#ac945692587744796c0cc413982b1c744", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#acd2ed1aeac8e15be20e87df8a9ccf06b", null ],
     [ "pop_back", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a366d64e30174ae61656270f32a0a31d5", null ],
     [ "push_back_const_mr_vector_std_vector_mr_obj_vert_id_mr_id_mr_icp_elemt_tag_ref", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#ad793426d806e7836cfcd90ff68d1f765", null ],
     [ "push_back_mr_vector_std_vector_mr_obj_vert_id_mr_id_mr_icp_elemt_tag_rvalue_ref", "structmeshlib_1_1Vector__MR__Vector__std__vector__MR__ObjVertId__MR__Id__MR__ICPElemtTag__int.html#a72788e73761f95c9312e852f361f8a36", null ],

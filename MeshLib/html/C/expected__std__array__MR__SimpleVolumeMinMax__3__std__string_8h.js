@@ -10,6 +10,7 @@ var expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h =
     [ "MR_expected_std_array_MR_SimpleVolumeMinMax_3_std_string_DestroyArray", "expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h.html#a679b8ee890a40ca6d10c70c4e39cbf7e", null ],
     [ "MR_expected_std_array_MR_SimpleVolumeMinMax_3_std_string_error", "expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h.html#a46ed9efca6ff99fd428c6b2f50a8fe9a", null ],
     [ "MR_expected_std_array_MR_SimpleVolumeMinMax_3_std_string_error_mut", "expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h.html#af9d4d0abe4d743d93a453b60fafbba5d", null ],
+    [ "MR_expected_std_array_MR_SimpleVolumeMinMax_3_std_string_FromError", "expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h.html#a4ef4dcc4dda177d9cc0f818079f517bb", null ],
     [ "MR_expected_std_array_MR_SimpleVolumeMinMax_3_std_string_OffsetMutablePtr", "expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h.html#a1a65b3bdf0b28117494f0af8d934e72f", null ],
     [ "MR_expected_std_array_MR_SimpleVolumeMinMax_3_std_string_OffsetPtr", "expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h.html#a1ef541d3c7dba460934856efd01c0549", null ],
     [ "MR_expected_std_array_MR_SimpleVolumeMinMax_3_std_string_success", "expected__std__array__MR__SimpleVolumeMinMax__3__std__string_8h.html#a1887f60952cfe08ddacd2ce92df37cc3", null ],

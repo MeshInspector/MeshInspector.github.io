@@ -138,58 +138,68 @@ $(function(){initNavTree('MRRibbonRegisterItem_8h_source.html','',''); });
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;exports.h&quot;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="MRRibbonMenuItem_8h.html">MRRibbonMenuItem.h</a>&quot;</span></div>
 <div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &lt;<a class="code" href="MRTimer_8h.html">MRMesh/MRTimer.h</a>&gt;</span></div>
-<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span> </div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceMR.html">MR</a></div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span>{</div>
-<div class="line"><a id="l00011" name="l00011"></a><span class="lineno">   11</span> </div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span><span class="preprocessor">#include &lt;functional&gt;</span></div>
+<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceMR.html">MR</a></div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>{</div>
 <div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
-<div class="foldopen" id="foldopen00013" data-start="{" data-end="};">
-<div class="line"><a id="l00013" name="l00013"></a><span class="lineno"><a class="line" href="classMR_1_1RibbonMenuItemAdder.html">   13</a></span><span class="keyword">class </span><a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a></div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span>{</div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">   17</a></span>    MRVIEWER_API <a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a>( std::shared_ptr&lt;RibbonMenuItem&gt; item );</div>
+<div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
+<div class="foldopen" id="foldopen00014" data-start="{" data-end="};">
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno"><a class="line" href="classMR_1_1RibbonMenuItemAdder.html">   14</a></span><span class="keyword">class </span><a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a></div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>{</div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga0d1b3648fc992ec4f89cc645948e273a">   17</a></span>    <span class="keyword">using </span><a class="code hl_typedef" href="group__GeneralGroup.html#ga0d1b3648fc992ec4f89cc645948e273a">Factory</a> = std::function&lt;std::shared_ptr&lt;RibbonMenuItem&gt;()&gt;;</div>
 <div class="line"><a id="l00018" name="l00018"></a><span class="lineno">   18</span></div>
-<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga5872417a2f5daee6807b75ee247c9531">   20</a></span>    MRVIEWER_API <a class="code hl_function" href="group__GeneralGroup.html#ga5872417a2f5daee6807b75ee247c9531">~RibbonMenuItemAdder</a>();</div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span> </div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>    std::shared_ptr&lt;RibbonMenuItem&gt; item_;</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span>};</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">   20</a></span>    MRVIEWER_API <a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a>( std::shared_ptr&lt;RibbonMenuItem&gt; item );</div>
+<div class="line"><a id="l00021" name="l00021"></a><span class="lineno">   21</span></div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga7529bdc4ff7130cbf8d0acd799f02ea4">   23</a></span>    MRVIEWER_API <a class="code hl_function" href="group__GeneralGroup.html#ga7529bdc4ff7130cbf8d0acd799f02ea4">RibbonMenuItemAdder</a>( <a class="code hl_typedef" href="group__GeneralGroup.html#ga0d1b3648fc992ec4f89cc645948e273a">Factory</a> factory );</div>
+<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span></div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga5872417a2f5daee6807b75ee247c9531">   26</a></span>    MRVIEWER_API <a class="code hl_function" href="group__GeneralGroup.html#ga5872417a2f5daee6807b75ee247c9531">~RibbonMenuItemAdder</a>();</div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span> </div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>    std::shared_ptr&lt;RibbonMenuItem&gt; item_;</div>
+<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>};</div>
 </div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span> </div>
-<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span><span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
-<div class="foldopen" id="foldopen00027" data-start="{" data-end="};">
-<div class="line"><a id="l00027" name="l00027"></a><span class="lineno"><a class="line" href="classMR_1_1RibbonMenuItemAdderT.html">   27</a></span><span class="keyword">class </span><a class="code hl_function" href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">RibbonMenuItemAdderT</a> : <a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a></div>
-<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span>{</div>
-<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span><span class="keyword">public</span>:</div>
-<div class="line"><a id="l00030" name="l00030"></a><span class="lineno">   30</span>    <span class="keyword">static_assert</span>( std::is_base_of_v&lt;RibbonMenuItem, T&gt; );</div>
 <div class="line"><a id="l00031" name="l00031"></a><span class="lineno">   31</span> </div>
-<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span>... Args&gt;</div>
-<div class="foldopen" id="foldopen00033" data-start="{" data-end="}">
-<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">   33</a></span>    <a class="code hl_function" href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">RibbonMenuItemAdderT</a>( Args&amp;&amp;... args ) : <a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a>( makeT_( std::forward&lt;Args&gt;( args )... ) )</div>
-<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>    {</div>
-<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span>    }</div>
+<div class="line"><a id="l00032" name="l00032"></a><span class="lineno">   32</span><span class="keyword">template</span>&lt;<span class="keyword">typename</span> T&gt;</div>
+<div class="foldopen" id="foldopen00033" data-start="{" data-end="};">
+<div class="line"><a id="l00033" name="l00033"></a><span class="lineno"><a class="line" href="classMR_1_1RibbonMenuItemAdderT.html">   33</a></span><span class="keyword">class </span><a class="code hl_function" href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">RibbonMenuItemAdderT</a> : <a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a></div>
+<div class="line"><a id="l00034" name="l00034"></a><span class="lineno">   34</span>{</div>
+<div class="line"><a id="l00035" name="l00035"></a><span class="lineno">   35</span><span class="keyword">public</span>:</div>
+<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span>    <span class="keyword">static_assert</span>( std::is_base_of_v&lt;RibbonMenuItem, T&gt; );</div>
+<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span> </div>
+<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span>... Args&gt;</div>
+<div class="foldopen" id="foldopen00039" data-start="{" data-end="}">
+<div class="line"><a id="l00039" name="l00039"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">   39</a></span>    <a class="code hl_function" href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">RibbonMenuItemAdderT</a>( Args&amp;&amp;... args ) : <a class="code hl_function" href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">RibbonMenuItemAdder</a>( makeFactory_( std::forward&lt;Args&gt;( args )... ) )</div>
+<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>    {</div>
+<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>    }</div>
 </div>
-<div class="line"><a id="l00036" name="l00036"></a><span class="lineno">   36</span><span class="keyword">private</span>:</div>
-<div class="line"><a id="l00037" name="l00037"></a><span class="lineno">   37</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span>... Args&gt;</div>
-<div class="line"><a id="l00038" name="l00038"></a><span class="lineno">   38</span>    <span class="keyword">static</span> <span class="keyword">auto</span> makeT_( Args&amp;&amp;... args )</div>
-<div class="line"><a id="l00039" name="l00039"></a><span class="lineno">   39</span>    {</div>
-<div class="line"><a id="l00040" name="l00040"></a><span class="lineno">   40</span>        <a class="code hl_define" href="MRTimer_8h.html#adf7fc408af3ac6d6583cc0ca173120ae">MR_TIMER</a>;</div>
-<div class="line"><a id="l00041" name="l00041"></a><span class="lineno">   41</span>        <span class="keywordflow">return</span> std::make_shared&lt;T&gt;( std::forward&lt;Args&gt;( args )... );</div>
-<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span>    }</div>
-<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>};</div>
+<div class="line"><a id="l00042" name="l00042"></a><span class="lineno">   42</span><span class="keyword">private</span>:</div>
+<div class="line"><a id="l00043" name="l00043"></a><span class="lineno">   43</span>    <span class="keyword">template</span>&lt;<span class="keyword">typename</span>... Args&gt;</div>
+<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span>    <span class="keyword">static</span> <a class="code hl_typedef" href="group__GeneralGroup.html#ga0d1b3648fc992ec4f89cc645948e273a">Factory</a> makeFactory_( Args&amp;&amp;... args )</div>
+<div class="line"><a id="l00045" name="l00045"></a><span class="lineno">   45</span>    {</div>
+<div class="line"><a id="l00046" name="l00046"></a><span class="lineno">   46</span>        <span class="keywordflow">return</span> [...args = std::decay_t&lt;Args&gt;( std::forward&lt;Args&gt;( args ) )] () -&gt; std::shared_ptr&lt;RibbonMenuItem&gt;</div>
+<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span>        {</div>
+<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span>            <a class="code hl_define" href="MRTimer_8h.html#adf7fc408af3ac6d6583cc0ca173120ae">MR_TIMER</a>;</div>
+<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>            <span class="keywordflow">return</span> std::make_shared&lt;T&gt;( args... );</div>
+<div class="line"><a id="l00050" name="l00050"></a><span class="lineno">   50</span>        };</div>
+<div class="line"><a id="l00051" name="l00051"></a><span class="lineno">   51</span>    }</div>
+<div class="line"><a id="l00052" name="l00052"></a><span class="lineno">   52</span>};</div>
 </div>
-<div class="line"><a id="l00044" name="l00044"></a><span class="lineno">   44</span></div>
-<div class="foldopen" id="foldopen00046" data-start="" data-end="">
-<div class="line"><a id="l00046" name="l00046"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gad1709955819b9d2eb38aa06ebd34272c">   46</a></span><span class="preprocessor">#define MR_REGISTER_RIBBON_ITEM(pluginType) \</span></div>
-<div class="line"><a id="l00047" name="l00047"></a><span class="lineno">   47</span><span class="preprocessor">    static MR::RibbonMenuItemAdderT&lt;pluginType&gt; ribbonMenuItemAdder##pluginType##_;</span></div>
+<div class="line"><a id="l00053" name="l00053"></a><span class="lineno">   53</span></div>
+<div class="foldopen" id="foldopen00055" data-start="" data-end="">
+<div class="line"><a id="l00055" name="l00055"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gad1709955819b9d2eb38aa06ebd34272c">   55</a></span><span class="preprocessor">#define MR_REGISTER_RIBBON_ITEM(pluginType) \</span></div>
+<div class="line"><a id="l00056" name="l00056"></a><span class="lineno">   56</span><span class="preprocessor">    static MR::RibbonMenuItemAdderT&lt;pluginType&gt; ribbonMenuItemAdder##pluginType##_;</span></div>
 </div>
-<div class="line"><a id="l00048" name="l00048"></a><span class="lineno">   48</span> </div>
-<div class="line"><a id="l00049" name="l00049"></a><span class="lineno">   49</span>}</div>
+<div class="line"><a id="l00057" name="l00057"></a><span class="lineno">   57</span> </div>
+<div class="line"><a id="l00058" name="l00058"></a><span class="lineno">   58</span>}</div>
 <div class="ttc" id="aMRRibbonMenuItem_8h_html"><div class="ttname"><a href="MRRibbonMenuItem_8h.html">MRRibbonMenuItem.h</a></div></div>
 <div class="ttc" id="aMRTimer_8h_html"><div class="ttname"><a href="MRTimer_8h.html">MRTimer.h</a></div></div>
 <div class="ttc" id="aMRTimer_8h_html_adf7fc408af3ac6d6583cc0ca173120ae"><div class="ttname"><a href="MRTimer_8h.html#adf7fc408af3ac6d6583cc0ca173120ae">MR_TIMER</a></div><div class="ttdeci">#define MR_TIMER</div><div class="ttdef"><b>Definition</b> MRTimer.h:60</div></div>
+<div class="ttc" id="agroup__GeneralGroup_html_ga0d1b3648fc992ec4f89cc645948e273a"><div class="ttname"><a href="group__GeneralGroup.html#ga0d1b3648fc992ec4f89cc645948e273a">MR::RibbonMenuItemAdder::Factory</a></div><div class="ttdeci">std::function&lt; std::shared_ptr&lt; RibbonMenuItem &gt;()&gt; Factory</div><div class="ttdef"><b>Definition</b> MRRibbonRegisterItem.h:17</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga5872417a2f5daee6807b75ee247c9531"><div class="ttname"><a href="group__GeneralGroup.html#ga5872417a2f5daee6807b75ee247c9531">MR::RibbonMenuItemAdder::~RibbonMenuItemAdder</a></div><div class="ttdeci">~RibbonMenuItemAdder()</div><div class="ttdoc">calls RibbonSchemaHolder::delItem( item_ );</div></div>
-<div class="ttc" id="agroup__GeneralGroup_html_gaa36f28686fe351fe8a9522c754c08124"><div class="ttname"><a href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">MR::RibbonMenuItemAdderT::RibbonMenuItemAdderT</a></div><div class="ttdeci">RibbonMenuItemAdderT(Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> MRRibbonRegisterItem.h:33</div></div>
+<div class="ttc" id="agroup__GeneralGroup_html_ga7529bdc4ff7130cbf8d0acd799f02ea4"><div class="ttname"><a href="group__GeneralGroup.html#ga7529bdc4ff7130cbf8d0acd799f02ea4">MR::RibbonMenuItemAdder::RibbonMenuItemAdder</a></div><div class="ttdeci">RibbonMenuItemAdder(Factory factory)</div><div class="ttdoc">calls RibbonSchemaHolder::addItem( item_ = factory(), ... ), and keeps the factory for RibbonSchemaHo...</div></div>
+<div class="ttc" id="agroup__GeneralGroup_html_gaa36f28686fe351fe8a9522c754c08124"><div class="ttname"><a href="group__GeneralGroup.html#gaa36f28686fe351fe8a9522c754c08124">MR::RibbonMenuItemAdderT::RibbonMenuItemAdderT</a></div><div class="ttdeci">RibbonMenuItemAdderT(Args &amp;&amp;... args)</div><div class="ttdef"><b>Definition</b> MRRibbonRegisterItem.h:39</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_gacd9920b09051de30b4d2220619652429"><div class="ttname"><a href="group__GeneralGroup.html#gacd9920b09051de30b4d2220619652429">MR::RibbonMenuItemAdder::RibbonMenuItemAdder</a></div><div class="ttdeci">RibbonMenuItemAdder(std::shared_ptr&lt; RibbonMenuItem &gt; item)</div><div class="ttdoc">calls RibbonSchemaHolder::addItem( item_ = item );</div></div>
 <div class="ttc" id="anamespaceMR_html"><div class="ttname"><a href="namespaceMR.html">MR</a></div><div class="ttdoc">Only strictly necessary for the bindings (to make MR::MeshIntersectionResult a complete type).</div><div class="ttdef"><b>Definition</b> MRCameraOrientationPlugin.h:8</div></div>
 </div><!-- fragment --></div><!-- contents -->

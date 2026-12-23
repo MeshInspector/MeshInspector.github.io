@@ -2,7 +2,7 @@ var classmeshlib_1_1PlyLoadParams =
 [
     [ "PlyLoadParams", "classmeshlib_1_1PlyLoadParams.html#ae429d28f0d346a7148bc11e089276f7d", null ],
     [ "PlyLoadParams", "classmeshlib_1_1PlyLoadParams.html#a412bb37694791c82487e86b7653fc35a", null ],
-    [ "PlyLoadParams", "classmeshlib_1_1PlyLoadParams.html#ab3ee903c307c5c3158fe2c569ccffe3e", null ],
+    [ "PlyLoadParams", "classmeshlib_1_1PlyLoadParams.html#afe40d4c3bf92460a622a64ba8adf7070", null ],
     [ "PlyLoadParams", "classmeshlib_1_1PlyLoadParams.html#a5ea9500c283820d51c032820d7caf504", null ],
     [ "assignFromAnother", "classmeshlib_1_1PlyLoadParams.html#a46db1027373f33a004b6248394b37a07", null ],
     [ "callback", "classmeshlib_1_1PlyLoadParams.html#a4dcbb2e9b28aadcb8ec3e7898b478427", null ],
@@ -22,9 +22,11 @@ var classmeshlib_1_1PlyLoadParams =
     [ "setTriCornerUvCoords", "classmeshlib_1_1PlyLoadParams.html#a035206910af591b7b90669a4aa744af8", null ],
     [ "setTris", "classmeshlib_1_1PlyLoadParams.html#a107d9d526eb5e981154c8358283cb0d5", null ],
     [ "setUvCoords", "classmeshlib_1_1PlyLoadParams.html#a451e8f8d45e0c2b0123107d4807dc11c", null ],
+    [ "setXf", "classmeshlib_1_1PlyLoadParams.html#af31a1cc6721f1c1c3d9d94d755233beb", null ],
     [ "telemetrySignal", "classmeshlib_1_1PlyLoadParams.html#a459b31977ce15a552e26b53c9f64f7e4", null ],
     [ "texture", "classmeshlib_1_1PlyLoadParams.html#ab55f9807a114f8be517e4afc3bddf12d", null ],
     [ "triCornerUvCoords", "classmeshlib_1_1PlyLoadParams.html#a970432d32af2f67409eeaa624b3a19a6", null ],
     [ "tris", "classmeshlib_1_1PlyLoadParams.html#a54b78c45869cfeee751d4ce5b7a6fad9", null ],
-    [ "uvCoords", "classmeshlib_1_1PlyLoadParams.html#a25e6a703dff6ee56ba6f4a96b427d94b", null ]
+    [ "uvCoords", "classmeshlib_1_1PlyLoadParams.html#a25e6a703dff6ee56ba6f4a96b427d94b", null ],
+    [ "xf", "classmeshlib_1_1PlyLoadParams.html#a3a2fbef1558a5208e7b1a0df95d2986f", null ]
 ];

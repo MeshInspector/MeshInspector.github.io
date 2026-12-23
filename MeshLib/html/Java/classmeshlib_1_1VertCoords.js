@@ -26,8 +26,6 @@ var classmeshlib_1_1VertCoords =
     [ "index", "classmeshlib_1_1VertCoords.html#aa7046e1d8b3a83b0e5b5da6ddafb6657", null ],
     [ "index_mut", "classmeshlib_1_1VertCoords.html#a813c92a7b2c3d1f69e4703353aa14560", null ],
     [ "max_size", "classmeshlib_1_1VertCoords.html#ab4eec2b48d9c8f43835bed251d79a392", null ],
-    [ "opEqual", "classmeshlib_1_1VertCoords.html#ab54cdcefe891216b4f78db37ffa4f706", null ],
-    [ "opNotEqual", "classmeshlib_1_1VertCoords.html#a3644c76bab2583c32b0759d963e666f6", null ],
     [ "pop_back", "classmeshlib_1_1VertCoords.html#a6c226cc7b6b4d0af88aaef271403ce27", null ],
     [ "push_back_const_MR_Vector3f_ref", "classmeshlib_1_1VertCoords.html#ac8ea98db3a64b82ab2c786641b4ee914", null ],
     [ "push_back_MR_Vector3f_rvalue_ref", "classmeshlib_1_1VertCoords.html#a77698a62eeb883c0bfa31314fe997dc5", null ],

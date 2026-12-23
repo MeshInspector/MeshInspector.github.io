@@ -8,6 +8,7 @@ var classMR_1_1CircleObject =
     [ "addTag", "classMR_1_1CircleObject.html#a03a20ed4c23cbe2f92fa47488f4f5294", null ],
     [ "applyScale", "classMR_1_1CircleObject.html#ae368e36c2b5414188c9a2b60fcd7c91f", null ],
     [ "assign", "classMR_1_1CircleObject.html#adb591fe58b805ac63b1091e2e6510b53", null ],
+    [ "changeLengthUnits", "classMR_1_1CircleObject.html#ad10bcb4bc8d05f2ba669556baed3527d", null ],
     [ "copyAllSolidColors", "classMR_1_1CircleObject.html#a332dd4566e2debd9df96c7c048217d13", null ],
     [ "detachFromParent", "classMR_1_1CircleObject.html#a043759275dd4be2c8babbfd81e2fc1bf", null ],
     [ "operator CircleObject", "classMR_1_1CircleObject.html#a24b6619928a37063274e8180c3eaebe1", null ],

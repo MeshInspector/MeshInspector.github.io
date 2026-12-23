@@ -25,8 +25,6 @@ var classmeshlib_1_1Box2i =
     [ "intersects", "classmeshlib_1_1Box2i.html#aca9510084c09752f551ae9513c8df33a", null ],
     [ "max", "classmeshlib_1_1Box2i.html#a8f96ed953dfb2e648a0516f751e28147", null ],
     [ "min", "classmeshlib_1_1Box2i.html#a371e6ec0e70f9dc9f2f87212e06f2097", null ],
-    [ "opEqual", "classmeshlib_1_1Box2i.html#a8c5ecf4df66e7482f1e5d62b68e28aa9", null ],
-    [ "opNotEqual", "classmeshlib_1_1Box2i.html#a09d2d009d076ae262c56e65fa60c9c91", null ],
     [ "set", "classmeshlib_1_1Box2i.html#a089afcfd53920f2bc362a1231a495904", null ],
     [ "setMax", "classmeshlib_1_1Box2i.html#afa47729e7a79ebcb913e9fbef97c8a63", null ],
     [ "setMin", "classmeshlib_1_1Box2i.html#a5a9474c05cacb86c6ddc6b7d9b207136", null ],

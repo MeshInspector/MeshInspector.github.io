@@ -8,6 +8,7 @@ var classMR_1_1CylinderObject =
     [ "addTag", "classMR_1_1CylinderObject.html#a92c13b9362f058a3a0562aa6b1bdf698", null ],
     [ "applyScale", "classMR_1_1CylinderObject.html#a6562e7506c9f1f65d793c07d31d9958e", null ],
     [ "assign", "classMR_1_1CylinderObject.html#a0a0f3eac9796cbd18cfa5bfb3eb5d69c", null ],
+    [ "changeLengthUnits", "classMR_1_1CylinderObject.html#afe0c594e7349d752404a762aeaa47c55", null ],
     [ "copyAllSolidColors", "classMR_1_1CylinderObject.html#a2e50825bb678ea524ed1aee670d582c6", null ],
     [ "detachFromParent", "classMR_1_1CylinderObject.html#a3ebc5c0a61cf28777eafee70b778e65d", null ],
     [ "operator CylinderObject", "classMR_1_1CylinderObject.html#a2b8ff99859c020561122b268b0d0dc6e", null ],

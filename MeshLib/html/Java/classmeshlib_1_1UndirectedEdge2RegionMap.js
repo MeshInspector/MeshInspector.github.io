@@ -26,8 +26,6 @@ var classmeshlib_1_1UndirectedEdge2RegionMap =
     [ "index", "classmeshlib_1_1UndirectedEdge2RegionMap.html#ae2826b311d3de6f9a7a81cd1aea21099", null ],
     [ "index_mut", "classmeshlib_1_1UndirectedEdge2RegionMap.html#a31ab46ecc67895ad8a260045f42e4f64", null ],
     [ "max_size", "classmeshlib_1_1UndirectedEdge2RegionMap.html#a2734103e9840ceb807d255d36aed3eac", null ],
-    [ "opEqual", "classmeshlib_1_1UndirectedEdge2RegionMap.html#a830965ca5046956eb1d797d062bbe731", null ],
-    [ "opNotEqual", "classmeshlib_1_1UndirectedEdge2RegionMap.html#a803d6539acf12f69b44a3bc5ab2f8605", null ],
     [ "pop_back", "classmeshlib_1_1UndirectedEdge2RegionMap.html#affded663a474e9c44af66d521f4135d4", null ],
     [ "push_back_const_MR_RegionId_ref", "classmeshlib_1_1UndirectedEdge2RegionMap.html#a990533b638f56b7adc5571ee03933539", null ],
     [ "push_back_MR_RegionId_rvalue_ref", "classmeshlib_1_1UndirectedEdge2RegionMap.html#af28634c8e4bd29b9700ab4ecf0f7088c", null ],

@@ -69,6 +69,7 @@ var group__HighPrecisionGroup =
     [ "MR::Vector3i128fast", "group__HighPrecisionGroup.html#gae17811dbb1f4d3ba17f955bab2dab90d", null ],
     [ "MR::Vector3i128mul", "group__HighPrecisionGroup.html#ga8065860768f5dfd050e97b1b53d20b23", null ],
     [ "MR::Vector3i64mul", "group__HighPrecisionGroup.html#ga2290828b1eb673ce78c350b8c3b2b6cb", null ],
+    [ "MR::mulTo", "group__HighPrecisionGroup.html#gabe8fd4893be0d3d929626d2f6b2d1b01", null ],
     [ "MR::operator*", "group__HighPrecisionGroup.html#gaecdf817ffa38a7bad5a32666f7e71ab9", null ],
     [ "MR::operator*", "group__HighPrecisionGroup.html#gafb082ddcbaf39f68c2ff73a88f4f1488", null ],
     [ "MR::operator*", "group__HighPrecisionGroup.html#ga281730588547623992ca3f80b9eae433", null ],

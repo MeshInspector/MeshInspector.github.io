@@ -6,6 +6,7 @@ var MRPrecisePredicates2_8h =
     [ "MR::ccw", "group__GeneralGroup.html#ga11dbc42cbc9217cd5ae619a861ce26bd", null ],
     [ "MR::ccw", "group__GeneralGroup.html#ga47e912a91bc60a4df60c2bfcd07884cf", null ],
     [ "MR::ccw", "group__GeneralGroup.html#ga748634eee611373365c3a338f0259d7e", null ],
+    [ "MR::ccwWithCrossings", "group__GeneralGroup.html#ga2bdc155f1d889551ed3b88394f956c82", null ],
     [ "MR::doSegmentSegmentIntersect", "group__GeneralGroup.html#ga602409f55231f953fa2202ec4e12d91b", null ],
     [ "MR::findSegmentSegmentIntersectionPrecise", "group__GeneralGroup.html#ga3e2091f496f4b822c308240ef55105ac", null ],
     [ "MR::findSegmentSegmentIntersectionPrecise", "group__GeneralGroup.html#ga217c93ac0b5b2271f3387a858b87d734", null ],
@@ -16,5 +17,6 @@ var MRPrecisePredicates2_8h =
     [ "MR::orientParaboloid3d", "group__GeneralGroup.html#ga565f119f21a7b73c4af0da283afb6c30", null ],
     [ "MR::segmentIntersectionOrder", "group__GeneralGroup.html#gacbfda6745992ad158fa79952f3f9ba55", null ],
     [ "MR::smaller", "group__GeneralGroup.html#gab32707ab055efa8d14815955fdfbcadd", null ],
-    [ "MR::smaller2", "group__GeneralGroup.html#gac3755fe16cbdff13422789f6a4e3fad7", null ]
+    [ "MR::smaller2", "group__GeneralGroup.html#gac3755fe16cbdff13422789f6a4e3fad7", null ],
+    [ "MR::smallerX", "group__GeneralGroup.html#gaf995f83055c9df40ad3d868f1b2856b2", null ]
 ];

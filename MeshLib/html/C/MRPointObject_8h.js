@@ -6,6 +6,7 @@ var MRPointObject_8h =
     [ "MR_PointObject_addTag", "MRPointObject_8h.html#a8a5d09ea9e85c96af180ff5d71e07456", null ],
     [ "MR_PointObject_applyScale", "MRPointObject_8h.html#ad31637509b23e2600d8803a36a18df65", null ],
     [ "MR_PointObject_AssignFromAnother", "MRPointObject_8h.html#a9903ad813069e32a95a47f92a94e5156", null ],
+    [ "MR_PointObject_changeLengthUnits", "MRPointObject_8h.html#a3c9a7a5738ca1481c822dcc43b772275", null ],
     [ "MR_PointObject_className", "MRPointObject_8h.html#a64d4b73383f52a8441ff646065c3ee3f", null ],
     [ "MR_PointObject_classNameInPlural", "MRPointObject_8h.html#ab74924849ea074a018e73507d6316ee7", null ],
     [ "MR_PointObject_clone", "MRPointObject_8h.html#a391d2d69c63e19c68f3f0cb483214020", null ],

@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__MR__ThreeVertIds =
     [ "index", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#a907c4ecbe3a4c7d821405858edbcd1f8", null ],
     [ "index_mut", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#aa65232d00b69f30186b71147cf8cc841", null ],
     [ "max_size", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#a6b5c96786dd62344bda744fdf0ea5443", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#a8cd21721b245c569c87f3e12476d6b6a", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#a90c1c1e23c0a38d28cb2162ac1f95323", null ],
     [ "pop_back", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#ac1e88969778b1e6d7f051db80ec5fbd8", null ],
     [ "push_back_const_MR_ThreeVertIds_ref", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#aef8990651c97ba65334324e0ca6079cb", null ],
     [ "push_back_MR_ThreeVertIds_rvalue_ref", "classmeshlib_1_1Vector__MR__ThreeVertIds.html#a622b60fcc98aa4545c9ea3e6ae16e7bc", null ],

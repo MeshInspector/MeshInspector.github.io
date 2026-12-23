@@ -6,5 +6,6 @@ var classMR_1_1ViewportIterator =
     [ "ViewportIterator", "classMR_1_1ViewportIterator.html#a9f84c50cb71ba743d8ca33372fd16566", null ],
     [ "mask", "classMR_1_1ViewportIterator.html#a199f537ed2a36abfcb8259122222318a", null ],
     [ "operator*", "classMR_1_1ViewportIterator.html#a6f97d3f576cf064d443b135f305f68ac", null ],
-    [ "operator++", "classMR_1_1ViewportIterator.html#a1da127569258f48e6aa775d9d866b29e", null ]
+    [ "operator++", "classMR_1_1ViewportIterator.html#a1da127569258f48e6aa775d9d866b29e", null ],
+    [ "operator==", "classMR_1_1ViewportIterator.html#a38651375fe2f43e22d6412636c983db9", null ]
 ];

@@ -279,12 +279,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a02a457a8d83aad181ab4ea4a2704fd46" id="r_a02a457a8d83aad181ab4ea4a2704fd46"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a02a457a8d83aad181ab4ea4a2704fd46">pack_min_mem</a> (map:&amp;<a class="el" href="structmeshlib_1_1PackMapping.html">meshlib::PackMapping</a>)</td></tr>
 <tr class="memitem:a56528808b0d31e37c7ede8faeb5515c5" id="r_a56528808b0d31e37c7ede8faeb5515c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56528808b0d31e37c7ede8faeb5515c5">write</a> (s:&amp;mut <a class="el" href="structmeshlib_1_1std__ostream.html">meshlib::std_ostream</a>) const</td></tr>
 <tr class="memitem:a1de53c3442c3a0e743abc010fe50cc3f" id="r_a1de53c3442c3a0e743abc010fe50cc3f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1de53c3442c3a0e743abc010fe50cc3f">read</a> (s:&amp;mut <a class="el" href="structmeshlib_1_1std__istream.html">meshlib::std_istream</a>, callback:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
-<tr class="memitem:a5409ba30dec06358c080159ef963535a" id="r_a5409ba30dec06358c080159ef963535a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5409ba30dec06358c080159ef963535a">op_equal</a> (b:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>) const -&gt; bool</td></tr>
-<tr class="memitem:a7718b246c640f496b4c84adf1207216a" id="r_a7718b246c640f496b4c84adf1207216a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7718b246c640f496b4c84adf1207216a">op_not_equal</a> (b:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>) const -&gt; bool</td></tr>
 <tr class="memitem:a65f5119f0d28105ad5a7472a058153fe" id="r_a65f5119f0d28105ad5a7472a058153fe"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65f5119f0d28105ad5a7472a058153fe">resize_before_parallel_add</a> (edgeSize:usize, vertSize:usize, faceSize:usize)</td></tr>
 <tr class="memitem:a1d0e8c0188e63208a896362a49618739" id="r_a1d0e8c0188e63208a896362a49618739"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1d0e8c0188e63208a896362a49618739">add_packed_part</a> (from:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a>, toEdgeId:meshlib::EdgeId, fmap:&amp;<a class="el" href="structmeshlib_1_1FaceMap.html">meshlib::FaceMap</a>, vmap:&amp;<a class="el" href="structmeshlib_1_1VertMap.html">meshlib::VertMap</a>, shiftFaceId:Option&lt; core::ffi::c_int &gt;)</td></tr>
 <tr class="memitem:af12520f77e8272d345e1b1b739cba655" id="r_af12520f77e8272d345e1b1b739cba655"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af12520f77e8272d345e1b1b739cba655">compute_valids_from_edges</a> (cb:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; bool</td></tr>
 <tr class="memitem:a5a9ba1394a2fee7047c96659504ae98a" id="r_a5a9ba1394a2fee7047c96659504ae98a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a9ba1394a2fee7047c96659504ae98a">stop_updating_valids</a> ()</td></tr>
+<tr class="memitem:a6ba1f15b9780633069d4bf992b5f7b97" id="r_a6ba1f15b9780633069d4bf992b5f7b97"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ba1f15b9780633069d4bf992b5f7b97">resume_updating_valids</a> ()</td></tr>
 <tr class="memitem:a13ae615cbef3e93e78bef22346bfb32f" id="r_a13ae615cbef3e93e78bef22346bfb32f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13ae615cbef3e93e78bef22346bfb32f">updating_valids</a> () const -&gt; bool</td></tr>
 <tr class="memitem:aa595122589c72540b31820af718e2d36" id="r_aa595122589c72540b31820af718e2d36"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa595122589c72540b31820af718e2d36">prefer_edges</a> (stableEdges:&amp;<a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a>)</td></tr>
 <tr class="memitem:a632062fd1f5018e51bb9068ce491e966" id="r_a632062fd1f5018e51bb9068ce491e966"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a632062fd1f5018e51bb9068ce491e966">build_grid_mesh</a> (settings:&amp;<a class="el" href="structmeshlib_1_1GridSettings.html">meshlib::GridSettings</a>, cb:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;) -&gt; bool</td></tr>
@@ -2676,44 +2675,6 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a5409ba30dec06358c080159ef963535a" name="a5409ba30dec06358c080159ef963535a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5409ba30dec06358c080159ef963535a">&#9670;&#160;</a></span>op_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::MeshTopology::op_equal </td>
-          <td>(</td>
-          <td class="paramtype">b:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>compare that two topologies are exactly the same Generated from method <span class="tt">MR::MeshTopology::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_MeshTopology()</span>. </p>
-
-</div>
-</div>
-<a id="a7718b246c640f496b4c84adf1207216a" name="a7718b246c640f496b4c84adf1207216a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7718b246c640f496b4c84adf1207216a">&#9670;&#160;</a></span>op_not_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::MeshTopology::op_not_equal </td>
-          <td>(</td>
-          <td class="paramtype">b:&amp;<a class="el" href="structmeshlib_1_1MeshTopology.html">meshlib::MeshTopology</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>compare that two topologies are exactly the same Generated from method <span class="tt">MR::MeshTopology::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_MeshTopology()</span>. </p>
-
-</div>
-</div>
 <a id="a77c8b5e5b3c8bf539a51bbcd31e58605" name="a77c8b5e5b3c8bf539a51bbcd31e58605"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a77c8b5e5b3c8bf539a51bbcd31e58605">&#9670;&#160;</a></span>org()</h2>
 
@@ -2930,6 +2891,25 @@ Static Public Member Functions</h2></td></tr>
 <p>These function are for parallel mesh creation from different threads. If you are not sure, do not use them.</p>
 <p>resizes all internal vectors and sets the numbers of valid elements in preparation for addPackedPart; edges are resized without initialization (so the user must initialize them using addPackedPart) Generated from method <span class="tt">MR::MeshTopology::resizeBeforeParallelAdd</span>.</p>
 <p>Calls <span class="tt">MR_MeshTopology_resizeBeforeParallelAdd()</span>. </p>
+
+</div>
+</div>
+<a id="a6ba1f15b9780633069d4bf992b5f7b97" name="a6ba1f15b9780633069d4bf992b5f7b97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ba1f15b9780633069d4bf992b5f7b97">&#9670;&#160;</a></span>resume_updating_valids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::MeshTopology::resume_updating_valids </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>resumes updating validVerts(), validFaces(), numValidVerts(), numValidFaces() after stopUpdatingValids(), if since then only vertices and faces were added, all valid, and the others kept their validity; unlike computeValidsFromEdges(), it takes the time of the new elements only; not after resizeBeforeParallelAdd(), which resizes the valid sets: then use computeValidsFromEdges() Generated from method <span class="tt">MR::MeshTopology::resumeUpdatingValids</span>.</p>
+<p>Calls <span class="tt">MR_MeshTopology_resumeUpdatingValids()</span>. </p>
 
 </div>
 </div>

@@ -134,6 +134,7 @@ $(function(){initNavTree('structMR_1_1Mesh.html','','structMR_1_1Mesh-members');
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="structMR_1_1Mesh-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">MR::Mesh Struct Reference<div class="ingroups"><a class="el" href="group__MeshGroup.html">Mesh</a></div></div></div>
 </div><!--header-->
@@ -143,8 +144,6 @@ $(function(){initNavTree('structMR_1_1Mesh.html','','structMR_1_1Mesh-members');
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ad566edd8a184ac216a12a07e9f9270eb" id="r_ad566edd8a184ac216a12a07e9f9270eb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad566edd8a184ac216a12a07e9f9270eb">operator==</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;b) const</td></tr>
-<tr class="memdesc:ad566edd8a184ac216a12a07e9f9270eb"><td class="mdescLeft">&#160;</td><td class="mdescRight">compare that two meshes are exactly the same  <br /></td></tr>
 <tr class="memitem:a5fab8c28312fa8c3ac69c2f63d345f20" id="r_a5fab8c28312fa8c3ac69c2f63d345f20"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5fab8c28312fa8c3ac69c2f63d345f20">orgPnt</a> (EdgeId e) const</td></tr>
 <tr class="memdesc:a5fab8c28312fa8c3ac69c2f63d345f20"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns coordinates of the edge origin  <br /></td></tr>
 <tr class="memitem:a6241859f835aa7cd22f26c1e40b9791a" id="r_a6241859f835aa7cd22f26c1e40b9791a"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6241859f835aa7cd22f26c1e40b9791a">destPnt</a> (EdgeId e) const</td></tr>
@@ -352,6 +351,11 @@ Static Public Member Functions</h2></td></tr>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a91b13898794821d7f88845ebaa6cc1c4" id="r_a91b13898794821d7f88845ebaa6cc1c4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1MeshTopology.html">MeshTopology</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91b13898794821d7f88845ebaa6cc1c4">topology</a></td></tr>
 <tr class="memitem:a9c8ead50efe2f8a111848b488f0a6aca" id="r_a9c8ead50efe2f8a111848b488f0a6aca"><td class="memItemLeft" align="right" valign="top">VertCoords&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c8ead50efe2f8a111848b488f0a6aca">points</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:a3a2306a495417c8e41e334243747d368" id="r_a3a2306a495417c8e41e334243747d368"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a2306a495417c8e41e334243747d368">operator==</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;a, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;b)</td></tr>
+<tr class="memdesc:a3a2306a495417c8e41e334243747d368"><td class="mdescLeft">&#160;</td><td class="mdescRight">compare that two meshes are exactly the same  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>This class represents a mesh, including topology (connectivity) information and point coordinates, as well as some caches to accelerate search algorithms </p>
@@ -3009,33 +3013,6 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ad566edd8a184ac216a12a07e9f9270eb" name="ad566edd8a184ac216a12a07e9f9270eb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad566edd8a184ac216a12a07e9f9270eb">&#9670;&#160;</a></span>operator==()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool MR::Mesh::operator== </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>compare that two meshes are exactly the same </p>
-
-</div>
-</div>
 <a id="a5fab8c28312fa8c3ac69c2f63d345f20" name="a5fab8c28312fa8c3ac69c2f63d345f20"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5fab8c28312fa8c3ac69c2f63d345f20">&#9670;&#160;</a></span>orgPnt()</h2>
 
@@ -4166,6 +4143,38 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 
 <p>for all points not in topology.getValidVerts() sets coordinates to (0,0,0) </p>
+
+</div>
+</div>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
+<a id="a3a2306a495417c8e41e334243747d368" name="a3a2306a495417c8e41e334243747d368"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a2306a495417c8e41e334243747d368">&#9670;&#160;</a></span>operator==</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool operator== </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>compare that two meshes are exactly the same </p>
 
 </div>
 </div>

@@ -10,6 +10,7 @@ var structMR_1_1SelfIntersections_1_1Settings =
     [ "method", "group__GeneralGroup.html#gaface1dd6cc60f50dd76186b73d130994", null ],
     [ "mimicPatch", "group__GeneralGroup.html#ga7bfc384755edd125c08bc81a9f993114", null ],
     [ "new2Old", "group__GeneralGroup.html#gab181aeb8494acac8aa7393da3026d43d", null ],
+    [ "perComponent", "group__GeneralGroup.html#ga60b0bf6cca7bf3e14e569279961b0b86", null ],
     [ "relaxIterations", "group__GeneralGroup.html#gaca7a5619c15bc97f529b69737ac12bb6", null ],
     [ "subdivideEdgeLen", "group__GeneralGroup.html#ga27581dba0d20048070937e95346b4224", null ],
     [ "touchIsIntersection", "group__GeneralGroup.html#gae5606c4ebbd1f6f3acf27a76862219b0", null ]

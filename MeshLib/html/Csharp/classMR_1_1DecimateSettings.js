@@ -1,7 +1,7 @@
 var classMR_1_1DecimateSettings =
 [
     [ "DecimateSettings", "classMR_1_1DecimateSettings.html#ab67032cee10cf045f9a4cee048756b24", null ],
-    [ "DecimateSettings", "classMR_1_1DecimateSettings.html#a206339784cbaca204787e53322fcf9e3", null ],
+    [ "DecimateSettings", "classMR_1_1DecimateSettings.html#a20789a0c0a3b627ca4752177ec48006e", null ],
     [ "DecimateSettings", "classMR_1_1DecimateSettings.html#a99a889cfdc331349b8e18b3b2fc5d088", null ],
     [ "DecimateSettings", "classMR_1_1DecimateSettings.html#aa705d47a48108e8562a3cd9a12128b6d", null ],
     [ "DecimateSettings", "classMR_1_1DecimateSettings.html#a07505c08c620c736e4f5041c08418e2d", null ],
@@ -15,9 +15,10 @@ var classMR_1_1DecimateSettings =
     [ "edgesToCollapse", "classMR_1_1DecimateSettings.html#ac33a8689299b6b4568f76139ac5787b4", null ],
     [ "maxAngleChange", "classMR_1_1DecimateSettings.html#aaf4fbc4bc34e1c036bf7a246dc9a0223", null ],
     [ "maxBdShift", "classMR_1_1DecimateSettings.html#a193a618670d11e983f53b8bbb475dc82", null ],
+    [ "maxCollapsibleEdgeLen", "classMR_1_1DecimateSettings.html#a6424c74559d6b58da6a9de9c971a902f", null ],
     [ "maxDeletedFaces", "classMR_1_1DecimateSettings.html#a64b662015397234cf4f4f4813befbeca", null ],
     [ "maxDeletedVertices", "classMR_1_1DecimateSettings.html#af76fae333b756d5f57ed2fb77c44c0bb", null ],
-    [ "maxEdgeLen", "classMR_1_1DecimateSettings.html#a3aaf8b1370e2f9ecdcbaba611b7a9fb9", null ],
+    [ "maxEdgeLenAfterCollapse", "classMR_1_1DecimateSettings.html#a1b54e55dcf4bd12b45757e3490e7e37b", null ],
     [ "maxError", "classMR_1_1DecimateSettings.html#a040958d62d8f9cf6d834297c179c458a", null ],
     [ "maxTriangleAspectRatio", "classMR_1_1DecimateSettings.html#a7c571da61f8e47c5b445e4a1cdcb37cd", null ],
     [ "minFacesInPart", "classMR_1_1DecimateSettings.html#a112b89ae894d191a8da473e6372dc580", null ],

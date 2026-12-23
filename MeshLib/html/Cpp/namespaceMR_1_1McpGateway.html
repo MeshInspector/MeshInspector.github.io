@@ -175,7 +175,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>If the cache file is missing or its build stamp doesn't match this binary, and the backend isn't already running, spawn the backend hidden so it dumps its tool schemas, then embed the build stamp into the just-written file. Best-effort — failures are logged to stderr but non-fatal. </p>
+<p>If the cache file is missing or was made by another build of the backend, and the backend isn't already running, spawn the backend hidden so it dumps its tool schemas, then embed the build's stamp into the just-written file. Best-effort — failures are logged to stderr but non-fatal. </p>
 
 </div>
 </div>
@@ -431,7 +431,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Replaces the cached tools with the running backend's list and saves it if it differs, so that an offline gateway lists what the backend offered last, e.g. after its update. </p>
+<p>Replaces the cached tools with the running backend's list and saves it if the list or the backend's build differs, so that an offline gateway lists what the backend offered last, e.g. after its update. </p>
 
 </div>
 </div>

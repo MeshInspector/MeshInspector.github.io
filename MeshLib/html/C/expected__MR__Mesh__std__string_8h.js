@@ -8,6 +8,7 @@ var expected__MR__Mesh__std__string_8h =
     [ "MR_expected_MR_Mesh_std_string_DestroyArray", "expected__MR__Mesh__std__string_8h.html#a8b78c42b03358f3393cc7f5fbef295ac", null ],
     [ "MR_expected_MR_Mesh_std_string_error", "expected__MR__Mesh__std__string_8h.html#ac1b40d58d409346cf8f8875297ed3206", null ],
     [ "MR_expected_MR_Mesh_std_string_error_mut", "expected__MR__Mesh__std__string_8h.html#a8bf96e842a6bd6d46cedc605f1628e8c", null ],
+    [ "MR_expected_MR_Mesh_std_string_FromError", "expected__MR__Mesh__std__string_8h.html#a43d81bb712aca5ad8a2bc1939b7f36b0", null ],
     [ "MR_expected_MR_Mesh_std_string_OffsetMutablePtr", "expected__MR__Mesh__std__string_8h.html#ab57b3606c422e4746f6eb749b6d2269d", null ],
     [ "MR_expected_MR_Mesh_std_string_OffsetPtr", "expected__MR__Mesh__std__string_8h.html#ab30031061fea63928f6caac51b9b61b0", null ],
     [ "MR_expected_MR_Mesh_std_string_success", "expected__MR__Mesh__std__string_8h.html#aff05a01f0c6b4bb037682c5c6b0b9e1d", null ],

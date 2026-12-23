@@ -8,6 +8,7 @@ var classMR_1_1PointObject =
     [ "addTag", "classMR_1_1PointObject.html#a67a73ad65b4993aead217da4290ff524", null ],
     [ "applyScale", "classMR_1_1PointObject.html#aec4ab420bf26f4ec743c8ed42cacb0f1", null ],
     [ "assign", "classMR_1_1PointObject.html#a45cf69602b277536625551cf17b26c03", null ],
+    [ "changeLengthUnits", "classMR_1_1PointObject.html#a2b3e02b392e3feca5551686a8588f73b", null ],
     [ "copyAllSolidColors", "classMR_1_1PointObject.html#a2bd5193b39db775904b233842e6c00c3", null ],
     [ "detachFromParent", "classMR_1_1PointObject.html#a703c54677f12d758573bca17aacc9a9a", null ],
     [ "operator MR.FeatureObject", "classMR_1_1PointObject.html#a885a742499ed027d98889e1cfe26e64f", null ],

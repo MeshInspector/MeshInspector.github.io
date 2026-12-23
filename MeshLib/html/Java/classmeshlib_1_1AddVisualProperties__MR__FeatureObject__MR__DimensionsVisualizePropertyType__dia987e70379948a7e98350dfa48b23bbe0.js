@@ -5,6 +5,7 @@ var classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisual
     [ "addChildBefore", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__dia987e70379948a7e98350dfa48b23bbe0.html#a7bf096ecbe92b2519fa9f9d88858733f", null ],
     [ "addTag", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__dia987e70379948a7e98350dfa48b23bbe0.html#abbf1af3a0fc511295066c4866f3531cc", null ],
     [ "applyScale", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__dia987e70379948a7e98350dfa48b23bbe0.html#a58abd5710f708fd4caf714d39fb16072", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__dia987e70379948a7e98350dfa48b23bbe0.html#a2297827505f8c2c9fe9473def6fdf4f0", null ],
     [ "className", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__dia987e70379948a7e98350dfa48b23bbe0.html#a840d44e1d16b87f77e786662231db0ce", null ],
     [ "classNameInPlural", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__dia987e70379948a7e98350dfa48b23bbe0.html#a3e665a8c6e6ed52887e8e07f8b0bba21", null ],
     [ "clone_2", "classmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__dia987e70379948a7e98350dfa48b23bbe0.html#a76a087b87bc34662ddf70d2f821ffb74", null ],

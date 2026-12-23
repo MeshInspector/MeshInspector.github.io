@@ -21,6 +21,7 @@ var MRFeatureObject_8h =
     [ "MR_FeatureObject_addChildBefore", "MRFeatureObject_8h.html#ae0fd448649785cd9f9607c09ba1d745b", null ],
     [ "MR_FeatureObject_addTag", "MRFeatureObject_8h.html#a36e7edf759c5b8bc89ca9011e560e7aa", null ],
     [ "MR_FeatureObject_applyScale", "MRFeatureObject_8h.html#af24a5e414832346cee27a636d78c68aa", null ],
+    [ "MR_FeatureObject_changeLengthUnits", "MRFeatureObject_8h.html#a86fdcdeb5e92e5d005496f7b186e5f19", null ],
     [ "MR_FeatureObject_className", "MRFeatureObject_8h.html#a58c3ae6481ffcc5e7ebfd54041dc2c8d", null ],
     [ "MR_FeatureObject_classNameInPlural", "MRFeatureObject_8h.html#ac8c57083feab1b67ece53b68c662d0b3", null ],
     [ "MR_FeatureObject_clone", "MRFeatureObject_8h.html#abbccd8717d87ec396be58dc8f59d198c", null ],

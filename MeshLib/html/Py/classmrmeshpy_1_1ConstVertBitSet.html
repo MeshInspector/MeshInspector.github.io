@@ -160,7 +160,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae1746f25aa519dc94760ff14b0c71a6b" id="r_ae1746f25aa519dc94760ff14b0c71a6b"><td class="memItemLeft" align="right" valign="top">str&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1746f25aa519dc94760ff14b0c71a6b">__repr__</a> (self)</td></tr>
 <tr class="memitem:a3deb309c6317a0afa622ec2b65614da7" id="r_a3deb309c6317a0afa622ec2b65614da7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1VertBitSet.html">VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3deb309c6317a0afa622ec2b65614da7">__sub__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstVertBitSet.html">ConstVertBitSet</a> b)</td></tr>
 <tr class="memitem:a3f6a0244736f32e4e48d739fae5904f2" id="r_a3f6a0244736f32e4e48d739fae5904f2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1VertBitSet.html">VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f6a0244736f32e4e48d739fae5904f2">__xor__</a> (self, <a class="el" href="classmrmeshpy_1_1ConstVertBitSet.html">ConstVertBitSet</a> b)</td></tr>
+<tr class="memitem:ad60bf3849f39d1864633722ea9663328" id="r_ad60bf3849f39d1864633722ea9663328"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad60bf3849f39d1864633722ea9663328">atomicTest</a> (self, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> n)</td></tr>
 <tr class="memitem:ac497d57aed8abf34baae0e9687fbbdd1" id="r_ac497d57aed8abf34baae0e9687fbbdd1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1VertId.html">VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac497d57aed8abf34baae0e9687fbbdd1">backId</a> (self)</td></tr>
+<tr class="memitem:ae6e063976be2e130985f524cf6ac447e" id="r_ae6e063976be2e130985f524cf6ac447e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6e063976be2e130985f524cf6ac447e">countInRange</a> (self, <a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a> n, int len)</td></tr>
 <tr class="memitem:a83ae78b75a214bad5072f8d2944de7be" id="r_a83ae78b75a214bad5072f8d2944de7be"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1VertId.html">VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a83ae78b75a214bad5072f8d2944de7be">endId</a> (self)</td></tr>
 <tr class="memitem:a126a6b6082ab33f4acb9a36426de26aa" id="r_a126a6b6082ab33f4acb9a36426de26aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1VertId.html">VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a126a6b6082ab33f4acb9a36426de26aa">find_first</a> (self)</td></tr>
 <tr class="memitem:aa583a425d0c44ad0d0a4f773ba862c83" id="r_aa583a425d0c44ad0d0a4f773ba862c83"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1VertId.html">VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa583a425d0c44ad0d0a4f773ba862c83">find_first_not_set</a> (self)</td></tr>
@@ -217,7 +219,7 @@ Additional Inherited Members</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">Generated from:  MR::VertBitSet
-Aliases:  ColorMapAggregator_VertTag_ElementBitSet, Vector_VertBitSet_ObjId.const_pointer, Vector_VertBitSet_ObjId.const_reference, Vector_VertBitSet_ObjId.pointer, Vector_VertBitSet_ObjId.reference, Vector_VertBitSet_ObjId.value_type
+Aliases:  ColorMapAggregator_VertTag_ElementBitSet
 
 Vector&lt;bool, I&gt; like container (random-access, I - index type, bool - value type)
 with all bits after size() considered off during testing
@@ -310,7 +312,8 @@ Implicit copy constructor.
         </tr>
       </table>
 </div><div class="memdoc">
-
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
 </div>
 </div>
 <a id="a257df882151c3b3fb12b540da11b83c0" name="a257df882151c3b3fb12b540da11b83c0"></a>
@@ -348,7 +351,8 @@ Implicit copy constructor.
         </tr>
       </table>
 </div><div class="memdoc">
-
+<pre class="fragment">compare that two bit sets have the same set bits (they can be equal even if sizes are distinct but last bits are off)
+</pre> 
 </div>
 </div>
 <a id="a67aabb910c609f6fe7c997df3c1e40ed" name="a67aabb910c609f6fe7c997df3c1e40ed"></a>
@@ -431,6 +435,31 @@ Implicit copy constructor.
 
 </div>
 </div>
+<a id="ad60bf3849f39d1864633722ea9663328" name="ad60bf3849f39d1864633722ea9663328"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad60bf3849f39d1864633722ea9663328">&#9670;&#160;</a></span>atomicTest()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstVertBitSet.atomicTest </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns n-th bit (false if n is beyond the size, as in test); unlike test, it is safe to call simultaneously with atomic modifications
+of any bits of the same bitset from other threads, provided no other modification of the bitset (including resizing) is performed in parallel
+</pre> 
+<p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a733a890749c4438b7454ef704ff0b9fc">mrmeshpy.ConstBitSet</a>.</p>
+
+</div>
+</div>
 <a id="ac497d57aed8abf34baae0e9687fbbdd1" name="ac497d57aed8abf34baae0e9687fbbdd1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ac497d57aed8abf34baae0e9687fbbdd1">&#9670;&#160;</a></span>backId()</h2>
 
@@ -476,6 +505,35 @@ Implicit copy constructor.
 <pre class="fragment">[beginId(), endId()) is the range of all bits in the set
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a70e96a2f2742c353e5d5bf15300575bd">mrmeshpy.ConstBitSet</a>.</p>
+
+</div>
+</div>
+<a id="ae6e063976be2e130985f524cf6ac447e" name="ae6e063976be2e130985f524cf6ac447e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae6e063976be2e130985f524cf6ac447e">&#9670;&#160;</a></span>countInRange()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> int mrmeshpy.ConstVertBitSet.countInRange </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVertId.html">ConstVertId</a></td>          <td class="paramname"><span class="paramname"><em>n</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>len</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">computes the number of set bits in the range [n, n + len); all bits after size() are considered as not-set
+</pre> 
+<p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstBitSet.html#a7e2864ca77b3b6ba79652d75386c5110">mrmeshpy.ConstBitSet</a>.</p>
 
 </div>
 </div>

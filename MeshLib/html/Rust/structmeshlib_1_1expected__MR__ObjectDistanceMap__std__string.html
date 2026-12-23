@@ -165,6 +165,7 @@ Public Member Functions</h2></td></tr>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ab870fca91c99a6c3354a9f8135cf0442" id="r_ab870fca91c99a6c3354a9f8135cf0442"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab870fca91c99a6c3354a9f8135cf0442">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__ObjectDistanceMap__std__string.html">meshlib::expected_MR_ObjectDistanceMap_std_string</a> &gt;</td></tr>
 <tr class="memitem:acc0dbc8b8730c0e21d3b1d23f363ea50" id="r_acc0dbc8b8730c0e21d3b1d23f363ea50"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc0dbc8b8730c0e21d3b1d23f363ea50">construct_from_another</a> (other:meshlib::Owned&lt; <a class="el" href="structmeshlib_1_1expected__MR__ObjectDistanceMap__std__string.html">meshlib::expected_MR_ObjectDistanceMap_std_string</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__ObjectDistanceMap__std__string.html">meshlib::expected_MR_ObjectDistanceMap_std_string</a> &gt;</td></tr>
+<tr class="memitem:a98c0af92081cb38dc9047221558e9284" id="r_a98c0af92081cb38dc9047221558e9284"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98c0af92081cb38dc9047221558e9284">from_error</a> (error:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__ObjectDistanceMap__std__string.html">meshlib::expected_MR_ObjectDistanceMap_std_string</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
 </table>
@@ -291,6 +292,33 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>If this instance represents an error, returns the stored <span class="tt">std::string</span>. Otherwise null. This version returns a mutable pointer.</p>
 <p>Calls <span class="tt">MR_expected_MR_ObjectDistanceMap_std_string_error_mut()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a98c0af92081cb38dc9047221558e9284" name="a98c0af92081cb38dc9047221558e9284"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98c0af92081cb38dc9047221558e9284">&#9670;&#160;</a></span>from_error()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::expected_MR_ObjectDistanceMap_std_string::from_error </td>
+          <td>(</td>
+          <td class="paramtype">error:&amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
+          <td> -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__ObjectDistanceMap__std__string.html">meshlib::expected_MR_ObjectDistanceMap_std_string</a> &gt;</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Constructs an instance representing an error, storing a copy of <span class="tt">error</span>.</p>
+<p>Calls <span class="tt">MR_expected_MR_ObjectDistanceMap_std_string_FromError()</span>. </p>
 
 </div>
 </div>

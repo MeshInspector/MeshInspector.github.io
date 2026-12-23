@@ -26,8 +26,6 @@ var classmeshlib_1_1FaceNormals =
     [ "index", "classmeshlib_1_1FaceNormals.html#a4301b901e839cd4dc991112fde73c768", null ],
     [ "index_mut", "classmeshlib_1_1FaceNormals.html#a66d1ba715ce54dd21151063a29670b7d", null ],
     [ "max_size", "classmeshlib_1_1FaceNormals.html#aba41b7ffe361ab414bb0137714201d53", null ],
-    [ "opEqual", "classmeshlib_1_1FaceNormals.html#afaa50a2407e263270fccd56223a6318f", null ],
-    [ "opNotEqual", "classmeshlib_1_1FaceNormals.html#a2c695f344866ec7ee37ca95b2c0af11a", null ],
     [ "pop_back", "classmeshlib_1_1FaceNormals.html#aec2e1c8b384afd8c3457c7c756364576", null ],
     [ "push_back_const_MR_Vector3f_ref", "classmeshlib_1_1FaceNormals.html#a84e7f276767b5aac71aed92534a02eb2", null ],
     [ "push_back_MR_Vector3f_rvalue_ref", "classmeshlib_1_1FaceNormals.html#ae11066a1601ec8dbdc74e5d0e470d901", null ],

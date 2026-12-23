@@ -26,8 +26,6 @@ var classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId =
     [ "index", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a9b2dcd188edf488737a0128f39a23ce3", null ],
     [ "index_mut", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a35a9c346c0ee17ccc6101ae9df68639a", null ],
     [ "max_size", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a837af210104bb0a8c95023c74ad2616e", null ],
-    [ "opEqual", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#ab5abe65318c1efd48dd1f344e508e55c", null ],
-    [ "opNotEqual", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#ae2ced756ddac381596bb2ed7f1db1755", null ],
     [ "pop_back", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#ab221d0b855a98390cf12468c52850091", null ],
     [ "push_back_const_std_filesystem_path_ref", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a6d6e5c59596a5cf896f6f438880b0696", null ],
     [ "push_back_std_filesystem_path_rvalue_ref", "classmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a1e91c55e449fa4dc12911e0b1909510c", null ],

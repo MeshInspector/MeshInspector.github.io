@@ -10,6 +10,7 @@ var classmeshlib_1_1ObjectGcode =
     [ "applyScale", "classmeshlib_1_1ObjectGcode.html#a58fdd4a234e3499892fac9aa8ee775b6", null ],
     [ "assignFromAnother", "classmeshlib_1_1ObjectGcode.html#a58803f34e85df4600820fe843778f0a5", null ],
     [ "avgEdgeLen", "classmeshlib_1_1ObjectGcode.html#aa8ed30445a0922c41808b0fd64670d7f", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1ObjectGcode.html#a857d6bb08ca85f7d17cfe8f060a77f5c", null ],
     [ "className", "classmeshlib_1_1ObjectGcode.html#a6e7ea4e924e48d53dfb8af1951c2c43a", null ],
     [ "classNameInPlural", "classmeshlib_1_1ObjectGcode.html#a8f06f214aea7748d3d95fa8e678af38b", null ],
     [ "clone_2", "classmeshlib_1_1ObjectGcode.html#adb2baafea4361803c088000e9a03dc02", null ],

@@ -3,6 +3,7 @@ var group__SurfaceDistanceBuilder =
     [ "MR::VertDistance", "structMR_1_1VertDistance.html", [
       [ "VertDistance", "structMR_1_1VertDistance.html#ae19ef1f7b79abb8e541d35f8cb12a614", null ],
       [ "VertDistance", "structMR_1_1VertDistance.html#a7e288480095c91d543447305bb312076", null ],
+      [ "operator<", "structMR_1_1VertDistance.html#a502a3dfc5ba1380d9b2a1e7e9eb26938", null ],
       [ "distance", "structMR_1_1VertDistance.html#a6a8273bff57db797404893811ae3f24a", null ],
       [ "vert", "structMR_1_1VertDistance.html#ab32da452523a0d3cd61407d73b038145", null ]
     ] ],
@@ -20,6 +21,5 @@ var group__SurfaceDistanceBuilder =
       [ "setNoLocalMinima", "classMR_1_1SurfaceDistanceBuilder.html#aca551a1d988ee6ec2198798bad6567c0", null ],
       [ "takeDistanceMap", "classMR_1_1SurfaceDistanceBuilder.html#aa5c104e6de91cb67a4df448454913a0d", null ]
     ] ],
-    [ "MR::getFieldAtC", "group__SurfaceDistanceBuilder.html#ga6dbea68a5e40bf1878ced341fab86b83", null ],
-    [ "MR::operator<", "group__SurfaceDistanceBuilder.html#ga6116f007cc43a35299cac2d382c9ba9e", null ]
+    [ "MR::getFieldAtC", "group__SurfaceDistanceBuilder.html#ga6dbea68a5e40bf1878ced341fab86b83", null ]
 ];

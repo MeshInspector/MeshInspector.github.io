@@ -378,7 +378,7 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMeshFixer_8h.html">MRMesh/MRMeshFixer.h</a>&gt;</code></p>
-<p>if the edge e has both left and right triangular faces and the degree of dest( e ) is 2, then eliminates left( e ), right( e ), e, e.sym(), next( e ), dest( e ), and returns prev( e ); if the degree of org( e ) is 2 as well (a pillow: two triangles glued along all three edges, a closed part without volume), then eliminates both triangles with all their edges and vertices only if both triangles are present and <code class="param">eliminatePillows</code>, and returns e (a lone edge now); if region is provided then eliminated faces are excluded from it; otherwise returns invalid edge </p>
+<p>if the edge e has both left and right triangular faces and the degree of dest( e ) is 2, then eliminates left( e ), right( e ), e, e.sym(), next( e ), dest( e ), and returns prev( e ); if the degree of org( e ) is 2 as well (a pillow: two triangles glued along all three edges, a closed part without volume), then eliminates both triangles with all their edges and vertices only if both triangles are present and <code class="param">eliminatePillows</code>, and returns e (a lone edge now); with <code class="param">eliminatePillows</code> the same happens if no faces are beyond both prev( e ) and next( e ), since merged they would make an edge without faces; if region is provided then eliminated faces are excluded from it; otherwise returns invalid edge </p>
 
 </div>
 </div>

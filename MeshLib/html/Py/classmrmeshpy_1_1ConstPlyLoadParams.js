@@ -11,5 +11,6 @@ var classmrmeshpy_1_1ConstPlyLoadParams =
     [ "texture", "classmrmeshpy_1_1ConstPlyLoadParams.html#a7d44ba846aed82207411b831f3e4da83", null ],
     [ "triCornerUvCoords", "classmrmeshpy_1_1ConstPlyLoadParams.html#ad2fb5b9553c6eda47af3d0dce083f1eb", null ],
     [ "tris", "classmrmeshpy_1_1ConstPlyLoadParams.html#a4d09042ddf254d03128a6f1de1cc59fc", null ],
-    [ "uvCoords", "classmrmeshpy_1_1ConstPlyLoadParams.html#a73a6c04359324c944da79907bae15a30", null ]
+    [ "uvCoords", "classmrmeshpy_1_1ConstPlyLoadParams.html#a73a6c04359324c944da79907bae15a30", null ],
+    [ "xf", "classmrmeshpy_1_1ConstPlyLoadParams.html#a600638b445e46303d67c1773c5481996", null ]
 ];

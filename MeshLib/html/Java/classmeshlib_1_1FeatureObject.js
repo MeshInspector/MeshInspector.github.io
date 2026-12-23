@@ -5,6 +5,7 @@ var classmeshlib_1_1FeatureObject =
     [ "addChildBefore", "classmeshlib_1_1FeatureObject.html#af785c74708b13b131fc49651b82e6e24", null ],
     [ "addTag", "classmeshlib_1_1FeatureObject.html#a8cceb0967083b6d0da90f6b8cff80f8f", null ],
     [ "applyScale", "classmeshlib_1_1FeatureObject.html#a3a714df44fd490a071eac1d9e3aebb28", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1FeatureObject.html#a43fd3fd9e7c928ba651772c94c589bcf", null ],
     [ "className", "classmeshlib_1_1FeatureObject.html#a9a2da87bd23a18c632936eb62396da7d", null ],
     [ "classNameInPlural", "classmeshlib_1_1FeatureObject.html#ad3f28b40adef3b6bb1a9068ec4c576eb", null ],
     [ "clone_2", "classmeshlib_1_1FeatureObject.html#a2f229c0cce1fdfdbbb8750f0a836a244", null ],

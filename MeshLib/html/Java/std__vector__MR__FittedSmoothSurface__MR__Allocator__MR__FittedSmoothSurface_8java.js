@@ -1,0 +1,4 @@
+var std__vector__MR__FittedSmoothSurface__MR__Allocator__MR__FittedSmoothSurface_8java =
+[
+    [ "meshlib.std_vector_MR_FittedSmoothSurface_MR_Allocator_MR_FittedSmoothSurface", "classmeshlib_1_1std__vector__MR__FittedSmoothSurface__MR__Allocator__MR__FittedSmoothSurface.html", "classmeshlib_1_1std__vector__MR__FittedSmoothSurface__MR__Allocator__MR__FittedSmoothSurface" ]
+];

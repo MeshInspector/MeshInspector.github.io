@@ -201,6 +201,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ae0e6788ee4ebe5486c6a53e752e3361a" id="r_ae0e6788ee4ebe5486c6a53e752e3361a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0e6788ee4ebe5486c6a53e752e3361a">MR_SceneRootObject_worldXf</a> (const <a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *_this, const <a class="el" href="structMR__ViewportId.html">MR_ViewportId</a> *id, bool *isDef)</td></tr>
 <tr class="memitem:a0bd8202822459ef67aeae3387deff532" id="r_a0bd8202822459ef67aeae3387deff532"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0bd8202822459ef67aeae3387deff532">MR_SceneRootObject_setWorldXf</a> (<a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *_this, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *xf, const <a class="el" href="structMR__ViewportId.html">MR_ViewportId</a> *id)</td></tr>
 <tr class="memitem:a70f21e87291d9bba613760f7288babed" id="r_a70f21e87291d9bba613760f7288babed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70f21e87291d9bba613760f7288babed">MR_SceneRootObject_applyScale</a> (<a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *_this, float scaleFactor)</td></tr>
+<tr class="memitem:a89318e5b51fb4f83f759050cea919d10" id="r_a89318e5b51fb4f83f759050cea919d10"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89318e5b51fb4f83f759050cea919d10">MR_SceneRootObject_changeLengthUnits</a> (<a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *_this, float scaleFactor)</td></tr>
 <tr class="memitem:a13a5fc06d9d7afcb3868f69888a32841" id="r_a13a5fc06d9d7afcb3868f69888a32841"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a85b2b5f875361920283d305645987092">MR_ViewportMask</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a13a5fc06d9d7afcb3868f69888a32841">MR_SceneRootObject_globalVisibilityMask</a> (const <a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *_this)</td></tr>
 <tr class="memitem:ae5fb74b324b704935d18717e30463781" id="r_ae5fb74b324b704935d18717e30463781"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5fb74b324b704935d18717e30463781">MR_SceneRootObject_globalVisibility</a> (const <a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *_this, const <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a85b2b5f875361920283d305645987092">MR_ViewportMask</a> *viewportMask)</td></tr>
 <tr class="memitem:a63562212b73792db4f568c0f094da9fc" id="r_a63562212b73792db4f568c0f094da9fc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a63562212b73792db4f568c0f094da9fc">MR_SceneRootObject_setGlobalVisibility</a> (<a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *_this, bool on, const <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a85b2b5f875361920283d305645987092">MR_ViewportMask</a> *viewportMask)</td></tr>
@@ -710,6 +711,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SceneRootObject::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved in the return value. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a89318e5b51fb4f83f759050cea919d10" name="a89318e5b51fb4f83f759050cea919d10"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a89318e5b51fb4f83f759050cea919d10">&#9670;&#160;</a></span>MR_SceneRootObject_changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_SceneRootObject_changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a885f919fff839030c6725c849e0db23a">MR_SceneRootObject</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::SceneRootObject::changeLengthUnits</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
 
 </div>
 </div>

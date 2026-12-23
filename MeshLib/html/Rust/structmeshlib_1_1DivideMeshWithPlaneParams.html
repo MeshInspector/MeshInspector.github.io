@@ -168,11 +168,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:af5cc5d82b39bbabbd3dc673d35d3539b" id="r_af5cc5d82b39bbabbd3dc673d35d3539b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af5cc5d82b39bbabbd3dc673d35d3539b">errors</a> () const -&gt; *const *mut meshlib::ffi::MR_std_vector_std_string</td></tr>
 <tr class="memitem:a2e1b4645b187b7fdaee9e068ea55dd01" id="r_a2e1b4645b187b7fdaee9e068ea55dd01"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e1b4645b187b7fdaee9e068ea55dd01">errors_mut</a> () -&gt; *mut *mut meshlib::ffi::MR_std_vector_std_string</td></tr>
 <tr class="memitem:ae34b0a9fef2629e3b4292133b48106af" id="r_ae34b0a9fef2629e3b4292133b48106af"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae34b0a9fef2629e3b4292133b48106af">set_errors</a> (value:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__string.html">meshlib::std_vector_std_string</a> &gt;)</td></tr>
+<tr class="memitem:a9863cfe866d533ce103177cf852cbdc9" id="r_a9863cfe866d533ce103177cf852cbdc9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9863cfe866d533ce103177cf852cbdc9">fill_crossing_contours</a> () const -&gt; &amp;bool</td></tr>
+<tr class="memitem:a65ee47323d2db8adc2966084dc0af139" id="r_a65ee47323d2db8adc2966084dc0af139"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65ee47323d2db8adc2966084dc0af139">fill_crossing_contours_mut</a> () -&gt; &amp;mut bool</td></tr>
+<tr class="memitem:ab0910c10290dfa310a064a62230e4fe2" id="r_ab0910c10290dfa310a064a62230e4fe2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0910c10290dfa310a064a62230e4fe2">set_fill_crossing_contours</a> (value:bool)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:ac3eaecc22b99af13927398449cbe9039" id="r_ac3eaecc22b99af13927398449cbe9039"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac3eaecc22b99af13927398449cbe9039">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DivideMeshWithPlaneParams.html">meshlib::DivideMeshWithPlaneParams</a> &gt;</td></tr>
-<tr class="memitem:a470d1eba6b071edbd372c756a926ac56" id="r_a470d1eba6b071edbd372c756a926ac56"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a470d1eba6b071edbd372c756a926ac56">construct_from</a> (eps:f32, fillCut:bool, subdivideFilling:bool, otherPart:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1ObjectMeshData.html">meshlib::ObjectMeshData</a> &gt;, errors:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__string.html">meshlib::std_vector_std_string</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DivideMeshWithPlaneParams.html">meshlib::DivideMeshWithPlaneParams</a> &gt;</td></tr>
+<tr class="memitem:adf357826d76111df7fb7d91f20c58bc3" id="r_adf357826d76111df7fb7d91f20c58bc3"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf357826d76111df7fb7d91f20c58bc3">construct_from</a> (eps:f32, fillCut:bool, subdivideFilling:bool, otherPart:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1ObjectMeshData.html">meshlib::ObjectMeshData</a> &gt;, errors:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__string.html">meshlib::std_vector_std_string</a> &gt;, fillCrossingContours:bool) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DivideMeshWithPlaneParams.html">meshlib::DivideMeshWithPlaneParams</a> &gt;</td></tr>
 <tr class="memitem:abffbbed7a8b69077c5bd78f3fecb102f" id="r_abffbbed7a8b69077c5bd78f3fecb102f"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abffbbed7a8b69077c5bd78f3fecb102f">construct_from_another</a> (_other:&amp;<a class="el" href="structmeshlib_1_1DivideMeshWithPlaneParams.html">meshlib::DivideMeshWithPlaneParams</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DivideMeshWithPlaneParams.html">meshlib::DivideMeshWithPlaneParams</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
@@ -202,8 +205,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a470d1eba6b071edbd372c756a926ac56" name="a470d1eba6b071edbd372c756a926ac56"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a470d1eba6b071edbd372c756a926ac56">&#9670;&#160;</a></span>construct_from()</h2>
+<a id="adf357826d76111df7fb7d91f20c58bc3" name="adf357826d76111df7fb7d91f20c58bc3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf357826d76111df7fb7d91f20c58bc3">&#9670;&#160;</a></span>construct_from()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -234,7 +237,12 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">errors:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__string.html">meshlib::std_vector_std_string</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DivideMeshWithPlaneParams.html">meshlib::DivideMeshWithPlaneParams</a> &gt;</td>
+          <td class="paramtype">errors:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__string.html">meshlib::std_vector_std_string</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">fillCrossingContours:bool</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DivideMeshWithPlaneParams.html">meshlib::DivideMeshWithPlaneParams</a> &gt;</td>
         </tr>
       </table>
   </td>
@@ -348,6 +356,44 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>optional output list of errors that could possibly happen during 'divideMeshWithPlane' function call Returns a mutable pointer to a member variable of class <span class="tt">MR::DivideMeshWithPlaneParams</span> named <span class="tt">errors</span>.</p>
 <p>Calls <span class="tt">MR_DivideMeshWithPlaneParams_GetMutable_errors()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a9863cfe866d533ce103177cf852cbdc9" name="a9863cfe866d533ce103177cf852cbdc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9863cfe866d533ce103177cf852cbdc9">&#9670;&#160;</a></span>fill_crossing_contours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DivideMeshWithPlaneParams::fill_crossing_contours </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if set and fillContours2D fails, as on cut contours crossing each other (a self-intersecting mesh), fills the cut anyway by monotone chords (every contour alone if none fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Returns a pointer to a member variable of class <span class="tt">MR::DivideMeshWithPlaneParams</span> named <span class="tt">fillCrossingContours</span>.</p>
+<p>Calls <span class="tt">MR_DivideMeshWithPlaneParams_Get_fillCrossingContours()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a65ee47323d2db8adc2966084dc0af139" name="a65ee47323d2db8adc2966084dc0af139"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a65ee47323d2db8adc2966084dc0af139">&#9670;&#160;</a></span>fill_crossing_contours_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DivideMeshWithPlaneParams::fill_crossing_contours_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if set and fillContours2D fails, as on cut contours crossing each other (a self-intersecting mesh), fills the cut anyway by monotone chords (every contour alone if none fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Returns a mutable pointer to a member variable of class <span class="tt">MR::DivideMeshWithPlaneParams</span> named <span class="tt">fillCrossingContours</span>.</p>
+<p>Calls <span class="tt">MR_DivideMeshWithPlaneParams_GetMutable_fillCrossingContours()</span>. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -489,6 +535,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>optional output list of errors that could possibly happen during 'divideMeshWithPlane' function call Modifies a member variable of class <span class="tt">MR::DivideMeshWithPlaneParams</span> named <span class="tt">errors</span>.</p>
 <p>Calls <span class="tt">MR_DivideMeshWithPlaneParams_Set_errors()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">errors</span>. </p>
+
+</div>
+</div>
+<a id="ab0910c10290dfa310a064a62230e4fe2" name="ab0910c10290dfa310a064a62230e4fe2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0910c10290dfa310a064a62230e4fe2">&#9670;&#160;</a></span>set_fill_crossing_contours()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::DivideMeshWithPlaneParams::set_fill_crossing_contours </td>
+          <td>(</td>
+          <td class="paramtype">value:bool</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if set and fillContours2D fails, as on cut contours crossing each other (a self-intersecting mesh), fills the cut anyway by monotone chords (every contour alone if none fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Modifies a member variable of class <span class="tt">MR::DivideMeshWithPlaneParams</span> named <span class="tt">fillCrossingContours</span>.</p>
+<p>Calls <span class="tt">MR_DivideMeshWithPlaneParams_Set_fillCrossingContours()</span>. </p>
 
 </div>
 </div>

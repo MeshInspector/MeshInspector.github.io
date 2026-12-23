@@ -10,6 +10,7 @@ var classmeshlib_1_1Object =
     [ "assignFromAnother", "classmeshlib_1_1Object.html#add7aa21c13d5ba752e421ad9f1d5145d", null ],
     [ "asType", "classmeshlib_1_1Object.html#aacd2c4189fe1996fb22eb8746928d540", null ],
     [ "asType_mut", "classmeshlib_1_1Object.html#af11b626ec6e052c187119c0c5bb4bc0e", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1Object.html#abe2659f26728167b4058d215a2f1fc85", null ],
     [ "children", "classmeshlib_1_1Object.html#a496750a627dee78ad74540dd22e76f1b", null ],
     [ "children_mut", "classmeshlib_1_1Object.html#a0ecbbef97383fa91f836fc2957f8cdd2", null ],
     [ "className", "classmeshlib_1_1Object.html#a5c12426ba3c656e37e438d59939dbf6a", null ],

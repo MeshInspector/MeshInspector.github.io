@@ -234,6 +234,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0d9229dafb9145a7f9703118e810cedb" id="r_a0d9229dafb9145a7f9703118e810cedb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d9229dafb9145a7f9703118e810cedb">worldXf</a> (<a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id, <a class="el" href="classmeshlib_1_1bool__output.html">meshlib.bool_output</a> isDef)</td></tr>
 <tr class="memitem:aac056e9d54044c4eb07ecb1602bb3e35" id="r_aac056e9d54044c4eb07ecb1602bb3e35"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aac056e9d54044c4eb07ecb1602bb3e35">setWorldXf</a> (<a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> <a class="el" href="#a57f24edb4d1a752cdac19f83aa4c7fb8">xf</a>, <a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id)</td></tr>
 <tr class="memitem:a89a59c7cc4d8afcd2bb010af9859fc09" id="r_a89a59c7cc4d8afcd2bb010af9859fc09"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a89a59c7cc4d8afcd2bb010af9859fc09">applyScale</a> (float scaleFactor)</td></tr>
+<tr class="memitem:a36d850eba462536019c031fe25fd7775" id="r_a36d850eba462536019c031fe25fd7775"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36d850eba462536019c031fe25fd7775">changeLengthUnits</a> (float scaleFactor)</td></tr>
 <tr class="memitem:ac9e2725c48dbca779e5596d157e255e3" id="r_ac9e2725c48dbca779e5596d157e255e3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac9e2725c48dbca779e5596d157e255e3">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:af8c14ab9f47c1281637b673955f8b8f0" id="r_af8c14ab9f47c1281637b673955f8b8f0"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8c14ab9f47c1281637b673955f8b8f0">globalVisibility</a> (<a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a26d17124713b2e2c9faed4d05702aa33" id="r_a26d17124713b2e2c9faed4d05702aa33"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a26d17124713b2e2c9faed4d05702aa33">setGlobalVisibility</a> (boolean on, <a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
@@ -477,6 +478,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::PointMeasurementObject::operator=</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_PointMeasurementObject_AssignFromAnother()</span>. </p>
+
+</div>
+</div>
+<a id="a36d850eba462536019c031fe25fd7775" name="a36d850eba462536019c031fe25fd7775"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a36d850eba462536019c031fe25fd7775">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.PointMeasurementObject.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::PointMeasurementObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_PointMeasurementObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

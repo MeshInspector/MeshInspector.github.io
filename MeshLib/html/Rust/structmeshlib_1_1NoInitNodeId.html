@@ -157,9 +157,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a53f6eb0fddc78c82d142bf84fd9ba9c3" id="r_a53f6eb0fddc78c82d142bf84fd9ba9c3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a53f6eb0fddc78c82d142bf84fd9ba9c3">assign_from_another</a> (_other:&amp;<a class="el" href="structmeshlib_1_1NoInitNodeId.html">meshlib::NoInitNodeId</a>) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1NoInitNodeId.html">meshlib::NoInitNodeId</a></td></tr>
 <tr class="memitem:a002d772f03f321f31ce004d2fcbd65f8" id="r_a002d772f03f321f31ce004d2fcbd65f8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a002d772f03f321f31ce004d2fcbd65f8">valid</a> () const -&gt; bool</td></tr>
 <tr class="memitem:a07e745ecc9e2aeaf6943cfefbea31fa7" id="r_a07e745ecc9e2aeaf6943cfefbea31fa7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07e745ecc9e2aeaf6943cfefbea31fa7">get</a> () -&gt; &amp;mut core::ffi::c_int</td></tr>
-<tr class="memitem:ab01258d682d80028d4d4aa5cfc8f5109" id="r_ab01258d682d80028d4d4aa5cfc8f5109"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab01258d682d80028d4d4aa5cfc8f5109">op_equal_mr_node_id</a> (b:meshlib::NodeId) const -&gt; bool</td></tr>
-<tr class="memitem:a8605232c445b1693df09af8370e2161f" id="r_a8605232c445b1693df09af8370e2161f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8605232c445b1693df09af8370e2161f">op_not_equal_mr_node_id</a> (b:meshlib::NodeId) const -&gt; bool</td></tr>
-<tr class="memitem:ab497a0219aedfbc3a814a89d158e976e" id="r_ab497a0219aedfbc3a814a89d158e976e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab497a0219aedfbc3a814a89d158e976e">op_less_mr_node_id</a> (b:meshlib::NodeId) const -&gt; bool</td></tr>
 <tr class="memitem:aa57a0452bd78f138055f9eca5c625dc3" id="r_aa57a0452bd78f138055f9eca5c625dc3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa57a0452bd78f138055f9eca5c625dc3">sub_assign</a> (a:core::ffi::c_int) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1NodeId.html">meshlib::NodeId</a></td></tr>
 <tr class="memitem:a4b0771bba4bd2141cc14a9d927b73122" id="r_a4b0771bba4bd2141cc14a9d927b73122"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b0771bba4bd2141cc14a9d927b73122">add_assign</a> (a:core::ffi::c_int) -&gt; &amp;mut <a class="el" href="structmeshlib_1_1NodeId.html">meshlib::NodeId</a></td></tr>
 <tr class="memitem:a4700ceb0fe0f82d7d463b15e76ee51f0" id="r_a4700ceb0fe0f82d7d463b15e76ee51f0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4700ceb0fe0f82d7d463b15e76ee51f0">id_</a> () const -&gt; &amp;core::ffi::c_int</td></tr>
@@ -395,63 +392,6 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Constructs an empty (default-constructed) instance.</p>
 <p>Calls <span class="tt">MR_NoInitNodeId_DefaultConstruct()</span>. </p>
-
-</div>
-</div>
-<a id="ab01258d682d80028d4d4aa5cfc8f5109" name="ab01258d682d80028d4d4aa5cfc8f5109"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab01258d682d80028d4d4aa5cfc8f5109">&#9670;&#160;</a></span>op_equal_mr_node_id()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::NoInitNodeId::op_equal_mr_node_id </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::NodeId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::NoInitNodeId::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_NoInitNodeId_MR_NodeId()</span>. </p>
-
-</div>
-</div>
-<a id="ab497a0219aedfbc3a814a89d158e976e" name="ab497a0219aedfbc3a814a89d158e976e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab497a0219aedfbc3a814a89d158e976e">&#9670;&#160;</a></span>op_less_mr_node_id()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::NoInitNodeId::op_less_mr_node_id </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::NodeId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::NoInitNodeId::operator&lt;</span>.</p>
-<p>Calls <span class="tt">MR_less_MR_NoInitNodeId_MR_NodeId()</span>. </p>
-
-</div>
-</div>
-<a id="a8605232c445b1693df09af8370e2161f" name="a8605232c445b1693df09af8370e2161f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8605232c445b1693df09af8370e2161f">&#9670;&#160;</a></span>op_not_equal_mr_node_id()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::NoInitNodeId::op_not_equal_mr_node_id </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::NodeId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::NoInitNodeId::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_NoInitNodeId_MR_NodeId()</span>. </p>
 
 </div>
 </div>

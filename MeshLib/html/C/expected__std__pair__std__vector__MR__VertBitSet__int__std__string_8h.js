@@ -9,6 +9,7 @@ var expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h =
     [ "MR_expected_std_pair_std_vector_MR_VertBitSet_int_std_string_DestroyArray", "expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h.html#a52a19f0685dbdb467e8027de06bdf701", null ],
     [ "MR_expected_std_pair_std_vector_MR_VertBitSet_int_std_string_error", "expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h.html#aae88a366fc375883696ef1659c65326f", null ],
     [ "MR_expected_std_pair_std_vector_MR_VertBitSet_int_std_string_error_mut", "expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h.html#a8f8274edcce7dc2fcc0507d864695b6d", null ],
+    [ "MR_expected_std_pair_std_vector_MR_VertBitSet_int_std_string_FromError", "expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h.html#a1af43bf7f25afce6bfa83332de87fa1e", null ],
     [ "MR_expected_std_pair_std_vector_MR_VertBitSet_int_std_string_OffsetMutablePtr", "expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h.html#a8d7301176ac5e10d365a6bf52972e2bb", null ],
     [ "MR_expected_std_pair_std_vector_MR_VertBitSet_int_std_string_OffsetPtr", "expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h.html#a19787ec8cb50accf202a8dd3afd2a0bd", null ],
     [ "MR_expected_std_pair_std_vector_MR_VertBitSet_int_std_string_success", "expected__std__pair__std__vector__MR__VertBitSet__int__std__string_8h.html#ae1c427df0bf0e1f886fb82088913134f", null ],

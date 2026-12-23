@@ -133,6 +133,7 @@ $(function(){initNavTree('structMR_1_1IOFilter.html','','structMR_1_1IOFilter-me
   <div class="summary">
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-attribs">Public Attributes</a> &#124;
+<a href="#friends">Friends</a> &#124;
 <a href="structMR_1_1IOFilter-members.html">List of all members</a>  </div>
   <div class="headertitle"><div class="title">MR::IOFilter Struct Reference<div class="ingroups"><a class="el" href="group__IOGroup.html">Input/Output</a> &raquo; <a class="el" href="group__IOFiltersGroup.html">IO Filters</a></div></div></div>
 </div><!--header-->
@@ -144,14 +145,17 @@ $(function(){initNavTree('structMR_1_1IOFilter.html','','structMR_1_1IOFilter-me
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a5f6f14f66f3758e05a9ca414470b17e3" id="r_a5f6f14f66f3758e05a9ca414470b17e3"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5f6f14f66f3758e05a9ca414470b17e3">IOFilter</a> ()=default</td></tr>
 <tr class="memitem:a54c41ce2b24a4ff3c52cb1bc4b87094a" id="r_a54c41ce2b24a4ff3c52cb1bc4b87094a"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a54c41ce2b24a4ff3c52cb1bc4b87094a">IOFilter</a> (std::string _name, std::string _ext)</td></tr>
-<tr class="memitem:a80dd32b51dbd9885a56ae8cf65001c7a" id="r_a80dd32b51dbd9885a56ae8cf65001c7a"><td class="memItemLeft" align="right" valign="top">std::partial_ordering&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a80dd32b51dbd9885a56ae8cf65001c7a">operator&lt;=&gt;</a> (const <a class="el" href="structMR_1_1IOFilter.html">IOFilter</a> &amp;) const =default</td></tr>
-<tr class="memdesc:a80dd32b51dbd9885a56ae8cf65001c7a"><td class="mdescLeft">&#160;</td><td class="mdescRight">"*.ext" or "*.ext1;*.ext2;*.ext3"  <br /></td></tr>
 <tr class="memitem:a18838c79f9c4e0c3b96c9c294f66b83b" id="r_a18838c79f9c4e0c3b96c9c294f66b83b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a18838c79f9c4e0c3b96c9c294f66b83b">isSupportedExtension</a> (const std::string &amp;ext) const</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:ad4426ebb26f3474b6d69ca07c8e35980" id="r_ad4426ebb26f3474b6d69ca07c8e35980"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad4426ebb26f3474b6d69ca07c8e35980">name</a></td></tr>
 <tr class="memitem:a8806427d8212780dc5b20506b24b1223" id="r_a8806427d8212780dc5b20506b24b1223"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8806427d8212780dc5b20506b24b1223">extensions</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-friends" class="groupheader"><a id="friends" name="friends"></a>
+Friends</h2></td></tr>
+<tr class="memitem:ae1069a098562205f01ae2405c493e9c4" id="r_ae1069a098562205f01ae2405c493e9c4"><td class="memItemLeft" align="right" valign="top">std::partial_ordering&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1069a098562205f01ae2405c493e9c4">operator&lt;=&gt;</a> (const <a class="el" href="structMR_1_1IOFilter.html">IOFilter</a> &amp;, const <a class="el" href="structMR_1_1IOFilter.html">IOFilter</a> &amp;)=default</td></tr>
+<tr class="memdesc:ae1069a098562205f01ae2405c493e9c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">"*.ext" or "*.ext1;*.ext2;*.ext3"  <br /></td></tr>
 </table>
 <a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a5f6f14f66f3758e05a9ca414470b17e3" name="a5f6f14f66f3758e05a9ca414470b17e3"></a>
@@ -234,8 +238,9 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a80dd32b51dbd9885a56ae8cf65001c7a" name="a80dd32b51dbd9885a56ae8cf65001c7a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a80dd32b51dbd9885a56ae8cf65001c7a">&#9670;&#160;</a></span>operator&lt;=&gt;()</h2>
+<a name="doc-related-members" id="doc-related-members"></a><h2 id="header-doc-related-members" class="groupheader">Friends And Related Symbol Documentation</h2>
+<a id="ae1069a098562205f01ae2405c493e9c4" name="ae1069a098562205f01ae2405c493e9c4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1069a098562205f01ae2405c493e9c4">&#9670;&#160;</a></span>operator&lt;=&gt;</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -244,15 +249,19 @@ Public Attributes</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::partial_ordering MR::IOFilter::operator&lt;=&gt; </td>
+          <td class="memname">std::partial_ordering operator&lt;=&gt; </td>
           <td>(</td>
-          <td class="paramtype">const <a class="el" href="structMR_1_1IOFilter.html">IOFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1IOFilter.html">IOFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1IOFilter.html">IOFilter</a> &amp;</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;)</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel default">default</span></span>  </td>
+<span class="mlabels"><span class="mlabel friend">friend</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">

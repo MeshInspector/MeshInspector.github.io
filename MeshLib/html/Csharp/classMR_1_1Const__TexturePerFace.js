@@ -21,8 +21,8 @@ var classMR_1_1Const__TexturePerFace =
     [ "GetEnumerator", "classMR_1_1Const__TexturePerFace.html#a4eb61039f105ac2557df9e247b0f26f5", null ],
     [ "heapBytes", "classMR_1_1Const__TexturePerFace.html#af82a08da62517ba970ef8ec5b85c3571", null ],
     [ "maxSize", "classMR_1_1Const__TexturePerFace.html#a1c73e55a61a31f65261e135fc3b27ca1", null ],
-    [ "operator!=", "classMR_1_1Const__TexturePerFace.html#af30a8ccaaeed0ade6a2d66f05da267b2", null ],
-    [ "operator==", "classMR_1_1Const__TexturePerFace.html#a990b1345b4771c94125cc9e9c14f4b8a", null ],
+    [ "operator!=", "classMR_1_1Const__TexturePerFace.html#a1f066c710932188ae64ce08302dfa0b8", null ],
+    [ "operator==", "classMR_1_1Const__TexturePerFace.html#a80372676bc8681e9a537010d1bbb2e43", null ],
     [ "size", "classMR_1_1Const__TexturePerFace.html#af010444b5648263feb0a00c62951b6ac", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__TexturePerFace.html#a992fdd0d6008c1f2540f24a12ce4e670", null ],
     [ "vec", "classMR_1_1Const__TexturePerFace.html#a0293b84369be6626c291cb584987bb26", null ]

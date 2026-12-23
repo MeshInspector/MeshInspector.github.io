@@ -5,6 +5,7 @@ var structmeshlib_1_1CylinderObject =
     [ "add_tag", "structmeshlib_1_1CylinderObject.html#aea0f6b12197d25c7633f06cf2350f70f", null ],
     [ "apply_scale", "structmeshlib_1_1CylinderObject.html#a3ea27609fbc2f8548ca7d091ac49ffd2", null ],
     [ "assign_from_another", "structmeshlib_1_1CylinderObject.html#ae8b8e4757df88424615b61f8b16977cc", null ],
+    [ "change_length_units", "structmeshlib_1_1CylinderObject.html#a48e145882194f597947f2ffb1d98d6d5", null ],
     [ "class_name", "structmeshlib_1_1CylinderObject.html#a3620bc2a088758f94fe80fa5ccc2d67d", null ],
     [ "class_name_in_plural", "structmeshlib_1_1CylinderObject.html#a45a52c9e8c589697680679a178f987be", null ],
     [ "clone", "structmeshlib_1_1CylinderObject.html#a16700b358dafe9321a1f05174d5dd961", null ],

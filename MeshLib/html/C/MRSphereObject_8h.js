@@ -6,6 +6,7 @@ var MRSphereObject_8h =
     [ "MR_SphereObject_addTag", "MRSphereObject_8h.html#ae90e794f346c6310c73f8ae9289f5aa3", null ],
     [ "MR_SphereObject_applyScale", "MRSphereObject_8h.html#aa39a3f905ac17053020ef2fd649e337e", null ],
     [ "MR_SphereObject_AssignFromAnother", "MRSphereObject_8h.html#a1c9b6ac16e116cd10380a75dfc9a5cf9", null ],
+    [ "MR_SphereObject_changeLengthUnits", "MRSphereObject_8h.html#ae185fc2a0de98feea102dc6ecfa6ba59", null ],
     [ "MR_SphereObject_className", "MRSphereObject_8h.html#a81b2498f383de93108f6278f84234941", null ],
     [ "MR_SphereObject_classNameInPlural", "MRSphereObject_8h.html#a691f02abd8d21213b7a0aa40b1731b65", null ],
     [ "MR_SphereObject_clone", "MRSphereObject_8h.html#a9de4534da67fd247daf85583208d041e", null ],

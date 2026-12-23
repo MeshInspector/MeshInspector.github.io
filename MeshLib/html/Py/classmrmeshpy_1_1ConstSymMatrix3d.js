@@ -1,8 +1,12 @@
 var classmrmeshpy_1_1ConstSymMatrix3d =
 [
     [ "__init__", "classmrmeshpy_1_1ConstSymMatrix3d.html#a5ddb9ddbff770e09005942fd8e8a338b", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstSymMatrix3d.html#a9a2f4ffb596b56b6f48dd0dcca257419", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstSymMatrix3d.html#a84f4842d75a23646a48d3eb461daecb6", null ],
+    [ "adjugate", "classmrmeshpy_1_1ConstSymMatrix3d.html#af68cd0728e5291cb625f8432528004f2", null ],
     [ "det", "classmrmeshpy_1_1ConstSymMatrix3d.html#aad56636f3c59737d179eb96463807331", null ],
     [ "eigens", "classmrmeshpy_1_1ConstSymMatrix3d.html#a772def85ddf807b512fc5075b06a23f4", null ],
+    [ "eigensJacobi", "classmrmeshpy_1_1ConstSymMatrix3d.html#ac176c50e0c79a1a69ca376a9e07969ea", null ],
     [ "eigenvector", "classmrmeshpy_1_1ConstSymMatrix3d.html#a53eebfc9bfbc81b487eb48b37e4e610d", null ],
     [ "inverse", "classmrmeshpy_1_1ConstSymMatrix3d.html#a0879c8791bc11c27f2333731e71f1df5", null ],
     [ "inverse", "classmrmeshpy_1_1ConstSymMatrix3d.html#ae9f5ddab9bb1f485d0ed3d15281519f2", null ],

@@ -7,6 +7,7 @@ var MRPlaneObject_8h =
     [ "MR_PlaneObject_applyScale", "MRPlaneObject_8h.html#a788bbe2a54d963b42fcd4de85c5d9607", null ],
     [ "MR_PlaneObject_AssignFromAnother", "MRPlaneObject_8h.html#afff6ba864627f57e66c26c597a29a052", null ],
     [ "MR_PlaneObject_calcLocalBasis", "MRPlaneObject_8h.html#aea08e6feb4384d8280f9c8bae1a88c3f", null ],
+    [ "MR_PlaneObject_changeLengthUnits", "MRPlaneObject_8h.html#ace6fa2338e5cd4829fc1fcba91415833", null ],
     [ "MR_PlaneObject_className", "MRPlaneObject_8h.html#a6f0cd2baf3354382dcab3e581f5bb957", null ],
     [ "MR_PlaneObject_classNameInPlural", "MRPlaneObject_8h.html#a896eb00f4590205b9bef1141338e24c9", null ],
     [ "MR_PlaneObject_clone", "MRPlaneObject_8h.html#a6aa6b77955385ef86422ed01ca5d1f0a", null ],

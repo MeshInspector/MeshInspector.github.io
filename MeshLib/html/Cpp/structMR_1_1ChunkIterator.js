@@ -9,7 +9,7 @@ var structMR_1_1ChunkIterator =
     [ "operator++", "group__GeneralGroup.html#ga5473458b678950c6619e626094a5dcef", null ],
     [ "operator++", "group__GeneralGroup.html#ga666de2260dc875f0ae45010555f0a53f", null ],
     [ "operator->", "group__GeneralGroup.html#ga3d81344e7c7048e9e13514de12883555", null ],
-    [ "operator==", "group__GeneralGroup.html#ga90a63604beb7920d77fa819e7e2ea521", null ],
+    [ "operator==", "group__GeneralGroup.html#ga66df73f04e38812a3b2ac6fc21460afb", null ],
     [ "chunkSize", "group__GeneralGroup.html#gaf4366e6dfa9d07ea87cbe5b372afe36e", null ],
     [ "index", "group__GeneralGroup.html#ga987331c567ec798d896b77adaf490fc0", null ],
     [ "overlap", "group__GeneralGroup.html#gae873581e7d1361e2837dad74512411f0", null ],

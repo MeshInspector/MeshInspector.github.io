@@ -12,5 +12,7 @@ var MRToolPath_8cs =
     [ "MR.Const_GCommand", "classMR_1_1Const__GCommand.html", "classMR_1_1Const__GCommand" ],
     [ "MR.GCommand", "classMR_1_1GCommand.html", "classMR_1_1GCommand" ],
     [ "MR.Const_ToolPathResult", "classMR_1_1Const__ToolPathResult.html", "classMR_1_1Const__ToolPathResult" ],
-    [ "MR.ToolPathResult", "classMR_1_1ToolPathResult.html", "classMR_1_1ToolPathResult" ]
+    [ "MR.ToolPathResult", "classMR_1_1ToolPathResult.html", "classMR_1_1ToolPathResult" ],
+    [ "MR.Const_ToolPathSample", "classMR_1_1Const__ToolPathSample.html", "classMR_1_1Const__ToolPathSample" ],
+    [ "MR.ToolPathSample", "classMR_1_1ToolPathSample.html", "classMR_1_1ToolPathSample" ]
 ];

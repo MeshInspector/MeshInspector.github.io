@@ -21,8 +21,8 @@ var classMR_1_1Const__FaceMap =
     [ "GetEnumerator", "classMR_1_1Const__FaceMap.html#aeafc8558adb455624eaae3acad3acf61", null ],
     [ "heapBytes", "classMR_1_1Const__FaceMap.html#a34b9370703986c21004984bfc31dfe59", null ],
     [ "maxSize", "classMR_1_1Const__FaceMap.html#abad93e7278331194b1ab395b7bd3e630", null ],
-    [ "operator!=", "classMR_1_1Const__FaceMap.html#a17953370b2e3c17de64e4165420423f7", null ],
-    [ "operator==", "classMR_1_1Const__FaceMap.html#ac18d7e9a389e5eb320a2c50879b4040e", null ],
+    [ "operator!=", "classMR_1_1Const__FaceMap.html#a873ed254010a930be2d4a094fe61b9ae", null ],
+    [ "operator==", "classMR_1_1Const__FaceMap.html#a59fbced2486c4a2acbade7de16dab03b", null ],
     [ "size", "classMR_1_1Const__FaceMap.html#a42ae8067f1df947f48a55702392c55c3", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__FaceMap.html#acd98e502422320c462f7bec6c5e1703d", null ],
     [ "vec", "classMR_1_1Const__FaceMap.html#ae9990e3ab8dbe8014b0a6fd4e5181a3d", null ]

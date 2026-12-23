@@ -138,6 +138,7 @@ $(function(){initNavTree('MRFillContours2D_8h.html','',''); });
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="MRAffineXf_8h_source.html">MRCMesh/MRAffineXf.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="MRId_8h_source.html">MRCMesh/MRId.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="MRVector3_8h_source.html">MRCMesh/MRVector3.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
 <code>#include &lt;stddef.h&gt;</code><br />
 </div>
@@ -147,6 +148,7 @@ $(function(){initNavTree('MRFillContours2D_8h.html','',''); });
 Typedefs</h2></td></tr>
 <tr class="memitem:a94be373466adb78333ccf2281ac6de67" id="r_a94be373466adb78333ccf2281ac6de67"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a94be373466adb78333ccf2281ac6de67">MR_expected_MR_HoleFillPlan_std_string</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94be373466adb78333ccf2281ac6de67">MR_expected_MR_HoleFillPlan_std_string</a></td></tr>
 <tr class="memitem:a01371398139dd10a836844dd22bb165f" id="r_a01371398139dd10a836844dd22bb165f"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a01371398139dd10a836844dd22bb165f">MR_IFillContours2DPlanCache</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a01371398139dd10a836844dd22bb165f">MR_IFillContours2DPlanCache</a></td></tr>
+<tr class="memitem:ab92dca58ee5f3804bcbdb0dc252f2a2b" id="r_ab92dca58ee5f3804bcbdb0dc252f2a2b"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -164,8 +166,32 @@ Functions</h2></td></tr>
 <tr class="memdesc:af5aca5ec89044050bdb484a296ea0e37"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the transformation that maps O into center mass of contours' points OXY into best plane containing the points Generated from function <span class="tt">MR::getXfFromOxyPlane</span>. Parameter <span class="tt">contours</span> can not be null. It is a single object.  <br /></td></tr>
 <tr class="memitem:a09b338703c75be097b80aba92c43f358" id="r_a09b338703c75be097b80aba92c43f358"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a09b338703c75be097b80aba92c43f358">MR_getXfFromOxyPlane_2</a> (const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *paths)</td></tr>
 <tr class="memdesc:a09b338703c75be097b80aba92c43f358"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::getXfFromOxyPlane</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">paths</span> can not be null. It is a single object.  <br /></td></tr>
-<tr class="memitem:a37718075d8c6358dc186b8298e6c6d1e" id="r_a37718075d8c6358dc186b8298e6c6d1e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37718075d8c6358dc186b8298e6c6d1e">MR_fillPlanarHole</a> (<a class="el" href="MRChangeMeshDataAction_8h.html#a6ee8e1ef0afd5da11563b6ecbb94f63e">MR_ObjectMeshData</a> *data, <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *holeContours)</td></tr>
-<tr class="memdesc:a37718075d8c6358dc186b8298e6c6d1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">given an ObjectMeshData and the contours of a planar hole in it, fills the hole using fillContours2D function and updates all per-element attributes; if some contours were not closed on input, then it closes them by adding a bridge edge in each Generated from function <span class="tt">MR::fillPlanarHole</span>. Parameter <span class="tt">data</span> can not be null. It is a single object. Parameter <span class="tt">holeContours</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. */  <br /></td></tr>
+<tr class="memitem:a5e307b1587c5275cb96a927a2b76b7c1" id="r_a5e307b1587c5275cb96a927a2b76b7c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a5c7e91d11b038315c0503df15b512997">MR_std_optional_MR_Vector3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e307b1587c5275cb96a927a2b76b7c1">MR_FillPlanarHoleParams_Get_crossingNormal</a> (const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_this)</td></tr>
+<tr class="memdesc:a5e307b1587c5275cb96a927a2b76b7c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of PlanarTriangulation::addMonotoneChordsWithCrossings in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Returns a pointer to a member variable of class <span class="tt">MR::FillPlanarHoleParams</span> named <span class="tt">crossingNormal</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value.  <br /></td></tr>
+<tr class="memitem:a9e40a4c19e535c3619d7c98938323830" id="r_a9e40a4c19e535c3619d7c98938323830"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9e40a4c19e535c3619d7c98938323830">MR_FillPlanarHoleParams_Set_crossingNormal</a> (<a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_this, const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *value)</td></tr>
+<tr class="memdesc:a9e40a4c19e535c3619d7c98938323830"><td class="mdescLeft">&#160;</td><td class="mdescRight">if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of PlanarTriangulation::addMonotoneChordsWithCrossings in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Modifies a member variable of class <span class="tt">MR::FillPlanarHoleParams</span> named <span class="tt">crossingNormal</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">value</span> is optional. To keep it empty, pass a null pointer. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">crossingNormal</span>. When this function is called, this object will drop object references it held previously in <span class="tt">crossingNormal</span>.  <br /></td></tr>
+<tr class="memitem:a169dd0b76bc4191630f0f528d2caffe8" id="r_a169dd0b76bc4191630f0f528d2caffe8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a5c7e91d11b038315c0503df15b512997">MR_std_optional_MR_Vector3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a169dd0b76bc4191630f0f528d2caffe8">MR_FillPlanarHoleParams_GetMutable_crossingNormal</a> (<a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_this)</td></tr>
+<tr class="memdesc:a169dd0b76bc4191630f0f528d2caffe8"><td class="mdescLeft">&#160;</td><td class="mdescRight">if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of PlanarTriangulation::addMonotoneChordsWithCrossings in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Returns a mutable pointer to a member variable of class <span class="tt">MR::FillPlanarHoleParams</span> named <span class="tt">crossingNormal</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value.  <br /></td></tr>
+<tr class="memitem:a72edd8b47a809d7e8b7bba7521d8b91f" id="r_a72edd8b47a809d7e8b7bba7521d8b91f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72edd8b47a809d7e8b7bba7521d8b91f">MR_FillPlanarHoleParams_DefaultConstruct</a> (void)</td></tr>
+<tr class="memdesc:a72edd8b47a809d7e8b7bba7521d8b91f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab5a8369940500756934e5e76d278e52e" title="Destroys a heap-allocated instance of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_Destroy()</a></span> to free it when you're done using it.  <br /></td></tr>
+<tr class="memitem:ab75620e8db4b5c8e7650e877a4bbde87" id="r_ab75620e8db4b5c8e7650e877a4bbde87"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab75620e8db4b5c8e7650e877a4bbde87">MR_FillPlanarHoleParams_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memdesc:ab75620e8db4b5c8e7650e877a4bbde87"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#af12b480e3c49c59ba16b624f7b041478" title="Destroys a heap-allocated array of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#a978532a0867a350101f36a31b91a6040" title="Offsets a pointer to an array element by i positions (not bytes). Use only if you&#39;re certain that the...">MR_FillPlanarHoleParams_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#a8b8594026d520a9e84bc2d17fe47eb9b" title="Offsets a pointer to an array element by i positions (not bytes). Use only if you&#39;re certain that the...">MR_FillPlanarHoleParams_OffsetPtr()</a></span> to access the array elements.  <br /></td></tr>
+<tr class="memitem:a48724aa50f6d723e5a94ea103b8600e7" id="r_a48724aa50f6d723e5a94ea103b8600e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48724aa50f6d723e5a94ea103b8600e7">MR_FillPlanarHoleParams_ConstructFrom</a> (const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *crossingNormal)</td></tr>
+<tr class="memdesc:a48724aa50f6d723e5a94ea103b8600e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Constructs <span class="tt">MR::FillPlanarHoleParams</span> elementwise. Parameter <span class="tt">crossingNormal</span> is optional. To keep it empty, pass a null pointer. The reference to the parameter <span class="tt">crossingNormal</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab5a8369940500756934e5e76d278e52e" title="Destroys a heap-allocated instance of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously.  <br /></td></tr>
+<tr class="memitem:a8b8594026d520a9e84bc2d17fe47eb9b" id="r_a8b8594026d520a9e84bc2d17fe47eb9b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8b8594026d520a9e84bc2d17fe47eb9b">MR_FillPlanarHoleParams_OffsetPtr</a> (const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memdesc:a8b8594026d520a9e84bc2d17fe47eb9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value.  <br /></td></tr>
+<tr class="memitem:a978532a0867a350101f36a31b91a6040" id="r_a978532a0867a350101f36a31b91a6040"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a978532a0867a350101f36a31b91a6040">MR_FillPlanarHoleParams_OffsetMutablePtr</a> (<a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memdesc:a978532a0867a350101f36a31b91a6040"><td class="mdescLeft">&#160;</td><td class="mdescRight">Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value.  <br /></td></tr>
+<tr class="memitem:a5cb59e3e91de1d36de69a02a5b255290" id="r_a5cb59e3e91de1d36de69a02a5b255290"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5cb59e3e91de1d36de69a02a5b255290">MR_FillPlanarHoleParams_ConstructFromAnother</a> (const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_other)</td></tr>
+<tr class="memdesc:a5cb59e3e91de1d36de69a02a5b255290"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from constructor <span class="tt">MR::FillPlanarHoleParams::FillPlanarHoleParams</span>. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab5a8369940500756934e5e76d278e52e" title="Destroys a heap-allocated instance of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_Destroy()</a></span> to free it when you're done using it.  <br /></td></tr>
+<tr class="memitem:ab5a8369940500756934e5e76d278e52e" id="r_ab5a8369940500756934e5e76d278e52e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab5a8369940500756934e5e76d278e52e">MR_FillPlanarHoleParams_Destroy</a> (const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_this)</td></tr>
+<tr class="memdesc:ab5a8369940500756934e5e76d278e52e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:af12b480e3c49c59ba16b624f7b041478" id="r_af12b480e3c49c59ba16b624f7b041478"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af12b480e3c49c59ba16b624f7b041478">MR_FillPlanarHoleParams_DestroyArray</a> (const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_this)</td></tr>
+<tr class="memdesc:af12b480e3c49c59ba16b624f7b041478"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a5518d241ff0c574730a7d95964f346ae" id="r_a5518d241ff0c574730a7d95964f346ae"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5518d241ff0c574730a7d95964f346ae">MR_FillPlanarHoleParams_AssignFromAnother</a> (<a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_this, const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *_other)</td></tr>
+<tr class="memdesc:a5518d241ff0c574730a7d95964f346ae"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::FillPlanarHoleParams::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously.  <br /></td></tr>
+<tr class="memitem:a62c721eaef00a4755cce31aa3959a448" id="r_a62c721eaef00a4755cce31aa3959a448"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62c721eaef00a4755cce31aa3959a448">MR_fillPlanarHole</a> (<a class="el" href="MRChangeMeshDataAction_8h.html#a6ee8e1ef0afd5da11563b6ecbb94f63e">MR_ObjectMeshData</a> *data, <a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *holeContours, const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *params)</td></tr>
+<tr class="memdesc:a62c721eaef00a4755cce31aa3959a448"><td class="mdescLeft">&#160;</td><td class="mdescRight">given an ObjectMeshData and the contours of a planar hole in it, fills the hole using fillContours2D function and updates all per-element attributes; if some contours were not closed on input, then it closes them by adding a bridge edge in each Generated from function <span class="tt">MR::fillPlanarHole</span>. Parameter <span class="tt">data</span> can not be null. It is a single object. Parameter <span class="tt">holeContours</span> can not be null. It is a single object. Parameter <span class="tt">params</span> is a single object. Parameter <span class="tt">params</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. */  <br /></td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a94be373466adb78333ccf2281ac6de67" name="a94be373466adb78333ccf2281ac6de67"></a>
@@ -180,6 +206,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Stores either a <span class="tt">MR::HoleFillPlan</span> that represents success or a <span class="tt">std::string</span> that represents an error. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
+<a id="ab92dca58ee5f3804bcbdb0dc252f2a2b" name="ab92dca58ee5f3804bcbdb0dc252f2a2b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">&#9670;&#160;</a></span>MR_FillPlanarHoleParams</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the parameters of fillPlanarHole Generated from class <span class="tt">MR::FillPlanarHoleParams</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
 
 </div>
 </div>
@@ -268,8 +309,8 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a37718075d8c6358dc186b8298e6c6d1e" name="a37718075d8c6358dc186b8298e6c6d1e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a37718075d8c6358dc186b8298e6c6d1e">&#9670;&#160;</a></span>MR_fillPlanarHole()</h2>
+<a id="a62c721eaef00a4755cce31aa3959a448" name="a62c721eaef00a4755cce31aa3959a448"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62c721eaef00a4755cce31aa3959a448">&#9670;&#160;</a></span>MR_fillPlanarHole()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -282,12 +323,261 @@ Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>holeContours</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="MR2DContoursTriangulation_8h.html#ab5de264b6065dbf84f6b3fa0f6530592">MR_std_vector_std_vector_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>holeContours</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p>given an ObjectMeshData and the contours of a planar hole in it, fills the hole using fillContours2D function and updates all per-element attributes; if some contours were not closed on input, then it closes them by adding a bridge edge in each Generated from function <span class="tt">MR::fillPlanarHole</span>. Parameter <span class="tt">data</span> can not be null. It is a single object. Parameter <span class="tt">holeContours</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. */ </p>
+<p>given an ObjectMeshData and the contours of a planar hole in it, fills the hole using fillContours2D function and updates all per-element attributes; if some contours were not closed on input, then it closes them by adding a bridge edge in each Generated from function <span class="tt">MR::fillPlanarHole</span>. Parameter <span class="tt">data</span> can not be null. It is a single object. Parameter <span class="tt">holeContours</span> can not be null. It is a single object. Parameter <span class="tt">params</span> is a single object. Parameter <span class="tt">params</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. */ </p>
+
+</div>
+</div>
+<a id="a5518d241ff0c574730a7d95964f346ae" name="a5518d241ff0c574730a7d95964f346ae"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5518d241ff0c574730a7d95964f346ae">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> * MR_FillPlanarHoleParams_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt">MR::FillPlanarHoleParams::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a48724aa50f6d723e5a94ea103b8600e7" name="a48724aa50f6d723e5a94ea103b8600e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48724aa50f6d723e5a94ea103b8600e7">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_ConstructFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> * MR_FillPlanarHoleParams_ConstructFrom </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *</td>          <td class="paramname"><span class="paramname"><em>crossingNormal</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructs <span class="tt">MR::FillPlanarHoleParams</span> elementwise. Parameter <span class="tt">crossingNormal</span> is optional. To keep it empty, pass a null pointer. The reference to the parameter <span class="tt">crossingNormal</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab5a8369940500756934e5e76d278e52e" title="Destroys a heap-allocated instance of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a5cb59e3e91de1d36de69a02a5b255290" name="a5cb59e3e91de1d36de69a02a5b255290"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5cb59e3e91de1d36de69a02a5b255290">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> * MR_FillPlanarHoleParams_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Generated from constructor <span class="tt">MR::FillPlanarHoleParams::FillPlanarHoleParams</span>. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab5a8369940500756934e5e76d278e52e" title="Destroys a heap-allocated instance of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a72edd8b47a809d7e8b7bba7521d8b91f" name="a72edd8b47a809d7e8b7bba7521d8b91f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72edd8b47a809d7e8b7bba7521d8b91f">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> * MR_FillPlanarHoleParams_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab5a8369940500756934e5e76d278e52e" title="Destroys a heap-allocated instance of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="ab75620e8db4b5c8e7650e877a4bbde87" name="ab75620e8db4b5c8e7650e877a4bbde87"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab75620e8db4b5c8e7650e877a4bbde87">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> * MR_FillPlanarHoleParams_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#af12b480e3c49c59ba16b624f7b041478" title="Destroys a heap-allocated array of MR_FillPlanarHoleParams. Does nothing if the pointer is null.">MR_FillPlanarHoleParams_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#a978532a0867a350101f36a31b91a6040" title="Offsets a pointer to an array element by i positions (not bytes). Use only if you&#39;re certain that the...">MR_FillPlanarHoleParams_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#a8b8594026d520a9e84bc2d17fe47eb9b" title="Offsets a pointer to an array element by i positions (not bytes). Use only if you&#39;re certain that the...">MR_FillPlanarHoleParams_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="ab5a8369940500756934e5e76d278e52e" name="ab5a8369940500756934e5e76d278e52e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab5a8369940500756934e5e76d278e52e">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_FillPlanarHoleParams_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="af12b480e3c49c59ba16b624f7b041478" name="af12b480e3c49c59ba16b624f7b041478"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af12b480e3c49c59ba16b624f7b041478">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_FillPlanarHoleParams_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a5e307b1587c5275cb96a927a2b76b7c1" name="a5e307b1587c5275cb96a927a2b76b7c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e307b1587c5275cb96a927a2b76b7c1">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_Get_crossingNormal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a5c7e91d11b038315c0503df15b512997">MR_std_optional_MR_Vector3f</a> * MR_FillPlanarHoleParams_Get_crossingNormal </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of PlanarTriangulation::addMonotoneChordsWithCrossings in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Returns a pointer to a member variable of class <span class="tt">MR::FillPlanarHoleParams</span> named <span class="tt">crossingNormal</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a169dd0b76bc4191630f0f528d2caffe8" name="a169dd0b76bc4191630f0f528d2caffe8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a169dd0b76bc4191630f0f528d2caffe8">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_GetMutable_crossingNormal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAddVisualPropertiesMixin_8h.html#a5c7e91d11b038315c0503df15b512997">MR_std_optional_MR_Vector3f</a> * MR_FillPlanarHoleParams_GetMutable_crossingNormal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of PlanarTriangulation::addMonotoneChordsWithCrossings in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Returns a mutable pointer to a member variable of class <span class="tt">MR::FillPlanarHoleParams</span> named <span class="tt">crossingNormal</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a978532a0867a350101f36a31b91a6040" name="a978532a0867a350101f36a31b91a6040"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a978532a0867a350101f36a31b91a6040">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> * MR_FillPlanarHoleParams_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a8b8594026d520a9e84bc2d17fe47eb9b" name="a8b8594026d520a9e84bc2d17fe47eb9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b8594026d520a9e84bc2d17fe47eb9b">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> * MR_FillPlanarHoleParams_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a9e40a4c19e535c3619d7c98938323830" name="a9e40a4c19e535c3619d7c98938323830"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9e40a4c19e535c3619d7c98938323830">&#9670;&#160;</a></span>MR_FillPlanarHoleParams_Set_crossingNormal()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_FillPlanarHoleParams_Set_crossingNormal </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab92dca58ee5f3804bcbdb0dc252f2a2b">MR_FillPlanarHoleParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of PlanarTriangulation::addMonotoneChordsWithCrossings in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part Modifies a member variable of class <span class="tt">MR::FillPlanarHoleParams</span> named <span class="tt">crossingNormal</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">value</span> is optional. To keep it empty, pass a null pointer. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">crossingNormal</span>. When this function is called, this object will drop object references it held previously in <span class="tt">crossingNormal</span>. </p>
 
 </div>
 </div>

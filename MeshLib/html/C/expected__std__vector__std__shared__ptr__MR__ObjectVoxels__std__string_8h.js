@@ -9,6 +9,7 @@ var expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h =
     [ "MR_expected_std_vector_std_shared_ptr_MR_ObjectVoxels_std_string_DestroyArray", "expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#af3fab9317ba0f97e1f818d04dfcc3c0d", null ],
     [ "MR_expected_std_vector_std_shared_ptr_MR_ObjectVoxels_std_string_error", "expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#abb4c3228f43254e39cee676b074c2d86", null ],
     [ "MR_expected_std_vector_std_shared_ptr_MR_ObjectVoxels_std_string_error_mut", "expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#a43f74bdec841bdbe6da3b033bb1223e3", null ],
+    [ "MR_expected_std_vector_std_shared_ptr_MR_ObjectVoxels_std_string_FromError", "expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#a3f53620a217b610aadd9f0367abd9c42", null ],
     [ "MR_expected_std_vector_std_shared_ptr_MR_ObjectVoxels_std_string_OffsetMutablePtr", "expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#aa7fcdc422dd77036cce32f3f626d7530", null ],
     [ "MR_expected_std_vector_std_shared_ptr_MR_ObjectVoxels_std_string_OffsetPtr", "expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#ab43b0be5b701ff1698ab733fdd55ea38", null ],
     [ "MR_expected_std_vector_std_shared_ptr_MR_ObjectVoxels_std_string_success", "expected__std__vector__std__shared__ptr__MR__ObjectVoxels__std__string_8h.html#a68819024fda2369e73270d5436b7a1b9", null ],

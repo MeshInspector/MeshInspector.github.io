@@ -20,13 +20,11 @@ var searchData=
   ['unionfind_5fmr_5fundirectededgeid_17',['UnionFind_MR_UndirectedEdgeId',['../structmeshlib_1_1UnionFind__MR__UndirectedEdgeId.html',1,'meshlib']]],
   ['unionfind_5fmr_5fvertid_18',['UnionFind_MR_VertId',['../structmeshlib_1_1UnionFind__MR__VertId.html',1,'meshlib']]],
   ['uniquetemporaryfolder_19',['UniqueTemporaryFolder',['../structmeshlib_1_1UniqueTemporaryFolder.html',1,'meshlib']]],
-  ['uniquethreadsafeowner_5fmr_5faabbtree_20',['UniqueThreadSafeOwner_MR_AABBTree',['../structmeshlib_1_1UniqueThreadSafeOwner__MR__AABBTree.html',1,'meshlib']]],
-  ['uniquethreadsafeowner_5fmr_5faabbtreepoints_21',['UniqueThreadSafeOwner_MR_AABBTreePoints',['../structmeshlib_1_1UniqueThreadSafeOwner__MR__AABBTreePoints.html',1,'meshlib']]],
-  ['unitecloseparams_22',['UniteCloseParams',['../structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html',1,'meshlib::mesh_builder']]],
-  ['unitemanymeshesparams_23',['UniteManyMeshesParams',['../structmeshlib_1_1UniteManyMeshesParams.html',1,'meshlib']]],
-  ['unitemeshnormalizationparams_24',['UniteMeshNormalizationParams',['../structmeshlib_1_1UniteMeshNormalizationParams.html',1,'meshlib']]],
-  ['unitinfo_25',['UnitInfo',['../structmeshlib_1_1UnitInfo.html',1,'meshlib']]],
-  ['unorientedtriangle_26',['UnorientedTriangle',['../structmeshlib_1_1UnorientedTriangle.html',1,'meshlib']]],
-  ['uplimitcheck_27',['UpLimitCheck',['../structmeshlib_1_1UpLimitCheck.html',1,'meshlib']]],
-  ['useaabbtree_28',['UseAABBTree',['../structmeshlib_1_1UseAABBTree.html',1,'meshlib']]]
+  ['unitecloseparams_20',['UniteCloseParams',['../structmeshlib_1_1mesh__builder_1_1UniteCloseParams.html',1,'meshlib::mesh_builder']]],
+  ['unitemanymeshesparams_21',['UniteManyMeshesParams',['../structmeshlib_1_1UniteManyMeshesParams.html',1,'meshlib']]],
+  ['unitemeshnormalizationparams_22',['UniteMeshNormalizationParams',['../structmeshlib_1_1UniteMeshNormalizationParams.html',1,'meshlib']]],
+  ['unitinfo_23',['UnitInfo',['../structmeshlib_1_1UnitInfo.html',1,'meshlib']]],
+  ['unorientedtriangle_24',['UnorientedTriangle',['../structmeshlib_1_1UnorientedTriangle.html',1,'meshlib']]],
+  ['uplimitcheck_25',['UpLimitCheck',['../structmeshlib_1_1UpLimitCheck.html',1,'meshlib']]],
+  ['useaabbtree_26',['UseAABBTree',['../structmeshlib_1_1UseAABBTree.html',1,'meshlib']]]
 ];

@@ -8,6 +8,7 @@ var expected__MR__LoadedObjectT__std__string_8h =
     [ "MR_expected_MR_LoadedObjectT_std_string_DestroyArray", "expected__MR__LoadedObjectT__std__string_8h.html#acbe23f5ec18a3a6653097453727029db", null ],
     [ "MR_expected_MR_LoadedObjectT_std_string_error", "expected__MR__LoadedObjectT__std__string_8h.html#a64f656c97f4e6fc32566c3319cdb1a86", null ],
     [ "MR_expected_MR_LoadedObjectT_std_string_error_mut", "expected__MR__LoadedObjectT__std__string_8h.html#ace39e02dcb8ca48861477526e49201f3", null ],
+    [ "MR_expected_MR_LoadedObjectT_std_string_FromError", "expected__MR__LoadedObjectT__std__string_8h.html#a379314451b17491a6fb38ee492297c1d", null ],
     [ "MR_expected_MR_LoadedObjectT_std_string_OffsetMutablePtr", "expected__MR__LoadedObjectT__std__string_8h.html#a357a3ae275125d2aa1989c575a0057f8", null ],
     [ "MR_expected_MR_LoadedObjectT_std_string_OffsetPtr", "expected__MR__LoadedObjectT__std__string_8h.html#a54dbc4578485fbe6a93b22d7a2d83b53", null ],
     [ "MR_expected_MR_LoadedObjectT_std_string_success", "expected__MR__LoadedObjectT__std__string_8h.html#a1af07a42035a19789da90eb723f74d2d", null ],

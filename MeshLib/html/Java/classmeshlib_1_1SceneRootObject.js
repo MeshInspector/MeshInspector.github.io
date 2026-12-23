@@ -8,6 +8,7 @@ var classmeshlib_1_1SceneRootObject =
     [ "addTag", "classmeshlib_1_1SceneRootObject.html#a1321d85883bbefad20ddccf03afaca0e", null ],
     [ "applyScale", "classmeshlib_1_1SceneRootObject.html#a11ac553155f1eb318724599054312a16", null ],
     [ "assignFromAnother", "classmeshlib_1_1SceneRootObject.html#a59ccaaa69744bddab5e3f49afac0cb20", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1SceneRootObject.html#a85718c071a18131d1d09e6054223a1c9", null ],
     [ "className", "classmeshlib_1_1SceneRootObject.html#a5c03b082e6f95ac82f28aa3b8f40bebe", null ],
     [ "classNameInPlural", "classmeshlib_1_1SceneRootObject.html#a959d0d90e917512a1afb697800fa2bc5", null ],
     [ "clone_2", "classmeshlib_1_1SceneRootObject.html#a65a7e36dd01bacce7f85331399543b38", null ],

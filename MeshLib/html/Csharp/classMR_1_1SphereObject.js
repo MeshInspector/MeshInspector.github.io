@@ -8,6 +8,7 @@ var classMR_1_1SphereObject =
     [ "addTag", "classMR_1_1SphereObject.html#a38c4eb776c883e3b321addc9e4bff9a0", null ],
     [ "applyScale", "classMR_1_1SphereObject.html#ac6e2d73a6e2ef1cafe4296cf92f2f0dc", null ],
     [ "assign", "classMR_1_1SphereObject.html#a843723624e2d51b79659433248bb220e", null ],
+    [ "changeLengthUnits", "classMR_1_1SphereObject.html#ac6b71e91559edefbf868f9b93c99c8ac", null ],
     [ "copyAllSolidColors", "classMR_1_1SphereObject.html#ad61385ee640c4580a0f3bda0ae3c5114", null ],
     [ "detachFromParent", "classMR_1_1SphereObject.html#a35a92b73b468ecbdb8b26185801c9b19", null ],
     [ "operator MR.AddVisualProperties_MRFeatureObject_MRDimensionsVisualizePropertyTypeDiameter", "classMR_1_1SphereObject.html#aa79d15f6e24702dc2dbc345654e76df9", null ],

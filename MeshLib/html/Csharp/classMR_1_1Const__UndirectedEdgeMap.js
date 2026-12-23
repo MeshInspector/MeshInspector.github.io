@@ -21,8 +21,8 @@ var classMR_1_1Const__UndirectedEdgeMap =
     [ "GetEnumerator", "classMR_1_1Const__UndirectedEdgeMap.html#a162688c2c53c99d50bb733eaa27014e8", null ],
     [ "heapBytes", "classMR_1_1Const__UndirectedEdgeMap.html#a85b4c0c14beaa8029f54111a2a1bee5b", null ],
     [ "maxSize", "classMR_1_1Const__UndirectedEdgeMap.html#aaa1fb57fe24764215823e7d4fa8d3b66", null ],
-    [ "operator!=", "classMR_1_1Const__UndirectedEdgeMap.html#a0b585b99bc79630ab29dfbb1bf780147", null ],
-    [ "operator==", "classMR_1_1Const__UndirectedEdgeMap.html#ab77c237c6176dc6d67a588243d7977f9", null ],
+    [ "operator!=", "classMR_1_1Const__UndirectedEdgeMap.html#a75c52f5218aa7495c4de4ed77d556858", null ],
+    [ "operator==", "classMR_1_1Const__UndirectedEdgeMap.html#a6fd418ba67038c1649961da8bab3fc0a", null ],
     [ "size", "classMR_1_1Const__UndirectedEdgeMap.html#a38f9f8d6e1b1a778ccdcd10f567028d3", null ],
     [ "this[MR.UndirectedEdgeId i]", "classMR_1_1Const__UndirectedEdgeMap.html#aa5686423dc8487164350cebd8dda5405", null ],
     [ "vec", "classMR_1_1Const__UndirectedEdgeMap.html#ae3055fd9b252b85db3c46824dde4ceb9", null ]

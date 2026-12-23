@@ -4,6 +4,7 @@ var structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisua
     [ "add_child_before", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__di40a01aa5ce3a7174a3613798fdee164e.html#a4640bb8da46f4d3d662fd7c6fdfd6149", null ],
     [ "add_tag", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__di40a01aa5ce3a7174a3613798fdee164e.html#adc4be8ceaaedd20ce968eb1c431837b3", null ],
     [ "apply_scale", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__di40a01aa5ce3a7174a3613798fdee164e.html#a4b418e282d9ee54e0ad60b5c4cfb2fab", null ],
+    [ "change_length_units", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__di40a01aa5ce3a7174a3613798fdee164e.html#a54f7319f073560bebc28f653cc93fd6f", null ],
     [ "class_name", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__di40a01aa5ce3a7174a3613798fdee164e.html#a50f9a0ca05a515148ec1d68d478ab46f", null ],
     [ "class_name_in_plural", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__di40a01aa5ce3a7174a3613798fdee164e.html#a9f5de5ee405245e396c9c0f8e6223fc3", null ],
     [ "clone", "structmeshlib_1_1AddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__di40a01aa5ce3a7174a3613798fdee164e.html#aac05a1e34461c499e812a38a0933b7c3", null ],

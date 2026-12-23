@@ -5,6 +5,7 @@ var structmeshlib_1_1LineObject =
     [ "add_tag", "structmeshlib_1_1LineObject.html#afb95c43842b3746df8732ad4f86abbd9", null ],
     [ "apply_scale", "structmeshlib_1_1LineObject.html#aa5aaeec0d47b7db51add40c7a659161c", null ],
     [ "assign_from_another", "structmeshlib_1_1LineObject.html#ae537c0a08ecd91ee152380c07bb823aa", null ],
+    [ "change_length_units", "structmeshlib_1_1LineObject.html#a8d197f69fbcc48930ad80ce5ab098b56", null ],
     [ "class_name", "structmeshlib_1_1LineObject.html#ac5927be16805b8a85978401a09f5a99a", null ],
     [ "class_name_in_plural", "structmeshlib_1_1LineObject.html#a9db6584b5a60fa15f376c034eaf3e689", null ],
     [ "clone", "structmeshlib_1_1LineObject.html#aa854b383f736e72dc2c3dfd3bbeac66d", null ],

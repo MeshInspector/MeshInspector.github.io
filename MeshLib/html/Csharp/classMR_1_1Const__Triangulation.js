@@ -21,8 +21,8 @@ var classMR_1_1Const__Triangulation =
     [ "GetEnumerator", "classMR_1_1Const__Triangulation.html#aa88d169a44e42565097c559efcf4aa68", null ],
     [ "heapBytes", "classMR_1_1Const__Triangulation.html#aad841c052f78d6bd218b54c815a5ffc7", null ],
     [ "maxSize", "classMR_1_1Const__Triangulation.html#a9287d86a43b68b491cf9707c089153b8", null ],
-    [ "operator!=", "classMR_1_1Const__Triangulation.html#a6cf019c0550f5bdb44ac413e5a3a7629", null ],
-    [ "operator==", "classMR_1_1Const__Triangulation.html#a3aee9c6ad04d3b626e15c9a828448ade", null ],
+    [ "operator!=", "classMR_1_1Const__Triangulation.html#ad99d9e984585f8a793834db7e3771d26", null ],
+    [ "operator==", "classMR_1_1Const__Triangulation.html#afc04e80f0c8b4e3488567e427d6d8ee0", null ],
     [ "size", "classMR_1_1Const__Triangulation.html#a2fdc6fff56bfe359e919939dab0dc3a4", null ],
     [ "this[MR.FaceId i]", "classMR_1_1Const__Triangulation.html#a8a18f8af3bc7a51a8d82efdb09bc7e68", null ],
     [ "vec", "classMR_1_1Const__Triangulation.html#a7c5892b83d697782b949ef311bf2c9ed", null ]

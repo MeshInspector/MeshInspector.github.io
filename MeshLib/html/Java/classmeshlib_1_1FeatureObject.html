@@ -243,6 +243,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0396d9206b29e4a1d07d48e26bb11874" id="r_a0396d9206b29e4a1d07d48e26bb11874"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0396d9206b29e4a1d07d48e26bb11874">worldXf</a> (<a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id, <a class="el" href="classmeshlib_1_1bool__output.html">meshlib.bool_output</a> isDef)</td></tr>
 <tr class="memitem:a7596cb575132d34c3f0d66fe6775bfd7" id="r_a7596cb575132d34c3f0d66fe6775bfd7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7596cb575132d34c3f0d66fe6775bfd7">setWorldXf</a> (<a class="el" href="classmeshlib_1_1AffineXf3f.html">meshlib.AffineXf3f</a> <a class="el" href="#ab5ad1c0bfd65bfb1da7c7c42f80bbf8b">xf</a>, <a class="el" href="classmeshlib_1_1ViewportId.html">meshlib.ViewportId</a> id)</td></tr>
 <tr class="memitem:a3a714df44fd490a071eac1d9e3aebb28" id="r_a3a714df44fd490a071eac1d9e3aebb28"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a714df44fd490a071eac1d9e3aebb28">applyScale</a> (float scaleFactor)</td></tr>
+<tr class="memitem:a43fd3fd9e7c928ba651772c94c589bcf" id="r_a43fd3fd9e7c928ba651772c94c589bcf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a43fd3fd9e7c928ba651772c94c589bcf">changeLengthUnits</a> (float scaleFactor)</td></tr>
 <tr class="memitem:a853b94ffc60f574d3779060874b092d3" id="r_a853b94ffc60f574d3779060874b092d3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a853b94ffc60f574d3779060874b092d3">globalVisibilityMask</a> ()</td></tr>
 <tr class="memitem:ae7caaca02b7553cedf99a08a6dd03d5d" id="r_ae7caaca02b7553cedf99a08a6dd03d5d"><td class="memItemLeft" align="right" valign="top">boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7caaca02b7553cedf99a08a6dd03d5d">globalVisibility</a> (<a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
 <tr class="memitem:a29c50cb0eeca545e5f42635a9f0f277e" id="r_a29c50cb0eeca545e5f42635a9f0f277e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29c50cb0eeca545e5f42635a9f0f277e">setGlobalVisibility</a> (boolean on, <a class="el" href="classmeshlib_1_1ViewportMask.html">meshlib.ViewportMask</a> viewportMask)</td></tr>
@@ -422,6 +423,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>scale object size (all point positions) Generated from method <span class="tt">MR::FeatureObject::applyScale</span>.</p>
 <p>Calls <span class="tt">MR_FeatureObject_applyScale()</span>. </p>
+
+</div>
+</div>
+<a id="a43fd3fd9e7c928ba651772c94c589bcf" name="a43fd3fd9e7c928ba651772c94c589bcf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a43fd3fd9e7c928ba651772c94c589bcf">&#9670;&#160;</a></span>changeLengthUnits()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.FeatureObject.changeLengthUnits </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scaleFactor</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::FeatureObject::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_FeatureObject_changeLengthUnits()</span>. </p>
 
 </div>
 </div>

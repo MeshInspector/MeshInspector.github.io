@@ -1,8 +1,8 @@
 var MRPositionedText_8h =
 [
     [ "MR_PositionedText", "MRPositionedText_8h.html#a925fb33e4ae59890bdbaf8f1ea3a8775", null ],
-    [ "MR_equal_MR_PositionedText", "MRPositionedText_8h.html#a939adfc1ba3016a1d611d69b6bfe31b1", null ],
-    [ "MR_not_equal_MR_PositionedText", "MRPositionedText_8h.html#a0cb576f442bab8c65d22fe24ea32f31c", null ],
+    [ "MR_equal_MR_PositionedText", "MRPositionedText_8h.html#a0f07d3fbd2718339631afa64ac93cf16", null ],
+    [ "MR_not_equal_MR_PositionedText", "MRPositionedText_8h.html#afd103cc43bef6f915a3c6f0bee181011", null ],
     [ "MR_PositionedText_AssignFromAnother", "MRPositionedText_8h.html#a08c45ff754383f634f66f92b5497f5b1", null ],
     [ "MR_PositionedText_Construct", "MRPositionedText_8h.html#ae3a8db83d9521c98a76e0d51605cd73d", null ],
     [ "MR_PositionedText_ConstructFromAnother", "MRPositionedText_8h.html#a4dc4a5c2b4c38df7ed2dfd431436b7d0", null ],

@@ -7,6 +7,7 @@ var classmeshlib_1_1MeasurementObject =
     [ "addTag", "classmeshlib_1_1MeasurementObject.html#af3e3f67b178423f330400fa9116f8353", null ],
     [ "applyScale", "classmeshlib_1_1MeasurementObject.html#a4c1dcf7f25089feb2f1ba24987a4c672", null ],
     [ "assignFromAnother", "classmeshlib_1_1MeasurementObject.html#a6a4f92187d0c5e115e5b7b7686508de7", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1MeasurementObject.html#a68e36d949afd82467362cc040d65ca82", null ],
     [ "className", "classmeshlib_1_1MeasurementObject.html#afcf26a2639d3995cacb09eaa07300e3c", null ],
     [ "classNameInPlural", "classmeshlib_1_1MeasurementObject.html#a15871421d8053d81520ab387a74fad2b", null ],
     [ "clone_2", "classmeshlib_1_1MeasurementObject.html#ad13e105b006b20e31d9cf5360e4f2540", null ],

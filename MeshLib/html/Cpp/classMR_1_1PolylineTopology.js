@@ -39,8 +39,6 @@ var classMR_1_1PolylineTopology =
     [ "makePolyline", "group__GeneralGroup.html#ga0c1b282e5bf2ee38bb098217e0935ab8", null ],
     [ "next", "group__GeneralGroup.html#ga2f084506ce79585cbe3b2ae0a1339181", null ],
     [ "numValidVerts", "group__GeneralGroup.html#gaaee85cff1aa5cf38699daeb3669b0cf7", null ],
-    [ "operator!=", "group__GeneralGroup.html#gaee474c1238238690bc19c125fa62b857", null ],
-    [ "operator==", "group__GeneralGroup.html#gaf1878c347e52b88e1e86d50a9f38264b", null ],
     [ "org", "group__GeneralGroup.html#ga83ae0dea7e79cff8a04e1b543091b1a2", null ],
     [ "pack", "group__GeneralGroup.html#ga180ed18a25a45893ae66cc681f4b6694", null ],
     [ "read", "group__GeneralGroup.html#gacb1dae3b81b3bddbac931c3b4f0c0922", null ],
@@ -54,5 +52,7 @@ var classMR_1_1PolylineTopology =
     [ "vertResize", "group__GeneralGroup.html#ga84ccf7860cc1f6ffbfaffe6f0b603593", null ],
     [ "vertResizeWithReserve", "group__GeneralGroup.html#ga70c73a8ac13316a94e3c36348d79b192", null ],
     [ "vertSize", "group__GeneralGroup.html#ga9574f81615523ac5fe203e1648765942", null ],
-    [ "write", "group__GeneralGroup.html#gacb25a0120c3f8a7ba2c6fb81d0ad8445", null ]
+    [ "write", "group__GeneralGroup.html#gacb25a0120c3f8a7ba2c6fb81d0ad8445", null ],
+    [ "operator!=", "group__GeneralGroup.html#ga14b218163a684237ffebf0d47db372c8", null ],
+    [ "operator==", "group__GeneralGroup.html#ga9a6fc307fc806ddf7e0fe87893991d01", null ]
 ];

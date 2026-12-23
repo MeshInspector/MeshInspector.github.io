@@ -21,8 +21,6 @@ var structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId =
     [ "index", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a6261a131d24505c07c2ae19c91e2ae43", null ],
     [ "index_mut", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#afddcba8a03eb8f430a6972da649072e2", null ],
     [ "max_size", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#adb427a021aa8c5bb4d13db7b37e03468", null ],
-    [ "op_equal", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a4f4ed0bbef28fbf175b74741719fb899", null ],
-    [ "op_not_equal", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#ad5b7643e6c9866994d4ee96133606755", null ],
     [ "pop_back", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a328e7e9d5cae0ad95f27b32b2eae678a", null ],
     [ "push_back_const_std_filesystem_path_ref", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a8481fc95094a71e68df29eb895c4e5c8", null ],
     [ "push_back_std_filesystem_path_rvalue_ref", "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a0eebd5e919b9e6e87b5589f3ac296f31", null ],

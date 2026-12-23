@@ -21,8 +21,6 @@ var structmeshlib_1_1VertColors =
     [ "index", "structmeshlib_1_1VertColors.html#a5f21cbc3bdebdd377c6b5e705e1d1c18", null ],
     [ "index_mut", "structmeshlib_1_1VertColors.html#a79c3fa36f3c28260170da047b26e1605", null ],
     [ "max_size", "structmeshlib_1_1VertColors.html#ab805e785b4e06329b7fe7eeecf78f980", null ],
-    [ "op_equal", "structmeshlib_1_1VertColors.html#a42ee2900e306812adc1020fe9506fcab", null ],
-    [ "op_not_equal", "structmeshlib_1_1VertColors.html#ab1add16d8e15ec4833b1411795e1f972", null ],
     [ "pop_back", "structmeshlib_1_1VertColors.html#a12a549cd0bb434dc596bb6a320382963", null ],
     [ "push_back_const_mr_color_ref", "structmeshlib_1_1VertColors.html#a9492e8472efefe312e75e6561a036178", null ],
     [ "push_back_mr_color_rvalue_ref", "structmeshlib_1_1VertColors.html#ae14c8ded6df90bfbef89943b61f16ad3", null ],

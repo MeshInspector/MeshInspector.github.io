@@ -6,6 +6,7 @@ var structmeshlib_1_1ObjectLabel =
     [ "apply_scale", "structmeshlib_1_1ObjectLabel.html#ae980e97ee274adfa2a7e82ddadec592d", null ],
     [ "assign_from_another", "structmeshlib_1_1ObjectLabel.html#a5fa1a3129e52e3bf0d44178f89f8a3a3", null ],
     [ "build_mesh_from_text", "structmeshlib_1_1ObjectLabel.html#a1bf2a88539c00acfa75ff5eb67da8024", null ],
+    [ "change_length_units", "structmeshlib_1_1ObjectLabel.html#a826e771b3758ceda28bb806693b50f5f", null ],
     [ "class_name", "structmeshlib_1_1ObjectLabel.html#aed62181552b469e0845268f9e490d5ee", null ],
     [ "class_name_in_plural", "structmeshlib_1_1ObjectLabel.html#a889f564a0a7337b189e69a64642ba35c", null ],
     [ "clone", "structmeshlib_1_1ObjectLabel.html#a3de171a9934c433be7f213bfdc44a398", null ],

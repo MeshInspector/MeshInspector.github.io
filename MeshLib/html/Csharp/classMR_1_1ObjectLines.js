@@ -7,6 +7,7 @@ var classMR_1_1ObjectLines =
     [ "addTag", "classMR_1_1ObjectLines.html#aa84a619361e9b1f0b2d2881e1182da0a", null ],
     [ "applyScale", "classMR_1_1ObjectLines.html#a2038628a03272f790e58e01d8c515560", null ],
     [ "assign", "classMR_1_1ObjectLines.html#a539db3da83ba7adf63af3ef2b4ca9da2", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectLines.html#a821d66e58b72a813fd7ca07f337d9569", null ],
     [ "copyAllSolidColors", "classMR_1_1ObjectLines.html#a90785ac6c6bb7c849920e652560c4d58", null ],
     [ "copyColors", "classMR_1_1ObjectLines.html#a0fc77c1e082090c253c9cc62da47e57f", null ],
     [ "detachFromParent", "classMR_1_1ObjectLines.html#a1df69c1f3dcbb49d30d3d6cec13bcd49", null ],

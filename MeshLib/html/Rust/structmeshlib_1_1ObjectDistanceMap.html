@@ -251,6 +251,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae14c48b9c128f9183d88eaaedfb6f69d" id="r_ae14c48b9c128f9183d88eaaedfb6f69d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae14c48b9c128f9183d88eaaedfb6f69d">avg_edge_len</a> () const -&gt; f32</td></tr>
 <tr class="memitem:a84d9dac2f596d2fa736cb9db4fc9733f" id="r_a84d9dac2f596d2fa736cb9db4fc9733f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84d9dac2f596d2fa736cb9db4fc9733f">num_undirected_edges</a> () const -&gt; usize</td></tr>
 <tr class="memitem:afd2dafa929baa93ddce9240eef0d3708" id="r_afd2dafa929baa93ddce9240eef0d3708"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afd2dafa929baa93ddce9240eef0d3708">num_holes</a> () const -&gt; usize</td></tr>
+<tr class="memitem:acd65d504359b7deaae2661608179d2b6" id="r_acd65d504359b7deaae2661608179d2b6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd65d504359b7deaae2661608179d2b6">boundary_metrics</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1MeshPartBoundaryMetrics.html">meshlib::MeshPartBoundaryMetrics</a></td></tr>
 <tr class="memitem:a0d7ba07fb604ef0440e315d3ba6417b8" id="r_a0d7ba07fb604ef0440e315d3ba6417b8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0d7ba07fb604ef0440e315d3ba6417b8">num_components</a> () const -&gt; usize</td></tr>
 <tr class="memitem:a615a3daf69261c81293346db889e6760" id="r_a615a3daf69261c81293346db889e6760"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a615a3daf69261c81293346db889e6760">num_handles</a> () const -&gt; usize</td></tr>
 <tr class="memitem:a1214b0a4ccbd3e297411bd27bf035cb2" id="r_a1214b0a4ccbd3e297411bd27bf035cb2"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1214b0a4ccbd3e297411bd27bf035cb2">serialize_format</a> () const -&gt; Option&lt;&amp;core::ffi::c_char &gt;</td></tr>
@@ -307,6 +308,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a078b7acfb521f48bfe8c546763b01f70" id="r_a078b7acfb521f48bfe8c546763b01f70"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a078b7acfb521f48bfe8c546763b01f70">set_xfs_for_all_viewports</a> (xf:&amp;<a class="el" href="structmeshlib_1_1ViewportProperty__MR__AffineXf3f.html">meshlib::ViewportProperty_MR_AffineXf3f</a>)</td></tr>
 <tr class="memitem:ac6b6c529d301f7f80b640d44d4157a90" id="r_ac6b6c529d301f7f80b640d44d4157a90"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6b6c529d301f7f80b640d44d4157a90">world_xf</a> (id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;, isDef:Option&lt;&amp;mut bool &gt;) const -&gt; <a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a></td></tr>
 <tr class="memitem:a169edc383a533461dc07ff01e9504930" id="r_a169edc383a533461dc07ff01e9504930"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a169edc383a533461dc07ff01e9504930">set_world_xf</a> (xf:&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a>, id:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportId.html">meshlib::ViewportId</a> &gt;)</td></tr>
+<tr class="memitem:a343072bfaf84884418d4e9ae48e93d4b" id="r_a343072bfaf84884418d4e9ae48e93d4b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a343072bfaf84884418d4e9ae48e93d4b">change_length_units</a> (scaleFactor:f32)</td></tr>
 <tr class="memitem:a3dd456d5341086fea1d0775ba16ffa93" id="r_a3dd456d5341086fea1d0775ba16ffa93"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3dd456d5341086fea1d0775ba16ffa93">global_visibility_mask</a> () const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;</td></tr>
 <tr class="memitem:aa91d9f4ffad3a4bf4692a4489d8f7ee5" id="r_aa91d9f4ffad3a4bf4692a4489d8f7ee5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa91d9f4ffad3a4bf4692a4489d8f7ee5">global_visibility</a> (viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;) const -&gt; bool</td></tr>
 <tr class="memitem:a04238dc164760d56d1e38034c691e645" id="r_a04238dc164760d56d1e38034c691e645"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a04238dc164760d56d1e38034c691e645">set_global_visibility</a> (on:bool, viewportMask:Option&lt;&amp;<a class="el" href="structmeshlib_1_1ViewportMask.html">meshlib::ViewportMask</a> &gt;)</td></tr>
@@ -541,6 +543,25 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="acd65d504359b7deaae2661608179d2b6" name="acd65d504359b7deaae2661608179d2b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd65d504359b7deaae2661608179d2b6">&#9670;&#160;</a></span>boundary_metrics()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::ObjectDistanceMap::boundary_metrics </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;<a class="el" href="structmeshlib_1_1MeshPartBoundaryMetrics.html">meshlib::MeshPartBoundaryMetrics</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns cached information about the boundary of the mesh: the number of boundary edges, holes and vertices with several holes around Generated from method <span class="tt">MR::ObjectDistanceMap::boundaryMetrics</span>.</p>
+<p>Calls <span class="tt">MR_ObjectDistanceMap_boundaryMetrics()</span>. </p>
+
+</div>
+</div>
 <a id="a6affd0814fa05a49f89d93f805130ad6" name="a6affd0814fa05a49f89d93f805130ad6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6affd0814fa05a49f89d93f805130ad6">&#9670;&#160;</a></span>calculate_mesh()</h2>
 
@@ -557,6 +578,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>creates a grid for this object Generated from method <span class="tt">MR::ObjectDistanceMap::calculateMesh</span>.</p>
 <p>Calls <span class="tt">MR_ObjectDistanceMap_calculateMesh()</span>. </p>
+
+</div>
+</div>
+<a id="a343072bfaf84884418d4e9ae48e93d4b" name="a343072bfaf84884418d4e9ae48e93d4b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a343072bfaf84884418d4e9ae48e93d4b">&#9670;&#160;</a></span>change_length_units()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::ObjectDistanceMap::change_length_units </td>
+          <td>(</td>
+          <td class="paramtype">scaleFactor:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>converts the object into other length units, scaleFactor = (old unit) / (new unit); by default scales the transformation in the default viewport, keeping object data in the old units Generated from method <span class="tt">MR::ObjectDistanceMap::changeLengthUnits</span>.</p>
+<p>Calls <span class="tt">MR_ObjectDistanceMap_changeLengthUnits()</span>. </p>
 
 </div>
 </div>
@@ -2245,9 +2285,9 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000027">Deprecated</a></b></dt><dd>the cast inside is undefined behaviour, use meshPtr() instead Generated from method <span class="tt">MR::ObjectDistanceMap::mesh</span>.</dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000026">Deprecated</a></b></dt><dd>the cast inside is undefined behaviour, use meshPtr() instead Generated from method <span class="tt">MR::ObjectDistanceMap::mesh</span>.</dd></dl>
 <p>Calls <span class="tt">MR_ObjectDistanceMap_mesh()</span>.</p>
-<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000028">Deprecated</a></b></dt><dd>use meshPtr() instead </dd></dl>
+<dl class="deprecated"><dt><b><a class="el" href="deprecated.html#_deprecated000027">Deprecated</a></b></dt><dd>use meshPtr() instead </dd></dl>
 
 </div>
 </div>

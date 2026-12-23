@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['icp_0',['ICP',['../classICP.html',1,'']]],
-  ['icpproperties_1',['ICPProperties',['../classICPProperties.html',1,'']]]
+  ['hexpalette_0',['HexPalette',['../classHexPalette.html',1,'']]],
+  ['histogram_1',['Histogram',['../classHistogram.html',1,'']]],
+  ['historyaction_2',['HistoryAction',['../classHistoryAction.html',1,'']]],
+  ['holefillplan_3',['HoleFillPlan',['../classHoleFillPlan.html',1,'']]]
 ];

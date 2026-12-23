@@ -158,6 +158,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae9ad600b0ad6eb42135f6425c4c08e51" id="r_ae9ad600b0ad6eb42135f6425c4c08e51"><td class="memItemLeft" align="right" valign="top">byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9ad600b0ad6eb42135f6425c4c08e51">trace</a> ()</td></tr>
 <tr class="memitem:a2acd68fed3da81a2b65dbe7bc7faeeb6" id="r_a2acd68fed3da81a2b65dbe7bc7faeeb6"><td class="memItemLeft" align="right" valign="top">byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2acd68fed3da81a2b65dbe7bc7faeeb6">normSq</a> ()</td></tr>
 <tr class="memitem:a3805165f524fc1accf7308362d74d6dd" id="r_a3805165f524fc1accf7308362d74d6dd"><td class="memItemLeft" align="right" valign="top">byte&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3805165f524fc1accf7308362d74d6dd">det</a> ()</td></tr>
+<tr class="memitem:a29420a379d9899d6a4102b2ee3882ce6" id="r_a29420a379d9899d6a4102b2ee3882ce6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix3__unsigned__char.html">meshlib.SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a29420a379d9899d6a4102b2ee3882ce6">adjugate</a> ()</td></tr>
 <tr class="memitem:a987c623633b4d51753aff223f5286140" id="r_a987c623633b4d51753aff223f5286140"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix3__unsigned__char.html">meshlib.SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a987c623633b4d51753aff223f5286140">inverse</a> ()</td></tr>
 <tr class="memitem:a6053a711b83fe82645a28509959850f5" id="r_a6053a711b83fe82645a28509959850f5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix3__unsigned__char.html">meshlib.SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6053a711b83fe82645a28509959850f5">inverse</a> (byte <a class="el" href="#a3805165f524fc1accf7308362d74d6dd">det</a>)</td></tr>
 <tr class="memitem:ad9f9f79b9f9ca282c6f7f45aeab4c460" id="r_ad9f9f79b9f9ca282c6f7f45aeab4c460"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1SymMatrix3__unsigned__char.html">meshlib.SymMatrix3_unsigned_char</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad9f9f79b9f9ca282c6f7f45aeab4c460">add_assign</a> (<a class="el" href="classmeshlib_1_1SymMatrix3__unsigned__char.html">meshlib.SymMatrix3_unsigned_char</a> b)</td></tr>
@@ -278,6 +279,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SymMatrix3&lt;unsigned char&gt;::operator+=</span>. The reference to this object might be preserved in the return value.</p>
 <p>Calls <span class="tt">MR_SymMatrix3_unsigned_char_add_assign()</span>. </p>
+
+</div>
+</div>
+<a id="a29420a379d9899d6a4102b2ee3882ce6" name="a29420a379d9899d6a4102b2ee3882ce6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a29420a379d9899d6a4102b2ee3882ce6">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1SymMatrix3__unsigned__char.html">meshlib.SymMatrix3_unsigned_char</a> meshlib.SymMatrix3_unsigned_char.adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes adjugate matrix, which is equal to <a class="el" href="#a3805165f524fc1accf7308362d74d6dd">det()</a> * <a class="el" href="#a987c623633b4d51753aff223f5286140">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#a3805165f524fc1accf7308362d74d6dd">det()</a> ) * ( <a class="el" href="#a29420a379d9899d6a4102b2ee3882ce6">adjugate()</a> * b ) is faster than <a class="el" href="#a987c623633b4d51753aff223f5286140">inverse()</a> * b Generated from method <span class="tt">MR::SymMatrix3&lt;unsigned char&gt;::adjugate</span>.</p>
+<p>Calls <span class="tt">MR_SymMatrix3_unsigned_char_adjugate()</span>. </p>
 
 </div>
 </div>

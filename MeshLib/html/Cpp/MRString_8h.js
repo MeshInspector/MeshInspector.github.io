@@ -9,6 +9,7 @@ var MRString_8h =
     [ "MR::replaceInplace", "group__GeneralGroup.html#ga09914f7ef156f9f71a6f3d5daddc0987", null ],
     [ "MR::split", "group__BasicGroup.html#gabb251db9705506c0578f5d14e6f4b3a7", null ],
     [ "MR::split", "group__GeneralGroup.html#gaad02dff14ccec10b269b5073bb74ca63", null ],
+    [ "MR::split_view", "group__GeneralGroup.html#gaf37d2961a101aeba903e2638c008e483", null ],
     [ "MR::trim", "group__GeneralGroup.html#gabc75dcfd9d6856a1711631186bfd4dc5", null ],
     [ "MR::trimLeft", "group__GeneralGroup.html#gaa558a6a4d245985a4876ca724a708e35", null ],
     [ "MR::trimRight", "group__GeneralGroup.html#ga3b8ff91f3a917ba2e7e6cf6745679105", null ]

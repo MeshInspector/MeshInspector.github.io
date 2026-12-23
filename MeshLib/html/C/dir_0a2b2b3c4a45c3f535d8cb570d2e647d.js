@@ -29,7 +29,6 @@ var dir_0a2b2b3c4a45c3f535d8cb570d2e647d =
     [ "MRToolPath.h", "MRToolPath_8h.html", "MRToolPath_8h" ],
     [ "MRVDBConversions.h", "MRVDBConversions_8h.html", "MRVDBConversions_8h" ],
     [ "MRVDBFloatGrid.h", "MRVDBFloatGrid_8h.html", "MRVDBFloatGrid_8h" ],
-    [ "MRVolumeInterpolation.h", "MRVolumeInterpolation_8h.html", "MRVolumeInterpolation_8h" ],
     [ "MRVolumeSegment.h", "MRVolumeSegment_8h.html", "MRVolumeSegment_8h" ],
     [ "MRVoxelFilter.h", "MRVoxelFilter_8h.html", "MRVoxelFilter_8h" ],
     [ "MRVoxelGraphCut.h", "MRVoxelGraphCut_8h.html", "MRVoxelGraphCut_8h" ],

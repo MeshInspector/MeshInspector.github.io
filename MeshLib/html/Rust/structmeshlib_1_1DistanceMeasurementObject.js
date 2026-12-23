@@ -5,6 +5,7 @@ var structmeshlib_1_1DistanceMeasurementObject =
     [ "add_tag", "structmeshlib_1_1DistanceMeasurementObject.html#ab04c83dddf651c69dbabc06b9136838d", null ],
     [ "apply_scale", "structmeshlib_1_1DistanceMeasurementObject.html#a0f09bee377f3e0d364fdaf8ed21f110e", null ],
     [ "assign_from_another", "structmeshlib_1_1DistanceMeasurementObject.html#a8c2a1be8e28687ff8a149af4f66bfb72", null ],
+    [ "change_length_units", "structmeshlib_1_1DistanceMeasurementObject.html#a2550b54f3fef115fa366bd36ae26ecc0", null ],
     [ "class_name", "structmeshlib_1_1DistanceMeasurementObject.html#a357fd7e9f9f167cd796507551a207e83", null ],
     [ "class_name_in_plural", "structmeshlib_1_1DistanceMeasurementObject.html#a7cdb27f2bd265b73c4aa5caf0166ab01", null ],
     [ "clone", "structmeshlib_1_1DistanceMeasurementObject.html#a49ad7c71cede1b991fed53c0658639d5", null ],

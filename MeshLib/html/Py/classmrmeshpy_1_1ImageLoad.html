@@ -145,7 +145,10 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a8181584178875998477093182205f287" id="r_a8181584178875998477093182205f287"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8181584178875998477093182205f287">fromJpeg</a> (typing.Any in_, bool ignoreDecompressErrors=False)</td></tr>
 <tr class="memitem:a3133b1ee3733e87250adef6957c451cc" id="r_a3133b1ee3733e87250adef6957c451cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3133b1ee3733e87250adef6957c451cc">fromPng</a> (os.PathLike|str|bytes path)</td></tr>
 <tr class="memitem:af2b896167399a361569148ac4ca4823d" id="r_af2b896167399a361569148ac4ca4823d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2b896167399a361569148ac4ca4823d">fromPng</a> (typing.Any in_)</td></tr>
+<tr class="memitem:ab0eb510799a540c93a43cbe9bef19939" id="r_ab0eb510799a540c93a43cbe9bef19939"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0eb510799a540c93a43cbe9bef19939">fromSvg</a> (os.PathLike|str|bytes file, <a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a> resolution)</td></tr>
+<tr class="memitem:ac5c6e21c5eb545e16bcf96b8784e85a8" id="r_ac5c6e21c5eb545e16bcf96b8784e85a8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5c6e21c5eb545e16bcf96b8784e85a8">fromSvg</a> (str data, int size, <a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a> resolution)</td></tr>
 <tr class="memitem:a560338db41efa83ccc52a12ad3a1b7c5" id="r_a560338db41efa83ccc52a12ad3a1b7c5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Image.html">Image</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a560338db41efa83ccc52a12ad3a1b7c5">fromTiff</a> (os.PathLike|str|bytes path)</td></tr>
+<tr class="memitem:aab691b21c4dc1670178a1f462c9477af" id="r_aab691b21c4dc1670178a1f462c9477af"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector2f.html">Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab691b21c4dc1670178a1f462c9477af">getSvgViewBoxSize</a> (str data, int size)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">This is a namespace.
@@ -321,6 +324,73 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ab0eb510799a540c93a43cbe9bef19939" name="ab0eb510799a540c93a43cbe9bef19939"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab0eb510799a540c93a43cbe9bef19939">&#9670;&#160;</a></span>fromSvg() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classmrmeshpy_1_1Image.html">Image</a> mrmeshpy.ImageLoad.fromSvg </td>
+          <td>(</td>
+          <td class="paramtype">os.PathLike | str | bytes</td>          <td class="paramname"><span class="paramname"><em>file</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a></td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">\\brief rasterizes .SVG file into an image of given resolution (from 1 to 32767 in each dimension), meant for small images like icons
+\\details draws the shapes loaded by LinesLoad::fromSvg with solid fill and stroke, linear and radial gradient fill in bounding box units, opacity and use of elements, fitting the view box in the center;
+curves are flattened into at most 32 segments each, fewer where that keeps them within 0.05 pixels; other features that would change the image give an error, except ignored clip-path and visibility
+and holes that FreeType's stroker may leave in strokes of closed paths and polygons wider than the largest circle inside them
+</pre> 
+</div>
+</div>
+<a id="ac5c6e21c5eb545e16bcf96b8784e85a8" name="ac5c6e21c5eb545e16bcf96b8784e85a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac5c6e21c5eb545e16bcf96b8784e85a8">&#9670;&#160;</a></span>fromSvg() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classmrmeshpy_1_1Image.html">Image</a> mrmeshpy.ImageLoad.fromSvg </td>
+          <td>(</td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>size</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmrmeshpy_1_1ConstVector2i.html">ConstVector2i</a></td>          <td class="paramname"><span class="paramname"><em>resolution</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a560338db41efa83ccc52a12ad3a1b7c5" name="a560338db41efa83ccc52a12ad3a1b7c5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a560338db41efa83ccc52a12ad3a1b7c5">&#9670;&#160;</a></span>fromTiff()</h2>
 
@@ -346,6 +416,36 @@ Static Public Member Functions</h2></td></tr>
 <pre class="fragment">loads the first image of a .tiff file: libtiff decodes the formats it supports,
 the others are loaded by RasterLoad::fromTiff and converted by convertRasterToImage;
 the colors are not multiplied by alpha unless the file stores them so (associated alpha)
+</pre> 
+</div>
+</div>
+<a id="aab691b21c4dc1670178a1f462c9477af" name="aab691b21c4dc1670178a1f462c9477af"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab691b21c4dc1670178a1f462c9477af">&#9670;&#160;</a></span>getSvgViewBoxSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classmrmeshpy_1_1Vector2f.html">Vector2f</a> mrmeshpy.ImageLoad.getSvgViewBoxSize </td>
+          <td>(</td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>size</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<pre class="fragment">returns the size of the view box of .SVG data, or its width and height without a view box; fromSvg fits it in the image keeping its aspect ratio
 </pre> 
 </div>
 </div>

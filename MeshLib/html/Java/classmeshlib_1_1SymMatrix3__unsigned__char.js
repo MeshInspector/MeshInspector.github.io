@@ -4,6 +4,7 @@ var classmeshlib_1_1SymMatrix3__unsigned__char =
     [ "SymMatrix3_unsigned_char", "classmeshlib_1_1SymMatrix3__unsigned__char.html#aa3bcf6ada8f1a472e213080780c531e6", null ],
     [ "SymMatrix3_unsigned_char", "classmeshlib_1_1SymMatrix3__unsigned__char.html#a9601d0160e66ca781dca897ff1c7e702", null ],
     [ "add_assign", "classmeshlib_1_1SymMatrix3__unsigned__char.html#ad9f9f79b9f9ca282c6f7f45aeab4c460", null ],
+    [ "adjugate", "classmeshlib_1_1SymMatrix3__unsigned__char.html#a29420a379d9899d6a4102b2ee3882ce6", null ],
     [ "assignFromAnother", "classmeshlib_1_1SymMatrix3__unsigned__char.html#afd33e324a4d8005e05390fc323a007cc", null ],
     [ "det", "classmeshlib_1_1SymMatrix3__unsigned__char.html#a3805165f524fc1accf7308362d74d6dd", null ],
     [ "div_assign", "classmeshlib_1_1SymMatrix3__unsigned__char.html#a356bc5371d8eb6d16950d38a16d2a5ba", null ],

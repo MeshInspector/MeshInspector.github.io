@@ -7,6 +7,7 @@ var classMR_1_1ObjectGcode =
     [ "addTag", "classMR_1_1ObjectGcode.html#a9339703a4a5dd89485bda64b4fd3c275", null ],
     [ "applyScale", "classMR_1_1ObjectGcode.html#ac3e7488aab46ce84455e8b652e2aa22b", null ],
     [ "assign", "classMR_1_1ObjectGcode.html#a51b50a3830717d51c1564718588b17c5", null ],
+    [ "changeLengthUnits", "classMR_1_1ObjectGcode.html#adc5729b01cd305e5a4269989b479efab", null ],
     [ "copyAllSolidColors", "classMR_1_1ObjectGcode.html#a7fedb7cc634de72adea448402097f2b8", null ],
     [ "copyColors", "classMR_1_1ObjectGcode.html#af2776dd783f716a2c9574eb387152512", null ],
     [ "detachFromParent", "classMR_1_1ObjectGcode.html#a8679fec7b335886a191e90fa0970e5e9", null ],

@@ -22,6 +22,7 @@ var MR2DContoursTriangulation_8h =
       [ "MR_PlanarTriangulation_WindingMode_Positive", "MR2DContoursTriangulation_8h.html#a4804b01a720e7d9caac26d9ba0ddd66ea62cae5941c67cf355977ebe02be3534c", null ],
       [ "MR_PlanarTriangulation_WindingMode_Negative", "MR2DContoursTriangulation_8h.html#a4804b01a720e7d9caac26d9ba0ddd66ea760d85d44259a37968a85a852de948a6", null ]
     ] ],
+    [ "MR_PlanarTriangulation_addMonotoneChordsWithCrossings", "MR2DContoursTriangulation_8h.html#a4e41bbf907dea77f340fea3c9a2c6802", null ],
     [ "MR_PlanarTriangulation_BaseOutlineParameters_AssignFromAnother", "MR2DContoursTriangulation_8h.html#a9f42bbe24f5f6ce1177c05f7b1dc34e5", null ],
     [ "MR_PlanarTriangulation_BaseOutlineParameters_ConstructFrom", "MR2DContoursTriangulation_8h.html#a5867a7f5ee0e61af52a52f479d45ae8c", null ],
     [ "MR_PlanarTriangulation_BaseOutlineParameters_ConstructFromAnother", "MR2DContoursTriangulation_8h.html#ac9cf8b455096f5940dbb552fba0ebb3a", null ],

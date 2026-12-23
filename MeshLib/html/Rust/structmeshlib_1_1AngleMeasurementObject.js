@@ -5,6 +5,7 @@ var structmeshlib_1_1AngleMeasurementObject =
     [ "add_tag", "structmeshlib_1_1AngleMeasurementObject.html#a9368a1d284bccb3150353cf8a29ba1e6", null ],
     [ "apply_scale", "structmeshlib_1_1AngleMeasurementObject.html#a39dcfd3c6773d354171c5aa5d4e4e524", null ],
     [ "assign_from_another", "structmeshlib_1_1AngleMeasurementObject.html#a8d0223dfb63ace8d1bd70edca9fba7d7", null ],
+    [ "change_length_units", "structmeshlib_1_1AngleMeasurementObject.html#a345db44186e799c6db8d9f50007b6989", null ],
     [ "class_name", "structmeshlib_1_1AngleMeasurementObject.html#ab07d9935c62fb81ad1d9fe4b7f4ee907", null ],
     [ "class_name_in_plural", "structmeshlib_1_1AngleMeasurementObject.html#a8d4387a4e145fc80d05626a595b40576", null ],
     [ "clone", "structmeshlib_1_1AngleMeasurementObject.html#a5b03036614d33d28e3d09ec434c520c1", null ],

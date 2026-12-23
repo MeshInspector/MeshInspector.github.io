@@ -1,9 +1,9 @@
 var classmrmeshpy_1_1ConstBox1i64 =
 [
     [ "__init__", "classmrmeshpy_1_1ConstBox1i64.html#ae0cc1677efd68b9f8e97cd224495b608", null ],
-    [ "__eq__", "classmrmeshpy_1_1ConstBox1i64.html#ae55a359a0c7a264f8e615c0ec236f452", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstBox1i64.html#aa023e0096b4f69e515ef9333877b1285", null ],
     [ "__getitem__", "classmrmeshpy_1_1ConstBox1i64.html#abdc1cb35aefdb5ce0cf66c852119fed0", null ],
-    [ "__ne__", "classmrmeshpy_1_1ConstBox1i64.html#aeb4ba613fc2503e0311a6bca934379a4", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstBox1i64.html#a04cc8edc16663507d9c405744a27fbd1", null ],
     [ "__repr__", "classmrmeshpy_1_1ConstBox1i64.html#a0df0647647fd36c281a232d85664782d", null ],
     [ "__rlshift__", "classmrmeshpy_1_1ConstBox1i64.html#a4bca5523a58894b6e8892d6832479f56", null ],
     [ "center", "classmrmeshpy_1_1ConstBox1i64.html#a239e5cf825b83f7eb9645f1b30c12598", null ],

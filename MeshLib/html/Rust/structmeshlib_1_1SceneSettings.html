@@ -148,6 +148,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a98082644ff97ac0d5e1ca872814f9597" id="r_a98082644ff97ac0d5e1ca872814f9597"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98082644ff97ac0d5e1ca872814f9597">set_mr_scene_settings_string_type</a> (type:meshlib::SceneSettings_StringType, value:&amp;str)</td></tr>
 <tr class="memitem:a87b1d2d233ea26146f46da908e600d48" id="r_a87b1d2d233ea26146f46da908e600d48"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a87b1d2d233ea26146f46da908e600d48">get_default_shading_mode</a> () -&gt; <a class="el" href="structmeshlib_1_1SceneSettings__ShadingMode.html">meshlib::SceneSettings_ShadingMode</a></td></tr>
 <tr class="memitem:a79b91b4a2207d6902c21c4c8b6f5892c" id="r_a79b91b4a2207d6902c21c4c8b6f5892c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79b91b4a2207d6902c21c4c8b6f5892c">set_default_shading_mode</a> (mode:meshlib::SceneSettings_ShadingMode)</td></tr>
+<tr class="memitem:a400152d4c4ac0bafcd70eef902d0d92a" id="r_a400152d4c4ac0bafcd70eef902d0d92a"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a400152d4c4ac0bafcd70eef902d0d92a">get_ui_scale</a> () -&gt; f32</td></tr>
+<tr class="memitem:a7298cdfbe09a967ca7be330ac42720c5" id="r_a7298cdfbe09a967ca7be330ac42720c5"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7298cdfbe09a967ca7be330ac42720c5">set_ui_scale</a> (scale:f32)</td></tr>
 <tr class="memitem:a9d0ff4c94a5b3ecc965dd35e4bdb4aff" id="r_a9d0ff4c94a5b3ecc965dd35e4bdb4aff"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d0ff4c94a5b3ecc965dd35e4bdb4aff">get_cnc_machine_settings</a> () -&gt; *const meshlib::ffi::MR_CNCMachineSettings</td></tr>
 <tr class="memitem:afa32f63f8702694861878659477e7699" id="r_afa32f63f8702694861878659477e7699"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa32f63f8702694861878659477e7699">set_cnc_machine_settings</a> (settings:&amp;<a class="el" href="structmeshlib_1_1CNCMachineSettings.html">meshlib::CNCMachineSettings</a>)</td></tr>
 </table>
@@ -287,6 +289,33 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SceneSettings::get</span>.</p>
 <p>Calls <span class="tt">MR_SceneSettings_get_MR_SceneSettings_StringType()</span>. </p>
+
+</div>
+</div>
+<a id="a400152d4c4ac0bafcd70eef902d0d92a" name="a400152d4c4ac0bafcd70eef902d0d92a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a400152d4c4ac0bafcd70eef902d0d92a">&#9670;&#160;</a></span>get_ui_scale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::SceneSettings::get_ui_scale </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  f32</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>scale of the user interface; pixel sizes of new objects (like PointCloudPointSize) are multiplied by it; it is set by the viewer and is not changed by <a class="el" href="#adc130c94a01ecd71b6dc28a085c83194">reset()</a> Generated from method <span class="tt">MR::SceneSettings::getUIScale</span>.</p>
+<p>Calls <span class="tt">MR_SceneSettings_getUIScale()</span>. </p>
 
 </div>
 </div>
@@ -461,6 +490,33 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::SceneSettings::set</span>.</p>
 <p>Calls <span class="tt">MR_SceneSettings_set_MR_SceneSettings_StringType()</span>. </p>
+
+</div>
+</div>
+<a id="a7298cdfbe09a967ca7be330ac42720c5" name="a7298cdfbe09a967ca7be330ac42720c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7298cdfbe09a967ca7be330ac42720c5">&#9670;&#160;</a></span>set_ui_scale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::SceneSettings::set_ui_scale </td>
+          <td>(</td>
+          <td class="paramtype">scale:f32</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::SceneSettings::setUIScale</span>.</p>
+<p>Calls <span class="tt">MR_SceneSettings_setUIScale()</span>. </p>
 
 </div>
 </div>

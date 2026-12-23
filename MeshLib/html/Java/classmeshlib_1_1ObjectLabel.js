@@ -9,6 +9,7 @@ var classmeshlib_1_1ObjectLabel =
     [ "applyScale", "classmeshlib_1_1ObjectLabel.html#a0890a54aa012636dbe0c9d94e114885f", null ],
     [ "assignFromAnother", "classmeshlib_1_1ObjectLabel.html#a94f6be65f380d4cfd2f44f4b85dae483", null ],
     [ "buildMeshFromText", "classmeshlib_1_1ObjectLabel.html#a174e204ada8e875f3aa6af58a929fe59", null ],
+    [ "changeLengthUnits", "classmeshlib_1_1ObjectLabel.html#af7acb31277094c8a19b8d21c817462a1", null ],
     [ "className", "classmeshlib_1_1ObjectLabel.html#a6c7d8c3f25fe183a1ee37a77ed7b99a9", null ],
     [ "classNameInPlural", "classmeshlib_1_1ObjectLabel.html#ab6491340874a06127ac2216f1897d90b", null ],
     [ "clone_2", "classmeshlib_1_1ObjectLabel.html#afe3e738fad3845b8cf4efdecfeb036b1", null ],

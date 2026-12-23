@@ -10,7 +10,11 @@ var classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag =
     [ "__isub__", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a6f2fce5c78b1cd6fecc3fb273cb3d811", null ],
     [ "__ixor__", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a61cd032665db39791cd1036d03f7e950", null ],
     [ "assign", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a48efc57f92fc588ee6c8a006b4ceb2c5", null ],
+    [ "atomicTestReset", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a626420955a9797f02b8e99ccc7e73885", null ],
+    [ "atomicTestResetQuick", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#aba72633674e6621eea197b1446b8b1d6", null ],
     [ "atomicTestSet", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a3e96fd3b38f90fefcc580d271e5b5c2a", null ],
+    [ "atomicTestSetBits", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a524eb24d676078a165876b9f90d0c2b3", null ],
+    [ "atomicTestSetQuick", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#ab9b87311e4f71671d7580b147cf3f876", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a106c08e28c42fd7cd6dc1ddcfb389f98", null ],
     [ "autoResizeSet", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a6a95dbcf8bbd1c657328e790e4408fb1", null ],
     [ "autoResizeTestSet", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#aae2329ae4528e3aae1a9b0959f8f0e08", null ],
@@ -24,6 +28,7 @@ var classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag =
     [ "set", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a459bd10607e9ecf9923299618b7586ef", null ],
     [ "set", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a3d4d8b099f4eb61dd4ade064cd236ce5", null ],
     [ "set", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a3c0d3a3d3ebd40cd02816d1b2f6117c8", null ],
+    [ "setBits", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#aecb395d2dca388a62d8fadf7a7a9e245", null ],
     [ "subtract", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#a10193bdb1d7aa31a33462c1ad7b4c181", null ],
     [ "test_set", "classmrmeshpy_1_1TypedBitSet__Id__ICPElemtTag.html#aa7ce1c5d967e3146f323bd33dbda9857", null ]
 ];

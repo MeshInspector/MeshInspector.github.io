@@ -21,8 +21,8 @@ var classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId =
     [ "GetEnumerator", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#ae0f444dea2adf0b5f81d1f16cf46cf95", null ],
     [ "heapBytes", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#ab4736c1eaf4a2ba0bec32d192d0bb64d", null ],
     [ "maxSize", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#a8d864596461d5f365bc3876404922257", null ],
-    [ "operator!=", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#a5bcd5b1186cbdb2d7515646b7251cac0", null ],
-    [ "operator==", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#a4af605fa61b6c97abfc925d7bf916ea1", null ],
+    [ "operator!=", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#a94040fe44caaae2cf1182d9e81408805", null ],
+    [ "operator==", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#ad9de2659a04a292a17950525f5a78bd4", null ],
     [ "size", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#a12a0031e7944962058db412e44620f00", null ],
     [ "this[MR.GraphEdgeId i]", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#a897f021aa01e78c43dca61a918672a0f", null ],
     [ "vec", "classMR_1_1Const__Vector__MRGraphEdgeId__MRGraphEdgeId.html#a0bdd935893df11850277ca39847890ab", null ]

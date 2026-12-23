@@ -152,9 +152,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4e33a02c526f21fd3910a5ed732f60f6" id="r_a4e33a02c526f21fd3910a5ed732f60f6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e33a02c526f21fd3910a5ed732f60f6">convert_to_bool</a> () const -&gt; bool</td></tr>
 <tr class="memitem:a049d2e8110ac0c4479399ab3689a7fa6" id="r_a049d2e8110ac0c4479399ab3689a7fa6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a049d2e8110ac0c4479399ab3689a7fa6">valid</a> () const -&gt; bool</td></tr>
 <tr class="memitem:a6d9bd2d16ab8dc8f9e5298d5382be393" id="r_a6d9bd2d16ab8dc8f9e5298d5382be393"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d9bd2d16ab8dc8f9e5298d5382be393">get</a> () -&gt; &amp;mut core::ffi::c_int</td></tr>
-<tr class="memitem:a300edae7e788e59536008b581d5c412a" id="r_a300edae7e788e59536008b581d5c412a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a300edae7e788e59536008b581d5c412a">op_equal</a> (b:meshlib::NodeId) const -&gt; bool</td></tr>
-<tr class="memitem:adcc49574162a74928d38c567ae41132e" id="r_adcc49574162a74928d38c567ae41132e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcc49574162a74928d38c567ae41132e">op_not_equal</a> (b:meshlib::NodeId) const -&gt; bool</td></tr>
-<tr class="memitem:a608f9fa5d37d407e8a29c9ace0587cb1" id="r_a608f9fa5d37d407e8a29c9ace0587cb1"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a608f9fa5d37d407e8a29c9ace0587cb1">op_less</a> (b:meshlib::NodeId) const -&gt; bool</td></tr>
 <tr class="memitem:af77c755f3ab56f16501fa17eea592803" id="r_af77c755f3ab56f16501fa17eea592803"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af77c755f3ab56f16501fa17eea592803">op_decr</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1NodeId.html">meshlib::NodeId</a></td></tr>
 <tr class="memitem:a4e1e5dd0c707dcb97268a2e57a6521f5" id="r_a4e1e5dd0c707dcb97268a2e57a6521f5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e1e5dd0c707dcb97268a2e57a6521f5">op_incr</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1NodeId.html">meshlib::NodeId</a></td></tr>
 <tr class="memitem:a7aa5f104101d9863695b5fdd8db5cfce" id="r_a7aa5f104101d9863695b5fdd8db5cfce"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7aa5f104101d9863695b5fdd8db5cfce">op_post_decr</a> () -&gt; <a class="el" href="structmeshlib_1_1NodeId.html">meshlib::NodeId</a></td></tr>
@@ -352,25 +349,6 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a300edae7e788e59536008b581d5c412a" name="a300edae7e788e59536008b581d5c412a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a300edae7e788e59536008b581d5c412a">&#9670;&#160;</a></span>op_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::NodeId::op_equal </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::NodeId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::NodeId::operator==</span>.</p>
-<p>Calls <span class="tt">MR_equal_MR_NodeId()</span>. </p>
-
-</div>
-</div>
 <a id="a4e1e5dd0c707dcb97268a2e57a6521f5" name="a4e1e5dd0c707dcb97268a2e57a6521f5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a4e1e5dd0c707dcb97268a2e57a6521f5">&#9670;&#160;</a></span>op_incr()</h2>
 
@@ -387,44 +365,6 @@ Public Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Generated from method <span class="tt">MR::NodeId::operator++</span>.</p>
 <p>Calls <span class="tt">MR_incr_MR_NodeId()</span>. </p>
-
-</div>
-</div>
-<a id="a608f9fa5d37d407e8a29c9ace0587cb1" name="a608f9fa5d37d407e8a29c9ace0587cb1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a608f9fa5d37d407e8a29c9ace0587cb1">&#9670;&#160;</a></span>op_less()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::NodeId::op_less </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::NodeId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::NodeId::operator&lt;</span>.</p>
-<p>Calls <span class="tt">MR_less_MR_NodeId()</span>. </p>
-
-</div>
-</div>
-<a id="adcc49574162a74928d38c567ae41132e" name="adcc49574162a74928d38c567ae41132e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#adcc49574162a74928d38c567ae41132e">&#9670;&#160;</a></span>op_not_equal()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::NodeId::op_not_equal </td>
-          <td>(</td>
-          <td class="paramtype">b:meshlib::NodeId</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>Generated from method <span class="tt">MR::NodeId::operator!=</span>.</p>
-<p>Calls <span class="tt">MR_not_equal_MR_NodeId()</span>. </p>
 
 </div>
 </div>

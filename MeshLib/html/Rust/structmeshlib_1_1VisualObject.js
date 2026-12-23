@@ -5,6 +5,7 @@ var structmeshlib_1_1VisualObject =
     [ "add_tag", "structmeshlib_1_1VisualObject.html#af632e7fcefadb0aacd82786851947d2b", null ],
     [ "apply_scale", "structmeshlib_1_1VisualObject.html#a9c02b6b4fcb235ecddd8a85e96670883", null ],
     [ "assign_from_another", "structmeshlib_1_1VisualObject.html#acb5203addd562d61cb551232bc6b003a", null ],
+    [ "change_length_units", "structmeshlib_1_1VisualObject.html#ab54fe0cc9734eb01c899be2d0807a50d", null ],
     [ "class_name", "structmeshlib_1_1VisualObject.html#aa71815334a8c48f513c9b02f2d994b15", null ],
     [ "class_name_in_plural", "structmeshlib_1_1VisualObject.html#a9a85a46413c8ee349c3b5770ec372856", null ],
     [ "clone", "structmeshlib_1_1VisualObject.html#a464a2cb1b68545c60fef319bcb2781e4", null ],

@@ -8,6 +8,7 @@ var expected__MR__FaceBitSet__std__string_8h =
     [ "MR_expected_MR_FaceBitSet_std_string_DestroyArray", "expected__MR__FaceBitSet__std__string_8h.html#af5f1d7754d1af51863c9194c01937fc0", null ],
     [ "MR_expected_MR_FaceBitSet_std_string_error", "expected__MR__FaceBitSet__std__string_8h.html#acce71c2990c0250a6836245e5766fdde", null ],
     [ "MR_expected_MR_FaceBitSet_std_string_error_mut", "expected__MR__FaceBitSet__std__string_8h.html#a5938223e494eab5a1232cc0c9aee3d3c", null ],
+    [ "MR_expected_MR_FaceBitSet_std_string_FromError", "expected__MR__FaceBitSet__std__string_8h.html#a817e15509a56be98326eedd6df13f064", null ],
     [ "MR_expected_MR_FaceBitSet_std_string_OffsetMutablePtr", "expected__MR__FaceBitSet__std__string_8h.html#a10ba0c7f0c0627a8cc12f7fdce192730", null ],
     [ "MR_expected_MR_FaceBitSet_std_string_OffsetPtr", "expected__MR__FaceBitSet__std__string_8h.html#aba42a0a034a20bf97c863a2f1432b163", null ],
     [ "MR_expected_MR_FaceBitSet_std_string_success", "expected__MR__FaceBitSet__std__string_8h.html#a658d9fd3423247e63cce4c66bdcd0f5e", null ],

@@ -19,8 +19,6 @@ var classmeshlib_1_1VdbVolume =
     [ "intersects", "classmeshlib_1_1VdbVolume.html#a930f72855f6e215d27894b3d7fcc815f", null ],
     [ "max", "classmeshlib_1_1VdbVolume.html#a8f493ebd2f8d9fd8e02270f7670f2de7", null ],
     [ "min", "classmeshlib_1_1VdbVolume.html#afe6ef6a1594fa4f4792cfff21f9e9362", null ],
-    [ "opEqual", "classmeshlib_1_1VdbVolume.html#afb024c867f70bb93f0a3ed4f10494a2b", null ],
-    [ "opNotEqual", "classmeshlib_1_1VdbVolume.html#a2c1a8739a0909a3b528fe28a0ef5211f", null ],
     [ "setData", "classmeshlib_1_1VdbVolume.html#ae33acc2127be5e0d6540c1ee35fa27f1", null ],
     [ "setDims", "classmeshlib_1_1VdbVolume.html#a7c406b733b48a53298754a6a1bd05f3e", null ],
     [ "setMax", "classmeshlib_1_1VdbVolume.html#a572303142eede4670a3626c34c399d54", null ],

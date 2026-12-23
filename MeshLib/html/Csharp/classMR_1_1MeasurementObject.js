@@ -8,6 +8,7 @@ var classMR_1_1MeasurementObject =
     [ "addTag", "classMR_1_1MeasurementObject.html#a9fdad3d28edb73a5d26091f433776464", null ],
     [ "applyScale", "classMR_1_1MeasurementObject.html#abe8e80e9a16cd3f5af398258745ae7fa", null ],
     [ "assign", "classMR_1_1MeasurementObject.html#a5b3fc8f3b543716b621e009ed9b121c9", null ],
+    [ "changeLengthUnits", "classMR_1_1MeasurementObject.html#a4b7069ea10e16c14478743695c5aeb06", null ],
     [ "copyAllSolidColors", "classMR_1_1MeasurementObject.html#a268bfff8afdcb8a8862692c7533d577e", null ],
     [ "detachFromParent", "classMR_1_1MeasurementObject.html#ae69982c677ebe409ce1a4a6e85dfc05f", null ],
     [ "operator MeasurementObject?", "classMR_1_1MeasurementObject.html#ae129e9b1efa9f24594d3ba31681d9d70", null ],

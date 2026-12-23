@@ -6,5 +6,6 @@ var structMR_1_1Allocator =
     [ "Allocator", "group__GeneralGroup.html#ga7d80cc8e2dbd0182e93b88770c40f5fa", null ],
     [ "allocate", "group__GeneralGroup.html#ga340f25c02f510dec0b75c517343a4315", null ],
     [ "deallocate", "group__GeneralGroup.html#ga32a4da83c0c6a0b8172ba86b79f45c7d", null ],
-    [ "select_on_container_copy_construction", "group__GeneralGroup.html#gaf3830354fc012518a41ad7c79e6d66ef", null ]
+    [ "select_on_container_copy_construction", "group__GeneralGroup.html#gaf3830354fc012518a41ad7c79e6d66ef", null ],
+    [ "operator==", "group__GeneralGroup.html#gac22dbd1d8390f84f6c0567c33112e675", null ]
 ];

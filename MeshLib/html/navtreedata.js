@@ -45,13 +45,14 @@ var NAVTREE =
     ] ],
     [ "Examples", "Examples.html", [
       [ "C++ Application Based on MeshLib", "Examples.html#CppApplication", [
-        [ "Application Based on MeshLib", "BasedApplication.html", null ]
+        [ "C++ Application Based on MeshLib", "BasedApplication.html", null ]
       ] ],
       [ "General Samples", "Examples.html#GeneralExamples", [
         [ "Mesh Load and Save", "ExampleMeshLoadSave.html", null ],
         [ "Export Raw Triangles", "ExampleMeshExport.html", null ],
         [ "Mesh Modification", "ExampleMeshModification.html", null ],
         [ "Mesh Boolean", "ExampleMeshBoolean.html", null ],
+        [ "Boolean Benchmark", "ExampleBooleanBenchmark.html", null ],
         [ "Mesh Decimate", "ExampleMeshDecimate.html", null ],
         [ "Mesh Offset", "ExampleMeshOffset.html", null ],
         [ "Mesh Weighted Offset", "ExampleMeshOffsetWeighted.html", null ],
@@ -91,6 +92,7 @@ var NAVTREE =
     ] ],
     [ "Switching from Other Libraries", "SwitchingFromOtherLibraries.html", null ],
     [ "Package Overview", "PackageOverview.html", [
+      [ "Repository Structure", "RepositoryStructure.html", null ],
       [ "File Format Support", "FileFormatSupport.html", null ],
       [ "Mesh Structure", "MeshStructureOverview.html", null ],
       [ "Basic Math Types", "BasicMathTypesOverview.html", null ],
@@ -100,6 +102,7 @@ var NAVTREE =
       [ "How to use С++ Example Plugin", "ExamplePluginOverview.html", null ],
       [ "State Plugins Overview", "StatePluginsHelp.html", null ],
       [ "How to Add Plugin", "HowtoAddPluginOverview.html", null ],
+      [ "How to Connect a 3D Scanner", "ScannerBackendGuide.html", null ],
       [ "Internationalization Guide", "I18nGuide.html", null ]
     ] ],
     [ "API", "APIPage.html", [

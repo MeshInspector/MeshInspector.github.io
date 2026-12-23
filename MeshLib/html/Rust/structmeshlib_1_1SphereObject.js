@@ -5,6 +5,7 @@ var structmeshlib_1_1SphereObject =
     [ "add_tag", "structmeshlib_1_1SphereObject.html#acc6c0c190726deca40a63521bd1c31dc", null ],
     [ "apply_scale", "structmeshlib_1_1SphereObject.html#a3df193c2ef8bb77c5bb723d49c1d41c4", null ],
     [ "assign_from_another", "structmeshlib_1_1SphereObject.html#a720d809576b5ad5d6357c576ddea5aad", null ],
+    [ "change_length_units", "structmeshlib_1_1SphereObject.html#ac09ba5340efe95806bbe99bdb8579d75", null ],
     [ "class_name", "structmeshlib_1_1SphereObject.html#a1e7777769302b188d243c0348f869167", null ],
     [ "class_name_in_plural", "structmeshlib_1_1SphereObject.html#ab6b35ce44106e14e1800ad9e51005f0d", null ],
     [ "clone", "structmeshlib_1_1SphereObject.html#aaa8648b55fb0418fbcf0247b751712a1", null ],

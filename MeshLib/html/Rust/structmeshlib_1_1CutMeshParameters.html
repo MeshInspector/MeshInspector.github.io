@@ -389,7 +389,7 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>This is optional output - map from newly generated faces to old faces (N-1) Returns a pointer to a member variable of class <span class="tt">MR::CutMeshParameters</span> named <span class="tt">new2OldMap</span>.</p>
+<p>This is optional output - map from newly generated faces to old faces (N-1); it has an entry for every face id of the cut mesh: old faces map to themselves, and the ids deleted before the cut are invalid Returns a pointer to a member variable of class <span class="tt">MR::CutMeshParameters</span> named <span class="tt">new2OldMap</span>.</p>
 <p>Calls <span class="tt">MR_CutMeshParameters_Get_new2OldMap()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
 
 </div>
@@ -408,7 +408,7 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>This is optional output - map from newly generated faces to old faces (N-1) Returns a mutable pointer to a member variable of class <span class="tt">MR::CutMeshParameters</span> named <span class="tt">new2OldMap</span>.</p>
+<p>This is optional output - map from newly generated faces to old faces (N-1); it has an entry for every face id of the cut mesh: old faces map to themselves, and the ids deleted before the cut are invalid Returns a mutable pointer to a member variable of class <span class="tt">MR::CutMeshParameters</span> named <span class="tt">new2OldMap</span>.</p>
 <p>Calls <span class="tt">MR_CutMeshParameters_GetMutable_new2OldMap()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
 
 </div>
@@ -503,7 +503,7 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>This is optional output - map from newly generated faces to old faces (N-1) Modifies a member variable of class <span class="tt">MR::CutMeshParameters</span> named <span class="tt">new2OldMap</span>.</p>
+<p>This is optional output - map from newly generated faces to old faces (N-1); it has an entry for every face id of the cut mesh: old faces map to themselves, and the ids deleted before the cut are invalid Modifies a member variable of class <span class="tt">MR::CutMeshParameters</span> named <span class="tt">new2OldMap</span>.</p>
 <p>Calls <span class="tt">MR_CutMeshParameters_Set_new2OldMap()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">new2OldMap</span>. </p>
 
 </div>

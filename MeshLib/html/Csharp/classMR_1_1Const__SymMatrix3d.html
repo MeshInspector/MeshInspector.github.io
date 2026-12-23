@@ -151,7 +151,7 @@ $(function(){initNavTree('classMR_1_1Const__SymMatrix3d.html','','classMR_1_1Con
  <div class="center">
   <img src="classMR_1_1Const__SymMatrix3d.png" usemap="#MR_2EConst_5FSymMatrix3d_map" alt=""/>
   <map id="MR_2EConst_5FSymMatrix3d_map" name="MR_2EConst_5FSymMatrix3d_map">
-<area href="classMR_1_1SymMatrix3d.html" title="symmetric 3x3 matrix Generated from class MR.SymMatrix3d. This is the non-const half of the class." alt="MR.SymMatrix3d" shape="rect" coords="78,112,225,136"/>
+<area href="classMR_1_1SymMatrix3d.html" title="symmetric 3x3 matrix Generated from class MR.SymMatrix3d. This is the non-const half of the class." alt="MR.SymMatrix3d" shape="rect" coords="157,112,304,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -174,16 +174,22 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a5489d5484a9ba2b434d7d06e9e3b067e"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated from method <span class="tt"><a class="el" href="#a5489d5484a9ba2b434d7d06e9e3b067e" title="computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated fr...">MR.SymMatrix3d.normSq</a></span>.  <br /></td></tr>
 <tr class="memitem:af383b91eccae32af93ccbc9502d57f1e" id="r_af383b91eccae32af93ccbc9502d57f1e"><td class="memItemLeft" align="right" valign="top">unsafe double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af383b91eccae32af93ccbc9502d57f1e">det</a> ()</td></tr>
 <tr class="memdesc:af383b91eccae32af93ccbc9502d57f1e"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes determinant of the matrix Generated from method <span class="tt"><a class="el" href="#af383b91eccae32af93ccbc9502d57f1e" title="computes determinant of the matrix Generated from method MR.SymMatrix3d.det.">MR.SymMatrix3d.det</a></span>.  <br /></td></tr>
+<tr class="memitem:a59eb6fc7f11471ae000576b61ed37a30" id="r_a59eb6fc7f11471ae000576b61ed37a30"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3d.html">MR.SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59eb6fc7f11471ae000576b61ed37a30">adjugate</a> ()</td></tr>
+<tr class="memdesc:a59eb6fc7f11471ae000576b61ed37a30"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes adjugate matrix, which is equal to <a class="el" href="#af383b91eccae32af93ccbc9502d57f1e" title="computes determinant of the matrix Generated from method MR.SymMatrix3d.det.">det()</a> * <a class="el" href="#ab9ee6b283b53fd28364b8e146a495452" title="computes inverse matrix Generated from method MR.SymMatrix3d.inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#af383b91eccae32af93ccbc9502d57f1e" title="computes determinant of the matrix Generated from method MR.SymMatrix3d.det.">det()</a> ) * ( <a class="el" href="#a59eb6fc7f11471ae000576b61ed37a30" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#ab9ee6b283b53fd28364b8e146a495452" title="computes inverse matrix Generated from method MR.SymMatrix3d.inverse.">inverse()</a> * b Generated from method <span class="tt"><a class="el" href="#a59eb6fc7f11471ae000576b61ed37a30" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">MR.SymMatrix3d.adjugate</a></span>.  <br /></td></tr>
 <tr class="memitem:ab9ee6b283b53fd28364b8e146a495452" id="r_ab9ee6b283b53fd28364b8e146a495452"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3d.html">MR.SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9ee6b283b53fd28364b8e146a495452">inverse</a> ()</td></tr>
 <tr class="memdesc:ab9ee6b283b53fd28364b8e146a495452"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix Generated from method <span class="tt"><a class="el" href="#ab9ee6b283b53fd28364b8e146a495452" title="computes inverse matrix Generated from method MR.SymMatrix3d.inverse.">MR.SymMatrix3d.inverse</a></span>.  <br /></td></tr>
 <tr class="memitem:a4b5513f54fd8adee6b69f2f9dbe8b808" id="r_a4b5513f54fd8adee6b69f2f9dbe8b808"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3d.html">MR.SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b5513f54fd8adee6b69f2f9dbe8b808">inverse</a> (double <a class="el" href="#af383b91eccae32af93ccbc9502d57f1e">det</a>)</td></tr>
 <tr class="memdesc:a4b5513f54fd8adee6b69f2f9dbe8b808"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes inverse matrix given determinant of this Generated from method <span class="tt"><a class="el" href="#ab9ee6b283b53fd28364b8e146a495452" title="computes inverse matrix Generated from method MR.SymMatrix3d.inverse.">MR.SymMatrix3d.inverse</a></span>.  <br /></td></tr>
 <tr class="memitem:a2f639724fc6a0f1b84d5f11e76b2879e" id="r_a2f639724fc6a0f1b84d5f11e76b2879e"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f639724fc6a0f1b84d5f11e76b2879e">eigens</a> (MR.Misc.InOut&lt; <a class="el" href="structMR_1_1Matrix3d.html">MR.Matrix3d</a> &gt;? eigenvectors=null)</td></tr>
 <tr class="memdesc:a2f639724fc6a0f1b84d5f11e76b2879e"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corresponding unit eigenvectors in the rows of orthogonal matrix V, M*V^T = V^T*L; M = V^T*L*V Generated from method <span class="tt"><a class="el" href="#a2f639724fc6a0f1b84d5f11e76b2879e" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">MR.SymMatrix3d.eigens</a></span>.  <br /></td></tr>
+<tr class="memitem:ac0888b3491bc5bbe43634bfab8fea8d7" id="r_ac0888b3491bc5bbe43634bfab8fea8d7"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0888b3491bc5bbe43634bfab8fea8d7">eigensJacobi</a> (MR.Misc.InOut&lt; <a class="el" href="structMR_1_1Matrix3d.html">MR.Matrix3d</a> &gt;? eigenvectors=null)</td></tr>
+<tr class="memdesc:ac0888b3491bc5bbe43634bfab8fea8d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as <a class="el" href="#a2f639724fc6a0f1b84d5f11e76b2879e" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">eigens()</a>, but by cyclic Jacobi method: somewhat slower, and precise also for tiny eigenvalues of an ill-conditioned matrix, where <a class="el" href="#a2f639724fc6a0f1b84d5f11e76b2879e" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">eigens()</a> has the absolute error proportional to the largest eigenvalue Generated from method <span class="tt"><a class="el" href="#ac0888b3491bc5bbe43634bfab8fea8d7" title="same as eigens(), but by cyclic Jacobi method: somewhat slower, and precise also for tiny eigenvalues...">MR.SymMatrix3d.eigensJacobi</a></span>.  <br /></td></tr>
 <tr class="memitem:adadc7f6ad1c93569a3b13cecc7f47af6" id="r_adadc7f6ad1c93569a3b13cecc7f47af6"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adadc7f6ad1c93569a3b13cecc7f47af6">eigenvector</a> (double eigenvalue)</td></tr>
 <tr class="memdesc:adadc7f6ad1c93569a3b13cecc7f47af6"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes not-unit eigenvector corresponding to a not-repeating eigenvalue Generated from method <span class="tt"><a class="el" href="#adadc7f6ad1c93569a3b13cecc7f47af6" title="computes not-unit eigenvector corresponding to a not-repeating eigenvalue Generated from method MR....">MR.SymMatrix3d.eigenvector</a></span>.  <br /></td></tr>
 <tr class="memitem:a69fed4a44b6c368f520b74b83c975277" id="r_a69fed4a44b6c368f520b74b83c975277"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SymMatrix3d.html">MR.SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69fed4a44b6c368f520b74b83c975277">pseudoinverse</a> (double? tol=null, MR.Misc.InOut&lt; int &gt;? rank=null, MR.Misc.InOut&lt; <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a> &gt;? space=null)</td></tr>
 <tr class="memdesc:a69fed4a44b6c368f520b74b83c975277"><td class="mdescLeft">&#160;</td><td class="mdescRight">for not-degenerate matrix returns just inverse matrix, otherwise returns degenerate matrix, which performs inversion on not-kernel subspace;  <br /></td></tr>
+<tr class="memitem:aca0c2adfecca0f6831927ea5913b07cb" id="r_aca0c2adfecca0f6831927ea5913b07cb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aca0c2adfecca0f6831927ea5913b07cb">Equals</a> (<a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a>? b)</td></tr>
+<tr class="memitem:ae7e89d27e5f4e29887c73570085ef0b6" id="r_ae7e89d27e5f4e29887c73570085ef0b6"><td class="memItemLeft" align="right" valign="top">override bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7e89d27e5f4e29887c73570085ef0b6">Equals</a> (object? other)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -191,6 +197,9 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a0e7d13c9780bb73df5674658dcfe11e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a0e7d13c9780bb73df5674658dcfe11e7" title="Generated from method MR.SymMatrix3d.identity.">MR.SymMatrix3d.identity</a></span>.  <br /></td></tr>
 <tr class="memitem:a6fbaa57213016843ac6147066104bfb1" id="r_a6fbaa57213016843ac6147066104bfb1"><td class="memItemLeft" align="right" valign="top">static unsafe <a class="el" href="classMR_1_1SymMatrix3d.html">MR.SymMatrix3d</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fbaa57213016843ac6147066104bfb1">diagonal</a> (double diagVal)</td></tr>
 <tr class="memdesc:a6fbaa57213016843ac6147066104bfb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a6fbaa57213016843ac6147066104bfb1" title="Generated from method MR.SymMatrix3d.diagonal.">MR.SymMatrix3d.diagonal</a></span>.  <br /></td></tr>
+<tr class="memitem:a3409776ffa4d33dc272a4618c63163d3" id="r_a3409776ffa4d33dc272a4618c63163d3"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3409776ffa4d33dc272a4618c63163d3">operator==</a> (<a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a> a, <a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a> b)</td></tr>
+<tr class="memdesc:a3409776ffa4d33dc272a4618c63163d3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from function <span class="tt">MR::operator==</span>.  <br /></td></tr>
+<tr class="memitem:a78295db4b492adef622f70ac8e314f7f" id="r_a78295db4b492adef622f70ac8e314f7f"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78295db4b492adef622f70ac8e314f7f">operator!=</a> (<a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a> a, <a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a> b)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
@@ -305,6 +314,33 @@ Properties</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a59eb6fc7f11471ae000576b61ed37a30" name="a59eb6fc7f11471ae000576b61ed37a30"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a59eb6fc7f11471ae000576b61ed37a30">&#9670;&#160;</a></span>adjugate()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="classMR_1_1SymMatrix3d.html">MR.SymMatrix3d</a> MR.Const_SymMatrix3d.adjugate </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>computes adjugate matrix, which is equal to <a class="el" href="#af383b91eccae32af93ccbc9502d57f1e" title="computes determinant of the matrix Generated from method MR.SymMatrix3d.det.">det()</a> * <a class="el" href="#ab9ee6b283b53fd28364b8e146a495452" title="computes inverse matrix Generated from method MR.SymMatrix3d.inverse.">inverse()</a> for not-degenerate matrix, and exists for degenerate matrix as well; to solve a linear system, ( 1 / <a class="el" href="#af383b91eccae32af93ccbc9502d57f1e" title="computes determinant of the matrix Generated from method MR.SymMatrix3d.det.">det()</a> ) * ( <a class="el" href="#a59eb6fc7f11471ae000576b61ed37a30" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">adjugate()</a> * b ) is faster than <a class="el" href="#ab9ee6b283b53fd28364b8e146a495452" title="computes inverse matrix Generated from method MR.SymMatrix3d.inverse.">inverse()</a> * b Generated from method <span class="tt"><a class="el" href="#a59eb6fc7f11471ae000576b61ed37a30" title="computes adjugate matrix, which is equal to det() * inverse() for not-degenerate matrix,...">MR.SymMatrix3d.adjugate</a></span>. </p>
+
+</div>
+</div>
 <a id="af383b91eccae32af93ccbc9502d57f1e" name="af383b91eccae32af93ccbc9502d57f1e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af383b91eccae32af93ccbc9502d57f1e">&#9670;&#160;</a></span>det()</h2>
 
@@ -436,6 +472,33 @@ Properties</h2></td></tr>
 
 </div>
 </div>
+<a id="ac0888b3491bc5bbe43634bfab8fea8d7" name="ac0888b3491bc5bbe43634bfab8fea8d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac0888b3491bc5bbe43634bfab8fea8d7">&#9670;&#160;</a></span>eigensJacobi()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe <a class="el" href="structMR_1_1Vector3d.html">MR.Vector3d</a> MR.Const_SymMatrix3d.eigensJacobi </td>
+          <td>(</td>
+          <td class="paramtype">MR.Misc.InOut&lt; <a class="el" href="structMR_1_1Matrix3d.html">MR.Matrix3d</a> &gt;?</td>          <td class="paramname"><span class="paramname"><em>eigenvectors</em></span><span class="paramdefsep"> = </span><span class="paramdefval">null</span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>same as <a class="el" href="#a2f639724fc6a0f1b84d5f11e76b2879e" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">eigens()</a>, but by cyclic Jacobi method: somewhat slower, and precise also for tiny eigenvalues of an ill-conditioned matrix, where <a class="el" href="#a2f639724fc6a0f1b84d5f11e76b2879e" title="returns eigenvalues of the matrix in ascending order (diagonal matrix L), and optionally returns corr...">eigens()</a> has the absolute error proportional to the largest eigenvalue Generated from method <span class="tt"><a class="el" href="#ac0888b3491bc5bbe43634bfab8fea8d7" title="same as eigens(), but by cyclic Jacobi method: somewhat slower, and precise also for tiny eigenvalues...">MR.SymMatrix3d.eigensJacobi</a></span>. </p>
+
+</div>
+</div>
 <a id="adadc7f6ad1c93569a3b13cecc7f47af6" name="adadc7f6ad1c93569a3b13cecc7f47af6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adadc7f6ad1c93569a3b13cecc7f47af6">&#9670;&#160;</a></span>eigenvector()</h2>
 
@@ -460,6 +523,56 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes not-unit eigenvector corresponding to a not-repeating eigenvalue Generated from method <span class="tt"><a class="el" href="#adadc7f6ad1c93569a3b13cecc7f47af6" title="computes not-unit eigenvector corresponding to a not-repeating eigenvalue Generated from method MR....">MR.SymMatrix3d.eigenvector</a></span>. </p>
+
+</div>
+</div>
+<a id="aca0c2adfecca0f6831927ea5913b07cb" name="aca0c2adfecca0f6831927ea5913b07cb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aca0c2adfecca0f6831927ea5913b07cb">&#9670;&#160;</a></span>Equals() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR.Const_SymMatrix3d.Equals </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a>?</td>          <td class="paramname"><span class="paramname"><em>b</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ae7e89d27e5f4e29887c73570085ef0b6" name="ae7e89d27e5f4e29887c73570085ef0b6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7e89d27e5f4e29887c73570085ef0b6">&#9670;&#160;</a></span>Equals() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">override bool MR.Const_SymMatrix3d.Equals </td>
+          <td>(</td>
+          <td class="paramtype">object?</td>          <td class="paramname"><span class="paramname"><em>other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -568,6 +681,66 @@ Properties</h2></td></tr>
 </div><div class="memdoc">
 
 <p>computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated from method <span class="tt"><a class="el" href="#a5489d5484a9ba2b434d7d06e9e3b067e" title="computes the squared norm of the matrix, which is equal to the sum of 9 squared elements Generated fr...">MR.SymMatrix3d.normSq</a></span>. </p>
+
+</div>
+</div>
+<a id="a78295db4b492adef622f70ac8e314f7f" name="a78295db4b492adef622f70ac8e314f7f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78295db4b492adef622f70ac8e314f7f">&#9670;&#160;</a></span>operator!=()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_SymMatrix3d.operator!= </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3409776ffa4d33dc272a4618c63163d3" name="a3409776ffa4d33dc272a4618c63163d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3409776ffa4d33dc272a4618c63163d3">&#9670;&#160;</a></span>operator==()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe bool MR.Const_SymMatrix3d.operator== </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a></td>          <td class="paramname"><span class="paramname"><em>a</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__SymMatrix3d.html">MR.Const_SymMatrix3d</a></td>          <td class="paramname"><span class="paramname"><em>b</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from function <span class="tt">MR::operator==</span>. </p>
 
 </div>
 </div>

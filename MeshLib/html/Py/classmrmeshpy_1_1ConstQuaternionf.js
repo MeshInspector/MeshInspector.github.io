@@ -2,6 +2,8 @@ var classmrmeshpy_1_1ConstQuaternionf =
 [
     [ "__init__", "classmrmeshpy_1_1ConstQuaternionf.html#a8c947b3d3b769d9638c0ebd87efab544", null ],
     [ "__call__", "classmrmeshpy_1_1ConstQuaternionf.html#adbcc6bc19587bb2253340e6ef4e33d61", null ],
+    [ "__eq__", "classmrmeshpy_1_1ConstQuaternionf.html#a1a260ff7e00a2e94588e52c5b7382e79", null ],
+    [ "__ne__", "classmrmeshpy_1_1ConstQuaternionf.html#ad07338b429507774f854fccb938ba0dc", null ],
     [ "__neg__", "classmrmeshpy_1_1ConstQuaternionf.html#a8425fd7811b6afdf9e54f735821ea8e4", null ],
     [ "a", "classmrmeshpy_1_1ConstQuaternionf.html#a7b402e2d6c8cd76dd8c35e18342677e7", null ],
     [ "angle", "classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce", null ],
