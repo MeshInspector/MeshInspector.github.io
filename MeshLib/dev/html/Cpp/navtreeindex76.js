@@ -1,5 +1,12 @@
 var NAVTREEINDEX76 =
 {
+"structMR_1_1detail_1_1PointDegree.html#a0d6f01d8e849c8dcca65b40bd058ea4b":[9,0,1,0,1,3,7,2],
+"structMR_1_1detail_1_1PointDegree.html#a0d6f01d8e849c8dcca65b40bd058ea4b":[9,0,2,0,1,1,7,2],
+"structMR_1_1detail_1_1PointDegree.html#a1fc04a51a536e6143d0ebb3d57ad6cb2":[9,0,1,0,1,3,7,0],
+"structMR_1_1detail_1_1PointDegree.html#a1fc04a51a536e6143d0ebb3d57ad6cb2":[9,0,2,0,1,1,7,0],
+"structMR_1_1detail_1_1PointDegree.html#acaf323135f612345c58d160c5625815c":[9,0,1,0,1,3,7,1],
+"structMR_1_1detail_1_1PointDegree.html#acaf323135f612345c58d160c5625815c":[9,0,2,0,1,1,7,1],
+"structMR_1_1detail_1_1Units_1_1Empty.html":[9,0,0,19,823],
 "structMR_1_1overloaded.html":[9,0,0,19,385],
 "structWasm_1_1TypedArrayName.html":[9,0,1,0,3,0],
 "structWasm_1_1TypedArrayName.html":[9,0,2,0,2,0],

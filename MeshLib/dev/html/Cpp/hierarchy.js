@@ -229,6 +229,7 @@ var hierarchy =
     [ "MR::Color", "structMR_1_1Color.html", null ],
     [ "MR::ColorMapAggregator< Tag >", "classMR_1_1ColorMapAggregator.html", null ],
     [ "MR::ColorTheme", "classMR_1_1ColorTheme.html", null ],
+    [ "MR::UI::ComboParams", "structMR_1_1UI_1_1ComboParams.html", null ],
     [ "MR::GcodeProcessor::Command", "structMR_1_1GcodeProcessor_1_1Command.html", null ],
     [ "MR::CommandLoop", "classMR_1_1CommandLoop.html", null ],
     [ "MR::RenderDimensions::CommonParams", "structMR_1_1RenderDimensions_1_1CommonParams.html", null ],

@@ -1,5 +1,11 @@
 var NAVTREEINDEX65 =
 {
+"namespaceMR_1_1UnitSettings.html#a89d96a5a9615daa8de6e1bbbecda8156":[9,0,1,0,1,55,5],
+"namespaceMR_1_1UnitSettings.html#a9274e5f81702cc490493898076559da2":[9,0,1,0,1,55,13],
+"namespaceMR_1_1UnitSettings.html#a92c469e73280d6f522115571fcf167d7":[9,0,1,0,1,55,3],
+"namespaceMR_1_1UnitSettings.html#a94861183b1976b5e7b549d50ce37805d":[9,0,1,0,1,55,11],
+"namespaceMR_1_1UnitSettings.html#a9660ba5f25b3c345a1d75f38de621842":[9,0,1,0,1,55,10],
+"namespaceMR_1_1UnitSettings.html#ac410a1fcd84e320251f853094123a7c9":[9,0,1,0,1,55,16],
 "namespaceMR_1_1UnitSettings.html#ad0f4b58308b6afde0805f1a15314ec36":[9,0,1,0,1,55,8],
 "namespaceMR_1_1UnitSettings.html#ad5bb619905d31722d3e7f5a91afb1c46":[9,0,1,0,1,55,2],
 "namespaceMR_1_1UnitSettings.html#ae83d1247da6bf1d2bf28212e19246978":[9,0,1,0,1,55,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX65 =
 "structImGui_1_1HistogramGridLine.html":[9,0,2,0,0,1],
 "structImGui_1_1HistogramGridLine.html#a303ae09df51a9f6b11bf2d2c0b60ae25":[9,0,1,0,0,1,1],
 "structImGui_1_1HistogramGridLine.html#a303ae09df51a9f6b11bf2d2c0b60ae25":[9,0,2,0,0,1,1],
-"structImGui_1_1HistogramGridLine.html#acffdb0cea13c4773abcdfaa935aa1dc5":[9,0,1,0,0,1,0],
-"structImGui_1_1HistogramGridLine.html#acffdb0cea13c4773abcdfaa935aa1dc5":[9,0,2,0,0,1,0],
-"structImGui_1_1HistogramGridLine.html#ad68d7c0ed96e587ceb3706c08dfba76d":[9,0,1,0,0,1,2],
-"structImGui_1_1HistogramGridLine.html#ad68d7c0ed96e587ceb3706c08dfba76d":[9,0,2,0,0,1,2],
-"structImGui_1_1MultiDragRes.html":[9,0,1,0,0,2],
-"structImGui_1_1MultiDragRes.html":[9,0,2,0,0,2],
-"structImGui_1_1MultiDragRes.html#a2cbca753ea91bb78dd7129cd9d593887":[9,0,1,0,0,2,0]
+"structImGui_1_1HistogramGridLine.html#acffdb0cea13c4773abcdfaa935aa1dc5":[9,0,1,0,0,1,0]
 };

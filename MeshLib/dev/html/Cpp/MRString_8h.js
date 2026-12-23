@@ -4,6 +4,7 @@ var MRString_8h =
     [ "MR::calcDamerauLevenshteinDistance", "group__BasicGroup.html#ga0d1a9d7d3c35e3ee9d2245d5827f489e", null ],
     [ "MR::caseFold", "group__BasicGroup.html#ga40027abda294f97cf747f668bb1f3003", null ],
     [ "MR::findSubstringCaseInsensitive", "group__BasicGroup.html#gaeb60f1e48c3bb8f744d2fc283cee3473", null ],
+    [ "MR::foldToUtf32", "group__BasicGroup.html#gaf64fac8427a1fa54da74439b097383d6", null ],
     [ "MR::hasFormatPlaceholders", "group__GeneralGroup.html#ga1bc87a88d5e7e781420c1fecc8da8478", null ],
     [ "MR::replace", "group__GeneralGroup.html#ga93acb201982a2cf2cb5f7c0065f6f0da", null ],
     [ "MR::replaceInplace", "group__GeneralGroup.html#ga09914f7ef156f9f71a6f3d5daddc0987", null ],

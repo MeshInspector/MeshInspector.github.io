@@ -308,6 +308,7 @@ var annotated_dup =
         [ "ButtonIconCustomizationParams", "structMR_1_1UI_1_1ButtonIconCustomizationParams.html", "structMR_1_1UI_1_1ButtonIconCustomizationParams" ],
         [ "CachedTextSize", "structMR_1_1UI_1_1CachedTextSize.html", "structMR_1_1UI_1_1CachedTextSize" ],
         [ "CheckboxOrModifierState", "structMR_1_1UI_1_1CheckboxOrModifierState.html", "structMR_1_1UI_1_1CheckboxOrModifierState" ],
+        [ "ComboParams", "structMR_1_1UI_1_1ComboParams.html", "structMR_1_1UI_1_1ComboParams" ],
         [ "CustomConfigModalSettings", "structMR_1_1UI_1_1CustomConfigModalSettings.html", "structMR_1_1UI_1_1CustomConfigModalSettings" ],
         [ "Disabler", "classMR_1_1UI_1_1Disabler.html", "classMR_1_1UI_1_1Disabler" ],
         [ "LabelRectAllocator", "classMR_1_1UI_1_1LabelRectAllocator.html", "classMR_1_1UI_1_1LabelRectAllocator" ],

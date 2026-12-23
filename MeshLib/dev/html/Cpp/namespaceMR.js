@@ -2737,6 +2737,7 @@ var namespaceMR =
     [ "fixMultipleEdges", "group__MeshFixerGroup.html#gaa6e120bc37618d508cf410a20edaa787", null ],
     [ "fixMultipleEdges", "group__MeshFixerGroup.html#gaad5217689f3dbf4fefa9827d286a9871", null ],
     [ "floatGridToVdbVolume", "group__GeneralGroup.html#ga6990fc5bf97c16d19053123be5959798", null ],
+    [ "foldToUtf32", "group__BasicGroup.html#gaf64fac8427a1fa54da74439b097383d6", null ],
     [ "fopen", "group__GeneralGroup.html#gae2df40d22ba1ae40fe26087a1aa7bb6d", null ],
     [ "forceBoolean", "group__BooleanGroup.html#ga52bfb35f8321bd4301244ba7f839bbdc", null ],
     [ "forEachObjectKind", "group__GeneralGroup.html#ga5c9fd829c3ac9510359b4250c4afa70b", null ],

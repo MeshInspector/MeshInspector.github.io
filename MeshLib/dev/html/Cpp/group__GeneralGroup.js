@@ -8088,6 +8088,12 @@ var group__GeneralGroup =
       [ "effectiveValue", "group__GeneralGroup.html#ga9d6a399bbfee336d360bbfc7339c022e", null ],
       [ "value", "group__GeneralGroup.html#ga6f0147734869738bb359e2b4a7a04b0c", null ]
     ] ],
+    [ "MR::UI::ComboParams", "structMR_1_1UI_1_1ComboParams.html", [
+      [ "defaultText", "group__GeneralGroup.html#ga7b03d8c3032fc9247408361fc8ba25e5", null ],
+      [ "searchable", "group__GeneralGroup.html#ga856a1fa583323151deb685b761c56ec8", null ],
+      [ "showPreview", "group__GeneralGroup.html#ga997f58fa698efccc5c1f09022153caac", null ],
+      [ "tooltips", "group__GeneralGroup.html#gaa2907dbc6c03fa342c8ea957d351cff3", null ]
+    ] ],
     [ "MR::UI::CachedTextSize", "structMR_1_1UI_1_1CachedTextSize.html", [
       [ "cachedSize", "group__GeneralGroup.html#gad31fcee8885480c212111d933cfa10d6", null ]
     ] ],
@@ -12066,6 +12072,7 @@ var group__GeneralGroup =
     [ "MR::ScopeHistory::combinedAction", "group__GeneralGroup.html#gab4c17b1dd2ac2de71650b8211d421d1b", null ],
     [ "MR::CombinedHistoryAction::CombinedHistoryAction", "group__GeneralGroup.html#gae424bbf4ddf0c42e7c361becbf04c4c2", null ],
     [ "MR::UI::combo", "group__GeneralGroup.html#ga6c7b3d3c1a92df8922d837b21ce204e7", null ],
+    [ "MR::UI::combo", "group__GeneralGroup.html#ga0c8e7404487d3375dbf0ed20e332ec4e", null ],
     [ "MR::UI::comboElem", "group__GeneralGroup.html#ga8ef408d20f36346c3def4ea505ffa9bb", null ],
     [ "MR::ObjectComparableWithReference::comparisonToleranceIsAlwaysOnlyPositive", "group__GeneralGroup.html#gac27662b0d2266f41b4dfab6844dba1e4", null ],
     [ "MR::PointMeasurementObject::comparisonToleranceIsAlwaysOnlyPositive", "group__GeneralGroup.html#ga1af2fb6750b1e2140e899aaac1d0864d", null ],
@@ -18260,6 +18267,7 @@ var group__GeneralGroup =
     [ "MR::RibbonNotifier::defaultNotificationLifeTimeSeconds", "group__GeneralGroup.html#gab63838c73f526f97b5d11fd8d3c7237d", null ],
     [ "MR::RibbonSchema::defaultQuickAccessList", "group__GeneralGroup.html#ga2001ba5c144da0024d60ad381cb6fc5b", null ],
     [ "MR::UI::defaultSliderFlags", "group__GeneralGroup.html#ga7ce97f5be533c3522d66cb2fbfaf250f", null ],
+    [ "MR::UI::ComboParams::defaultText", "group__GeneralGroup.html#ga7b03d8c3032fc9247408361fc8ba25e5", null ],
     [ "MR::ICPDialog::defaultWidth", "group__GeneralGroup.html#gaa1f02bbca8f1a476a488c3a8025ef8d1", null ],
     [ "MR::InSphereTesterSoS::degenerateTriangle_", "group__GeneralGroup.html#ga0504cb318e00a1d607960cd1ef070888", null ],
     [ "MR::BSplineCurve::degree", "group__GeneralGroup.html#ga62ada1a3caa42fcfefa7b4e5569953d9", null ],
@@ -19566,6 +19574,7 @@ var group__GeneralGroup =
     [ "MR::PointInAllSpaces::screenSpace", "group__GeneralGroup.html#ga0faf89a2289bed4bb23a92601e2a6cd9", null ],
     [ "MR::Viewer::scrollForce", "group__GeneralGroup.html#gafee4d5b20b5586b703af20535b8a191d", null ],
     [ "MR::sDefaultGroupState", "group__GeneralGroup.html#gad781fd9e905dc8e6d2f5cc6645b6d82e", null ],
+    [ "MR::UI::ComboParams::searchable", "group__GeneralGroup.html#ga856a1fa583323151deb685b761c56ec8", null ],
     [ "MR::RibbonMenu::searcher_", "group__GeneralGroup.html#gac86c4630adf085f601be813f0d81b827", null ],
     [ "MR::ImGuiMenu::searchPluginsString_", "group__GeneralGroup.html#ga493d46d4f1ecabb263dc5528086e2660", null ],
     [ "MR::AlphaShapeData::searchRadius", "group__GeneralGroup.html#gadbecaa4f00f06aa00986ff64e0c42b23", null ],
@@ -19624,6 +19633,7 @@ var group__GeneralGroup =
     [ "MR::SceneObjectsListDrawer::showNewSelectedObjects_", "group__GeneralGroup.html#gacead207f8ba93a8da9b77fd9d23770fc", null ],
     [ "MR::ObjectLinesHolder::showPoints_", "group__GeneralGroup.html#gac97e60fe1e8a87ff8905e571fd47bbd1", null ],
     [ "MR::ObjectMeshHolder::showPoints_", "group__GeneralGroup.html#ga4fdda6003dc7f769d8227e058ee544e5", null ],
+    [ "MR::UI::ComboParams::showPreview", "group__GeneralGroup.html#ga997f58fa698efccc5c1f09022153caac", null ],
     [ "MR::ImGuiMenu::showRenameModal_", "group__GeneralGroup.html#ga09e144807f360fa5ae2c48aa130a940d", null ],
     [ "MR::ObjectMeshHolder::showSelectedEdges_", "group__GeneralGroup.html#gad879a1f93bfd6cabaa301a5c100bba0c", null ],
     [ "MR::ObjectMeshHolder::showSelectedFaces_", "group__GeneralGroup.html#gab0bf0b80cfcbea1dbaa1b6756875f04d", null ],
@@ -19876,6 +19886,7 @@ var group__GeneralGroup =
     [ "MR::ComputeSweptVolumeParameters::toolSpec", "group__GeneralGroup.html#ga1dd7253af2235866a183bfa91f3aca3e", null ],
     [ "MR::MenuItemInfo::tooltip", "group__GeneralGroup.html#ga9a40f27aa0f9195b23043223e671187f", null ],
     [ "MR::RibbonSchemaHolder::SearchResultWeight::tooltipOrderWeight", "group__GeneralGroup.html#ga169dd17810b6e3510c4e2d1715f91f43", null ],
+    [ "MR::UI::ComboParams::tooltips", "group__GeneralGroup.html#gaa2907dbc6c03fa342c8ea957d351cff3", null ],
     [ "MR::RibbonSchemaHolder::SearchResultWeight::tooltipWeight", "group__GeneralGroup.html#gac62f704a663135a3575b85f010bf42cf", null ],
     [ "MR::RibbonMenuUIConfig::topLayout", "group__GeneralGroup.html#ga596b3cd3ab9f14700dc1c54b3d7cdac3", null ],
     [ "MR::EdgeLengthMesh::topology", "group__GeneralGroup.html#ga8354d05ed17b358631b7af8e742c2773", null ],

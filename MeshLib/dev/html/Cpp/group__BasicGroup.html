@@ -291,6 +291,7 @@ Functions</h2></td></tr>
 <tr class="memitem:gaeb60f1e48c3bb8f744d2fc283cee3473" id="r_gaeb60f1e48c3bb8f744d2fc283cee3473"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaeb60f1e48c3bb8f744d2fc283cee3473">MR::findSubstringCaseInsensitive</a> (const std::string &amp;string, const std::string &amp;substring)</td></tr>
 <tr class="memitem:ga73c8eac27022c533fad3ea40313f5f15" id="r_ga73c8eac27022c533fad3ea40313f5f15"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga73c8eac27022c533fad3ea40313f5f15">MR::calcDamerauLevenshteinDistance</a> (const std::string &amp;stringA, const std::string &amp;stringB, bool caseSensitive=true, int *outLeftRightAddition=nullptr)</td></tr>
 <tr class="memitem:ga40027abda294f97cf747f668bb1f3003" id="r_ga40027abda294f97cf747f668bb1f3003"><td class="memItemLeft" align="right" valign="top">char32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga40027abda294f97cf747f668bb1f3003">MR::caseFold</a> (char32_t ch)</td></tr>
+<tr class="memitem:gaf64fac8427a1fa54da74439b097383d6" id="r_gaf64fac8427a1fa54da74439b097383d6"><td class="memItemLeft" align="right" valign="top">std::u32string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf64fac8427a1fa54da74439b097383d6">MR::foldToUtf32</a> (const std::string &amp;str)</td></tr>
 <tr class="memitem:ga0d1a9d7d3c35e3ee9d2245d5827f489e" id="r_ga0d1a9d7d3c35e3ee9d2245d5827f489e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0d1a9d7d3c35e3ee9d2245d5827f489e">MR::calcDamerauLevenshteinDistance</a> (const std::u32string &amp;stringA, const std::u32string &amp;stringB, bool caseSensitive=true, int *outLeftRightAddition=nullptr)</td></tr>
 <tr class="memitem:gabb251db9705506c0578f5d14e6f4b3a7" id="r_gabb251db9705506c0578f5d14e6f4b3a7"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabb251db9705506c0578f5d14e6f4b3a7">MR::split</a> (const std::string &amp;string, const std::string &amp;delimiter)</td></tr>
 <tr class="memitem:ga30e0c22bd108aadcfcc682881774b5cf" id="r_ga30e0c22bd108aadcfcc682881774b5cf"><td class="memItemLeft" align="right" valign="top">std::wstring&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga30e0c22bd108aadcfcc682881774b5cf">MR::utf8ToWide</a> (const char *utf8)</td></tr>
@@ -1365,6 +1366,34 @@ template&lt;typename I&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRString_8h.html">MRMesh/MRString.h</a>&gt;</code></p>
 <p>Finds the substring in the string. </p><dl class="section note"><dt>Note</dt><dd>only ASCII letters are compared case-insensitively, for other alphabets case-fold both strings first </dd></dl>
 <dl class="section return"><dt>Returns</dt><dd>position, npos if not found </dd></dl>
+
+</div>
+</div>
+<a id="gaf64fac8427a1fa54da74439b097383d6" name="gaf64fac8427a1fa54da74439b097383d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf64fac8427a1fa54da74439b097383d6">&#9670;&#160;</a></span>foldToUtf32()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::u32string MR::foldToUtf32 </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRString_8h.html">MRMesh/MRString.h</a>&gt;</code></p>
+<p>Converts the given UTF-8 encoded string to UTF-32 and applies <a class="el" href="#ga40027abda294f97cf747f668bb1f3003">caseFold</a> to every codepoint, for case-insensitive search and comparison. </p>
 
 </div>
 </div>

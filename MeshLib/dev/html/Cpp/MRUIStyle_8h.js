@@ -42,6 +42,7 @@ var MRUIStyle_8h =
     [ "MR::UI::colorEdit4", "group__GeneralGroup.html#ga23c5e251a1465055f90bb9f927e4457f", null ],
     [ "MR::UI::colorEdit4", "group__GeneralGroup.html#ga9d58ddb6c791dae5e351f4840fe1e0d7", null ],
     [ "MR::UI::combo", "group__GeneralGroup.html#ga6c7b3d3c1a92df8922d837b21ce204e7", null ],
+    [ "MR::UI::combo", "group__GeneralGroup.html#ga0c8e7404487d3375dbf0ed20e332ec4e", null ],
     [ "MR::UI::comboElem", "group__GeneralGroup.html#ga8ef408d20f36346c3def4ea505ffa9bb", null ],
     [ "MR::UI::drag", "group__GeneralGroup.html#ga7164936f126dc1678e8ee461b926adec", null ],
     [ "MR::UI::dragPlusMinus", "group__GeneralGroup.html#ga59568041afcf5034cb6871916598a340", null ],

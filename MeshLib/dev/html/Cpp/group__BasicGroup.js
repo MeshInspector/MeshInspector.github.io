@@ -449,6 +449,7 @@ var group__BasicGroup =
     [ "MR::faceMapsComposition", "group__BasicGroup.html#gae86e0a0b11af9b982cfed96b9802f710", null ],
     [ "MR::fillVectorWithSeqNums", "group__BasicGroup.html#ga896279ee5bfa452079d99c123817842b", null ],
     [ "MR::findSubstringCaseInsensitive", "group__BasicGroup.html#gaeb60f1e48c3bb8f744d2fc283cee3473", null ],
+    [ "MR::foldToUtf32", "group__BasicGroup.html#gaf64fac8427a1fa54da74439b097383d6", null ],
     [ "MR::formatNoTrailingZeros", "group__BasicGroup.html#ga68bc593618cca45d615a94980b52aa53", null ],
     [ "MR::getCancelMessage", "group__BasicGroup.html#ga0f9f82f9571d4a67b586f1e38d93afe9", null ],
     [ "MR::TypedBitSet::getMapping", "group__BasicGroup.html#gabefbd707048572a74df60a453534dbab", null ],
