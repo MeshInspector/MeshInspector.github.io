@@ -2,6 +2,11 @@ var namespaceMR_1_1Mcp =
 [
     [ "Schema", "namespaceMR_1_1Mcp_1_1Schema.html", "namespaceMR_1_1Mcp_1_1Schema" ],
     [ "Server", "classMR_1_1Mcp_1_1Server.html", "classMR_1_1Mcp_1_1Server" ],
+    [ "ToolEffect", "namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63", [
+      [ "ReadOnly", "namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a131fb182a881796e7606ed6da27f1197", null ],
+      [ "NonDestructive", "namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a75567cc2fd21dbe4dba849b04fc48e52", null ],
+      [ "Destructive", "namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a29b392ee940c9a16296dd368e99122e2", null ]
+    ] ],
     [ "busyError", "group__GeneralGroup.html#gae8d43b75965d778cd40ea18fb74e74be", null ],
     [ "getDefaultServer", "namespaceMR_1_1Mcp.html#a6fc498a8d32846c67303876da60b946f", null ],
     [ "idOf", "group__GeneralGroup.html#ga0c165bcc8653a7af45f1680f2ed83811", null ],

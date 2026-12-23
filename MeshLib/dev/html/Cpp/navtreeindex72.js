@@ -1,5 +1,9 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1OffsetContourIndex.html":[9,0,0,19,444],
+"structMR_1_1OffsetContoursOrigins.html":[9,0,0,19,445],
+"structMR_1_1OffsetContoursParams.html":[9,0,0,19,446],
+"structMR_1_1OffsetContoursRestoreZParams.html":[9,0,0,19,447],
 "structMR_1_1OffsetParameters.html":[9,0,0,19,913],
 "structMR_1_1OneMeshContour.html":[9,0,0,19,452],
 "structMR_1_1OneMeshContourView.html":[9,0,0,19,453],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PythonViewer_1_1UiValueInt.html#a4d45a0b9a83024d055f50878a908a035":[9,0,2,0,1,25,1,1],
 "structMR_1_1PythonViewer_1_1UiValueReal.html":[9,0,1,0,1,41,2],
 "structMR_1_1PythonViewer_1_1UiValueReal.html":[9,0,2,0,1,25,2],
-"structMR_1_1PythonViewer_1_1UiValueReal.html#a5e251126c10399c761035b5c8539bd61":[9,0,1,0,1,41,2,1],
-"structMR_1_1PythonViewer_1_1UiValueReal.html#a5e251126c10399c761035b5c8539bd61":[9,0,2,0,1,25,2,1],
-"structMR_1_1PythonViewer_1_1UiValueReal.html#a789ec5ac5b047f53eef0f438a7983919":[9,0,1,0,1,41,2,0],
-"structMR_1_1PythonViewer_1_1UiValueReal.html#a789ec5ac5b047f53eef0f438a7983919":[9,0,2,0,1,25,2,0],
-"structMR_1_1PythonViewer_1_1UiValueReal.html#ae949ec38a6e28dd2b2b7f47126c13e72":[9,0,1,0,1,41,2,2]
+"structMR_1_1PythonViewer_1_1UiValueReal.html#a5e251126c10399c761035b5c8539bd61":[9,0,1,0,1,41,2,1]
 };

@@ -133,6 +133,7 @@ $(function(){initNavTree('namespaceMR_1_1Mcp.html','',''); });
   <div class="summary">
 <a href="#namespaces">Namespaces</a> &#124;
 <a href="#nested-classes">Classes</a> &#124;
+<a href="#enum-members">Enumerations</a> &#124;
 <a href="#func-members">Functions</a> &#124;
 <a href="#var-members">Variables</a>  </div>
   <div class="headertitle"><div class="title">MR::Mcp Namespace Reference<div class="ingroups"><a class="el" href="group__GeneralGroup.html">GeneralGroup</a></div></div></div>
@@ -148,6 +149,13 @@ Namespaces</h2></td></tr>
 Classes</h2></td></tr>
 <tr class="memitem:Server" id="r_Server"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Mcp_1_1Server.html">Server</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Owns a HTTP MCP server (using the SSE protocol).  <a href="classMR_1_1Mcp_1_1Server.html#details">More...</a><br /></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
+Enumerations</h2></td></tr>
+<tr class="memitem:ab532b060ee22182740dc64f83b6a9a63" id="r_ab532b060ee22182740dc64f83b6a9a63"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab532b060ee22182740dc64f83b6a9a63">ToolEffect</a> { <a class="el" href="#ab532b060ee22182740dc64f83b6a9a63a131fb182a881796e7606ed6da27f1197">ReadOnly</a>
+, <a class="el" href="#ab532b060ee22182740dc64f83b6a9a63a75567cc2fd21dbe4dba849b04fc48e52">NonDestructive</a>
+, <a class="el" href="#ab532b060ee22182740dc64f83b6a9a63a29b392ee940c9a16296dd368e99122e2">Destructive</a>
+ }</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -170,6 +178,38 @@ Functions</h2></td></tr>
 Variables</h2></td></tr>
 <tr class="memitem:gad65b085b7ec03d7054d68e92f84be7ef" id="r_gad65b085b7ec03d7054d68e92f84be7ef"><td class="memItemLeft" align="right" valign="top">constexpr std::chrono::seconds&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gad65b085b7ec03d7054d68e92f84be7ef">cMainThreadTimeout</a> { 20 }</td></tr>
 </table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="ab532b060ee22182740dc64f83b6a9a63" name="ab532b060ee22182740dc64f83b6a9a63"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab532b060ee22182740dc64f83b6a9a63">&#9670;&#160;</a></span>ToolEffect</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#ab532b060ee22182740dc64f83b6a9a63">MR::Mcp::ToolEffect</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>What a tool may do to the scene, the application and the files of the user. Clients get it as the <span class="tt">readOnlyHint</span> or <span class="tt">destructiveHint</span> annotation, so they may e.g. run read-only calls concurrently, or ask the user before a destructive one. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ab532b060ee22182740dc64f83b6a9a63a131fb182a881796e7606ed6da27f1197" name="ab532b060ee22182740dc64f83b6a9a63a131fb182a881796e7606ed6da27f1197"></a>ReadOnly&#160;</td><td class="fielddoc"><p>changes nothing </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab532b060ee22182740dc64f83b6a9a63a75567cc2fd21dbe4dba849b04fc48e52" name="ab532b060ee22182740dc64f83b6a9a63a75567cc2fd21dbe4dba849b04fc48e52"></a>NonDestructive&#160;</td><td class="fielddoc"><p>only adds data, or changes the view or the state of the <a class="el" href="namespaceMR_1_1UI.html">UI</a> </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ab532b060ee22182740dc64f83b6a9a63a29b392ee940c9a16296dd368e99122e2" name="ab532b060ee22182740dc64f83b6a9a63a29b392ee940c9a16296dd368e99122e2"></a>Destructive&#160;</td><td class="fielddoc"><p>may modify or delete the user's data, or start any action that does </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="a6fc498a8d32846c67303876da60b946f" name="a6fc498a8d32846c67303876da60b946f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6fc498a8d32846c67303876da60b946f">&#9670;&#160;</a></span>getDefaultServer()</h2>
