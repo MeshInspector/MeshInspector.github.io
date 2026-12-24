@@ -134,7 +134,7 @@ $(function(){initNavTree('ExampleNumpyStructVector.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2examples_2NumpyStructVector"></a></p>
-<p>Many functions return a vector of structures, for example <span class="tt">std_vector_PointsProjectionResult</span>. Reading its fields in a Python loop is slow for large vectors. <span class="tt">mrmeshnumpy</span> has functions for common types (see <a class="el" href="ExampleNumpy.html">Using Numpy</a>): for example, <span class="tt">mrmeshnumpy.toNumpyArray</span> converts vectors of <span class="tt">Vector3f</span>, such as <span class="tt">VertCoords</span> or a contour of <span class="tt">Contours3f</span>. For other types, read the fields directly from the memory of the vector. The same code works for any structure, it only needs the offset and the type of the field:</p>
+<p>Many functions return a vector of structures, for example <span class="tt">std_vector_PointsProjectionResult</span>. Reading its fields in a Python loop is slow for large vectors. <span class="tt">mrmeshnumpy</span> has functions for common types (see <a class="el" href="ExampleNumpy.html">Using Numpy</a>): for example, <span class="tt">mrmeshnumpy.toNumpyArray</span> converts vectors of <span class="tt">Vector3f</span>, such as <span class="tt">VertCoords</span> or a contour of <span class="tt">Contours3f</span>, and <span class="tt">mrmeshnumpy.getNumpyProjections</span> converts <span class="tt">std_vector_MeshProjectionResult</span>. For other types, read the fields directly from the memory of the vector. The same code works for any structure, it only needs the offset and the type of the field:</p>
 <ul>
 <li><span class="tt">data_pointer()</span> is the address of the first element, and <span class="tt">element_type_byte_size</span> is the size of one element in bytes. <span class="tt">VertCoords</span>, <span class="tt">VertScalars</span> and similar types have them in their <span class="tt">vec</span> field.</li>
 <li><span class="tt">_offsetof_&lt;field&gt;</span> of a structure is the offset of the field in bytes. For a field of a nested structure, add the offsets.</li>
@@ -159,6 +159,7 @@ $(function(){initNavTree('ExampleNumpyStructVector.html','',''); });
 <div class="line">query_points = mrmeshnumpy.fromNumpyArray(np.random.default_rng(0).uniform(-2, 2, (1000, 3)).astype(np.float32))</div>
 <div class="line"> </div>
 <div class="line"><span class="comment"># Closest points on the mesh: the fields are in the nested structure `proj`, so its offset is added</span></div>
+<div class="line"><span class="comment"># (for this type, `mrmeshnumpy.getNumpyProjections` does the same)</span></div>
 <div class="line">mesh_projector = mrmeshpy.PointsToMeshProjector()</div>
 <div class="line">mesh_projector.updateMeshData(mesh)</div>
 <div class="line">mesh_projections = mrmeshpy.std_vector_MeshProjectionResult()</div>
