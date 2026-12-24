@@ -1,5 +1,6 @@
 var NAVTREEINDEX186 =
 {
+"classmrmeshpy_1_1TriTriDistanceResult__double.html":[9,1,0,0,2,2433],
 "classmrmeshpy_1_1TriTriDistanceResult__double.html":[9,1,1,0,2,2433],
 "classmrmeshpy_1_1TriTriDistanceResult__double.html#a00e17de4321f2a39d407edb7cba65db5":[9,1,0,0,2,2433,1],
 "classmrmeshpy_1_1TriTriDistanceResult__double.html#a00e17de4321f2a39d407edb7cba65db5":[9,1,1,0,2,2433,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX186 =
 "classmrmeshpy_1_1TriangulationHelpers_1_1FanOptimizerQueueElement.html#a48346ea20dc2a7a9c7fc2dceacbda805":[9,1,0,0,2,2421,3,7],
 "classmrmeshpy_1_1TriangulationHelpers_1_1FanOptimizerQueueElement.html#a48346ea20dc2a7a9c7fc2dceacbda805":[9,1,1,0,2,2421,3,7],
 "classmrmeshpy_1_1TriangulationHelpers_1_1FanOptimizerQueueElement.html#a63e12ba2271cfd17ec239a16841de929":[9,1,0,0,2,2421,3,1],
-"classmrmeshpy_1_1TriangulationHelpers_1_1FanOptimizerQueueElement.html#a63e12ba2271cfd17ec239a16841de929":[9,1,1,0,2,2421,3,1],
-"classmrmeshpy_1_1TriangulationHelpers_1_1FanOptimizerQueueElement.html#a7a5edc30c711fbd414af4ad8c12e43de":[9,1,0,0,2,2421,3,4]
+"classmrmeshpy_1_1TriangulationHelpers_1_1FanOptimizerQueueElement.html#a63e12ba2271cfd17ec239a16841de929":[9,1,1,0,2,2421,3,1]
 };

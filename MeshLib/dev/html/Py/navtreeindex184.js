@@ -1,5 +1,6 @@
 var NAVTREEINDEX184 =
 {
+"classmrmeshpy_1_1TexturePerFace.html#ae9004af7c7d209bfd341c05a245f568b":[9,1,0,0,2,2404,32],
 "classmrmeshpy_1_1TexturePerFace.html#ae9004af7c7d209bfd341c05a245f568b":[9,1,1,0,2,2404,32],
 "classmrmeshpy_1_1TexturePerFace.html#ae9262fa694257dba9b528b28718de857":[9,1,0,0,2,2404,18],
 "classmrmeshpy_1_1TexturePerFace.html#ae9262fa694257dba9b528b28718de857":[9,1,1,0,2,2404,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX184 =
 "classmrmeshpy_1_1Torus3f.html#a704fc9b675b2d08097fd59cd6c0330b3":[9,1,0,0,2,2414,2],
 "classmrmeshpy_1_1Torus3f.html#a704fc9b675b2d08097fd59cd6c0330b3":[9,1,1,0,2,2414,2],
 "classmrmeshpy_1_1Torus3f.html#a95402d9aca60dfff192008cdbdcb7914":[9,1,0,0,2,2414,0],
-"classmrmeshpy_1_1Torus3f.html#a95402d9aca60dfff192008cdbdcb7914":[9,1,1,0,2,2414,0],
-"classmrmeshpy_1_1Torus3f.html#ac69116a37907176bb6eaf729f04c1442":[9,1,0,0,2,2414,9]
+"classmrmeshpy_1_1Torus3f.html#a95402d9aca60dfff192008cdbdcb7914":[9,1,1,0,2,2414,0]
 };

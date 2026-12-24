@@ -1,5 +1,6 @@
 var NAVTREEINDEX30 =
 {
+"classmeshlib_1_1Cone3ApproximationParams.html#afd6fd9a06e81920a7d1c11fc32699bfd":[9,6,1,0,0,220,4],
 "classmeshlib_1_1Cone3d.html":[9,6,0,0,0,221],
 "classmeshlib_1_1Cone3d.html":[9,6,1,0,0,221],
 "classmeshlib_1_1Cone3d.html#a0eb62bbb9918a820ba46a973a9cf803e":[9,6,0,0,0,221,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX30 =
 "classmeshlib_1_1ConeObject.html#a83cc0809685585ca696d1daff8e006ce":[9,6,1,0,0,224,109],
 "classmeshlib_1_1ConeObject.html#a83d381e12ce27ec168c1aa133a9ff4f6":[9,6,0,0,0,224,54],
 "classmeshlib_1_1ConeObject.html#a83d381e12ce27ec168c1aa133a9ff4f6":[9,6,1,0,0,224,54],
-"classmeshlib_1_1ConeObject.html#a867634be0be6d52baf144e32acf2a6cb":[9,6,0,0,0,224,75],
-"classmeshlib_1_1ConeObject.html#a867634be0be6d52baf144e32acf2a6cb":[9,6,1,0,0,224,75]
+"classmeshlib_1_1ConeObject.html#a867634be0be6d52baf144e32acf2a6cb":[9,6,0,0,0,224,75]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX22 =
 {
+"classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html":[9,1,0,0,2,625],
 "classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html":[9,1,1,0,2,625],
 "classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html#a25563b41e835c9aa5a66794321c9a1c9":[9,1,0,0,2,625,8],
 "classmrmeshpy_1_1ConstBuffer__VoxelId__VoxelId.html#a25563b41e835c9aa5a66794321c9a1c9":[9,1,1,0,2,625,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX22 =
 "classmrmeshpy_1_1ConstChangeObjectColorAction_1_1Type.html":[9,1,0,0,2,646,0],
 "classmrmeshpy_1_1ConstChangeObjectColorAction_1_1Type.html":[9,1,1,0,2,646,0],
 "classmrmeshpy_1_1ConstChangeObjectColorAction_1_1Type.html#a02e3c3d4f6c03f1e45eb922e2c439a90":[9,1,0,0,2,646,0,1],
-"classmrmeshpy_1_1ConstChangeObjectColorAction_1_1Type.html#a02e3c3d4f6c03f1e45eb922e2c439a90":[9,1,1,0,2,646,0,1],
-"classmrmeshpy_1_1ConstChangeObjectColorAction_1_1Type.html#a09baca95b579d5a4a5d421cb7459ef12":[9,1,0,0,2,646,0,0]
+"classmrmeshpy_1_1ConstChangeObjectColorAction_1_1Type.html#a02e3c3d4f6c03f1e45eb922e2c439a90":[9,1,1,0,2,646,0,1]
 };

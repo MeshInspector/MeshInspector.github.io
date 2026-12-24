@@ -1,5 +1,6 @@
 var NAVTREEINDEX125 =
 {
+"classMR_1_1ObjBitSet.html#aef3301cf9535d139215cffc22ccd0bbf":[9,3,0,0,0,1480,33],
 "classMR_1_1ObjBitSet.html#af5d676598c18b95c525c5f42dceae639":[9,3,0,0,0,1480,18],
 "classMR_1_1ObjBitSet.html#af807daaa5b27ad4f847428fe98723b20":[9,3,0,0,0,1480,39],
 "classMR_1_1ObjKindTraits__MRFeaturesObjectKindCircle.html":[9,3,0,0,0,1501],
@@ -248,6 +249,5 @@ var NAVTREEINDEX125 =
 "classMR_1_1ObjectGcode.html#a7fa82f6edf89900c07524c5fd00db0a4":[9,3,0,0,0,1486,25],
 "classMR_1_1ObjectGcode.html#a7fedb7cc634de72adea448402097f2b8":[9,3,0,0,0,1486,8],
 "classMR_1_1ObjectGcode.html#a7fef19d0e27015e4dc2f1bef4b04af07":[9,3,0,0,0,1486,44],
-"classMR_1_1ObjectGcode.html#a8679fec7b335886a191e90fa0970e5e9":[9,3,0,0,0,1486,10],
-"classMR_1_1ObjectGcode.html#a8899b319ece2a964a3da97eb1942883b":[9,3,0,0,0,1486,36]
+"classMR_1_1ObjectGcode.html#a8679fec7b335886a191e90fa0970e5e9":[9,3,0,0,0,1486,10]
 };

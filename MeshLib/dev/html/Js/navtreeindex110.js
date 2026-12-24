@@ -1,5 +1,6 @@
 var NAVTREEINDEX110 =
 {
+"classstd__optional__double.html#ad4c6e717e9592508245aad9217356c6b":[9,4,1,0,932,6],
 "classstd__optional__double.html#adbc888df2100b563878d119ef64f8b88":[9,4,1,0,932,2],
 "classstd__optional__float.html":[9,4,1,0,933],
 "classstd__optional__float.html#a2347d372fd3b9e3faf518874e7dc6bee":[9,4,1,0,933,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX110 =
 "classstd__pair__const__MR__NodeId__MR__NodeId.html#a67b7864ac852a1759a5aa97ee4f3f7e6":[9,4,1,0,990,1],
 "classstd__pair__const__MR__NodeId__MR__NodeId.html#a89513923112e01badaa33c6bcee05f8f":[9,4,1,0,990,5],
 "classstd__pair__const__MR__NodeId__MR__NodeId.html#a8c00e07e2d423865ce252101dd31846a":[9,4,1,0,990,2],
-"classstd__pair__const__MR__NodeId__MR__NodeId.html#a8e260d9a93a602b45c7bea29b4b4e295":[9,4,1,0,990,4],
-"classstd__pair__const__MR__NodeId__MR__NodeId.html#a91669ea88149cbd15ca9ce61a378afae":[9,4,1,0,990,0]
+"classstd__pair__const__MR__NodeId__MR__NodeId.html#a8e260d9a93a602b45c7bea29b4b4e295":[9,4,1,0,990,4]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX91 =
 {
+"MRPointMeasurementObject_8h.html#af5c064ad4df5de33805f617d3b1be43d":[9,2,2,0,0,0,0,1,279,80],
 "MRPointMeasurementObject_8h.html#af71603af41847f70daa885e395d4ee18":[9,2,2,0,0,0,0,1,279,117],
 "MRPointMeasurementObject_8h.html#af79c098c606c0cbdd858693cb8bbcafc":[9,2,2,0,0,0,0,1,279,9],
 "MRPointMeasurementObject_8h.html#af7d222d44a8af3d522c26458add21f4e":[9,2,2,0,0,0,0,1,279,155],
@@ -248,6 +249,5 @@ var NAVTREEINDEX91 =
 "MRPointOnObject_8h_source.html":[9,2,2,0,0,0,0,1,282],
 "MRPointToPlaneAligningTransform_8h.html":[9,2,2,0,0,0,0,1,291],
 "MRPointToPlaneAligningTransform_8h.html#a08ad3f986ec9bc1877d02f36ec8f9665":[9,2,2,0,0,0,0,1,291,8],
-"MRPointToPlaneAligningTransform_8h.html#a10860019c053987d0558050b728d5422":[9,2,2,0,0,0,0,1,291,9],
-"MRPointToPlaneAligningTransform_8h.html#a20cf98b1fa1038c2f48e0551ee0d3f31":[9,2,2,0,0,0,0,1,291,10]
+"MRPointToPlaneAligningTransform_8h.html#a10860019c053987d0558050b728d5422":[9,2,2,0,0,0,0,1,291,9]
 };

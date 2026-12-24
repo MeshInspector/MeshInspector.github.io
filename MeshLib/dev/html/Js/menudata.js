@@ -80,6 +80,7 @@ var menudata={children:[
 {text:"Plotly Visualization",url:"../ExamplePlotly.html"},
 {text:"Using Numpy",url:"../ExampleNumpy.html"},
 {text:"Numpy Triangulation",url:"../ExampleNumpyTriangulation.html"},
+{text:"Vectors of Structures to Numpy",url:"../ExampleNumpyStructVector.html"},
 {text:"Offset with Cuda",url:"../ExampleCudaOffset.html"},
 {text:"Open Dicom Files",url:"../ExampleDicomFiles.html"}]}]},
 {text:"Switching from Other Libraries",url:"../SwitchingFromOtherLibraries.html"},

@@ -10,11 +10,11 @@ var NAVTREEINDEX0 =
 "../DataModel.html":[8,5],
 "../ExampleBooleanBenchmark.html":[6,1,4],
 "../ExampleContourTriangulation.html":[6,1,22],
-"../ExampleCudaOffset.html":[6,3,5],
+"../ExampleCudaOffset.html":[6,3,6],
 "../ExampleDetectCollisions.html":[6,2,0],
 "../ExampleDetectCollisionsPrecise.html":[6,2,1],
 "../ExampleDetectSelfIntersections.html":[6,2,2],
-"../ExampleDicomFiles.html":[6,3,6],
+"../ExampleDicomFiles.html":[6,3,7],
 "../ExampleFreeForm.html":[6,1,17],
 "../ExampleFusion.html":[6,1,24],
 "../ExampleGlobalRegistration.html":[6,1,14],
@@ -34,6 +34,7 @@ var NAVTREEINDEX0 =
 "../ExampleMeshStitchHole.html":[6,1,9],
 "../ExampleNoiseDenoise.html":[6,1,19],
 "../ExampleNumpy.html":[6,3,3],
+"../ExampleNumpyStructVector.html":[6,3,5],
 "../ExampleNumpyTriangulation.html":[6,3,4],
 "../ExamplePlotly.html":[6,3,2],
 "../ExamplePluginOverview.html":[8,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "ChangePointPointSelectionAction_8java.html":[9,6,2,0,0,1,0,0,184],
 "ChangePolylineAction_8java.html":[9,6,2,0,0,1,0,0,185],
 "ChangePolylinePointsAction_8java.html":[9,6,2,0,0,1,0,0,186],
-"ChangePolylineTopologyAction_8java.html":[9,6,2,0,0,1,0,0,187],
-"ChangeScaleAction_8java.html":[9,6,2,0,0,1,0,0,188]
+"ChangePolylineTopologyAction_8java.html":[9,6,2,0,0,1,0,0,187]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX11 =
 {
+"classMR_1_1PointAccumulator.html#a33e732c4dbfd1cb17c360cbc838f461c":[9,0,0,0,1,0,3],
 "classMR_1_1PointAccumulator.html#a3bbfe3a2dafb965a1e58b1ebede9744f":[9,0,0,0,1,0,7],
 "classMR_1_1PointAccumulator.html#a629602337391d01befbec1b5ee3fa00c":[9,0,0,0,1,0,2],
 "classMR_1_1PointAccumulator.html#a7514ac6107ebe4077c548746882a7d2d":[9,0,0,0,1,0,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX11 =
 "classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectPoints_01_4.html#ab8af8dcf5138af62a9672ae2ac1145db":[9,0,1,0,1,46,0,4,1],
 "classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectPoints_01_4.html#ab8af8dcf5138af62a9672ae2ac1145db":[9,0,2,0,1,28,0,4,1],
 "classMR_1_1RenderImGuiLabelObject.html":[9,0,0,19,707],
-"classMR_1_1RenderLabelObject.html":[9,0,0,19,708],
-"classMR_1_1RenderLinesObject.html":[9,0,0,19,709]
+"classMR_1_1RenderLabelObject.html":[9,0,0,19,708]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"classMR_1_1Const__PointMeasurementObject.html#a20499d535fa522fc733fc9cd577f17cb":[9,3,0,0,0,739,12],
 "classMR_1_1Const__PointMeasurementObject.html#a20a8ed4e5135b82c48a4f05f696730c4":[9,3,0,0,0,739,35],
 "classMR_1_1Const__PointMeasurementObject.html#a21adc1a54be75e17a20f2511748af628":[9,3,0,0,0,739,36],
 "classMR_1_1Const__PointMeasurementObject.html#a27e01dfe06572afacb162a7cb6b783a9":[9,3,0,0,0,739,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "classMR_1_1Const__PointToPlaneAligningTransform.html#a19d0022bc2197ef00ecbe4806c81f510":[9,3,0,0,0,752,4],
 "classMR_1_1Const__PointToPlaneAligningTransform.html#a2a30a7fa5657204067209c35f966c29b":[9,3,0,0,0,752,10],
 "classMR_1_1Const__PointToPlaneAligningTransform.html#a38f05e6c7e0a69bf355d11caf6c982d7":[9,3,0,0,0,752,6],
-"classMR_1_1Const__PointToPlaneAligningTransform.html#a3cd7609d8169547941d01135cae85c07":[9,3,0,0,0,752,12],
-"classMR_1_1Const__PointToPlaneAligningTransform.html#a3f6eef4bdf66580494a8109a29d85cd2":[9,3,0,0,0,752,3]
+"classMR_1_1Const__PointToPlaneAligningTransform.html#a3cd7609d8169547941d01135cae85c07":[9,3,0,0,0,752,12]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX85 =
 {
+"classmrmeshpy_1_1ConstVertBitSet.html#a5539922250a2b59484ee5f27f242ff37":[9,1,0,0,2,1379,17],
 "classmrmeshpy_1_1ConstVertBitSet.html#a5539922250a2b59484ee5f27f242ff37":[9,1,1,0,2,1379,17],
 "classmrmeshpy_1_1ConstVertBitSet.html#a581ccb2b21daaada219f5f81b981a234":[9,1,0,0,2,1379,1],
 "classmrmeshpy_1_1ConstVertBitSet.html#a581ccb2b21daaada219f5f81b981a234":[9,1,1,0,2,1379,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX85 =
 "classmrmeshpy_1_1ConstVertRenumber.html#a94f5c3edb527443a358f9ef2768b2863":[9,1,0,0,2,1390,1],
 "classmrmeshpy_1_1ConstVertRenumber.html#a94f5c3edb527443a358f9ef2768b2863":[9,1,1,0,2,1390,1],
 "classmrmeshpy_1_1ConstVertRenumber.html#acab0c7b1dcbbfcbf8507cc18056c20c5":[9,1,0,0,2,1390,0],
-"classmrmeshpy_1_1ConstVertRenumber.html#acab0c7b1dcbbfcbf8507cc18056c20c5":[9,1,1,0,2,1390,0],
-"classmrmeshpy_1_1ConstVertScalars.html":[9,1,0,0,2,1391]
+"classmrmeshpy_1_1ConstVertRenumber.html#acab0c7b1dcbbfcbf8507cc18056c20c5":[9,1,1,0,2,1390,0]
 };

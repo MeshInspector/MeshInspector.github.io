@@ -86,6 +86,7 @@ var NAVTREE =
         [ "Plotly Visualization", "ExamplePlotly.html", null ],
         [ "Using Numpy", "ExampleNumpy.html", null ],
         [ "Numpy Triangulation", "ExampleNumpyTriangulation.html", null ],
+        [ "Vectors of Structures to Numpy", "ExampleNumpyStructVector.html", null ],
         [ "Offset with Cuda", "ExampleCudaOffset.html", null ],
         [ "Open Dicom Files", "ExampleDicomFiles.html", null ]
       ] ]

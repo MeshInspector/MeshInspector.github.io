@@ -1,5 +1,6 @@
 var NAVTREEINDEX9 =
 {
+"classMR_1_1ExtraFormatSettings.html":[9,0,0,19,97],
 "classMR_1_1FastInSphereTesterSoS.html":[9,0,0,19,326],
 "classMR_1_1FastInt.html":[9,0,0,0,5,1],
 "classMR_1_1FastInt.html#a1885977a173c78b340ddfd7f2564aa8f":[9,0,0,0,5,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "classMR_1_1MeshDiff.html":[9,0,0,9,8],
 "classMR_1_1MeshDiff.html":[9,0,0,19,369],
 "classMR_1_1MeshModifier.html":[9,0,0,19,658],
-"classMR_1_1MeshOnVoxelsT.html":[9,0,0,16,1,1],
-"classMR_1_1MeshOnVoxelsT.html#a0fca9a80bd922a0dd17e6d85783df247":[9,0,0,16,1,1,7]
+"classMR_1_1MeshOnVoxelsT.html":[9,0,0,16,1,1]
 };

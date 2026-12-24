@@ -1,5 +1,6 @@
 var NAVTREEINDEX132 =
 {
+"classstd__vector__MR__ViewportMask.html#af25e577c70ba1ce86d3dd802a72f59ae":[9,4,1,0,1289,4],
 "classstd__vector__MR__ViewportMask.html#af5eb3e9594e157c1ba677ba6ebf4a27a":[9,4,1,0,1289,7],
 "classstd__vector__MR__VoxelBitSet.html":[9,4,1,0,1290],
 "classstd__vector__MR__VoxelBitSet.html#a015b41d3113eb385a705a389cb0fb600":[9,4,1,0,1290,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX132 =
 "classstd__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#acf00695ff273f85fccba49d63ac84eb7":[9,4,1,0,1158,15],
 "classstd__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#ad74359481374903e6f1196dfd350abf8":[9,4,1,0,1158,6],
 "classstd__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#ad96d0bda32c0190d9b95a17daae3c063":[9,4,1,0,1158,16],
-"classstd__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aea5c6072b96892a64e07f48dfc0f108e":[9,4,1,0,1158,5],
-"classstd__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aef87fa653d04671493b7b63c7c1657c5":[9,4,1,0,1158,11]
+"classstd__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aea5c6072b96892a64e07f48dfc0f108e":[9,4,1,0,1158,5]
 };

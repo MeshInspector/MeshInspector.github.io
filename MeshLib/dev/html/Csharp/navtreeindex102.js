@@ -1,5 +1,6 @@
 var NAVTREEINDEX102 =
 {
+"classMR_1_1Const__WholeEdgeBMap.html#a9da526cd866f49b96d110e03f45802c1":[9,3,0,0,0,1061,0],
 "classMR_1_1Const__WholeEdgeBMap.html#a9f6cf80173b4419953c5e9d4f343bcca":[9,3,0,0,0,1061,6],
 "classMR_1_1Const__WholeEdgeBMap.html#adabb3cc50978a9a8225f01332f5c1c16":[9,3,0,0,0,1061,4],
 "classMR_1_1Const__WholeEdgeMap.html":[9,3,0,0,0,1062],
@@ -248,6 +249,5 @@ var NAVTREEINDEX102 =
 "classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html#a63bcc124ab62b5cd37fc13ede51ac96c":[9,3,0,0,0,1145,2,7],
 "classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html#a6ad65f161bc1baa31de136f6eb85ab3e":[9,3,0,0,0,1145,2,0],
 "classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html#a77fdff6e7dbce8b9d547d958a21c7285":[9,3,0,0,0,1145,2,6],
-"classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html#a7c53345ed7e5d59a5e8a2faed543ec54":[9,3,0,0,0,1145,2,10],
-"classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html#a7e18afd74b12075c314a82f2fc32637d":[9,3,0,0,0,1145,2,12]
+"classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html#a7c53345ed7e5d59a5e8a2faed543ec54":[9,3,0,0,0,1145,2,10]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structmeshlib_1_1IntersectionPrecomputes2__double.html#a5d868d85bea9d5a2c2243735c09406f6":[9,5,1,0,0,501,12],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a66f574053ffdefefdab79933a0c7ead4":[9,5,0,0,0,514,2],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a66f574053ffdefefdab79933a0c7ead4":[9,5,1,0,0,501,2],
 "structmeshlib_1_1IntersectionPrecomputes2__double.html#a6dcb7fb218dca211bd705aff6b5800cf":[9,5,0,0,0,514,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#a99a99e12bf81df57c65129e8203044f7":[9,5,1,0,0,523,1],
 "structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab71136ecae29d48ca019bc6bc2d95886":[9,5,0,0,0,536,6],
 "structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab71136ecae29d48ca019bc6bc2d95886":[9,5,1,0,0,523,6],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab8fe78d220b66f22cbfbf36433f376a6":[9,5,0,0,0,536,4],
-"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab8fe78d220b66f22cbfbf36433f376a6":[9,5,1,0,0,523,4]
+"structmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html#ab8fe78d220b66f22cbfbf36433f376a6":[9,5,0,0,0,536,4]
 };

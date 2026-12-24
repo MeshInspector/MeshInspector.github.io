@@ -1,5 +1,6 @@
 var NAVTREEINDEX166 =
 {
+"classmrmeshpy_1_1PointAndDistance.html#a39eb941c5a88e6df1c50bdcdd936d693":[9,1,0,0,2,1974,6],
 "classmrmeshpy_1_1PointAndDistance.html#a39eb941c5a88e6df1c50bdcdd936d693":[9,1,1,0,2,1974,6],
 "classmrmeshpy_1_1PointAndDistance.html#a46d3d97dcb30dcb26306441f3091022c":[9,1,0,0,2,1974,3],
 "classmrmeshpy_1_1PointAndDistance.html#a46d3d97dcb30dcb26306441f3091022c":[9,1,1,0,2,1974,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX166 =
 "classmrmeshpy_1_1PointToPointAligningTransform.html#afb1862c8cc2449ebcde7569b55590863":[9,1,0,0,2,1998,5],
 "classmrmeshpy_1_1PointToPointAligningTransform.html#afb1862c8cc2449ebcde7569b55590863":[9,1,1,0,2,1998,5],
 "classmrmeshpy_1_1PointsLoad.html":[9,1,0,0,2,1988],
-"classmrmeshpy_1_1PointsLoad.html":[9,1,1,0,2,1988],
-"classmrmeshpy_1_1PointsLoadSettings.html":[9,1,0,0,2,1989]
+"classmrmeshpy_1_1PointsLoad.html":[9,1,1,0,2,1988]
 };

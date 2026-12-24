@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"MRAABBTreeBase_8h.html#a60f3dc601d20fc9c5ecd6edf41cc86bc":[9,2,2,0,0,0,0,1,2,5],
 "MRAABBTreeBase_8h.html#a6322e9970f5f7ef0b8d557d72eb6012f":[9,2,2,0,0,0,0,1,2,69],
 "MRAABBTreeBase_8h.html#a69f6c863a252c38cff5f4f3d20648f39":[9,2,2,0,0,0,0,1,2,17],
 "MRAABBTreeBase_8h.html#a6bc3ba2505397baa6e141b8738dc3d26":[9,2,2,0,0,0,0,1,2,83],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "MRAABBTreeObjects_8h.html#a79f9f73ed592f0294c884580cfb0bb86":[9,2,2,0,0,0,0,1,5,44],
 "MRAABBTreeObjects_8h.html#a7aa56a42b6477b9da8e3228e0e31152f":[9,2,2,0,0,0,0,1,5,13],
 "MRAABBTreeObjects_8h.html#a7cadc9e6aa0ec35e640b6dadffe41e0b":[9,2,2,0,0,0,0,1,5,30],
-"MRAABBTreeObjects_8h.html#a7ecbcc438838be8912a0a5dad9e5aaab":[9,2,2,0,0,0,0,1,5,41],
-"MRAABBTreeObjects_8h.html#a84c76ef34d7de7136b8c2e6103311f8c":[9,2,2,0,0,0,0,1,5,35]
+"MRAABBTreeObjects_8h.html#a7ecbcc438838be8912a0a5dad9e5aaab":[9,2,2,0,0,0,0,1,5,41]
 };

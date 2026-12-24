@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"classexpected__MR__CurveFunc__std__string.html#aac31fde8b3855536ed9d7c0635135d98":[9,4,1,0,278,6],
 "classexpected__MR__CurveFunc__std__string.html#ac32cabf421c65ad6ce6de8e89ccd65a6":[9,4,1,0,278,7],
 "classexpected__MR__CurveFunc__std__string.html#af2f509aba648bf14aeac88aae0660496":[9,4,1,0,278,5],
 "classexpected__MR__CurveFunc__std__string.html#af7834a454827f22bafdce052d501e2dc":[9,4,1,0,278,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "classexpected__MR__RasterInfo__std__string.html#a06e3cda3f7a749012e2f2a2c90fa4501":[9,4,1,0,304,7],
 "classexpected__MR__RasterInfo__std__string.html#a33e0ea616f629baf7da09a2f1baf69fe":[9,4,1,0,304,5],
 "classexpected__MR__RasterInfo__std__string.html#a3a2477654e950eb2cb50501bf27fc0b1":[9,4,1,0,304,1],
-"classexpected__MR__RasterInfo__std__string.html#a3df09525e9c20b77893bc5619ce88540":[9,4,1,0,304,2],
-"classexpected__MR__RasterInfo__std__string.html#a7a7dfbb9c930c6fc67b3e0ab86ae1865":[9,4,1,0,304,3]
+"classexpected__MR__RasterInfo__std__string.html#a3df09525e9c20b77893bc5619ce88540":[9,4,1,0,304,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"structmeshlib_1_1GraphVertBitSet.html#a4b6a97dbc90a72c85a52f40413de7764":[9,5,1,0,0,460,55],
 "structmeshlib_1_1GraphVertBitSet.html#a4d8f28955b272a91c74a421a4e4f37f2":[9,5,0,0,0,473,26],
 "structmeshlib_1_1GraphVertBitSet.html#a4d8f28955b272a91c74a421a4e4f37f2":[9,5,1,0,0,460,26],
 "structmeshlib_1_1GraphVertBitSet.html#a504ad1bb11f55efff072f87c1b3aac1c":[9,5,0,0,0,473,33],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "structmeshlib_1_1HistoryAction__Type.html":[9,5,1,0,0,469],
 "structmeshlib_1_1HoleFillPlan.html":[9,5,0,0,0,483],
 "structmeshlib_1_1HoleFillPlan.html":[9,5,1,0,0,470],
-"structmeshlib_1_1HoleFillPlan.html#a29922078fe7c4b2d604fc8d084d6aa80":[9,5,0,0,0,483,4],
-"structmeshlib_1_1HoleFillPlan.html#a29922078fe7c4b2d604fc8d084d6aa80":[9,5,1,0,0,470,4]
+"structmeshlib_1_1HoleFillPlan.html#a29922078fe7c4b2d604fc8d084d6aa80":[9,5,0,0,0,483,4]
 };

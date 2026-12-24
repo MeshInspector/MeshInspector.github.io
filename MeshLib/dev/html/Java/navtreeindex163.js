@@ -1,5 +1,6 @@
 var NAVTREEINDEX163 =
 {
+"classmeshlib_1_1Vector__MR__VarEdgeTri.html#a5f4d1441eeff5f702a984b8618ee6271":[9,6,1,0,0,1647,19],
 "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a6760d08a0a7e5b1c995b389ffe1cd60d":[9,6,0,0,0,1647,7],
 "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a6760d08a0a7e5b1c995b389ffe1cd60d":[9,6,1,0,0,1647,7],
 "classmeshlib_1_1Vector__MR__VarEdgeTri.html#a6ad9df225c41caf334490e2d8ccc1cb2":[9,6,0,0,0,1647,32],
@@ -248,6 +249,5 @@ var NAVTREEINDEX163 =
 "classmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#a6aa94d2f5cd077997d79a042b5d08a90":[9,6,1,0,0,1650,9],
 "classmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#a6e32ecdba4cb4482b3a0bf223b170040":[9,6,0,0,0,1650,10],
 "classmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#a6e32ecdba4cb4482b3a0bf223b170040":[9,6,1,0,0,1650,10],
-"classmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#a6f27371e6ca9a59545d2fad7c4fea35f":[9,6,0,0,0,1650,33],
-"classmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#a6f27371e6ca9a59545d2fad7c4fea35f":[9,6,1,0,0,1650,33]
+"classmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#a6f27371e6ca9a59545d2fad7c4fea35f":[9,6,0,0,0,1650,33]
 };

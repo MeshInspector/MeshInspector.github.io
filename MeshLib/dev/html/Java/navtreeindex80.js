@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classmeshlib_1_1MeshTopology.html#ae2b910e2359e6c471566dad92dce0359":[9,6,1,0,0,648,63],
 "classmeshlib_1_1MeshTopology.html#ae758e13e350796b737270c5bea7fb566":[9,6,0,0,0,648,18],
 "classmeshlib_1_1MeshTopology.html#ae758e13e350796b737270c5bea7fb566":[9,6,1,0,0,648,18],
 "classmeshlib_1_1MeshTopology.html#ae796a40c9330f44fa5f8cef6c828154f":[9,6,0,0,0,648,77],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classmeshlib_1_1MinMaxArg__float__MR__VertId.html#a59bdc2ba8ce0dadaa9c29ca25c8eff3d":[9,6,1,0,0,658,10],
 "classmeshlib_1_1MinMaxArg__float__MR__VertId.html#a5e2a4c4fc08886b84ce1e95fa82a645d":[9,6,0,0,0,658,13],
 "classmeshlib_1_1MinMaxArg__float__MR__VertId.html#a5e2a4c4fc08886b84ce1e95fa82a645d":[9,6,1,0,0,658,13],
-"classmeshlib_1_1MinMaxArg__float__MR__VertId.html#a5ed7ed3b7887e500c5464ee27df2c30c":[9,6,0,0,0,658,0],
-"classmeshlib_1_1MinMaxArg__float__MR__VertId.html#a5ed7ed3b7887e500c5464ee27df2c30c":[9,6,1,0,0,658,0]
+"classmeshlib_1_1MinMaxArg__float__MR__VertId.html#a5ed7ed3b7887e500c5464ee27df2c30c":[9,6,0,0,0,658,0]
 };

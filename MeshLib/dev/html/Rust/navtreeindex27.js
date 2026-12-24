@@ -1,5 +1,6 @@
 var NAVTREEINDEX27 =
 {
+"structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html":[9,5,1,0,0,90],
 "structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a17ba8f16164d9b7334e495126551fa3f":[9,5,0,0,0,103,1],
 "structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a17ba8f16164d9b7334e495126551fa3f":[9,5,1,0,0,90,1],
 "structmeshlib_1_1BMap__MR__TextureId__MR__TextureId.html#a533ec4f7b3cb25823439bd9c629ea5e6":[9,5,0,0,0,103,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX27 =
 "structmeshlib_1_1Ball3d.html#a1461f18a19a0db7e49902ed14765fd0c":[9,5,1,0,0,64,4],
 "structmeshlib_1_1Ball3d.html#a1a0ac217031f039208b46ba6771e7f3d":[9,5,0,0,0,77,2],
 "structmeshlib_1_1Ball3d.html#a1a0ac217031f039208b46ba6771e7f3d":[9,5,1,0,0,64,2],
-"structmeshlib_1_1Ball3d.html#a34a0f63d518e3418adc978f48305413f":[9,5,0,0,0,77,0],
-"structmeshlib_1_1Ball3d.html#a34a0f63d518e3418adc978f48305413f":[9,5,1,0,0,64,0]
+"structmeshlib_1_1Ball3d.html#a34a0f63d518e3418adc978f48305413f":[9,5,0,0,0,77,0]
 };

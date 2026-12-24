@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"classstd__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a84df8de3e763acb0c52e81bdadc69da9":[9,4,1,0,1057,5],
 "classstd__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a8712be236703460efecf73330ca1e1df":[9,4,1,0,1057,9],
 "classstd__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a8a45de320aaaf258294254411caf7205":[9,4,1,0,1057,7],
 "classstd__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a947bb5f5059c50f5aa69d3d413c69151":[9,4,1,0,1057,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "classstd__shared__ptr__MR__ChangePointCloudPointsAction.html#ac133212ea3d304c88707349bf202ed59":[9,4,1,0,1072,2],
 "classstd__shared__ptr__MR__ChangePointCloudPointsAction.html#ac76d8acd8d19139923b8fd3b7347063b":[9,4,1,0,1072,6],
 "classstd__shared__ptr__MR__ChangePointCloudPointsAction.html#ad4888b9e3e9e2d160892d031e4eb3c9d":[9,4,1,0,1072,14],
-"classstd__shared__ptr__MR__ChangePointPointSelectionAction.html":[9,4,1,0,1073],
-"classstd__shared__ptr__MR__ChangePointPointSelectionAction.html#a1373b4933c51fd4bab1ff0282b9a64b8":[9,4,1,0,1073,11]
+"classstd__shared__ptr__MR__ChangePointPointSelectionAction.html":[9,4,1,0,1073]
 };

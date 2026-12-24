@@ -1,5 +1,6 @@
 var NAVTREEINDEX29 =
 {
+"classDenoiseViaNormalsSettings.html#a51d8e655268ae91e47c1aa6f740c549d":[9,4,1,0,226,7],
 "classDenoiseViaNormalsSettings.html#a6ce6414dccb0d5070e79fbeafe90a01c":[9,4,1,0,226,3],
 "classDenoiseViaNormalsSettings.html#a98dca159c1ecf2610f0e9ce711cb08cd":[9,4,1,0,226,5],
 "classDenoiseViaNormalsSettings.html#ab7047a5be9fb63b93c27fa862e9f8498":[9,4,1,0,226,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX29 =
 "classDistanceMeasurementObject.html#a10407255ef43433d322d323594a4187e":[9,4,1,0,241,116],
 "classDistanceMeasurementObject.html#a10fb2bce78d5ac03829af2b75a33ce38":[9,4,1,0,241,53],
 "classDistanceMeasurementObject.html#a11a3e8d811b486b4ba9fd557154d255e":[9,4,1,0,241,103],
-"classDistanceMeasurementObject.html#a11a473f9410c1b815f993c050e1fabcd":[9,4,1,0,241,25],
-"classDistanceMeasurementObject.html#a11ffda3cbceb56719fa033de9aeeb039":[9,4,1,0,241,3]
+"classDistanceMeasurementObject.html#a11a473f9410c1b815f993c050e1fabcd":[9,4,1,0,241,25]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX140 =
 {
+"classmeshlib_1_1TriMesh.html#af86c07c68f26884ae6286d27b823440c":[9,6,1,0,0,1539,6],
 "classmeshlib_1_1TriMeshPart.html":[9,6,0,0,0,1540],
 "classmeshlib_1_1TriMeshPart.html":[9,6,1,0,0,1540],
 "classmeshlib_1_1TriMeshPart.html#a2bd8ff3212536141612e857f27c4b1cc":[9,6,0,0,0,1540,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX140 =
 "classmeshlib_1_1TriangulateHolesParams.html#aa323d85b3f2b639fb16e96c0322ea025":[9,6,1,0,0,1534,2],
 "classmeshlib_1_1TriangulateHolesParams.html#abb4a4f2c3dd954275e81bb8859e2bf0f":[9,6,0,0,0,1534,8],
 "classmeshlib_1_1TriangulateHolesParams.html#abb4a4f2c3dd954275e81bb8859e2bf0f":[9,6,1,0,0,1534,8],
-"classmeshlib_1_1TriangulateHolesParams.html#ad5bc607aa29f2a941a86719c1ee41217":[9,6,0,0,0,1534,4],
-"classmeshlib_1_1TriangulateHolesParams.html#ad5bc607aa29f2a941a86719c1ee41217":[9,6,1,0,0,1534,4]
+"classmeshlib_1_1TriangulateHolesParams.html#ad5bc607aa29f2a941a86719c1ee41217":[9,6,0,0,0,1534,4]
 };

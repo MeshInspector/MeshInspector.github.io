@@ -1,5 +1,6 @@
 var NAVTREEINDEX136 =
 {
+"classmeshlib_1_1SymMatrix4i64.html#a836d6405a2ec7cf636c5b397975b77ce":[9,6,1,0,0,1508,28],
 "classmeshlib_1_1SymMatrix4i64.html#a910a986cbb3a801d7bf3604748e3194c":[9,6,0,0,0,1508,17],
 "classmeshlib_1_1SymMatrix4i64.html#a910a986cbb3a801d7bf3604748e3194c":[9,6,1,0,0,1508,17],
 "classmeshlib_1_1SymMatrix4i64.html#a938a6f6e32fc57ce15f8384390332f18":[9,6,0,0,0,1508,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX136 =
 "classmeshlib_1_1TextMeshAlignParams.html#afdb6f58e59e0abc7b031df5022766b0b":[9,6,1,0,0,1516,24],
 "classmeshlib_1_1TextureBitSet.html":[9,6,0,0,0,1517],
 "classmeshlib_1_1TextureBitSet.html":[9,6,1,0,0,1517],
-"classmeshlib_1_1TextureBitSet.html#a0178d15eb1ab1c41b8bd0b97284a1b34":[9,6,0,0,0,1517,44],
-"classmeshlib_1_1TextureBitSet.html#a0178d15eb1ab1c41b8bd0b97284a1b34":[9,6,1,0,0,1517,44]
+"classmeshlib_1_1TextureBitSet.html#a0178d15eb1ab1c41b8bd0b97284a1b34":[9,6,0,0,0,1517,44]
 };

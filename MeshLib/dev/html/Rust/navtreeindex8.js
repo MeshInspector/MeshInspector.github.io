@@ -1,5 +1,6 @@
 var NAVTREEINDEX8 =
 {
+"namespacemeshlib.html#a60f4d492d56cf90944cc32601f8f6f8b":[9,5,0,0,0,3127],
 "namespacemeshlib.html#a60fd1acb35669ad2137d131e1e5020e4":[9,5,0,0,0,2505],
 "namespacemeshlib.html#a61054952a3ca45c066780b87d6b9610b":[9,5,0,0,0,3880],
 "namespacemeshlib.html#a611b33ab26e371497216274141a5b38f":[9,5,0,0,0,3924],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "namespacemeshlib.html#a752962c283fa3f3fb4bc7163b53c20e4":[9,5,0,0,0,1900],
 "namespacemeshlib.html#a755433c60b4a4272921a1345e8fa9920":[9,5,0,0,0,3533],
 "namespacemeshlib.html#a75655d58f4cb4a85d24c4257ee6a0ab6":[9,5,0,0,0,2858],
-"namespacemeshlib.html#a7599176eb7a016a92bb6066b2bfa6a95":[9,5,0,0,0,4445],
-"namespacemeshlib.html#a759d9b6733657e64254e184258d04642":[9,5,0,0,0,2646]
+"namespacemeshlib.html#a7599176eb7a016a92bb6066b2bfa6a95":[9,5,0,0,0,4445]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"classmeshlib_1_1LoadedObjectT.html#ae4723394dd7b04713afee2716c869123":[9,6,1,0,0,567,1],
 "classmeshlib_1_1LoadedObjectT.html#af8c0df529d16b969e3d9ffe801ecc599":[9,6,0,0,0,567,4],
 "classmeshlib_1_1LoadedObjectT.html#af8c0df529d16b969e3d9ffe801ecc599":[9,6,1,0,0,567,4],
 "classmeshlib_1_1LoadedObjectT__MR__ObjectLines.html":[9,6,0,0,0,568],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "classmeshlib_1_1MakeSignedByWindingNumberSettings.html#afc1982c335f0b8cc4849c3a75a711c0c":[9,6,1,0,0,575,9],
 "classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html":[9,6,0,0,0,576],
 "classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html":[9,6,1,0,0,576],
-"classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html#a1e0ced21a7249d6e99680119b38ff935":[9,6,0,0,0,576,9],
-"classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html#a1e0ced21a7249d6e99680119b38ff935":[9,6,1,0,0,576,9]
+"classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html#a1e0ced21a7249d6e99680119b38ff935":[9,6,0,0,0,576,9]
 };

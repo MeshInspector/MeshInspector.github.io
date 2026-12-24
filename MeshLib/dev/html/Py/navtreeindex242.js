@@ -1,5 +1,6 @@
 var NAVTREEINDEX242 =
 {
+"classmrviewerpy_1_1ConstViewerLaunchParams.html#a23ff252e10ba70652e650de687effff4":[9,1,0,0,3,8,0],
 "classmrviewerpy_1_1ConstViewerLaunchParams.html#a23ff252e10ba70652e650de687effff4":[9,1,1,0,3,8,0],
 "classmrviewerpy_1_1ConstViewerLaunchParams.html#a5da6a8e3f0fe8b8371948c4efa2741db":[9,1,0,0,3,8,1],
 "classmrviewerpy_1_1ConstViewerLaunchParams.html#a5da6a8e3f0fe8b8371948c4efa2741db":[9,1,1,0,3,8,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX242 =
 "classmrviewerpy_1_1ViewportFitDataParams.html#ad1e6483c49b0632445db1de0b0da5086":[9,1,0,0,3,29,4],
 "classmrviewerpy_1_1ViewportFitDataParams.html#ad1e6483c49b0632445db1de0b0da5086":[9,1,1,0,3,29,4],
 "classmrviewerpy_1_1ViewportFitDataParams.html#af43d618d3b62fe513054ba8e938ac66e":[9,1,0,0,3,29,3],
-"classmrviewerpy_1_1ViewportFitDataParams.html#af43d618d3b62fe513054ba8e938ac66e":[9,1,1,0,3,29,3],
-"classmrviewerpy_1_1ViewportFitMode.html":[9,1,0,0,3,30]
+"classmrviewerpy_1_1ViewportFitDataParams.html#af43d618d3b62fe513054ba8e938ac66e":[9,1,1,0,3,29,3]
 };

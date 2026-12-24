@@ -9,11 +9,11 @@ var NAVTREEINDEX0 =
 "../DataModel.html":[8,5],
 "../ExampleBooleanBenchmark.html":[6,1,4],
 "../ExampleContourTriangulation.html":[6,1,22],
-"../ExampleCudaOffset.html":[6,3,5],
+"../ExampleCudaOffset.html":[6,3,6],
 "../ExampleDetectCollisions.html":[6,2,0],
 "../ExampleDetectCollisionsPrecise.html":[6,2,1],
 "../ExampleDetectSelfIntersections.html":[6,2,2],
-"../ExampleDicomFiles.html":[6,3,6],
+"../ExampleDicomFiles.html":[6,3,7],
 "../ExampleFreeForm.html":[6,1,17],
 "../ExampleFusion.html":[6,1,24],
 "../ExampleGlobalRegistration.html":[6,1,14],
@@ -33,6 +33,7 @@ var NAVTREEINDEX0 =
 "../ExampleMeshStitchHole.html":[6,1,9],
 "../ExampleNoiseDenoise.html":[6,1,19],
 "../ExampleNumpy.html":[6,3,3],
+"../ExampleNumpyStructVector.html":[6,3,5],
 "../ExampleNumpyTriangulation.html":[6,3,4],
 "../ExamplePlotly.html":[6,3,2],
 "../ExamplePluginOverview.html":[8,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "MRImageLoad_8cs.html":[9,3,1,0,0,0,2,133],
 "MRImageSave_8cs.html":[9,3,1,0,0,0,2,134],
 "MRImageTransform_8cs.html":[9,3,1,0,0,0,2,135],
-"MRImage_8cs.html":[9,3,1,0,0,0,2,132],
-"MRImproveSampling_8cs.html":[9,3,1,0,0,0,2,136]
+"MRImage_8cs.html":[9,3,1,0,0,0,2,132]
 };

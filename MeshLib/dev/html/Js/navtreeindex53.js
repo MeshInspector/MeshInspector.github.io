@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"classNoiseSettings.html#adf76e49b3e7eca4f2307d08e3f54fcdb":[9,4,1,0,618,1],
 "classNormalsToPoints.html":[9,4,1,0,619],
 "classNormalsToPoints.html#a3928c97bb948eb1364edfa034f701a80":[9,4,1,0,619,0],
 "classNormalsToPoints.html#a66ac47b5f81c10f25071b6d2f2c30f77":[9,4,1,0,619,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "classObject.html#a64d97d7156b822c2d25f189bdc7f807e":[9,4,1,0,623,66],
 "classObject.html#a6a7ab3de78be630fbbb98c9cd44fa333":[9,4,1,0,623,8],
 "classObject.html#a6b674e9d91d9f7776b087cf586a3ede9":[9,4,1,0,623,1],
-"classObject.html#a747d8d738c89310182536122982347e6":[9,4,1,0,623,60],
-"classObject.html#a74c2b5f3424d3b05fa981d853b461aad":[9,4,1,0,623,57]
+"classObject.html#a747d8d738c89310182536122982347e6":[9,4,1,0,623,60]
 };

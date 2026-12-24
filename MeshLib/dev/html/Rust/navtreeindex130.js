@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"structmeshlib_1_1SmoothCameraMeshDepthSettings.html#a984435cc59d4de0a398b2fd3b24a2810":[9,5,0,0,0,940,13],
 "structmeshlib_1_1SmoothCameraMeshDepthSettings.html#a984435cc59d4de0a398b2fd3b24a2810":[9,5,1,0,0,927,13],
 "structmeshlib_1_1SmoothCameraMeshDepthSettings.html#ab25832e46794b1e7a4b8a29ad609a192":[9,5,0,0,0,940,11],
 "structmeshlib_1_1SmoothCameraMeshDepthSettings.html#ab25832e46794b1e7a4b8a29ad609a192":[9,5,1,0,0,927,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "structmeshlib_1_1SphereObject.html#a2964a5a8e567776cab919c30d50129ee":[9,5,0,0,0,948,112],
 "structmeshlib_1_1SphereObject.html#a2964a5a8e567776cab919c30d50129ee":[9,5,1,0,0,935,112],
 "structmeshlib_1_1SphereObject.html#a2a025ec99de5e9d8d28bc48e23e26c89":[9,5,0,0,0,948,140],
-"structmeshlib_1_1SphereObject.html#a2a025ec99de5e9d8d28bc48e23e26c89":[9,5,1,0,0,935,140],
-"structmeshlib_1_1SphereObject.html#a2a38e68b4564b5a23b328d77aaae652d":[9,5,0,0,0,948,104]
+"structmeshlib_1_1SphereObject.html#a2a025ec99de5e9d8d28bc48e23e26c89":[9,5,1,0,0,935,140]
 };

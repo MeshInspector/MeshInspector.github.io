@@ -1,5 +1,6 @@
 var NAVTREEINDEX124 =
 {
+"structmeshlib_1_1RememberShape.html":[9,5,0,0,0,878],
 "structmeshlib_1_1RememberShape.html":[9,5,1,0,0,865],
 "structmeshlib_1_1RemeshSettings.html":[9,5,0,0,0,879],
 "structmeshlib_1_1RemeshSettings.html":[9,5,1,0,0,866],
@@ -248,6 +249,5 @@ var NAVTREEINDEX124 =
 "structmeshlib_1_1RigidXfRansacParams.html":[9,5,0,0,0,888],
 "structmeshlib_1_1RigidXfRansacParams.html":[9,5,1,0,0,875],
 "structmeshlib_1_1RigidXfRansacParams.html#a06b3fd0cf8b66886412efa4788ca8d91":[9,5,0,0,0,888,24],
-"structmeshlib_1_1RigidXfRansacParams.html#a06b3fd0cf8b66886412efa4788ca8d91":[9,5,1,0,0,875,24],
-"structmeshlib_1_1RigidXfRansacParams.html#a0cccd2437238aafca3da09cfd2dbc164":[9,5,0,0,0,888,13]
+"structmeshlib_1_1RigidXfRansacParams.html#a06b3fd0cf8b66886412efa4788ca8d91":[9,5,1,0,0,875,24]
 };

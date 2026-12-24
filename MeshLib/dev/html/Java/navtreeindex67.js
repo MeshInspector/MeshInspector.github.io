@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html#a1e0ced21a7249d6e99680119b38ff935":[9,6,1,0,0,576,9],
 "classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html#a25a0d2a3da18b1c9be1b919e7da3cde6":[9,6,0,0,0,576,6],
 "classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html#a25a0d2a3da18b1c9be1b919e7da3cde6":[9,6,1,0,0,576,6],
 "classmeshlib_1_1MapOrHashMap__MR__EdgeId__MR__EdgeId.html#a3633058596de45d1b7a7a8c4527940f0":[9,6,0,0,0,576,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "classmeshlib_1_1MarchingCubesParams__CachingMode.html#ac3cff368cb840b9c3c8290c63a9256e7":[9,6,1,0,0,583,4],
 "classmeshlib_1_1MarchingCubesParams__CachingMode.html#af9ace72c2b02d6d2b9dc58054b44781f":[9,6,0,0,0,583,2],
 "classmeshlib_1_1MarchingCubesParams__CachingMode.html#af9ace72c2b02d6d2b9dc58054b44781f":[9,6,1,0,0,583,2],
-"classmeshlib_1_1MarkedContour3f.html":[9,6,0,0,0,584],
-"classmeshlib_1_1MarkedContour3f.html":[9,6,1,0,0,584]
+"classmeshlib_1_1MarkedContour3f.html":[9,6,0,0,0,584]
 };

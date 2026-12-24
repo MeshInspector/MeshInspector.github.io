@@ -1,5 +1,6 @@
 var NAVTREEINDEX160 =
 {
+"classmrmeshpy_1_1ObjectMeshHolder.html#a9fbcd33ebcec842992fe69b97b11de34":[9,1,0,0,2,1890,24],
 "classmrmeshpy_1_1ObjectMeshHolder.html#a9fbcd33ebcec842992fe69b97b11de34":[9,1,1,0,2,1890,24],
 "classmrmeshpy_1_1ObjectMeshHolder.html#aa3a792d1c66274401d66a653889b1b6a":[9,1,0,0,2,1890,21],
 "classmrmeshpy_1_1ObjectMeshHolder.html#aa3a792d1c66274401d66a653889b1b6a":[9,1,1,0,2,1890,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX160 =
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1AlphaType.html#ad561977e753d0ae71e198f39fe3b0861":[9,1,0,0,2,1897,1,0,1],
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1AlphaType.html#ad561977e753d0ae71e198f39fe3b0861":[9,1,1,0,2,1897,1,0,1],
 "classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1AlphaType.html#ae91c0e9536d1ce76a692bdfe5d11dd0b":[9,1,0,0,2,1897,1,0,2],
-"classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1AlphaType.html#ae91c0e9536d1ce76a692bdfe5d11dd0b":[9,1,1,0,2,1897,1,0,2],
-"classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1AlphaType.html#aeefe5e3e463051545a651798975ba8fe":[9,1,0,0,2,1897,1,0,0]
+"classmrmeshpy_1_1ObjectVoxels_1_1VolumeRenderingParams_1_1AlphaType.html#ae91c0e9536d1ce76a692bdfe5d11dd0b":[9,1,1,0,2,1897,1,0,2]
 };

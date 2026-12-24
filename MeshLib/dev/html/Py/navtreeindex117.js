@@ -1,5 +1,6 @@
 var NAVTREEINDEX117 =
 {
+"classmrmeshpy_1_1DecimatePolylineResult.html#aacb87ff1b314a78ea758ddba11be9937":[9,1,0,0,2,1443,0],
 "classmrmeshpy_1_1DecimatePolylineResult.html#aacb87ff1b314a78ea758ddba11be9937":[9,1,1,0,2,1443,0],
 "classmrmeshpy_1_1DecimatePolylineResult.html#ad521b16cfeb877a7e727b009848030a8":[9,1,0,0,2,1443,4],
 "classmrmeshpy_1_1DecimatePolylineResult.html#ad521b16cfeb877a7e727b009848030a8":[9,1,1,0,2,1443,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX117 =
 "classmrmeshpy_1_1DecimateSettings.html#abadf38413c04d5c216479324594cbe81":[9,1,0,0,2,1447,47],
 "classmrmeshpy_1_1DecimateSettings.html#abadf38413c04d5c216479324594cbe81":[9,1,1,0,2,1447,47],
 "classmrmeshpy_1_1DecimateSettings.html#ac1f21277339e973178f26d5398a53a22":[9,1,0,0,2,1447,48],
-"classmrmeshpy_1_1DecimateSettings.html#ac1f21277339e973178f26d5398a53a22":[9,1,1,0,2,1447,48],
-"classmrmeshpy_1_1DecimateSettings.html#ac67327171494d7697f9a9feae448d56f":[9,1,0,0,2,1447,52]
+"classmrmeshpy_1_1DecimateSettings.html#ac1f21277339e973178f26d5398a53a22":[9,1,1,0,2,1447,48]
 };

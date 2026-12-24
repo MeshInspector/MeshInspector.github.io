@@ -1,5 +1,6 @@
 var NAVTREEINDEX9 =
 {
+"MRBestFitPolynomial_8h.html#aa4089ec9c4f0f4b1fc5ecb953f419a60":[9,2,2,0,0,0,0,1,23,78],
 "MRBestFitPolynomial_8h.html#aa4b11e79d370739fe846a86c73a33cea":[9,2,2,0,0,0,0,1,23,124],
 "MRBestFitPolynomial_8h.html#aa4cdd98900bc1ce16fe5b90b8bfc9fb4":[9,2,2,0,0,0,0,1,23,167],
 "MRBestFitPolynomial_8h.html#aa6265a9e04a69c71fe6f6e66bf5bd975":[9,2,2,0,0,0,0,1,23,186],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "MRBitSet_8h.html#a02c2595d1cd78c4241ec279fb21078df":[9,2,2,0,0,0,0,1,27,44],
 "MRBitSet_8h.html#a02c2ffdb0761eb18fd284623bd83aa9f":[9,2,2,0,0,0,0,1,27,1205],
 "MRBitSet_8h.html#a02c9fcf863ccc2274f84b23cf5fd5898":[9,2,2,0,0,0,0,1,27,388],
-"MRBitSet_8h.html#a03b8e6936bca6b25bd270e545ac5ce14":[9,2,2,0,0,0,0,1,27,1348],
-"MRBitSet_8h.html#a04047d6b706f86dacd8d82834875aace":[9,2,2,0,0,0,0,1,27,1469]
+"MRBitSet_8h.html#a03b8e6936bca6b25bd270e545ac5ce14":[9,2,2,0,0,0,0,1,27,1348]
 };

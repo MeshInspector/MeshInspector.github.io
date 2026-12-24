@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"classFeatures_1_1Primitives_1_1ConeSegment.html#afb4b5e8c5c7d4b6b1c7eaa3a2f2788e6":[9,4,1,0,0,0,0,15],
 "classFeatures_1_1Primitives_1_1Plane.html":[9,4,0,0,3,0,1],
 "classFeatures_1_1Primitives_1_1Plane.html":[9,4,1,0,0,0,1],
 "classFeatures_1_1Primitives_1_1Plane.html#a06c7b06cb703b42a029b659da3285bb3":[9,4,0,0,3,0,1,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "classFillingSurface_1_1TPMS_1_1VolumeParams.html#ad953b6f898ea91f9f604484ee855c7a5":[9,4,0,0,4,1,1,3],
 "classFillingSurface_1_1TPMS_1_1VolumeParams.html#ad953b6f898ea91f9f604484ee855c7a5":[9,4,1,0,1,1,1,3],
 "classFillingSurface_1_1TPMS_1_1VolumeParams.html#afaab218c4b8b9ddf038e3085bd3bac7f":[9,4,0,0,4,1,1,1],
-"classFillingSurface_1_1TPMS_1_1VolumeParams.html#afaab218c4b8b9ddf038e3085bd3bac7f":[9,4,1,0,1,1,1,1],
-"classFindDisorientationParams.html":[9,4,1,0,385]
+"classFillingSurface_1_1TPMS_1_1VolumeParams.html#afaab218c4b8b9ddf038e3085bd3bac7f":[9,4,1,0,1,1,1,1]
 };

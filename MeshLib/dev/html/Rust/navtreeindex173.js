@@ -1,5 +1,6 @@
 var NAVTREEINDEX173 =
 {
+"structmeshlib_1_1VoxelScalars.html#a6f83ffd22e48064eba4f33ab49a985b3":[9,5,0,0,0,1689,5],
 "structmeshlib_1_1VoxelScalars.html#a6f83ffd22e48064eba4f33ab49a985b3":[9,5,1,0,0,1676,5],
 "structmeshlib_1_1VoxelScalars.html#a70eb6fdef49e278f2b093bf37485764e":[9,5,0,0,0,1689,3],
 "structmeshlib_1_1VoxelScalars.html#a70eb6fdef49e278f2b093bf37485764e":[9,5,1,0,0,1676,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX173 =
 "structmeshlib_1_1WeightedVertex.html#a54e2e0e09e504c71abaa96dbf0cce07f":[9,5,0,0,0,1698,3],
 "structmeshlib_1_1WeightedVertex.html#a54e2e0e09e504c71abaa96dbf0cce07f":[9,5,1,0,0,1685,3],
 "structmeshlib_1_1WeightedVertex.html#a85328529f695e635934c1e94a50a6a2e":[9,5,0,0,0,1698,1],
-"structmeshlib_1_1WeightedVertex.html#a85328529f695e635934c1e94a50a6a2e":[9,5,1,0,0,1685,1],
-"structmeshlib_1_1WeightedVertex.html#abc16de2e1e7046d123d463ad7bbeab1f":[9,5,0,0,0,1698,6]
+"structmeshlib_1_1WeightedVertex.html#a85328529f695e635934c1e94a50a6a2e":[9,5,1,0,0,1685,1]
 };

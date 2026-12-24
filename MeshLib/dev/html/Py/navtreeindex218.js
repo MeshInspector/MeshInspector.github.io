@@ -1,5 +1,6 @@
 var NAVTREEINDEX218 =
 {
+"classmrmeshpy_1_1WeightedVertex.html#aeac75391366f9806211a754e4dfa624b":[9,1,0,0,2,2592,4],
 "classmrmeshpy_1_1WeightedVertex.html#aeac75391366f9806211a754e4dfa624b":[9,1,1,0,2,2592,4],
 "classmrmeshpy_1_1WeightedVertex.html#aeea90b1cada6b7e7b374a2c29f0599be":[9,1,0,0,2,2592,0],
 "classmrmeshpy_1_1WeightedVertex.html#aeea90b1cada6b7e7b374a2c29f0599be":[9,1,1,0,2,2592,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX218 =
 "classmrmeshpy_1_1float__output.html#af12a5faa13787d5018f3c99e1a64ac8b":[9,1,0,0,2,1554,0],
 "classmrmeshpy_1_1float__output.html#af12a5faa13787d5018f3c99e1a64ac8b":[9,1,1,0,2,1554,0],
 "classmrmeshpy_1_1func__CurvePoint__from__float.html":[9,1,0,0,2,1577],
-"classmrmeshpy_1_1func__CurvePoint__from__float.html":[9,1,1,0,2,1577],
-"classmrmeshpy_1_1func__CurvePoint__from__float.html#a8c2eefa3cf0827fd64c35786e9630f5d":[9,1,0,0,2,1577,0]
+"classmrmeshpy_1_1func__CurvePoint__from__float.html":[9,1,1,0,2,1577]
 };

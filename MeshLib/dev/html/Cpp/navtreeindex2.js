@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"MRFloatGrid_8h_source.html":[9,0,3,0,12,10],
 "MRFrameCounter_8h.html":[9,0,3,0,11,29],
 "MRFrameCounter_8h_source.html":[9,0,3,0,11,29],
 "MRFrameRedrawRequest_8h.html":[9,0,3,0,11,30],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "MRMacros_8h.html#a98c9bc1fa1800fdfc987995748d5944b":[9,0,3,0,7,197,0],
 "MRMacros_8h.html#ab046fc4170c43e2643920e9039d7357e":[9,0,3,0,7,197,8],
 "MRMacros_8h.html#ab8cb9281271220567c1359224e6ca5db":[9,0,3,0,7,197,19],
-"MRMacros_8h.html#abac943cb4e78c29b3a46edd18cffe800":[9,0,3,0,7,197,13],
-"MRMacros_8h.html#ac35e66533e158a4bf53982a2c109bd09":[9,0,3,0,7,197,6]
+"MRMacros_8h.html#abac943cb4e78c29b3a46edd18cffe800":[9,0,3,0,7,197,13]
 };

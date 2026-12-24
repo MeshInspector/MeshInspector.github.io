@@ -1,5 +1,6 @@
 var NAVTREEINDEX16 =
 {
+"classAABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a7081d3e4f4360ae637dd5d98d58c9bf4":[9,4,1,0,28,1],
 "classAABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#ac310426a4fe789a97a164e909d8b13d7":[9,4,1,0,28,3],
 "classAABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#ae4702feb19b350d1637cb20ffa457273":[9,4,1,0,28,4],
 "classAABBTreeNode__MR__ObjTreeTraits.html":[9,4,1,0,29],
@@ -248,6 +249,5 @@ var NAVTREEINDEX16 =
 "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aeaaa71e91882c7ec4f31f92cfcfbc7c9":[9,4,1,0,38,27],
 "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aee89d340671f178cec8093bdb3d2fa31":[9,4,1,0,38,61],
 "classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aef2d1245d2a86cfb0597e5a63e844127":[9,4,1,0,38,131],
-"classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aef90b5ce101b1351fd49cd5d0cd88697":[9,4,1,0,38,77],
-"classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#af531889b89e56d031ee694417c9d0620":[9,4,1,0,38,0]
+"classAddVisualProperties__MR__FeatureObject__MR__DimensionsVisualizePropertyType__diameter.html#aef90b5ce101b1351fd49cd5d0cd88697":[9,4,1,0,38,77]
 };

@@ -17,7 +17,7 @@ var mrmeshnumpy_8pyi =
     [ "mrmeshnumpy.meshFromUVPoints", "namespacemrmeshnumpy.html#a17cf7f7527475e90734b1c6033d7b439", null ],
     [ "mrmeshnumpy.pointCloudFromPoints", "namespacemrmeshnumpy.html#a67c605242104534bf522a0f72ef88db5", null ],
     [ "mrmeshnumpy.polyline2FromPoints", "namespacemrmeshnumpy.html#ad12b61da2fba2209c9f70ec5a2e44911", null ],
-    [ "mrmeshnumpy.simpleVolumeFrom3Darray", "namespacemrmeshnumpy.html#ac6224bbc57901b29cec13de697c190f3", null ],
+    [ "mrmeshnumpy.simpleVolumeFrom3Darray", "namespacemrmeshnumpy.html#af300e161d66941d8c0bcef22c7f0b54d", null ],
     [ "mrmeshnumpy.toNumpyArray", "namespacemrmeshnumpy.html#a19dfaa17741ffc06ebc7ff728e97874f", null ],
     [ "mrmeshnumpy.toNumpyArray", "namespacemrmeshnumpy.html#aeb7b419ae251bec22795136e7e1b63f6", null ],
     [ "mrmeshnumpy.toNumpyArray", "namespacemrmeshnumpy.html#a58dde4edeb73b7276ef598656773d01f", null ],

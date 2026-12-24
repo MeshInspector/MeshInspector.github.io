@@ -9,11 +9,11 @@ var NAVTREEINDEX0 =
 "../DataModel.html":[8,5],
 "../ExampleBooleanBenchmark.html":[6,1,4],
 "../ExampleContourTriangulation.html":[6,1,22],
-"../ExampleCudaOffset.html":[6,3,5],
+"../ExampleCudaOffset.html":[6,3,6],
 "../ExampleDetectCollisions.html":[6,2,0],
 "../ExampleDetectCollisionsPrecise.html":[6,2,1],
 "../ExampleDetectSelfIntersections.html":[6,2,2],
-"../ExampleDicomFiles.html":[6,3,6],
+"../ExampleDicomFiles.html":[6,3,7],
 "../ExampleFreeForm.html":[6,1,17],
 "../ExampleFusion.html":[6,1,24],
 "../ExampleGlobalRegistration.html":[6,1,14],
@@ -33,6 +33,7 @@ var NAVTREEINDEX0 =
 "../ExampleMeshStitchHole.html":[6,1,9],
 "../ExampleNoiseDenoise.html":[6,1,19],
 "../ExampleNumpy.html":[6,3,3],
+"../ExampleNumpyStructVector.html":[6,3,5],
 "../ExampleNumpyTriangulation.html":[6,3,4],
 "../ExamplePlotly.html":[6,3,2],
 "../ExamplePluginOverview.html":[8,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "MRAABBTreeBase_8h.html#a54d0db3c15f319ba8c29dfae15709f2f":[9,2,2,0,0,0,0,1,2,78],
 "MRAABBTreeBase_8h.html#a55cef9f46e0cf4627ce706aea35b484c":[9,2,2,0,0,0,0,1,2,37],
 "MRAABBTreeBase_8h.html#a59120f889e7d4a051c7ba0a119cf1c91":[9,2,2,0,0,0,0,1,2,65],
-"MRAABBTreeBase_8h.html#a5bb8a33897be4c5f4e1e138cb0207948":[9,2,2,0,0,0,0,1,2,67],
-"MRAABBTreeBase_8h.html#a60f3dc601d20fc9c5ecd6edf41cc86bc":[9,2,2,0,0,0,0,1,2,5]
+"MRAABBTreeBase_8h.html#a5bb8a33897be4c5f4e1e138cb0207948":[9,2,2,0,0,0,0,1,2,67]
 };

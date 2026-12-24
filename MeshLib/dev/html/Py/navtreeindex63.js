@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html#aed1c17389c67932e4dbb9fc75d666f3c":[9,1,0,0,2,1172,2,2],
 "classmrmeshpy_1_1ConstSceneSettings_1_1ShadingMode.html#aed1c17389c67932e4dbb9fc75d666f3c":[9,1,1,0,2,1172,2,2],
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html":[9,1,0,0,2,1172,3],
 "classmrmeshpy_1_1ConstSceneSettings_1_1StringType.html":[9,1,1,0,2,1172,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a8c90935ca0d1ed112eaf0ad340345421":[9,1,0,0,2,1188,0],
 "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#a8c90935ca0d1ed112eaf0ad340345421":[9,1,1,0,2,1188,0],
 "classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#ad425a0ce5eb71eff6c93c1671a6edcb2":[9,1,0,0,2,1188,2],
-"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#ad425a0ce5eb71eff6c93c1671a6edcb2":[9,1,1,0,2,1188,2],
-"classmrmeshpy_1_1ConstSimpleVolume.html":[9,1,0,0,2,1189]
+"classmrmeshpy_1_1ConstSimpleSegmentPolicy.html#ad425a0ce5eb71eff6c93c1671a6edcb2":[9,1,1,0,2,1188,2]
 };

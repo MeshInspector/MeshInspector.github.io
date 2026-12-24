@@ -1,5 +1,6 @@
 var NAVTREEINDEX169 =
 {
+"std__shared__ptr__MR__FastWindingNumber_8h.html#a4ffab3e840539a6ea454fd6c5e91b49d":[9,2,2,0,0,0,0,2,371,11],
 "std__shared__ptr__MR__FastWindingNumber_8h.html#a5b8eee47a279532744abfd7f4cd06b26":[9,2,2,0,0,0,0,2,371,16],
 "std__shared__ptr__MR__FastWindingNumber_8h.html#a6636038856c1edc89d17719ec2d40c1b":[9,2,2,0,0,0,0,2,371,15],
 "std__shared__ptr__MR__FastWindingNumber_8h.html#a737dddad193ba33f8b86824f48f4603b":[9,2,2,0,0,0,0,2,371,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX169 =
 "std__shared__ptr__MR__LineObject_8h.html#ad6d5aec84ba93a79e30920ec89b85abc":[9,2,2,0,0,0,0,2,381,11],
 "std__shared__ptr__MR__LineObject_8h.html#afe8fcb511903657553a0c4cabae42bbd":[9,2,2,0,0,0,0,2,381,15],
 "std__shared__ptr__MR__LineObject_8h_source.html":[9,2,2,0,0,0,0,2,381],
-"std__shared__ptr__MR__Matrix__float_8h.html":[9,2,2,0,0,0,0,2,382],
-"std__shared__ptr__MR__Matrix__float_8h.html#a01b02628e2f252cef6f59eb02f0eee98":[9,2,2,0,0,0,0,2,382,13]
+"std__shared__ptr__MR__Matrix__float_8h.html":[9,2,2,0,0,0,0,2,382]
 };

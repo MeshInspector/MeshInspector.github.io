@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"classmrmeshpy_1_1ConstBox3i64.html#a1828c6b643c60fa9ff9c62a65fdcb218":[9,1,0,0,2,601,2],
 "classmrmeshpy_1_1ConstBox3i64.html#a1828c6b643c60fa9ff9c62a65fdcb218":[9,1,1,0,2,601,2],
 "classmrmeshpy_1_1ConstBox3i64.html#a20c4eb0b39dcf9f4d691a11bf387d91a":[9,1,0,0,2,601,8],
 "classmrmeshpy_1_1ConstBox3i64.html#a20c4eb0b39dcf9f4d691a11bf387d91a":[9,1,1,0,2,601,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "classmrmeshpy_1_1ConstBuffer__GraphVertId__GraphVertId.html#a783b3dd1cf86e057dec63166aeb8fdaf":[9,1,0,0,2,614,7],
 "classmrmeshpy_1_1ConstBuffer__GraphVertId__GraphVertId.html#a783b3dd1cf86e057dec63166aeb8fdaf":[9,1,1,0,2,614,7],
 "classmrmeshpy_1_1ConstBuffer__GraphVertId__GraphVertId.html#a909de971bacad6032974371256e211ff":[9,1,0,0,2,614,4],
-"classmrmeshpy_1_1ConstBuffer__GraphVertId__GraphVertId.html#a909de971bacad6032974371256e211ff":[9,1,1,0,2,614,4],
-"classmrmeshpy_1_1ConstBuffer__GraphVertId__GraphVertId.html#a93081454c32d8293ea4c17918eaea5ea":[9,1,0,0,2,614,1]
+"classmrmeshpy_1_1ConstBuffer__GraphVertId__GraphVertId.html#a909de971bacad6032974371256e211ff":[9,1,1,0,2,614,4]
 };

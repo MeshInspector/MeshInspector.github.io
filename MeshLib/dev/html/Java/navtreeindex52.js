@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"classmeshlib_1_1FindInnerShellSettings.html#a67e0e136ca2123b0d82b43610a1f3926":[9,6,1,0,0,442,2],
 "classmeshlib_1_1FindInnerShellSettings.html#a7cb8fbfa5875b3fc7bcdcb837493b3a7":[9,6,0,0,0,442,5],
 "classmeshlib_1_1FindInnerShellSettings.html#a7cb8fbfa5875b3fc7bcdcb837493b3a7":[9,6,1,0,0,442,5],
 "classmeshlib_1_1FindInnerShellSettings.html#a97eda15a99f57046e155b9af8ee36d24":[9,6,0,0,0,442,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "classmeshlib_1_1FittedSmoothSurface.html#a06c18c3aa75061c15cc50d6be7f3df0b":[9,6,1,0,0,450,8],
 "classmeshlib_1_1FittedSmoothSurface.html#a0e178600dbccf6d8cc2dd7ec61474801":[9,6,0,0,0,450,9],
 "classmeshlib_1_1FittedSmoothSurface.html#a0e178600dbccf6d8cc2dd7ec61474801":[9,6,1,0,0,450,9],
-"classmeshlib_1_1FittedSmoothSurface.html#a3b47f6c69e2b51a2dd000abb52834b62":[9,6,0,0,0,450,7],
-"classmeshlib_1_1FittedSmoothSurface.html#a3b47f6c69e2b51a2dd000abb52834b62":[9,6,1,0,0,450,7]
+"classmeshlib_1_1FittedSmoothSurface.html#a3b47f6c69e2b51a2dd000abb52834b62":[9,6,0,0,0,450,7]
 };

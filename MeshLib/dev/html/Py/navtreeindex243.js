@@ -1,5 +1,6 @@
 var NAVTREEINDEX243 =
 {
+"classmrviewerpy_1_1ViewportFitMode.html":[9,1,0,0,3,30],
 "classmrviewerpy_1_1ViewportFitMode.html":[9,1,1,0,3,30],
 "classmrviewerpy_1_1ViewportFitMode.html#a1e52cd1d436d192edaab2dfa099deccd":[9,1,0,0,3,30,1],
 "classmrviewerpy_1_1ViewportFitMode.html#a1e52cd1d436d192edaab2dfa099deccd":[9,1,1,0,3,30,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX243 =
 "namespacemrcudapy.html#a7eeb8fdf5c4a0f5fd36f5fdbcac52750":[9,1,0,0,0,27],
 "namespacemrcudapy.html#a8a9ec4e4e7f0e927968c4198510a4d27":[9,1,0,0,0,24],
 "namespacemrcudapy.html#a9e7af12d666815e018ec888fab3b51d1":[9,1,0,0,0,18],
-"namespacemrcudapy.html#aa0b99ba36260a5a8fb0925f8dc79d28a":[9,1,0,0,0,23],
-"namespacemrcudapy.html#ab53b3447f2c0b1a7b51a824b787bdaa4":[9,1,0,0,0,22]
+"namespacemrcudapy.html#aa0b99ba36260a5a8fb0925f8dc79d28a":[9,1,0,0,0,23]
 };

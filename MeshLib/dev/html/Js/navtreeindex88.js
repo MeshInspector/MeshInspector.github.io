@@ -1,5 +1,6 @@
 var NAVTREEINDEX88 =
 {
+"classVector__MR__TextureId__MR__TextureId.html#ad8e06cfb347a34e7092fa3da21f88141":[9,4,1,0,1489,28],
 "classVector__MR__TextureId__MR__TextureId.html#adbbe27abbc7a877ccaf8aff30a04dc80":[9,4,1,0,1489,9],
 "classVector__MR__TextureId__MR__TextureId.html#ae41baf48474650eabe8178755423f54f":[9,4,1,0,1489,2],
 "classVector__MR__TextureId__MR__TextureId.html#ae50a9aeeaef3ba77b6200943e805533e":[9,4,1,0,1489,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX88 =
 "classVector__MR__Vector3i__MR__VertId.html#a1725db21c395d7aeabb70faed37292ef":[9,4,1,0,1495,25],
 "classVector__MR__Vector3i__MR__VertId.html#a1e44aff742c38f7c52915792ca9f2ad6":[9,4,1,0,1495,26],
 "classVector__MR__Vector3i__MR__VertId.html#a1fcb5bab3bbe405f84afdf8514b50a65":[9,4,1,0,1495,14],
-"classVector__MR__Vector3i__MR__VertId.html#a27602b9b5d8713452acc798f5ed3e79c":[9,4,1,0,1495,22],
-"classVector__MR__Vector3i__MR__VertId.html#a28addf3b1778a3995eb40722cfaaf2a1":[9,4,1,0,1495,28]
+"classVector__MR__Vector3i__MR__VertId.html#a27602b9b5d8713452acc798f5ed3e79c":[9,4,1,0,1495,22]
 };

@@ -86,6 +86,7 @@ var NAVTREE =
         [ "Plotly Visualization", "../ExamplePlotly.html", null ],
         [ "Using Numpy", "../ExampleNumpy.html", null ],
         [ "Numpy Triangulation", "../ExampleNumpyTriangulation.html", null ],
+        [ "Vectors of Structures to Numpy", "../ExampleNumpyStructVector.html", null ],
         [ "Offset with Cuda", "../ExampleCudaOffset.html", null ],
         [ "Open Dicom Files", "../ExampleDicomFiles.html", null ]
       ] ]
@@ -386,21 +387,21 @@ var NAVTREEINDEX =
 "classmrmeshpy_1_1std__vector__std__vector__Vector3__double.html#ab6db5b513827848014442972e58d6657",
 "classmrviewerpy_1_1ConstViewerLaunchParams.html#a23ff252e10ba70652e650de687effff4",
 "classmrviewerpy_1_1ViewportFitMode.html",
-"namespacemrcudapy.html#ac3163db5e369a9de3b776b9110700924",
-"namespacemrmeshpy.html#a0e508ba5177d0f5aaa02467f1b2faab7",
-"namespacemrmeshpy.html#a20b06b10d34d2adb4295573dde45bea9",
-"namespacemrmeshpy.html#a31643912d0957eae24a82caafba8137b",
-"namespacemrmeshpy.html#a44b766c18867ed9f34bf2f5cd73ccd23",
-"namespacemrmeshpy.html#a54dd37bafbeb3ee35ff6eb4f81417bff",
-"namespacemrmeshpy.html#a66fa5c9b0ad57819b6fb13292f3aea55",
-"namespacemrmeshpy.html#a7948eea18577d7ba7b31be09d9c90353",
-"namespacemrmeshpy.html#a8b54a2483d2c0d28a2077abc4ee7116c",
-"namespacemrmeshpy.html#a9da480fbf7b9e23f73d7dd7d388be7f5",
-"namespacemrmeshpy.html#aaddba87733289bedb791a5bff52bec1a",
-"namespacemrmeshpy.html#ac0835684c7c6886e1e4df2ef9f7d4074",
-"namespacemrmeshpy.html#ad223e33749254d91f4bc999b9b1f6ef2",
-"namespacemrmeshpy.html#ae396e5ee465833746484f8b9f805813b",
-"namespacemrmeshpy.html#af5ac42d0c985aef29d322387da566ea4"
+"namespacemrcudapy.html#ab53b3447f2c0b1a7b51a824b787bdaa4",
+"namespacemrmeshpy.html#a0e4c172a6788a8b65f882894fb91bee1",
+"namespacemrmeshpy.html#a20acfe4c453dc57e3c34f6cbf1122688",
+"namespacemrmeshpy.html#a31628dc25cf2107ca6fe2518d98f7a7f",
+"namespacemrmeshpy.html#a44a3298680ef78d567751e566b16ddeb",
+"namespacemrmeshpy.html#a54d7484980ad6c5a17db3c0a53f7703d",
+"namespacemrmeshpy.html#a66daaf45814c5057d95a086f2568fd17",
+"namespacemrmeshpy.html#a794475b5cf8d6f6782b22b9214f26b30",
+"namespacemrmeshpy.html#a8b020b2c2723cb572e83dd00ea06256b",
+"namespacemrmeshpy.html#a9d9dedd41202ef823dfc916045a61bb5",
+"namespacemrmeshpy.html#aadba9b396d4ed6464cc71e771c92ad07",
+"namespacemrmeshpy.html#ac07f4ae1434e3f48f26ae836ab7d811a",
+"namespacemrmeshpy.html#ad21c93a9d4a6a75a44039656c338c1ad",
+"namespacemrmeshpy.html#ae38889a35e981ab8647e45c653cde330",
+"namespacemrmeshpy.html#af578f3af210e5915a028748d272e4872"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

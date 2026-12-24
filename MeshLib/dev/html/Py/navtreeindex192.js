@@ -1,5 +1,6 @@
 var NAVTREEINDEX192 =
 {
+"classmrmeshpy_1_1Vector3d.html#a8ba5fc7ed011aba666f7941164e9c971":[9,1,0,0,2,2473,13],
 "classmrmeshpy_1_1Vector3d.html#a8ba5fc7ed011aba666f7941164e9c971":[9,1,1,0,2,2473,13],
 "classmrmeshpy_1_1Vector3d.html#a9b7abdb25266e402f00549d3b656c43c":[9,1,0,0,2,2473,1],
 "classmrmeshpy_1_1Vector3d.html#a9b7abdb25266e402f00549d3b656c43c":[9,1,1,0,2,2473,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX192 =
 "classmrmeshpy_1_1Vector4i64.html#ac13b175e13280068b8c9038113b6ec5d":[9,1,0,0,2,2482,2],
 "classmrmeshpy_1_1Vector4i64.html#ac13b175e13280068b8c9038113b6ec5d":[9,1,1,0,2,2482,2],
 "classmrmeshpy_1_1Vector4i64.html#ac4060998192166b3dd680e75ebeb5ce5":[9,1,0,0,2,2482,10],
-"classmrmeshpy_1_1Vector4i64.html#ac4060998192166b3dd680e75ebeb5ce5":[9,1,1,0,2,2482,10],
-"classmrmeshpy_1_1Vector4i64.html#ad5246d931edb629d2f3e8bb268740f93":[9,1,0,0,2,2482,7]
+"classmrmeshpy_1_1Vector4i64.html#ac4060998192166b3dd680e75ebeb5ce5":[9,1,1,0,2,2482,10]
 };

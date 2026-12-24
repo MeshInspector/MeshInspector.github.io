@@ -1,5 +1,6 @@
 var NAVTREEINDEX162 =
 {
+"classmrmeshpy_1_1OrientNormals.html":[9,1,0,0,2,1920],
 "classmrmeshpy_1_1OrientNormals.html":[9,1,1,0,2,1920],
 "classmrmeshpy_1_1OrientNormals.html#a52bde03f17ca906333679e42518420ab":[9,1,0,0,2,1920,0],
 "classmrmeshpy_1_1OrientNormals.html#a52bde03f17ca906333679e42518420ab":[9,1,1,0,2,1920,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX162 =
 "classmrmeshpy_1_1PartialChangeMeshTopologyAction.html":[9,1,0,0,2,1936],
 "classmrmeshpy_1_1PartialChangeMeshTopologyAction.html":[9,1,1,0,2,1936],
 "classmrmeshpy_1_1PartialChangeMeshTopologyAction.html#a5d9f0c022972f028a9b66f39457591a1":[9,1,0,0,2,1936,0],
-"classmrmeshpy_1_1PartialChangeMeshTopologyAction.html#a5d9f0c022972f028a9b66f39457591a1":[9,1,1,0,2,1936,0],
-"classmrmeshpy_1_1PathError.html":[9,1,0,0,2,1938]
+"classmrmeshpy_1_1PartialChangeMeshTopologyAction.html#a5d9f0c022972f028a9b66f39457591a1":[9,1,1,0,2,1936,0]
 };

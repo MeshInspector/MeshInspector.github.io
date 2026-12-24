@@ -1,5 +1,6 @@
 var NAVTREEINDEX264 =
 {
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#abf14a469e910ab49bb7d651236835708":[9,6,1,0,0,1463,17],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#ac3befe4c3d5860cfb09a4e33f2bddf95":[9,6,0,0,0,1463,5],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#ac3befe4c3d5860cfb09a4e33f2bddf95":[9,6,1,0,0,1463,5],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectLinesHolder.html#aeaf11c8f6f7e34e9c204b8137844399d":[9,6,0,0,0,1463,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX264 =
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#adb164e91ac9924c6d2eff9b1fad24399":[9,6,1,0,0,1468,21],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html":[9,6,0,0,0,1469],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html":[9,6,1,0,0,1469],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html#a039e29cfbe6a553168db0888635d1be2":[9,6,0,0,0,1469,22],
-"classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html#a039e29cfbe6a553168db0888635d1be2":[9,6,1,0,0,1469,22]
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html#a039e29cfbe6a553168db0888635d1be2":[9,6,0,0,0,1469,22]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX87 =
 {
+"classmeshlib_1_1ObjKindTraits__MR__FeaturesObjectKind__Point.html":[9,6,1,0,0,738],
 "classmeshlib_1_1ObjKindTraits__MR__FeaturesObjectKind__Point.html#a143e701ac0fe2c0f2fb795f0c3ce1d4f":[9,6,0,0,0,738,0],
 "classmeshlib_1_1ObjKindTraits__MR__FeaturesObjectKind__Point.html#a143e701ac0fe2c0f2fb795f0c3ce1d4f":[9,6,1,0,0,738,0],
 "classmeshlib_1_1ObjKindTraits__MR__FeaturesObjectKind__Point.html#a70f06d0aeed519af3b797fe172aaeb05":[9,6,0,0,0,738,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX87 =
 "classmeshlib_1_1Object.html#acb94ffe6276d7c7a23c00eebedbf6e3d":[9,6,1,0,0,706,3],
 "classmeshlib_1_1Object.html#acc4c531044834490cbeecde5717b96c5":[9,6,0,0,0,706,67],
 "classmeshlib_1_1Object.html#acc4c531044834490cbeecde5717b96c5":[9,6,1,0,0,706,67],
-"classmeshlib_1_1Object.html#ad46651664469fc66f402aea2f17ecdd5":[9,6,0,0,0,706,65],
-"classmeshlib_1_1Object.html#ad46651664469fc66f402aea2f17ecdd5":[9,6,1,0,0,706,65]
+"classmeshlib_1_1Object.html#ad46651664469fc66f402aea2f17ecdd5":[9,6,0,0,0,706,65]
 };

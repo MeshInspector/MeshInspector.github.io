@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"structmeshlib_1_1Triangulation.html#afa215cbaf509aa4f8e1e5fef4ff0fb61":[9,5,0,0,0,1523,25],
 "structmeshlib_1_1Triangulation.html#afa215cbaf509aa4f8e1e5fef4ff0fb61":[9,5,1,0,0,1510,25],
 "structmeshlib_1_1TriangulationParameters.html":[9,5,0,0,0,1524],
 "structmeshlib_1_1TriangulationParameters.html":[9,5,1,0,0,1511],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a8e37d631cba7e899dfe07d972f6cc995":[9,5,0,0,0,1542,52],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a8e37d631cba7e899dfe07d972f6cc995":[9,5,1,0,0,1529,52],
 "structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a95686e6a52243c4ca78ec22ae496244d":[9,5,0,0,0,1542,8],
-"structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a95686e6a52243c4ca78ec22ae496244d":[9,5,1,0,0,1529,8],
-"structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a990d1c263403ddb4b604c76f303d06ca":[9,5,0,0,0,1542,57]
+"structmeshlib_1_1TypedBitSet__MR__Id__MR__ICPElemtTag.html#a95686e6a52243c4ca78ec22ae496244d":[9,5,1,0,0,1529,8]
 };

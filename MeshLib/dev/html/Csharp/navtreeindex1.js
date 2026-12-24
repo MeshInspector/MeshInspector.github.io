@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"MRImproveSampling_8cs.html":[9,3,1,0,0,0,2,136],
 "MRInSphere_8cs.html":[9,3,1,0,0,0,2,138],
 "MRInTreePathBuilder_8cs.html":[9,3,1,0,0,0,2,143],
 "MRInnerShell_8cs.html":[9,3,1,0,0,0,2,137],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "MRSymMatrix3_8cs.html":[9,3,1,0,0,0,2,364],
 "MRSymMatrix4_8cs.html":[9,3,1,0,0,0,2,365],
 "MRSymbolMesh_8cs.html":[9,3,1,0,0,0,3,3],
-"MRSystemPath_8cs.html":[9,3,1,0,0,0,2,367],
-"MRSystem_8cs.html":[9,3,1,0,0,0,2,366]
+"MRSystemPath_8cs.html":[9,3,1,0,0,0,2,367]
 };

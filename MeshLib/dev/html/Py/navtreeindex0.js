@@ -10,11 +10,11 @@ var NAVTREEINDEX0 =
 "../DataModel.html":[8,5],
 "../ExampleBooleanBenchmark.html":[6,1,4],
 "../ExampleContourTriangulation.html":[6,1,22],
-"../ExampleCudaOffset.html":[6,3,5],
+"../ExampleCudaOffset.html":[6,3,6],
 "../ExampleDetectCollisions.html":[6,2,0],
 "../ExampleDetectCollisionsPrecise.html":[6,2,1],
 "../ExampleDetectSelfIntersections.html":[6,2,2],
-"../ExampleDicomFiles.html":[6,3,6],
+"../ExampleDicomFiles.html":[6,3,7],
 "../ExampleFreeForm.html":[6,1,17],
 "../ExampleFusion.html":[6,1,24],
 "../ExampleGlobalRegistration.html":[6,1,14],
@@ -34,6 +34,7 @@ var NAVTREEINDEX0 =
 "../ExampleMeshStitchHole.html":[6,1,9],
 "../ExampleNoiseDenoise.html":[6,1,19],
 "../ExampleNumpy.html":[6,3,3],
+"../ExampleNumpyStructVector.html":[6,3,5],
 "../ExampleNumpyTriangulation.html":[6,3,4],
 "../ExamplePlotly.html":[6,3,2],
 "../ExamplePluginOverview.html":[8,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX0 =
 "classmrcudapy_1_1int__output.html#a26172b74a521c19edfa9d922efa477b9":[9,1,0,0,0,12,0],
 "classmrcudapy_1_1int__output.html#a26172b74a521c19edfa9d922efa477b9":[9,1,1,0,0,12,0],
 "classmrcudapy_1_1int__output.html#a306883b054de6eaeba8d1d5b19c8a2a2":[9,1,0,0,0,12,2],
-"classmrcudapy_1_1int__output.html#a306883b054de6eaeba8d1d5b19c8a2a2":[9,1,1,0,0,12,2],
-"classmrcudapy_1_1int__output.html#a3852f0351ba9675c2bf59a66eefcf2ac":[9,1,0,0,0,12,3]
+"classmrcudapy_1_1int__output.html#a306883b054de6eaeba8d1d5b19c8a2a2":[9,1,1,0,0,12,2]
 };

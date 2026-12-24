@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"classmeshlib_1_1Sphere3f.html#a8cb6e4c8410e25398f5a45ffc68fc7d7":[9,6,1,0,0,958,7],
 "classmeshlib_1_1Sphere3f.html#a90359d0bddec2182d6979603b34008f0":[9,6,0,0,0,958,11],
 "classmeshlib_1_1Sphere3f.html#a90359d0bddec2182d6979603b34008f0":[9,6,1,0,0,958,11],
 "classmeshlib_1_1Sphere3f.html#aa234d7b82cb2c3a72b6b74b2d20472cb":[9,6,0,0,0,958,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "classmeshlib_1_1SphereObject.html#acc53dde877975074cd03bae47b510362":[9,6,1,0,0,959,53],
 "classmeshlib_1_1SphereObject.html#acdb5242426c6eb6256a3549b9feccb79":[9,6,0,0,0,959,102],
 "classmeshlib_1_1SphereObject.html#acdb5242426c6eb6256a3549b9feccb79":[9,6,1,0,0,959,102],
-"classmeshlib_1_1SphereObject.html#acdc585ba476474f11c47393f719c28d1":[9,6,0,0,0,959,125],
-"classmeshlib_1_1SphereObject.html#acdc585ba476474f11c47393f719c28d1":[9,6,1,0,0,959,125]
+"classmeshlib_1_1SphereObject.html#acdc585ba476474f11c47393f719c28d1":[9,6,0,0,0,959,125]
 };

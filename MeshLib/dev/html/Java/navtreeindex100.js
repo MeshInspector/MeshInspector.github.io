@@ -1,5 +1,6 @@
 var NAVTREEINDEX100 =
 {
+"classmeshlib_1_1ObjectPointsHolder.html#af3d869058b47fc3f5d01142a514a6e11":[9,6,1,0,0,723,50],
 "classmeshlib_1_1ObjectPointsHolder.html#af40cd242972cdb02600c06fc224711b8":[9,6,0,0,0,723,59],
 "classmeshlib_1_1ObjectPointsHolder.html#af40cd242972cdb02600c06fc224711b8":[9,6,1,0,0,723,59],
 "classmeshlib_1_1ObjectPointsHolder.html#af4c129e269c57c7420874ac4df598bb0":[9,6,0,0,0,723,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX100 =
 "classmeshlib_1_1ObjectVoxels.html#a7ea9ba5012bb013b77fc39790e29bd9f":[9,6,1,0,0,726,227],
 "classmeshlib_1_1ObjectVoxels.html#a7f3c5922135fda9cef586a3a35f23609":[9,6,0,0,0,726,21],
 "classmeshlib_1_1ObjectVoxels.html#a7f3c5922135fda9cef586a3a35f23609":[9,6,1,0,0,726,21],
-"classmeshlib_1_1ObjectVoxels.html#a7f5a0b46fe5443796d879d2c6b2f42ad":[9,6,0,0,0,726,88],
-"classmeshlib_1_1ObjectVoxels.html#a7f5a0b46fe5443796d879d2c6b2f42ad":[9,6,1,0,0,726,88]
+"classmeshlib_1_1ObjectVoxels.html#a7f5a0b46fe5443796d879d2c6b2f42ad":[9,6,0,0,0,726,88]
 };

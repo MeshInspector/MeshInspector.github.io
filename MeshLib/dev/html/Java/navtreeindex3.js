@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"ObjectPoints_8java.html":[9,6,2,0,0,1,0,0,722],
 "ObjectSelectivityType_8java.html":[9,6,2,0,0,1,0,0,724],
 "ObjectTagEventDispatcher_8java.html":[9,6,2,0,0,1,0,0,725],
 "ObjectVoxels_8java.html":[9,6,2,0,0,1,0,0,726],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "SubdivideSettings_8java.html":[9,6,2,0,0,1,0,0,1489],
 "SubfeatureInfo_8java.html":[9,6,2,0,0,1,0,0,3,10],
 "SurfaceDistanceBuilder_8java.html":[9,6,2,0,0,1,0,0,1490],
-"SymMatrix2b_8java.html":[9,6,2,0,0,1,0,0,1492],
-"SymMatrix2d_8java.html":[9,6,2,0,0,1,0,0,1493]
+"SymMatrix2b_8java.html":[9,6,2,0,0,1,0,0,1492]
 };

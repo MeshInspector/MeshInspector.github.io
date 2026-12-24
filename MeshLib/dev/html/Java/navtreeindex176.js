@@ -1,5 +1,6 @@
 var NAVTREEINDEX176 =
 {
+"classmeshlib_1_1VolumeSegmenter__SeedType.html#a2c5dc4cb71214beaaef16292c02e4445":[9,6,1,0,0,1694,1],
 "classmeshlib_1_1VolumeSegmenter__SeedType.html#a463211b14193ea8853899ee4ac04b5a9":[9,6,0,0,0,1694,0],
 "classmeshlib_1_1VolumeSegmenter__SeedType.html#a463211b14193ea8853899ee4ac04b5a9":[9,6,1,0,0,1694,0],
 "classmeshlib_1_1VolumeSegmenter__SeedType.html#a7ca98c2c3a09f0eba3b36607736f8b80":[9,6,0,0,0,1694,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX176 =
 "classmeshlib_1_1VoxelLocation.html#a7a0f09a17fdf85de4ff4b4a73c9ea564":[9,6,1,0,0,1700,1],
 "classmeshlib_1_1VoxelLocation.html#aa0eddeacd8bf5eec546a67765166bdfe":[9,6,0,0,0,1700,4],
 "classmeshlib_1_1VoxelLocation.html#aa0eddeacd8bf5eec546a67765166bdfe":[9,6,1,0,0,1700,4],
-"classmeshlib_1_1VoxelLocation.html#aaa6736101d717b190e022b8698f322f0":[9,6,0,0,0,1700,3],
-"classmeshlib_1_1VoxelLocation.html#aaa6736101d717b190e022b8698f322f0":[9,6,1,0,0,1700,3]
+"classmeshlib_1_1VoxelLocation.html#aaa6736101d717b190e022b8698f322f0":[9,6,0,0,0,1700,3]
 };

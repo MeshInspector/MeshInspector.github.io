@@ -1,5 +1,6 @@
 var NAVTREEINDEX127 =
 {
+"structmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a32c150d069e7a6aece37d92183a1b196":[9,5,0,0,0,912,1],
 "structmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a32c150d069e7a6aece37d92183a1b196":[9,5,1,0,0,899,1],
 "structmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a532bea55a6f3ac8269eea543c1b76766":[9,5,0,0,0,912,4],
 "structmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a532bea55a6f3ac8269eea543c1b76766":[9,5,1,0,0,899,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX127 =
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af61ebdf59a0b58971e92dac9d7b643c7":[9,5,0,0,0,919,12],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af61ebdf59a0b58971e92dac9d7b643c7":[9,5,1,0,0,906,12],
 "structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af833ba130e647173db6ecac1035abf32":[9,5,0,0,0,919,10],
-"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af833ba130e647173db6ecac1035abf32":[9,5,1,0,0,906,10],
-"structmeshlib_1_1ShellVertexInfo.html":[9,5,0,0,0,921]
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af833ba130e647173db6ecac1035abf32":[9,5,1,0,0,906,10]
 };

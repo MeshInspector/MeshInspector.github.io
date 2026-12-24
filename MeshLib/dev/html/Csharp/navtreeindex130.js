@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"classMR_1_1PixelBitSet.html#a89eae0dfb2c25c16c03c9689bcf6d054":[9,3,0,0,0,1536,40],
 "classMR_1_1PixelBitSet.html#a90126b43364f532beac04c940be0ab31":[9,3,0,0,0,1536,17],
 "classMR_1_1PixelBitSet.html#a9118eb0ea43b63cb3d20198e96767f13":[9,3,0,0,0,1536,25],
 "classMR_1_1PixelBitSet.html#a92bfc61b4f190cb29da7612214282767":[9,3,0,0,0,1536,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "classMR_1_1PlaneObject.html#afb86ceeb3cff38699fd5fcac93502a7b":[9,3,0,0,0,1542,38],
 "classMR_1_1PlaneObject.html#afbfe04f0639b847b21ae64e0d3586ad6":[9,3,0,0,0,1542,32],
 "classMR_1_1PlyLoadParams.html":[9,3,0,0,0,1543],
-"classMR_1_1PlyLoadParams.html#a07909c3f5f9adfd0f6c7a83128b23aeb":[9,3,0,0,0,1543,6],
-"classMR_1_1PlyLoadParams.html#a1a318846683333d6452da8b24eae414a":[9,3,0,0,0,1543,9]
+"classMR_1_1PlyLoadParams.html#a07909c3f5f9adfd0f6c7a83128b23aeb":[9,3,0,0,0,1543,6]
 };
