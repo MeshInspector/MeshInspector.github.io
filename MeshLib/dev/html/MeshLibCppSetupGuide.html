@@ -596,23 +596,23 @@ Compile locally</h3>
 <ul>
 <li>Navigate to the MeshLib directory: <div class="fragment"><div class="line">cd ~/MeshLib</div>
 </div><!-- fragment --></li>
-<li>Clone the third-party submodules: <div class="fragment"><div class="line">git submodule update --init</div>
+<li>Clone the <span class="tt">thirdparty/imgui</span> submodule, the only one the build needs: <div class="fragment"><div class="line">git submodule update --init thirdparty/imgui</div>
 </div><!-- fragment --></li>
 <li>Run the script to build <a class="el" href="ThirdParty.html">Third-Party Dependencies</a>. When prompted, select <b>Emscripten</b> as the build target:<ul>
 <li><span class="tt">y</span> - Emscripten, multi-threaded</li>
 <li><span class="tt">s</span> - Emscripten, single-threaded</li>
 <li><span class="tt">l</span> - Emscripten, multi-threaded 64-bit (wasm64)</li>
-<li>any other key, or no keypress within 5 seconds - native, non-Emscripten build <div class="fragment"><div class="line">./scripts/build_thirdparty.sh</div>
+<li>any other key, or no keypress within 5 seconds - native, non-Emscripten build <div class="fragment"><div class="line">./scripts/build_cpm_thirdparty.sh</div>
 </div><!-- fragment --></li>
 </ul>
 </li>
-<li>Build the MeshLib source code. Make sure to select the same Emscripten option you used in the <span class="tt">build_thirdparty.sh</span> script: <div class="fragment"><div class="line">./scripts/build_source.sh</div>
+<li>Build the MeshLib source code. Make sure to select the same Emscripten option you used in the <span class="tt">build_cpm_thirdparty.sh</span> script: <div class="fragment"><div class="line">./scripts/build_source.sh</div>
 </div><!-- fragment --></li>
 </ul>
 <dl class="section note"><dt>Note</dt><dd><b>Non-interactive builds.</b> You may pre-set the environment variables to skip the prompt: <div class="fragment"><div class="line">export MR_EMSCRIPTEN=ON               # same as &#39;y&#39;: multi-threaded</div>
 <div class="line">#export MR_EMSCRIPTEN_SINGLETHREAD=1  # ...plus this for &#39;s&#39;: single-threaded</div>
 <div class="line">#export MR_EMSCRIPTEN_WASM64=1        # ...plus this for &#39;l&#39;: multi-threaded 64-bit</div>
-<div class="line">./scripts/build_thirdparty.sh</div>
+<div class="line">./scripts/build_cpm_thirdparty.sh</div>
 <div class="line">./scripts/build_source.sh</div>
 </div><!-- fragment --></dd>
 <dd>
@@ -725,7 +725,7 @@ Troubleshooting</h2>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">Linux, macOS (consuming an installed MeshLib)  </td><td class="markdownTableBodyNone">CMake configuration stops with <span class="tt">Target "..." links to: MeshLib::MeshLibC2 but the target was not found</span>, suggesting a typo.  </td><td class="markdownTableBodyNone"><span class="tt">meshlib-config.cmake</span> defines the C API target only when the project has the C language enabled.  </td><td class="markdownTableBodyNone">Add <span class="tt">C</span> to the languages of your <span class="tt"><a class="elRef" href="./Cpp/group__GeneralGroup.html#ga2876b81d0f0ccfb26581ad04199ae942">project()</a></span> call.  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone">WASM  </td><td class="markdownTableBodyNone"><span class="tt">build_thirdparty.sh</span> or <span class="tt">build_source.sh</span> silently produces a native build although Emscripten was selected.  </td><td class="markdownTableBodyNone">The prompt is a <span class="tt">read -t 5</span>: with no keypress within five seconds it falls back to <span class="tt">OFF</span>. Each script asks separately, so the two can disagree.  </td><td class="markdownTableBodyNone">Skip the prompt entirely — <span class="tt">export MR_EMSCRIPTEN=ON</span> once, before running <b>both</b> scripts. Each script prints its resolved mode (<span class="tt">Emscripten ON …</span>); check that line before waiting on a long build.  </td></tr>
+<td class="markdownTableBodyNone">WASM  </td><td class="markdownTableBodyNone"><span class="tt">build_cpm_thirdparty.sh</span> or <span class="tt">build_source.sh</span> silently produces a native build although Emscripten was selected.  </td><td class="markdownTableBodyNone">The prompt is a <span class="tt">read -t 5</span>: with no keypress within five seconds it falls back to <span class="tt">OFF</span>. Each script asks separately, so the two can disagree.  </td><td class="markdownTableBodyNone">Skip the prompt entirely — <span class="tt">export MR_EMSCRIPTEN=ON</span> once, before running <b>both</b> scripts. Each script prints its resolved mode (<span class="tt">Emscripten ON …</span>); check that line before waiting on a long build.  </td></tr>
 <tr class="markdownTableRowOdd">
 <td class="markdownTableBodyNone">WASM, runtime  </td><td class="markdownTableBodyNone"><span class="tt">SharedArrayBuffer is not defined</span> in the browser console.  </td><td class="markdownTableBodyNone">The page is served without the cross-origin isolation headers that the multithreaded build needs for shared memory.  </td><td class="markdownTableBodyNone">Serve with <span class="tt">Cross-Origin-Embedder-Policy: require-corp</span> and <span class="tt">Cross-Origin-Opener-Policy: same-origin</span> — see <a class="el" href="#CppSetupWASMRun">Running the WebAssembly Build</a>.  </td></tr>
 <tr class="markdownTableRowEven">
@@ -737,7 +737,7 @@ Troubleshooting</h2>
 Where the logs are</h3>
 <ul>
 <li><b>Runtime.</b> <span class="tt">MeshViewer</span> writes a log per run to <span class="tt">&lt;system temp&gt;/MeshLib/Logs/MRLog_&lt;YYYY-MM-DD_HH-MM-SS&gt;_&lt;pid&gt;.txt</span> — <span class="tt">/tmp/MeshLib/Logs/</span> on Linux, <span class="tt">%TEMP%\MeshLib\Logs\</span> on Windows, <span class="tt">$TMPDIR/MeshLib/Logs/</span> on macOS. The exact path is printed on startup as a <span class="tt">Log file: …</span> line, which is the reliable way to find it. Logs older than 24 hours are deleted at startup, so collect the file before the next run.</li>
-<li><b>Third-party build.</b> <span class="tt">scripts/build_cpm_thirdparty.sh</span> (Linux, macOS) writes no log file, so its errors are only in the console output. <span class="tt">scripts/build_thirdparty.sh</span> (WebAssembly) writes <span class="tt">install_thirdparty_&lt;dd-mm-YYYY_HH:MM:SS&gt;.log</span> in the current directory and announces it on its second line of output (<span class="tt">You could find output in …</span>). The console shows only a fraction of the output; the failing compiler invocation is in that file.</li>
+<li><b>Third-party build.</b> <span class="tt">scripts/build_cpm_thirdparty.sh</span> writes no log file, so its errors are only in the console output.</li>
 </ul>
 <p>Anything not listed here: please open an issue at <a href="https://github.com/MeshInspector/MeshLib/issues">MeshLib Issues</a>, attaching the relevant log above. </p>
 </div></div><!-- contents -->
