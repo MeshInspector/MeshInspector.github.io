@@ -1,5 +1,6 @@
 var mrmeshnumpy_8pyi =
 [
+    [ "mrmeshnumpy.NumpyProjections", "classmrmeshnumpy_1_1NumpyProjections.html", null ],
     [ "mrmeshnumpy.edgeBitSetFromBools", "namespacemrmeshnumpy.html#a4c856fa3511daab45f4c4996e4d48f62", null ],
     [ "mrmeshnumpy.faceBitSetFromBools", "namespacemrmeshnumpy.html#a0eb7da152334eb8272d6ddf545189b6a", null ],
     [ "mrmeshnumpy.fromNumpyArray", "namespacemrmeshnumpy.html#a307332033a1da3abfe38eb3ce7df8dbe", null ],
@@ -10,6 +11,7 @@ var mrmeshnumpy_8pyi =
     [ "mrmeshnumpy.getNumpyFaces", "namespacemrmeshnumpy.html#a6c6a7732d2ef76e8fbcb88033a0b80ec", null ],
     [ "mrmeshnumpy.getNumpyGaussianCurvature", "namespacemrmeshnumpy.html#ae8872a7ca9f09ca99c4a20a698532df5", null ],
     [ "mrmeshnumpy.getNumpyMeanCurvature", "namespacemrmeshnumpy.html#adc28454d41f065e2715e2b0abc9eac9c", null ],
+    [ "mrmeshnumpy.getNumpyProjections", "namespacemrmeshnumpy.html#a265cd4553558aef6db1a5a44f654aa2f", null ],
     [ "mrmeshnumpy.getNumpyVerts", "namespacemrmeshnumpy.html#a8061ef09e244bae9e8c906fc244f2e15", null ],
     [ "mrmeshnumpy.meshFromFacesVerts", "namespacemrmeshnumpy.html#a77b8867a49668ef48883a85a9113df81", null ],
     [ "mrmeshnumpy.meshFromUVPoints", "namespacemrmeshnumpy.html#a17cf7f7527475e90734b1c6033d7b439", null ],
@@ -19,6 +21,7 @@ var mrmeshnumpy_8pyi =
     [ "mrmeshnumpy.toNumpyArray", "namespacemrmeshnumpy.html#a19dfaa17741ffc06ebc7ff728e97874f", null ],
     [ "mrmeshnumpy.toNumpyArray", "namespacemrmeshnumpy.html#aeb7b419ae251bec22795136e7e1b63f6", null ],
     [ "mrmeshnumpy.toNumpyArray", "namespacemrmeshnumpy.html#a58dde4edeb73b7276ef598656773d01f", null ],
+    [ "mrmeshnumpy.toNumpyArray", "namespacemrmeshnumpy.html#a42c8c21a513b99e302568b505de243b2", null ],
     [ "mrmeshnumpy.undirectedEdgeBitSetFromBools", "namespacemrmeshnumpy.html#a0e13b8c54dc10e601ebf8258e1b97da1", null ],
     [ "mrmeshnumpy.vertBitSetFromBools", "namespacemrmeshnumpy.html#a31711773ee51c2175497e8f31b786ad0", null ],
     [ "mrmeshnumpy.voxelBitSetFrom3Darray", "namespacemrmeshnumpy.html#a9ab34520eda955b5edee5a5499b1fc61", null ],

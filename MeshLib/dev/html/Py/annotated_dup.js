@@ -17,6 +17,9 @@ var annotated_dup =
       [ "PointsProjector", "classmrcudapy_1_1PointsProjector.html", "classmrcudapy_1_1PointsProjector" ],
       [ "PointsToMeshProjector", "classmrcudapy_1_1PointsToMeshProjector.html", "classmrcudapy_1_1PointsToMeshProjector" ]
     ] ],
+    [ "mrmeshnumpy", "namespacemrmeshnumpy.html", [
+      [ "NumpyProjections", "classmrmeshnumpy_1_1NumpyProjections.html", null ]
+    ] ],
     [ "mrmeshpy", "namespacemrmeshpy.html", [
       [ "AABBTree", "classmrmeshpy_1_1AABBTree.html", "classmrmeshpy_1_1AABBTree" ],
       [ "AABBTreeBase_AABBTreeTraits_UndirectedEdgeTag_Box2f", "classmrmeshpy_1_1AABBTreeBase__AABBTreeTraits__UndirectedEdgeTag__Box2f.html", "classmrmeshpy_1_1AABBTreeBase__AABBTreeTraits__UndirectedEdgeTag__Box2f" ],

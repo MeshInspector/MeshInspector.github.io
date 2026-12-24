@@ -4737,6 +4737,9 @@ var hierarchy =
     [ "mrmeshpy.MeshComponents", "classmrmeshpy_1_1MeshComponents.html", null ],
     [ "mrmeshpy.MeshLoad", "classmrmeshpy_1_1MeshLoad.html", null ],
     [ "mrmeshpy.MeshSave", "classmrmeshpy_1_1MeshSave.html", null ],
+    [ "typing.NamedTuple", null, [
+      [ "mrmeshnumpy.NumpyProjections", "classmrmeshnumpy_1_1NumpyProjections.html", null ]
+    ] ],
     [ "mrmeshpy.Nesting", "classmrmeshpy_1_1Nesting.html", null ],
     [ "mrmeshpy.ObjectSave", "classmrmeshpy_1_1ObjectSave.html", null ],
     [ "mrmeshpy.Parallel", "classmrmeshpy_1_1Parallel.html", null ],
