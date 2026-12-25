@@ -12049,6 +12049,7 @@ var group__GeneralGroup =
     [ "MR::Features::MeasureResult::Distance::closestPointFor", "group__GeneralGroup.html#ga8670c18dcc3043de2c9724f9e7412b45", null ],
     [ "MR::closestPointInTriangle", "group__GeneralGroup.html#ga50d1aa8357119f13cba6291c64637671", null ],
     [ "MR::closestPointOnLineSegm", "group__GeneralGroup.html#ga3499fd4f69711941f919d6cfc7789d8b", null ],
+    [ "MR::closestPointOnTriangleEdges", "group__GeneralGroup.html#gad30b94bb6e8cec3522fa76bb7a0d64c2", null ],
     [ "MR::Matrix2::col", "group__GeneralGroup.html#ga54d2436df3221ca1c8a71f6a6f9c83f6", null ],
     [ "MR::Matrix3::col", "group__GeneralGroup.html#ga737e1857a45415abf682a6fd530caf44", null ],
     [ "MR::Matrix4::col", "group__GeneralGroup.html#gad44d7c3967100d5828818e59d4b57563", null ],

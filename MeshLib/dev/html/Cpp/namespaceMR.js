@@ -2110,6 +2110,7 @@ var namespaceMR =
     [ "cloneRegion", "group__GeneralGroup.html#ga6f0b5ec441ae5f56756368f8fcc0f26e", null ],
     [ "closestPointInTriangle", "group__GeneralGroup.html#ga50d1aa8357119f13cba6291c64637671", null ],
     [ "closestPointOnLineSegm", "group__GeneralGroup.html#ga3499fd4f69711941f919d6cfc7789d8b", null ],
+    [ "closestPointOnTriangleEdges", "group__GeneralGroup.html#gad30b94bb6e8cec3522fa76bb7a0d64c2", null ],
     [ "closestPoints", "group__IntersectionGroup.html#ga4396b23b8c03f5aa66c3cd584dbdfe48", null ],
     [ "closestPoints", "group__IntersectionGroup.html#gaab24181e6c7cccda09f6e6fc5045f3a4", null ],
     [ "closestPoints", "group__IntersectionGroup.html#ga174ea372194ccce008006eeca81c9c81", null ],
