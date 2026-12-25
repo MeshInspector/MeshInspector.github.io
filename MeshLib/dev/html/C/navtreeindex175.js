@@ -1,5 +1,9 @@
 var NAVTREEINDEX175 =
 {
+"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af9405e99dc7f935836f87f8785138544":[9,2,2,0,0,0,0,2,428,35],
+"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h_source.html":[9,2,2,0,0,0,0,2,428],
+"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html":[9,2,2,0,0,0,0,2,429],
+"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a2ea1d218896becd884ca7caacd61dca9":[9,2,2,0,0,0,0,2,429,4],
 "std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a40550c06785d5415704b3d6870716687":[9,2,2,0,0,0,0,2,429,1],
 "std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a5fb29ee9d1bc8816d16ba5664449747f":[9,2,2,0,0,0,0,2,429,8],
 "std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a620a10224c6b323263fae596eeb84293":[9,2,2,0,0,0,0,2,429,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX175 =
 "std__vector__MR__AABBTreePoints__Point_8h.html#a0b2bf53b686eabe75839c499c12214e0":[9,2,2,0,0,0,0,2,447,23],
 "std__vector__MR__AABBTreePoints__Point_8h.html#a135d6a7f0e713b6d973603f5134cb7ba":[9,2,2,0,0,0,0,2,447,5],
 "std__vector__MR__AABBTreePoints__Point_8h.html#a19772fc2b3e284405f19decbb039e58c":[9,2,2,0,0,0,0,2,447,11],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a1b5ff8187af94dcf876734140c4e329f":[9,2,2,0,0,0,0,2,447,21],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a35afbb8275962b580becb6356b98d645":[9,2,2,0,0,0,0,2,447,8],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a4c35ccc8bbca4d87f950cb2a568d5420":[9,2,2,0,0,0,0,2,447,24],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a5accde6d3bafe9b84844a66122a1a446":[9,2,2,0,0,0,0,2,447,15],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a6feab48ab6e16f2b51cc46c5a3ad6ceb":[9,2,2,0,0,0,0,2,447,7]
+"std__vector__MR__AABBTreePoints__Point_8h.html#a1b5ff8187af94dcf876734140c4e329f":[9,2,2,0,0,0,0,2,447,21]
 };

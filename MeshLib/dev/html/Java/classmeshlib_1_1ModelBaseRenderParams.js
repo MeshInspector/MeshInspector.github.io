@@ -6,6 +6,7 @@ var classmeshlib_1_1ModelBaseRenderParams =
     [ "depthFunction", "classmeshlib_1_1ModelBaseRenderParams.html#a668377a13c40cde739bd68743dd2404f", null ],
     [ "modelMatrix", "classmeshlib_1_1ModelBaseRenderParams.html#a8f2491465c1707c13e76441bc7cbb6fa", null ],
     [ "projMatrix", "classmeshlib_1_1ModelBaseRenderParams.html#a57a1dbc9503af685607987a01238ccf9", null ],
+    [ "setClipPlane", "classmeshlib_1_1ModelBaseRenderParams.html#a42e6f5c342785ec03bd0a55995914d02", null ],
     [ "setDepthFunction", "classmeshlib_1_1ModelBaseRenderParams.html#a5959d91c67e8db19b5176326043b9575", null ],
     [ "setViewport", "classmeshlib_1_1ModelBaseRenderParams.html#a4761abdcdb8558984dbd89f52c677e78", null ],
     [ "setViewportId", "classmeshlib_1_1ModelBaseRenderParams.html#a01c372022e4709034ccffa19f6973c5b", null ],

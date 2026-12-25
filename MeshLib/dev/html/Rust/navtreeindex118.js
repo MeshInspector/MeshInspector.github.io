@@ -1,5 +1,13 @@
 var NAVTREEINDEX118 =
 {
+"structmeshlib_1_1PolylineSubdivideSettings.html#a974a84e3991e284b1522d04a64346b84":[9,5,1,0,0,807,24],
+"structmeshlib_1_1PolylineSubdivideSettings.html#a983085de395496a655a9a57336ef3532":[9,5,0,0,0,820,12],
+"structmeshlib_1_1PolylineSubdivideSettings.html#a983085de395496a655a9a57336ef3532":[9,5,1,0,0,807,12],
+"structmeshlib_1_1PolylineSubdivideSettings.html#aa64b5dea68c30d339c413bd06c266239":[9,5,0,0,0,820,16],
+"structmeshlib_1_1PolylineSubdivideSettings.html#aa64b5dea68c30d339c413bd06c266239":[9,5,1,0,0,807,16],
+"structmeshlib_1_1PolylineSubdivideSettings.html#aaf31b9d5f3e8a5f4b550b01e470782b0":[9,5,0,0,0,820,5],
+"structmeshlib_1_1PolylineSubdivideSettings.html#aaf31b9d5f3e8a5f4b550b01e470782b0":[9,5,1,0,0,807,5],
+"structmeshlib_1_1PolylineSubdivideSettings.html#abb70a1ba2960cffa0005a873e25c67c5":[9,5,0,0,0,820,15],
 "structmeshlib_1_1PolylineSubdivideSettings.html#abb70a1ba2960cffa0005a873e25c67c5":[9,5,1,0,0,807,15],
 "structmeshlib_1_1PolylineSubdivideSettings.html#ac7c8b76d4976cb7c6900b0dbd9ecbe9c":[9,5,0,0,0,820,4],
 "structmeshlib_1_1PolylineSubdivideSettings.html#ac7c8b76d4976cb7c6900b0dbd9ecbe9c":[9,5,1,0,0,807,4],
@@ -241,13 +249,5 @@ var NAVTREEINDEX118 =
 "structmeshlib_1_1Polynomial__double__1.html#a529624f1ca9e76e135b1e29f601b9d8d":[9,5,0,0,0,828,1],
 "structmeshlib_1_1Polynomial__double__1.html#a529624f1ca9e76e135b1e29f601b9d8d":[9,5,1,0,0,815,1],
 "structmeshlib_1_1Polynomial__double__1.html#a6a3473aa01101749f52d4ed90abb5e2d":[9,5,0,0,0,828,4],
-"structmeshlib_1_1Polynomial__double__1.html#a6a3473aa01101749f52d4ed90abb5e2d":[9,5,1,0,0,815,4],
-"structmeshlib_1_1Polynomial__double__1.html#ae2edf3b3695afc7030559092676d6dc6":[9,5,0,0,0,828,2],
-"structmeshlib_1_1Polynomial__double__1.html#ae2edf3b3695afc7030559092676d6dc6":[9,5,1,0,0,815,2],
-"structmeshlib_1_1Polynomial__double__2.html":[9,5,0,0,0,829],
-"structmeshlib_1_1Polynomial__double__2.html":[9,5,1,0,0,816],
-"structmeshlib_1_1Polynomial__double__2.html#a1d1a37e2e8adef0b8781060a53a4704f":[9,5,0,0,0,829,4],
-"structmeshlib_1_1Polynomial__double__2.html#a1d1a37e2e8adef0b8781060a53a4704f":[9,5,1,0,0,816,4],
-"structmeshlib_1_1Polynomial__double__2.html#a27139d94184bf93a7060f4d4de62bda1":[9,5,0,0,0,829,1],
-"structmeshlib_1_1Polynomial__double__2.html#a27139d94184bf93a7060f4d4de62bda1":[9,5,1,0,0,816,1]
+"structmeshlib_1_1Polynomial__double__1.html#a6a3473aa01101749f52d4ed90abb5e2d":[9,5,1,0,0,815,4]
 };

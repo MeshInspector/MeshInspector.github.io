@@ -1,5 +1,9 @@
 var NAVTREEINDEX185 =
 {
+"classmrmeshpy_1_1Torus3f.html#a704fc9b675b2d08097fd59cd6c0330b3":[9,1,0,0,2,2414,2],
+"classmrmeshpy_1_1Torus3f.html#a704fc9b675b2d08097fd59cd6c0330b3":[9,1,1,0,2,2414,2],
+"classmrmeshpy_1_1Torus3f.html#a95402d9aca60dfff192008cdbdcb7914":[9,1,0,0,2,2414,0],
+"classmrmeshpy_1_1Torus3f.html#a95402d9aca60dfff192008cdbdcb7914":[9,1,1,0,2,2414,0],
 "classmrmeshpy_1_1Torus3f.html#ac69116a37907176bb6eaf729f04c1442":[9,1,0,0,2,2414,9],
 "classmrmeshpy_1_1Torus3f.html#ac69116a37907176bb6eaf729f04c1442":[9,1,1,0,2,2414,9],
 "classmrmeshpy_1_1Torus3f.html#ae33ad5abfe37df76d873a2b678b59fb6":[9,1,0,0,2,2414,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX185 =
 "classmrmeshpy_1_1TriTriDistanceParams__float.html#a5f5c8b414d0345ec57ca253413a0db77":[9,1,0,0,2,2432,3],
 "classmrmeshpy_1_1TriTriDistanceParams__float.html#a5f5c8b414d0345ec57ca253413a0db77":[9,1,1,0,2,2432,3],
 "classmrmeshpy_1_1TriTriDistanceParams__float.html#a724029bc0fe6569ea0ab63fda02f2f09":[9,1,0,0,2,2432,1],
-"classmrmeshpy_1_1TriTriDistanceParams__float.html#a724029bc0fe6569ea0ab63fda02f2f09":[9,1,1,0,2,2432,1],
-"classmrmeshpy_1_1TriTriDistanceParams__float.html#acc19842f6c0ab8f88550bb477488df60":[9,1,0,0,2,2432,2],
-"classmrmeshpy_1_1TriTriDistanceParams__float.html#acc19842f6c0ab8f88550bb477488df60":[9,1,1,0,2,2432,2],
-"classmrmeshpy_1_1TriTriDistanceParams__float.html#af528f46757d8b61c8ceb9c86b842a64b":[9,1,0,0,2,2432,0],
-"classmrmeshpy_1_1TriTriDistanceParams__float.html#af528f46757d8b61c8ceb9c86b842a64b":[9,1,1,0,2,2432,0]
+"classmrmeshpy_1_1TriTriDistanceParams__float.html#a724029bc0fe6569ea0ab63fda02f2f09":[9,1,1,0,2,2432,1]
 };

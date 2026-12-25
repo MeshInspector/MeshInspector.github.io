@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"structImGui_1_1HistogramGridLine.html#a303ae09df51a9f6b11bf2d2c0b60ae25":[9,0,2,0,0,1,1],
 "structImGui_1_1HistogramGridLine.html#acffdb0cea13c4773abcdfaa935aa1dc5":[9,0,1,0,0,1,0],
 "structImGui_1_1HistogramGridLine.html#acffdb0cea13c4773abcdfaa935aa1dc5":[9,0,2,0,0,1,0],
 "structImGui_1_1HistogramGridLine.html#ad68d7c0ed96e587ceb3706c08dfba76d":[9,0,1,0,0,1,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1ContourToDistanceMapParams.html#aab02976e948f14539479e1305e319e3d":[9,0,0,5,4,7],
 "structMR_1_1ContourToDistanceMapParams.html#abaa30b78ecde6f6ef4bc8f92ca454a4c":[9,0,0,5,4,6],
 "structMR_1_1ContourToDistanceMapParams.html#acdbc1cd1931b8df3a7afe4d8500aa9e8":[9,0,0,5,4,1],
-"structMR_1_1ContourToDistanceMapParams.html#add2590dd84c6394ddff0b70568c92767":[9,0,0,5,4,5],
-"structMR_1_1ContourToDistanceMapParams.html#af6e89dcef8c3cd2419a4cd2dbb77015f":[9,0,0,5,4,10]
+"structMR_1_1ContourToDistanceMapParams.html#add2590dd84c6394ddff0b70568c92767":[9,0,0,5,4,5]
 };

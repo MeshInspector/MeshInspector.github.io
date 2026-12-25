@@ -1,6 +1,7 @@
 var structmeshlib_1_1ModelRenderParams =
 [
     [ "clip_plane", "structmeshlib_1_1ModelRenderParams.html#a494def8767051717906d9dd40954d47f", null ],
+    [ "clip_plane_mut", "structmeshlib_1_1ModelRenderParams.html#a24b1823336359e177870e0748d958cb0", null ],
     [ "depth_function", "structmeshlib_1_1ModelRenderParams.html#a5ed4055de23f6b0db212f21154484593", null ],
     [ "depth_function_mut", "structmeshlib_1_1ModelRenderParams.html#a8dc8f2d548089c3c6de7ffcf798c270d", null ],
     [ "light_pos", "structmeshlib_1_1ModelRenderParams.html#ae368a2c38a506d5632f3f820f35b9d31", null ],
@@ -11,6 +12,7 @@ var structmeshlib_1_1ModelRenderParams =
     [ "pass_mask", "structmeshlib_1_1ModelRenderParams.html#a6c7699e9a53d84ab14794db86f2c5ad5", null ],
     [ "pass_mask_mut", "structmeshlib_1_1ModelRenderParams.html#aed95425e4974b3627c99fbe05a6c59fd", null ],
     [ "proj_matrix", "structmeshlib_1_1ModelRenderParams.html#aeb737e540964c0c503782afbfefe49e0", null ],
+    [ "set_clip_plane", "structmeshlib_1_1ModelRenderParams.html#acddcdeb8a34a6782a67e39b3b71f1547", null ],
     [ "set_depth_function", "structmeshlib_1_1ModelRenderParams.html#a9242ebfa4f189d49d5a687e2b58a15e9", null ],
     [ "set_light_pos", "structmeshlib_1_1ModelRenderParams.html#a74187a29fb936b4039a3376f00145bb4", null ],
     [ "set_norm_matrix_ptr", "structmeshlib_1_1ModelRenderParams.html#afb0c84918cc4d266c6aec31620a142f3", null ],

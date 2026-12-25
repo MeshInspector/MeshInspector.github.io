@@ -1,5 +1,9 @@
 var NAVTREEINDEX170 =
 {
+"classmrmeshpy_1_1Polynomial__double__0.html":[9,1,0,0,2,2017],
+"classmrmeshpy_1_1Polynomial__double__0.html":[9,1,1,0,2,2017],
+"classmrmeshpy_1_1Polynomial__double__0.html#a77a1d8615c11fb4d3b70b2b2521a8774":[9,1,0,0,2,2017,0],
+"classmrmeshpy_1_1Polynomial__double__0.html#a77a1d8615c11fb4d3b70b2b2521a8774":[9,1,1,0,2,2017,0],
 "classmrmeshpy_1_1Polynomial__double__0.html#a8bdd87fac01b81e9b00a54478154a69d":[9,1,0,0,2,2017,1],
 "classmrmeshpy_1_1Polynomial__double__0.html#a8bdd87fac01b81e9b00a54478154a69d":[9,1,1,0,2,2017,1],
 "classmrmeshpy_1_1Polynomial__double__0.html#aad8f2040063a329ef9eb25d09f035417":[9,1,0,0,2,2017,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX170 =
 "classmrmeshpy_1_1PreciseVertCoords.html#a7916f7a4698289e22f323e91acf0472a":[9,1,0,0,2,2038,0],
 "classmrmeshpy_1_1PreciseVertCoords.html#a7916f7a4698289e22f323e91acf0472a":[9,1,1,0,2,2038,0],
 "classmrmeshpy_1_1PreciseVertCoords.html#a7cd755d05d58fc415203df8308864cb2":[9,1,0,0,2,2038,2],
-"classmrmeshpy_1_1PreciseVertCoords.html#a7cd755d05d58fc415203df8308864cb2":[9,1,1,0,2,2038,2],
-"classmrmeshpy_1_1PreciseVertCoords.html#a8ea8bfa11a73c65820dadacb995107e7":[9,1,0,0,2,2038,4],
-"classmrmeshpy_1_1PreciseVertCoords.html#a8ea8bfa11a73c65820dadacb995107e7":[9,1,1,0,2,2038,4],
-"classmrmeshpy_1_1PreciseVertCoords.html#aadae5241f6a10a849bd6927a75c1f7be":[9,1,0,0,2,2038,1],
-"classmrmeshpy_1_1PreciseVertCoords.html#aadae5241f6a10a849bd6927a75c1f7be":[9,1,1,0,2,2038,1]
+"classmrmeshpy_1_1PreciseVertCoords.html#a7cd755d05d58fc415203df8308864cb2":[9,1,1,0,2,2038,2]
 };

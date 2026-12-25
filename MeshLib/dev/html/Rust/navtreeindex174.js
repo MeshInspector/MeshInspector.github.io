@@ -1,5 +1,13 @@
 var NAVTREEINDEX174 =
 {
+"structmeshlib_1_1WeightedVertex.html#a0b2487dbd5b75220020ed20e1748814f":[9,5,0,0,0,1698,0],
+"structmeshlib_1_1WeightedVertex.html#a0b2487dbd5b75220020ed20e1748814f":[9,5,1,0,0,1685,0],
+"structmeshlib_1_1WeightedVertex.html#a174592876fe08dd187c01d63485d30ce":[9,5,0,0,0,1698,4],
+"structmeshlib_1_1WeightedVertex.html#a174592876fe08dd187c01d63485d30ce":[9,5,1,0,0,1685,4],
+"structmeshlib_1_1WeightedVertex.html#a54e2e0e09e504c71abaa96dbf0cce07f":[9,5,0,0,0,1698,3],
+"structmeshlib_1_1WeightedVertex.html#a54e2e0e09e504c71abaa96dbf0cce07f":[9,5,1,0,0,1685,3],
+"structmeshlib_1_1WeightedVertex.html#a85328529f695e635934c1e94a50a6a2e":[9,5,0,0,0,1698,1],
+"structmeshlib_1_1WeightedVertex.html#a85328529f695e635934c1e94a50a6a2e":[9,5,1,0,0,1685,1],
 "structmeshlib_1_1WeightedVertex.html#abc16de2e1e7046d123d463ad7bbeab1f":[9,5,0,0,0,1698,6],
 "structmeshlib_1_1WeightedVertex.html#abc16de2e1e7046d123d463ad7bbeab1f":[9,5,1,0,0,1685,6],
 "structmeshlib_1_1WeightedVertex.html#ad493eb651d4612d1e118301e92950cb5":[9,5,0,0,0,1698,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX174 =
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a2847aa2f7479c466cca60870103a6a61":[9,5,0,0,0,0,2,9],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a2847aa2f7479c466cca60870103a6a61":[9,5,1,0,0,0,2,9],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a2d43bc931172aff07342a664eb711c2f":[9,5,0,0,0,0,2,0],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a2d43bc931172aff07342a664eb711c2f":[9,5,1,0,0,0,2,0],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a3254103fc474ac85eb9c50f5e015583c":[9,5,0,0,0,0,2,18],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a3254103fc474ac85eb9c50f5e015583c":[9,5,1,0,0,0,2,18],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a3486af3f74c175bc8454d6fa63feabd7":[9,5,0,0,0,0,2,19],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a3486af3f74c175bc8454d6fa63feabd7":[9,5,1,0,0,0,2,19],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a3753de3f64e3c81537e0af07a6f78fee":[9,5,0,0,0,0,2,11],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a3753de3f64e3c81537e0af07a6f78fee":[9,5,1,0,0,0,2,11],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a47a78864c00a4275ea7bfe8ef76e1086":[9,5,0,0,0,0,2,17],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#a47a78864c00a4275ea7bfe8ef76e1086":[9,5,1,0,0,0,2,17]
+"structmeshlib_1_1cuda_1_1DeviceInfo.html#a2d43bc931172aff07342a664eb711c2f":[9,5,1,0,0,0,2,0]
 };

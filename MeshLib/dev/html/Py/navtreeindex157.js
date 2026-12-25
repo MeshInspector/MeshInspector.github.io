@@ -1,5 +1,9 @@
 var NAVTREEINDEX157 =
 {
+"classmrmeshpy_1_1NodeBitSet.html#a87555237b89d56dbd1e7a67d584b1271":[9,1,0,0,2,1856,20],
+"classmrmeshpy_1_1NodeBitSet.html#a87555237b89d56dbd1e7a67d584b1271":[9,1,1,0,2,1856,20],
+"classmrmeshpy_1_1NodeBitSet.html#a8d063ac646476e6a2fddfb51d9d825ac":[9,1,0,0,2,1856,12],
+"classmrmeshpy_1_1NodeBitSet.html#a8d063ac646476e6a2fddfb51d9d825ac":[9,1,1,0,2,1856,12],
 "classmrmeshpy_1_1NodeBitSet.html#a901161c1107fd32831d793ae95e0af1c":[9,1,0,0,2,1856,9],
 "classmrmeshpy_1_1NodeBitSet.html#a901161c1107fd32831d793ae95e0af1c":[9,1,1,0,2,1856,9],
 "classmrmeshpy_1_1NodeBitSet.html#a928180a872987ea37fddbd4194117144":[9,1,0,0,2,1856,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX157 =
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Line.html#ab41336f3835dd6057579c41dc84ab953":[9,1,1,0,2,1903,0],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Line.html#ab41336f3835dd6057579c41dc84ab953":[9,1,1,0,2,1903,2],
 "classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Line.html#ac0eab4c8f87e91fb9fd200324870d64f":[9,1,0,0,2,1903,3],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Line.html#ac0eab4c8f87e91fb9fd200324870d64f":[9,1,1,0,2,1903,3],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html":[9,1,0,0,2,1904],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html":[9,1,1,0,2,1904],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a33488a70e3b6eed474e41896e862a7fc":[9,1,0,0,2,1904,0],
-"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Plane.html#a33488a70e3b6eed474e41896e862a7fc":[9,1,0,0,2,1904,2]
+"classmrmeshpy_1_1ObjKindTraits__FeaturesObjectKind__Line.html#ac0eab4c8f87e91fb9fd200324870d64f":[9,1,1,0,2,1903,3]
 };

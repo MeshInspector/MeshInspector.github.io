@@ -1,5 +1,9 @@
 var NAVTREEINDEX274 =
 {
+"std__shared__ptr__MR__IComputePointsToDistanceVolumeByParts_8java.html":[9,6,2,0,0,1,0,0,1239],
+"std__shared__ptr__MR__IComputePointsToDistanceVolume_8java.html":[9,6,2,0,0,1,0,0,1238],
+"std__shared__ptr__MR__IFastWindingNumberByParts_8java.html":[9,6,2,0,0,1,0,0,1241],
+"std__shared__ptr__MR__IFastWindingNumber_8java.html":[9,6,2,0,0,1,0,0,1240],
 "std__shared__ptr__MR__IPointsToMeshProjector_8java.html":[9,6,2,0,0,1,0,0,1242],
 "std__shared__ptr__MR__LineObject_8java.html":[9,6,2,0,0,1,0,0,1243],
 "std__shared__ptr__MR__Matrix__float_8java.html":[9,6,2,0,0,1,0,0,1244],
@@ -245,9 +249,5 @@ var NAVTREEINDEX274 =
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8java.html":[9,6,2,0,0,1,0,0,1477],
 "std__vector__std__vector__MR__Vector2d_8java.html":[9,6,2,0,0,1,0,0,1478],
 "std__vector__std__vector__MR__Vector2f_8java.html":[9,6,2,0,0,1,0,0,1479],
-"std__vector__std__vector__MR__Vector3d_8java.html":[9,6,2,0,0,1,0,0,1480],
-"std__vector__std__vector__MR__Vector3f_8java.html":[9,6,2,0,0,1,0,0,1481],
-"std__vector__std__vector__MR__VertId_8java.html":[9,6,2,0,0,1,0,0,1482],
-"std__vector__uint64__t__MR__Allocator__uint64__t_8java.html":[9,6,2,0,0,1,0,0,1483],
-"std__vector__unsigned__char_8java.html":[9,6,2,0,0,1,0,0,1484]
+"std__vector__std__vector__MR__Vector3d_8java.html":[9,6,2,0,0,1,0,0,1480]
 };

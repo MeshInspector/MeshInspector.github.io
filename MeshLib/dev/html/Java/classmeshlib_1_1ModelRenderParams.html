@@ -163,6 +163,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a74d616d650f99a6947ecc6f6195b07b4" id="r_a74d616d650f99a6947ecc6f6195b07b4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a74d616d650f99a6947ecc6f6195b07b4">setPassMask</a> (<a class="el" href="classmeshlib_1_1RenderModelPassMask.html">meshlib.RenderModelPassMask</a> value)</td></tr>
 <tr class="memitem:afaf38cf56abe49b8399077f27e671222" id="r_afaf38cf56abe49b8399077f27e671222"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Matrix4f.html">meshlib.Matrix4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afaf38cf56abe49b8399077f27e671222">modelMatrix</a> ()</td></tr>
 <tr class="memitem:a7fc4b644e45f42ac529ef94764cc9da7" id="r_a7fc4b644e45f42ac529ef94764cc9da7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fc4b644e45f42ac529ef94764cc9da7">clipPlane</a> ()</td></tr>
+<tr class="memitem:a4b6649caf0ec2e336bd11a7c641c406b" id="r_a4b6649caf0ec2e336bd11a7c641c406b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b6649caf0ec2e336bd11a7c641c406b">setClipPlane</a> (<a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a> value)</td></tr>
 <tr class="memitem:aa5f002d72b27fb8d39d9c7de8e2df9e7" id="r_aa5f002d72b27fb8d39d9c7de8e2df9e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1DepthFunction.html">meshlib.DepthFunction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5f002d72b27fb8d39d9c7de8e2df9e7">depthFunction</a> ()</td></tr>
 <tr class="memitem:a7cd4533883056021ca858a7aea8e6edd" id="r_a7cd4533883056021ca858a7aea8e6edd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cd4533883056021ca858a7aea8e6edd">setDepthFunction</a> (<a class="el" href="classmeshlib_1_1DepthFunction.html">meshlib.DepthFunction</a> value)</td></tr>
 <tr class="memitem:a581ed6347a98b8f4a086493ca2dfbdf6" id="r_a581ed6347a98b8f4a086493ca2dfbdf6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Matrix4f.html">meshlib.Matrix4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a581ed6347a98b8f4a086493ca2dfbdf6">viewMatrix</a> ()</td></tr>
@@ -370,6 +371,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns a pointer to a member variable of class <span class="tt">MR::ModelRenderParams</span> named <span class="tt">projMatrix</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_ModelRenderParams_Get_projMatrix()</span>. </p>
+
+</div>
+</div>
+<a id="a4b6649caf0ec2e336bd11a7c641c406b" name="a4b6649caf0ec2e336bd11a7c641c406b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b6649caf0ec2e336bd11a7c641c406b">&#9670;&#160;</a></span>setClipPlane()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.ModelRenderParams.setClipPlane </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>viewport clip plane (it is not applied while object does not have clipping flag set) Modifies a member variable of class <span class="tt">MR::ModelRenderParams</span> named <span class="tt">clipPlane</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">clipPlane</span>.</p>
+<p>Calls <span class="tt">MR_ModelRenderParams_Set_clipPlane()</span>. </p>
 
 </div>
 </div>

@@ -1,5 +1,13 @@
 var NAVTREEINDEX128 =
 {
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#aeeea434e2cbb87be2f4dc4f17e43751c":[9,5,0,0,0,919,17],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#aeeea434e2cbb87be2f4dc4f17e43751c":[9,5,1,0,0,906,17],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af44a5faffc0d889d9327a1b99c5c0385":[9,5,0,0,0,919,28],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af44a5faffc0d889d9327a1b99c5c0385":[9,5,1,0,0,906,28],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af61ebdf59a0b58971e92dac9d7b643c7":[9,5,0,0,0,919,12],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af61ebdf59a0b58971e92dac9d7b643c7":[9,5,1,0,0,906,12],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af833ba130e647173db6ecac1035abf32":[9,5,0,0,0,919,10],
+"structmeshlib_1_1SharpenMarchingCubesMeshSettings.html#af833ba130e647173db6ecac1035abf32":[9,5,1,0,0,906,10],
 "structmeshlib_1_1ShellVertexInfo.html":[9,5,0,0,0,921],
 "structmeshlib_1_1ShellVertexInfo.html":[9,5,1,0,0,908],
 "structmeshlib_1_1ShellVertexInfo.html#a0d672303655dede531b090c8ba07579e":[9,5,0,0,0,921,10],
@@ -241,13 +249,5 @@ var NAVTREEINDEX128 =
 "structmeshlib_1_1SimpleVolume.html#ac876d5d0127e321d35a6e35e94cfa6f1":[9,5,0,0,0,932,8],
 "structmeshlib_1_1SimpleVolume.html#ac876d5d0127e321d35a6e35e94cfa6f1":[9,5,1,0,0,919,8],
 "structmeshlib_1_1SimpleVolume.html#ad01f22580156d2c5e68ddbbcc180db65":[9,5,0,0,0,932,4],
-"structmeshlib_1_1SimpleVolume.html#ad01f22580156d2c5e68ddbbcc180db65":[9,5,1,0,0,919,4],
-"structmeshlib_1_1SimpleVolume.html#afe693e72b6e80a6ae6a41747315fe2cf":[9,5,0,0,0,932,5],
-"structmeshlib_1_1SimpleVolume.html#afe693e72b6e80a6ae6a41747315fe2cf":[9,5,1,0,0,919,5],
-"structmeshlib_1_1SimpleVolumeMinMax.html":[9,5,0,0,0,933],
-"structmeshlib_1_1SimpleVolumeMinMax.html":[9,5,1,0,0,920],
-"structmeshlib_1_1SimpleVolumeMinMax.html#a0273b7e07ba7053ed53d6db5aa62b417":[9,5,0,0,0,933,15],
-"structmeshlib_1_1SimpleVolumeMinMax.html#a0273b7e07ba7053ed53d6db5aa62b417":[9,5,1,0,0,920,15],
-"structmeshlib_1_1SimpleVolumeMinMax.html#a151490b62133b6ac2c9e2bd41df2b49f":[9,5,0,0,0,933,16],
-"structmeshlib_1_1SimpleVolumeMinMax.html#a151490b62133b6ac2c9e2bd41df2b49f":[9,5,1,0,0,920,16]
+"structmeshlib_1_1SimpleVolume.html#ad01f22580156d2c5e68ddbbcc180db65":[9,5,1,0,0,919,4]
 };

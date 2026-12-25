@@ -1,5 +1,9 @@
 var NAVTREEINDEX174 =
 {
+"std__shared__ptr__std__vector__std__string_8h_source.html":[9,2,2,0,0,0,0,2,416],
+"std__shared__ptr__void_8h.html":[9,2,2,0,0,0,0,2,417],
+"std__shared__ptr__void_8h.html#a28a9b294f295b118728d5f2ac0e6b3ff":[9,2,2,0,0,0,0,2,417,7],
+"std__shared__ptr__void_8h.html#a2f768900581b00fd9513acf82eae95c5":[9,2,2,0,0,0,0,2,417,10],
 "std__shared__ptr__void_8h.html#a3982b32f75dae95429c96c1db73eb883":[9,2,2,0,0,0,0,2,417,5],
 "std__shared__ptr__void_8h.html#a3e84803e8438eefe26bfaad30ca07ce2":[9,2,2,0,0,0,0,2,417,0],
 "std__shared__ptr__void_8h.html#a4058fff40b43d1e3047fc56d51306aa3":[9,2,2,0,0,0,0,2,417,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX174 =
 "std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#ae1ba7e34e896cf4dbcc7566c2ea109f5":[9,2,2,0,0,0,0,2,428,25],
 "std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#aeea758826a7f74acce0f6451d48bb5c6":[9,2,2,0,0,0,0,2,428,5],
 "std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af0cf40b5c6bee904ff3064a003436a6b":[9,2,2,0,0,0,0,2,428,23],
-"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af49761bda0e912fb1e952b7ed457034c":[9,2,2,0,0,0,0,2,428,9],
-"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af9405e99dc7f935836f87f8785138544":[9,2,2,0,0,0,0,2,428,35],
-"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h_source.html":[9,2,2,0,0,0,0,2,428],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html":[9,2,2,0,0,0,0,2,429],
-"std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html#a2ea1d218896becd884ca7caacd61dca9":[9,2,2,0,0,0,0,2,429,4]
+"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af49761bda0e912fb1e952b7ed457034c":[9,2,2,0,0,0,0,2,428,9]
 };

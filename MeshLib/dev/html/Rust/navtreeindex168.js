@@ -1,5 +1,13 @@
 var NAVTREEINDEX168 =
 {
+"structmeshlib_1_1VertBitSet.html#a525655768f53f0560e392f2f96225dc9":[9,5,0,0,0,1654,11],
+"structmeshlib_1_1VertBitSet.html#a525655768f53f0560e392f2f96225dc9":[9,5,1,0,0,1641,11],
+"structmeshlib_1_1VertBitSet.html#a5da38a7fb5a33e012b692f542e94d1f0":[9,5,0,0,0,1654,30],
+"structmeshlib_1_1VertBitSet.html#a5da38a7fb5a33e012b692f542e94d1f0":[9,5,1,0,0,1641,30],
+"structmeshlib_1_1VertBitSet.html#a5ef99032f7d4527bd651a6f016ecf438":[9,5,0,0,0,1654,53],
+"structmeshlib_1_1VertBitSet.html#a5ef99032f7d4527bd651a6f016ecf438":[9,5,1,0,0,1641,53],
+"structmeshlib_1_1VertBitSet.html#a66bab1ad0418e9da907f8fae0ad9e233":[9,5,0,0,0,1654,16],
+"structmeshlib_1_1VertBitSet.html#a66bab1ad0418e9da907f8fae0ad9e233":[9,5,1,0,0,1641,16],
 "structmeshlib_1_1VertBitSet.html#a6ce61a083459586db1e33458dd860d4f":[9,5,0,0,0,1654,35],
 "structmeshlib_1_1VertBitSet.html#a6ce61a083459586db1e33458dd860d4f":[9,5,1,0,0,1641,35],
 "structmeshlib_1_1VertBitSet.html#a6d7f38a6a01b0ce70c4ca2fcfca13771":[9,5,0,0,0,1654,7],
@@ -241,13 +249,5 @@ var NAVTREEINDEX168 =
 "structmeshlib_1_1VertCoords.html#aad198b8cbf20bb8afa82ca223d03e826":[9,5,0,0,0,1658,20],
 "structmeshlib_1_1VertCoords.html#aad198b8cbf20bb8afa82ca223d03e826":[9,5,1,0,0,1645,20],
 "structmeshlib_1_1VertCoords.html#ab04d33dcfcd9cd9a934cd71dbadb3134":[9,5,0,0,0,1658,29],
-"structmeshlib_1_1VertCoords.html#ab04d33dcfcd9cd9a934cd71dbadb3134":[9,5,1,0,0,1645,29],
-"structmeshlib_1_1VertCoords.html#abcb588af938af4a4c51c27272a15aa20":[9,5,0,0,0,1658,4],
-"structmeshlib_1_1VertCoords.html#abcb588af938af4a4c51c27272a15aa20":[9,5,1,0,0,1645,4],
-"structmeshlib_1_1VertCoords.html#ac2dac050455a7902c2df11b85f429cf8":[9,5,0,0,0,1658,7],
-"structmeshlib_1_1VertCoords.html#ac2dac050455a7902c2df11b85f429cf8":[9,5,1,0,0,1645,7],
-"structmeshlib_1_1VertCoords.html#ac5bc0d851b013418a85ff11ab34ccb02":[9,5,0,0,0,1658,24],
-"structmeshlib_1_1VertCoords.html#ac5bc0d851b013418a85ff11ab34ccb02":[9,5,1,0,0,1645,24],
-"structmeshlib_1_1VertCoords.html#ac8dde530b10e907cb90f946cd38988dc":[9,5,0,0,0,1658,18],
-"structmeshlib_1_1VertCoords.html#ac8dde530b10e907cb90f946cd38988dc":[9,5,1,0,0,1645,18]
+"structmeshlib_1_1VertCoords.html#ab04d33dcfcd9cd9a934cd71dbadb3134":[9,5,1,0,0,1645,29]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX188 =
 {
+"classmeshlib_1_1features_1_1MeasureResult__Distance.html":[9,6,1,0,0,3,8],
+"classmeshlib_1_1features_1_1MeasureResult__Distance.html#a04fc174fc86fe1e4c7b109a097f68614":[9,6,0,0,0,3,8,3],
+"classmeshlib_1_1features_1_1MeasureResult__Distance.html#a04fc174fc86fe1e4c7b109a097f68614":[9,6,1,0,0,3,8,3],
+"classmeshlib_1_1features_1_1MeasureResult__Distance.html#a0917cc2697ad173ec19fb03b2b7193e2":[9,6,0,0,0,3,8,2],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a0917cc2697ad173ec19fb03b2b7193e2":[9,6,1,0,0,3,8,2],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a15f47d0165998306513658a6d400f452":[9,6,0,0,0,3,8,0],
 "classmeshlib_1_1features_1_1MeasureResult__Distance.html#a15f47d0165998306513658a6d400f452":[9,6,1,0,0,3,8,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX188 =
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#a3a5cd632ef1b6df76413a5e50f3a86f7":[9,6,1,0,0,3,1,7,2],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#ac781a36e410a8f1cf65f4f47681df97a":[9,6,0,0,0,3,1,7,4],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#ac781a36e410a8f1cf65f4f47681df97a":[9,6,1,0,0,3,1,7,4],
-"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#ace2df1aa147209d649817a426298f1d2":[9,6,0,0,0,3,1,7,1],
-"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#ace2df1aa147209d649817a426298f1d2":[9,6,1,0,0,3,1,7,1],
-"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#aea88b0d3d8fd48a711cf350e11039749":[9,6,0,0,0,3,1,7,0],
-"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#aea88b0d3d8fd48a711cf350e11039749":[9,6,1,0,0,3,1,7,0],
-"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#aed811ac6e9df91500bd01a5002628f27":[9,6,0,0,0,3,1,7,3]
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#ace2df1aa147209d649817a426298f1d2":[9,6,0,0,0,3,1,7,1]
 };

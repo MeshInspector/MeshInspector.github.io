@@ -2355,7 +2355,7 @@ var group__GeneralGroup =
       [ "viewportId", "group__GeneralGroup.html#gadf952473500110be7f693c5d725f6fde", null ]
     ] ],
     [ "MR::ModelBaseRenderParams", "structMR_1_1ModelBaseRenderParams.html", [
-      [ "clipPlane", "group__GeneralGroup.html#ga62b1dc3636e8859d7b4f46b53d1e02c8", null ],
+      [ "clipPlane", "group__GeneralGroup.html#gad6fb76190262153cc2c2d5d8c8792cad", null ],
       [ "depthFunction", "group__GeneralGroup.html#ga4c79d51067cd63730f681f5aa2c4ad67", null ],
       [ "modelMatrix", "group__GeneralGroup.html#ga28337d3d5f8f9cc1db7812bca629ce40", null ]
     ] ],
@@ -8988,6 +8988,7 @@ var group__GeneralGroup =
     [ "MR::ViewportGL::PickParameters", "structMR_1_1ViewportGL_1_1PickParameters.html", [
       [ "baseRenderParams", "group__GeneralGroup.html#ga518b85161ebde2615c4805c8d6edb010", null ],
       [ "clippingPlane", "group__GeneralGroup.html#gaff5495af1f46be635d2ffa5c0da47d24", null ],
+      [ "origin", "group__GeneralGroup.html#gafeedc8a387011f9e47ca213d915ae79b", null ],
       [ "renderVector", "group__GeneralGroup.html#gaf8be4f6f84e2199df5ed9bc57686ccb8", null ]
     ] ],
     [ "MR::ViewportGL::BasePickResult", "structMR_1_1ViewportGL_1_1BasePickResult.html", [
@@ -18067,7 +18068,7 @@ var group__GeneralGroup =
     [ "MR::Viewport::Parameters::clippingPlane", "group__GeneralGroup.html#ga784d7971f07e64aba46caec551eeae94", null ],
     [ "MR::ViewportGL::PickParameters::clippingPlane", "group__GeneralGroup.html#gaff5495af1f46be635d2ffa5c0da47d24", null ],
     [ "MR::Viewer::clippingPlaneObject", "group__GeneralGroup.html#ga97b86b8de173c41ecb9d6b4c2abe7b65", null ],
-    [ "MR::ModelBaseRenderParams::clipPlane", "group__GeneralGroup.html#ga62b1dc3636e8859d7b4f46b53d1e02c8", null ],
+    [ "MR::ModelBaseRenderParams::clipPlane", "group__GeneralGroup.html#gad6fb76190262153cc2c2d5d8c8792cad", null ],
     [ "MR::PointInAllSpaces::clipSpace", "group__GeneralGroup.html#gac84dc0bf9782f486b05a9e4a3a738973", null ],
     [ "MR::Features::AlignParams::clocking", "group__GeneralGroup.html#ga408726bc6227a32adddf7127aec65862", null ],
     [ "MR::LaunchParams::close", "group__GeneralGroup.html#ga79e98fc0f869a338e1adbd9d61c767a4", null ],
@@ -19181,6 +19182,7 @@ var group__GeneralGroup =
     [ "MR::MarchingCubesParams::origin", "group__GeneralGroup.html#ga0c0cb7da0bce61553dc890c0ae4e44fd", null ],
     [ "MR::MergeVolumePartSettings::origin", "group__GeneralGroup.html#ga46d9c425aefa56ee9d112c6cb81a1415", null ],
     [ "MR::OriginAndDimensions::origin", "group__GeneralGroup.html#ga3249421064f723e9274d910acde0cc34", null ],
+    [ "MR::ViewportGL::PickParameters::origin", "group__GeneralGroup.html#gafeedc8a387011f9e47ca213d915ae79b", null ],
     [ "MR::SurfaceManipulationWidget::originalMesh_", "group__GeneralGroup.html#gac6d7a49981ff378d5f791c4ec36bc73b", null ],
     [ "MR::Viewport::Parameters::orthographic", "group__GeneralGroup.html#ga331a42d9b0fd61e7260642f7ce040342", null ],
     [ "MR::ImGuiMenu::ViewportPositions::os", "group__GeneralGroup.html#ga365ae3302bada7905d44da3fae6b3e24", null ],

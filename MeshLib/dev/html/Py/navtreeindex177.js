@@ -1,5 +1,9 @@
 var NAVTREEINDEX177 =
 {
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#ab7820fa6bd4bac08aadf2c859234ed69":[9,1,0,0,2,2096,20],
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#ab7820fa6bd4bac08aadf2c859234ed69":[9,1,1,0,2,2096,20],
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#ab94f69ffb634f37a7fd5dc09a76068e0":[9,1,0,0,2,2096,6],
+"classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#ab94f69ffb634f37a7fd5dc09a76068e0":[9,1,1,0,2,2096,6],
 "classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#ab9f0e24b3a4675d6087754f859edc038":[9,1,0,0,2,2096,2],
 "classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#ab9f0e24b3a4675d6087754f859edc038":[9,1,1,0,2,2096,2],
 "classmrmeshpy_1_1SharpenMarchingCubesMeshSettings.html#abdd61c2835c2d532f130da1b8b5f8242":[9,1,0,0,2,2096,21],
@@ -245,9 +249,5 @@ var NAVTREEINDEX177 =
 "classmrmeshpy_1_1SkyPatch.html#aaa03cbbc871558ded8afc6e2f3163322":[9,1,0,0,2,2113,0],
 "classmrmeshpy_1_1SkyPatch.html#aaa03cbbc871558ded8afc6e2f3163322":[9,1,1,0,2,2113,0],
 "classmrmeshpy_1_1SkyPatch.html#ab5bcb644f10c5c4af2d36979dec78bf6":[9,1,0,0,2,2113,5],
-"classmrmeshpy_1_1SkyPatch.html#ab5bcb644f10c5c4af2d36979dec78bf6":[9,1,1,0,2,2113,5],
-"classmrmeshpy_1_1SkyPatch.html#ae8176a05d87301de26289bed281d7a0e":[9,1,0,0,2,2113,7],
-"classmrmeshpy_1_1SkyPatch.html#ae8176a05d87301de26289bed281d7a0e":[9,1,1,0,2,2113,7],
-"classmrmeshpy_1_1SliceInfo.html":[9,1,0,0,2,2114],
-"classmrmeshpy_1_1SliceInfo.html":[9,1,1,0,2,2114]
+"classmrmeshpy_1_1SkyPatch.html#ab5bcb644f10c5c4af2d36979dec78bf6":[9,1,1,0,2,2113,5]
 };

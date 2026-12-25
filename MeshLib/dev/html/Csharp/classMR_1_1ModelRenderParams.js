@@ -4,6 +4,7 @@ var classMR_1_1ModelRenderParams =
     [ "ModelRenderParams", "classMR_1_1ModelRenderParams.html#a7b57dbd211d25a354c1c4cb619ef4067", null ],
     [ "operator MR.BaseRenderParams", "classMR_1_1ModelRenderParams.html#a6be24043b01051d80e478731a15baad5", null ],
     [ "operator MR.ModelBaseRenderParams", "classMR_1_1ModelRenderParams.html#a180da5829cf8f4ba4655a388da5ef8bb", null ],
+    [ "clipPlane", "classMR_1_1ModelRenderParams.html#a111281eaa48597f49ac30d48399ffab1", null ],
     [ "depthFunction", "classMR_1_1ModelRenderParams.html#a399e7682cb684f167e042ad2f129644a", null ],
     [ "lightPos", "classMR_1_1ModelRenderParams.html#a9aeed8496e77e84d32b4f319ebee2e94", null ],
     [ "normMatrixPtr", "classMR_1_1ModelRenderParams.html#a2118fbe091199d72073dc2841336836b", null ],

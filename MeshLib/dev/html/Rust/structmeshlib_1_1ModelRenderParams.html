@@ -166,6 +166,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a9b3c2764e45ad9be72cee8f7cfab0201" id="r_a9b3c2764e45ad9be72cee8f7cfab0201"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b3c2764e45ad9be72cee8f7cfab0201">set_pass_mask</a> (value:meshlib::RenderModelPassMask)</td></tr>
 <tr class="memitem:adacd7ffefb292809c8928877c318a61b" id="r_adacd7ffefb292809c8928877c318a61b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adacd7ffefb292809c8928877c318a61b">model_matrix</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1Matrix4f.html">meshlib::Matrix4f</a></td></tr>
 <tr class="memitem:a494def8767051717906d9dd40954d47f" id="r_a494def8767051717906d9dd40954d47f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a494def8767051717906d9dd40954d47f">clip_plane</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td></tr>
+<tr class="memitem:a24b1823336359e177870e0748d958cb0" id="r_a24b1823336359e177870e0748d958cb0"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24b1823336359e177870e0748d958cb0">clip_plane_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td></tr>
+<tr class="memitem:acddcdeb8a34a6782a67e39b3b71f1547" id="r_acddcdeb8a34a6782a67e39b3b71f1547"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acddcdeb8a34a6782a67e39b3b71f1547">set_clip_plane</a> (value:&amp;<a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a>)</td></tr>
 <tr class="memitem:a5ed4055de23f6b0db212f21154484593" id="r_a5ed4055de23f6b0db212f21154484593"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ed4055de23f6b0db212f21154484593">depth_function</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1DepthFunction.html">meshlib::DepthFunction</a></td></tr>
 <tr class="memitem:a8dc8f2d548089c3c6de7ffcf798c270d" id="r_a8dc8f2d548089c3c6de7ffcf798c270d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dc8f2d548089c3c6de7ffcf798c270d">depth_function_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1DepthFunction.html">meshlib::DepthFunction</a></td></tr>
 <tr class="memitem:a9242ebfa4f189d49d5a687e2b58a15e9" id="r_a9242ebfa4f189d49d5a687e2b58a15e9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9242ebfa4f189d49d5a687e2b58a15e9">set_depth_function</a> (value:meshlib::DepthFunction)</td></tr>
@@ -214,6 +216,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>viewport clip plane (it is not applied while object does not have clipping flag set) Returns a pointer to a member variable of class <span class="tt">MR::ModelRenderParams</span> named <span class="tt">clipPlane</span>.</p>
 <p>Calls <span class="tt">MR_ModelRenderParams_Get_clipPlane()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a24b1823336359e177870e0748d958cb0" name="a24b1823336359e177870e0748d958cb0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24b1823336359e177870e0748d958cb0">&#9670;&#160;</a></span>clip_plane_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::ModelRenderParams::clip_plane_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>viewport clip plane (it is not applied while object does not have clipping flag set) Returns a mutable pointer to a member variable of class <span class="tt">MR::ModelRenderParams</span> named <span class="tt">clipPlane</span>.</p>
+<p>Calls <span class="tt">MR_ModelRenderParams_GetMutable_clipPlane()</span>. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -431,6 +452,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns a pointer to a member variable of class <span class="tt">MR::ModelRenderParams</span> named <span class="tt">projMatrix</span>.</p>
 <p>Calls <span class="tt">MR_ModelRenderParams_Get_projMatrix()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="acddcdeb8a34a6782a67e39b3b71f1547" name="acddcdeb8a34a6782a67e39b3b71f1547"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acddcdeb8a34a6782a67e39b3b71f1547">&#9670;&#160;</a></span>set_clip_plane()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::ModelRenderParams::set_clip_plane </td>
+          <td>(</td>
+          <td class="paramtype">value:&amp;<a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>viewport clip plane (it is not applied while object does not have clipping flag set) Modifies a member variable of class <span class="tt">MR::ModelRenderParams</span> named <span class="tt">clipPlane</span>.</p>
+<p>Calls <span class="tt">MR_ModelRenderParams_Set_clipPlane()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">clipPlane</span>. </p>
 
 </div>
 </div>

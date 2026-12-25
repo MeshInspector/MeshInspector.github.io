@@ -1,5 +1,9 @@
 var NAVTREEINDEX60 =
 {
+"MRMeshCollidePrecise_8h.html#a0558b4c1c1c1e3909495be19255a388f":[9,2,2,0,0,0,0,1,181,11],
+"MRMeshCollidePrecise_8h.html#a058738f4d631f4c82398a33f0fb5f0c0":[9,2,2,0,0,0,0,1,181,0],
+"MRMeshCollidePrecise_8h.html#a063b40e6ab2a79b97744e4b3593fcc87":[9,2,2,0,0,0,0,1,181,15],
+"MRMeshCollidePrecise_8h.html#a08cfc7634ac41fe08ff313890435272a":[9,2,2,0,0,0,0,1,181,41],
 "MRMeshCollidePrecise_8h.html#a11e644047f96b475eaaa7f8210a8147e":[9,2,2,0,0,0,0,1,181,31],
 "MRMeshCollidePrecise_8h.html#a16109ddb41f6dfb745b876530b4252ed":[9,2,2,0,0,0,0,1,181,19],
 "MRMeshCollidePrecise_8h.html#a1adf1cc0134f115803d309be75818cda":[9,2,2,0,0,0,0,1,181,34],
@@ -245,9 +249,5 @@ var NAVTREEINDEX60 =
 "MRMeshDecimate_8h.html#a295e09d40e60f3a89a9eb45de5d9939b":[9,2,2,0,0,0,0,1,183,111],
 "MRMeshDecimate_8h.html#a29dc9dc0ea3ffb36170a667a40652712":[9,2,2,0,0,0,0,1,183,163],
 "MRMeshDecimate_8h.html#a2b79e520018eded95f85d482f15cc489":[9,2,2,0,0,0,0,1,183,186],
-"MRMeshDecimate_8h.html#a2ea8fef752573a16d229dcc02f1e2910":[9,2,2,0,0,0,0,1,183,123],
-"MRMeshDecimate_8h.html#a310d769cca56860c6d0b5b64daefc1dc":[9,2,2,0,0,0,0,1,183,10],
-"MRMeshDecimate_8h.html#a310d769cca56860c6d0b5b64daefc1dca3f9f9e5c45a580de9847bc32bef9cfe2":[9,2,2,0,0,0,0,1,183,10,1],
-"MRMeshDecimate_8h.html#a310d769cca56860c6d0b5b64daefc1dca66558caf17b318f9dc5ddf9a1d43a7d8":[9,2,2,0,0,0,0,1,183,10,0],
-"MRMeshDecimate_8h.html#a34382f9f62d59b09f1f578d701df565a":[9,2,2,0,0,0,0,1,183,147]
+"MRMeshDecimate_8h.html#a2ea8fef752573a16d229dcc02f1e2910":[9,2,2,0,0,0,0,1,183,123]
 };

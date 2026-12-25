@@ -154,6 +154,8 @@ $(function(){initNavTree('structmeshlib_1_1ModelBaseRenderParams.html','','struc
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a76c3962fdf3cd9ecfbd2385f09250301" id="r_a76c3962fdf3cd9ecfbd2385f09250301"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76c3962fdf3cd9ecfbd2385f09250301">model_matrix</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1Matrix4f.html">meshlib::Matrix4f</a></td></tr>
 <tr class="memitem:a8f5411c10341a67f8f816282c2db32f4" id="r_a8f5411c10341a67f8f816282c2db32f4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f5411c10341a67f8f816282c2db32f4">clip_plane</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td></tr>
+<tr class="memitem:a944f5fbe4ee43b9e55a6ab9da98b6d3d" id="r_a944f5fbe4ee43b9e55a6ab9da98b6d3d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a944f5fbe4ee43b9e55a6ab9da98b6d3d">clip_plane_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td></tr>
+<tr class="memitem:aaed655ee8b4162d8b2a94c97bbbb1bc4" id="r_aaed655ee8b4162d8b2a94c97bbbb1bc4"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaed655ee8b4162d8b2a94c97bbbb1bc4">set_clip_plane</a> (value:&amp;<a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a>)</td></tr>
 <tr class="memitem:a6ada99667bcf0b79738dabdb3ae2aadf" id="r_a6ada99667bcf0b79738dabdb3ae2aadf"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ada99667bcf0b79738dabdb3ae2aadf">depth_function</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1DepthFunction.html">meshlib::DepthFunction</a></td></tr>
 <tr class="memitem:a7d25c842acdd0750354171240cac3024" id="r_a7d25c842acdd0750354171240cac3024"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7d25c842acdd0750354171240cac3024">depth_function_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1DepthFunction.html">meshlib::DepthFunction</a></td></tr>
 <tr class="memitem:abb3bb210a0143043353092fe8c34a0aa" id="r_abb3bb210a0143043353092fe8c34a0aa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb3bb210a0143043353092fe8c34a0aa">set_depth_function</a> (value:meshlib::DepthFunction)</td></tr>
@@ -179,7 +181,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a2c4715cd1a6e14728d887fe5fc1964cd inherit pub_static_methods_structmeshlib_1_1CppCopy" id="r_a2c4715cd1a6e14728d887fe5fc1964cd"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppCopy.html#a2c4715cd1a6e14728d887fe5fc1964cd">copy</a> (ptr:*const Self) -&gt; *mut Self</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). Generated from class <span class="tt">MR::ModelBaseRenderParams</span>. Base classes: Direct: (non-virtual) <span class="tt">MR::BaseRenderParams</span> Derived classes: Direct: (non-virtual) <span class="tt">MR::ModelRenderParams</span></p>
+<div class="textblock"><p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). To keep precision far from world origin, Viewport gives viewMatrix, modelMatrix and clipPlane relative to a point near the camera target: viewMatrix * modelMatrix is always model to camera space, but modelMatrix alone can differ from object's worldXf() in translation. Generated from class <span class="tt">MR::ModelBaseRenderParams</span>. Base classes: Direct: (non-virtual) <span class="tt">MR::BaseRenderParams</span> Derived classes: Direct: (non-virtual) <span class="tt">MR::ModelRenderParams</span></p>
 <p>Generated from class <span class="tt">MR::ModelBaseRenderParams</span>. Heap-allocated instances are held in <span class="tt"><a class="el" href="structmeshlib_1_1Owned.html">Owned</a>&lt;<a class="el" href="structmeshlib_1_1ModelBaseRenderParams.html">ModelBaseRenderParams</a>&gt;</span>. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="a8f5411c10341a67f8f816282c2db32f4" name="a8f5411c10341a67f8f816282c2db32f4"></a>
@@ -198,6 +200,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>viewport clip plane (it is not applied while object does not have clipping flag set) Returns a pointer to a member variable of class <span class="tt">MR::ModelBaseRenderParams</span> named <span class="tt">clipPlane</span>.</p>
 <p>Calls <span class="tt">MR_ModelBaseRenderParams_Get_clipPlane()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a944f5fbe4ee43b9e55a6ab9da98b6d3d" name="a944f5fbe4ee43b9e55a6ab9da98b6d3d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a944f5fbe4ee43b9e55a6ab9da98b6d3d">&#9670;&#160;</a></span>clip_plane_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::ModelBaseRenderParams::clip_plane_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>viewport clip plane (it is not applied while object does not have clipping flag set) Returns a mutable pointer to a member variable of class <span class="tt">MR::ModelBaseRenderParams</span> named <span class="tt">clipPlane</span>.</p>
+<p>Calls <span class="tt">MR_ModelBaseRenderParams_GetMutable_clipPlane()</span>. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -301,6 +322,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns a pointer to a member variable of class <span class="tt">MR::ModelBaseRenderParams</span> named <span class="tt">projMatrix</span>.</p>
 <p>Calls <span class="tt">MR_ModelBaseRenderParams_Get_projMatrix()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aaed655ee8b4162d8b2a94c97bbbb1bc4" name="aaed655ee8b4162d8b2a94c97bbbb1bc4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaed655ee8b4162d8b2a94c97bbbb1bc4">&#9670;&#160;</a></span>set_clip_plane()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::ModelBaseRenderParams::set_clip_plane </td>
+          <td>(</td>
+          <td class="paramtype">value:&amp;<a class="el" href="structmeshlib_1_1Plane3f.html">meshlib::Plane3f</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>viewport clip plane (it is not applied while object does not have clipping flag set) Modifies a member variable of class <span class="tt">MR::ModelBaseRenderParams</span> named <span class="tt">clipPlane</span>.</p>
+<p>Calls <span class="tt">MR_ModelBaseRenderParams_Set_clipPlane()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">clipPlane</span>. </p>
 
 </div>
 </div>

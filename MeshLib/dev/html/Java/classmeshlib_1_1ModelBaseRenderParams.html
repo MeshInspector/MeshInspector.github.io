@@ -155,6 +155,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:abbf770dce2fcf757b93f8884be4fe269" id="r_abbf770dce2fcf757b93f8884be4fe269"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abbf770dce2fcf757b93f8884be4fe269">ModelBaseRenderParams</a> (<a class="el" href="classmeshlib_1_1ModelBaseRenderParams.html">meshlib.ModelBaseRenderParams</a> _other)</td></tr>
 <tr class="memitem:a8f2491465c1707c13e76441bc7cbb6fa" id="r_a8f2491465c1707c13e76441bc7cbb6fa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Matrix4f.html">meshlib.Matrix4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f2491465c1707c13e76441bc7cbb6fa">modelMatrix</a> ()</td></tr>
 <tr class="memitem:a455652e40dec5bf4e43a94058f63ac47" id="r_a455652e40dec5bf4e43a94058f63ac47"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a455652e40dec5bf4e43a94058f63ac47">clipPlane</a> ()</td></tr>
+<tr class="memitem:a42e6f5c342785ec03bd0a55995914d02" id="r_a42e6f5c342785ec03bd0a55995914d02"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42e6f5c342785ec03bd0a55995914d02">setClipPlane</a> (<a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a> value)</td></tr>
 <tr class="memitem:a668377a13c40cde739bd68743dd2404f" id="r_a668377a13c40cde739bd68743dd2404f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1DepthFunction.html">meshlib.DepthFunction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a668377a13c40cde739bd68743dd2404f">depthFunction</a> ()</td></tr>
 <tr class="memitem:a5959d91c67e8db19b5176326043b9575" id="r_a5959d91c67e8db19b5176326043b9575"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5959d91c67e8db19b5176326043b9575">setDepthFunction</a> (<a class="el" href="classmeshlib_1_1DepthFunction.html">meshlib.DepthFunction</a> value)</td></tr>
 <tr class="memitem:ac5bc81b402ba78788441bd234a16b084" id="r_ac5bc81b402ba78788441bd234a16b084"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmeshlib_1_1Matrix4f.html">meshlib.Matrix4f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5bc81b402ba78788441bd234a16b084">viewMatrix</a> ()</td></tr>
@@ -180,7 +181,7 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:adfe5714b8689726b49285101e59afb90 inherit pro_methods_classmeshlib_1_1CppObject" id="r_adfe5714b8689726b49285101e59afb90"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmeshlib_1_1CppObject.html#adfe5714b8689726b49285101e59afb90">CppObject</a> (java.lang.foreign.MemorySegment ptr, java.util.function.Consumer&lt; java.lang.foreign.MemorySegment &gt; destroy, java.lang.Object owner)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). Generated from class <span class="tt">MR::ModelBaseRenderParams</span>. Base classes: Direct: (non-virtual) <span class="tt">MR::BaseRenderParams</span> Derived classes: Direct: (non-virtual) <span class="tt">MR::ModelRenderParams</span></p>
+<div class="textblock"><p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). To keep precision far from world origin, Viewport gives viewMatrix, modelMatrix and clipPlane relative to a point near the camera target: viewMatrix * modelMatrix is always model to camera space, but modelMatrix alone can differ from object's worldXf() in translation. Generated from class <span class="tt">MR::ModelBaseRenderParams</span>. Base classes: Direct: (non-virtual) <span class="tt">MR::BaseRenderParams</span> Derived classes: Direct: (non-virtual) <span class="tt">MR::ModelRenderParams</span></p>
 <p>Instances created here own their C++ objects, see <span class="tt"><a class="el" href="classmeshlib_1_1CppObject.html">CppObject</a></span>. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="ad925d6a17a63c9464709ae402e4094f4" name="ad925d6a17a63c9464709ae402e4094f4"></a>
@@ -303,6 +304,25 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <p>Returns a pointer to a member variable of class <span class="tt">MR::ModelBaseRenderParams</span> named <span class="tt">projMatrix</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_ModelBaseRenderParams_Get_projMatrix()</span>. </p>
+
+</div>
+</div>
+<a id="a42e6f5c342785ec03bd0a55995914d02" name="a42e6f5c342785ec03bd0a55995914d02"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42e6f5c342785ec03bd0a55995914d02">&#9670;&#160;</a></span>setClipPlane()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib.ModelBaseRenderParams.setClipPlane </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Plane3f.html">meshlib.Plane3f</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>viewport clip plane (it is not applied while object does not have clipping flag set) Modifies a member variable of class <span class="tt">MR::ModelBaseRenderParams</span> named <span class="tt">clipPlane</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">clipPlane</span>.</p>
+<p>Calls <span class="tt">MR_ModelBaseRenderParams_Set_clipPlane()</span>. </p>
 
 </div>
 </div>

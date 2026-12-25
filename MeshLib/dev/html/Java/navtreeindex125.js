@@ -1,5 +1,9 @@
 var NAVTREEINDEX125 =
 {
+"classmeshlib_1_1SceneSettings__ShadingMode.html#a0e7205abeb3f5f74e748020912b1676e":[9,6,1,0,0,910,0],
+"classmeshlib_1_1SceneSettings__ShadingMode.html#a29edcccc523be8f8bce79832aeffeb62":[9,6,0,0,0,910,3],
+"classmeshlib_1_1SceneSettings__ShadingMode.html#a29edcccc523be8f8bce79832aeffeb62":[9,6,1,0,0,910,3],
+"classmeshlib_1_1SceneSettings__ShadingMode.html#a53a3868c1c7bd0d08f525e979a9838ad":[9,6,0,0,0,910,4],
 "classmeshlib_1_1SceneSettings__ShadingMode.html#a53a3868c1c7bd0d08f525e979a9838ad":[9,6,1,0,0,910,4],
 "classmeshlib_1_1SceneSettings__ShadingMode.html#a5d370b05d01aaa4443e0e4088c4530d4":[9,6,0,0,0,910,2],
 "classmeshlib_1_1SceneSettings__ShadingMode.html#a5d370b05d01aaa4443e0e4088c4530d4":[9,6,1,0,0,910,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX125 =
 "classmeshlib_1_1SetBitIteratorT__MR__NodeBitSet.html#ac5b2e2cdb374324f1b99a8c04df8b5ae":[9,6,1,0,0,921,7],
 "classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html":[9,6,0,0,0,922],
 "classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html":[9,6,1,0,0,922],
-"classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a11a40aa5440ba9cb511f9753085fbcff":[9,6,0,0,0,922,3],
-"classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a11a40aa5440ba9cb511f9753085fbcff":[9,6,1,0,0,922,3],
-"classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a2a920ef9788bacf89adb13660a09bc97":[9,6,0,0,0,922,4],
-"classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a2a920ef9788bacf89adb13660a09bc97":[9,6,1,0,0,922,4],
-"classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a754626a3c806bbb0e79436e881e32a0d":[9,6,0,0,0,922,6]
+"classmeshlib_1_1SetBitIteratorT__MR__ObjBitSet.html#a11a40aa5440ba9cb511f9753085fbcff":[9,6,0,0,0,922,3]
 };

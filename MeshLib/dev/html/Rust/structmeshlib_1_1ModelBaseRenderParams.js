@@ -1,10 +1,12 @@
 var structmeshlib_1_1ModelBaseRenderParams =
 [
     [ "clip_plane", "structmeshlib_1_1ModelBaseRenderParams.html#a8f5411c10341a67f8f816282c2db32f4", null ],
+    [ "clip_plane_mut", "structmeshlib_1_1ModelBaseRenderParams.html#a944f5fbe4ee43b9e55a6ab9da98b6d3d", null ],
     [ "depth_function", "structmeshlib_1_1ModelBaseRenderParams.html#a6ada99667bcf0b79738dabdb3ae2aadf", null ],
     [ "depth_function_mut", "structmeshlib_1_1ModelBaseRenderParams.html#a7d25c842acdd0750354171240cac3024", null ],
     [ "model_matrix", "structmeshlib_1_1ModelBaseRenderParams.html#a76c3962fdf3cd9ecfbd2385f09250301", null ],
     [ "proj_matrix", "structmeshlib_1_1ModelBaseRenderParams.html#a2acc14e5511f2cc5a7c38780da09de2b", null ],
+    [ "set_clip_plane", "structmeshlib_1_1ModelBaseRenderParams.html#aaed655ee8b4162d8b2a94c97bbbb1bc4", null ],
     [ "set_depth_function", "structmeshlib_1_1ModelBaseRenderParams.html#abb3bb210a0143043353092fe8c34a0aa", null ],
     [ "set_viewport", "structmeshlib_1_1ModelBaseRenderParams.html#a70cd83dc1d3bdc29629091d841028f28", null ],
     [ "set_viewport_id", "structmeshlib_1_1ModelBaseRenderParams.html#a30e9d3c97a73e43aec81ee82cf6a817e", null ],

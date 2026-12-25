@@ -1,5 +1,9 @@
 var NAVTREEINDEX265 =
 {
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__ObjectVoxels.html#adb164e91ac9924c6d2eff9b1fad24399":[9,6,1,0,0,1468,21],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html":[9,6,0,0,0,1469],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html":[9,6,1,0,0,1469],
+"classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html#a039e29cfbe6a553168db0888635d1be2":[9,6,0,0,0,1469,22],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html#a039e29cfbe6a553168db0888635d1be2":[9,6,1,0,0,1469,22],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html#a1fe69d34b08226ec2ad7bdad4709bb45":[9,6,0,0,0,1469,10],
 "classmeshlib_1_1std__vector__std__shared__ptr__MR__VisualObject.html#a1fe69d34b08226ec2ad7bdad4709bb45":[9,6,1,0,0,1469,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX265 =
 "classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a159a5be8d131657811b32f665dcdbccb":[9,6,1,0,0,1473,14],
 "classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a1842599a2eb4632bcd1d35c05fa80bcb":[9,6,0,0,0,1473,2],
 "classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a1842599a2eb4632bcd1d35c05fa80bcb":[9,6,1,0,0,1473,2],
-"classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a194f49f0ce5442b668c2febaa9b488b5":[9,6,0,0,0,1473,15],
-"classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a194f49f0ce5442b668c2febaa9b488b5":[9,6,1,0,0,1473,15],
-"classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a2235c356a8c9c1433846e711732dca50":[9,6,0,0,0,1473,21],
-"classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a2235c356a8c9c1433846e711732dca50":[9,6,1,0,0,1473,21],
-"classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a42532cb5c60d548e4bde90f4119b846e":[9,6,0,0,0,1473,5]
+"classmeshlib_1_1std__vector__std__vector__MR__EdgePoint.html#a194f49f0ce5442b668c2febaa9b488b5":[9,6,0,0,0,1473,15]
 };

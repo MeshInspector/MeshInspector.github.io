@@ -139,7 +139,7 @@ $(function(){initNavTree('classMR_1_1ModelBaseRenderParams.html','','classMR_1_1
 </div><!--header-->
 <div class="contents">
 
-<p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). Generated from class <span class="tt"><a class="el" href="classMR_1_1ModelBaseRenderParams.html" title="Common rendering parameters for meshes (both for primary rendering and for the picker; the picker use...">MR.ModelBaseRenderParams</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1BaseRenderParams.html" title="Common rendering parameters for meshes and UI. Generated from class MR.BaseRenderParams....">MR.BaseRenderParams</a></span> Derived classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1ModelRenderParams.html" title="Mesh rendering parameters for primary rendering (as opposed to the picker). Generated from class MR....">MR.ModelRenderParams</a></span> This is the non-const half of the class.  
+<p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). To keep precision far from world origin, Viewport gives viewMatrix, modelMatrix and clipPlane relative to a point near the camera target: viewMatrix * modelMatrix is always model to camera space, but modelMatrix alone can differ from object's worldXf() in translation. Generated from class <span class="tt"><a class="el" href="classMR_1_1ModelBaseRenderParams.html" title="Common rendering parameters for meshes (both for primary rendering and for the picker; the picker use...">MR.ModelBaseRenderParams</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1BaseRenderParams.html" title="Common rendering parameters for meshes and UI. Generated from class MR.BaseRenderParams....">MR.BaseRenderParams</a></span> Derived classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1ModelRenderParams.html" title="Mesh rendering parameters for primary rendering (as opposed to the picker). Generated from class MR....">MR.ModelRenderParams</a></span> This is the non-const half of the class.  
  <a href="#details">More...</a></p>
 <div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Inheritance diagram for MR.ModelBaseRenderParams:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -173,6 +173,7 @@ Static Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-properties" class="groupheader"><a id="properties" name="properties"></a>
 Properties</h2></td></tr>
+<tr class="memitem:ac737568d2e0821cdff775da5547ecfba" id="r_ac737568d2e0821cdff775da5547ecfba"><td class="memItemLeft" align="right" valign="top">new unsafe <a class="el" href="classMR_1_1Plane3f.html">MR.Plane3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac737568d2e0821cdff775da5547ecfba">clipPlane</a><code> [get, protected set]</code></td></tr>
 <tr class="memitem:a017a4097e011211ae7633f54a109a963" id="r_a017a4097e011211ae7633f54a109a963"><td class="memItemLeft" align="right" valign="top">new unsafe ref <a class="el" href="classMR.html#a1117518b4d89ca3cdb9ee5dbb315312b">MR.DepthFunction</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a017a4097e011211ae7633f54a109a963">depthFunction</a><code> [get]</code></td></tr>
 <tr class="memitem:a5babfc238385ca680ce5961341272525" id="r_a5babfc238385ca680ce5961341272525"><td class="memItemLeft" align="right" valign="top">new unsafe ref <a class="el" href="structMR_1_1ViewportId.html">MR.ViewportId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5babfc238385ca680ce5961341272525">viewportId</a><code> [get]</code></td></tr>
 <tr class="memitem:a86ade95261aeea3a7a81791ca0d15daa" id="r_a86ade95261aeea3a7a81791ca0d15daa"><td class="memItemLeft" align="right" valign="top">new unsafe ref <a class="el" href="structMR_1_1Vector4i.html">MR.Vector4i</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86ade95261aeea3a7a81791ca0d15daa">viewport</a><code> [get]</code></td></tr>
@@ -198,7 +199,7 @@ Additional Inherited Members</h2></td></tr>
 <tr class="memitem:a2776b0b3754ebad46e06a43d39406a73 inherit pro_attribs_classMR_1_1Const__ModelBaseRenderParams" id="r_a2776b0b3754ebad46e06a43d39406a73"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="structMR_1_1Vector4i.html">MR.Vector4i</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Const__ModelBaseRenderParams.html#a2776b0b3754ebad46e06a43d39406a73">__ref_storage_viewport</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). Generated from class <span class="tt"><a class="el" href="classMR_1_1ModelBaseRenderParams.html" title="Common rendering parameters for meshes (both for primary rendering and for the picker; the picker use...">MR.ModelBaseRenderParams</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1BaseRenderParams.html" title="Common rendering parameters for meshes and UI. Generated from class MR.BaseRenderParams....">MR.BaseRenderParams</a></span> Derived classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1ModelRenderParams.html" title="Mesh rendering parameters for primary rendering (as opposed to the picker). Generated from class MR....">MR.ModelRenderParams</a></span> This is the non-const half of the class. </p>
+<div class="textblock"><p>Common rendering parameters for meshes (both for primary rendering and for the picker; the picker uses this as is while the primary rendering adds more fields). To keep precision far from world origin, Viewport gives viewMatrix, modelMatrix and clipPlane relative to a point near the camera target: viewMatrix * modelMatrix is always model to camera space, but modelMatrix alone can differ from object's worldXf() in translation. Generated from class <span class="tt"><a class="el" href="classMR_1_1ModelBaseRenderParams.html" title="Common rendering parameters for meshes (both for primary rendering and for the picker; the picker use...">MR.ModelBaseRenderParams</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1BaseRenderParams.html" title="Common rendering parameters for meshes and UI. Generated from class MR.BaseRenderParams....">MR.BaseRenderParams</a></span> Derived classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1ModelRenderParams.html" title="Mesh rendering parameters for primary rendering (as opposed to the picker). Generated from class MR....">MR.ModelRenderParams</a></span> This is the non-const half of the class. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a39257a4811e0ca7d0de12e39f285d0a1" name="a39257a4811e0ca7d0de12e39f285d0a1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a39257a4811e0ca7d0de12e39f285d0a1">&#9670;&#160;</a></span>ModelBaseRenderParams() <span class="overload">[1/2]</span></h2>
@@ -281,6 +282,28 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-property-members" id="doc-property-members"></a><h2 id="header-doc-property-members" class="groupheader">Property Documentation</h2>
+<a id="ac737568d2e0821cdff775da5547ecfba" name="ac737568d2e0821cdff775da5547ecfba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac737568d2e0821cdff775da5547ecfba">&#9670;&#160;</a></span>clipPlane</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">new unsafe <a class="el" href="classMR_1_1Plane3f.html">MR.Plane3f</a> MR.ModelBaseRenderParams.clipPlane</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel get">get</span><span class="mlabel protected-set">protected set</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a017a4097e011211ae7633f54a109a963" name="a017a4097e011211ae7633f54a109a963"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a017a4097e011211ae7633f54a109a963">&#9670;&#160;</a></span>depthFunction</h2>
 

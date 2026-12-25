@@ -1,5 +1,9 @@
 var NAVTREEINDEX128 =
 {
+"classmeshlib_1_1SimpleSegmentPolicy.html#a3f0cfcfc05362cba40026b190228683c":[9,6,1,0,0,941,1],
+"classmeshlib_1_1SimpleSegmentPolicy.html#a66a8fc4ffb27f79a4a56b833e0c4b78a":[9,6,0,0,0,941,2],
+"classmeshlib_1_1SimpleSegmentPolicy.html#a66a8fc4ffb27f79a4a56b833e0c4b78a":[9,6,1,0,0,941,2],
+"classmeshlib_1_1SimpleSegmentPolicy.html#a8001ec2803d51ef068633b01757d9473":[9,6,0,0,0,941,4],
 "classmeshlib_1_1SimpleSegmentPolicy.html#a8001ec2803d51ef068633b01757d9473":[9,6,1,0,0,941,4],
 "classmeshlib_1_1SimpleSegmentPolicy.html#ac8d1ba5cb342eba7d5148d9dd73e0897":[9,6,0,0,0,941,5],
 "classmeshlib_1_1SimpleSegmentPolicy.html#ac8d1ba5cb342eba7d5148d9dd73e0897":[9,6,1,0,0,941,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX128 =
 "classmeshlib_1_1SliceInfoBase.html#a449b7939aec0e8cb5e9d567e0add73d2":[9,6,1,0,0,948,7],
 "classmeshlib_1_1SliceInfoBase.html#a57b0a66e2f5fe7e729d65c340bdea982":[9,6,0,0,0,948,4],
 "classmeshlib_1_1SliceInfoBase.html#a57b0a66e2f5fe7e729d65c340bdea982":[9,6,1,0,0,948,4],
-"classmeshlib_1_1SliceInfoBase.html#a7157cbc0436bfe246a2026ed045ec067":[9,6,0,0,0,948,0],
-"classmeshlib_1_1SliceInfoBase.html#a7157cbc0436bfe246a2026ed045ec067":[9,6,1,0,0,948,0],
-"classmeshlib_1_1SliceInfoBase.html#a74c2ecc1df832309009962019c86590c":[9,6,0,0,0,948,8],
-"classmeshlib_1_1SliceInfoBase.html#a74c2ecc1df832309009962019c86590c":[9,6,1,0,0,948,8],
-"classmeshlib_1_1SliceInfoBase.html#a9fea26738c4ee3f5b970b1498f28dc1b":[9,6,0,0,0,948,1]
+"classmeshlib_1_1SliceInfoBase.html#a7157cbc0436bfe246a2026ed045ec067":[9,6,0,0,0,948,0]
 };

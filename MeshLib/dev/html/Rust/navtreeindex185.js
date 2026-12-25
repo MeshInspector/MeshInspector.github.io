@@ -1,5 +1,13 @@
 var NAVTREEINDEX185 =
 {
+"structmeshlib_1_1mesh__load_1_1StepLoadSettings.html#afe56b233ef151bc2bc7ed10ab569d719":[9,5,0,0,0,17,2,6],
+"structmeshlib_1_1mesh__load_1_1StepLoadSettings.html#afe56b233ef151bc2bc7ed10ab569d719":[9,5,1,0,0,6,2,6],
+"structmeshlib_1_1mesh__save_1_1BinaryStlSaver.html":[9,5,0,0,0,18,0],
+"structmeshlib_1_1mesh__save_1_1BinaryStlSaver.html":[9,5,1,0,0,7,0],
+"structmeshlib_1_1mesh__save_1_1BinaryStlSaver.html#a384e41a46dc8e126b2cc595730b13d29":[9,5,0,0,0,18,0,1],
+"structmeshlib_1_1mesh__save_1_1BinaryStlSaver.html#a384e41a46dc8e126b2cc595730b13d29":[9,5,1,0,0,7,0,1],
+"structmeshlib_1_1mesh__save_1_1BinaryStlSaver.html#afb4ef4b05c11e98dc47ad1dcdd24c0ca":[9,5,0,0,0,18,0,0],
+"structmeshlib_1_1mesh__save_1_1BinaryStlSaver.html#afb4ef4b05c11e98dc47ad1dcdd24c0ca":[9,5,1,0,0,7,0,0],
 "structmeshlib_1_1mesh__save_1_1CtmSaveOptions.html":[9,5,0,0,0,18,1],
 "structmeshlib_1_1mesh__save_1_1CtmSaveOptions.html":[9,5,1,0,0,7,1],
 "structmeshlib_1_1mesh__save_1_1CtmSaveOptions.html#a0043f7b6e8a6e1de6339942a3299f10f":[9,5,0,0,0,18,1,40],
@@ -241,13 +249,5 @@ var NAVTREEINDEX185 =
 "structmeshlib_1_1nesting_1_1BoxNestingParams.html#ad669a3e00b08d240e6ef4a65c829b193":[9,5,0,0,0,19,2,3],
 "structmeshlib_1_1nesting_1_1BoxNestingParams.html#ad669a3e00b08d240e6ef4a65c829b193":[9,5,1,0,0,8,2,3],
 "structmeshlib_1_1nesting_1_1BoxNestingParams.html#ae289f2d212e28201674535cb16a52ee5":[9,5,0,0,0,19,2,1],
-"structmeshlib_1_1nesting_1_1BoxNestingParams.html#ae289f2d212e28201674535cb16a52ee5":[9,5,1,0,0,8,2,1],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html":[9,5,0,0,0,19,3],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html":[9,5,1,0,0,8,3],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html#a169d929c5ade1b917305c4cce5ac3ea2":[9,5,0,0,0,19,3,0],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html#a169d929c5ade1b917305c4cce5ac3ea2":[9,5,1,0,0,8,3,0],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html#a961626c2494aec27e811d65b2276e09d":[9,5,0,0,0,19,3,1],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html#a961626c2494aec27e811d65b2276e09d":[9,5,1,0,0,8,3,1],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html#aca96a85ddff28d8c8d5ab0b2ec481982":[9,5,0,0,0,19,3,2],
-"structmeshlib_1_1nesting_1_1IBoxNestingPriority.html#aca96a85ddff28d8c8d5ab0b2ec481982":[9,5,1,0,0,8,3,2]
+"structmeshlib_1_1nesting_1_1BoxNestingParams.html#ae289f2d212e28201674535cb16a52ee5":[9,5,1,0,0,8,2,1]
 };

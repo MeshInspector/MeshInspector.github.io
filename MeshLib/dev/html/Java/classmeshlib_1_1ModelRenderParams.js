@@ -9,6 +9,7 @@ var classmeshlib_1_1ModelRenderParams =
     [ "normMatrixPtr", "classmeshlib_1_1ModelRenderParams.html#a5b424b2d70f9be196e361167ba3c214d", null ],
     [ "passMask", "classmeshlib_1_1ModelRenderParams.html#af1161da57e8c80ffe0df7e0be26b4c02", null ],
     [ "projMatrix", "classmeshlib_1_1ModelRenderParams.html#ae4c2f4961e0f6531e7ec7b5a8f014fc1", null ],
+    [ "setClipPlane", "classmeshlib_1_1ModelRenderParams.html#a4b6649caf0ec2e336bd11a7c641c406b", null ],
     [ "setDepthFunction", "classmeshlib_1_1ModelRenderParams.html#a7cd4533883056021ca858a7aea8e6edd", null ],
     [ "setLightPos", "classmeshlib_1_1ModelRenderParams.html#ac7d8ef9c7cb3c7ad70cbba808e25b8b0", null ],
     [ "setNormMatrixPtr", "classmeshlib_1_1ModelRenderParams.html#a081c86a48628a02dc7c1520569d13f7c", null ],

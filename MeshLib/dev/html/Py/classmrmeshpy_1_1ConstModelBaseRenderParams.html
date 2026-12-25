@@ -168,7 +168,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pro-static-attribs" class="groupheader"><a id="pro-static-attribs" name="pro-static-attribs"></a>
 Static Protected Attributes</h2></td></tr>
 <tr class="memitem:a171423640ab8165303333af9a60e78b8" id="r_a171423640ab8165303333af9a60e78b8"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a171423640ab8165303333af9a60e78b8">_offsetof_clipPlane</a> = 48</td></tr>
-<tr class="memitem:a992a77ffc22b8745e397373c3f48304b" id="r_a992a77ffc22b8745e397373c3f48304b"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a992a77ffc22b8745e397373c3f48304b">_offsetof_depthFunction</a> = 56</td></tr>
+<tr class="memitem:a992a77ffc22b8745e397373c3f48304b" id="r_a992a77ffc22b8745e397373c3f48304b"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a992a77ffc22b8745e397373c3f48304b">_offsetof_depthFunction</a> = 64</td></tr>
 <tr class="memitem:a241d3d0f900f4f1f890a2432da58ab30" id="r_a241d3d0f900f4f1f890a2432da58ab30"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a241d3d0f900f4f1f890a2432da58ab30">_offsetof_modelMatrix</a> = 40</td></tr>
 <tr class="inherit_header pro_static_attribs_classmrmeshpy_1_1ConstBaseRenderParams"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_static_attribs_classmrmeshpy_1_1ConstBaseRenderParams')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Protected Attributes inherited from <a class="el" href="classmrmeshpy_1_1ConstBaseRenderParams.html">mrmeshpy.ConstBaseRenderParams</a></td></tr>
 <tr class="memitem:a8583d12bce975d0de0287101d708829d inherit pro_static_attribs_classmrmeshpy_1_1ConstBaseRenderParams" id="r_a8583d12bce975d0de0287101d708829d"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classmrmeshpy_1_1ConstBaseRenderParams.html#a8583d12bce975d0de0287101d708829d">_offsetof_projMatrix</a> = 8</td></tr>
@@ -181,6 +181,8 @@ Static Protected Attributes</h2></td></tr>
 
 Common rendering parameters for meshes (both for primary rendering and for the picker;
 the picker uses this as is while the primary rendering adds more fields).
+To keep precision far from world origin, Viewport gives viewMatrix, modelMatrix and clipPlane relative to a point near the camera target:
+viewMatrix * modelMatrix is always model to camera space, but modelMatrix alone can differ from object's worldXf() in translation.
 </pre> </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a3c187342b5e9289c7d5bd42b569429c7" name="a3c187342b5e9289c7d5bd42b569429c7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3c187342b5e9289c7d5bd42b569429c7">&#9670;&#160;</a></span>__init__()</h2>
@@ -233,6 +235,8 @@ Implicit copy constructor.
 </div><div class="memdoc">
 <pre class="fragment">viewport clip plane (it is not applied while object does not have clipping flag set)
 </pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1ModelBaseRenderParams.html#ae92beac97e365f7d6538e863182e257b">mrmeshpy.ModelBaseRenderParams</a>, and <a class="el" href="classmrmeshpy_1_1ModelBaseRenderParams.html#a61220a8f45d7dbcd674cc6fc741a439b">mrmeshpy.ModelBaseRenderParams</a>.</p>
+
 </div>
 </div>
 <a id="aaf2668587ff5cd3e6c35a2ad8d20a782" name="aaf2668587ff5cd3e6c35a2ad8d20a782"></a>
@@ -302,7 +306,7 @@ Implicit copy constructor.
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typing mrmeshpy.ConstModelBaseRenderParams._offsetof_depthFunction = 56</td>
+          <td class="memname">typing mrmeshpy.ConstModelBaseRenderParams._offsetof_depthFunction = 64</td>
         </tr>
       </table>
   </td>

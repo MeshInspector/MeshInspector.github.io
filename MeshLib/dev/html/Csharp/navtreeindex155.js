@@ -1,5 +1,7 @@
 var NAVTREEINDEX155 =
 {
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a4d561f3b32f0337fcc43ab2254fb94ca":[9,3,0,0,0,1897,3,0],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a656698790c99b476e68c70398e4f17a0":[9,3,0,0,0,1897,3,7],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a6a9a53a72afc1645722ba7afb3f4a542":[9,3,0,0,0,1897,3,1],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a90603d32b4d2f1c0d53d658c1f82ff53":[9,3,0,0,0,1897,3,5],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#aba689b9b98504d41a06ea91aafbe1ab0":[9,3,0,0,0,1897,3,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX155 =
 "classMR_1_1WeightedShell_1_1ParametersBase.html":[9,3,0,0,0,1904,5],
 "classMR_1_1WeightedShell_1_1ParametersBase.html#a10fe087e6766131346a424b19a04d168":[9,3,0,0,0,1904,5,9],
 "classMR_1_1WeightedShell_1_1ParametersBase.html#a2e35f96d3d5ca6df739ed8fe5cbf1956":[9,3,0,0,0,1904,5,4],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a488cdd7058f30cb127c7c859ec92df3b":[9,3,0,0,0,1904,5,5],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a6bf14ad3436535e394f2094d049cac08":[9,3,0,0,0,1904,5,0],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a6f22d6d3a4e93b126d07995814fe7f9b":[9,3,0,0,0,1904,5,7]
+"classMR_1_1WeightedShell_1_1ParametersBase.html#a488cdd7058f30cb127c7c859ec92df3b":[9,3,0,0,0,1904,5,5]
 };
