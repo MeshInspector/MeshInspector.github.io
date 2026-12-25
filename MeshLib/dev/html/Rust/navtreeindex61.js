@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structmeshlib_1_1FindOutliersParams.html#ab1485b0a11eed78f89952256c039c789":[9,5,1,0,0,426,10],
 "structmeshlib_1_1FindOutliersParams.html#ad13ad2b28b20fc27a79768d654b7c7fc":[9,5,0,0,0,439,2],
 "structmeshlib_1_1FindOutliersParams.html#ad13ad2b28b20fc27a79768d654b7c7fc":[9,5,1,0,0,426,2],
 "structmeshlib_1_1FindOverhangsSettings.html":[9,5,0,0,0,440],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structmeshlib_1_1FixCreasesParams.html#a28792e425c83ae0cfd04bd3dc8ff8104":[9,5,1,0,0,434,8],
 "structmeshlib_1_1FixCreasesParams.html#a5dc53e7af68efcc27b2e677ed89a9ea2":[9,5,0,0,0,447,5],
 "structmeshlib_1_1FixCreasesParams.html#a5dc53e7af68efcc27b2e677ed89a9ea2":[9,5,1,0,0,434,5],
-"structmeshlib_1_1FixCreasesParams.html#a7b285da4a1d173eadcf0056f10312f93":[9,5,0,0,0,447,1],
-"structmeshlib_1_1FixCreasesParams.html#a7b285da4a1d173eadcf0056f10312f93":[9,5,1,0,0,434,1]
+"structmeshlib_1_1FixCreasesParams.html#a7b285da4a1d173eadcf0056f10312f93":[9,5,0,0,0,447,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"structmeshlib_1_1ChangeFacesColorMapAction.html#ad32a2348c8244b8d066d898305b33c64":[9,5,1,0,0,144,2],
 "structmeshlib_1_1ChangeFacesColorMapAction.html#adb29b3e806db2c8f783adad00e3249d9":[9,5,0,0,0,157,4],
 "structmeshlib_1_1ChangeFacesColorMapAction.html#adb29b3e806db2c8f783adad00e3249d9":[9,5,1,0,0,144,4],
 "structmeshlib_1_1ChangeGridAction.html":[9,5,0,0,0,158],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "structmeshlib_1_1ChangeOneNormalInCloudAction.html#ac1df50391a35ae3ad87dfea715becb96":[9,5,1,0,0,164,4],
 "structmeshlib_1_1ChangeOnePointInCloudAction.html":[9,5,0,0,0,178],
 "structmeshlib_1_1ChangeOnePointInCloudAction.html":[9,5,1,0,0,165],
-"structmeshlib_1_1ChangeOnePointInCloudAction.html#a0e1d051b02fb7aff436c2f4dd5fd7c4b":[9,5,0,0,0,178,2],
-"structmeshlib_1_1ChangeOnePointInCloudAction.html#a0e1d051b02fb7aff436c2f4dd5fd7c4b":[9,5,1,0,0,165,2]
+"structmeshlib_1_1ChangeOnePointInCloudAction.html#a0e1d051b02fb7aff436c2f4dd5fd7c4b":[9,5,0,0,0,178,2]
 };

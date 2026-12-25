@@ -1,5 +1,7 @@
 var NAVTREEINDEX52 =
 {
+"classmeshlib_1_1FindInnerShellSettings.html#a56985426177b7831814561fc84a58e34":[9,6,1,0,0,443,1],
+"classmeshlib_1_1FindInnerShellSettings.html#a5ec177bb922654e76df832ac8f5bfc32":[9,6,0,0,0,443,7],
 "classmeshlib_1_1FindInnerShellSettings.html#a5ec177bb922654e76df832ac8f5bfc32":[9,6,1,0,0,443,7],
 "classmeshlib_1_1FindInnerShellSettings.html#a61f281e8c1c785897f0427c8fea637d4":[9,6,0,0,0,443,3],
 "classmeshlib_1_1FindInnerShellSettings.html#a61f281e8c1c785897f0427c8fea637d4":[9,6,1,0,0,443,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX52 =
 "classmeshlib_1_1FittedBSplineSurface.html#ac83f5e6ac5e511320c71b2dd1736e102":[9,6,1,0,0,450,12],
 "classmeshlib_1_1FittedBSplineSurface.html#ad3b49d1c341de116748c0ad6241175e1":[9,6,0,0,0,450,16],
 "classmeshlib_1_1FittedBSplineSurface.html#ad3b49d1c341de116748c0ad6241175e1":[9,6,1,0,0,450,16],
-"classmeshlib_1_1FittedBSplineSurface.html#af68da208ea251b1fc4edc38ee81b3240":[9,6,0,0,0,450,11],
-"classmeshlib_1_1FittedBSplineSurface.html#af68da208ea251b1fc4edc38ee81b3240":[9,6,1,0,0,450,11],
-"classmeshlib_1_1FittedBSplineSurface.html#af731793f954c1b10f3e410d6e4abce96":[9,6,0,0,0,450,15]
+"classmeshlib_1_1FittedBSplineSurface.html#af68da208ea251b1fc4edc38ee81b3240":[9,6,0,0,0,450,11]
 };

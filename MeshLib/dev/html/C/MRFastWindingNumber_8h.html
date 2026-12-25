@@ -148,9 +148,11 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ad55ca9af0874ffb89877bad65ae2859d" id="r_ad55ca9af0874ffb89877bad65ae2859d"><td class="memItemLeft" align="right" valign="top">typedef struct MR_Vector3i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad55ca9af0874ffb89877bad65ae2859d">MR_Vector3i</a></td></tr>
 <tr class="memitem:ab840893a8bc03d3ce990a43ef9077f6c" id="r_ab840893a8bc03d3ce990a43ef9077f6c"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ab840893a8bc03d3ce990a43ef9077f6c">MR_VoxelScalars</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab840893a8bc03d3ce990a43ef9077f6c">MR_VoxelScalars</a></td></tr>
 <tr class="memitem:a73c052dfe667b2a80248f40cb62c6abc" id="r_a73c052dfe667b2a80248f40cb62c6abc"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a73c052dfe667b2a80248f40cb62c6abc">MR_std_function_expected_void_std_string_from_MR_VoxelScalars_rvalue_ref_const_MR_Vector3i_ref_int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a73c052dfe667b2a80248f40cb62c6abc">MR_std_function_expected_void_std_string_from_MR_VoxelScalars_rvalue_ref_const_MR_Vector3i_ref_int</a></td></tr>
+<tr class="memitem:ac7012d42d5e62b432be0d8a78c8a9385" id="r_ac7012d42d5e62b432be0d8a78c8a9385"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ac7012d42d5e62b432be0d8a78c8a9385">MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7012d42d5e62b432be0d8a78c8a9385">MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref</a></td></tr>
 <tr class="memitem:a0ffb387b226b9065fc0db873078ef44a" id="r_a0ffb387b226b9065fc0db873078ef44a"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a0ffb387b226b9065fc0db873078ef44a">MR_IFastWindingNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0ffb387b226b9065fc0db873078ef44a">MR_IFastWindingNumber</a></td></tr>
 <tr class="memitem:a200243313a8febf0af29cf2af80f94d2" id="r_a200243313a8febf0af29cf2af80f94d2"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a200243313a8febf0af29cf2af80f94d2">MR_FastWindingNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a200243313a8febf0af29cf2af80f94d2">MR_FastWindingNumber</a></td></tr>
 <tr class="memitem:ab4d2990d4a188fad54429719f466cf18" id="r_ab4d2990d4a188fad54429719f466cf18"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a></td></tr>
+<tr class="memitem:a5df1c48e43b4ae6a6424f22f670b64f3" id="r_a5df1c48e43b4ae6a6424f22f670b64f3"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -193,6 +195,23 @@ Functions</h2></td></tr>
 <tr class="memitem:ab9d3204f51feb50fbbb96d4abe77690b" id="r_ab9d3204f51feb50fbbb96d4abe77690b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9d3204f51feb50fbbb96d4abe77690b">MR_IFastWindingNumberByParts_calcFromGridWithDistancesByParts</a> (<a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> resFunc_pass_by, <a class="el" href="#a73c052dfe667b2a80248f40cb62c6abc">MR_std_function_expected_void_std_string_from_MR_VoxelScalars_rvalue_ref_const_MR_Vector3i_ref_int</a> *resFunc, const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *dims, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *gridToMeshXf, const <a class="el" href="MRDistanceToMeshOptions_8h.html#a89c8051ab9f8ef3cd2f86752938a9e07">MR_DistanceToMeshOptions</a> *options, int layerOverlap, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
 <tr class="memitem:acd001cd6ff85e66ac410fd888cd9c0e5" id="r_acd001cd6ff85e66ac410fd888cd9c0e5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd001cd6ff85e66ac410fd888cd9c0e5">MR_IFastWindingNumberByParts_OffsetPtr</a> (const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *ptr, ptrdiff_t i)</td></tr>
 <tr class="memitem:ace99b1178792ffcf3f5e22b95cc454e4" id="r_ace99b1178792ffcf3f5e22b95cc454e4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ace99b1178792ffcf3f5e22b95cc454e4">MR_IFastWindingNumberByParts_OffsetMutablePtr</a> (<a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a48260627280d08fa06db630f45da2420" id="r_a48260627280d08fa06db630f45da2420"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48260627280d08fa06db630f45da2420">MR_IFastWindingNumberByIsoParts_Destroy</a> (const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *_this)</td></tr>
+<tr class="memdesc:a48260627280d08fa06db630f45da2420"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a41daae983fe8681959bfd1f5abff0c0d" id="r_a41daae983fe8681959bfd1f5abff0c0d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41daae983fe8681959bfd1f5abff0c0d">MR_IFastWindingNumberByIsoParts_DestroyArray</a> (const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *_this)</td></tr>
+<tr class="memdesc:a41daae983fe8681959bfd1f5abff0c0d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:afa2bade7b9c5f74f18bbdf8d624365d2" id="r_afa2bade7b9c5f74f18bbdf8d624365d2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa2bade7b9c5f74f18bbdf8d624365d2">MR_IFastWindingNumberByIsoParts_calcFromGridWithDistancesByIsoParts</a> (<a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> addPart_pass_by, <a class="el" href="#ac7012d42d5e62b432be0d8a78c8a9385">MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref</a> *addPart, float iso, const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *voxelSize, const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *dims, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *gridToMeshXf, const <a class="el" href="MRDistanceToMeshOptions_8h.html#a89c8051ab9f8ef3cd2f86752938a9e07">MR_DistanceToMeshOptions</a> *options, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
+<tr class="memitem:ac817e28922b6da1e411cca5d42252173" id="r_ac817e28922b6da1e411cca5d42252173"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac817e28922b6da1e411cca5d42252173">MR_IFastWindingNumberByIsoParts_calcFromGridByParts</a> (<a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> resFunc_pass_by, <a class="el" href="#a73c052dfe667b2a80248f40cb62c6abc">MR_std_function_expected_void_std_string_from_MR_VoxelScalars_rvalue_ref_const_MR_Vector3i_ref_int</a> *resFunc, const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *dims, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *gridToMeshXf, float beta, int layerOverlap, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
+<tr class="memitem:a3fa0b88624031eb96b18c01e71e35a71" id="r_a3fa0b88624031eb96b18c01e71e35a71"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fa0b88624031eb96b18c01e71e35a71">MR_IFastWindingNumberByIsoParts_calcFromGridWithDistancesByParts</a> (<a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> resFunc_pass_by, <a class="el" href="#a73c052dfe667b2a80248f40cb62c6abc">MR_std_function_expected_void_std_string_from_MR_VoxelScalars_rvalue_ref_const_MR_Vector3i_ref_int</a> *resFunc, const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *dims, const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *gridToMeshXf, const <a class="el" href="MRDistanceToMeshOptions_8h.html#a89c8051ab9f8ef3cd2f86752938a9e07">MR_DistanceToMeshOptions</a> *options, int layerOverlap, const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
+<tr class="memitem:aa2700e7eb7b5e4e28f6fd00cfe8a7287" id="r_aa2700e7eb7b5e4e28f6fd00cfe8a7287"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2700e7eb7b5e4e28f6fd00cfe8a7287">MR_IFastWindingNumberByIsoParts_OffsetPtr</a> (const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a5d9fe6d45ab1e048e3d86d46bfc6f904" id="r_a5d9fe6d45ab1e048e3d86d46bfc6f904"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d9fe6d45ab1e048e3d86d46bfc6f904">MR_IFastWindingNumberByIsoParts_OffsetMutablePtr</a> (<a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:aecb497662d9faa755e1a6bf75d788086" id="r_aecb497662d9faa755e1a6bf75d788086"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aecb497662d9faa755e1a6bf75d788086">MR_IFastWindingNumberByIsoParts_UpcastTo_MR_IFastWindingNumberByParts</a> (const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *object)</td></tr>
+<tr class="memitem:a8f3f44cf555deed6ab1eddfdca563f99" id="r_a8f3f44cf555deed6ab1eddfdca563f99"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f3f44cf555deed6ab1eddfdca563f99">MR_IFastWindingNumberByIsoParts_MutableUpcastTo_MR_IFastWindingNumberByParts</a> (<a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *object)</td></tr>
+<tr class="memitem:a611f156c815efa0f61568d9259b450ce" id="r_a611f156c815efa0f61568d9259b450ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a611f156c815efa0f61568d9259b450ce">MR_IFastWindingNumberByIsoParts_StaticDowncastFrom_MR_IFastWindingNumberByParts</a> (const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *object)</td></tr>
+<tr class="memitem:a9bdfd2d2d847717d23c76ae5278d7f67" id="r_a9bdfd2d2d847717d23c76ae5278d7f67"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9bdfd2d2d847717d23c76ae5278d7f67">MR_IFastWindingNumberByIsoParts_MutableStaticDowncastFrom_MR_IFastWindingNumberByParts</a> (<a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *object)</td></tr>
+<tr class="memitem:a72a90470c3523cd2e82c4d747838cc4f" id="r_a72a90470c3523cd2e82c4d747838cc4f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72a90470c3523cd2e82c4d747838cc4f">MR_IFastWindingNumberByIsoParts_DynamicDowncastFrom_MR_IFastWindingNumberByParts</a> (const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *object)</td></tr>
+<tr class="memitem:a023cf9e18906dfa8482e1a22a1a547c3" id="r_a023cf9e18906dfa8482e1a22a1a547c3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a023cf9e18906dfa8482e1a22a1a547c3">MR_IFastWindingNumberByIsoParts_MutableDynamicDowncastFrom_MR_IFastWindingNumberByParts</a> (<a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *object)</td></tr>
+<tr class="memitem:aef598f5fadc814bb24bf406a3301e401" id="r_aef598f5fadc814bb24bf406a3301e401"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef598f5fadc814bb24bf406a3301e401">MR_IFastWindingNumberByIsoParts_DynamicDowncastFromOrFail_MR_IFastWindingNumberByParts</a> (const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *object)</td></tr>
+<tr class="memitem:a8ecb538aa4bae005217009aa0f7ca784" id="r_a8ecb538aa4bae005217009aa0f7ca784"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ecb538aa4bae005217009aa0f7ca784">MR_IFastWindingNumberByIsoParts_MutableDynamicDowncastFromOrFail_MR_IFastWindingNumberByParts</a> (<a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *object)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a200243313a8febf0af29cf2af80f94d2" name="a200243313a8febf0af29cf2af80f94d2"></a>
@@ -225,6 +244,21 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a5df1c48e43b4ae6a6424f22f670b64f3" name="a5df1c48e43b4ae6a6424f22f670b64f3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5df1c48e43b4ae6a6424f22f670b64f3">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Abstract class that complements IFastWindingNumberByParts with the parts reduced to the data necessary for Marching Cubes Generated from class <span class="tt">MR::IFastWindingNumberByIsoParts</span>. Base classes: Direct: (non-virtual) <span class="tt">MR::IFastWindingNumberByParts</span> Derived classes: Direct: (non-virtual) <span class="tt">MR::Cuda::FastWindingNumber</span> </p>
+
+</div>
+</div>
 <a id="ab4d2990d4a188fad54429719f466cf18" name="ab4d2990d4a188fad54429719f466cf18"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ab4d2990d4a188fad54429719f466cf18">&#9670;&#160;</a></span>MR_IFastWindingNumberByParts</h2>
 
@@ -236,7 +270,22 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Abstract class that complements IFastWindingNumber with chunked processing variants of its methods Generated from class <span class="tt">MR::IFastWindingNumberByParts</span>. Derived classes: Direct: (non-virtual) <span class="tt">MR::Cuda::FastWindingNumber</span> </p>
+<p>Abstract class that complements IFastWindingNumber with chunked processing variants of its methods Generated from class <span class="tt">MR::IFastWindingNumberByParts</span>. Derived classes: Direct: (non-virtual) <span class="tt">MR::IFastWindingNumberByIsoParts</span> Indirect: (non-virtual) <span class="tt">MR::Cuda::FastWindingNumber</span> </p>
+
+</div>
+</div>
+<a id="ac7012d42d5e62b432be0d8a78c8a9385" name="ac7012d42d5e62b432be0d8a78c8a9385"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7012d42d5e62b432be0d8a78c8a9385">&#9670;&#160;</a></span>MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#ac7012d42d5e62b432be0d8a78c8a9385">MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref</a> <a class="el" href="#ac7012d42d5e62b432be0d8a78c8a9385">MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Stores a functor of type: <span class="tt">expected&lt;void, std::string&gt;(const MR::IsoVolumePart &amp;)</span>. Possibly stateful. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
 
 </div>
 </div>
@@ -1001,6 +1050,415 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="ac817e28922b6da1e411cca5d42252173" name="ac817e28922b6da1e411cca5d42252173"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac817e28922b6da1e411cca5d42252173">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_calcFromGridByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> * MR_IFastWindingNumberByIsoParts_calcFromGridByParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>resFunc_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a73c052dfe667b2a80248f40cb62c6abc">MR_std_function_expected_void_std_string_from_MR_VoxelScalars_rvalue_ref_const_MR_Vector3i_ref_int</a> *</td>          <td class="paramname"><span class="paramname"><em>resFunc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *</td>          <td class="paramname"><span class="paramname"><em>dims</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *</td>          <td class="paramname"><span class="paramname"><em>gridToMeshXf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>beta</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>layerOverlap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *</td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>calculates winding numbers in each point from a three-dimensional grid </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">resFunc</td><td>callback that gets a block of resulting winding numbers </td></tr>
+    <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>
+    <tr><td class="paramname">gridToMeshXf</td><td>transform from integer grid locations to voxel's centers in mesh reference frame </td></tr>
+    <tr><td class="paramname">beta</td><td>determines the precision of the approximation: the more the better, recommended value 2 or more </td></tr>
+    <tr><td class="paramname">layerOverlap</td><td>overlap between two blocks of the grid, set as XY layer count Generated from method <span class="tt">MR::IFastWindingNumberByIsoParts::calcFromGridByParts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">dims</span> can not be null. It is a single object. Parameter <span class="tt">gridToMeshXf</span> can not be null. It is a single object. Parameter <span class="tt">cb</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="afa2bade7b9c5f74f18bbdf8d624365d2" name="afa2bade7b9c5f74f18bbdf8d624365d2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa2bade7b9c5f74f18bbdf8d624365d2">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_calcFromGridWithDistancesByIsoParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> * MR_IFastWindingNumberByIsoParts_calcFromGridWithDistancesByIsoParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>addPart_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ac7012d42d5e62b432be0d8a78c8a9385">MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref</a> *</td>          <td class="paramname"><span class="paramname"><em>addPart</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *</td>          <td class="paramname"><span class="paramname"><em>voxelSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *</td>          <td class="paramname"><span class="paramname"><em>dims</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *</td>          <td class="paramname"><span class="paramname"><em>gridToMeshXf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRDistanceToMeshOptions_8h.html#a89c8051ab9f8ef3cd2f86752938a9e07">MR_DistanceToMeshOptions</a> *</td>          <td class="paramname"><span class="paramname"><em>options</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *</td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same as calcFromGridWithDistancesByParts with layerOverlap = 1, but every part is reduced for Marching Cubes with given iso-value </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">voxelSize</td><td>is only copied in every part, the computations use gridToMeshXf Generated from method <span class="tt">MR::IFastWindingNumberByIsoParts::calcFromGridWithDistancesByIsoParts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">voxelSize</span> can not be null. It is a single object. Parameter <span class="tt">dims</span> can not be null. It is a single object. Parameter <span class="tt">gridToMeshXf</span> can not be null. It is a single object. Parameter <span class="tt">options</span> can not be null. It is a single object. Parameter <span class="tt">cb</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a3fa0b88624031eb96b18c01e71e35a71" name="a3fa0b88624031eb96b18c01e71e35a71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3fa0b88624031eb96b18c01e71e35a71">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_calcFromGridWithDistancesByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> * MR_IFastWindingNumberByIsoParts_calcFromGridWithDistancesByParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>resFunc_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a73c052dfe667b2a80248f40cb62c6abc">MR_std_function_expected_void_std_string_from_MR_VoxelScalars_rvalue_ref_const_MR_Vector3i_ref_int</a> *</td>          <td class="paramname"><span class="paramname"><em>resFunc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *</td>          <td class="paramname"><span class="paramname"><em>dims</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *</td>          <td class="paramname"><span class="paramname"><em>gridToMeshXf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRDistanceToMeshOptions_8h.html#a89c8051ab9f8ef3cd2f86752938a9e07">MR_DistanceToMeshOptions</a> *</td>          <td class="paramname"><span class="paramname"><em>options</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>layerOverlap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *</td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">resFunc</td><td>callback that gets a block of resulting winding numbers </td></tr>
+    <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>
+    <tr><td class="paramname">gridToMeshXf</td><td>transform from integer grid locations to voxel's centers in mesh reference frame </td></tr>
+    <tr><td class="paramname">layerOverlap</td><td>overlap between two blocks of the grid, set as XY layer count Generated from method <span class="tt">MR::IFastWindingNumberByIsoParts::calcFromGridWithDistancesByParts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">dims</span> can not be null. It is a single object. Parameter <span class="tt">gridToMeshXf</span> can not be null. It is a single object. Parameter <span class="tt">options</span> can not be null. It is a single object. Parameter <span class="tt">cb</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="a48260627280d08fa06db630f45da2420" name="a48260627280d08fa06db630f45da2420"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48260627280d08fa06db630f45da2420">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IFastWindingNumberByIsoParts_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a41daae983fe8681959bfd1f5abff0c0d" name="a41daae983fe8681959bfd1f5abff0c0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41daae983fe8681959bfd1f5abff0c0d">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IFastWindingNumberByIsoParts_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a72a90470c3523cd2e82c4d747838cc4f" name="a72a90470c3523cd2e82c4d747838cc4f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72a90470c3523cd2e82c4d747838cc4f">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_DynamicDowncastFrom_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_DynamicDowncastFrom_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Downcasts an instance of <span class="tt">MR::IFastWindingNumberByParts</span> to a derived class <span class="tt">MR::IFastWindingNumberByIsoParts</span>. This is a dynamic downcast, it checks the type before casting. This version will return zero if the target type is wrong. This version is acting on mutable pointers. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="aef598f5fadc814bb24bf406a3301e401" name="aef598f5fadc814bb24bf406a3301e401"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef598f5fadc814bb24bf406a3301e401">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_DynamicDowncastFromOrFail_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_DynamicDowncastFromOrFail_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Downcasts an instance of <span class="tt">MR::IFastWindingNumberByParts</span> to a derived class <span class="tt">MR::IFastWindingNumberByIsoParts</span>. This is a dynamic downcast, it checks the type before casting. This version will throw if the target type is wrong. This version is acting on mutable pointers. Parameter <span class="tt">object</span> can not be null. It is a single object. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. The returned pointer will never be null. It is non-owning, do NOT destroy it. </p>
+
+</div>
+</div>
+<a id="a023cf9e18906dfa8482e1a22a1a547c3" name="a023cf9e18906dfa8482e1a22a1a547c3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a023cf9e18906dfa8482e1a22a1a547c3">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_MutableDynamicDowncastFrom_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_MutableDynamicDowncastFrom_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Downcasts an instance of <span class="tt">MR::IFastWindingNumberByParts</span> to a derived class <span class="tt">MR::IFastWindingNumberByIsoParts</span>. This is a dynamic downcast, it checks the type before casting. This version will return zero if the target type is wrong. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a8ecb538aa4bae005217009aa0f7ca784" name="a8ecb538aa4bae005217009aa0f7ca784"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8ecb538aa4bae005217009aa0f7ca784">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_MutableDynamicDowncastFromOrFail_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_MutableDynamicDowncastFromOrFail_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Downcasts an instance of <span class="tt">MR::IFastWindingNumberByParts</span> to a derived class <span class="tt">MR::IFastWindingNumberByIsoParts</span>. This is a dynamic downcast, it checks the type before casting. This version will throw if the target type is wrong. Parameter <span class="tt">object</span> can not be null. It is a single object. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. The returned pointer will never be null. It is non-owning, do NOT destroy it. </p>
+
+</div>
+</div>
+<a id="a9bdfd2d2d847717d23c76ae5278d7f67" name="a9bdfd2d2d847717d23c76ae5278d7f67"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9bdfd2d2d847717d23c76ae5278d7f67">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_MutableStaticDowncastFrom_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_MutableStaticDowncastFrom_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Downcasts an instance of <span class="tt">MR::IFastWindingNumberByParts</span> to a derived class <span class="tt">MR::IFastWindingNumberByIsoParts</span>. This is a static downcast, it trusts the programmer that the target type is correct. Results in UB and returns an invalid pointer otherwise. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a8f3f44cf555deed6ab1eddfdca563f99" name="a8f3f44cf555deed6ab1eddfdca563f99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f3f44cf555deed6ab1eddfdca563f99">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_MutableUpcastTo_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> * MR_IFastWindingNumberByIsoParts_MutableUpcastTo_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Upcasts an instance of <span class="tt">MR::IFastWindingNumberByIsoParts</span> to its base class <span class="tt">MR::IFastWindingNumberByParts</span>. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a5d9fe6d45ab1e048e3d86d46bfc6f904" name="a5d9fe6d45ab1e048e3d86d46bfc6f904"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d9fe6d45ab1e048e3d86d46bfc6f904">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="aa2700e7eb7b5e4e28f6fd00cfe8a7287" name="aa2700e7eb7b5e4e28f6fd00cfe8a7287"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa2700e7eb7b5e4e28f6fd00cfe8a7287">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a611f156c815efa0f61568d9259b450ce" name="a611f156c815efa0f61568d9259b450ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a611f156c815efa0f61568d9259b450ce">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_StaticDowncastFrom_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> * MR_IFastWindingNumberByIsoParts_StaticDowncastFrom_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Downcasts an instance of <span class="tt">MR::IFastWindingNumberByParts</span> to a derived class <span class="tt">MR::IFastWindingNumberByIsoParts</span>. This is a static downcast, it trusts the programmer that the target type is correct. Results in UB and returns an invalid pointer otherwise. This version is acting on mutable pointers. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="aecb497662d9faa755e1a6bf75d788086" name="aecb497662d9faa755e1a6bf75d788086"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aecb497662d9faa755e1a6bf75d788086">&#9670;&#160;</a></span>MR_IFastWindingNumberByIsoParts_UpcastTo_MR_IFastWindingNumberByParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ab4d2990d4a188fad54429719f466cf18">MR_IFastWindingNumberByParts</a> * MR_IFastWindingNumberByIsoParts_UpcastTo_MR_IFastWindingNumberByParts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5df1c48e43b4ae6a6424f22f670b64f3">MR_IFastWindingNumberByIsoParts</a> *</td>          <td class="paramname"><span class="paramname"><em>object</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Upcasts an instance of <span class="tt">MR::IFastWindingNumberByIsoParts</span> to its base class <span class="tt">MR::IFastWindingNumberByParts</span>. This version is acting on mutable pointers. The reference to the parameter <span class="tt">object</span> might be preserved in the return value. </p>
 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX56 =
 {
+"structmeshlib_1_1FaceBMap.html#a709352bb6043631840bec0431a3e1d15":[9,5,1,0,0,391,3],
 "structmeshlib_1_1FaceBMap.html#a78a1ba5e9d1fbb7cadc74e6f1a424486":[9,5,0,0,0,404,6],
 "structmeshlib_1_1FaceBMap.html#a78a1ba5e9d1fbb7cadc74e6f1a424486":[9,5,1,0,0,391,6],
 "structmeshlib_1_1FaceBMap.html#aa8b3d18cb3920ef7763bf06011b25c22":[9,5,0,0,0,404,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX56 =
 "structmeshlib_1_1FaceDistancesSettings.html":[9,5,1,0,0,394],
 "structmeshlib_1_1FaceDistancesSettings.html#a00133b054398d265e7de7324a0b98899":[9,5,0,0,0,407,7],
 "structmeshlib_1_1FaceDistancesSettings.html#a00133b054398d265e7de7324a0b98899":[9,5,1,0,0,394,7],
-"structmeshlib_1_1FaceDistancesSettings.html#a12687a21bff50a5b4c27e26cf9fb87fc":[9,5,0,0,0,407,5],
-"structmeshlib_1_1FaceDistancesSettings.html#a12687a21bff50a5b4c27e26cf9fb87fc":[9,5,1,0,0,394,5]
+"structmeshlib_1_1FaceDistancesSettings.html#a12687a21bff50a5b4c27e26cf9fb87fc":[9,5,0,0,0,407,5]
 };

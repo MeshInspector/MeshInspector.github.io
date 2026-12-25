@@ -247,7 +247,7 @@ var NAVTREEINDEX18 =
 "std__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts_8rs.html":[9,5,2,0,0,1,3,378],
 "std__shared__ptr__MR__IComputePointsToDistanceVolumeByParts_8rs.html":[9,5,2,0,0,1,3,379],
 "std__shared__ptr__MR__IComputePointsToDistanceVolume_8rs.html":[9,5,2,0,0,1,3,377],
-"std__shared__ptr__MR__IFastWindingNumberByParts_8rs.html":[9,5,2,0,0,1,3,381],
-"std__shared__ptr__MR__IFastWindingNumber_8rs.html":[9,5,2,0,0,1,3,380],
-"std__shared__ptr__MR__IPointsToMeshProjector_8rs.html":[9,5,2,0,0,1,3,382]
+"std__shared__ptr__MR__IFastWindingNumberByIsoParts_8rs.html":[9,5,2,0,0,1,3,381],
+"std__shared__ptr__MR__IFastWindingNumberByParts_8rs.html":[9,5,2,0,0,1,3,382],
+"std__shared__ptr__MR__IFastWindingNumber_8rs.html":[9,5,2,0,0,1,3,380]
 };

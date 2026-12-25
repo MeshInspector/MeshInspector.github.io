@@ -381,6 +381,7 @@ var dir_042e8820f32b9b083191255bb15f9784 =
     [ "std_shared_ptr_MR_IComputePointsToDistanceVolumeByIsoParts.rs", "std__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts_8rs.html", "std__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts_8rs" ],
     [ "std_shared_ptr_MR_IComputePointsToDistanceVolumeByParts.rs", "std__shared__ptr__MR__IComputePointsToDistanceVolumeByParts_8rs.html", "std__shared__ptr__MR__IComputePointsToDistanceVolumeByParts_8rs" ],
     [ "std_shared_ptr_MR_IFastWindingNumber.rs", "std__shared__ptr__MR__IFastWindingNumber_8rs.html", "std__shared__ptr__MR__IFastWindingNumber_8rs" ],
+    [ "std_shared_ptr_MR_IFastWindingNumberByIsoParts.rs", "std__shared__ptr__MR__IFastWindingNumberByIsoParts_8rs.html", "std__shared__ptr__MR__IFastWindingNumberByIsoParts_8rs" ],
     [ "std_shared_ptr_MR_IFastWindingNumberByParts.rs", "std__shared__ptr__MR__IFastWindingNumberByParts_8rs.html", "std__shared__ptr__MR__IFastWindingNumberByParts_8rs" ],
     [ "std_shared_ptr_MR_IPointsToMeshProjector.rs", "std__shared__ptr__MR__IPointsToMeshProjector_8rs.html", "std__shared__ptr__MR__IPointsToMeshProjector_8rs" ],
     [ "std_shared_ptr_MR_LineObject.rs", "std__shared__ptr__MR__LineObject_8rs.html", "std__shared__ptr__MR__LineObject_8rs" ],

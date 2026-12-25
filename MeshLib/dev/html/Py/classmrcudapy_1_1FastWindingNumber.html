@@ -144,7 +144,7 @@ $(function(){initNavTree('classmrcudapy_1_1FastWindingNumber.html','','classmrcu
  <div class="center">
   <img src="classmrcudapy_1_1FastWindingNumber.png" usemap="#mrcudapy_2EFastWindingNumber_map" alt=""/>
   <map id="mrcudapy_2EFastWindingNumber_map" name="mrcudapy_2EFastWindingNumber_map">
-<area href="classmrcudapy_1_1ConstFastWindingNumber.html" alt="mrcudapy.ConstFastWindingNumber" shape="rect" coords="160,56,471,80"/>
+<area href="classmrcudapy_1_1ConstFastWindingNumber.html" alt="mrcudapy.ConstFastWindingNumber" shape="rect" coords="168,56,495,80"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -155,6 +155,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6eebfe26e72b1d92295af72c104b98e3" id="r_a6eebfe26e72b1d92295af72c104b98e3"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6eebfe26e72b1d92295af72c104b98e3">calcFromGrid</a> (self, meshlib.mrmeshpy.std_vector_float res, meshlib.mrmeshpy.ConstVector3i dims, meshlib.mrmeshpy.ConstAffineXf3f gridToMeshXf, float beta, meshlib.mrmeshpy.Const_func_bool_from_float cb)</td></tr>
 <tr class="memitem:a3cf073076fd9afb2e1502a4f0ab91a7c" id="r_a3cf073076fd9afb2e1502a4f0ab91a7c"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3cf073076fd9afb2e1502a4f0ab91a7c">calcFromGridByParts</a> (self, meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_Vector_float_Id_VoxelTag_Vector3_int_int resFunc, meshlib.mrmeshpy.ConstVector3i dims, meshlib.mrmeshpy.ConstAffineXf3f gridToMeshXf, float beta, int layerOverlap, meshlib.mrmeshpy.Const_func_bool_from_float cb)</td></tr>
 <tr class="memitem:acce53f6d3704791e4c63273108379966" id="r_acce53f6d3704791e4c63273108379966"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acce53f6d3704791e4c63273108379966">calcFromGridWithDistances</a> (self, meshlib.mrmeshpy.VoxelScalars res, meshlib.mrmeshpy.ConstVector3i dims, meshlib.mrmeshpy.ConstAffineXf3f gridToMeshXf, meshlib.mrmeshpy.ConstDistanceToMeshOptions options, meshlib.mrmeshpy.Const_func_bool_from_float cb)</td></tr>
+<tr class="memitem:a005d306f54cb680598d9600ecf31c5eb" id="r_a005d306f54cb680598d9600ecf31c5eb"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a005d306f54cb680598d9600ecf31c5eb">calcFromGridWithDistancesByIsoParts</a> (self, meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_IsoVolumePart addPart, float iso, meshlib.mrmeshpy.ConstVector3f voxelSize, meshlib.mrmeshpy.ConstVector3i dims, meshlib.mrmeshpy.ConstAffineXf3f gridToMeshXf, meshlib.mrmeshpy.ConstDistanceToMeshOptions options, meshlib.mrmeshpy.Const_func_bool_from_float cb)</td></tr>
 <tr class="memitem:a4b3b4108822e7ef2e892ca6b3a412330" id="r_a4b3b4108822e7ef2e892ca6b3a412330"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b3b4108822e7ef2e892ca6b3a412330">calcFromGridWithDistancesByParts</a> (self, meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_Vector_float_Id_VoxelTag_Vector3_int_int resFunc, meshlib.mrmeshpy.ConstVector3i dims, meshlib.mrmeshpy.ConstAffineXf3f gridToMeshXf, meshlib.mrmeshpy.ConstDistanceToMeshOptions options, int layerOverlap, meshlib.mrmeshpy.Const_func_bool_from_float cb)</td></tr>
 <tr class="memitem:a2568cfe2ba5cd69561fa192b51a8c921" id="r_a2568cfe2ba5cd69561fa192b51a8c921"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2568cfe2ba5cd69561fa192b51a8c921">calcFromVector</a> (self, meshlib.mrmeshpy.std_vector_float res, meshlib.mrmeshpy.Const_std_vector_Vector3_float points, float beta, meshlib.mrmeshpy.ConstFaceId skipFace, meshlib.mrmeshpy.Const_func_bool_from_float cb)</td></tr>
 <tr class="memitem:a6c3eed25e6ce06ceac91048e4b49d2e5" id="r_a6c3eed25e6ce06ceac91048e4b49d2e5"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c3eed25e6ce06ceac91048e4b49d2e5">calcSelfIntersections</a> (self, meshlib.mrmeshpy.FaceBitSet res, float beta, meshlib.mrmeshpy.Const_func_bool_from_float cb)</td></tr>
@@ -371,6 +372,58 @@ the class for fast approximate computation of winding number for a mesh (using i
       </table>
 </div><div class="memdoc">
 
+</div>
+</div>
+<a id="a005d306f54cb680598d9600ecf31c5eb" name="a005d306f54cb680598d9600ecf31c5eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a005d306f54cb680598d9600ecf31c5eb">&#9670;&#160;</a></span>calcFromGridWithDistancesByIsoParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrcudapy.FastWindingNumber.calcFromGridWithDistancesByIsoParts </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_IsoVolumePart</td>          <td class="paramname"><span class="paramname"><em>addPart</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.ConstVector3f</td>          <td class="paramname"><span class="paramname"><em>voxelSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.ConstVector3i</td>          <td class="paramname"><span class="paramname"><em>dims</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.ConstAffineXf3f</td>          <td class="paramname"><span class="paramname"><em>gridToMeshXf</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.ConstDistanceToMeshOptions</td>          <td class="paramname"><span class="paramname"><em>options</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.Const_func_bool_from_float</td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">see methods' descriptions in IFastWindingNumberByIsoParts
+</pre> 
 </div>
 </div>
 <a id="a4b3b4108822e7ef2e892ca6b3a412330" name="a4b3b4108822e7ef2e892ca6b3a412330"></a>

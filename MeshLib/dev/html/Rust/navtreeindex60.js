@@ -1,5 +1,6 @@
 var NAVTREEINDEX60 =
 {
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a64375b0dcf80c285ee81a1c6d54d93a8":[9,5,1,0,0,414,5],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a65b6b0ba847d7a92413738f2b67ebb4b":[9,5,0,0,0,427,3],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a65b6b0ba847d7a92413738f2b67ebb4b":[9,5,1,0,0,414,3],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a858e3aa0efc727bad56339ed0e77aaa5":[9,5,0,0,0,427,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX60 =
 "structmeshlib_1_1FindOutliersParams.html#aa7f3584ade1ecb5fe6290c1a9abcf6f6":[9,5,1,0,0,426,6],
 "structmeshlib_1_1FindOutliersParams.html#aac06db84eec65c7f5ad4c75729655642":[9,5,0,0,0,439,5],
 "structmeshlib_1_1FindOutliersParams.html#aac06db84eec65c7f5ad4c75729655642":[9,5,1,0,0,426,5],
-"structmeshlib_1_1FindOutliersParams.html#ab1485b0a11eed78f89952256c039c789":[9,5,0,0,0,439,10],
-"structmeshlib_1_1FindOutliersParams.html#ab1485b0a11eed78f89952256c039c789":[9,5,1,0,0,426,10]
+"structmeshlib_1_1FindOutliersParams.html#ab1485b0a11eed78f89952256c039c789":[9,5,0,0,0,439,10]
 };

@@ -1,6 +1,5 @@
 var std__function__expected__void__std__string__from__const__MR__IsoVolumePart__ref_8h =
 [
-    [ "MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref", "std__function__expected__void__std__string__from__const__MR__IsoVolumePart__ref_8h.html#ac7012d42d5e62b432be0d8a78c8a9385", null ],
     [ "MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref_Assign", "std__function__expected__void__std__string__from__const__MR__IsoVolumePart__ref_8h.html#a477711c1cc4f0e98c4e43a47097f779f", null ],
     [ "MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref_AssignEx", "std__function__expected__void__std__string__from__const__MR__IsoVolumePart__ref_8h.html#ad0c800ef6aa25baa1251a525cc06a865", null ],
     [ "MR_std_function_expected_void_std_string_from_const_MR_IsoVolumePart_ref_AssignFromAnother", "std__function__expected__void__std__string__from__const__MR__IsoVolumePart__ref_8h.html#a6b72d7993d7cfb38ff6e9c7108894af4", null ],

@@ -597,7 +597,9 @@ var hierarchy =
       ] ]
     ] ],
     [ "MR::IComputeToolDistance", "classMR_1_1IComputeToolDistance.html", [
-      [ "MR::Cuda::ComputeToolDistance", "classMR_1_1Cuda_1_1ComputeToolDistance.html", null ]
+      [ "MR::IComputeToolDistanceIsoPart", "classMR_1_1IComputeToolDistanceIsoPart.html", [
+        [ "MR::Cuda::ComputeToolDistance", "classMR_1_1Cuda_1_1ComputeToolDistance.html", null ]
+      ] ]
     ] ],
     [ "MR::IConnectable", "structMR_1_1IConnectable.html", [
       [ "MR::ConnectionHolder", "structMR_1_1ConnectionHolder.html", [
@@ -666,7 +668,9 @@ var hierarchy =
       [ "MR::FastWindingNumber", "classMR_1_1FastWindingNumber.html", null ]
     ] ],
     [ "MR::IFastWindingNumberByParts", "classMR_1_1IFastWindingNumberByParts.html", [
-      [ "MR::Cuda::FastWindingNumber", "classMR_1_1Cuda_1_1FastWindingNumber.html", null ]
+      [ "MR::IFastWindingNumberByIsoParts", "classMR_1_1IFastWindingNumberByIsoParts.html", [
+        [ "MR::Cuda::FastWindingNumber", "classMR_1_1Cuda_1_1FastWindingNumber.html", null ]
+      ] ]
     ] ],
     [ "MR::IFillContours2DPlanCache", "classMR_1_1IFillContours2DPlanCache.html", null ],
     [ "MR::IICPTreeIndexer", "classMR_1_1IICPTreeIndexer.html", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX57 =
 {
+"structmeshlib_1_1FaceDistancesSettings.html#a12687a21bff50a5b4c27e26cf9fb87fc":[9,5,1,0,0,394,5],
 "structmeshlib_1_1FaceDistancesSettings.html#a141eca22e7b2c89802c15d22832f4261":[9,5,0,0,0,407,3],
 "structmeshlib_1_1FaceDistancesSettings.html#a141eca22e7b2c89802c15d22832f4261":[9,5,1,0,0,394,3],
 "structmeshlib_1_1FaceDistancesSettings.html#a1c5012b33b3f1a8dab3f177c4f11809a":[9,5,0,0,0,407,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX57 =
 "structmeshlib_1_1FaceScalars.html#a59a4b5af044cf97e85705161034bedd2":[9,5,1,0,0,401,1],
 "structmeshlib_1_1FaceScalars.html#a65addd1b4414898e94dc3324e569c240":[9,5,0,0,0,414,10],
 "structmeshlib_1_1FaceScalars.html#a65addd1b4414898e94dc3324e569c240":[9,5,1,0,0,401,10],
-"structmeshlib_1_1FaceScalars.html#a6628050fb79c7eec9e1935829b082ff5":[9,5,0,0,0,414,0],
-"structmeshlib_1_1FaceScalars.html#a6628050fb79c7eec9e1935829b082ff5":[9,5,1,0,0,401,0]
+"structmeshlib_1_1FaceScalars.html#a6628050fb79c7eec9e1935829b082ff5":[9,5,0,0,0,414,0]
 };

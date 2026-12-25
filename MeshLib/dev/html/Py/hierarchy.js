@@ -2341,13 +2341,18 @@ var hierarchy =
         [ "mrcudapy.ComputePointsToDistanceVolume", "classmrcudapy_1_1ComputePointsToDistanceVolume.html", null ]
       ] ]
     ] ],
-    [ "meshlib.mrmeshpy.ConstIComputeToolDistance", null, [
+    [ "mrmeshpy.ConstIComputeToolDistance", "classmrmeshpy_1_1ConstIComputeToolDistance.html", [
+      [ "mrmeshpy.ConstIComputeToolDistanceIsoPart", "classmrmeshpy_1_1ConstIComputeToolDistanceIsoPart.html", [
+        [ "mrmeshpy.IComputeToolDistanceIsoPart", "classmrmeshpy_1_1IComputeToolDistanceIsoPart.html", null ]
+      ] ],
+      [ "mrmeshpy.IComputeToolDistance", "classmrmeshpy_1_1IComputeToolDistance.html", [
+        [ "mrmeshpy.IComputeToolDistanceIsoPart", "classmrmeshpy_1_1IComputeToolDistanceIsoPart.html", null ]
+      ] ]
+    ] ],
+    [ "meshlib.mrmeshpy.ConstIComputeToolDistanceIsoPart", null, [
       [ "mrcudapy.ConstComputeToolDistance", "classmrcudapy_1_1ConstComputeToolDistance.html", [
         [ "mrcudapy.ComputeToolDistance", "classmrcudapy_1_1ComputeToolDistance.html", null ]
       ] ]
-    ] ],
-    [ "mrmeshpy.ConstIComputeToolDistance", "classmrmeshpy_1_1ConstIComputeToolDistance.html", [
-      [ "mrmeshpy.IComputeToolDistance", "classmrmeshpy_1_1IComputeToolDistance.html", null ]
     ] ],
     [ "mrmeshpy.ConstICP", "classmrmeshpy_1_1ConstICP.html", [
       [ "mrmeshpy.ICP", "classmrmeshpy_1_1ICP.html", null ]
@@ -2391,11 +2396,16 @@ var hierarchy =
         [ "mrmeshpy.FastWindingNumber", "classmrmeshpy_1_1FastWindingNumber.html", null ]
       ] ]
     ] ],
-    [ "meshlib.mrmeshpy.ConstIFastWindingNumberByParts", null, [
+    [ "meshlib.mrmeshpy.ConstIFastWindingNumberByIsoParts", null, [
       [ "mrcudapy.ConstFastWindingNumber", "classmrcudapy_1_1ConstFastWindingNumber.html", null ]
     ] ],
     [ "mrmeshpy.ConstIFastWindingNumberByParts", "classmrmeshpy_1_1ConstIFastWindingNumberByParts.html", [
-      [ "mrmeshpy.IFastWindingNumberByParts", "classmrmeshpy_1_1IFastWindingNumberByParts.html", null ]
+      [ "mrmeshpy.ConstIFastWindingNumberByIsoParts", "classmrmeshpy_1_1ConstIFastWindingNumberByIsoParts.html", [
+        [ "mrmeshpy.IFastWindingNumberByIsoParts", "classmrmeshpy_1_1IFastWindingNumberByIsoParts.html", null ]
+      ] ],
+      [ "mrmeshpy.IFastWindingNumberByParts", "classmrmeshpy_1_1IFastWindingNumberByParts.html", [
+        [ "mrmeshpy.IFastWindingNumberByIsoParts", "classmrmeshpy_1_1IFastWindingNumberByIsoParts.html", null ]
+      ] ]
     ] ],
     [ "mrmeshpy.ConstIFillContours2DPlanCache", "classmrmeshpy_1_1ConstIFillContours2DPlanCache.html", [
       [ "mrmeshpy.IFillContours2DPlanCache", "classmrmeshpy_1_1IFillContours2DPlanCache.html", null ]
@@ -4538,13 +4548,13 @@ var hierarchy =
     [ "meshlib.mrmeshpy.IComputePointsToDistanceVolumeByIsoParts", null, [
       [ "mrcudapy.ComputePointsToDistanceVolume", "classmrcudapy_1_1ComputePointsToDistanceVolume.html", null ]
     ] ],
-    [ "meshlib.mrmeshpy.IComputeToolDistance", null, [
+    [ "meshlib.mrmeshpy.IComputeToolDistanceIsoPart", null, [
       [ "mrcudapy.ComputeToolDistance", "classmrcudapy_1_1ComputeToolDistance.html", null ]
     ] ],
     [ "meshlib.mrmeshpy.IFastWindingNumber", null, [
       [ "mrcudapy.FastWindingNumber", "classmrcudapy_1_1FastWindingNumber.html", null ]
     ] ],
-    [ "meshlib.mrmeshpy.IFastWindingNumberByParts", null, [
+    [ "meshlib.mrmeshpy.IFastWindingNumberByIsoParts", null, [
       [ "mrcudapy.FastWindingNumber", "classmrcudapy_1_1FastWindingNumber.html", null ]
     ] ],
     [ "mrmeshpy.ImageLoad", "classmrmeshpy_1_1ImageLoad.html", null ],

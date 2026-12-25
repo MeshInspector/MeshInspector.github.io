@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a6e356c18ebfd8165bf2ef92e6514fbcf":[9,5,1,0,0,134,12],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a7da454770fda3e475ddd95e0c0887eca":[9,5,0,0,0,147,2],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a7da454770fda3e475ddd95e0c0887eca":[9,5,1,0,0,134,2],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a80393814630f4c290fb7ade72670b76d":[9,5,0,0,0,147,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeFacesColorMapAction.html#a74ad062338c51ad22ea028c61b9cdc98":[9,5,1,0,0,144,1],
 "structmeshlib_1_1ChangeFacesColorMapAction.html#a784519450d0eea1a048357b6ee537622":[9,5,0,0,0,157,3],
 "structmeshlib_1_1ChangeFacesColorMapAction.html#a784519450d0eea1a048357b6ee537622":[9,5,1,0,0,144,3],
-"structmeshlib_1_1ChangeFacesColorMapAction.html#ad32a2348c8244b8d066d898305b33c64":[9,5,0,0,0,157,2],
-"structmeshlib_1_1ChangeFacesColorMapAction.html#ad32a2348c8244b8d066d898305b33c64":[9,5,1,0,0,144,2]
+"structmeshlib_1_1ChangeFacesColorMapAction.html#ad32a2348c8244b8d066d898305b33c64":[9,5,0,0,0,157,2]
 };

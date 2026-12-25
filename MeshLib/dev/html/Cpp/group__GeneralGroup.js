@@ -289,6 +289,7 @@ var group__GeneralGroup =
       [ "calcFromGrid", "group__GeneralGroup.html#gabd68d68907fa3adfa59ccdfdaac6a411", null ],
       [ "calcFromGridByParts", "group__GeneralGroup.html#ga8c3b5f15fbc77a2de0bac5079dff34ae", null ],
       [ "calcFromGridWithDistances", "group__GeneralGroup.html#gaf0772417f39c8dbe3c9802d556dd0e60", null ],
+      [ "calcFromGridWithDistancesByIsoParts", "group__GeneralGroup.html#ga1b4154ae21136ab08688a7900c9be9e8", null ],
       [ "calcFromGridWithDistancesByParts", "group__GeneralGroup.html#ga63c5ae376912a54421b0782d78d1887e", null ],
       [ "calcFromVector", "group__GeneralGroup.html#ga15f58d9207b801cb705f5a5dd92f7a49", null ],
       [ "calcSelfIntersections", "group__GeneralGroup.html#ga4344f92ac61dce4eba52a71d5cab43ae", null ]
@@ -1618,6 +1619,9 @@ var group__GeneralGroup =
       [ "~IFastWindingNumberByParts", "group__GeneralGroup.html#gaf7e578881fbad35e93b36ab0a2697c1c", null ],
       [ "calcFromGridByParts", "group__GeneralGroup.html#ga3cd5d444973254e7b31ab81917f07329", null ],
       [ "calcFromGridWithDistancesByParts", "group__GeneralGroup.html#ga91d50343ae8805a878c0dac2b8ff0802", null ]
+    ] ],
+    [ "MR::IFastWindingNumberByIsoParts", "classMR_1_1IFastWindingNumberByIsoParts.html", [
+      [ "calcFromGridWithDistancesByIsoParts", "group__GeneralGroup.html#gaafe9ad3c4f7ade131beac86352a8ee19", null ]
     ] ],
     [ "MR::ObjKindTraits< X >", "structMR_1_1ObjKindTraits.html", null ],
     [ "MR::ObjKindTraits< FeaturesObjectKind::Point >", "structMR_1_1ObjKindTraits_3_01FeaturesObjectKind_1_1Point_01_4.html", [
@@ -9491,6 +9495,9 @@ var group__GeneralGroup =
       [ "prepare", "group__GeneralGroup.html#ga8ea4d968e93876e24b36709e9324f596", null ],
       [ "prepare", "group__GeneralGroup.html#gaf4e1c6d89878989a6012b5d845adcd1a", null ]
     ] ],
+    [ "MR::IComputeToolDistanceIsoPart", "classMR_1_1IComputeToolDistanceIsoPart.html", [
+      [ "computeToolDistanceIsoPart", "group__GeneralGroup.html#gab584540fc71c122e6d1b2253a58df3c3", null ]
+    ] ],
     [ "MR::DentalId", "classMR_1_1DentalId.html", [
       [ "fdi", "group__GeneralGroup.html#gad07f8d74aa4b88b05ff7a3d140d28d3c", null ],
       [ "operator<=>", "group__GeneralGroup.html#gacb5eda56f7e3d5431beb8907ebb05639", null ]
@@ -11845,6 +11852,8 @@ var group__GeneralGroup =
     [ "MR::Cuda::FastWindingNumber::calcFromGridWithDistances", "group__GeneralGroup.html#gaf0772417f39c8dbe3c9802d556dd0e60", null ],
     [ "MR::FastWindingNumber::calcFromGridWithDistances", "group__GeneralGroup.html#gaf482e2b320252c726c7678f7a29b9a39", null ],
     [ "MR::IFastWindingNumber::calcFromGridWithDistances", "group__GeneralGroup.html#ga51462e38c8a3a0f48c9e4209227e378a", null ],
+    [ "MR::Cuda::FastWindingNumber::calcFromGridWithDistancesByIsoParts", "group__GeneralGroup.html#ga1b4154ae21136ab08688a7900c9be9e8", null ],
+    [ "MR::IFastWindingNumberByIsoParts::calcFromGridWithDistancesByIsoParts", "group__GeneralGroup.html#gaafe9ad3c4f7ade131beac86352a8ee19", null ],
     [ "MR::Cuda::FastWindingNumber::calcFromGridWithDistancesByParts", "group__GeneralGroup.html#ga63c5ae376912a54421b0782d78d1887e", null ],
     [ "MR::IFastWindingNumberByParts::calcFromGridWithDistancesByParts", "group__GeneralGroup.html#ga91d50343ae8805a878c0dac2b8ff0802", null ],
     [ "MR::Cuda::FastWindingNumber::calcFromVector", "group__GeneralGroup.html#ga15f58d9207b801cb705f5a5dd92f7a49", null ],
@@ -12165,6 +12174,7 @@ var group__GeneralGroup =
     [ "MR::computeSweptVolumeWithMeshMovement", "group__GeneralGroup.html#gac72b9b05041cc9229cb46ef3216d254f", null ],
     [ "MR::computeThicknessAtVertices", "group__GeneralGroup.html#ga5e2827e893913cd78c58f7d5841bcf6e", null ],
     [ "MR::IComputeToolDistance::computeToolDistance", "group__GeneralGroup.html#ga7de3c227bc305585e2805adbafdf54a2", null ],
+    [ "MR::IComputeToolDistanceIsoPart::computeToolDistanceIsoPart", "group__GeneralGroup.html#gab584540fc71c122e6d1b2253a58df3c3", null ],
     [ "MR::computeTopologyMetrics", "group__GeneralGroup.html#ga77605bb531f6131f7c698abbb8dc9d8f", null ],
     [ "MR::computeTreeLoopLeftAreas", "group__GeneralGroup.html#ga057a6b9ebd2b018c5b14181e28624df3", null ],
     [ "MR::computeTrianglesRepetitions", "group__GeneralGroup.html#ga877a9f90ad1efc5a87c776436e975765", null ],

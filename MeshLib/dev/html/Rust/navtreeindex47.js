@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"structmeshlib_1_1DecimateSettings.html#afe0f08d0ee63f50b17a8fa430ccca994":[9,5,1,0,0,245,62],
 "structmeshlib_1_1DecimateSettings.html#aff3b41e4cb0e8ced8ce9a9573ee0fc86":[9,5,0,0,0,258,38],
 "structmeshlib_1_1DecimateSettings.html#aff3b41e4cb0e8ced8ce9a9573ee0fc86":[9,5,1,0,0,245,38],
 "structmeshlib_1_1DecimateStrategy.html":[9,5,0,0,0,259],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "structmeshlib_1_1DihedralAngleProcessParams.html#a682d231849e89970bb3cea5bc85f7b49":[9,5,1,0,0,255,4],
 "structmeshlib_1_1DihedralAngleProcessParams.html#a686d8644df4872fbbd41649327024de8":[9,5,0,0,0,268,5],
 "structmeshlib_1_1DihedralAngleProcessParams.html#a686d8644df4872fbbd41649327024de8":[9,5,1,0,0,255,5],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a77f0de87e1ce7832d6db03188df69bf4":[9,5,0,0,0,268,3],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a77f0de87e1ce7832d6db03188df69bf4":[9,5,1,0,0,255,3]
+"structmeshlib_1_1DihedralAngleProcessParams.html#a77f0de87e1ce7832d6db03188df69bf4":[9,5,0,0,0,268,3]
 };

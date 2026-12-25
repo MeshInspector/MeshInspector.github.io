@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"structmeshlib_1_1FeatureObject.html#a4d4794a7d79566e7b35a8da2ce2aa6fb":[9,5,1,0,0,408,96],
 "structmeshlib_1_1FeatureObject.html#a4e6a7875fb62fe571be48980f259244e":[9,5,0,0,0,421,59],
 "structmeshlib_1_1FeatureObject.html#a4e6a7875fb62fe571be48980f259244e":[9,5,1,0,0,408,59],
 "structmeshlib_1_1FeatureObject.html#a4fdb22744a50ffcd42f610ca578ce4c3":[9,5,0,0,0,421,91],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a534032e25f5bfd189d6a365fb7623217":[9,5,1,0,0,414,1],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a5d5b02159a71da7ae98ffb604b4dc458":[9,5,0,0,0,427,7],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a5d5b02159a71da7ae98ffb604b4dc458":[9,5,1,0,0,414,7],
-"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a64375b0dcf80c285ee81a1c6d54d93a8":[9,5,0,0,0,427,5],
-"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a64375b0dcf80c285ee81a1c6d54d93a8":[9,5,1,0,0,414,5]
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a64375b0dcf80c285ee81a1c6d54d93a8":[9,5,0,0,0,427,5]
 };
