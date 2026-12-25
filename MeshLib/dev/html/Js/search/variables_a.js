@@ -23,9 +23,10 @@ var searchData=
   ['lodistlimitsq_20',['loDistLimitSq',['../classFindProjectionOnPointsSettings.html#ac51a3b21b1773f3b660e85de256424a5',1,'FindProjectionOnPointsSettings::loDistLimitSq'],['../classMeshProjectionParameters.html#a232fe38ccfd0f04e1c022fa6d6b0da04',1,'MeshProjectionParameters::loDistLimitSq'],['../classShrinkwrapParameters.html#ad0cf729f286f7dd5ef323f38e648856a',1,'ShrinkwrapParameters::loDistLimitSq']]],
   ['looptype_21',['loopType',['../classDetectTunnelSettings.html#ae1ef0d7a6b54eead93a9b1a9bdaa67a9',1,'DetectTunnelSettings']]],
   ['lorg_22',['lOrg',['../classPlanarTriangulation_1_1IntersectionInfo.html#a5c153f6742b6f1c803de8db27387cc70',1,'PlanarTriangulation::IntersectionInfo::lOrg'],['../classOffsetContoursOrigins.html#ac951ecc40113055f1be5433d228424c2',1,'OffsetContoursOrigins::lOrg']]],
-  ['lowestbdlevel_23',['lowestBdLevel',['../classWatershedGraph__BasinInfo.html#a895a763be96065e79f4926c22fde5a68',1,'WatershedGraph_BasinInfo']]],
-  ['lowestlevel_24',['lowestLevel',['../classWatershedGraph__BasinInfo.html#ab2e6cea1f22bac1dc771fa6988b69806',1,'WatershedGraph_BasinInfo']]],
-  ['lowestvert_25',['lowestVert',['../classWatershedGraph__BasinInfo.html#ad026010b058a88b58f3e320fe1235443',1,'WatershedGraph_BasinInfo::lowestVert'],['../classWatershedGraph__BdInfo.html#ad273db51b80af349b88c4a6ecc2670cc',1,'WatershedGraph_BdInfo::lowestVert']]],
-  ['lratio_26',['lRatio',['../classPlanarTriangulation_1_1IntersectionInfo.html#a841d44d6aed9a96ba0f9644a3dc784c6',1,'PlanarTriangulation::IntersectionInfo::lRatio'],['../classOffsetContoursOrigins.html#a49d5a4be3cffcd50f4eea181841549cc',1,'OffsetContoursOrigins::lRatio']]],
-  ['luttype_27',['lutType',['../classObjectVoxels__VolumeRenderingParams.html#a677036b77a701876b5590baef03d18d4',1,'ObjectVoxels_VolumeRenderingParams']]]
+  ['loweriso_23',['lowerIso',['../classIsoVolumePart.html#a1fb779285be6dd8c0f60b301e213a286',1,'IsoVolumePart']]],
+  ['lowestbdlevel_24',['lowestBdLevel',['../classWatershedGraph__BasinInfo.html#a895a763be96065e79f4926c22fde5a68',1,'WatershedGraph_BasinInfo']]],
+  ['lowestlevel_25',['lowestLevel',['../classWatershedGraph__BasinInfo.html#ab2e6cea1f22bac1dc771fa6988b69806',1,'WatershedGraph_BasinInfo']]],
+  ['lowestvert_26',['lowestVert',['../classWatershedGraph__BasinInfo.html#ad026010b058a88b58f3e320fe1235443',1,'WatershedGraph_BasinInfo::lowestVert'],['../classWatershedGraph__BdInfo.html#ad273db51b80af349b88c4a6ecc2670cc',1,'WatershedGraph_BdInfo::lowestVert']]],
+  ['lratio_27',['lRatio',['../classPlanarTriangulation_1_1IntersectionInfo.html#a841d44d6aed9a96ba0f9644a3dc784c6',1,'PlanarTriangulation::IntersectionInfo::lRatio'],['../classOffsetContoursOrigins.html#a49d5a4be3cffcd50f4eea181841549cc',1,'OffsetContoursOrigins::lRatio']]],
+  ['luttype_28',['lutType',['../classObjectVoxels__VolumeRenderingParams.html#a677036b77a701876b5590baef03d18d4',1,'ObjectVoxels_VolumeRenderingParams']]]
 ];

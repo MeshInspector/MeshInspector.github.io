@@ -1124,6 +1124,9 @@ var hierarchy =
       [ "MR.Const_IComputePointsToDistanceVolume", "classMR_1_1Const__IComputePointsToDistanceVolume.html", [
         [ "MR.IComputePointsToDistanceVolume", "classMR_1_1IComputePointsToDistanceVolume.html", null ]
       ] ],
+      [ "MR.Const_IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1Const__IComputePointsToDistanceVolumeByIsoParts.html", [
+        [ "MR.IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html", null ]
+      ] ],
       [ "MR.Const_IComputePointsToDistanceVolumeByParts", "classMR_1_1Const__IComputePointsToDistanceVolumeByParts.html", [
         [ "MR.IComputePointsToDistanceVolumeByParts", "classMR_1_1IComputePointsToDistanceVolumeByParts.html", null ]
       ] ],
@@ -1234,6 +1237,9 @@ var hierarchy =
       ] ],
       [ "MR.Const_IsVisualizeMaskEnum_MRVisualizeMaskType", "classMR_1_1Const__IsVisualizeMaskEnum__MRVisualizeMaskType.html", [
         [ "MR.IsVisualizeMaskEnum_MRVisualizeMaskType", "classMR_1_1IsVisualizeMaskEnum__MRVisualizeMaskType.html", null ]
+      ] ],
+      [ "MR.Const_IsoVolumePart", "classMR_1_1Const__IsoVolumePart.html", [
+        [ "MR.IsoVolumePart", "classMR_1_1IsoVolumePart.html", null ]
       ] ],
       [ "MR.Const_IteratorRange_MRChunkIterator", "classMR_1_1Const__IteratorRange__MRChunkIterator.html", [
         [ "MR.IteratorRange_MRChunkIterator", "classMR_1_1IteratorRange__MRChunkIterator.html", null ]
@@ -2676,6 +2682,9 @@ var hierarchy =
       [ "MR.Const_Vector_MRVertId_MREdgeId", "classMR_1_1Const__Vector__MRVertId__MREdgeId.html", [
         [ "MR.Vector_MRVertId_MREdgeId", "classMR_1_1Vector__MRVertId__MREdgeId.html", null ]
       ] ],
+      [ "MR.Const_Vector_MRVoxelCrossing", "classMR_1_1Const__Vector__MRVoxelCrossing.html", [
+        [ "MR.Vector_MRVoxelCrossing", "classMR_1_1Vector__MRVoxelCrossing.html", null ]
+      ] ],
       [ "MR.Const_Vector_MRVoxelId_MRFaceId", "classMR_1_1Const__Vector__MRVoxelId__MRFaceId.html", [
         [ "MR.Vector_MRVoxelId_MRFaceId", "classMR_1_1Vector__MRVoxelId__MRFaceId.html", null ]
       ] ],
@@ -2777,6 +2786,9 @@ var hierarchy =
       ] ],
       [ "MR.Const_VoxelBitSet", "classMR_1_1Const__VoxelBitSet.html", [
         [ "MR.VoxelBitSet", "classMR_1_1VoxelBitSet.html", null ]
+      ] ],
+      [ "MR.Const_VoxelCrossing", "classMR_1_1Const__VoxelCrossing.html", [
+        [ "MR.VoxelCrossing", "classMR_1_1VoxelCrossing.html", null ]
       ] ],
       [ "MR.Const_VoxelLocation", "classMR_1_1Const__VoxelLocation.html", [
         [ "MR.VoxelLocation", "classMR_1_1VoxelLocation.html", null ]
@@ -3270,6 +3282,7 @@ var hierarchy =
       [ "MR.Const_Vector_MRVectorStdVectorMRObjVertIdMRIdMRICPElemtTag_Int", "classMR_1_1Const__Vector__MRVectorStdVectorMRObjVertIdMRIdMRICPElemtTag__Int.html", null ],
       [ "MR.Const_Vector_MRVertId", "classMR_1_1Const__Vector__MRVertId.html", null ],
       [ "MR.Const_Vector_MRVertId_MREdgeId", "classMR_1_1Const__Vector__MRVertId__MREdgeId.html", null ],
+      [ "MR.Const_Vector_MRVoxelCrossing", "classMR_1_1Const__Vector__MRVoxelCrossing.html", null ],
       [ "MR.Const_Vector_MRVoxelId_MRFaceId", "classMR_1_1Const__Vector__MRVoxelId__MRFaceId.html", null ],
       [ "MR.Const_Vector_MRVoxelId_MRVoxelId", "classMR_1_1Const__Vector__MRVoxelId__MRVoxelId.html", null ],
       [ "MR.Const_Vector_StdArrayFloat33_MRVertId", "classMR_1_1Const__Vector__StdArrayFloat33__MRVertId.html", null ],
@@ -3364,6 +3377,7 @@ var hierarchy =
       [ "MR.Vector_MRVectorStdVectorMRObjVertIdMRIdMRICPElemtTag_Int", "classMR_1_1Vector__MRVectorStdVectorMRObjVertIdMRIdMRICPElemtTag__Int.html", null ],
       [ "MR.Vector_MRVertId", "classMR_1_1Vector__MRVertId.html", null ],
       [ "MR.Vector_MRVertId_MREdgeId", "classMR_1_1Vector__MRVertId__MREdgeId.html", null ],
+      [ "MR.Vector_MRVoxelCrossing", "classMR_1_1Vector__MRVoxelCrossing.html", null ],
       [ "MR.Vector_MRVoxelId_MRFaceId", "classMR_1_1Vector__MRVoxelId__MRFaceId.html", null ],
       [ "MR.Vector_MRVoxelId_MRVoxelId", "classMR_1_1Vector__MRVoxelId__MRVoxelId.html", null ],
       [ "MR.Vector_StdArrayFloat33_MRVertId", "classMR_1_1Vector__StdArrayFloat33__MRVertId.html", null ],
@@ -4097,6 +4111,7 @@ var hierarchy =
       [ "MR.Const_ICPProperties", "classMR_1_1Const__ICPProperties.html", null ],
       [ "MR.Const_IComputePointsToDistanceFunctionVolume", "classMR_1_1Const__IComputePointsToDistanceFunctionVolume.html", null ],
       [ "MR.Const_IComputePointsToDistanceVolume", "classMR_1_1Const__IComputePointsToDistanceVolume.html", null ],
+      [ "MR.Const_IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1Const__IComputePointsToDistanceVolumeByIsoParts.html", null ],
       [ "MR.Const_IComputePointsToDistanceVolumeByParts", "classMR_1_1Const__IComputePointsToDistanceVolumeByParts.html", null ],
       [ "MR.Const_IComputeToolDistance", "classMR_1_1Const__IComputeToolDistance.html", null ],
       [ "MR.Const_IFastWindingNumber", "classMR_1_1Const__IFastWindingNumber.html", null ],
@@ -4134,6 +4149,7 @@ var hierarchy =
       [ "MR.Const_IsVisualizeMaskEnum_MRPointMeasurementVisualizePropertyType", "classMR_1_1Const__IsVisualizeMaskEnum__MRPointMeasurementVisualizePropertyType.html", null ],
       [ "MR.Const_IsVisualizeMaskEnum_MRPointsVisualizePropertyType", "classMR_1_1Const__IsVisualizeMaskEnum__MRPointsVisualizePropertyType.html", null ],
       [ "MR.Const_IsVisualizeMaskEnum_MRVisualizeMaskType", "classMR_1_1Const__IsVisualizeMaskEnum__MRVisualizeMaskType.html", null ],
+      [ "MR.Const_IsoVolumePart", "classMR_1_1Const__IsoVolumePart.html", null ],
       [ "MR.Const_IteratorRange_MRChunkIterator", "classMR_1_1Const__IteratorRange__MRChunkIterator.html", null ],
       [ "MR.Const_IteratorRange_MRPolylineUndirectedEdgeIterator", "classMR_1_1Const__IteratorRange__MRPolylineUndirectedEdgeIterator.html", null ],
       [ "MR.Const_IteratorRange_MRRingIteratorMRNextEdgeSameLeft", "classMR_1_1Const__IteratorRange__MRRingIteratorMRNextEdgeSameLeft.html", null ],
@@ -4621,6 +4637,7 @@ var hierarchy =
       [ "MR.Const_Vector_MRVectorStdVectorMRObjVertIdMRIdMRICPElemtTag_Int", "classMR_1_1Const__Vector__MRVectorStdVectorMRObjVertIdMRIdMRICPElemtTag__Int.html", null ],
       [ "MR.Const_Vector_MRVertId", "classMR_1_1Const__Vector__MRVertId.html", null ],
       [ "MR.Const_Vector_MRVertId_MREdgeId", "classMR_1_1Const__Vector__MRVertId__MREdgeId.html", null ],
+      [ "MR.Const_Vector_MRVoxelCrossing", "classMR_1_1Const__Vector__MRVoxelCrossing.html", null ],
       [ "MR.Const_Vector_MRVoxelId_MRFaceId", "classMR_1_1Const__Vector__MRVoxelId__MRFaceId.html", null ],
       [ "MR.Const_Vector_MRVoxelId_MRVoxelId", "classMR_1_1Const__Vector__MRVoxelId__MRVoxelId.html", null ],
       [ "MR.Const_Vector_StdArrayFloat33_MRVertId", "classMR_1_1Const__Vector__StdArrayFloat33__MRVertId.html", null ],
@@ -4655,6 +4672,7 @@ var hierarchy =
       [ "MR.Const_VolumeSegmenter", "classMR_1_1Const__VolumeSegmenter.html", null ],
       [ "MR.Const_VolumeToMeshByPartsSettings", "classMR_1_1Const__VolumeToMeshByPartsSettings.html", null ],
       [ "MR.Const_VoxelBitSet", "classMR_1_1Const__VoxelBitSet.html", null ],
+      [ "MR.Const_VoxelCrossing", "classMR_1_1Const__VoxelCrossing.html", null ],
       [ "MR.Const_VoxelLocation", "classMR_1_1Const__VoxelLocation.html", null ],
       [ "MR.Const_VoxelMetricParameters", "classMR_1_1Const__VoxelMetricParameters.html", null ],
       [ "MR.Const_VoxelScalars", "classMR_1_1Const__VoxelScalars.html", null ],

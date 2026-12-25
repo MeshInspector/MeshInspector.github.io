@@ -167,6 +167,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a86892bd445efe0b1c5b4ace3361254f7" id="r_a86892bd445efe0b1c5b4ace3361254f7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a86892bd445efe0b1c5b4ace3361254f7">compute_sky_view_factor</a> (terrain:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, samples:&amp;<a class="el" href="structmeshlib_1_1VertCoords.html">meshlib::VertCoords</a>, validSamples:&amp;<a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a>, skyPatches:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__SkyPatch.html">meshlib::std_vector_MR_SkyPatch</a>, outSkyRays:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BitSet.html">meshlib::BitSet</a> &gt;, outIntersections:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__MR__MeshIntersectionResult.html">meshlib::std_vector_MR_MeshIntersectionResult</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1VertScalars.html">meshlib::VertScalars</a> &gt;</td></tr>
 <tr class="memitem:a5e9629b6b297ecf4356494b828f837a4" id="r_a5e9629b6b297ecf4356494b828f837a4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e9629b6b297ecf4356494b828f837a4">find_sky_rays</a> (terrain:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, samples:&amp;<a class="el" href="structmeshlib_1_1VertCoords.html">meshlib::VertCoords</a>, validSamples:&amp;<a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a>, skyPatches:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__SkyPatch.html">meshlib::std_vector_MR_SkyPatch</a>, outIntersections:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__MR__MeshIntersectionResult.html">meshlib::std_vector_MR_MeshIntersectionResult</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BitSet.html">meshlib::BitSet</a> &gt;</td></tr>
 <tr class="memitem:a3f517e4b3bb6e1b023e7b9b5cf0fe287" id="r_a3f517e4b3bb6e1b023e7b9b5cf0fe287"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f517e4b3bb6e1b023e7b9b5cf0fe287">negate_picture</a> (image:&amp;mut <a class="el" href="structmeshlib_1_1Image.html">meshlib::Image</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
+<tr class="memitem:abf833959fec87c64a40bf508c45ddc44" id="r_abf833959fec87c64a40bf508c45ddc44"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf833959fec87c64a40bf508c45ddc44">pack_volume_part</a> (values:&amp;<a class="el" href="structmeshlib_1_1VoxelScalars.html">meshlib::VoxelScalars</a>, dims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a>, voxelSize:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a>, iso:f32) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__IsoVolumePart__std__string.html">meshlib::expected_MR_IsoVolumePart_std_string</a> &gt;</td></tr>
 <tr class="memitem:a672c4b3b4ee7bf329ca6efe7b723ded7" id="r_a672c4b3b4ee7bf329ca6efe7b723ded7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a672c4b3b4ee7bf329ca6efe7b723ded7">load_mr_cuda_dll</a> ()</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
@@ -631,6 +632,39 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>This function inverts <a class="el" href="structmeshlib_1_1Color.html">Color</a> value (255 - value in each channel except alpha) Generated from function <span class="tt">MR::Cuda::negatePicture</span>.</p>
 <p>Calls <span class="tt">MR_Cuda_negatePicture()</span>. </p>
+
+</div>
+</div>
+<a id="abf833959fec87c64a40bf508c45ddc44" name="abf833959fec87c64a40bf508c45ddc44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abf833959fec87c64a40bf508c45ddc44">&#9670;&#160;</a></span>pack_volume_part()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::cuda::pack_volume_part </td>
+          <td>(</td>
+          <td class="paramtype">values:&amp;<a class="el" href="structmeshlib_1_1VoxelScalars.html">meshlib::VoxelScalars</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">dims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">voxelSize:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">iso:f32</td>          <td class="paramname"><span class="paramname"><em></em></span>&#160;) -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__IsoVolumePart__std__string.html">meshlib::expected_MR_IsoVolumePart_std_string</a> &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>This function reduces a part of a volume by VolumePacker, which is not exported Generated from function <span class="tt">MR::Cuda::packVolumePart</span>.</p>
+<p>Calls <span class="tt">MR_Cuda_packVolumePart()</span>. </p>
 
 </div>
 </div>

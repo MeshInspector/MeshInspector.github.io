@@ -160,6 +160,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memdesc:a7c69ed6465c11c8d303966db1fe8952b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt">MR::MarchingCubesByParts::operator=</span>.  <br /></td></tr>
 <tr class="memitem:aa5299e6762e6fd90d072b7d54e867f2a" id="r_aa5299e6762e6fd90d072b7d54e867f2a"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa5299e6762e6fd90d072b7d54e867f2a">addPart</a> (<a class="el" href="classMR_1_1Const__SimpleVolume.html">MR.Const_SimpleVolume</a> part)</td></tr>
 <tr class="memdesc:aa5299e6762e6fd90d072b7d54e867f2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds one more part of volume into consideration, with first z=<a class="el" href="classMR_1_1Const__MarchingCubesByParts.html#af161e375b7144211ded79c225354112b" title="the last z-layer of the previous part and the first z-layer of the next part Generated from method MR...">nextZ()</a> Generated from method <span class="tt"><a class="el" href="#aa5299e6762e6fd90d072b7d54e867f2a" title="adds one more part of volume into consideration, with first z=nextZ() Generated from method MR....">MR.MarchingCubesByParts.addPart</a></span>.  <br /></td></tr>
+<tr class="memitem:a2d27bcba57a7788f4039808765f5df4c" id="r_a2d27bcba57a7788f4039808765f5df4c"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2d27bcba57a7788f4039808765f5df4c">addIsoPart</a> (<a class="el" href="classMR_1_1Const__IsoVolumePart.html">MR.Const_IsoVolumePart</a> part)</td></tr>
+<tr class="memdesc:a2d27bcba57a7788f4039808765f5df4c"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as <a class="el" href="#aa5299e6762e6fd90d072b7d54e867f2a">addPart</a> for a part already reduced with the same iso-value as in the parameters Generated from method <span class="tt"><a class="el" href="#a2d27bcba57a7788f4039808765f5df4c" title="same as addPart for a part already reduced with the same iso-value as in the parameters Generated fro...">MR.MarchingCubesByParts.addIsoPart</a></span>.  <br /></td></tr>
 <tr class="memitem:a8cfcd7c18166f2f8aedb84d88182a027" id="r_a8cfcd7c18166f2f8aedb84d88182a027"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1TriMesh.html">MR.TriMesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8cfcd7c18166f2f8aedb84d88182a027">finalize</a> ()</td></tr>
 <tr class="memdesc:a8cfcd7c18166f2f8aedb84d88182a027"><td class="mdescLeft">&#160;</td><td class="mdescRight">finishes processing and outputs produced trimesh Generated from method <span class="tt"><a class="el" href="#a8cfcd7c18166f2f8aedb84d88182a027" title="finishes processing and outputs produced trimesh Generated from method MR.MarchingCubesByParts....">MR.MarchingCubesByParts.finalize</a></span>.  <br /></td></tr>
 <tr class="inherit_header pub_methods_classMR_1_1Const__MarchingCubesByParts"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_methods_classMR_1_1Const__MarchingCubesByParts')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Public Member Functions inherited from <a class="el" href="classMR_1_1Const__MarchingCubesByParts.html">MR.Const_MarchingCubesByParts</a></td></tr>
@@ -251,6 +253,33 @@ Additional Inherited Members</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="a2d27bcba57a7788f4039808765f5df4c" name="a2d27bcba57a7788f4039808765f5df4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2d27bcba57a7788f4039808765f5df4c">&#9670;&#160;</a></span>addIsoPart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe void MR.MarchingCubesByParts.addIsoPart </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__IsoVolumePart.html">MR.Const_IsoVolumePart</a></td>          <td class="paramname"><span class="paramname"><em>part</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>same as <a class="el" href="#aa5299e6762e6fd90d072b7d54e867f2a">addPart</a> for a part already reduced with the same iso-value as in the parameters Generated from method <span class="tt"><a class="el" href="#a2d27bcba57a7788f4039808765f5df4c" title="same as addPart for a part already reduced with the same iso-value as in the parameters Generated fro...">MR.MarchingCubesByParts.addIsoPart</a></span>. </p>
+
+</div>
+</div>
 <a id="aa5299e6762e6fd90d072b7d54e867f2a" name="aa5299e6762e6fd90d072b7d54e867f2a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aa5299e6762e6fd90d072b7d54e867f2a">&#9670;&#160;</a></span>addPart()</h2>
 

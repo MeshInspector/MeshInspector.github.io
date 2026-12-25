@@ -1,5 +1,6 @@
 var MRSeparationPoint_8h =
 [
+    [ "MR::AddIsoPartFunc", "group__GeneralGroup.html#ga608084d1a4cb80767be3d549e466a8cf", null ],
     [ "MR::SeparationPointMap", "group__GeneralGroup.html#gabe4fc717ac175a150ec372e71e5d0ba1", null ],
     [ "MR::SeparationPointSet", "group__GeneralGroup.html#ga9818c25296630cb432dbe0d4e068734d", null ],
     [ "MR::NeighborDir", "group__GeneralGroup.html#ga280c060609c3f9f4b19b026220db29fe", [

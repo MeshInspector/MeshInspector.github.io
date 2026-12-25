@@ -144,6 +144,9 @@ var hierarchy =
     [ "mrmeshpy.Const_func_tl_expected_LoadedObjects_std_string_from_std_filesystem_path_std_function_bool_float", "classmrmeshpy_1_1Const__func__tl__expected__LoadedObjects__std__string__from__std__filesystem__path__std__function__bool__float.html", [
       [ "mrmeshpy.func_tl_expected_LoadedObjects_std_string_from_std_filesystem_path_std_function_bool_float", "classmrmeshpy_1_1func__tl__expected__LoadedObjects__std__string__from__std__filesystem__path__std__function__bool__float.html", null ]
     ] ],
+    [ "mrmeshpy.Const_func_tl_expected_void_std_string_from_IsoVolumePart", "classmrmeshpy_1_1Const__func__tl__expected__void__std__string__from__IsoVolumePart.html", [
+      [ "mrmeshpy.func_tl_expected_void_std_string_from_IsoVolumePart", "classmrmeshpy_1_1func__tl__expected__void__std__string__from__IsoVolumePart.html", null ]
+    ] ],
     [ "mrmeshpy.Const_func_tl_expected_void_std_string_from_std_string_std_vector_char", "classmrmeshpy_1_1Const__func__tl__expected__void__std__string__from__std__string__std__vector__char.html", [
       [ "mrmeshpy.func_tl_expected_void_std_string_from_std_string_std_vector_char", "classmrmeshpy_1_1func__tl__expected__void__std__string__from__std__string__std__vector__char.html", null ]
     ] ],
@@ -1031,6 +1034,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_std_vector_ViewportMask", "classmrmeshpy_1_1Const__std__vector__ViewportMask.html", [
       [ "mrmeshpy.std_vector_ViewportMask", "classmrmeshpy_1_1std__vector__ViewportMask.html", null ]
+    ] ],
+    [ "mrmeshpy.Const_std_vector_VoxelCrossing_Allocator_VoxelCrossing", "classmrmeshpy_1_1Const__std__vector__VoxelCrossing__Allocator__VoxelCrossing.html", [
+      [ "mrmeshpy.std_vector_VoxelCrossing_Allocator_VoxelCrossing", "classmrmeshpy_1_1std__vector__VoxelCrossing__Allocator__VoxelCrossing.html", null ]
     ] ],
     [ "mrmeshpy.Const_std_vector_VoxelsVolumeMinMax_FloatGrid", "classmrmeshpy_1_1Const__std__vector__VoxelsVolumeMinMax__FloatGrid.html", [
       [ "mrmeshpy.std_vector_VoxelsVolumeMinMax_FloatGrid", "classmrmeshpy_1_1std__vector__VoxelsVolumeMinMax__FloatGrid.html", null ]
@@ -2318,14 +2324,19 @@ var hierarchy =
         ] ]
       ] ],
       [ "mrmeshpy.ConstIComputePointsToDistanceVolumeByParts", "classmrmeshpy_1_1ConstIComputePointsToDistanceVolumeByParts.html", [
-        [ "mrmeshpy.IComputePointsToDistanceVolumeByParts", "classmrmeshpy_1_1IComputePointsToDistanceVolumeByParts.html", null ]
+        [ "mrmeshpy.ConstIComputePointsToDistanceVolumeByIsoParts", "classmrmeshpy_1_1ConstIComputePointsToDistanceVolumeByIsoParts.html", [
+          [ "mrmeshpy.IComputePointsToDistanceVolumeByIsoParts", "classmrmeshpy_1_1IComputePointsToDistanceVolumeByIsoParts.html", null ]
+        ] ],
+        [ "mrmeshpy.IComputePointsToDistanceVolumeByParts", "classmrmeshpy_1_1IComputePointsToDistanceVolumeByParts.html", [
+          [ "mrmeshpy.IComputePointsToDistanceVolumeByIsoParts", "classmrmeshpy_1_1IComputePointsToDistanceVolumeByIsoParts.html", null ]
+        ] ]
       ] ],
       [ "mrmeshpy.IComputePointsToDistanceVolume", "classmrmeshpy_1_1IComputePointsToDistanceVolume.html", [
         [ "mrmeshpy.IComputePointsToDistanceFunctionVolume", "classmrmeshpy_1_1IComputePointsToDistanceFunctionVolume.html", null ],
         [ "mrmeshpy.IComputePointsToDistanceVolumeByParts", "classmrmeshpy_1_1IComputePointsToDistanceVolumeByParts.html", null ]
       ] ]
     ] ],
-    [ "meshlib.mrmeshpy.ConstIComputePointsToDistanceVolumeByParts", null, [
+    [ "meshlib.mrmeshpy.ConstIComputePointsToDistanceVolumeByIsoParts", null, [
       [ "mrcudapy.ConstComputePointsToDistanceVolume", "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html", [
         [ "mrcudapy.ComputePointsToDistanceVolume", "classmrcudapy_1_1ComputePointsToDistanceVolume.html", null ]
       ] ]
@@ -2519,6 +2530,9 @@ var hierarchy =
     [ "mrmeshpy.NormalsToPoints.ConstISolver", "classmrmeshpy_1_1NormalsToPoints_1_1ConstISolver.html", [
       [ "mrmeshpy.ConstNormalsToPoints.ISolver", "classmrmeshpy_1_1ConstNormalsToPoints_1_1ISolver.html", null ],
       [ "mrmeshpy.NormalsToPoints.ISolver", "classmrmeshpy_1_1NormalsToPoints_1_1ISolver.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstIsoVolumePart", "classmrmeshpy_1_1ConstIsoVolumePart.html", [
+      [ "mrmeshpy.IsoVolumePart", "classmrmeshpy_1_1IsoVolumePart.html", null ]
     ] ],
     [ "mrmeshpy.ConstIsVisualizeMaskEnum_DimensionsVisualizePropertyType", "classmrmeshpy_1_1ConstIsVisualizeMaskEnum__DimensionsVisualizePropertyType.html", [
       [ "mrmeshpy.IsVisualizeMaskEnum_DimensionsVisualizePropertyType", "classmrmeshpy_1_1IsVisualizeMaskEnum__DimensionsVisualizePropertyType.html", null ]
@@ -4317,6 +4331,9 @@ var hierarchy =
     [ "mrmeshpy.ConstVector_VertId_EdgeId", "classmrmeshpy_1_1ConstVector__VertId__EdgeId.html", [
       [ "mrmeshpy.Vector_VertId_EdgeId", "classmrmeshpy_1_1Vector__VertId__EdgeId.html", null ]
     ] ],
+    [ "mrmeshpy.ConstVector_VoxelCrossing", "classmrmeshpy_1_1ConstVector__VoxelCrossing.html", [
+      [ "mrmeshpy.Vector_VoxelCrossing", "classmrmeshpy_1_1Vector__VoxelCrossing.html", null ]
+    ] ],
     [ "mrmeshpy.ConstVector_VoxelId_FaceId", "classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html", [
       [ "mrmeshpy.Vector_VoxelId_FaceId", "classmrmeshpy_1_1Vector__VoxelId__FaceId.html", null ]
     ] ],
@@ -4440,6 +4457,9 @@ var hierarchy =
     [ "mrmeshpy.ConstVolumeToMeshByPartsSettings", "classmrmeshpy_1_1ConstVolumeToMeshByPartsSettings.html", [
       [ "mrmeshpy.VolumeToMeshByPartsSettings", "classmrmeshpy_1_1VolumeToMeshByPartsSettings.html", null ]
     ] ],
+    [ "mrmeshpy.ConstVoxelCrossing", "classmrmeshpy_1_1ConstVoxelCrossing.html", [
+      [ "mrmeshpy.VoxelCrossing", "classmrmeshpy_1_1VoxelCrossing.html", null ]
+    ] ],
     [ "mrmeshpy.ConstVoxelId", "classmrmeshpy_1_1ConstVoxelId.html", [
       [ "mrmeshpy.ConstNoDefInit_VoxelId", "classmrmeshpy_1_1ConstNoDefInit__VoxelId.html", [
         [ "mrmeshpy.NoDefInit_VoxelId", "classmrmeshpy_1_1NoDefInit__VoxelId.html", null ]
@@ -4515,7 +4535,7 @@ var hierarchy =
     [ "mrmeshpy.FloatGridComponents", "classmrmeshpy_1_1FloatGridComponents.html", null ],
     [ "mrmeshpy.GcodeLoad", "classmrmeshpy_1_1GcodeLoad.html", null ],
     [ "mrmeshpy.GcodeSave", "classmrmeshpy_1_1GcodeSave.html", null ],
-    [ "meshlib.mrmeshpy.IComputePointsToDistanceVolumeByParts", null, [
+    [ "meshlib.mrmeshpy.IComputePointsToDistanceVolumeByIsoParts", null, [
       [ "mrcudapy.ComputePointsToDistanceVolume", "classmrcudapy_1_1ComputePointsToDistanceVolume.html", null ]
     ] ],
     [ "meshlib.mrmeshpy.IComputeToolDistance", null, [

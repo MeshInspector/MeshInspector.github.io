@@ -14,5 +14,6 @@ var dir_607568da46d18211e7292c5adf00e794 =
     [ "MRCudaPolyline.h", "MRCudaPolyline_8h.html", "MRCudaPolyline_8h" ],
     [ "MRCudaSolarRadiation.h", "MRCudaSolarRadiation_8h.html", "MRCudaSolarRadiation_8h" ],
     [ "MRCudaSweptVolume.h", "MRCudaSweptVolume_8h.html", "MRCudaSweptVolume_8h" ],
-    [ "MRCudaTest.h", "MRCudaTest_8h.html", "MRCudaTest_8h" ]
+    [ "MRCudaTest.h", "MRCudaTest_8h.html", "MRCudaTest_8h" ],
+    [ "MRCudaVolumePacker.h", "MRCudaVolumePacker_8h.html", "MRCudaVolumePacker_8h" ]
 ];

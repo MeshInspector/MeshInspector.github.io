@@ -140,7 +140,7 @@ $(function(){initNavTree('classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolum
 </div><!--header-->
 <div class="contents">
 
-<p>CUDA implementation of <a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html" title="complements IComputePointsToDistanceVolume with computation in z-slabs, which needs less memory Gener...">IComputePointsToDistanceVolumeByParts</a> Generated from class <span class="tt"><a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByParts Generated from class MR....">MR.Cuda.ComputePointsToDistanceVolume</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html" title="complements IComputePointsToDistanceVolume with computation in z-slabs, which needs less memory Gener...">MR.IComputePointsToDistanceVolumeByParts</a></span> Indirect: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolume.html" title="abstract class for computing a volume of signed distances to points with normals Generated from class...">MR.IComputePointsToDistanceVolume</a></span> This is the const half of the class.  
+<p>CUDA implementation of <a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html" title="complements IComputePointsToDistanceVolumeByParts with the parts reduced to the data necessary for Ma...">IComputePointsToDistanceVolumeByIsoParts</a> Generated from class <span class="tt"><a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByIsoParts Generated from class MR....">MR.Cuda.ComputePointsToDistanceVolume</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html" title="complements IComputePointsToDistanceVolumeByParts with the parts reduced to the data necessary for Ma...">MR.IComputePointsToDistanceVolumeByIsoParts</a></span> Indirect: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolume.html" title="abstract class for computing a volume of signed distances to points with normals Generated from class...">MR.IComputePointsToDistanceVolume</a></span> <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html" title="complements IComputePointsToDistanceVolume with computation in z-slabs, which needs less memory Gener...">MR.IComputePointsToDistanceVolumeByParts</a></span> This is the const half of the class.  
  <a href="#details">More...</a></p>
 <div id="dynsection-0" onclick="return dynsection.toggleVisibility(this)" class="dynheader closed" style="cursor:pointer;"><span class="dynarrow"><span class="arrowhead closed"></span></span>Inheritance diagram for MR.Cuda.Const_ComputePointsToDistanceVolume:</div>
 <div id="dynsection-0-summary" class="dynsummary" style="display:block;">
@@ -149,7 +149,7 @@ $(function(){initNavTree('classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolum
  <div class="center">
   <img src="classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.png" usemap="#MR_2ECuda_2EConst_5FComputePointsToDistanceVolume_map" alt=""/>
   <map id="MR_2ECuda_2EConst_5FComputePointsToDistanceVolume_map" name="MR_2ECuda_2EConst_5FComputePointsToDistanceVolume_map">
-<area href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByParts Generated from class MR...." alt="MR.Cuda.ComputePointsToDistanceVolume" shape="rect" coords="153,112,449,136"/>
+<area href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByIsoParts Generated from class MR...." alt="MR.Cuda.ComputePointsToDistanceVolume" shape="rect" coords="153,112,449,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -169,25 +169,29 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5a1df389238c74616aafbe99ae25d9f1" id="r_a5a1df389238c74616aafbe99ae25d9f1"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5a1df389238c74616aafbe99ae25d9f1">Const_ComputePointsToDistanceVolume</a> (<a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html">ComputePointsToDistanceVolume</a> _other)</td></tr>
 <tr class="memdesc:a5a1df389238c74616aafbe99ae25d9f1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from constructor <span class="tt"><a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html#a566c211fca4ac62684ee691880183539" title="Constructs an empty (default-constructed) instance.">MR.Cuda.ComputePointsToDistanceVolume.ComputePointsToDistanceVolume</a></span>.  <br /></td></tr>
 <tr class="memitem:aaf8e97236919388ec1c62e97e869e68d" id="r_aaf8e97236919388ec1c62e97e869e68d"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf8e97236919388ec1c62e97e869e68d">canCompute</a> (<a class="el" href="classMR_1_1Const__PointCloud.html">MR.Const_PointCloud</a> cloud, <a class="el" href="classMR_1_1Const__PointsToDistanceVolumeParams.html">MR.Const_PointsToDistanceVolumeParams</a> params_)</td></tr>
-<tr class="memdesc:aaf8e97236919388ec1c62e97e869e68d"><td class="mdescLeft">&#160;</td><td class="mdescRight">both <a class="el" href="#aa13b194c7a1a57bf9c40f22bf42bbeb1" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.compute.">compute()</a> and <a class="el" href="#a77fdff6e7dbce8b9d547d958a21c7285" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.computeByParts.">computeByParts()</a> upload the same data and process the grid in chunks sized to the free GPU memory, so this answers for either of them Generated from method <span class="tt"><a class="el" href="#aaf8e97236919388ec1c62e97e869e68d" title="both compute() and computeByParts() upload the same data and process the grid in chunks sized to the ...">MR.Cuda.ComputePointsToDistanceVolume.canCompute</a></span>.  <br /></td></tr>
+<tr class="memdesc:aaf8e97236919388ec1c62e97e869e68d"><td class="mdescLeft">&#160;</td><td class="mdescRight">all compute functions below upload the same data and process the grid in chunks sized to the free GPU memory, so this answers for any of them Generated from method <span class="tt"><a class="el" href="#aaf8e97236919388ec1c62e97e869e68d" title="all compute functions below upload the same data and process the grid in chunks sized to the free GPU...">MR.Cuda.ComputePointsToDistanceVolume.canCompute</a></span>.  <br /></td></tr>
 <tr class="memitem:aa13b194c7a1a57bf9c40f22bf42bbeb1" id="r_aa13b194c7a1a57bf9c40f22bf42bbeb1"><td class="memItemLeft" align="right" valign="top">unsafe <a class="el" href="classMR_1_1SimpleVolumeMinMax.html">MR.SimpleVolumeMinMax</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa13b194c7a1a57bf9c40f22bf42bbeb1">compute</a> (<a class="el" href="classMR_1_1Const__PointCloud.html">MR.Const_PointCloud</a> cloud, <a class="el" href="classMR_1_1Const__PointsToDistanceVolumeParams.html">MR.Const_PointsToDistanceVolumeParams</a> params_)</td></tr>
 <tr class="memdesc:aa13b194c7a1a57bf9c40f22bf42bbeb1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#aa13b194c7a1a57bf9c40f22bf42bbeb1" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.compute.">MR.Cuda.ComputePointsToDistanceVolume.compute</a></span>.  <br /></td></tr>
 <tr class="memitem:a77fdff6e7dbce8b9d547d958a21c7285" id="r_a77fdff6e7dbce8b9d547d958a21c7285"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a77fdff6e7dbce8b9d547d958a21c7285">computeByParts</a> (<a class="el" href="classMR_1_1Const__PointCloud.html">MR.Const_PointCloud</a> cloud, <a class="el" href="classMR_1_1Const__PointsToDistanceVolumeParams.html">MR.Const_PointsToDistanceVolumeParams</a> params_, MR.Std._ByValue_Function_ExpectedVoidStdString_From_ConstMRSimpleVolumeMinMaxRef_Int addPart, int layerOverlap)</td></tr>
 <tr class="memdesc:a77fdff6e7dbce8b9d547d958a21c7285"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a77fdff6e7dbce8b9d547d958a21c7285" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.computeByParts.">MR.Cuda.ComputePointsToDistanceVolume.computeByParts</a></span>.  <br /></td></tr>
+<tr class="memitem:a76b6f25d2c712406b262372a2f65a229" id="r_a76b6f25d2c712406b262372a2f65a229"><td class="memItemLeft" align="right" valign="top">unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a76b6f25d2c712406b262372a2f65a229">computeByIsoParts</a> (<a class="el" href="classMR_1_1Const__PointCloud.html">MR.Const_PointCloud</a> cloud, <a class="el" href="classMR_1_1Const__PointsToDistanceVolumeParams.html">MR.Const_PointsToDistanceVolumeParams</a> params_, float iso, MR.Std._ByValue_Function_ExpectedVoidStdString_From_ConstMRIsoVolumePartRef addPart)</td></tr>
+<tr class="memdesc:a76b6f25d2c712406b262372a2f65a229"><td class="mdescLeft">&#160;</td><td class="mdescRight">Generated from method <span class="tt"><a class="el" href="#a76b6f25d2c712406b262372a2f65a229" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.computeByIsoParts.">MR.Cuda.ComputePointsToDistanceVolume.computeByIsoParts</a></span>.  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a81690058434526336334b3c912855e19" id="r_a81690058434526336334b3c912855e19"><td class="memItemLeft" align="right" valign="top">static unsafe implicit&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81690058434526336334b3c912855e19">operator MR.Const_IComputePointsToDistanceVolume</a> (<a class="el" href="classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html">Const_ComputePointsToDistanceVolume</a> self)</td></tr>
 <tr class="memitem:a7e18afd74b12075c314a82f2fc32637d" id="r_a7e18afd74b12075c314a82f2fc32637d"><td class="memItemLeft" align="right" valign="top">static unsafe implicit&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7e18afd74b12075c314a82f2fc32637d">operator MR.Const_IComputePointsToDistanceVolumeByParts</a> (<a class="el" href="classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html">Const_ComputePointsToDistanceVolume</a> self)</td></tr>
+<tr class="memitem:aa78a35a2a21f8eceb3271b54d0731f19" id="r_aa78a35a2a21f8eceb3271b54d0731f19"><td class="memItemLeft" align="right" valign="top">static unsafe implicit&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa78a35a2a21f8eceb3271b54d0731f19">operator MR.Const_IComputePointsToDistanceVolumeByIsoParts</a> (<a class="el" href="classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html">Const_ComputePointsToDistanceVolume</a> self)</td></tr>
 <tr class="memitem:ad3d7895d9c7f7e1715fb9c3875b959cf" id="r_ad3d7895d9c7f7e1715fb9c3875b959cf"><td class="memItemLeft" align="right" valign="top">static unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3d7895d9c7f7e1715fb9c3875b959cf">operator Const_ComputePointsToDistanceVolume?</a> (<a class="el" href="classMR_1_1Const__IComputePointsToDistanceVolume.html">MR.Const_IComputePointsToDistanceVolume</a> parent)</td></tr>
 <tr class="memitem:a7c53345ed7e5d59a5e8a2faed543ec54" id="r_a7c53345ed7e5d59a5e8a2faed543ec54"><td class="memItemLeft" align="right" valign="top">static unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7c53345ed7e5d59a5e8a2faed543ec54">operator Const_ComputePointsToDistanceVolume?</a> (<a class="el" href="classMR_1_1Const__IComputePointsToDistanceVolumeByParts.html">MR.Const_IComputePointsToDistanceVolumeByParts</a> parent)</td></tr>
+<tr class="memitem:ae2c1ce6c691ef8ad9fd470e7da2882be" id="r_ae2c1ce6c691ef8ad9fd470e7da2882be"><td class="memItemLeft" align="right" valign="top">static unsafe&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2c1ce6c691ef8ad9fd470e7da2882be">operator Const_ComputePointsToDistanceVolume?</a> (<a class="el" href="classMR_1_1Const__IComputePointsToDistanceVolumeByIsoParts.html">MR.Const_IComputePointsToDistanceVolumeByIsoParts</a> parent)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-methods" class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
 <tr class="memitem:af9df92c13dfa1540b9f6bba7a9171a40" id="r_af9df92c13dfa1540b9f6bba7a9171a40"><td class="memItemLeft" align="right" valign="top">virtual unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9df92c13dfa1540b9f6bba7a9171a40">Dispose</a> (bool disposing)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>CUDA implementation of <a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html" title="complements IComputePointsToDistanceVolume with computation in z-slabs, which needs less memory Gener...">IComputePointsToDistanceVolumeByParts</a> Generated from class <span class="tt"><a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByParts Generated from class MR....">MR.Cuda.ComputePointsToDistanceVolume</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html" title="complements IComputePointsToDistanceVolume with computation in z-slabs, which needs less memory Gener...">MR.IComputePointsToDistanceVolumeByParts</a></span> Indirect: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolume.html" title="abstract class for computing a volume of signed distances to points with normals Generated from class...">MR.IComputePointsToDistanceVolume</a></span> This is the const half of the class. </p>
+<div class="textblock"><p>CUDA implementation of <a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html" title="complements IComputePointsToDistanceVolumeByParts with the parts reduced to the data necessary for Ma...">IComputePointsToDistanceVolumeByIsoParts</a> Generated from class <span class="tt"><a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByIsoParts Generated from class MR....">MR.Cuda.ComputePointsToDistanceVolume</a></span>. Base classes: Direct: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html" title="complements IComputePointsToDistanceVolumeByParts with the parts reduced to the data necessary for Ma...">MR.IComputePointsToDistanceVolumeByIsoParts</a></span> Indirect: (non-virtual) <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolume.html" title="abstract class for computing a volume of signed distances to points with normals Generated from class...">MR.IComputePointsToDistanceVolume</a></span> <span class="tt"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html" title="complements IComputePointsToDistanceVolume with computation in z-slabs, which needs less memory Gener...">MR.IComputePointsToDistanceVolumeByParts</a></span> This is the const half of the class. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a6ad65f161bc1baa31de136f6eb85ab3e" name="a6ad65f161bc1baa31de136f6eb85ab3e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a6ad65f161bc1baa31de136f6eb85ab3e">&#9670;&#160;</a></span>Const_ComputePointsToDistanceVolume() <span class="overload">[1/4]</span></h2>
@@ -325,7 +329,7 @@ Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>both <a class="el" href="#aa13b194c7a1a57bf9c40f22bf42bbeb1" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.compute.">compute()</a> and <a class="el" href="#a77fdff6e7dbce8b9d547d958a21c7285" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.computeByParts.">computeByParts()</a> upload the same data and process the grid in chunks sized to the free GPU memory, so this answers for either of them Generated from method <span class="tt"><a class="el" href="#aaf8e97236919388ec1c62e97e869e68d" title="both compute() and computeByParts() upload the same data and process the grid in chunks sized to the ...">MR.Cuda.ComputePointsToDistanceVolume.canCompute</a></span>. </p>
+<p>all compute functions below upload the same data and process the grid in chunks sized to the free GPU memory, so this answers for any of them Generated from method <span class="tt"><a class="el" href="#aaf8e97236919388ec1c62e97e869e68d" title="all compute functions below upload the same data and process the grid in chunks sized to the free GPU...">MR.Cuda.ComputePointsToDistanceVolume.canCompute</a></span>. </p>
 
 </div>
 </div>
@@ -357,6 +361,47 @@ Protected Member Functions</h2></td></tr>
 </div><div class="memdoc">
 
 <p>Generated from method <span class="tt"><a class="el" href="#aa13b194c7a1a57bf9c40f22bf42bbeb1" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.compute.">MR.Cuda.ComputePointsToDistanceVolume.compute</a></span>. </p>
+
+</div>
+</div>
+<a id="a76b6f25d2c712406b262372a2f65a229" name="a76b6f25d2c712406b262372a2f65a229"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a76b6f25d2c712406b262372a2f65a229">&#9670;&#160;</a></span>computeByIsoParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe void MR.Cuda.Const_ComputePointsToDistanceVolume.computeByIsoParts </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__PointCloud.html">MR.Const_PointCloud</a></td>          <td class="paramname"><span class="paramname"><em>cloud</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__PointsToDistanceVolumeParams.html">MR.Const_PointsToDistanceVolumeParams</a></td>          <td class="paramname"><span class="paramname"><em>params_</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">MR.Std._ByValue_Function_ExpectedVoidStdString_From_ConstMRIsoVolumePartRef</td>          <td class="paramname"><span class="paramname"><em>addPart</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Generated from method <span class="tt"><a class="el" href="#a76b6f25d2c712406b262372a2f65a229" title="Generated from method MR.Cuda.ComputePointsToDistanceVolume.computeByIsoParts.">MR.Cuda.ComputePointsToDistanceVolume.computeByIsoParts</a></span>. </p>
 
 </div>
 </div>
@@ -452,7 +497,7 @@ Protected Member Functions</h2></td></tr>
 </div>
 </div>
 <a id="ad3d7895d9c7f7e1715fb9c3875b959cf" name="ad3d7895d9c7f7e1715fb9c3875b959cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad3d7895d9c7f7e1715fb9c3875b959cf">&#9670;&#160;</a></span>operator Const_ComputePointsToDistanceVolume?() <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ad3d7895d9c7f7e1715fb9c3875b959cf">&#9670;&#160;</a></span>operator Const_ComputePointsToDistanceVolume?() <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -476,8 +521,33 @@ Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ae2c1ce6c691ef8ad9fd470e7da2882be" name="ae2c1ce6c691ef8ad9fd470e7da2882be"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae2c1ce6c691ef8ad9fd470e7da2882be">&#9670;&#160;</a></span>operator Const_ComputePointsToDistanceVolume?() <span class="overload">[2/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe MR.Cuda.Const_ComputePointsToDistanceVolume.operator <a class="el" href="classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html">Const_ComputePointsToDistanceVolume</a>? </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Const__IComputePointsToDistanceVolumeByIsoParts.html">MR.Const_IComputePointsToDistanceVolumeByIsoParts</a></td>          <td class="paramname"><span class="paramname"><em>parent</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a7c53345ed7e5d59a5e8a2faed543ec54" name="a7c53345ed7e5d59a5e8a2faed543ec54"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7c53345ed7e5d59a5e8a2faed543ec54">&#9670;&#160;</a></span>operator Const_ComputePointsToDistanceVolume?() <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a7c53345ed7e5d59a5e8a2faed543ec54">&#9670;&#160;</a></span>operator Const_ComputePointsToDistanceVolume?() <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -512,6 +582,31 @@ Protected Member Functions</h2></td></tr>
       <table class="memname">
         <tr>
           <td class="memname">unsafe implicit MR.Cuda.Const_ComputePointsToDistanceVolume.operator <a class="el" href="classMR_1_1Const__IComputePointsToDistanceVolume.html">MR.Const_IComputePointsToDistanceVolume</a> </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html">Const_ComputePointsToDistanceVolume</a></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa78a35a2a21f8eceb3271b54d0731f19" name="aa78a35a2a21f8eceb3271b54d0731f19"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa78a35a2a21f8eceb3271b54d0731f19">&#9670;&#160;</a></span>operator MR.Const_IComputePointsToDistanceVolumeByIsoParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">unsafe implicit MR.Cuda.Const_ComputePointsToDistanceVolume.operator <a class="el" href="classMR_1_1Const__IComputePointsToDistanceVolumeByIsoParts.html">MR.Const_IComputePointsToDistanceVolumeByIsoParts</a> </td>
           <td>(</td>
           <td class="paramtype"><a class="el" href="classMR_1_1Cuda_1_1Const__ComputePointsToDistanceVolume.html">Const_ComputePointsToDistanceVolume</a></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
           <td></td>

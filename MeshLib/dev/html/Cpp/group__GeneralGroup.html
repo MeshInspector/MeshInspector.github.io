@@ -261,7 +261,7 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3ACuda_3A_3ADeviceInfo" id="r_MR_3A_3ACuda_3A_3ADeviceInfo"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1Cuda_1_1DeviceInfo.html">MR::Cuda::DeviceInfo</a></td></tr>
 <tr class="memitem:MR_3A_3ACuda_3A_3AFastWindingNumber" id="r_MR_3A_3ACuda_3A_3AFastWindingNumber"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Cuda_1_1FastWindingNumber.html">MR::Cuda::FastWindingNumber</a></td></tr>
 <tr class="memitem:MR_3A_3ACuda_3A_3AComputePointsToDistanceVolume" id="r_MR_3A_3ACuda_3A_3AComputePointsToDistanceVolume"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html">MR::Cuda::ComputePointsToDistanceVolume</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">CUDA implementation of <a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html" title="complements IComputePointsToDistanceVolume with computation in z-slabs, which needs less memory">IComputePointsToDistanceVolumeByParts</a>.  <a href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html#details">More...</a><br /></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">CUDA implementation of <a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html" title="complements IComputePointsToDistanceVolumeByParts with the parts reduced to the data necessary for Ma...">IComputePointsToDistanceVolumeByIsoParts</a>.  <a href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AEmbeddedPython" id="r_MR_3A_3AEmbeddedPython"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1EmbeddedPython.html">MR::EmbeddedPython</a></td></tr>
 <tr class="memitem:MR_3A_3AEmbeddedPython_3A_3AConfig" id="r_MR_3A_3AEmbeddedPython_3A_3AConfig"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1EmbeddedPython_1_1Config.html">MR::EmbeddedPython::Config</a></td></tr>
 <tr class="memitem:MR_3A_3AMeshSave_3A_3ACtmSaveOptions" id="r_MR_3A_3AMeshSave_3A_3ACtmSaveOptions"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MeshSave_1_1CtmSaveOptions.html">MR::MeshSave::CtmSaveOptions</a></td></tr>
@@ -876,6 +876,10 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3ASeparationPointStorage" id="r_MR_3A_3ASeparationPointStorage"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1SeparationPointStorage.html">MR::SeparationPointStorage</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">storage for points on voxel edges used in Marching Cubes algorithms  <a href="classMR_1_1SeparationPointStorage.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ASeparationPointStorage_3A_3ABlock" id="r_MR_3A_3ASeparationPointStorage_3A_3ABlock"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SeparationPointStorage_1_1Block.html">MR::SeparationPointStorage::Block</a></td></tr>
+<tr class="memitem:MR_3A_3AVoxelCrossing" id="r_MR_3A_3AVoxelCrossing"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1VoxelCrossing.html">MR::VoxelCrossing</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">a voxel having separation points on the edges to its next neighbors  <a href="structMR_1_1VoxelCrossing.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MR_3A_3AIsoVolumePart" id="r_MR_3A_3AIsoVolumePart"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1IsoVolumePart.html">MR::IsoVolumePart</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">a part of a volume between two planes z=const, reduced to the data necessary for Marching Cubes with given iso-value  <a href="structMR_1_1IsoVolumePart.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ASharpenMarchingCubesMeshSettings" id="r_MR_3A_3ASharpenMarchingCubesMeshSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SharpenMarchingCubesMeshSettings.html">MR::SharpenMarchingCubesMeshSettings</a></td></tr>
 <tr class="memitem:MR_3A_3ASignal_3C_20T_20_3E" id="r_MR_3A_3ASignal_3C_20T_20_3E"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1Signal.html">MR::Signal&lt; T &gt;</a></td></tr>
 <tr class="memitem:MR_3A_3ASimpleSegmentData" id="r_MR_3A_3ASimpleSegmentData"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SimpleSegmentData.html">MR::SimpleSegmentData</a></td></tr>
@@ -1433,6 +1437,8 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">abstract class for computing a volume of signed distances to points with normals  <a href="classMR_1_1IComputePointsToDistanceVolume.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AIComputePointsToDistanceVolumeByParts" id="r_MR_3A_3AIComputePointsToDistanceVolumeByParts"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html">MR::IComputePointsToDistanceVolumeByParts</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">complements <a class="el" href="classMR_1_1IComputePointsToDistanceVolume.html">IComputePointsToDistanceVolume</a> with computation in z-slabs, which needs less memory  <a href="classMR_1_1IComputePointsToDistanceVolumeByParts.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MR_3A_3AIComputePointsToDistanceVolumeByIsoParts" id="r_MR_3A_3AIComputePointsToDistanceVolumeByIsoParts"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html">MR::IComputePointsToDistanceVolumeByIsoParts</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">complements <a class="el" href="classMR_1_1IComputePointsToDistanceVolumeByParts.html">IComputePointsToDistanceVolumeByParts</a> with the parts reduced to the data necessary for Marching Cubes  <a href="classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AIComputePointsToDistanceFunctionVolume" id="r_MR_3A_3AIComputePointsToDistanceFunctionVolume"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1IComputePointsToDistanceFunctionVolume.html">MR::IComputePointsToDistanceFunctionVolume</a></td></tr>
 <tr class="memitem:MR_3A_3AComputePointsToDistanceVolume" id="r_MR_3A_3AComputePointsToDistanceVolume"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1ComputePointsToDistanceVolume.html">MR::ComputePointsToDistanceVolume</a></td></tr>
 <tr class="memitem:MR_3A_3APointsToMeshParameters" id="r_MR_3A_3APointsToMeshParameters"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1PointsToMeshParameters.html">MR::PointsToMeshParameters</a></td></tr>
@@ -1858,6 +1864,8 @@ Typedefs</h2></td></tr>
 <tr class="memitem:ga13c6625ef2ade2be056564a39a8474d2" id="r_ga13c6625ef2ade2be056564a39a8474d2"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga13c6625ef2ade2be056564a39a8474d2">MR::GroupOrder</a> = std::vector&lt;<a class="el" href="structMR_1_1FaceFace.html">FaceFace</a>&gt;</td></tr>
 <tr class="memitem:ga9818c25296630cb432dbe0d4e068734d" id="r_ga9818c25296630cb432dbe0d4e068734d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9818c25296630cb432dbe0d4e068734d">MR::SeparationPointSet</a> = std::array&lt;VertId, size_t( <a class="el" href="#gga280c060609c3f9f4b19b026220db29feae93f994f01c537c4e2f7d8528c3eb5e9">NeighborDir::Count</a> )&gt;</td></tr>
 <tr class="memitem:gabe4fc717ac175a150ec372e71e5d0ba1" id="r_gabe4fc717ac175a150ec372e71e5d0ba1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabe4fc717ac175a150ec372e71e5d0ba1">MR::SeparationPointMap</a> = <a class="el" href="#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt;size_t, <a class="el" href="#ga9818c25296630cb432dbe0d4e068734d">SeparationPointSet</a>&gt;</td></tr>
+<tr class="memitem:ga608084d1a4cb80767be3d549e466a8cf" id="r_ga608084d1a4cb80767be3d549e466a8cf"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga608084d1a4cb80767be3d549e466a8cf">MR::AddIsoPartFunc</a> = std::function&lt;<a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;void&gt;( const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a>&amp; part )&gt;</td></tr>
+<tr class="memdesc:ga608084d1a4cb80767be3d549e466a8cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">callback that gets consecutive parts of a volume, the last z-layer of a part is repeated as the first z-layer of the next one  <br /></td></tr>
 <tr class="memitem:gafac7c6b9e688ab6b8b34745b79824093" id="r_gafac7c6b9e688ab6b8b34745b79824093"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafac7c6b9e688ab6b8b34745b79824093">MR::SimpleSegmentPolicy::SegmentData</a> = <a class="el" href="structMR_1_1SimpleSegmentData.html">SimpleSegmentData</a></td></tr>
 <tr class="memitem:ga353a64daee39a6033d72c9a7c35d2e86" id="r_ga353a64daee39a6033d72c9a7c35d2e86"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga353a64daee39a6033d72c9a7c35d2e86">MR::SimpleSegmentPolicy::SegmentBdData</a> = <a class="el" href="structMR_1_1SimpleSegmentBdData.html">SimpleSegmentBdData</a></td></tr>
 <tr class="memitem:gaa4ca76b378d33a7868bd13efacf4daa0" id="r_gaa4ca76b378d33a7868bd13efacf4daa0"><td class="memTemplParams" colspan="2">template&lt;typename T, typename D, D M&gt; </td></tr>
@@ -3582,10 +3590,14 @@ Functions</h2></td></tr>
 <tr class="memitem:ga8c4183eefe363654c59bfaa805f4b257" id="r_ga8c4183eefe363654c59bfaa805f4b257"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#gaca8f320dcad99106733dac816166c000">MR::SimpleVolumeMinMax</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8c4183eefe363654c59bfaa805f4b257">MR::Cuda::ComputePointsToDistanceVolume::compute</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">MR::PointsToDistanceVolumeParams</a> &amp;params) const override</td></tr>
 <tr class="memitem:gafe05b8b4cf04374566ecbaae24480edd" id="r_gafe05b8b4cf04374566ecbaae24480edd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafe05b8b4cf04374566ecbaae24480edd">MR::Cuda::ComputePointsToDistanceVolume::computeByParts</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">MR::PointsToDistanceVolumeParams</a> &amp;params, <a class="el" href="#ga404c73c02106d686fb2ce09c629175f3">AddPartFunc</a> addPart, int layerOverlap) const override</td></tr>
 <tr class="memdesc:gafe05b8b4cf04374566ecbaae24480edd"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes the volume by z-slabs, passing each of them in addPart with layerOverlap layers shared by neighbours  <br /></td></tr>
+<tr class="memitem:ga4be5881d092d1e84dc32b518a8dc2e99" id="r_ga4be5881d092d1e84dc32b518a8dc2e99"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4be5881d092d1e84dc32b518a8dc2e99">MR::Cuda::ComputePointsToDistanceVolume::computeByIsoParts</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">MR::PointsToDistanceVolumeParams</a> &amp;params, float iso, <a class="el" href="#ga608084d1a4cb80767be3d549e466a8cf">AddIsoPartFunc</a> addPart) const override</td></tr>
+<tr class="memdesc:ga4be5881d092d1e84dc32b518a8dc2e99"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes the volume by z-slabs reduced with given iso-value  <br /></td></tr>
 <tr class="memitem:ga10880d388ead8180723d24f4f45708b9" id="r_ga10880d388ead8180723d24f4f45708b9"><td class="memItemLeft" align="right" valign="top">VertScalars&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga10880d388ead8180723d24f4f45708b9">MR::Cuda::computeSkyViewFactor</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;terrain, const VertCoords &amp;samples, const VertBitSet &amp;validSamples, const std::vector&lt; <a class="el" href="structMR_1_1SkyPatch.html">MR::SkyPatch</a> &gt; &amp;skyPatches, <a class="el" href="classMR_1_1BitSet.html">BitSet</a> *outSkyRays=nullptr, std::vector&lt; <a class="el" href="structMR_1_1MeshIntersectionResult.html">MR::MeshIntersectionResult</a> &gt; *outIntersections=nullptr)</td></tr>
 <tr class="memitem:ga7985d2b806b15897c798b55b9d2a320d" id="r_ga7985d2b806b15897c798b55b9d2a320d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1BitSet.html">BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7985d2b806b15897c798b55b9d2a320d">MR::Cuda::findSkyRays</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;terrain, const VertCoords &amp;samples, const VertBitSet &amp;validSamples, const std::vector&lt; <a class="el" href="structMR_1_1SkyPatch.html">MR::SkyPatch</a> &gt; &amp;skyPatches, std::vector&lt; <a class="el" href="structMR_1_1MeshIntersectionResult.html">MR::MeshIntersectionResult</a> &gt; *outIntersections=nullptr)</td></tr>
 <tr class="memitem:gab75a2fa0b6f29f4ee9e392018909a67b" id="r_gab75a2fa0b6f29f4ee9e392018909a67b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab75a2fa0b6f29f4ee9e392018909a67b">MR::Cuda::negatePicture</a> (<a class="el" href="structMR_1_1Image.html">MR::Image</a> &amp;image)</td></tr>
 <tr class="memdesc:gab75a2fa0b6f29f4ee9e392018909a67b"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function inverts <a class="el" href="structMR_1_1Color.html">Color</a> value (255 - value in each channel except alpha)  <br /></td></tr>
+<tr class="memitem:ga8564966c20de1072bf2807179f57bd5a" id="r_ga8564966c20de1072bf2807179f57bd5a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8564966c20de1072bf2807179f57bd5a">MR::Cuda::packVolumePart</a> (const VoxelScalars &amp;values, const Vector3i &amp;dims, const Vector3f &amp;voxelSize, float iso)</td></tr>
+<tr class="memdesc:ga8564966c20de1072bf2807179f57bd5a"><td class="mdescLeft">&#160;</td><td class="mdescRight">This function reduces a part of a volume by <a class="el" href="classMR_1_1Cuda_1_1VolumePacker.html">VolumePacker</a>, which is not exported.  <br /></td></tr>
 <tr class="memitem:ga3521244b16e153129bd495bbfe5edb54" id="r_ga3521244b16e153129bd495bbfe5edb54"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3521244b16e153129bd495bbfe5edb54">MR::Cuda::loadMRCudaDll</a> ()</td></tr>
 <tr class="memdesc:ga3521244b16e153129bd495bbfe5edb54"><td class="mdescLeft">&#160;</td><td class="mdescRight">call this function to load MRCuda shared library  <br /></td></tr>
 <tr class="memitem:ga6f5f0371fc1c61725eece9754153915b" id="r_ga6f5f0371fc1c61725eece9754153915b"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6f5f0371fc1c61725eece9754153915b">MR::EmbeddedPython::isAvailable</a> ()</td></tr>
@@ -8115,6 +8127,8 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:ga71c698315ae2581fc2979387de6066c4"><td class="mdescLeft">&#160;</td><td class="mdescRight">combines triangulations from every block into one and returns it  <br /></td></tr>
 <tr class="memitem:gaf97eb847e850b3a2c62e6c2343f5bdd2" id="r_gaf97eb847e850b3a2c62e6c2343f5bdd2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf97eb847e850b3a2c62e6c2343f5bdd2">MR::SeparationPointStorage::getPoints</a> (VertCoords &amp;points) const</td></tr>
 <tr class="memdesc:gaf97eb847e850b3a2c62e6c2343f5bdd2"><td class="mdescLeft">&#160;</td><td class="mdescRight">obtains coordinates of all stored points  <br /></td></tr>
+<tr class="memitem:ga7cc9ac3fff5489be6d3f9d2c5152494b" id="r_ga7cc9ac3fff5489be6d3f9d2c5152494b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7cc9ac3fff5489be6d3f9d2c5152494b">MR::VoxelCrossing::VoxelCrossing</a> () noexcept</td></tr>
+<tr class="memitem:ga159cc8d52dd953736d04d825e3f76eff" id="r_ga159cc8d52dd953736d04d825e3f76eff"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga159cc8d52dd953736d04d825e3f76eff">MR::VoxelCrossing::VoxelCrossing</a> (<a class="el" href="structMR_1_1NoInit.html">NoInit</a>) noexcept</td></tr>
 <tr class="memitem:gaaeaa41bced595d7f7740a0be5c63f1ad" id="r_gaaeaa41bced595d7f7740a0be5c63f1ad"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaaeaa41bced595d7f7740a0be5c63f1ad">MR::sharpenMarchingCubesMesh</a> (const MeshPart &amp;ref, <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;vox, <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; VoxelId, FaceId &gt; &amp;face2voxel, const <a class="el" href="structMR_1_1SharpenMarchingCubesMeshSettings.html">SharpenMarchingCubesMeshSettings</a> &amp;settings)</td></tr>
 <tr class="memitem:ga488990e85880132e9fbf56b93e3deb55" id="r_ga488990e85880132e9fbf56b93e3deb55"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga488990e85880132e9fbf56b93e3deb55">MR::Signal&lt; T &gt;::Signal</a> () noexcept=default</td></tr>
 <tr class="memitem:ga186f243369f993f6c645e1ac87ce80c4" id="r_ga186f243369f993f6c645e1ac87ce80c4"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga186f243369f993f6c645e1ac87ce80c4">MR::Signal&lt; T &gt;::Signal</a> (const <a class="el" href="structMR_1_1Signal.html">Signal</a> &amp;) noexcept</td></tr>
@@ -12145,6 +12159,8 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memdesc:gac36ddc4d2dca79641b198e99f73594fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">the last z-layer of the previous part and the first z-layer of the next part  <br /></td></tr>
 <tr class="memitem:ga3ce510677c42e024a501000d9d3595e6" id="r_ga3ce510677c42e024a501000d9d3595e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3ce510677c42e024a501000d9d3595e6">MR::MarchingCubesByParts::addPart</a> (const SimpleVolume &amp;part)</td></tr>
 <tr class="memdesc:ga3ce510677c42e024a501000d9d3595e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds one more part of volume into consideration, with first z=<a class="el" href="#gac36ddc4d2dca79641b198e99f73594fc" title="the last z-layer of the previous part and the first z-layer of the next part">nextZ()</a>  <br /></td></tr>
+<tr class="memitem:gaa11ee8e92e6ef30342ffa7b3ee3af537" id="r_gaa11ee8e92e6ef30342ffa7b3ee3af537"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa11ee8e92e6ef30342ffa7b3ee3af537">MR::MarchingCubesByParts::addIsoPart</a> (const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &amp;part)</td></tr>
+<tr class="memdesc:gaa11ee8e92e6ef30342ffa7b3ee3af537"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as <a class="el" href="#ga3ce510677c42e024a501000d9d3595e6">addPart</a> for a part already reduced with the same iso-value as in the parameters  <br /></td></tr>
 <tr class="memitem:ga76529b64a8e1e3a92ddf4c3d7b1d3e85" id="r_ga76529b64a8e1e3a92ddf4c3d7b1d3e85"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1TriMesh.html">TriMesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga76529b64a8e1e3a92ddf4c3d7b1d3e85">MR::MarchingCubesByParts::finalize</a> ()</td></tr>
 <tr class="memdesc:ga76529b64a8e1e3a92ddf4c3d7b1d3e85"><td class="mdescLeft">&#160;</td><td class="mdescRight">finishes processing and outputs produced trimesh  <br /></td></tr>
 <tr class="memitem:gaed72deb95016a3c136004932e83ae969" id="r_gaed72deb95016a3c136004932e83ae969"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#gaca8f320dcad99106733dac816166c000">SimpleVolumeMinMax</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaed72deb95016a3c136004932e83ae969">MR::meshToDistanceVolume</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1MeshToDistanceVolumeParams.html">MeshToDistanceVolumeParams</a> &amp;params)</td></tr>
@@ -12323,6 +12339,8 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:ga41f7ac9cc9ec41fc318ad00ac825b400" id="r_ga41f7ac9cc9ec41fc318ad00ac825b400"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#gaca8f320dcad99106733dac816166c000">SimpleVolumeMinMax</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga41f7ac9cc9ec41fc318ad00ac825b400">MR::IComputePointsToDistanceVolume::compute</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">PointsToDistanceVolumeParams</a> &amp;params) const =0</td></tr>
 <tr class="memitem:ga642f71517acfbedad1162035a8897735" id="r_ga642f71517acfbedad1162035a8897735"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga642f71517acfbedad1162035a8897735">MR::IComputePointsToDistanceVolumeByParts::computeByParts</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">PointsToDistanceVolumeParams</a> &amp;params, <a class="el" href="#ga404c73c02106d686fb2ce09c629175f3">AddPartFunc</a> addPart, int layerOverlap) const =0</td></tr>
 <tr class="memdesc:ga642f71517acfbedad1162035a8897735"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes the volume by z-slabs, passing each of them in addPart with layerOverlap layers shared by neighbours  <br /></td></tr>
+<tr class="memitem:ga8f26502a58935d51033654cc0b8dca47" id="r_ga8f26502a58935d51033654cc0b8dca47"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8f26502a58935d51033654cc0b8dca47">MR::IComputePointsToDistanceVolumeByIsoParts::computeByIsoParts</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">PointsToDistanceVolumeParams</a> &amp;params, float iso, <a class="el" href="#ga608084d1a4cb80767be3d549e466a8cf">AddIsoPartFunc</a> addPart) const =0</td></tr>
+<tr class="memdesc:ga8f26502a58935d51033654cc0b8dca47"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes the volume by z-slabs reduced with given iso-value  <br /></td></tr>
 <tr class="memitem:ga152e3fe43cb6e11f7ff1dd0c10b57369" id="r_ga152e3fe43cb6e11f7ff1dd0c10b57369"><td class="memItemLeft" align="right" valign="top">virtual <a class="el" href="#gaf5e12b5511f0ccaffdaa09477d3a83a8">FunctionVolume</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga152e3fe43cb6e11f7ff1dd0c10b57369">MR::IComputePointsToDistanceFunctionVolume::computeFunctionVolume</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">PointsToDistanceVolumeParams</a> &amp;params) const =0</td></tr>
 <tr class="memdesc:ga152e3fe43cb6e11f7ff1dd0c10b57369"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes a volume evaluated on demand; it is valid as long as cloud and params are alive  <br /></td></tr>
 <tr class="memitem:ga312e027f6b14321c1e5af193fc587217" id="r_ga312e027f6b14321c1e5af193fc587217"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga312e027f6b14321c1e5af193fc587217">MR::ComputePointsToDistanceVolume::canCompute</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;cloud, const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">PointsToDistanceVolumeParams</a> &amp;params) const override</td></tr>
@@ -14182,6 +14200,19 @@ Variables</h2></td></tr>
 <tr class="memdesc:gab2e39467c0dd89a73144f53515aaeedb"><td class="mdescLeft">&#160;</td><td class="mdescRight">after <a class="el" href="#ga22db691ca0d9993edec7480d63f05f07">makeUniqueVids()</a>, it is the unique id of first point in coords  <br /></td></tr>
 <tr class="memitem:ga846d3bc158a03f5fd24580dc8b40e085" id="r_ga846d3bc158a03f5fd24580dc8b40e085"><td class="memItemLeft" align="right" valign="top">Triangulation&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga846d3bc158a03f5fd24580dc8b40e085">MR::SeparationPointStorage::Block::tris</a></td></tr>
 <tr class="memitem:ga3bb9eb5b60d6dcb38389506da2cb6a0e" id="r_ga3bb9eb5b60d6dcb38389506da2cb6a0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; VoxelId, FaceId &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3bb9eb5b60d6dcb38389506da2cb6a0e">MR::SeparationPointStorage::Block::faceMap</a></td></tr>
+<tr class="memitem:gadc64c5b0a001928084f82aba7bc1b76e" id="r_gadc64c5b0a001928084f82aba7bc1b76e"><td class="memItemLeft" align="right" valign="top">VoxelId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadc64c5b0a001928084f82aba7bc1b76e">MR::VoxelCrossing::voxel</a></td></tr>
+<tr class="memdesc:gadc64c5b0a001928084f82aba7bc1b76e"><td class="mdescLeft">&#160;</td><td class="mdescRight">in the grid of the part  <br /></td></tr>
+<tr class="memitem:ga60d0dfd9a4f137a3288de7cb70f01c97" id="r_ga60d0dfd9a4f137a3288de7cb70f01c97"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga60d0dfd9a4f137a3288de7cb70f01c97">MR::VoxelCrossing::value</a></td></tr>
+<tr class="memitem:ga857a38d5a57dd27f762d38a6a4b6178a" id="r_ga857a38d5a57dd27f762d38a6a4b6178a"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga857a38d5a57dd27f762d38a6a4b6178a">MR::VoxelCrossing::next</a></td></tr>
+<tr class="memdesc:ga857a38d5a57dd27f762d38a6a4b6178a"><td class="mdescLeft">&#160;</td><td class="mdescRight">values in next X, Y, Z neighbors, cQuietNan if there is no separation point on that edge  <br /></td></tr>
+<tr class="memitem:ga136695ccc2735e40c4bac5b82b71445b" id="r_ga136695ccc2735e40c4bac5b82b71445b"><td class="memItemLeft" align="right" valign="top">Vector3i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga136695ccc2735e40c4bac5b82b71445b">MR::IsoVolumePart::dims</a></td></tr>
+<tr class="memitem:ga9f7b3989457ea9deeced41eb9f4564d3" id="r_ga9f7b3989457ea9deeced41eb9f4564d3"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9f7b3989457ea9deeced41eb9f4564d3">MR::IsoVolumePart::voxelSize</a></td></tr>
+<tr class="memitem:ga0096df081abaf38363e221820a31b421" id="r_ga0096df081abaf38363e221820a31b421"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1BitSet.html#aaf7f9f34876917a42537ea9da0d7be57">BitSet::Blocks</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0096df081abaf38363e221820a31b421">MR::IsoVolumePart::invalids</a></td></tr>
+<tr class="memdesc:ga0096df081abaf38363e221820a31b421"><td class="mdescLeft">&#160;</td><td class="mdescRight">one bit per voxel, set for not-a-number values; the bits of every z-layer start from a new block  <br /></td></tr>
+<tr class="memitem:ga30d108e867c4df433efeac4a11b105c7" id="r_ga30d108e867c4df433efeac4a11b105c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1BitSet.html#aaf7f9f34876917a42537ea9da0d7be57">BitSet::Blocks</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga30d108e867c4df433efeac4a11b105c7">MR::IsoVolumePart::lowerIso</a></td></tr>
+<tr class="memdesc:ga30d108e867c4df433efeac4a11b105c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">same for the values lower than iso-value  <br /></td></tr>
+<tr class="memitem:ga8331a45b4a5ef834ee8811fc5c16a16d" id="r_ga8331a45b4a5ef834ee8811fc5c16a16d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1VoxelCrossing.html">VoxelCrossing</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8331a45b4a5ef834ee8811fc5c16a16d">MR::IsoVolumePart::crossings</a></td></tr>
+<tr class="memdesc:ga8331a45b4a5ef834ee8811fc5c16a16d"><td class="mdescLeft">&#160;</td><td class="mdescRight">ordered by voxel  <br /></td></tr>
 <tr class="memitem:gac280940d9748f10a71a06ffc496d1802" id="r_gac280940d9748f10a71a06ffc496d1802"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac280940d9748f10a71a06ffc496d1802">MR::SharpenMarchingCubesMeshSettings::minNewVertDev</a> = 0</td></tr>
 <tr class="memitem:gae4ce9fb1814dbc707ab3e200a9263aa0" id="r_gae4ce9fb1814dbc707ab3e200a9263aa0"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae4ce9fb1814dbc707ab3e200a9263aa0">MR::SharpenMarchingCubesMeshSettings::maxNewRank2VertDev</a> = 0</td></tr>
 <tr class="memitem:gaf4be55d183168262e37ed2b1e5aabec5" id="r_gaf4be55d183168262e37ed2b1e5aabec5"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf4be55d183168262e37ed2b1e5aabec5">MR::SharpenMarchingCubesMeshSettings::maxNewRank3VertDev</a> = 0</td></tr>
@@ -17294,6 +17325,24 @@ Friends</h2></td></tr>
 </div>
 </div>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="ga608084d1a4cb80767be3d549e466a8cf" name="ga608084d1a4cb80767be3d549e466a8cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga608084d1a4cb80767be3d549e466a8cf">&#9670;&#160;</a></span>AddIsoPartFunc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#ga608084d1a4cb80767be3d549e466a8cf">MR::AddIsoPartFunc</a> = std::function&lt;<a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;void&gt;( const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a>&amp; part )&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSeparationPoint_8h.html">MRMesh/MRSeparationPoint.h</a>&gt;</code></p>
+
+<p>callback that gets consecutive parts of a volume, the last z-layer of a part is repeated as the first z-layer of the next one </p>
+
+</div>
+</div>
 <a id="ga404c73c02106d686fb2ce09c629175f3" name="ga404c73c02106d686fb2ce09c629175f3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga404c73c02106d686fb2ce09c629175f3">&#9670;&#160;</a></span>AddPartFunc</h2>
 
@@ -33180,6 +33229,27 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
+<a id="gaa11ee8e92e6ef30342ffa7b3ee3af537" name="gaa11ee8e92e6ef30342ffa7b3ee3af537"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa11ee8e92e6ef30342ffa7b3ee3af537">&#9670;&#160;</a></span>addIsoPart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::MarchingCubesByParts::addIsoPart </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>part</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMarchingCubes_8h.html">MRVoxels/MRMarchingCubes.h</a>&gt;</code></p>
+
+<p>same as <a class="el" href="#ga3ce510677c42e024a501000d9d3595e6">addPart</a> for a part already reduced with the same iso-value as in the parameters </p>
+
+</div>
+</div>
 <a id="ga491e8581f21922ee290c001066597755" name="ga491e8581f21922ee290c001066597755"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga491e8581f21922ee290c001066597755">&#9670;&#160;</a></span>addItem()</h2>
 
@@ -44499,7 +44569,7 @@ template&lt;class HistoryActionType&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRCudaPointsToDistanceVolume_8h.html">MRCuda/MRCudaPointsToDistanceVolume.h</a>&gt;</code></p>
-<p>see methods' descriptions in the <a class="el" href="classMR_1_1IComputePointsToDistanceVolume.html" title="abstract class for computing a volume of signed distances to points with normals">MR::IComputePointsToDistanceVolume</a> interfaces both <a class="el" href="#ga8c4183eefe363654c59bfaa805f4b257">compute()</a> and <a class="el" href="#gafe05b8b4cf04374566ecbaae24480edd" title="makes the volume by z-slabs, passing each of them in addPart with layerOverlap layers shared by neigh...">computeByParts()</a> upload the same data and process the grid in chunks sized to the free GPU memory, so this answers for either of them </p>
+<p>see methods' descriptions in the <a class="el" href="classMR_1_1IComputePointsToDistanceVolume.html" title="abstract class for computing a volume of signed distances to points with normals">MR::IComputePointsToDistanceVolume</a> interfaces all compute functions below upload the same data and process the grid in chunks sized to the free GPU memory, so this answers for any of them </p>
 
 <p>Implements <a class="el" href="#ga2f9d419cc2c5d5a588c2ddaeb688a945">MR::IComputePointsToDistanceVolume</a>.</p>
 
@@ -51952,6 +52022,96 @@ template&lt;typename T&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRObjectPointsHolder_8h.html">MRMesh/MRObjectPointsHolder.h</a>&gt;</code></p>
 
 <p>Reimplemented from <a class="el" href="classMR_1_1VisualObject.html#a4e27182996ebf22fc42c7d1ebf6cf02b">MR::VisualObject</a>.</p>
+
+</div>
+</div>
+<a id="ga4be5881d092d1e84dc32b518a8dc2e99" name="ga4be5881d092d1e84dc32b518a8dc2e99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4be5881d092d1e84dc32b518a8dc2e99">&#9670;&#160;</a></span>computeByIsoParts() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::Cuda::ComputePointsToDistanceVolume::computeByIsoParts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cloud</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">MR::PointsToDistanceVolumeParams</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ga608084d1a4cb80767be3d549e466a8cf">AddIsoPartFunc</a></td>          <td class="paramname"><span class="paramname"><em>addPart</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaPointsToDistanceVolume_8h.html">MRCuda/MRCudaPointsToDistanceVolume.h</a>&gt;</code></p>
+
+<p>makes the volume by z-slabs reduced with given iso-value </p>
+
+<p>Implements <a class="el" href="#ga8f26502a58935d51033654cc0b8dca47">MR::IComputePointsToDistanceVolumeByIsoParts</a>.</p>
+
+</div>
+</div>
+<a id="ga8f26502a58935d51033654cc0b8dca47" name="ga8f26502a58935d51033654cc0b8dca47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8f26502a58935d51033654cc0b8dca47">&#9670;&#160;</a></span>computeByIsoParts() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">virtual <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::IComputePointsToDistanceVolumeByIsoParts::computeByIsoParts </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cloud</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1PointsToDistanceVolumeParams.html">PointsToDistanceVolumeParams</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#ga608084d1a4cb80767be3d549e466a8cf">AddIsoPartFunc</a></td>          <td class="paramname"><span class="paramname"><em>addPart</em></span>&#160;) const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel pure-virtual">pure virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRPointsToDistanceVolume_8h.html">MRVoxels/MRPointsToDistanceVolume.h</a>&gt;</code></p>
+
+<p>makes the volume by z-slabs reduced with given iso-value </p>
+
+<p>Implemented in <a class="el" href="#ga4be5881d092d1e84dc32b518a8dc2e99">MR::Cuda::ComputePointsToDistanceVolume</a>.</p>
 
 </div>
 </div>
@@ -153084,6 +153244,41 @@ template&lt;class... Ts&gt; </div>
 
 </div>
 </div>
+<a id="ga8564966c20de1072bf2807179f57bd5a" name="ga8564966c20de1072bf2807179f57bd5a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8564966c20de1072bf2807179f57bd5a">&#9670;&#160;</a></span>packVolumePart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &gt; MR::Cuda::packVolumePart </td>
+          <td>(</td>
+          <td class="paramtype">const VoxelScalars &amp;</td>          <td class="paramname"><span class="paramname"><em>values</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3i &amp;</td>          <td class="paramname"><span class="paramname"><em>dims</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>voxelSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaTest_8h.html">MRCuda/MRCudaTest.h</a>&gt;</code></p>
+
+<p>This function reduces a part of a volume by <a class="el" href="classMR_1_1Cuda_1_1VolumePacker.html">VolumePacker</a>, which is not exported. </p>
+
+</div>
+</div>
 <a id="gafde695938b7ac834b36d336c338a3d91" name="gafde695938b7ac834b36d336c338a3d91"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gafde695938b7ac834b36d336c338a3d91">&#9670;&#160;</a></span>Palette()</h2>
 
@@ -210713,6 +210908,60 @@ template&lt;typename Volume&gt; </div>
 
 </div>
 </div>
+<a id="ga7cc9ac3fff5489be6d3f9d2c5152494b" name="ga7cc9ac3fff5489be6d3f9d2c5152494b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7cc9ac3fff5489be6d3f9d2c5152494b">&#9670;&#160;</a></span>VoxelCrossing() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">MR::VoxelCrossing::VoxelCrossing </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSeparationPoint_8h.html">MRMesh/MRSeparationPoint.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga159cc8d52dd953736d04d825e3f76eff" name="ga159cc8d52dd953736d04d825e3f76eff"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga159cc8d52dd953736d04d825e3f76eff">&#9670;&#160;</a></span>VoxelCrossing() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">MR::VoxelCrossing::VoxelCrossing </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR_1_1NoInit.html">NoInit</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel explicit">explicit</span><span class="mlabel noexcept">noexcept</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRSeparationPoint_8h.html">MRMesh/MRSeparationPoint.h</a>&gt;</code></p>
+
+</div>
+</div>
 <a id="ga0df6b02edd30fe20e1740141925fdc28" name="ga0df6b02edd30fe20e1740141925fdc28"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga0df6b02edd30fe20e1740141925fdc28">&#9670;&#160;</a></span>voxelFilter()</h2>
 
@@ -222226,7 +222475,7 @@ template&lt;typename Tag&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>builds the intermediate volume, e.g. <a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByParts.">MR::Cuda::ComputePointsToDistanceVolume</a> to build it on GPU; if it is not set or cannot process this input, <a class="el" href="classMR_1_1ComputePointsToDistanceVolume.html">MR::ComputePointsToDistanceVolume</a> is used </p>
+<p>builds the intermediate volume, e.g. <a class="el" href="classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html" title="CUDA implementation of IComputePointsToDistanceVolumeByIsoParts.">MR::Cuda::ComputePointsToDistanceVolume</a> to build it on GPU; if it is not set or cannot process this input, <a class="el" href="classMR_1_1ComputePointsToDistanceVolume.html">MR::ComputePointsToDistanceVolume</a> is used </p>
 
 </div>
 </div>
@@ -223261,6 +223510,22 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>if set and fillContours2D fails, as on contours crossing each other (a self-intersecting mesh), fills them anyway by the monotone chords of <a class="el" href="#gad92e16772d1eeff985ccc568f1bb7d4e">PlanarTriangulation::addMonotoneChordsWithCrossings</a> in the region of positive winding number around this direction (the outer normal of the fill; every contour alone if no chords fit) and the minimal area metric, which can fold the fill and costs O(n^2) memory per part </p>
+
+</div>
+</div>
+<a id="ga8331a45b4a5ef834ee8811fc5c16a16d" name="ga8331a45b4a5ef834ee8811fc5c16a16d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8331a45b4a5ef834ee8811fc5c16a16d">&#9670;&#160;</a></span>crossings</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt;<a class="el" href="structMR_1_1VoxelCrossing.html">VoxelCrossing</a>&gt; MR::IsoVolumePart::crossings</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>ordered by voxel </p>
 
 </div>
 </div>
@@ -224980,8 +225245,22 @@ template&lt;typename...&gt; </div>
 
 </div>
 </div>
+<a id="ga136695ccc2735e40c4bac5b82b71445b" name="ga136695ccc2735e40c4bac5b82b71445b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga136695ccc2735e40c4bac5b82b71445b">&#9670;&#160;</a></span>dims <span class="overload">[1/4]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3i MR::IsoVolumePart::dims</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="gaf0b4ab1e2680b4d5227ff3eccf461929" name="gaf0b4ab1e2680b4d5227ff3eccf461929"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf0b4ab1e2680b4d5227ff3eccf461929">&#9670;&#160;</a></span>dims <span class="overload">[1/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf0b4ab1e2680b4d5227ff3eccf461929">&#9670;&#160;</a></span>dims <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -224997,7 +225276,7 @@ template&lt;typename...&gt; </div>
 </div>
 </div>
 <a id="ga6e549bb1b5552879addc53eaf30df0e2" name="ga6e549bb1b5552879addc53eaf30df0e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6e549bb1b5552879addc53eaf30df0e2">&#9670;&#160;</a></span>dims <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6e549bb1b5552879addc53eaf30df0e2">&#9670;&#160;</a></span>dims <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -225013,7 +225292,7 @@ template&lt;typename...&gt; </div>
 </div>
 </div>
 <a id="gaec69290a92637368e463e39fadfea701" name="gaec69290a92637368e463e39fadfea701"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaec69290a92637368e463e39fadfea701">&#9670;&#160;</a></span>dims <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaec69290a92637368e463e39fadfea701">&#9670;&#160;</a></span>dims <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -231122,6 +231401,22 @@ template&lt;typename Accessor&gt; </div>
 
 </div>
 </div>
+<a id="ga0096df081abaf38363e221820a31b421" name="ga0096df081abaf38363e221820a31b421"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0096df081abaf38363e221820a31b421">&#9670;&#160;</a></span>invalids</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1BitSet.html#aaf7f9f34876917a42537ea9da0d7be57">BitSet::Blocks</a> MR::IsoVolumePart::invalids</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>one bit per voxel, set for not-a-number values; the bits of every z-layer start from a new block </p>
+
+</div>
+</div>
 <a id="ga44726097595253c81b8abae8fe5fe91f" name="ga44726097595253c81b8abae8fe5fe91f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga44726097595253c81b8abae8fe5fe91f">&#9670;&#160;</a></span>invertedRotation_</h2>
 
@@ -233057,6 +233352,22 @@ template&lt;typename ObjectT = Object&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>if lDest is invalid then lOrg is id of input vertex ids of lower intersection edge vertices </p>
+
+</div>
+</div>
+<a id="ga30d108e867c4df433efeac4a11b105c7" name="ga30d108e867c4df433efeac4a11b105c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga30d108e867c4df433efeac4a11b105c7">&#9670;&#160;</a></span>lowerIso</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1BitSet.html#aaf7f9f34876917a42537ea9da0d7be57">BitSet::Blocks</a> MR::IsoVolumePart::lowerIso</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>same for the values lower than iso-value </p>
 
 </div>
 </div>
@@ -237272,7 +237583,7 @@ template&lt;typename A, typename B&gt; </div>
 </div>
 </div>
 <a id="gaa79948207ce03ac940110fc5b6eeadad" name="gaa79948207ce03ac940110fc5b6eeadad"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa79948207ce03ac940110fc5b6eeadad">&#9670;&#160;</a></span>next <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa79948207ce03ac940110fc5b6eeadad">&#9670;&#160;</a></span>next <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -237288,7 +237599,7 @@ template&lt;typename A, typename B&gt; </div>
 </div>
 </div>
 <a id="gab1ed86ede6d5b6c5be5ed47055c9ee11" name="gab1ed86ede6d5b6c5be5ed47055c9ee11"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab1ed86ede6d5b6c5be5ed47055c9ee11">&#9670;&#160;</a></span>next <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab1ed86ede6d5b6c5be5ed47055c9ee11">&#9670;&#160;</a></span>next <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -237300,6 +237611,22 @@ template&lt;typename A, typename B&gt; </div>
 </div><div class="memdoc">
 
 <p>next counter clock wise half-edge in the origin ring </p>
+
+</div>
+</div>
+<a id="ga857a38d5a57dd27f762d38a6a4b6178a" name="ga857a38d5a57dd27f762d38a6a4b6178a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga857a38d5a57dd27f762d38a6a4b6178a">&#9670;&#160;</a></span>next <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3f MR::VoxelCrossing::next</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>values in next X, Y, Z neighbors, cQuietNan if there is no separation point on that edge </p>
 
 </div>
 </div>
@@ -253290,7 +253617,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga7465c37851c2a57ce372444cc1a0aeb9" name="ga7465c37851c2a57ce372444cc1a0aeb9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7465c37851c2a57ce372444cc1a0aeb9">&#9670;&#160;</a></span>value <span class="overload">[1/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7465c37851c2a57ce372444cc1a0aeb9">&#9670;&#160;</a></span>value <span class="overload">[1/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253306,7 +253633,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gab9ac8279a8d66047dae4a3de73f94647" name="gab9ac8279a8d66047dae4a3de73f94647"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab9ac8279a8d66047dae4a3de73f94647">&#9670;&#160;</a></span>value <span class="overload">[2/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab9ac8279a8d66047dae4a3de73f94647">&#9670;&#160;</a></span>value <span class="overload">[2/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253320,7 +253647,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga4769f047eb65795ab044c83c164d747f" name="ga4769f047eb65795ab044c83c164d747f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4769f047eb65795ab044c83c164d747f">&#9670;&#160;</a></span>value <span class="overload">[3/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4769f047eb65795ab044c83c164d747f">&#9670;&#160;</a></span>value <span class="overload">[3/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253334,7 +253661,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga59a56a9cd42bd996e0743126cfba1b33" name="ga59a56a9cd42bd996e0743126cfba1b33"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga59a56a9cd42bd996e0743126cfba1b33">&#9670;&#160;</a></span>value <span class="overload">[4/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga59a56a9cd42bd996e0743126cfba1b33">&#9670;&#160;</a></span>value <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253350,7 +253677,7 @@ template&lt;typename ObjectType, <a class="el" href="group__DataModelGroup.html#
 </div>
 </div>
 <a id="ga298b1987dbe5d8d598ab8a165c6c6e61" name="ga298b1987dbe5d8d598ab8a165c6c6e61"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga298b1987dbe5d8d598ab8a165c6c6e61">&#9670;&#160;</a></span>value <span class="overload">[5/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga298b1987dbe5d8d598ab8a165c6c6e61">&#9670;&#160;</a></span>value <span class="overload">[5/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253366,7 +253693,7 @@ template&lt;typename ObjectType, <a class="el" href="group__DataModelGroup.html#
 </div>
 </div>
 <a id="ga6f0147734869738bb359e2b4a7a04b0c" name="ga6f0147734869738bb359e2b4a7a04b0c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6f0147734869738bb359e2b4a7a04b0c">&#9670;&#160;</a></span>value <span class="overload">[6/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6f0147734869738bb359e2b4a7a04b0c">&#9670;&#160;</a></span>value <span class="overload">[6/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -253378,6 +253705,20 @@ template&lt;typename ObjectType, <a class="el" href="group__DataModelGroup.html#
 </div><div class="memdoc">
 
 <p>The permanent value of this setting, as set by the user by clicking the radio button. </p>
+
+</div>
+</div>
+<a id="ga60d0dfd9a4f137a3288de7cb70f01c97" name="ga60d0dfd9a4f137a3288de7cb70f01c97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga60d0dfd9a4f137a3288de7cb70f01c97">&#9670;&#160;</a></span>value <span class="overload">[7/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::VoxelCrossing::value</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>
@@ -254601,6 +254942,22 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="gadc64c5b0a001928084f82aba7bc1b76e" name="gadc64c5b0a001928084f82aba7bc1b76e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadc64c5b0a001928084f82aba7bc1b76e">&#9670;&#160;</a></span>voxel</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">VoxelId MR::VoxelCrossing::voxel</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>in the grid of the part </p>
+
+</div>
+</div>
 <a id="gad320f5c4b074c4eaf516bf60bd96f8c3" name="gad320f5c4b074c4eaf516bf60bd96f8c3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gad320f5c4b074c4eaf516bf60bd96f8c3">&#9670;&#160;</a></span>voxelClamp <span class="overload">[1/2]</span></h2>
 
@@ -254678,7 +255035,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga0496e82daf37476561be7bd450c6fb48" name="ga0496e82daf37476561be7bd450c6fb48"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0496e82daf37476561be7bd450c6fb48">&#9670;&#160;</a></span>voxelSize <span class="overload">[1/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0496e82daf37476561be7bd450c6fb48">&#9670;&#160;</a></span>voxelSize <span class="overload">[1/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254693,7 +255050,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1234a4f577e760334131d6161b7c68ca" name="ga1234a4f577e760334131d6161b7c68ca"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1234a4f577e760334131d6161b7c68ca">&#9670;&#160;</a></span>voxelSize <span class="overload">[2/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1234a4f577e760334131d6161b7c68ca">&#9670;&#160;</a></span>voxelSize <span class="overload">[2/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254708,7 +255065,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga1cb9a2d437a8280082f79d22a1fd1ab4" name="ga1cb9a2d437a8280082f79d22a1fd1ab4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1cb9a2d437a8280082f79d22a1fd1ab4">&#9670;&#160;</a></span>voxelSize <span class="overload">[3/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1cb9a2d437a8280082f79d22a1fd1ab4">&#9670;&#160;</a></span>voxelSize <span class="overload">[3/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254724,7 +255081,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga2ea174fec10de72e248dbb0a5e1073d8" name="ga2ea174fec10de72e248dbb0a5e1073d8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2ea174fec10de72e248dbb0a5e1073d8">&#9670;&#160;</a></span>voxelSize <span class="overload">[4/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ea174fec10de72e248dbb0a5e1073d8">&#9670;&#160;</a></span>voxelSize <span class="overload">[4/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254740,7 +255097,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga6d4290fa46807217ffa96e93f832b506" name="ga6d4290fa46807217ffa96e93f832b506"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6d4290fa46807217ffa96e93f832b506">&#9670;&#160;</a></span>voxelSize <span class="overload">[5/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6d4290fa46807217ffa96e93f832b506">&#9670;&#160;</a></span>voxelSize <span class="overload">[5/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254756,7 +255113,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gacee0af0c67fecb819dabf8238de050fc" name="gacee0af0c67fecb819dabf8238de050fc"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacee0af0c67fecb819dabf8238de050fc">&#9670;&#160;</a></span>voxelSize <span class="overload">[6/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gacee0af0c67fecb819dabf8238de050fc">&#9670;&#160;</a></span>voxelSize <span class="overload">[6/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254771,8 +255128,22 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga9f7b3989457ea9deeced41eb9f4564d3" name="ga9f7b3989457ea9deeced41eb9f4564d3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9f7b3989457ea9deeced41eb9f4564d3">&#9670;&#160;</a></span>voxelSize <span class="overload">[7/16]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3f MR::IsoVolumePart::voxelSize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ga4667a0c5821308543fc4bb22fe0b5a75" name="ga4667a0c5821308543fc4bb22fe0b5a75"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4667a0c5821308543fc4bb22fe0b5a75">&#9670;&#160;</a></span>voxelSize <span class="overload">[7/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4667a0c5821308543fc4bb22fe0b5a75">&#9670;&#160;</a></span>voxelSize <span class="overload">[8/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254788,7 +255159,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga51905e2ab88ac1c4d53c11ed65896ce9" name="ga51905e2ab88ac1c4d53c11ed65896ce9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga51905e2ab88ac1c4d53c11ed65896ce9">&#9670;&#160;</a></span>voxelSize <span class="overload">[8/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga51905e2ab88ac1c4d53c11ed65896ce9">&#9670;&#160;</a></span>voxelSize <span class="overload">[9/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254804,7 +255175,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gaff9a0bc144c30c521df635ba7c3ae056" name="gaff9a0bc144c30c521df635ba7c3ae056"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaff9a0bc144c30c521df635ba7c3ae056">&#9670;&#160;</a></span>voxelSize <span class="overload">[9/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaff9a0bc144c30c521df635ba7c3ae056">&#9670;&#160;</a></span>voxelSize <span class="overload">[10/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254820,7 +255191,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="gafcba40b2766ddb0e65f0cd8b0fff1c33" name="gafcba40b2766ddb0e65f0cd8b0fff1c33"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafcba40b2766ddb0e65f0cd8b0fff1c33">&#9670;&#160;</a></span>voxelSize <span class="overload">[10/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafcba40b2766ddb0e65f0cd8b0fff1c33">&#9670;&#160;</a></span>voxelSize <span class="overload">[11/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254836,7 +255207,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga00eeb792ec36e21c8cc51989d1052210" name="ga00eeb792ec36e21c8cc51989d1052210"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga00eeb792ec36e21c8cc51989d1052210">&#9670;&#160;</a></span>voxelSize <span class="overload">[11/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga00eeb792ec36e21c8cc51989d1052210">&#9670;&#160;</a></span>voxelSize <span class="overload">[12/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254851,7 +255222,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga6960b88843f2b683f6dbca4f21e82e86" name="ga6960b88843f2b683f6dbca4f21e82e86"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6960b88843f2b683f6dbca4f21e82e86">&#9670;&#160;</a></span>voxelSize <span class="overload">[12/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6960b88843f2b683f6dbca4f21e82e86">&#9670;&#160;</a></span>voxelSize <span class="overload">[13/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254865,7 +255236,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga277cd0e4fca4f06fd90dd9977ec8a418" name="ga277cd0e4fca4f06fd90dd9977ec8a418"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga277cd0e4fca4f06fd90dd9977ec8a418">&#9670;&#160;</a></span>voxelSize <span class="overload">[13/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga277cd0e4fca4f06fd90dd9977ec8a418">&#9670;&#160;</a></span>voxelSize <span class="overload">[14/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254880,7 +255251,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga785fe1445fcc56a97f20cf9daf8356e9" name="ga785fe1445fcc56a97f20cf9daf8356e9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga785fe1445fcc56a97f20cf9daf8356e9">&#9670;&#160;</a></span>voxelSize <span class="overload">[14/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga785fe1445fcc56a97f20cf9daf8356e9">&#9670;&#160;</a></span>voxelSize <span class="overload">[15/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -254896,7 +255267,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga3d40ff5d6e909a58566b67d177842ba0" name="ga3d40ff5d6e909a58566b67d177842ba0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3d40ff5d6e909a58566b67d177842ba0">&#9670;&#160;</a></span>voxelSize <span class="overload">[15/15]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3d40ff5d6e909a58566b67d177842ba0">&#9670;&#160;</a></span>voxelSize <span class="overload">[16/16]</span></h2>
 
 <div class="memitem">
 <div class="memproto">

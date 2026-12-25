@@ -15,7 +15,8 @@ var annotated_dup =
         [ "PointsProjector", "classMR_1_1Cuda_1_1PointsProjector.html", "classMR_1_1Cuda_1_1PointsProjector" ],
         [ "PointsToMeshProjector", "classMR_1_1Cuda_1_1PointsToMeshProjector.html", "classMR_1_1Cuda_1_1PointsToMeshProjector" ],
         [ "Polyline2DataHolder", "classMR_1_1Cuda_1_1Polyline2DataHolder.html", "classMR_1_1Cuda_1_1Polyline2DataHolder" ],
-        [ "Polyline3DataHolder", "classMR_1_1Cuda_1_1Polyline3DataHolder.html", "classMR_1_1Cuda_1_1Polyline3DataHolder" ]
+        [ "Polyline3DataHolder", "classMR_1_1Cuda_1_1Polyline3DataHolder.html", "classMR_1_1Cuda_1_1Polyline3DataHolder" ],
+        [ "VolumePacker", "classMR_1_1Cuda_1_1VolumePacker.html", "classMR_1_1Cuda_1_1VolumePacker" ]
       ] ],
       [ "detail", "namespaceMR_1_1detail.html", [
         [ "Units", "namespaceMR_1_1detail_1_1Units.html", [
@@ -635,6 +636,7 @@ var annotated_dup =
       [ "HoleFillPlan", "structMR_1_1HoleFillPlan.html", "structMR_1_1HoleFillPlan" ],
       [ "IComputePointsToDistanceFunctionVolume", "classMR_1_1IComputePointsToDistanceFunctionVolume.html", "classMR_1_1IComputePointsToDistanceFunctionVolume" ],
       [ "IComputePointsToDistanceVolume", "classMR_1_1IComputePointsToDistanceVolume.html", "classMR_1_1IComputePointsToDistanceVolume" ],
+      [ "IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html", "classMR_1_1IComputePointsToDistanceVolumeByIsoParts" ],
       [ "IComputePointsToDistanceVolumeByParts", "classMR_1_1IComputePointsToDistanceVolumeByParts.html", "classMR_1_1IComputePointsToDistanceVolumeByParts" ],
       [ "IComputeToolDistance", "classMR_1_1IComputeToolDistance.html", "classMR_1_1IComputeToolDistance" ],
       [ "IConnectable", "structMR_1_1IConnectable.html", "structMR_1_1IConnectable" ],
@@ -679,6 +681,7 @@ var annotated_dup =
       [ "IScannerBackend", "classMR_1_1IScannerBackend.html", "classMR_1_1IScannerBackend" ],
       [ "ISceneSelectionChange", "classMR_1_1ISceneSelectionChange.html", "classMR_1_1ISceneSelectionChange" ],
       [ "ISceneStateCheck", "classMR_1_1ISceneStateCheck.html", "classMR_1_1ISceneStateCheck" ],
+      [ "IsoVolumePart", "structMR_1_1IsoVolumePart.html", "structMR_1_1IsoVolumePart" ],
       [ "IsVisualizeMaskEnum", "structMR_1_1IsVisualizeMaskEnum.html", null ],
       [ "IsVisualizeMaskEnum< DimensionsVisualizePropertyType >", "structMR_1_1IsVisualizeMaskEnum_3_01DimensionsVisualizePropertyType_01_4.html", null ],
       [ "IsVisualizeMaskEnum< FeatureVisualizePropertyType >", "structMR_1_1IsVisualizeMaskEnum_3_01FeatureVisualizePropertyType_01_4.html", null ],
@@ -1224,6 +1227,7 @@ var annotated_dup =
       [ "VolumeSegmentationParameters", "structMR_1_1VolumeSegmentationParameters.html", "structMR_1_1VolumeSegmentationParameters" ],
       [ "VolumeSegmenter", "classMR_1_1VolumeSegmenter.html", "classMR_1_1VolumeSegmenter" ],
       [ "VolumeToMeshByPartsSettings", "structMR_1_1VolumeToMeshByPartsSettings.html", "structMR_1_1VolumeToMeshByPartsSettings" ],
+      [ "VoxelCrossing", "structMR_1_1VoxelCrossing.html", "structMR_1_1VoxelCrossing" ],
       [ "VoxelLocation", "structMR_1_1VoxelLocation.html", "structMR_1_1VoxelLocation" ],
       [ "VoxelMetricParameters", "structMR_1_1VoxelMetricParameters.html", "structMR_1_1VoxelMetricParameters" ],
       [ "VoxelsVolume", "structMR_1_1VoxelsVolume.html", "structMR_1_1VoxelsVolume" ],

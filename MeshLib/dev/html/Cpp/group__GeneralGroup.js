@@ -296,6 +296,7 @@ var group__GeneralGroup =
     [ "MR::Cuda::ComputePointsToDistanceVolume", "classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html", [
       [ "canCompute", "group__GeneralGroup.html#ga2df8eaa25a50444cce86373c3e3951cc", null ],
       [ "compute", "group__GeneralGroup.html#ga8c4183eefe363654c59bfaa805f4b257", null ],
+      [ "computeByIsoParts", "group__GeneralGroup.html#ga4be5881d092d1e84dc32b518a8dc2e99", null ],
       [ "computeByParts", "group__GeneralGroup.html#gafe05b8b4cf04374566ecbaae24480edd", null ]
     ] ],
     [ "MR::EmbeddedPython", "classMR_1_1EmbeddedPython.html", null ],
@@ -4931,6 +4932,20 @@ var group__GeneralGroup =
       [ "smap", "group__GeneralGroup.html#ga171fe956486e01cdfdddedaedd905ca4", null ],
       [ "tris", "group__GeneralGroup.html#ga846d3bc158a03f5fd24580dc8b40e085", null ]
     ] ],
+    [ "MR::VoxelCrossing", "structMR_1_1VoxelCrossing.html", [
+      [ "VoxelCrossing", "group__GeneralGroup.html#ga7cc9ac3fff5489be6d3f9d2c5152494b", null ],
+      [ "VoxelCrossing", "group__GeneralGroup.html#ga159cc8d52dd953736d04d825e3f76eff", null ],
+      [ "next", "group__GeneralGroup.html#ga857a38d5a57dd27f762d38a6a4b6178a", null ],
+      [ "value", "group__GeneralGroup.html#ga60d0dfd9a4f137a3288de7cb70f01c97", null ],
+      [ "voxel", "group__GeneralGroup.html#gadc64c5b0a001928084f82aba7bc1b76e", null ]
+    ] ],
+    [ "MR::IsoVolumePart", "structMR_1_1IsoVolumePart.html", [
+      [ "crossings", "group__GeneralGroup.html#ga8331a45b4a5ef834ee8811fc5c16a16d", null ],
+      [ "dims", "group__GeneralGroup.html#ga136695ccc2735e40c4bac5b82b71445b", null ],
+      [ "invalids", "group__GeneralGroup.html#ga0096df081abaf38363e221820a31b421", null ],
+      [ "lowerIso", "group__GeneralGroup.html#ga30d108e867c4df433efeac4a11b105c7", null ],
+      [ "voxelSize", "group__GeneralGroup.html#ga9f7b3989457ea9deeced41eb9f4564d3", null ]
+    ] ],
     [ "MR::SharpenMarchingCubesMeshSettings", "structMR_1_1SharpenMarchingCubesMeshSettings.html", [
       [ "dims", "group__GeneralGroup.html#ga6e549bb1b5552879addc53eaf30df0e2", null ],
       [ "gridToMeshXf", "group__GeneralGroup.html#gae4db6dd1e297a15962be58deb8247dc6", null ],
@@ -9138,6 +9153,7 @@ var group__GeneralGroup =
       [ "MarchingCubesByParts", "group__GeneralGroup.html#ga84f3ba7ed54cbb776f06ed47e3b415bd", null ],
       [ "~MarchingCubesByParts", "group__GeneralGroup.html#ga8465063f19028a494e5c79bf9018efe4", null ],
       [ "MarchingCubesByParts", "group__GeneralGroup.html#ga49fc9388bd596ebb7c3fb830c64e8311", null ],
+      [ "addIsoPart", "group__GeneralGroup.html#gaa11ee8e92e6ef30342ffa7b3ee3af537", null ],
       [ "addPart", "group__GeneralGroup.html#ga3ce510677c42e024a501000d9d3595e6", null ],
       [ "finalize", "group__GeneralGroup.html#ga76529b64a8e1e3a92ddf4c3d7b1d3e85", null ],
       [ "layersPerBlock", "group__GeneralGroup.html#gae5981da511b9113e5110e74165080c6a", null ],
@@ -9384,6 +9400,9 @@ var group__GeneralGroup =
     [ "MR::IComputePointsToDistanceVolumeByParts", "classMR_1_1IComputePointsToDistanceVolumeByParts.html", [
       [ "AddPartFunc", "group__GeneralGroup.html#ga404c73c02106d686fb2ce09c629175f3", null ],
       [ "computeByParts", "group__GeneralGroup.html#ga642f71517acfbedad1162035a8897735", null ]
+    ] ],
+    [ "MR::IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html", [
+      [ "computeByIsoParts", "group__GeneralGroup.html#ga8f26502a58935d51033654cc0b8dca47", null ]
     ] ],
     [ "MR::IComputePointsToDistanceFunctionVolume", "classMR_1_1IComputePointsToDistanceFunctionVolume.html", [
       [ "computeFunctionVolume", "group__GeneralGroup.html#ga152e3fe43cb6e11f7ff1dd0c10b57369", null ]
@@ -9695,6 +9714,7 @@ var group__GeneralGroup =
     [ "MR_Y", "group__GeneralGroup.html#ga4b57043d301c7b9e5a15080d7f0e801a", null ],
     [ "MR_Y", "group__GeneralGroup.html#ga4b57043d301c7b9e5a15080d7f0e801a", null ],
     [ "SCOPED_HISTORY", "group__GeneralGroup.html#gaca0f72584b3dc8e794eda74bce81e2d4", null ],
+    [ "MR::AddIsoPartFunc", "group__GeneralGroup.html#ga608084d1a4cb80767be3d549e466a8cf", null ],
     [ "MR::IComputePointsToDistanceVolumeByParts::AddPartFunc", "group__GeneralGroup.html#ga404c73c02106d686fb2ce09c629175f3", null ],
     [ "MR::AffineXf3", "group__GeneralGroup.html#gac964d34e63e2bd23c8ab1e4cea68ae71", null ],
     [ "MR::PickPointManager::AllowCallBack", "group__GeneralGroup.html#gadffaab931d52fa647870ad0274b3166f", null ],
@@ -11486,6 +11506,7 @@ var group__GeneralGroup =
     [ "MR::Dipole::addIfGoodApprox", "group__GeneralGroup.html#ga94e65877ccc74f50e4cf0028f9ae95ae", null ],
     [ "MR::Pdf::addImage", "group__GeneralGroup.html#ga9b68670f477fee6b3fbf360235f0359a", null ],
     [ "MR::Pdf::addImageFromFile", "group__GeneralGroup.html#ga9faa835647e6c612ecee586a242bedc7", null ],
+    [ "MR::MarchingCubesByParts::addIsoPart", "group__GeneralGroup.html#gaa11ee8e92e6ef30342ffa7b3ee3af537", null ],
     [ "MR::RibbonSchemaHolder::addItem", "group__GeneralGroup.html#ga491e8581f21922ee290c001066597755", null ],
     [ "MR::addLeftBand", "group__SurfacePathGroup.html#ga76647b99785eef207f1f05c7dc568e35", null ],
     [ "MR::PlanarTriangulation::addMonotoneChordsWithCrossings", "group__GeneralGroup.html#gad92e16772d1eeff985ccc568f1bb7d4e", null ],
@@ -12100,6 +12121,8 @@ var group__GeneralGroup =
     [ "MR::ObjectLinesHolder::computeBoundingBox_", "group__GeneralGroup.html#gad09fce44b9b485c7bd1019f9c5e31518", null ],
     [ "MR::ObjectMeshHolder::computeBoundingBox_", "group__GeneralGroup.html#ga5e2aac0fdcedeffa2fa63a6e919ad77a", null ],
     [ "MR::ObjectPointsHolder::computeBoundingBox_", "group__GeneralGroup.html#ga6eb0e3b349f7b2d1ead8bd0130b3f57a", null ],
+    [ "MR::Cuda::ComputePointsToDistanceVolume::computeByIsoParts", "group__GeneralGroup.html#ga4be5881d092d1e84dc32b518a8dc2e99", null ],
+    [ "MR::IComputePointsToDistanceVolumeByIsoParts::computeByIsoParts", "group__GeneralGroup.html#ga8f26502a58935d51033654cc0b8dca47", null ],
     [ "MR::Cuda::ComputePointsToDistanceVolume::computeByParts", "group__GeneralGroup.html#gafe05b8b4cf04374566ecbaae24480edd", null ],
     [ "MR::IComputePointsToDistanceVolumeByParts::computeByParts", "group__GeneralGroup.html#ga642f71517acfbedad1162035a8897735", null ],
     [ "MR::FlowAggregator::computeCatchmentDelineation", "group__GeneralGroup.html#gabb62c012ed7b9e65547b67fad43bd838", null ],
@@ -15546,6 +15569,7 @@ var group__GeneralGroup =
     [ "MR::MeshTopology::packMinMem", "group__GeneralGroup.html#ga209f41dfcfd5540a55a1e01f31fb65b9", null ],
     [ "MR::packPointsWithHistory", "group__GeneralGroup.html#ga0d480862185e9cad5867f3bd064b7fe2", null ],
     [ "MR::packPointsWithHistory", "group__GeneralGroup.html#ga1955fa1618a5c3e418195c43b821205f", null ],
+    [ "MR::Cuda::packVolumePart", "group__GeneralGroup.html#ga8564966c20de1072bf2807179f57bd5a", null ],
     [ "MR::Palette::Palette", "group__GeneralGroup.html#gafde695938b7ac834b36d336c338a3d91", null ],
     [ "MR::SurfaceManipulationWidget::palette", "group__GeneralGroup.html#gac630e539a99b5bafb846ed70cae75f35", null ],
     [ "MR::Parabola::Parabola", "group__GeneralGroup.html#ga0cdfe97a6580c1aaa9b873a6320f0793", null ],
@@ -17582,6 +17606,8 @@ var group__GeneralGroup =
     [ "MR::ObjectMeshHolder::volume", "group__GeneralGroup.html#gae5adb8502374b31a67dbafdd4ec3d480", null ],
     [ "MR::volume", "group__GeneralGroup.html#ga20e9ae03dbf954625936ada6b2cbcf60", null ],
     [ "MR::volumeToMeshByParts", "group__GeneralGroup.html#gae7cf10a1862176d00de13d2fa27371b9", null ],
+    [ "MR::VoxelCrossing::VoxelCrossing", "group__GeneralGroup.html#ga7cc9ac3fff5489be6d3f9d2c5152494b", null ],
+    [ "MR::VoxelCrossing::VoxelCrossing", "group__GeneralGroup.html#ga159cc8d52dd953736d04d825e3f76eff", null ],
     [ "MR::voxelFilter", "group__GeneralGroup.html#ga0df6b02edd30fe20e1740141925fdc28", null ],
     [ "MR::voxelizeAndComputeVolume", "group__GeneralGroup.html#ga3e6cbf3c795f2d7cbe82be9d0c92e52c", null ],
     [ "MR::voxelsApplyTransform", "group__GeneralGroup.html#ga9e8df60e64c8304ab4274ec4474566ea", null ],
@@ -18211,6 +18237,7 @@ var group__GeneralGroup =
     [ "MR::ReduceTotalAngleParams::criticalTriAspectRatio", "group__GeneralGroup.html#gace64fccf341d37315ad4d9ac7af391bd", null ],
     [ "MR::ToolPathParams::critTransitionLength", "group__GeneralGroup.html#ga24c0b4801961990c4c8e6b4003bf2bb2", null ],
     [ "MR::FillPlanarHoleParams::crossingNormal", "group__GeneralGroup.html#gaa4ce11bd0d3987a0984dff27ee698659", null ],
+    [ "MR::IsoVolumePart::crossings", "group__GeneralGroup.html#ga8331a45b4a5ef834ee8811fc5c16a16d", null ],
     [ "MR::cScrollBarSize", "group__GeneralGroup.html#ga617cd90c338d4e739823f0bf7bc42ee4", null ],
     [ "MR::cSeparateBlocksSpacing", "group__GeneralGroup.html#ga3111d6c67340775339a2b320ca618a6a", null ],
     [ "MR::cSeparatorIndentMultiplier", "group__GeneralGroup.html#ga27ab0aa461b99e7829305e508180f40c", null ],
@@ -18300,6 +18327,7 @@ var group__GeneralGroup =
     [ "MR::GridSettings::dim", "group__GeneralGroup.html#ga079676e2ac1f95a1b11ecb8b7f0042aa", null ],
     [ "MR::DistanceVolumeParams::dimensions", "group__GeneralGroup.html#gade7c79fd5b25f3a928fa747f8e6d61d2", null ],
     [ "MR::OriginAndDimensions::dimensions", "group__GeneralGroup.html#ga47a625c37bc5587c8811c698a4720f0e", null ],
+    [ "MR::IsoVolumePart::dims", "group__GeneralGroup.html#ga136695ccc2735e40c4bac5b82b71445b", null ],
     [ "MR::McOffsetMeshOutputs::dims", "group__GeneralGroup.html#gaf0b4ab1e2680b4d5227ff3eccf461929", null ],
     [ "MR::SharpenMarchingCubesMeshSettings::dims", "group__GeneralGroup.html#ga6e549bb1b5552879addc53eaf30df0e2", null ],
     [ "MR::VoxelsVolume::dims", "group__GeneralGroup.html#gaec69290a92637368e463e39fadfea701", null ],
@@ -18673,6 +18701,7 @@ var group__GeneralGroup =
     [ "MR::AlphaShapeData::intPoints", "group__GeneralGroup.html#ga83480f95b9e1d4f1069a44ea03726ea8", null ],
     [ "MR::AlphaShapeData::intRadiusSq", "group__GeneralGroup.html#ga9f56dd5709fb6f4de21f77cae0674f72", null ],
     [ "MR::CameraPointsTriangulationSettings::intrinsics", "group__GeneralGroup.html#gafa802ce05f0836466b3ed6f087bd9f72", null ],
+    [ "MR::IsoVolumePart::invalids", "group__GeneralGroup.html#ga0096df081abaf38363e221820a31b421", null ],
     [ "MR::ImGuiMenu::invertedRotation_", "group__GeneralGroup.html#ga44726097595253c81b8abae8fe5fe91f", null ],
     [ "MR::ConvertToIntVector::invRange", "group__GeneralGroup.html#ga51d6cf970fac7447ef8124904efcbefa", null ],
     [ "MR::PointsToDistanceVolumeParams::invSigmaModifier", "group__GeneralGroup.html#ga92d4aead46ac278be1c9152c417996d2", null ],
@@ -18791,6 +18820,7 @@ var group__GeneralGroup =
     [ "MR::MeshProjectionParameters::loDistLimitSq", "group__GeneralGroup.html#ga1c122d1dc6393cbf06a33b2b7d33ef8e", null ],
     [ "MR::OffsetContoursOrigins::lOrg", "group__GeneralGroup.html#gad5f2ee568aa0c645e5784e53f1ae0e72", null ],
     [ "MR::PlanarTriangulation::IntersectionInfo::lOrg", "group__GeneralGroup.html#ga2fa82e2dbbf17f35ba932bcd731f08c6", null ],
+    [ "MR::IsoVolumePart::lowerIso", "group__GeneralGroup.html#ga30d108e867c4df433efeac4a11b105c7", null ],
     [ "MR::WatershedGraph::BasinInfo::lowestBdLevel", "group__GeneralGroup.html#ga01068990cefec48cd1195061d70f5b9a", null ],
     [ "MR::WatershedGraph::BasinInfo::lowestLevel", "group__GeneralGroup.html#gab2cb4ea433e1e7448b0b1d3bafa8c2f2", null ],
     [ "MR::WatershedGraph::BasinInfo::lowestVert", "group__GeneralGroup.html#ga2e9b6e24cf6016e21030cbec21fb1240", null ],
@@ -19047,6 +19077,7 @@ var group__GeneralGroup =
     [ "MR::UniteManyMeshesParams::newFaces", "group__GeneralGroup.html#gae80b58ee38488a2b5e0cd954e32231b4", null ],
     [ "MR::MeshTopology::HalfEdgeRecord::next", "group__GeneralGroup.html#gaa79948207ce03ac940110fc5b6eeadad", null ],
     [ "MR::PolylineTopology::HalfEdgeRecord::next", "group__GeneralGroup.html#gab1ed86ede6d5b6c5be5ed47055c9ee11", null ],
+    [ "MR::VoxelCrossing::next", "group__GeneralGroup.html#ga857a38d5a57dd27f762d38a6a4b6178a", null ],
     [ "MR::GlTexture::NO_TEX", "group__GeneralGroup.html#ga41901568843aff73ce764e7d07c0a81f", null ],
     [ "MR::RasterLoad::TiffLoadSettings::noData", "group__GeneralGroup.html#ga74d5090863da20420ed89f30807bbe0e", null ],
     [ "MR::TiffSaveSettings::noData", "group__GeneralGroup.html#gaea10af7e0dd9264e3a7855d26a7b5345", null ],
@@ -20017,6 +20048,7 @@ var group__GeneralGroup =
     [ "MR::SceneCache::TopmostVectorHolder::value", "group__GeneralGroup.html#ga59a56a9cd42bd996e0743126cfba1b33", null ],
     [ "MR::SceneCache::VectorHolder::value", "group__GeneralGroup.html#ga298b1987dbe5d8d598ab8a165c6c6e61", null ],
     [ "MR::UI::RadioButtonOrModifierState::value", "group__GeneralGroup.html#ga6f0147734869738bb359e2b4a7a04b0c", null ],
+    [ "MR::VoxelCrossing::value", "group__GeneralGroup.html#ga60d0dfd9a4f137a3288de7cb70f01c97", null ],
     [ "MR::SurfaceManipulationWidget::valueChanges_", "group__GeneralGroup.html#ga448684abe0f6d4ad9d419eed84251565", null ],
     [ "MR::Pdf::ColumnInfo::valueFormat", "group__GeneralGroup.html#ga2147c8a2e62a21221c6f35ede6896a59", null ],
     [ "MR::MapOrHashMap::var", "group__GeneralGroup.html#ga2406ff7e1c972a394a1b2375af1feb33", null ],
@@ -20087,6 +20119,7 @@ var group__GeneralGroup =
     [ "MR::ObjectVoxels::VolumeRenderingParams::volumeFilterType", "group__GeneralGroup.html#gaa2018932b0f46e90f13ac5b75b7eaed9", null ],
     [ "MR::ObjectVoxels::volumeRenderActiveVoxels_", "group__GeneralGroup.html#ga47d5f0c15484962e0f95372d8f8916ae", null ],
     [ "MR::ObjectVoxels::volumeRendering_", "group__GeneralGroup.html#gadd6ed6dadad3ee60701ec86b112535c2", null ],
+    [ "MR::VoxelCrossing::voxel", "group__GeneralGroup.html#gadc64c5b0a001928084f82aba7bc1b76e", null ],
     [ "MR::SharpenMarchingCubesMeshSettings::voxelClamp", "group__GeneralGroup.html#gad320f5c4b074c4eaf516bf60bd96f8c3", null ],
     [ "MR::SharpOffsetParameters::voxelClamp", "group__GeneralGroup.html#gaecb173fb8b9530d38e5edd32148b67e8", null ],
     [ "MR::McOffsetMeshOutputs::voxelPerFaceMap", "group__GeneralGroup.html#gac4bb66f28e3c77c7b18301c8f8068474", null ],
@@ -20098,6 +20131,7 @@ var group__GeneralGroup =
     [ "MR::DoubleOffsetSettings::voxelSize", "group__GeneralGroup.html#ga2ea174fec10de72e248dbb0a5e1073d8", null ],
     [ "MR::FixUndercuts::FixParams::voxelSize", "group__GeneralGroup.html#ga6d4290fa46807217ffa96e93f832b506", null ],
     [ "MR::GridToMeshSettings::voxelSize", "group__GeneralGroup.html#gacee0af0c67fecb819dabf8238de050fc", null ],
+    [ "MR::IsoVolumePart::voxelSize", "group__GeneralGroup.html#ga9f7b3989457ea9deeced41eb9f4564d3", null ],
     [ "MR::MeshFromVoxelsPostProcessingParams::voxelSize", "group__GeneralGroup.html#ga4667a0c5821308543fc4bb22fe0b5a75", null ],
     [ "MR::MeshToVolumeParams::voxelSize", "group__GeneralGroup.html#ga51905e2ab88ac1c4d53c11ed65896ce9", null ],
     [ "MR::MeshVoxelsConverter::voxelSize", "group__GeneralGroup.html#gaff9a0bc144c30c521df635ba7c3ae056", null ],

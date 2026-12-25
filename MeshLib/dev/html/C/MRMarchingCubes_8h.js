@@ -18,6 +18,7 @@ var MRMarchingCubes_8h =
     [ "MR_marchingCubesAsTriMesh_MR_SimpleVolume", "MRMarchingCubes_8h.html#aea4424dfcbfd28f6734b1e09e81d7e86", null ],
     [ "MR_marchingCubesAsTriMesh_MR_SimpleVolumeMinMax", "MRMarchingCubes_8h.html#a1a0385e860577fa7e4bb3d33e9acc24f", null ],
     [ "MR_marchingCubesAsTriMesh_MR_VdbVolume", "MRMarchingCubes_8h.html#ab6ed136dab2df7bb8618c51c90c24638", null ],
+    [ "MR_MarchingCubesByParts_addIsoPart", "MRMarchingCubes_8h.html#a32cd1bd9bd09bcdbcfab915b87d48e5c", null ],
     [ "MR_MarchingCubesByParts_addPart", "MRMarchingCubes_8h.html#aa1468262a3ff08b7b769f8d92ddd6b50", null ],
     [ "MR_MarchingCubesByParts_AssignFromAnother", "MRMarchingCubes_8h.html#a17f421e8759c38f5a974e763fbc08f91", null ],
     [ "MR_MarchingCubesByParts_Construct", "MRMarchingCubes_8h.html#a173eef697f719451201ff847ea803d16", null ],

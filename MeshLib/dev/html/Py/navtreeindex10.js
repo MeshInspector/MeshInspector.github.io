@@ -1,5 +1,7 @@
 var NAVTREEINDEX10 =
 {
+"classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#aad549f735f9a7c8554b28fc3cec2fc78":[9,1,0,0,2,109,9],
+"classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#aad549f735f9a7c8554b28fc3cec2fc78":[9,1,1,0,2,109,9],
 "classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#ac0d4af716943769355cffacf9d0eaff8":[9,1,0,0,2,109,10],
 "classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#ac0d4af716943769355cffacf9d0eaff8":[9,1,1,0,2,109,10],
 "classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#adcc66dca2300d03c54d0375dc2490aa7":[9,1,0,0,2,109,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX10 =
 "classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#a8b0911d7786a74a4f9443d1f53595681":[9,1,0,0,2,134,1],
 "classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#a8b0911d7786a74a4f9443d1f53595681":[9,1,1,0,2,134,1],
 "classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#a91e647eed0cc8f7ee26cce210d343572":[9,1,0,0,2,134,0],
-"classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#a91e647eed0cc8f7ee26cce210d343572":[9,1,1,0,2,134,0],
-"classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#ac4289d4881c9bae91212cbb6e21fdc93":[9,1,0,0,2,134,2],
-"classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#ac4289d4881c9bae91212cbb6e21fdc93":[9,1,1,0,2,134,2]
+"classmrmeshpy_1_1ChangeOneNormalInCloudAction.html#a91e647eed0cc8f7ee26cce210d343572":[9,1,1,0,2,134,0]
 };

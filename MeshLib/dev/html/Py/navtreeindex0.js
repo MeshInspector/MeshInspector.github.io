@@ -104,10 +104,12 @@ var NAVTREEINDEX0 =
 "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html":[9,1,1,0,0,2],
 "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#a1508761d99e371abf9a502dd0df8644b":[9,1,0,0,0,2,1],
 "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#a1508761d99e371abf9a502dd0df8644b":[9,1,1,0,0,2,1],
+"classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#a1786b478feabe48d218fe94e90192212":[9,1,0,0,0,2,3],
+"classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#a1786b478feabe48d218fe94e90192212":[9,1,1,0,0,2,3],
 "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#a3e01f72dbd56f624d6094e5930d63c66":[9,1,0,0,0,2,0],
 "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#a3e01f72dbd56f624d6094e5930d63c66":[9,1,1,0,0,2,0],
-"classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#ab9208cb518621621c7b2d45be8570218":[9,1,0,0,0,2,3],
-"classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#ab9208cb518621621c7b2d45be8570218":[9,1,1,0,0,2,3],
+"classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#ab9208cb518621621c7b2d45be8570218":[9,1,0,0,0,2,4],
+"classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#ab9208cb518621621c7b2d45be8570218":[9,1,1,0,0,2,4],
 "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#ae76cc886419382b338d225054d277c4e":[9,1,0,0,0,2,2],
 "classmrcudapy_1_1ConstComputePointsToDistanceVolume.html#ae76cc886419382b338d225054d277c4e":[9,1,1,0,0,2,2],
 "classmrcudapy_1_1ConstComputeToolDistance.html":[9,1,0,0,0,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX0 =
 "classmrcudapy_1_1int__output.html":[9,1,0,0,0,12],
 "classmrcudapy_1_1int__output.html":[9,1,1,0,0,12],
 "classmrcudapy_1_1int__output.html#a26172b74a521c19edfa9d922efa477b9":[9,1,0,0,0,12,0],
-"classmrcudapy_1_1int__output.html#a26172b74a521c19edfa9d922efa477b9":[9,1,1,0,0,12,0],
-"classmrcudapy_1_1int__output.html#a306883b054de6eaeba8d1d5b19c8a2a2":[9,1,0,0,0,12,2],
-"classmrcudapy_1_1int__output.html#a306883b054de6eaeba8d1d5b19c8a2a2":[9,1,1,0,0,12,2]
+"classmrcudapy_1_1int__output.html#a26172b74a521c19edfa9d922efa477b9":[9,1,1,0,0,12,0]
 };

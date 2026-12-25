@@ -1,5 +1,9 @@
 var NAVTREEINDEX32 =
 {
+"classEdgePoint.html#a1059ecddc4528c54b74f3ee9cb1272f1":[9,4,1,0,261,6],
+"classEdgePoint.html#a1a458cd16ccfe0cb5795fc7b2967a632":[9,4,1,0,261,22],
+"classEdgePoint.html#a2b4fc70a93bf4a2706bc56486837f006":[9,4,1,0,261,5],
+"classEdgePoint.html#a2de69adecaa05074c2eddeb3a572c193":[9,4,1,0,261,3],
 "classEdgePoint.html#a350690700990a7c10f82d670994d7e83":[9,4,1,0,261,19],
 "classEdgePoint.html#a36d1535ea358f0a04cccf3ef473f3724":[9,4,1,0,261,4],
 "classEdgePoint.html#a44f8bd1b5bed5b2425d746486572577b":[9,4,1,0,261,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX32 =
 "classFace2RegionMap.html#a1377827b5fe1a776dbdb74b7d4caeff8":[9,4,1,0,357,29],
 "classFace2RegionMap.html#a2432265ed5553d3b14a7334b4780600f":[9,4,1,0,357,44],
 "classFace2RegionMap.html#a25dae70f2bb3a890d368c978a65e9199":[9,4,1,0,357,33],
-"classFace2RegionMap.html#a3409af17ab5d3017bcf9094f4412b2de":[9,4,1,0,357,22],
-"classFace2RegionMap.html#a3e80660a3bbdea11e941ca12c9890512":[9,4,1,0,357,26],
-"classFace2RegionMap.html#a3fe9f21dcfa24c6bf1d1b63a6296c30a":[9,4,1,0,357,28],
-"classFace2RegionMap.html#a477dc6caddecf379e32846f57af1d698":[9,4,1,0,357,17],
-"classFace2RegionMap.html#a48521c7285ceff5dc0da90eb9eed978a":[9,4,1,0,357,46]
+"classFace2RegionMap.html#a3409af17ab5d3017bcf9094f4412b2de":[9,4,1,0,357,22]
 };

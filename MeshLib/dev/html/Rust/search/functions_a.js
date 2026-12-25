@@ -116,12 +116,14 @@ var searchData=
   ['loop_5fdir_5farea_113',['loop_dir_area',['../structmeshlib_1_1Polyline2.html#a11be54ed1945c0b9dc79c6d6d8f0a419',1,'meshlib::Polyline2::loop_dir_area()'],['../structmeshlib_1_1Polyline3.html#ada7c6df3b8954c55066646a4c69a4602',1,'meshlib::Polyline3::loop_dir_area()']]],
   ['loop_5ftype_114',['loop_type',['../structmeshlib_1_1DetectTunnelSettings.html#a970404b53bcce55569bd2f5248daa945',1,'meshlib::DetectTunnelSettings']]],
   ['loop_5ftype_5fmut_115',['loop_type_mut',['../structmeshlib_1_1DetectTunnelSettings.html#a5dd47c7951a64b134b59bf5062a56300',1,'meshlib::DetectTunnelSettings']]],
-  ['lowest_5fbd_5flevel_116',['lowest_bd_level',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#a5197e7cf33da7d164a0503f165a78f89',1,'meshlib::WatershedGraph_BasinInfo']]],
-  ['lowest_5fbd_5flevel_5fmut_117',['lowest_bd_level_mut',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#ad22908076fcdbd7a2b61aa1ada584629',1,'meshlib::WatershedGraph_BasinInfo']]],
-  ['lowest_5flevel_118',['lowest_level',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#aeccf82c353a0fdb7c3add4b858c2e746',1,'meshlib::WatershedGraph_BasinInfo']]],
-  ['lowest_5flevel_5fmut_119',['lowest_level_mut',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#abff7f5c63c5e735ee7ce32063469fd9c',1,'meshlib::WatershedGraph_BasinInfo']]],
-  ['lowest_5fvert_120',['lowest_vert',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#a63404bc91148fe73cf66edf64dec7b39',1,'meshlib::WatershedGraph_BasinInfo::lowest_vert()'],['../structmeshlib_1_1WatershedGraph__BdInfo.html#a2f77b2242bb745107ea46d9f4f237340',1,'meshlib::WatershedGraph_BdInfo::lowest_vert()']]],
-  ['lowest_5fvert_5fmut_121',['lowest_vert_mut',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#a73542aeeea152ae659b4d734a0e080a9',1,'meshlib::WatershedGraph_BasinInfo::lowest_vert_mut()'],['../structmeshlib_1_1WatershedGraph__BdInfo.html#a3e418d7d5638f06a447c9a93b26fc845',1,'meshlib::WatershedGraph_BdInfo::lowest_vert_mut()']]],
-  ['lut_5ftype_122',['lut_type',['../structmeshlib_1_1ObjectVoxels__VolumeRenderingParams.html#a9ba28380ad0300689f03537581aac57d',1,'meshlib::ObjectVoxels_VolumeRenderingParams']]],
-  ['lut_5ftype_5fmut_123',['lut_type_mut',['../structmeshlib_1_1ObjectVoxels__VolumeRenderingParams.html#a0f1da5419bbafd36f7d972377244fe20',1,'meshlib::ObjectVoxels_VolumeRenderingParams']]]
+  ['lower_5fiso_116',['lower_iso',['../structmeshlib_1_1IsoVolumePart.html#a58e7d9c306a0d7d96e68a6852ad1d763',1,'meshlib::IsoVolumePart']]],
+  ['lower_5fiso_5fmut_117',['lower_iso_mut',['../structmeshlib_1_1IsoVolumePart.html#a32fe81440dc90101098cce9ef5b9f360',1,'meshlib::IsoVolumePart']]],
+  ['lowest_5fbd_5flevel_118',['lowest_bd_level',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#a5197e7cf33da7d164a0503f165a78f89',1,'meshlib::WatershedGraph_BasinInfo']]],
+  ['lowest_5fbd_5flevel_5fmut_119',['lowest_bd_level_mut',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#ad22908076fcdbd7a2b61aa1ada584629',1,'meshlib::WatershedGraph_BasinInfo']]],
+  ['lowest_5flevel_120',['lowest_level',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#aeccf82c353a0fdb7c3add4b858c2e746',1,'meshlib::WatershedGraph_BasinInfo']]],
+  ['lowest_5flevel_5fmut_121',['lowest_level_mut',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#abff7f5c63c5e735ee7ce32063469fd9c',1,'meshlib::WatershedGraph_BasinInfo']]],
+  ['lowest_5fvert_122',['lowest_vert',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#a63404bc91148fe73cf66edf64dec7b39',1,'meshlib::WatershedGraph_BasinInfo::lowest_vert()'],['../structmeshlib_1_1WatershedGraph__BdInfo.html#a2f77b2242bb745107ea46d9f4f237340',1,'meshlib::WatershedGraph_BdInfo::lowest_vert()']]],
+  ['lowest_5fvert_5fmut_123',['lowest_vert_mut',['../structmeshlib_1_1WatershedGraph__BasinInfo.html#a73542aeeea152ae659b4d734a0e080a9',1,'meshlib::WatershedGraph_BasinInfo::lowest_vert_mut()'],['../structmeshlib_1_1WatershedGraph__BdInfo.html#a3e418d7d5638f06a447c9a93b26fc845',1,'meshlib::WatershedGraph_BdInfo::lowest_vert_mut()']]],
+  ['lut_5ftype_124',['lut_type',['../structmeshlib_1_1ObjectVoxels__VolumeRenderingParams.html#a9ba28380ad0300689f03537581aac57d',1,'meshlib::ObjectVoxels_VolumeRenderingParams']]],
+  ['lut_5ftype_5fmut_125',['lut_type_mut',['../structmeshlib_1_1ObjectVoxels__VolumeRenderingParams.html#a0f1da5419bbafd36f7d972377244fe20',1,'meshlib::ObjectVoxels_VolumeRenderingParams']]]
 ];

@@ -29,6 +29,7 @@ var classMR_1_1Cuda =
     [ "maxBufferSizeAlignedByBlock", "classMR_1_1Cuda.html#a6b9a166743006785b5243fc8f07427ac", null ],
     [ "maxBufferSizeAlignedByBlock", "classMR_1_1Cuda.html#a2ee724ac36d26a6c83bdcd469a4b1a22", null ],
     [ "negatePicture", "classMR_1_1Cuda.html#ab2b7f6383c91b4355a8e3efd50505461", null ],
+    [ "packVolumePart", "classMR_1_1Cuda.html#aa1825a0892e68423450d6c78717110a7", null ],
     [ "pointsToDistanceVolume", "classMR_1_1Cuda.html#ada48bf1cb30a1dd5423bcb0d29c6b1d2", null ],
     [ "pointsToDistanceVolumeByParts", "classMR_1_1Cuda.html#ac41726497d51f9764c2d9c2c2e9db105", null ],
     [ "pointsToDistanceVolumeMemory", "classMR_1_1Cuda.html#a8b991d06691ed494c32465f1dcecd565", null ]

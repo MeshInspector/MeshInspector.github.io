@@ -138,6 +138,7 @@ $(function(){initNavTree('MRSeparationPoint_8h.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><code>#include &lt;<a class="el" href="MRId_8h_source.html">MRCMesh/MRId.h</a>&gt;</code><br />
+<code>#include &lt;<a class="el" href="MRVector3_8h_source.html">MRCMesh/MRVector3.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="common_8h_source.html">MRCMisc/common.h</a>&gt;</code><br />
 <code>#include &lt;<a class="el" href="include_2MRCMisc_2exports_8h_source.html">MRCMisc/exports.h</a>&gt;</code><br />
 <code>#include &lt;stddef.h&gt;</code><br />
@@ -146,12 +147,15 @@ $(function(){initNavTree('MRSeparationPoint_8h.html','',''); });
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
 Typedefs</h2></td></tr>
+<tr class="memitem:af28cd9cc122e96aeac683e7f2437e7aa" id="r_af28cd9cc122e96aeac683e7f2437e7aa"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a></td></tr>
 <tr class="memitem:a9692dc04329fdb84eb3ddd8d265ba089" id="r_a9692dc04329fdb84eb3ddd8d265ba089"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a9692dc04329fdb84eb3ddd8d265ba089">MR_Vector_MR_VoxelId_MR_FaceId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9692dc04329fdb84eb3ddd8d265ba089">MR_Vector_MR_VoxelId_MR_FaceId</a></td></tr>
 <tr class="memitem:a624f46f6933a9bc65bc4ef3293a5c6d4" id="r_a624f46f6933a9bc65bc4ef3293a5c6d4"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a624f46f6933a9bc65bc4ef3293a5c6d4">MR_phmap_flat_hash_map_size_t_std_array_MR_VertId_3_phmap_Hash_size_t_phmap_EqualTo_size_t_MR_Allocator_std_pair_const_size_t_std_array_MR_VertId_3</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a624f46f6933a9bc65bc4ef3293a5c6d4">MR_phmap_flat_hash_map_size_t_std_array_MR_VertId_3_phmap_Hash_size_t_phmap_EqualTo_size_t_MR_Allocator_std_pair_const_size_t_std_array_MR_VertId_3</a></td></tr>
 <tr class="memitem:a93a0c4d7b47d7dae609a79a31bf54018" id="r_a93a0c4d7b47d7dae609a79a31bf54018"><td class="memItemLeft" align="right" valign="top">typedef struct MR_std_array_MR_VertId_3&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a93a0c4d7b47d7dae609a79a31bf54018">MR_std_array_MR_VertId_3</a></td></tr>
 <tr class="memitem:a50ba1e74dca2acd917bebcdb2820e6d9" id="r_a50ba1e74dca2acd917bebcdb2820e6d9"><td class="memItemLeft" align="right" valign="top">typedef enum <a class="el" href="#a1701eebc218aef79b7c6bb1852a5144f">MR_NeighborDir</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a50ba1e74dca2acd917bebcdb2820e6d9">MR_NeighborDir</a></td></tr>
 <tr class="memitem:ac6335a684721a20e9d9b3d4afd039f60" id="r_ac6335a684721a20e9d9b3d4afd039f60"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ac6335a684721a20e9d9b3d4afd039f60">MR_SeparationPointStorage_Block</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6335a684721a20e9d9b3d4afd039f60">MR_SeparationPointStorage_Block</a></td></tr>
 <tr class="memitem:a5bcf2d9a78b61d58787442aa38075ffa" id="r_a5bcf2d9a78b61d58787442aa38075ffa"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a5bcf2d9a78b61d58787442aa38075ffa">MR_SeparationPointStorage</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5bcf2d9a78b61d58787442aa38075ffa">MR_SeparationPointStorage</a></td></tr>
+<tr class="memitem:a775bf7303261778be8f6b396d9ab83a2" id="r_a775bf7303261778be8f6b396d9ab83a2"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a></td></tr>
+<tr class="memitem:a60d79a6f4f4e4a97a73ff8dd6560f6ed" id="r_a60d79a6f4f4e4a97a73ff8dd6560f6ed"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
@@ -206,8 +210,69 @@ Functions</h2></td></tr>
 <tr class="memdesc:a6e4b93d84a7d98a60b152f0e6a0c4b32"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#ac6335a684721a20e9d9b3d4afd039f60">MR_SeparationPointStorage_Block</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:a236034e49f95598f77736cee70d37bab" id="r_a236034e49f95598f77736cee70d37bab"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6335a684721a20e9d9b3d4afd039f60">MR_SeparationPointStorage_Block</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a236034e49f95598f77736cee70d37bab">MR_SeparationPointStorage_Block_AssignFromAnother</a> (<a class="el" href="#ac6335a684721a20e9d9b3d4afd039f60">MR_SeparationPointStorage_Block</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#ac6335a684721a20e9d9b3d4afd039f60">MR_SeparationPointStorage_Block</a> *_other)</td></tr>
 <tr class="memitem:af326ebe75a756fccd1be286862835638" id="r_af326ebe75a756fccd1be286862835638"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__VertId.html">MR_VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af326ebe75a756fccd1be286862835638">MR_SeparationPointStorage_Block_nextVid</a> (const <a class="el" href="#ac6335a684721a20e9d9b3d4afd039f60">MR_SeparationPointStorage_Block</a> *_this)</td></tr>
+<tr class="memitem:aa140637ad922ad7fc920412e5010a7f0" id="r_aa140637ad922ad7fc920412e5010a7f0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__VoxelId.html">MR_VoxelId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa140637ad922ad7fc920412e5010a7f0">MR_VoxelCrossing_Get_voxel</a> (const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memitem:a0e066d06d903878edf05b4996c6fb7cc" id="r_a0e066d06d903878edf05b4996c6fb7cc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e066d06d903878edf05b4996c6fb7cc">MR_VoxelCrossing_Set_voxel</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this, <a class="el" href="structMR__VoxelId.html">MR_VoxelId</a> value)</td></tr>
+<tr class="memitem:aff2d84ba0fb54957db05a62f847e2e44" id="r_aff2d84ba0fb54957db05a62f847e2e44"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__VoxelId.html">MR_VoxelId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff2d84ba0fb54957db05a62f847e2e44">MR_VoxelCrossing_GetMutable_voxel</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memitem:a0c1ba9c1a7270d194e3ffe4dbe3a51d9" id="r_a0c1ba9c1a7270d194e3ffe4dbe3a51d9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c1ba9c1a7270d194e3ffe4dbe3a51d9">MR_VoxelCrossing_Get_value</a> (const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memitem:a05da6456145715cb0fdd8978a5665d08" id="r_a05da6456145715cb0fdd8978a5665d08"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a05da6456145715cb0fdd8978a5665d08">MR_VoxelCrossing_Set_value</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this, float value)</td></tr>
+<tr class="memitem:a4bf55677adb7da8e923470a173837a8c" id="r_a4bf55677adb7da8e923470a173837a8c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4bf55677adb7da8e923470a173837a8c">MR_VoxelCrossing_GetMutable_value</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memitem:a22eb3652ce0d68a439a18ba6a533d5d7" id="r_a22eb3652ce0d68a439a18ba6a533d5d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a22eb3652ce0d68a439a18ba6a533d5d7">MR_VoxelCrossing_Get_next</a> (const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memitem:a6fc9ac98b908eb9ae0d81dde170ecc57" id="r_a6fc9ac98b908eb9ae0d81dde170ecc57"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6fc9ac98b908eb9ae0d81dde170ecc57">MR_VoxelCrossing_Set_next</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this, <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> value)</td></tr>
+<tr class="memitem:a84b0aaecd712ce9c35b660434946c315" id="r_a84b0aaecd712ce9c35b660434946c315"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84b0aaecd712ce9c35b660434946c315">MR_VoxelCrossing_GetMutable_next</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memitem:a35741767ed0b3027e98f7e3792267bee" id="r_a35741767ed0b3027e98f7e3792267bee"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35741767ed0b3027e98f7e3792267bee">MR_VoxelCrossing_DefaultConstruct</a> (void)</td></tr>
+<tr class="memitem:a48825a9392ffa806053601290b05861b" id="r_a48825a9392ffa806053601290b05861b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a48825a9392ffa806053601290b05861b">MR_VoxelCrossing_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memitem:a7956e596b321b0c3a589bdc6d1572dd0" id="r_a7956e596b321b0c3a589bdc6d1572dd0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7956e596b321b0c3a589bdc6d1572dd0">MR_VoxelCrossing_OffsetPtr</a> (const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:aa6f2b43c675469d1c80d2e26ae5cf18f" id="r_aa6f2b43c675469d1c80d2e26ae5cf18f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa6f2b43c675469d1c80d2e26ae5cf18f">MR_VoxelCrossing_OffsetMutablePtr</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:ac7163078929e39d7c5b08a314d5b73b4" id="r_ac7163078929e39d7c5b08a314d5b73b4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7163078929e39d7c5b08a314d5b73b4">MR_VoxelCrossing_ConstructFromAnother</a> (const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_other)</td></tr>
+<tr class="memitem:a4b25de2cd82044f6cedc3b8e27f2662f" id="r_a4b25de2cd82044f6cedc3b8e27f2662f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4b25de2cd82044f6cedc3b8e27f2662f">MR_VoxelCrossing_Construct</a> (const <a class="el" href="MRAABBTree_8h.html#a14f0f26a43ddb92c3fa3c2192008224c">MR_NoInit</a> *_1)</td></tr>
+<tr class="memitem:aa4f8a81392d3bec95525bfacf6aad4a3" id="r_aa4f8a81392d3bec95525bfacf6aad4a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa4f8a81392d3bec95525bfacf6aad4a3">MR_VoxelCrossing_Destroy</a> (const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memdesc:aa4f8a81392d3bec95525bfacf6aad4a3"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:af7842395de7772688be6a9878fa76aec" id="r_af7842395de7772688be6a9878fa76aec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af7842395de7772688be6a9878fa76aec">MR_VoxelCrossing_DestroyArray</a> (const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this)</td></tr>
+<tr class="memdesc:af7842395de7772688be6a9878fa76aec"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:afd50e095f464ac5356c6878fede79897" id="r_afd50e095f464ac5356c6878fede79897"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afd50e095f464ac5356c6878fede79897">MR_VoxelCrossing_AssignFromAnother</a> (<a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_this, const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *_other)</td></tr>
+<tr class="memitem:a9a62e06c632e08461cd30b4abb91dd7e" id="r_a9a62e06c632e08461cd30b4abb91dd7e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9a62e06c632e08461cd30b4abb91dd7e">MR_IsoVolumePart_Get_dims</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:aa9a852b27ac50936610d43e26ece1c4a" id="r_aa9a852b27ac50936610d43e26ece1c4a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa9a852b27ac50936610d43e26ece1c4a">MR_IsoVolumePart_Set_dims</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this, <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> value)</td></tr>
+<tr class="memitem:aaafcc022569c9065b7352de0e7720b9a" id="r_aaafcc022569c9065b7352de0e7720b9a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaafcc022569c9065b7352de0e7720b9a">MR_IsoVolumePart_GetMutable_dims</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:ae1735127c690bfd57978113cac0d8e52" id="r_ae1735127c690bfd57978113cac0d8e52"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1735127c690bfd57978113cac0d8e52">MR_IsoVolumePart_Get_voxelSize</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:a3b72ffaa5bd41b4d56f0f3d3825a7daf" id="r_a3b72ffaa5bd41b4d56f0f3d3825a7daf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b72ffaa5bd41b4d56f0f3d3825a7daf">MR_IsoVolumePart_Set_voxelSize</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this, <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> value)</td></tr>
+<tr class="memitem:ae0d492e338c4b25c88215bffc583b2ad" id="r_ae0d492e338c4b25c88215bffc583b2ad"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0d492e338c4b25c88215bffc583b2ad">MR_IsoVolumePart_GetMutable_voxelSize</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:a9c2a8a1651012454598805d6337a4666" id="r_a9c2a8a1651012454598805d6337a4666"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9c2a8a1651012454598805d6337a4666">MR_IsoVolumePart_Get_invalids</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:a0023105865a02bca1833176f24175fe5" id="r_a0023105865a02bca1833176f24175fe5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0023105865a02bca1833176f24175fe5">MR_IsoVolumePart_Set_invalids</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *value)</td></tr>
+<tr class="memitem:aef539772163f59d82cf60bf53d2ac74a" id="r_aef539772163f59d82cf60bf53d2ac74a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef539772163f59d82cf60bf53d2ac74a">MR_IsoVolumePart_GetMutable_invalids</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:adb16d482af41a498a769a12b3f9b59a8" id="r_adb16d482af41a498a769a12b3f9b59a8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adb16d482af41a498a769a12b3f9b59a8">MR_IsoVolumePart_Get_lowerIso</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:a567a0b42f8e71a5d70fd13aac274adba" id="r_a567a0b42f8e71a5d70fd13aac274adba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a567a0b42f8e71a5d70fd13aac274adba">MR_IsoVolumePart_Set_lowerIso</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *value)</td></tr>
+<tr class="memitem:a4fa04d62bc65354e417293bb751852b7" id="r_a4fa04d62bc65354e417293bb751852b7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4fa04d62bc65354e417293bb751852b7">MR_IsoVolumePart_GetMutable_lowerIso</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:a19308539721102478f70b650c3d5ba76" id="r_a19308539721102478f70b650c3d5ba76"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a19308539721102478f70b650c3d5ba76">MR_IsoVolumePart_Get_crossings</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:abfa3a36ec22ead4c76881699a1dc5090" id="r_abfa3a36ec22ead4c76881699a1dc5090"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abfa3a36ec22ead4c76881699a1dc5090">MR_IsoVolumePart_Set_crossings</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> *value)</td></tr>
+<tr class="memitem:ab8d44d14b594caf4cb67ece79bc936b2" id="r_ab8d44d14b594caf4cb67ece79bc936b2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8d44d14b594caf4cb67ece79bc936b2">MR_IsoVolumePart_GetMutable_crossings</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memitem:ad384c564768ad6b87720a5d8b5b16d70" id="r_ad384c564768ad6b87720a5d8b5b16d70"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad384c564768ad6b87720a5d8b5b16d70">MR_IsoVolumePart_DefaultConstruct</a> (void)</td></tr>
+<tr class="memitem:aef4815ce2ce18da56d9bc6741864e94f" id="r_aef4815ce2ce18da56d9bc6741864e94f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef4815ce2ce18da56d9bc6741864e94f">MR_IsoVolumePart_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memitem:a810a03f64cbff2c539b5a01fbd0e1c8b" id="r_a810a03f64cbff2c539b5a01fbd0e1c8b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a810a03f64cbff2c539b5a01fbd0e1c8b">MR_IsoVolumePart_ConstructFrom</a> (<a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> dims, <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> voxelSize, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> invalids_pass_by, <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *invalids, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> lowerIso_pass_by, <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *lowerIso, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> crossings_pass_by, <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> *crossings)</td></tr>
+<tr class="memitem:a40aeb28dd9af6656102b08f11bd1968e" id="r_a40aeb28dd9af6656102b08f11bd1968e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a40aeb28dd9af6656102b08f11bd1968e">MR_IsoVolumePart_OffsetPtr</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a60aa123c5fae29d55a905db9a5fefbd2" id="r_a60aa123c5fae29d55a905db9a5fefbd2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60aa123c5fae29d55a905db9a5fefbd2">MR_IsoVolumePart_OffsetMutablePtr</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a820f41216644e24a259608d2190bffb6" id="r_a820f41216644e24a259608d2190bffb6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a820f41216644e24a259608d2190bffb6">MR_IsoVolumePart_ConstructFromAnother</a> (<a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_other)</td></tr>
+<tr class="memitem:a0f293a688922fbf04483f0af7ad8c1d9" id="r_a0f293a688922fbf04483f0af7ad8c1d9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0f293a688922fbf04483f0af7ad8c1d9">MR_IsoVolumePart_Destroy</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memdesc:a0f293a688922fbf04483f0af7ad8c1d9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a022a4296570d63989a007409080cac0a" id="r_a022a4296570d63989a007409080cac0a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a022a4296570d63989a007409080cac0a">MR_IsoVolumePart_DestroyArray</a> (const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this)</td></tr>
+<tr class="memdesc:a022a4296570d63989a007409080cac0a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:ac6b4deff3651dfe245a11736683765e6" id="r_ac6b4deff3651dfe245a11736683765e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6b4deff3651dfe245a11736683765e6">MR_IsoVolumePart_AssignFromAnother</a> (<a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *_other)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
+<a id="a60d79a6f4f4e4a97a73ff8dd6560f6ed" name="a60d79a6f4f4e4a97a73ff8dd6560f6ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">&#9670;&#160;</a></span>MR_IsoVolumePart</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a part of a volume between two planes z=const, reduced to the data necessary for Marching Cubes with given iso-value Generated from class <span class="tt">MR::IsoVolumePart</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
 <a id="a50ba1e74dca2acd917bebcdb2820e6d9" name="a50ba1e74dca2acd917bebcdb2820e6d9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a50ba1e74dca2acd917bebcdb2820e6d9">&#9670;&#160;</a></span>MR_NeighborDir</h2>
 
@@ -281,6 +346,21 @@ Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="af28cd9cc122e96aeac683e7f2437e7aa" name="af28cd9cc122e96aeac683e7f2437e7aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af28cd9cc122e96aeac683e7f2437e7aa">&#9670;&#160;</a></span>MR_Vector_MR_VoxelCrossing</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Vector&lt;T&gt; is indexed by size_t Generated from class <span class="tt">MR::Vector&lt;MR::VoxelCrossing&gt;</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
 <a id="a9692dc04329fdb84eb3ddd8d265ba089" name="a9692dc04329fdb84eb3ddd8d265ba089"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a9692dc04329fdb84eb3ddd8d265ba089">&#9670;&#160;</a></span>MR_Vector_MR_VoxelId_MR_FaceId</h2>
 
@@ -293,6 +373,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Vector&lt;T&gt; is indexed by size_t Generated from class <span class="tt">MR::Vector&lt;MR::VoxelId, MR::FaceId&gt;</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
+<a id="a775bf7303261778be8f6b396d9ab83a2" name="a775bf7303261778be8f6b396d9ab83a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a775bf7303261778be8f6b396d9ab83a2">&#9670;&#160;</a></span>MR_VoxelCrossing</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a voxel having separation points on the edges to its next neighbors Generated from class <span class="tt">MR::VoxelCrossing</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
 
 </div>
 </div>
@@ -318,6 +413,529 @@ Functions</h2></td></tr>
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
+<a id="ac6b4deff3651dfe245a11736683765e6" name="ac6b4deff3651dfe245a11736683765e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6b4deff3651dfe245a11736683765e6">&#9670;&#160;</a></span>MR_IsoVolumePart_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> * MR_IsoVolumePart_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::IsoVolumePart::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a810a03f64cbff2c539b5a01fbd0e1c8b" name="a810a03f64cbff2c539b5a01fbd0e1c8b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a810a03f64cbff2c539b5a01fbd0e1c8b">&#9670;&#160;</a></span>MR_IsoVolumePart_ConstructFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> * MR_IsoVolumePart_ConstructFrom </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR__Vector3i.html">MR_Vector3i</a></td>          <td class="paramname"><span class="paramname"><em>dims</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__Vector3f.html">MR_Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>voxelSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>invalids_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *</td>          <td class="paramname"><span class="paramname"><em>invalids</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>lowerIso_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *</td>          <td class="paramname"><span class="paramname"><em>lowerIso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>crossings_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>crossings</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs <span class="tt">MR::IsoVolumePart</span> elementwise. The reference to the parameter <span class="tt">dims</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">voxelSize</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">invalids</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">lowerIso</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">crossings</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a0f293a688922fbf04483f0af7ad8c1d9" title="Destroys a heap-allocated instance of MR_IsoVolumePart. Does nothing if the pointer is null.">MR_IsoVolumePart_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a820f41216644e24a259608d2190bffb6" name="a820f41216644e24a259608d2190bffb6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a820f41216644e24a259608d2190bffb6">&#9670;&#160;</a></span>MR_IsoVolumePart_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> * MR_IsoVolumePart_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::IsoVolumePart::IsoVolumePart</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a0f293a688922fbf04483f0af7ad8c1d9" title="Destroys a heap-allocated instance of MR_IsoVolumePart. Does nothing if the pointer is null.">MR_IsoVolumePart_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="ad384c564768ad6b87720a5d8b5b16d70" name="ad384c564768ad6b87720a5d8b5b16d70"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad384c564768ad6b87720a5d8b5b16d70">&#9670;&#160;</a></span>MR_IsoVolumePart_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> * MR_IsoVolumePart_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a0f293a688922fbf04483f0af7ad8c1d9" title="Destroys a heap-allocated instance of MR_IsoVolumePart. Does nothing if the pointer is null.">MR_IsoVolumePart_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="aef4815ce2ce18da56d9bc6741864e94f" name="aef4815ce2ce18da56d9bc6741864e94f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef4815ce2ce18da56d9bc6741864e94f">&#9670;&#160;</a></span>MR_IsoVolumePart_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> * MR_IsoVolumePart_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#a022a4296570d63989a007409080cac0a" title="Destroys a heap-allocated array of MR_IsoVolumePart. Does nothing if the pointer is null.">MR_IsoVolumePart_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#a60aa123c5fae29d55a905db9a5fefbd2">MR_IsoVolumePart_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#a40aeb28dd9af6656102b08f11bd1968e">MR_IsoVolumePart_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="a0f293a688922fbf04483f0af7ad8c1d9" name="a0f293a688922fbf04483f0af7ad8c1d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f293a688922fbf04483f0af7ad8c1d9">&#9670;&#160;</a></span>MR_IsoVolumePart_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumePart_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a022a4296570d63989a007409080cac0a" name="a022a4296570d63989a007409080cac0a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a022a4296570d63989a007409080cac0a">&#9670;&#160;</a></span>MR_IsoVolumePart_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumePart_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a19308539721102478f70b650c3d5ba76" name="a19308539721102478f70b650c3d5ba76"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a19308539721102478f70b650c3d5ba76">&#9670;&#160;</a></span>MR_IsoVolumePart_Get_crossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> * MR_IsoVolumePart_Get_crossings </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>ordered by voxel Modifies a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">crossings</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">crossings</span>. When this function is called, this object will drop object references it held previously in <span class="tt">crossings</span>. </p>
+
+</div>
+</div>
+<a id="a9a62e06c632e08461cd30b4abb91dd7e" name="a9a62e06c632e08461cd30b4abb91dd7e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9a62e06c632e08461cd30b4abb91dd7e">&#9670;&#160;</a></span>MR_IsoVolumePart_Get_dims()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> * MR_IsoVolumePart_Get_dims </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">dims</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a9c2a8a1651012454598805d6337a4666" name="a9c2a8a1651012454598805d6337a4666"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c2a8a1651012454598805d6337a4666">&#9670;&#160;</a></span>MR_IsoVolumePart_Get_invalids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> * MR_IsoVolumePart_Get_invalids </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>one bit per voxel, set for not-a-number values; the bits of every z-layer start from a new block Modifies a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">invalids</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">invalids</span>. When this function is called, this object will drop object references it held previously in <span class="tt">invalids</span>. </p>
+
+</div>
+</div>
+<a id="adb16d482af41a498a769a12b3f9b59a8" name="adb16d482af41a498a769a12b3f9b59a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adb16d482af41a498a769a12b3f9b59a8">&#9670;&#160;</a></span>MR_IsoVolumePart_Get_lowerIso()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> * MR_IsoVolumePart_Get_lowerIso </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same for the values lower than iso-value Modifies a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">lowerIso</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">lowerIso</span>. When this function is called, this object will drop object references it held previously in <span class="tt">lowerIso</span>. </p>
+
+</div>
+</div>
+<a id="ae1735127c690bfd57978113cac0d8e52" name="ae1735127c690bfd57978113cac0d8e52"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae1735127c690bfd57978113cac0d8e52">&#9670;&#160;</a></span>MR_IsoVolumePart_Get_voxelSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> * MR_IsoVolumePart_Get_voxelSize </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">voxelSize</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="ab8d44d14b594caf4cb67ece79bc936b2" name="ab8d44d14b594caf4cb67ece79bc936b2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab8d44d14b594caf4cb67ece79bc936b2">&#9670;&#160;</a></span>MR_IsoVolumePart_GetMutable_crossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> * MR_IsoVolumePart_GetMutable_crossings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aaafcc022569c9065b7352de0e7720b9a" name="aaafcc022569c9065b7352de0e7720b9a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaafcc022569c9065b7352de0e7720b9a">&#9670;&#160;</a></span>MR_IsoVolumePart_GetMutable_dims()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> * MR_IsoVolumePart_GetMutable_dims </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">dims</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aef539772163f59d82cf60bf53d2ac74a" name="aef539772163f59d82cf60bf53d2ac74a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef539772163f59d82cf60bf53d2ac74a">&#9670;&#160;</a></span>MR_IsoVolumePart_GetMutable_invalids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> * MR_IsoVolumePart_GetMutable_invalids </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same for the values lower than iso-value Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">lowerIso</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a4fa04d62bc65354e417293bb751852b7" name="a4fa04d62bc65354e417293bb751852b7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4fa04d62bc65354e417293bb751852b7">&#9670;&#160;</a></span>MR_IsoVolumePart_GetMutable_lowerIso()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> * MR_IsoVolumePart_GetMutable_lowerIso </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>ordered by voxel Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">crossings</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="ae0d492e338c4b25c88215bffc583b2ad" name="ae0d492e338c4b25c88215bffc583b2ad"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae0d492e338c4b25c88215bffc583b2ad">&#9670;&#160;</a></span>MR_IsoVolumePart_GetMutable_voxelSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> * MR_IsoVolumePart_GetMutable_voxelSize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">voxelSize</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. one bit per voxel, set for not-a-number values; the bits of every z-layer start from a new block Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">invalids</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a60aa123c5fae29d55a905db9a5fefbd2" name="a60aa123c5fae29d55a905db9a5fefbd2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60aa123c5fae29d55a905db9a5fefbd2">&#9670;&#160;</a></span>MR_IsoVolumePart_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> * MR_IsoVolumePart_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a40aeb28dd9af6656102b08f11bd1968e" name="a40aeb28dd9af6656102b08f11bd1968e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a40aeb28dd9af6656102b08f11bd1968e">&#9670;&#160;</a></span>MR_IsoVolumePart_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> * MR_IsoVolumePart_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="abfa3a36ec22ead4c76881699a1dc5090" name="abfa3a36ec22ead4c76881699a1dc5090"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abfa3a36ec22ead4c76881699a1dc5090">&#9670;&#160;</a></span>MR_IsoVolumePart_Set_crossings()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumePart_Set_crossings </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#af28cd9cc122e96aeac683e7f2437e7aa">MR_Vector_MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>ordered by voxel Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">crossings</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aa9a852b27ac50936610d43e26ece1c4a" name="aa9a852b27ac50936610d43e26ece1c4a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa9a852b27ac50936610d43e26ece1c4a">&#9670;&#160;</a></span>MR_IsoVolumePart_Set_dims()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumePart_Set_dims </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__Vector3i.html">MR_Vector3i</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Modifies a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">dims</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">dims</span>. When this function is called, this object will drop object references it held previously in <span class="tt">dims</span>. </p>
+
+</div>
+</div>
+<a id="a0023105865a02bca1833176f24175fe5" name="a0023105865a02bca1833176f24175fe5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0023105865a02bca1833176f24175fe5">&#9670;&#160;</a></span>MR_IsoVolumePart_Set_invalids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumePart_Set_invalids </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>one bit per voxel, set for not-a-number values; the bits of every z-layer start from a new block Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">invalids</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a567a0b42f8e71a5d70fd13aac274adba" name="a567a0b42f8e71a5d70fd13aac274adba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a567a0b42f8e71a5d70fd13aac274adba">&#9670;&#160;</a></span>MR_IsoVolumePart_Set_lowerIso()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumePart_Set_lowerIso </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRBitSet_8h.html#a48b184064f261b4cfdad0c513ddd479d">MR_std_vector_uint64_t_MR_Allocator_uint64_t</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same for the values lower than iso-value Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">lowerIso</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a3b72ffaa5bd41b4d56f0f3d3825a7daf" name="a3b72ffaa5bd41b4d56f0f3d3825a7daf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3b72ffaa5bd41b4d56f0f3d3825a7daf">&#9670;&#160;</a></span>MR_IsoVolumePart_Set_voxelSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumePart_Set_voxelSize </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a60d79a6f4f4e4a97a73ff8dd6560f6ed">MR_IsoVolumePart</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__Vector3f.html">MR_Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Modifies a member variable of class <span class="tt">MR::IsoVolumePart</span> named <span class="tt">voxelSize</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">voxelSize</span>. When this function is called, this object will drop object references it held previously in <span class="tt">voxelSize</span>. </p>
+
+</div>
+</div>
 <a id="ae7fd342ff031c2ead3e9c9f1239fcdf4" name="ae7fd342ff031c2ead3e9c9f1239fcdf4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae7fd342ff031c2ead3e9c9f1239fcdf4">&#9670;&#160;</a></span>MR_SeparationPointStorage_AssignFromAnother()</h2>
 
@@ -719,7 +1337,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>during filling, it is the id of next valid point; Generated from method <span class="tt">MR::SeparationPointStorage::Block::nextVid</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
+<p>during filling, it is the id of next valid point; Generated from method <span class="tt">MR::SeparationPointStorage::Block::nextVid</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. in the grid of the part Returns a pointer to a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">voxel</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1167,6 +1785,354 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>prepares storage for given number of blocks, each containing given size of voxels Generated from method <span class="tt">MR::SeparationPointStorage::resize</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="afd50e095f464ac5356c6878fede79897" name="afd50e095f464ac5356c6878fede79897"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afd50e095f464ac5356c6878fede79897">&#9670;&#160;</a></span>MR_VoxelCrossing_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> * MR_VoxelCrossing_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::VoxelCrossing::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a4b25de2cd82044f6cedc3b8e27f2662f" name="a4b25de2cd82044f6cedc3b8e27f2662f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4b25de2cd82044f6cedc3b8e27f2662f">&#9670;&#160;</a></span>MR_VoxelCrossing_Construct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> * MR_VoxelCrossing_Construct </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#a14f0f26a43ddb92c3fa3c2192008224c">MR_NoInit</a> *</td>          <td class="paramname"><span class="paramname"><em>_1</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::VoxelCrossing::VoxelCrossing</span>. Parameter <span class="tt">_1</span> can not be null. It is a single object. The reference to the parameter <span class="tt">_1</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#aa4f8a81392d3bec95525bfacf6aad4a3" title="Destroys a heap-allocated instance of MR_VoxelCrossing. Does nothing if the pointer is null.">MR_VoxelCrossing_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="ac7163078929e39d7c5b08a314d5b73b4" name="ac7163078929e39d7c5b08a314d5b73b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7163078929e39d7c5b08a314d5b73b4">&#9670;&#160;</a></span>MR_VoxelCrossing_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> * MR_VoxelCrossing_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::VoxelCrossing::VoxelCrossing</span>. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#aa4f8a81392d3bec95525bfacf6aad4a3" title="Destroys a heap-allocated instance of MR_VoxelCrossing. Does nothing if the pointer is null.">MR_VoxelCrossing_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a35741767ed0b3027e98f7e3792267bee" name="a35741767ed0b3027e98f7e3792267bee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a35741767ed0b3027e98f7e3792267bee">&#9670;&#160;</a></span>MR_VoxelCrossing_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> * MR_VoxelCrossing_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#aa4f8a81392d3bec95525bfacf6aad4a3" title="Destroys a heap-allocated instance of MR_VoxelCrossing. Does nothing if the pointer is null.">MR_VoxelCrossing_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a48825a9392ffa806053601290b05861b" name="a48825a9392ffa806053601290b05861b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a48825a9392ffa806053601290b05861b">&#9670;&#160;</a></span>MR_VoxelCrossing_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> * MR_VoxelCrossing_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#af7842395de7772688be6a9878fa76aec" title="Destroys a heap-allocated array of MR_VoxelCrossing. Does nothing if the pointer is null.">MR_VoxelCrossing_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#aa6f2b43c675469d1c80d2e26ae5cf18f">MR_VoxelCrossing_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#a7956e596b321b0c3a589bdc6d1572dd0">MR_VoxelCrossing_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="aa4f8a81392d3bec95525bfacf6aad4a3" name="aa4f8a81392d3bec95525bfacf6aad4a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa4f8a81392d3bec95525bfacf6aad4a3">&#9670;&#160;</a></span>MR_VoxelCrossing_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_VoxelCrossing_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="af7842395de7772688be6a9878fa76aec" name="af7842395de7772688be6a9878fa76aec"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af7842395de7772688be6a9878fa76aec">&#9670;&#160;</a></span>MR_VoxelCrossing_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_VoxelCrossing_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a22eb3652ce0d68a439a18ba6a533d5d7" name="a22eb3652ce0d68a439a18ba6a533d5d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a22eb3652ce0d68a439a18ba6a533d5d7">&#9670;&#160;</a></span>MR_VoxelCrossing_Get_next()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> * MR_VoxelCrossing_Get_next </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>values in next X, Y, Z neighbors, cQuietNan if there is no separation point on that edge Modifies a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">next</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">next</span>. When this function is called, this object will drop object references it held previously in <span class="tt">next</span>. </p>
+
+</div>
+</div>
+<a id="a0c1ba9c1a7270d194e3ffe4dbe3a51d9" name="a0c1ba9c1a7270d194e3ffe4dbe3a51d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0c1ba9c1a7270d194e3ffe4dbe3a51d9">&#9670;&#160;</a></span>MR_VoxelCrossing_Get_value()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_VoxelCrossing_Get_value </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Returns a pointer to a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">value</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aa140637ad922ad7fc920412e5010a7f0" name="aa140637ad922ad7fc920412e5010a7f0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa140637ad922ad7fc920412e5010a7f0">&#9670;&#160;</a></span>MR_VoxelCrossing_Get_voxel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__VoxelId.html">MR_VoxelId</a> * MR_VoxelCrossing_Get_voxel </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>in the grid of the part Modifies a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">voxel</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">voxel</span>. When this function is called, this object will drop object references it held previously in <span class="tt">voxel</span>. </p>
+
+</div>
+</div>
+<a id="a84b0aaecd712ce9c35b660434946c315" name="a84b0aaecd712ce9c35b660434946c315"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a84b0aaecd712ce9c35b660434946c315">&#9670;&#160;</a></span>MR_VoxelCrossing_GetMutable_next()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> * MR_VoxelCrossing_GetMutable_next </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a4bf55677adb7da8e923470a173837a8c" name="a4bf55677adb7da8e923470a173837a8c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4bf55677adb7da8e923470a173837a8c">&#9670;&#160;</a></span>MR_VoxelCrossing_GetMutable_value()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_VoxelCrossing_GetMutable_value </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">value</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. values in next X, Y, Z neighbors, cQuietNan if there is no separation point on that edge Returns a pointer to a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">next</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aff2d84ba0fb54957db05a62f847e2e44" name="aff2d84ba0fb54957db05a62f847e2e44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aff2d84ba0fb54957db05a62f847e2e44">&#9670;&#160;</a></span>MR_VoxelCrossing_GetMutable_voxel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__VoxelId.html">MR_VoxelId</a> * MR_VoxelCrossing_GetMutable_voxel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="aa6f2b43c675469d1c80d2e26ae5cf18f" name="aa6f2b43c675469d1c80d2e26ae5cf18f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa6f2b43c675469d1c80d2e26ae5cf18f">&#9670;&#160;</a></span>MR_VoxelCrossing_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> * MR_VoxelCrossing_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a7956e596b321b0c3a589bdc6d1572dd0" name="a7956e596b321b0c3a589bdc6d1572dd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7956e596b321b0c3a589bdc6d1572dd0">&#9670;&#160;</a></span>MR_VoxelCrossing_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> * MR_VoxelCrossing_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a6fc9ac98b908eb9ae0d81dde170ecc57" name="a6fc9ac98b908eb9ae0d81dde170ecc57"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6fc9ac98b908eb9ae0d81dde170ecc57">&#9670;&#160;</a></span>MR_VoxelCrossing_Set_next()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_VoxelCrossing_Set_next </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__Vector3f.html">MR_Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>values in next X, Y, Z neighbors, cQuietNan if there is no separation point on that edge Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">next</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a05da6456145715cb0fdd8978a5665d08" name="a05da6456145715cb0fdd8978a5665d08"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a05da6456145715cb0fdd8978a5665d08">&#9670;&#160;</a></span>MR_VoxelCrossing_Set_value()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_VoxelCrossing_Set_value </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Modifies a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">value</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">value</span>. </p>
+
+</div>
+</div>
+<a id="a0e066d06d903878edf05b4996c6fb7cc" name="a0e066d06d903878edf05b4996c6fb7cc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0e066d06d903878edf05b4996c6fb7cc">&#9670;&#160;</a></span>MR_VoxelCrossing_Set_voxel()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_VoxelCrossing_Set_voxel </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a775bf7303261778be8f6b396d9ab83a2">MR_VoxelCrossing</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__VoxelId.html">MR_VoxelId</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>in the grid of the part Returns a mutable pointer to a member variable of class <span class="tt">MR::VoxelCrossing</span> named <span class="tt">voxel</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>

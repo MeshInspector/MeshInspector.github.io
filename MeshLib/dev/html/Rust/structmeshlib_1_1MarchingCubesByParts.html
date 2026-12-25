@@ -154,6 +154,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac0280d167e7f4332287f756a3065be39" id="r_ac0280d167e7f4332287f756a3065be39"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac0280d167e7f4332287f756a3065be39">layers_per_block</a> () const -&gt; core::ffi::c_int</td></tr>
 <tr class="memitem:a7ef73cb4aa4abc03a87a09dcad8cfd5f" id="r_a7ef73cb4aa4abc03a87a09dcad8cfd5f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ef73cb4aa4abc03a87a09dcad8cfd5f">next_z</a> () const -&gt; core::ffi::c_int</td></tr>
 <tr class="memitem:a174da73aa77fd08e418105bd4984ac2d" id="r_a174da73aa77fd08e418105bd4984ac2d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a174da73aa77fd08e418105bd4984ac2d">add_part</a> (part:&amp;<a class="el" href="structmeshlib_1_1SimpleVolume.html">meshlib::SimpleVolume</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
+<tr class="memitem:ae8f333ebfa8b394cdf234e498c6844b4" id="r_ae8f333ebfa8b394cdf234e498c6844b4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae8f333ebfa8b394cdf234e498c6844b4">add_iso_part</a> (part:&amp;<a class="el" href="structmeshlib_1_1IsoVolumePart.html">meshlib::IsoVolumePart</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
 <tr class="memitem:ad3fa00a93186b4f8f1e54bf967850de3" id="r_ad3fa00a93186b4f8f1e54bf967850de3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad3fa00a93186b4f8f1e54bf967850de3">finalize</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__TriMesh__std__string.html">meshlib::expected_MR_TriMesh_std_string</a> &gt;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
@@ -167,6 +168,25 @@ Static Public Member Functions</h2></td></tr>
 <div class="textblock"><p>converts volume split on parts by planes z=const into mesh, last z-layer of previous part must be repeated as first z-layer of next part usage: <a class="el" href="structmeshlib_1_1MarchingCubesByParts.html">MarchingCubesByParts</a> x( dims, params); x.addPart( part1 ); ... x.addPart( partN ); <a class="el" href="structmeshlib_1_1Mesh.html">Mesh</a> mesh = Mesh::fromTriMesh( *x.<a class="el" href="#ad3fa00a93186b4f8f1e54bf967850de3">finalize()</a> ); Generated from class <span class="tt">MR::MarchingCubesByParts</span>.</p>
 <p>Generated from class <span class="tt">MR::MarchingCubesByParts</span>. Heap-allocated instances are held in <span class="tt"><a class="el" href="structmeshlib_1_1Owned.html">Owned</a>&lt;<a class="el" href="structmeshlib_1_1MarchingCubesByParts.html">MarchingCubesByParts</a>&gt;</span>. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
+<a id="ae8f333ebfa8b394cdf234e498c6844b4" name="ae8f333ebfa8b394cdf234e498c6844b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8f333ebfa8b394cdf234e498c6844b4">&#9670;&#160;</a></span>add_iso_part()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::MarchingCubesByParts::add_iso_part </td>
+          <td>(</td>
+          <td class="paramtype">part:&amp;<a class="el" href="structmeshlib_1_1IsoVolumePart.html">meshlib::IsoVolumePart</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>same as addPart for a part already reduced with the same iso-value as in the parameters Generated from method <span class="tt">MR::MarchingCubesByParts::addIsoPart</span>.</p>
+<p>Calls <span class="tt">MR_MarchingCubesByParts_addIsoPart()</span>. </p>
+
+</div>
+</div>
 <a id="a174da73aa77fd08e418105bd4984ac2d" name="a174da73aa77fd08e418105bd4984ac2d"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a174da73aa77fd08e418105bd4984ac2d">&#9670;&#160;</a></span>add_part()</h2>
 

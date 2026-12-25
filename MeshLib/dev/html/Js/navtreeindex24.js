@@ -1,5 +1,9 @@
 var NAVTREEINDEX24 =
 {
+"classChangeColoringType.html#a6a78ab52371e180cfc30a996cd12c898":[9,4,1,0,131,2],
+"classChangeColoringType.html#a997b9c8c5527efff952024c136a12101":[9,4,1,0,131,5],
+"classChangeColoringType.html#aaf7c97a6aaba6ed90c82e26040d82891":[9,4,1,0,131,3],
+"classChangeColoringType.html#af4198184eb79ab4c7caa3f7735b542ee":[9,4,1,0,131,4],
 "classChangeDualMarchingCubesAction.html":[9,4,1,0,132],
 "classChangeDualMarchingCubesAction.html#a049ab484a6253e1b7c09221f1af3a0b0":[9,4,1,0,132,1],
 "classChangeDualMarchingCubesAction.html#a1b15cb4bc2bce393ffec1d25b80c8227":[9,4,1,0,132,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX24 =
 "classChangeScaleAction.html#a05e4a297bcf68c3572bcb3a7d6f03bee":[9,4,1,0,162,1],
 "classChangeScaleAction.html#a174f74e5a04e4893b217f966adaea582":[9,4,1,0,162,3],
 "classChangeScaleAction.html#a291088633e36dd53eef4264970711900":[9,4,1,0,162,2],
-"classChangeScaleAction.html#a788db865963434b1a42f6ab21327d00a":[9,4,1,0,162,0],
-"classChangeScaleAction.html#ab12608169068af24f4ebc666f23674ef":[9,4,1,0,162,4],
-"classChangeScaleAction.html#ae7f91a5f6d8a2b47634aad9cf398bcb5":[9,4,1,0,162,5],
-"classChangeSceneAction.html":[9,4,1,0,163],
-"classChangeSceneAction.html#a0733daf4a2e6d1d0211a01404658664a":[9,4,1,0,163,1]
+"classChangeScaleAction.html#a788db865963434b1a42f6ab21327d00a":[9,4,1,0,162,0]
 };

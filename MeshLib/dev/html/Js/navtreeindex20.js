@@ -1,5 +1,9 @@
 var NAVTREEINDEX20 =
 {
+"classBendTextAlongCurveParams.html#a071d4cc8a763f2c4490fcfe89516e992":[9,4,1,0,68,9],
+"classBendTextAlongCurveParams.html#a197b31d5c542c2a447420c5dc5ceb697":[9,4,1,0,68,6],
+"classBendTextAlongCurveParams.html#a263ba9eac6d558a77b131fcfc5bc04f5":[9,4,1,0,68,8],
+"classBendTextAlongCurveParams.html#a3120adf01ee76467b555ff1135d4724c":[9,4,1,0,68,3],
 "classBendTextAlongCurveParams.html#a55ea82d5bedf2057bfeeebc79c2f512d":[9,4,1,0,68,5],
 "classBendTextAlongCurveParams.html#a6188bf3b29683473f03c8481949bc47b":[9,4,1,0,68,2],
 "classBendTextAlongCurveParams.html#a6ed7086476793dc77090d2198cf17156":[9,4,1,0,68,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX20 =
 "classBox1f.html#a67aab2544c34818e0f13b5ac0f8b6c33":[9,4,1,0,94,5],
 "classBox1f.html#a75d70e480e247314b3ef1458358f54ed":[9,4,1,0,94,1],
 "classBox1f.html#a87b8e919a3d9a6e666e6cff82edd7b41":[9,4,1,0,94,12],
-"classBox1f.html#a8ac3ead53ab513399d1a32351a7ccac1":[9,4,1,0,94,13],
-"classBox1f.html#a9070b7b746c28c9a6824804ab5f606bd":[9,4,1,0,94,25],
-"classBox1f.html#a96931f00715f098aa2681070e76c8bfc":[9,4,1,0,94,10],
-"classBox1f.html#aaf64d134d0166dda2e88bc0c3050becf":[9,4,1,0,94,24],
-"classBox1f.html#ab1f4a24cb102c032de61e9604fa2b096":[9,4,1,0,94,26]
+"classBox1f.html#a8ac3ead53ab513399d1a32351a7ccac1":[9,4,1,0,94,13]
 };

@@ -23,6 +23,7 @@ var namespacemeshlib_1_1cuda =
     [ "max_buffer_size_aligned_by_block_mr_vector2i", "namespacemeshlib_1_1cuda.html#a013e68db621075b796960b5e8c8e879f", null ],
     [ "max_buffer_size_aligned_by_block_mr_vector3i", "namespacemeshlib_1_1cuda.html#ae4b08df54fab770d7b4bccdbf476a391", null ],
     [ "negate_picture", "namespacemeshlib_1_1cuda.html#a3f517e4b3bb6e1b023e7b9b5cf0fe287", null ],
+    [ "pack_volume_part", "namespacemeshlib_1_1cuda.html#abf833959fec87c64a40bf508c45ddc44", null ],
     [ "points_to_distance_volume", "namespacemeshlib_1_1cuda.html#a58a7e4086d7c101590eda23027c9d74a", null ],
     [ "points_to_distance_volume_by_parts", "namespacemeshlib_1_1cuda.html#a182afe02f3a1b1d7b06f649cc2618fd5", null ],
     [ "points_to_distance_volume_memory", "namespacemeshlib_1_1cuda.html#a38c6a8245f210df106bab9fcdcf4e5db", null ]

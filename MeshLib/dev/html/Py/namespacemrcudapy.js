@@ -32,6 +32,7 @@ var namespacemrcudapy =
     [ "maxBufferSizeAlignedByBlock", "namespacemrcudapy.html#af30d2d76d1da77e6926b7a57a05277c0", null ],
     [ "maxBufferSizeAlignedByBlock", "namespacemrcudapy.html#a78b4ce7a2a7421f809cfa30aee8caa73", null ],
     [ "negatePicture", "namespacemrcudapy.html#ac3163db5e369a9de3b776b9110700924", null ],
+    [ "packVolumePart", "namespacemrcudapy.html#aefb25f7f14ca5b30e1ccc323f1ddb162", null ],
     [ "pointsToDistanceVolume", "namespacemrcudapy.html#a504a58ff3cf6357808a599d4d909c275", null ],
     [ "pointsToDistanceVolumeByParts", "namespacemrcudapy.html#aefe80d61b4f277a51cd4b7f204f53647", null ],
     [ "pointsToDistanceVolumeMemory", "namespacemrcudapy.html#a59dc6623cffda457e85ce2163244d472", null ]

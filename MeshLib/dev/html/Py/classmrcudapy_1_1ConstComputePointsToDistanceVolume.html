@@ -143,7 +143,7 @@ $(function(){initNavTree('classmrcudapy_1_1ConstComputePointsToDistanceVolume.ht
  <div class="center">
   <img src="classmrcudapy_1_1ConstComputePointsToDistanceVolume.png" usemap="#mrcudapy_2EConstComputePointsToDistanceVolume_map" alt=""/>
   <map id="mrcudapy_2EConstComputePointsToDistanceVolume_map" name="mrcudapy_2EConstComputePointsToDistanceVolume_map">
-<area href="classmrcudapy_1_1ComputePointsToDistanceVolume.html" alt="mrcudapy.ComputePointsToDistanceVolume" shape="rect" coords="0,112,386,136"/>
+<area href="classmrcudapy_1_1ComputePointsToDistanceVolume.html" alt="mrcudapy.ComputePointsToDistanceVolume" shape="rect" coords="0,112,402,136"/>
   </map>
 </div></div>
 <table class="memberdecls">
@@ -152,12 +152,13 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a3e01f72dbd56f624d6094e5930d63c66" id="r_a3e01f72dbd56f624d6094e5930d63c66"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e01f72dbd56f624d6094e5930d63c66">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a1508761d99e371abf9a502dd0df8644b" id="r_a1508761d99e371abf9a502dd0df8644b"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1508761d99e371abf9a502dd0df8644b">canCompute</a> (self, meshlib.mrmeshpy.ConstPointCloud cloud, meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams params)</td></tr>
 <tr class="memitem:ae76cc886419382b338d225054d277c4e" id="r_ae76cc886419382b338d225054d277c4e"><td class="memItemLeft" align="right" valign="top">meshlib.mrmeshpy.SimpleVolumeMinMax&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae76cc886419382b338d225054d277c4e">compute</a> (self, meshlib.mrmeshpy.ConstPointCloud cloud, meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams params)</td></tr>
+<tr class="memitem:a1786b478feabe48d218fe94e90192212" id="r_a1786b478feabe48d218fe94e90192212"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1786b478feabe48d218fe94e90192212">computeByIsoParts</a> (self, meshlib.mrmeshpy.ConstPointCloud cloud, meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams params, float iso, meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_IsoVolumePart addPart)</td></tr>
 <tr class="memitem:ab9208cb518621621c7b2d45be8570218" id="r_ab9208cb518621621c7b2d45be8570218"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab9208cb518621621c7b2d45be8570218">computeByParts</a> (self, meshlib.mrmeshpy.ConstPointCloud cloud, meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams params, meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_VoxelsVolumeMinMax_Vector_float_Id_VoxelTag_int addPart, int layerOverlap)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">Generated from:  MR::Cuda::ComputePointsToDistanceVolume
 
-CUDA implementation of IComputePointsToDistanceVolumeByParts
+CUDA implementation of IComputePointsToDistanceVolumeByIsoParts
 </pre> </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a3e01f72dbd56f624d6094e5930d63c66" name="a3e01f72dbd56f624d6094e5930d63c66"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3e01f72dbd56f624d6094e5930d63c66">&#9670;&#160;</a></span>__init__()</h2>
@@ -220,8 +221,8 @@ Implicit copy constructor.
       </table>
 </div><div class="memdoc">
 <pre class="fragment">see methods' descriptions in the MR::IComputePointsToDistanceVolume interfaces
-both compute() and computeByParts() upload the same data and process the grid in chunks
-sized to the free GPU memory, so this answers for either of them
+all compute functions below upload the same data and process the grid in chunks
+sized to the free GPU memory, so this answers for any of them
 </pre> 
 </div>
 </div>
@@ -245,6 +246,42 @@ sized to the free GPU memory, so this answers for either of them
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams</td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1786b478feabe48d218fe94e90192212" name="a1786b478feabe48d218fe94e90192212"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1786b478feabe48d218fe94e90192212">&#9670;&#160;</a></span>computeByIsoParts()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> None mrcudapy.ConstComputePointsToDistanceVolume.computeByIsoParts </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.ConstPointCloud</td>          <td class="paramname"><span class="paramname"><em>cloud</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams</td>          <td class="paramname"><span class="paramname"><em>params</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_IsoVolumePart</td>          <td class="paramname"><span class="paramname"><em>addPart</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">

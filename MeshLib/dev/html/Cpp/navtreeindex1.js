@@ -87,6 +87,8 @@ var NAVTREEINDEX1 =
 "MRCudaSweptVolume_8h_source.html":[9,0,3,0,2,13],
 "MRCudaTest_8h.html":[9,0,3,0,2,14],
 "MRCudaTest_8h_source.html":[9,0,3,0,2,14],
+"MRCudaVolumePacker_8h.html":[9,0,3,0,2,15],
+"MRCudaVolumePacker_8h_source.html":[9,0,3,0,2,15],
 "MRCuda_2config_8h.html":[9,0,3,0,2,0],
 "MRCuda_2config_8h_source.html":[9,0,3,0,2,0],
 "MRCurve_8h.html":[9,0,3,0,7,85],
@@ -247,7 +249,5 @@ var NAVTREEINDEX1 =
 "MRFlagOperators_8h.html#abc349ef0c3d9277a9d2a531f89b5cfb8":[9,0,3,0,7,139,1],
 "MRFlagOperators_8h.html#afbd9348d27fb58bbb0befb3db34fab6a":[9,0,3,0,7,139,0],
 "MRFlagOperators_8h_source.html":[9,0,3,0,7,139],
-"MRFloatGridComponents_8h.html":[9,0,3,0,12,11],
-"MRFloatGridComponents_8h_source.html":[9,0,3,0,12,11],
-"MRFloatGrid_8h.html":[9,0,3,0,12,10]
+"MRFloatGridComponents_8h.html":[9,0,3,0,12,11]
 };

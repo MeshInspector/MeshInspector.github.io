@@ -1,5 +1,14 @@
 var NAVTREEINDEX52 =
 {
+"structmeshlib_1_1EdgeBMap.html#a98fdbf1efd8acd15147146bb21bf0c64":[9,5,0,0,0,290,4],
+"structmeshlib_1_1EdgeBMap.html#a98fdbf1efd8acd15147146bb21bf0c64":[9,5,1,0,0,277,4],
+"structmeshlib_1_1EdgeBMap.html#a9eaf3c485e2cba63e95c552b9b9f3483":[9,5,0,0,0,290,3],
+"structmeshlib_1_1EdgeBMap.html#a9eaf3c485e2cba63e95c552b9b9f3483":[9,5,1,0,0,277,3],
+"structmeshlib_1_1EdgeBMap.html#aec88dfbb5a4067e4b1512b6c5f13274c":[9,5,0,0,0,290,1],
+"structmeshlib_1_1EdgeBMap.html#aec88dfbb5a4067e4b1512b6c5f13274c":[9,5,1,0,0,277,1],
+"structmeshlib_1_1EdgeBitSet.html":[9,5,0,0,0,289],
+"structmeshlib_1_1EdgeBitSet.html":[9,5,1,0,0,276],
+"structmeshlib_1_1EdgeBitSet.html#a02302609aa64ce74e65df6dbb6cd30a7":[9,5,0,0,0,289,65],
 "structmeshlib_1_1EdgeBitSet.html#a02302609aa64ce74e65df6dbb6cd30a7":[9,5,1,0,0,276,65],
 "structmeshlib_1_1EdgeBitSet.html#a03e11df2c485814d9473b0b71b607047":[9,5,0,0,0,289,43],
 "structmeshlib_1_1EdgeBitSet.html#a03e11df2c485814d9473b0b71b607047":[9,5,1,0,0,276,43],
@@ -240,14 +249,5 @@ var NAVTREEINDEX52 =
 "structmeshlib_1_1EdgeId.html#ae526b922d6e29e0fd6b1515bcc5c827e":[9,5,0,0,0,292,4],
 "structmeshlib_1_1EdgeId.html#ae526b922d6e29e0fd6b1515bcc5c827e":[9,5,1,0,0,279,4],
 "structmeshlib_1_1EdgeId.html#ae84fb96a7ae25f8486ef2a1b68afd3eb":[9,5,0,0,0,292,12],
-"structmeshlib_1_1EdgeId.html#ae84fb96a7ae25f8486ef2a1b68afd3eb":[9,5,1,0,0,279,12],
-"structmeshlib_1_1EdgeId.html#afa30ba08d650f2577526091aa8056387":[9,5,0,0,0,292,9],
-"structmeshlib_1_1EdgeId.html#afa30ba08d650f2577526091aa8056387":[9,5,1,0,0,279,9],
-"structmeshlib_1_1EdgeLengthMesh.html":[9,5,0,0,0,293],
-"structmeshlib_1_1EdgeLengthMesh.html":[9,5,1,0,0,280],
-"structmeshlib_1_1EdgeLengthMesh.html#a086f297a9df8b0eacbbbe7a808db16a9":[9,5,0,0,0,293,5],
-"structmeshlib_1_1EdgeLengthMesh.html#a086f297a9df8b0eacbbbe7a808db16a9":[9,5,1,0,0,280,5],
-"structmeshlib_1_1EdgeLengthMesh.html#a34c627d02a6ef6a815b5843b1840bc7d":[9,5,0,0,0,293,0],
-"structmeshlib_1_1EdgeLengthMesh.html#a34c627d02a6ef6a815b5843b1840bc7d":[9,5,1,0,0,280,0],
-"structmeshlib_1_1EdgeLengthMesh.html#a50e3885b73a087a043ef1ea7b4675e1e":[9,5,0,0,0,293,10]
+"structmeshlib_1_1EdgeId.html#ae84fb96a7ae25f8486ef2a1b68afd3eb":[9,5,1,0,0,279,12]
 };

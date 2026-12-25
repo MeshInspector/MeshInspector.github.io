@@ -1,5 +1,9 @@
 var NAVTREEINDEX12 =
 {
+"classMR_1_1AABBTreeBase__MRObjTreeTraits.html#ad48339dd1b86753eb3ebb2e0ed81dfdd":[9,3,0,0,0,3,4],
+"classMR_1_1AABBTreeChildEncoding.html":[9,3,0,0,0,4],
+"classMR_1_1AABBTreeChildEncoding.html#a4212ddd4ca3f4f69246bb70d52383188":[9,3,0,0,0,4,1],
+"classMR_1_1AABBTreeChildEncoding.html#abe115db8f4bf6063df5fe05587e7cfbf":[9,3,0,0,0,4,3],
 "classMR_1_1AABBTreeChildEncoding.html#acfd29ca285f52d92922563aefa5a3d43":[9,3,0,0,0,4,2],
 "classMR_1_1AABBTreeChildEncoding.html#afe9b99237ee03772c004f711c2ad9fb2":[9,3,0,0,0,4,0],
 "classMR_1_1AABBTreeNode__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html":[9,3,0,0,0,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX12 =
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a876296e94dea0cd50376308440c7b3a1":[9,3,0,0,0,17,48],
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a8a97c112c7dde5b1e2a67fb4d0d11259":[9,3,0,0,0,17,31],
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a950ef9d6348a492f6121cc445caae6a5":[9,3,0,0,0,17,1],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a976ac20cc2834fcb7e9ff31fc8d2d789":[9,3,0,0,0,17,13],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a9a30475dde06f2823b00c9aef324c666":[9,3,0,0,0,17,15],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a9cda988d16fe378ef16194738245e1b3":[9,3,0,0,0,17,38],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a9dccb354be43cb1d61e52df316135086":[9,3,0,0,0,17,14],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#aa03f4dd210641b267777f85eccbfa624":[9,3,0,0,0,17,32]
+"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a976ac20cc2834fcb7e9ff31fc8d2d789":[9,3,0,0,0,17,13]
 };

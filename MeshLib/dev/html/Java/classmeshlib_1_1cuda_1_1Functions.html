@@ -158,6 +158,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a2da7b639b4587c5cf9c59428ae650786" id="r_a2da7b639b4587c5cf9c59428ae650786"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1VertScalars.html">meshlib.VertScalars</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2da7b639b4587c5cf9c59428ae650786">computeSkyViewFactor</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> terrain, <a class="el" href="classmeshlib_1_1VertCoords.html">meshlib.VertCoords</a> samples, <a class="el" href="classmeshlib_1_1VertBitSet.html">meshlib.VertBitSet</a> validSamples, <a class="el" href="classmeshlib_1_1std__vector__MR__SkyPatch.html">meshlib.std_vector_MR_SkyPatch</a> skyPatches, <a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a> outSkyRays, <a class="el" href="classmeshlib_1_1std__vector__MR__MeshIntersectionResult.html">meshlib.std_vector_MR_MeshIntersectionResult</a> outIntersections)</td></tr>
 <tr class="memitem:a58ca1b497b22f75f93f32136fc6d15eb" id="r_a58ca1b497b22f75f93f32136fc6d15eb"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1BitSet.html">meshlib.BitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58ca1b497b22f75f93f32136fc6d15eb">findSkyRays</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> terrain, <a class="el" href="classmeshlib_1_1VertCoords.html">meshlib.VertCoords</a> samples, <a class="el" href="classmeshlib_1_1VertBitSet.html">meshlib.VertBitSet</a> validSamples, <a class="el" href="classmeshlib_1_1std__vector__MR__SkyPatch.html">meshlib.std_vector_MR_SkyPatch</a> skyPatches, <a class="el" href="classmeshlib_1_1std__vector__MR__MeshIntersectionResult.html">meshlib.std_vector_MR_MeshIntersectionResult</a> outIntersections)</td></tr>
 <tr class="memitem:acf8c5b7d88747c2add04a768eb4fe83d" id="r_acf8c5b7d88747c2add04a768eb4fe83d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acf8c5b7d88747c2add04a768eb4fe83d">negatePicture</a> (<a class="el" href="classmeshlib_1_1Image.html">meshlib.Image</a> image)</td></tr>
+<tr class="memitem:a1980d44c9ba2d8e0bfab005e35002e48" id="r_a1980d44c9ba2d8e0bfab005e35002e48"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1IsoVolumePart.html">meshlib.IsoVolumePart</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1980d44c9ba2d8e0bfab005e35002e48">packVolumePart</a> (<a class="el" href="classmeshlib_1_1VoxelScalars.html">meshlib.VoxelScalars</a> values, <a class="el" href="classmeshlib_1_1Vector3i.html">meshlib.Vector3i</a> dims, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> voxelSize, float iso)</td></tr>
 <tr class="memitem:aa1d7a3b0c2ae895f637ba5000aede4a5" id="r_aa1d7a3b0c2ae895f637ba5000aede4a5"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa1d7a3b0c2ae895f637ba5000aede4a5">loadMRCudaDll</a> ()</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -759,6 +760,47 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>This function inverts <a class="el" href="classmeshlib_1_1Color.html">Color</a> value (255 - value in each channel except alpha) Generated from function <span class="tt">MR::Cuda::negatePicture</span>.</p>
 <p>Calls <span class="tt">MR_Cuda_negatePicture()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
+
+</div>
+</div>
+<a id="a1980d44c9ba2d8e0bfab005e35002e48" name="a1980d44c9ba2d8e0bfab005e35002e48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1980d44c9ba2d8e0bfab005e35002e48">&#9670;&#160;</a></span>packVolumePart()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1IsoVolumePart.html">meshlib.IsoVolumePart</a> meshlib.cuda.Functions.packVolumePart </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1VoxelScalars.html">meshlib.VoxelScalars</a></td>          <td class="paramname"><span class="paramname"><em>values</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Vector3i.html">meshlib.Vector3i</a></td>          <td class="paramname"><span class="paramname"><em>dims</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a></td>          <td class="paramname"><span class="paramname"><em>voxelSize</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>This function reduces a part of a volume by VolumePacker, which is not exported Generated from function <span class="tt">MR::Cuda::packVolumePart</span>.</p>
+<p>Calls <span class="tt">MR_Cuda_packVolumePart()</span>. The C++ function returns <span class="tt">expected&lt;MR::IsoVolumePart, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
 </div>

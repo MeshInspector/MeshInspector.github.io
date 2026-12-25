@@ -1,5 +1,16 @@
 var NAVTREEINDEX60 =
 {
+"MRMeshBuilder_8h.html#ae189ec01b382a6a5ef0e6abe42d16c91":[9,2,2,0,0,0,0,1,178,50],
+"MRMeshBuilder_8h.html#ae55e7975d44fbea98435cf26ae15df02":[9,2,2,0,0,0,0,1,178,12],
+"MRMeshBuilder_8h.html#ae6aa4d63d355f7a3486afe09fc8a8dc2":[9,2,2,0,0,0,0,1,178,42],
+"MRMeshBuilder_8h.html#ae6c62b414bfa49f64d0a707c3a87bc2e":[9,2,2,0,0,0,0,1,178,57],
+"MRMeshBuilder_8h.html#aea7c4c25f42a15fd37a8250f1f47f3c0":[9,2,2,0,0,0,0,1,178,41],
+"MRMeshBuilder_8h.html#aecc6f51855ee0df47bc07b85f75faf65":[9,2,2,0,0,0,0,1,178,25],
+"MRMeshBuilder_8h.html#aecead33f807f64d43762c0d3e3cde27c":[9,2,2,0,0,0,0,1,178,45],
+"MRMeshBuilder_8h.html#af3b47ff8bd8e6abc0bbfd1de48128a9b":[9,2,2,0,0,0,0,1,178,48],
+"MRMeshBuilder_8h.html#af8cf5f008954448f16d6d26166f37c3e":[9,2,2,0,0,0,0,1,178,47],
+"MRMeshBuilder_8h.html#af993c7181da645348ed1cedd0400a39b":[9,2,2,0,0,0,0,1,178,60],
+"MRMeshBuilder_8h.html#afda8728290e8ba7e29ce264cead3b8bb":[9,2,2,0,0,0,0,1,178,27],
 "MRMeshBuilder_8h_source.html":[9,2,2,0,0,0,0,1,178],
 "MRMeshCollidePrecise_8h.html":[9,2,2,0,0,0,0,1,181],
 "MRMeshCollidePrecise_8h.html#a03b2b4a118f6557a5c971beb9205ec44":[9,2,2,0,0,0,0,1,181,32],
@@ -238,16 +249,5 @@ var NAVTREEINDEX60 =
 "MRMeshDecimate_8h.html#a16ab9089257683756726f7409d61226e":[9,2,2,0,0,0,0,1,183,148],
 "MRMeshDecimate_8h.html#a173393cd8aa664cec9116f9fc8cdd43c":[9,2,2,0,0,0,0,1,183,20],
 "MRMeshDecimate_8h.html#a19ffdd9ca96beb4627c646d0d86d8648":[9,2,2,0,0,0,0,1,183,195],
-"MRMeshDecimate_8h.html#a1a6eedb3a3ba95c02eb9f13b7bced585":[9,2,2,0,0,0,0,1,183,213],
-"MRMeshDecimate_8h.html#a1ac516027f27ec754fe96fcca52b6b74":[9,2,2,0,0,0,0,1,183,59],
-"MRMeshDecimate_8h.html#a1b6d3972109b1b79fe3ccf7d8bbb27fe":[9,2,2,0,0,0,0,1,183,87],
-"MRMeshDecimate_8h.html#a1c2bfbb682daa7da43026c7be3a4796e":[9,2,2,0,0,0,0,1,183,1],
-"MRMeshDecimate_8h.html#a1cdad13d3f26466acd0ed4edc30b94ef":[9,2,2,0,0,0,0,1,183,215],
-"MRMeshDecimate_8h.html#a1dc85d61a7de829aaa7b5c33af5c1d36":[9,2,2,0,0,0,0,1,183,176],
-"MRMeshDecimate_8h.html#a1f79512fa06dde5c5b86fd13227b4af0":[9,2,2,0,0,0,0,1,183,8],
-"MRMeshDecimate_8h.html#a22454e9e307ecd804e2987e0f8b33f21":[9,2,2,0,0,0,0,1,183,95],
-"MRMeshDecimate_8h.html#a2262fed9ad3b37b373946c4f375b5178":[9,2,2,0,0,0,0,1,183,94],
-"MRMeshDecimate_8h.html#a259b0b1957b77e1d504fc9162312eb36":[9,2,2,0,0,0,0,1,183,122],
-"MRMeshDecimate_8h.html#a27ada7bd0bf5e399f6ed4e780c784ce8":[9,2,2,0,0,0,0,1,183,174],
-"MRMeshDecimate_8h.html#a2862f1ffb4095b3342a510d9aba32ee8":[9,2,2,0,0,0,0,1,183,70]
+"MRMeshDecimate_8h.html#a1a6eedb3a3ba95c02eb9f13b7bced585":[9,2,2,0,0,0,0,1,183,213]
 };

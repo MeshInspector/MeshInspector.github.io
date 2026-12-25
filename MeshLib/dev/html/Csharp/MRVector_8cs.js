@@ -157,6 +157,8 @@ var MRVector_8cs =
     [ "MR.Vector_MRQuadraticForm2f_MRVertId", "classMR_1_1Vector__MRQuadraticForm2f__MRVertId.html", "classMR_1_1Vector__MRQuadraticForm2f__MRVertId" ],
     [ "MR.Const_Vector_MRVoxelId_MRFaceId", "classMR_1_1Const__Vector__MRVoxelId__MRFaceId.html", "classMR_1_1Const__Vector__MRVoxelId__MRFaceId" ],
     [ "MR.Vector_MRVoxelId_MRFaceId", "classMR_1_1Vector__MRVoxelId__MRFaceId.html", "classMR_1_1Vector__MRVoxelId__MRFaceId" ],
+    [ "MR.Const_Vector_MRVoxelCrossing", "classMR_1_1Const__Vector__MRVoxelCrossing.html", "classMR_1_1Const__Vector__MRVoxelCrossing" ],
+    [ "MR.Vector_MRVoxelCrossing", "classMR_1_1Vector__MRVoxelCrossing.html", "classMR_1_1Vector__MRVoxelCrossing" ],
     [ "MR.Const_Vector_MRObjFaceId_MRFaceId", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId.html", "classMR_1_1Const__Vector__MRObjFaceId__MRFaceId" ],
     [ "MR.Vector_MRObjFaceId_MRFaceId", "classMR_1_1Vector__MRObjFaceId__MRFaceId.html", "classMR_1_1Vector__MRObjFaceId__MRFaceId" ],
     [ "MR.Const_Vector_MRFaceBitSet_MRGraphVertId", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId.html", "classMR_1_1Const__Vector__MRFaceBitSet__MRGraphVertId" ],

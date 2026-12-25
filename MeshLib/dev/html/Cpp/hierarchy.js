@@ -591,7 +591,9 @@ var hierarchy =
         [ "MR::ComputePointsToDistanceVolume", "classMR_1_1ComputePointsToDistanceVolume.html", null ]
       ] ],
       [ "MR::IComputePointsToDistanceVolumeByParts", "classMR_1_1IComputePointsToDistanceVolumeByParts.html", [
-        [ "MR::Cuda::ComputePointsToDistanceVolume", "classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html", null ]
+        [ "MR::IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html", [
+          [ "MR::Cuda::ComputePointsToDistanceVolume", "classMR_1_1Cuda_1_1ComputePointsToDistanceVolume.html", null ]
+        ] ]
       ] ]
     ] ],
     [ "MR::IComputeToolDistance", "classMR_1_1IComputeToolDistance.html", [
@@ -816,6 +818,7 @@ var hierarchy =
       [ "MR::SceneStateExactCheck< N, ObjectT, NoVisualRepresentationCheck >", "classMR_1_1SceneStateExactCheck_3_01N_00_01ObjectT_00_01NoVisualRepresentationCheck_01_4.html", null ]
     ] ],
     [ "MR::NormalsToPoints::ISolver", "classMR_1_1NormalsToPoints_1_1ISolver.html", null ],
+    [ "MR::IsoVolumePart", "structMR_1_1IsoVolumePart.html", null ],
     [ "MR::PlanarTriangulation::ISweepLineCache", "classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html", null ],
     [ "MR::ItemEnabledPerViewport", "classMR_1_1ItemEnabledPerViewport.html", null ],
     [ "MR::ConstChildren::Iterator", "classMR_1_1ConstChildren_1_1Iterator.html", null ],
@@ -1536,6 +1539,7 @@ var hierarchy =
     [ "MR::VisualObjectTagManager", "classMR_1_1VisualObjectTagManager.html", null ],
     [ "MR::TransformControls::VisualParams", "structMR_1_1TransformControls_1_1VisualParams.html", null ],
     [ "MR::VolumeIndexer", "classMR_1_1VolumeIndexer.html", null ],
+    [ "MR::Cuda::VolumePacker", "classMR_1_1Cuda_1_1VolumePacker.html", null ],
     [ "MR::FillingSurface::TPMS::VolumeParams", "structMR_1_1FillingSurface_1_1TPMS_1_1VolumeParams.html", [
       [ "MR::FillingSurface::TPMS::MeshParams", "structMR_1_1FillingSurface_1_1TPMS_1_1MeshParams.html", null ]
     ] ],
@@ -1543,6 +1547,7 @@ var hierarchy =
     [ "MR::VolumeSegmentationParameters", "structMR_1_1VolumeSegmentationParameters.html", null ],
     [ "MR::VolumeSegmenter", "classMR_1_1VolumeSegmenter.html", null ],
     [ "MR::VolumeToMeshByPartsSettings", "structMR_1_1VolumeToMeshByPartsSettings.html", null ],
+    [ "MR::VoxelCrossing", "structMR_1_1VoxelCrossing.html", null ],
     [ "MR::VoxelLocation", "structMR_1_1VoxelLocation.html", null ],
     [ "MR::VoxelMetricParameters", "structMR_1_1VoxelMetricParameters.html", null ],
     [ "MR::VoxelsVolume< T >", "structMR_1_1VoxelsVolume.html", [

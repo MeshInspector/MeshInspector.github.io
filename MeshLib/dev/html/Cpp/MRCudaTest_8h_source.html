@@ -137,26 +137,31 @@ $(function(){initNavTree('MRCudaTest_8h_source.html','',''); });
 <div class="line"><a id="l00002" name="l00002"></a><span class="lineno">    2</span><span class="preprocessor">#include &quot;exports.h&quot;</span></div>
 <div class="line"><a id="l00003" name="l00003"></a><span class="lineno">    3</span><span class="preprocessor">#include &quot;<a class="code" href="MRMeshFwd_8h.html">MRMesh/MRMeshFwd.h</a>&quot;</span></div>
 <div class="line"><a id="l00004" name="l00004"></a><span class="lineno">    4</span><span class="preprocessor">#include &quot;<a class="code" href="MRExpected_8h.html">MRMesh/MRExpected.h</a>&quot;</span></div>
-<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span></div>
-<div class="line"><a id="l00007" name="l00007"></a><span class="lineno">    7</span> </div>
-<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceMR.html">MR</a></div>
-<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span>{</div>
-<div class="line"><a id="l00012" name="l00012"></a><span class="lineno">   12</span> </div>
+<div class="line"><a id="l00005" name="l00005"></a><span class="lineno">    5</span><span class="preprocessor">#include &quot;<a class="code" href="MRSeparationPoint_8h.html">MRMesh/MRSeparationPoint.h</a>&quot;</span></div>
+<div class="line"><a id="l00006" name="l00006"></a><span class="lineno">    6</span></div>
+<div class="line"><a id="l00008" name="l00008"></a><span class="lineno">    8</span> </div>
+<div class="line"><a id="l00009" name="l00009"></a><span class="lineno">    9</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceMR.html">MR</a></div>
+<div class="line"><a id="l00010" name="l00010"></a><span class="lineno">   10</span>{</div>
 <div class="line"><a id="l00013" name="l00013"></a><span class="lineno">   13</span> </div>
-<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceMR_1_1Cuda.html">Cuda</a></div>
-<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span>{</div>
-<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span></div>
-<div class="line"><a id="l00018" name="l00018"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b">   18</a></span>MRCUDA_API <a class="code hl_typedef" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected&lt;void&gt;</a> <a class="code hl_function" href="group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b">negatePicture</a>( <a class="code hl_struct" href="structMR_1_1Image.html">MR::Image</a>&amp; image );</div>
-<div class="line"><a id="l00019" name="l00019"></a><span class="lineno">   19</span></div>
-<div class="line"><a id="l00021" name="l00021"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga3521244b16e153129bd495bbfe5edb54">   21</a></span>MRCUDA_API <span class="keywordtype">void</span> <a class="code hl_function" href="group__GeneralGroup.html#ga3521244b16e153129bd495bbfe5edb54">loadMRCudaDll</a>();</div>
-<div class="line"><a id="l00022" name="l00022"></a><span class="lineno">   22</span> </div>
-<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span>}</div>
-<div class="line"><a id="l00024" name="l00024"></a><span class="lineno">   24</span> </div>
-<div class="line"><a id="l00025" name="l00025"></a><span class="lineno">   25</span>}</div>
+<div class="line"><a id="l00014" name="l00014"></a><span class="lineno">   14</span> </div>
+<div class="line"><a id="l00015" name="l00015"></a><span class="lineno">   15</span><span class="keyword">namespace </span><a class="code hl_namespace" href="namespaceMR_1_1Cuda.html">Cuda</a></div>
+<div class="line"><a id="l00016" name="l00016"></a><span class="lineno">   16</span>{</div>
+<div class="line"><a id="l00017" name="l00017"></a><span class="lineno">   17</span></div>
+<div class="line"><a id="l00019" name="l00019"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b">   19</a></span>MRCUDA_API <a class="code hl_typedef" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected&lt;void&gt;</a> <a class="code hl_function" href="group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b">negatePicture</a>( <a class="code hl_struct" href="structMR_1_1Image.html">MR::Image</a>&amp; image );</div>
+<div class="line"><a id="l00020" name="l00020"></a><span class="lineno">   20</span></div>
+<div class="line"><a id="l00022" name="l00022"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga8564966c20de1072bf2807179f57bd5a">   22</a></span>MRCUDA_API <a class="code hl_typedef" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected&lt;IsoVolumePart&gt;</a> <a class="code hl_function" href="group__GeneralGroup.html#ga8564966c20de1072bf2807179f57bd5a">packVolumePart</a>( <span class="keyword">const</span> VoxelScalars&amp; values, <span class="keyword">const</span> Vector3i&amp; dims, <span class="keyword">const</span> Vector3f&amp; voxelSize, <span class="keywordtype">float</span> iso );</div>
+<div class="line"><a id="l00023" name="l00023"></a><span class="lineno">   23</span></div>
+<div class="line"><a id="l00025" name="l00025"></a><span class="lineno"><a class="line" href="group__GeneralGroup.html#ga3521244b16e153129bd495bbfe5edb54">   25</a></span>MRCUDA_API <span class="keywordtype">void</span> <a class="code hl_function" href="group__GeneralGroup.html#ga3521244b16e153129bd495bbfe5edb54">loadMRCudaDll</a>();</div>
+<div class="line"><a id="l00026" name="l00026"></a><span class="lineno">   26</span> </div>
+<div class="line"><a id="l00027" name="l00027"></a><span class="lineno">   27</span>}</div>
+<div class="line"><a id="l00028" name="l00028"></a><span class="lineno">   28</span> </div>
+<div class="line"><a id="l00029" name="l00029"></a><span class="lineno">   29</span>}</div>
 <div class="ttc" id="aMRExpected_8h_html"><div class="ttname"><a href="MRExpected_8h.html">MRExpected.h</a></div></div>
 <div class="ttc" id="aMRMeshFwd_8h_html"><div class="ttname"><a href="MRMeshFwd_8h.html">MRMeshFwd.h</a></div></div>
+<div class="ttc" id="aMRSeparationPoint_8h_html"><div class="ttname"><a href="MRSeparationPoint_8h.html">MRSeparationPoint.h</a></div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga3521244b16e153129bd495bbfe5edb54"><div class="ttname"><a href="group__GeneralGroup.html#ga3521244b16e153129bd495bbfe5edb54">MR::Cuda::loadMRCudaDll</a></div><div class="ttdeci">void loadMRCudaDll()</div><div class="ttdoc">call this function to load MRCuda shared library</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga6d7483b6adbc485e9c9b52eb09cb7735"><div class="ttname"><a href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">MR::Expected</a></div><div class="ttdeci">tl::expected&lt; T, E &gt; Expected</div><div class="ttdef"><b>Definition</b> MRExpected.h:31</div></div>
+<div class="ttc" id="agroup__GeneralGroup_html_ga8564966c20de1072bf2807179f57bd5a"><div class="ttname"><a href="group__GeneralGroup.html#ga8564966c20de1072bf2807179f57bd5a">MR::Cuda::packVolumePart</a></div><div class="ttdeci">Expected&lt; IsoVolumePart &gt; packVolumePart(const VoxelScalars &amp;values, const Vector3i &amp;dims, const Vector3f &amp;voxelSize, float iso)</div><div class="ttdoc">This function reduces a part of a volume by VolumePacker, which is not exported.</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_gab75a2fa0b6f29f4ee9e392018909a67b"><div class="ttname"><a href="group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b">MR::Cuda::negatePicture</a></div><div class="ttdeci">Expected&lt; void &gt; negatePicture(MR::Image &amp;image)</div><div class="ttdoc">This function inverts Color value (255 - value in each channel except alpha)</div></div>
 <div class="ttc" id="anamespaceMR_1_1Cuda_html"><div class="ttname"><a href="namespaceMR_1_1Cuda.html">MR::Cuda</a></div><div class="ttdef"><b>Definition</b> MRCudaBasic.h:15</div></div>
 <div class="ttc" id="anamespaceMR_html"><div class="ttname"><a href="namespaceMR.html">MR</a></div><div class="ttdoc">Only strictly necessary for the bindings (to make MR::MeshIntersectionResult a complete type).</div><div class="ttdef"><b>Definition</b> MRCameraOrientationPlugin.h:8</div></div>

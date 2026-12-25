@@ -1,5 +1,14 @@
 var NAVTREEINDEX47 =
 {
+"structmeshlib_1_1DecimateSettings.html#aff3b41e4cb0e8ced8ce9a9573ee0fc86":[9,5,0,0,0,258,38],
+"structmeshlib_1_1DecimateSettings.html#aff3b41e4cb0e8ced8ce9a9573ee0fc86":[9,5,1,0,0,245,38],
+"structmeshlib_1_1DecimateStrategy.html":[9,5,0,0,0,259],
+"structmeshlib_1_1DecimateStrategy.html":[9,5,1,0,0,246],
+"structmeshlib_1_1DeloneFlipsCache.html":[9,5,0,0,0,260],
+"structmeshlib_1_1DeloneFlipsCache.html":[9,5,1,0,0,247],
+"structmeshlib_1_1DeloneFlipsCache.html#a2a6811276f154642f63e68984911c4b3":[9,5,0,0,0,260,9],
+"structmeshlib_1_1DeloneFlipsCache.html#a2a6811276f154642f63e68984911c4b3":[9,5,1,0,0,247,9],
+"structmeshlib_1_1DeloneFlipsCache.html#a321d5ebcd8545bca7f28ea98d877462e":[9,5,0,0,0,260,0],
 "structmeshlib_1_1DeloneFlipsCache.html#a321d5ebcd8545bca7f28ea98d877462e":[9,5,1,0,0,247,0],
 "structmeshlib_1_1DeloneFlipsCache.html#a338e44885b5763b154a88248d59557cd":[9,5,0,0,0,260,3],
 "structmeshlib_1_1DeloneFlipsCache.html#a338e44885b5763b154a88248d59557cd":[9,5,1,0,0,247,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX47 =
 "structmeshlib_1_1DihedralAngleProcessParams.html#a686d8644df4872fbbd41649327024de8":[9,5,0,0,0,268,5],
 "structmeshlib_1_1DihedralAngleProcessParams.html#a686d8644df4872fbbd41649327024de8":[9,5,1,0,0,255,5],
 "structmeshlib_1_1DihedralAngleProcessParams.html#a77f0de87e1ce7832d6db03188df69bf4":[9,5,0,0,0,268,3],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a77f0de87e1ce7832d6db03188df69bf4":[9,5,1,0,0,255,3],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a7df6f2a66f88862b1c96042f9ccb7246":[9,5,0,0,0,268,8],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a7df6f2a66f88862b1c96042f9ccb7246":[9,5,1,0,0,255,8],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a8276b392719eca6ff7d5df3f2a1d1f40":[9,5,0,0,0,268,7],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a8276b392719eca6ff7d5df3f2a1d1f40":[9,5,1,0,0,255,7],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a98d83683aecc336b9c14c0d44a8f900a":[9,5,0,0,0,268,6],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a98d83683aecc336b9c14c0d44a8f900a":[9,5,1,0,0,255,6],
-"structmeshlib_1_1DihedralAngleProcessParams.html#ad2ed771d88bdfbd75210630e1548c161":[9,5,0,0,0,268,2],
-"structmeshlib_1_1DihedralAngleProcessParams.html#ad2ed771d88bdfbd75210630e1548c161":[9,5,1,0,0,255,2],
-"structmeshlib_1_1DihedralAngleProcessParams.html#adf93b6a47dd7603f58951fb1816dc17e":[9,5,0,0,0,268,0]
+"structmeshlib_1_1DihedralAngleProcessParams.html#a77f0de87e1ce7832d6db03188df69bf4":[9,5,1,0,0,255,3]
 };

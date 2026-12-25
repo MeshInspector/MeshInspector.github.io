@@ -138,11 +138,14 @@ $(function(){initNavTree('MRSeparationPoint_8h.html','',''); });
   <div class="headertitle"><div class="title">MRSeparationPoint.h File Reference</div></div>
 </div><!--header-->
 <div class="contents">
-<div class="textblock"><code>#include &quot;<a class="el" href="MRId_8h_source.html">MRId.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="MRBitSet_8h_source.html">MRBitSet.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MRExpected_8h_source.html">MRExpected.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="MRId_8h_source.html">MRId.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MRVector3_8h_source.html">MRVector3.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="MRVector_8h_source.html">MRVector.h</a>&quot;</code><br />
 <code>#include &quot;MRphmap.h&quot;</code><br />
 <code>#include &lt;array&gt;</code><br />
+<code>#include &lt;functional&gt;</code><br />
 </div>
 <p><a href="MRSeparationPoint_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
@@ -151,6 +154,10 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3ASeparationPointStorage" id="r_MR_3A_3ASeparationPointStorage"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1SeparationPointStorage.html">MR::SeparationPointStorage</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">storage for points on voxel edges used in Marching Cubes algorithms  <a href="classMR_1_1SeparationPointStorage.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ASeparationPointStorage_3A_3ABlock" id="r_MR_3A_3ASeparationPointStorage_3A_3ABlock"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1SeparationPointStorage_1_1Block.html">MR::SeparationPointStorage::Block</a></td></tr>
+<tr class="memitem:MR_3A_3AVoxelCrossing" id="r_MR_3A_3AVoxelCrossing"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1VoxelCrossing.html">MR::VoxelCrossing</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">a voxel having separation points on the edges to its next neighbors  <a href="structMR_1_1VoxelCrossing.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MR_3A_3AIsoVolumePart" id="r_MR_3A_3AIsoVolumePart"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1IsoVolumePart.html">MR::IsoVolumePart</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">a part of a volume between two planes z=const, reduced to the data necessary for Marching Cubes with given iso-value  <a href="structMR_1_1IsoVolumePart.html#details">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
@@ -161,6 +168,8 @@ Namespaces</h2></td></tr>
 Typedefs</h2></td></tr>
 <tr class="memitem:ga9818c25296630cb432dbe0d4e068734d" id="r_ga9818c25296630cb432dbe0d4e068734d"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga9818c25296630cb432dbe0d4e068734d">MR::SeparationPointSet</a> = std::array&lt;VertId, size_t( <a class="el" href="group__GeneralGroup.html#gga280c060609c3f9f4b19b026220db29feae93f994f01c537c4e2f7d8528c3eb5e9">NeighborDir::Count</a> )&gt;</td></tr>
 <tr class="memitem:gabe4fc717ac175a150ec372e71e5d0ba1" id="r_gabe4fc717ac175a150ec372e71e5d0ba1"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#gabe4fc717ac175a150ec372e71e5d0ba1">MR::SeparationPointMap</a> = <a class="el" href="group__GeneralGroup.html#ga9dfad208b725d59063370f3881b40552">HashMap</a>&lt;size_t, <a class="el" href="group__GeneralGroup.html#ga9818c25296630cb432dbe0d4e068734d">SeparationPointSet</a>&gt;</td></tr>
+<tr class="memitem:ga608084d1a4cb80767be3d549e466a8cf" id="r_ga608084d1a4cb80767be3d549e466a8cf"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga608084d1a4cb80767be3d549e466a8cf">MR::AddIsoPartFunc</a> = std::function&lt;<a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;void&gt;( const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a>&amp; part )&gt;</td></tr>
+<tr class="memdesc:ga608084d1a4cb80767be3d549e466a8cf"><td class="mdescLeft">&#160;</td><td class="mdescRight">callback that gets consecutive parts of a volume, the last z-layer of a part is repeated as the first z-layer of the next one  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-enum-members" class="groupheader"><a id="enum-members" name="enum-members"></a>
 Enumerations</h2></td></tr>
