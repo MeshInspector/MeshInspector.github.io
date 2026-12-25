@@ -1,5 +1,14 @@
 var NAVTREEINDEX41 =
 {
+"MRFeatures_8h.html#a42c32d2d5fd95c288b3b438f0b3852de":[9,2,2,0,0,0,0,1,105,129],
+"MRFeatures_8h.html#a4373f7ef697475b46b7371050799cce7":[9,2,2,0,0,0,0,1,105,197],
+"MRFeatures_8h.html#a44656a241bbd84c0ed90e6e82eae2c27":[9,2,2,0,0,0,0,1,105,229],
+"MRFeatures_8h.html#a4491f83a0a5b270d359efa53eeff3de5":[9,2,2,0,0,0,0,1,105,260],
+"MRFeatures_8h.html#a44a736fead870e4d341cab414c72811e":[9,2,2,0,0,0,0,1,105,146],
+"MRFeatures_8h.html#a4572c51adb4b1a65de229a832932b027":[9,2,2,0,0,0,0,1,105,0],
+"MRFeatures_8h.html#a459be35a18fc9162ea238d47b5622565":[9,2,2,0,0,0,0,1,105,269],
+"MRFeatures_8h.html#a45bd1f1df2627f1438939afad1399d8e":[9,2,2,0,0,0,0,1,105,270],
+"MRFeatures_8h.html#a463145d802c4a6155dca9c0e98096ca6":[9,2,2,0,0,0,0,1,105,239],
 "MRFeatures_8h.html#a485a1f1142f4b5c95fdad38b8b58ea04":[9,2,2,0,0,0,0,1,105,243],
 "MRFeatures_8h.html#a492e748931f48c04bdbe38e29c242d88":[9,2,2,0,0,0,0,1,105,149],
 "MRFeatures_8h.html#a4a04d0aa54f145b43cbff96ce81cb5b9":[9,2,2,0,0,0,0,1,105,295],
@@ -240,14 +249,5 @@ var NAVTREEINDEX41 =
 "MRFewSmallest_8h.html":[9,2,2,0,0,0,0,1,106],
 "MRFewSmallest_8h.html#a389b30b24539ee50fa39fd814d67d04e":[9,2,2,0,0,0,0,1,106,3],
 "MRFewSmallest_8h.html#a410d6f28978e344ebdfd57b6e40d8396":[9,2,2,0,0,0,0,1,106,6],
-"MRFewSmallest_8h.html#a55639b49eee40d971342e162e0a8897e":[9,2,2,0,0,0,0,1,106,19],
-"MRFewSmallest_8h.html#a5d48ff237cc7e51fddaf5ee0cec5f96b":[9,2,2,0,0,0,0,1,106,13],
-"MRFewSmallest_8h.html#a5e17dcf68b0b24221b3706ffce8016c4":[9,2,2,0,0,0,0,1,106,17],
-"MRFewSmallest_8h.html#a5f078bc780d3ecbb52734f6c9308f87c":[9,2,2,0,0,0,0,1,106,18],
-"MRFewSmallest_8h.html#a611144f1aea7e4b377e668765b8629dd":[9,2,2,0,0,0,0,1,106,12],
-"MRFewSmallest_8h.html#a64e6dbc76741999947b1f15ff15b5a32":[9,2,2,0,0,0,0,1,106,9],
-"MRFewSmallest_8h.html#a66e1ce13e2d4b3d10a8605b9d6b685d3":[9,2,2,0,0,0,0,1,106,0],
-"MRFewSmallest_8h.html#a6b52eb7fec5b9f483ad647a27de949f6":[9,2,2,0,0,0,0,1,106,15],
-"MRFewSmallest_8h.html#a6ec34d1a43b4849d1d547e4756d31072":[9,2,2,0,0,0,0,1,106,14],
-"MRFewSmallest_8h.html#a836bc7013f35c80a50a88e9d39d9d2bf":[9,2,2,0,0,0,0,1,106,21]
+"MRFewSmallest_8h.html#a55639b49eee40d971342e162e0a8897e":[9,2,2,0,0,0,0,1,106,19]
 };

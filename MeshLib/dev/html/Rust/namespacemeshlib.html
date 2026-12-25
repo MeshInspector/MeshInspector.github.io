@@ -674,6 +674,7 @@ Classes</h2></td></tr>
 <tr class="memitem:IComputePointsToDistanceVolumeByIsoParts" id="r_IComputePointsToDistanceVolumeByIsoParts"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1IComputePointsToDistanceVolumeByIsoParts.html">IComputePointsToDistanceVolumeByIsoParts</a></td></tr>
 <tr class="memitem:IComputePointsToDistanceVolumeByParts" id="r_IComputePointsToDistanceVolumeByParts"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1IComputePointsToDistanceVolumeByParts.html">IComputePointsToDistanceVolumeByParts</a></td></tr>
 <tr class="memitem:IComputeToolDistance" id="r_IComputeToolDistance"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1IComputeToolDistance.html">IComputeToolDistance</a></td></tr>
+<tr class="memitem:IComputeToolDistanceIsoPart" id="r_IComputeToolDistanceIsoPart"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1IComputeToolDistanceIsoPart.html">IComputeToolDistanceIsoPart</a></td></tr>
 <tr class="memitem:ICP" id="r_ICP"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1ICP.html">ICP</a></td></tr>
 <tr class="memitem:ICPExitType" id="r_ICPExitType"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1ICPExitType.html">ICPExitType</a></td></tr>
 <tr class="memitem:ICPGroupPair" id="r_ICPGroupPair"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1ICPGroupPair.html">ICPGroupPair</a></td></tr>
@@ -37994,7 +37995,7 @@ Simple metric minimizing edge length It is measured in length units. Generated f
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Converts ordered continuous self contours of single meshes to <a class="el" href="structmeshlib_1_1OneMeshContours.html" title="Special data type for MR::cutMesh: the intersections of all contours in one array,...">OneMeshContours</a> converters are required for better precision in case of degenerations Generated from function <span class="tt">MR::getOneMeshSelfIntersectionContours</span>.</p>
+<p>Converts the self-intersection contours of a mesh, as orderSelfIntersectionContours returns them, to <a class="el" href="structmeshlib_1_1OneMeshContours.html" title="Special data type for MR::cutMesh: the intersections of all contours in one array,...">OneMeshContours</a>; contours 2i and 2i+1 must be the same intersections in opposite order, because their points are computed only once, and no contours are returned if any of them has no pair of the same length; converters are required for better precision in case of degenerations Generated from function <span class="tt">MR::getOneMeshSelfIntersectionContours</span>.</p>
 <p>Calls <span class="tt">MR_getOneMeshSelfIntersectionContours()</span>. </p>
 
 </div>

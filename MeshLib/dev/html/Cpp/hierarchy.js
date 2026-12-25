@@ -597,7 +597,9 @@ var hierarchy =
       ] ]
     ] ],
     [ "MR::IComputeToolDistance", "classMR_1_1IComputeToolDistance.html", [
-      [ "MR::Cuda::ComputeToolDistance", "classMR_1_1Cuda_1_1ComputeToolDistance.html", null ]
+      [ "MR::IComputeToolDistanceIsoPart", "classMR_1_1IComputeToolDistanceIsoPart.html", [
+        [ "MR::Cuda::ComputeToolDistance", "classMR_1_1Cuda_1_1ComputeToolDistance.html", null ]
+      ] ]
     ] ],
     [ "MR::IConnectable", "structMR_1_1IConnectable.html", [
       [ "MR::ConnectionHolder", "structMR_1_1ConnectionHolder.html", [

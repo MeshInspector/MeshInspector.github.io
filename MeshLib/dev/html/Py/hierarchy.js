@@ -2341,13 +2341,18 @@ var hierarchy =
         [ "mrcudapy.ComputePointsToDistanceVolume", "classmrcudapy_1_1ComputePointsToDistanceVolume.html", null ]
       ] ]
     ] ],
-    [ "meshlib.mrmeshpy.ConstIComputeToolDistance", null, [
+    [ "mrmeshpy.ConstIComputeToolDistance", "classmrmeshpy_1_1ConstIComputeToolDistance.html", [
+      [ "mrmeshpy.ConstIComputeToolDistanceIsoPart", "classmrmeshpy_1_1ConstIComputeToolDistanceIsoPart.html", [
+        [ "mrmeshpy.IComputeToolDistanceIsoPart", "classmrmeshpy_1_1IComputeToolDistanceIsoPart.html", null ]
+      ] ],
+      [ "mrmeshpy.IComputeToolDistance", "classmrmeshpy_1_1IComputeToolDistance.html", [
+        [ "mrmeshpy.IComputeToolDistanceIsoPart", "classmrmeshpy_1_1IComputeToolDistanceIsoPart.html", null ]
+      ] ]
+    ] ],
+    [ "meshlib.mrmeshpy.ConstIComputeToolDistanceIsoPart", null, [
       [ "mrcudapy.ConstComputeToolDistance", "classmrcudapy_1_1ConstComputeToolDistance.html", [
         [ "mrcudapy.ComputeToolDistance", "classmrcudapy_1_1ComputeToolDistance.html", null ]
       ] ]
-    ] ],
-    [ "mrmeshpy.ConstIComputeToolDistance", "classmrmeshpy_1_1ConstIComputeToolDistance.html", [
-      [ "mrmeshpy.IComputeToolDistance", "classmrmeshpy_1_1IComputeToolDistance.html", null ]
     ] ],
     [ "mrmeshpy.ConstICP", "classmrmeshpy_1_1ConstICP.html", [
       [ "mrmeshpy.ICP", "classmrmeshpy_1_1ICP.html", null ]
@@ -4543,7 +4548,7 @@ var hierarchy =
     [ "meshlib.mrmeshpy.IComputePointsToDistanceVolumeByIsoParts", null, [
       [ "mrcudapy.ComputePointsToDistanceVolume", "classmrcudapy_1_1ComputePointsToDistanceVolume.html", null ]
     ] ],
-    [ "meshlib.mrmeshpy.IComputeToolDistance", null, [
+    [ "meshlib.mrmeshpy.IComputeToolDistanceIsoPart", null, [
       [ "mrcudapy.ComputeToolDistance", "classmrcudapy_1_1ComputeToolDistance.html", null ]
     ] ],
     [ "meshlib.mrmeshpy.IFastWindingNumber", null, [

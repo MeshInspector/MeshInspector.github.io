@@ -314,6 +314,7 @@ var hierarchy =
         [ "meshlib.IComputePointsToDistanceVolumeByIsoParts", "classmeshlib_1_1IComputePointsToDistanceVolumeByIsoParts.html", null ],
         [ "meshlib.IComputePointsToDistanceVolumeByParts", "classmeshlib_1_1IComputePointsToDistanceVolumeByParts.html", null ],
         [ "meshlib.IComputeToolDistance", "classmeshlib_1_1IComputeToolDistance.html", null ],
+        [ "meshlib.IComputeToolDistanceIsoPart", "classmeshlib_1_1IComputeToolDistanceIsoPart.html", null ],
         [ "meshlib.IFastWindingNumber", "classmeshlib_1_1IFastWindingNumber.html", null ],
         [ "meshlib.IFastWindingNumberByIsoParts", "classmeshlib_1_1IFastWindingNumberByIsoParts.html", null ],
         [ "meshlib.IFastWindingNumberByParts", "classmeshlib_1_1IFastWindingNumberByParts.html", null ],

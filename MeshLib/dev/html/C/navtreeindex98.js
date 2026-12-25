@@ -1,5 +1,14 @@
 var NAVTREEINDEX98 =
 {
+"MRPrecisePredicates3_8h.html#af544eed1187ecc8daa690742079f7ed8":[9,2,2,0,0,0,0,1,308,24],
+"MRPrecisePredicates3_8h.html#af54735ca159813ceacfb4be0aee07f98":[9,2,2,0,0,0,0,1,308,75],
+"MRPrecisePredicates3_8h.html#af5bd57b05102c61b990d67856cf60743":[9,2,2,0,0,0,0,1,308,57],
+"MRPrecisePredicates3_8h.html#af77bb9615af4031e103fa45d949dc79f":[9,2,2,0,0,0,0,1,308,86],
+"MRPrecisePredicates3_8h.html#af8d956ea91ed80df143ca60457f37752":[9,2,2,0,0,0,0,1,308,92],
+"MRPrecisePredicates3_8h.html#af931be4bbfaddf0fbe0545c92541b354":[9,2,2,0,0,0,0,1,308,29],
+"MRPrecisePredicates3_8h.html#afa650cf45c5ebd3155348b85529598b4":[9,2,2,0,0,0,0,1,308,14],
+"MRPrecisePredicates3_8h.html#afbc807166084337d6e9aed0e7f1c5ba2":[9,2,2,0,0,0,0,1,308,19],
+"MRPrecisePredicates3_8h.html#afd12aa71fc4b93df21f3354992018d3f":[9,2,2,0,0,0,0,1,308,62],
 "MRPrecisePredicates3_8h.html#afe3a7db107737d4764ff73fd410e990f":[9,2,2,0,0,0,0,1,308,37],
 "MRPrecisePredicates3_8h.html#afeb6e5b03fe4b57299f0a090f007210d":[9,2,2,0,0,0,0,1,308,58],
 "MRPrecisePredicates3_8h_source.html":[9,2,2,0,0,0,0,1,308],
@@ -240,14 +249,5 @@ var NAVTREEINDEX98 =
 "MRRadiusCompensation_8h.html#a0f975ead5394e91a6c0ec941f31b5ebc":[9,2,2,0,0,0,0,1,317,10],
 "MRRadiusCompensation_8h.html#a15683c92307658932d10bbb21930c6a1":[9,2,2,0,0,0,0,1,317,16],
 "MRRadiusCompensation_8h.html#a189a27456d517b9eca92ee42bce47d9e":[9,2,2,0,0,0,0,1,317,19],
-"MRRadiusCompensation_8h.html#a19e5b1e09032bf491a0547274399a4ef":[9,2,2,0,0,0,0,1,317,26],
-"MRRadiusCompensation_8h.html#a22077e0758f0294dade6e801893c55c9":[9,2,2,0,0,0,0,1,317,28],
-"MRRadiusCompensation_8h.html#a25488b229eb8ae8a808dfaa2b890c3fa":[9,2,2,0,0,0,0,1,317,23],
-"MRRadiusCompensation_8h.html#a382419cb69b1e484f39aa5f583918d92":[9,2,2,0,0,0,0,1,317,4],
-"MRRadiusCompensation_8h.html#a39231f4e3a8bee9762c3c48bb9432ce9":[9,2,2,0,0,0,0,1,317,13],
-"MRRadiusCompensation_8h.html#a4d3036eb084827f27c545a1760edbf21":[9,2,2,0,0,0,0,1,317,9],
-"MRRadiusCompensation_8h.html#a5889d31cfa62e4ffaaef32241f992863":[9,2,2,0,0,0,0,1,317,5],
-"MRRadiusCompensation_8h.html#a5d3b6adfa3bb52dc4f94aa9a7f6a5cd6":[9,2,2,0,0,0,0,1,317,17],
-"MRRadiusCompensation_8h.html#a5fd74c7e139e189cf6d1869989756b59":[9,2,2,0,0,0,0,1,317,7],
-"MRRadiusCompensation_8h.html#a623946d6879b52bd8fd7854511fce1aa":[9,2,2,0,0,0,0,1,317,6]
+"MRRadiusCompensation_8h.html#a19e5b1e09032bf491a0547274399a4ef":[9,2,2,0,0,0,0,1,317,26]
 };

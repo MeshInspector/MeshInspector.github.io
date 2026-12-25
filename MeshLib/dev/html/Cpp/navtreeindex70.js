@@ -1,5 +1,9 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1IntersectionPrecomputes.html#ac2a5a2178c875139ca3e402c1a46324c":[9,0,0,1,19,1],
+"structMR_1_1IntersectionPrecomputes.html#ac2a5a2178c875139ca3e402c1a46324c":[9,0,0,19,379,1],
+"structMR_1_1IntersectionPrecomputes.html#af95502c89221bba3187782d4ed18199b":[9,0,0,1,19,8],
+"structMR_1_1IntersectionPrecomputes.html#af95502c89221bba3187782d4ed18199b":[9,0,0,19,379,8],
 "structMR_1_1IntersectionPrecomputes.html#affa5bcb7a516c4dda421ace86e2597c2":[9,0,0,1,19,5],
 "structMR_1_1IntersectionPrecomputes.html#affa5bcb7a516c4dda421ace86e2597c2":[9,0,0,19,379,5],
 "structMR_1_1IntersectionPrecomputes2.html":[9,0,0,1,20],
@@ -60,7 +64,7 @@ var NAVTREEINDEX70 =
 "structMR_1_1Line3Mesh.html#a2324f26e0f3e5d41d2b5c9ab95f50fca":[9,0,0,1,26,3],
 "structMR_1_1Line3Mesh.html#a993c546c36a0d4723de3bdaffd1d769e":[9,0,0,1,26,4],
 "structMR_1_1Line3Mesh.html#aa5ec1978556ce126db464bc744212937":[9,0,0,1,26,2],
-"structMR_1_1LineInterpolationParams.html":[9,0,0,19,950],
+"structMR_1_1LineInterpolationParams.html":[9,0,0,19,951],
 "structMR_1_1LineSegm.html":[9,0,0,19,343],
 "structMR_1_1LinesLoadSettings.html":[9,0,0,19,344],
 "structMR_1_1LinesLoad_1_1LinesLoader.html":[9,0,1,0,1,20,0],
@@ -84,7 +88,7 @@ var NAVTREEINDEX70 =
 "structMR_1_1MakeBridgeResult.html#a5959fa7b09b9a888870b4492e158145f":[9,0,0,9,3,2,1],
 "structMR_1_1MakeBridgeResult.html#ada00548262d69e8a5ce7f4536d752495":[9,0,0,9,3,2,2],
 "structMR_1_1MakeDegenerateBandAroundRegionParams.html":[9,0,0,19,372],
-"structMR_1_1MakeSignedByWindingNumberSettings.html":[9,0,0,19,957],
+"structMR_1_1MakeSignedByWindingNumberSettings.html":[9,0,0,19,958],
 "structMR_1_1MapOrHashMap.html":[9,0,0,19,354],
 "structMR_1_1MarchingCubesParams.html":[9,0,0,19,909],
 "structMR_1_1MarkedContour3f.html":[9,0,0,19,355],
@@ -200,7 +204,7 @@ var NAVTREEINDEX70 =
 "structMR_1_1MenuItemInfo.html":[9,0,0,19,745],
 "structMR_1_1MenuItemShortcut.html":[9,0,0,19,744],
 "structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4],
-"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,962],
+"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,963],
 "structMR_1_1Mesh.html":[9,0,0,7,1],
 "structMR_1_1Mesh.html#a017bf9ba11329c4596f14d33cbc8a654":[9,0,0,7,1,96],
 "structMR_1_1Mesh.html#a029d8d453e90f13a14ae22b25a71db47":[9,0,0,7,1,28],
@@ -245,9 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1Mesh.html#a4dda7695db1d721bc3cb64bb374c89c4":[9,0,0,7,1,39],
 "structMR_1_1Mesh.html#a504db229abc4375e45ea9b83ff9b3c6a":[9,0,0,7,1,33],
 "structMR_1_1Mesh.html#a5234fc402df7b5912834413c90f4dd10":[9,0,0,7,1,119],
-"structMR_1_1Mesh.html#a55a31eccbae1dd87a464a0907aad14ce":[9,0,0,7,1,69],
-"structMR_1_1Mesh.html#a572820417c5fc8e867bbb2f078275222":[9,0,0,7,1,106],
-"structMR_1_1Mesh.html#a584a6ede1ccbc7e9568e03eb8abd4ed5":[9,0,0,7,1,41],
-"structMR_1_1Mesh.html#a587dd9a2bd990d58c6409c01b684553d":[9,0,0,7,1,65],
-"structMR_1_1Mesh.html#a5987866b04f9e182594595fadb7cc6e5":[9,0,0,7,1,73]
+"structMR_1_1Mesh.html#a55a31eccbae1dd87a464a0907aad14ce":[9,0,0,7,1,69]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX66 =
 {
+"namespacemembers_w.html":[9,0,1,1,0,23],
+"namespacemembers_x.html":[9,0,1,1,0,24],
+"namespacemembers_y.html":[9,0,1,1,0,25],
+"namespacemembers_z.html":[9,0,1,1,0,26],
 "namespaces.html":[9,0,1,0],
 "namespacespdlog.html":[9,0,1,0,2],
 "namespacespdlog.html#ace143432a1dd3e3ddde8949f014f90da":[9,0,1,0,2,1],
@@ -102,7 +106,7 @@ var NAVTREEINDEX66 =
 "structMR_1_1AncillaryMesh.html":[9,0,0,19,617],
 "structMR_1_1AncillaryPlane.html":[9,0,0,19,618],
 "structMR_1_1AncillaryPoints.html":[9,0,0,19,619],
-"structMR_1_1ArcInterpolationParams.html":[9,0,0,19,951],
+"structMR_1_1ArcInterpolationParams.html":[9,0,0,19,952],
 "structMR_1_1BMap.html":[9,0,0,19,154],
 "structMR_1_1BSplineCurve.html":[9,0,0,0,16],
 "structMR_1_1BSplineCurve.html":[9,0,0,19,147],
@@ -245,9 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1Box.html#af6d43e68039fbfc977b3d70beb1f30c8":[9,0,0,0,2,0,7],
 "structMR_1_1BoxedLeaf.html":[9,0,0,1,4],
 "structMR_1_1BoxedLeaf.html#a0b4e56c5de1bf6b3fd5a6a6896e66d46":[9,0,0,1,4,0],
-"structMR_1_1BoxedLeaf.html#a20f98852bf25f7268e73b993bd26a8d7":[9,0,0,1,4,1],
-"structMR_1_1BoxedLeaf.html#a7e9f371791aa795b1f0c9525f37e40e5":[9,0,0,1,4,2],
-"structMR_1_1BoxedLeaf.html#a94f8ddab16da6ccb873e9ef25f7b116d":[9,0,0,1,4,3],
-"structMR_1_1CacheLinePriorityQueue_1_1TopPath.html":[9,0,0,19,157],
-"structMR_1_1CameraPointsTriangulationSettings.html":[9,0,0,19,158]
+"structMR_1_1BoxedLeaf.html#a20f98852bf25f7268e73b993bd26a8d7":[9,0,0,1,4,1]
 };

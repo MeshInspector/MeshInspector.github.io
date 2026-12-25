@@ -497,6 +497,7 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "IComputePointsToDistanceVolumeByIsoParts.java", "IComputePointsToDistanceVolumeByIsoParts_8java.html", "IComputePointsToDistanceVolumeByIsoParts_8java" ],
     [ "IComputePointsToDistanceVolumeByParts.java", "IComputePointsToDistanceVolumeByParts_8java.html", "IComputePointsToDistanceVolumeByParts_8java" ],
     [ "IComputeToolDistance.java", "IComputeToolDistance_8java.html", "IComputeToolDistance_8java" ],
+    [ "IComputeToolDistanceIsoPart.java", "IComputeToolDistanceIsoPart_8java.html", "IComputeToolDistanceIsoPart_8java" ],
     [ "ICP.java", "ICP_8java.html", "ICP_8java" ],
     [ "ICPExitType.java", "ICPExitType_8java.html", "ICPExitType_8java" ],
     [ "ICPGroupPair.java", "ICPGroupPair_8java.html", "ICPGroupPair_8java" ],

@@ -1,5 +1,9 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,2,0,1,2,5],
+"structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,1,0,1,6,5,0],
+"structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,2,0,1,2,5,0],
+"structMR_1_1Features_1_1SubfeatureInfo.html#a541784a82382634e352793d6981d3214":[9,0,1,0,1,6,5,2],
 "structMR_1_1Features_1_1SubfeatureInfo.html#a541784a82382634e352793d6981d3214":[9,0,2,0,1,2,5,2],
 "structMR_1_1Features_1_1SubfeatureInfo.html#ae56a2191502d5ecf2fee0d83939a5013":[9,0,1,0,1,6,5,1],
 "structMR_1_1Features_1_1SubfeatureInfo.html#ae56a2191502d5ecf2fee0d83939a5013":[9,0,2,0,1,2,5,1],
@@ -126,7 +130,7 @@ var NAVTREEINDEX68 =
 "structMR_1_1FlowOrigin.html":[9,0,0,19,122],
 "structMR_1_1FontLoadSettings.html":[9,0,0,19,727],
 "structMR_1_1FramebufferData_1_1DrawParams.html":[9,0,0,19,707],
-"structMR_1_1GCommand.html":[9,0,0,19,952],
+"structMR_1_1GCommand.html":[9,0,0,19,953],
 "structMR_1_1GLDriverIssue.html":[9,0,0,19,645],
 "structMR_1_1GcodeProcessor_1_1BaseAction.html":[9,0,0,19,291],
 "structMR_1_1GcodeProcessor_1_1Command.html":[9,0,0,19,293],
@@ -143,7 +147,7 @@ var NAVTREEINDEX68 =
 "structMR_1_1GlobalRegistrationResult.html":[9,0,0,19,295],
 "structMR_1_1Graph_1_1EndVertices.html":[9,0,0,19,297],
 "structMR_1_1GridSettings.html":[9,0,0,19,300],
-"structMR_1_1GridToMeshSettings.html":[9,0,0,19,956],
+"structMR_1_1GridToMeshSettings.html":[9,0,0,19,957],
 "structMR_1_1Heap_1_1Element.html":[9,0,0,3,7,0],
 "structMR_1_1Heap_1_1Element.html":[9,0,0,19,383,0],
 "structMR_1_1Heap_1_1Element.html#a7bd4aa28de0c5142c7149308ec9da563":[9,0,0,3,7,0,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html":[9,0,1,0,1,18,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html":[9,0,2,0,1,7,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#a410882924f1531864aeae4b56402feca":[9,0,1,0,1,18,4,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#a410882924f1531864aeae4b56402feca":[9,0,2,0,1,7,4,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#ac337c328d1e23a188ffa5660266acf20":[9,0,1,0,1,18,4,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#ac337c328d1e23a188ffa5660266acf20":[9,0,2,0,1,7,4,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#aea63e8c86e90a9f540bdce73fd2def7a":[9,0,1,0,1,18,4,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#aea63e8c86e90a9f540bdce73fd2def7a":[9,0,2,0,1,7,4,1]
+"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#a410882924f1531864aeae4b56402feca":[9,0,2,0,1,7,4,2]
 };

@@ -9495,6 +9495,9 @@ var group__GeneralGroup =
       [ "prepare", "group__GeneralGroup.html#ga8ea4d968e93876e24b36709e9324f596", null ],
       [ "prepare", "group__GeneralGroup.html#gaf4e1c6d89878989a6012b5d845adcd1a", null ]
     ] ],
+    [ "MR::IComputeToolDistanceIsoPart", "classMR_1_1IComputeToolDistanceIsoPart.html", [
+      [ "computeToolDistanceIsoPart", "group__GeneralGroup.html#gab584540fc71c122e6d1b2253a58df3c3", null ]
+    ] ],
     [ "MR::DentalId", "classMR_1_1DentalId.html", [
       [ "fdi", "group__GeneralGroup.html#gad07f8d74aa4b88b05ff7a3d140d28d3c", null ],
       [ "operator<=>", "group__GeneralGroup.html#gacb5eda56f7e3d5431beb8907ebb05639", null ]
@@ -12171,6 +12174,7 @@ var group__GeneralGroup =
     [ "MR::computeSweptVolumeWithMeshMovement", "group__GeneralGroup.html#gac72b9b05041cc9229cb46ef3216d254f", null ],
     [ "MR::computeThicknessAtVertices", "group__GeneralGroup.html#ga5e2827e893913cd78c58f7d5841bcf6e", null ],
     [ "MR::IComputeToolDistance::computeToolDistance", "group__GeneralGroup.html#ga7de3c227bc305585e2805adbafdf54a2", null ],
+    [ "MR::IComputeToolDistanceIsoPart::computeToolDistanceIsoPart", "group__GeneralGroup.html#gab584540fc71c122e6d1b2253a58df3c3", null ],
     [ "MR::computeTopologyMetrics", "group__GeneralGroup.html#ga77605bb531f6131f7c698abbb8dc9d8f", null ],
     [ "MR::computeTreeLoopLeftAreas", "group__GeneralGroup.html#ga057a6b9ebd2b018c5b14181e28624df3", null ],
     [ "MR::computeTrianglesRepetitions", "group__GeneralGroup.html#ga877a9f90ad1efc5a87c776436e975765", null ],

@@ -1,13 +1,17 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1NameTagClickListener.html":[9,0,0,19,650],
+"structMR_1_1NarrowConnectionsSettings.html":[9,0,0,19,415],
+"structMR_1_1NarrowNeckSegmentPolicy.html":[9,0,0,19,416],
+"structMR_1_1Nesting_1_1BoxNestingCorner.html":[9,0,0,19,143],
 "structMR_1_1Nesting_1_1BoxNestingOptions.html":[9,0,0,19,145],
 "structMR_1_1Nesting_1_1BoxNestingParams.html":[9,0,0,19,146],
 "structMR_1_1Nesting_1_1MeshXf.html":[9,0,0,19,418],
 "structMR_1_1Nesting_1_1Nesting3mfParams.html":[9,0,0,19,98],
 "structMR_1_1Nesting_1_1NestingBaseParams.html":[9,0,0,19,419],
 "structMR_1_1Nesting_1_1NestingResult.html":[9,0,0,19,417],
-"structMR_1_1Nesting_1_1TetrisDensifyOptions.html":[9,0,0,19,946],
-"structMR_1_1Nesting_1_1TetrisDensifyParams.html":[9,0,0,19,947],
+"structMR_1_1Nesting_1_1TetrisDensifyOptions.html":[9,0,0,19,947],
+"structMR_1_1Nesting_1_1TetrisDensifyParams.html":[9,0,0,19,948],
 "structMR_1_1NewEdgesMap.html":[9,0,0,8,2],
 "structMR_1_1NewEdgesMap.html":[9,0,0,19,199],
 "structMR_1_1NoCtor.html":[9,0,0,19,151],
@@ -245,9 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PolylineToVolumeParams.html":[9,0,0,19,935],
 "structMR_1_1PolylineTraits.html":[9,0,0,1,10],
 "structMR_1_1PolylineTraits_3_01Vector2f_01_4.html":[9,0,0,1,11],
-"structMR_1_1PolylineTraits_3_01Vector2f_01_4.html#a71afe05c4c71237b7ac0e7b925f8d57d":[9,0,0,1,11,0],
-"structMR_1_1PolylineTraits_3_01Vector3f_01_4.html":[9,0,0,1,12],
-"structMR_1_1PolylineTraits_3_01Vector3f_01_4.html#a84bad48f4d3dae8d75fb1280ea03b42b":[9,0,0,1,12,0],
-"structMR_1_1Polynomial.html":[9,0,0,19,138],
-"structMR_1_1PolynomialWrapper.html":[9,0,0,19,139]
+"structMR_1_1PolylineTraits_3_01Vector2f_01_4.html#a71afe05c4c71237b7ac0e7b925f8d57d":[9,0,0,1,11,0]
 };

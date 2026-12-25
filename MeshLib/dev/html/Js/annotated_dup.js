@@ -593,6 +593,7 @@ var annotated_dup =
     [ "IComputePointsToDistanceVolumeByIsoParts", "classIComputePointsToDistanceVolumeByIsoParts.html", "classIComputePointsToDistanceVolumeByIsoParts" ],
     [ "IComputePointsToDistanceVolumeByParts", "classIComputePointsToDistanceVolumeByParts.html", "classIComputePointsToDistanceVolumeByParts" ],
     [ "IComputeToolDistance", "classIComputeToolDistance.html", "classIComputeToolDistance" ],
+    [ "IComputeToolDistanceIsoPart", "classIComputeToolDistanceIsoPart.html", "classIComputeToolDistanceIsoPart" ],
     [ "ICP", "classICP.html", "classICP" ],
     [ "ICPGroupPair", "classICPGroupPair.html", "classICPGroupPair" ],
     [ "ICPGroupPairs", "classICPGroupPairs.html", "classICPGroupPairs" ],

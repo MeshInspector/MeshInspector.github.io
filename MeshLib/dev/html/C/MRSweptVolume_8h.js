@@ -2,6 +2,7 @@ var MRSweptVolume_8h =
 [
     [ "MR_ComputeSweptVolumeParameters", "MRSweptVolume_8h.html#ae366d65098a22096322a7b20b18485a3", null ],
     [ "MR_IComputeToolDistance", "MRSweptVolume_8h.html#aff42432999e160e7f7f45b5f2160caf7", null ],
+    [ "MR_IComputeToolDistanceIsoPart", "MRSweptVolume_8h.html#a51c7b3715c811be5197808604cacb2fd", null ],
     [ "MR_computeGridBox", "MRSweptVolume_8h.html#acdee4ff61b6249ad7ae236fc9d671330", null ],
     [ "MR_ComputeSweptVolumeParameters_ConstructFrom", "MRSweptVolume_8h.html#a4749f1e50cabc0c0b035ebc475a4e01a", null ],
     [ "MR_ComputeSweptVolumeParameters_ConstructFromAnother", "MRSweptVolume_8h.html#a0fedff5b1524275c33a8e16ba97c4689", null ],
@@ -34,5 +35,19 @@ var MRSweptVolume_8h =
     [ "MR_IComputeToolDistance_OffsetMutablePtr", "MRSweptVolume_8h.html#a374c5b53dbaf93e25aee28954bff434b", null ],
     [ "MR_IComputeToolDistance_OffsetPtr", "MRSweptVolume_8h.html#a211555f7c973443d0705a1b9b71219db", null ],
     [ "MR_IComputeToolDistance_prepare_MR_EndMillTool", "MRSweptVolume_8h.html#a6130167cef708b4bfb5616a5131ce527", null ],
-    [ "MR_IComputeToolDistance_prepare_MR_Polyline2", "MRSweptVolume_8h.html#a8338904035c10ce7dd659df28e5f4df3", null ]
+    [ "MR_IComputeToolDistance_prepare_MR_Polyline2", "MRSweptVolume_8h.html#a8338904035c10ce7dd659df28e5f4df3", null ],
+    [ "MR_IComputeToolDistanceIsoPart_computeToolDistance", "MRSweptVolume_8h.html#af5ae20c1e7d9150519861e72a2a0a300", null ],
+    [ "MR_IComputeToolDistanceIsoPart_computeToolDistanceIsoPart", "MRSweptVolume_8h.html#ac5b851bdfdfe7df49957e0a514cb2be3", null ],
+    [ "MR_IComputeToolDistanceIsoPart_Destroy", "MRSweptVolume_8h.html#a58966b8b3180b27e0febd18234ef71db", null ],
+    [ "MR_IComputeToolDistanceIsoPart_DestroyArray", "MRSweptVolume_8h.html#a1bea9cd8e95b6e974541eaaa4f274ac7", null ],
+    [ "MR_IComputeToolDistanceIsoPart_DynamicDowncastFrom_MR_IComputeToolDistance", "MRSweptVolume_8h.html#ae2b0b28cf99bcc9641ac079bd84acd28", null ],
+    [ "MR_IComputeToolDistanceIsoPart_DynamicDowncastFromOrFail_MR_IComputeToolDistance", "MRSweptVolume_8h.html#a786133857d01ad916903850a15dff300", null ],
+    [ "MR_IComputeToolDistanceIsoPart_MutableDynamicDowncastFrom_MR_IComputeToolDistance", "MRSweptVolume_8h.html#a8689d91ad89a455209934cddb90e181d", null ],
+    [ "MR_IComputeToolDistanceIsoPart_MutableDynamicDowncastFromOrFail_MR_IComputeToolDistance", "MRSweptVolume_8h.html#a63d846645cd4e024203d2db5b9c79862", null ],
+    [ "MR_IComputeToolDistanceIsoPart_MutableStaticDowncastFrom_MR_IComputeToolDistance", "MRSweptVolume_8h.html#ae2b4ebf23575d10d67432d102250622b", null ],
+    [ "MR_IComputeToolDistanceIsoPart_MutableUpcastTo_MR_IComputeToolDistance", "MRSweptVolume_8h.html#acf5f65c84fbfacffc99ef0f1fffc9423", null ],
+    [ "MR_IComputeToolDistanceIsoPart_OffsetMutablePtr", "MRSweptVolume_8h.html#aee31156827ffb1e71bd93f87c7d4e4da", null ],
+    [ "MR_IComputeToolDistanceIsoPart_OffsetPtr", "MRSweptVolume_8h.html#a8f68fb68d3a070efc762c8536f90cbe2", null ],
+    [ "MR_IComputeToolDistanceIsoPart_StaticDowncastFrom_MR_IComputeToolDistance", "MRSweptVolume_8h.html#a64252bfcde117f47fd9779826674ac25", null ],
+    [ "MR_IComputeToolDistanceIsoPart_UpcastTo_MR_IComputeToolDistance", "MRSweptVolume_8h.html#abb2703cf14610ca40d8e71c99c84efb5", null ]
 ];

@@ -1,5 +1,6 @@
 var NAVTREEINDEX39 =
 {
+"classmeshlib_1_1DistanceMap.html#a9ba517ccfa5c9931ecef17d76c9c18ee":[9,6,1,0,0,279,34],
 "classmeshlib_1_1DistanceMap.html#a9c3666b30ae0d641d9e53905a2cd043f":[9,6,0,0,0,279,46],
 "classmeshlib_1_1DistanceMap.html#a9c3666b30ae0d641d9e53905a2cd043f":[9,6,1,0,0,279,46],
 "classmeshlib_1_1DistanceMap.html#a9d138fd599dd70d866a0742c51d3a222":[9,6,0,0,0,279,20],
@@ -248,6 +249,5 @@ var NAVTREEINDEX39 =
 "classmeshlib_1_1DistanceMeasurementObject.html#a7e2ef8727f84878975189d8400c51e0e":[9,6,1,0,0,283,23],
 "classmeshlib_1_1DistanceMeasurementObject.html#a81b5db5ee0aef4227cbb3fe51ffb7b44":[9,6,0,0,0,283,16],
 "classmeshlib_1_1DistanceMeasurementObject.html#a81b5db5ee0aef4227cbb3fe51ffb7b44":[9,6,1,0,0,283,16],
-"classmeshlib_1_1DistanceMeasurementObject.html#a8221aa71a4ef9c42ca47ea838f19bf93":[9,6,0,0,0,283,83],
-"classmeshlib_1_1DistanceMeasurementObject.html#a8221aa71a4ef9c42ca47ea838f19bf93":[9,6,1,0,0,283,83]
+"classmeshlib_1_1DistanceMeasurementObject.html#a8221aa71a4ef9c42ca47ea838f19bf93":[9,6,0,0,0,283,83]
 };

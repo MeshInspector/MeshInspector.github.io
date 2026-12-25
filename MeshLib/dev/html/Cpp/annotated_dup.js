@@ -639,6 +639,7 @@ var annotated_dup =
       [ "IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1IComputePointsToDistanceVolumeByIsoParts.html", "classMR_1_1IComputePointsToDistanceVolumeByIsoParts" ],
       [ "IComputePointsToDistanceVolumeByParts", "classMR_1_1IComputePointsToDistanceVolumeByParts.html", "classMR_1_1IComputePointsToDistanceVolumeByParts" ],
       [ "IComputeToolDistance", "classMR_1_1IComputeToolDistance.html", "classMR_1_1IComputeToolDistance" ],
+      [ "IComputeToolDistanceIsoPart", "classMR_1_1IComputeToolDistanceIsoPart.html", "classMR_1_1IComputeToolDistanceIsoPart" ],
       [ "IConnectable", "structMR_1_1IConnectable.html", "structMR_1_1IConnectable" ],
       [ "ICP", "classMR_1_1ICP.html", "classMR_1_1ICP" ],
       [ "ICPGroupPair", "structMR_1_1ICPGroupPair.html", "structMR_1_1ICPGroupPair" ],

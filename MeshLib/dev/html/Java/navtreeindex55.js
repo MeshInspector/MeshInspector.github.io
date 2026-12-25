@@ -1,5 +1,6 @@
 var NAVTREEINDEX55 =
 {
+"classmeshlib_1_1GeneralOffsetParameters.html#a39e1f9e04a274f830fdfb371e72ecce0":[9,6,1,0,0,472,4],
 "classmeshlib_1_1GeneralOffsetParameters.html#a4f33bbabdc0123c87cebe7ba84aad2d1":[9,6,0,0,0,472,15],
 "classmeshlib_1_1GeneralOffsetParameters.html#a4f33bbabdc0123c87cebe7ba84aad2d1":[9,6,1,0,0,472,15],
 "classmeshlib_1_1GeneralOffsetParameters.html#a543705762ca1489c2371488c7ce914c4":[9,6,0,0,0,472,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX55 =
 "classmeshlib_1_1GraphEdgeBitSet.html#a63f890ca224f24f0c75740915599b95f":[9,6,1,0,0,479,46],
 "classmeshlib_1_1GraphEdgeBitSet.html#a65e642918623fafeee7f424f0dd163fa":[9,6,0,0,0,479,51],
 "classmeshlib_1_1GraphEdgeBitSet.html#a65e642918623fafeee7f424f0dd163fa":[9,6,1,0,0,479,51],
-"classmeshlib_1_1GraphEdgeBitSet.html#a6f758c82702534e0a955f0206c2f2067":[9,6,0,0,0,479,20],
-"classmeshlib_1_1GraphEdgeBitSet.html#a6f758c82702534e0a955f0206c2f2067":[9,6,1,0,0,479,20]
+"classmeshlib_1_1GraphEdgeBitSet.html#a6f758c82702534e0a955f0206c2f2067":[9,6,0,0,0,479,20]
 };

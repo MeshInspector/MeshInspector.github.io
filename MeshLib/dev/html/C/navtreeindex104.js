@@ -1,5 +1,14 @@
 var NAVTREEINDEX104 =
 {
+"MRSequentialNester_8h_source.html":[9,2,2,0,0,0,0,4,22],
+"MRSerializer_8h.html":[9,2,2,0,0,0,0,1,344],
+"MRSerializer_8h.html#a895707f9a2070530708c9ecd4182d5a3":[9,2,2,0,0,0,0,1,344,0],
+"MRSerializer_8h_source.html":[9,2,2,0,0,0,0,1,344],
+"MRSharpenMarchingCubesMesh_8h.html":[9,2,2,0,0,0,0,1,345],
+"MRSharpenMarchingCubesMesh_8h.html#a021d448f41f915e716465329ede33f3a":[9,2,2,0,0,0,0,1,345,0],
+"MRSharpenMarchingCubesMesh_8h.html#a032a352efe279c75b38940f4a8521df7":[9,2,2,0,0,0,0,1,345,40],
+"MRSharpenMarchingCubesMesh_8h.html#a06ffec8a82c4201715203b92cb01b0f1":[9,2,2,0,0,0,0,1,345,7],
+"MRSharpenMarchingCubesMesh_8h.html#a0d59244b3ffae9c30b528e16e48dfbe4":[9,2,2,0,0,0,0,1,345,1],
 "MRSharpenMarchingCubesMesh_8h.html#a19285a27a0f78b0f88d4c93af4f2f491":[9,2,2,0,0,0,0,1,345,2],
 "MRSharpenMarchingCubesMesh_8h.html#a1cf4ca42a43a6d5abb8300fb6e65ff79":[9,2,2,0,0,0,0,1,345,12],
 "MRSharpenMarchingCubesMesh_8h.html#a2192d0e7c211da49081e30287360f01c":[9,2,2,0,0,0,0,1,345,18],
@@ -240,14 +249,5 @@ var NAVTREEINDEX104 =
 "MRSphereObject_8h.html#a70d84dd79b448ebed57a99ea837bcc58":[9,2,2,0,0,0,0,1,352,41],
 "MRSphereObject_8h.html#a71e9a0efbad518f8d3571c27b429efcd":[9,2,2,0,0,0,0,1,352,28],
 "MRSphereObject_8h.html#a7202371b72a2539c3a2408c815e9a09a":[9,2,2,0,0,0,0,1,352,178],
-"MRSphereObject_8h.html#a73f627f84e04fbebbf5e859b7c367f7d":[9,2,2,0,0,0,0,1,352,130],
-"MRSphereObject_8h.html#a748e4529197ee1b5f663e07bbbf0fd53":[9,2,2,0,0,0,0,1,352,155],
-"MRSphereObject_8h.html#a7535a73f1b0f1cc0e8ecc9fc3e174457":[9,2,2,0,0,0,0,1,352,97],
-"MRSphereObject_8h.html#a778bffa35eeee365e4c56c0fa075e30d":[9,2,2,0,0,0,0,1,352,133],
-"MRSphereObject_8h.html#a7c1c76a0bdb278cf98d713be3d34ead1":[9,2,2,0,0,0,0,1,352,111],
-"MRSphereObject_8h.html#a7d3d406d52011c9453ed33a9e508285a":[9,2,2,0,0,0,0,1,352,73],
-"MRSphereObject_8h.html#a7f6fca16bf29999304e4307c2214b0c3":[9,2,2,0,0,0,0,1,352,144],
-"MRSphereObject_8h.html#a7fd60c6511ab2c6cc2a2ca32aefc5cc2":[9,2,2,0,0,0,0,1,352,29],
-"MRSphereObject_8h.html#a80c2908a30a628a5d6c6c2d6d631fd01":[9,2,2,0,0,0,0,1,352,151],
-"MRSphereObject_8h.html#a81a12db05a2a04e1a1b1ce8cde390890":[9,2,2,0,0,0,0,1,352,119]
+"MRSphereObject_8h.html#a73f627f84e04fbebbf5e859b7c367f7d":[9,2,2,0,0,0,0,1,352,130]
 };

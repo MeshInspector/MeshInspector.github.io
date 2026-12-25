@@ -1,5 +1,9 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PolylineTraits_3_01Vector3f_01_4.html":[9,0,0,1,12],
+"structMR_1_1PolylineTraits_3_01Vector3f_01_4.html#a84bad48f4d3dae8d75fb1280ea03b42b":[9,0,0,1,12,0],
+"structMR_1_1Polynomial.html":[9,0,0,19,138],
+"structMR_1_1PolynomialWrapper.html":[9,0,0,19,139],
 "structMR_1_1PositionVertsSmoothlyParams.html":[9,0,0,19,497],
 "structMR_1_1PositionedText.html":[9,0,0,19,496],
 "structMR_1_1PostDrawListener.html":[9,0,0,19,851],
@@ -21,7 +25,7 @@ var NAVTREEINDEX73 =
 "structMR_1_1PreciseVertCoord.html":[9,0,0,19,503],
 "structMR_1_1PreciseVertCoords.html":[9,0,0,19,508],
 "structMR_1_1PreciseVertCoords2.html":[9,0,0,19,504],
-"structMR_1_1ProgressInterrupter.html":[9,0,0,19,959],
+"structMR_1_1ProgressInterrupter.html":[9,0,0,19,960],
 "structMR_1_1ProjectAttributeParams.html":[9,0,0,19,514],
 "structMR_1_1ProvidesViewportWidget_1_1ViewportWidgetInterface.html":[9,0,0,19,53],
 "structMR_1_1PythonViewer_1_1UiEntry.html":[9,0,1,0,1,41,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SmoothCameraMeshDepthSettings.html":[9,0,0,19,159],
 "structMR_1_1SmoothFillingSettings.html":[9,0,0,19,279],
 "structMR_1_1SomeLocalTriangulations.html":[9,0,0,19,350],
-"structMR_1_1SortIntersectionsData.html":[9,0,0,19,451],
-"structMR_1_1SpaceMouseDownListener.html":[9,0,0,19,862],
-"structMR_1_1SpaceMouseMoveListener.html":[9,0,0,19,861],
-"structMR_1_1SpaceMouseUpListener.html":[9,0,0,19,863],
-"structMR_1_1SpaceMouse_1_1Action.html":[9,0,1,0,1,51,0]
+"structMR_1_1SortIntersectionsData.html":[9,0,0,19,451]
 };
