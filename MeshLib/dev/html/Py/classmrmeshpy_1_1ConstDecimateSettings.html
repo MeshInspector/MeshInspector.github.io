@@ -997,7 +997,9 @@ the algorithm updates this map during collapses, removing or replacing elements
 </div><div class="memdoc">
 <pre class="fragment">\\brief  If not null, then vertex quadratic forms are stored there;
 if on input the vector is not empty then initialization is skipped in favor of values from there;
-on output: quadratic form for each remaining vertex is returned there
+on output: quadratic form for each remaining vertex is returned there.
+If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices
+(ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1DecimateSettings.html#a0770a638d8fc5b0b48774cdc9f9ddd0e">mrmeshpy.DecimateSettings</a>, and <a class="el" href="classmrmeshpy_1_1DecimateSettings.html#ae397e340cb3c4eb644495809dc004b1a">mrmeshpy.DecimateSettings</a>.</p>
 
