@@ -1133,9 +1133,6 @@ var hierarchy =
       [ "MR.Const_IComputeToolDistance", "classMR_1_1Const__IComputeToolDistance.html", [
         [ "MR.IComputeToolDistance", "classMR_1_1IComputeToolDistance.html", null ]
       ] ],
-      [ "MR.Const_IComputeToolDistanceIsoPart", "classMR_1_1Const__IComputeToolDistanceIsoPart.html", [
-        [ "MR.IComputeToolDistanceIsoPart", "classMR_1_1IComputeToolDistanceIsoPart.html", null ]
-      ] ],
       [ "MR.Const_IFastWindingNumber", "classMR_1_1Const__IFastWindingNumber.html", [
         [ "MR.IFastWindingNumber", "classMR_1_1IFastWindingNumber.html", null ]
       ] ],
@@ -4120,7 +4117,6 @@ var hierarchy =
       [ "MR.Const_IComputePointsToDistanceVolumeByIsoParts", "classMR_1_1Const__IComputePointsToDistanceVolumeByIsoParts.html", null ],
       [ "MR.Const_IComputePointsToDistanceVolumeByParts", "classMR_1_1Const__IComputePointsToDistanceVolumeByParts.html", null ],
       [ "MR.Const_IComputeToolDistance", "classMR_1_1Const__IComputeToolDistance.html", null ],
-      [ "MR.Const_IComputeToolDistanceIsoPart", "classMR_1_1Const__IComputeToolDistanceIsoPart.html", null ],
       [ "MR.Const_IFastWindingNumber", "classMR_1_1Const__IFastWindingNumber.html", null ],
       [ "MR.Const_IFastWindingNumberByIsoParts", "classMR_1_1Const__IFastWindingNumberByIsoParts.html", null ],
       [ "MR.Const_IFastWindingNumberByParts", "classMR_1_1Const__IFastWindingNumberByParts.html", null ],

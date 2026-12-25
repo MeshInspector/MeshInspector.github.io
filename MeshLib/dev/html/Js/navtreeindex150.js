@@ -1,9 +1,5 @@
 var NAVTREEINDEX150 =
 {
-"namespacePointsSave.html#a7c0a32a153c5c8598c3c95b8bba420f1":[9,4,0,0,26,15],
-"namespacePointsSave.html#a7f8a38b51c3b5b79159c9e1ea804cb5a":[9,4,0,0,26,20],
-"namespacePointsSave.html#a8fbc1931424e4d6843b1aba9a652bfda":[9,4,0,0,26,44],
-"namespacePointsSave.html#a9197932c8b3fe81d5409c3435abfaed1":[9,4,0,0,26,30],
 "namespacePointsSave.html#a92ae03fcb7ae2c305694c48b90267364":[9,4,0,0,26,22],
 "namespacePointsSave.html#a9c6228c8956461ff494e1c2215905709":[9,4,0,0,26,23],
 "namespacePointsSave.html#aa152b3958c7dfbcd24ae6fe5ada09b13":[9,4,0,0,26,10],

@@ -411,7 +411,6 @@ var hierarchy =
       [ "IComputePointsToDistanceVolumeByIsoParts", "classIComputePointsToDistanceVolumeByIsoParts.html", null ],
       [ "IComputePointsToDistanceVolumeByParts", "classIComputePointsToDistanceVolumeByParts.html", null ],
       [ "IComputeToolDistance", "classIComputeToolDistance.html", null ],
-      [ "IComputeToolDistanceIsoPart", "classIComputeToolDistanceIsoPart.html", null ],
       [ "IFastWindingNumber", "classIFastWindingNumber.html", null ],
       [ "IFastWindingNumberByIsoParts", "classIFastWindingNumberByIsoParts.html", null ],
       [ "IFastWindingNumberByParts", "classIFastWindingNumberByParts.html", null ],

@@ -1,6 +1,5 @@
 var NAVTREEINDEX24 =
 {
-"classmeshlib_1_1CameraPointsTriangulationSettings.html#af4e98de42908b765d0edbf55ed3b5d9d":[9,6,1,0,0,154,6],
 "classmeshlib_1_1ChangVoxelSelectionAction.html":[9,6,0,0,0,196],
 "classmeshlib_1_1ChangVoxelSelectionAction.html":[9,6,1,0,0,196],
 "classmeshlib_1_1ChangVoxelSelectionAction.html#a04c3991198287e26d29721ee88ad3f18":[9,6,0,0,0,196,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX24 =
 "classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a8cb5631f459694d708688b075252df51":[9,6,1,0,0,167,0],
 "classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a9175963a7a67b7ff10c8120a8d366a31":[9,6,0,0,0,167,7],
 "classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a9175963a7a67b7ff10c8120a8d366a31":[9,6,1,0,0,167,7],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a9b8151a252f1c909369678518cb15abe":[9,6,0,0,0,167,2]
+"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a9b8151a252f1c909369678518cb15abe":[9,6,0,0,0,167,2],
+"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a9b8151a252f1c909369678518cb15abe":[9,6,1,0,0,167,2]
 };

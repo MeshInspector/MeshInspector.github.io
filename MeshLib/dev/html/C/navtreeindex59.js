@@ -1,14 +1,5 @@
 var NAVTREEINDEX59 =
 {
-"MRMeshAttributesToUpdate_8h.html#aaf08f3021c7afac5fa05ffc28ec93f40":[9,2,2,0,0,0,0,1,174,18],
-"MRMeshAttributesToUpdate_8h.html#ac0b157b21f10547df57fc44528f0bc87":[9,2,2,0,0,0,0,1,174,16],
-"MRMeshAttributesToUpdate_8h.html#acb073ba41898dfd975b3a815b0d538c7":[9,2,2,0,0,0,0,1,174,14],
-"MRMeshAttributesToUpdate_8h.html#ad5481bbaf5c6032e06d59b231d6bdb02":[9,2,2,0,0,0,0,1,174,21],
-"MRMeshAttributesToUpdate_8h.html#aeec29531a4cd0bf131e9f228456b224d":[9,2,2,0,0,0,0,1,174,8],
-"MRMeshAttributesToUpdate_8h.html#afcb6bd2d92436a442b1106e475656e8f":[9,2,2,0,0,0,0,1,174,9],
-"MRMeshAttributesToUpdate_8h.html#afe100f20dd8a1562f5953ba8210113d5":[9,2,2,0,0,0,0,1,174,12],
-"MRMeshAttributesToUpdate_8h_source.html":[9,2,2,0,0,0,0,1,174],
-"MRMeshBooleanFacade_8h.html":[9,2,2,0,0,0,0,1,176],
 "MRMeshBooleanFacade_8h.html#a14df3cd42ad09abb7fd3c0c34f93a357":[9,2,2,0,0,0,0,1,176,19],
 "MRMeshBooleanFacade_8h.html#a15e72feaee46b3c62d9bd9f123f0601c":[9,2,2,0,0,0,0,1,176,27],
 "MRMeshBooleanFacade_8h.html#a2959745ae1970261cc23effb3cc58f1e":[9,2,2,0,0,0,0,1,176,30],
@@ -249,5 +240,14 @@ var NAVTREEINDEX59 =
 "MRMeshBuilder_8h.html#a19ea8868008ffb69e6db3c835677443a":[9,2,2,0,0,0,0,1,178,24],
 "MRMeshBuilder_8h.html#a1ad32ce7ddb11e81220d43d7b61c69e6":[9,2,2,0,0,0,0,1,178,9],
 "MRMeshBuilder_8h.html#a1b013719e43d45589198866556984be9":[9,2,2,0,0,0,0,1,178,2],
-"MRMeshBuilder_8h.html#a2540361142b6ef28f90fcc86828b887c":[9,2,2,0,0,0,0,1,178,59]
+"MRMeshBuilder_8h.html#a2540361142b6ef28f90fcc86828b887c":[9,2,2,0,0,0,0,1,178,59],
+"MRMeshBuilder_8h.html#a2c7714a91192791454c6426328ead613":[9,2,2,0,0,0,0,1,178,19],
+"MRMeshBuilder_8h.html#a348c9ab6c0b0649daa07e7450b1482f5":[9,2,2,0,0,0,0,1,178,15],
+"MRMeshBuilder_8h.html#a3c858edfb4107e9bb9fab4d46388ce2c":[9,2,2,0,0,0,0,1,178,43],
+"MRMeshBuilder_8h.html#a492107849be3d1956ce998f928b905ee":[9,2,2,0,0,0,0,1,178,28],
+"MRMeshBuilder_8h.html#a553fafa373aeb9eeb8407d0f4a597a39":[9,2,2,0,0,0,0,1,178,58],
+"MRMeshBuilder_8h.html#a56622157bbe5b8a5b8e7fc4b7a734460":[9,2,2,0,0,0,0,1,178,6],
+"MRMeshBuilder_8h.html#a582c1fcec48e65a5a331d44b55f1afff":[9,2,2,0,0,0,0,1,178,52],
+"MRMeshBuilder_8h.html#a5f95f672956b8966952e1dd87ed331fb":[9,2,2,0,0,0,0,1,178,0],
+"MRMeshBuilder_8h.html#a6089f3225a42aa8c5f2101aa13a2271a":[9,2,2,0,0,0,0,1,178,54]
 };

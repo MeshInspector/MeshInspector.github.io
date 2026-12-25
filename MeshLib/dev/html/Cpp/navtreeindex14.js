@@ -1,8 +1,5 @@
 var NAVTREEINDEX14 =
 {
-"classMR_1_1VisualObject.html#a879917fdd52cd217edf1813bb70f208c":[9,0,0,11,2,5,17],
-"classMR_1_1VisualObject.html#a87ffaa3ea3d69894addebd33f0d94792":[9,0,0,11,2,5,53],
-"classMR_1_1VisualObject.html#a887107db7d7f0912b9d506586691e7f7":[9,0,0,11,2,5,29],
 "classMR_1_1VisualObject.html#a88b3d55070a6a91ed592e80b0f925419":[9,0,0,11,2,5,84],
 "classMR_1_1VisualObject.html#a8a2a869017f81470b3f79df6d3cf6ba3":[9,0,0,11,2,5,28],
 "classMR_1_1VisualObject.html#a8c9ac961e923f7c61ccf3424413be0fb":[9,0,0,11,2,5,63],
@@ -61,12 +58,12 @@ var NAVTREEINDEX14 =
 "classMR_1_1VolumeSegmenter.html#ad7da359b81bb2a090c14f1af9ecbb60c":[9,0,0,16,2,1,8],
 "classMR_1_1VolumeSegmenter.html#ade2f8e381476537b8d27d6cafa5fd3a3":[9,0,0,16,2,1,9],
 "classMR_1_1VolumeSegmenter.html#ade8004df614ab047c4f52cee50426a7d":[9,0,0,16,2,1,1],
-"classMR_1_1VoxelsVolumeAccessor.html":[9,0,0,19,972],
-"classMR_1_1VoxelsVolumeAccessor_3_01VdbVolume_01_4.html":[9,0,0,19,973],
-"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolumeMinMax_3_01Vector_3_01T_00_01VoxelId_01_4_01_4_01_4.html":[9,0,0,19,974],
-"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolume_3_01VoxelValueGetter_3_01T_01_4_01_4_01_4.html":[9,0,0,19,975],
-"classMR_1_1VoxelsVolumeCachingAccessor.html":[9,0,0,19,976],
-"classMR_1_1VoxelsVolumeInterpolatedAccessor.html":[9,0,0,19,961],
+"classMR_1_1VoxelsVolumeAccessor.html":[9,0,0,19,971],
+"classMR_1_1VoxelsVolumeAccessor_3_01VdbVolume_01_4.html":[9,0,0,19,972],
+"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolumeMinMax_3_01Vector_3_01T_00_01VoxelId_01_4_01_4_01_4.html":[9,0,0,19,973],
+"classMR_1_1VoxelsVolumeAccessor_3_01VoxelsVolume_3_01VoxelValueGetter_3_01T_01_4_01_4_01_4.html":[9,0,0,19,974],
+"classMR_1_1VoxelsVolumeCachingAccessor.html":[9,0,0,19,975],
+"classMR_1_1VoxelsVolumeInterpolatedAccessor.html":[9,0,0,19,960],
 "classMR_1_1WatershedGraph.html":[9,0,0,19,591],
 "classMR_1_1WebRequest.html":[9,0,0,19,898],
 "classMR_1_1XfBasedCache.html":[9,0,0,11,14],
@@ -249,5 +246,8 @@ var NAVTREEINDEX14 =
 "functions_vars_o.html":[9,0,2,3,2,15],
 "functions_vars_p.html":[9,0,2,3,2,16],
 "functions_vars_q.html":[9,0,2,3,2,17],
-"functions_vars_r.html":[9,0,2,3,2,18]
+"functions_vars_r.html":[9,0,2,3,2,18],
+"functions_vars_s.html":[9,0,2,3,2,19],
+"functions_vars_t.html":[9,0,2,3,2,20],
+"functions_vars_u.html":[9,0,2,3,2,21]
 };

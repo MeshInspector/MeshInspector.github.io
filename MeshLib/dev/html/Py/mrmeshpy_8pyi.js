@@ -851,8 +851,6 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.IComputePointsToDistanceVolumeByIsoParts", "classmrmeshpy_1_1IComputePointsToDistanceVolumeByIsoParts.html", null ],
     [ "mrmeshpy.ConstIComputeToolDistance", "classmrmeshpy_1_1ConstIComputeToolDistance.html", "classmrmeshpy_1_1ConstIComputeToolDistance" ],
     [ "mrmeshpy.IComputeToolDistance", "classmrmeshpy_1_1IComputeToolDistance.html", "classmrmeshpy_1_1IComputeToolDistance" ],
-    [ "mrmeshpy.ConstIComputeToolDistanceIsoPart", "classmrmeshpy_1_1ConstIComputeToolDistanceIsoPart.html", "classmrmeshpy_1_1ConstIComputeToolDistanceIsoPart" ],
-    [ "mrmeshpy.IComputeToolDistanceIsoPart", "classmrmeshpy_1_1IComputeToolDistanceIsoPart.html", null ],
     [ "mrmeshpy.ConstIFastWindingNumberByParts", "classmrmeshpy_1_1ConstIFastWindingNumberByParts.html", null ],
     [ "mrmeshpy.IFastWindingNumberByParts", "classmrmeshpy_1_1IFastWindingNumberByParts.html", "classmrmeshpy_1_1IFastWindingNumberByParts" ],
     [ "mrmeshpy.ConstIFastWindingNumberByIsoParts", "classmrmeshpy_1_1ConstIFastWindingNumberByIsoParts.html", null ],

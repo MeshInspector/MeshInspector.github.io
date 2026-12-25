@@ -1,14 +1,5 @@
 var NAVTREEINDEX97 =
 {
-"MRPositionedText_8h.html#a417aa0ad789c81256b27f90f56c74bef":[9,2,2,0,0,0,0,1,304,14],
-"MRPositionedText_8h.html#a41b330e5de25aa0ff8e399244eb9767d":[9,2,2,0,0,0,0,1,304,6],
-"MRPositionedText_8h.html#a4dc4a5c2b4c38df7ed2dfd431436b7d0":[9,2,2,0,0,0,0,1,304,5],
-"MRPositionedText_8h.html#a8b50062c206549ffc65893b91e962ebb":[9,2,2,0,0,0,0,1,304,11],
-"MRPositionedText_8h.html#a8fccfc2b61495ee3c85f0ca8c63c50d4":[9,2,2,0,0,0,0,1,304,8],
-"MRPositionedText_8h.html#a925fb33e4ae59890bdbaf8f1ea3a8775":[9,2,2,0,0,0,0,1,304,0],
-"MRPositionedText_8h.html#a9b062818bbd21713e3ba4261e20185e9":[9,2,2,0,0,0,0,1,304,17],
-"MRPositionedText_8h.html#a9e941560f7159786ae57bc3f960a5f80":[9,2,2,0,0,0,0,1,304,10],
-"MRPositionedText_8h.html#ab7d83890521d9afa5c2d23e718de9127":[9,2,2,0,0,0,0,1,304,9],
 "MRPositionedText_8h.html#ae3a8db83d9521c98a76e0d51605cd73d":[9,2,2,0,0,0,0,1,304,4],
 "MRPositionedText_8h.html#af309ad5a078fd7942ab52611b9b115f4":[9,2,2,0,0,0,0,1,304,15],
 "MRPositionedText_8h.html#af5d7cfc3ffa861abb9123b600762e8a8":[9,2,2,0,0,0,0,1,304,12],
@@ -249,5 +240,14 @@ var NAVTREEINDEX97 =
 "MRPrecisePredicates3_8h.html#aeb07e9abf8e75c68027922e3bd08e7aa":[9,2,2,0,0,0,0,1,308,84],
 "MRPrecisePredicates3_8h.html#aeb53894152169792cf474125d4ca9100":[9,2,2,0,0,0,0,1,308,42],
 "MRPrecisePredicates3_8h.html#aed281500094eed45dd9487ba7e0cc96d":[9,2,2,0,0,0,0,1,308,45],
-"MRPrecisePredicates3_8h.html#aedcb4baddf75e2e4ccc5646bcb91368d":[9,2,2,0,0,0,0,1,308,21]
+"MRPrecisePredicates3_8h.html#aedcb4baddf75e2e4ccc5646bcb91368d":[9,2,2,0,0,0,0,1,308,21],
+"MRPrecisePredicates3_8h.html#af544eed1187ecc8daa690742079f7ed8":[9,2,2,0,0,0,0,1,308,24],
+"MRPrecisePredicates3_8h.html#af54735ca159813ceacfb4be0aee07f98":[9,2,2,0,0,0,0,1,308,75],
+"MRPrecisePredicates3_8h.html#af5bd57b05102c61b990d67856cf60743":[9,2,2,0,0,0,0,1,308,57],
+"MRPrecisePredicates3_8h.html#af77bb9615af4031e103fa45d949dc79f":[9,2,2,0,0,0,0,1,308,86],
+"MRPrecisePredicates3_8h.html#af8d956ea91ed80df143ca60457f37752":[9,2,2,0,0,0,0,1,308,92],
+"MRPrecisePredicates3_8h.html#af931be4bbfaddf0fbe0545c92541b354":[9,2,2,0,0,0,0,1,308,29],
+"MRPrecisePredicates3_8h.html#afa650cf45c5ebd3155348b85529598b4":[9,2,2,0,0,0,0,1,308,14],
+"MRPrecisePredicates3_8h.html#afbc807166084337d6e9aed0e7f1c5ba2":[9,2,2,0,0,0,0,1,308,19],
+"MRPrecisePredicates3_8h.html#afd12aa71fc4b93df21f3354992018d3f":[9,2,2,0,0,0,0,1,308,62]
 };

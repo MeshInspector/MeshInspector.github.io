@@ -572,7 +572,6 @@ var namespacemeshlib =
     [ "IComputePointsToDistanceVolumeByIsoParts", "structmeshlib_1_1IComputePointsToDistanceVolumeByIsoParts.html", "structmeshlib_1_1IComputePointsToDistanceVolumeByIsoParts" ],
     [ "IComputePointsToDistanceVolumeByParts", "structmeshlib_1_1IComputePointsToDistanceVolumeByParts.html", "structmeshlib_1_1IComputePointsToDistanceVolumeByParts" ],
     [ "IComputeToolDistance", "structmeshlib_1_1IComputeToolDistance.html", "structmeshlib_1_1IComputeToolDistance" ],
-    [ "IComputeToolDistanceIsoPart", "structmeshlib_1_1IComputeToolDistanceIsoPart.html", "structmeshlib_1_1IComputeToolDistanceIsoPart" ],
     [ "ICP", "structmeshlib_1_1ICP.html", "structmeshlib_1_1ICP" ],
     [ "ICPExitType", "structmeshlib_1_1ICPExitType.html", null ],
     [ "ICPGroupPair", "structmeshlib_1_1ICPGroupPair.html", "structmeshlib_1_1ICPGroupPair" ],

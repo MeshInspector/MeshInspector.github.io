@@ -729,7 +729,6 @@ var annotated_dup =
       [ "IComputePointsToDistanceVolumeByIsoParts", "classmeshlib_1_1IComputePointsToDistanceVolumeByIsoParts.html", "classmeshlib_1_1IComputePointsToDistanceVolumeByIsoParts" ],
       [ "IComputePointsToDistanceVolumeByParts", "classmeshlib_1_1IComputePointsToDistanceVolumeByParts.html", "classmeshlib_1_1IComputePointsToDistanceVolumeByParts" ],
       [ "IComputeToolDistance", "classmeshlib_1_1IComputeToolDistance.html", "classmeshlib_1_1IComputeToolDistance" ],
-      [ "IComputeToolDistanceIsoPart", "classmeshlib_1_1IComputeToolDistanceIsoPart.html", "classmeshlib_1_1IComputeToolDistanceIsoPart" ],
       [ "ICP", "classmeshlib_1_1ICP.html", "classmeshlib_1_1ICP" ],
       [ "ICPExitType", "classmeshlib_1_1ICPExitType.html", "classmeshlib_1_1ICPExitType" ],
       [ "ICPGroupPair", "classmeshlib_1_1ICPGroupPair.html", "classmeshlib_1_1ICPGroupPair" ],

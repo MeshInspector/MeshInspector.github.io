@@ -1,11 +1,5 @@
 var NAVTREEINDEX106 =
 {
-"classmrmeshpy_1_1Const__std__vector__PointPair.html#af1cf106fd06d408f12a3b2def4125e57":[9,1,0,0,2,436,7],
-"classmrmeshpy_1_1Const__std__vector__PointPair.html#af1cf106fd06d408f12a3b2def4125e57":[9,1,1,0,2,436,7],
-"classmrmeshpy_1_1Const__std__vector__PointsLoad__NamedCloud.html":[9,1,0,0,2,437],
-"classmrmeshpy_1_1Const__std__vector__PointsLoad__NamedCloud.html":[9,1,1,0,2,437],
-"classmrmeshpy_1_1Const__std__vector__PointsLoad__NamedCloud.html#a30a6fa803b545f4b2ac8978b731eb300":[9,1,0,0,2,437,3],
-"classmrmeshpy_1_1Const__std__vector__PointsLoad__NamedCloud.html#a30a6fa803b545f4b2ac8978b731eb300":[9,1,1,0,2,437,3],
 "classmrmeshpy_1_1Const__std__vector__PointsLoad__NamedCloud.html#a5378bf8297c46392ceded76d5c5af1e5":[9,1,0,0,2,437,1],
 "classmrmeshpy_1_1Const__std__vector__PointsLoad__NamedCloud.html#a5378bf8297c46392ceded76d5c5af1e5":[9,1,1,0,2,437,1],
 "classmrmeshpy_1_1Const__std__vector__PointsLoad__NamedCloud.html#a8030666ea7afc096c014f6766a27b6a3":[9,1,0,0,2,437,6],
@@ -249,5 +243,11 @@ var NAVTREEINDEX106 =
 "classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#af27d8cb054c3e21d2c39cc20864e2889":[9,1,0,0,2,491,12],
 "classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#af27d8cb054c3e21d2c39cc20864e2889":[9,1,1,0,2,491,12],
 "classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#af9fc961c62e60a69fe66ff440fbd9860":[9,1,0,0,2,491,5],
-"classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#af9fc961c62e60a69fe66ff440fbd9860":[9,1,1,0,2,491,5]
+"classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#af9fc961c62e60a69fe66ff440fbd9860":[9,1,1,0,2,491,5],
+"classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#afd3a502e6e0624bb5614dec028fd4871":[9,1,0,0,2,491,9],
+"classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#afd3a502e6e0624bb5614dec028fd4871":[9,1,1,0,2,491,9],
+"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html":[9,1,0,0,2,492],
+"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html":[9,1,1,0,2,492],
+"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html#a1f063518b85bd087bb809db3b52a1124":[9,1,0,0,2,492,0],
+"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html#a1f063518b85bd087bb809db3b52a1124":[9,1,1,0,2,492,0]
 };

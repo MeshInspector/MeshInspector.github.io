@@ -1,9 +1,5 @@
 var NAVTREEINDEX67 =
 {
-"structMR_1_1BoxedLeaf.html#a7e9f371791aa795b1f0c9525f37e40e5":[9,0,0,1,4,2],
-"structMR_1_1BoxedLeaf.html#a94f8ddab16da6ccb873e9ef25f7b116d":[9,0,0,1,4,3],
-"structMR_1_1CacheLinePriorityQueue_1_1TopPath.html":[9,0,0,19,157],
-"structMR_1_1CameraPointsTriangulationSettings.html":[9,0,0,19,158],
 "structMR_1_1CharPressedListener.html":[9,0,0,19,844],
 "structMR_1_1Chunk.html":[9,0,0,19,180],
 "structMR_1_1ChunkIterator.html":[9,0,0,19,181],
@@ -26,7 +22,7 @@ var NAVTREEINDEX67 =
 "structMR_1_1ComputeSweptVolumeParameters.html":[9,0,0,19,941],
 "structMR_1_1Cone3ApproximationParams.html":[9,0,0,19,193],
 "structMR_1_1ConnectionHolder.html":[9,0,0,19,834],
-"structMR_1_1ConstantCuspParams.html":[9,0,0,19,950],
+"structMR_1_1ConstantCuspParams.html":[9,0,0,19,949],
 "structMR_1_1ContourToDistanceMapParams.html":[9,0,0,5,4],
 "structMR_1_1ContourToDistanceMapParams.html#a0f6930b2ce708dd9fb61eb4c42f6a07c":[9,0,0,5,4,2],
 "structMR_1_1ContourToDistanceMapParams.html#a3f4630f18505db408fdc2d6b9417d9e6":[9,0,0,5,4,8],
@@ -201,7 +197,7 @@ var NAVTREEINDEX67 =
 "structMR_1_1DivideMeshWithPlaneParams.html":[9,0,0,19,371],
 "structMR_1_1DividePointCloudOptionalOutput.html":[9,0,0,19,476],
 "structMR_1_1DividePolylineParameters.html":[9,0,0,19,495],
-"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,959],
+"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,958],
 "structMR_1_1DracoSaveOptions.html":[9,0,0,19,96],
 "structMR_1_1DragDropListener.html":[9,0,0,19,852],
 "structMR_1_1DragEndListener.html":[9,0,0,19,842],
@@ -249,5 +245,9 @@ var NAVTREEINDEX67 =
 "structMR_1_1Features_1_1MeasureResult_1_1Distance.html":[9,0,0,19,259],
 "structMR_1_1Features_1_1Primitives_1_1ConeSegment.html":[9,0,0,19,256],
 "structMR_1_1Features_1_1Primitives_1_1Plane.html":[9,0,0,19,255],
-"structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,1,0,1,6,5]
+"structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,1,0,1,6,5],
+"structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,2,0,1,2,5],
+"structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,1,0,1,6,5,0],
+"structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,2,0,1,2,5,0],
+"structMR_1_1Features_1_1SubfeatureInfo.html#a541784a82382634e352793d6981d3214":[9,0,1,0,1,6,5,2]
 };

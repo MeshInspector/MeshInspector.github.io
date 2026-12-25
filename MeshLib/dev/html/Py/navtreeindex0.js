@@ -118,8 +118,6 @@ var NAVTREEINDEX0 =
 "classmrcudapy_1_1ConstComputeToolDistance.html#a27b5d2341649f95ebe7b690f01f61f4e":[9,1,1,0,0,3,0],
 "classmrcudapy_1_1ConstComputeToolDistance.html#a37bf611810e83bbc06c389037bcc18e1":[9,1,0,0,0,3,1],
 "classmrcudapy_1_1ConstComputeToolDistance.html#a37bf611810e83bbc06c389037bcc18e1":[9,1,1,0,0,3,1],
-"classmrcudapy_1_1ConstComputeToolDistance.html#a78b436d8c9c3bd6aa837d84b557c6186":[9,1,0,0,0,3,2],
-"classmrcudapy_1_1ConstComputeToolDistance.html#a78b436d8c9c3bd6aa837d84b557c6186":[9,1,1,0,0,3,2],
 "classmrcudapy_1_1ConstDeviceInfo.html":[9,1,0,0,0,4],
 "classmrcudapy_1_1ConstDeviceInfo.html":[9,1,1,0,0,4],
 "classmrcudapy_1_1ConstDeviceInfo.html#a1f2e5ffc18e33983553c41b8d0d9f589":[9,1,0,0,0,4,3],
@@ -249,5 +247,7 @@ var NAVTREEINDEX0 =
 "classmrcudapy_1_1float__output.html#a5c2eae54392e04957246ac8fd3874ad3":[9,1,0,0,0,11,3],
 "classmrcudapy_1_1float__output.html#a5c2eae54392e04957246ac8fd3874ad3":[9,1,1,0,0,11,3],
 "classmrcudapy_1_1float__output.html#ac1d33775e8b7234b0095759d0c61ee71":[9,1,0,0,0,11,2],
-"classmrcudapy_1_1float__output.html#ac1d33775e8b7234b0095759d0c61ee71":[9,1,1,0,0,11,2]
+"classmrcudapy_1_1float__output.html#ac1d33775e8b7234b0095759d0c61ee71":[9,1,1,0,0,11,2],
+"classmrcudapy_1_1int__output.html":[9,1,0,0,0,12],
+"classmrcudapy_1_1int__output.html":[9,1,1,0,0,12]
 };

@@ -1,9 +1,5 @@
 var NAVTREEINDEX71 =
 {
-"structMR_1_1Mesh.html#a572820417c5fc8e867bbb2f078275222":[9,0,0,7,1,106],
-"structMR_1_1Mesh.html#a584a6ede1ccbc7e9568e03eb8abd4ed5":[9,0,0,7,1,41],
-"structMR_1_1Mesh.html#a587dd9a2bd990d58c6409c01b684553d":[9,0,0,7,1,65],
-"structMR_1_1Mesh.html#a5987866b04f9e182594595fadb7cc6e5":[9,0,0,7,1,73],
 "structMR_1_1Mesh.html#a5d8ec5f50ff1ff0e7434be26f918dca4":[9,0,0,7,1,47],
 "structMR_1_1Mesh.html#a5fab8c28312fa8c3ac69c2f63d345f20":[9,0,0,7,1,86],
 "structMR_1_1Mesh.html#a5fc4588bd1f8e778c3934885c793ffbb":[9,0,0,7,1,38],
@@ -206,7 +202,7 @@ var NAVTREEINDEX71 =
 "structMR_1_1MeshToDistanceMapParams.html#aee9b39f6d40e82b31a7ac6661925c1f1":[9,0,0,5,3,4],
 "structMR_1_1MeshToDistanceMapParams.html#af2eb0fe8049e968df27f68d2950bff6c":[9,0,0,5,3,5],
 "structMR_1_1MeshToDistanceVolumeParams.html":[9,0,0,19,911],
-"structMR_1_1MeshToVolumeParams.html":[9,0,0,19,956],
+"structMR_1_1MeshToVolumeParams.html":[9,0,0,19,955],
 "structMR_1_1MeshTriPointT.html":[9,0,0,7,3],
 "structMR_1_1MeshTriPointT.html":[9,0,0,19,407],
 "structMR_1_1MeshVoxelsConverter.html":[9,0,0,19,900],
@@ -249,5 +245,9 @@ var NAVTREEINDEX71 =
 "structMR_1_1MultiwayAligningTransform_1_1Stabilizer.html#a7145307fcfb6ab1a4ad9426e6d2ac36b":[9,0,0,0,8,0,0,1],
 "structMR_1_1MultiwayAligningTransform_1_1Stabilizer.html#ad0025a9806d714127a0820f48a343136":[9,0,0,0,8,0,0,0],
 "structMR_1_1MultiwayICPSamplingParameters.html":[9,0,0,19,412],
-"structMR_1_1MutexOwner.html":[9,0,0,19,414]
+"structMR_1_1MutexOwner.html":[9,0,0,19,414],
+"structMR_1_1NameTagClickListener.html":[9,0,0,19,650],
+"structMR_1_1NarrowConnectionsSettings.html":[9,0,0,19,415],
+"structMR_1_1NarrowNeckSegmentPolicy.html":[9,0,0,19,416],
+"structMR_1_1Nesting_1_1BoxNestingCorner.html":[9,0,0,19,143]
 };

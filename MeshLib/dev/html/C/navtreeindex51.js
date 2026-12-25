@@ -1,14 +1,5 @@
 var NAVTREEINDEX51 =
 {
-"MRJpeg_8h.html#adddc5ebd6ae2ff26823ed54d9af91c5f":[9,2,2,0,0,0,0,0,7,3],
-"MRJpeg_8h_source.html":[9,2,2,0,0,0,0,0,7],
-"MRLaplacian_8h.html":[9,2,2,0,0,0,0,1,150],
-"MRLaplacian_8h.html#a05611f31527f0bab7d71731a2a189aad":[9,2,2,0,0,0,0,1,150,42],
-"MRLaplacian_8h.html#a0812d93f2bbaa7f2c88254cdf4026ad6":[9,2,2,0,0,0,0,1,150,23],
-"MRLaplacian_8h.html#a0853837b1ab4dfe254bc1939b1201572":[9,2,2,0,0,0,0,1,150,33],
-"MRLaplacian_8h.html#a0980a090b8d3ee493b4321f94198ca7f":[9,2,2,0,0,0,0,1,150,37],
-"MRLaplacian_8h.html#a0b90948eb20b05b7acd8de5ee88ca250":[9,2,2,0,0,0,0,1,150,31],
-"MRLaplacian_8h.html#a1476916e1c2df9266177f07834371699":[9,2,2,0,0,0,0,1,150,14],
 "MRLaplacian_8h.html#a285b1850fab8e519569c4587c20a3f05":[9,2,2,0,0,0,0,1,150,24],
 "MRLaplacian_8h.html#a2fbed454afaad11363b03fd045a07589":[9,2,2,0,0,0,0,1,150,29],
 "MRLaplacian_8h.html#a308de5b4d4f7a0ed06b3d50ec1796be3":[9,2,2,0,0,0,0,1,150,1],
@@ -249,5 +240,14 @@ var NAVTREEINDEX51 =
 "MRLineSegm_8h.html#a162b2d2416d27ba55e55cf4c442eef7c":[9,2,2,0,0,0,0,1,154,30],
 "MRLineSegm_8h.html#a1b8d00b92e64a37011f6b25d4cf0e87c":[9,2,2,0,0,0,0,1,154,70],
 "MRLineSegm_8h.html#a22a4e0af9733407c93dc954295ab2ded":[9,2,2,0,0,0,0,1,154,80],
-"MRLineSegm_8h.html#a2b0194dd68c36de4a1528e3c115071be":[9,2,2,0,0,0,0,1,154,29]
+"MRLineSegm_8h.html#a2b0194dd68c36de4a1528e3c115071be":[9,2,2,0,0,0,0,1,154,29],
+"MRLineSegm_8h.html#a2cb340097ffc649076338e80dab231f7":[9,2,2,0,0,0,0,1,154,76],
+"MRLineSegm_8h.html#a2e507c66e755104aa39ffd2ba8cf00a2":[9,2,2,0,0,0,0,1,154,7],
+"MRLineSegm_8h.html#a2f7022ce228345a3fbd77d9d81b1c37e":[9,2,2,0,0,0,0,1,154,84],
+"MRLineSegm_8h.html#a30de0d9db7112377a683ad9b661c6556":[9,2,2,0,0,0,0,1,154,89],
+"MRLineSegm_8h.html#a3196e781f82e85af591f94b75e576771":[9,2,2,0,0,0,0,1,154,22],
+"MRLineSegm_8h.html#a34202d30a839ffb42f04e40732dc244a":[9,2,2,0,0,0,0,1,154,49],
+"MRLineSegm_8h.html#a38866f0aec602babc9294523c5c845df":[9,2,2,0,0,0,0,1,154,26],
+"MRLineSegm_8h.html#a3c4cb2cd33b38d724efe2699a4c4fcda":[9,2,2,0,0,0,0,1,154,62],
+"MRLineSegm_8h.html#a41fc66fe5c5b663a5552b49e4d732b1b":[9,2,2,0,0,0,0,1,154,28]
 };

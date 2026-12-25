@@ -1621,7 +1621,6 @@ var __all_8d_8mts =
     [ "Nesting::SequentialNester", "classNesting_1_1SequentialNester.html", "classNesting_1_1SequentialNester" ],
     [ "ComputeSweptVolumeParameters", "classComputeSweptVolumeParameters.html", "classComputeSweptVolumeParameters" ],
     [ "IComputeToolDistance", "classIComputeToolDistance.html", "classIComputeToolDistance" ],
-    [ "IComputeToolDistanceIsoPart", "classIComputeToolDistanceIsoPart.html", "classIComputeToolDistanceIsoPart" ],
     [ "DentalId", "classDentalId.html", "classDentalId" ],
     [ "TeethMaskToDirectionVolumeConvertor", "classTeethMaskToDirectionVolumeConvertor.html", "classTeethMaskToDirectionVolumeConvertor" ],
     [ "TeethMaskToDirectionVolumeConvertor_ProcessResult", "classTeethMaskToDirectionVolumeConvertor__ProcessResult.html", "classTeethMaskToDirectionVolumeConvertor__ProcessResult" ],

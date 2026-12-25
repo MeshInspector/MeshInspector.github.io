@@ -1,11 +1,5 @@
 var NAVTREEINDEX107 =
 {
-"classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#afd3a502e6e0624bb5614dec028fd4871":[9,1,0,0,2,491,9],
-"classmrmeshpy_1_1Const__std__vector__TriPoint__float.html#afd3a502e6e0624bb5614dec028fd4871":[9,1,1,0,2,491,9],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html":[9,1,0,0,2,492],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html":[9,1,1,0,2,492],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html#a1f063518b85bd087bb809db3b52a1124":[9,1,0,0,2,492,0],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html#a1f063518b85bd087bb809db3b52a1124":[9,1,1,0,2,492,0],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html#a2461d1169ae28a5d9679def16c963161":[9,1,0,0,2,492,12],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html#a2461d1169ae28a5d9679def16c963161":[9,1,1,0,2,492,12],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__EdgeTag.html#a2c4b4364d51027cfecb4db87d31f36e3":[9,1,0,0,2,492,11],
@@ -249,5 +243,11 @@ var NAVTREEINDEX107 =
 "classmrmeshpy_1_1Const__std__vector__VarEdgeTri__Allocator__VarEdgeTri.html#afc1c4519a6dea8057f46874dd120f6d2":[9,1,0,0,2,504,10],
 "classmrmeshpy_1_1Const__std__vector__VarEdgeTri__Allocator__VarEdgeTri.html#afc1c4519a6dea8057f46874dd120f6d2":[9,1,1,0,2,504,10],
 "classmrmeshpy_1_1Const__std__vector__Vector2__double.html":[9,1,0,0,2,505],
-"classmrmeshpy_1_1Const__std__vector__Vector2__double.html":[9,1,1,0,2,505]
+"classmrmeshpy_1_1Const__std__vector__Vector2__double.html":[9,1,1,0,2,505],
+"classmrmeshpy_1_1Const__std__vector__Vector2__double.html#a0265b8a73d43110aece576ae4c36e26d":[9,1,0,0,2,505,5],
+"classmrmeshpy_1_1Const__std__vector__Vector2__double.html#a0265b8a73d43110aece576ae4c36e26d":[9,1,1,0,2,505,5],
+"classmrmeshpy_1_1Const__std__vector__Vector2__double.html#a0276797030ce09044dda80729602ff22":[9,1,0,0,2,505,8],
+"classmrmeshpy_1_1Const__std__vector__Vector2__double.html#a0276797030ce09044dda80729602ff22":[9,1,1,0,2,505,8],
+"classmrmeshpy_1_1Const__std__vector__Vector2__double.html#a4134cafedb2e5ff4fedcc371d947d975":[9,1,0,0,2,505,3],
+"classmrmeshpy_1_1Const__std__vector__Vector2__double.html#a4134cafedb2e5ff4fedcc371d947d975":[9,1,1,0,2,505,3]
 };

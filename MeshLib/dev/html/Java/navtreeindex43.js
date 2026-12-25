@@ -1,6 +1,5 @@
 var NAVTREEINDEX43 =
 {
-"classmeshlib_1_1EdgeLengthMesh.html#aa0204249955b5add97f00dbdc8af422a":[9,6,1,0,0,297,5],
 "classmeshlib_1_1EdgeLengthMesh.html#ab0e5befc252e08df3df0afd2f32917da":[9,6,0,0,0,297,8],
 "classmeshlib_1_1EdgeLengthMesh.html#ab0e5befc252e08df3df0afd2f32917da":[9,6,1,0,0,297,8],
 "classmeshlib_1_1EdgeLengthMesh.html#abdc388785fb120c80f03a47d8782f275":[9,6,0,0,0,297,13],
@@ -249,5 +248,6 @@ var NAVTREEINDEX43 =
 "classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#afcd3fa81ba840b3be6c6001744e6c01c":[9,6,1,0,0,303,9],
 "classmeshlib_1_1EdgePoint.html":[9,6,0,0,0,304],
 "classmeshlib_1_1EdgePoint.html":[9,6,1,0,0,304],
-"classmeshlib_1_1EdgePoint.html#a029333b7a9f1da60279a957f8dfe520a":[9,6,0,0,0,304,19]
+"classmeshlib_1_1EdgePoint.html#a029333b7a9f1da60279a957f8dfe520a":[9,6,0,0,0,304,19],
+"classmeshlib_1_1EdgePoint.html#a029333b7a9f1da60279a957f8dfe520a":[9,6,1,0,0,304,19]
 };

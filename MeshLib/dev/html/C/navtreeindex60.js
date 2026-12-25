@@ -1,14 +1,5 @@
 var NAVTREEINDEX60 =
 {
-"MRMeshBuilder_8h.html#a2c7714a91192791454c6426328ead613":[9,2,2,0,0,0,0,1,178,19],
-"MRMeshBuilder_8h.html#a348c9ab6c0b0649daa07e7450b1482f5":[9,2,2,0,0,0,0,1,178,15],
-"MRMeshBuilder_8h.html#a3c858edfb4107e9bb9fab4d46388ce2c":[9,2,2,0,0,0,0,1,178,43],
-"MRMeshBuilder_8h.html#a492107849be3d1956ce998f928b905ee":[9,2,2,0,0,0,0,1,178,28],
-"MRMeshBuilder_8h.html#a553fafa373aeb9eeb8407d0f4a597a39":[9,2,2,0,0,0,0,1,178,58],
-"MRMeshBuilder_8h.html#a56622157bbe5b8a5b8e7fc4b7a734460":[9,2,2,0,0,0,0,1,178,6],
-"MRMeshBuilder_8h.html#a582c1fcec48e65a5a331d44b55f1afff":[9,2,2,0,0,0,0,1,178,52],
-"MRMeshBuilder_8h.html#a5f95f672956b8966952e1dd87ed331fb":[9,2,2,0,0,0,0,1,178,0],
-"MRMeshBuilder_8h.html#a6089f3225a42aa8c5f2101aa13a2271a":[9,2,2,0,0,0,0,1,178,54],
 "MRMeshBuilder_8h.html#a61a3653195dc0b5f5f4284c051858cfa":[9,2,2,0,0,0,0,1,178,46],
 "MRMeshBuilder_8h.html#a69da619cdd84f9ed820f75db889d4eca":[9,2,2,0,0,0,0,1,178,55],
 "MRMeshBuilder_8h.html#a6fa1d1985c18080c2a32aae906595e37":[9,2,2,0,0,0,0,1,178,56],
@@ -249,5 +240,14 @@ var NAVTREEINDEX60 =
 "MRMeshComponents_8h.html#ae805b3dadb7014ad20674192a1e8db9e":[9,2,2,0,0,0,0,1,182,122],
 "MRMeshComponents_8h.html#ae891b4d7fc4b7958322f4b547470f073":[9,2,2,0,0,0,0,1,182,47],
 "MRMeshComponents_8h.html#aeb09ac7e08d30a0595b10e3510311e52":[9,2,2,0,0,0,0,1,182,35],
-"MRMeshComponents_8h.html#aeb69ce00e5778d74d84f60608b02e79f":[9,2,2,0,0,0,0,1,182,79]
+"MRMeshComponents_8h.html#aeb69ce00e5778d74d84f60608b02e79f":[9,2,2,0,0,0,0,1,182,79],
+"MRMeshComponents_8h.html#aee0336b3a97ad05aa20c2d1cc8eb4440":[9,2,2,0,0,0,0,1,182,93],
+"MRMeshComponents_8h.html#aee9cf84ab741703f9c0f1a2e81695649":[9,2,2,0,0,0,0,1,182,66],
+"MRMeshComponents_8h.html#af46c0ca955b4d11ee8a6a06e204877e8":[9,2,2,0,0,0,0,1,182,86],
+"MRMeshComponents_8h.html#af889488c447569938ce6b021d200e919":[9,2,2,0,0,0,0,1,182,9],
+"MRMeshComponents_8h.html#afa2127fc7fdf1c85ce493fb47c5cf5d4":[9,2,2,0,0,0,0,1,182,27],
+"MRMeshComponents_8h.html#afdf9f11696d14d7f9339c6ab2037a078":[9,2,2,0,0,0,0,1,182,119],
+"MRMeshComponents_8h.html#afe373adc65ed3218d7f0c2260b1b0c51":[9,2,2,0,0,0,0,1,182,123],
+"MRMeshComponents_8h_source.html":[9,2,2,0,0,0,0,1,182],
+"MRMeshDecimateCallbacks_8h.html":[9,2,2,0,0,0,0,1,184]
 };
