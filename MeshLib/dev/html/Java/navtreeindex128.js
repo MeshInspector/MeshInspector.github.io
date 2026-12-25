@@ -1,5 +1,13 @@
 var NAVTREEINDEX128 =
 {
+"classmeshlib_1_1SimpleSegmentData.html#a9c9529c3d1c4446a730ee40bc595c617":[9,6,1,0,0,940,0],
+"classmeshlib_1_1SimpleSegmentData.html#ab85c8d72feb069548bfab4d73ba7360d":[9,6,0,0,0,940,3],
+"classmeshlib_1_1SimpleSegmentData.html#ab85c8d72feb069548bfab4d73ba7360d":[9,6,1,0,0,940,3],
+"classmeshlib_1_1SimpleSegmentPolicy.html":[9,6,0,0,0,941],
+"classmeshlib_1_1SimpleSegmentPolicy.html":[9,6,1,0,0,941],
+"classmeshlib_1_1SimpleSegmentPolicy.html#a3438e0e7e0d03b9e90c8ba426b4f4971":[9,6,0,0,0,941,3],
+"classmeshlib_1_1SimpleSegmentPolicy.html#a3438e0e7e0d03b9e90c8ba426b4f4971":[9,6,1,0,0,941,3],
+"classmeshlib_1_1SimpleSegmentPolicy.html#a3f0cfcfc05362cba40026b190228683c":[9,6,0,0,0,941,1],
 "classmeshlib_1_1SimpleSegmentPolicy.html#a3f0cfcfc05362cba40026b190228683c":[9,6,1,0,0,941,1],
 "classmeshlib_1_1SimpleSegmentPolicy.html#a66a8fc4ffb27f79a4a56b833e0c4b78a":[9,6,0,0,0,941,2],
 "classmeshlib_1_1SimpleSegmentPolicy.html#a66a8fc4ffb27f79a4a56b833e0c4b78a":[9,6,1,0,0,941,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX128 =
 "classmeshlib_1_1SliceInfoBase.html#a12123c037e54a74a45a7ab07eb69ea75":[9,6,1,0,0,948,2],
 "classmeshlib_1_1SliceInfoBase.html#a1394a20b9764c134b14e7c37e5345716":[9,6,0,0,0,948,9],
 "classmeshlib_1_1SliceInfoBase.html#a1394a20b9764c134b14e7c37e5345716":[9,6,1,0,0,948,9],
-"classmeshlib_1_1SliceInfoBase.html#a148479798745e620df2111aa146bc980":[9,6,0,0,0,948,5],
-"classmeshlib_1_1SliceInfoBase.html#a148479798745e620df2111aa146bc980":[9,6,1,0,0,948,5],
-"classmeshlib_1_1SliceInfoBase.html#a399f8a2e47301d9ecc752c7e627271c4":[9,6,0,0,0,948,3],
-"classmeshlib_1_1SliceInfoBase.html#a399f8a2e47301d9ecc752c7e627271c4":[9,6,1,0,0,948,3],
-"classmeshlib_1_1SliceInfoBase.html#a449b7939aec0e8cb5e9d567e0add73d2":[9,6,0,0,0,948,7],
-"classmeshlib_1_1SliceInfoBase.html#a449b7939aec0e8cb5e9d567e0add73d2":[9,6,1,0,0,948,7],
-"classmeshlib_1_1SliceInfoBase.html#a57b0a66e2f5fe7e729d65c340bdea982":[9,6,0,0,0,948,4],
-"classmeshlib_1_1SliceInfoBase.html#a57b0a66e2f5fe7e729d65c340bdea982":[9,6,1,0,0,948,4],
-"classmeshlib_1_1SliceInfoBase.html#a7157cbc0436bfe246a2026ed045ec067":[9,6,0,0,0,948,0]
+"classmeshlib_1_1SliceInfoBase.html#a148479798745e620df2111aa146bc980":[9,6,0,0,0,948,5]
 };

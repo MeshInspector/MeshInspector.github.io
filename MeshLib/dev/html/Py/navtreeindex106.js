@@ -1,5 +1,9 @@
 var NAVTREEINDEX106 =
 {
+"classmrmeshpy_1_1Const__std__vector__QuadraticForm__Vector3__float__Allocator__QuadraticForm__Vector3__float.html#a7679e505ce5b8f3179d83da9fa6ae02f":[9,1,0,0,2,440,1],
+"classmrmeshpy_1_1Const__std__vector__QuadraticForm__Vector3__float__Allocator__QuadraticForm__Vector3__float.html#a7679e505ce5b8f3179d83da9fa6ae02f":[9,1,1,0,2,440,1],
+"classmrmeshpy_1_1Const__std__vector__QuadraticForm__Vector3__float__Allocator__QuadraticForm__Vector3__float.html#a88f10f9e4932221d6ae73b7720dc945d":[9,1,0,0,2,440,3],
+"classmrmeshpy_1_1Const__std__vector__QuadraticForm__Vector3__float__Allocator__QuadraticForm__Vector3__float.html#a88f10f9e4932221d6ae73b7720dc945d":[9,1,1,0,2,440,3],
 "classmrmeshpy_1_1Const__std__vector__QuadraticForm__Vector3__float__Allocator__QuadraticForm__Vector3__float.html#a90093721fce91dfdc83e8d58ef35181b":[9,1,0,0,2,440,4],
 "classmrmeshpy_1_1Const__std__vector__QuadraticForm__Vector3__float__Allocator__QuadraticForm__Vector3__float.html#a90093721fce91dfdc83e8d58ef35181b":[9,1,1,0,2,440,4],
 "classmrmeshpy_1_1Const__std__vector__QuadraticForm__Vector3__float__Allocator__QuadraticForm__Vector3__float.html#aa66af012b697f440e30b8d8ef839d83a":[9,1,0,0,2,440,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX106 =
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__FaceTag__Allocator__TypedBitSet__Id__FaceTag.html#ac8c495a8347a4b44b8af9c588dc16ada":[9,1,0,0,2,493,12],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__FaceTag__Allocator__TypedBitSet__Id__FaceTag.html#ac8c495a8347a4b44b8af9c588dc16ada":[9,1,1,0,2,493,12],
 "classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__FaceTag__Allocator__TypedBitSet__Id__FaceTag.html#ae024cb78dccb989f56209f1a84811a4f":[9,1,0,0,2,493,7],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__FaceTag__Allocator__TypedBitSet__Id__FaceTag.html#ae024cb78dccb989f56209f1a84811a4f":[9,1,1,0,2,493,7],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html":[9,1,0,0,2,494],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html":[9,1,1,0,2,494],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#a24bfff44daa6acef83e4f3819b34dcd5":[9,1,0,0,2,494,2],
-"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__UndirectedEdgeTag.html#a24bfff44daa6acef83e4f3819b34dcd5":[9,1,1,0,2,494,2]
+"classmrmeshpy_1_1Const__std__vector__TypedBitSet__Id__FaceTag__Allocator__TypedBitSet__Id__FaceTag.html#ae024cb78dccb989f56209f1a84811a4f":[9,1,1,0,2,493,7]
 };

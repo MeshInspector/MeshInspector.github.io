@@ -1,5 +1,9 @@
 var NAVTREEINDEX124 =
 {
+"classmeshlib_1_1SaveSettings.html#a5fa3f5482b2b3168f5c5496dc0db49ff":[9,6,1,0,0,900,25],
+"classmeshlib_1_1SaveSettings.html#a60749659ebca2afa6bfe2318f4c8620e":[9,6,0,0,0,900,15],
+"classmeshlib_1_1SaveSettings.html#a60749659ebca2afa6bfe2318f4c8620e":[9,6,1,0,0,900,15],
+"classmeshlib_1_1SaveSettings.html#a6647b404bda8b85c615e199e48a71131":[9,6,0,0,0,900,19],
 "classmeshlib_1_1SaveSettings.html#a6647b404bda8b85c615e199e48a71131":[9,6,1,0,0,900,19],
 "classmeshlib_1_1SaveSettings.html#a66b9ef802fd70bc0d0552c119f97ffbb":[9,6,0,0,0,900,18],
 "classmeshlib_1_1SaveSettings.html#a66b9ef802fd70bc0d0552c119f97ffbb":[9,6,1,0,0,900,18],
@@ -245,9 +249,5 @@ var NAVTREEINDEX124 =
 "classmeshlib_1_1SceneSettings__FloatType.html#aa12bb4360c5a36153d6fd32501740d8e":[9,6,1,0,0,909,4],
 "classmeshlib_1_1SceneSettings__FloatType.html#adb1200706eaf9996337675e5ce717dd1":[9,6,0,0,0,909,2],
 "classmeshlib_1_1SceneSettings__FloatType.html#adb1200706eaf9996337675e5ce717dd1":[9,6,1,0,0,909,2],
-"classmeshlib_1_1SceneSettings__FloatType.html#aea341e449170cc939510c942f4375b19":[9,6,0,0,0,909,1],
-"classmeshlib_1_1SceneSettings__FloatType.html#aea341e449170cc939510c942f4375b19":[9,6,1,0,0,909,1],
-"classmeshlib_1_1SceneSettings__ShadingMode.html":[9,6,0,0,0,910],
-"classmeshlib_1_1SceneSettings__ShadingMode.html":[9,6,1,0,0,910],
-"classmeshlib_1_1SceneSettings__ShadingMode.html#a0e7205abeb3f5f74e748020912b1676e":[9,6,0,0,0,910,0]
+"classmeshlib_1_1SceneSettings__FloatType.html#aea341e449170cc939510c942f4375b19":[9,6,0,0,0,909,1]
 };

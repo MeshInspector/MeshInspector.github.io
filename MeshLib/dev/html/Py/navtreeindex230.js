@@ -1,5 +1,9 @@
 var NAVTREEINDEX230 =
 {
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html":[9,1,0,0,2,2262],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html":[9,1,1,0,2,2262],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#a045eab64b27118cead11cf7d6147866c":[9,1,0,0,2,2262,7],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#a045eab64b27118cead11cf7d6147866c":[9,1,1,0,2,2262,7],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#a3ae1b9c928228cbee956e0d312d93254":[9,1,0,0,2,2262,6],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#a3ae1b9c928228cbee956e0d312d93254":[9,1,1,0,2,2262,6],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#a64b3428aa9c612fcc08e0f2f415a557a":[9,1,0,0,2,2262,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX230 =
 "classmrmeshpy_1_1std__vector__Mesh__ptr.html#a6bfbdf89372c699f35b8128f88de48c3":[9,1,0,0,2,2260,4],
 "classmrmeshpy_1_1std__vector__Mesh__ptr.html#a6bfbdf89372c699f35b8128f88de48c3":[9,1,1,0,2,2260,4],
 "classmrmeshpy_1_1std__vector__Mesh__ptr.html#a6d9329eeb16ba9aa6b144768a249a625":[9,1,0,0,2,2260,1],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#a6d9329eeb16ba9aa6b144768a249a625":[9,1,1,0,2,2260,1],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#a76d0f29b514ebd21910f6d2352cfcd9f":[9,1,0,0,2,2260,9],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#a76d0f29b514ebd21910f6d2352cfcd9f":[9,1,1,0,2,2260,9],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#a8adaa709995d2d7e2b2cd73f22239e53":[9,1,0,0,2,2260,7],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#a8adaa709995d2d7e2b2cd73f22239e53":[9,1,1,0,2,2260,7]
+"classmrmeshpy_1_1std__vector__Mesh__ptr.html#a6d9329eeb16ba9aa6b144768a249a625":[9,1,1,0,2,2260,1]
 };

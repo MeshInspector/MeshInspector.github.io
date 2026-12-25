@@ -1,5 +1,13 @@
 var NAVTREEINDEX174 =
 {
+"classmeshlib_1_1VertSetBitIterator.html#ac1c6fad35f8b059ac97cc863ef9b60bf":[9,6,1,0,0,1682,4],
+"classmeshlib_1_1VertSetBitIterator.html#aff83818c10a85d8e41e96a3dd2091ace":[9,6,0,0,0,1682,2],
+"classmeshlib_1_1VertSetBitIterator.html#aff83818c10a85d8e41e96a3dd2091ace":[9,6,1,0,0,1682,2],
+"classmeshlib_1_1VertexMass.html":[9,6,0,0,0,1675],
+"classmeshlib_1_1VertexMass.html":[9,6,1,0,0,1675],
+"classmeshlib_1_1VertexMass.html#a04c956b9edd48dede11960d73142b347":[9,6,0,0,0,1675,4],
+"classmeshlib_1_1VertexMass.html#a04c956b9edd48dede11960d73142b347":[9,6,1,0,0,1675,4],
+"classmeshlib_1_1VertexMass.html#a08774468d9e7d649bdb8627642844594":[9,6,0,0,0,1675,3],
 "classmeshlib_1_1VertexMass.html#a08774468d9e7d649bdb8627642844594":[9,6,1,0,0,1675,3],
 "classmeshlib_1_1VertexMass.html#a2020fbf13e4711581a4f5f26cebb2736":[9,6,0,0,0,1675,1],
 "classmeshlib_1_1VertexMass.html#a2020fbf13e4711581a4f5f26cebb2736":[9,6,1,0,0,1675,1],
@@ -241,13 +249,5 @@ var NAVTREEINDEX174 =
 "classmeshlib_1_1VisualObject.html#a49081cdc587cd3eaf87df10368a6d6a7":[9,6,1,0,0,1690,16],
 "classmeshlib_1_1VisualObject.html#a4992646c34dfbada0d282c17f3884c7a":[9,6,0,0,0,1690,61],
 "classmeshlib_1_1VisualObject.html#a4992646c34dfbada0d282c17f3884c7a":[9,6,1,0,0,1690,61],
-"classmeshlib_1_1VisualObject.html#a4d496649755cf361d830b38a9c7cf668":[9,6,0,0,0,1690,11],
-"classmeshlib_1_1VisualObject.html#a4d496649755cf361d830b38a9c7cf668":[9,6,1,0,0,1690,11],
-"classmeshlib_1_1VisualObject.html#a4e99d9c190fd8865f3c8b4e722125e15":[9,6,0,0,0,1690,23],
-"classmeshlib_1_1VisualObject.html#a4e99d9c190fd8865f3c8b4e722125e15":[9,6,1,0,0,1690,23],
-"classmeshlib_1_1VisualObject.html#a524f24044fae913664907248e00d51e4":[9,6,0,0,0,1690,96],
-"classmeshlib_1_1VisualObject.html#a524f24044fae913664907248e00d51e4":[9,6,1,0,0,1690,96],
-"classmeshlib_1_1VisualObject.html#a582eef045f091fa3cb9b11e8f67e7de0":[9,6,0,0,0,1690,102],
-"classmeshlib_1_1VisualObject.html#a582eef045f091fa3cb9b11e8f67e7de0":[9,6,1,0,0,1690,102],
-"classmeshlib_1_1VisualObject.html#a584ca16eb113bb1b84d4cfd53424d9dd":[9,6,0,0,0,1690,33]
+"classmeshlib_1_1VisualObject.html#a4d496649755cf361d830b38a9c7cf668":[9,6,0,0,0,1690,11]
 };

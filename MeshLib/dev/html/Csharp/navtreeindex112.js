@@ -1,5 +1,9 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#ae57a5956bd4cf4499a486b53a563f4c6":[9,3,0,0,0,1253,4,7],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#aec0bf1b42d2e9fa0a2e9a1d74b0c3be6":[9,3,0,0,0,1253,4,2],
+"classMR_1_1FixUndercuts_1_1DistMapImproveDirectionParameters.html#aeee03bc81aead7275c81691046a470a0":[9,3,0,0,0,1253,4,1],
+"classMR_1_1FixUndercuts_1_1FindParams.html":[9,3,0,0,0,1253,5],
 "classMR_1_1FixUndercuts_1_1FindParams.html#a275bc3edf40daa8e01290f65fe6fd3d8":[9,3,0,0,0,1253,5,2],
 "classMR_1_1FixUndercuts_1_1FindParams.html#a2784d82fe08d93882f7b71dff687fb7e":[9,3,0,0,0,1253,5,6],
 "classMR_1_1FixUndercuts_1_1FindParams.html#a2fbc4b736abef8f7378ed9ad6a718fdd":[9,3,0,0,0,1253,5,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1GraphEdgeBitSet.html#af6c226f98f10825831ed67be1ec00563":[9,3,0,0,0,1271,13],
 "classMR_1_1GraphEdgeBitSet.html#af9a55ed0ad2bf185bcf5a1b1d0fe947b":[9,3,0,0,0,1271,24],
 "classMR_1_1GraphVertBitSet.html":[9,3,0,0,0,1273],
-"classMR_1_1GraphVertBitSet.html#a026d0247d29b27178b3507eb4123be80":[9,3,0,0,0,1273,12],
-"classMR_1_1GraphVertBitSet.html#a09a0fad4ddad27702abbc7d5e5f34a42":[9,3,0,0,0,1273,27],
-"classMR_1_1GraphVertBitSet.html#a0e6319ff6938c481162a486c0a03533d":[9,3,0,0,0,1273,26],
-"classMR_1_1GraphVertBitSet.html#a10a701ac5d9f975216c1ea8dffe3c913":[9,3,0,0,0,1273,19],
-"classMR_1_1GraphVertBitSet.html#a1c27aee46b5b6a7f8b99eaef65abc443":[9,3,0,0,0,1273,0]
+"classMR_1_1GraphVertBitSet.html#a026d0247d29b27178b3507eb4123be80":[9,3,0,0,0,1273,12]
 };

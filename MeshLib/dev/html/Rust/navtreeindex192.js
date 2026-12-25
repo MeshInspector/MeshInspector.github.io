@@ -1,5 +1,13 @@
 var NAVTREEINDEX192 =
 {
+"structmeshlib_1_1self__intersections_1_1Settings.html#ad53a02cd090a53ccd5086c9c002e63a6":[9,5,0,0,0,32,0,2],
+"structmeshlib_1_1self__intersections_1_1Settings.html#ad53a02cd090a53ccd5086c9c002e63a6":[9,5,1,0,0,19,0,2],
+"structmeshlib_1_1self__intersections_1_1Settings.html#af4667277e781249ebeb4fd650c45c4d1":[9,5,0,0,0,32,0,14],
+"structmeshlib_1_1self__intersections_1_1Settings.html#af4667277e781249ebeb4fd650c45c4d1":[9,5,1,0,0,19,0,14],
+"structmeshlib_1_1self__intersections_1_1Settings.html#af642d1b36b9873ca72dcaf4ab0889101":[9,5,0,0,0,32,0,9],
+"structmeshlib_1_1self__intersections_1_1Settings.html#af642d1b36b9873ca72dcaf4ab0889101":[9,5,1,0,0,19,0,9],
+"structmeshlib_1_1self__intersections_1_1Settings__Method.html":[9,5,0,0,0,32,1],
+"structmeshlib_1_1self__intersections_1_1Settings__Method.html":[9,5,1,0,0,19,1],
 "structmeshlib_1_1std__array__MR__AffineXf3d__4.html":[9,5,0,0,0,956],
 "structmeshlib_1_1std__array__MR__AffineXf3d__4.html":[9,5,1,0,0,943],
 "structmeshlib_1_1std__array__MR__AffineXf3d__4.html#a96f57dfe65bd9d2d57fd31040ae36247":[9,5,0,0,0,956,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX192 =
 "structmeshlib_1_1std__array__float__33.html#aca33d3135eaa95fffe8fe5999ed69c7c":[9,5,0,0,0,953,0],
 "structmeshlib_1_1std__array__float__33.html#aca33d3135eaa95fffe8fe5999ed69c7c":[9,5,1,0,0,940,0],
 "structmeshlib_1_1std__array__float__4.html":[9,5,0,0,0,954],
-"structmeshlib_1_1std__array__float__4.html":[9,5,1,0,0,941],
-"structmeshlib_1_1std__array__float__4.html#a35e59eceafd9bb5eae418fe59304b701":[9,5,0,0,0,954,0],
-"structmeshlib_1_1std__array__float__4.html#a35e59eceafd9bb5eae418fe59304b701":[9,5,1,0,0,941,0],
-"structmeshlib_1_1std__array__int__4.html":[9,5,0,0,0,955],
-"structmeshlib_1_1std__array__int__4.html":[9,5,1,0,0,942],
-"structmeshlib_1_1std__array__int__4.html#a7ef8f797e627cbfc7ca3377cd0dba52f":[9,5,0,0,0,955,0],
-"structmeshlib_1_1std__array__int__4.html#a7ef8f797e627cbfc7ca3377cd0dba52f":[9,5,1,0,0,942,0],
-"structmeshlib_1_1std__array__std__filesystem__path__4.html":[9,5,0,0,0,974],
-"structmeshlib_1_1std__array__std__filesystem__path__4.html":[9,5,1,0,0,961]
+"structmeshlib_1_1std__array__float__4.html":[9,5,1,0,0,941]
 };

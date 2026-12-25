@@ -253,7 +253,7 @@ Abstract class that complements \\ref IFastWindingNumber with chunked processing
       </table>
 </div><div class="memdoc">
 <pre class="fragment">calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid;
-if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point
+if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point
 \\param resFunc callback that gets a block of resulting winding numbers
 \\param dims dimensions of the grid
 \\param gridToMeshXf transform from integer grid locations to voxel's centers in mesh reference frame

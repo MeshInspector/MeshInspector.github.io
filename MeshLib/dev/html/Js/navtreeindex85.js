@@ -1,5 +1,9 @@
 var NAVTREEINDEX85 =
 {
+"classVector__MR__MeshBuilder__VertSpan__MR__FaceId.html#a0508dffd969f45edd1eae2b1be1eb953":[9,4,1,0,1473,15],
+"classVector__MR__MeshBuilder__VertSpan__MR__FaceId.html#a07653d1c65598418196cddec517d5bbd":[9,4,1,0,1473,40],
+"classVector__MR__MeshBuilder__VertSpan__MR__FaceId.html#a1244650b105348256bad820e882bfaf8":[9,4,1,0,1473,32],
+"classVector__MR__MeshBuilder__VertSpan__MR__FaceId.html#a20bbddad5abeeaf7e838358571377c9f":[9,4,1,0,1473,41],
 "classVector__MR__MeshBuilder__VertSpan__MR__FaceId.html#a239c0e598b3a75e82c82507b47b35555":[9,4,1,0,1473,5],
 "classVector__MR__MeshBuilder__VertSpan__MR__FaceId.html#a266ba96b026132ac5dd42a15cd69d68b":[9,4,1,0,1473,27],
 "classVector__MR__MeshBuilder__VertSpan__MR__FaceId.html#a2c60428d7c7de49ab5c08706c654e4b7":[9,4,1,0,1473,42],
@@ -245,9 +249,5 @@ var NAVTREEINDEX85 =
 "classVector__MR__Nesting__NestingResult__MR__ObjId.html#ab660daccddf0c2f15191fc541377cdd4":[9,4,1,0,1478,38],
 "classVector__MR__Nesting__NestingResult__MR__ObjId.html#abb2f400ea7afabf45740a52db1a97f22":[9,4,1,0,1478,7],
 "classVector__MR__Nesting__NestingResult__MR__ObjId.html#ac17911974b6f19c48f7388592690084d":[9,4,1,0,1478,1],
-"classVector__MR__Nesting__NestingResult__MR__ObjId.html#ac1c61c30af0b3442a064bfee77e31b0d":[9,4,1,0,1478,18],
-"classVector__MR__Nesting__NestingResult__MR__ObjId.html#ad6646723a3995a58b4edc14b742a17a2":[9,4,1,0,1478,41],
-"classVector__MR__Nesting__NestingResult__MR__ObjId.html#adc14586de7367693c8f63263a80265bf":[9,4,1,0,1478,20],
-"classVector__MR__Nesting__NestingResult__MR__ObjId.html#ae7b6d38b50ee1d32197f80cff9bf5ff8":[9,4,1,0,1478,33],
-"classVector__MR__Nesting__NestingResult__MR__ObjId.html#af5eaf34a74df94bb5a844431d1aff373":[9,4,1,0,1478,35]
+"classVector__MR__Nesting__NestingResult__MR__ObjId.html#ac1c61c30af0b3442a064bfee77e31b0d":[9,4,1,0,1478,18]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX274 =
 {
+"std__shared__ptr__MR__CylinderObject_8java.html":[9,6,2,0,0,1,0,0,1230],
+"std__shared__ptr__MR__DistanceMap_8java.html":[9,6,2,0,0,1,0,0,1231],
+"std__shared__ptr__MR__DistanceMeasurementObject_8java.html":[9,6,2,0,0,1,0,0,1232],
+"std__shared__ptr__MR__FastWindingNumber_8java.html":[9,6,2,0,0,1,0,0,1233],
+"std__shared__ptr__MR__FeatureObject_8java.html":[9,6,2,0,0,1,0,0,1234],
+"std__shared__ptr__MR__FittedBSplineSurface_8java.html":[9,6,2,0,0,1,0,0,1235],
+"std__shared__ptr__MR__HistoryAction_8java.html":[9,6,2,0,0,1,0,0,1236],
+"std__shared__ptr__MR__IComputePointsToDistanceFunctionVolume_8java.html":[9,6,2,0,0,1,0,0,1237],
 "std__shared__ptr__MR__IComputePointsToDistanceVolumeByParts_8java.html":[9,6,2,0,0,1,0,0,1239],
 "std__shared__ptr__MR__IComputePointsToDistanceVolume_8java.html":[9,6,2,0,0,1,0,0,1238],
 "std__shared__ptr__MR__IFastWindingNumberByParts_8java.html":[9,6,2,0,0,1,0,0,1241],
@@ -241,13 +249,5 @@ var NAVTREEINDEX274 =
 "std__vector__std__shared__ptr__const__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1456],
 "std__vector__std__string_8java.html":[9,6,2,0,0,1,0,0,1470],
 "std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8java.html":[9,6,2,0,0,1,0,0,1471],
-"std__vector__std__vector__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1472],
-"std__vector__std__vector__MR__EdgePoint_8java.html":[9,6,2,0,0,1,0,0,1473],
-"std__vector__std__vector__MR__GraphEdgeId__MR__Allocator__std__vector__MR__GraphEdgeId_8java.html":[9,6,2,0,0,1,0,0,1474],
-"std__vector__std__vector__MR__ObjVertId__MR__Allocator__std__vector__MR__ObjVertId_8java.html":[9,6,2,0,0,1,0,0,1475],
-"std__vector__std__vector__MR__OffsetContoursOrigins_8java.html":[9,6,2,0,0,1,0,0,1476],
-"std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8java.html":[9,6,2,0,0,1,0,0,1477],
-"std__vector__std__vector__MR__Vector2d_8java.html":[9,6,2,0,0,1,0,0,1478],
-"std__vector__std__vector__MR__Vector2f_8java.html":[9,6,2,0,0,1,0,0,1479],
-"std__vector__std__vector__MR__Vector3d_8java.html":[9,6,2,0,0,1,0,0,1480]
+"std__vector__std__vector__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1472]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX65 =
 {
+"namespaceMR_1_1UnitSettings.html#a5c988ce02e5af851bf24cf8311f6d617":[9,0,1,0,1,55,1],
+"namespaceMR_1_1UnitSettings.html#a6267dc3ac144ae861e2598c807bd77f1":[9,0,1,0,1,55,6],
 "namespaceMR_1_1UnitSettings.html#a6605d13452e5dc0af2d101284fc415c6":[9,0,1,0,1,55,9],
 "namespaceMR_1_1UnitSettings.html#a706ad2d0dd78e1d4d10e1352ef53f53b":[9,0,1,0,1,55,15],
 "namespaceMR_1_1UnitSettings.html#a877acfc5ce5b7fba63a87fcfdf9e43d1":[9,0,1,0,1,55,12],
@@ -247,7 +249,5 @@ var NAVTREEINDEX65 =
 "structImGui_1_1CustomStatePluginWindowParameters.html#ae299a30eaa219843f278913c0d69044a":[9,0,1,0,0,0,8],
 "structImGui_1_1CustomStatePluginWindowParameters.html#ae299a30eaa219843f278913c0d69044a":[9,0,2,0,0,0,8],
 "structImGui_1_1CustomStatePluginWindowParameters.html#aeb0498cd6f3dce0e76837aa8d02fba62":[9,0,1,0,0,0,3],
-"structImGui_1_1CustomStatePluginWindowParameters.html#aeb0498cd6f3dce0e76837aa8d02fba62":[9,0,2,0,0,0,3],
-"structImGui_1_1HistogramGridLine.html":[9,0,1,0,0,1],
-"structImGui_1_1HistogramGridLine.html":[9,0,2,0,0,1]
+"structImGui_1_1CustomStatePluginWindowParameters.html#aeb0498cd6f3dce0e76837aa8d02fba62":[9,0,2,0,0,0,3]
 };

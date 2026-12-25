@@ -286,7 +286,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">resFunc</td><td>callback that gets a block of resulting winding numbers </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>

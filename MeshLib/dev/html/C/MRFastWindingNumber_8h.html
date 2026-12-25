@@ -824,7 +824,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">res</td><td>resulting signed distances, will be resized automatically </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid Generated from method <span class="tt">MR::IFastWindingNumber::calcFromGridWithDistances</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">res</span> can not be null. It is a single object. Parameter <span class="tt">dims</span> can not be null. It is a single object. Parameter <span class="tt">gridToMeshXf</span> can not be null. It is a single object. Parameter <span class="tt">options</span> can not be null. It is a single object. Parameter <span class="tt">cb</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </td></tr>
@@ -1113,7 +1113,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">resFunc</td><td>callback that gets a block of resulting winding numbers </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>

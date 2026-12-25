@@ -1,5 +1,13 @@
 var NAVTREEINDEX182 =
 {
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a8130586aafeea51f240bc78e7c026d3c":[9,5,0,0,0,3,7,17],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a8130586aafeea51f240bc78e7c026d3c":[9,5,1,0,0,1,7,17],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a898e6e550c5115c1d42d144b1e6b522b":[9,5,0,0,0,3,7,3],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a898e6e550c5115c1d42d144b1e6b522b":[9,5,1,0,0,1,7,3],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a8ef7426f639c8c0dcf30d2f8b9acb7f0":[9,5,0,0,0,3,7,0],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a8ef7426f639c8c0dcf30d2f8b9acb7f0":[9,5,1,0,0,1,7,0],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#ab662ac0dbc9fd6b49b662d19694f1626":[9,5,0,0,0,3,7,6],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#ab662ac0dbc9fd6b49b662d19694f1626":[9,5,1,0,0,1,7,6],
 "structmeshlib_1_1features_1_1MeasureResult__Distance.html#ab7e86467ead8decfceca5a29c05d5257":[9,5,0,0,0,3,7,18],
 "structmeshlib_1_1features_1_1MeasureResult__Distance.html#ab7e86467ead8decfceca5a29c05d5257":[9,5,1,0,0,1,7,18],
 "structmeshlib_1_1features_1_1MeasureResult__Distance.html#ac1d648662665de3525232c21abfdb594":[9,5,0,0,0,3,7,13],
@@ -241,13 +249,5 @@ var NAVTREEINDEX182 =
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#aca9b0e855a566ae89f49c889b18e9603":[9,5,0,0,0,5,0,13],
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#aca9b0e855a566ae89f49c889b18e9603":[9,5,1,0,0,3,0,13],
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#ad0661d7ce40b10241df6a55ddac7223d":[9,5,0,0,0,5,0,16],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#ad0661d7ce40b10241df6a55ddac7223d":[9,5,1,0,0,3,0,16],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#aedf1bc17682f882b99a1e52d66d74142":[9,5,0,0,0,5,0,10],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#aedf1bc17682f882b99a1e52d66d74142":[9,5,1,0,0,3,0,10],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#aefa8e14c3529fd5f2210b6a3ef9dbb9b":[9,5,0,0,0,5,0,3],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#aefa8e14c3529fd5f2210b6a3ef9dbb9b":[9,5,1,0,0,3,0,3],
-"structmeshlib_1_1fix__undercuts_1_1FindParams.html":[9,5,0,0,0,5,1],
-"structmeshlib_1_1fix__undercuts_1_1FindParams.html":[9,5,1,0,0,3,1],
-"structmeshlib_1_1fix__undercuts_1_1FindParams.html#a0cb024bb81ee66e3e436ad4f42021f62":[9,5,0,0,0,5,1,0],
-"structmeshlib_1_1fix__undercuts_1_1FindParams.html#a0cb024bb81ee66e3e436ad4f42021f62":[9,5,1,0,0,3,1,0]
+"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#ad0661d7ce40b10241df6a55ddac7223d":[9,5,1,0,0,3,0,16]
 };

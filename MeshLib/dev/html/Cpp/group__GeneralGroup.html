@@ -4740,6 +4740,10 @@ Functions</h2></td></tr>
 <tr class="memitem:ga048783218c414b64b3bd0d830bfa193b" id="r_ga048783218c414b64b3bd0d830bfa193b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga048783218c414b64b3bd0d830bfa193b">MR::DistanceMeasurementObject::setupRenderObject_</a> () const override</td></tr>
 <tr class="memitem:ga3baa3f91550299e2c0a237d572cc64f9" id="r_ga3baa3f91550299e2c0a237d572cc64f9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3baa3f91550299e2c0a237d572cc64f9">MR::DistanceMeasurementObject::onWorldXfChanged_</a> () override</td></tr>
 <tr class="memdesc:ga3baa3f91550299e2c0a237d572cc64f9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Emits <span class="tt">worldXfChangedSignal</span>, but derived classes can add additional behavior to it.  <br /></td></tr>
+<tr class="memitem:gaf5df7ee508e2290731518279aeaf816f" id="r_gaf5df7ee508e2290731518279aeaf816f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf5df7ee508e2290731518279aeaf816f">MR::DistanceToMeshOptions::minDistSq</a> () const</td></tr>
+<tr class="memdesc:gaf5df7ee508e2290731518279aeaf816f"><td class="mdescLeft">&#160;</td><td class="mdescRight">minimum squared distance among all signed distances in [minDist, maxDist] range  <br /></td></tr>
+<tr class="memitem:gab7c6fe3615424d354dc406acf333b3b4" id="r_gab7c6fe3615424d354dc406acf333b3b4"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab7c6fe3615424d354dc406acf333b3b4">MR::DistanceToMeshOptions::maxDistSq</a> () const</td></tr>
+<tr class="memdesc:gab7c6fe3615424d354dc406acf333b3b4"><td class="mdescLeft">&#160;</td><td class="mdescRight">maximum squared distance among all signed distances in [minDist, maxDist] range  <br /></td></tr>
 <tr class="memitem:ga3ef1bce6c4d0768d54dd90b9b1f519cc" id="r_ga3ef1bce6c4d0768d54dd90b9b1f519cc"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
 <tr class="memitem:ga3ef1bce6c4d0768d54dd90b9b1f519cc template"><td class="memItemLeft" align="right" valign="top">T&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3ef1bce6c4d0768d54dd90b9b1f519cc">MR::divRound</a> (T n, T d)</td></tr>
 <tr class="memitem:ga9d32d616493b496a1ec1e03d8a73327b" id="r_ga9d32d616493b496a1ec1e03d8a73327b"><td class="memTemplParams" colspan="2">template&lt;class T&gt; </td></tr>
@@ -12845,10 +12849,9 @@ Variables</h2></td></tr>
 <tr class="memitem:ga1d7ccfb4cee663b44ee8386962c7898d" id="r_ga1d7ccfb4cee663b44ee8386962c7898d"><td class="memItemLeft" align="right" valign="top">std::error_code &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1d7ccfb4cee663b44ee8386962c7898d">MR::DirectoryRecursiveIterator::ec</a></td></tr>
 <tr class="memitem:ga0377432c17ff4de701e83f6c0ac198ae" id="r_ga0377432c17ff4de701e83f6c0ac198ae"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0377432c17ff4de701e83f6c0ac198ae">MR::DirectoryRecursive::dir</a></td></tr>
 <tr class="memitem:ga2e941bde547838e6a74d34b9aed8d49e" id="r_ga2e941bde547838e6a74d34b9aed8d49e"><td class="memItemLeft" align="right" valign="top">std::error_code &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2e941bde547838e6a74d34b9aed8d49e">MR::DirectoryRecursive::ec</a></td></tr>
-<tr class="memitem:gae2fa63f37be78f78cc9c0146c30c913f" id="r_gae2fa63f37be78f78cc9c0146c30c913f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae2fa63f37be78f78cc9c0146c30c913f">MR::DistanceToMeshOptions::minDistSq</a> { 0 }</td></tr>
-<tr class="memdesc:gae2fa63f37be78f78cc9c0146c30c913f"><td class="mdescLeft">&#160;</td><td class="mdescRight">minimum squared distance from a point to mesh to be computed precisely  <br /></td></tr>
-<tr class="memitem:gaf424f0c5bd2d65e33086d7e590836580" id="r_gaf424f0c5bd2d65e33086d7e590836580"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf424f0c5bd2d65e33086d7e590836580">MR::DistanceToMeshOptions::maxDistSq</a> { FLT_MAX }</td></tr>
-<tr class="memdesc:gaf424f0c5bd2d65e33086d7e590836580"><td class="mdescLeft">&#160;</td><td class="mdescRight">maximum squared distance from a point to mesh to be computed precisely  <br /></td></tr>
+<tr class="memitem:ga784871b9071386a1cd4b487e46d54915" id="r_ga784871b9071386a1cd4b487e46d54915"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga784871b9071386a1cd4b487e46d54915">MR::DistanceToMeshOptions::minDist</a> { -FLT_MAX }</td></tr>
+<tr class="memitem:ga613974b684aa1f321dc1a9ba4df86b3b" id="r_ga613974b684aa1f321dc1a9ba4df86b3b"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga613974b684aa1f321dc1a9ba4df86b3b">MR::DistanceToMeshOptions::maxDist</a> { FLT_MAX }</td></tr>
+<tr class="memdesc:ga613974b684aa1f321dc1a9ba4df86b3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">maximum signed distance from a point to mesh to be computed precisely  <br /></td></tr>
 <tr class="memitem:ga73856ad91f795ce44772d1494538b46d" id="r_ga73856ad91f795ce44772d1494538b46d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga73856ad91f795ce44772d1494538b46d">MR::DistanceToMeshOptions::nullOutsideMinMax</a> = true</td></tr>
 <tr class="memitem:ga32a5670750d3aecf21776f2fe2ad28d9" id="r_ga32a5670750d3aecf21776f2fe2ad28d9"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga32a5670750d3aecf21776f2fe2ad28d9">MR::DistanceToMeshOptions::windingNumberThreshold</a> = 0.5f</td></tr>
 <tr class="memitem:ga760f0917e02d32cbd6a708966ef922a5" id="r_ga760f0917e02d32cbd6a708966ef922a5"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga760f0917e02d32cbd6a708966ef922a5">MR::DistanceToMeshOptions::windingNumberBeta</a> = 2</td></tr>
@@ -43221,7 +43224,7 @@ template&lt;typename T, typename P&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRCudaFastWindingNumber_8h.html">MRCuda/MRCudaFastWindingNumber.h</a>&gt;</code></p>
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">res</td><td>resulting signed distances, will be resized automatically </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>
@@ -43276,7 +43279,7 @@ template&lt;typename T, typename P&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRFastWindingNumber_8h.html">MRMesh/MRFastWindingNumber.h</a>&gt;</code></p>
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">res</td><td>resulting signed distances, will be resized automatically </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>
@@ -43331,7 +43334,7 @@ template&lt;typename T, typename P&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRFastWindingNumber_8h.html">MRMesh/MRFastWindingNumber.h</a>&gt;</code></p>
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">res</td><td>resulting signed distances, will be resized automatically </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>
@@ -43391,7 +43394,7 @@ template&lt;typename T, typename P&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRCudaFastWindingNumber_8h.html">MRCuda/MRCudaFastWindingNumber.h</a>&gt;</code></p>
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">resFunc</td><td>callback that gets a block of resulting winding numbers </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>
@@ -43453,7 +43456,7 @@ template&lt;typename T, typename P&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRFastWindingNumber_8h.html">MRMesh/MRFastWindingNumber.h</a>&gt;</code></p>
-<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if sqr(res) &lt; minDistSq or sqr(res) &gt;= maxDistSq, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
+<p>calculates distances with the sign obtained from generalized winding number in each point from a three-dimensional grid; if options.nullOutsideMinMax and the distance is outside [options.minDist, options.maxDist] range, then NaN is returned for such point </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">resFunc</td><td>callback that gets a block of resulting winding numbers </td></tr>
     <tr><td class="paramname">dims</td><td>dimensions of the grid </td></tr>
@@ -130098,6 +130101,36 @@ template&lt;typename T, typename I&gt; </div>
 
 </div>
 </div>
+<a id="gab7c6fe3615424d354dc406acf333b3b4" name="gab7c6fe3615424d354dc406acf333b3b4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab7c6fe3615424d354dc406acf333b3b4">&#9670;&#160;</a></span>maxDistSq()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::DistanceToMeshOptions::maxDistSq </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRDistanceToMeshOptions_8h.html">MRMesh/MRDistanceToMeshOptions.h</a>&gt;</code></p>
+
+<p>maximum squared distance among all signed distances in [minDist, maxDist] range </p>
+<p>no infinity</p>
+
+</div>
+</div>
 <a id="gaea478c28fc2be9fcd87992baf88fe6c6" name="gaea478c28fc2be9fcd87992baf88fe6c6"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaea478c28fc2be9fcd87992baf88fe6c6">&#9670;&#160;</a></span>maxEigenvector()</h2>
 
@@ -132601,6 +132634,36 @@ template&lt;typename T&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRMoveObjectByMouseImpl_8h.html">MRViewer/MRMoveObjectByMouseImpl.h</a>&gt;</code></p>
 <p>Minimum drag distance in screen pixels If cursor moved less than this value, no transform is done Default value 0 (set transformation even if mouse did not move) </p>
+
+</div>
+</div>
+<a id="gaf5df7ee508e2290731518279aeaf816f" name="gaf5df7ee508e2290731518279aeaf816f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf5df7ee508e2290731518279aeaf816f">&#9670;&#160;</a></span>minDistSq()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::DistanceToMeshOptions::minDistSq </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRDistanceToMeshOptions_8h.html">MRMesh/MRDistanceToMeshOptions.h</a>&gt;</code></p>
+
+<p>minimum squared distance among all signed distances in [minDist, maxDist] range </p>
+<p>no infinity</p>
 
 </div>
 </div>
@@ -233756,8 +233819,24 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
+<a id="ga613974b684aa1f321dc1a9ba4df86b3b" name="ga613974b684aa1f321dc1a9ba4df86b3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga613974b684aa1f321dc1a9ba4df86b3b">&#9670;&#160;</a></span>maxDist <span class="overload">[1/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::DistanceToMeshOptions::maxDist { FLT_MAX }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>maximum signed distance from a point to mesh to be computed precisely </p>
+
+</div>
+</div>
 <a id="ga2ea8f49066513ec8895aadabd2bc8bd6" name="ga2ea8f49066513ec8895aadabd2bc8bd6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2ea8f49066513ec8895aadabd2bc8bd6">&#9670;&#160;</a></span>maxDist <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2ea8f49066513ec8895aadabd2bc8bd6">&#9670;&#160;</a></span>maxDist <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -233773,7 +233852,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga241d72ebd6ae4d6011c94f398d919b0b" name="ga241d72ebd6ae4d6011c94f398d919b0b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga241d72ebd6ae4d6011c94f398d919b0b">&#9670;&#160;</a></span>maxDist <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga241d72ebd6ae4d6011c94f398d919b0b">&#9670;&#160;</a></span>maxDist <span class="overload">[3/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -233788,24 +233867,8 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
-<a id="gaf424f0c5bd2d65e33086d7e590836580" name="gaf424f0c5bd2d65e33086d7e590836580"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaf424f0c5bd2d65e33086d7e590836580">&#9670;&#160;</a></span>maxDistSq <span class="overload">[1/3]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float MR::DistanceToMeshOptions::maxDistSq { FLT_MAX }</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>maximum squared distance from a point to mesh to be computed precisely </p>
-
-</div>
-</div>
 <a id="gab289320eeea5440ea6355342f4b16099" name="gab289320eeea5440ea6355342f4b16099"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab289320eeea5440ea6355342f4b16099">&#9670;&#160;</a></span>maxDistSq <span class="overload">[2/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab289320eeea5440ea6355342f4b16099">&#9670;&#160;</a></span>maxDistSq <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -233821,7 +233884,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gad9c6b8c3584ffef1a49795f794fced8d" name="gad9c6b8c3584ffef1a49795f794fced8d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad9c6b8c3584ffef1a49795f794fced8d">&#9670;&#160;</a></span>maxDistSq <span class="overload">[3/3]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad9c6b8c3584ffef1a49795f794fced8d">&#9670;&#160;</a></span>maxDistSq <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -235530,19 +235593,18 @@ template&lt;typename T, typename I&gt; </div>
 
 </div>
 </div>
-<a id="gae2fa63f37be78f78cc9c0146c30c913f" name="gae2fa63f37be78f78cc9c0146c30c913f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae2fa63f37be78f78cc9c0146c30c913f">&#9670;&#160;</a></span>minDistSq</h2>
+<a id="ga784871b9071386a1cd4b487e46d54915" name="ga784871b9071386a1cd4b487e46d54915"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga784871b9071386a1cd4b487e46d54915">&#9670;&#160;</a></span>minDist</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">float MR::DistanceToMeshOptions::minDistSq { 0 }</td>
+          <td class="memname">float MR::DistanceToMeshOptions::minDist { -FLT_MAX }</td>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>minimum squared distance from a point to mesh to be computed precisely </p>
+<p>minimum signed distance from a point to mesh to be computed precisely (negative distances are inside the mesh); for the band of given half-width around the surface, set both minDist = -halfWidth and maxDist = halfWidth; if the distance is computed without sign, then negative minDist is the same as zero </p>
 
 </div>
 </div>
@@ -237676,7 +237738,7 @@ template&lt;typename T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>what to do if actual distance is outside [min, max) range: true - return std::nullopt for std::optional&lt;float&gt; or NaN for float, false - return approximate value of the distance (with correct sign in case of <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a>); please note that in HoleWindingRule the sign can change even for too small or too large distances, so if you would like to get closed mesh from marching cubes, set false here </p>
+<p>what to do if actual distance is outside [minDist, maxDist] range (where the limit with larger absolute value is excluded): true - return std::nullopt for std::optional&lt;float&gt; or NaN for float, false - return approximate value of the distance (with correct sign in case of <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a>); please note that in HoleWindingRule the sign can change even for too small or too large distances, so if you would like to get closed mesh from marching cubes, set false here </p>
 
 </div>
 </div>

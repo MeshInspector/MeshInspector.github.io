@@ -1,5 +1,13 @@
 var NAVTREEINDEX201 =
 {
+"structmeshlib_1_1std__pair__float__MR__VertId.html#af661ffd972b1dc9b9d4bf12979d8d31a":[9,5,0,0,0,1133,3],
+"structmeshlib_1_1std__pair__float__MR__VertId.html#af661ffd972b1dc9b9d4bf12979d8d31a":[9,5,1,0,0,1120,3],
+"structmeshlib_1_1std__pair__float__float.html":[9,5,0,0,0,1132],
+"structmeshlib_1_1std__pair__float__float.html":[9,5,1,0,0,1119],
+"structmeshlib_1_1std__pair__float__float.html#a2e63070a76024935c02309be96611b9b":[9,5,0,0,0,1132,4],
+"structmeshlib_1_1std__pair__float__float.html#a2e63070a76024935c02309be96611b9b":[9,5,1,0,0,1119,4],
+"structmeshlib_1_1std__pair__float__float.html#a4509b1596fe43f9f7da962643c606824":[9,5,0,0,0,1132,1],
+"structmeshlib_1_1std__pair__float__float.html#a4509b1596fe43f9f7da962643c606824":[9,5,1,0,0,1119,1],
 "structmeshlib_1_1std__pair__float__float.html#a71ffdd79698abc7325c0d7f91de60081":[9,5,0,0,0,1132,2],
 "structmeshlib_1_1std__pair__float__float.html#a71ffdd79698abc7325c0d7f91de60081":[9,5,1,0,0,1119,2],
 "structmeshlib_1_1std__pair__float__float.html#aa5bbb69aacb74f121773a0db11ca8852":[9,5,0,0,0,1132,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX201 =
 "structmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#ae38f9a3ef9422df1bfb63c102a21bb03":[9,5,0,0,0,1211,1],
 "structmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#ae38f9a3ef9422df1bfb63c102a21bb03":[9,5,1,0,0,1198,1],
 "structmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#ae3aa886b13e701489f3037dbbbb20124":[9,5,0,0,0,1211,3],
-"structmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#ae3aa886b13e701489f3037dbbbb20124":[9,5,1,0,0,1198,3],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html":[9,5,0,0,0,1172],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html":[9,5,1,0,0,1159],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#a1f58114df899aaee3735f5824cb12773":[9,5,0,0,0,1172,2],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#a1f58114df899aaee3735f5824cb12773":[9,5,1,0,0,1159,2],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#a347908b1964cdebb0bbe3e1244a3399e":[9,5,0,0,0,1172,0],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#a347908b1964cdebb0bbe3e1244a3399e":[9,5,1,0,0,1159,0],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#a72f3e55f262eeea457e0a09b6721bbf1":[9,5,0,0,0,1172,5],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#a72f3e55f262eeea457e0a09b6721bbf1":[9,5,1,0,0,1159,5]
+"structmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#ae3aa886b13e701489f3037dbbbb20124":[9,5,1,0,0,1198,3]
 };

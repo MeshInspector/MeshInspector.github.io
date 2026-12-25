@@ -1,5 +1,9 @@
 var NAVTREEINDEX172 =
 {
+"classmrmeshpy_1_1Quaternionf.html#a923e2863b97e2de0b01a71610c6f8592":[9,1,0,0,2,2050,5],
+"classmrmeshpy_1_1Quaternionf.html#a923e2863b97e2de0b01a71610c6f8592":[9,1,1,0,2,2050,5],
+"classmrmeshpy_1_1Quaternionf.html#a93c8659759ed195043c5dc5b19039bc1":[9,1,0,0,2,2050,13],
+"classmrmeshpy_1_1Quaternionf.html#a93c8659759ed195043c5dc5b19039bc1":[9,1,1,0,2,2050,13],
 "classmrmeshpy_1_1Quaternionf.html#a9ed6c938fa280a9365178330d1dca567":[9,1,0,0,2,2050,3],
 "classmrmeshpy_1_1Quaternionf.html#a9ed6c938fa280a9365178330d1dca567":[9,1,1,0,2,2050,3],
 "classmrmeshpy_1_1Quaternionf.html#aa1528f8754efb93d1eb443191c59768f":[9,1,0,0,2,2050,17],
@@ -245,9 +249,5 @@ var NAVTREEINDEX172 =
 "classmrmeshpy_1_1ReduceTotalAngleParams.html#af94bf57d5234a262ba6682f466c1fddf":[9,1,0,0,2,2061,12],
 "classmrmeshpy_1_1ReduceTotalAngleParams.html#af94bf57d5234a262ba6682f466c1fddf":[9,1,1,0,2,2061,12],
 "classmrmeshpy_1_1RefineParameters.html":[9,1,0,0,2,2062],
-"classmrmeshpy_1_1RefineParameters.html":[9,1,1,0,2,2062],
-"classmrmeshpy_1_1RefineParameters.html#a051da0d3d1c50ad911a353fa44ee9ce9":[9,1,0,0,2,2062,10],
-"classmrmeshpy_1_1RefineParameters.html#a051da0d3d1c50ad911a353fa44ee9ce9":[9,1,1,0,2,2062,10],
-"classmrmeshpy_1_1RefineParameters.html#a118df3b4ad0b5de329b439dd35545cb8":[9,1,0,0,2,2062,4],
-"classmrmeshpy_1_1RefineParameters.html#a118df3b4ad0b5de329b439dd35545cb8":[9,1,1,0,2,2062,4]
+"classmrmeshpy_1_1RefineParameters.html":[9,1,1,0,2,2062]
 };

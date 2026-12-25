@@ -1,5 +1,7 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a1de83d675e9cc8f326bca68a76eb52c3":[9,0,2,0,1,7,7,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a21883ccd688b28487ed257c67162946e":[9,0,1,0,1,18,7,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a21883ccd688b28487ed257c67162946e":[9,0,2,0,1,7,7,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a266a11f43c921340974f365092339f39":[9,0,1,0,1,18,7,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Params.html#a266a11f43c921340974f365092339f39":[9,0,2,0,1,7,7,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1IsVisualizeMaskEnum_3_01FeatureVisualizePropertyType_01_4.html":[9,0,0,19,251],
 "structMR_1_1IsVisualizeMaskEnum_3_01LabelVisualizePropertyType_01_4.html":[9,0,0,19,601],
 "structMR_1_1IsVisualizeMaskEnum_3_01LinesVisualizePropertyType_01_4.html":[9,0,0,19,433],
-"structMR_1_1IsVisualizeMaskEnum_3_01MeshVisualizePropertyType_01_4.html":[9,0,0,19,438],
-"structMR_1_1IsVisualizeMaskEnum_3_01PointMeasurementVisualizePropertyType_01_4.html":[9,0,0,19,477],
-"structMR_1_1IsVisualizeMaskEnum_3_01PointsVisualizePropertyType_01_4.html":[9,0,0,19,441]
+"structMR_1_1IsVisualizeMaskEnum_3_01MeshVisualizePropertyType_01_4.html":[9,0,0,19,438]
 };

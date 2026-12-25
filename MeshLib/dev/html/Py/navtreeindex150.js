@@ -1,5 +1,9 @@
 var NAVTREEINDEX150 =
 {
+"classmrmeshpy_1_1MeshNormals.html#aec3367e7b4ffa68318caaf2707d2cc44":[9,1,0,0,2,1801,5],
+"classmrmeshpy_1_1MeshNormals.html#aec3367e7b4ffa68318caaf2707d2cc44":[9,1,1,0,2,1801,5],
+"classmrmeshpy_1_1MeshNormals.html#af708092b88754c503c9687b3864a803c":[9,1,0,0,2,1801,2],
+"classmrmeshpy_1_1MeshNormals.html#af708092b88754c503c9687b3864a803c":[9,1,1,0,2,1801,2],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html":[9,1,0,0,2,1805],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html":[9,1,1,0,2,1805],
 "classmrmeshpy_1_1MeshOnVoxelsT__Mesh__FunctionVolume.html#a72dfac6c9c54d988468e395b261b872e":[9,1,0,0,2,1805,2],
@@ -245,9 +249,5 @@ var NAVTREEINDEX150 =
 "classmrmeshpy_1_1MeshPoint.html#a66e7293d7c167ff6deb0cef382ab732d":[9,1,0,0,2,1814,9],
 "classmrmeshpy_1_1MeshPoint.html#a66e7293d7c167ff6deb0cef382ab732d":[9,1,1,0,2,1814,9],
 "classmrmeshpy_1_1MeshPoint.html#a794bb6cb2ea8a00b9a57ff62a600dd3c":[9,1,0,0,2,1814,6],
-"classmrmeshpy_1_1MeshPoint.html#a794bb6cb2ea8a00b9a57ff62a600dd3c":[9,1,1,0,2,1814,6],
-"classmrmeshpy_1_1MeshPoint.html#a91b263dd5a7e435a88b6434f32c5cd8e":[9,1,0,0,2,1814,2],
-"classmrmeshpy_1_1MeshPoint.html#a91b263dd5a7e435a88b6434f32c5cd8e":[9,1,1,0,2,1814,2],
-"classmrmeshpy_1_1MeshPoint.html#aa98282750a7758e7ddcfd80a2f0b2c79":[9,1,0,0,2,1814,0],
-"classmrmeshpy_1_1MeshPoint.html#aa98282750a7758e7ddcfd80a2f0b2c79":[9,1,1,0,2,1814,0]
+"classmrmeshpy_1_1MeshPoint.html#a794bb6cb2ea8a00b9a57ff62a600dd3c":[9,1,1,0,2,1814,6]
 };

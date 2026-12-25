@@ -1,5 +1,9 @@
 var NAVTREEINDEX155 =
 {
+"classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#a72aafd57f1200b814c99ffe0dc54b1df":[9,1,0,0,2,1852,2,3],
+"classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#a72aafd57f1200b814c99ffe0dc54b1df":[9,1,1,0,2,1852,2,3],
+"classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#aa9e6b0882a5639b200803d01561b781d":[9,1,0,0,2,1852,2,4],
+"classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#aa9e6b0882a5639b200803d01561b781d":[9,1,1,0,2,1852,2,4],
 "classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#abf4f2b823e6f378857992e425565cdda":[9,1,0,0,2,1852,2,0],
 "classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#abf4f2b823e6f378857992e425565cdda":[9,1,1,0,2,1852,2,0],
 "classmrmeshpy_1_1Nesting_1_1BoxNestingParams.html#ace6322874879ee9e2aa33d6bf59a744c":[9,1,0,0,2,1852,2,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX155 =
 "classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html":[9,1,0,0,2,1852,20],
 "classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html":[9,1,1,0,2,1852,20],
 "classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#a08f2c72f7518fd4518b09bf779b74948":[9,1,0,0,2,1852,20,14],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#a08f2c72f7518fd4518b09bf779b74948":[9,1,1,0,2,1852,20,14],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#a160078c15b0e2bbc165a680f03d9ff51":[9,1,0,0,2,1852,20,3],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#a160078c15b0e2bbc165a680f03d9ff51":[9,1,1,0,2,1852,20,3],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#a187115e246e77ae14646475721b6e417":[9,1,0,0,2,1852,20,8],
-"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#a187115e246e77ae14646475721b6e417":[9,1,1,0,2,1852,20,8]
+"classmrmeshpy_1_1Nesting_1_1TetrisDensifyOptions.html#a08f2c72f7518fd4518b09bf779b74948":[9,1,1,0,2,1852,20,14]
 };

@@ -1,5 +1,13 @@
 var NAVTREEINDEX193 =
 {
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#adf97b499f39a9f56bddd93a92195383a":[9,6,1,0,0,19,1,5],
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae73143b3dcc788adeb25e12c3611a2f8":[9,6,0,0,0,19,1,21],
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae73143b3dcc788adeb25e12c3611a2f8":[9,6,1,0,0,19,1,21],
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#aec917366f65f8fa9821eadf20a01d396":[9,6,0,0,0,19,1,22],
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#aec917366f65f8fa9821eadf20a01d396":[9,6,1,0,0,19,1,22],
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#af6666842b9ba785190b0cda8ac7bb77c":[9,6,0,0,0,19,1,20],
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#af6666842b9ba785190b0cda8ac7bb77c":[9,6,1,0,0,19,1,20],
+"classmeshlib_1_1nesting_1_1BoxNestingParams.html":[9,6,0,0,0,19,2],
 "classmeshlib_1_1nesting_1_1BoxNestingParams.html":[9,6,1,0,0,19,2],
 "classmeshlib_1_1nesting_1_1BoxNestingParams.html#a37b1f0f251eb9afe7ab2ee470d2d1699":[9,6,0,0,0,19,2,6],
 "classmeshlib_1_1nesting_1_1BoxNestingParams.html#a37b1f0f251eb9afe7ab2ee470d2d1699":[9,6,1,0,0,19,2,6],
@@ -241,13 +249,5 @@ var NAVTREEINDEX193 =
 "classmeshlib_1_1parallel_1_1CallSimply.html#aa1446f5850d9e44a29dd482ed4a8e10e":[9,6,1,0,0,21,0,1],
 "classmeshlib_1_1parallel_1_1CallSimply.html#ab30d6159c4f2110352143187d5726843":[9,6,0,0,0,21,0,0],
 "classmeshlib_1_1parallel_1_1CallSimply.html#ab30d6159c4f2110352143187d5726843":[9,6,1,0,0,21,0,0],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html":[9,6,0,0,0,21,1],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html":[9,6,1,0,0,21,1],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html#a32d8f00c207788101e5f4c7e287ed41d":[9,6,0,0,0,21,1,0],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html#a32d8f00c207788101e5f4c7e287ed41d":[9,6,1,0,0,21,1,0],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html#a526c6146db58570c4ec25e59c73f4962":[9,6,0,0,0,21,1,4],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html#a526c6146db58570c4ec25e59c73f4962":[9,6,1,0,0,21,1,4],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html#a65ca0d04f67a85d7fe59308e0288802d":[9,6,0,0,0,21,1,2],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html#a65ca0d04f67a85d7fe59308e0288802d":[9,6,1,0,0,21,1,2],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html#ac47d62a6a4c7651dfb526e7652bd29e5":[9,6,0,0,0,21,1,1]
+"classmeshlib_1_1parallel_1_1CallSimplyMaker.html":[9,6,0,0,0,21,1]
 };

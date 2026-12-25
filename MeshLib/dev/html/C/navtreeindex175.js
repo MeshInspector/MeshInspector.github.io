@@ -1,5 +1,9 @@
 var NAVTREEINDEX175 =
 {
+"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#ae1ba7e34e896cf4dbcc7566c2ea109f5":[9,2,2,0,0,0,0,2,428,25],
+"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#aeea758826a7f74acce0f6451d48bb5c6":[9,2,2,0,0,0,0,2,428,5],
+"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af0cf40b5c6bee904ff3064a003436a6b":[9,2,2,0,0,0,0,2,428,23],
+"std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af49761bda0e912fb1e952b7ed457034c":[9,2,2,0,0,0,0,2,428,9],
 "std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h.html#af9405e99dc7f935836f87f8785138544":[9,2,2,0,0,0,0,2,428,35],
 "std__variant__MR__Polynomial__float__0__MR__Polynomial__float__1__MR__Polynomial__float__2__MR__Polynomial______4993_8h_source.html":[9,2,2,0,0,0,0,2,428],
 "std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8h.html":[9,2,2,0,0,0,0,2,429],
@@ -245,9 +249,5 @@ var NAVTREEINDEX175 =
 "std__vector__MR__AABBTreeNode__MR__ObjTreeTraits__MR__Allocator__MR__AABBTreeNode__MR__ObjTreeTraits_8h.html#adbafbcaa773bea3852eddcc2cb5e6e71":[9,2,2,0,0,0,0,2,446,12],
 "std__vector__MR__AABBTreeNode__MR__ObjTreeTraits__MR__Allocator__MR__AABBTreeNode__MR__ObjTreeTraits_8h.html#adca70be6c12c344af5c3160bfa19da3d":[9,2,2,0,0,0,0,2,446,15],
 "std__vector__MR__AABBTreeNode__MR__ObjTreeTraits__MR__Allocator__MR__AABBTreeNode__MR__ObjTreeTraits_8h_source.html":[9,2,2,0,0,0,0,2,446],
-"std__vector__MR__AABBTreePoints__Point_8h.html":[9,2,2,0,0,0,0,2,447],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a0b2bf53b686eabe75839c499c12214e0":[9,2,2,0,0,0,0,2,447,23],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a135d6a7f0e713b6d973603f5134cb7ba":[9,2,2,0,0,0,0,2,447,5],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a19772fc2b3e284405f19decbb039e58c":[9,2,2,0,0,0,0,2,447,11],
-"std__vector__MR__AABBTreePoints__Point_8h.html#a1b5ff8187af94dcf876734140c4e329f":[9,2,2,0,0,0,0,2,447,21]
+"std__vector__MR__AABBTreePoints__Point_8h.html":[9,2,2,0,0,0,0,2,447]
 };

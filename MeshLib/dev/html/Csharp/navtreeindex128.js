@@ -1,5 +1,9 @@
 var NAVTREEINDEX128 =
 {
+"classMR_1_1ObjectPoints.html#ae1dec67e892d7ccdfbc28e97f4759ef1":[9,3,0,0,0,1494,59],
+"classMR_1_1ObjectPoints.html#aed4a1086a5e4359ab0f9f2711c586190":[9,3,0,0,0,1494,9],
+"classMR_1_1ObjectPoints.html#aee5df9e57559b0529c7da59f221f3a5b":[9,3,0,0,0,1494,53],
+"classMR_1_1ObjectPoints.html#af023276ef416b1db7122be0dfadbf3cb":[9,3,0,0,0,1494,67],
 "classMR_1_1ObjectPoints.html#af93dc207e7aef7b1f6885c862de4db42":[9,3,0,0,0,1494,8],
 "classMR_1_1ObjectPoints.html#af9c27d9accbeda280597034655fb66fe":[9,3,0,0,0,1494,44],
 "classMR_1_1ObjectPointsHolder.html":[9,3,0,0,0,1495],
@@ -245,9 +249,5 @@ var NAVTREEINDEX128 =
 "classMR_1_1OffsetContoursRestoreZParams.html#aa636bfd02f598b44e280a9325331cfb7":[9,3,0,0,0,1514,4],
 "classMR_1_1OffsetContoursRestoreZParams.html#ad49982a3cbaa30a2a68640f26fa949ab":[9,3,0,0,0,1514,5],
 "classMR_1_1OffsetContoursRestoreZParams.html#ae6d8c64896790f543689b79710e3a0e6":[9,3,0,0,0,1514,7],
-"classMR_1_1OffsetParameters.html":[9,3,0,0,0,1515],
-"classMR_1_1OffsetParameters.html#a227e8a4c308e52b0f47dd0f2c79b81cf":[9,3,0,0,0,1515,6],
-"classMR_1_1OffsetParameters.html#a26e59ed8082d4f470ab87b20e018f572":[9,3,0,0,0,1515,3],
-"classMR_1_1OffsetParameters.html#a34b308e96e8fe58e2526da4e9781bd17":[9,3,0,0,0,1515,5],
-"classMR_1_1OffsetParameters.html#a4563b83d83b6f1e6c00cd0e675e14f1b":[9,3,0,0,0,1515,1]
+"classMR_1_1OffsetParameters.html":[9,3,0,0,0,1515]
 };

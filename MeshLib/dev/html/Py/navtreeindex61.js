@@ -1,5 +1,9 @@
 var NAVTREEINDEX61 =
 {
+"classmrmeshpy_1_1ConstQuaternionf.html#ad07338b429507774f854fccb938ba0dc":[9,1,0,0,2,1145,3],
+"classmrmeshpy_1_1ConstQuaternionf.html#ad07338b429507774f854fccb938ba0dc":[9,1,1,0,2,1145,3],
+"classmrmeshpy_1_1ConstQuaternionf.html#adbcc6bc19587bb2253340e6ef4e33d61":[9,1,0,0,2,1145,1],
+"classmrmeshpy_1_1ConstQuaternionf.html#adbcc6bc19587bb2253340e6ef4e33d61":[9,1,1,0,2,1145,1],
 "classmrmeshpy_1_1ConstQuaternionf.html#ae4626b34c7262a15abd3e24f607420d5":[9,1,0,0,2,1145,7],
 "classmrmeshpy_1_1ConstQuaternionf.html#ae4626b34c7262a15abd3e24f607420d5":[9,1,1,0,2,1145,7],
 "classmrmeshpy_1_1ConstQuaternionf.html#af96730e65787ae234f36f449a185a3ce":[9,1,0,0,2,1145,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX61 =
 "classmrmeshpy_1_1ConstRegularMapMesher.html#a04df1269125113a6bc7071fcae96d3b9":[9,1,0,0,2,1157,1],
 "classmrmeshpy_1_1ConstRegularMapMesher.html#a04df1269125113a6bc7071fcae96d3b9":[9,1,1,0,2,1157,1],
 "classmrmeshpy_1_1ConstRegularMapMesher.html#ac34c1b0812d396a7a360f64fdff0f989":[9,1,0,0,2,1157,0],
-"classmrmeshpy_1_1ConstRegularMapMesher.html#ac34c1b0812d396a7a360f64fdff0f989":[9,1,1,0,2,1157,0],
-"classmrmeshpy_1_1ConstRelaxParams.html":[9,1,0,0,2,1158],
-"classmrmeshpy_1_1ConstRelaxParams.html":[9,1,1,0,2,1158],
-"classmrmeshpy_1_1ConstRelaxParams.html#a05a46d79e1c3ea73a47b3ee824d82c7a":[9,1,0,0,2,1158,4],
-"classmrmeshpy_1_1ConstRelaxParams.html#a05a46d79e1c3ea73a47b3ee824d82c7a":[9,1,1,0,2,1158,4]
+"classmrmeshpy_1_1ConstRegularMapMesher.html#ac34c1b0812d396a7a360f64fdff0f989":[9,1,1,0,2,1157,0]
 };

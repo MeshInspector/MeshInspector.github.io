@@ -1,5 +1,9 @@
 var NAVTREEINDEX113 =
 {
+"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectPointsHolder.html#a9b7966b58b48fbd872710f50c87c9f0e":[9,1,0,0,2,470,1],
+"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectPointsHolder.html#a9b7966b58b48fbd872710f50c87c9f0e":[9,1,1,0,2,470,1],
+"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectPointsHolder.html#ab6a14b6e8476f179cb5b966518378319":[9,1,0,0,2,470,10],
+"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectPointsHolder.html#ab6a14b6e8476f179cb5b966518378319":[9,1,1,0,2,470,10],
 "classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectPointsHolder.html#ac0178b4773f4dce6c42f6d6db3e27f8d":[9,1,0,0,2,470,0],
 "classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectPointsHolder.html#ac0178b4773f4dce6c42f6d6db3e27f8d":[9,1,1,0,2,470,0],
 "classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectPointsHolder.html#ac42f796ed09dd368e9394bd0391c1885":[9,1,0,0,2,470,8],
@@ -245,9 +249,5 @@ var NAVTREEINDEX113 =
 "classmrmeshpy_1_1Const__std__vector__std__vector__Id__VertTag.html#af03d849fb04563c7adb3416792d70976":[9,1,0,0,2,478,9],
 "classmrmeshpy_1_1Const__std__vector__std__vector__Id__VertTag.html#af03d849fb04563c7adb3416792d70976":[9,1,1,0,2,478,9],
 "classmrmeshpy_1_1Const__std__vector__std__vector__Id__VertTag.html#af6e71030312e9844d9c427fa72cd3fd3":[9,1,0,0,2,478,3],
-"classmrmeshpy_1_1Const__std__vector__std__vector__Id__VertTag.html#af6e71030312e9844d9c427fa72cd3fd3":[9,1,1,0,2,478,3],
-"classmrmeshpy_1_1Const__std__vector__std__vector__Id__VertTag.html#affddf55fad312f7f16478aafb89c5c50":[9,1,0,0,2,478,8],
-"classmrmeshpy_1_1Const__std__vector__std__vector__Id__VertTag.html#affddf55fad312f7f16478aafb89c5c50":[9,1,1,0,2,478,8],
-"classmrmeshpy_1_1Const__std__vector__std__vector__ObjVertId__Allocator__std__vector__ObjVertId.html":[9,1,0,0,2,479],
-"classmrmeshpy_1_1Const__std__vector__std__vector__ObjVertId__Allocator__std__vector__ObjVertId.html":[9,1,1,0,2,479]
+"classmrmeshpy_1_1Const__std__vector__std__vector__Id__VertTag.html#af6e71030312e9844d9c427fa72cd3fd3":[9,1,1,0,2,478,3]
 };

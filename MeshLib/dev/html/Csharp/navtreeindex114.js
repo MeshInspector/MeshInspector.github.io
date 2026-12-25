@@ -1,5 +1,9 @@
 var NAVTREEINDEX114 =
 {
+"classMR_1_1Image.html#afeeedc7d3b5c7cfe108b11c461eef319":[9,3,0,0,0,1296,5],
+"classMR_1_1ImageLoad.html":[9,3,0,0,0,1297],
+"classMR_1_1ImageLoad.html#a117630cca65d923dd7e238a3f96f06b5":[9,3,0,0,0,1297,2],
+"classMR_1_1ImageLoad.html#a42fde60d231af8953f5d6c004e730260":[9,3,0,0,0,1297,1],
 "classMR_1_1ImageLoad.html#a74c98160927bc8cc7f5d5b065db7b147":[9,3,0,0,0,1297,8],
 "classMR_1_1ImageLoad.html#a77661532c50b71c965e3bdf7960dce7b":[9,3,0,0,0,1297,4],
 "classMR_1_1ImageLoad.html#a7cb8d2013ef28608cca6f70b1fd0f771":[9,3,0,0,0,1297,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX114 =
 "classMR_1_1IteratorRange__MRUndirectedEdgeIterator.html#a8c6ef976af753f1c2859a5458d0ab871":[9,3,0,0,0,1332,1],
 "classMR_1_1IteratorRange__MRUndirectedEdgeIterator.html#ae0b98b1503d23b7056e95f606844bd67":[9,3,0,0,0,1332,2],
 "classMR_1_1IteratorRange__MRUndirectedEdgeIterator.html#afae5e7db1ed4840c13736c23e0425de2":[9,3,0,0,0,1332,0],
-"classMR_1_1IteratorRange__MRUndirectedEdgeIterator.html#afc743d87baeb9d9ed503fa69d8ee55b7":[9,3,0,0,0,1332,5],
-"classMR_1_1Laplacian.html":[9,3,0,0,0,1333],
-"classMR_1_1Laplacian.html#a11962dd32eeeb55c9aa2dbb3ea05db65":[9,3,0,0,0,1333,0],
-"classMR_1_1Laplacian.html#a465de937f70863f60a48bdc752533568":[9,3,0,0,0,1333,9],
-"classMR_1_1Laplacian.html#a479045a960528acf02d857b5d88a13e5":[9,3,0,0,0,1333,7]
+"classMR_1_1IteratorRange__MRUndirectedEdgeIterator.html#afc743d87baeb9d9ed503fa69d8ee55b7":[9,3,0,0,0,1332,5]
 };

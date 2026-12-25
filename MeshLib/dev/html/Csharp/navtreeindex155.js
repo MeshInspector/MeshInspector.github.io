@@ -1,5 +1,9 @@
 var NAVTREEINDEX155 =
 {
+"classMR_1_1VoxelsLoad_1_1Const__DicomVolumeAsVdb.html#af303b4d732aaea25b05e10ae89bdeb32":[9,3,0,0,0,1897,2,7],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html":[9,3,0,0,0,1897,3],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a35093889339a91da761eb4dde0aef03a":[9,3,0,0,0,1897,3,8],
+"classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a3773fce0e30928adc57e6dafef740e68":[9,3,0,0,0,1897,3,12],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a4d561f3b32f0337fcc43ab2254fb94ca":[9,3,0,0,0,1897,3,0],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a656698790c99b476e68c70398e4f17a0":[9,3,0,0,0,1897,3,7],
 "classMR_1_1VoxelsLoad_1_1Const__RasterFolderLoadSettings.html#a6a9a53a72afc1645722ba7afb3f4a542":[9,3,0,0,0,1897,3,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX155 =
 "classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a820fa531ae1d82d0dc569310c171c957":[9,3,0,0,0,1904,4,1],
 "classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#ac2def685bbbe61ccab09b3234b12755d":[9,3,0,0,0,1904,4,7],
 "classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#ad19111135621bab74fa2b1773f70bf55":[9,3,0,0,0,1904,4,6],
-"classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#ad66f6050e65285128ae7c6b388c12190":[9,3,0,0,0,1904,4,5],
-"classMR_1_1WeightedShell_1_1ParametersBase.html":[9,3,0,0,0,1904,5],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a10fe087e6766131346a424b19a04d168":[9,3,0,0,0,1904,5,9],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a2e35f96d3d5ca6df739ed8fe5cbf1956":[9,3,0,0,0,1904,5,4],
-"classMR_1_1WeightedShell_1_1ParametersBase.html#a488cdd7058f30cb127c7c859ec92df3b":[9,3,0,0,0,1904,5,5]
+"classMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#ad66f6050e65285128ae7c6b388c12190":[9,3,0,0,0,1904,4,5]
 };

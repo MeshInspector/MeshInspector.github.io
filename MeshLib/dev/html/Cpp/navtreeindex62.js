@@ -1,5 +1,7 @@
 var NAVTREEINDEX62 =
 {
+"group__SurfacePathGroup.html#gae1c98eba979eff47ecbc85819055f406":[9,0,0,15,64],
+"group__SurfacePathGroup.html#gae1c98eba979eff47ecbc85819055f406":[9,0,0,19,6432],
 "group__SurfacePathGroup.html#gae474ab43755b30ced4f02ee56022a3eb":[9,0,0,15,16],
 "group__SurfacePathGroup.html#gae474ab43755b30ced4f02ee56022a3eb":[9,0,0,19,2141],
 "group__SurfacePathGroup.html#gae6fc4363ac2ee20b54f4f7f52d8a296c":[9,0,0,15,33],
@@ -247,7 +249,5 @@ var NAVTREEINDEX62 =
 "namespaceImGui.html#adcf2f35edd39ac820b77b169fce7c33e":[9,0,1,0,0,27],
 "namespaceImGui.html#ae2aece386c4f42feb67b8c15d3dad093":[9,0,1,0,0,17],
 "namespaceImGui.html#ae48c5f3721a42228f06ad99bd9d3182f":[9,0,1,0,0,47],
-"namespaceImGui.html#aedb015f9f592f1fd8b470ab6f5ac89be":[9,0,1,0,0,30],
-"namespaceImGui.html#aedd1acb8b145f8bfe1b425864ef792bd":[9,0,1,0,0,10],
-"namespaceImGui.html#af6959fc8a1517c4a64acd4afbbe721b6":[9,0,1,0,0,20]
+"namespaceImGui.html#aedb015f9f592f1fd8b470ab6f5ac89be":[9,0,1,0,0,30]
 };
