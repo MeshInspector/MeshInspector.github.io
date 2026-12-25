@@ -1,5 +1,11 @@
 var NAVTREEINDEX66 =
 {
+"namespacespdlog_1_1sinks.html":[9,0,1,0,2,0],
+"pages.html":[],
+"structImGui_1_1CustomStatePluginWindowParameters.html":[9,0,1,0,0,0],
+"structImGui_1_1CustomStatePluginWindowParameters.html":[9,0,2,0,0,0],
+"structImGui_1_1CustomStatePluginWindowParameters.html#a03c3bb1a741563a7f133d3da8f2b6d98":[9,0,1,0,0,0,7],
+"structImGui_1_1CustomStatePluginWindowParameters.html#a03c3bb1a741563a7f133d3da8f2b6d98":[9,0,2,0,0,0,7],
 "structImGui_1_1CustomStatePluginWindowParameters.html#a19ef8883b4cd0ba24446e2cd767ac8d6":[9,0,1,0,0,0,10],
 "structImGui_1_1CustomStatePluginWindowParameters.html#a19ef8883b4cd0ba24446e2cd767ac8d6":[9,0,2,0,0,0,10],
 "structImGui_1_1CustomStatePluginWindowParameters.html#a1b847836011905ac5e81447b23f40ca5":[9,0,1,0,0,0,11],
@@ -243,11 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1CameraPointsTriangulationSettings.html":[9,0,0,19,158],
 "structMR_1_1CharPressedListener.html":[9,0,0,19,843],
 "structMR_1_1Chunk.html":[9,0,0,19,180],
-"structMR_1_1ChunkIterator.html":[9,0,0,19,181],
-"structMR_1_1CloseToMeshVolumeParams.html":[9,0,0,19,911],
-"structMR_1_1CloudPartMapping.html":[9,0,0,19,186],
-"structMR_1_1CmpOld.html":[9,0,0,4,38],
-"structMR_1_1Color.html":[9,0,0,19,188],
-"structMR_1_1ColorMapAggregator_1_1PartialColorMap.html":[9,0,0,19,190],
-"structMR_1_1CommandLoop_1_1StartTimeout.html":[9,0,0,19,625]
+"structMR_1_1ChunkIterator.html":[9,0,0,19,181]
 };

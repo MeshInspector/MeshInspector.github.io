@@ -10082,18 +10082,21 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gad432bca8e634d4215c150fa02a1c9a5d" id="r_gad432bca8e634d4215c150fa02a1c9a5d"><td class="memItemLeft" align="right" valign="top">virtual size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad432bca8e634d4215c150fa02a1c9a5d">MR::RenderResetDirtyComponent::glBytes</a> () const</td></tr>
 <tr class="memdesc:gad432bca8e634d4215c150fa02a1c9a5d"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the amount of memory this object allocated in OpenGL  <br /></td></tr>
 <tr class="memitem:ga98d9ea7c04c135e0a689de9017d7bd33" id="r_ga98d9ea7c04c135e0a689de9017d7bd33"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga98d9ea7c04c135e0a689de9017d7bd33">MR::RenderDimensions::PointTask::PointTask</a> ()</td></tr>
+<tr class="memdesc:ga98d9ea7c04c135e0a689de9017d7bd33"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as params_.point, but in local space of the viewport (see <a class="el" href="#ga2c37d2722203a5a9be47969f5bce1544" title="given transformation from object space to world space, returns the transformation from object space t...">Viewport::getLocalXf</a>)  <br /></td></tr>
 <tr class="memitem:gaf8face7d08131d4439f10de3ccf62ff2" id="r_gaf8face7d08131d4439f10de3ccf62ff2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf8face7d08131d4439f10de3ccf62ff2">MR::RenderDimensions::PointTask::PointTask</a> (const <a class="el" href="structMR_1_1UiRenderParams.html">UiRenderParams</a> &amp;uiParams, const AffineXf3f &amp;xf, <a class="el" href="structMR_1_1Color.html">Color</a> color, const <a class="el" href="structMR_1_1RenderDimensions_1_1PointParams.html">PointParams</a> &amp;params)</td></tr>
 <tr class="memitem:gad264a09880f083fdbc85597fdf9bb8d0" id="r_gad264a09880f083fdbc85597fdf9bb8d0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad264a09880f083fdbc85597fdf9bb8d0">MR::RenderDimensions::PointTask::renderPass</a> () override</td></tr>
 <tr class="memdesc:gad264a09880f083fdbc85597fdf9bb8d0"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is the main rendering pass.  <br /></td></tr>
 <tr class="memitem:ga7bf776a1fe497b849089d28fab12e1a0" id="r_ga7bf776a1fe497b849089d28fab12e1a0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7bf776a1fe497b849089d28fab12e1a0">MR::RenderDimensions::PointTask::onClick</a> () override</td></tr>
 <tr class="memdesc:ga7bf776a1fe497b849089d28fab12e1a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement <span class="tt"><a class="el" href="classMR_1_1BasicClickableRectUiRenderTask.html">BasicClickableRectUiRenderTask</a></span>:  <br /></td></tr>
 <tr class="memitem:ga44b4da055074668472c0c6167666a668" id="r_ga44b4da055074668472c0c6167666a668"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga44b4da055074668472c0c6167666a668">MR::RenderDimensions::RadiusTask::RadiusTask</a> ()</td></tr>
+<tr class="memdesc:ga44b4da055074668472c0c6167666a668"><td class="mdescLeft">&#160;</td><td class="mdescRight">center is in local space of the viewport (see <a class="el" href="#ga2c37d2722203a5a9be47969f5bce1544" title="given transformation from object space to world space, returns the transformation from object space t...">Viewport::getLocalXf</a>)  <br /></td></tr>
 <tr class="memitem:gadb1f74746ee1210936d37cd44200f101" id="r_gadb1f74746ee1210936d37cd44200f101"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadb1f74746ee1210936d37cd44200f101">MR::RenderDimensions::RadiusTask::RadiusTask</a> (const <a class="el" href="structMR_1_1UiRenderParams.html">UiRenderParams</a> &amp;uiParams, const AffineXf3f &amp;xf, <a class="el" href="structMR_1_1Color.html">Color</a> color, const <a class="el" href="structMR_1_1RenderDimensions_1_1RadiusParams.html">RadiusParams</a> &amp;params)</td></tr>
 <tr class="memitem:ga17b5f31f49248eb32d13addfdd81404f" id="r_ga17b5f31f49248eb32d13addfdd81404f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga17b5f31f49248eb32d13addfdd81404f">MR::RenderDimensions::RadiusTask::renderPass</a> () override</td></tr>
 <tr class="memdesc:ga17b5f31f49248eb32d13addfdd81404f"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is the main rendering pass.  <br /></td></tr>
 <tr class="memitem:ga69c417a438be2306e1a47a9e3e5412d5" id="r_ga69c417a438be2306e1a47a9e3e5412d5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga69c417a438be2306e1a47a9e3e5412d5">MR::RenderDimensions::RadiusTask::onClick</a> () override</td></tr>
 <tr class="memdesc:ga69c417a438be2306e1a47a9e3e5412d5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implement <span class="tt"><a class="el" href="classMR_1_1BasicClickableRectUiRenderTask.html">BasicClickableRectUiRenderTask</a></span>:  <br /></td></tr>
 <tr class="memitem:ga3e9fcf7dd7831ccbfdf02ee161bae0da" id="r_ga3e9fcf7dd7831ccbfdf02ee161bae0da"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3e9fcf7dd7831ccbfdf02ee161bae0da">MR::RenderDimensions::AngleTask::AngleTask</a> ()</td></tr>
+<tr class="memdesc:ga3e9fcf7dd7831ccbfdf02ee161bae0da"><td class="mdescLeft">&#160;</td><td class="mdescRight">center is in local space of the viewport (see <a class="el" href="#ga2c37d2722203a5a9be47969f5bce1544" title="given transformation from object space to world space, returns the transformation from object space t...">Viewport::getLocalXf</a>)  <br /></td></tr>
 <tr class="memitem:ga0bc896cf6c132aea51f6e9c0ce0bba8e" id="r_ga0bc896cf6c132aea51f6e9c0ce0bba8e"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0bc896cf6c132aea51f6e9c0ce0bba8e">MR::RenderDimensions::AngleTask::AngleTask</a> (const <a class="el" href="structMR_1_1UiRenderParams.html">UiRenderParams</a> &amp;uiParams, const AffineXf3f &amp;xf, <a class="el" href="structMR_1_1Color.html">Color</a> color, const <a class="el" href="structMR_1_1RenderDimensions_1_1AngleParams.html">AngleParams</a> &amp;params)</td></tr>
 <tr class="memitem:ga063d2956bd4058885e81ade7b7cafca0" id="r_ga063d2956bd4058885e81ade7b7cafca0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga063d2956bd4058885e81ade7b7cafca0">MR::RenderDimensions::AngleTask::renderPass</a> () override</td></tr>
 <tr class="memdesc:ga063d2956bd4058885e81ade7b7cafca0"><td class="mdescLeft">&#160;</td><td class="mdescRight">This is the main rendering pass.  <br /></td></tr>
@@ -11878,6 +11881,16 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:ga180d6b93463c5f7697cac148d49fd97d" id="r_ga180d6b93463c5f7697cac148d49fd97d"><td class="memItemLeft" align="right" valign="top">std::vector&lt; Vector3f &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga180d6b93463c5f7697cac148d49fd97d">MR::Viewport::projectToViewportSpace</a> (const std::vector&lt; Vector3f &gt; &amp;worldPoints) const</td></tr>
 <tr class="memitem:ga0c86336ca4a6c0660f4f6eaa3a1745b2" id="r_ga0c86336ca4a6c0660f4f6eaa3a1745b2"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0c86336ca4a6c0660f4f6eaa3a1745b2">MR::Viewport::unprojectFromViewportSpace</a> (const Vector3f &amp;viewportPoint) const</td></tr>
 <tr class="memitem:gae8a56f2400988d9bb463d6669e20455a" id="r_gae8a56f2400988d9bb463d6669e20455a"><td class="memItemLeft" align="right" valign="top">std::vector&lt; Vector3f &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae8a56f2400988d9bb463d6669e20455a">MR::Viewport::unprojectFromViewportSpace</a> (const std::vector&lt; Vector3f &gt; &amp;viewportPoints) const</td></tr>
+<tr class="memitem:ga2c37d2722203a5a9be47969f5bce1544" id="r_ga2c37d2722203a5a9be47969f5bce1544"><td class="memItemLeft" align="right" valign="top">AffineXf3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2c37d2722203a5a9be47969f5bce1544">MR::Viewport::getLocalXf</a> (const AffineXf3f &amp;objectToWorldXf) const</td></tr>
+<tr class="memdesc:ga2c37d2722203a5a9be47969f5bce1544"><td class="mdescLeft">&#160;</td><td class="mdescRight">given transformation from object space to world space, returns the transformation from object space to local space  <br /></td></tr>
+<tr class="memitem:ga12740b79504b6f352bf7855db2095c50" id="r_ga12740b79504b6f352bf7855db2095c50"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga12740b79504b6f352bf7855db2095c50">MR::Viewport::getLocalCameraPoint</a> () const</td></tr>
+<tr class="memdesc:ga12740b79504b6f352bf7855db2095c50"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as <a class="el" href="#ga8a6fef179f0272293667540d02e5e201" title="returns camera world location for the current view">getCameraPoint()</a>, but in local space  <br /></td></tr>
+<tr class="memitem:ga773c2edf6daf74f12ae468e5f9a59273" id="r_ga773c2edf6daf74f12ae468e5f9a59273"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6b8606e6618471611100352ed5a178a7">Plane3f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga773c2edf6daf74f12ae468e5f9a59273">MR::Viewport::getLocalClippingPlane</a> () const</td></tr>
+<tr class="memdesc:ga773c2edf6daf74f12ae468e5f9a59273"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the clipping plane in local space  <br /></td></tr>
+<tr class="memitem:gaf6bab66cce61eec55512c583ac08959a" id="r_gaf6bab66cce61eec55512c583ac08959a"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf6bab66cce61eec55512c583ac08959a">MR::Viewport::projectLocalToClipSpace</a> (const Vector3f &amp;localPoint) const</td></tr>
+<tr class="memdesc:gaf6bab66cce61eec55512c583ac08959a"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as projectToClipSpace, but for the point in local space  <br /></td></tr>
+<tr class="memitem:ga940957ae634258ba483c383b2a2dbaa9" id="r_ga940957ae634258ba483c383b2a2dbaa9"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga940957ae634258ba483c383b2a2dbaa9">MR::Viewport::projectLocalToViewportSpace</a> (const Vector3f &amp;localPoint) const</td></tr>
+<tr class="memdesc:ga940957ae634258ba483c383b2a2dbaa9"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as projectToViewportSpace, but for the point in local space  <br /></td></tr>
 <tr class="memitem:gaca4f019287a610faeb8b3c64d83ef4de" id="r_gaca4f019287a610faeb8b3c64d83ef4de"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaca4f019287a610faeb8b3c64d83ef4de">MR::Viewport::clipSpaceToViewportSpace</a> (const Vector3f &amp;p) const</td></tr>
 <tr class="memitem:ga53dcf35cc7bcdd81ceebae7edc57f113" id="r_ga53dcf35cc7bcdd81ceebae7edc57f113"><td class="memItemLeft" align="right" valign="top">std::vector&lt; Vector3f &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga53dcf35cc7bcdd81ceebae7edc57f113">MR::Viewport::clipSpaceToViewportSpace</a> (const std::vector&lt; Vector3f &gt; &amp;p) const</td></tr>
 <tr class="memitem:gab5751c4a616e2528f9ab90cc03b5605b" id="r_gab5751c4a616e2528f9ab90cc03b5605b"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab5751c4a616e2528f9ab90cc03b5605b">MR::Viewport::viewportSpaceToClipSpace</a> (const Vector3f &amp;p) const</td></tr>
@@ -14855,6 +14868,8 @@ Variables</h2></td></tr>
 <tr class="memdesc:gade03109e8c66cf64f9294907c780b525"><td class="mdescLeft">&#160;</td><td class="mdescRight">If set, we're comparing the distance with a reference value.  <br /></td></tr>
 <tr class="memitem:gaedc03a31de4a9eba015f5f1f99f93c11" id="r_gaedc03a31de4a9eba015f5f1f99f93c11"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1RenderDimensions_1_1Tolerance.html">Tolerance</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaedc03a31de4a9eba015f5f1f99f93c11">MR::RenderDimensions::LengthParams::tolerance</a></td></tr>
 <tr class="memdesc:gaedc03a31de4a9eba015f5f1f99f93c11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Tolerances. Only make sense if <span class="tt">referenceValue</span> is set.  <br /></td></tr>
+<tr class="memitem:ga6f3f173ba86c242f56f3eaf6e794a6ce" id="r_ga6f3f173ba86c242f56f3eaf6e794a6ce"><td class="memItemLeft" align="right" valign="top">std::optional&lt; Vector3f &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6f3f173ba86c242f56f3eaf6e794a6ce">MR::RenderDimensions::LengthParams::delta</a></td></tr>
+<tr class="memdesc:ga6f3f173ba86c242f56f3eaf6e794a6ce"><td class="mdescLeft">&#160;</td><td class="mdescRight">If set, it is used instead of <span class="tt">points[1] - points[0]</span>, which is rounded if the points are far from the origin.  <br /></td></tr>
 <tr class="memitem:gaa45f4a7fbb301632dd3cce3e70a01bef" id="r_gaa45f4a7fbb301632dd3cce3e70a01bef"><td class="memItemLeft" align="right" valign="top">GLuint&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa45f4a7fbb301632dd3cce3e70a01bef">MR::BindVertexAttribArraySettings::program_shader</a> = 0</td></tr>
 <tr class="memitem:ga58b9782177e88d4d24c156ba056867bb" id="r_ga58b9782177e88d4d24c156ba056867bb"><td class="memItemLeft" align="right" valign="top">const char *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga58b9782177e88d4d24c156ba056867bb">MR::BindVertexAttribArraySettings::name</a> = nullptr</td></tr>
 <tr class="memitem:ga3ec552b76a650ac289114916c2714188" id="r_ga3ec552b76a650ac289114916c2714188"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1GlBuffer.html">GlBuffer</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3ec552b76a650ac289114916c2714188">MR::BindVertexAttribArraySettings::buf</a></td></tr>
@@ -36004,6 +36019,8 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRenderDimensions_8h.html">MRViewer/MRRenderDimensions.h</a>&gt;</code></p>
+
+<p>center is in local space of the viewport (see <a class="el" href="#ga2c37d2722203a5a9be47969f5bce1544" title="given transformation from object space to world space, returns the transformation from object space t...">Viewport::getLocalXf</a>) </p>
 
 </div>
 </div>
@@ -96417,6 +96434,35 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
+<a id="ga12740b79504b6f352bf7855db2095c50" name="ga12740b79504b6f352bf7855db2095c50"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga12740b79504b6f352bf7855db2095c50">&#9670;&#160;</a></span>getLocalCameraPoint()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3f MR::Viewport::getLocalCameraPoint </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRViewport_8h.html">MRViewer/MRViewport.h</a>&gt;</code></p>
+
+<p>same as <a class="el" href="#ga8a6fef179f0272293667540d02e5e201" title="returns camera world location for the current view">getCameraPoint()</a>, but in local space </p>
+
+</div>
+</div>
 <a id="ga0ff83a34df077fe18ced5cac3aadd621" name="ga0ff83a34df077fe18ced5cac3aadd621"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga0ff83a34df077fe18ced5cac3aadd621">&#9670;&#160;</a></span>getLocalCenter()</h2>
 
@@ -96443,6 +96489,36 @@ template&lt;typename V&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRRadiusMeasurementObject_8h.html">MRMesh/MRRadiusMeasurementObject.h</a>&gt;</code></p>
 
 <p>Get the center in local coordinates. </p>
+
+</div>
+</div>
+<a id="ga773c2edf6daf74f12ae468e5f9a59273" name="ga773c2edf6daf74f12ae468e5f9a59273"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga773c2edf6daf74f12ae468e5f9a59273">&#9670;&#160;</a></span>getLocalClippingPlane()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6b8606e6618471611100352ed5a178a7">Plane3f</a> MR::Viewport::getLocalClippingPlane </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRViewport_8h.html">MRViewer/MRViewport.h</a>&gt;</code></p>
+
+<p>returns the clipping plane in local space </p>
+<p>computed in double not to move the plane when localOrigin_ changes </p>
 
 </div>
 </div>
@@ -96738,6 +96814,36 @@ template&lt;typename V&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRSystem_8h.html">MRMesh/MRSystem.h</a>&gt;</code></p>
 
 <p>returns the current offset of the local time zone from UTC, e.g. "UTC+03:00", or an empty string if it is unknown </p>
+
+</div>
+</div>
+<a id="ga2c37d2722203a5a9be47969f5bce1544" name="ga2c37d2722203a5a9be47969f5bce1544"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2c37d2722203a5a9be47969f5bce1544">&#9670;&#160;</a></span>getLocalXf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">AffineXf3f MR::Viewport::getLocalXf </td>
+          <td>(</td>
+          <td class="paramtype">const AffineXf3f &amp;</td>          <td class="paramname"><span class="paramname"><em>objectToWorldXf</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRViewport_8h.html">MRViewer/MRViewport.h</a>&gt;</code></p>
+
+<p>given transformation from object space to world space, returns the transformation from object space to local space </p>
+<p>Far from world origin (e.g. in georeferenced data) points in world space are rounded (near 3e6 to a multiple of 0.25). To project the points of an object precisely, convert them not in world space but in local space: it is world space shifted to have the point the camera looked at during last <a class="el" href="#gaab7a9dc1a3bb2ced85d438c2501530a4" title="updates view and projection matrices due to camera parameters (called each frame)">setupView()</a> in the origin </p>
 
 </div>
 </div>
@@ -156231,6 +156337,8 @@ template&lt;typename T&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRRenderDimensions_8h.html">MRViewer/MRRenderDimensions.h</a>&gt;</code></p>
 
+<p>same as params_.point, but in local space of the viewport (see <a class="el" href="#ga2c37d2722203a5a9be47969f5bce1544" title="given transformation from object space to world space, returns the transformation from object space t...">Viewport::getLocalXf</a>) </p>
+
 </div>
 </div>
 <a id="gaf8face7d08131d4439f10de3ccf62ff2" name="gaf8face7d08131d4439f10de3ccf62ff2"></a>
@@ -159813,6 +159921,64 @@ template&lt;typename V&gt; </div>
 
 </div>
 </div>
+<a id="gaf6bab66cce61eec55512c583ac08959a" name="gaf6bab66cce61eec55512c583ac08959a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gaf6bab66cce61eec55512c583ac08959a">&#9670;&#160;</a></span>projectLocalToClipSpace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3f MR::Viewport::projectLocalToClipSpace </td>
+          <td>(</td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>localPoint</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRViewport_8h.html">MRViewer/MRViewport.h</a>&gt;</code></p>
+
+<p>same as projectToClipSpace, but for the point in local space </p>
+
+</div>
+</div>
+<a id="ga940957ae634258ba483c383b2a2dbaa9" name="ga940957ae634258ba483c383b2a2dbaa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga940957ae634258ba483c383b2a2dbaa9">&#9670;&#160;</a></span>projectLocalToViewportSpace()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3f MR::Viewport::projectLocalToViewportSpace </td>
+          <td>(</td>
+          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>localPoint</em></span></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRViewport_8h.html">MRViewer/MRViewport.h</a>&gt;</code></p>
+
+<p>same as projectToViewportSpace, but for the point in local space </p>
+
+</div>
+</div>
 <a id="ga16d0dc86e500cc6a776c4e6514847fcf" name="ga16d0dc86e500cc6a776c4e6514847fcf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga16d0dc86e500cc6a776c4e6514847fcf">&#9670;&#160;</a></span>projectObjectMeshData()</h2>
 
@@ -162214,6 +162380,8 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRenderDimensions_8h.html">MRViewer/MRRenderDimensions.h</a>&gt;</code></p>
+
+<p>center is in local space of the viewport (see <a class="el" href="#ga2c37d2722203a5a9be47969f5bce1544" title="given transformation from object space to world space, returns the transformation from object space t...">Viewport::getLocalXf</a>) </p>
 
 </div>
 </div>
@@ -224881,6 +225049,22 @@ template&lt;UnitEnum E&gt; </div>
 </div><div class="memdoc">
 
 <p>from 1 to 7 </p>
+
+</div>
+</div>
+<a id="ga6f3f173ba86c242f56f3eaf6e794a6ce" name="ga6f3f173ba86c242f56f3eaf6e794a6ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6f3f173ba86c242f56f3eaf6e794a6ce">&#9670;&#160;</a></span>delta</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;Vector3f&gt; MR::RenderDimensions::LengthParams::delta</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>If set, it is used instead of <span class="tt">points[1] - points[0]</span>, which is rounded if the points are far from the origin. </p>
 
 </div>
 </div>

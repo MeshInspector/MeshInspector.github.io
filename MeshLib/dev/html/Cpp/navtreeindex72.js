@@ -1,5 +1,11 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1Nesting_1_1Nesting3mfParams.html":[9,0,0,19,98],
+"structMR_1_1Nesting_1_1NestingBaseParams.html":[9,0,0,19,418],
+"structMR_1_1Nesting_1_1NestingResult.html":[9,0,0,19,416],
+"structMR_1_1Nesting_1_1TetrisDensifyOptions.html":[9,0,0,19,945],
+"structMR_1_1Nesting_1_1TetrisDensifyParams.html":[9,0,0,19,946],
+"structMR_1_1NewEdgesMap.html":[9,0,0,8,2],
 "structMR_1_1NewEdgesMap.html":[9,0,0,19,199],
 "structMR_1_1NoCtor.html":[9,0,0,19,151],
 "structMR_1_1NoCtor_3_01T_01_4.html":[9,0,0,19,152],
@@ -243,11 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PolynomialWrapper.html":[9,0,0,19,139],
 "structMR_1_1PositionVertsSmoothlyParams.html":[9,0,0,19,496],
 "structMR_1_1PositionedText.html":[9,0,0,19,495],
-"structMR_1_1PostDrawListener.html":[9,0,0,19,850],
-"structMR_1_1PostFocusListener.html":[9,0,0,19,872],
-"structMR_1_1PostRescaleListener.html":[9,0,0,19,856],
-"structMR_1_1PostResizeListener.html":[9,0,0,19,854],
-"structMR_1_1PreDrawListener.html":[9,0,0,19,848],
-"structMR_1_1PreSetupViewListener.html":[9,0,0,19,847],
-"structMR_1_1PrecipitationSimulator_1_1SimulationStep.html":[9,0,0,19,501]
+"structMR_1_1PostDrawListener.html":[9,0,0,19,850]
 };

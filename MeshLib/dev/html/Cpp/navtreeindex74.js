@@ -1,5 +1,11 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SpaceMouse_1_1Action.html#a7b51eab6ff82e23fface5fb492999ba3":[9,0,1,0,1,51,0,3],
+"structMR_1_1SpaceMouse_1_1Action.html#a7b51eab6ff82e23fface5fb492999ba3":[9,0,2,0,1,33,0,3],
+"structMR_1_1SpaceMouse_1_1Action.html#a96ec36ec991e2a807c4173907db102f1":[9,0,1,0,1,51,0,2],
+"structMR_1_1SpaceMouse_1_1Action.html#a96ec36ec991e2a807c4173907db102f1":[9,0,2,0,1,33,0,2],
+"structMR_1_1SpaceMouse_1_1Action.html#a9f738832ba0bcc3dc83935d0197ee0e9":[9,0,1,0,1,51,0,0],
+"structMR_1_1SpaceMouse_1_1Action.html#a9f738832ba0bcc3dc83935d0197ee0e9":[9,0,2,0,1,33,0,0],
 "structMR_1_1SpaceMouse_1_1Parameters.html":[9,0,1,0,1,51,5],
 "structMR_1_1SpaceMouse_1_1Parameters.html":[9,0,2,0,1,33,5],
 "structMR_1_1SpaceMouse_1_1Parameters.html#a95334988bb6abd60db066c5e281a594f":[9,0,1,0,1,51,5,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html":[9,0,2,0,1,35,0,4],
 "structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html#a695d48555d359194959f202492b508cb":[9,0,1,0,1,54,2,4,2],
 "structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html#a695d48555d359194959f202492b508cb":[9,0,2,0,1,35,0,4,2],
-"structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html#ada2b1caf4c2487f983750f1e1a4065f2":[9,0,1,0,1,54,2,4,0],
-"structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html#ada2b1caf4c2487f983750f1e1a4065f2":[9,0,2,0,1,35,0,4,0],
-"structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html#ae3e69d330fabb3b2d376e4c801e960d5":[9,0,1,0,1,54,2,4,1],
-"structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html#ae3e69d330fabb3b2d376e4c801e960d5":[9,0,2,0,1,35,0,4,1],
-"structMR_1_1UI_1_1TestEngine_1_1GroupEntry.html":[9,0,1,0,1,54,2,5],
-"structMR_1_1UI_1_1TestEngine_1_1GroupEntry.html":[9,0,2,0,1,35,0,5],
-"structMR_1_1UI_1_1TestEngine_1_1GroupEntry.html#ae5c1521ca92b3ee6b97084822165a34a":[9,0,1,0,1,54,2,5,0]
+"structMR_1_1UI_1_1TestEngine_1_1EntryAttributes.html#ada2b1caf4c2487f983750f1e1a4065f2":[9,0,1,0,1,54,2,4,0]
 };
