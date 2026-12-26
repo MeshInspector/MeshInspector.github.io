@@ -4517,6 +4517,9 @@ var hierarchy =
     [ "mrmeshpy.ConstWholeEdgeMap", "classmrmeshpy_1_1ConstWholeEdgeMap.html", [
       [ "mrmeshpy.WholeEdgeMap", "classmrmeshpy_1_1WholeEdgeMap.html", null ]
     ] ],
+    [ "mrmeshpy.ConstWindingNumberInBall", "classmrmeshpy_1_1ConstWindingNumberInBall.html", [
+      [ "mrmeshpy.WindingNumberInBall", "classmrmeshpy_1_1WindingNumberInBall.html", null ]
+    ] ],
     [ "mrmeshpy.ConstZCompensateParams", "classmrmeshpy_1_1ConstZCompensateParams.html", [
       [ "mrmeshpy.ZCompensateParams", "classmrmeshpy_1_1ZCompensateParams.html", null ]
     ] ],

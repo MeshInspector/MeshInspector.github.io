@@ -1,5 +1,7 @@
 var NAVTREEINDEX64 =
 {
+"classPointCloudApproxRelaxParams.html#a1ac1bdb9d8affe08b8389e11c098e3d1":[9,4,1,0,692,2],
+"classPointCloudApproxRelaxParams.html#a1f79acbcb591c78db023f58740fdb513":[9,4,1,0,692,12],
 "classPointCloudApproxRelaxParams.html#a456d63f5fc4ec14101b3aca3ffa1d663":[9,4,1,0,692,1],
 "classPointCloudApproxRelaxParams.html#a6178a061e15c10a35d0a77df20fbece0":[9,4,1,0,692,9],
 "classPointCloudApproxRelaxParams.html#a76430838e84a4b6ef8026528dce57753":[9,4,1,0,692,7],
@@ -247,7 +249,5 @@ var NAVTREEINDEX64 =
 "classPointObject.html#aa5a75e34cf8703b9f7b4a2228aed3370":[9,4,1,0,696,95],
 "classPointObject.html#aa7c27930a92496f51720d8e5883ce927":[9,4,1,0,696,98],
 "classPointObject.html#aaa853a0e7fdbba3f41e25554dab3a396":[9,4,1,0,696,89],
-"classPointObject.html#aacb3c564dae8aeaa539e29e2cdcff40c":[9,4,1,0,696,45],
-"classPointObject.html#ab3917716d6eb85cd44f1096362475bf4":[9,4,1,0,696,86],
-"classPointObject.html#ab3fa1d253a9a5f18b76291823021e5dc":[9,4,1,0,696,101]
+"classPointObject.html#aacb3c564dae8aeaa539e29e2cdcff40c":[9,4,1,0,696,45]
 };

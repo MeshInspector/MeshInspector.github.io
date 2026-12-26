@@ -10,5 +10,6 @@ var MRMeshToDistanceVolume_8rs =
     [ "meshlib::mesh_region_to_indicator_volume", "namespacemeshlib.html#a73f8dba459e7667d0a3174a34357eca7", null ],
     [ "meshlib::mesh_to_direction_volume", "namespacemeshlib.html#ab5c4252616313a19b0c163357b1c2f0b", null ],
     [ "meshlib::mesh_to_distance_function_volume", "namespacemeshlib.html#a5aacea7ae8a6c52d375cc4261b235ce9", null ],
+    [ "meshlib::mesh_to_distance_function_volume_with_progress", "namespacemeshlib.html#ac878251e77bd5304d08af837bab69a3d", null ],
     [ "meshlib::mesh_to_distance_volume", "namespacemeshlib.html#a06a6ccc5ddbb93bf3a34f25dea11129c", null ]
 ];

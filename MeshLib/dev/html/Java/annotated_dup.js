@@ -1958,6 +1958,7 @@ var annotated_dup =
       [ "WeightedVertexd", "classmeshlib_1_1WeightedVertexd.html", "classmeshlib_1_1WeightedVertexd" ],
       [ "WholeEdgeBMap", "classmeshlib_1_1WholeEdgeBMap.html", "classmeshlib_1_1WholeEdgeBMap" ],
       [ "WholeEdgeMap", "classmeshlib_1_1WholeEdgeMap.html", "classmeshlib_1_1WholeEdgeMap" ],
+      [ "WindingNumberInBall", "classmeshlib_1_1WindingNumberInBall.html", "classmeshlib_1_1WindingNumberInBall" ],
       [ "WrapType", "classmeshlib_1_1WrapType.html", "classmeshlib_1_1WrapType" ],
       [ "ZCompensateParams", "classmeshlib_1_1ZCompensateParams.html", "classmeshlib_1_1ZCompensateParams" ],
       [ "ZlibCompressParams", "classmeshlib_1_1ZlibCompressParams.html", "classmeshlib_1_1ZlibCompressParams" ],

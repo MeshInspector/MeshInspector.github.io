@@ -367,7 +367,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>defines particular implementation of <a class="el" href="classIFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, default <a class="el" href="classFastWindingNumber.html">FastWindingNumber</a> is used Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwn</span>. The reference to this object might be preserved as the return value.</p>
+<p>defines particular implementation of <a class="el" href="classIFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, then default <a class="el" href="classFastWindingNumber.html">FastWindingNumber</a> is used in OffsetMode::Smooth, and in other modes the windings are computed on CPU, for whole blocks of voxels where possible Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwn</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_RebuildMeshSettings_Get_fwn()</span>. </p>
 
 </div>

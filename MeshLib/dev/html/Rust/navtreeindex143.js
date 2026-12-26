@@ -1,5 +1,7 @@
 var NAVTREEINDEX143 =
 {
+"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#ae8458138975011b389af2463661569f4":[9,5,0,0,0,1549,1],
+"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#ae8458138975011b389af2463661569f4":[9,5,1,0,0,1536,1],
 "structmeshlib_1_1TwoLineSegmClosestPoints__float.html":[9,5,0,0,0,1550],
 "structmeshlib_1_1TwoLineSegmClosestPoints__float.html":[9,5,1,0,0,1537],
 "structmeshlib_1_1TwoLineSegmClosestPoints__float.html#a02cc7243025a5448d1ccc54b938fbb9b":[9,5,0,0,0,1550,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX143 =
 "structmeshlib_1_1UndirectedEdge2RegionMap.html#a3763443b9141ed7c639ad676903bd4d8":[9,5,0,0,0,1554,18],
 "structmeshlib_1_1UndirectedEdge2RegionMap.html#a3763443b9141ed7c639ad676903bd4d8":[9,5,1,0,0,1541,18],
 "structmeshlib_1_1UndirectedEdge2RegionMap.html#a4165bf1286c1f8c819d86941671c46c5":[9,5,0,0,0,1554,2],
-"structmeshlib_1_1UndirectedEdge2RegionMap.html#a4165bf1286c1f8c819d86941671c46c5":[9,5,1,0,0,1541,2],
-"structmeshlib_1_1UndirectedEdge2RegionMap.html#a47e4181d327adc01a8137f84eef959a1":[9,5,0,0,0,1554,4],
-"structmeshlib_1_1UndirectedEdge2RegionMap.html#a47e4181d327adc01a8137f84eef959a1":[9,5,1,0,0,1541,4]
+"structmeshlib_1_1UndirectedEdge2RegionMap.html#a4165bf1286c1f8c819d86941671c46c5":[9,5,1,0,0,1541,2]
 };

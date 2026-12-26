@@ -7,5 +7,6 @@ var searchData=
   ['weightedvertex_4',['WeightedVertex',['../classWeightedVertex.html',1,'']]],
   ['weightedvertexd_5',['WeightedVertexd',['../classWeightedVertexd.html',1,'']]],
   ['wholeedgebmap_6',['WholeEdgeBMap',['../classWholeEdgeBMap.html',1,'']]],
-  ['wholeedgemap_7',['WholeEdgeMap',['../classWholeEdgeMap.html',1,'']]]
+  ['wholeedgemap_7',['WholeEdgeMap',['../classWholeEdgeMap.html',1,'']]],
+  ['windingnumberinball_8',['WindingNumberInBall',['../classWindingNumberInBall.html',1,'']]]
 ];

@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"classPreciseVertCoords2.html#a1fa3129fd11169d4be86f0673d7c0df8":[9,4,1,0,750,5],
+"classPreciseVertCoords2.html#a24f55dd7d871f9c0b7018b59645bbbca":[9,4,1,0,750,4],
 "classPreciseVertCoords2.html#a60172b3593171c8cb96e8564ecabf737":[9,4,1,0,750,0],
 "classPreciseVertCoords2.html#a7c621ae5c688ab0458edbbb8a2074545":[9,4,1,0,750,2],
 "classPreciseVertCoords2.html#ae44de01945f10b3c8bdc2850f61eff32":[9,4,1,0,750,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "classRadiusMeasurementObject.html#adbce316e3932d22950e7b212019a2033":[9,4,1,0,759,91],
 "classRadiusMeasurementObject.html#adc6acf8aca22b4008538f9d0e4fc9488":[9,4,1,0,759,13],
 "classRadiusMeasurementObject.html#ae2a6066ee5f391844fa4a206de9cbada":[9,4,1,0,759,92],
-"classRadiusMeasurementObject.html#ae2c486e58843c1d5ee696947a67b9e11":[9,4,1,0,759,81],
-"classRadiusMeasurementObject.html#ae2cf9edbbc3bf9137bfc503e5e8d86f8":[9,4,1,0,759,73],
-"classRadiusMeasurementObject.html#ae6ef34be4f6f1e45bc5783fa909ed760":[9,4,1,0,759,79]
+"classRadiusMeasurementObject.html#ae2c486e58843c1d5ee696947a67b9e11":[9,4,1,0,759,81]
 };

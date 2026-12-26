@@ -1,5 +1,7 @@
 var NAVTREEINDEX19 =
 {
+"std__shared__ptr__MR__IFastWindingNumberByParts_8rs.html":[9,5,2,0,0,1,3,382],
+"std__shared__ptr__MR__IFastWindingNumber_8rs.html":[9,5,2,0,0,1,3,380],
 "std__shared__ptr__MR__IPointsToMeshProjector_8rs.html":[9,5,2,0,0,1,3,383],
 "std__shared__ptr__MR__LineObject_8rs.html":[9,5,2,0,0,1,3,384],
 "std__shared__ptr__MR__Matrix__float_8rs.html":[9,5,2,0,0,1,3,385],
@@ -247,7 +249,5 @@ var NAVTREEINDEX19 =
 "std__vector__std__vector__MR__Vector2f_8rs.html":[9,5,2,0,0,1,3,620],
 "std__vector__std__vector__MR__Vector3d_8rs.html":[9,5,2,0,0,1,3,621],
 "std__vector__std__vector__MR__Vector3f_8rs.html":[9,5,2,0,0,1,3,622],
-"std__vector__std__vector__MR__VertId_8rs.html":[9,5,2,0,0,1,3,623],
-"std__vector__uint64__t__MR__Allocator__uint64__t_8rs.html":[9,5,2,0,0,1,3,624],
-"std__vector__unsigned__char_8rs.html":[9,5,2,0,0,1,3,625]
+"std__vector__std__vector__MR__VertId_8rs.html":[9,5,2,0,0,1,3,623]
 };

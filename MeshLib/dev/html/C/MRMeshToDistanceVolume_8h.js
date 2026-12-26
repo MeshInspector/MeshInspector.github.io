@@ -50,6 +50,7 @@ var MRMeshToDistanceVolume_8h =
     [ "MR_MeshToDirectionVolumeParams_Set_projector", "MRMeshToDistanceVolume_8h.html#a4d6c12692b65df96fdd4d53ec43a9514", null ],
     [ "MR_MeshToDirectionVolumeParams_Set_vol", "MRMeshToDistanceVolume_8h.html#a0d01cb5c00df4e8bdbb4ee1a315b9ad7", null ],
     [ "MR_meshToDistanceFunctionVolume", "MRMeshToDistanceVolume_8h.html#acb9f6b363f8bc54088265afb2a7fe7e7", null ],
+    [ "MR_meshToDistanceFunctionVolumeWithProgress", "MRMeshToDistanceVolume_8h.html#afdc62735d1c09110f964471ce1106078", null ],
     [ "MR_meshToDistanceVolume", "MRMeshToDistanceVolume_8h.html#a96b3a322d0e016ec58d9b539b8fc5f6b", null ],
     [ "MR_MeshToDistanceVolumeParams_AssignFromAnother", "MRMeshToDistanceVolume_8h.html#a51b0b5b7a86d52f7fd4eb7097a28b667", null ],
     [ "MR_MeshToDistanceVolumeParams_ConstructFrom", "MRMeshToDistanceVolume_8h.html#ac7b3d2b85111044ae12f5ab26729c780", null ],

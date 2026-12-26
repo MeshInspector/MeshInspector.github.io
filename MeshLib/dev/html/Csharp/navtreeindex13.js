@@ -1,5 +1,7 @@
 var NAVTREEINDEX13 =
 {
+"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a950ef9d6348a492f6121cc445caae6a5":[9,3,0,0,0,17,1],
+"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a976ac20cc2834fcb7e9ff31fc8d2d789":[9,3,0,0,0,17,13],
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a9a30475dde06f2823b00c9aef324c666":[9,3,0,0,0,17,15],
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a9cda988d16fe378ef16194738245e1b3":[9,3,0,0,0,17,38],
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a9dccb354be43cb1d61e52df316135086":[9,3,0,0,0,17,14],
@@ -247,7 +249,5 @@ var NAVTREEINDEX13 =
 "classMR_1_1BSplineSurface.html#a7fe7b1cacb69364412e0ae86bed46096":[9,3,0,0,0,147,6],
 "classMR_1_1BSplineSurface.html#ad638d47847649d5057fe54f2f4940a98":[9,3,0,0,0,147,8],
 "classMR_1_1BSplineSurface.html#ae5f17a3bdd0a1fd59b2699267e7ed7b8":[9,3,0,0,0,147,5],
-"classMR_1_1BSplineSurface.html#ae904634e3bae7b8e1bd316dc771fddef":[9,3,0,0,0,147,1],
-"classMR_1_1BSplineSurfaceFitSettings.html":[9,3,0,0,0,148],
-"classMR_1_1BSplineSurfaceFitSettings.html#a390294b7f50686c89a3c5bd0c9a1601e":[9,3,0,0,0,148,8]
+"classMR_1_1BSplineSurface.html#ae904634e3bae7b8e1bd316dc771fddef":[9,3,0,0,0,147,1]
 };

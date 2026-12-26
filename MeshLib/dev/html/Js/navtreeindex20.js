@@ -1,5 +1,7 @@
 var NAVTREEINDEX20 =
 {
+"classBendContoursAlongCurveParams.html#aba32fea1660d80cda9f9ee59b356c0d2":[9,4,1,0,67,8],
+"classBendTextAlongCurveParams.html":[9,4,1,0,68],
 "classBendTextAlongCurveParams.html#a071d4cc8a763f2c4490fcfe89516e992":[9,4,1,0,68,9],
 "classBendTextAlongCurveParams.html#a197b31d5c542c2a447420c5dc5ceb697":[9,4,1,0,68,6],
 "classBendTextAlongCurveParams.html#a263ba9eac6d558a77b131fcfc5bc04f5":[9,4,1,0,68,8],
@@ -247,7 +249,5 @@ var NAVTREEINDEX20 =
 "classBox1f.html#a5b3b5828f115d7ce6dd8817b0171bbd8":[9,4,1,0,94,4],
 "classBox1f.html#a5c38a33d8a15412999468988d89b6b50":[9,4,1,0,94,28],
 "classBox1f.html#a5e9ab7ad7b261def2f2b413d444dfd14":[9,4,1,0,94,6],
-"classBox1f.html#a67aab2544c34818e0f13b5ac0f8b6c33":[9,4,1,0,94,5],
-"classBox1f.html#a75d70e480e247314b3ef1458358f54ed":[9,4,1,0,94,1],
-"classBox1f.html#a87b8e919a3d9a6e666e6cff82edd7b41":[9,4,1,0,94,12]
+"classBox1f.html#a67aab2544c34818e0f13b5ac0f8b6c33":[9,4,1,0,94,5]
 };

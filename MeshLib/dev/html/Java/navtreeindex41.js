@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"classmeshlib_1_1DivideMeshWithPlaneParams.html#af6ace7e7047f96609b1a400741fa688b":[9,6,0,0,0,287,13],
 "classmeshlib_1_1DivideMeshWithPlaneParams.html#af6ace7e7047f96609b1a400741fa688b":[9,6,1,0,0,287,13],
 "classmeshlib_1_1DividePointCloudOptionalOutput.html":[9,6,0,0,0,288],
 "classmeshlib_1_1DividePointCloudOptionalOutput.html":[9,6,1,0,0,288],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "classmeshlib_1_1EdgeBitSet.html#a45f2e09614e1230ba6e5e95df3b835ca":[9,6,0,0,0,293,29],
 "classmeshlib_1_1EdgeBitSet.html#a45f2e09614e1230ba6e5e95df3b835ca":[9,6,1,0,0,293,29],
 "classmeshlib_1_1EdgeBitSet.html#a47ee41b11aee70be0419edb3fdb34176":[9,6,0,0,0,293,64],
-"classmeshlib_1_1EdgeBitSet.html#a47ee41b11aee70be0419edb3fdb34176":[9,6,1,0,0,293,64],
-"classmeshlib_1_1EdgeBitSet.html#a4b7c4f7733650b4409882043883dfa83":[9,6,0,0,0,293,6]
+"classmeshlib_1_1EdgeBitSet.html#a47ee41b11aee70be0419edb3fdb34176":[9,6,1,0,0,293,64]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX29 =
 {
+"classmeshlib_1_1ColorMapAggregator__MR__UndirectedEdgeTag__PartialColorMap.html#a12ccba9cdd9af5b46268998bdf81bc3d":[9,6,0,0,0,211,8],
 "classmeshlib_1_1ColorMapAggregator__MR__UndirectedEdgeTag__PartialColorMap.html#a12ccba9cdd9af5b46268998bdf81bc3d":[9,6,1,0,0,211,8],
 "classmeshlib_1_1ColorMapAggregator__MR__UndirectedEdgeTag__PartialColorMap.html#a1bca99d7c4e9fb17e5919caf019fd87c":[9,6,0,0,0,211,4],
 "classmeshlib_1_1ColorMapAggregator__MR__UndirectedEdgeTag__PartialColorMap.html#a1bca99d7c4e9fb17e5919caf019fd87c":[9,6,1,0,0,211,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX29 =
 "classmeshlib_1_1Cone3ApproximationParams.html#aa9ecf60ce6acd3fe82b9cf3eadbe0a35":[9,6,0,0,0,220,10],
 "classmeshlib_1_1Cone3ApproximationParams.html#aa9ecf60ce6acd3fe82b9cf3eadbe0a35":[9,6,1,0,0,220,10],
 "classmeshlib_1_1Cone3ApproximationParams.html#ab5649f139b2c06c005f47fd6c31fdf6d":[9,6,0,0,0,220,1],
-"classmeshlib_1_1Cone3ApproximationParams.html#ab5649f139b2c06c005f47fd6c31fdf6d":[9,6,1,0,0,220,1],
-"classmeshlib_1_1Cone3ApproximationParams.html#ab8b869bd266e500ae056e19aeeca3417":[9,6,0,0,0,220,7]
+"classmeshlib_1_1Cone3ApproximationParams.html#ab5649f139b2c06c005f47fd6c31fdf6d":[9,6,1,0,0,220,1]
 };

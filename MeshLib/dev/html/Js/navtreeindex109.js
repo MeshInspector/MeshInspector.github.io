@@ -1,5 +1,16 @@
 var NAVTREEINDEX109 =
 {
+"classstd__optional__MR__Box1f.html#aa619ebbf3eee22de1f36576a5428f5f7":[9,4,1,0,941,6],
+"classstd__optional__MR__Box1f.html#ac5782cdd68cf381a0d4a3e7fd84066ee":[9,4,1,0,941,7],
+"classstd__optional__MR__Box1f.html#af1c719f9e5d6f29b96a4cd51219270ea":[9,4,1,0,941,5],
+"classstd__optional__MR__Box1f.html#af3c6872f8784e236f68d1c8e1dec3cd6":[9,4,1,0,941,4],
+"classstd__optional__MR__Color.html":[9,4,1,0,944],
+"classstd__optional__MR__Color.html#a08f6fa6106e7392b573658466eaf80af":[9,4,1,0,944,6],
+"classstd__optional__MR__Color.html#a3b06e8dd5313d94bdcec320116812220":[9,4,1,0,944,0],
+"classstd__optional__MR__Color.html#a48aa1a62db53a7457e9de2621b5554b2":[9,4,1,0,944,4],
+"classstd__optional__MR__Color.html#a502e7e048e17ae9cbb9c468694773c78":[9,4,1,0,944,2],
+"classstd__optional__MR__Color.html#a5c384ac0802c0678fe7578483cf9b5be":[9,4,1,0,944,5],
+"classstd__optional__MR__Color.html#a5d7c7c87c229010dc8d5c71f350a0948":[9,4,1,0,944,3],
 "classstd__optional__MR__Color.html#a61aaf4f5e9fd8ff65b56452e4ffde1e2":[9,4,1,0,944,1],
 "classstd__optional__MR__Color.html#af1f595b343daa081008e9190f3726323":[9,4,1,0,944,7],
 "classstd__optional__MR__Cone3d.html":[9,4,1,0,945],
@@ -238,16 +249,5 @@ var NAVTREEINDEX109 =
 "classstd__optional__MR__TriIntersectResult.html#a721c081e045d1fdcc64bf33ee1fa3ed6":[9,4,1,0,972,6],
 "classstd__optional__MR__TriIntersectResult.html#ab25bf3c76c95d18dee306d53be141d63":[9,4,1,0,972,4],
 "classstd__optional__MR__TriIntersectResult.html#accfaf9d4ac43c4f7889e8f34f4c0e2a5":[9,4,1,0,972,0],
-"classstd__optional__MR__TriIntersectResult.html#acdead832b370813715d4bd7bbd198849":[9,4,1,0,972,5],
-"classstd__optional__MR__TriIntersectResult.html#af26c39ff48a625a2c33b5bd11eacff99":[9,4,1,0,972,3],
-"classstd__optional__MR__TriIntersectResult.html#af87a184808da8f57f4a9e095665ee814":[9,4,1,0,972,2],
-"classstd__optional__MR__Triangulation.html":[9,4,1,0,971],
-"classstd__optional__MR__Triangulation.html#a085acf9f9837fe57ac4467bc4bd1797c":[9,4,1,0,971,5],
-"classstd__optional__MR__Triangulation.html#a0a06da58e23c7a6f5259e5b7e20c8c52":[9,4,1,0,971,0],
-"classstd__optional__MR__Triangulation.html#a19b99c393809e526332e3d07f15dcd94":[9,4,1,0,971,4],
-"classstd__optional__MR__Triangulation.html#a3a540a57f87a69d67a6ea896fafe6acc":[9,4,1,0,971,1],
-"classstd__optional__MR__Triangulation.html#a679adf90770c85b7ceb4baccc6c652df":[9,4,1,0,971,3],
-"classstd__optional__MR__Triangulation.html#a6e968ad8e4499e5f542681204398f649":[9,4,1,0,971,6],
-"classstd__optional__MR__Triangulation.html#aab735506884daf97d2545638d634d9c6":[9,4,1,0,971,2],
-"classstd__optional__MR__Triangulation.html#afe3b3eab9647ad5d41a897d0a183aa34":[9,4,1,0,971,7]
+"classstd__optional__MR__TriIntersectResult.html#acdead832b370813715d4bd7bbd198849":[9,4,1,0,972,5]
 };
