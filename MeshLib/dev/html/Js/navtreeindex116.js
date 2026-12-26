@@ -1,16 +1,5 @@
 var NAVTREEINDEX116 =
 {
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts.html#aa84db630102881ea0a3d18ef4bd19fd0":[9,4,1,0,1103,2],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts.html#aa84db630102881ea0a3d18ef4bd19fd0":[9,4,1,0,1103,3],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts.html#aab927c0632e3a2fac5fa5ab6bb0b18d1":[9,4,1,0,1103,5],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts.html#aab96cd2cf4315eacefcdc55db49f564f":[9,4,1,0,1103,14],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts.html#aadb43e2a622580b75e3795768dd7a92f":[9,4,1,0,1103,6],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts.html#abc6d0524a2fc7988b160972d6f6310f0":[9,4,1,0,1103,1],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts.html#ad8547ef2843166fd731ebaf05d6839f2":[9,4,1,0,1103,4],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html":[9,4,1,0,1104],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a0ed5c6931fe38c184d8c1d1cd7c47695":[9,4,1,0,1104,5],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a11a256cbecc50e3d1d32b7bc9a500e39":[9,4,1,0,1104,9],
-"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a1daecb3e72fdbf3cac88dd8806bae16b":[9,4,1,0,1104,13],
 "classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a21ef993ecc7a75cd320b40c0dad638f4":[9,4,1,0,1104,12],
 "classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a37d58edf68b75dd6bebf3eb77bea1718":[9,4,1,0,1104,7],
 "classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a3e98ddceccfb440782c054621a04dc70":[9,4,1,0,1104,6],
@@ -249,5 +238,16 @@ var NAVTREEINDEX116 =
 "classstd__shared__ptr__MR__ObjectLines.html#aff647d39d8013c53c8683dcc83349be1":[9,4,1,0,1118,4],
 "classstd__shared__ptr__MR__ObjectLinesHolder.html":[9,4,1,0,1119],
 "classstd__shared__ptr__MR__ObjectLinesHolder.html#a1c1719daa076426bae1149c28f2d16c0":[9,4,1,0,1119,2],
-"classstd__shared__ptr__MR__ObjectLinesHolder.html#a361419b87b335c0ac26267e06fcff75b":[9,4,1,0,1119,9]
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a361419b87b335c0ac26267e06fcff75b":[9,4,1,0,1119,9],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a47f6e651bbcdedc2dfd860805be47637":[9,4,1,0,1119,6],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a56e62e060cfc8490a228e686796d1c3e":[9,4,1,0,1119,4],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a592a1d4ec8ed5e949fc27573ecca1303":[9,4,1,0,1119,8],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a666ab752d47e690d86fd5ff6797f81a8":[9,4,1,0,1119,0],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a7367c83a2b9c903da678cabeec95a809":[9,4,1,0,1119,10],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a887beb15099a45df1a8ff1841a671fcc":[9,4,1,0,1119,11],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#a96cd4863c40c363ea4485498ce327ca8":[9,4,1,0,1119,5],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#aa9c78e21d3f12540ed8f036490ebdebb":[9,4,1,0,1119,3],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#ad5199ecb1a32295a6503fc950757a95a":[9,4,1,0,1119,13],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#ad7109fcb540e6deeaef72f1cd20bb9ad":[9,4,1,0,1119,14],
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#ad8da9a1f184914dd95a493177e4b2322":[9,4,1,0,1119,7]
 };

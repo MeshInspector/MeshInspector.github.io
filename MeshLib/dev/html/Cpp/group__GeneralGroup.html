@@ -416,8 +416,6 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3ACylinderObject" id="r_MR_3A_3ACylinderObject"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1CylinderObject.html">MR::CylinderObject</a></td></tr>
 <tr class="memitem:MR_3A_3ADenseBox" id="r_MR_3A_3ADenseBox"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1DenseBox.html">MR::DenseBox</a></td></tr>
 <tr class="memitem:MR_3A_3ADipole" id="r_MR_3A_3ADipole"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1Dipole.html">MR::Dipole</a></td></tr>
-<tr class="memitem:MR_3A_3AWindingNumberInBall" id="r_MR_3A_3AWindingNumberInBall"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1WindingNumberInBall.html">MR::WindingNumberInBall</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">the limits of winding number in a ball  <a href="structMR_1_1WindingNumberInBall.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ADirectoryIterator" id="r_MR_3A_3ADirectoryIterator"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1DirectoryIterator.html">MR::DirectoryIterator</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">iterator of directory items that will save any errors in (ec) instead of throwing exceptions  <a href="structMR_1_1DirectoryIterator.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3ADirectory" id="r_MR_3A_3ADirectory"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1Directory.html">MR::Directory</a></td></tr>
@@ -4673,9 +4671,6 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga8fedddf735f8ee4a84207200eb0d9b6a"><td class="mdescLeft">&#160;</td><td class="mdescRight">calculates the dipoles of all nodes of given <a class="el" href="classMR_1_1AABBTree.html">AABBTree</a> of the mesh, a leaf has one dipole for all its triangles  <br /></td></tr>
 <tr class="memitem:ga6183b53e85b58b3c7c8e78c383c4be15" id="r_ga6183b53e85b58b3c7c8e78c383c4be15"><td class="memItemLeft" align="right" valign="top">Dipoles&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6183b53e85b58b3c7c8e78c383c4be15">MR::calcDipoles</a> (const <a class="el" href="classMR_1_1AABBTree.html">AABBTree</a> &amp;tree, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh)</td></tr>
 <tr class="memitem:gac27f9510340528d33d307b37dfa40ade" id="r_gac27f9510340528d33d307b37dfa40ade"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac27f9510340528d33d307b37dfa40ade">MR::calcFastWindingNumber</a> (const Dipoles &amp;dipoles, const <a class="el" href="classMR_1_1AABBTree.html">AABBTree</a> &amp;tree, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const Vector3f &amp;q, float beta, FaceId skipFace)</td></tr>
-<tr class="memitem:gad96e97afc1244e2771165b1edfb49e2a" id="r_gad96e97afc1244e2771165b1edfb49e2a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad96e97afc1244e2771165b1edfb49e2a">MR::WindingNumberInBall::isSameSide</a> (float threshold) const</td></tr>
-<tr class="memdesc:gad96e97afc1244e2771165b1edfb49e2a"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the winding number is on the same side of given threshold in all points of the ball, see the limitation in <a class="el" href="#ga0b0bc0f8f380686dc21ebb6e01bc7d4a">approxError</a>  <br /></td></tr>
-<tr class="memitem:gaaa4ef53e2b2d9c2201ce952353b32567" id="r_gaaa4ef53e2b2d9c2201ce952353b32567"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1WindingNumberInBall.html">WindingNumberInBall</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaaa4ef53e2b2d9c2201ce952353b32567">MR::calcFastWindingNumberInBall</a> (const Dipoles &amp;dipoles, const <a class="el" href="classMR_1_1AABBTree.html">AABBTree</a> &amp;tree, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const Vector3f &amp;q, float radius, float distToMesh, float beta)</td></tr>
 <tr class="memitem:ga97ffa4ef6cc99e6cfa211a4bed48c6f4" id="r_ga97ffa4ef6cc99e6cfa211a4bed48c6f4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DirectoryIterator.html">DirectoryIterator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga97ffa4ef6cc99e6cfa211a4bed48c6f4">MR::DirectoryIterator::operator++</a> ()</td></tr>
 <tr class="memitem:ga0614a693a34cc58e9e59902bf38e38ef" id="r_ga0614a693a34cc58e9e59902bf38e38ef"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0614a693a34cc58e9e59902bf38e38ef">MR::DirectoryIterator::operator*</a> () const</td></tr>
 <tr class="memitem:gaf1ca3bdb83138eed5c4e5dd621505ffb" id="r_gaf1ca3bdb83138eed5c4e5dd621505ffb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DirectoryRecursiveIterator.html">DirectoryRecursiveIterator</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf1ca3bdb83138eed5c4e5dd621505ffb">MR::DirectoryRecursiveIterator::operator++</a> ()</td></tr>
@@ -12191,8 +12186,7 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:gaed72deb95016a3c136004932e83ae969" id="r_gaed72deb95016a3c136004932e83ae969"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#gaca8f320dcad99106733dac816166c000">SimpleVolumeMinMax</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaed72deb95016a3c136004932e83ae969">MR::meshToDistanceVolume</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1MeshToDistanceVolumeParams.html">MeshToDistanceVolumeParams</a> &amp;params)</td></tr>
 <tr class="memdesc:gaed72deb95016a3c136004932e83ae969"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes SimpleVolume filled with (signed or unsigned) distances from <a class="el" href="structMR_1_1Mesh.html">Mesh</a> with given settings  <br /></td></tr>
 <tr class="memitem:gaf240d29116bdd27249c44e9978b98541" id="r_gaf240d29116bdd27249c44e9978b98541"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaf5e12b5511f0ccaffdaa09477d3a83a8">FunctionVolume</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf240d29116bdd27249c44e9978b98541">MR::meshToDistanceFunctionVolume</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1MeshToDistanceVolumeParams.html">MeshToDistanceVolumeParams</a> &amp;params)</td></tr>
-<tr class="memitem:ga6007d997973a6867242771f55dc70908" id="r_ga6007d997973a6867242771f55dc70908"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#gaf5e12b5511f0ccaffdaa09477d3a83a8">FunctionVolume</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6007d997973a6867242771f55dc70908">MR::meshToDistanceFunctionVolumeWithProgress</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1MeshToDistanceVolumeParams.html">MeshToDistanceVolumeParams</a> &amp;params, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;prepareCb)</td></tr>
-<tr class="memdesc:ga6007d997973a6867242771f55dc70908"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as <a class="el" href="#gaf240d29116bdd27249c44e9978b98541">meshToDistanceFunctionVolume</a>, but the preparation before return reports its progress in <code class="param">prepareCb</code> (not called if there is nothing to report) and can be canceled by it  <br /></td></tr>
+<tr class="memdesc:gaf240d29116bdd27249c44e9978b98541"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes FunctionVolume representing (signed or unsigned) distances from <a class="el" href="structMR_1_1Mesh.html">Mesh</a> with given settings  <br /></td></tr>
 <tr class="memitem:ga03b89c7f5f3a6ea810077d91c14c98b5" id="r_ga03b89c7f5f3a6ea810077d91c14c98b5"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; SimpleBinaryVolume &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga03b89c7f5f3a6ea810077d91c14c98b5">MR::makeCloseToMeshVolume</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1CloseToMeshVolumeParams.html">CloseToMeshVolumeParams</a> &amp;params)</td></tr>
 <tr class="memdesc:ga03b89c7f5f3a6ea810077d91c14c98b5"><td class="mdescLeft">&#160;</td><td class="mdescRight">makes a binary volume with close-to-surface predicate values according to the given parameters  <br /></td></tr>
 <tr class="memitem:gad2a0f095b14cd7fd73b9ab7667899bd7" id="r_gad2a0f095b14cd7fd73b9ab7667899bd7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; SimpleBinaryVolume &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad2a0f095b14cd7fd73b9ab7667899bd7">MR::makeInsideMeshVolume</a> (const MeshPart &amp;mp, const <a class="el" href="structMR_1_1DistanceVolumeParams.html">DistanceVolumeParams</a> &amp;params, <a class="el" href="#ga7da18eadf0576c3cb0a3c42de2f106db">InsideMeshRule</a> rule=<a class="el" href="#gga7da18eadf0576c3cb0a3c42de2f106dba4e54356eb1e29dcab78f68189add6f1e">InsideMeshRule::OddCrossings</a>)</td></tr>
@@ -12887,11 +12881,6 @@ Variables</h2></td></tr>
 <tr class="memitem:gaae5226baaa9fd2fef60b3940f4d0951f" id="r_gaae5226baaa9fd2fef60b3940f4d0951f"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaae5226baaa9fd2fef60b3940f4d0951f">MR::Dipole::area</a> = 0</td></tr>
 <tr class="memitem:ga804c3991b7713194228966805194c66a" id="r_ga804c3991b7713194228966805194c66a"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga804c3991b7713194228966805194c66a">MR::Dipole::dirArea</a></td></tr>
 <tr class="memitem:ga778dc3bfc3f81905b9e4922c640bb584" id="r_ga778dc3bfc3f81905b9e4922c640bb584"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga778dc3bfc3f81905b9e4922c640bb584">MR::Dipole::rr</a> = 0</td></tr>
-<tr class="memitem:gaca332ff8732f313b4e95351d67aef5a5" id="r_gaca332ff8732f313b4e95351d67aef5a5"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaca332ff8732f313b4e95351d67aef5a5">MR::WindingNumberInBall::center</a> = 0</td></tr>
-<tr class="memdesc:gaca332ff8732f313b4e95351d67aef5a5"><td class="mdescLeft">&#160;</td><td class="mdescRight">the winding number in the center of the ball  <br /></td></tr>
-<tr class="memitem:ga2c5313f1885e1a447782bd7e957b93b8" id="r_ga2c5313f1885e1a447782bd7e957b93b8"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2c5313f1885e1a447782bd7e957b93b8">MR::WindingNumberInBall::maxDiff</a> = 0</td></tr>
-<tr class="memdesc:ga2c5313f1885e1a447782bd7e957b93b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">maximal difference between the winding numbers in any point of the ball and in its center, if they were computed precisely  <br /></td></tr>
-<tr class="memitem:ga0b0bc0f8f380686dc21ebb6e01bc7d4a" id="r_ga0b0bc0f8f380686dc21ebb6e01bc7d4a"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0b0bc0f8f380686dc21ebb6e01bc7d4a">MR::WindingNumberInBall::approxError</a> = 0</td></tr>
 <tr class="memitem:ga43d198bfa65499a30571596ae9d9b943" id="r_ga43d198bfa65499a30571596ae9d9b943"><td class="memItemLeft" align="right" valign="top">std::filesystem::directory_iterator&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga43d198bfa65499a30571596ae9d9b943">MR::DirectoryIterator::it</a></td></tr>
 <tr class="memitem:ga4d7767889be907087117c4ee9fd0789d" id="r_ga4d7767889be907087117c4ee9fd0789d"><td class="memItemLeft" align="right" valign="top">std::error_code &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4d7767889be907087117c4ee9fd0789d">MR::DirectoryIterator::ec</a></td></tr>
 <tr class="memitem:ga65306e29fafdd199b5c607289be0a79c" id="r_ga65306e29fafdd199b5c607289be0a79c"><td class="memItemLeft" align="right" valign="top">std::filesystem::path&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga65306e29fafdd199b5c607289be0a79c">MR::Directory::dir</a></td></tr>
@@ -42913,68 +42902,6 @@ template&lt;typename T, typename P&gt; </div>
   <table class="params">
     <tr><td class="paramname">beta</td><td>determines the precision of the approximation: the more the better, recommended value 2 or more; if distance from q to the center of some triangle group is more than beta times the distance from the center to most distance triangle in the group then we use approximate formula the triangles of a leaf with not good enough approximation by its dipole are summed exactly; </td></tr>
     <tr><td class="paramname">skipFace</td><td>this triangle (if it is close to <code class="param">q</code>) will be skipped from summation </td></tr>
-  </table>
-  </dd>
-</dl>
-
-</div>
-</div>
-<a id="gaaa4ef53e2b2d9c2201ce952353b32567" name="gaaa4ef53e2b2d9c2201ce952353b32567"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaaa4ef53e2b2d9c2201ce952353b32567">&#9670;&#160;</a></span>calcFastWindingNumberInBall()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="structMR_1_1WindingNumberInBall.html">WindingNumberInBall</a> MR::calcFastWindingNumberInBall </td>
-          <td>(</td>
-          <td class="paramtype">const Dipoles &amp;</td>          <td class="paramname"><span class="paramname"><em>dipoles</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="classMR_1_1AABBTree.html">AABBTree</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>tree</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const Vector3f &amp;</td>          <td class="paramname"><span class="paramname"><em>q</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>distToMesh</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>beta</em></span>&#160;)</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRDipole_8h.html">MRMesh/MRDipole.h</a>&gt;</code></p>
-<p>computes approximate winding number at <code class="param">q</code> as <a class="el" href="#gac27f9510340528d33d307b37dfa40ade">calcFastWindingNumber</a> does, and estimates how much it can change within given radius from <code class="param">q</code> </p><dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramname">distToMesh</td><td>the distance from <code class="param">q</code> to the mesh, must be more than radius </td></tr>
   </table>
   </dd>
 </dl>
@@ -121615,35 +121542,6 @@ template&lt;typename I&gt; </div>
 
 </div>
 </div>
-<a id="gad96e97afc1244e2771165b1edfb49e2a" name="gad96e97afc1244e2771165b1edfb49e2a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad96e97afc1244e2771165b1edfb49e2a">&#9670;&#160;</a></span>isSameSide()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool MR::WindingNumberInBall::isSameSide </td>
-          <td>(</td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>threshold</em></span></td><td>)</td>
-          <td> const</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel nodiscard">nodiscard</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRDipole_8h.html">MRMesh/MRDipole.h</a>&gt;</code></p>
-
-<p>returns true if the winding number is on the same side of given threshold in all points of the ball, see the limitation in <a class="el" href="#ga0b0bc0f8f380686dc21ebb6e01bc7d4a">approxError</a> </p>
-
-</div>
-</div>
 <a id="ga3af61c19b91ea2126bb2ffdea304cba9" name="ga3af61c19b91ea2126bb2ffdea304cba9"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga3af61c19b91ea2126bb2ffdea304cba9">&#9670;&#160;</a></span>isSavedDialogPositionsEnabled()</h2>
 
@@ -132625,37 +132523,8 @@ template&lt;typename RegionTag&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMeshToDistanceVolume_8h.html">MRVoxels/MRMeshToDistanceVolume.h</a>&gt;</code></p>
-<p>makes FunctionVolume representing (signed or unsigned) distances from <a class="el" href="structMR_1_1Mesh.html">Mesh</a> with given settings; params.vol.cb is ignored: the preparation before return reports no progress and cannot be canceled </p>
 
-</div>
-</div>
-<a id="ga6007d997973a6867242771f55dc70908" name="ga6007d997973a6867242771f55dc70908"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6007d997973a6867242771f55dc70908">&#9670;&#160;</a></span>meshToDistanceFunctionVolumeWithProgress()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="#gaf5e12b5511f0ccaffdaa09477d3a83a8">FunctionVolume</a> &gt; MR::meshToDistanceFunctionVolumeWithProgress </td>
-          <td>(</td>
-          <td class="paramtype">const MeshPart &amp;</td>          <td class="paramname"><span class="paramname"><em>mp</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="structMR_1_1MeshToDistanceVolumeParams.html">MeshToDistanceVolumeParams</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>prepareCb</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRMeshToDistanceVolume_8h.html">MRVoxels/MRMeshToDistanceVolume.h</a>&gt;</code></p>
-
-<p>same as <a class="el" href="#gaf240d29116bdd27249c44e9978b98541">meshToDistanceFunctionVolume</a>, but the preparation before return reports its progress in <code class="param">prepareCb</code> (not called if there is nothing to report) and can be canceled by it </p>
+<p>makes FunctionVolume representing (signed or unsigned) distances from <a class="el" href="structMR_1_1Mesh.html">Mesh</a> with given settings </p>
 
 </div>
 </div>
@@ -217898,21 +217767,6 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="ga0b0bc0f8f380686dc21ebb6e01bc7d4a" name="ga0b0bc0f8f380686dc21ebb6e01bc7d4a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga0b0bc0f8f380686dc21ebb6e01bc7d4a">&#9670;&#160;</a></span>approxError</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float MR::WindingNumberInBall::approxError = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>the margin for the errors of fast winding number in the center and in any other point of the ball, and of its gradient; it was selected experimentally for a surface with one layer and depends only on beta, but the errors also grow with the number of overlapping layers, so for them, mostly with beta below 2, calcFastWindingNumber in some points can be on another side of the threshold than <a class="el" href="#gad96e97afc1244e2771165b1edfb49e2a">isSameSide</a> promises </p>
-
-</div>
-</div>
 <a id="gacaf374ee91304204bb3990d59a7d32fc" name="gacaf374ee91304204bb3990d59a7d32fc"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gacaf374ee91304204bb3990d59a7d32fc">&#9670;&#160;</a></span>arcCenter</h2>
 
@@ -221010,7 +220864,7 @@ template&lt;typename T, typename = void&gt; </div>
 </div>
 </div>
 <a id="gac2c803f24782033284e75272d9eab0dd" name="gac2c803f24782033284e75272d9eab0dd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac2c803f24782033284e75272d9eab0dd">&#9670;&#160;</a></span>center <span class="overload">[1/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac2c803f24782033284e75272d9eab0dd">&#9670;&#160;</a></span>center <span class="overload">[1/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221028,7 +220882,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga5e71fc8c21dfd0a8c9e7a6f123e1cb4e" name="ga5e71fc8c21dfd0a8c9e7a6f123e1cb4e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5e71fc8c21dfd0a8c9e7a6f123e1cb4e">&#9670;&#160;</a></span>center <span class="overload">[2/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga5e71fc8c21dfd0a8c9e7a6f123e1cb4e">&#9670;&#160;</a></span>center <span class="overload">[2/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221042,7 +220896,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga91d3dbf0ff2458374a036f55e630e693" name="ga91d3dbf0ff2458374a036f55e630e693"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga91d3dbf0ff2458374a036f55e630e693">&#9670;&#160;</a></span>center <span class="overload">[3/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga91d3dbf0ff2458374a036f55e630e693">&#9670;&#160;</a></span>center <span class="overload">[3/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221056,7 +220910,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga066cda1cd4ae46c8b3236007bf1033b1" name="ga066cda1cd4ae46c8b3236007bf1033b1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga066cda1cd4ae46c8b3236007bf1033b1">&#9670;&#160;</a></span>center <span class="overload">[4/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga066cda1cd4ae46c8b3236007bf1033b1">&#9670;&#160;</a></span>center <span class="overload">[4/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221072,7 +220926,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga17291dba0d3768973959e35d4105ceea" name="ga17291dba0d3768973959e35d4105ceea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga17291dba0d3768973959e35d4105ceea">&#9670;&#160;</a></span>center <span class="overload">[5/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga17291dba0d3768973959e35d4105ceea">&#9670;&#160;</a></span>center <span class="overload">[5/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221086,7 +220940,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gad8f2efb34f2d4b1e4b866ad31694dd50" name="gad8f2efb34f2d4b1e4b866ad31694dd50"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad8f2efb34f2d4b1e4b866ad31694dd50">&#9670;&#160;</a></span>center <span class="overload">[6/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad8f2efb34f2d4b1e4b866ad31694dd50">&#9670;&#160;</a></span>center <span class="overload">[6/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221100,7 +220954,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga18a7d723d41c930c5c27dcde10449346" name="ga18a7d723d41c930c5c27dcde10449346"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga18a7d723d41c930c5c27dcde10449346">&#9670;&#160;</a></span>center <span class="overload">[7/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga18a7d723d41c930c5c27dcde10449346">&#9670;&#160;</a></span>center <span class="overload">[7/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221115,7 +220969,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gaa85ef6d1b0b31db4da15d765aaa3aaea" name="gaa85ef6d1b0b31db4da15d765aaa3aaea"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa85ef6d1b0b31db4da15d765aaa3aaea">&#9670;&#160;</a></span>center <span class="overload">[8/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa85ef6d1b0b31db4da15d765aaa3aaea">&#9670;&#160;</a></span>center <span class="overload">[8/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221131,7 +220985,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gacbc9da122212ec41904e71d4e3002cc9" name="gacbc9da122212ec41904e71d4e3002cc9"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacbc9da122212ec41904e71d4e3002cc9">&#9670;&#160;</a></span>center <span class="overload">[9/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gacbc9da122212ec41904e71d4e3002cc9">&#9670;&#160;</a></span>center <span class="overload">[9/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221147,7 +221001,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gac761a3c59ab76b111bb301d71558d5a7" name="gac761a3c59ab76b111bb301d71558d5a7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac761a3c59ab76b111bb301d71558d5a7">&#9670;&#160;</a></span>center <span class="overload">[10/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac761a3c59ab76b111bb301d71558d5a7">&#9670;&#160;</a></span>center <span class="overload">[10/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221163,7 +221017,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="ga4c193ceb1c1b939cfc64830a76720585" name="ga4c193ceb1c1b939cfc64830a76720585"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga4c193ceb1c1b939cfc64830a76720585">&#9670;&#160;</a></span>center <span class="overload">[11/12]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4c193ceb1c1b939cfc64830a76720585">&#9670;&#160;</a></span>center <span class="overload">[11/11]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -221177,22 +221031,6 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>the center of the torus on its axis </p>
-
-</div>
-</div>
-<a id="gaca332ff8732f313b4e95351d67aef5a5" name="gaca332ff8732f313b4e95351d67aef5a5"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaca332ff8732f313b4e95351d67aef5a5">&#9670;&#160;</a></span>center <span class="overload">[12/12]</span></h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float MR::WindingNumberInBall::center = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>the winding number in the center of the ball </p>
 
 </div>
 </div>
@@ -230140,7 +229978,6 @@ not recommended in most cases </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>only for <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a> in meshToDistanceVolume: computes the whole volume (e.g. on GPU); if not specified, then the volume is computed on CPU, which is faster than to pass <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a> here </p>
 
 </div>
 </div>
@@ -230155,7 +229992,7 @@ not recommended in most cases </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>defines particular implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings; if it is not specified, then <a class="el" href="#ga9451ab00d17418a216cab567f73b88ac">offsetMesh</a> uses default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a>, and <a class="el" href="#ga42b92910a7734fa4c09a695c946266f7">mcOffsetMesh</a> and <a class="el" href="#gacda5330d3946fce8cbf441e6f2d257b8">sharpOffsetMesh</a> compute windings on CPU, for whole blocks of voxels where possible this only used if signDetectionMode == <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a>, otherwise it is ignored providing this will disable memoryEfficient (as if memoryEfficient == false) </p>
+<p>defines particular implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings. If it is not specified, default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a> is used this only used if signDetectionMode == <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a>, otherwise it is ignored providing this will disable memoryEfficient (as if memoryEfficient == false) </p>
 
 </div>
 </div>
@@ -230170,7 +230007,7 @@ not recommended in most cases </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>defines particular implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, then default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a> is used in <a class="el" href="#ggaaa631c02105f2a8fa6fe24c7873e8d98ae510cdf33cd497134b47b9316314d4b4" title="create mesh using dual marching cubes from OpenVDB library (supports only Unsigned,...">OffsetMode::Smooth</a>, and in other modes the windings are computed on CPU, for whole blocks of voxels where possible </p>
+<p>defines particular implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a> is used </p>
 
 </div>
 </div>
@@ -234665,22 +234502,6 @@ template&lt;typename V&gt; </div>
       </table>
 </div><div class="memdoc">
 <p>a curved surface is rejected if the normals of more than this fraction of the area of the region deviate from the normals of the surface by more than maxNormalAngle, e.g. a thin cylinder fitted to a small bump </p>
-
-</div>
-</div>
-<a id="ga2c5313f1885e1a447782bd7e957b93b8" name="ga2c5313f1885e1a447782bd7e957b93b8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2c5313f1885e1a447782bd7e957b93b8">&#9670;&#160;</a></span>maxDiff</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">float MR::WindingNumberInBall::maxDiff = 0</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p>maximal difference between the winding numbers in any point of the ball and in its center, if they were computed precisely </p>
 
 </div>
 </div>

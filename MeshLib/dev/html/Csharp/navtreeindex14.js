@@ -1,7 +1,5 @@
 var NAVTREEINDEX14 =
 {
-"classMR_1_1BSplineSurfaceFitSettings.html":[9,3,0,0,0,148],
-"classMR_1_1BSplineSurfaceFitSettings.html#a390294b7f50686c89a3c5bd0c9a1601e":[9,3,0,0,0,148,8],
 "classMR_1_1BSplineSurfaceFitSettings.html#a442be8ec1890a0037620e2cbaf4f5d6a":[9,3,0,0,0,148,0],
 "classMR_1_1BSplineSurfaceFitSettings.html#a623d958868493d036536b6b644757b72":[9,3,0,0,0,148,3],
 "classMR_1_1BSplineSurfaceFitSettings.html#a8eb80d176ccba1e6d13f1bb5149fea4e":[9,3,0,0,0,148,4],
@@ -249,5 +247,7 @@ var NAVTREEINDEX14 =
 "classMR_1_1BooleanPreCutResult.html#a7c03684c0d1803ea8482a97aa5615f4c":[9,3,0,0,0,62,9],
 "classMR_1_1BooleanPreCutResult.html#a91cfd94775002d70a82159e15d2c3cf6":[9,3,0,0,0,62,6],
 "classMR_1_1BooleanPreCutResult.html#aac3507e8def6bc3c0e1acf7b3dff3783":[9,3,0,0,0,62,4],
-"classMR_1_1BooleanPreCutResult.html#aafa65f5408cbbb0002470b0d37bb7c97":[9,3,0,0,0,62,1]
+"classMR_1_1BooleanPreCutResult.html#aafa65f5408cbbb0002470b0d37bb7c97":[9,3,0,0,0,62,1],
+"classMR_1_1BooleanPreCutResult.html#ac6c1dd0d0614b6d4610727506d0a1ea8":[9,3,0,0,0,62,11],
+"classMR_1_1BooleanPreCutResult.html#ad95b7991fa790ca489f351c3dd21c528":[9,3,0,0,0,62,5]
 };

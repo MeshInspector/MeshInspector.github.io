@@ -1,6 +1,5 @@
 var NAVTREEINDEX102 =
 {
-"classmeshlib_1_1ObjectVoxels.html#aca551b752fdbeae4b84bd8eaac1777be":[9,6,0,0,0,731,56],
 "classmeshlib_1_1ObjectVoxels.html#aca551b752fdbeae4b84bd8eaac1777be":[9,6,1,0,0,731,56],
 "classmeshlib_1_1ObjectVoxels.html#acac9e75b39dc27044ebf338a93ac845d":[9,6,0,0,0,731,43],
 "classmeshlib_1_1ObjectVoxels.html#acac9e75b39dc27044ebf338a93ac845d":[9,6,1,0,0,731,43],
@@ -249,5 +248,6 @@ var NAVTREEINDEX102 =
 "classmeshlib_1_1OffsetContoursOrigins.html#afb90be1071e6a5bb6c513ad38350b331":[9,6,0,0,0,749,13],
 "classmeshlib_1_1OffsetContoursOrigins.html#afb90be1071e6a5bb6c513ad38350b331":[9,6,1,0,0,749,13],
 "classmeshlib_1_1OffsetContoursParams.html":[9,6,0,0,0,750],
-"classmeshlib_1_1OffsetContoursParams.html":[9,6,1,0,0,750]
+"classmeshlib_1_1OffsetContoursParams.html":[9,6,1,0,0,750],
+"classmeshlib_1_1OffsetContoursParams.html#a043fbfbbcf3b403f45d614785b2b43dc":[9,6,0,0,0,750,1]
 };

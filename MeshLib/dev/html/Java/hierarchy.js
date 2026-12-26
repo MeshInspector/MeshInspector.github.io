@@ -891,7 +891,6 @@ var hierarchy =
         [ "meshlib.WeightedVertexd", "classmeshlib_1_1WeightedVertexd.html", null ],
         [ "meshlib.WholeEdgeBMap", "classmeshlib_1_1WholeEdgeBMap.html", null ],
         [ "meshlib.WholeEdgeMap", "classmeshlib_1_1WholeEdgeMap.html", null ],
-        [ "meshlib.WindingNumberInBall", "classmeshlib_1_1WindingNumberInBall.html", null ],
         [ "meshlib.ZCompensateParams", "classmeshlib_1_1ZCompensateParams.html", null ],
         [ "meshlib.ZlibCompressParams", "classmeshlib_1_1ZlibCompressParams.html", null ],
         [ "meshlib.ZlibCompressStats", "classmeshlib_1_1ZlibCompressStats.html", null ],

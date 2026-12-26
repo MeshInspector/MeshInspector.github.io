@@ -1,7 +1,5 @@
 var NAVTREEINDEX45 =
 {
-"classMR_1_1Const__DistanceMeasurementObject.html#a4aad240e2c6aa58282922ef91fc47d18":[9,3,0,0,0,417,55],
-"classMR_1_1Const__DistanceMeasurementObject.html#a4c78cd33168906737d581d03f4ec3ef4":[9,3,0,0,0,417,24],
 "classMR_1_1Const__DistanceMeasurementObject.html#a4eb1f35d16be86e8d9ed65aac04d913d":[9,3,0,0,0,417,68],
 "classMR_1_1Const__DistanceMeasurementObject.html#a64a0b8e0264106c90ee237489a10598f":[9,3,0,0,0,417,47],
 "classMR_1_1Const__DistanceMeasurementObject.html#a666aaeb281c42a467c2d33ec2aa408d1":[9,3,0,0,0,417,69],
@@ -249,5 +247,7 @@ var NAVTREEINDEX45 =
 "classMR_1_1Const__EdgeBitSet.html#a348d9e9b236e5e518e72baed042b4533":[9,3,0,0,0,425,49],
 "classMR_1_1Const__EdgeBitSet.html#a34a73afe941c35fc42015f292657d6c0":[9,3,0,0,0,425,19],
 "classMR_1_1Const__EdgeBitSet.html#a3a1afbf366be763e118c65a83b460a85":[9,3,0,0,0,425,18],
-"classMR_1_1Const__EdgeBitSet.html#a3ba9629639d181ff82e64c6570dbda92":[9,3,0,0,0,425,28]
+"classMR_1_1Const__EdgeBitSet.html#a3ba9629639d181ff82e64c6570dbda92":[9,3,0,0,0,425,28],
+"classMR_1_1Const__EdgeBitSet.html#a401e2a3eca770322698bcc8dea1f7f35":[9,3,0,0,0,425,43],
+"classMR_1_1Const__EdgeBitSet.html#a4111016874fc3f86f6ec66044068b306":[9,3,0,0,0,425,7]
 };

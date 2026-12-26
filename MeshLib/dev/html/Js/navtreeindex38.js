@@ -1,7 +1,5 @@
 var NAVTREEINDEX38 =
 {
-"classFreeFormBestFit.html#a711d0287dd6057bbf0baa8b4e0ad3912":[9,4,1,0,402,1],
-"classFreeFormBestFit.html#a946a3c6a12cd3fd0fe08c80a292aec8b":[9,4,1,0,402,2],
 "classFreeFormBestFit.html#aa1f29589f6d0524a01afb2a090b5cc93":[9,4,1,0,402,7],
 "classFreeFormBestFit.html#ab210d747b3770f17163676d9412bda31":[9,4,1,0,402,8],
 "classFreeFormBestFit.html#ac5d367a523240115e00629b0e4000484":[9,4,1,0,402,3],
@@ -249,5 +247,7 @@ var NAVTREEINDEX38 =
 "classGraphEdgeBitSet.html#ad9bd5e444ba935b63c33f401f5029d75":[9,4,1,0,418,8],
 "classGraphEdgeBitSet.html#adae2e75034066778cccaadbf3514e709":[9,4,1,0,418,83],
 "classGraphEdgeBitSet.html#adf0de171529ebf321b8948e1ae1bf5f1":[9,4,1,0,418,78],
-"classGraphEdgeBitSet.html#ae17776c4caf1afdfb75ce2c8cda832ea":[9,4,1,0,418,41]
+"classGraphEdgeBitSet.html#ae17776c4caf1afdfb75ce2c8cda832ea":[9,4,1,0,418,41],
+"classGraphEdgeBitSet.html#ae2bac6dad2e92c7e496b185ff56a7369":[9,4,1,0,418,31],
+"classGraphEdgeBitSet.html#ae2f829eb771cba337390272626d2fa95":[9,4,1,0,418,26]
 };

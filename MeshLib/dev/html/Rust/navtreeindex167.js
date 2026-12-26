@@ -1,7 +1,5 @@
 var NAVTREEINDEX167 =
 {
-"structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a0aea369c59991683ed5a8dc6acd0b2d9":[9,5,0,0,0,1658,29],
-"structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a0aea369c59991683ed5a8dc6acd0b2d9":[9,5,1,0,0,1645,29],
 "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a0eebd5e919b9e6e87b5589f3ac296f31":[9,5,0,0,0,1658,23],
 "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a0eebd5e919b9e6e87b5589f3ac296f31":[9,5,1,0,0,1645,23],
 "structmeshlib_1_1Vector__std__filesystem__path__MR__TextureId.html#a1bad2d4f8b60eb53a3403942f006a308":[9,5,0,0,0,1658,15],
@@ -249,5 +247,7 @@ var NAVTREEINDEX167 =
 "structmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a6f18348aa0ffbbee8a9b125082602b42":[9,5,0,0,0,1661,26],
 "structmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a6f18348aa0ffbbee8a9b125082602b42":[9,5,1,0,0,1648,26],
 "structmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a7cc2dc5d95464f4f8c5ccca0cf8e0c18":[9,5,0,0,0,1661,7],
-"structmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a7cc2dc5d95464f4f8c5ccca0cf8e0c18":[9,5,1,0,0,1648,7]
+"structmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a7cc2dc5d95464f4f8c5ccca0cf8e0c18":[9,5,1,0,0,1648,7],
+"structmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a8320d90ac719ba323431350721da4d18":[9,5,0,0,0,1661,13],
+"structmeshlib_1_1Vector__unsigned__short__MR__VoxelId.html#a8320d90ac719ba323431350721da4d18":[9,5,1,0,0,1648,13]
 };

@@ -1,17 +1,5 @@
 var NAVTREEINDEX105 =
 {
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#a3cb979f5170fb39fa830f03839f515c8":[9,1,0,0,2,424,7],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#a3cb979f5170fb39fa830f03839f515c8":[9,1,1,0,2,424,7],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#a439890af09a06814edfbba7d20722e83":[9,1,0,0,2,424,6],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#a439890af09a06814edfbba7d20722e83":[9,1,1,0,2,424,6],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#aa1ebca94c2fc3d178e3e808548eaa4e1":[9,1,0,0,2,424,4],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#aa1ebca94c2fc3d178e3e808548eaa4e1":[9,1,1,0,2,424,4],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#ac5c661a00f497cb26f9d3c4dfb519672":[9,1,0,0,2,424,3],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#ac5c661a00f497cb26f9d3c4dfb519672":[9,1,1,0,2,424,3],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#acd7b1d29229eeb52911b5cac25484661":[9,1,0,0,2,424,1],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#acd7b1d29229eeb52911b5cac25484661":[9,1,1,0,2,424,1],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#aee8fc684cbd5aa06de29c2b6fdabe4c7":[9,1,0,0,2,424,2],
-"classmrmeshpy_1_1Const__std__vector__Nesting__NestingResult__Allocator__Nesting__NestingResult.html#aee8fc684cbd5aa06de29c2b6fdabe4c7":[9,1,1,0,2,424,2],
 "classmrmeshpy_1_1Const__std__vector__ObjFaceId__Allocator__ObjFaceId.html":[9,1,0,0,2,425],
 "classmrmeshpy_1_1Const__std__vector__ObjFaceId__Allocator__ObjFaceId.html":[9,1,1,0,2,425],
 "classmrmeshpy_1_1Const__std__vector__ObjFaceId__Allocator__ObjFaceId.html#a32adafea159b85115cf3dd72f0f1145b":[9,1,0,0,2,425,0],
@@ -249,5 +237,17 @@ var NAVTREEINDEX105 =
 "classmrmeshpy_1_1Const__std__vector__PointPair.html#a0c3655e07b6311ee4e4ac2b6e4c2bbbd":[9,1,0,0,2,436,4],
 "classmrmeshpy_1_1Const__std__vector__PointPair.html#a0c3655e07b6311ee4e4ac2b6e4c2bbbd":[9,1,1,0,2,436,4],
 "classmrmeshpy_1_1Const__std__vector__PointPair.html#a59dae0e8c057e607ad27bd831d06bc2d":[9,1,0,0,2,436,9],
-"classmrmeshpy_1_1Const__std__vector__PointPair.html#a59dae0e8c057e607ad27bd831d06bc2d":[9,1,1,0,2,436,9]
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a59dae0e8c057e607ad27bd831d06bc2d":[9,1,1,0,2,436,9],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a5a43d6562329fed6b29402f2f69c47bb":[9,1,0,0,2,436,3],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a5a43d6562329fed6b29402f2f69c47bb":[9,1,1,0,2,436,3],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a5c8db29a51bd7d40440a633d6d5aeafe":[9,1,0,0,2,436,2],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a5c8db29a51bd7d40440a633d6d5aeafe":[9,1,1,0,2,436,2],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a616cca75930a0778c96d86d4de3cae33":[9,1,0,0,2,436,10],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a616cca75930a0778c96d86d4de3cae33":[9,1,1,0,2,436,10],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a87616bb88c12f65d66608bfecb6659dc":[9,1,0,0,2,436,5],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a87616bb88c12f65d66608bfecb6659dc":[9,1,1,0,2,436,5],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a9d97b694dbb3759202f2c62249bb778f":[9,1,0,0,2,436,8],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#a9d97b694dbb3759202f2c62249bb778f":[9,1,1,0,2,436,8],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#aa4b07dd8af7b8ba9d6a7982e0e059906":[9,1,0,0,2,436,0],
+"classmrmeshpy_1_1Const__std__vector__PointPair.html#aa4b07dd8af7b8ba9d6a7982e0e059906":[9,1,1,0,2,436,0]
 };

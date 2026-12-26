@@ -1,6 +1,5 @@
 var NAVTREEINDEX123 =
 {
-"classmeshlib_1_1RemeshSettings.html#a8f57e687f8631fb9d58fdd5ec304acd7":[9,6,0,0,0,893,5],
 "classmeshlib_1_1RemeshSettings.html#a8f57e687f8631fb9d58fdd5ec304acd7":[9,6,1,0,0,893,5],
 "classmeshlib_1_1RemeshSettings.html#a98dc0f4bbb467be22f413bb8a7538298":[9,6,0,0,0,893,19],
 "classmeshlib_1_1RemeshSettings.html#a98dc0f4bbb467be22f413bb8a7538298":[9,6,1,0,0,893,19],
@@ -249,5 +248,6 @@ var NAVTREEINDEX123 =
 "classmeshlib_1_1RigidXfRansacParams.html#a9ee40c223ac7911535954262fccfea3c":[9,6,0,0,0,902,21],
 "classmeshlib_1_1RigidXfRansacParams.html#a9ee40c223ac7911535954262fccfea3c":[9,6,1,0,0,902,21],
 "classmeshlib_1_1RigidXfRansacParams.html#aa15aa957038fc28157f365bc90b9f98c":[9,6,0,0,0,902,11],
-"classmeshlib_1_1RigidXfRansacParams.html#aa15aa957038fc28157f365bc90b9f98c":[9,6,1,0,0,902,11]
+"classmeshlib_1_1RigidXfRansacParams.html#aa15aa957038fc28157f365bc90b9f98c":[9,6,1,0,0,902,11],
+"classmeshlib_1_1RigidXfRansacParams.html#aa1e4582a1592b2071befedbcb6fd78a5":[9,6,0,0,0,902,17]
 };

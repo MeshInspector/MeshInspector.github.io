@@ -1723,7 +1723,6 @@ var annotated_dup =
     [ "WeightedVertexd", "classWeightedVertexd.html", "classWeightedVertexd" ],
     [ "WholeEdgeBMap", "classWholeEdgeBMap.html", "classWholeEdgeBMap" ],
     [ "WholeEdgeMap", "classWholeEdgeMap.html", "classWholeEdgeMap" ],
-    [ "WindingNumberInBall", "classWindingNumberInBall.html", "classWindingNumberInBall" ],
     [ "ZCompensateParams", "classZCompensateParams.html", "classZCompensateParams" ],
     [ "ZlibCompressParams", "classZlibCompressParams.html", "classZlibCompressParams" ],
     [ "ZlibCompressStats", "classZlibCompressStats.html", "classZlibCompressStats" ],

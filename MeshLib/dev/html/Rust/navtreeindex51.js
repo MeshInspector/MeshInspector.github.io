@@ -1,7 +1,5 @@
 var NAVTREEINDEX51 =
 {
-"structmeshlib_1_1DivideMeshWithPlaneParams.html#a9c82dbf25292c3bd64d8a58c742cf94f":[9,5,1,0,0,271,9],
-"structmeshlib_1_1DivideMeshWithPlaneParams.html#a9d47619d338a3f3e1f2f6cceb088e856":[9,5,0,0,0,284,7],
 "structmeshlib_1_1DivideMeshWithPlaneParams.html#a9d47619d338a3f3e1f2f6cceb088e856":[9,5,1,0,0,271,7],
 "structmeshlib_1_1DivideMeshWithPlaneParams.html#aa5ad8157e7dee02c57b6ec16b7344d43":[9,5,0,0,0,284,10],
 "structmeshlib_1_1DivideMeshWithPlaneParams.html#aa5ad8157e7dee02c57b6ec16b7344d43":[9,5,1,0,0,271,10],
@@ -249,5 +247,7 @@ var NAVTREEINDEX51 =
 "structmeshlib_1_1DracoSaveOptions.html#afcbb13ebc8728e4dc6794cce76d71cb7":[9,5,1,0,0,275,52],
 "structmeshlib_1_1DracoSaveOptions.html#afcef1b809131df842c5e8709819fc488":[9,5,0,0,0,288,18],
 "structmeshlib_1_1DracoSaveOptions.html#afcef1b809131df842c5e8709819fc488":[9,5,1,0,0,275,18],
-"structmeshlib_1_1EdgeBMap.html":[9,5,0,0,0,290]
+"structmeshlib_1_1EdgeBMap.html":[9,5,0,0,0,290],
+"structmeshlib_1_1EdgeBMap.html":[9,5,1,0,0,277],
+"structmeshlib_1_1EdgeBMap.html#a03f6698f30c43c96c103c416434ba6c4":[9,5,0,0,0,290,0]
 };

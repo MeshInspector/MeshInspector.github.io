@@ -1,7 +1,5 @@
 var NAVTREEINDEX67 =
 {
-"classPolylineToVolumeParams.html#a4a3af33227a51b590efd375db6fcd952":[9,4,1,0,723,5],
-"classPolylineToVolumeParams.html#a666ef05354c2e48688295c004d836389":[9,4,1,0,723,3],
 "classPolylineToVolumeParams.html#a66b3b73a6233f986ed48a2d80a1d77ab":[9,4,1,0,723,2],
 "classPolylineToVolumeParams.html#a773fb1f0457f55c1520a2372c0112eff":[9,4,1,0,723,4],
 "classPolylineToVolumeParams.html#ac12349f907a6731034b049a8a70ca67c":[9,4,1,0,723,0],
@@ -249,5 +247,7 @@ var NAVTREEINDEX67 =
 "classPreciseVertCoords.html#a9d69ff180f969a91f5bf2b08841f12c5":[9,4,1,0,749,0],
 "classPreciseVertCoords.html#acbd00149b73adf550eae10fe74a8177b":[9,4,1,0,749,5],
 "classPreciseVertCoords2.html":[9,4,1,0,750],
-"classPreciseVertCoords2.html#a0cc24a8ffc0c3269a12e4c1fe7f08c4b":[9,4,1,0,750,1]
+"classPreciseVertCoords2.html#a0cc24a8ffc0c3269a12e4c1fe7f08c4b":[9,4,1,0,750,1],
+"classPreciseVertCoords2.html#a1fa3129fd11169d4be86f0673d7c0df8":[9,4,1,0,750,5],
+"classPreciseVertCoords2.html#a24f55dd7d871f9c0b7018b59645bbbca":[9,4,1,0,750,4]
 };

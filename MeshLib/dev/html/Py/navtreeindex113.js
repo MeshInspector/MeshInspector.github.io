@@ -1,17 +1,5 @@
 var NAVTREEINDEX113 =
 {
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a61ee6ee0a21993f70107837c14b1fad3":[9,1,0,0,2,467,4],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a61ee6ee0a21993f70107837c14b1fad3":[9,1,1,0,2,467,4],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a63f912ff9e00a2df89a39e69b3ac66ae":[9,1,0,0,2,467,6],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a63f912ff9e00a2df89a39e69b3ac66ae":[9,1,1,0,2,467,6],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a774f4b3f233d20bde0dbe1e8d51119d5":[9,1,0,0,2,467,12],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a774f4b3f233d20bde0dbe1e8d51119d5":[9,1,1,0,2,467,12],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a93b13afa8ea6b2a35f20569dcd22b670":[9,1,0,0,2,467,0],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#a93b13afa8ea6b2a35f20569dcd22b670":[9,1,1,0,2,467,0],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#aa0707abf1f4a2c7728624144570b5ac6":[9,1,0,0,2,467,10],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#aa0707abf1f4a2c7728624144570b5ac6":[9,1,1,0,2,467,10],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#aaca5761fa23ea1962bc296468349d982":[9,1,0,0,2,467,3],
-"classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#aaca5761fa23ea1962bc296468349d982":[9,1,1,0,2,467,3],
 "classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#ab098605d2b32b83cb1d014ecc38159f8":[9,1,0,0,2,467,7],
 "classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#ab098605d2b32b83cb1d014ecc38159f8":[9,1,1,0,2,467,7],
 "classmrmeshpy_1_1Const__std__vector__std__shared__ptr__ObjectLinesHolder.html#abd5cab3a0c555b3f5a45a0903de230f1":[9,1,0,0,2,467,8],
@@ -249,5 +237,17 @@ var NAVTREEINDEX113 =
 "classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a206673908e5089d7895983a28906a3c6":[9,1,0,0,2,475,0],
 "classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a206673908e5089d7895983a28906a3c6":[9,1,1,0,2,475,0],
 "classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a3c1540260d2a4a81a495c79fe8e8a63d":[9,1,0,0,2,475,10],
-"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a3c1540260d2a4a81a495c79fe8e8a63d":[9,1,1,0,2,475,10]
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a3c1540260d2a4a81a495c79fe8e8a63d":[9,1,1,0,2,475,10],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a3ca3de2612c45cbe822eca9f5fd01f05":[9,1,0,0,2,475,9],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a3ca3de2612c45cbe822eca9f5fd01f05":[9,1,1,0,2,475,9],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a52aa2a4796b62aec93ae9233366d156e":[9,1,0,0,2,475,2],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a52aa2a4796b62aec93ae9233366d156e":[9,1,1,0,2,475,2],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a88b2bb2be02f914c6154beb26b41628d":[9,1,0,0,2,475,11],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a88b2bb2be02f914c6154beb26b41628d":[9,1,1,0,2,475,11],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a8da26bf8f157ee4783d68fea8a0d9a6a":[9,1,0,0,2,475,7],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#a8da26bf8f157ee4783d68fea8a0d9a6a":[9,1,1,0,2,475,7],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#aa201af33e6df2ffb5c534a811eec1809":[9,1,0,0,2,475,1],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#aa201af33e6df2ffb5c534a811eec1809":[9,1,1,0,2,475,1],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#ac86f43639d461e8f611ba4955468204f":[9,1,0,0,2,475,5],
+"classmrmeshpy_1_1Const__std__vector__std__variant__Sphere__Vector3__float__Features__Primitives_e737ee41861d4b8890662a5f24f55e15.html#ac86f43639d461e8f611ba4955468204f":[9,1,1,0,2,475,5]
 };

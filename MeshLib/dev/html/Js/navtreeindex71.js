@@ -1,7 +1,5 @@
 var NAVTREEINDEX71 =
 {
-"classSegmPointf.html#a3ad8a55e8cc0a5fd52d83a0c9a2b0ca4":[9,4,1,0,790,4],
-"classSegmPointf.html#a5bae6728aaa8e508863357b7654ab261":[9,4,1,0,790,8],
 "classSegmPointf.html#a615d5950670e3c37e321c414cfbec951":[9,4,1,0,790,1],
 "classSegmPointf.html#a6622951d8ceb671a151bf96b5ba2924b":[9,4,1,0,790,0],
 "classSegmPointf.html#aa5eabaa8467d816d45d955b1da1531c0":[9,4,1,0,790,3],
@@ -249,5 +247,7 @@ var NAVTREEINDEX71 =
 "classSimpleBinaryVolume.html#a3077c4654b9a6c78e134fb9e5e72833f":[9,4,1,0,810,7],
 "classSimpleBinaryVolume.html#a34b7f90371ff447a795b2fbc81d412f0":[9,4,1,0,810,2],
 "classSimpleBinaryVolume.html#a7a02840543db4d301134a5565db7ff12":[9,4,1,0,810,4],
-"classSimpleBinaryVolume.html#ab04053035d783176f64904efd9e4fcb8":[9,4,1,0,810,5]
+"classSimpleBinaryVolume.html#ab04053035d783176f64904efd9e4fcb8":[9,4,1,0,810,5],
+"classSimpleBinaryVolume.html#aecae30d5369140aacae436b2bf701a7f":[9,4,1,0,810,0],
+"classSimpleSegmentBdData.html":[9,4,1,0,811]
 };

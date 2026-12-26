@@ -1,17 +1,5 @@
 var NAVTREEINDEX98 =
 {
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a3cdd6214ac3ba3df27a21a0a6012627e":[9,1,0,0,2,341,1],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a3cdd6214ac3ba3df27a21a0a6012627e":[9,1,1,0,2,341,1],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a4702d4761ee1d712cdae8018369b8965":[9,1,0,0,2,341,9],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a4702d4761ee1d712cdae8018369b8965":[9,1,1,0,2,341,9],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a4d05dd3276255b95ad4b6a15d2df3ba0":[9,1,0,0,2,341,12],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a4d05dd3276255b95ad4b6a15d2df3ba0":[9,1,1,0,2,341,12],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a7f57b317f3ce43e1a2f2c9a20277838c":[9,1,0,0,2,341,0],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a7f57b317f3ce43e1a2f2c9a20277838c":[9,1,1,0,2,341,0],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a8bd2a727bebdff67b2cb49de86864fce":[9,1,0,0,2,341,7],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a8bd2a727bebdff67b2cb49de86864fce":[9,1,1,0,2,341,7],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a8f2514aab087ff0f1ca37d7502fb06cd":[9,1,0,0,2,341,10],
-"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a8f2514aab087ff0f1ca37d7502fb06cd":[9,1,1,0,2,341,10],
 "classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#aa041e7ea01ecd79b4c1e68063bc5438d":[9,1,0,0,2,341,3],
 "classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#aa041e7ea01ecd79b4c1e68063bc5438d":[9,1,1,0,2,341,3],
 "classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#aada3682278022ba841fa68b4d7d6e6e2":[9,1,0,0,2,341,8],
@@ -249,5 +237,17 @@ var NAVTREEINDEX98 =
 "classmrmeshpy_1_1Const__std__vector__CurvePoint.html":[9,1,0,0,2,353],
 "classmrmeshpy_1_1Const__std__vector__CurvePoint.html":[9,1,1,0,2,353],
 "classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a095f7addd0fcab0dec6a7dcfcb0b44a8":[9,1,0,0,2,353,1],
-"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a095f7addd0fcab0dec6a7dcfcb0b44a8":[9,1,1,0,2,353,1]
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a095f7addd0fcab0dec6a7dcfcb0b44a8":[9,1,1,0,2,353,1],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a124f64437ee3492608f2323bbef156d9":[9,1,0,0,2,353,0],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a124f64437ee3492608f2323bbef156d9":[9,1,1,0,2,353,0],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a33226bbbde5cfd2f3a04e618e529fbb3":[9,1,0,0,2,353,2],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a33226bbbde5cfd2f3a04e618e529fbb3":[9,1,1,0,2,353,2],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a544b82ff2ddbf2ef79e8dae0f20aad38":[9,1,0,0,2,353,5],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a544b82ff2ddbf2ef79e8dae0f20aad38":[9,1,1,0,2,353,5],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a7a0c20acfcd92cb9070cb4afdda0ef6f":[9,1,0,0,2,353,4],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a7a0c20acfcd92cb9070cb4afdda0ef6f":[9,1,1,0,2,353,4],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#abf870f2cac48776607cc0a7fdeba49c9":[9,1,0,0,2,353,6],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#abf870f2cac48776607cc0a7fdeba49c9":[9,1,1,0,2,353,6],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#ac1ad296aa66246172e9b682afef3dd4c":[9,1,0,0,2,353,3],
+"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#ac1ad296aa66246172e9b682afef3dd4c":[9,1,1,0,2,353,3]
 };

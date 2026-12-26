@@ -1,7 +1,5 @@
 var NAVTREEINDEX80 =
 {
-"classVacantElements.html":[9,4,1,0,1431],
-"classVacantElements.html#a152a04faf72a0421c34befad5dcf97d4":[9,4,1,0,1431,6],
 "classVacantElements.html#a23995c7d3f78216939376315989e0586":[9,4,1,0,1431,1],
 "classVacantElements.html#a63f07aca7334a85ef1f6840ef3c72926":[9,4,1,0,1431,3],
 "classVacantElements.html#aa4e13fd7f836cc0157a8ccab8c21e971":[9,4,1,0,1431,5],
@@ -249,5 +247,7 @@ var NAVTREEINDEX80 =
 "classVector4f.html#a6179336cb1652ba920f3c94468ecaa15":[9,4,1,0,1449,13],
 "classVector4f.html#a634d7cc0a4f1e145be125c9b9d5ff24f":[9,4,1,0,1449,8],
 "classVector4f.html#a67840170cc01f221b58ef2206da6ceae":[9,4,1,0,1449,1],
-"classVector4f.html#a7287273aaf6ddd00b80aa3e59d04d9e2":[9,4,1,0,1449,7]
+"classVector4f.html#a7287273aaf6ddd00b80aa3e59d04d9e2":[9,4,1,0,1449,7],
+"classVector4f.html#a84829a8e3e0e2da18b3fc1466c865c64":[9,4,1,0,1449,10],
+"classVector4f.html#a8da13fe82fa57138ad8ca7dd4b00b6fc":[9,4,1,0,1449,2]
 };

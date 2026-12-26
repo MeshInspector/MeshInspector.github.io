@@ -246,8 +246,8 @@ var NAVTREEINDEX4 =
 "WholeEdgeBMap_8java.html":[9,6,2,0,0,1,0,0,1724],
 "WholeEdgeMap_8java.html":[9,6,2,0,0,1,0,0,1725],
 "WindingMode_8java.html":[9,6,2,0,0,1,0,0,23,7],
-"WindingNumberInBall_8java.html":[9,6,2,0,0,1,0,0,1726],
-"WrapType_8java.html":[9,6,2,0,0,1,0,0,1727],
-"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1728],
-"ZlibCompressParams_8java.html":[9,6,2,0,0,1,0,0,1729]
+"WrapType_8java.html":[9,6,2,0,0,1,0,0,1726],
+"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1727],
+"ZlibCompressParams_8java.html":[9,6,2,0,0,1,0,0,1728],
+"ZlibCompressStats_8java.html":[9,6,2,0,0,1,0,0,1729]
 };

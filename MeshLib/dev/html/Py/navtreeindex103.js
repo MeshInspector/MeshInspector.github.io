@@ -1,17 +1,5 @@
 var NAVTREEINDEX103 =
 {
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag.html#ace826877438f926effb767360b2e2eab":[9,1,0,0,2,397,5],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag.html#ace826877438f926effb767360b2e2eab":[9,1,1,0,2,397,5],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag.html#ace9ed870a76816a874e7d6640aa7158a":[9,1,0,0,2,397,9],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag.html#ace9ed870a76816a874e7d6640aa7158a":[9,1,1,0,2,397,9],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag.html#ae2a074f276545c26422c0d5ad6ec7ab8":[9,1,0,0,2,397,0],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag.html#ae2a074f276545c26422c0d5ad6ec7ab8":[9,1,1,0,2,397,0],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html":[9,1,0,0,2,398],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html":[9,1,1,0,2,398],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html#a2e24700afc2896316ce36f64be3b36b8":[9,1,0,0,2,398,9],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html#a2e24700afc2896316ce36f64be3b36b8":[9,1,1,0,2,398,9],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html#a2e9fc26acbadcf8bd2284c0120aae80a":[9,1,0,0,2,398,3],
-"classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html#a2e9fc26acbadcf8bd2284c0120aae80a":[9,1,1,0,2,398,3],
 "classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html#a38f7dc7be87780df73e36323463268cd":[9,1,0,0,2,398,10],
 "classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html#a38f7dc7be87780df73e36323463268cd":[9,1,1,0,2,398,10],
 "classmrmeshpy_1_1Const__std__vector__Id__VertTag__Allocator__Id__VertTag.html#a4ac2a6699f6290c186f523f419ece89d":[9,1,0,0,2,398,1],
@@ -249,5 +237,17 @@ var NAVTREEINDEX103 =
 "classmrmeshpy_1_1Const__std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#ae48ae080ee4c9b892cfa9d5cf068d5cd":[9,1,0,0,2,413,7],
 "classmrmeshpy_1_1Const__std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#ae48ae080ee4c9b892cfa9d5cf068d5cd":[9,1,1,0,2,413,7],
 "classmrmeshpy_1_1Const__std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#ae9da52c9b1e20282e8d28b5d7980218c":[9,1,0,0,2,413,4],
-"classmrmeshpy_1_1Const__std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#ae9da52c9b1e20282e8d28b5d7980218c":[9,1,1,0,2,413,4]
+"classmrmeshpy_1_1Const__std__vector__MeshBuilder__VertSpan__Allocator__MeshBuilder__VertSpan.html#ae9da52c9b1e20282e8d28b5d7980218c":[9,1,1,0,2,413,4],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html":[9,1,0,0,2,414],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html":[9,1,1,0,2,414],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a257f66de62ff4a9c873bbb160f083c2c":[9,1,0,0,2,414,1],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a257f66de62ff4a9c873bbb160f083c2c":[9,1,1,0,2,414,1],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a4b6a07346e70edf1e14067e64a9efedf":[9,1,0,0,2,414,0],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a4b6a07346e70edf1e14067e64a9efedf":[9,1,1,0,2,414,0],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a52d8dec676be5a5360c1942476c60c98":[9,1,0,0,2,414,5],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a52d8dec676be5a5360c1942476c60c98":[9,1,1,0,2,414,5],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a6b7fc4cffbfb95fd0c2d06a1ba328727":[9,1,0,0,2,414,2],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a6b7fc4cffbfb95fd0c2d06a1ba328727":[9,1,1,0,2,414,2],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a7ad79d9ed4e78363cf0faf86fd56678e":[9,1,0,0,2,414,4],
+"classmrmeshpy_1_1Const__std__vector__MeshIntersectionResult.html#a7ad79d9ed4e78363cf0faf86fd56678e":[9,1,1,0,2,414,4]
 };

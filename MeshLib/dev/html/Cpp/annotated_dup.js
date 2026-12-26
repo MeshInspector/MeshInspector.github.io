@@ -1248,7 +1248,6 @@ var annotated_dup =
       [ "WatershedGraph", "classMR_1_1WatershedGraph.html", "classMR_1_1WatershedGraph" ],
       [ "WebRequest", "classMR_1_1WebRequest.html", "classMR_1_1WebRequest" ],
       [ "WeightedVertexT", "structMR_1_1WeightedVertexT.html", "structMR_1_1WeightedVertexT" ],
-      [ "WindingNumberInBall", "structMR_1_1WindingNumberInBall.html", "structMR_1_1WindingNumberInBall" ],
       [ "Writer", "structMR_1_1Writer.html", "structMR_1_1Writer" ],
       [ "XfBasedCache", "classMR_1_1XfBasedCache.html", "classMR_1_1XfBasedCache" ],
       [ "ZCompensateParams", "structMR_1_1ZCompensateParams.html", "structMR_1_1ZCompensateParams" ],

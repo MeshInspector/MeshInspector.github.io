@@ -1,7 +1,5 @@
 var NAVTREEINDEX119 =
 {
-"structmeshlib_1_1PolylineTopology.html#ac1701edb08b66c23a873eee2e59cbdcf":[9,5,1,0,0,814,47],
-"structmeshlib_1_1PolylineTopology.html#ac386f166da89d5515e52d61b806b9d81":[9,5,0,0,0,827,24],
 "structmeshlib_1_1PolylineTopology.html#ac386f166da89d5515e52d61b806b9d81":[9,5,1,0,0,814,24],
 "structmeshlib_1_1PolylineTopology.html#ac3fcd44b244546f24c8b2185aaeb62bf":[9,5,0,0,0,827,13],
 "structmeshlib_1_1PolylineTopology.html#ac3fcd44b244546f24c8b2185aaeb62bf":[9,5,1,0,0,814,13],
@@ -41,7 +39,7 @@ var NAVTREEINDEX119 =
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#a524104fe078d3d9c604e42cb75065808":[9,5,1,0,0,818,0],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#aac600165f7ea03e55a079ed8deeb506e":[9,5,0,0,0,831,2],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#aac600165f7ea03e55a079ed8deeb506e":[9,5,1,0,0,818,2],
-"structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,0,0,0,4868],
+"structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,0,0,0,4865],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,0,0,0,831,3],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#acf782672da986103d7161035bc1f3ed6":[9,5,1,0,0,818,3],
 "structmeshlib_1_1PolylineUndirectedEdgeIterator.html#adb833d595f2bbcfdc44a2a600819efd7":[9,5,0,0,0,831,1],
@@ -249,5 +247,7 @@ var NAVTREEINDEX119 =
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#aa18f5a086d7038d3d31f9a5d47753cbf":[9,5,0,0,0,849,15],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#aa18f5a086d7038d3d31f9a5d47753cbf":[9,5,1,0,0,836,15],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#aa4a68898e74711fdd237a0585def6f15":[9,5,0,0,0,849,2],
-"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa4a68898e74711fdd237a0585def6f15":[9,5,1,0,0,836,2]
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa4a68898e74711fdd237a0585def6f15":[9,5,1,0,0,836,2],
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa5324a4c5af236738afdbffc488656db":[9,5,0,0,0,849,13],
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa5324a4c5af236738afdbffc488656db":[9,5,1,0,0,836,13]
 };

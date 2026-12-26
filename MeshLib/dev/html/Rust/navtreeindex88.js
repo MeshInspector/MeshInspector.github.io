@@ -1,7 +1,5 @@
 var NAVTREEINDEX88 =
 {
-"structmeshlib_1_1MultiwayAligningTransform__Stabilizer.html#ab5f1712c070b94e0cb523bb48b9e910e":[9,5,1,0,0,653,0],
-"structmeshlib_1_1MultiwayICP.html":[9,5,0,0,0,667],
 "structmeshlib_1_1MultiwayICP.html":[9,5,1,0,0,654],
 "structmeshlib_1_1MultiwayICP.html#a21967df2fbe2366c29764bce572a7eae":[9,5,0,0,0,667,13],
 "structmeshlib_1_1MultiwayICP.html#a21967df2fbe2366c29764bce572a7eae":[9,5,1,0,0,654,13],
@@ -249,5 +247,7 @@ var NAVTREEINDEX88 =
 "structmeshlib_1_1NoDefInit__MR__GraphVertId.html#a0a1f58381ce6de559b75b3d9f7b0f9a4":[9,5,1,0,0,669,9],
 "structmeshlib_1_1NoDefInit__MR__GraphVertId.html#a369bf9e86a184e911f5d62520fa92ab4":[9,5,0,0,0,682,4],
 "structmeshlib_1_1NoDefInit__MR__GraphVertId.html#a369bf9e86a184e911f5d62520fa92ab4":[9,5,1,0,0,669,4],
-"structmeshlib_1_1NoDefInit__MR__GraphVertId.html#a425c73b3f9d81ac9aa13101ceb4b4c24":[9,5,0,0,0,682,10]
+"structmeshlib_1_1NoDefInit__MR__GraphVertId.html#a425c73b3f9d81ac9aa13101ceb4b4c24":[9,5,0,0,0,682,10],
+"structmeshlib_1_1NoDefInit__MR__GraphVertId.html#a425c73b3f9d81ac9aa13101ceb4b4c24":[9,5,1,0,0,669,10],
+"structmeshlib_1_1NoDefInit__MR__GraphVertId.html#a5125ae13bec1fc140e0d2af91a7e8484":[9,5,0,0,0,682,11]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX152 =
 {
-"classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a64630048bbca5d1b27b5200ab4c880a6":[9,6,0,0,0,1621,36],
 "classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a64630048bbca5d1b27b5200ab4c880a6":[9,6,1,0,0,1621,36],
 "classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a655eaf01a4c7fb8fcb6c311a46680902":[9,6,0,0,0,1621,2],
 "classmeshlib_1_1Vector__MR__BallPivotCandidate.html#a655eaf01a4c7fb8fcb6c311a46680902":[9,6,1,0,0,1621,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX152 =
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a3fae242c26c3613937d4ab06d0c16b04":[9,6,0,0,0,1624,15],
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a3fae242c26c3613937d4ab06d0c16b04":[9,6,1,0,0,1624,15],
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,0,0,0,1624,12],
-"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,1,0,0,1624,12]
+"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,1,0,0,1624,12],
+"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a506a2d9da857f9e28aa63e164b1a4162":[9,6,0,0,0,1624,19]
 };

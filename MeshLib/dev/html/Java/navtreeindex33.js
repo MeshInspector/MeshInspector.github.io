@@ -1,6 +1,5 @@
 var NAVTREEINDEX33 =
 {
-"classmeshlib_1_1CoordinateConverters2.html#a21a5187776624df267e26ad15904ca0d":[9,6,0,0,0,237,3],
 "classmeshlib_1_1CoordinateConverters2.html#a21a5187776624df267e26ad15904ca0d":[9,6,1,0,0,237,3],
 "classmeshlib_1_1CoordinateConverters2.html#a322f6164be7a063cedf2cd1d4bf0a9e3":[9,6,0,0,0,237,2],
 "classmeshlib_1_1CoordinateConverters2.html#a322f6164be7a063cedf2cd1d4bf0a9e3":[9,6,1,0,0,237,2],
@@ -249,5 +248,6 @@ var NAVTREEINDEX33 =
 "classmeshlib_1_1CutMeshResult.html#a742d5fbde760b08ab38f7712dad54701":[9,6,0,0,0,252,0],
 "classmeshlib_1_1CutMeshResult.html#a742d5fbde760b08ab38f7712dad54701":[9,6,1,0,0,252,0],
 "classmeshlib_1_1CutMeshResult.html#a8ba6289fe7f83adfbca2907a289913c2":[9,6,0,0,0,252,4],
-"classmeshlib_1_1CutMeshResult.html#a8ba6289fe7f83adfbca2907a289913c2":[9,6,1,0,0,252,4]
+"classmeshlib_1_1CutMeshResult.html#a8ba6289fe7f83adfbca2907a289913c2":[9,6,1,0,0,252,4],
+"classmeshlib_1_1CutMeshResult.html#a96792f1d71e8f54a7909b06b43861ff8":[9,6,0,0,0,252,2]
 };

@@ -2841,9 +2841,6 @@ var hierarchy =
       [ "MR.Const_WholeEdgeMap", "classMR_1_1Const__WholeEdgeMap.html", [
         [ "MR.WholeEdgeMap", "classMR_1_1WholeEdgeMap.html", null ]
       ] ],
-      [ "MR.Const_WindingNumberInBall", "classMR_1_1Const__WindingNumberInBall.html", [
-        [ "MR.WindingNumberInBall", "classMR_1_1WindingNumberInBall.html", null ]
-      ] ],
       [ "MR.Const_ZCompensateParams", "classMR_1_1Const__ZCompensateParams.html", [
         [ "MR.ZCompensateParams", "classMR_1_1ZCompensateParams.html", null ]
       ] ],
@@ -4699,7 +4696,6 @@ var hierarchy =
       [ "MR.Const_WeightedVertexd", "classMR_1_1Const__WeightedVertexd.html", null ],
       [ "MR.Const_WholeEdgeBMap", "classMR_1_1Const__WholeEdgeBMap.html", null ],
       [ "MR.Const_WholeEdgeMap", "classMR_1_1Const__WholeEdgeMap.html", null ],
-      [ "MR.Const_WindingNumberInBall", "classMR_1_1Const__WindingNumberInBall.html", null ],
       [ "MR.Const_ZCompensateParams", "classMR_1_1Const__ZCompensateParams.html", null ],
       [ "MR.Const_ZlibCompressParams", "classMR_1_1Const__ZlibCompressParams.html", null ],
       [ "MR.Const_ZlibCompressStats", "classMR_1_1Const__ZlibCompressStats.html", null ],

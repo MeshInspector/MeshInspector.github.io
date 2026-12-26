@@ -1,6 +1,5 @@
 var NAVTREEINDEX62 =
 {
-"classmeshlib_1_1IntrinsicDeloneSettings.html#a09761e4aaab28c7993e080adff42bdcd":[9,6,0,0,0,531,11],
 "classmeshlib_1_1IntrinsicDeloneSettings.html#a09761e4aaab28c7993e080adff42bdcd":[9,6,1,0,0,531,11],
 "classmeshlib_1_1IntrinsicDeloneSettings.html#a1e171aa736435957fbe618266f8cc36b":[9,6,0,0,0,531,5],
 "classmeshlib_1_1IntrinsicDeloneSettings.html#a1e171aa736435957fbe618266f8cc36b":[9,6,1,0,0,531,5],
@@ -249,5 +248,6 @@ var NAVTREEINDEX62 =
 "classmeshlib_1_1LabelVisualizePropertyType.html#aa4c6bd0a652270326002e2b19d0efafc":[9,6,0,0,0,552,0],
 "classmeshlib_1_1LabelVisualizePropertyType.html#aa4c6bd0a652270326002e2b19d0efafc":[9,6,1,0,0,552,0],
 "classmeshlib_1_1LabelVisualizePropertyType.html#abf8bb77d52b1ca6c7200cca0fe9a9aa8":[9,6,0,0,0,552,1],
-"classmeshlib_1_1LabelVisualizePropertyType.html#abf8bb77d52b1ca6c7200cca0fe9a9aa8":[9,6,1,0,0,552,1]
+"classmeshlib_1_1LabelVisualizePropertyType.html#abf8bb77d52b1ca6c7200cca0fe9a9aa8":[9,6,1,0,0,552,1],
+"classmeshlib_1_1Laplacian.html":[9,6,0,0,0,553]
 };
