@@ -1,5 +1,11 @@
 var NAVTREEINDEX83 =
 {
+"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#aad5789b16a73ea170c25216dc85cb0c7":[9,1,0,0,2,1382,6],
+"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#aad5789b16a73ea170c25216dc85cb0c7":[9,1,1,0,2,1382,6],
+"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#abe18beed2c58d3476c4011c16f711eaa":[9,1,0,0,2,1382,1],
+"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#abe18beed2c58d3476c4011c16f711eaa":[9,1,1,0,2,1382,1],
+"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#ac43025f036809595d85c58ddea32a33e":[9,1,0,0,2,1382,16],
+"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#ac43025f036809595d85c58ddea32a33e":[9,1,1,0,2,1382,16],
 "classmrmeshpy_1_1ConstVector__VoxelId__VoxelId.html":[9,1,0,0,2,1383],
 "classmrmeshpy_1_1ConstVector__VoxelId__VoxelId.html":[9,1,1,0,2,1383],
 "classmrmeshpy_1_1ConstVector__VoxelId__VoxelId.html#a0b3c54bf27589dc268c2eaf276acdffa":[9,1,0,0,2,1383,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX83 =
 "classmrmeshpy_1_1ConstVector__int__VertId.html#a42a8e7a998b14b84fbbe468268bbc298":[9,1,0,0,2,1344,1],
 "classmrmeshpy_1_1ConstVector__int__VertId.html#a42a8e7a998b14b84fbbe468268bbc298":[9,1,1,0,2,1344,1],
 "classmrmeshpy_1_1ConstVector__int__VertId.html#a495b9fb52dbe3101e3ef0ae6dbc5f544":[9,1,0,0,2,1344,11],
-"classmrmeshpy_1_1ConstVector__int__VertId.html#a495b9fb52dbe3101e3ef0ae6dbc5f544":[9,1,1,0,2,1344,11],
-"classmrmeshpy_1_1ConstVector__int__VertId.html#a4abd078eb7b207751b8161feaa9e9714":[9,1,0,0,2,1344,16],
-"classmrmeshpy_1_1ConstVector__int__VertId.html#a4abd078eb7b207751b8161feaa9e9714":[9,1,1,0,2,1344,16],
-"classmrmeshpy_1_1ConstVector__int__VertId.html#a5133748a6a333e543afaae8b331c167e":[9,1,0,0,2,1344,13],
-"classmrmeshpy_1_1ConstVector__int__VertId.html#a5133748a6a333e543afaae8b331c167e":[9,1,1,0,2,1344,13],
-"classmrmeshpy_1_1ConstVector__int__VertId.html#a57f6bbdf12a512cbc7bf727b2faf573f":[9,1,0,0,2,1344,9],
-"classmrmeshpy_1_1ConstVector__int__VertId.html#a57f6bbdf12a512cbc7bf727b2faf573f":[9,1,1,0,2,1344,9]
+"classmrmeshpy_1_1ConstVector__int__VertId.html#a495b9fb52dbe3101e3ef0ae6dbc5f544":[9,1,1,0,2,1344,11]
 };

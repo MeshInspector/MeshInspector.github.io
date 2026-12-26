@@ -1,5 +1,6 @@
 var NAVTREEINDEX82 =
 {
+"classVector__MR__AffineXf3f__MR__ObjId.html#aef55b30dd585e6dd8ff2e25a348074fc":[9,4,1,0,1462,36],
 "classVector__MR__AffineXf3f__MR__ObjId.html#af4299712ab40bb14627eac85997bc8f2":[9,4,1,0,1462,19],
 "classVector__MR__AffineXf3f__MR__ObjId.html#af56eb3b307724dd750c9d52a0cb01ea4":[9,4,1,0,1462,8],
 "classVector__MR__AffineXf3f__MR__ObjId.html#af6e55f62ae774cde8fe370b5946c9ff7":[9,4,1,0,1462,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX82 =
 "classVector__MR__BoxedLeaf__MR__ObjTreeTraits.html#a71406d3059b4c9335270ca7d9f3d103f":[9,4,1,0,1468,20],
 "classVector__MR__BoxedLeaf__MR__ObjTreeTraits.html#a77bcd7f5be59aeb0b5d9745424361515":[9,4,1,0,1468,37],
 "classVector__MR__BoxedLeaf__MR__ObjTreeTraits.html#a785d6e12cdec34ac561ff41196e6a1dc":[9,4,1,0,1468,23],
-"classVector__MR__BoxedLeaf__MR__ObjTreeTraits.html#a7cea468f4599f2714253e85d7f6ca178":[9,4,1,0,1468,1],
-"classVector__MR__BoxedLeaf__MR__ObjTreeTraits.html#a85d9fc63576fb15d1c1d084a7d1d74c9":[9,4,1,0,1468,32]
+"classVector__MR__BoxedLeaf__MR__ObjTreeTraits.html#a7cea468f4599f2714253e85d7f6ca178":[9,4,1,0,1468,1]
 };

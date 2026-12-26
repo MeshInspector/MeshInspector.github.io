@@ -1,5 +1,9 @@
 var NAVTREEINDEX259 =
 {
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a52702096eed48492b672217bce811965":[9,6,1,0,0,1449,21],
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a530ebc2f4a3a2dd1431404f7fa9a5809":[9,6,0,0,0,1449,14],
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a530ebc2f4a3a2dd1431404f7fa9a5809":[9,6,1,0,0,1449,14],
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a5afaa003149a6ea1921799c9e24db756":[9,6,0,0,0,1449,11],
 "classmeshlib_1_1std__vector__MR__WeightedVertex.html#a5afaa003149a6ea1921799c9e24db756":[9,6,1,0,0,1449,11],
 "classmeshlib_1_1std__vector__MR__WeightedVertex.html#a5e15ce5a454ff9618ad2c08ca1ff48de":[9,6,0,0,0,1449,17],
 "classmeshlib_1_1std__vector__MR__WeightedVertex.html#a5e15ce5a454ff9618ad2c08ca1ff48de":[9,6,1,0,0,1449,17],
@@ -245,9 +249,5 @@ var NAVTREEINDEX259 =
 "classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a345aebc66da80784b373e1b675685fbb":[9,6,1,0,0,1310,3],
 "classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a36bb50099b461d50de6c4c4736d41e01":[9,6,0,0,0,1310,17],
 "classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a36bb50099b461d50de6c4c4736d41e01":[9,6,1,0,0,1310,17],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a40af467a26d719d6cf66fafebdb8a20d":[9,6,0,0,0,1310,13],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a40af467a26d719d6cf66fafebdb8a20d":[9,6,1,0,0,1310,13],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a4816ee9b7a6a052eae8ecf2beaccca07":[9,6,0,0,0,1310,20],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a4816ee9b7a6a052eae8ecf2beaccca07":[9,6,1,0,0,1310,20],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a4e426afd5f1db27624001486a800021c":[9,6,0,0,0,1310,0]
+"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a40af467a26d719d6cf66fafebdb8a20d":[9,6,0,0,0,1310,13]
 };

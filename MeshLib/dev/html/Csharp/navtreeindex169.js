@@ -1,5 +1,8 @@
 var NAVTREEINDEX169 =
 {
+"structMR_1_1Vector2i64.html#a5588a3a337cdc6d6c1b3b0463fdaa777":[9,3,0,0,0,1797,42],
+"structMR_1_1Vector2i64.html#a55d6757750b6d9b09705ca64c812586e":[9,3,0,0,0,1797,2],
+"structMR_1_1Vector2i64.html#a5708a26e3de16780c4381cc558befaa4":[9,3,0,0,0,1797,22],
 "structMR_1_1Vector2i64.html#a58c8c95960f240a34c1f567b377b24e5":[9,3,0,0,0,1797,8],
 "structMR_1_1Vector2i64.html#a5a7e64ab4f2a38c346b0e63905a3fd5d":[9,3,0,0,0,1797,27],
 "structMR_1_1Vector2i64.html#a5b19f3ee1d3c0b59e9516f52d902459c":[9,3,0,0,0,1797,55],
@@ -246,8 +249,5 @@ var NAVTREEINDEX169 =
 "structMR_1_1Vector3f.html#aff2fdac0adc6f2541f49fe0402ea696f":[9,3,0,0,0,1801,34],
 "structMR_1_1Vector3f.html#affbb2dbe7dd0a918658b522d32f94f8d":[9,3,0,0,0,1801,10],
 "structMR_1_1Vector3i.html":[9,3,0,0,0,1802],
-"structMR_1_1Vector3i.html#a0153f673035c4e072060debcc6b4e66a":[9,3,0,0,0,1802,29],
-"structMR_1_1Vector3i.html#a03b20a62d1a4333d181a4463e3958b18":[9,3,0,0,0,1802,16],
-"structMR_1_1Vector3i.html#a060fb8d7b371276f5e12c19156a5028d":[9,3,0,0,0,1802,56],
-"structMR_1_1Vector3i.html#a083d40f58f96de1d2341d85292ac8682":[9,3,0,0,0,1802,31]
+"structMR_1_1Vector3i.html#a0153f673035c4e072060debcc6b4e66a":[9,3,0,0,0,1802,29]
 };

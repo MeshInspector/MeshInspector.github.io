@@ -1,5 +1,11 @@
 var NAVTREEINDEX161 =
 {
+"classmrmeshpy_1_1ObjectSave_1_1ConstSettings.html#a720958e81435413ba6a3aeec31ac850c":[9,1,0,0,2,1907,0,0],
+"classmrmeshpy_1_1ObjectSave_1_1ConstSettings.html#a720958e81435413ba6a3aeec31ac850c":[9,1,1,0,2,1907,0,0],
+"classmrmeshpy_1_1ObjectSave_1_1Settings.html":[9,1,0,0,2,1907,1],
+"classmrmeshpy_1_1ObjectSave_1_1Settings.html":[9,1,1,0,2,1907,1],
+"classmrmeshpy_1_1ObjectSave_1_1Settings.html#a154236eace1e3b9301245e95adfd7cdf":[9,1,0,0,2,1907,1,2],
+"classmrmeshpy_1_1ObjectSave_1_1Settings.html#a154236eace1e3b9301245e95adfd7cdf":[9,1,1,0,2,1907,1,2],
 "classmrmeshpy_1_1ObjectSave_1_1Settings.html#a1575614ad6cd063dd1970dcb74210ad0":[9,1,0,0,2,1907,1,0],
 "classmrmeshpy_1_1ObjectSave_1_1Settings.html#a1575614ad6cd063dd1970dcb74210ad0":[9,1,1,0,2,1907,1,0],
 "classmrmeshpy_1_1ObjectSave_1_1Settings.html#affbc868f1d9348c61b3f5cc95d22a775":[9,1,0,0,2,1907,1,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX161 =
 "classmrmeshpy_1_1OffsetContoursParams.html#ac25cea19787247bb77dd026cc7625df0":[9,1,0,0,2,1925,6],
 "classmrmeshpy_1_1OffsetContoursParams.html#ac25cea19787247bb77dd026cc7625df0":[9,1,1,0,2,1925,6],
 "classmrmeshpy_1_1OffsetContoursParams.html#ae780243b043613374bca88420840bb4e":[9,1,0,0,2,1925,9],
-"classmrmeshpy_1_1OffsetContoursParams.html#ae780243b043613374bca88420840bb4e":[9,1,1,0,2,1925,9],
-"classmrmeshpy_1_1OffsetContoursParams_1_1CornerType.html":[9,1,0,0,2,1925,0],
-"classmrmeshpy_1_1OffsetContoursParams_1_1CornerType.html":[9,1,1,0,2,1925,0],
-"classmrmeshpy_1_1OffsetContoursParams_1_1CornerType.html#a13489f3c1bcc559d65c00a90174a33d2":[9,1,0,0,2,1925,0,0],
-"classmrmeshpy_1_1OffsetContoursParams_1_1CornerType.html#a13489f3c1bcc559d65c00a90174a33d2":[9,1,1,0,2,1925,0,0],
-"classmrmeshpy_1_1OffsetContoursParams_1_1CornerType.html#af438d0c13f66c59ff4707cf32d38b1d1":[9,1,0,0,2,1925,0,1],
-"classmrmeshpy_1_1OffsetContoursParams_1_1CornerType.html#af438d0c13f66c59ff4707cf32d38b1d1":[9,1,1,0,2,1925,0,1]
+"classmrmeshpy_1_1OffsetContoursParams.html#ae780243b043613374bca88420840bb4e":[9,1,1,0,2,1925,9]
 };

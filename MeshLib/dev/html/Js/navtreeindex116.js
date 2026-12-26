@@ -1,5 +1,6 @@
 var NAVTREEINDEX116 =
 {
+"classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a21ef993ecc7a75cd320b40c0dad638f4":[9,4,1,0,1104,12],
 "classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a37d58edf68b75dd6bebf3eb77bea1718":[9,4,1,0,1104,7],
 "classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a3e98ddceccfb440782c054621a04dc70":[9,4,1,0,1104,6],
 "classstd__shared__ptr__MR__IComputePointsToDistanceVolumeByParts.html#a4bc2954927c75eda90f0fc709c731967":[9,4,1,0,1104,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX116 =
 "classstd__shared__ptr__MR__ObjectLinesHolder.html#aa9c78e21d3f12540ed8f036490ebdebb":[9,4,1,0,1119,3],
 "classstd__shared__ptr__MR__ObjectLinesHolder.html#ad5199ecb1a32295a6503fc950757a95a":[9,4,1,0,1119,13],
 "classstd__shared__ptr__MR__ObjectLinesHolder.html#ad7109fcb540e6deeaef72f1cd20bb9ad":[9,4,1,0,1119,14],
-"classstd__shared__ptr__MR__ObjectLinesHolder.html#ad8da9a1f184914dd95a493177e4b2322":[9,4,1,0,1119,7],
-"classstd__shared__ptr__MR__ObjectLinesHolder.html#adeefadba630d33477516e058c1243751":[9,4,1,0,1119,1]
+"classstd__shared__ptr__MR__ObjectLinesHolder.html#ad8da9a1f184914dd95a493177e4b2322":[9,4,1,0,1119,7]
 };

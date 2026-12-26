@@ -1,5 +1,9 @@
 var NAVTREEINDEX201 =
 {
+"classmeshlib_1_1scenesave_1_1Settings.html#aabeb8b302c3f9fee7476e2b524918404":[9,6,1,0,0,31,0,0],
+"classmeshlib_1_1scenesave_1_1Settings.html#ad84202ee282a4b0968e0fe1920464077":[9,6,0,0,0,31,0,5],
+"classmeshlib_1_1scenesave_1_1Settings.html#ad84202ee282a4b0968e0fe1920464077":[9,6,1,0,0,31,0,5],
+"classmeshlib_1_1scenesave_1_1Settings.html#aeff46b8eb3626ba31789c253d97d5e75":[9,6,0,0,0,31,0,2],
 "classmeshlib_1_1scenesave_1_1Settings.html#aeff46b8eb3626ba31789c253d97d5e75":[9,6,1,0,0,31,0,2],
 "classmeshlib_1_1selfintersections_1_1Functions.html":[9,6,0,0,0,32,0],
 "classmeshlib_1_1selfintersections_1_1Functions.html":[9,6,1,0,0,32,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX201 =
 "classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a42fa4236cc1162db956c23e1f424618c":[9,6,1,0,0,980,0],
 "classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a539bda0dac48d573b03772a4b1dd06ce":[9,6,0,0,0,980,8],
 "classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a539bda0dac48d573b03772a4b1dd06ce":[9,6,1,0,0,980,8],
-"classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a75f2bb82d30b44efef78f902629d3761":[9,6,0,0,0,980,3],
-"classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a75f2bb82d30b44efef78f902629d3761":[9,6,1,0,0,980,3],
-"classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a91bf30c147df27c41df61b25ec9cb34a":[9,6,0,0,0,980,2],
-"classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a91bf30c147df27c41df61b25ec9cb34a":[9,6,1,0,0,980,2],
-"classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#ab9d0edbb30cd0fdce6e095540051e8b9":[9,6,0,0,0,980,6]
+"classmeshlib_1_1std__array__MR__PreciseVertCoords__5.html#a75f2bb82d30b44efef78f902629d3761":[9,6,0,0,0,980,3]
 };

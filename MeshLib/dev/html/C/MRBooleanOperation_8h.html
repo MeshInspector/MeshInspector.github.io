@@ -1501,7 +1501,7 @@ Difference A-B</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" edges to "after stitch" edges (1-1) Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>"origin" edges to "after stitch" edges this map is 1-1, but N-1 after the collapse of zero-length edges: two edges of a deleted triangle map to one edge Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1519,7 +1519,7 @@ Difference A-B</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" vertices to "after stitch" vertices (1-1) Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>"origin" vertices to "after stitch" vertices this map is 1-1, but N-1 after the collapse of zero-length edges: a merged vertex maps to the remaining one Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1573,7 +1573,7 @@ Difference A-B</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" edges to "after stitch" edges (1-1) Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>"origin" edges to "after stitch" edges this map is 1-1, but N-1 after the collapse of zero-length edges: two edges of a deleted triangle map to one edge Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1591,7 +1591,7 @@ Difference A-B</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" vertices to "after stitch" vertices (1-1) Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>"origin" vertices to "after stitch" vertices this map is 1-1, but N-1 after the collapse of zero-length edges: a merged vertex maps to the remaining one Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1716,7 +1716,7 @@ Difference A-B</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" edges to "after stitch" edges (1-1) Modifies a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">old2newEdges</span>. When this function is called, this object will drop object references it held previously in <span class="tt">old2newEdges</span>. </p>
+<p>"origin" edges to "after stitch" edges this map is 1-1, but N-1 after the collapse of zero-length edges: two edges of a deleted triangle map to one edge Modifies a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">old2newEdges</span>. When this function is called, this object will drop object references it held previously in <span class="tt">old2newEdges</span>. </p>
 
 </div>
 </div>
@@ -1743,7 +1743,7 @@ Difference A-B</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" vertices to "after stitch" vertices (1-1) Modifies a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">old2newVerts</span>. When this function is called, this object will drop object references it held previously in <span class="tt">old2newVerts</span>. </p>
+<p>"origin" vertices to "after stitch" vertices this map is 1-1, but N-1 after the collapse of zero-length edges: a merged vertex maps to the remaining one Modifies a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">old2newVerts</span>. When this function is called, this object will drop object references it held previously in <span class="tt">old2newVerts</span>. </p>
 
 </div>
 </div>

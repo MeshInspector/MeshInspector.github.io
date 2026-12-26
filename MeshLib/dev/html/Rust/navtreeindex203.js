@@ -1,5 +1,11 @@
 var NAVTREEINDEX203 =
 {
+"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#ad3f456fbae53be5b606d3f97212362c7":[9,5,0,0,0,1178,4],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#ad3f456fbae53be5b606d3f97212362c7":[9,5,1,0,0,1165,4],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#adf356d169e911339a4c6a5cd3c674f1b":[9,5,0,0,0,1178,6],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#adf356d169e911339a4c6a5cd3c674f1b":[9,5,1,0,0,1165,6],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#aeeee2d239f01cee438a67d0caabe87f2":[9,5,0,0,0,1178,7],
+"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#aeeee2d239f01cee438a67d0caabe87f2":[9,5,1,0,0,1165,7],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#afc5235b0e170fcb69362d73bd45e7726":[9,5,0,0,0,1178,3],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#afc5235b0e170fcb69362d73bd45e7726":[9,5,1,0,0,1165,3],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeColoringType.html":[9,5,0,0,0,1179],
@@ -243,11 +249,5 @@ var NAVTREEINDEX203 =
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#acd9e194c2080baefd478f0d791e26acc":[9,5,0,0,0,1189,3],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#acd9e194c2080baefd478f0d791e26acc":[9,5,1,0,0,1176,3],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#ad2f95807c2eb69fdd8d0e6eb1ab5e362":[9,5,0,0,0,1189,7],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#ad2f95807c2eb69fdd8d0e6eb1ab5e362":[9,5,1,0,0,1176,7],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html":[9,5,0,0,0,1190],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html":[9,5,1,0,0,1177],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a0240cd6b7dd397f7299b3a5c86be320e":[9,5,0,0,0,1190,4],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a0240cd6b7dd397f7299b3a5c86be320e":[9,5,1,0,0,1177,4],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a0fa5c0bdbca9efc2cf03344a8f6e01d6":[9,5,0,0,0,1190,3],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html#a0fa5c0bdbca9efc2cf03344a8f6e01d6":[9,5,1,0,0,1177,3]
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#ad2f95807c2eb69fdd8d0e6eb1ab5e362":[9,5,1,0,0,1176,7]
 };

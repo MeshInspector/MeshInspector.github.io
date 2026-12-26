@@ -1,5 +1,11 @@
 var NAVTREEINDEX178 =
 {
+"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad51563ba7a4d8f4932a877c37f45324f":[9,1,0,0,2,2116,3],
+"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad51563ba7a4d8f4932a877c37f45324f":[9,1,1,0,2,2116,3],
+"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad55b383858a0417d2464b5c247b39436":[9,1,0,0,2,2116,0],
+"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#ad55b383858a0417d2464b5c247b39436":[9,1,1,0,2,2116,0],
+"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#af3e46181f0f05d279f96d44cd590c86d":[9,1,0,0,2,2116,2],
+"classmrmeshpy_1_1SignedDistanceToMeshOptions.html#af3e46181f0f05d279f96d44cd590c86d":[9,1,1,0,2,2116,2],
 "classmrmeshpy_1_1SignedDistanceToMeshResult.html":[9,1,0,0,2,2117],
 "classmrmeshpy_1_1SignedDistanceToMeshResult.html":[9,1,1,0,2,2117],
 "classmrmeshpy_1_1SignedDistanceToMeshResult.html#a00fda33881fb64890d314f21754d9399":[9,1,0,0,2,2117,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX178 =
 "classmrmeshpy_1_1SmoothFillingSettings.html#acea9a9af57fdb450dbbcc53f445a67d6":[9,1,0,0,2,2131,0],
 "classmrmeshpy_1_1SmoothFillingSettings.html#acea9a9af57fdb450dbbcc53f445a67d6":[9,1,1,0,2,2131,0],
 "classmrmeshpy_1_1SmoothFillingSettings.html#ad216bf985893fd3396aed4210c80d1d2":[9,1,0,0,2,2131,9],
-"classmrmeshpy_1_1SmoothFillingSettings.html#ad216bf985893fd3396aed4210c80d1d2":[9,1,1,0,2,2131,9],
-"classmrmeshpy_1_1SomeLocalTriangulations.html":[9,1,0,0,2,2132],
-"classmrmeshpy_1_1SomeLocalTriangulations.html":[9,1,1,0,2,2132],
-"classmrmeshpy_1_1SomeLocalTriangulations.html#a1c21b3534645ed483504e4b3b459c2a1":[9,1,0,0,2,2132,1],
-"classmrmeshpy_1_1SomeLocalTriangulations.html#a1c21b3534645ed483504e4b3b459c2a1":[9,1,1,0,2,2132,1],
-"classmrmeshpy_1_1SomeLocalTriangulations.html#a2a9b8ed3cdf450f5c75276553c6f29dd":[9,1,0,0,2,2132,4],
-"classmrmeshpy_1_1SomeLocalTriangulations.html#a2a9b8ed3cdf450f5c75276553c6f29dd":[9,1,1,0,2,2132,4]
+"classmrmeshpy_1_1SmoothFillingSettings.html#ad216bf985893fd3396aed4210c80d1d2":[9,1,1,0,2,2131,9]
 };

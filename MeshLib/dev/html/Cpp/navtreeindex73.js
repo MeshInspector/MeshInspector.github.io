@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PolylineTraits_3_01Vector2f_01_4.html":[9,0,0,1,11],
+"structMR_1_1PolylineTraits_3_01Vector2f_01_4.html#a71afe05c4c71237b7ac0e7b925f8d57d":[9,0,0,1,11,0],
 "structMR_1_1PolylineTraits_3_01Vector3f_01_4.html":[9,0,0,1,12],
 "structMR_1_1PolylineTraits_3_01Vector3f_01_4.html#a84bad48f4d3dae8d75fb1280ea03b42b":[9,0,0,1,12,0],
 "structMR_1_1Polynomial.html":[9,0,0,19,138],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SliceInfo.html":[9,0,0,19,939],
 "structMR_1_1SliceInfoBase.html":[9,0,0,19,938],
 "structMR_1_1SmoothCameraMeshDepthSettings.html":[9,0,0,19,159],
-"structMR_1_1SmoothFillingSettings.html":[9,0,0,19,279],
-"structMR_1_1SomeLocalTriangulations.html":[9,0,0,19,350],
-"structMR_1_1SortIntersectionsData.html":[9,0,0,19,451]
+"structMR_1_1SmoothFillingSettings.html":[9,0,0,19,279]
 };

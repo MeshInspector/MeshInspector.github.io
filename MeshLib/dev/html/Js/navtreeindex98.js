@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"classWholeEdgeMap.html#a683f153e4b3c14b34c72da3889d0fa94":[9,4,1,0,1562,39],
 "classWholeEdgeMap.html#a7148bc18cb0e85f3fac1a39f610acba2":[9,4,1,0,1562,10],
 "classWholeEdgeMap.html#a771fbdc5ba07b081fa9817db43bb82b6":[9,4,1,0,1562,14],
 "classWholeEdgeMap.html#a8385f496818ff287280ba7ec54997075":[9,4,1,0,1562,29],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "classexpected__MR__ObjectDistanceMap__std__string.html#a2ae43b733201ffc411b683950a209afe":[9,4,1,0,294,5],
 "classexpected__MR__ObjectDistanceMap__std__string.html#a36f47b03aaa863fdea336ffac28d20ff":[9,4,1,0,294,3],
 "classexpected__MR__ObjectDistanceMap__std__string.html#a57da4f8c3c63f4fc74c92552f55a8d1f":[9,4,1,0,294,8],
-"classexpected__MR__ObjectDistanceMap__std__string.html#aa4163894e1c0974d5ea1b821a77ae055":[9,4,1,0,294,4],
-"classexpected__MR__ObjectDistanceMap__std__string.html#aa834bc71ab3c8e7d32ebf08f8ef16cd1":[9,4,1,0,294,7]
+"classexpected__MR__ObjectDistanceMap__std__string.html#aa4163894e1c0974d5ea1b821a77ae055":[9,4,1,0,294,4]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX276 =
 {
+"std__vector__MR__ModelPointsData__MR__Allocator__MR__ModelPointsData_8java.html":[9,6,2,0,0,1,0,0,1385],
+"std__vector__MR__Nesting__BoxNestingCorner_8java.html":[9,6,2,0,0,1,0,0,1386],
+"std__vector__MR__Nesting__MeshXf__MR__Allocator__MR__Nesting__MeshXf_8java.html":[9,6,2,0,0,1,0,0,1387],
+"std__vector__MR__Nesting__NestingResult__MR__Allocator__MR__Nesting__NestingResult_8java.html":[9,6,2,0,0,1,0,0,1388],
 "std__vector__MR__NodeId_8java.html":[9,6,2,0,0,1,0,0,1389],
 "std__vector__MR__NodeId__MR__Allocator__MR__NodeId_8java.html":[9,6,2,0,0,1,0,0,1390],
 "std__vector__MR__ObjFaceId__MR__Allocator__MR__ObjFaceId_8java.html":[9,6,2,0,0,1,0,0,1391],

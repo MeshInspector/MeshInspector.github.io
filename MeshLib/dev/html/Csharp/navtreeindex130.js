@@ -1,5 +1,8 @@
 var NAVTREEINDEX130 =
 {
+"classMR_1_1Parallel_1_1CallSimply.html":[9,3,0,0,0,1538,0],
+"classMR_1_1Parallel_1_1CallSimply.html#a573f9b62dba481f60d1e1b45cc790f15":[9,3,0,0,0,1538,0,0],
+"classMR_1_1Parallel_1_1CallSimply.html#ab8df1c943258af96d8b69d08a9f919b2":[9,3,0,0,0,1538,0,2],
 "classMR_1_1Parallel_1_1CallSimply.html#ac48ece1173b5a5d8811b223d3d4151ed":[9,3,0,0,0,1538,0,3],
 "classMR_1_1Parallel_1_1CallSimply.html#ad73250759aa3f3aedf9e6bffe2f4f8e9":[9,3,0,0,0,1538,0,1],
 "classMR_1_1Parallel_1_1CallSimplyMaker.html":[9,3,0,0,0,1538,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX130 =
 "classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a18ee4f34334f3021a750a5931e9ef9df":[9,3,0,0,0,1548,7,8],
 "classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a1b4295b83947ce66acb52d8f4ebfddcb":[9,3,0,0,0,1548,7,2],
 "classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a2834c337200307d84820526b9d630e83":[9,3,0,0,0,1548,7,9],
-"classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a323edb44c5ce0af8523199cda72aecfb":[9,3,0,0,0,1548,7,5],
-"classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a38e2ec7f128d75005999ce93796507b1":[9,3,0,0,0,1548,7,6],
-"classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a41a053a6d8d0d8e87b56829b1c6ed8a6":[9,3,0,0,0,1548,7,3],
-"classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a5eca930a109436372b28aff694f24e63":[9,3,0,0,0,1548,7,1]
+"classMR_1_1PlanarTriangulation_1_1IntersectionInfo.html#a323edb44c5ce0af8523199cda72aecfb":[9,3,0,0,0,1548,7,5]
 };

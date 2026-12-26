@@ -1,5 +1,6 @@
 var NAVTREEINDEX28 =
 {
+"classCylinderObject.html#a0372bed7505e838c9ee4a9c08230042d":[9,4,1,0,218,47],
 "classCylinderObject.html#a03ed4169fab132c9a1a6b5c3049fbe1e":[9,4,1,0,218,5],
 "classCylinderObject.html#a06e694215ac11dce71463f4e74f7c3ae":[9,4,1,0,218,100],
 "classCylinderObject.html#a0791b28da987427fa7a91b8c4dd5100c":[9,4,1,0,218,139],
@@ -248,6 +249,5 @@ var NAVTREEINDEX28 =
 "classDeloneSettings.html#abc4afa6975a936d09987c5e59b39da90":[9,4,1,0,225,9],
 "classDeloneSettings.html#af37de4674e6145a902e3c2a96268c985":[9,4,1,0,225,1],
 "classDeloneSettings.html#afb5785586375aee1a3cc0a72bb319db9":[9,4,1,0,225,0],
-"classDenoiseViaNormalsSettings.html":[9,4,1,0,226],
-"classDenoiseViaNormalsSettings.html#a1026171fe8a2729e3b43989bf0dcfa1d":[9,4,1,0,226,11]
+"classDenoiseViaNormalsSettings.html":[9,4,1,0,226]
 };

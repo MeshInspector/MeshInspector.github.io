@@ -1,5 +1,9 @@
 var NAVTREEINDEX211 =
 {
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a39b4c188eddb3e9329888249c3ee0f8b":[9,6,1,0,0,1101,0],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a5a61240ee9d2c3886e9254b215f73638":[9,6,0,0,0,1101,6],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a5a61240ee9d2c3886e9254b215f73638":[9,6,1,0,0,1101,6],
+"classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a71be9f144551bad9837511b22ddfc84c":[9,6,0,0,0,1101,7],
 "classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#a71be9f144551bad9837511b22ddfc84c":[9,6,1,0,0,1101,7],
 "classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#aa11b4d82b895d6d34499d50709d25dde":[9,6,0,0,0,1101,3],
 "classmeshlib_1_1std__optional__MR__PolylineIntersectionResult2.html#aa11b4d82b895d6d34499d50709d25dde":[9,6,1,0,0,1101,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX211 =
 "classmeshlib_1_1std__optional__MR__Vector3i.html#a7ef182e768a605745deac4b403888d12":[9,6,1,0,0,1113,5],
 "classmeshlib_1_1std__optional__MR__Vector3i.html#ab9432db7bd92e21079686422898aae27":[9,6,0,0,0,1113,4],
 "classmeshlib_1_1std__optional__MR__Vector3i.html#ab9432db7bd92e21079686422898aae27":[9,6,1,0,0,1113,4],
-"classmeshlib_1_1std__optional__MR__Vector3i.html#ac0f9a333ac6c2412944045a553505485":[9,6,0,0,0,1113,6],
-"classmeshlib_1_1std__optional__MR__Vector3i.html#ac0f9a333ac6c2412944045a553505485":[9,6,1,0,0,1113,6],
-"classmeshlib_1_1std__optional__MR__Vector3i.html#ac73cf849f173cf4e31af1dba1d48e973":[9,6,0,0,0,1113,1],
-"classmeshlib_1_1std__optional__MR__Vector3i.html#ac73cf849f173cf4e31af1dba1d48e973":[9,6,1,0,0,1113,1],
-"classmeshlib_1_1std__optional__MR__VertBitSet.html":[9,6,0,0,0,1114]
+"classmeshlib_1_1std__optional__MR__Vector3i.html#ac0f9a333ac6c2412944045a553505485":[9,6,0,0,0,1113,6]
 };

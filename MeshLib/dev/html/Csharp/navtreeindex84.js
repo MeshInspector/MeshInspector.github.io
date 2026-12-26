@@ -1,5 +1,8 @@
 var NAVTREEINDEX84 =
 {
+"classMR_1_1Const__Sphere3d.html#aa4caa4712bb04eceb454375098c7b051":[9,3,0,0,0,872,15],
+"classMR_1_1Const__Sphere3d.html#ac7b3d595cf14cd13739bc675431575cd":[9,3,0,0,0,872,0],
+"classMR_1_1Const__Sphere3d.html#acc64bdb5f3303ea8365897bbcc72e18f":[9,3,0,0,0,872,3],
 "classMR_1_1Const__Sphere3d.html#ad0b6c60a7d7705345a63ba9a74b75643":[9,3,0,0,0,872,16],
 "classMR_1_1Const__Sphere3d.html#ae582002be15485d90797dcffd43aced8":[9,3,0,0,0,872,12],
 "classMR_1_1Const__Sphere3d.html#af128302edff13305335cfa87a17d876c":[9,3,0,0,0,872,9],
@@ -246,8 +249,5 @@ var NAVTREEINDEX84 =
 "classMR_1_1Const__SubdivideSettings.html#afb69c4b68a294908a63fbc203bc6a716":[9,3,0,0,0,881,16],
 "classMR_1_1Const__SurfaceDistanceBuilder.html":[9,3,0,0,0,882],
 "classMR_1_1Const__SurfaceDistanceBuilder.html#a02f823d3e8f998898c6faf436e03d4af":[9,3,0,0,0,882,7],
-"classMR_1_1Const__SurfaceDistanceBuilder.html#a097dc5313d3d09e396c1e4c1ab39c36e":[9,3,0,0,0,882,5],
-"classMR_1_1Const__SurfaceDistanceBuilder.html#a274a59664e9d5c477718991908278e3f":[9,3,0,0,0,882,6],
-"classMR_1_1Const__SurfaceDistanceBuilder.html#a39deef10f397eefc69d032bfa39ec6cf":[9,3,0,0,0,882,0],
-"classMR_1_1Const__SurfaceDistanceBuilder.html#a876ccebac8e43c23e4fc8cd52450ef84":[9,3,0,0,0,882,3]
+"classMR_1_1Const__SurfaceDistanceBuilder.html#a097dc5313d3d09e396c1e4c1ab39c36e":[9,3,0,0,0,882,5]
 };

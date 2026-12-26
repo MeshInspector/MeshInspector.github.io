@@ -1,5 +1,11 @@
 var NAVTREEINDEX231 =
 {
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#a97a8513b1762606c179d35f9c00fcc13":[9,1,0,0,2,2275,9],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#a97a8513b1762606c179d35f9c00fcc13":[9,1,1,0,2,2275,9],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#aa09907dbbc2599c7e0d748ba244867b4":[9,1,0,0,2,2275,10],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#aa09907dbbc2599c7e0d748ba244867b4":[9,1,1,0,2,2275,10],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ac506aa0b952fa87a08668e9c2ac14a52":[9,1,0,0,2,2275,1],
+"classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ac506aa0b952fa87a08668e9c2ac14a52":[9,1,1,0,2,2275,1],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ad6587f56030657cdd408e69d542375aa":[9,1,0,0,2,2275,2],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ad6587f56030657cdd408e69d542375aa":[9,1,1,0,2,2275,2],
 "classmrmeshpy_1_1std__vector__MeshBuilder__VertDuplication.html#ad81b194d6b578fbce2cd1abf0d92f998":[9,1,0,0,2,2275,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX231 =
 "classmrmeshpy_1_1std__vector__Mesh__ptr.html#abb3c5b9881a69b1fd787eb7d9ad67a1c":[9,1,0,0,2,2273,0],
 "classmrmeshpy_1_1std__vector__Mesh__ptr.html#abb3c5b9881a69b1fd787eb7d9ad67a1c":[9,1,1,0,2,2273,0],
 "classmrmeshpy_1_1std__vector__Mesh__ptr.html#abd9c5ba643abf3209ff90c465edbf71c":[9,1,0,0,2,2273,5],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#abd9c5ba643abf3209ff90c465edbf71c":[9,1,1,0,2,2273,5],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#aef0345495510a328ed5c086ede6a9a62":[9,1,0,0,2,2273,2],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#aef0345495510a328ed5c086ede6a9a62":[9,1,1,0,2,2273,2],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#af89a92e3294e53e6fb8f0b76ce38cc2e":[9,1,0,0,2,2273,3],
-"classmrmeshpy_1_1std__vector__Mesh__ptr.html#af89a92e3294e53e6fb8f0b76ce38cc2e":[9,1,1,0,2,2273,3],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html":[9,1,0,0,2,2284],
-"classmrmeshpy_1_1std__vector__ModelPointsData__Allocator__ModelPointsData.html":[9,1,1,0,2,2284]
+"classmrmeshpy_1_1std__vector__Mesh__ptr.html#abd9c5ba643abf3209ff90c465edbf71c":[9,1,1,0,2,2273,5]
 };

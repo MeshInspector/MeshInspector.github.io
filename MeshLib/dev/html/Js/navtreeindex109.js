@@ -1,5 +1,6 @@
 var NAVTREEINDEX109 =
 {
+"classstd__optional__MR__Color.html#a61aaf4f5e9fd8ff65b56452e4ffde1e2":[9,4,1,0,944,1],
 "classstd__optional__MR__Color.html#af1f595b343daa081008e9190f3726323":[9,4,1,0,944,7],
 "classstd__optional__MR__Cone3d.html":[9,4,1,0,945],
 "classstd__optional__MR__Cone3d.html#a17b733f55cc166cfa0ee7d9f730a6094":[9,4,1,0,945,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX109 =
 "classstd__optional__MR__Triangulation.html#a679adf90770c85b7ceb4baccc6c652df":[9,4,1,0,971,3],
 "classstd__optional__MR__Triangulation.html#a6e968ad8e4499e5f542681204398f649":[9,4,1,0,971,6],
 "classstd__optional__MR__Triangulation.html#aab735506884daf97d2545638d634d9c6":[9,4,1,0,971,2],
-"classstd__optional__MR__Triangulation.html#afe3b3eab9647ad5d41a897d0a183aa34":[9,4,1,0,971,7],
-"classstd__optional__MR__Vector2d.html":[9,4,1,0,973]
+"classstd__optional__MR__Triangulation.html#afe3b3eab9647ad5d41a897d0a183aa34":[9,4,1,0,971,7]
 };

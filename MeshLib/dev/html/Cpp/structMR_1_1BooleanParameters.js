@@ -1,6 +1,7 @@
 var structMR_1_1BooleanParameters =
 [
     [ "cb", "structMR_1_1BooleanParameters.html#a3e10d01aa0e3e192325518ba6d1ea24c", null ],
+    [ "collapseZeroLengthEdges", "structMR_1_1BooleanParameters.html#ac898ea2f62f0f03c39db465024cd65c5", null ],
     [ "converters", "structMR_1_1BooleanParameters.html#af0184d40956de52e2980ba432ac14f76", null ],
     [ "forceCut", "structMR_1_1BooleanParameters.html#a4502c74eb11e7d2d08ea54e0fa153ac1", null ],
     [ "mapper", "structMR_1_1BooleanParameters.html#af122b254d2e75cc6cb395664d901d802", null ],

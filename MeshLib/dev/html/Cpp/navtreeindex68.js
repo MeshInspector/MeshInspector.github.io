@@ -1,5 +1,7 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1Features_1_1Primitives_1_1Plane.html":[9,0,0,19,255],
+"structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,1,0,1,6,5],
 "structMR_1_1Features_1_1SubfeatureInfo.html":[9,0,2,0,1,2,5],
 "structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,1,0,1,6,5,0],
 "structMR_1_1Features_1_1SubfeatureInfo.html#a257610a5ab6c4efc5a75b08c06e5402a":[9,0,2,0,1,2,5,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html#aea62b88f0b395d2c8a051864f80e62f9":[9,0,1,0,1,18,3,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html#aea62b88f0b395d2c8a051864f80e62f9":[9,0,2,0,1,7,3,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html":[9,0,1,0,1,18,4],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html":[9,0,2,0,1,7,4],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#a410882924f1531864aeae4b56402feca":[9,0,1,0,1,18,4,2],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#a410882924f1531864aeae4b56402feca":[9,0,2,0,1,7,4,2]
+"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html":[9,0,2,0,1,7,4]
 };

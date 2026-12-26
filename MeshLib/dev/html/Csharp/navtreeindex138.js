@@ -1,5 +1,8 @@
 var NAVTREEINDEX138 =
 {
+"classMR_1_1SetBitIteratorT__MRPixelBitSet.html#a8a4c06f431eb64c043821bc54923a9ff":[9,3,0,0,0,1669,2],
+"classMR_1_1SetBitIteratorT__MRPixelBitSet.html#a9d369bb0a95368f3b8e1d26d4385d5a1":[9,3,0,0,0,1669,3],
+"classMR_1_1SetBitIteratorT__MRPixelBitSet.html#ac9d74328e3b7ac1508446ebcf860bd68":[9,3,0,0,0,1669,4],
 "classMR_1_1SetBitIteratorT__MRPixelBitSet.html#aea9fa0c97e4c54997c33aa3774287060":[9,3,0,0,0,1669,6],
 "classMR_1_1SetBitIteratorT__MRRegionBitSet.html":[9,3,0,0,0,1670],
 "classMR_1_1SetBitIteratorT__MRRegionBitSet.html#a2666f04c55cbe37fe80726e4f37a81e3":[9,3,0,0,0,1670,5],
@@ -246,8 +249,5 @@ var NAVTREEINDEX138 =
 "classMR_1_1SmoothFillingSettings.html#a6ab5c9f6875689a0a99ad5ec3fc070bc":[9,3,0,0,0,1693,0],
 "classMR_1_1SmoothFillingSettings.html#a7a734089e8c80b22e9a604b2585d012b":[9,3,0,0,0,1693,4],
 "classMR_1_1SmoothFillingSettings.html#a8691e5e74428c5cae071a0ce44499ece":[9,3,0,0,0,1693,6],
-"classMR_1_1SmoothFillingSettings.html#a9d4e3a5ee217b74205457ac6ba0c284c":[9,3,0,0,0,1693,2],
-"classMR_1_1SmoothFillingSettings.html#aafc1fdfb2ed97dab7d336839a1641cf8":[9,3,0,0,0,1693,1],
-"classMR_1_1SomeLocalTriangulations.html":[9,3,0,0,0,1694],
-"classMR_1_1SomeLocalTriangulations.html#a025e91ded83fa1c8f05c2e0f815677d4":[9,3,0,0,0,1694,4]
+"classMR_1_1SmoothFillingSettings.html#a9d4e3a5ee217b74205457ac6ba0c284c":[9,3,0,0,0,1693,2]
 };

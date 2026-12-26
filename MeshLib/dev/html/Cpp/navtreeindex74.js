@@ -1,5 +1,7 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SomeLocalTriangulations.html":[9,0,0,19,350],
+"structMR_1_1SortIntersectionsData.html":[9,0,0,19,451],
 "structMR_1_1SpaceMouseDownListener.html":[9,0,0,19,862],
 "structMR_1_1SpaceMouseMoveListener.html":[9,0,0,19,861],
 "structMR_1_1SpaceMouseUpListener.html":[9,0,0,19,863],
@@ -247,7 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1TestEngine_1_1Entry.html#a68d70160ceaaa2bb77d20e98d1458235":[9,0,1,0,1,54,2,3,2],
 "structMR_1_1UI_1_1TestEngine_1_1Entry.html#a68d70160ceaaa2bb77d20e98d1458235":[9,0,2,0,1,35,0,3,2],
 "structMR_1_1UI_1_1TestEngine_1_1Entry.html#ab746b066f53a20f78e0fb97a552fb166":[9,0,1,0,1,54,2,3,1],
-"structMR_1_1UI_1_1TestEngine_1_1Entry.html#ab746b066f53a20f78e0fb97a552fb166":[9,0,2,0,1,35,0,3,1],
-"structMR_1_1UI_1_1TestEngine_1_1Entry.html#af1c045de66225bb1643e95fe69e9c370":[9,0,1,0,1,54,2,3,4],
-"structMR_1_1UI_1_1TestEngine_1_1Entry.html#af1c045de66225bb1643e95fe69e9c370":[9,0,2,0,1,35,0,3,4]
+"structMR_1_1UI_1_1TestEngine_1_1Entry.html#ab746b066f53a20f78e0fb97a552fb166":[9,0,2,0,1,35,0,3,1]
 };

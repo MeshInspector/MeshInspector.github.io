@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"classSimpleSegmentBdData.html#a098c402e5776ad26581616c07b519c0a":[9,4,1,0,811,4],
 "classSimpleSegmentBdData.html#a27ac27a87eb1c3e8257b274920ca4a53":[9,4,1,0,811,3],
 "classSimpleSegmentBdData.html#a28b788a1624a395dd9ac5c8018341682":[9,4,1,0,811,5],
 "classSimpleSegmentBdData.html#a2c7b53bbc18c6592bac10d64d566d5a2":[9,4,1,0,811,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "classSphereObject.html#a5d0dccf274e73895d5874fee86bb5334":[9,4,1,0,830,14],
 "classSphereObject.html#a5d3ad067c570e9a2e513e4f5b7fa9be5":[9,4,1,0,830,51],
 "classSphereObject.html#a5d575fa6ece6b453cf79017a0fb928cb":[9,4,1,0,830,106],
-"classSphereObject.html#a5d93259f2896f1bd1a76f0a3b517ceb1":[9,4,1,0,830,82],
-"classSphereObject.html#a6a2e1b17f3769df0cb082224cb182956":[9,4,1,0,830,112]
+"classSphereObject.html#a5d93259f2896f1bd1a76f0a3b517ceb1":[9,4,1,0,830,82]
 };

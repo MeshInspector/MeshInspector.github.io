@@ -1,5 +1,11 @@
 var NAVTREEINDEX221 =
 {
+"classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector2__float__float.html":[9,1,0,0,2,1634],
+"classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector2__float__float.html":[9,1,1,0,2,1634],
+"classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector2__float__float.html#afd88947a76d8c1a27475e2860e54e717":[9,1,0,0,2,1634,0],
+"classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector2__float__float.html#afd88947a76d8c1a27475e2860e54e717":[9,1,1,0,2,1634,0],
+"classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector3__float__float.html":[9,1,0,0,2,1635],
+"classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector3__float__float.html":[9,1,1,0,2,1635],
 "classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector3__float__float.html#ad82295d3df54cfd25b5ef0049e72979e":[9,1,0,0,2,1635,0],
 "classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__Vector3__float__float.html#ad82295d3df54cfd25b5ef0049e72979e":[9,1,1,0,2,1635,0],
 "classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html":[9,1,0,0,2,1632],
@@ -243,11 +249,5 @@ var NAVTREEINDEX221 =
 "classmrmeshpy_1_1phmap__flat__hash__map__Id__VoxelTag__Id__VoxelTag__phmap__Hash__Id__VoxelTag__524c235f171f4541658799586e344e4e.html#aa274ae34f12bfcf0464e08849faae7fc":[9,1,0,0,2,1972,3],
 "classmrmeshpy_1_1phmap__flat__hash__map__Id__VoxelTag__Id__VoxelTag__phmap__Hash__Id__VoxelTag__524c235f171f4541658799586e344e4e.html#aa274ae34f12bfcf0464e08849faae7fc":[9,1,1,0,2,1972,3],
 "classmrmeshpy_1_1phmap__flat__hash__map__Id__VoxelTag__Id__VoxelTag__phmap__Hash__Id__VoxelTag__524c235f171f4541658799586e344e4e.html#aa7b43a152be3a3312b8b69abb5d5ad6c":[9,1,0,0,2,1972,2],
-"classmrmeshpy_1_1phmap__flat__hash__map__Id__VoxelTag__Id__VoxelTag__phmap__Hash__Id__VoxelTag__524c235f171f4541658799586e344e4e.html#aa7b43a152be3a3312b8b69abb5d5ad6c":[9,1,1,0,2,1972,2],
-"classmrmeshpy_1_1phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap__EqualTe2fe8e435124f1c67a9db90506557d24.html":[9,1,0,0,2,1973],
-"classmrmeshpy_1_1phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap__EqualTe2fe8e435124f1c67a9db90506557d24.html":[9,1,1,0,2,1973],
-"classmrmeshpy_1_1phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap__EqualTe2fe8e435124f1c67a9db90506557d24.html#a68d2d941a7409962f437949d0d13fb54":[9,1,0,0,2,1973,0],
-"classmrmeshpy_1_1phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap__EqualTe2fe8e435124f1c67a9db90506557d24.html#a68d2d941a7409962f437949d0d13fb54":[9,1,1,0,2,1973,0],
-"classmrmeshpy_1_1phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap__EqualTe2fe8e435124f1c67a9db90506557d24.html#aad572e0a4aad20ce1a3f5c1b3413c5de":[9,1,0,0,2,1973,2],
-"classmrmeshpy_1_1phmap__flat__hash__map__int__Box__Vector3__int__phmap__Hash__int__phmap__EqualTe2fe8e435124f1c67a9db90506557d24.html#aad572e0a4aad20ce1a3f5c1b3413c5de":[9,1,1,0,2,1973,2]
+"classmrmeshpy_1_1phmap__flat__hash__map__Id__VoxelTag__Id__VoxelTag__phmap__Hash__Id__VoxelTag__524c235f171f4541658799586e344e4e.html#aa7b43a152be3a3312b8b69abb5d5ad6c":[9,1,1,0,2,1972,2]
 };

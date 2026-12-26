@@ -1,5 +1,8 @@
 var NAVTREEINDEX129 =
 {
+"classMR_1_1ObjectVoxels.html#a39b3ed431e1187aaf40908330a936c7f":[9,3,0,0,0,1508,36],
+"classMR_1_1ObjectVoxels.html#a3b509b88c08e225192ccb158929e3024":[9,3,0,0,0,1508,20],
+"classMR_1_1ObjectVoxels.html#a3b87fba2fc9b9ae696fc9c1f8dbe198e":[9,3,0,0,0,1508,68],
 "classMR_1_1ObjectVoxels.html#a3c5195897c54dd28f298e91fc7e35e66":[9,3,0,0,0,1508,80],
 "classMR_1_1ObjectVoxels.html#a3d12765d367de3e10827e420696e6bc5":[9,3,0,0,0,1508,29],
 "classMR_1_1ObjectVoxels.html#a3d3a6e71c4bd867a3362ae7fccc72bf3":[9,3,0,0,0,1508,57],
@@ -246,8 +249,5 @@ var NAVTREEINDEX129 =
 "classMR_1_1Parabolaf.html#a812b9870b0cc2e5af22ee851839be17d":[9,3,0,0,0,1537,1],
 "classMR_1_1Parabolaf.html#aaeb3bfb3a872dc338e20e033dcb2eaf0":[9,3,0,0,0,1537,4],
 "classMR_1_1Parabolaf.html#af58edd644befad1da27c2b035db48d5a":[9,3,0,0,0,1537,6],
-"classMR_1_1Parallel.html":[9,3,0,0,0,1538],
-"classMR_1_1Parallel_1_1CallSimply.html":[9,3,0,0,0,1538,0],
-"classMR_1_1Parallel_1_1CallSimply.html#a573f9b62dba481f60d1e1b45cc790f15":[9,3,0,0,0,1538,0,0],
-"classMR_1_1Parallel_1_1CallSimply.html#ab8df1c943258af96d8b69d08a9f919b2":[9,3,0,0,0,1538,0,2]
+"classMR_1_1Parallel.html":[9,3,0,0,0,1538]
 };

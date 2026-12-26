@@ -1,7 +1,7 @@
 var classMR_1_1Const__BooleanParameters =
 [
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a84af1285c9c6b172671e3395b43a748d", null ],
-    [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a79ff97014403772ad5b8247cfbe2d15d", null ],
+    [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#afb7628442a66114be663a2c293db9bd2", null ],
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#aa1377f5596351060da051955fe4acace", null ],
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a7038e1c78c04b3f1f7463995fb35d883", null ],
     [ "Const_BooleanParameters", "classMR_1_1Const__BooleanParameters.html#a903e9afb3baf29d1d912187feafeb257", null ],
@@ -13,9 +13,11 @@ var classMR_1_1Const__BooleanParameters =
     [ "__ptr_storage_outPreCutA", "classMR_1_1Const__BooleanParameters.html#a811874598d3aa5653e1e5e98137e9ccf", null ],
     [ "__ptr_storage_outPreCutB", "classMR_1_1Const__BooleanParameters.html#a125208d71ebdd0917dd0c344d9bac1a7", null ],
     [ "__ptr_storage_rigidB2A", "classMR_1_1Const__BooleanParameters.html#a3541fbf11c556bd7acc6bea1fcd64171", null ],
+    [ "__ref_storage_collapseZeroLengthEdges", "classMR_1_1Const__BooleanParameters.html#abe2ae3be6b5911d987af34a829c46d22", null ],
     [ "__ref_storage_forceCut", "classMR_1_1Const__BooleanParameters.html#aa8f83d5677725993f5bd4d9cbe925f01", null ],
     [ "__ref_storage_mergeAllNonIntersectingComponents", "classMR_1_1Const__BooleanParameters.html#a4f60ab28241cf77aaaa9cf84c543b042", null ],
     [ "cb", "classMR_1_1Const__BooleanParameters.html#a9021771f553f67aca73675626d69fd93", null ],
+    [ "collapseZeroLengthEdges", "classMR_1_1Const__BooleanParameters.html#aaf64fac798b9fde4af8f630c30c9a01b", null ],
     [ "converters", "classMR_1_1Const__BooleanParameters.html#ad066532e0bc6b54cb6af8f63cb05f0c4", null ],
     [ "forceCut", "classMR_1_1Const__BooleanParameters.html#aaa6bfefe3c35b2f73859c22b3df15888", null ],
     [ "mapper", "classMR_1_1Const__BooleanParameters.html#a73cda92bbefd42098a063b11bf151810", null ],

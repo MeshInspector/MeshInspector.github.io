@@ -1,5 +1,6 @@
 var NAVTREEINDEX95 =
 {
+"classVertSetBitIterator.html#aac073db7dc5901426ef500e654c90ca2":[9,4,1,0,1533,2],
 "classVertSetBitIterator.html#aec489ea76d92d4db5c078097e0ffd69e":[9,4,1,0,1533,3],
 "classViewportId.html":[9,4,1,0,1534],
 "classViewportId.html#a20ab986a4bdce4c8da845a33669cf986":[9,4,1,0,1534,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX95 =
 "classVolumeSegmenter.html#a34272d09c5a8eea18d9ab128c12209ce":[9,4,1,0,1543,1],
 "classVolumeSegmenter.html#a36a6038a55ac9d77bd8cd69c04706a03":[9,4,1,0,1543,3],
 "classVolumeSegmenter.html#a4dcf660cd13d3375a69a3c9fd50902bb":[9,4,1,0,1543,0],
-"classVolumeSegmenter.html#a61d4ba6c12ef79dfa1dcb6d23f2d23f4":[9,4,1,0,1543,4],
-"classVolumeSegmenter.html#a99b0da8708be3cc6758d8186849f9dcd":[9,4,1,0,1543,2]
+"classVolumeSegmenter.html#a61d4ba6c12ef79dfa1dcb6d23f2d23f4":[9,4,1,0,1543,4]
 };

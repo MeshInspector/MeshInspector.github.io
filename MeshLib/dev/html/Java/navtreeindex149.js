@@ -1,5 +1,9 @@
 var NAVTREEINDEX149 =
 {
+"classmeshlib_1_1Vector4__unsigned__char.html#a2909675c37988e81ad6e75a5e11f621c":[9,6,1,0,0,1603,13],
+"classmeshlib_1_1Vector4__unsigned__char.html#a29a2331edf32e3df08a3bc74c28bb364":[9,6,0,0,0,1603,15],
+"classmeshlib_1_1Vector4__unsigned__char.html#a29a2331edf32e3df08a3bc74c28bb364":[9,6,1,0,0,1603,15],
+"classmeshlib_1_1Vector4__unsigned__char.html#a369fb7a04a296f5b7f4be79984b7f8ee":[9,6,0,0,0,1603,5],
 "classmeshlib_1_1Vector4__unsigned__char.html#a369fb7a04a296f5b7f4be79984b7f8ee":[9,6,1,0,0,1603,5],
 "classmeshlib_1_1Vector4__unsigned__char.html#a4e20ecbb169fe101eb5613bbf73cb7ea":[9,6,0,0,0,1603,14],
 "classmeshlib_1_1Vector4__unsigned__char.html#a4e20ecbb169fe101eb5613bbf73cb7ea":[9,6,1,0,0,1603,14],
@@ -245,9 +249,5 @@ var NAVTREEINDEX149 =
 "classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a2536ad6cc109739b8d5eb65e4683d355":[9,6,1,0,0,1615,37],
 "classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a26f738537d080bf9735b033873945bc9":[9,6,0,0,0,1615,39],
 "classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a26f738537d080bf9735b033873945bc9":[9,6,1,0,0,1615,39],
-"classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a3998c46968666e6fd401453713d39806":[9,6,0,0,0,1615,17],
-"classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a3998c46968666e6fd401453713d39806":[9,6,1,0,0,1615,17],
-"classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a39c62127321c0584fa802f5289273bbe":[9,6,0,0,0,1615,32],
-"classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a39c62127321c0584fa802f5289273bbe":[9,6,1,0,0,1615,32],
-"classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a4570684b50c7ad73a6c66bda8c0d1ae1":[9,6,0,0,0,1615,23]
+"classmeshlib_1_1Vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__NodeId.html#a3998c46968666e6fd401453713d39806":[9,6,0,0,0,1615,17]
 };

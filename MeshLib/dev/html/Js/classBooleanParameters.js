@@ -2,9 +2,10 @@ var classBooleanParameters =
 [
     [ "BooleanParameters", "classBooleanParameters.html#a299c52f58bc235a8fdcb65729c7aa61c", null ],
     [ "BooleanParameters", "classBooleanParameters.html#a7a110c272c3294ccbb9a1930f155ccea", null ],
-    [ "BooleanParameters", "classBooleanParameters.html#ac3ca86bc6c6141e1a90b54133ec69596", null ],
+    [ "BooleanParameters", "classBooleanParameters.html#acb247f56b32dc1e12f6ed7f9549f416e", null ],
     [ "assignFromAnother", "classBooleanParameters.html#a5cdbf60e1baaa4bc6d21a26877fa8216", null ],
     [ "cb", "classBooleanParameters.html#aede23f7e54de3d6a3f9c85227c694a71", null ],
+    [ "collapseZeroLengthEdges", "classBooleanParameters.html#adab46559278264b66b4ec3e4acfd8c1d", null ],
     [ "converters", "classBooleanParameters.html#aac37145c955d990e917b662e3cfae361", null ],
     [ "forceCut", "classBooleanParameters.html#abc4824f744e81f3b20e0c38a256cff56", null ],
     [ "mapper", "classBooleanParameters.html#a55180d99cf9eb309733b65cc593b3233", null ],

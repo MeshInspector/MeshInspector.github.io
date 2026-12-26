@@ -1,5 +1,11 @@
 var NAVTREEINDEX47 =
 {
+"structmeshlib_1_1DecimateSettings.html#afa26b77e6eb64a03e5524deb9bfce56d":[9,5,1,0,0,245,105],
+"structmeshlib_1_1DecimateSettings.html#afc20df870ce0b651a4d98f3f17cf0dca":[9,5,0,0,0,258,60],
+"structmeshlib_1_1DecimateSettings.html#afc20df870ce0b651a4d98f3f17cf0dca":[9,5,1,0,0,245,60],
+"structmeshlib_1_1DecimateSettings.html#afd13f6342264667136ac01e34c98f122":[9,5,0,0,0,258,51],
+"structmeshlib_1_1DecimateSettings.html#afd13f6342264667136ac01e34c98f122":[9,5,1,0,0,245,51],
+"structmeshlib_1_1DecimateSettings.html#afe0f08d0ee63f50b17a8fa430ccca994":[9,5,0,0,0,258,62],
 "structmeshlib_1_1DecimateSettings.html#afe0f08d0ee63f50b17a8fa430ccca994":[9,5,1,0,0,245,62],
 "structmeshlib_1_1DecimateSettings.html#aff3b41e4cb0e8ced8ce9a9573ee0fc86":[9,5,0,0,0,258,38],
 "structmeshlib_1_1DecimateSettings.html#aff3b41e4cb0e8ced8ce9a9573ee0fc86":[9,5,1,0,0,245,38],
@@ -243,11 +249,5 @@ var NAVTREEINDEX47 =
 "structmeshlib_1_1DetectTunnelSettings.html#afe7278fd11283dbc8f6095a5c81e0ab4":[9,5,1,0,0,254,10],
 "structmeshlib_1_1DihedralAngleProcessParams.html":[9,5,0,0,0,268],
 "structmeshlib_1_1DihedralAngleProcessParams.html":[9,5,1,0,0,255],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a5249b6730c0d3dd5a66fdcdb87ebd4eb":[9,5,0,0,0,268,1],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a5249b6730c0d3dd5a66fdcdb87ebd4eb":[9,5,1,0,0,255,1],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a682d231849e89970bb3cea5bc85f7b49":[9,5,0,0,0,268,4],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a682d231849e89970bb3cea5bc85f7b49":[9,5,1,0,0,255,4],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a686d8644df4872fbbd41649327024de8":[9,5,0,0,0,268,5],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a686d8644df4872fbbd41649327024de8":[9,5,1,0,0,255,5],
-"structmeshlib_1_1DihedralAngleProcessParams.html#a77f0de87e1ce7832d6db03188df69bf4":[9,5,0,0,0,268,3]
+"structmeshlib_1_1DihedralAngleProcessParams.html#a5249b6730c0d3dd5a66fdcdb87ebd4eb":[9,5,0,0,0,268,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX41 =
 {
+"classIntersectionPrecomputes2__float.html#a721f539eef93b5c25e8e9b8b4edde2ed":[9,4,1,0,458,1],
 "classIntersectionPrecomputes2__float.html#a94469f0bad8f9179f19841a805bfaed4":[9,4,1,0,458,4],
 "classIntersectionPrecomputes2__float.html#ac7d041a64abde12728febb10644163ee":[9,4,1,0,458,3],
 "classIntersectionPrecomputes2__float.html#afec5b517d1fe6f3272ba3b603f795500":[9,4,1,0,458,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX41 =
 "classLineObject.html#a2513f7d947e9bf40c21cda571b7c9a86":[9,4,1,0,491,104],
 "classLineObject.html#a26e42a9e4ab110121fc2a116b83bdfff":[9,4,1,0,491,90],
 "classLineObject.html#a2715419d5c994998d0754091f185d84f":[9,4,1,0,491,70],
-"classLineObject.html#a2aa30892007b27aacb697a014bf6438f":[9,4,1,0,491,35],
-"classLineObject.html#a2b5bd7fd6dbca0b2128ec24bee6f823f":[9,4,1,0,491,120]
+"classLineObject.html#a2aa30892007b27aacb697a014bf6438f":[9,4,1,0,491,35]
 };

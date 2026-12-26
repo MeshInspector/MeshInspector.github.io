@@ -226,16 +226,16 @@ var NAVTREEINDEX =
 "namespaceMR_1_1Mcp.html",
 "namespaceMR_1_1UI_1_1TestEngine_1_1Control.html#a032c36d39c02da118d9f5a1a65af445f",
 "namespacemembers_w.html",
-"structMR_1_1BoxedLeaf.html#a7e9f371791aa795b1f0c9525f37e40e5",
-"structMR_1_1Features_1_1SubfeatureInfo.html",
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#ac337c328d1e23a188ffa5660266acf20",
-"structMR_1_1IntersectionPrecomputes.html#ac2a5a2178c875139ca3e402c1a46324c",
-"structMR_1_1Mesh.html#a572820417c5fc8e867bbb2f078275222",
-"structMR_1_1NameTagClickListener.html",
-"structMR_1_1PolylineTraits_3_01Vector3f_01_4.html",
-"structMR_1_1SpaceMouseDownListener.html",
-"structMR_1_1UI_1_1TestEngine_1_1Entry.html#af990d8e37018eb62dd57a502b644717c",
-"structMR_1_1WeightedShell_1_1ParametersMetric.html"
+"structMR_1_1BoxedLeaf.html#a0b4e56c5de1bf6b3fd5a6a6896e66d46",
+"structMR_1_1Features_1_1Primitives_1_1Plane.html",
+"structMR_1_1ImGuiMeasurementIndicators_1_1LineCap.html#a410882924f1531864aeae4b56402feca",
+"structMR_1_1IntersectionPrecomputes.html#a9984ed4cff38cd012243e835f02e0e92",
+"structMR_1_1Mesh.html#a5234fc402df7b5912834413c90f4dd10",
+"structMR_1_1MultiwayICPSamplingParameters.html",
+"structMR_1_1PolylineTraits_3_01Vector2f_01_4.html",
+"structMR_1_1SomeLocalTriangulations.html",
+"structMR_1_1UI_1_1TestEngine_1_1Entry.html#af1c045de66225bb1643e95fe69e9c370",
+"structMR_1_1WeightedShell_1_1ParametersBase.html#af8d85417b99b631e7f2c01ba2d039443"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

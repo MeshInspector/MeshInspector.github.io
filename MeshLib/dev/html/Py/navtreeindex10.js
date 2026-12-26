@@ -1,5 +1,9 @@
 var NAVTREEINDEX10 =
 {
+"classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#a344ce38ccf34b79f02ae8e5959bf429e":[9,1,0,0,2,109,0],
+"classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#a344ce38ccf34b79f02ae8e5959bf429e":[9,1,1,0,2,109,0],
+"classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#a570379d217167dace436fdff47454256":[9,1,0,0,2,109,7],
+"classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#a570379d217167dace436fdff47454256":[9,1,1,0,2,109,7],
 "classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#a67de6a941303bb2d86e39e90e975c0d1":[9,1,0,0,2,109,3],
 "classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#a67de6a941303bb2d86e39e90e975c0d1":[9,1,1,0,2,109,3],
 "classmrmeshpy_1_1Buffer__VoxelId__VoxelId.html#a8f2a3a4f32ce870325ca9a40f2d3214d":[9,1,0,0,2,109,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX10 =
 "classmrmeshpy_1_1ChangeObjectVisibilityAction.html#a542c19a06e3a721ade4d201fdea49052":[9,1,0,0,2,133,0],
 "classmrmeshpy_1_1ChangeObjectVisibilityAction.html#a542c19a06e3a721ade4d201fdea49052":[9,1,1,0,2,133,0],
 "classmrmeshpy_1_1ChangeObjectVisibilityAction.html#a7331b4138d914ff04a260d08b5a77351":[9,1,0,0,2,133,2],
-"classmrmeshpy_1_1ChangeObjectVisibilityAction.html#a7331b4138d914ff04a260d08b5a77351":[9,1,1,0,2,133,2],
-"classmrmeshpy_1_1ChangeObjectVisibilityAction.html#aa39176375db237fa188611373ca948a8":[9,1,0,0,2,133,1],
-"classmrmeshpy_1_1ChangeObjectVisibilityAction.html#aa39176375db237fa188611373ca948a8":[9,1,1,0,2,133,1],
-"classmrmeshpy_1_1ChangeOneNormalInCloudAction.html":[9,1,0,0,2,134],
-"classmrmeshpy_1_1ChangeOneNormalInCloudAction.html":[9,1,1,0,2,134]
+"classmrmeshpy_1_1ChangeObjectVisibilityAction.html#a7331b4138d914ff04a260d08b5a77351":[9,1,1,0,2,133,2]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX275 =
 {
+"std__pair__MR__DistanceMap__MR__DistanceMap_8java.html":[9,6,2,0,0,1,0,0,1152],
+"std__pair__MR__EdgeId__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1153],
+"std__pair__MR__Face2RegionMap__int_8java.html":[9,6,2,0,0,1,0,0,1154],
+"std__pair__MR__FaceBitSet__MR__FaceBitSet_8java.html":[9,6,2,0,0,1,0,0,1156],
 "std__pair__MR__FaceBitSet__int_8java.html":[9,6,2,0,0,1,0,0,1155],
 "std__pair__MR__FaceId__bool_8java.html":[9,6,2,0,0,1,0,0,1157],
 "std__pair__MR__GraphEdgeId__float_8java.html":[9,6,2,0,0,1,0,0,1158],
@@ -245,9 +249,5 @@ var NAVTREEINDEX275 =
 "std__vector__MR__MeshTexture__MR__Allocator__MR__MeshTexture_8java.html":[9,6,2,0,0,1,0,0,1383],
 "std__vector__MR__MeshTriPoint_8java.html":[9,6,2,0,0,1,0,0,1384],
 "std__vector__MR__Mesh_8java.html":[9,6,2,0,0,1,0,0,1373],
-"std__vector__MR__Mesh__ptr_8java.html":[9,6,2,0,0,1,0,0,1374],
-"std__vector__MR__ModelPointsData__MR__Allocator__MR__ModelPointsData_8java.html":[9,6,2,0,0,1,0,0,1385],
-"std__vector__MR__Nesting__BoxNestingCorner_8java.html":[9,6,2,0,0,1,0,0,1386],
-"std__vector__MR__Nesting__MeshXf__MR__Allocator__MR__Nesting__MeshXf_8java.html":[9,6,2,0,0,1,0,0,1387],
-"std__vector__MR__Nesting__NestingResult__MR__Allocator__MR__Nesting__NestingResult_8java.html":[9,6,2,0,0,1,0,0,1388]
+"std__vector__MR__Mesh__ptr_8java.html":[9,6,2,0,0,1,0,0,1374]
 };

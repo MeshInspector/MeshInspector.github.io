@@ -1,5 +1,11 @@
 var NAVTREEINDEX84 =
 {
+"classmrmeshpy_1_1ConstVector__int__VertId.html#a4abd078eb7b207751b8161feaa9e9714":[9,1,0,0,2,1344,16],
+"classmrmeshpy_1_1ConstVector__int__VertId.html#a4abd078eb7b207751b8161feaa9e9714":[9,1,1,0,2,1344,16],
+"classmrmeshpy_1_1ConstVector__int__VertId.html#a5133748a6a333e543afaae8b331c167e":[9,1,0,0,2,1344,13],
+"classmrmeshpy_1_1ConstVector__int__VertId.html#a5133748a6a333e543afaae8b331c167e":[9,1,1,0,2,1344,13],
+"classmrmeshpy_1_1ConstVector__int__VertId.html#a57f6bbdf12a512cbc7bf727b2faf573f":[9,1,0,0,2,1344,9],
+"classmrmeshpy_1_1ConstVector__int__VertId.html#a57f6bbdf12a512cbc7bf727b2faf573f":[9,1,1,0,2,1344,9],
 "classmrmeshpy_1_1ConstVector__int__VertId.html#a774151cd652abd48671b5a380b6fdaac":[9,1,0,0,2,1344,10],
 "classmrmeshpy_1_1ConstVector__int__VertId.html#a774151cd652abd48671b5a380b6fdaac":[9,1,1,0,2,1344,10],
 "classmrmeshpy_1_1ConstVector__int__VertId.html#a86f5e94836f12073fdc21b731ca578b9":[9,1,0,0,2,1344,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX84 =
 "classmrmeshpy_1_1ConstVector__unsigned__short__VoxelId.html#af94f570f6085edc040798ca93e9be5f3":[9,1,0,0,2,1370,15],
 "classmrmeshpy_1_1ConstVector__unsigned__short__VoxelId.html#af94f570f6085edc040798ca93e9be5f3":[9,1,1,0,2,1370,15],
 "classmrmeshpy_1_1ConstVector__unsigned__short__VoxelId.html#afad227361ea5bf0aeb24ed2780d04fdc":[9,1,0,0,2,1370,0],
-"classmrmeshpy_1_1ConstVector__unsigned__short__VoxelId.html#afad227361ea5bf0aeb24ed2780d04fdc":[9,1,1,0,2,1370,0],
-"classmrmeshpy_1_1ConstVersatileChangeMeshPointsAction.html":[9,1,0,0,2,1384],
-"classmrmeshpy_1_1ConstVersatileChangeMeshPointsAction.html":[9,1,1,0,2,1384],
-"classmrmeshpy_1_1ConstVersatileChangeMeshPointsAction.html#a06ea9027a8bc163bcd1f704c97f81afa":[9,1,0,0,2,1384,2],
-"classmrmeshpy_1_1ConstVersatileChangeMeshPointsAction.html#a06ea9027a8bc163bcd1f704c97f81afa":[9,1,1,0,2,1384,2],
-"classmrmeshpy_1_1ConstVersatileChangeMeshPointsAction.html#a8f5b8d73192164d18a75e854786ab289":[9,1,0,0,2,1384,1],
-"classmrmeshpy_1_1ConstVersatileChangeMeshPointsAction.html#a8f5b8d73192164d18a75e854786ab289":[9,1,1,0,2,1384,1]
+"classmrmeshpy_1_1ConstVector__unsigned__short__VoxelId.html#afad227361ea5bf0aeb24ed2780d04fdc":[9,1,1,0,2,1370,0]
 };

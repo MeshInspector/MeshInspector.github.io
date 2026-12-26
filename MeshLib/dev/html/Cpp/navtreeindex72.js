@@ -1,5 +1,7 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1MultiwayICPSamplingParameters.html":[9,0,0,19,412],
+"structMR_1_1MutexOwner.html":[9,0,0,19,414],
 "structMR_1_1NameTagClickListener.html":[9,0,0,19,650],
 "structMR_1_1NarrowConnectionsSettings.html":[9,0,0,19,415],
 "structMR_1_1NarrowNeckSegmentPolicy.html":[9,0,0,19,416],
@@ -247,7 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PolylineSubdivideSettings.html#afd93804f4deac58fb3c9851426d2d9a3":[9,0,0,14,0,0,1],
 "structMR_1_1PolylineToDistanceVolumeParams.html":[9,0,0,19,934],
 "structMR_1_1PolylineToVolumeParams.html":[9,0,0,19,935],
-"structMR_1_1PolylineTraits.html":[9,0,0,1,10],
-"structMR_1_1PolylineTraits_3_01Vector2f_01_4.html":[9,0,0,1,11],
-"structMR_1_1PolylineTraits_3_01Vector2f_01_4.html#a71afe05c4c71237b7ac0e7b925f8d57d":[9,0,0,1,11,0]
+"structMR_1_1PolylineTraits.html":[9,0,0,1,10]
 };

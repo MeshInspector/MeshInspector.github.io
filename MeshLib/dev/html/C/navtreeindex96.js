@@ -1,5 +1,8 @@
 var NAVTREEINDEX96 =
 {
+"MRPolylineTrimWithPlane_8h.html#a576829bcfcf1219af7689e3b4d758f71":[9,2,2,0,0,0,0,1,303,5],
+"MRPolylineTrimWithPlane_8h.html#a5fac020a199f221f0090d2f53ba3bb70":[9,2,2,0,0,0,0,1,303,32],
+"MRPolylineTrimWithPlane_8h.html#a6d41648e26ee3e66d4821eab93f33d93":[9,2,2,0,0,0,0,1,303,26],
 "MRPolylineTrimWithPlane_8h.html#a6f78489592a49de44b734d5d1a48ba22":[9,2,2,0,0,0,0,1,303,8],
 "MRPolylineTrimWithPlane_8h.html#a7236ff4332a0a525fc7febf8a2a51449":[9,2,2,0,0,0,0,1,303,22],
 "MRPolylineTrimWithPlane_8h.html#a7778a53700dd962fa4651c194815f236":[9,2,2,0,0,0,0,1,303,25],
@@ -246,8 +249,5 @@ var NAVTREEINDEX96 =
 "MRPositionVertsSmoothly_8h.html#afcf41f945f4499eeeb2a39a0cb9ef48e":[9,2,2,0,0,0,0,1,305,19],
 "MRPositionVertsSmoothly_8h_source.html":[9,2,2,0,0,0,0,1,305],
 "MRPositionedText_8h.html":[9,2,2,0,0,0,0,1,304],
-"MRPositionedText_8h.html#a08c45ff754383f634f66f92b5497f5b1":[9,2,2,0,0,0,0,1,304,3],
-"MRPositionedText_8h.html#a0f07d3fbd2718339631afa64ac93cf16":[9,2,2,0,0,0,0,1,304,1],
-"MRPositionedText_8h.html#a12d5e8863b0d1274c5ab608ed244fd68":[9,2,2,0,0,0,0,1,304,7],
-"MRPositionedText_8h.html#a1df432f7e48de44cd2c2cf908393ad82":[9,2,2,0,0,0,0,1,304,16]
+"MRPositionedText_8h.html#a08c45ff754383f634f66f92b5497f5b1":[9,2,2,0,0,0,0,1,304,3]
 };

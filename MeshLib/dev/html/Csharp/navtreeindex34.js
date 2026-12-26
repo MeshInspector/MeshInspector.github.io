@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"classMR_1_1Const__BSplineCurve.html#a72ea0373d8444aed02b0eac07648015d":[9,3,0,0,0,294,3],
 "classMR_1_1Const__BSplineCurve.html#a8049813c2cd926f141c4a3c0c6285f28":[9,3,0,0,0,294,11],
 "classMR_1_1Const__BSplineCurve.html#a8bbc174fb3404d61f77d20c8f3953cf9":[9,3,0,0,0,294,9],
 "classMR_1_1Const__BSplineCurve.html#aafe96a05423381196e890cfece21617e":[9,3,0,0,0,294,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "classMR_1_1Const__BendContoursAlongCurveParams.html#ac8673ead5f59be3f12ce1607ad263d1c":[9,3,0,0,0,267,5],
 "classMR_1_1Const__BendContoursAlongCurveParams.html#ad5e595ec1265ad8bcc1f27839e0ecf52":[9,3,0,0,0,267,9],
 "classMR_1_1Const__BendContoursAlongCurveParams.html#ada3cea868417b2ef438fe79d9cfa34ff":[9,3,0,0,0,267,6],
-"classMR_1_1Const__BendContoursAlongCurveParams.html#adc7a8a5e26bd80986c68dcd130d38f4f":[9,3,0,0,0,267,14],
-"classMR_1_1Const__BendContoursAlongCurveParams.html#aeef8567d2adee7582843448db1614426":[9,3,0,0,0,267,12]
+"classMR_1_1Const__BendContoursAlongCurveParams.html#adc7a8a5e26bd80986c68dcd130d38f4f":[9,3,0,0,0,267,14]
 };

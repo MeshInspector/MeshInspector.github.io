@@ -1,5 +1,8 @@
 var NAVTREEINDEX73 =
 {
+"MRNarrowNeckSegmentPolicy_8h.html":[9,2,2,0,0,0,0,1,231],
+"MRNarrowNeckSegmentPolicy_8h.html#a0bd02edad0d99ba6b964eadb505b5472":[9,2,2,0,0,0,0,1,231,16],
+"MRNarrowNeckSegmentPolicy_8h.html#a15159e2fb08ad64d0db01d5955af2ac9":[9,2,2,0,0,0,0,1,231,12],
 "MRNarrowNeckSegmentPolicy_8h.html#a15be1ce9eac6c10513c3f7775f079830":[9,2,2,0,0,0,0,1,231,13],
 "MRNarrowNeckSegmentPolicy_8h.html#a1de4f294176f6c26920e1737c941e39d":[9,2,2,0,0,0,0,1,231,11],
 "MRNarrowNeckSegmentPolicy_8h.html#a335537ab32b47dc70895b4e7ad6a7de3":[9,2,2,0,0,0,0,1,231,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX73 =
 "MRNoDefInit_8h.html#a7d51ed64450c3e9519ebd3d525a1ddf6":[9,2,2,0,0,0,0,1,233,79],
 "MRNoDefInit_8h.html#a7d88831998b287ccd9a913d80f59060e":[9,2,2,0,0,0,0,1,233,62],
 "MRNoDefInit_8h.html#a7e6d36b5c3188330daac67f3396ac60a":[9,2,2,0,0,0,0,1,233,152],
-"MRNoDefInit_8h.html#a8049d641fc8479ace26f4a65b62494de":[9,2,2,0,0,0,0,1,233,81],
-"MRNoDefInit_8h.html#a808b8482a14401b6cceffb069adb3ea9":[9,2,2,0,0,0,0,1,233,235],
-"MRNoDefInit_8h.html#a81457f869fdded31c9ea367dab0bf9aa":[9,2,2,0,0,0,0,1,233,259],
-"MRNoDefInit_8h.html#a81a1c2986053c72ccdd2273462c32b88":[9,2,2,0,0,0,0,1,233,142]
+"MRNoDefInit_8h.html#a8049d641fc8479ace26f4a65b62494de":[9,2,2,0,0,0,0,1,233,81]
 };

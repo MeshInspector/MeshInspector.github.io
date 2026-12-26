@@ -1,5 +1,11 @@
 var NAVTREEINDEX120 =
 {
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa66d5935ece19bcec2517e8ecaa1a2b7":[9,5,0,0,0,849,0],
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aa66d5935ece19bcec2517e8ecaa1a2b7":[9,5,1,0,0,836,0],
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aad5679ac31562035122634c85cd59b1f":[9,5,0,0,0,849,10],
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#aad5679ac31562035122634c85cd59b1f":[9,5,1,0,0,836,10],
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#ab52a4f0d12e3f2c23113796f9dd7c28b":[9,5,0,0,0,849,9],
+"structmeshlib_1_1PositionVertsSmoothlyParams.html#ab52a4f0d12e3f2c23113796f9dd7c28b":[9,5,1,0,0,836,9],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#ab9d85dc299c58eb67316865a629aaba9":[9,5,0,0,0,849,1],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#ab9d85dc299c58eb67316865a629aaba9":[9,5,1,0,0,836,1],
 "structmeshlib_1_1PositionVertsSmoothlyParams.html#ac74c1d0c053b1240e5aacc6bc3ccdb76":[9,5,0,0,0,849,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX120 =
 "structmeshlib_1_1QuadraticForm3f.html#ac15531da94598efc1fa6ebbdcfa5088d":[9,5,0,0,0,863,9],
 "structmeshlib_1_1QuadraticForm3f.html#ac15531da94598efc1fa6ebbdcfa5088d":[9,5,1,0,0,850,9],
 "structmeshlib_1_1QuadraticForm3f.html#acd97f4ca52e7226e7d01c45e614463f6":[9,5,0,0,0,863,7],
-"structmeshlib_1_1QuadraticForm3f.html#acd97f4ca52e7226e7d01c45e614463f6":[9,5,1,0,0,850,7],
-"structmeshlib_1_1QuadraticForm3f.html#adafb1cec00c620220ac0676cc1274010":[9,5,0,0,0,863,6],
-"structmeshlib_1_1QuadraticForm3f.html#adafb1cec00c620220ac0676cc1274010":[9,5,1,0,0,850,6],
-"structmeshlib_1_1QuadraticForm3f.html#afcdb774dfb72e4f029ea6dc8cc26e6d4":[9,5,0,0,0,863,5],
-"structmeshlib_1_1QuadraticForm3f.html#afcdb774dfb72e4f029ea6dc8cc26e6d4":[9,5,1,0,0,850,5],
-"structmeshlib_1_1QuadricApprox.html":[9,5,0,0,0,864],
-"structmeshlib_1_1QuadricApprox.html":[9,5,1,0,0,851]
+"structmeshlib_1_1QuadraticForm3f.html#acd97f4ca52e7226e7d01c45e614463f6":[9,5,1,0,0,850,7]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX64 =
 {
+"structmeshlib_1_1GlobalRegistrationParams.html#a3f0ecb00b955079f9dc9a05769766249":[9,5,1,0,0,455,4],
+"structmeshlib_1_1GlobalRegistrationParams.html#a904638b6d313330227e953fc73cc5d87":[9,5,0,0,0,468,9],
+"structmeshlib_1_1GlobalRegistrationParams.html#a904638b6d313330227e953fc73cc5d87":[9,5,1,0,0,455,9],
+"structmeshlib_1_1GlobalRegistrationParams.html#aa00ea1c86d2f9b06afce149dee508b6e":[9,5,0,0,0,468,11],
+"structmeshlib_1_1GlobalRegistrationParams.html#aa00ea1c86d2f9b06afce149dee508b6e":[9,5,1,0,0,455,11],
+"structmeshlib_1_1GlobalRegistrationParams.html#aa47106d60a3a84c29713c0971232a7f1":[9,5,0,0,0,468,3],
 "structmeshlib_1_1GlobalRegistrationParams.html#aa47106d60a3a84c29713c0971232a7f1":[9,5,1,0,0,455,3],
 "structmeshlib_1_1GlobalRegistrationParams.html#aa997f843005fd55096a1d6d019e3f917":[9,5,0,0,0,468,6],
 "structmeshlib_1_1GlobalRegistrationParams.html#aa997f843005fd55096a1d6d019e3f917":[9,5,1,0,0,455,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX64 =
 "structmeshlib_1_1GraphVertBitSet.html#a16c11e540c79b4af5bce7474c6587b34":[9,5,1,0,0,461,11],
 "structmeshlib_1_1GraphVertBitSet.html#a1abeeee3b37ca3b8edfd75819cc1f5b4":[9,5,0,0,0,474,28],
 "structmeshlib_1_1GraphVertBitSet.html#a1abeeee3b37ca3b8edfd75819cc1f5b4":[9,5,1,0,0,461,28],
-"structmeshlib_1_1GraphVertBitSet.html#a1bb4471e73d8f4ac85be63869e8f38fd":[9,5,0,0,0,474,67],
-"structmeshlib_1_1GraphVertBitSet.html#a1bb4471e73d8f4ac85be63869e8f38fd":[9,5,1,0,0,461,67],
-"structmeshlib_1_1GraphVertBitSet.html#a1bcd28f54be2aba801edebc526968988":[9,5,0,0,0,474,21],
-"structmeshlib_1_1GraphVertBitSet.html#a1bcd28f54be2aba801edebc526968988":[9,5,1,0,0,461,21],
-"structmeshlib_1_1GraphVertBitSet.html#a234999d9fbd47a1b997a33cd7ee7aa2e":[9,5,0,0,0,474,37],
-"structmeshlib_1_1GraphVertBitSet.html#a234999d9fbd47a1b997a33cd7ee7aa2e":[9,5,1,0,0,461,37],
-"structmeshlib_1_1GraphVertBitSet.html#a2837576f01fcbd307d7d3f873c22297d":[9,5,0,0,0,474,56]
+"structmeshlib_1_1GraphVertBitSet.html#a1bb4471e73d8f4ac85be63869e8f38fd":[9,5,0,0,0,474,67]
 };

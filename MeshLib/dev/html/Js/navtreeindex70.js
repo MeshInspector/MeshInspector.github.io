@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"classRemeshSettings.html#af6abf96836e254bf7bf8f8a7669b0509":[9,4,1,0,772,6],
 "classRemeshSettings.html#afab3fd24e27fb6c433cf43fefbe2676b":[9,4,1,0,772,15],
 "classRemeshSettings.html#afcae5a99427817defb816aeb39dee6c2":[9,4,1,0,772,13],
 "classResolveMeshDegenSettings.html":[9,4,1,0,773],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "classSegmPointf.html":[9,4,1,0,790],
 "classSegmPointf.html#a1dff934e56afc181667a786876cac010":[9,4,1,0,790,6],
 "classSegmPointf.html#a3ad8a55e8cc0a5fd52d83a0c9a2b0ca4":[9,4,1,0,790,4],
-"classSegmPointf.html#a5bae6728aaa8e508863357b7654ab261":[9,4,1,0,790,8],
-"classSegmPointf.html#a615d5950670e3c37e321c414cfbec951":[9,4,1,0,790,1]
+"classSegmPointf.html#a5bae6728aaa8e508863357b7654ab261":[9,4,1,0,790,8]
 };

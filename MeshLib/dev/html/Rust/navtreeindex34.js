@@ -1,5 +1,11 @@
 var NAVTREEINDEX34 =
 {
+"structmeshlib_1_1Buffer__MR__FaceId__MR__FaceId.html#ae1765ad2215e6daa0f9920cb8a5d8a47":[9,5,1,0,0,125,7],
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html":[9,5,0,0,0,139],
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html":[9,5,1,0,0,126],
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a32d72b820aab85bf2ee07a1b67299194":[9,5,0,0,0,139,10],
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a32d72b820aab85bf2ee07a1b67299194":[9,5,1,0,0,126,10],
+"structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a3b073fd0f2c7b339bd3fd96a9f7e54ee":[9,5,0,0,0,139,4],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a3b073fd0f2c7b339bd3fd96a9f7e54ee":[9,5,1,0,0,126,4],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a4bb517d06ad270a6177e79cfba9d3638":[9,5,0,0,0,139,3],
 "structmeshlib_1_1Buffer__MR__GraphEdgeId__MR__GraphEdgeId.html#a4bb517d06ad270a6177e79cfba9d3638":[9,5,1,0,0,126,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX34 =
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a00668205bfecc4de65a089023bb8320a":[9,5,1,0,0,134,7],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a0662044f9d21fde8dfc91194b1595071":[9,5,0,0,0,147,9],
 "structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a0662044f9d21fde8dfc91194b1595071":[9,5,1,0,0,134,9],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a199e2f3a777f4662ffecf5f0414ca516":[9,5,0,0,0,147,4],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a199e2f3a777f4662ffecf5f0414ca516":[9,5,1,0,0,134,4],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a1e7c6630834687595396b845ba1de6c6":[9,5,0,0,0,147,3],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a1e7c6630834687595396b845ba1de6c6":[9,5,1,0,0,134,3],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a2c6b2a8ec53d2b540f1230d018a7e6c5":[9,5,0,0,0,147,0],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a2c6b2a8ec53d2b540f1230d018a7e6c5":[9,5,1,0,0,134,0],
-"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a6e356c18ebfd8165bf2ef92e6514fbcf":[9,5,0,0,0,147,12]
+"structmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a199e2f3a777f4662ffecf5f0414ca516":[9,5,0,0,0,147,4]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX60 =
 {
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a3af97a2b290b8854dce78ed32bc8ff72":[9,5,1,0,0,414,2],
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a534032e25f5bfd189d6a365fb7623217":[9,5,0,0,0,427,1],
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a534032e25f5bfd189d6a365fb7623217":[9,5,1,0,0,414,1],
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a5d5b02159a71da7ae98ffb604b4dc458":[9,5,0,0,0,427,7],
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a5d5b02159a71da7ae98ffb604b4dc458":[9,5,1,0,0,414,7],
+"structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a64375b0dcf80c285ee81a1c6d54d93a8":[9,5,0,0,0,427,5],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a64375b0dcf80c285ee81a1c6d54d93a8":[9,5,1,0,0,414,5],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a65b6b0ba847d7a92413738f2b67ebb4b":[9,5,0,0,0,427,3],
 "structmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a65b6b0ba847d7a92413738f2b67ebb4b":[9,5,1,0,0,414,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX60 =
 "structmeshlib_1_1FindOutliersParams.html#a58d9368e7c279ab1aaab62383f67acbe":[9,5,1,0,0,426,7],
 "structmeshlib_1_1FindOutliersParams.html#a5cd1c5662d192ade670e213c50dbc407":[9,5,0,0,0,439,0],
 "structmeshlib_1_1FindOutliersParams.html#a5cd1c5662d192ade670e213c50dbc407":[9,5,1,0,0,426,0],
-"structmeshlib_1_1FindOutliersParams.html#a83dd870a524c6a78cd4838c39014d533":[9,5,0,0,0,439,11],
-"structmeshlib_1_1FindOutliersParams.html#a83dd870a524c6a78cd4838c39014d533":[9,5,1,0,0,426,11],
-"structmeshlib_1_1FindOutliersParams.html#aa7f3584ade1ecb5fe6290c1a9abcf6f6":[9,5,0,0,0,439,6],
-"structmeshlib_1_1FindOutliersParams.html#aa7f3584ade1ecb5fe6290c1a9abcf6f6":[9,5,1,0,0,426,6],
-"structmeshlib_1_1FindOutliersParams.html#aac06db84eec65c7f5ad4c75729655642":[9,5,0,0,0,439,5],
-"structmeshlib_1_1FindOutliersParams.html#aac06db84eec65c7f5ad4c75729655642":[9,5,1,0,0,426,5],
-"structmeshlib_1_1FindOutliersParams.html#ab1485b0a11eed78f89952256c039c789":[9,5,0,0,0,439,10]
+"structmeshlib_1_1FindOutliersParams.html#a83dd870a524c6a78cd4838c39014d533":[9,5,0,0,0,439,11]
 };

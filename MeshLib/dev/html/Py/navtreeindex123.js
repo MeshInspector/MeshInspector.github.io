@@ -1,5 +1,11 @@
 var NAVTREEINDEX123 =
 {
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,0,0,2,1496,8],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,1,0,2,1496,8],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,0,0,2,1496,4],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,1,0,2,1496,4],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#acfebfcb1fceffb001e3223916da8abea":[9,1,0,0,2,1496,7],
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#acfebfcb1fceffb001e3223916da8abea":[9,1,1,0,2,1496,7],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#ad29c2d4402d8695202d9a74e988ea083":[9,1,0,0,2,1496,6],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#ad29c2d4402d8695202d9a74e988ea083":[9,1,1,0,2,1496,6],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#aefe82a14b4403cc78140c03d2709a494":[9,1,0,0,2,1496,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX123 =
 "classmrmeshpy_1_1EdgeWeights.html#a10e2fdd135c97fdbda10d6dd20aba9a9":[9,1,0,0,2,1505,1],
 "classmrmeshpy_1_1EdgeWeights.html#a10e2fdd135c97fdbda10d6dd20aba9a9":[9,1,1,0,2,1505,1],
 "classmrmeshpy_1_1EdgeWeights.html#a7ef926fefa74cb353ff7d24b59ffd436":[9,1,0,0,2,1505,2],
-"classmrmeshpy_1_1EdgeWeights.html#a7ef926fefa74cb353ff7d24b59ffd436":[9,1,1,0,2,1505,2],
-"classmrmeshpy_1_1EdgeWeights.html#ac5c7e6113ed579f60650951098f048cd":[9,1,0,0,2,1505,0],
-"classmrmeshpy_1_1EdgeWeights.html#ac5c7e6113ed579f60650951098f048cd":[9,1,1,0,2,1505,0],
-"classmrmeshpy_1_1Edges.html":[9,1,0,0,2,1500],
-"classmrmeshpy_1_1Edges.html":[9,1,1,0,2,1500],
-"classmrmeshpy_1_1Edges.html#a034ca5c060121ea9ca1ea62b6c3979d4":[9,1,0,0,2,1500,0],
-"classmrmeshpy_1_1Edges.html#a034ca5c060121ea9ca1ea62b6c3979d4":[9,1,1,0,2,1500,0]
+"classmrmeshpy_1_1EdgeWeights.html#a7ef926fefa74cb353ff7d24b59ffd436":[9,1,1,0,2,1505,2]
 };

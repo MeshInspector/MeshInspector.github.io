@@ -1,5 +1,8 @@
 var NAVTREEINDEX157 =
 {
+"std__function__unsigned__char__from__const__MR__Vector3i__ref_8h.html#a535217674399a5dfe55a05072258e816":[9,2,2,0,0,0,0,2,189,3],
+"std__function__unsigned__char__from__const__MR__Vector3i__ref_8h.html#a6a6d38a0595d26f73e65ae1bf41281d9":[9,2,2,0,0,0,0,2,189,8],
+"std__function__unsigned__char__from__const__MR__Vector3i__ref_8h.html#a6bbf90275effc57dbc0d9b96ca126c6f":[9,2,2,0,0,0,0,2,189,7],
 "std__function__unsigned__char__from__const__MR__Vector3i__ref_8h.html#a71d149f4865cafb70cbcff1e23488602":[9,2,2,0,0,0,0,2,189,1],
 "std__function__unsigned__char__from__const__MR__Vector3i__ref_8h.html#a72fe25a7da907321b698fe3e3c5a1ecc":[9,2,2,0,0,0,0,2,189,5],
 "std__function__unsigned__char__from__const__MR__Vector3i__ref_8h.html#a96252bc961185cf4668450b625d4e070":[9,2,2,0,0,0,0,2,189,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX157 =
 "std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#a79e8b87e175e51a2213b22150c550e07":[9,2,2,0,0,0,0,2,209,2],
 "std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#a96424e65c6ee18543f803bc018747ea1":[9,2,2,0,0,0,0,2,209,1],
 "std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#a9768106f00bcf2d606d4a6da4a580305":[9,2,2,0,0,0,0,2,209,3],
-"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#aa281152efecccfda2c309835b7f353b5":[9,2,2,0,0,0,0,2,209,13],
-"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#aadb56933e4270cb9a75f824314a89168":[9,2,2,0,0,0,0,2,209,4],
-"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#aae31eee240c2e175f6e16ccd21e2bba4":[9,2,2,0,0,0,0,2,209,5],
-"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#ad8607473cea6c1581f4eeaa461e2b9c1":[9,2,2,0,0,0,0,2,209,10]
+"std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref_8h.html#aa281152efecccfda2c309835b7f353b5":[9,2,2,0,0,0,0,2,209,13]
 };

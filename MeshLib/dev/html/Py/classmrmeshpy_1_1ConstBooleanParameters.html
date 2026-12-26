@@ -152,6 +152,7 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstBooleanParameters.html','','clas
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a403fafbf42f3148f3abd8183449855dd" id="r_a403fafbf42f3148f3abd8183449855dd"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a403fafbf42f3148f3abd8183449855dd">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a66c5b8addb007b937b2399a1061edbb0" id="r_a66c5b8addb007b937b2399a1061edbb0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Const__func__bool__from__float.html">Const_func_bool_from_float</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a66c5b8addb007b937b2399a1061edbb0">cb</a> (self)</td></tr>
+<tr class="memitem:aaf0d9d9ded62211e9a499b84cf41e088" id="r_aaf0d9d9ded62211e9a499b84cf41e088"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf0d9d9ded62211e9a499b84cf41e088">collapseZeroLengthEdges</a> (self)</td></tr>
 <tr class="memitem:a67c838f51dc97febd3b73a847a2ba83e" id="r_a67c838f51dc97febd3b73a847a2ba83e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1CoordinateConverters.html">CoordinateConverters</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a67c838f51dc97febd3b73a847a2ba83e">converters</a> (self)</td></tr>
 <tr class="memitem:adca70603573821f1c2df55e06ac44be3" id="r_adca70603573821f1c2df55e06ac44be3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adca70603573821f1c2df55e06ac44be3">forceCut</a> (self)</td></tr>
 <tr class="memitem:a0de2c23ce1490cba68c85707b680e2d4" id="r_a0de2c23ce1490cba68c85707b680e2d4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1BooleanResultMapper.html">BooleanResultMapper</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0de2c23ce1490cba68c85707b680e2d4">mapper</a> (self)</td></tr>
@@ -163,7 +164,8 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-static-attribs" class="groupheader"><a id="pro-static-attribs" name="pro-static-attribs"></a>
 Static Protected Attributes</h2></td></tr>
-<tr class="memitem:ad87f3695301d3515fc167fc482e89a54" id="r_ad87f3695301d3515fc167fc482e89a54"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad87f3695301d3515fc167fc482e89a54">_offsetof_cb</a> = 56</td></tr>
+<tr class="memitem:ad87f3695301d3515fc167fc482e89a54" id="r_ad87f3695301d3515fc167fc482e89a54"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad87f3695301d3515fc167fc482e89a54">_offsetof_cb</a> = 64</td></tr>
+<tr class="memitem:ad26c18843283a2a3fa3225b120e96bbc" id="r_ad26c18843283a2a3fa3225b120e96bbc"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad26c18843283a2a3fa3225b120e96bbc">_offsetof_collapseZeroLengthEdges</a> = 56</td></tr>
 <tr class="memitem:a4879bc1b913ecfd5a2c487cfc4a22c18" id="r_a4879bc1b913ecfd5a2c487cfc4a22c18"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4879bc1b913ecfd5a2c487cfc4a22c18">_offsetof_converters</a> = 48</td></tr>
 <tr class="memitem:a3e281de585fa2fdccd37a6fb2107cad6" id="r_a3e281de585fa2fdccd37a6fb2107cad6"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e281de585fa2fdccd37a6fb2107cad6">_offsetof_forceCut</a> = 41</td></tr>
 <tr class="memitem:a6e3090caddc2577381c2e9ace0ddab08" id="r_a6e3090caddc2577381c2e9ace0ddab08"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e3090caddc2577381c2e9ace0ddab08">_offsetof_mapper</a> = 8</td></tr>
@@ -211,7 +213,7 @@ Overloaded function.
 
 Implicit copy constructor.
 
-3. __init__(self: meshlib.mrmeshpy.ConstBooleanParameters, rigidB2A: meshlib.mrmeshpy.ConstAffineXf3f, mapper: meshlib.mrmeshpy.BooleanResultMapper, outPreCutA: meshlib.mrmeshpy.BooleanPreCutResult, outPreCutB: meshlib.mrmeshpy.BooleanPreCutResult, outCutEdges: meshlib.mrmeshpy.std_vector_std_vector_Id_EdgeTag, mergeAllNonIntersectingComponents: bool, forceCut: bool, converters: meshlib.mrmeshpy.ConstCoordinateConverters, cb: meshlib.mrmeshpy.Const_func_bool_from_float) -&gt; None
+3. __init__(self: meshlib.mrmeshpy.ConstBooleanParameters, rigidB2A: meshlib.mrmeshpy.ConstAffineXf3f, mapper: meshlib.mrmeshpy.BooleanResultMapper, outPreCutA: meshlib.mrmeshpy.BooleanPreCutResult, outPreCutB: meshlib.mrmeshpy.BooleanPreCutResult, outCutEdges: meshlib.mrmeshpy.std_vector_std_vector_Id_EdgeTag, mergeAllNonIntersectingComponents: bool, forceCut: bool, converters: meshlib.mrmeshpy.ConstCoordinateConverters, collapseZeroLengthEdges: bool, cb: meshlib.mrmeshpy.Const_func_bool_from_float) -&gt; None
 
 Implicit aggregate constructor.
 
@@ -236,6 +238,29 @@ Implicit aggregate constructor.
 </div><div class="memdoc">
 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#ad3fad0357932dcf70f142528bbfbd3a6">mrmeshpy.BooleanParameters</a>, and <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#a49e58ecf16313f5740f7eb7accea8002">mrmeshpy.BooleanParameters</a>.</p>
+
+</div>
+</div>
+<a id="aaf0d9d9ded62211e9a499b84cf41e088" name="aaf0d9d9ded62211e9a499b84cf41e088"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaf0d9d9ded62211e9a499b84cf41e088">&#9670;&#160;</a></span>collapseZeroLengthEdges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstBooleanParameters.collapseZeroLengthEdges </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">if true, the edges of the result with both ends at the same point (e.g. cut vertices rounded to one point of the integer grid) are collapsed
+where it keeps the mesh manifold; this moves no point and deletes only triangles of zero area, and a vertex merged into another one is mapped to it;
+only the edges at the cuts are checked (all edges if forceCut is set), so zero-length edges can remain elsewhere;
+if false, no edges are collapsed, and the next boolean with the result can fail because of them
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#af73723c7eb3adecbf6a87adddb3f7d30">mrmeshpy.BooleanParameters</a>, and <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#ad000b2e15d9904641eed383105b393ab">mrmeshpy.BooleanParameters</a>.</p>
 
 </div>
 </div>
@@ -339,7 +364,9 @@ if set merge all non-intersecting components
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">Optional output cut edges of booleaned meshes
+<pre class="fragment">Optional output cut edges of booleaned meshes;
+if collapseZeroLengthEdges is set, then a loop can pass one edge there and back after the collapse,
+and the loops with all edges deleted by the collapse are not returned
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#abce26f3e25ba03a6cb970c4ebb055200">mrmeshpy.BooleanParameters</a>, and <a class="el" href="classmrmeshpy_1_1BooleanParameters.html#a1451aaf12a81cdad4bbb362f9195a17f">mrmeshpy.BooleanParameters</a>.</p>
 
@@ -416,7 +443,29 @@ if set merge all non-intersecting components
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typing mrmeshpy.ConstBooleanParameters._offsetof_cb = 56</td>
+          <td class="memname">typing mrmeshpy.ConstBooleanParameters._offsetof_cb = 64</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad26c18843283a2a3fa3225b120e96bbc" name="ad26c18843283a2a3fa3225b120e96bbc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad26c18843283a2a3fa3225b120e96bbc">&#9670;&#160;</a></span>_offsetof_collapseZeroLengthEdges</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">typing mrmeshpy.ConstBooleanParameters._offsetof_collapseZeroLengthEdges = 56</td>
         </tr>
       </table>
   </td>

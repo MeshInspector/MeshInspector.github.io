@@ -1,5 +1,11 @@
 var NAVTREEINDEX119 =
 {
+"classmrmeshpy_1_1DenoiseViaNormalsSettings.html#a95d62729daecce0e89a2888b56980cf7":[9,1,0,0,2,1459,11],
+"classmrmeshpy_1_1DenoiseViaNormalsSettings.html#a95d62729daecce0e89a2888b56980cf7":[9,1,1,0,2,1459,11],
+"classmrmeshpy_1_1DenoiseViaNormalsSettings.html#a9e553e8ce11db99c8a505fc741726acd":[9,1,0,0,2,1459,1],
+"classmrmeshpy_1_1DenoiseViaNormalsSettings.html#a9e553e8ce11db99c8a505fc741726acd":[9,1,1,0,2,1459,1],
+"classmrmeshpy_1_1DenoiseViaNormalsSettings.html#aa5797d1fbae08075274a0f0e409dc360":[9,1,0,0,2,1459,6],
+"classmrmeshpy_1_1DenoiseViaNormalsSettings.html#aa5797d1fbae08075274a0f0e409dc360":[9,1,1,0,2,1459,6],
 "classmrmeshpy_1_1DenoiseViaNormalsSettings.html#ab46538d0548cbb3678adcdb18412bea7":[9,1,0,0,2,1459,3],
 "classmrmeshpy_1_1DenoiseViaNormalsSettings.html#ab46538d0548cbb3678adcdb18412bea7":[9,1,1,0,2,1459,3],
 "classmrmeshpy_1_1DenoiseViaNormalsSettings.html#ac60bd8e5675b6ee2ede715fd4d3c3b50":[9,1,0,0,2,1459,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX119 =
 "classmrmeshpy_1_1Dipoles.html#af4a625d12d09971226ecd8f572f2026d":[9,1,0,0,2,1468,6],
 "classmrmeshpy_1_1Dipoles.html#af4a625d12d09971226ecd8f572f2026d":[9,1,1,0,2,1468,6],
 "classmrmeshpy_1_1Dipoles.html#afb8a54aba50f4de1d7066c8da5cacf8d":[9,1,0,0,2,1468,14],
-"classmrmeshpy_1_1Dipoles.html#afb8a54aba50f4de1d7066c8da5cacf8d":[9,1,1,0,2,1468,14],
-"classmrmeshpy_1_1Dipoles.html#afd4e8d3281324803523bf8904f188bbe":[9,1,0,0,2,1468,16],
-"classmrmeshpy_1_1Dipoles.html#afd4e8d3281324803523bf8904f188bbe":[9,1,1,0,2,1468,16],
-"classmrmeshpy_1_1Dirty.html":[9,1,0,0,2,1469],
-"classmrmeshpy_1_1Dirty.html":[9,1,1,0,2,1469],
-"classmrmeshpy_1_1Dirty.html#a491791ba338efd79a03af73d6d2ebdfe":[9,1,0,0,2,1469,3],
-"classmrmeshpy_1_1Dirty.html#a491791ba338efd79a03af73d6d2ebdfe":[9,1,1,0,2,1469,3]
+"classmrmeshpy_1_1Dipoles.html#afb8a54aba50f4de1d7066c8da5cacf8d":[9,1,1,0,2,1468,14]
 };

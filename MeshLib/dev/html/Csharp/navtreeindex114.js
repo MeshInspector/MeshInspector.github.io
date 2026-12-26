@@ -1,5 +1,8 @@
 var NAVTREEINDEX114 =
 {
+"classMR_1_1ICPProperties.html":[9,3,0,0,0,1297],
+"classMR_1_1ICPProperties.html#a1fa0ac7e07ebbbfc075dbe3653dbde8c":[9,3,0,0,0,1297,16],
+"classMR_1_1ICPProperties.html#a202f310c6ccfb786ab56a0d4dc31389f":[9,3,0,0,0,1297,7],
 "classMR_1_1ICPProperties.html#a34a875a78ce31db5fb191a3fc68716ef":[9,3,0,0,0,1297,17],
 "classMR_1_1ICPProperties.html#a37553de95f81e2eb69d20b6e23339557":[9,3,0,0,0,1297,11],
 "classMR_1_1ICPProperties.html#a50be44fff6df0bd6b825b255cf465375":[9,3,0,0,0,1297,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX114 =
 "classMR_1_1IntersectionPrecomputes2__Float.html#acb1baeae4403dae43f703396696171fb":[9,3,0,0,0,1319,11],
 "classMR_1_1IntersectionPrecomputes2__Float.html#ad471ec5e06c133a9c8dc16abf05a2daf":[9,3,0,0,0,1319,1],
 "classMR_1_1IntersectionPrecomputes2__Float.html#ad640feab785779ff78ea3fcc64b4c63e":[9,3,0,0,0,1319,6],
-"classMR_1_1IntersectionPrecomputes2__Float.html#ad95ae76459ff11e66a12abe586779a8a":[9,3,0,0,0,1319,3],
-"classMR_1_1IntersectionPrecomputes__Double.html":[9,3,0,0,0,1320],
-"classMR_1_1IntersectionPrecomputes__Double.html#a093337b615f6e8e96a8f0d76bacd9489":[9,3,0,0,0,1320,2],
-"classMR_1_1IntersectionPrecomputes__Double.html#a10229ad8ce226dc30fe4541157af985c":[9,3,0,0,0,1320,11]
+"classMR_1_1IntersectionPrecomputes2__Float.html#ad95ae76459ff11e66a12abe586779a8a":[9,3,0,0,0,1319,3]
 };

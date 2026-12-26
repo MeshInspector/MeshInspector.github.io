@@ -1,5 +1,6 @@
 var NAVTREEINDEX121 =
 {
+"classstd__vector__MR__Box3f.html#af2921081a144beb71633ac2eba2150ec":[9,4,1,0,1178,0],
 "classstd__vector__MR__Box3f.html#af5293b9121033f7f20e77e126b16f84e":[9,4,1,0,1178,4],
 "classstd__vector__MR__Box3f__MR__Allocator__MR__Box3f.html":[9,4,1,0,1179],
 "classstd__vector__MR__Box3f__MR__Allocator__MR__Box3f.html#a0fc5790e3f457afb7a78f7b424299eb6":[9,4,1,0,1179,21],
@@ -248,6 +249,5 @@ var NAVTREEINDEX121 =
 "classstd__vector__MR__DistanceMap.html#ac8447edb4fc5d6a3872572196e68d996":[9,4,1,0,1188,21],
 "classstd__vector__MR__DistanceMap.html#ad1aaae9f30b86f296811d65f2bbef964":[9,4,1,0,1188,16],
 "classstd__vector__MR__DistanceMap.html#ad28ae68cc80522b3032335feff9377b8":[9,4,1,0,1188,3],
-"classstd__vector__MR__DistanceMap.html#aef15033045077b093cf4d7a421438bb8":[9,4,1,0,1188,14],
-"classstd__vector__MR__DistanceMap.html#af8b21d89d7631ad45c37df6a13a9d109":[9,4,1,0,1188,18]
+"classstd__vector__MR__DistanceMap.html#aef15033045077b093cf4d7a421438bb8":[9,4,1,0,1188,14]
 };

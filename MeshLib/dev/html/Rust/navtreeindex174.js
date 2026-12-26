@@ -1,5 +1,11 @@
 var NAVTREEINDEX174 =
 {
+"structmeshlib_1_1VoxelTraits__MR__FloatGrid.html":[9,5,0,0,0,1703],
+"structmeshlib_1_1VoxelTraits__MR__FloatGrid.html":[9,5,1,0,0,1690],
+"structmeshlib_1_1VoxelTraits__MR__FloatGrid.html#aa264e5679c34f4d4f1351af63b1fa50a":[9,5,0,0,0,1703,0],
+"structmeshlib_1_1VoxelTraits__MR__FloatGrid.html#aa264e5679c34f4d4f1351af63b1fa50a":[9,5,1,0,0,1690,0],
+"structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html":[9,5,0,0,0,1704],
+"structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html":[9,5,1,0,0,1691],
 "structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html#a954c78acf1beab63bd5f2d72e4b1f5dc":[9,5,0,0,0,1704,0],
 "structmeshlib_1_1VoxelTraits__MR__VoxelBitSet.html#a954c78acf1beab63bd5f2d72e4b1f5dc":[9,5,1,0,0,1691,0],
 "structmeshlib_1_1VoxelsVolumeAccessor__MR__VdbVolume.html":[9,5,0,0,0,1702],
@@ -243,11 +249,5 @@ var NAVTREEINDEX174 =
 "structmeshlib_1_1WholeEdgeMap.html#a0dc7477cfb1dc39abbfbaabb96a9cd04":[9,5,0,0,0,1712,13],
 "structmeshlib_1_1WholeEdgeMap.html#a0dc7477cfb1dc39abbfbaabb96a9cd04":[9,5,1,0,0,1699,13],
 "structmeshlib_1_1WholeEdgeMap.html#a0fde83682675e4230dbdce24a3d29961":[9,5,0,0,0,1712,31],
-"structmeshlib_1_1WholeEdgeMap.html#a0fde83682675e4230dbdce24a3d29961":[9,5,1,0,0,1699,31],
-"structmeshlib_1_1WholeEdgeMap.html#a19ea672b22eb06b53945abb8e425ee83":[9,5,0,0,0,1712,15],
-"structmeshlib_1_1WholeEdgeMap.html#a19ea672b22eb06b53945abb8e425ee83":[9,5,1,0,0,1699,15],
-"structmeshlib_1_1WholeEdgeMap.html#a1b55a9e134b9834ce2f0b412e0b062d7":[9,5,0,0,0,1712,14],
-"structmeshlib_1_1WholeEdgeMap.html#a1b55a9e134b9834ce2f0b412e0b062d7":[9,5,1,0,0,1699,14],
-"structmeshlib_1_1WholeEdgeMap.html#a2336e921b8e24de2cce24527ce505640":[9,5,0,0,0,1712,25],
-"structmeshlib_1_1WholeEdgeMap.html#a2336e921b8e24de2cce24527ce505640":[9,5,1,0,0,1699,25]
+"structmeshlib_1_1WholeEdgeMap.html#a0fde83682675e4230dbdce24a3d29961":[9,5,1,0,0,1699,31]
 };

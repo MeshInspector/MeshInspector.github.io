@@ -1,5 +1,11 @@
 var NAVTREEINDEX82 =
 {
+"classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a09c2cf4f39c83fb0ba9c348637213190":[9,1,0,0,2,1377,8],
+"classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a09c2cf4f39c83fb0ba9c348637213190":[9,1,1,0,2,1377,8],
+"classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a11e1e213d07e783a77182dfd41ac13fc":[9,1,0,0,2,1377,6],
+"classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a11e1e213d07e783a77182dfd41ac13fc":[9,1,1,0,2,1377,6],
+"classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a188a4fc5cd3d5db5e9e128e8d08c0735":[9,1,0,0,2,1377,7],
+"classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a188a4fc5cd3d5db5e9e128e8d08c0735":[9,1,1,0,2,1377,7],
 "classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a4ff9d620a3a6d142f7638c27e79e6e7c":[9,1,0,0,2,1377,9],
 "classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a4ff9d620a3a6d142f7638c27e79e6e7c":[9,1,1,0,2,1377,9],
 "classmrmeshpy_1_1ConstVector__Vector__VarEdgeTri.html#a5ef4450c0c51266bb81dd7630d9ab237":[9,1,0,0,2,1377,14],
@@ -243,11 +249,5 @@ var NAVTREEINDEX82 =
 "classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#a915ec009a175de13ae235650cae92c63":[9,1,0,0,2,1382,0],
 "classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#a915ec009a175de13ae235650cae92c63":[9,1,1,0,2,1382,0],
 "classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#aa6ff907517bb1eafd4acdd978ba0ff36":[9,1,0,0,2,1382,8],
-"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#aa6ff907517bb1eafd4acdd978ba0ff36":[9,1,1,0,2,1382,8],
-"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#aad5789b16a73ea170c25216dc85cb0c7":[9,1,0,0,2,1382,6],
-"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#aad5789b16a73ea170c25216dc85cb0c7":[9,1,1,0,2,1382,6],
-"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#abe18beed2c58d3476c4011c16f711eaa":[9,1,0,0,2,1382,1],
-"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#abe18beed2c58d3476c4011c16f711eaa":[9,1,1,0,2,1382,1],
-"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#ac43025f036809595d85c58ddea32a33e":[9,1,0,0,2,1382,16],
-"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#ac43025f036809595d85c58ddea32a33e":[9,1,1,0,2,1382,16]
+"classmrmeshpy_1_1ConstVector__VoxelId__FaceId.html#aa6ff907517bb1eafd4acdd978ba0ff36":[9,1,1,0,2,1382,8]
 };

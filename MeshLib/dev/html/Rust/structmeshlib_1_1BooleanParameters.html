@@ -177,6 +177,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ae6ff15ba6c2a9f041dd549ca702dd3b7" id="r_ae6ff15ba6c2a9f041dd549ca702dd3b7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae6ff15ba6c2a9f041dd549ca702dd3b7">converters</a> () const -&gt; *const *const meshlib::ffi::MR_CoordinateConverters</td></tr>
 <tr class="memitem:a4ae97838ccb2f0e77ef666589bb5b184" id="r_a4ae97838ccb2f0e77ef666589bb5b184"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ae97838ccb2f0e77ef666589bb5b184">converters_mut</a> () -&gt; *mut *const meshlib::ffi::MR_CoordinateConverters</td></tr>
 <tr class="memitem:a191ade1e582b35f9a998230778d47375" id="r_a191ade1e582b35f9a998230778d47375"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a191ade1e582b35f9a998230778d47375">set_converters</a> (value:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;)</td></tr>
+<tr class="memitem:a0381d5ba6e6add97b0516b4cd7dbe911" id="r_a0381d5ba6e6add97b0516b4cd7dbe911"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0381d5ba6e6add97b0516b4cd7dbe911">collapse_zero_length_edges</a> () const -&gt; &amp;bool</td></tr>
+<tr class="memitem:aedf407b3ab6d21f78c1236ad1c0bfad9" id="r_aedf407b3ab6d21f78c1236ad1c0bfad9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aedf407b3ab6d21f78c1236ad1c0bfad9">collapse_zero_length_edges_mut</a> () -&gt; &amp;mut bool</td></tr>
+<tr class="memitem:a55fde14af90c41d8f96ff6e4c93d28cd" id="r_a55fde14af90c41d8f96ff6e4c93d28cd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a55fde14af90c41d8f96ff6e4c93d28cd">set_collapse_zero_length_edges</a> (value:bool)</td></tr>
 <tr class="memitem:ac63a879381fdadcdfdef5d2210e03d7a" id="r_ac63a879381fdadcdfdef5d2210e03d7a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac63a879381fdadcdfdef5d2210e03d7a">cb</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a></td></tr>
 <tr class="memitem:aa23f91762b9be02cd3d6fe64274c4f2a" id="r_aa23f91762b9be02cd3d6fe64274c4f2a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa23f91762b9be02cd3d6fe64274c4f2a">cb_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a></td></tr>
 <tr class="memitem:a75bd0babea2295a06dadd4ce6645e678" id="r_a75bd0babea2295a06dadd4ce6645e678"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a75bd0babea2295a06dadd4ce6645e678">set_cb</a> (value:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>)</td></tr>
@@ -184,7 +187,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a8573f226ed271b9a6257110782cce80c" id="r_a8573f226ed271b9a6257110782cce80c"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8573f226ed271b9a6257110782cce80c">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
-<tr class="memitem:a60614301ca348f130c6e66a267d0e2a7" id="r_a60614301ca348f130c6e66a267d0e2a7"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60614301ca348f130c6e66a267d0e2a7">construct_from</a> (rigidB2A:Option&lt;&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a> &gt;, mapper:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanResultMapper.html">meshlib::BooleanResultMapper</a> &gt;, outPreCutA:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outPreCutB:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outCutEdges:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a> &gt;, mergeAllNonIntersectingComponents:bool, forceCut:bool, converters:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;, cb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
+<tr class="memitem:a3aa732f463636972e1d8214d0fcec201" id="r_a3aa732f463636972e1d8214d0fcec201"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3aa732f463636972e1d8214d0fcec201">construct_from</a> (rigidB2A:Option&lt;&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a> &gt;, mapper:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanResultMapper.html">meshlib::BooleanResultMapper</a> &gt;, outPreCutA:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outPreCutB:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1BooleanPreCutResult.html">meshlib::BooleanPreCutResult</a> &gt;, outCutEdges:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__std__vector__MR__EdgeId.html">meshlib::std_vector_std_vector_MR_EdgeId</a> &gt;, mergeAllNonIntersectingComponents:bool, forceCut:bool, converters:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;, collapseZeroLengthEdges:bool, cb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
 <tr class="memitem:aaf2607383161c4db888c999ecba23b56" id="r_aaf2607383161c4db888c999ecba23b56"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf2607383161c4db888c999ecba23b56">construct_from_another</a> (_other:&amp;<a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1BooleanParameters.html">meshlib::BooleanParameters</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
@@ -249,8 +252,46 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a60614301ca348f130c6e66a267d0e2a7" name="a60614301ca348f130c6e66a267d0e2a7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a60614301ca348f130c6e66a267d0e2a7">&#9670;&#160;</a></span>construct_from()</h2>
+<a id="a0381d5ba6e6add97b0516b4cd7dbe911" name="a0381d5ba6e6add97b0516b4cd7dbe911"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0381d5ba6e6add97b0516b4cd7dbe911">&#9670;&#160;</a></span>collapse_zero_length_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::BooleanParameters::collapse_zero_length_edges </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if true, the edges of the result with both ends at the same point (e.g. cut vertices rounded to one point of the integer grid) are collapsed where it keeps the mesh manifold; this moves no point and deletes only triangles of zero area, and a vertex merged into another one is mapped to it; only the edges at the cuts are checked (all edges if forceCut is set), so zero-length edges can remain elsewhere; if false, no edges are collapsed, and the next boolean with the result can fail because of them Returns a pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">collapseZeroLengthEdges</span>.</p>
+<p>Calls <span class="tt">MR_BooleanParameters_Get_collapseZeroLengthEdges()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aedf407b3ab6d21f78c1236ad1c0bfad9" name="aedf407b3ab6d21f78c1236ad1c0bfad9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aedf407b3ab6d21f78c1236ad1c0bfad9">&#9670;&#160;</a></span>collapse_zero_length_edges_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::BooleanParameters::collapse_zero_length_edges_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if true, the edges of the result with both ends at the same point (e.g. cut vertices rounded to one point of the integer grid) are collapsed where it keeps the mesh manifold; this moves no point and deletes only triangles of zero area, and a vertex merged into another one is mapped to it; only the edges at the cuts are checked (all edges if forceCut is set), so zero-length edges can remain elsewhere; if false, no edges are collapsed, and the next boolean with the result can fail because of them Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">collapseZeroLengthEdges</span>.</p>
+<p>Calls <span class="tt">MR_BooleanParameters_GetMutable_collapseZeroLengthEdges()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a3aa732f463636972e1d8214d0fcec201" name="a3aa732f463636972e1d8214d0fcec201"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3aa732f463636972e1d8214d0fcec201">&#9670;&#160;</a></span>construct_from()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -297,6 +338,11 @@ Static Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">converters:Option&lt;&amp;<a class="el" href="structmeshlib_1_1CoordinateConverters.html">meshlib::CoordinateConverters</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">collapseZeroLengthEdges:bool</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -535,7 +581,7 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Optional output cut edges of booleaned meshes Returns a pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">outCutEdges</span>.</p>
+<p>Optional output cut edges of booleaned meshes; if collapseZeroLengthEdges is set, then a loop can pass one edge there and back after the collapse, and the loops with all edges deleted by the collapse are not returned Returns a pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">outCutEdges</span>.</p>
 <p>Calls <span class="tt">MR_BooleanParameters_Get_outCutEdges()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
 
 </div>
@@ -554,7 +600,7 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Optional output cut edges of booleaned meshes Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">outCutEdges</span>.</p>
+<p>Optional output cut edges of booleaned meshes; if collapseZeroLengthEdges is set, then a loop can pass one edge there and back after the collapse, and the loops with all edges deleted by the collapse are not returned Returns a mutable pointer to a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">outCutEdges</span>.</p>
 <p>Calls <span class="tt">MR_BooleanParameters_GetMutable_outCutEdges()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
 
 </div>
@@ -692,6 +738,25 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a55fde14af90c41d8f96ff6e4c93d28cd" name="a55fde14af90c41d8f96ff6e4c93d28cd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a55fde14af90c41d8f96ff6e4c93d28cd">&#9670;&#160;</a></span>set_collapse_zero_length_edges()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::BooleanParameters::set_collapse_zero_length_edges </td>
+          <td>(</td>
+          <td class="paramtype">value:bool</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if true, the edges of the result with both ends at the same point (e.g. cut vertices rounded to one point of the integer grid) are collapsed where it keeps the mesh manifold; this moves no point and deletes only triangles of zero area, and a vertex merged into another one is mapped to it; only the edges at the cuts are checked (all edges if forceCut is set), so zero-length edges can remain elsewhere; if false, no edges are collapsed, and the next boolean with the result can fail because of them Modifies a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">collapseZeroLengthEdges</span>.</p>
+<p>Calls <span class="tt">MR_BooleanParameters_Set_collapseZeroLengthEdges()</span>. </p>
+
+</div>
+</div>
 <a id="a191ade1e582b35f9a998230778d47375" name="a191ade1e582b35f9a998230778d47375"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a191ade1e582b35f9a998230778d47375">&#9670;&#160;</a></span>set_converters()</h2>
 
@@ -782,7 +847,7 @@ Static Public Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Optional output cut edges of booleaned meshes Modifies a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">outCutEdges</span>.</p>
+<p>Optional output cut edges of booleaned meshes; if collapseZeroLengthEdges is set, then a loop can pass one edge there and back after the collapse, and the loops with all edges deleted by the collapse are not returned Modifies a member variable of class <span class="tt">MR::BooleanParameters</span> named <span class="tt">outCutEdges</span>.</p>
 <p>Calls <span class="tt">MR_BooleanParameters_Set_outCutEdges()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">outCutEdges</span>. </p>
 
 </div>

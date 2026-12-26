@@ -150,10 +150,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a3c9ab9ed36085974e0aedcdba8ee7b0c" id="r_a3c9ab9ed36085974e0aedcdba8ee7b0c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1BooleanPreCutResult.html">BooleanPreCutResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c9ab9ed36085974e0aedcdba8ee7b0c">outPreCutB</a> = nullptr</td></tr>
 <tr class="memdesc:a3c9ab9ed36085974e0aedcdba8ee7b0c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional precut output of meshB, if present - does not perform boolean and just return them.  <br /></td></tr>
 <tr class="memitem:a4e9fd686cd57658f583e243451c94393" id="r_a4e9fd686cd57658f583e243451c94393"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga099da1b4cb4b8348ee3fed0588b01aa3">EdgeLoop</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4e9fd686cd57658f583e243451c94393">outCutEdges</a> = nullptr</td></tr>
-<tr class="memdesc:a4e9fd686cd57658f583e243451c94393"><td class="mdescLeft">&#160;</td><td class="mdescRight">Optional output cut edges of booleaned meshes.  <br /></td></tr>
 <tr class="memitem:a4617bb49dfbad4a7fda08bd0c7a9fe2e" id="r_a4617bb49dfbad4a7fda08bd0c7a9fe2e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4617bb49dfbad4a7fda08bd0c7a9fe2e">mergeAllNonIntersectingComponents</a> = false</td></tr>
 <tr class="memitem:a4502c74eb11e7d2d08ea54e0fa153ac1" id="r_a4502c74eb11e7d2d08ea54e0fa153ac1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4502c74eb11e7d2d08ea54e0fa153ac1">forceCut</a> = false</td></tr>
 <tr class="memitem:af0184d40956de52e2980ba432ac14f76" id="r_af0184d40956de52e2980ba432ac14f76"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1CoordinateConverters.html">CoordinateConverters</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0184d40956de52e2980ba432ac14f76">converters</a> = nullptr</td></tr>
+<tr class="memitem:ac898ea2f62f0f03c39db465024cd65c5" id="r_ac898ea2f62f0f03c39db465024cd65c5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac898ea2f62f0f03c39db465024cd65c5">collapseZeroLengthEdges</a> = true</td></tr>
 <tr class="memitem:a3e10d01aa0e3e192325518ba6d1ea24c" id="r_a3e10d01aa0e3e192325518ba6d1ea24c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e10d01aa0e3e192325518ba6d1ea24c">cb</a> = {}</td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
@@ -168,6 +168,21 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac898ea2f62f0f03c39db465024cd65c5" name="ac898ea2f62f0f03c39db465024cd65c5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac898ea2f62f0f03c39db465024cd65c5">&#9670;&#160;</a></span>collapseZeroLengthEdges</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::BooleanParameters::collapseZeroLengthEdges = true</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if true, the edges of the result with both ends at the same point (e.g. cut vertices rounded to one point of the integer grid) are collapsed where it keeps the mesh manifold; this moves no point and deletes only triangles of zero area, and a vertex merged into another one is mapped to it; only the edges at the cuts are checked (all edges if forceCut is set), so zero-length edges can remain elsewhere; if false, no edges are collapsed, and the next boolean with the result can fail because of them </p>
 
 </div>
 </div>
@@ -243,8 +258,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Optional output cut edges of booleaned meshes. </p>
+<p>Optional output cut edges of booleaned meshes; if collapseZeroLengthEdges is set, then a loop can pass one edge there and back after the collapse, and the loops with all edges deleted by the collapse are not returned </p>
 
 </div>
 </div>

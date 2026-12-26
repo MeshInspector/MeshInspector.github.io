@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"classNodeBitSet.html#afa9cefb1289d027899c3da19330594dd":[9,4,1,0,604,22],
 "classNodeBitSet.html#afadfa8bc645517b59d4afa98c1659d2b":[9,4,1,0,604,14],
 "classNodeBitSet.html#afb4954cd5d648fe995224a2452d0061f":[9,4,1,0,604,3],
 "classNodeBitSet.html#afe15b2f0eb4bc2a508e47a3607247f27":[9,4,1,0,604,73],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "classObjVertId.html#ae9f6cfcfce52caf45e7b8ecfdc7e1420":[9,4,1,0,659,2],
 "classObject.html":[9,4,1,0,627],
 "classObject.html#a0084e0348bf6f85bc484571b5d89a12a":[9,4,1,0,627,54],
-"classObject.html#a06f0ed715af81c9297c910c00b5cb01b":[9,4,1,0,627,33],
-"classObject.html#a0a7a92f4edc582542d670ee19bd84613":[9,4,1,0,627,48]
+"classObject.html#a06f0ed715af81c9297c910c00b5cb01b":[9,4,1,0,627,33]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX122 =
 {
+"classmrmeshpy_1_1EdgeColors.html#a126503499a99ca5bc96ae0fcb0be1528":[9,1,0,0,2,1490,25],
+"classmrmeshpy_1_1EdgeColors.html#a126503499a99ca5bc96ae0fcb0be1528":[9,1,1,0,2,1490,25],
+"classmrmeshpy_1_1EdgeColors.html#a12957a79e186b335b8dc8d6ea7430336":[9,1,0,0,2,1490,29],
+"classmrmeshpy_1_1EdgeColors.html#a12957a79e186b335b8dc8d6ea7430336":[9,1,1,0,2,1490,29],
+"classmrmeshpy_1_1EdgeColors.html#a181e1ae0c2dc1551da40cf2b6d826e6e":[9,1,0,0,2,1490,2],
+"classmrmeshpy_1_1EdgeColors.html#a181e1ae0c2dc1551da40cf2b6d826e6e":[9,1,1,0,2,1490,2],
 "classmrmeshpy_1_1EdgeColors.html#a1e5f739d07bdf36e7f68a60cd875b873":[9,1,0,0,2,1490,3],
 "classmrmeshpy_1_1EdgeColors.html#a1e5f739d07bdf36e7f68a60cd875b873":[9,1,1,0,2,1490,3],
 "classmrmeshpy_1_1EdgeColors.html#a25872e423a6fcf737d962f8def50209b":[9,1,0,0,2,1490,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX122 =
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a09ac8a901f8e46911fe530100c4f0787":[9,1,0,0,2,1496,5],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a09ac8a901f8e46911fe530100c4f0787":[9,1,1,0,2,1496,5],
 "classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a220cc2925250dc0a5d1f357d59ee5da6":[9,1,0,0,2,1496,3],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a220cc2925250dc0a5d1f357d59ee5da6":[9,1,1,0,2,1496,3],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,0,0,2,1496,8],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a7133d23695f2ea4e087363c30f1f520b":[9,1,1,0,2,1496,8],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,0,0,2,1496,4],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#abdf0c3cff5c6546dfd3f0846c205364d":[9,1,1,0,2,1496,4],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#acfebfcb1fceffb001e3223916da8abea":[9,1,0,0,2,1496,7],
-"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#acfebfcb1fceffb001e3223916da8abea":[9,1,1,0,2,1496,7]
+"classmrmeshpy_1_1EdgePathsBuilderT__TrivialMetricToPenalty.html#a220cc2925250dc0a5d1f357d59ee5da6":[9,1,1,0,2,1496,3]
 };

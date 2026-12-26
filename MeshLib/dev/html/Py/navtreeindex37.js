@@ -1,5 +1,11 @@
 var NAVTREEINDEX37 =
 {
+"classmrmeshpy_1_1ConstInSphereSearchSettings.html":[9,1,0,0,2,852],
+"classmrmeshpy_1_1ConstInSphereSearchSettings.html":[9,1,1,0,2,852],
+"classmrmeshpy_1_1ConstInSphereSearchSettings.html#a35215e79f14945efa49dc957c146edc9":[9,1,0,0,2,852,4],
+"classmrmeshpy_1_1ConstInSphereSearchSettings.html#a35215e79f14945efa49dc957c146edc9":[9,1,1,0,2,852,4],
+"classmrmeshpy_1_1ConstInSphereSearchSettings.html#a5d3cecfad89eec8847a62e69a9e47f97":[9,1,0,0,2,852,1],
+"classmrmeshpy_1_1ConstInSphereSearchSettings.html#a5d3cecfad89eec8847a62e69a9e47f97":[9,1,1,0,2,852,1],
 "classmrmeshpy_1_1ConstInSphereSearchSettings.html#a6de49379e25bbed8dd6f2e170ff2c3f7":[9,1,0,0,2,852,3],
 "classmrmeshpy_1_1ConstInSphereSearchSettings.html#a6de49379e25bbed8dd6f2e170ff2c3f7":[9,1,1,0,2,852,3],
 "classmrmeshpy_1_1ConstInSphereSearchSettings.html#aa4a7e8ab7759d8d3539189bc8feba533":[9,1,0,0,2,852,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX37 =
 "classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#a98ca37f266d357fd75f432a005192193":[9,1,0,0,2,882,2],
 "classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#a98ca37f266d357fd75f432a005192193":[9,1,1,0,2,882,2],
 "classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#acdca00e660f3dade8b13b9995e5d0591":[9,1,0,0,2,882,1],
-"classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#acdca00e660f3dade8b13b9995e5d0591":[9,1,1,0,2,882,1],
-"classmrmeshpy_1_1ConstLaplacian.html":[9,1,0,0,2,883],
-"classmrmeshpy_1_1ConstLaplacian.html":[9,1,1,0,2,883],
-"classmrmeshpy_1_1ConstLaplacian.html#a061571aabeb259e44fdaf9e71d0cf4c5":[9,1,0,0,2,883,5],
-"classmrmeshpy_1_1ConstLaplacian.html#a061571aabeb259e44fdaf9e71d0cf4c5":[9,1,1,0,2,883,5],
-"classmrmeshpy_1_1ConstLaplacian.html#a941799b7ca891be0481cda1bbc2302a7":[9,1,0,0,2,883,3],
-"classmrmeshpy_1_1ConstLaplacian.html#a941799b7ca891be0481cda1bbc2302a7":[9,1,1,0,2,883,3]
+"classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#acdca00e660f3dade8b13b9995e5d0591":[9,1,1,0,2,882,1]
 };

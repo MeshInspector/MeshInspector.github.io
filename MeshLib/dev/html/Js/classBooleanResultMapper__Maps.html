@@ -307,7 +307,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" edges to "after stitch" edges (1-1) Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. The reference to this object might be preserved as the return value.</p>
+<p>"origin" edges to "after stitch" edges this map is 1-1, but N-1 after the collapse of zero-length edges: two edges of a deleted triangle map to one edge Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newEdges</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_BooleanResultMapper_Maps_Get_old2newEdges()</span>. </p>
 
 </div>
@@ -323,7 +323,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" vertices to "after stitch" vertices (1-1) Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. The reference to this object might be preserved as the return value.</p>
+<p>"origin" vertices to "after stitch" vertices this map is 1-1, but N-1 after the collapse of zero-length edges: a merged vertex maps to the remaining one Returns a pointer to a member variable of class <span class="tt">MR::BooleanResultMapper::Maps</span> named <span class="tt">old2newVerts</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_BooleanResultMapper_Maps_Get_old2newVerts()</span>. </p>
 
 </div>
