@@ -50621,12 +50621,15 @@ template&lt;typename T&gt; </div>
 
 <p>forced inline: through a call, the vertices are stored in memory and reloaded, which can stall on store forwarding </p>
 <p><a href="https://stackoverflow.com/a/74395029/7325599">https://stackoverflow.com/a/74395029/7325599</a></p>
+<p>the squared doubled area of the triangle</p>
+<p>in a needle triangle (or if some vertices coincide) the rounding errors in va, vb, vc are comparable with their values, and their signs can be wrong, but the edges are close to all points of the triangle; the limit is much above the rounding errors and yet below the usual long triangles</p>
+<p>ab^2 + ac^2</p>
 <p>d4-d3 = dot(bc,bp) &gt;= 0 in #6</p>
 <p>floating-point rounding errors</p>
 <p>d5-d6 = dot(cb,cp) &gt;= 0 in #6</p>
 <p>floating-point rounding errors</p>
 <p>( d4 - d3 ) + ( d5 - d6 ) = bc^2 &gt;= 0</p>
-<p>floating-point rounding errors in a thin triangle</p>
+<p>floating-point rounding errors</p>
 
 </div>
 </div>
