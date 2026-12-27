@@ -3573,6 +3573,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:gafc2767ae716cecfaa8950882596c8b7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns available GPU memory in bytes.  <br /></td></tr>
 <tr class="memitem:gadc5c63471a720ec12be4704c12f02fda" id="r_gadc5c63471a720ec12be4704c12f02fda"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadc5c63471a720ec12be4704c12f02fda">MR::Cuda::getCudaSafeMemoryLimit</a> ()</td></tr>
 <tr class="memdesc:gadc5c63471a720ec12be4704c12f02fda"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns maximum safe amount of free GPU memory that will be used for dynamic-sized buffers.  <br /></td></tr>
+<tr class="memitem:ga187b421101be561301801301ee9e718a" id="r_ga187b421101be561301801301ee9e718a"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga187b421101be561301801301ee9e718a">MR::Cuda::setCudaMemoryLimit</a> (size_t bytes)</td></tr>
 <tr class="memitem:ga7f8a21034c1a6bf97a01186fa41013f0" id="r_ga7f8a21034c1a6bf97a01186fa41013f0"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7f8a21034c1a6bf97a01186fa41013f0">MR::Cuda::maxBufferSize</a> (size_t availableBytes, size_t elementCount, size_t elementBytes)</td></tr>
 <tr class="memdesc:ga7f8a21034c1a6bf97a01186fa41013f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns maximum buffer size in elements that can be allocated with given memory limit.  <br /></td></tr>
 <tr class="memitem:ga435bdf9823d4b80767a083aa43a27754" id="r_ga435bdf9823d4b80767a083aa43a27754"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga435bdf9823d4b80767a083aa43a27754">MR::Cuda::maxBufferSizeAlignedByBlock</a> (size_t availableBytes, const Vector2i &amp;blockDims, size_t elementBytes)</td></tr>
@@ -177718,6 +177719,26 @@ template&lt;typename K, typename V&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRCudaAccessor_8h.html">MRViewer/MRCudaAccessor.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga187b421101be561301801301ee9e718a" name="ga187b421101be561301801301ee9e718a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga187b421101be561301801301ee9e718a">&#9670;&#160;</a></span>setCudaMemoryLimit()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t MR::Cuda::setCudaMemoryLimit </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>bytes</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</code></p>
+<p>Makes <a class="el" href="#gadc5c63471a720ec12be4704c12f02fda" title="Returns maximum safe amount of free GPU memory that will be used for dynamic-sized buffers.">getCudaSafeMemoryLimit()</a> return not more than given number of bytes, e.g. to test the processing of large data by parts; returns the previous value, which is the maximum of size_t (no limitation) by default </p>
 
 </div>
 </div>

@@ -16443,6 +16443,7 @@ var group__GeneralGroup =
     [ "MR::CudaAccessor::setCudaComputeToolDistanceConstructor", "group__GeneralGroup.html#ga95d2cb91e636f24ca7eea28c365c0c85", null ],
     [ "MR::CudaAccessor::setCudaFastWindingNumberConstructor", "group__GeneralGroup.html#gad23dbaff6cee17143b7f1612f4946e53", null ],
     [ "MR::CudaAccessor::setCudaFreeMemoryFunc", "group__GeneralGroup.html#ga1054b7f8be7d2eed209fb65f1f82f4ca", null ],
+    [ "MR::Cuda::setCudaMemoryLimit", "group__GeneralGroup.html#ga187b421101be561301801301ee9e718a", null ],
     [ "MR::CudaAccessor::setCudaMeshProjectorConstructor", "group__GeneralGroup.html#ga8ff4539752a1f32e8bb694b59d3ad7c9", null ],
     [ "MR::CudaAccessor::setCudaPointsProjectorConstructor", "group__GeneralGroup.html#ga6d1f993628da75eed086f0a5e5face9c", null ],
     [ "MR::SurfacePointWidget::setCurrentPosition", "group__GeneralGroup.html#ga7e98c028a246386e57f63d5d2f21ee35", null ],

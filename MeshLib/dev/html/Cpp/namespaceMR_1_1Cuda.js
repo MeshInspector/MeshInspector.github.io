@@ -35,5 +35,6 @@ var namespaceMR_1_1Cuda =
     [ "pointCloudHeapBytes", "namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e", null ],
     [ "pointsToDistanceVolume", "group__GeneralGroup.html#gabe10aca534022609c6f2ed78c5a09a2d", null ],
     [ "pointsToDistanceVolumeByParts", "group__GeneralGroup.html#gaabb4225212c797919d915bf14432f273", null ],
-    [ "pointsToDistanceVolumeMemory", "group__GeneralGroup.html#ga6d96e2fdb5edddd2af7ce03c041c3f44", null ]
+    [ "pointsToDistanceVolumeMemory", "group__GeneralGroup.html#ga6d96e2fdb5edddd2af7ce03c041c3f44", null ],
+    [ "setCudaMemoryLimit", "group__GeneralGroup.html#ga187b421101be561301801301ee9e718a", null ]
 ];

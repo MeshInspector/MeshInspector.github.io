@@ -6,5 +6,6 @@ var MRCudaBasic_8h =
     [ "MR::Cuda::isCudaAvailable", "group__GeneralGroup.html#ga3414267c01342f05f390d109293f3adc", null ],
     [ "MR::Cuda::maxBufferSize", "group__GeneralGroup.html#ga7f8a21034c1a6bf97a01186fa41013f0", null ],
     [ "MR::Cuda::maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga435bdf9823d4b80767a083aa43a27754", null ],
-    [ "MR::Cuda::maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga8b84c601ad89d13d15b58f503ae86bd0", null ]
+    [ "MR::Cuda::maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga8b84c601ad89d13d15b58f503ae86bd0", null ],
+    [ "MR::Cuda::setCudaMemoryLimit", "group__GeneralGroup.html#ga187b421101be561301801301ee9e718a", null ]
 ];

@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PolylineSubdivideSettings.html#a99ce30c33108d826ab31a84dcfb796e9":[9,0,0,14,0,0,4],
 "structMR_1_1PolylineSubdivideSettings.html#abaf36082a394e79118a87b09054964e3":[9,0,0,14,0,0,7],
 "structMR_1_1PolylineSubdivideSettings.html#afd1b05e15df328d6581de39d05ef0ba2":[9,0,0,14,0,0,5],
 "structMR_1_1PolylineSubdivideSettings.html#afd93804f4deac58fb3c9851426d2d9a3":[9,0,0,14,0,0,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SimpleSegmentData.html":[9,0,0,19,545],
 "structMR_1_1SimpleSegmentPolicy.html":[9,0,0,19,547],
 "structMR_1_1SimpleTimeRecord.html":[9,0,0,3,13],
-"structMR_1_1SimpleTimeRecord.html#a2baac0fd5930644e7eff1dcb301703ca":[9,0,0,3,13,1],
-"structMR_1_1SimpleTimeRecord.html#a5bc2244721bb50d4a1d54c4d3cedd459":[9,0,0,3,13,0]
+"structMR_1_1SimpleTimeRecord.html#a2baac0fd5930644e7eff1dcb301703ca":[9,0,0,3,13,1]
 };
