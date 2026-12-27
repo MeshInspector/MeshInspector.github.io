@@ -212,7 +212,7 @@ Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>prepares convention for given volume dimensions and given parameters </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
-    <tr><td class="paramname">layersPerBlock</td><td>all z-slices of the volume will be partitioned on blocks of given size to process blocks in parallel (0 means auto-select layersPerBlock) Generated from constructor <span class="tt">MR::MarchingCubesByParts::MarchingCubesByParts</span>. The reference to the parameter <span class="tt">dims</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">params</span> might be preserved in the constructed object.</td></tr>
+    <tr><td class="paramname">layersPerBlock</td><td>all z-slices of the volume will be partitioned on blocks of given size to process blocks in parallel (0 means one slice per block); with CachingMode::Normal every block loads one more slice, so small blocks are not efficient then Generated from constructor <span class="tt">MR::MarchingCubesByParts::MarchingCubesByParts</span>. The reference to the parameter <span class="tt">dims</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">params</span> might be preserved in the constructed object.</td></tr>
   </table>
   </dd>
 </dl>

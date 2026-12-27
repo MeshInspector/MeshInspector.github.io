@@ -191,7 +191,8 @@ Mesh mesh = Mesh::fromTriMesh( *x.finalize() );
 <pre class="fragment">__init__(self: meshlib.mrmeshpy.ConstMarchingCubesByParts, dims: meshlib.mrmeshpy.ConstVector3i, params: meshlib.mrmeshpy.ConstMarchingCubesParams, layersPerBlock: int = 0) -&gt; None
 
 prepares convention for given volume dimensions and given parameters
-\\param layersPerBlock all z-slices of the volume will be partitioned on blocks of given size to process blocks in parallel (0 means auto-select layersPerBlock)
+\\param layersPerBlock all z-slices of the volume will be partitioned on blocks of given size to process blocks in parallel (0 means one slice per block);
+with CachingMode::Normal every block loads one more slice, so small blocks are not efficient then
 </pre> 
 </div>
 </div>
