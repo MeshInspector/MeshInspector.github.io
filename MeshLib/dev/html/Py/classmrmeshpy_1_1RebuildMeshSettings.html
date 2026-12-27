@@ -488,7 +488,8 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <pre class="fragment">defines particular implementation of IFastWindingNumber interface that will compute windings (if required).
-If it is not specified, default FastWindingNumber is used
+If it is not specified, then default FastWindingNumber is used in OffsetMode::Smooth,
+and in other modes the windings are computed on CPU, for whole blocks of voxels where possible
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstRebuildMeshSettings.html#a0317556767ae6768f3b9a901f71f5fda">mrmeshpy.ConstRebuildMeshSettings</a>.</p>
 
@@ -513,7 +514,8 @@ If it is not specified, default FastWindingNumber is used
       </table>
 </div><div class="memdoc">
 <pre class="fragment">defines particular implementation of IFastWindingNumber interface that will compute windings (if required).
-If it is not specified, default FastWindingNumber is used
+If it is not specified, then default FastWindingNumber is used in OffsetMode::Smooth,
+and in other modes the windings are computed on CPU, for whole blocks of voxels where possible
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstRebuildMeshSettings.html#a0317556767ae6768f3b9a901f71f5fda">mrmeshpy.ConstRebuildMeshSettings</a>.</p>
 

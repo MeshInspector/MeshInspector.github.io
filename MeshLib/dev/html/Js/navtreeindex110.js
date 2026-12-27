@@ -1,5 +1,16 @@
 var NAVTREEINDEX110 =
 {
+"classstd__optional__MR__TriIntersectResult.html#af26c39ff48a625a2c33b5bd11eacff99":[9,4,1,0,972,3],
+"classstd__optional__MR__TriIntersectResult.html#af87a184808da8f57f4a9e095665ee814":[9,4,1,0,972,2],
+"classstd__optional__MR__Triangulation.html":[9,4,1,0,971],
+"classstd__optional__MR__Triangulation.html#a085acf9f9837fe57ac4467bc4bd1797c":[9,4,1,0,971,5],
+"classstd__optional__MR__Triangulation.html#a0a06da58e23c7a6f5259e5b7e20c8c52":[9,4,1,0,971,0],
+"classstd__optional__MR__Triangulation.html#a19b99c393809e526332e3d07f15dcd94":[9,4,1,0,971,4],
+"classstd__optional__MR__Triangulation.html#a3a540a57f87a69d67a6ea896fafe6acc":[9,4,1,0,971,1],
+"classstd__optional__MR__Triangulation.html#a679adf90770c85b7ceb4baccc6c652df":[9,4,1,0,971,3],
+"classstd__optional__MR__Triangulation.html#a6e968ad8e4499e5f542681204398f649":[9,4,1,0,971,6],
+"classstd__optional__MR__Triangulation.html#aab735506884daf97d2545638d634d9c6":[9,4,1,0,971,2],
+"classstd__optional__MR__Triangulation.html#afe3b3eab9647ad5d41a897d0a183aa34":[9,4,1,0,971,7],
 "classstd__optional__MR__Vector2d.html":[9,4,1,0,973],
 "classstd__optional__MR__Vector2d.html#a0ab2f2d269af838c72a51fff618cbe52":[9,4,1,0,973,5],
 "classstd__optional__MR__Vector2d.html#a33fdedced909f2d4c0e357d826b827ea":[9,4,1,0,973,3],
@@ -238,16 +249,5 @@ var NAVTREEINDEX110 =
 "classstd__pair__MR__Vector3d__MR__TriPointd.html":[9,4,1,0,1025],
 "classstd__pair__MR__Vector3d__MR__TriPointd.html#a3d3642e643c5ee06bfe813b10774e9db":[9,4,1,0,1025,4],
 "classstd__pair__MR__Vector3d__MR__TriPointd.html#a582b8f8581ccde9dd5140d3f8aa80db4":[9,4,1,0,1025,2],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#a5fda7b753bfddab696b0ebb93ba782d1":[9,4,1,0,1025,0],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#a720cccb5ec83d78a1377d314033ee91b":[9,4,1,0,1025,1],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#a7b06967c4dce73ebaa151644f411c719":[9,4,1,0,1025,5],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#ac6678bb31dc7183ab521520b38f027c1":[9,4,1,0,1025,6],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#ace0d9a9d9ad6e9aa9b32f8bcae331498":[9,4,1,0,1025,7],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#ad3a858cdd3525210c974e5abd2463c0a":[9,4,1,0,1025,3],
-"classstd__pair__MR__Vector3d__MR__Vector3d.html":[9,4,1,0,1026],
-"classstd__pair__MR__Vector3d__MR__Vector3d.html#a183a27d29a1e9b7fbdcf1615303c5f7f":[9,4,1,0,1026,0],
-"classstd__pair__MR__Vector3d__MR__Vector3d.html#a367509fee1356d3d16202313cfa146be":[9,4,1,0,1026,5],
-"classstd__pair__MR__Vector3d__MR__Vector3d.html#a6e19e5e0524c94b57ad607cc6e6e6e5a":[9,4,1,0,1026,4],
-"classstd__pair__MR__Vector3d__MR__Vector3d.html#a7bb8bf7d7bb2be4656573263d79fff0d":[9,4,1,0,1026,3],
-"classstd__pair__MR__Vector3d__MR__Vector3d.html#a7f87afc94442a6fa4ecb1b44e56460b9":[9,4,1,0,1026,6]
+"classstd__pair__MR__Vector3d__MR__TriPointd.html#a5fda7b753bfddab696b0ebb93ba782d1":[9,4,1,0,1025,0]
 };

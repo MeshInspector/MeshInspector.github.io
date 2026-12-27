@@ -418,7 +418,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>defines particular implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, default <a class="el" href="classmeshlib_1_1FastWindingNumber.html">FastWindingNumber</a> is used Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwn</span>. The reference to this object might be preserved as the return value.</p>
+<p>defines particular implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, then default <a class="el" href="classmeshlib_1_1FastWindingNumber.html">FastWindingNumber</a> is used in <a class="el" href="classmeshlib_1_1OffsetMode.html#a6e672c165015f28ddb96fc26a9699933">OffsetMode.Smooth</a>, and in other modes the windings are computed on CPU, for whole blocks of voxels where possible Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwn</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_RebuildMeshSettings_Get_fwn()</span>. </p>
 
 </div>
@@ -589,7 +589,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>defines particular implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, default <a class="el" href="classmeshlib_1_1FastWindingNumber.html">FastWindingNumber</a> is used Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwn</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">fwn</span>.</p>
+<p>defines particular implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, then default <a class="el" href="classmeshlib_1_1FastWindingNumber.html">FastWindingNumber</a> is used in <a class="el" href="classmeshlib_1_1OffsetMode.html#a6e672c165015f28ddb96fc26a9699933">OffsetMode.Smooth</a>, and in other modes the windings are computed on CPU, for whole blocks of voxels where possible Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwn</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">fwn</span>.</p>
 <p>Calls <span class="tt">MR_RebuildMeshSettings_Set_fwn()</span>. </p>
 
 </div>

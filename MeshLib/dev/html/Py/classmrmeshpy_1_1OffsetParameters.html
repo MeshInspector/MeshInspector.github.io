@@ -357,7 +357,9 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">defines particular implementation of IFastWindingNumber interface that will compute windings. If it is not specified, default FastWindingNumber is used
+<pre class="fragment">defines particular implementation of IFastWindingNumber interface that will compute windings;
+if it is not specified, then \\ref offsetMesh uses default FastWindingNumber,
+and \\ref mcOffsetMesh and \\ref sharpOffsetMesh compute windings on CPU, for whole blocks of voxels where possible
 this only used if signDetectionMode == SignDetectionMode::HoleWindingRule, otherwise it is ignored
 providing this will disable memoryEfficient (as if memoryEfficient == false)
 </pre> 
@@ -383,7 +385,9 @@ providing this will disable memoryEfficient (as if memoryEfficient == false)
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">defines particular implementation of IFastWindingNumber interface that will compute windings. If it is not specified, default FastWindingNumber is used
+<pre class="fragment">defines particular implementation of IFastWindingNumber interface that will compute windings;
+if it is not specified, then \\ref offsetMesh uses default FastWindingNumber,
+and \\ref mcOffsetMesh and \\ref sharpOffsetMesh compute windings on CPU, for whole blocks of voxels where possible
 this only used if signDetectionMode == SignDetectionMode::HoleWindingRule, otherwise it is ignored
 providing this will disable memoryEfficient (as if memoryEfficient == false)
 </pre> 

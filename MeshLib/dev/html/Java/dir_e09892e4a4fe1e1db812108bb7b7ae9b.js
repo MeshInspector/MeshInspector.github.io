@@ -1726,6 +1726,7 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "WeightedVertexd.java", "WeightedVertexd_8java.html", "WeightedVertexd_8java" ],
     [ "WholeEdgeBMap.java", "WholeEdgeBMap_8java.html", "WholeEdgeBMap_8java" ],
     [ "WholeEdgeMap.java", "WholeEdgeMap_8java.html", "WholeEdgeMap_8java" ],
+    [ "WindingNumberInBall.java", "WindingNumberInBall_8java.html", "WindingNumberInBall_8java" ],
     [ "WrapType.java", "WrapType_8java.html", "WrapType_8java" ],
     [ "ZCompensateParams.java", "ZCompensateParams_8java.html", "ZCompensateParams_8java" ],
     [ "ZlibCompressParams.java", "ZlibCompressParams_8java.html", "ZlibCompressParams_8java" ],

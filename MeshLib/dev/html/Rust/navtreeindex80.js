@@ -1,5 +1,7 @@
 var NAVTREEINDEX80 =
 {
+"structmeshlib_1_1Mesh.html#a78d3b00e10cfdaff1cf2337da4bddec8":[9,5,1,0,0,596,92],
+"structmeshlib_1_1Mesh.html#a7ae9c5a44b5ed12a61e82f5133dcae83":[9,5,0,0,0,609,83],
 "structmeshlib_1_1Mesh.html#a7ae9c5a44b5ed12a61e82f5133dcae83":[9,5,1,0,0,596,83],
 "structmeshlib_1_1Mesh.html#a7e4bb2f33d2cfbbd6b7fa4404e87f3b2":[9,5,0,0,0,609,115],
 "structmeshlib_1_1Mesh.html#a7e4bb2f33d2cfbbd6b7fa4404e87f3b2":[9,5,1,0,0,596,115],
@@ -247,7 +249,5 @@ var NAVTREEINDEX80 =
 "structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a05105c496a8686ebb1e044c283646a8d":[9,5,1,0,0,601,8],
 "structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a06dcdefed59480ac33edfcc478d25117":[9,5,0,0,0,614,12],
 "structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a06dcdefed59480ac33edfcc478d25117":[9,5,1,0,0,601,12],
-"structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a083d8abec4a6c1c2f2f60338cd5370a1":[9,5,0,0,0,614,1],
-"structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a083d8abec4a6c1c2f2f60338cd5370a1":[9,5,1,0,0,601,1],
-"structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a0b3921114f3314253a5ebf9e295b4f53":[9,5,0,0,0,614,15]
+"structmeshlib_1_1MeshFromVoxelsPostProcessingParams.html#a083d8abec4a6c1c2f2f60338cd5370a1":[9,5,0,0,0,614,1]
 };

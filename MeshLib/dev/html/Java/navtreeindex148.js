@@ -1,5 +1,6 @@
 var NAVTREEINDEX148 =
 {
+"classmeshlib_1_1Vector3__unsigned__char.html":[9,6,0,0,0,1597],
 "classmeshlib_1_1Vector3__unsigned__char.html":[9,6,1,0,0,1597],
 "classmeshlib_1_1Vector3__unsigned__char.html#a003d580bad321d5173cebef2dfe0de15":[9,6,0,0,0,1597,11],
 "classmeshlib_1_1Vector3__unsigned__char.html#a003d580bad321d5173cebef2dfe0de15":[9,6,1,0,0,1597,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX148 =
 "classmeshlib_1_1Vector4__unsigned__char.html":[9,6,0,0,0,1603],
 "classmeshlib_1_1Vector4__unsigned__char.html":[9,6,1,0,0,1603],
 "classmeshlib_1_1Vector4__unsigned__char.html#a0a63973d773ace506cca3357d7ae9848":[9,6,0,0,0,1603,0],
-"classmeshlib_1_1Vector4__unsigned__char.html#a0a63973d773ace506cca3357d7ae9848":[9,6,1,0,0,1603,0],
-"classmeshlib_1_1Vector4__unsigned__char.html#a2909675c37988e81ad6e75a5e11f621c":[9,6,0,0,0,1603,13]
+"classmeshlib_1_1Vector4__unsigned__char.html#a0a63973d773ace506cca3357d7ae9848":[9,6,1,0,0,1603,0]
 };

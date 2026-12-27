@@ -1,5 +1,16 @@
 var NAVTREEINDEX99 =
 {
+"classexpected__MR__Nesting__NestingResult__std__string.html#a77defc07d70672628a541f65a3863c3d":[9,4,1,0,293,1],
+"classexpected__MR__Nesting__NestingResult__std__string.html#aa1147f641f4f96a904ce0a8e69df071e":[9,4,1,0,293,4],
+"classexpected__MR__Nesting__NestingResult__std__string.html#acba93efefc30b6d7faff0c392aae3b27":[9,4,1,0,293,8],
+"classexpected__MR__Nesting__NestingResult__std__string.html#ad07c23acb3cb88047ecf6f34e619513e":[9,4,1,0,293,3],
+"classexpected__MR__Nesting__NestingResult__std__string.html#afbeb36ef745747422b93d629e36986c5":[9,4,1,0,293,5],
+"classexpected__MR__ObjectDistanceMap__std__string.html":[9,4,1,0,294],
+"classexpected__MR__ObjectDistanceMap__std__string.html#a1b2f4442b7bb21f189198eaeea4eec26":[9,4,1,0,294,6],
+"classexpected__MR__ObjectDistanceMap__std__string.html#a2ae43b733201ffc411b683950a209afe":[9,4,1,0,294,5],
+"classexpected__MR__ObjectDistanceMap__std__string.html#a36f47b03aaa863fdea336ffac28d20ff":[9,4,1,0,294,3],
+"classexpected__MR__ObjectDistanceMap__std__string.html#a57da4f8c3c63f4fc74c92552f55a8d1f":[9,4,1,0,294,8],
+"classexpected__MR__ObjectDistanceMap__std__string.html#aa4163894e1c0974d5ea1b821a77ae055":[9,4,1,0,294,4],
 "classexpected__MR__ObjectDistanceMap__std__string.html#aa834bc71ab3c8e7d32ebf08f8ef16cd1":[9,4,1,0,294,7],
 "classexpected__MR__ObjectDistanceMap__std__string.html#aab349a0c658a42d597e8510bd2202b54":[9,4,1,0,294,1],
 "classexpected__MR__ObjectDistanceMap__std__string.html#ad8fa88cc3f5df00ab391224f6f74b0fe":[9,4,1,0,294,2],
@@ -238,16 +249,5 @@ var NAVTREEINDEX99 =
 "classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#a2fcf4b9b0983230aca30339b1a8afbb7":[9,4,1,0,318,7],
 "classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#a6312d58ee99c0d0dc859b6cca9308c14":[9,4,1,0,318,4],
 "classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#a773e8dd3fcacfcc06944909dcf17994b":[9,4,1,0,318,3],
-"classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#a795da9fdb57e2f5e41ff1c35eefaa31f":[9,4,1,0,318,2],
-"classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#a950b0b7867302cf4a534dc60abcac044":[9,4,1,0,318,8],
-"classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#ab34c4799de2350cb8551b9ea8c841ac4":[9,4,1,0,318,5],
-"classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#ac688d4d0d26aa9b885757598cd31f8c1":[9,4,1,0,318,6],
-"classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#adb27dc1ab38074b5e5cc821e694e4e2a":[9,4,1,0,318,1],
-"classexpected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html":[9,4,1,0,319],
-"classexpected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html#a02f230e109bc3e853bfbe751450bdfb9":[9,4,1,0,319,1],
-"classexpected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html#a0a6736c710417b9198479eefac50f00a":[9,4,1,0,319,8],
-"classexpected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html#a2341a906b9670ea404396afda3324131":[9,4,1,0,319,2],
-"classexpected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html#a2744aef304162f70ee46833f7a067dcc":[9,4,1,0,319,7],
-"classexpected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html#a280ca810572cd22675baa6d911ce0109":[9,4,1,0,319,6],
-"classexpected__MR__Vector__MR__FittedSmoothSurface__MR__RegionId__std__string.html#a454fc775334acb9cbf23ffa3fad608a0":[9,4,1,0,319,3]
+"classexpected__MR__Vector__MR__AffineXf3f__MR__ObjId__std__string.html#a795da9fdb57e2f5e41ff1c35eefaa31f":[9,4,1,0,318,2]
 };

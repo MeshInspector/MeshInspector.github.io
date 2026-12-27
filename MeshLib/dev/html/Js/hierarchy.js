@@ -1046,6 +1046,7 @@ var hierarchy =
       [ "WeightedVertexd", "classWeightedVertexd.html", null ],
       [ "WholeEdgeBMap", "classWholeEdgeBMap.html", null ],
       [ "WholeEdgeMap", "classWholeEdgeMap.html", null ],
+      [ "WindingNumberInBall", "classWindingNumberInBall.html", null ],
       [ "ZCompensateParams", "classZCompensateParams.html", null ],
       [ "ZlibCompressParams", "classZlibCompressParams.html", null ],
       [ "ZlibCompressStats", "classZlibCompressStats.html", null ],

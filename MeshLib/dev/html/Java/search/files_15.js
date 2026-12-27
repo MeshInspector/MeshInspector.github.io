@@ -10,5 +10,6 @@ var searchData=
   ['wholeedgebmap_2ejava_7',['WholeEdgeBMap.java',['../WholeEdgeBMap_8java.html',1,'']]],
   ['wholeedgemap_2ejava_8',['WholeEdgeMap.java',['../WholeEdgeMap_8java.html',1,'']]],
   ['windingmode_2ejava_9',['WindingMode.java',['../WindingMode_8java.html',1,'']]],
-  ['wraptype_2ejava_10',['WrapType.java',['../WrapType_8java.html',1,'']]]
+  ['windingnumberinball_2ejava_10',['WindingNumberInBall.java',['../WindingNumberInBall_8java.html',1,'']]],
+  ['wraptype_2ejava_11',['WrapType.java',['../WrapType_8java.html',1,'']]]
 ];

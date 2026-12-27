@@ -9,5 +9,6 @@ var searchData=
   ['wholeedgebmap_6',['WholeEdgeBMap',['../classmeshlib_1_1WholeEdgeBMap.html',1,'meshlib']]],
   ['wholeedgemap_7',['WholeEdgeMap',['../classmeshlib_1_1WholeEdgeMap.html',1,'meshlib']]],
   ['windingmode_8',['WindingMode',['../classmeshlib_1_1planartriangulation_1_1WindingMode.html',1,'meshlib::planartriangulation']]],
-  ['wraptype_9',['WrapType',['../classmeshlib_1_1WrapType.html',1,'meshlib']]]
+  ['windingnumberinball_9',['WindingNumberInBall',['../classmeshlib_1_1WindingNumberInBall.html',1,'meshlib']]],
+  ['wraptype_10',['WrapType',['../classmeshlib_1_1WrapType.html',1,'meshlib']]]
 ];

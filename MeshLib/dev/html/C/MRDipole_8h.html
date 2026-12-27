@@ -148,6 +148,7 @@ $(function(){initNavTree('MRDipole_8h.html','',''); });
 Typedefs</h2></td></tr>
 <tr class="memitem:a384a8827a4fdb8f1dfa0c1022f758408" id="r_a384a8827a4fdb8f1dfa0c1022f758408"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a384a8827a4fdb8f1dfa0c1022f758408">MR_Dipoles</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a384a8827a4fdb8f1dfa0c1022f758408">MR_Dipoles</a></td></tr>
 <tr class="memitem:a1355a9205c77a994f7dc42f7ce5eb774" id="r_a1355a9205c77a994f7dc42f7ce5eb774"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a1355a9205c77a994f7dc42f7ce5eb774">MR_Dipole</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1355a9205c77a994f7dc42f7ce5eb774">MR_Dipole</a></td></tr>
+<tr class="memitem:a5e43bfe2dcdd2be29d407d2fbb927f48" id="r_a5e43bfe2dcdd2be29d407d2fbb927f48"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -178,6 +179,28 @@ Functions</h2></td></tr>
 <tr class="memitem:add515aa9e729e65b9c1eed6631531f3a" id="r_add515aa9e729e65b9c1eed6631531f3a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#add515aa9e729e65b9c1eed6631531f3a">MR_calcDipoles_3</a> (<a class="el" href="#a384a8827a4fdb8f1dfa0c1022f758408">MR_Dipoles</a> *dipoles, const <a class="el" href="MRAABBTree_8h.html#a5f65578b8ae684c98e7ad038c8b419e0">MR_AABBTree</a> *tree, const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh)</td></tr>
 <tr class="memitem:a6c7f5d560f1b49e869ca706148358d3d" id="r_a6c7f5d560f1b49e869ca706148358d3d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a384a8827a4fdb8f1dfa0c1022f758408">MR_Dipoles</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6c7f5d560f1b49e869ca706148358d3d">MR_calcDipoles_2</a> (const <a class="el" href="MRAABBTree_8h.html#a5f65578b8ae684c98e7ad038c8b419e0">MR_AABBTree</a> *tree, const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh)</td></tr>
 <tr class="memitem:afce7e52e3a3a7e73d79992bb1879c961" id="r_afce7e52e3a3a7e73d79992bb1879c961"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afce7e52e3a3a7e73d79992bb1879c961">MR_calcFastWindingNumber</a> (const <a class="el" href="#a384a8827a4fdb8f1dfa0c1022f758408">MR_Dipoles</a> *dipoles, const <a class="el" href="MRAABBTree_8h.html#a5f65578b8ae684c98e7ad038c8b419e0">MR_AABBTree</a> *tree, const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *q, float beta, <a class="el" href="structMR__FaceId.html">MR_FaceId</a> skipFace)</td></tr>
+<tr class="memitem:afcf8ee953d076f163ce2c5145143e08e" id="r_afcf8ee953d076f163ce2c5145143e08e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afcf8ee953d076f163ce2c5145143e08e">MR_WindingNumberInBall_Get_center</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memitem:aa224683efaf208905a9f56849428d8d6" id="r_aa224683efaf208905a9f56849428d8d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa224683efaf208905a9f56849428d8d6">MR_WindingNumberInBall_Set_center</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this, float value)</td></tr>
+<tr class="memitem:ae807e8ac48d71b118e40b079b42c7779" id="r_ae807e8ac48d71b118e40b079b42c7779"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae807e8ac48d71b118e40b079b42c7779">MR_WindingNumberInBall_GetMutable_center</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memitem:a64f6a110055175b788085e6e66e2e765" id="r_a64f6a110055175b788085e6e66e2e765"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a64f6a110055175b788085e6e66e2e765">MR_WindingNumberInBall_Get_maxDiff</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memitem:a8f754458b394122c9cc8042abba4d353" id="r_a8f754458b394122c9cc8042abba4d353"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8f754458b394122c9cc8042abba4d353">MR_WindingNumberInBall_Set_maxDiff</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this, float value)</td></tr>
+<tr class="memitem:a722b031c4c753604cae3d570f5bcefa9" id="r_a722b031c4c753604cae3d570f5bcefa9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a722b031c4c753604cae3d570f5bcefa9">MR_WindingNumberInBall_GetMutable_maxDiff</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memitem:a5eab04a8bbf50266bc126c09e67f9d01" id="r_a5eab04a8bbf50266bc126c09e67f9d01"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5eab04a8bbf50266bc126c09e67f9d01">MR_WindingNumberInBall_Get_approxError</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memitem:a1eac579a8cb8477fb75ea31befb97841" id="r_a1eac579a8cb8477fb75ea31befb97841"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1eac579a8cb8477fb75ea31befb97841">MR_WindingNumberInBall_Set_approxError</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this, float value)</td></tr>
+<tr class="memitem:a2c8da89c2a4261a1e8d23b95301fa1d0" id="r_a2c8da89c2a4261a1e8d23b95301fa1d0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c8da89c2a4261a1e8d23b95301fa1d0">MR_WindingNumberInBall_GetMutable_approxError</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memitem:a7373f896ac63fd008a58418e589d8a11" id="r_a7373f896ac63fd008a58418e589d8a11"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7373f896ac63fd008a58418e589d8a11">MR_WindingNumberInBall_DefaultConstruct</a> (void)</td></tr>
+<tr class="memitem:a51071ad0ddb4aa6b19ef5d694a312c51" id="r_a51071ad0ddb4aa6b19ef5d694a312c51"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a51071ad0ddb4aa6b19ef5d694a312c51">MR_WindingNumberInBall_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memitem:a1eb4e596faa077833aa7c88ce68c9034" id="r_a1eb4e596faa077833aa7c88ce68c9034"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1eb4e596faa077833aa7c88ce68c9034">MR_WindingNumberInBall_ConstructFrom</a> (float center, float maxDiff, float approxError)</td></tr>
+<tr class="memitem:a3c07cff6fce03169c664fe6e6782c197" id="r_a3c07cff6fce03169c664fe6e6782c197"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3c07cff6fce03169c664fe6e6782c197">MR_WindingNumberInBall_OffsetPtr</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a79adbe004b36f1ff3efb11573e956d79" id="r_a79adbe004b36f1ff3efb11573e956d79"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a79adbe004b36f1ff3efb11573e956d79">MR_WindingNumberInBall_OffsetMutablePtr</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:acd5e74f9b74fffe4c031f660b059c801" id="r_acd5e74f9b74fffe4c031f660b059c801"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acd5e74f9b74fffe4c031f660b059c801">MR_WindingNumberInBall_ConstructFromAnother</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_other)</td></tr>
+<tr class="memitem:af0221c58ef90c2495bb62d5215b84f64" id="r_af0221c58ef90c2495bb62d5215b84f64"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0221c58ef90c2495bb62d5215b84f64">MR_WindingNumberInBall_Destroy</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memdesc:af0221c58ef90c2495bb62d5215b84f64"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a5311cc6d956d6c384770c12706f55c29" id="r_a5311cc6d956d6c384770c12706f55c29"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5311cc6d956d6c384770c12706f55c29">MR_WindingNumberInBall_DestroyArray</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this)</td></tr>
+<tr class="memdesc:a5311cc6d956d6c384770c12706f55c29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a3f4cdfc4314a431fca4f700376ef25dc" id="r_a3f4cdfc4314a431fca4f700376ef25dc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f4cdfc4314a431fca4f700376ef25dc">MR_WindingNumberInBall_AssignFromAnother</a> (<a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this, const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_other)</td></tr>
+<tr class="memitem:ad0f23be23d4dcd0ac4ba0ccde6b540e6" id="r_ad0f23be23d4dcd0ac4ba0ccde6b540e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad0f23be23d4dcd0ac4ba0ccde6b540e6">MR_WindingNumberInBall_isSameSide</a> (const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *_this, float threshold)</td></tr>
+<tr class="memitem:af46c819960da4fba70316f1284cec1ba" id="r_af46c819960da4fba70316f1284cec1ba"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af46c819960da4fba70316f1284cec1ba">MR_calcFastWindingNumberInBall</a> (const <a class="el" href="#a384a8827a4fdb8f1dfa0c1022f758408">MR_Dipoles</a> *dipoles, const <a class="el" href="MRAABBTree_8h.html#a5f65578b8ae684c98e7ad038c8b419e0">MR_AABBTree</a> *tree, const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *q, float radius, float distToMesh, float beta)</td></tr>
 </table>
 <a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Typedef Documentation</h2>
 <a id="a1355a9205c77a994f7dc42f7ce5eb774" name="a1355a9205c77a994f7dc42f7ce5eb774"></a>
@@ -207,6 +230,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Vector&lt;T&gt; is indexed by size_t Generated from class <span class="tt">MR::Dipoles</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
+<a id="a5e43bfe2dcdd2be29d407d2fbb927f48" name="a5e43bfe2dcdd2be29d407d2fbb927f48"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5e43bfe2dcdd2be29d407d2fbb927f48">&#9670;&#160;</a></span>MR_WindingNumberInBall</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the limits of winding number in a ball Generated from class <span class="tt">MR::WindingNumberInBall</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
 
 </div>
 </div>
@@ -301,7 +339,59 @@ Functions</h2></td></tr>
 <p>compute approximate winding number at <code class="param">q</code>; </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">beta</td><td>determines the precision of the approximation: the more the better, recommended value 2 or more; if distance from q to the center of some triangle group is more than beta times the distance from the center to most distance triangle in the group then we use approximate formula the triangles of a leaf with not good enough approximation by its dipole are summed exactly; </td></tr>
-    <tr><td class="paramname">skipFace</td><td>this triangle (if it is close to <code class="param">q</code>) will be skipped from summation Generated from function <span class="tt">MR::calcFastWindingNumber</span>. Parameter <span class="tt">dipoles</span> can not be null. It is a single object. Parameter <span class="tt">tree</span> can not be null. It is a single object. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">q</span> can not be null. It is a single object. </td></tr>
+    <tr><td class="paramname">skipFace</td><td>this triangle (if it is close to <code class="param">q</code>) will be skipped from summation Generated from function <span class="tt">MR::calcFastWindingNumber</span>. Parameter <span class="tt">dipoles</span> can not be null. It is a single object. Parameter <span class="tt">tree</span> can not be null. It is a single object. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">q</span> can not be null. It is a single object. the winding number in the center of the ball Returns a pointer to a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">center</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+</div>
+</div>
+<a id="af46c819960da4fba70316f1284cec1ba" name="af46c819960da4fba70316f1284cec1ba"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af46c819960da4fba70316f1284cec1ba">&#9670;&#160;</a></span>MR_calcFastWindingNumberInBall()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_calcFastWindingNumberInBall </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a384a8827a4fdb8f1dfa0c1022f758408">MR_Dipoles</a> *</td>          <td class="paramname"><span class="paramname"><em>dipoles</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#a5f65578b8ae684c98e7ad038c8b419e0">MR_AABBTree</a> *</td>          <td class="paramname"><span class="paramname"><em>tree</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR__Vector3f.html">MR_Vector3f</a> *</td>          <td class="paramname"><span class="paramname"><em>q</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>radius</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>distToMesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>beta</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>computes approximate winding number at <code class="param">q</code> as calcFastWindingNumber does, and estimates how much it can change within given radius from <code class="param">q</code> </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">distToMesh</td><td>the distance from <code class="param">q</code> to the mesh, must be more than radius Generated from function <span class="tt">MR::calcFastWindingNumberInBall</span>. Parameter <span class="tt">dipoles</span> can not be null. It is a single object. Parameter <span class="tt">tree</span> can not be null. It is a single object. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">q</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#af0221c58ef90c2495bb62d5215b84f64" title="Destroys a heap-allocated instance of MR_WindingNumberInBall. Does nothing if the pointer is null.">MR_WindingNumberInBall_Destroy()</a></span> to free it when you're done using it. </td></tr>
   </table>
   </dd>
 </dl>
@@ -759,6 +849,386 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Modifies a member variable of class <span class="tt">MR::Dipole</span> named <span class="tt">rr</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">rr</span>. </p>
+
+</div>
+</div>
+<a id="a3f4cdfc4314a431fca4f700376ef25dc" name="a3f4cdfc4314a431fca4f700376ef25dc"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f4cdfc4314a431fca4f700376ef25dc">&#9670;&#160;</a></span>MR_WindingNumberInBall_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_WindingNumberInBall_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::WindingNumberInBall::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a1eb4e596faa077833aa7c88ce68c9034" name="a1eb4e596faa077833aa7c88ce68c9034"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eb4e596faa077833aa7c88ce68c9034">&#9670;&#160;</a></span>MR_WindingNumberInBall_ConstructFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_WindingNumberInBall_ConstructFrom </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>center</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxDiff</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>approxError</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs <span class="tt">MR::WindingNumberInBall</span> elementwise. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#af0221c58ef90c2495bb62d5215b84f64" title="Destroys a heap-allocated instance of MR_WindingNumberInBall. Does nothing if the pointer is null.">MR_WindingNumberInBall_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="acd5e74f9b74fffe4c031f660b059c801" name="acd5e74f9b74fffe4c031f660b059c801"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acd5e74f9b74fffe4c031f660b059c801">&#9670;&#160;</a></span>MR_WindingNumberInBall_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_WindingNumberInBall_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::WindingNumberInBall::WindingNumberInBall</span>. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#af0221c58ef90c2495bb62d5215b84f64" title="Destroys a heap-allocated instance of MR_WindingNumberInBall. Does nothing if the pointer is null.">MR_WindingNumberInBall_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a7373f896ac63fd008a58418e589d8a11" name="a7373f896ac63fd008a58418e589d8a11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7373f896ac63fd008a58418e589d8a11">&#9670;&#160;</a></span>MR_WindingNumberInBall_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_WindingNumberInBall_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#af0221c58ef90c2495bb62d5215b84f64" title="Destroys a heap-allocated instance of MR_WindingNumberInBall. Does nothing if the pointer is null.">MR_WindingNumberInBall_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a51071ad0ddb4aa6b19ef5d694a312c51" name="a51071ad0ddb4aa6b19ef5d694a312c51"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a51071ad0ddb4aa6b19ef5d694a312c51">&#9670;&#160;</a></span>MR_WindingNumberInBall_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_WindingNumberInBall_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#a5311cc6d956d6c384770c12706f55c29" title="Destroys a heap-allocated array of MR_WindingNumberInBall. Does nothing if the pointer is null.">MR_WindingNumberInBall_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#a79adbe004b36f1ff3efb11573e956d79">MR_WindingNumberInBall_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#a3c07cff6fce03169c664fe6e6782c197">MR_WindingNumberInBall_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="af0221c58ef90c2495bb62d5215b84f64" name="af0221c58ef90c2495bb62d5215b84f64"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af0221c58ef90c2495bb62d5215b84f64">&#9670;&#160;</a></span>MR_WindingNumberInBall_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_WindingNumberInBall_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a5311cc6d956d6c384770c12706f55c29" name="a5311cc6d956d6c384770c12706f55c29"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5311cc6d956d6c384770c12706f55c29">&#9670;&#160;</a></span>MR_WindingNumberInBall_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_WindingNumberInBall_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a5eab04a8bbf50266bc126c09e67f9d01" name="a5eab04a8bbf50266bc126c09e67f9d01"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5eab04a8bbf50266bc126c09e67f9d01">&#9670;&#160;</a></span>MR_WindingNumberInBall_Get_approxError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_WindingNumberInBall_Get_approxError </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the margin for the errors of fast winding number in the center and in any other point of the ball, and of its gradient; it was selected experimentally for a surface with one layer and depends only on beta, but the errors also grow with the number of overlapping layers, so for them, mostly with beta below 2, calcFastWindingNumber in some points can be on another side of the threshold than isSameSide promises Returns a pointer to a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">approxError</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="afcf8ee953d076f163ce2c5145143e08e" name="afcf8ee953d076f163ce2c5145143e08e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afcf8ee953d076f163ce2c5145143e08e">&#9670;&#160;</a></span>MR_WindingNumberInBall_Get_center()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_WindingNumberInBall_Get_center </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the winding number in the center of the ball Modifies a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">center</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">center</span>. </p>
+
+</div>
+</div>
+<a id="a64f6a110055175b788085e6e66e2e765" name="a64f6a110055175b788085e6e66e2e765"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a64f6a110055175b788085e6e66e2e765">&#9670;&#160;</a></span>MR_WindingNumberInBall_Get_maxDiff()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_WindingNumberInBall_Get_maxDiff </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>maximal difference between the winding numbers in any point of the ball and in its center, if they were computed precisely Modifies a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">maxDiff</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">maxDiff</span>. </p>
+
+</div>
+</div>
+<a id="a2c8da89c2a4261a1e8d23b95301fa1d0" name="a2c8da89c2a4261a1e8d23b95301fa1d0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2c8da89c2a4261a1e8d23b95301fa1d0">&#9670;&#160;</a></span>MR_WindingNumberInBall_GetMutable_approxError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_WindingNumberInBall_GetMutable_approxError </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the margin for the errors of fast winding number in the center and in any other point of the ball, and of its gradient; it was selected experimentally for a surface with one layer and depends only on beta, but the errors also grow with the number of overlapping layers, so for them, mostly with beta below 2, calcFastWindingNumber in some points can be on another side of the threshold than isSameSide promises Returns a mutable pointer to a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">approxError</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="ae807e8ac48d71b118e40b079b42c7779" name="ae807e8ac48d71b118e40b079b42c7779"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae807e8ac48d71b118e40b079b42c7779">&#9670;&#160;</a></span>MR_WindingNumberInBall_GetMutable_center()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_WindingNumberInBall_GetMutable_center </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>maximal difference between the winding numbers in any point of the ball and in its center, if they were computed precisely Returns a pointer to a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">maxDiff</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a722b031c4c753604cae3d570f5bcefa9" name="a722b031c4c753604cae3d570f5bcefa9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a722b031c4c753604cae3d570f5bcefa9">&#9670;&#160;</a></span>MR_WindingNumberInBall_GetMutable_maxDiff()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_WindingNumberInBall_GetMutable_maxDiff </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ad0f23be23d4dcd0ac4ba0ccde6b540e6" name="ad0f23be23d4dcd0ac4ba0ccde6b540e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad0f23be23d4dcd0ac4ba0ccde6b540e6">&#9670;&#160;</a></span>MR_WindingNumberInBall_isSameSide()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_WindingNumberInBall_isSameSide </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>threshold</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>returns true if the winding number is on the same side of given threshold in all points of the ball, see the limitation in approxError Generated from method <span class="tt">MR::WindingNumberInBall::isSameSide</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="a79adbe004b36f1ff3efb11573e956d79" name="a79adbe004b36f1ff3efb11573e956d79"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79adbe004b36f1ff3efb11573e956d79">&#9670;&#160;</a></span>MR_WindingNumberInBall_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_WindingNumberInBall_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a3c07cff6fce03169c664fe6e6782c197" name="a3c07cff6fce03169c664fe6e6782c197"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3c07cff6fce03169c664fe6e6782c197">&#9670;&#160;</a></span>MR_WindingNumberInBall_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> * MR_WindingNumberInBall_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a1eac579a8cb8477fb75ea31befb97841" name="a1eac579a8cb8477fb75ea31befb97841"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eac579a8cb8477fb75ea31befb97841">&#9670;&#160;</a></span>MR_WindingNumberInBall_Set_approxError()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_WindingNumberInBall_Set_approxError </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the margin for the errors of fast winding number in the center and in any other point of the ball, and of its gradient; it was selected experimentally for a surface with one layer and depends only on beta, but the errors also grow with the number of overlapping layers, so for them, mostly with beta below 2, calcFastWindingNumber in some points can be on another side of the threshold than isSameSide promises Modifies a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">approxError</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">approxError</span>. </p>
+
+</div>
+</div>
+<a id="aa224683efaf208905a9f56849428d8d6" name="aa224683efaf208905a9f56849428d8d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa224683efaf208905a9f56849428d8d6">&#9670;&#160;</a></span>MR_WindingNumberInBall_Set_center()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_WindingNumberInBall_Set_center </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the winding number in the center of the ball Returns a mutable pointer to a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">center</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a8f754458b394122c9cc8042abba4d353" name="a8f754458b394122c9cc8042abba4d353"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8f754458b394122c9cc8042abba4d353">&#9670;&#160;</a></span>MR_WindingNumberInBall_Set_maxDiff()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_WindingNumberInBall_Set_maxDiff </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a5e43bfe2dcdd2be29d407d2fbb927f48">MR_WindingNumberInBall</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>maximal difference between the winding numbers in any point of the ball and in its center, if they were computed precisely Returns a mutable pointer to a member variable of class <span class="tt">MR::WindingNumberInBall</span> named <span class="tt">maxDiff</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>

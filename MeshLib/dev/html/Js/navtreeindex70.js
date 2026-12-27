@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"classRemeshSettings.html#ae73223c55de91131199eb7d2284137ba":[9,4,1,0,772,16],
+"classRemeshSettings.html#ae886ac045ad3095da1d9e905f58c2b4f":[9,4,1,0,772,11],
 "classRemeshSettings.html#af6abf96836e254bf7bf8f8a7669b0509":[9,4,1,0,772,6],
 "classRemeshSettings.html#afab3fd24e27fb6c433cf43fefbe2676b":[9,4,1,0,772,15],
 "classRemeshSettings.html#afcae5a99427817defb816aeb39dee6c2":[9,4,1,0,772,13],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "classSegmPointd.html#aefa08e705f1fe87bb332a63782b97e7f":[9,4,1,0,789,0],
 "classSegmPointd.html#af91142d7f44d687284d27987ab9d28d4":[9,4,1,0,789,2],
 "classSegmPointf.html":[9,4,1,0,790],
-"classSegmPointf.html#a1dff934e56afc181667a786876cac010":[9,4,1,0,790,6],
-"classSegmPointf.html#a3ad8a55e8cc0a5fd52d83a0c9a2b0ca4":[9,4,1,0,790,4],
-"classSegmPointf.html#a5bae6728aaa8e508863357b7654ab261":[9,4,1,0,790,8]
+"classSegmPointf.html#a1dff934e56afc181667a786876cac010":[9,4,1,0,790,6]
 };

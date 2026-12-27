@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classmeshlib_1_1DeloneSettings.html#a7b135dd6dd60c5770137d97d090483bb":[9,6,0,0,0,264,7],
 "classmeshlib_1_1DeloneSettings.html#a7b135dd6dd60c5770137d97d090483bb":[9,6,1,0,0,264,7],
 "classmeshlib_1_1DeloneSettings.html#a801da67a66a719c384511224a4c1c04e":[9,6,0,0,0,264,0],
 "classmeshlib_1_1DeloneSettings.html#a801da67a66a719c384511224a4c1c04e":[9,6,1,0,0,264,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classmeshlib_1_1Dipole.html#a9ec5fe5a9bfea97fe7858a4543c3a818":[9,6,0,0,0,273,5],
 "classmeshlib_1_1Dipole.html#a9ec5fe5a9bfea97fe7858a4543c3a818":[9,6,1,0,0,273,5],
 "classmeshlib_1_1Dipole.html#a9f6e964eba9f63d21fe965902d6aea56":[9,6,0,0,0,273,6],
-"classmeshlib_1_1Dipole.html#a9f6e964eba9f63d21fe965902d6aea56":[9,6,1,0,0,273,6],
-"classmeshlib_1_1Dipole.html#ae7be31e40f28b0b9e818a278f5b1a86f":[9,6,0,0,0,273,2]
+"classmeshlib_1_1Dipole.html#a9f6e964eba9f63d21fe965902d6aea56":[9,6,1,0,0,273,6]
 };
