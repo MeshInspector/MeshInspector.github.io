@@ -61,7 +61,7 @@ var MRPrecisePredicates3_8h =
     [ "MR_CoordinateConverters_Set_toInt", "MRPrecisePredicates3_8h.html#afeb6e5b03fe4b57299f0a090f007210d", null ],
     [ "MR_doTriangleSegmentIntersect", "MRPrecisePredicates3_8h.html#a354ffb90fa8540b715583ff5cb278071", null ],
     [ "MR_findTriangleSegmentIntersectionPrecise", "MRPrecisePredicates3_8h.html#a207c6c1c69c4a375099867737ae0e88c", null ],
-    [ "MR_findTriangleSegmentIntersectionPreciseInt", "MRPrecisePredicates3_8h.html#a2eeb04f8c756f6f1907cbbbf6d0af088", null ],
+    [ "MR_findTriangleSegmentIntersectionPreciseInt", "MRPrecisePredicates3_8h.html#a3b67443eaa543fa0bbe6c6b8eac4d7a1", null ],
     [ "MR_findTwoSegmentsIntersection", "MRPrecisePredicates3_8h.html#afd12aa71fc4b93df21f3354992018d3f", null ],
     [ "MR_getCoordinateConverters", "MRPrecisePredicates3_8h.html#a4a252dab34448844ae7d6d571c22a33a", null ],
     [ "MR_getToFloatConverter", "MRPrecisePredicates3_8h.html#a39130f852ef4983995edf3aa2e0848b2", null ],

@@ -225,7 +225,7 @@ var searchData=
   ['findtrianglesectionsbyxyplane_222',['findTriangleSectionsByXYPlane',['../group__GeneralGroup.html#ga9b426238bd03d85c23a23ee01f37380b',1,'MR']]],
   ['findtrianglesegmentintersection_223',['findTriangleSegmentIntersection',['../group__TriangleIntersectionGroup.html#gabd389cf6a5e3a2723def05e2d19fac73',1,'MR']]],
   ['findtrianglesegmentintersectionprecise_224',['findTriangleSegmentIntersectionPrecise',['../group__MathGroup.html#gaab6e7e21a9eac612957d5e6b91637769',1,'MR']]],
-  ['findtrianglesegmentintersectionpreciseint_225',['findTriangleSegmentIntersectionPreciseInt',['../group__MathGroup.html#ga67bcae2090ea4cb7ddaa3649e817b040',1,'MR']]],
+  ['findtrianglesegmentintersectionpreciseint_225',['findTriangleSegmentIntersectionPreciseInt',['../group__MathGroup.html#ga5d43177fc6c8d947646bcb47ffa18efc',1,'MR']]],
   ['findtriangletriangleintersection_226',['findTriangleTriangleIntersection',['../group__TriangleIntersectionGroup.html#ga07dcacdb0aa89291cef5c6fa101029a0',1,'MR']]],
   ['findtriexitpos_227',['findTriExitPos',['../group__GeneralGroup.html#ga50ad07fcc0f878c660e360bb5e342d0a',1,'MR']]],
   ['findtriplefaceintersections_228',['findTripleFaceIntersections',['../group__GeneralGroup.html#ga4c8a5717e585b662ba95f0a28e8cdf49',1,'MR']]],

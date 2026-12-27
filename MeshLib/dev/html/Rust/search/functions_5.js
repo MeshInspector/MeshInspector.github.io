@@ -304,7 +304,7 @@ var searchData=
   ['find_5ftri_5ftri_5fdistance_5fstd_5farray_5fmr_5fvector3f_5f3_301',['find_tri_tri_distance_std_array_mr_vector3f_3',['../namespacemeshlib.html#a945f5fb30c78c5c17b8f3f9aee7af940',1,'meshlib']]],
   ['find_5ftriangle_5fsections_5fby_5fxy_5fplane_302',['find_triangle_sections_by_xy_plane',['../namespacemeshlib.html#a12870a8a6e57751c3a298cca8f450dd5',1,'meshlib']]],
   ['find_5ftriangle_5fsegment_5fintersection_5fprecise_303',['find_triangle_segment_intersection_precise',['../namespacemeshlib.html#a0c453f3d2297c3fb7484cab0986c3d85',1,'meshlib']]],
-  ['find_5ftriangle_5fsegment_5fintersection_5fprecise_5fint_304',['find_triangle_segment_intersection_precise_int',['../namespacemeshlib.html#a553c66f98657c0a07a697b5f79cd47ba',1,'meshlib']]],
+  ['find_5ftriangle_5fsegment_5fintersection_5fprecise_5fint_304',['find_triangle_segment_intersection_precise_int',['../namespacemeshlib.html#a71f4881fe8ca83f55059984a9346b70c',1,'meshlib']]],
   ['find_5ftriple_5fface_5fintersections_305',['find_triple_face_intersections',['../namespacemeshlib.html#afdd0f1ddbbab097c4f04b61790f0985a',1,'meshlib']]],
   ['find_5ftris_5fin_5fball_5f4_306',['find_tris_in_ball_4',['../namespacemeshlib.html#a8857af7adfa9ae2a46f66fc9e84a0f27',1,'meshlib']]],
   ['find_5ftris_5fin_5fball_5f6_307',['find_tris_in_ball_6',['../namespacemeshlib.html#a8e163c9eefcd802969c2efd245fb415f',1,'meshlib']]],

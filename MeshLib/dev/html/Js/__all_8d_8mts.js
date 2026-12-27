@@ -3632,7 +3632,7 @@ var __all_8d_8mts =
     [ "findSubstringCaseInsensitive", "__all_8d_8mts.html#ad0384e7612eb749a6599afc2f9dba0f5", null ],
     [ "findTriangleSectionsByXYPlane", "__all_8d_8mts.html#a95effd9513e2f6676e0958e3ff2c52e6", null ],
     [ "findTriangleSegmentIntersectionPrecise", "__all_8d_8mts.html#a8d94f771c3e5579f7cf3bc434448c425", null ],
-    [ "findTriangleSegmentIntersectionPreciseInt", "__all_8d_8mts.html#a98044724ed74baefaa24de7442260e9f", null ],
+    [ "findTriangleSegmentIntersectionPreciseInt", "__all_8d_8mts.html#aee77c89b92c3b72b734167994f56492c", null ],
     [ "findTriExitPos_double", "__all_8d_8mts.html#ad835e0b8d567d5c51333e75a1c5e48db", null ],
     [ "findTriExitPos_float", "__all_8d_8mts.html#a400bd4d1343d3b7ccb4eae7f1aad2657", null ],
     [ "findTripleFaceIntersections", "__all_8d_8mts.html#ad0adada53af42b87df62aecbc5e50bea", null ],

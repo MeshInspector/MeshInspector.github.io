@@ -150,7 +150,7 @@ var NAVTREEINDEX =
 "namespacemeshlib.html#a24aba74e6da01cece23771e4660b67f3",
 "namespacemeshlib.html#a3a79a21adb5e0d839046157b649bb71f",
 "namespacemeshlib.html#a4dd4f652db2937b69b2c273817ae00ff",
-"namespacemeshlib.html#a60cd85969bdfe649610719c40d617445",
+"namespacemeshlib.html#a60f4d492d56cf90944cc32601f8f6f8b",
 "namespacemeshlib.html#a75655d58f4cb4a85d24c4257ee6a0ab6",
 "namespacemeshlib.html#a8a17eb1aeca786ca14d5ed3a8c640fcc",
 "namespacemeshlib.html#a9cce0c85c079043edf1af327b5366f24",

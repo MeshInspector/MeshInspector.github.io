@@ -3748,7 +3748,7 @@ var namespacemrmeshpy =
     [ "findSubstringCaseInsensitive", "namespacemrmeshpy.html#a646a419cee4a5f85a656ac4bceae9d85", null ],
     [ "findTriangleSectionsByXYPlane", "namespacemrmeshpy.html#a0c700633725134e90bd91013adf709d8", null ],
     [ "findTriangleSegmentIntersectionPrecise", "namespacemrmeshpy.html#a93a5b5577fc818764d283fecf20dc477", null ],
-    [ "findTriangleSegmentIntersectionPreciseInt", "namespacemrmeshpy.html#acb63d60e22e70ff33ad85d9fd6dc2811", null ],
+    [ "findTriangleSegmentIntersectionPreciseInt", "namespacemrmeshpy.html#ac77586b8f62c5f281250266e87c3050a", null ],
     [ "findTriExitPos", "namespacemrmeshpy.html#aad5109235b9cbad6a61fe3c5d50b803a", null ],
     [ "findTriExitPos", "namespacemrmeshpy.html#a6de1301a87f3f9380a8547cabfef0036", null ],
     [ "findTripleFaceIntersections", "namespacemrmeshpy.html#a2714fc556c97bc324a4c15bd2c153403", null ],

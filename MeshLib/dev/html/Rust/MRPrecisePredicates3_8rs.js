@@ -11,7 +11,7 @@ var MRPrecisePredicates3_8rs =
     [ "meshlib::compute_int_coords", "namespacemeshlib.html#a132a80fdb84f755cea3a86b89b2e3255", null ],
     [ "meshlib::do_triangle_segment_intersect", "namespacemeshlib.html#a0505f917a498187cc022f0fcfa4a83dc", null ],
     [ "meshlib::find_triangle_segment_intersection_precise", "namespacemeshlib.html#a0c453f3d2297c3fb7484cab0986c3d85", null ],
-    [ "meshlib::find_triangle_segment_intersection_precise_int", "namespacemeshlib.html#a553c66f98657c0a07a697b5f79cd47ba", null ],
+    [ "meshlib::find_triangle_segment_intersection_precise_int", "namespacemeshlib.html#a71f4881fe8ca83f55059984a9346b70c", null ],
     [ "meshlib::find_two_segments_intersection", "namespacemeshlib.html#a7d6a22202403ee28ee7e2d1295b9271c", null ],
     [ "meshlib::get_coordinate_converters", "namespacemeshlib.html#ac8c8686d22274f168ddf0d890b186e28", null ],
     [ "meshlib::get_to_float_converter", "namespacemeshlib.html#ab89a99936d3f0748239684ddf74b1259", null ],
