@@ -13879,7 +13879,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ga3e022423fc25738632598f90c2caf5b1" id="r_ga3e022423fc25738632598f90c2caf5b1"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="#ga05bcd6aa472ab350a182178672af1a01">ContinuousContours</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3e022423fc25738632598f90c2caf5b1">MR::SortIntersectionsData::contours</a></td></tr>
 <tr class="memitem:ga4799d62c8691f94b44fc3c7f3a77bbe4" id="r_ga4799d62c8691f94b44fc3c7f3a77bbe4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1ConvertToIntVector.html">ConvertToIntVector</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4799d62c8691f94b44fc3c7f3a77bbe4">MR::SortIntersectionsData::converter</a></td></tr>
 <tr class="memitem:ga24cce95182673d88059c5d9a38905fc0" id="r_ga24cce95182673d88059c5d9a38905fc0"><td class="memItemLeft" align="right" valign="top">const AffineXf3f *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga24cce95182673d88059c5d9a38905fc0">MR::SortIntersectionsData::rigidB2A</a> {nullptr}</td></tr>
-<tr class="memitem:ga4ffc178d247321fb6150846084fd616a" id="r_ga4ffc178d247321fb6150846084fd616a"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4ffc178d247321fb6150846084fd616a">MR::SortIntersectionsData::meshAVertsNum</a></td></tr>
+<tr class="memitem:ga4ffc178d247321fb6150846084fd616a" id="r_ga4ffc178d247321fb6150846084fd616a"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4ffc178d247321fb6150846084fd616a">MR::SortIntersectionsData::meshAVertsNum</a> {0}</td></tr>
 <tr class="memitem:ga64cd77d679e163bbff985d79336ae2c4" id="r_ga64cd77d679e163bbff985d79336ae2c4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga64cd77d679e163bbff985d79336ae2c4">MR::SortIntersectionsData::isOtherA</a> {false}</td></tr>
 <tr class="memitem:gab8b3439c1559deb1b278b9d5c8c2c14d" id="r_gab8b3439c1559deb1b278b9d5c8c2c14d"><td class="memItemLeft" align="right" valign="top">Vector3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab8b3439c1559deb1b278b9d5c8c2c14d">MR::OneMeshIntersection::coordinate</a></td></tr>
 <tr class="memitem:ga573b722f5451e1df8abb49bcf598d24f" id="r_ga573b722f5451e1df8abb49bcf598d24f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1OneMeshIntersection.html">OneMeshIntersection</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga573b722f5451e1df8abb49bcf598d24f">MR::OneMeshContour::intersections</a></td></tr>
@@ -235853,10 +235853,11 @@ template&lt;typename RegionTag&gt; </div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">size_t MR::SortIntersectionsData::meshAVertsNum</td>
+          <td class="memname">size_t MR::SortIntersectionsData::meshAVertsNum {0}</td>
         </tr>
       </table>
 </div><div class="memdoc">
+<p>added to the vertex ids of mesh B in the predicates; 0 if a mesh is cut along its self-intersections: then no rigidB2A, and the contours must have the points of getOneMeshSelfIntersectionContours, except at mesh vertices </p>
 
 </div>
 </div>
