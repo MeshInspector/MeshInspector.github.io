@@ -725,7 +725,7 @@ so if you cannot guarantee contours without intersections better make copy of me
 <p><code>#include &lt;<a class="el" href="MRMeshBoolean_8h.html">MRMesh/MRMeshBoolean.h</a>&gt;</code></p>
 
 <p>Returns the points of mesh boolean's result mesh. </p>
-<p>Returns vertices and intersection points of mesh that is result of boolean operation of mesh <span class="tt">A</span> and mesh <span class="tt">B</span>. Can be used as fast alternative for cases where the mesh topology can be ignored (bounding box, convex hull, etc.) </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Returns vertices and intersection points of mesh that is result of boolean operation of mesh <span class="tt">A</span> and mesh <span class="tt">B</span>. Calls <a class="el" href="#ga16435c813b6198ecc337b3023c2cc729" title="Performs CSG operation on two meshes.">boolean()</a> and returns only the points, for cases where the mesh topology can be ignored (bounding box, convex hull, etc.) If <a class="el" href="#ga16435c813b6198ecc337b3023c2cc729" title="Performs CSG operation on two meshes.">boolean()</a> merges several input vertices in one (see <a class="el" href="structMR_1_1BooleanParameters.html#ac898ea2f62f0f03c39db465024cd65c5">BooleanParameters::collapseZeroLengthEdges</a>), all of them are returned </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">meshA</td><td>Input mesh <span class="tt">A</span> </td></tr>
     <tr><td class="paramname">meshB</td><td>Input mesh <span class="tt">B</span> </td></tr>

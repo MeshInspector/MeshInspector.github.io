@@ -3153,7 +3153,7 @@ If meshes are not closed in intersecting zone some boolean operations are not al
 </div><div class="memdoc">
 
 <p>Returns the points of mesh boolean's result mesh. </p>
-<p>Returns vertices and intersection points of mesh that is result of boolean operation of mesh <span class="tt">A</span> and mesh <span class="tt">B</span>. Can be used as fast alternative for cases where the mesh topology can be ignored (bounding box, convex hull, etc.) </p><dl class="params"><dt>Parameters</dt><dd>
+<p>Returns vertices and intersection points of mesh that is result of boolean operation of mesh <span class="tt">A</span> and mesh <span class="tt">B</span>. Calls boolean() and returns only the points, for cases where the mesh topology can be ignored (bounding box, convex hull, etc.) If boolean() merges several input vertices in one (see BooleanParameters::collapseZeroLengthEdges), all of them are returned </p><dl class="params"><dt>Parameters</dt><dd>
   <table class="params">
     <tr><td class="paramname">meshA</td><td>Input mesh <span class="tt">A</span> </td></tr>
     <tr><td class="paramname">meshB</td><td>Input mesh <span class="tt">B</span> </td></tr>
