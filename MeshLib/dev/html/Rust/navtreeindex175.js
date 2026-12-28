@@ -1,5 +1,6 @@
 var NAVTREEINDEX175 =
 {
+"structmeshlib_1_1WholeEdgeMap.html#a0dc7477cfb1dc39abbfbaabb96a9cd04":[9,5,1,0,0,1699,13],
 "structmeshlib_1_1WholeEdgeMap.html#a0fde83682675e4230dbdce24a3d29961":[9,5,0,0,0,1712,31],
 "structmeshlib_1_1WholeEdgeMap.html#a0fde83682675e4230dbdce24a3d29961":[9,5,1,0,0,1699,31],
 "structmeshlib_1_1WholeEdgeMap.html#a19ea672b22eb06b53945abb8e425ee83":[9,5,0,0,0,1712,15],
@@ -248,6 +249,5 @@ var NAVTREEINDEX175 =
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a6e1ddccb43995c6a3dc1262d1b9e27fb":[9,5,1,0,0,0,2,7],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a8301916f2444e24a1515b4175afc4196":[9,5,0,0,0,0,2,3],
 "structmeshlib_1_1cuda_1_1DeviceInfo.html#a8301916f2444e24a1515b4175afc4196":[9,5,1,0,0,0,2,3],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#ab767ad22d2719bce44556fec549f2b7f":[9,5,0,0,0,0,2,14],
-"structmeshlib_1_1cuda_1_1DeviceInfo.html#ab767ad22d2719bce44556fec549f2b7f":[9,5,1,0,0,0,2,14]
+"structmeshlib_1_1cuda_1_1DeviceInfo.html#ab767ad22d2719bce44556fec549f2b7f":[9,5,0,0,0,0,2,14]
 };

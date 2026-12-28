@@ -90,6 +90,7 @@ var menudata={children:[
 {text:"Mesh Structure",url:"../MeshStructureOverview.html"},
 {text:"Basic Math Types",url:"../BasicMathTypesOverview.html"},
 {text:"Float vs Double",url:"../FloatVSDouble.html"},
+{text:"Sign Detection for Offset",url:"../OffsetSignDetection.html"},
 {text:"Data Model Class Hierarchy",url:"../DataModel.html"},
 {text:"Spaces and Transformations",url:"../SpacesHelp.html"},
 {text:"How to use С++ Example Plugin",url:"../ExamplePluginOverview.html"},

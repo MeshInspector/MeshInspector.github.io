@@ -1,5 +1,6 @@
 var NAVTREEINDEX88 =
 {
+"classMR_1_1Const__TexturePerFace.html#af82a08da62517ba970ef8ec5b85c3571":[9,3,0,0,0,907,19],
 "classMR_1_1Const__TexturePerFace.html#afd6e4e8c936f13e9cff41c4e1f7c4550":[9,3,0,0,0,907,17],
 "classMR_1_1Const__Tgt2SrcMaps.html":[9,3,0,0,0,908],
 "classMR_1_1Const__Tgt2SrcMaps.html#a668ee062ff164c618e0e708ed570c550":[9,3,0,0,0,908,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX88 =
 "classMR_1_1Const__TriMeshPart.html#ada84eb764d42c8579dc27a691b89bbc0":[9,3,0,0,0,926,8],
 "classMR_1_1Const__TriPointd.html":[9,3,0,0,0,929],
 "classMR_1_1Const__TriPointd.html#a1e2025ac6547541baa170563bd0574ae":[9,3,0,0,0,929,3],
-"classMR_1_1Const__TriPointd.html#a1ed4c3bc08f4709dd6aebbc36ff8bdbc":[9,3,0,0,0,929,2],
-"classMR_1_1Const__TriPointd.html#a200abfd336daa239e36214b6c336d47b":[9,3,0,0,0,929,0]
+"classMR_1_1Const__TriPointd.html#a1ed4c3bc08f4709dd6aebbc36ff8bdbc":[9,3,0,0,0,929,2]
 };

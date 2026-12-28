@@ -1,5 +1,6 @@
 var NAVTREEINDEX243 =
 {
+"classmrviewerpy_1_1ConstUiValueInt.html#afc0bcaeddbf49ba46532715510331bcf":[9,1,1,0,3,3,3],
 "classmrviewerpy_1_1ConstUiValueReal.html":[9,1,0,0,3,4],
 "classmrviewerpy_1_1ConstUiValueReal.html":[9,1,1,0,3,4],
 "classmrviewerpy_1_1ConstUiValueReal.html#aaef3dabd482a9761faa561e0f954d471":[9,1,0,0,3,4,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX243 =
 "classmrviewerpy_1_1ViewerLaunchParams.html#a3abe52dc39f13d587c5077ae4ced3fae":[9,1,1,0,3,25,9],
 "classmrviewerpy_1_1ViewerLaunchParams.html#a486fb080eb7ade4313c3e2917eb5e224":[9,1,0,0,3,25,7],
 "classmrviewerpy_1_1ViewerLaunchParams.html#a486fb080eb7ade4313c3e2917eb5e224":[9,1,1,0,3,25,7],
-"classmrviewerpy_1_1ViewerLaunchParams.html#a6e06e4cb800929f65745ffd4dcad622e":[9,1,0,0,3,25,3],
-"classmrviewerpy_1_1ViewerLaunchParams.html#a6e06e4cb800929f65745ffd4dcad622e":[9,1,1,0,3,25,3]
+"classmrviewerpy_1_1ViewerLaunchParams.html#a6e06e4cb800929f65745ffd4dcad622e":[9,1,0,0,3,25,3]
 };

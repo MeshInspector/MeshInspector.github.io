@@ -1,5 +1,6 @@
 var NAVTREEINDEX160 =
 {
+"classmrmeshpy_1_1ObjectLabel.html#a33149c2e3be2391e939ac6f63be51398":[9,1,1,0,2,1899,6],
 "classmrmeshpy_1_1ObjectLabel.html#a9184caa2e43af3db9ad14ee12a2881bc":[9,1,0,0,2,1899,8],
 "classmrmeshpy_1_1ObjectLabel.html#a9184caa2e43af3db9ad14ee12a2881bc":[9,1,1,0,2,1899,8],
 "classmrmeshpy_1_1ObjectLabel.html#ab782172e4a5cd689f91026a99da2e44c":[9,1,0,0,2,1899,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX160 =
 "classmrmeshpy_1_1ObjectPointsHolder.html#a36c6ac1f995447f3750cdbdf5d02ad7c":[9,1,1,0,2,1907,13],
 "classmrmeshpy_1_1ObjectPointsHolder.html#a84437a0e674b5dac4596ae997219ed33":[9,1,0,0,2,1907,4],
 "classmrmeshpy_1_1ObjectPointsHolder.html#a84437a0e674b5dac4596ae997219ed33":[9,1,1,0,2,1907,4],
-"classmrmeshpy_1_1ObjectPointsHolder.html#a90991b5f70dc84629aa60065d995ef8d":[9,1,0,0,2,1907,8],
-"classmrmeshpy_1_1ObjectPointsHolder.html#a90991b5f70dc84629aa60065d995ef8d":[9,1,1,0,2,1907,8]
+"classmrmeshpy_1_1ObjectPointsHolder.html#a90991b5f70dc84629aa60065d995ef8d":[9,1,0,0,2,1907,8]
 };

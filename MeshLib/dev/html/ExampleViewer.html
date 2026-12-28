@@ -158,7 +158,7 @@ $(function(){initNavTree('ExampleViewer.html','',''); });
 <div class="line"><span class="comment"># Setup parameters</span></div>
 <div class="line">params = mm.OffsetParameters()</div>
 <div class="line">params.voxelSize = mesh.computeBoundingBox().<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#ga364466ea8c305b40ce349b90f040c873">diagonal</a>() * 5e-3  <span class="comment"># offset grid precision (algorithm is voxel based)</span></div>
-<div class="line"><span class="keywordflow">if</span> mm.findRightBoundary(mesh.topology).<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gadfd2bdcac093b71694cd1bab1ce47087">empty</a>():</div>
+<div class="line"><span class="keywordflow">if</span> <span class="keywordflow">not</span> mm.findRightBoundary(mesh.topology).<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gadfd2bdcac093b71694cd1bab1ce47087">empty</a>():</div>
 <div class="line">    params.signDetectionMode = mm.SignDetectionMode.HoleWindingRule  <span class="comment"># use if you have holes in mesh</span></div>
 <div class="line"> </div>
 <div class="line"><span class="comment"># Make offset mesh</span></div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX4 =
 {
+"SubdivideFillingSettings_8java.html":[9,6,2,0,0,1,0,0,1497],
 "SubdivideSettings_8java.html":[9,6,2,0,0,1,0,0,1498],
 "SubfeatureInfo_8java.html":[9,6,2,0,0,1,0,0,3,10],
 "SurfaceDistanceBuilder_8java.html":[9,6,2,0,0,1,0,0,1499],
@@ -248,6 +249,5 @@ var NAVTREEINDEX4 =
 "WindingMode_8java.html":[9,6,2,0,0,1,0,0,23,7],
 "WindingNumberInBall_8java.html":[9,6,2,0,0,1,0,0,1726],
 "WrapType_8java.html":[9,6,2,0,0,1,0,0,1727],
-"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1728],
-"ZlibCompressParams_8java.html":[9,6,2,0,0,1,0,0,1729]
+"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1728]
 };

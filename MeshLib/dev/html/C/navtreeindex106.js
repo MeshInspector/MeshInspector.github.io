@@ -1,5 +1,6 @@
 var NAVTREEINDEX106 =
 {
+"MRStitchOpenTwins_8h.html":[9,2,2,0,0,0,0,1,354],
 "MRStitchOpenTwins_8h.html#a767de4b7fa531d3e6dabc3725374112a":[9,2,2,0,0,0,0,1,354,0],
 "MRStitchOpenTwins_8h.html#a94f5c141829eb8560ed1204c65cb50b6":[9,2,2,0,0,0,0,1,354,1],
 "MRStitchOpenTwins_8h_source.html":[9,2,2,0,0,0,0,1,354],
@@ -248,6 +249,5 @@ var NAVTREEINDEX106 =
 "MRSweptVolume_8h_source.html":[9,2,2,0,0,0,0,4,23],
 "MRSymMatrix2_8h.html":[9,2,2,0,0,0,0,1,363],
 "MRSymMatrix2_8h.html#a001f0cc65b0fbe28b6a18b4edcc53f93":[9,2,2,0,0,0,0,1,363,113],
-"MRSymMatrix2_8h.html#a0104bd22192e03aa76e181726c2043de":[9,2,2,0,0,0,0,1,363,92],
-"MRSymMatrix2_8h.html#a020651a5ce300f2a054fe756719940ed":[9,2,2,0,0,0,0,1,363,23]
+"MRSymMatrix2_8h.html#a0104bd22192e03aa76e181726c2043de":[9,2,2,0,0,0,0,1,363,92]
 };

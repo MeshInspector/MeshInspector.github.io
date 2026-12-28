@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"classmeshlib_1_1Matrix4i.html#afa71a25982eec91b481666443660881e":[9,6,1,0,0,611,1],
 "classmeshlib_1_1Matrix4i.html#aff3d0f6ab61b19e92ddb0e73b4771abc":[9,6,0,0,0,611,25],
 "classmeshlib_1_1Matrix4i.html#aff3d0f6ab61b19e92ddb0e73b4771abc":[9,6,1,0,0,611,25],
 "classmeshlib_1_1Matrix4i64.html":[9,6,0,0,0,612],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "classmeshlib_1_1MeasurementObject.html#a77cda6050efe4c1373b17e270b446a99":[9,6,1,0,0,615,49],
 "classmeshlib_1_1MeasurementObject.html#a79a811f2e5d0173a80a5a081e2257c99":[9,6,0,0,0,615,55],
 "classmeshlib_1_1MeasurementObject.html#a79a811f2e5d0173a80a5a081e2257c99":[9,6,1,0,0,615,55],
-"classmeshlib_1_1MeasurementObject.html#a7b0eae56c6fedd8845e9f3656b3b6327":[9,6,0,0,0,615,59],
-"classmeshlib_1_1MeasurementObject.html#a7b0eae56c6fedd8845e9f3656b3b6327":[9,6,1,0,0,615,59]
+"classmeshlib_1_1MeasurementObject.html#a7b0eae56c6fedd8845e9f3656b3b6327":[9,6,0,0,0,615,59]
 };

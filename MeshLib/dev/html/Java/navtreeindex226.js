@@ -1,5 +1,6 @@
 var NAVTREEINDEX226 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#af78bdda4c9c2a8412055e101956a7165":[9,6,1,0,0,1259,2],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectGcode.html":[9,6,0,0,0,1260],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectGcode.html":[9,6,1,0,0,1260],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectGcode.html#a131bad93c009d6a95e4573756eff7985":[9,6,0,0,0,1260,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX226 =
 "classmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a0feab4fac0beebf542fbea92133d902a":[9,6,1,0,0,1268,10],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a252caf296ece2121eef36aa79035a816":[9,6,0,0,0,1268,8],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a252caf296ece2121eef36aa79035a816":[9,6,1,0,0,1268,8],
-"classmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a32e01d877921e85d1841c26060228c54":[9,6,0,0,0,1268,0],
-"classmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a32e01d877921e85d1841c26060228c54":[9,6,1,0,0,1268,0]
+"classmeshlib_1_1std__shared__ptr__MR__ObjectVoxels.html#a32e01d877921e85d1841c26060228c54":[9,6,0,0,0,1268,0]
 };

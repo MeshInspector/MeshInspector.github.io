@@ -1,5 +1,6 @@
 var NAVTREEINDEX9 =
 {
+"classMR_1_1DistanceMap.html#af13b1ec7ff8d3cdc83fb66dc8ff4d97e":[9,0,0,5,0,30],
 "classMR_1_1DistanceMap.html#afa3165909461f4338a68ad61061e3dd8":[9,0,0,5,0,21],
 "classMR_1_1DistanceMeasurementObject.html":[9,0,0,19,216],
 "classMR_1_1DrawViewportWidgetsItem.html":[9,0,0,19,54],
@@ -248,6 +249,5 @@ var NAVTREEINDEX9 =
 "classMR_1_1Mcp_1_1Server.html#a98e9d555abfbdb83fb91ce4357b6c084":[9,0,1,0,1,23,1,11],
 "classMR_1_1Mcp_1_1Server.html#a98e9d555abfbdb83fb91ce4357b6c084":[9,0,2,0,1,10,1,11],
 "classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,1,0,1,23,1,8],
-"classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,2,0,1,10,1,8],
-"classMR_1_1Mcp_1_1Server.html#aead22fbc707de8f559bc6d552cc3f0cb":[9,0,1,0,1,23,1,4]
+"classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,2,0,1,10,1,8]
 };

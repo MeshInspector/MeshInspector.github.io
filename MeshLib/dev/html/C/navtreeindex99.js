@@ -1,5 +1,6 @@
 var NAVTREEINDEX99 =
 {
+"MRQuaternion_8h.html#acf3216644ac08d06b18f0885c24a0df0":[9,2,2,0,0,0,0,1,316,52],
 "MRQuaternion_8h.html#ad3b5307fd69156779ffc8e0ac02e6379":[9,2,2,0,0,0,0,1,316,57],
 "MRQuaternion_8h.html#ad4608f7af27fa4be68e3d3728bc1a9b7":[9,2,2,0,0,0,0,1,316,7],
 "MRQuaternion_8h.html#ada97871650b69fd591cd6c812d2c5e2b":[9,2,2,0,0,0,0,1,316,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX99 =
 "MRRaster_8h.html#a563d333bbc835243546387a17ce3d7cb":[9,2,2,0,0,0,0,1,319,32],
 "MRRaster_8h.html#a5839dec4d7d90f5394f5e985233a5134":[9,2,2,0,0,0,0,1,319,3],
 "MRRaster_8h.html#a5942704b3c522e46c4c60273d033382b":[9,2,2,0,0,0,0,1,319,48],
-"MRRaster_8h.html#a5a910fec66b88f0c897e510e93b7ab84":[9,2,2,0,0,0,0,1,319,68],
-"MRRaster_8h.html#a5b9c1df829aafd76e227f0e2b6cb5a1e":[9,2,2,0,0,0,0,1,319,66]
+"MRRaster_8h.html#a5a910fec66b88f0c897e510e93b7ab84":[9,2,2,0,0,0,0,1,319,68]
 };

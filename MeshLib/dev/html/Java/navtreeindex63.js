@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"classmeshlib_1_1LabelVisualizePropertyType.html#abf8bb77d52b1ca6c7200cca0fe9a9aa8":[9,6,1,0,0,552,1],
 "classmeshlib_1_1Laplacian.html":[9,6,0,0,0,553],
 "classmeshlib_1_1Laplacian.html":[9,6,1,0,0,553],
 "classmeshlib_1_1Laplacian.html#a00f341d15b5479ca6cfa2b6bf988b80f":[9,6,0,0,0,553,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "classmeshlib_1_1Line3f.html":[9,6,1,0,0,559],
 "classmeshlib_1_1Line3f.html#a05aeac1d307b556e0b4caebc2b1f8da9":[9,6,0,0,0,559,16],
 "classmeshlib_1_1Line3f.html#a05aeac1d307b556e0b4caebc2b1f8da9":[9,6,1,0,0,559,16],
-"classmeshlib_1_1Line3f.html#a0b25aa4a09982fab03ea8843e86b555d":[9,6,0,0,0,559,6],
-"classmeshlib_1_1Line3f.html#a0b25aa4a09982fab03ea8843e86b555d":[9,6,1,0,0,559,6]
+"classmeshlib_1_1Line3f.html#a0b25aa4a09982fab03ea8843e86b555d":[9,6,0,0,0,559,6]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX142 =
 {
+"classMR_1_1TiffSaveSettings.html#a7e8f0eb791dc20a9228ce5a3bafe3d76":[9,3,0,0,0,1740,3],
 "classMR_1_1TiffSaveSettings.html#a9caf1a0cce0f9f5759bac8a68604aa32":[9,3,0,0,0,1740,8],
 "classMR_1_1TiffSaveSettings.html#aa700e71978c3a8254acc0d55813185ea":[9,3,0,0,0,1740,4],
 "classMR_1_1TiffSaveSettings.html#ac0a57e4ccf8f68a7e6cc3559ca86065d":[9,3,0,0,0,1740,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX142 =
 "classMR_1_1Triangulation.html#a9744c648d981eacca01d43d27d4e2d0e":[9,3,0,0,0,1751,15],
 "classMR_1_1Triangulation.html#a9af2387707597bdcfc511276c817f752":[9,3,0,0,0,1751,20],
 "classMR_1_1Triangulation.html#aa451432cf70605f48e26656276aad82a":[9,3,0,0,0,1751,23],
-"classMR_1_1Triangulation.html#aa55b4165db41ac6729e08de00361653a":[9,3,0,0,0,1751,22],
-"classMR_1_1Triangulation.html#aa89ab46b07a0be69da23765e0042919f":[9,3,0,0,0,1751,5]
+"classMR_1_1Triangulation.html#aa55b4165db41ac6729e08de00361653a":[9,3,0,0,0,1751,22]
 };

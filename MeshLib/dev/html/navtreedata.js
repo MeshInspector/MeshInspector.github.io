@@ -98,6 +98,7 @@ var NAVTREE =
       [ "Mesh Structure", "MeshStructureOverview.html", null ],
       [ "Basic Math Types", "BasicMathTypesOverview.html", null ],
       [ "Float vs Double", "FloatVSDouble.html", null ],
+      [ "Sign Detection for Offset", "OffsetSignDetection.html", null ],
       [ "Data Model Class Hierarchy", "DataModel.html", null ],
       [ "Spaces and Transformations", "SpacesHelp.html", null ],
       [ "How to use С++ Example Plugin", "ExamplePluginOverview.html", null ],

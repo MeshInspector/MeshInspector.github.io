@@ -1,5 +1,6 @@
 var NAVTREEINDEX132 =
 {
+"classmrmeshpy_1_1FindOverlappingSettings.html#ae1c0280f019064d19fdf3780be6327b8":[9,1,1,0,2,1553,5],
 "classmrmeshpy_1_1FindProjectionOnPointsSettings.html":[9,1,0,0,2,1554],
 "classmrmeshpy_1_1FindProjectionOnPointsSettings.html":[9,1,1,0,2,1554],
 "classmrmeshpy_1_1FindProjectionOnPointsSettings.html#a05e00dead1d56201a8c3385e22339835":[9,1,0,0,2,1554,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX132 =
 "classmrmeshpy_1_1FixUndercuts_1_1ConstImproveDirectionParameters.html":[9,1,1,0,2,1561,3],
 "classmrmeshpy_1_1FixUndercuts_1_1ConstImproveDirectionParameters.html#a50b5219cc3c36bfe00983bb5db1cf91f":[9,1,0,0,2,1561,3,0],
 "classmrmeshpy_1_1FixUndercuts_1_1ConstImproveDirectionParameters.html#a50b5219cc3c36bfe00983bb5db1cf91f":[9,1,1,0,2,1561,3,0],
-"classmrmeshpy_1_1FixUndercuts_1_1ConstImproveDirectionParameters.html#a6510066da05e2108b932b0fd4e6595b9":[9,1,0,0,2,1561,3,3],
-"classmrmeshpy_1_1FixUndercuts_1_1ConstImproveDirectionParameters.html#a6510066da05e2108b932b0fd4e6595b9":[9,1,1,0,2,1561,3,3]
+"classmrmeshpy_1_1FixUndercuts_1_1ConstImproveDirectionParameters.html#a6510066da05e2108b932b0fd4e6595b9":[9,1,0,0,2,1561,3,3]
 };

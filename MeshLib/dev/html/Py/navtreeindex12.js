@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"classmrmeshpy_1_1Color.html#a8b037a0619c092ee939b95d8ae78289f":[9,1,1,0,2,160,14],
 "classmrmeshpy_1_1Color.html#a8f4ade93b84b5507726f9260f901a044":[9,1,0,0,2,160,2],
 "classmrmeshpy_1_1Color.html#a8f4ade93b84b5507726f9260f901a044":[9,1,1,0,2,160,2],
 "classmrmeshpy_1_1Color.html#aa732aacc8453e31f5d72d5590e6e1a9e":[9,1,0,0,2,160,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "classmrmeshpy_1_1Cone3ApproximationParams.html#a2ea52a8f6756a6bcf2699a2c789e2176":[9,1,1,0,2,174,5],
 "classmrmeshpy_1_1Cone3ApproximationParams.html#a595663f9d501f5008fec9b46fd57c867":[9,1,0,0,2,174,3],
 "classmrmeshpy_1_1Cone3ApproximationParams.html#a595663f9d501f5008fec9b46fd57c867":[9,1,1,0,2,174,3],
-"classmrmeshpy_1_1Cone3ApproximationParams.html#aded8cf277ea80dd3d42c8231d862194f":[9,1,0,0,2,174,0],
-"classmrmeshpy_1_1Cone3ApproximationParams.html#aded8cf277ea80dd3d42c8231d862194f":[9,1,1,0,2,174,0]
+"classmrmeshpy_1_1Cone3ApproximationParams.html#aded8cf277ea80dd3d42c8231d862194f":[9,1,0,0,2,174,0]
 };

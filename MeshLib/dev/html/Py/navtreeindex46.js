@@ -1,5 +1,6 @@
 var NAVTREEINDEX46 =
 {
+"classmrmeshpy_1_1ConstMeshOnVoxelsT__const__Mesh__SimpleVolumeMinMax.html#ade5a53cfa25b94272adbe048752e5b94":[9,1,1,0,2,955,11],
 "classmrmeshpy_1_1ConstMeshOnVoxelsT__const__Mesh__SimpleVolumeMinMax.html#aff878015d1cfcdaa3c2d935a2f17d12f":[9,1,0,0,2,955,2],
 "classmrmeshpy_1_1ConstMeshOnVoxelsT__const__Mesh__SimpleVolumeMinMax.html#aff878015d1cfcdaa3c2d935a2f17d12f":[9,1,1,0,2,955,2],
 "classmrmeshpy_1_1ConstMeshOnVoxelsT__const__Mesh__VdbVolume.html":[9,1,0,0,2,956],
@@ -248,6 +249,5 @@ var NAVTREEINDEX46 =
 "classmrmeshpy_1_1ConstMeshProjectionTransforms.html#a9d80b85601c4c4ba917907f71cf7897b":[9,1,1,0,2,970,0],
 "classmrmeshpy_1_1ConstMeshProjectionTransforms.html#ab96330bf3adc83bf15fb3b5ba0c44d67":[9,1,0,0,2,970,2],
 "classmrmeshpy_1_1ConstMeshProjectionTransforms.html#ab96330bf3adc83bf15fb3b5ba0c44d67":[9,1,1,0,2,970,2],
-"classmrmeshpy_1_1ConstMeshRelaxParams.html":[9,1,0,0,2,971],
-"classmrmeshpy_1_1ConstMeshRelaxParams.html":[9,1,1,0,2,971]
+"classmrmeshpy_1_1ConstMeshRelaxParams.html":[9,1,0,0,2,971]
 };

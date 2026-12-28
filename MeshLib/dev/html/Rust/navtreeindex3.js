@@ -1,5 +1,6 @@
 var NAVTREEINDEX3 =
 {
+"namespacemembers_func_b.html":[9,5,0,1,1,1],
 "namespacemembers_func_c.html":[9,5,0,1,1,2],
 "namespacemembers_func_d.html":[9,5,0,1,1,3],
 "namespacemembers_func_e.html":[9,5,0,1,1,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX3 =
 "namespacemeshlib.html#a109a61cd655107f00ab5c81d4713a358":[9,5,0,0,0,2813],
 "namespacemeshlib.html#a10a7abb4fe76947da78ec3309f9a2bff":[9,5,0,0,0,4473],
 "namespacemeshlib.html#a10d73ac9aab024f092bcdb6aefdda6b2":[9,5,0,0,0,4381],
-"namespacemeshlib.html#a10e78d8611f845684828f1425e846650":[9,5,0,0,0,4800],
-"namespacemeshlib.html#a10e9399a0ee62d1b0593a155407a254b":[9,5,0,0,0,1850]
+"namespacemeshlib.html#a10e78d8611f845684828f1425e846650":[9,5,0,0,0,4800]
 };

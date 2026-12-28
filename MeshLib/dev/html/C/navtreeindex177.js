@@ -1,5 +1,6 @@
 var NAVTREEINDEX177 =
 {
+"std__vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__Allocator__MR__A____406d_8h.html#ad3d68ed4d02fa2a53a1b603cba7c8d0c":[9,2,2,0,0,0,0,2,449,19],
 "std__vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__Allocator__MR__A____406d_8h.html#ad4fa4dce66677c89320f2225c1f53e86":[9,2,2,0,0,0,0,2,449,1],
 "std__vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__Allocator__MR__A____406d_8h.html#adf7e606b10cda3693c95a4722547622d":[9,2,2,0,0,0,0,2,449,21],
 "std__vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__Allocator__MR__A____406d_8h.html#ae234b9b7f5d85d16b26e94adb748dde3":[9,2,2,0,0,0,0,2,449,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX177 =
 "std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a0a764029b1695b99082e8c282ece2a96":[9,2,2,0,0,0,0,2,458,8],
 "std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a0c3ab69015d99f4c745a4b4d4d6c162b":[9,2,2,0,0,0,0,2,458,22],
 "std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a159924e028fb27dc0bac1c77988dc416":[9,2,2,0,0,0,0,2,458,23],
-"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a1a5a66455f3009b01bcfb4fc5b61219e":[9,2,2,0,0,0,0,2,458,19],
-"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a23c9c70ec9ce27696eb0473feda8504a":[9,2,2,0,0,0,0,2,458,21]
+"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a1a5a66455f3009b01bcfb4fc5b61219e":[9,2,2,0,0,0,0,2,458,19]
 };

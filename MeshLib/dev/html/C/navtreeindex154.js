@@ -1,5 +1,6 @@
 var NAVTREEINDEX154 =
 {
+"std__function__MR__Vector2f__from__const__MR__Vector2i__ref_8h.html#a1cd9c926439fb2a0fc222970029e8ffb":[9,2,2,0,0,0,0,2,180,4],
 "std__function__MR__Vector2f__from__const__MR__Vector2i__ref_8h.html#a312c64ea237bab83f93ea1dbb9d358d2":[9,2,2,0,0,0,0,2,180,12],
 "std__function__MR__Vector2f__from__const__MR__Vector2i__ref_8h.html#a356d6d223192750d9799ab33e992975b":[9,2,2,0,0,0,0,2,180,14],
 "std__function__MR__Vector2f__from__const__MR__Vector2i__ref_8h.html#a364ca9c0956e5ab7a9e0be5ce27f84f3":[9,2,2,0,0,0,0,2,180,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX154 =
 "std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_8h.html#aadccec95fc744ea198609f4f1c4df470":[9,2,2,0,0,0,0,2,134,14],
 "std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_8h.html#ac26072c0054e95bfd0237f67d96d76d4":[9,2,2,0,0,0,0,2,134,2],
 "std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_8h.html#adb56c7c26a7aadd3e13b1793698c9722":[9,2,2,0,0,0,0,2,134,1],
-"std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_8h.html#aeef78771a941cb5aff9e59059fb47829":[9,2,2,0,0,0,0,2,134,4],
-"std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_8h.html#af661bd61666ba5d5313651cd3bf5c8a5":[9,2,2,0,0,0,0,2,134,10]
+"std__function__bool__from__const__MR__MeshIntersectionResult__ref__bool_8h.html#aeef78771a941cb5aff9e59059fb47829":[9,2,2,0,0,0,0,2,134,4]
 };

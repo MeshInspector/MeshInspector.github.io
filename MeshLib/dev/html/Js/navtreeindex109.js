@@ -1,5 +1,6 @@
 var NAVTREEINDEX109 =
 {
+"classstd__optional__MR__Box1f.html#aa02d850d8e8327edb654243f406505db":[9,4,1,0,941,2],
 "classstd__optional__MR__Box1f.html#aa619ebbf3eee22de1f36576a5428f5f7":[9,4,1,0,941,6],
 "classstd__optional__MR__Box1f.html#ac5782cdd68cf381a0d4a3e7fd84066ee":[9,4,1,0,941,7],
 "classstd__optional__MR__Box1f.html#af1c719f9e5d6f29b96a4cd51219270ea":[9,4,1,0,941,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX109 =
 "classstd__optional__MR__TriIntersectResult.html#a0d41c4be15ada352eda222cc1a2a1ac1":[9,4,1,0,972,1],
 "classstd__optional__MR__TriIntersectResult.html#a721c081e045d1fdcc64bf33ee1fa3ed6":[9,4,1,0,972,6],
 "classstd__optional__MR__TriIntersectResult.html#ab25bf3c76c95d18dee306d53be141d63":[9,4,1,0,972,4],
-"classstd__optional__MR__TriIntersectResult.html#accfaf9d4ac43c4f7889e8f34f4c0e2a5":[9,4,1,0,972,0],
-"classstd__optional__MR__TriIntersectResult.html#acdead832b370813715d4bd7bbd198849":[9,4,1,0,972,5]
+"classstd__optional__MR__TriIntersectResult.html#accfaf9d4ac43c4f7889e8f34f4c0e2a5":[9,4,1,0,972,0]
 };

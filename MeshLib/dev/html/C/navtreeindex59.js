@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"MRMeasurementObject_8h.html#af67f2f628c5aa6e72287198cac962849":[9,2,2,0,0,0,0,1,172,91],
 "MRMeasurementObject_8h.html#af6c7d68adaa9e7cbbb09021a421eee56":[9,2,2,0,0,0,0,1,172,11],
 "MRMeasurementObject_8h.html#af9396ebb7864603d9ade7cc7b211331f":[9,2,2,0,0,0,0,1,172,2],
 "MRMeasurementObject_8h.html#afb4d44932f07123dac93b03fe5b0d8e6":[9,2,2,0,0,0,0,1,172,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "MRMeshBuilderTypes_8h.html#acaba1ff71e149e4b7d98d8739b3906a6":[9,2,2,0,0,0,0,1,179,46],
 "MRMeshBuilderTypes_8h.html#acefed392af3face81614d3d0e3954808":[9,2,2,0,0,0,0,1,179,22],
 "MRMeshBuilderTypes_8h.html#ad14b5985366de1919421367a4039cfef":[9,2,2,0,0,0,0,1,179,48],
-"MRMeshBuilderTypes_8h.html#adb2326a1fe1152b8f02f22a05b08c798":[9,2,2,0,0,0,0,1,179,40],
-"MRMeshBuilderTypes_8h.html#ae78b174b56aaa459bff3ee0e81d13726":[9,2,2,0,0,0,0,1,179,45]
+"MRMeshBuilderTypes_8h.html#adb2326a1fe1152b8f02f22a05b08c798":[9,2,2,0,0,0,0,1,179,40]
 };

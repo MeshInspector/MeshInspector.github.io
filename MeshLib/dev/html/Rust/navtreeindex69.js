@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structmeshlib_1_1InflateSettings.html#ac58f7c8a29bec1d6a7eb251c7556e9df":[9,5,0,0,0,508,6],
 "structmeshlib_1_1InflateSettings.html#ac58f7c8a29bec1d6a7eb251c7556e9df":[9,5,1,0,0,495,6],
 "structmeshlib_1_1InflateSettings.html#ac719a3aaf92b067044c6d0c52a8b1c68":[9,5,0,0,0,508,11],
 "structmeshlib_1_1InflateSettings.html#ac719a3aaf92b067044c6d0c52a8b1c68":[9,5,1,0,0,495,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html":[9,5,0,0,0,533],
 "structmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html":[9,5,1,0,0,520],
 "structmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html#a8ab2bb2748ffaac9653c187075f1ebcf":[9,5,0,0,0,533,0],
-"structmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html#a8ab2bb2748ffaac9653c187075f1ebcf":[9,5,1,0,0,520,0],
-"structmeshlib_1_1IsVisualizeMaskEnum__MR__LinesVisualizePropertyType.html":[9,5,0,0,0,534]
+"structmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html#a8ab2bb2748ffaac9653c187075f1ebcf":[9,5,1,0,0,520,0]
 };

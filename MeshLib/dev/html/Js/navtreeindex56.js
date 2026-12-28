@@ -1,5 +1,6 @@
 var NAVTREEINDEX56 =
 {
+"classObjectLabel.html#a3f47ca537d8e1b6b8d4acde45aafab55":[9,4,1,0,636,60],
 "classObjectLabel.html#a4284194551d45ae5abacaf8cfa7d0283":[9,4,1,0,636,83],
 "classObjectLabel.html#a4461dbd9201473a715f5ea6e7ef9aa0f":[9,4,1,0,636,121],
 "classObjectLabel.html#a453c72ad9d283c71e1d17c4fc68194d4":[9,4,1,0,636,35],
@@ -248,6 +249,5 @@ var NAVTREEINDEX56 =
 "classObjectLinesHolder.html#a2ac3cbf8045b5d7daaf42995630a72b7":[9,4,1,0,638,34],
 "classObjectLinesHolder.html#a2b94a46a9ea83475e84190f34044f574":[9,4,1,0,638,1],
 "classObjectLinesHolder.html#a2bbebff84fec30a04f638eddfa7a7580":[9,4,1,0,638,45],
-"classObjectLinesHolder.html#a2eac3b802e169d687c2aa39e5dcfa839":[9,4,1,0,638,25],
-"classObjectLinesHolder.html#a2f40907c8e04b75a1804a24d026447bf":[9,4,1,0,638,10]
+"classObjectLinesHolder.html#a2eac3b802e169d687c2aa39e5dcfa839":[9,4,1,0,638,25]
 };

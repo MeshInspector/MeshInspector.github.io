@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"classmeshlib_1_1NoDefInit__MR__GraphVertId.html#a4b42079479bc48f13027994c1400f4ed":[9,6,1,0,0,691,1],
 "classmeshlib_1_1NoDefInit__MR__GraphVertId.html#a4c8ce3296f754635500bfb2491e2a3e4":[9,6,0,0,0,691,10],
 "classmeshlib_1_1NoDefInit__MR__GraphVertId.html#a4c8ce3296f754635500bfb2491e2a3e4":[9,6,1,0,0,691,10],
 "classmeshlib_1_1NoDefInit__MR__GraphVertId.html#a8166cae145270bbc8652a696a0312173":[9,6,0,0,0,691,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "classmeshlib_1_1NoDefInit__MR__VoxelId.html#a2782052f51116a7c836972d712c020ea":[9,6,1,0,0,700,1],
 "classmeshlib_1_1NoDefInit__MR__VoxelId.html#a447a6f2dc5e71979538022b32c36f7fc":[9,6,0,0,0,700,3],
 "classmeshlib_1_1NoDefInit__MR__VoxelId.html#a447a6f2dc5e71979538022b32c36f7fc":[9,6,1,0,0,700,3],
-"classmeshlib_1_1NoDefInit__MR__VoxelId.html#a5da1fe494b79a6524636e1dbc1405633":[9,6,0,0,0,700,11],
-"classmeshlib_1_1NoDefInit__MR__VoxelId.html#a5da1fe494b79a6524636e1dbc1405633":[9,6,1,0,0,700,11]
+"classmeshlib_1_1NoDefInit__MR__VoxelId.html#a5da1fe494b79a6524636e1dbc1405633":[9,6,0,0,0,700,11]
 };

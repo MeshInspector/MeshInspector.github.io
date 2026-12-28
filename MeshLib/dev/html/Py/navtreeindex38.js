@@ -1,5 +1,6 @@
 var NAVTREEINDEX38 =
 {
+"classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#acdca00e660f3dade8b13b9995e5d0591":[9,1,1,0,2,882,1],
 "classmrmeshpy_1_1ConstLaplacian.html":[9,1,0,0,2,883],
 "classmrmeshpy_1_1ConstLaplacian.html":[9,1,1,0,2,883],
 "classmrmeshpy_1_1ConstLaplacian.html#a061571aabeb259e44fdaf9e71d0cf4c5":[9,1,0,0,2,883,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX38 =
 "classmrmeshpy_1_1ConstLineSegm2d.html#a8637d153a157b89ba013e046c31be6e7":[9,1,1,0,2,892,0],
 "classmrmeshpy_1_1ConstLineSegm2d.html#a8a4cfbeb3fe8873424034bac05570f52":[9,1,0,0,2,892,4],
 "classmrmeshpy_1_1ConstLineSegm2d.html#a8a4cfbeb3fe8873424034bac05570f52":[9,1,1,0,2,892,4],
-"classmrmeshpy_1_1ConstLineSegm2d.html#ad4a30b99bba7344fe6bebf5becb84a09":[9,1,0,0,2,892,3],
-"classmrmeshpy_1_1ConstLineSegm2d.html#ad4a30b99bba7344fe6bebf5becb84a09":[9,1,1,0,2,892,3]
+"classmrmeshpy_1_1ConstLineSegm2d.html#ad4a30b99bba7344fe6bebf5becb84a09":[9,1,0,0,2,892,3]
 };

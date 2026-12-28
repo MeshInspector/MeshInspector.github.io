@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"classmrmeshpy_1_1ConstSignedDistanceToMeshResult.html#a78f6a6fc14ef2e66b8289450203d2b90":[9,1,1,0,2,1190,1],
 "classmrmeshpy_1_1ConstSignedDistanceToMeshResult.html#ab09d9926c89230ffce8613ace377d588":[9,1,0,0,2,1190,0],
 "classmrmeshpy_1_1ConstSignedDistanceToMeshResult.html#ab09d9926c89230ffce8613ace377d588":[9,1,1,0,2,1190,0],
 "classmrmeshpy_1_1ConstSimpleBinaryVolume.html":[9,1,0,0,2,1191],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "classmrmeshpy_1_1ConstSphereObject.html#a0855e2d492d1b122642d4d5c196cd197":[9,1,1,0,2,1211,4],
 "classmrmeshpy_1_1ConstSphereObject.html#a2cf1cdfdfef7ff3b5c8848a4bc2277d2":[9,1,0,0,2,1211,6],
 "classmrmeshpy_1_1ConstSphereObject.html#a2cf1cdfdfef7ff3b5c8848a4bc2277d2":[9,1,1,0,2,1211,6],
-"classmrmeshpy_1_1ConstSphereObject.html#a48698d890ac3be58dd5976b0b6afd9e1":[9,1,0,0,2,1211,2],
-"classmrmeshpy_1_1ConstSphereObject.html#a48698d890ac3be58dd5976b0b6afd9e1":[9,1,1,0,2,1211,2]
+"classmrmeshpy_1_1ConstSphereObject.html#a48698d890ac3be58dd5976b0b6afd9e1":[9,1,0,0,2,1211,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"classmrmeshpy_1_1ConstInSphere.html#adeed6f1276823045e56f96f50f673d60":[9,1,1,0,2,851,0],
 "classmrmeshpy_1_1ConstInSphereSearchSettings.html":[9,1,0,0,2,852],
 "classmrmeshpy_1_1ConstInSphereSearchSettings.html":[9,1,1,0,2,852],
 "classmrmeshpy_1_1ConstInSphereSearchSettings.html#a35215e79f14945efa49dc957c146edc9":[9,1,0,0,2,852,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#a46af2a61a37ec4a1469e0cf534736294":[9,1,1,0,2,882,0],
 "classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#a98ca37f266d357fd75f432a005192193":[9,1,0,0,2,882,2],
 "classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#a98ca37f266d357fd75f432a005192193":[9,1,1,0,2,882,2],
-"classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#acdca00e660f3dade8b13b9995e5d0591":[9,1,0,0,2,882,1],
-"classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#acdca00e660f3dade8b13b9995e5d0591":[9,1,1,0,2,882,1]
+"classmrmeshpy_1_1ConstIteratorRange__UndirectedEdgeIterator.html#acdca00e660f3dade8b13b9995e5d0591":[9,1,0,0,2,882,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classMR_1_1Const__ResolveMeshDegenSettings.html#ad34400329ecefc306122bddf6e71676d":[9,3,0,0,0,819,1],
 "classMR_1_1Const__ResolveMeshDegenSettings.html#adf325fbcb9cc97710851044f1ef082a0":[9,3,0,0,0,819,12],
 "classMR_1_1Const__ResolveMeshDegenSettings.html#af87ffefbab5df34f7d8f8c19a53a5466":[9,3,0,0,0,819,5],
 "classMR_1_1Const__RigidScaleXf3d.html":[9,3,0,0,0,820],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classMR_1_1Const__SceneRootObject.html#af4cf78e3109c88c73d07791950805b7c":[9,3,0,0,0,830,43],
 "classMR_1_1Const__SceneRootObject.html#af65a3a2cc80069f36467a30573c8eb43":[9,3,0,0,0,830,36],
 "classMR_1_1Const__SceneRootObject.html#af97da69bf1c65759d6a4cad04f346576":[9,3,0,0,0,830,26],
-"classMR_1_1Const__SceneSettings.html":[9,3,0,0,0,831],
-"classMR_1_1Const__SceneSettings.html#a236aa31006a27c2ceeadf9bec24ed6f6":[9,3,0,0,0,831,3]
+"classMR_1_1Const__SceneSettings.html":[9,3,0,0,0,831]
 };

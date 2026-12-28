@@ -1,5 +1,6 @@
 var NAVTREEINDEX85 =
 {
+"classMR_1_1Const__SurfaceDistanceBuilder.html":[9,3,0,0,0,882],
 "classMR_1_1Const__SurfaceDistanceBuilder.html#a02f823d3e8f998898c6faf436e03d4af":[9,3,0,0,0,882,7],
 "classMR_1_1Const__SurfaceDistanceBuilder.html#a097dc5313d3d09e396c1e4c1ab39c36e":[9,3,0,0,0,882,5],
 "classMR_1_1Const__SurfaceDistanceBuilder.html#a274a59664e9d5c477718991908278e3f":[9,3,0,0,0,882,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX85 =
 "classMR_1_1Const__SymMatrix3f.html#a70ef7bf07add6ad3ab1a957a72d2b217":[9,3,0,0,0,892,12],
 "classMR_1_1Const__SymMatrix3f.html#a75b5987291ef2a10551237a8d99e8228":[9,3,0,0,0,892,3],
 "classMR_1_1Const__SymMatrix3f.html#a7641829306a42c140f877049417b30f6":[9,3,0,0,0,892,29],
-"classMR_1_1Const__SymMatrix3f.html#a81b8153b5dd451642e08dec52fc4647e":[9,3,0,0,0,892,1],
-"classMR_1_1Const__SymMatrix3f.html#a8fea25963e15751868f05b4de07d1c44":[9,3,0,0,0,892,24]
+"classMR_1_1Const__SymMatrix3f.html#a81b8153b5dd451642e08dec52fc4647e":[9,3,0,0,0,892,1]
 };

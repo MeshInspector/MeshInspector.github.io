@@ -1,5 +1,6 @@
 var NAVTREEINDEX62 =
 {
+"classmrmeshpy_1_1ConstRegionBitSet.html#ac972de3c8f7030e1a6c9cfde81bae283":[9,1,1,0,2,1161,8],
 "classmrmeshpy_1_1ConstRegionBitSet.html#ac9b9af5c378542a7de63c50380fcccc5":[9,1,0,0,2,1161,0],
 "classmrmeshpy_1_1ConstRegionBitSet.html#ac9b9af5c378542a7de63c50380fcccc5":[9,1,1,0,2,1161,0],
 "classmrmeshpy_1_1ConstRegionBitSet.html#aca041f3d493e365a02e9db602c15c723":[9,1,0,0,2,1161,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX62 =
 "classmrmeshpy_1_1ConstSceneColors_1_1Type.html#a8715f7c06b0bfaf37ab7ba4cbbe457b1":[9,1,1,0,2,1175,0,1],
 "classmrmeshpy_1_1ConstSceneColors_1_1Type.html#abe206ca55536cef438262524c3654b43":[9,1,0,0,2,1175,0,2],
 "classmrmeshpy_1_1ConstSceneColors_1_1Type.html#abe206ca55536cef438262524c3654b43":[9,1,1,0,2,1175,0,2],
-"classmrmeshpy_1_1ConstSceneRoot.html":[9,1,0,0,2,1176],
-"classmrmeshpy_1_1ConstSceneRoot.html":[9,1,1,0,2,1176]
+"classmrmeshpy_1_1ConstSceneRoot.html":[9,1,0,0,2,1176]
 };

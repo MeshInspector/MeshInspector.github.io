@@ -1,5 +1,6 @@
 var NAVTREEINDEX29 =
 {
+"classmrmeshpy_1_1ConstEdgeId.html#aeaef709f011747f71167e67e64c5a01e":[9,1,1,0,2,747,0],
 "classmrmeshpy_1_1ConstEdgeId.html#af0f4dbc64311b327257b27172cc1758b":[9,1,0,0,2,747,5],
 "classmrmeshpy_1_1ConstEdgeId.html#af0f4dbc64311b327257b27172cc1758b":[9,1,1,0,2,747,5],
 "classmrmeshpy_1_1ConstEdgeLengthMesh.html":[9,1,0,0,2,748],
@@ -248,6 +249,5 @@ var NAVTREEINDEX29 =
 "classmrmeshpy_1_1ConstEdgeScalars.html#a278203aec4558a65aa23e4022521f4af":[9,1,1,0,2,757,15],
 "classmrmeshpy_1_1ConstEdgeScalars.html#a2be2bc5e444c3f27ced1ca252c06f538":[9,1,0,0,2,757,16],
 "classmrmeshpy_1_1ConstEdgeScalars.html#a2be2bc5e444c3f27ced1ca252c06f538":[9,1,1,0,2,757,16],
-"classmrmeshpy_1_1ConstEdgeScalars.html#a36ab5f4ffcf0bc3fc3e608dd5f4b86e3":[9,1,0,0,2,757,11],
-"classmrmeshpy_1_1ConstEdgeScalars.html#a36ab5f4ffcf0bc3fc3e608dd5f4b86e3":[9,1,1,0,2,757,11]
+"classmrmeshpy_1_1ConstEdgeScalars.html#a36ab5f4ffcf0bc3fc3e608dd5f4b86e3":[9,1,0,0,2,757,11]
 };

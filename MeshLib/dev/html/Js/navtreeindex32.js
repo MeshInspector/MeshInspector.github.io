@@ -1,5 +1,6 @@
 var NAVTREEINDEX32 =
 {
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#affc86e7f3624e77dee6a8c25f7d3365d":[9,4,1,0,260,4],
 "classEdgePoint.html":[9,4,1,0,261],
 "classEdgePoint.html#a026f82045adf8a717b088a091263a52d":[9,4,1,0,261,20],
 "classEdgePoint.html#a0db409d51271c3464f7904260cd2556c":[9,4,1,0,261,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX32 =
 "classFace2RegionMap.html":[9,4,1,0,357],
 "classFace2RegionMap.html#a0ce25483b94982bb52f4e72d980e0808":[9,4,1,0,357,20],
 "classFace2RegionMap.html#a104b6c07db20b25783d617ad0cbe5354":[9,4,1,0,357,10],
-"classFace2RegionMap.html#a10507e3936700b6875f39dbf4587f221":[9,4,1,0,357,31],
-"classFace2RegionMap.html#a1377827b5fe1a776dbdb74b7d4caeff8":[9,4,1,0,357,29]
+"classFace2RegionMap.html#a10507e3936700b6875f39dbf4587f221":[9,4,1,0,357,31]
 };

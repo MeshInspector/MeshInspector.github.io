@@ -1,5 +1,6 @@
 var NAVTREEINDEX104 =
 {
+"classMR_1_1CurvePoint.html#af069b8675cdef463b4703a6f538d3128":[9,3,0,0,0,1154,3],
 "classMR_1_1CutAroundVertSetsParams.html":[9,3,0,0,0,1155],
 "classMR_1_1CutAroundVertSetsParams.html#a1fa9e2ba0c93f89cb476cd1d3ab1a7be":[9,3,0,0,0,1155,2],
 "classMR_1_1CutAroundVertSetsParams.html#a4717c7cd8183cacef60339b1ce07614f":[9,3,0,0,0,1155,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX104 =
 "classMR_1_1DeloneSettings.html#adb69bac74bb385015b463084b5c3bcbd":[9,3,0,0,0,1168,8],
 "classMR_1_1DeloneSettings.html#ae4f3c99af90bd740d245f2fedee68fd5":[9,3,0,0,0,1168,7],
 "classMR_1_1DeloneSettings.html#af16cdb23fce67a0a260b39ebae85f8ca":[9,3,0,0,0,1168,2],
-"classMR_1_1DeloneSettings.html#af323484166ee92091eaf6a6fea8d735b":[9,3,0,0,0,1168,1],
-"classMR_1_1DeloneSettings.html#af38fc3d1b54200d822b175bdb4c99ceb":[9,3,0,0,0,1168,4]
+"classMR_1_1DeloneSettings.html#af323484166ee92091eaf6a6fea8d735b":[9,3,0,0,0,1168,1]
 };

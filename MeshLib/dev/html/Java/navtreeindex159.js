@@ -1,5 +1,6 @@
 var NAVTREEINDEX159 =
 {
+"classmeshlib_1_1Vector__MR__Nesting__NestingResult__MR__ObjId.html#afb8bbe49e40b384476982c5cfc334451":[9,6,1,0,0,1642,25],
 "classmeshlib_1_1Vector__MR__Nesting__NestingResult__MR__ObjId.html#affc2d3b093d5a5a3014fe1c1d4d08568":[9,6,0,0,0,1642,22],
 "classmeshlib_1_1Vector__MR__Nesting__NestingResult__MR__ObjId.html#affc2d3b093d5a5a3014fe1c1d4d08568":[9,6,1,0,0,1642,22],
 "classmeshlib_1_1Vector__MR__NodeId__MR__NodeId.html":[9,6,0,0,0,1643],
@@ -248,6 +249,5 @@ var NAVTREEINDEX159 =
 "classmeshlib_1_1Vector__MR__ObjId__MR__VoxelId.html#aff565bb277b2423893bfd8f69ff76691":[9,6,1,0,0,1645,39],
 "classmeshlib_1_1Vector__MR__OneMeshContour.html":[9,6,0,0,0,1646],
 "classmeshlib_1_1Vector__MR__OneMeshContour.html":[9,6,1,0,0,1646],
-"classmeshlib_1_1Vector__MR__OneMeshContour.html#a03875a9b3ae99756eef80924e4882478":[9,6,0,0,0,1646,1],
-"classmeshlib_1_1Vector__MR__OneMeshContour.html#a03875a9b3ae99756eef80924e4882478":[9,6,1,0,0,1646,1]
+"classmeshlib_1_1Vector__MR__OneMeshContour.html#a03875a9b3ae99756eef80924e4882478":[9,6,0,0,0,1646,1]
 };

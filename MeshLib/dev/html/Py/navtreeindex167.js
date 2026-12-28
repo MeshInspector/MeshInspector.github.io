@@ -1,5 +1,6 @@
 var NAVTREEINDEX167 =
 {
+"classmrmeshpy_1_1PointCloudPart.html#afbb0bc341082083082dc72b0f204f69b":[9,1,1,0,2,1992,4],
 "classmrmeshpy_1_1PointCloudRelaxParams.html":[9,1,0,0,2,1993],
 "classmrmeshpy_1_1PointCloudRelaxParams.html":[9,1,1,0,2,1993],
 "classmrmeshpy_1_1PointCloudRelaxParams.html#a0346117168f393a3c2f737f0e3547f76":[9,1,0,0,2,1993,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX167 =
 "classmrmeshpy_1_1PointsLoad_1_1E57LoadSettings.html#a49a77d038a731f7831c08b5c8518a1f6":[9,1,1,0,2,2002,3,1],
 "classmrmeshpy_1_1PointsLoad_1_1E57LoadSettings.html#a594a83b5978c03f08064bde3b55403dc":[9,1,0,0,2,2002,3,9],
 "classmrmeshpy_1_1PointsLoad_1_1E57LoadSettings.html#a594a83b5978c03f08064bde3b55403dc":[9,1,1,0,2,2002,3,9],
-"classmrmeshpy_1_1PointsLoad_1_1E57LoadSettings.html#ab75aed20e100f303243adc09707892a8":[9,1,0,0,2,2002,3,3],
-"classmrmeshpy_1_1PointsLoad_1_1E57LoadSettings.html#ab75aed20e100f303243adc09707892a8":[9,1,1,0,2,2002,3,3]
+"classmrmeshpy_1_1PointsLoad_1_1E57LoadSettings.html#ab75aed20e100f303243adc09707892a8":[9,1,0,0,2,2002,3,3]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX191 =
 {
+"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html":[9,6,1,0,0,5,4],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#a0eb1a49fc8f361d84cd1e5d1e4d47300":[9,6,0,0,0,5,4,10],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#a0eb1a49fc8f361d84cd1e5d1e4d47300":[9,6,1,0,0,5,4,10],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#a2d181ece67c8a545596113050c4e8cdd":[9,6,0,0,0,5,4,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX191 =
 "classmeshlib_1_1meshbuilder_1_1VertInfo.html#af5c04036f9a9e99423231b5891b750ec":[9,6,1,0,0,15,8,1],
 "classmeshlib_1_1meshbuilder_1_1VertInfo.html#af76e5b2cc9ecfc05ea7c81a6450b19c3":[9,6,0,0,0,15,8,11],
 "classmeshlib_1_1meshbuilder_1_1VertInfo.html#af76e5b2cc9ecfc05ea7c81a6450b19c3":[9,6,1,0,0,15,8,11],
-"classmeshlib_1_1meshbuilder_1_1VertSpan.html":[9,6,0,0,0,15,9],
-"classmeshlib_1_1meshbuilder_1_1VertSpan.html":[9,6,1,0,0,15,9]
+"classmeshlib_1_1meshbuilder_1_1VertSpan.html":[9,6,0,0,0,15,9]
 };

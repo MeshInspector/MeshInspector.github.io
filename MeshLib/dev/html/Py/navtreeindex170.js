@@ -1,5 +1,6 @@
 var NAVTREEINDEX170 =
 {
+"classmrmeshpy_1_1PolylineSubdivideSettings.html#a5edc353904b07a2e362d0fd12bb79972":[9,1,1,0,2,2024,19],
 "classmrmeshpy_1_1PolylineSubdivideSettings.html#a6be52e6c390705b75ed3bfea2f622fef":[9,1,0,0,2,2024,16],
 "classmrmeshpy_1_1PolylineSubdivideSettings.html#a6be52e6c390705b75ed3bfea2f622fef":[9,1,1,0,2,2024,16],
 "classmrmeshpy_1_1PolylineSubdivideSettings.html#a72d2529f28271270178bcaf887fdc2a4":[9,1,0,0,2,2024,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX170 =
 "classmrmeshpy_1_1Polynomial__float__2.html#ace8100a33c30880ed7903d9c232dbc9a":[9,1,1,0,2,2040,0],
 "classmrmeshpy_1_1Polynomial__float__2.html#ad3370650774524b38084f01bc909e376":[9,1,0,0,2,2040,2],
 "classmrmeshpy_1_1Polynomial__float__2.html#ad3370650774524b38084f01bc909e376":[9,1,1,0,2,2040,2],
-"classmrmeshpy_1_1Polynomial__float__2.html#ad80ffb3a651794fafe1a9443c67441b0":[9,1,0,0,2,2040,1],
-"classmrmeshpy_1_1Polynomial__float__2.html#ad80ffb3a651794fafe1a9443c67441b0":[9,1,1,0,2,2040,1]
+"classmrmeshpy_1_1Polynomial__float__2.html#ad80ffb3a651794fafe1a9443c67441b0":[9,1,0,0,2,2040,1]
 };

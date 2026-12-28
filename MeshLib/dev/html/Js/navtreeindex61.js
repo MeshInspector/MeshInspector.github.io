@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"classObjectVoxels.html#ad303b98a61ef765940e72730ff4754ab":[9,4,1,0,646,82],
 "classObjectVoxels.html#ad316af329aca5ee9d196aa6ac4c2e656":[9,4,1,0,646,75],
 "classObjectVoxels.html#ad3a0607447152bfcd35bd0e0580394b4":[9,4,1,0,646,81],
 "classObjectVoxels.html#ad438946927ea1fbb5673314cd837f647":[9,4,1,0,646,166],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "classParallel_1_1CallSimplyMaker.html#ab9effb32819448610d47d22ce4390583":[9,4,1,0,9,1,0],
 "classParallel_1_1CallSimplyMaker.html#aed78422d01fba70171f248aa5ff87eca":[9,4,0,0,21,1,2],
 "classParallel_1_1CallSimplyMaker.html#aed78422d01fba70171f248aa5ff87eca":[9,4,1,0,9,1,2],
-"classPartMapping.html":[9,4,1,0,681],
-"classPartMapping.html#a1464b15a1820d54035e416bc24ffb2be":[9,4,1,0,681,4]
+"classPartMapping.html":[9,4,1,0,681]
 };

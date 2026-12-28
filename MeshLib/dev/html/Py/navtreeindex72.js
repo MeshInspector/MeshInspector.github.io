@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"classmrmeshpy_1_1ConstUnitInfo.html#ad74d2a26acf5f9fdc73e0a0c41d73bfd":[9,1,1,0,2,1296,3],
 "classmrmeshpy_1_1ConstUniteManyMeshesParams.html":[9,1,0,0,2,1294],
 "classmrmeshpy_1_1ConstUniteManyMeshesParams.html":[9,1,1,0,2,1294],
 "classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a0071a7f1309cd6ec10f79bd5dae0bfa1":[9,1,0,0,2,1294,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "classmrmeshpy_1_1ConstVector2i.html#a79904c2307dbf2fbd4bbc3f39c72bb2f":[9,1,1,0,2,1304,19],
 "classmrmeshpy_1_1ConstVector2i.html#aa7b40a4ca33f86f6c5fcfda4c0df2480":[9,1,0,0,2,1304,1],
 "classmrmeshpy_1_1ConstVector2i.html#aa7b40a4ca33f86f6c5fcfda4c0df2480":[9,1,1,0,2,1304,1],
-"classmrmeshpy_1_1ConstVector2i.html#ab0398194ce6c02fcd6fd34d3ddcc3ee8":[9,1,0,0,2,1304,6],
-"classmrmeshpy_1_1ConstVector2i.html#ab0398194ce6c02fcd6fd34d3ddcc3ee8":[9,1,1,0,2,1304,6]
+"classmrmeshpy_1_1ConstVector2i.html#ab0398194ce6c02fcd6fd34d3ddcc3ee8":[9,1,0,0,2,1304,6]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"MRDraco_8h.html#ad97664c1e241d0cdfe63f5e197076cdb":[9,2,2,0,0,0,0,0,2,18],
 "MRDraco_8h.html#ade901809ad016de1dd58820cf20f3491":[9,2,2,0,0,0,0,0,2,15],
 "MRDraco_8h.html#adfda2ea513f380a50db101a4f0fd82a3":[9,2,2,0,0,0,0,0,2,20],
 "MRDraco_8h.html#ae1a3a3d51e5d1684212cc16dedecaaba":[9,2,2,0,0,0,0,0,2,61],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "MREdgePathsBuilder_8h.html#ab45bbf8c641aac71936d79683a98b194":[9,2,2,0,0,0,0,1,90,25],
 "MREdgePathsBuilder_8h.html#ab84cc75b6d9aa9c78c3788884197e289":[9,2,2,0,0,0,0,1,90,82],
 "MREdgePathsBuilder_8h.html#abb0d40bdfccc35a1d1d17e70817e9326":[9,2,2,0,0,0,0,1,90,4],
-"MREdgePathsBuilder_8h.html#abb3d2053aa4883db670450045a36bb38":[9,2,2,0,0,0,0,1,90,49],
-"MREdgePathsBuilder_8h.html#abb4cb45786c2508631f471b85f30d477":[9,2,2,0,0,0,0,1,90,121]
+"MREdgePathsBuilder_8h.html#abb3d2053aa4883db670450045a36bb38":[9,2,2,0,0,0,0,1,90,49]
 };

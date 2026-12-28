@@ -1,5 +1,6 @@
 var NAVTREEINDEX110 =
 {
+"classstd__optional__MR__TriIntersectResult.html#acdead832b370813715d4bd7bbd198849":[9,4,1,0,972,5],
 "classstd__optional__MR__TriIntersectResult.html#af26c39ff48a625a2c33b5bd11eacff99":[9,4,1,0,972,3],
 "classstd__optional__MR__TriIntersectResult.html#af87a184808da8f57f4a9e095665ee814":[9,4,1,0,972,2],
 "classstd__optional__MR__Triangulation.html":[9,4,1,0,971],
@@ -248,6 +249,5 @@ var NAVTREEINDEX110 =
 "classstd__pair__MR__UndirectedEdgeId__bool.html#afde75915cec2e8b8d83d903b9a5af160":[9,4,1,0,1024,2],
 "classstd__pair__MR__Vector3d__MR__TriPointd.html":[9,4,1,0,1025],
 "classstd__pair__MR__Vector3d__MR__TriPointd.html#a3d3642e643c5ee06bfe813b10774e9db":[9,4,1,0,1025,4],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#a582b8f8581ccde9dd5140d3f8aa80db4":[9,4,1,0,1025,2],
-"classstd__pair__MR__Vector3d__MR__TriPointd.html#a5fda7b753bfddab696b0ebb93ba782d1":[9,4,1,0,1025,0]
+"classstd__pair__MR__Vector3d__MR__TriPointd.html#a582b8f8581ccde9dd5140d3f8aa80db4":[9,4,1,0,1025,2]
 };

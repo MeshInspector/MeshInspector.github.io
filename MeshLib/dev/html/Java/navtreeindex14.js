@@ -1,5 +1,6 @@
 var NAVTREEINDEX14 =
 {
+"classmeshlib_1_1Ball1d.html":[9,6,1,0,0,73],
 "classmeshlib_1_1Ball1d.html#a3807f464c8546ee7ef6c735ff3a0f6e9":[9,6,0,0,0,73,6],
 "classmeshlib_1_1Ball1d.html#a3807f464c8546ee7ef6c735ff3a0f6e9":[9,6,1,0,0,73,6],
 "classmeshlib_1_1Ball1d.html#a3cf53f31dfc50eec2eaabf6bcd92e43f":[9,6,0,0,0,73,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX14 =
 "classmeshlib_1_1BaseUnionFind__MR__UndirectedEdgeId.html#a518e2345cf22d21801f402a222b32c79":[9,6,1,0,0,83,4],
 "classmeshlib_1_1BaseUnionFind__MR__UndirectedEdgeId.html#a7829e1c05729936de1e8630344792fd8":[9,6,0,0,0,83,10],
 "classmeshlib_1_1BaseUnionFind__MR__UndirectedEdgeId.html#a7829e1c05729936de1e8630344792fd8":[9,6,1,0,0,83,10],
-"classmeshlib_1_1BaseUnionFind__MR__UndirectedEdgeId.html#a7984d88d4495dc6cf657c37fa046d6fe":[9,6,0,0,0,83,3],
-"classmeshlib_1_1BaseUnionFind__MR__UndirectedEdgeId.html#a7984d88d4495dc6cf657c37fa046d6fe":[9,6,1,0,0,83,3]
+"classmeshlib_1_1BaseUnionFind__MR__UndirectedEdgeId.html#a7984d88d4495dc6cf657c37fa046d6fe":[9,6,0,0,0,83,3]
 };

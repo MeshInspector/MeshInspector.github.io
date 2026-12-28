@@ -1,5 +1,6 @@
 var NAVTREEINDEX145 =
 {
+"structmeshlib_1_1UndirectedEdgeColors.html#aa289b2fb51fdeebb0ed28942fece6855":[9,5,1,0,0,1544,33],
 "structmeshlib_1_1UndirectedEdgeColors.html#ab0b80a089fc7dca34948b6dc97b73a4c":[9,5,0,0,0,1557,12],
 "structmeshlib_1_1UndirectedEdgeColors.html#ab0b80a089fc7dca34948b6dc97b73a4c":[9,5,1,0,0,1544,12],
 "structmeshlib_1_1UndirectedEdgeColors.html#abe7fc9b5e2cf8c29848988af8f178658":[9,5,0,0,0,1557,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX145 =
 "structmeshlib_1_1UniformSamplingSettings.html#a4c6707575d1ad20ac1b4c5005fb8f268":[9,5,1,0,0,1552,15],
 "structmeshlib_1_1UniformSamplingSettings.html#a5c3209920dcd1806b70db30784406c05":[9,5,0,0,0,1565,6],
 "structmeshlib_1_1UniformSamplingSettings.html#a5c3209920dcd1806b70db30784406c05":[9,5,1,0,0,1552,6],
-"structmeshlib_1_1UniformSamplingSettings.html#a64e23105a6a76daabd4d7448906a9bfd":[9,5,0,0,0,1565,1],
-"structmeshlib_1_1UniformSamplingSettings.html#a64e23105a6a76daabd4d7448906a9bfd":[9,5,1,0,0,1552,1]
+"structmeshlib_1_1UniformSamplingSettings.html#a64e23105a6a76daabd4d7448906a9bfd":[9,5,0,0,0,1565,1]
 };

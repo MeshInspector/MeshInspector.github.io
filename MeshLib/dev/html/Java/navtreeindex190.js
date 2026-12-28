@@ -1,5 +1,6 @@
 var NAVTREEINDEX190 =
 {
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#abad6a3c0dec575dfa6078090438aca94":[9,6,1,0,0,3,1,6,4],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,6,0,0,0,3,1,7],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,6,1,0,0,3,1,7],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html#a3a5cd632ef1b6df76413a5e50f3a86f7":[9,6,0,0,0,3,1,7,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX190 =
 "classmeshlib_1_1fixundercuts_1_1FixParams.html#aef76aed568bac1663ef75e43ef950330":[9,6,1,0,0,5,2,11],
 "classmeshlib_1_1fixundercuts_1_1Functions.html":[9,6,0,0,0,5,3],
 "classmeshlib_1_1fixundercuts_1_1Functions.html":[9,6,1,0,0,5,3],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html":[9,6,0,0,0,5,4],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html":[9,6,1,0,0,5,4]
+"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html":[9,6,0,0,0,5,4]
 };

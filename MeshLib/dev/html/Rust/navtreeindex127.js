@@ -1,5 +1,6 @@
 var NAVTREEINDEX127 =
 {
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#ae33021739387db16cf291881e0326800":[9,5,1,0,0,895,7],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#af3331486cce60677b4d0ba62c9af7daf":[9,5,0,0,0,908,1],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#af3331486cce60677b4d0ba62c9af7daf":[9,5,1,0,0,895,1],
 "structmeshlib_1_1SeparationPointStorage.html":[9,5,0,0,0,911],
@@ -248,6 +249,5 @@ var NAVTREEINDEX127 =
 "structmeshlib_1_1SharpOffsetParameters.html#a9ef165d5e64dd35faccc5081f0370a47":[9,5,1,0,0,912,4],
 "structmeshlib_1_1SharpOffsetParameters.html#aa1fcb260d3207f3c3dc96806002e38a7":[9,5,0,0,0,925,16],
 "structmeshlib_1_1SharpOffsetParameters.html#aa1fcb260d3207f3c3dc96806002e38a7":[9,5,1,0,0,912,16],
-"structmeshlib_1_1SharpOffsetParameters.html#aa4754e0554d17aff6525cf36ea96e9b0":[9,5,0,0,0,925,3],
-"structmeshlib_1_1SharpOffsetParameters.html#aa4754e0554d17aff6525cf36ea96e9b0":[9,5,1,0,0,912,3]
+"structmeshlib_1_1SharpOffsetParameters.html#aa4754e0554d17aff6525cf36ea96e9b0":[9,5,0,0,0,925,3]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX248 =
 {
+"structmeshlib_1_1weighted__shell_1_1ParametersBase.html#aab41af1d969c355a0080916a6e09ee0b":[9,5,1,0,0,23,1,4],
 "structmeshlib_1_1weighted__shell_1_1ParametersBase.html#ab569a3831b5b407324474fa02c006b7b":[9,5,0,0,0,36,1,8],
 "structmeshlib_1_1weighted__shell_1_1ParametersBase.html#ab569a3831b5b407324474fa02c006b7b":[9,5,1,0,0,23,1,8],
 "structmeshlib_1_1weighted__shell_1_1ParametersBase.html#abc823ed49fbe56847fbaf8bc934ad4cf":[9,5,0,0,0,36,1,3],

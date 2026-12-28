@@ -1,5 +1,6 @@
 var NAVTREEINDEX80 =
 {
+"classUnorientedTriangle.html#aaf6490abea51e4fa8db4c9b0898a444a":[9,4,1,0,1430,2],
 "classVacantElements.html":[9,4,1,0,1431],
 "classVacantElements.html#a152a04faf72a0421c34befad5dcf97d4":[9,4,1,0,1431,6],
 "classVacantElements.html#a23995c7d3f78216939376315989e0586":[9,4,1,0,1431,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX80 =
 "classVector4f.html#a5377f44b9809893ade2d1b2af9b20ddd":[9,4,1,0,1449,11],
 "classVector4f.html#a6179336cb1652ba920f3c94468ecaa15":[9,4,1,0,1449,13],
 "classVector4f.html#a634d7cc0a4f1e145be125c9b9d5ff24f":[9,4,1,0,1449,8],
-"classVector4f.html#a67840170cc01f221b58ef2206da6ceae":[9,4,1,0,1449,1],
-"classVector4f.html#a7287273aaf6ddd00b80aa3e59d04d9e2":[9,4,1,0,1449,7]
+"classVector4f.html#a67840170cc01f221b58ef2206da6ceae":[9,4,1,0,1449,1]
 };

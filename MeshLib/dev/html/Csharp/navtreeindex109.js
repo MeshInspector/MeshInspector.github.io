@@ -1,5 +1,6 @@
 var NAVTREEINDEX109 =
 {
+"classMR_1_1FastWindingNumber.html":[9,3,0,0,0,1236],
 "classMR_1_1FastWindingNumber.html#a0166c793643866bc0ff38c55d0ee5b2a":[9,3,0,0,0,1236,6],
 "classMR_1_1FastWindingNumber.html#a0fa361c5d2196e6f5999923fb70fd88a":[9,3,0,0,0,1236,0],
 "classMR_1_1FastWindingNumber.html#a37d525ec395461e4ebd5d497393476f9":[9,3,0,0,0,1236,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX109 =
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Distance.html#af968cf07ccfed978f4bb759d3a2f2897":[9,3,0,0,0,1240,4,4,0],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Distance.html#afcd54c08c14a9e0b64dc543d44c77643":[9,3,0,0,0,1240,4,4,15],
 "classMR_1_1Features_1_1Const__MeasureResult_1_1Const__Distance.html#afe5a7964b9cded8ce517a4bd54066b3f":[9,3,0,0,0,1240,4,4,9],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html":[9,3,0,0,0,1240,4,5],
-"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html#a2aef90a7b4209736cead6b2c00c5e693":[9,3,0,0,0,1240,4,5,6]
+"classMR_1_1Features_1_1Const__MeasureResult_1_1Distance.html":[9,3,0,0,0,1240,4,5]
 };

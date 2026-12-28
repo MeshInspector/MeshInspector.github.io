@@ -134,7 +134,7 @@ $(function(){initNavTree('ExampleMeshOffset.html','',''); });
 </div><!--header-->
 <div class="contents">
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2examples_2MeshOffset"></a></p>
-<p>Example of mesh offset</p>
+<p>Example of mesh offset. If your mesh has holes or self-intersections, see <a class="el" href="OffsetSignDetection.html">Choosing Sign Detection Mode for Offset</a>.</p>
 <p>▶ <a href="https://demo.meshlib.io/#offset">See it live in the browser</a></p>
 <div class="tabbed"></div><div class="tabbed"><ul>
 <li><b class="tab-title">C++</b> <div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRBox_8h.html">MRMesh/MRBox.h</a>&gt;</span></div>
@@ -206,7 +206,7 @@ $(function(){initNavTree('ExampleMeshOffset.html','',''); });
 <div class="line"><span class="comment"># Setup parameters</span></div>
 <div class="line">params = mrmeshpy.OffsetParameters()</div>
 <div class="line">params.voxelSize = mesh.computeBoundingBox().<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#ga364466ea8c305b40ce349b90f040c873">diagonal</a>() * 5e-3 <span class="comment"># offset grid precision (algorithm is voxel based)</span></div>
-<div class="line"><span class="keywordflow">if</span> mrmeshpy.findRightBoundary(mesh.topology).<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gadfd2bdcac093b71694cd1bab1ce47087">empty</a>():</div>
+<div class="line"><span class="keywordflow">if</span> <span class="keywordflow">not</span> mrmeshpy.findRightBoundary(mesh.topology).<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gadfd2bdcac093b71694cd1bab1ce47087">empty</a>():</div>
 <div class="line">    params.signDetectionMode = mrmeshpy.SignDetectionMode.HoleWindingRule  <span class="comment"># use if you have holes in mesh</span></div>
 <div class="line"> </div>
 <div class="line"><span class="comment"># Make offset mesh</span></div>

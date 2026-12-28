@@ -1,5 +1,6 @@
 var NAVTREEINDEX7 =
 {
+"MRAngleMeasurementObject_8h.html#a63249ecb8cac2e93f2d886700031a1ad":[9,2,2,0,0,0,0,1,14,96],
 "MRAngleMeasurementObject_8h.html#a67b382a33c4e504c5b4d4c15b162a890":[9,2,2,0,0,0,0,1,14,125],
 "MRAngleMeasurementObject_8h.html#a6a8ea7b2276556a6c0edf227eed06c12":[9,2,2,0,0,0,0,1,14,143],
 "MRAngleMeasurementObject_8h.html#a6c4715eb335f70f60b96e19f3464f8a5":[9,2,2,0,0,0,0,1,14,83],
@@ -248,6 +249,5 @@ var NAVTREEINDEX7 =
 "MRBall_8h.html#a7597c2b7e874475ef13948a50f63bf4b":[9,2,2,0,0,0,0,1,18,6],
 "MRBall_8h.html#a770caf28cccb175d5ef427e93f4c372f":[9,2,2,0,0,0,0,1,18,7],
 "MRBall_8h.html#a7cb056b4e1f70f86be4b0196968a0a98":[9,2,2,0,0,0,0,1,18,5],
-"MRBall_8h.html#a7dd176bea152cefb057b8a7be2990fbf":[9,2,2,0,0,0,0,1,18,52],
-"MRBall_8h.html#a7df2b0ca9d386e46dbe12eaccb43075e":[9,2,2,0,0,0,0,1,18,44]
+"MRBall_8h.html#a7dd176bea152cefb057b8a7be2990fbf":[9,2,2,0,0,0,0,1,18,52]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX83 =
 {
+"classMR_1_1Const__SimpleVolumeMinMax.html#a0d6352f416aa8ab9f3d491faaca8c2d9":[9,3,0,0,0,859,4],
 "classMR_1_1Const__SimpleVolumeMinMax.html#a138f7dc26ea3087ce66e0a0e891e0e5b":[9,3,0,0,0,859,12],
 "classMR_1_1Const__SimpleVolumeMinMax.html#a19f39fcb918cfe3c6f38903d40c6cf9a":[9,3,0,0,0,859,2],
 "classMR_1_1Const__SimpleVolumeMinMax.html#a1ff973f627b6c0b3b7519bd24cc527de":[9,3,0,0,0,859,25],
@@ -248,6 +249,5 @@ var NAVTREEINDEX83 =
 "classMR_1_1Const__Sphere3d.html#a3cc8029fc2c539803214da3aba019e80":[9,3,0,0,0,872,11],
 "classMR_1_1Const__Sphere3d.html#a444e2d05e4fab543d9bf78387c1f44fa":[9,3,0,0,0,872,13],
 "classMR_1_1Const__Sphere3d.html#a70a8c027db2c27bcc7be7b14fd67b1c7":[9,3,0,0,0,872,10],
-"classMR_1_1Const__Sphere3d.html#a84c5af97e3d5bdc3991b76967f8afb0d":[9,3,0,0,0,872,7],
-"classMR_1_1Const__Sphere3d.html#a898618136ee5891cb035a407b3aeb74b":[9,3,0,0,0,872,14]
+"classMR_1_1Const__Sphere3d.html#a84c5af97e3d5bdc3991b76967f8afb0d":[9,3,0,0,0,872,7]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX157 =
 {
+"classMR_1_1WholeEdgeMap.html#a4e8af1e17c447735b2c3f9454f44ca2b":[9,3,0,0,0,1921,22],
 "classMR_1_1WholeEdgeMap.html#a501b0bc673152b4ea8b565a549a79576":[9,3,0,0,0,1921,0],
 "classMR_1_1WholeEdgeMap.html#a6871a293d40d211beace8defbfa5ecfc":[9,3,0,0,0,1921,18],
 "classMR_1_1WholeEdgeMap.html#a69ad651be7be8a11471cea42bea3b900":[9,3,0,0,0,1921,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX157 =
 "structMR_1_1AffineXf3d.html#a5f87fab0187821258e1b7dd4ea36dc20":[9,3,0,0,0,20,16],
 "structMR_1_1AffineXf3d.html#a66bee4538ccfdaf028222c347e315d32":[9,3,0,0,0,20,23],
 "structMR_1_1AffineXf3d.html#a68b0a29ef5b23c5e748682c2dd0efe35":[9,3,0,0,0,20,25],
-"structMR_1_1AffineXf3d.html#a6ad93d9c9c02079513d4562e09338aa7":[9,3,0,0,0,20,15],
-"structMR_1_1AffineXf3d.html#a82f57284ccd543408c97b9c2ee539d90":[9,3,0,0,0,20,26]
+"structMR_1_1AffineXf3d.html#a6ad93d9c9c02079513d4562e09338aa7":[9,3,0,0,0,20,15]
 };

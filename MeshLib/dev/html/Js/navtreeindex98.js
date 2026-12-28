@@ -1,5 +1,6 @@
 var NAVTREEINDEX98 =
 {
+"classWholeEdgeMap.html#a588c821227102405b7230d00646284f9":[9,4,1,0,1562,25],
 "classWholeEdgeMap.html#a5e99dc195ef398aa86ad76a5803b96e9":[9,4,1,0,1562,11],
 "classWholeEdgeMap.html#a64598133897cc3f03e837467ec33ca64":[9,4,1,0,1562,12],
 "classWholeEdgeMap.html#a683f153e4b3c14b34c72da3889d0fa94":[9,4,1,0,1562,39],
@@ -248,6 +249,5 @@ var NAVTREEINDEX98 =
 "classexpected__MR__Nesting__NestingResult__std__string.html":[9,4,1,0,293],
 "classexpected__MR__Nesting__NestingResult__std__string.html#a0db84bec30b3097a256490d34a4da688":[9,4,1,0,293,2],
 "classexpected__MR__Nesting__NestingResult__std__string.html#a279e36ff5dd81ba44d4acc9541b65a47":[9,4,1,0,293,0],
-"classexpected__MR__Nesting__NestingResult__std__string.html#a694fa3da403d772faef809c96143cc6a":[9,4,1,0,293,6],
-"classexpected__MR__Nesting__NestingResult__std__string.html#a6a6abfbcd13389c13c4a3dccd20b811f":[9,4,1,0,293,7]
+"classexpected__MR__Nesting__NestingResult__std__string.html#a694fa3da403d772faef809c96143cc6a":[9,4,1,0,293,6]
 };

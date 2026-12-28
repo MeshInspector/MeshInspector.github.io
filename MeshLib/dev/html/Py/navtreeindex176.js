@@ -1,5 +1,6 @@
 var NAVTREEINDEX176 =
 {
+"classmrmeshpy_1_1SceneLoad_1_1ConstSettings.html#a898248b6fcc1467ace7e73165023b69b":[9,1,1,0,2,2098,1,3],
 "classmrmeshpy_1_1SceneLoad_1_1ConstSettings.html#a998a1840438653544973feb02aa2a237":[9,1,0,0,2,2098,1,0],
 "classmrmeshpy_1_1SceneLoad_1_1ConstSettings.html#a998a1840438653544973feb02aa2a237":[9,1,1,0,2,2098,1,0],
 "classmrmeshpy_1_1SceneLoad_1_1ConstSettings.html#aa3c2809871ada8135fee88d86aa0a6c3":[9,1,0,0,2,2098,1,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX176 =
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a38fb4fd4a18924043562e58041ea9bab":[9,1,1,0,2,2107,1,4],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a3d840d58eeaf4a06629c28ee797a45da":[9,1,0,0,2,2107,1,9],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a3d840d58eeaf4a06629c28ee797a45da":[9,1,1,0,2,2107,1,9],
-"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a426dfb5b40bc57f8be948d75a51c2d5c":[9,1,0,0,2,2107,1,20],
-"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a426dfb5b40bc57f8be948d75a51c2d5c":[9,1,1,0,2,2107,1,20]
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a426dfb5b40bc57f8be948d75a51c2d5c":[9,1,0,0,2,2107,1,20]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX178 =
 {
+"structmeshlib_1_1expected__MR__ObjectPoints__std__string.html#af23ac444e2befb62050b66f241820e51":[9,5,1,0,0,327,6],
 "structmeshlib_1_1expected__MR__OneMeshContour__std__string.html":[9,5,0,0,0,341],
 "structmeshlib_1_1expected__MR__OneMeshContour__std__string.html":[9,5,1,0,0,328],
 "structmeshlib_1_1expected__MR__OneMeshContour__std__string.html#a1a8b8be67f195fc00d1ebfeaedc05def":[9,5,0,0,0,341,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX178 =
 "structmeshlib_1_1expected__MR__ToolPathResult__std__string.html#ab309befe7bb53e4cc38f61db4f31fad0":[9,5,1,0,0,341,4],
 "structmeshlib_1_1expected__MR__ToolPathResult__std__string.html#ae8458c84f2886125c6d0cd07d2de5b45":[9,5,0,0,0,354,0],
 "structmeshlib_1_1expected__MR__ToolPathResult__std__string.html#ae8458c84f2886125c6d0cd07d2de5b45":[9,5,1,0,0,341,0],
-"structmeshlib_1_1expected__MR__ToolPathResult__std__string.html#af672a8fdd660f687631c609d0231b98b":[9,5,0,0,0,354,6],
-"structmeshlib_1_1expected__MR__ToolPathResult__std__string.html#af672a8fdd660f687631c609d0231b98b":[9,5,1,0,0,341,6]
+"structmeshlib_1_1expected__MR__ToolPathResult__std__string.html#af672a8fdd660f687631c609d0231b98b":[9,5,0,0,0,354,6]
 };

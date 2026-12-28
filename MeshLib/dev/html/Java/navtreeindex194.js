@@ -1,5 +1,6 @@
 var NAVTREEINDEX194 =
 {
+"classmeshlib_1_1nesting_1_1BoxNestingOptions.html#adf97b499f39a9f56bddd93a92195383a":[9,6,1,0,0,19,1,5],
 "classmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae73143b3dcc788adeb25e12c3611a2f8":[9,6,0,0,0,19,1,21],
 "classmeshlib_1_1nesting_1_1BoxNestingOptions.html#ae73143b3dcc788adeb25e12c3611a2f8":[9,6,1,0,0,19,1,21],
 "classmeshlib_1_1nesting_1_1BoxNestingOptions.html#aec917366f65f8fa9821eadf20a01d396":[9,6,0,0,0,19,1,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX194 =
 "classmeshlib_1_1parallel_1_1CallSimply.html#aa1446f5850d9e44a29dd482ed4a8e10e":[9,6,1,0,0,21,0,1],
 "classmeshlib_1_1parallel_1_1CallSimply.html#ab30d6159c4f2110352143187d5726843":[9,6,0,0,0,21,0,0],
 "classmeshlib_1_1parallel_1_1CallSimply.html#ab30d6159c4f2110352143187d5726843":[9,6,1,0,0,21,0,0],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html":[9,6,0,0,0,21,1],
-"classmeshlib_1_1parallel_1_1CallSimplyMaker.html":[9,6,1,0,0,21,1]
+"classmeshlib_1_1parallel_1_1CallSimplyMaker.html":[9,6,0,0,0,21,1]
 };

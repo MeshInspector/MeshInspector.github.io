@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1Mesh.html#a45cc8a4868a2671492e010d86cb408cd":[9,0,0,7,1,8],
 "structMR_1_1Mesh.html#a45e5bda99bca2001e2b7d947f1b16177":[9,0,0,7,1,109],
 "structMR_1_1Mesh.html#a47afb5a6c704c55128ab6c07680ebaf4":[9,0,0,7,1,75],
 "structMR_1_1Mesh.html#a49da568d87acf71cf25460da1bd07d96":[9,0,0,7,1,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1MultiListener.html":[9,0,0,19,836],
 "structMR_1_1MultiMeshIntersectionResult.html":[9,0,0,1,25],
 "structMR_1_1MultiMeshIntersectionResult.html#af09308818e602f745c2bfb1144b73980":[9,0,0,1,25,0],
-"structMR_1_1MultiRayMeshIntersectResult.html":[9,0,0,1,24],
-"structMR_1_1MultiRayMeshIntersectResult.html#a71a0fa75e778ec8d7c6e2a3f6b0a8090":[9,0,0,1,24,0]
+"structMR_1_1MultiRayMeshIntersectResult.html":[9,0,0,1,24]
 };

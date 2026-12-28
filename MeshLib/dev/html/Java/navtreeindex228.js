@@ -1,5 +1,6 @@
 var NAVTREEINDEX228 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html#a70df711b4a85c34faa5509d0734cfea9":[9,6,1,0,0,1276,1],
 "classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html#a72722c70c94f04ca3334d51d752e7157":[9,6,0,0,0,1276,3],
 "classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html#a72722c70c94f04ca3334d51d752e7157":[9,6,1,0,0,1276,3],
 "classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html#a7742ad84f831d87b74b0e6da611b5409":[9,6,0,0,0,1276,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX228 =
 "classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#aaeb5bd5c68badc4fe94152f6db26024e":[9,6,1,0,0,1284,9],
 "classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#abc0e6fb150d4668fe92b31919ab42e1c":[9,6,0,0,0,1284,13],
 "classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#abc0e6fb150d4668fe92b31919ab42e1c":[9,6,1,0,0,1284,13],
-"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#ad686382ad31e64fc488a5b1464aa05ba":[9,6,0,0,0,1284,10],
-"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#ad686382ad31e64fc488a5b1464aa05ba":[9,6,1,0,0,1284,10]
+"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#ad686382ad31e64fc488a5b1464aa05ba":[9,6,0,0,0,1284,10]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX187 =
 {
+"std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a8272860886d6e4ed479af629892a1973":[9,2,2,0,0,0,0,2,534,19],
 "std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a856662ccea4848f87cd14824e267b8b9":[9,2,2,0,0,0,0,2,534,12],
 "std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a8b004fd15b62ea6a1f5719d849e0ed03":[9,2,2,0,0,0,0,2,534,11],
 "std__vector__MR__PlanarTriangulation__IntersectionInfo_8h.html#a8e00a9026ca9ea8c08571e1472d77214":[9,2,2,0,0,0,0,2,534,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX187 =
 "std__vector__MR__QuadraticForm3f__MR__Allocator__MR__QuadraticForm3f_8h.html#adfe6279d64f2a020319e75c75f5bed9a":[9,2,2,0,0,0,0,2,542,5],
 "std__vector__MR__QuadraticForm3f__MR__Allocator__MR__QuadraticForm3f_8h.html#ae1c640e1eda1e6678c5dafa1d043e1dd":[9,2,2,0,0,0,0,2,542,20],
 "std__vector__MR__QuadraticForm3f__MR__Allocator__MR__QuadraticForm3f_8h.html#af43810a2bdc31c477affb62c5b5d4f62":[9,2,2,0,0,0,0,2,542,14],
-"std__vector__MR__QuadraticForm3f__MR__Allocator__MR__QuadraticForm3f_8h.html#afdb5178d6ffae34a7ede9ee4919d02b1":[9,2,2,0,0,0,0,2,542,8],
-"std__vector__MR__QuadraticForm3f__MR__Allocator__MR__QuadraticForm3f_8h_source.html":[9,2,2,0,0,0,0,2,542]
+"std__vector__MR__QuadraticForm3f__MR__Allocator__MR__QuadraticForm3f_8h.html#afdb5178d6ffae34a7ede9ee4919d02b1":[9,2,2,0,0,0,0,2,542,8]
 };

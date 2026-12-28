@@ -1,5 +1,6 @@
 var NAVTREEINDEX199 =
 {
+"classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a6afefd9955f03c18d8b361c3d0845204":[9,1,1,0,2,2516,28],
 "classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a6f30c17440a2aec1ad48b148f73aa30b":[9,1,0,0,2,2516,12],
 "classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a6f30c17440a2aec1ad48b148f73aa30b":[9,1,1,0,2,2516,12],
 "classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a7ce90aeb733022e3c5cef6f5807cf810":[9,1,0,0,2,2516,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX199 =
 "classmrmeshpy_1_1Vector__Line3d.html#ae53fa694fa8e45cebfd136f2e4782b69":[9,1,1,0,2,2525,7],
 "classmrmeshpy_1_1Vector__Line3d.html#af495f5d067322d64e551275a48b63858":[9,1,0,0,2,2525,32],
 "classmrmeshpy_1_1Vector__Line3d.html#af495f5d067322d64e551275a48b63858":[9,1,1,0,2,2525,32],
-"classmrmeshpy_1_1Vector__Line3d.html#af72bf30e2bba7a28d211425eaf804512":[9,1,0,0,2,2525,30],
-"classmrmeshpy_1_1Vector__Line3d.html#af72bf30e2bba7a28d211425eaf804512":[9,1,1,0,2,2525,30]
+"classmrmeshpy_1_1Vector__Line3d.html#af72bf30e2bba7a28d211425eaf804512":[9,1,0,0,2,2525,30]
 };

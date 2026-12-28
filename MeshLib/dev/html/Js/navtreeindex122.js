@@ -1,5 +1,6 @@
 var NAVTREEINDEX122 =
 {
+"classstd__vector__MR__DistanceMap.html#a7dc6787259751ac4e7932b8cd212a605":[9,4,1,0,1188,2],
 "classstd__vector__MR__DistanceMap.html#a8090f50a73fab673d1949af98cbaf018":[9,4,1,0,1188,17],
 "classstd__vector__MR__DistanceMap.html#a815f9170e170dd3a30c2d75fa539ca9f":[9,4,1,0,1188,0],
 "classstd__vector__MR__DistanceMap.html#a8b0e88dacb7a23ce2d19fa821bc704d7":[9,4,1,0,1188,12],
@@ -248,6 +249,5 @@ var NAVTREEINDEX122 =
 "classstd__vector__MR__FaceFace.html#a855ed6a47cbdbc457021bc5a17d2fef1":[9,4,1,0,1198,4],
 "classstd__vector__MR__FaceFace.html#aa46b102b596ff94e9bf6d5ca86be486b":[9,4,1,0,1198,14],
 "classstd__vector__MR__FaceFace.html#ab8394797071d1a83552e199c38af3a5d":[9,4,1,0,1198,21],
-"classstd__vector__MR__FaceFace.html#ab9ee0e0309a6bca12f6703e545966cfb":[9,4,1,0,1198,3],
-"classstd__vector__MR__FaceFace.html#ac2f4ca3381de34fc16d91f2e116cea69":[9,4,1,0,1198,17]
+"classstd__vector__MR__FaceFace.html#ab9ee0e0309a6bca12f6703e545966cfb":[9,4,1,0,1198,3]
 };

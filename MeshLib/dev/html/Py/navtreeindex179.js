@@ -1,5 +1,6 @@
 var NAVTREEINDEX179 =
 {
+"classmrmeshpy_1_1SmoothFillingSettings.html#a6d366f986dc7de6e3426b197dcc4fd2d":[9,1,1,0,2,2132,3],
 "classmrmeshpy_1_1SmoothFillingSettings.html#a8106d122b14b0644e5bc667587e329fb":[9,1,0,0,2,2132,6],
 "classmrmeshpy_1_1SmoothFillingSettings.html#a8106d122b14b0644e5bc667587e329fb":[9,1,1,0,2,2132,6],
 "classmrmeshpy_1_1SmoothFillingSettings.html#a87f023f3f360949b5db658f3660d8155":[9,1,0,0,2,2132,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX179 =
 "classmrmeshpy_1_1StitchHolesParams.html#ab0560e26bd3e6a4666283ea1fcb955bc":[9,1,1,0,2,2390,1],
 "classmrmeshpy_1_1StitchHolesParams.html#ae4581b0d9b9528fdf4399723d03c890e":[9,1,0,0,2,2390,0],
 "classmrmeshpy_1_1StitchHolesParams.html#ae4581b0d9b9528fdf4399723d03c890e":[9,1,1,0,2,2390,0],
-"classmrmeshpy_1_1SubdivideFillingSettings.html":[9,1,0,0,2,2391],
-"classmrmeshpy_1_1SubdivideFillingSettings.html":[9,1,1,0,2,2391]
+"classmrmeshpy_1_1SubdivideFillingSettings.html":[9,1,0,0,2,2391]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX193 =
 {
+"structmeshlib_1_1self__intersections_1_1Settings.html#ac6516ddaaf6f0fbf438b8e110342e0ab":[9,5,1,0,0,19,0,15],
 "structmeshlib_1_1self__intersections_1_1Settings.html#ad53a02cd090a53ccd5086c9c002e63a6":[9,5,0,0,0,32,0,2],
 "structmeshlib_1_1self__intersections_1_1Settings.html#ad53a02cd090a53ccd5086c9c002e63a6":[9,5,1,0,0,19,0,2],
 "structmeshlib_1_1self__intersections_1_1Settings.html#af4667277e781249ebeb4fd650c45c4d1":[9,5,0,0,0,32,0,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX193 =
 "structmeshlib_1_1std__array__float__33.html":[9,5,1,0,0,945],
 "structmeshlib_1_1std__array__float__33.html#aca33d3135eaa95fffe8fe5999ed69c7c":[9,5,0,0,0,958,0],
 "structmeshlib_1_1std__array__float__33.html#aca33d3135eaa95fffe8fe5999ed69c7c":[9,5,1,0,0,945,0],
-"structmeshlib_1_1std__array__float__4.html":[9,5,0,0,0,959],
-"structmeshlib_1_1std__array__float__4.html":[9,5,1,0,0,946]
+"structmeshlib_1_1std__array__float__4.html":[9,5,0,0,0,959]
 };

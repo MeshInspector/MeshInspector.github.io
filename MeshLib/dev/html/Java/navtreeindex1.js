@@ -1,5 +1,6 @@
 var NAVTREEINDEX1 =
 {
+"ChangePolylineTopologyAction_8java.html":[9,6,2,0,0,1,0,0,187],
 "ChangeScaleAction_8java.html":[9,6,2,0,0,1,0,0,188],
 "ChangeSceneAction_8java.html":[9,6,2,0,0,1,0,0,189],
 "ChangeSceneAction__Type_8java.html":[9,6,2,0,0,1,0,0,190],
@@ -248,6 +249,5 @@ var NAVTREEINDEX1 =
 "IComputePointsToDistanceVolumeByParts_8java.html":[9,6,2,0,0,1,0,0,495],
 "IComputePointsToDistanceVolume_8java.html":[9,6,2,0,0,1,0,0,493],
 "IComputeToolDistanceIsoPart_8java.html":[9,6,2,0,0,1,0,0,497],
-"IComputeToolDistance_8java.html":[9,6,2,0,0,1,0,0,496],
-"IFastWindingNumberByIsoParts_8java.html":[9,6,2,0,0,1,0,0,509]
+"IComputeToolDistance_8java.html":[9,6,2,0,0,1,0,0,496]
 };

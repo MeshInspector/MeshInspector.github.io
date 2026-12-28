@@ -1,5 +1,6 @@
 var NAVTREEINDEX220 =
 {
+"classmrmeshpy_1_1double__output.html#a40ae610868a095ce6d2c8c8e2b0504a3":[9,1,1,0,2,1486,1],
 "classmrmeshpy_1_1double__output.html#afb4b4ec1298cb5a3b4999237ba3b524b":[9,1,0,0,2,1486,3],
 "classmrmeshpy_1_1double__output.html#afb4b4ec1298cb5a3b4999237ba3b524b":[9,1,1,0,2,1486,3],
 "classmrmeshpy_1_1expected__VoxelsLoad__DicomVolumeT__VoxelsVolumeMinMax__FloatGrid__std__string.html":[9,1,0,0,2,1512],
@@ -248,6 +249,5 @@ var NAVTREEINDEX220 =
 "classmrmeshpy_1_1func__tl__expected__void__std__string__from__Vector__float__Id__VoxelTag__Vector3__int__int.html":[9,1,1,0,2,1616],
 "classmrmeshpy_1_1func__tl__expected__void__std__string__from__Vector__float__Id__VoxelTag__Vector3__int__int.html#a866772999baab8205d02a3d6efd809b1":[9,1,0,0,2,1616,0],
 "classmrmeshpy_1_1func__tl__expected__void__std__string__from__Vector__float__Id__VoxelTag__Vector3__int__int.html#a866772999baab8205d02a3d6efd809b1":[9,1,1,0,2,1616,0],
-"classmrmeshpy_1_1func__tl__expected__void__std__string__from__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__int.html":[9,1,0,0,2,1617],
-"classmrmeshpy_1_1func__tl__expected__void__std__string__from__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__int.html":[9,1,1,0,2,1617]
+"classmrmeshpy_1_1func__tl__expected__void__std__string__from__VoxelsVolumeMinMax__Vector__float__Id__VoxelTag__int.html":[9,1,0,0,2,1617]
 };

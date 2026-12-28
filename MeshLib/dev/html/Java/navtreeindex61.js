@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"classmeshlib_1_1InSphereTester__int.html":[9,6,1,0,0,522],
 "classmeshlib_1_1InSphereTester__int.html#a2639056dfb40a9145050507064eeb443":[9,6,0,0,0,522,0],
 "classmeshlib_1_1InSphereTester__int.html#a2639056dfb40a9145050507064eeb443":[9,6,1,0,0,522,0],
 "classmeshlib_1_1InSphereTester__int.html#a4ff8e55f91f2401de001a6b798b5c55f":[9,6,0,0,0,522,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "classmeshlib_1_1IntersectionPrecomputes__float.html#af483c9c3f5a344540a8c466d422634d8":[9,6,1,0,0,529,6],
 "classmeshlib_1_1IntrinsicDeloneSettings.html":[9,6,0,0,0,531],
 "classmeshlib_1_1IntrinsicDeloneSettings.html":[9,6,1,0,0,531],
-"classmeshlib_1_1IntrinsicDeloneSettings.html#a002d4d28f3808da50a3dbcb4888b57f9":[9,6,0,0,0,531,8],
-"classmeshlib_1_1IntrinsicDeloneSettings.html#a002d4d28f3808da50a3dbcb4888b57f9":[9,6,1,0,0,531,8]
+"classmeshlib_1_1IntrinsicDeloneSettings.html#a002d4d28f3808da50a3dbcb4888b57f9":[9,6,0,0,0,531,8]
 };

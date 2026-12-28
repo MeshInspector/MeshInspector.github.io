@@ -1,5 +1,6 @@
 var NAVTREEINDEX216 =
 {
+"classmrmeshpy_1_1VoxelBitSet.html#a610d9eab25b42fda03cb84670010a49e":[9,1,1,0,2,2594,25],
 "classmrmeshpy_1_1VoxelBitSet.html#a6b11da41a488e8e9ffef36b84b5665cb":[9,1,0,0,2,2594,15],
 "classmrmeshpy_1_1VoxelBitSet.html#a6b11da41a488e8e9ffef36b84b5665cb":[9,1,1,0,2,2594,15],
 "classmrmeshpy_1_1VoxelBitSet.html#a879c72bec063c158b5a99de93471eb5d":[9,1,0,0,2,2594,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX216 =
 "classmrmeshpy_1_1VoxelsLoad_1_1ConstRasterFolderLoadSettings.html":[9,1,1,0,2,2601,3],
 "classmrmeshpy_1_1VoxelsLoad_1_1ConstRasterFolderLoadSettings.html#a2eafcd3d4dc3c9150e744fbd1e9418e8":[9,1,0,0,2,2601,3,2],
 "classmrmeshpy_1_1VoxelsLoad_1_1ConstRasterFolderLoadSettings.html#a2eafcd3d4dc3c9150e744fbd1e9418e8":[9,1,1,0,2,2601,3,2],
-"classmrmeshpy_1_1VoxelsLoad_1_1ConstRasterFolderLoadSettings.html#a329e56e33cbfed964218e3490d1580cd":[9,1,0,0,2,2601,3,4],
-"classmrmeshpy_1_1VoxelsLoad_1_1ConstRasterFolderLoadSettings.html#a329e56e33cbfed964218e3490d1580cd":[9,1,1,0,2,2601,3,4]
+"classmrmeshpy_1_1VoxelsLoad_1_1ConstRasterFolderLoadSettings.html#a329e56e33cbfed964218e3490d1580cd":[9,1,0,0,2,2601,3,4]
 };

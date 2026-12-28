@@ -1,5 +1,6 @@
 var NAVTREEINDEX197 =
 {
+"structmeshlib_1_1std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId.html#ab52ab0bf8a0898cc847c109c0245b934":[9,5,1,0,0,1034,1],
 "structmeshlib_1_1std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId.html#adacccf9e47987419126da4710b2cee82":[9,5,0,0,0,1047,2],
 "structmeshlib_1_1std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId.html#adacccf9e47987419126da4710b2cee82":[9,5,1,0,0,1034,2],
 "structmeshlib_1_1std__function__void__from__MR__GraphEdgeId__MR__GraphEdgeId.html#adc5bea9ac1c02672b8791a780bb10721":[9,5,0,0,0,1047,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX197 =
 "structmeshlib_1_1std__optional__MR__AffineXf3f.html#ae861c88590435c56daf79531bc7ec60c":[9,5,1,0,0,1051,1],
 "structmeshlib_1_1std__optional__MR__AllLocalTriangulations.html":[9,5,0,0,0,1065],
 "structmeshlib_1_1std__optional__MR__AllLocalTriangulations.html":[9,5,1,0,0,1052],
-"structmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a1cab018a128fd2f636aeba018438e855":[9,5,0,0,0,1065,2],
-"structmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a1cab018a128fd2f636aeba018438e855":[9,5,1,0,0,1052,2]
+"structmeshlib_1_1std__optional__MR__AllLocalTriangulations.html#a1cab018a128fd2f636aeba018438e855":[9,5,0,0,0,1065,2]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX17 =
 {
+"group__DistanceMapSaveGroup.html#gad083c67ad05697363c95958b687065d2":[9,0,0,2,2,5],
 "group__DistanceMapSaveGroup.html#gae04a156876f1b960f62d52da4fdfe0f7":[9,0,0,2,2,4],
 "group__FeaturesGroup.html":[9,0,0,11,0],
 "group__FillHoleGroup.html":[9,0,0,9,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX17 =
 "group__GeneralGroup.html#ga04abc3de8e718d6580a97c614043ea6f":[9,0,0,19,4575],
 "group__GeneralGroup.html#ga04b2e54c346f8aa8eb3e1b1a53a0f839":[9,0,0,19,5563],
 "group__GeneralGroup.html#ga04bd8703025b9a6312dff0a43be1c871":[9,0,0,19,4160],
-"group__GeneralGroup.html#ga04c3601934f4ee38c1fe3682a9ce8c98":[9,0,0,19,4251],
-"group__GeneralGroup.html#ga04c5021b765196b5c08680395c8b43b9":[9,0,0,19,3837]
+"group__GeneralGroup.html#ga04c3601934f4ee38c1fe3682a9ce8c98":[9,0,0,19,4251]
 };

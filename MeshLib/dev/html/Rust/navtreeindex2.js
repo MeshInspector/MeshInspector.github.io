@@ -1,5 +1,6 @@
 var NAVTREEINDEX2 =
 {
+"MRSvg_8rs.html":[9,5,2,0,0,1,1,14],
 "MRSweptVolume_8rs.html":[9,5,2,0,0,1,5,24],
 "MRSymMatrix2_8rs.html":[9,5,2,0,0,1,2,364],
 "MRSymMatrix3_8rs.html":[9,5,2,0,0,1,2,365],
@@ -248,6 +249,5 @@ var NAVTREEINDEX2 =
 "namespacemembers_e.html":[9,5,0,1,0,4],
 "namespacemembers_f.html":[9,5,0,1,0,5],
 "namespacemembers_func.html":[9,5,0,1,1],
-"namespacemembers_func.html":[9,5,0,1,1,0],
-"namespacemembers_func_b.html":[9,5,0,1,1,1]
+"namespacemembers_func.html":[9,5,0,1,1,0]
 };

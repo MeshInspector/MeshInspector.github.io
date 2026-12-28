@@ -1,5 +1,6 @@
 var NAVTREEINDEX133 =
 {
+"classstd__vector__MR__WeightedVertex.html#a35a93e697d32c967f4d2745dac9a10b5":[9,4,1,0,1301,12],
 "classstd__vector__MR__WeightedVertex.html#a3d0a1536d9b97b179b124f76e8e560df":[9,4,1,0,1301,2],
 "classstd__vector__MR__WeightedVertex.html#a57643b949a0ad7032c4a30968445fed1":[9,4,1,0,1301,6],
 "classstd__vector__MR__WeightedVertex.html#a60873bea2590840e60e7b7149c2c903e":[9,4,1,0,1301,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX133 =
 "classstd__vector__int.html#aab1d84f14f54fee53b478ae780082f71":[9,4,1,0,1167,15],
 "classstd__vector__int.html#aae3129026b6af1fa152144d5dba48f9a":[9,4,1,0,1167,4],
 "classstd__vector__int.html#abd7de78520180451b3bd2822ac0ff821":[9,4,1,0,1167,11],
-"classstd__vector__int.html#ac01fe72eb06b302a4e6038ad9e4cea4e":[9,4,1,0,1167,21],
-"classstd__vector__int.html#acd6bbd29f142be20d60c767ffaa143ce":[9,4,1,0,1167,0]
+"classstd__vector__int.html#ac01fe72eb06b302a4e6038ad9e4cea4e":[9,4,1,0,1167,21]
 };

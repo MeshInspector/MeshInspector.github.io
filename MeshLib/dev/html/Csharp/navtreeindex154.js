@@ -1,5 +1,6 @@
 var NAVTREEINDEX154 =
 {
+"classMR_1_1VertCoords2.html#adaa0487c4c1c3799d1e36965100e6dca":[9,3,0,0,0,1884,2],
 "classMR_1_1VertCoordsDiff.html":[9,3,0,0,0,1885],
 "classMR_1_1VertCoordsDiff.html#a0d5378a2750490e0fe3f761f7323bb0d":[9,3,0,0,0,1885,4],
 "classMR_1_1VertCoordsDiff.html#a10627d0b3cb91c58fabd235dc82ad3c3":[9,3,0,0,0,1885,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX154 =
 "classMR_1_1VoxelBitSet.html#a03fb70ad5a6a7097025da473f579f813":[9,3,0,0,0,1904,36],
 "classMR_1_1VoxelBitSet.html#a0e6d9e63fd820f011128ae68335a4bdb":[9,3,0,0,0,1904,1],
 "classMR_1_1VoxelBitSet.html#a0fd100d4a9c240e755699c34a4177e83":[9,3,0,0,0,1904,27],
-"classMR_1_1VoxelBitSet.html#a12840dde980a3d21bff449fcab13815e":[9,3,0,0,0,1904,22],
-"classMR_1_1VoxelBitSet.html#a17bcdd946c29440f8bfd93f835ffa18f":[9,3,0,0,0,1904,23]
+"classMR_1_1VoxelBitSet.html#a12840dde980a3d21bff449fcab13815e":[9,3,0,0,0,1904,22]
 };

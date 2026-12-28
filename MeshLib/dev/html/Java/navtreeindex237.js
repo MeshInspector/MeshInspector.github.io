@@ -1,5 +1,6 @@
 var NAVTREEINDEX237 =
 {
+"classmeshlib_1_1std__vector__MR__EdgeId.html#ab670e8301d85edf8929fba13b78c602f":[9,6,1,0,0,1336,4],
 "classmeshlib_1_1std__vector__MR__EdgeId.html#ab994def85f8cdcc53faa231beb060751":[9,6,0,0,0,1336,5],
 "classmeshlib_1_1std__vector__MR__EdgeId.html#ab994def85f8cdcc53faa231beb060751":[9,6,1,0,0,1336,5],
 "classmeshlib_1_1std__vector__MR__EdgeId.html#ad278afabe6fb5af0c34b7662e7732aac":[9,6,0,0,0,1336,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX237 =
 "classmeshlib_1_1std__vector__MR__EdgeTri.html#acb9c9718391f63c785ed6c81bdd50443":[9,6,1,0,0,1341,12],
 "classmeshlib_1_1std__vector__MR__EdgeTri.html#acc7421bcb9354e9328b7d443ac462f51":[9,6,0,0,0,1341,14],
 "classmeshlib_1_1std__vector__MR__EdgeTri.html#acc7421bcb9354e9328b7d443ac462f51":[9,6,1,0,0,1341,14],
-"classmeshlib_1_1std__vector__MR__EdgeTri.html#ad02cf141381d91dec9154b3eee9397d7":[9,6,0,0,0,1341,20],
-"classmeshlib_1_1std__vector__MR__EdgeTri.html#ad02cf141381d91dec9154b3eee9397d7":[9,6,1,0,0,1341,20]
+"classmeshlib_1_1std__vector__MR__EdgeTri.html#ad02cf141381d91dec9154b3eee9397d7":[9,6,0,0,0,1341,20]
 };

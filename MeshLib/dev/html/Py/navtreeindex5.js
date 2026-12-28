@@ -1,5 +1,6 @@
 var NAVTREEINDEX5 =
 {
+"classmrmeshpy_1_1BasinVolumeCalculator.html#a86ca8abd91c6b6233aa0a8d19c0eb355":[9,1,1,0,2,48,3],
 "classmrmeshpy_1_1BasinVolumeCalculator.html#affe11b57e51dde09dd3a5f04cae674b4":[9,1,0,0,2,48,0],
 "classmrmeshpy_1_1BasinVolumeCalculator.html#affe11b57e51dde09dd3a5f04cae674b4":[9,1,1,0,2,48,0],
 "classmrmeshpy_1_1BendContoursAlongCurveParams.html":[9,1,0,0,2,49],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "classmrmeshpy_1_1BooleanParameters.html#a2ebd1500cc5e0a163666201bba2c116b":[9,1,1,0,2,69,8],
 "classmrmeshpy_1_1BooleanParameters.html#a2f4534ad6d0f0f0658ec49cfaa5d2b40":[9,1,0,0,2,69,9],
 "classmrmeshpy_1_1BooleanParameters.html#a2f4534ad6d0f0f0658ec49cfaa5d2b40":[9,1,1,0,2,69,9],
-"classmrmeshpy_1_1BooleanParameters.html#a389a3e051bec0c6ec89b266112e1b49a":[9,1,0,0,2,69,14],
-"classmrmeshpy_1_1BooleanParameters.html#a389a3e051bec0c6ec89b266112e1b49a":[9,1,1,0,2,69,14]
+"classmrmeshpy_1_1BooleanParameters.html#a389a3e051bec0c6ec89b266112e1b49a":[9,1,0,0,2,69,14]
 };

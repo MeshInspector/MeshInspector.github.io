@@ -1,5 +1,6 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1FittedSmoothSurface.html":[9,3,0,0,0,1257],
 "classMR_1_1FittedSmoothSurface.html#a0e1dfafc1d9a487fccb1bebcf93fdbe2":[9,3,0,0,0,1257,5],
 "classMR_1_1FittedSmoothSurface.html#a839adb01daddce3a927df3b84e35e43b":[9,3,0,0,0,1257,8],
 "classMR_1_1FittedSmoothSurface.html#a96a1bbe1aee0565aa1057bd7848484b1":[9,3,0,0,0,1257,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1GcodeProcessor.html#a7fb5dbc00deba46a6aa0bb7d7f1660c2":[9,3,0,0,0,1270,8],
 "classMR_1_1GcodeProcessor.html#aa43ad6e1996958dc51c4ac7238801c02":[9,3,0,0,0,1270,2],
 "classMR_1_1GcodeProcessor.html#ab1974efa77013a98d129e57c13b173e7":[9,3,0,0,0,1270,5],
-"classMR_1_1GcodeSave.html":[9,3,0,0,0,1271],
-"classMR_1_1GcodeSave.html#a03dfde257edc0cfe7b4f2dc3ad309ed4":[9,3,0,0,0,1271,1]
+"classMR_1_1GcodeSave.html":[9,3,0,0,0,1271]
 };
