@@ -1,5 +1,13 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#aa8200aa3ad605ff04ee257334721e45f":[9,0,1,0,1,18,1,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceParams.html#aa8200aa3ad605ff04ee257334721e45f":[9,0,2,0,1,7,1,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html":[9,0,1,0,1,18,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html":[9,0,2,0,1,7,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1c78e55a9990e6cbd07c33abe73a74ea":[9,0,1,0,1,18,2,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1c78e55a9990e6cbd07c33abe73a74ea":[9,0,2,0,1,7,2,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1e95c8b54a2ebd5b21a285d50c85255c":[9,0,1,0,1,18,2,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1e95c8b54a2ebd5b21a285d50c85255c":[9,0,2,0,1,7,2,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html":[9,0,1,0,1,18,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html":[9,0,2,0,1,7,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html#a4c52dc063bae4dcacd4b598c59cc3be2":[9,0,1,0,1,18,3,2],
@@ -241,13 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1Image.html":[9,0,0,17,1],
 "structMR_1_1Image.html":[9,0,0,19,322],
 "structMR_1_1ImproveSamplingSettings.html":[9,0,0,19,323],
-"structMR_1_1InSphere.html":[9,0,0,19,400],
-"structMR_1_1InSphereSearchSettings.html":[9,0,0,19,399],
-"structMR_1_1InflateSettings.html":[9,0,0,19,501],
-"structMR_1_1InterpolateScalarsParams.html":[9,0,0,19,499],
-"structMR_1_1InterruptCloseListener.html":[9,0,0,19,857],
-"structMR_1_1IntersectionPrecomputes.html":[9,0,0,1,19],
-"structMR_1_1IntersectionPrecomputes.html":[9,0,0,19,380],
-"structMR_1_1IntersectionPrecomputes.html#a1e89bb11cf7c4693e1c8839963994a08":[9,0,0,1,19,3],
-"structMR_1_1IntersectionPrecomputes.html#a1e89bb11cf7c4693e1c8839963994a08":[9,0,0,19,380,3]
+"structMR_1_1InSphere.html":[9,0,0,19,400]
 };

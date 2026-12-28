@@ -182,7 +182,7 @@ Static Protected Attributes</h2></td></tr>
 
   Unsigned : unsigned distance, useful for bidirectional `Shell` offset
 
-  OpenVDB : sign detection from OpenVDB library, which is good and fast if input geometry is closed
+  OpenVDB : sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored, and internal cavities are considered inside
 
   ProjectionNormal : the sign is determined based on pseudonormal in closest mesh point (unsafe in case of self-intersections)
 
@@ -194,7 +194,8 @@ this mode does NOT have CUDA acceleration at this moment
   WindingRule : old name of OddCrossings
 
   HoleWindingRule : computes robust winding number generalization with support of holes and self-intersections in mesh,
-it is the slowest sign detection mode, but it CAN be accelerated with CUDA if this mode activated e.g. in OffsetParameters.fwn
+it is the slowest mode for finding the sign in one point, but in offsets the signs of whole blocks of voxels are found at once, which is much faster;
+it CAN be accelerated with CUDA if this mode activated e.g. in OffsetParameters.fwn
 </pre> </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="aee34db6ae05e5ab1cb46da0ff2622036" name="aee34db6ae05e5ab1cb46da0ff2622036"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#aee34db6ae05e5ab1cb46da0ff2622036">&#9670;&#160;</a></span>__new__()</h2>

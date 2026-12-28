@@ -489,8 +489,8 @@ Additional Inherited Members</h2></td></tr>
 </div><div class="memdoc">
 <pre class="fragment">makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels,
 which is the subdivided copy of the input mesh if \\ref preSubdivide is on; it is called only if the windings are required.
-If it is not specified, then default FastWindingNumber is used in OffsetMode::Smooth,
-and in other modes the windings are computed on CPU, for whole blocks of voxels where possible
+If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible,
+and it is faster than CUDA in OffsetMode::Smooth
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstRebuildMeshSettings.html#a9b2fa60f20703ad8fe03707b9a1396d1">mrmeshpy.ConstRebuildMeshSettings</a>.</p>
 
@@ -516,8 +516,8 @@ and in other modes the windings are computed on CPU, for whole blocks of voxels 
 </div><div class="memdoc">
 <pre class="fragment">makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels,
 which is the subdivided copy of the input mesh if \\ref preSubdivide is on; it is called only if the windings are required.
-If it is not specified, then default FastWindingNumber is used in OffsetMode::Smooth,
-and in other modes the windings are computed on CPU, for whole blocks of voxels where possible
+If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible,
+and it is faster than CUDA in OffsetMode::Smooth
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1ConstRebuildMeshSettings.html#a9b2fa60f20703ad8fe03707b9a1396d1">mrmeshpy.ConstRebuildMeshSettings</a>.</p>
 

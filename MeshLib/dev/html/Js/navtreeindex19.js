@@ -1,5 +1,6 @@
 var NAVTREEINDEX19 =
 {
+"classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a7843c852c698ec07b6fe3a39c625e710":[9,4,1,0,74,0],
 "classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a8760074dd8a9ee063c817ce5e7098680":[9,4,1,0,74,3],
 "classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#aab441f2ede62d63300dac31e38489955":[9,4,1,0,74,2],
 "classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#aee3f80dc34f9c6608ca0dd52cfaaf19e":[9,4,1,0,74,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX19 =
 "classBendContoursAlongCurveParams.html":[9,4,1,0,67],
 "classBendContoursAlongCurveParams.html#a0ec3dfc28595857694a6c46b026dcddd":[9,4,1,0,67,7],
 "classBendContoursAlongCurveParams.html#a3049717f57257f86e885cadecb264e46":[9,4,1,0,67,4],
-"classBendContoursAlongCurveParams.html#a3520920c56f179729c93ff74a83f0ce6":[9,4,1,0,67,6],
-"classBendContoursAlongCurveParams.html#a6e6002a4b414a5020e3679d5e944daed":[9,4,1,0,67,5]
+"classBendContoursAlongCurveParams.html#a3520920c56f179729c93ff74a83f0ce6":[9,4,1,0,67,6]
 };

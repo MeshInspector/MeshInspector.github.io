@@ -493,6 +493,7 @@ var hierarchy =
     [ "MR::detail::FuncCallHelper", "classMR_1_1detail_1_1FuncCallHelper.html", null ],
     [ "MR::FunctionRef< F >", "classMR_1_1FunctionRef.html", null ],
     [ "MR::FunctionRef< R(Args...)>", "classMR_1_1FunctionRef_3_01R_07Args_8_8_8_08_4.html", null ],
+    [ "MR::FunctionVolumeToSparseGridParams", "structMR_1_1FunctionVolumeToSparseGridParams.html", null ],
     [ "MR::GcodeProcessor", "classMR_1_1GcodeProcessor.html", null ],
     [ "MR::GcodeToolsLibrary", "classMR_1_1GcodeToolsLibrary.html", null ],
     [ "MR::GCommand", "structMR_1_1GCommand.html", null ],

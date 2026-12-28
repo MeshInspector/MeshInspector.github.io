@@ -60,5 +60,6 @@ var searchData=
   ['freeformbestfit_57',['FreeFormBestFit',['../structmeshlib_1_1FreeFormBestFit.html',1,'meshlib']]],
   ['freeformdeformer_58',['FreeFormDeformer',['../structmeshlib_1_1FreeFormDeformer.html',1,'meshlib']]],
   ['functionvolume_59',['FunctionVolume',['../structmeshlib_1_1FunctionVolume.html',1,'meshlib']]],
-  ['functionvolumeu8_60',['FunctionVolumeU8',['../structmeshlib_1_1FunctionVolumeU8.html',1,'meshlib']]]
+  ['functionvolumetosparsegridparams_60',['FunctionVolumeToSparseGridParams',['../structmeshlib_1_1FunctionVolumeToSparseGridParams.html',1,'meshlib']]],
+  ['functionvolumeu8_61',['FunctionVolumeU8',['../structmeshlib_1_1FunctionVolumeU8.html',1,'meshlib']]]
 ];

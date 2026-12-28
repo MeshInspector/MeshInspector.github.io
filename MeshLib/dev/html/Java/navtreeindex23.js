@@ -1,5 +1,6 @@
 var NAVTREEINDEX23 =
 {
+"classmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a6272edc640e392f4f4bc4b09c6c87eb7":[9,6,0,0,0,148,11],
 "classmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a6272edc640e392f4f4bc4b09c6c87eb7":[9,6,1,0,0,148,11],
 "classmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a69992ec457914df7de4b4900e126a09f":[9,6,0,0,0,148,14],
 "classmeshlib_1_1Buffer__MR__UndirectedEdgeId.html#a69992ec457914df7de4b4900e126a09f":[9,6,1,0,0,148,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX23 =
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a798d09c025e35d050e34c27fa70a9755":[9,6,0,0,0,154,0],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a798d09c025e35d050e34c27fa70a9755":[9,6,1,0,0,154,0],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a873eaa2d1bc41ea68fb7b411213ffaa0":[9,6,0,0,0,154,3],
-"classmeshlib_1_1CameraPointsTriangulationSettings.html#a873eaa2d1bc41ea68fb7b411213ffaa0":[9,6,1,0,0,154,3],
-"classmeshlib_1_1CameraPointsTriangulationSettings.html#a8f2602ffe978be9b5a1c566696ed6e6d":[9,6,0,0,0,154,1]
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a873eaa2d1bc41ea68fb7b411213ffaa0":[9,6,1,0,0,154,3]
 };

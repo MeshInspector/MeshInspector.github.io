@@ -51,5 +51,6 @@ var searchData=
   ['freeformbestfit_48',['FreeFormBestFit',['../classFreeFormBestFit.html',1,'']]],
   ['freeformdeformer_49',['FreeFormDeformer',['../classFreeFormDeformer.html',1,'']]],
   ['functionvolume_50',['FunctionVolume',['../classFunctionVolume.html',1,'']]],
-  ['functionvolumeu8_51',['FunctionVolumeU8',['../classFunctionVolumeU8.html',1,'']]]
+  ['functionvolumetosparsegridparams_51',['FunctionVolumeToSparseGridParams',['../classFunctionVolumeToSparseGridParams.html',1,'']]],
+  ['functionvolumeu8_52',['FunctionVolumeU8',['../classFunctionVolumeU8.html',1,'']]]
 ];

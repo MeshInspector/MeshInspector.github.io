@@ -1,5 +1,12 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1Box.html#aaf1adb5092614a393a700bbe12b08af5":[9,0,0,0,2,0,32],
+"structMR_1_1Box.html#aaf8c494ec86f9a6ef904299b78f1cc23":[9,0,0,0,2,0,29],
+"structMR_1_1Box.html#ab2891378a0b4fbbe5df3843bcd81c3b8":[9,0,0,0,2,0,30],
+"structMR_1_1Box.html#ab72759c3d199697fa09474bba5c5284c":[9,0,0,0,2,0,4],
+"structMR_1_1Box.html#aba9d01a2283f33ef63e5d1cb49a6b84a":[9,0,0,0,2,0,25],
+"structMR_1_1Box.html#abed683751e55c40fd8fdaf88da2fb35d":[9,0,0,0,2,0,26],
+"structMR_1_1Box.html#acc1e8e06848f35838481ee10e0308cda":[9,0,0,0,2,0,35],
 "structMR_1_1Box.html#acd003ee915daffe1dccdfe6bec573abc":[9,0,0,0,2,0,23],
 "structMR_1_1Box.html#ad11edd7dcd9aece9bebc0a2c388015b5":[9,0,0,0,2,0,33],
 "structMR_1_1Box.html#ad7f75d672fee1cd837085bd09be3c66e":[9,0,0,0,2,0,10],
@@ -213,7 +220,7 @@ var NAVTREEINDEX67 =
 "structMR_1_1DivideMeshWithPlaneParams.html":[9,0,0,19,372],
 "structMR_1_1DividePointCloudOptionalOutput.html":[9,0,0,19,477],
 "structMR_1_1DividePolylineParameters.html":[9,0,0,19,496],
-"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,960],
+"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,961],
 "structMR_1_1DracoSaveOptions.html":[9,0,0,19,96],
 "structMR_1_1DragDropListener.html":[9,0,0,19,853],
 "structMR_1_1DragEndListener.html":[9,0,0,19,843],
@@ -242,12 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1EndMillTool.html":[9,0,0,19,234],
 "structMR_1_1FaceDistancesSettings.html":[9,0,0,19,237],
 "structMR_1_1FaceFace.html":[9,0,0,1,16],
-"structMR_1_1FaceFace.html#a8e856ba4f380bb43a7a4efe0f1dc02bc":[9,0,0,1,16,1],
-"structMR_1_1FaceFace.html#aac1640b55181a52faa6f79daa23d8a7c":[9,0,0,1,16,2],
-"structMR_1_1FaceFace.html#ac3a31b47e7baa47611ea150254a49fe3":[9,0,0,1,16,0],
-"structMR_1_1FaceFace.html#aec8e3edd8159870a77814db603ba8c5d":[9,0,0,1,16,3],
-"structMR_1_1FaceFace.html#aee3dbbcbddd14dd0707a78411581d0fc":[9,0,0,1,16,4],
-"structMR_1_1FaceFaceFace.html":[9,0,0,19,568],
-"structMR_1_1FaceSoup.html":[9,0,0,19,238],
-"structMR_1_1FanRecord.html":[9,0,0,19,349]
+"structMR_1_1FaceFace.html#a8e856ba4f380bb43a7a4efe0f1dc02bc":[9,0,0,1,16,1]
 };

@@ -3,6 +3,7 @@ var MRVDBConversions_8h =
     [ "MR::doubleOffsetVdb", "group__GeneralGroup.html#gada6e456e0254afe0a4e3b27340ea954e", null ],
     [ "MR::evalGridMinMax", "group__GeneralGroup.html#ga94d477279ed0c657b4d73b456a337b32", null ],
     [ "MR::floatGridToVdbVolume", "group__GeneralGroup.html#ga6990fc5bf97c16d19053123be5959798", null ],
+    [ "MR::functionVolumeToSparseGrid", "group__GeneralGroup.html#gac2d723c4410e93641cf7465be8394c30", null ],
     [ "MR::functionVolumeToVdbVolume", "group__GeneralGroup.html#ga429c9f6983e751443e9721e975118b55", null ],
     [ "MR::gridToMesh", "group__GeneralGroup.html#ga20712a4b4032d882983c9d134ade6d78", null ],
     [ "MR::gridToMesh", "group__GeneralGroup.html#ga429e5d94fa25dc1813e13a703829c3a4", null ],

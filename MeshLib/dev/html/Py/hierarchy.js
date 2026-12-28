@@ -60,6 +60,9 @@ var hierarchy =
     [ "mrmeshpy.Const_func_bool_from_Vector3_float_MeshOrPoints_ProjectionResult", "classmrmeshpy_1_1Const__func__bool__from__Vector3__float__MeshOrPoints__ProjectionResult.html", [
       [ "mrmeshpy.func_bool_from_Vector3_float_MeshOrPoints_ProjectionResult", "classmrmeshpy_1_1func__bool__from__Vector3__float__MeshOrPoints__ProjectionResult.html", null ]
     ] ],
+    [ "mrmeshpy.Const_func_bool_from_Vector3_int_int", "classmrmeshpy_1_1Const__func__bool__from__Vector3__int__int.html", [
+      [ "mrmeshpy.func_bool_from_Vector3_int_int", "classmrmeshpy_1_1func__bool__from__Vector3__int__int.html", null ]
+    ] ],
     [ "mrmeshpy.Const_func_CurvePoint_from_float", "classmrmeshpy_1_1Const__func__CurvePoint__from__float.html", [
       [ "mrmeshpy.func_CurvePoint_from_float", "classmrmeshpy_1_1func__CurvePoint__from__float.html", null ]
     ] ],
@@ -2073,6 +2076,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstFunctionVolume", "classmrmeshpy_1_1ConstFunctionVolume.html", [
       [ "mrmeshpy.FunctionVolume", "classmrmeshpy_1_1FunctionVolume.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstFunctionVolumeToSparseGridParams", "classmrmeshpy_1_1ConstFunctionVolumeToSparseGridParams.html", [
+      [ "mrmeshpy.FunctionVolumeToSparseGridParams", "classmrmeshpy_1_1FunctionVolumeToSparseGridParams.html", null ]
     ] ],
     [ "mrmeshpy.ConstFunctionVolumeU8", "classmrmeshpy_1_1ConstFunctionVolumeU8.html", [
       [ "mrmeshpy.FunctionVolumeU8", "classmrmeshpy_1_1FunctionVolumeU8.html", null ]

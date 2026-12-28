@@ -1040,6 +1040,9 @@ var hierarchy =
       [ "MR.Const_FunctionVolume", "classMR_1_1Const__FunctionVolume.html", [
         [ "MR.FunctionVolume", "classMR_1_1FunctionVolume.html", null ]
       ] ],
+      [ "MR.Const_FunctionVolumeToSparseGridParams", "classMR_1_1Const__FunctionVolumeToSparseGridParams.html", [
+        [ "MR.FunctionVolumeToSparseGridParams", "classMR_1_1FunctionVolumeToSparseGridParams.html", null ]
+      ] ],
       [ "MR.Const_FunctionVolumeU8", "classMR_1_1Const__FunctionVolumeU8.html", [
         [ "MR.FunctionVolumeU8", "classMR_1_1FunctionVolumeU8.html", null ]
       ] ],
@@ -4092,6 +4095,7 @@ var hierarchy =
       [ "MR.Const_FreeFormBestFit", "classMR_1_1Const__FreeFormBestFit.html", null ],
       [ "MR.Const_FreeFormDeformer", "classMR_1_1Const__FreeFormDeformer.html", null ],
       [ "MR.Const_FunctionVolume", "classMR_1_1Const__FunctionVolume.html", null ],
+      [ "MR.Const_FunctionVolumeToSparseGridParams", "classMR_1_1Const__FunctionVolumeToSparseGridParams.html", null ],
       [ "MR.Const_FunctionVolumeU8", "classMR_1_1Const__FunctionVolumeU8.html", null ],
       [ "MR.Const_GCommand", "classMR_1_1Const__GCommand.html", null ],
       [ "MR.Const_GcodeProcessor", "classMR_1_1Const__GcodeProcessor.html", null ],

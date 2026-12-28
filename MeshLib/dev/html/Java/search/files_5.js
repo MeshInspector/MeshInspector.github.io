@@ -70,5 +70,6 @@ var searchData=
   ['freeformdeformer_2ejava_67',['FreeFormDeformer.java',['../FreeFormDeformer_8java.html',1,'']]],
   ['functions_2ejava_68',['Functions.java',['../Functions_8java.html',1,'']]],
   ['functionvolume_2ejava_69',['FunctionVolume.java',['../FunctionVolume_8java.html',1,'']]],
-  ['functionvolumeu8_2ejava_70',['FunctionVolumeU8.java',['../FunctionVolumeU8_8java.html',1,'']]]
+  ['functionvolumetosparsegridparams_2ejava_70',['FunctionVolumeToSparseGridParams.java',['../FunctionVolumeToSparseGridParams_8java.html',1,'']]],
+  ['functionvolumeu8_2ejava_71',['FunctionVolumeU8.java',['../FunctionVolumeU8_8java.html',1,'']]]
 ];

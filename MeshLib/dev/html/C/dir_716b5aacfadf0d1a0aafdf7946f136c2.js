@@ -138,6 +138,7 @@ var dir_716b5aacfadf0d1a0aafdf7946f136c2 =
     [ "std_function_bool_from_const_MR_MeshProjectionResult_ref.h", "std__function__bool__from__const__MR__MeshProjectionResult__ref_8h.html", "std__function__bool__from__const__MR__MeshProjectionResult__ref_8h" ],
     [ "std_function_bool_from_const_MR_Object_ref.h", "std__function__bool__from__const__MR__Object__ref_8h.html", "std__function__bool__from__const__MR__Object__ref_8h" ],
     [ "std_function_bool_from_const_MR_Vector3f_ref_MR_MeshOrPoints_ProjectionResult_ref.h", "std__function__bool__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref_8h.html", "std__function__bool__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref_8h" ],
+    [ "std_function_bool_from_const_MR_Vector3i_ref_int.h", "std__function__bool__from__const__MR__Vector3i__ref__int_8h.html", "std__function__bool__from__const__MR__Vector3i__ref__int_8h" ],
     [ "std_function_bool_from_const_std_shared_ptr_MR_HistoryAction_ref.h", "std__function__bool__from__const__std__shared__ptr__MR__HistoryAction__ref_8h.html", "std__function__bool__from__const__std__shared__ptr__MR__HistoryAction__ref_8h" ],
     [ "std_function_bool_from_float.h", "std__function__bool__from__float_8h.html", "std__function__bool__from__float_8h" ],
     [ "std_function_bool_from_MR_EdgeId.h", "std__function__bool__from__MR__EdgeId_8h.html", "std__function__bool__from__MR__EdgeId_8h" ],

@@ -609,6 +609,7 @@ var annotated_dup =
       [ "FreeFormDeformer", "classMR_1_1FreeFormDeformer.html", "classMR_1_1FreeFormDeformer" ],
       [ "FunctionRef", "classMR_1_1FunctionRef.html", null ],
       [ "FunctionRef< R(Args...)>", "classMR_1_1FunctionRef_3_01R_07Args_8_8_8_08_4.html", "classMR_1_1FunctionRef_3_01R_07Args_8_8_8_08_4" ],
+      [ "FunctionVolumeToSparseGridParams", "structMR_1_1FunctionVolumeToSparseGridParams.html", "structMR_1_1FunctionVolumeToSparseGridParams" ],
       [ "GcodeProcessor", "classMR_1_1GcodeProcessor.html", "classMR_1_1GcodeProcessor" ],
       [ "GcodeToolsLibrary", "classMR_1_1GcodeToolsLibrary.html", "classMR_1_1GcodeToolsLibrary" ],
       [ "GCommand", "structMR_1_1GCommand.html", "structMR_1_1GCommand" ],

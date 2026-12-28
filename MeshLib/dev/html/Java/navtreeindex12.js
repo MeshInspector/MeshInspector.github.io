@@ -1,5 +1,6 @@
 var NAVTREEINDEX12 =
 {
+"classmeshlib_1_1AngleMeasurementObject.html#ac355f1e3219b799746247699702e4ab9":[9,6,0,0,0,65,114],
 "classmeshlib_1_1AngleMeasurementObject.html#ac355f1e3219b799746247699702e4ab9":[9,6,1,0,0,65,114],
 "classmeshlib_1_1AngleMeasurementObject.html#ac90c69fec747795f8c2ecfdeb783d500":[9,6,0,0,0,65,108],
 "classmeshlib_1_1AngleMeasurementObject.html#ac90c69fec747795f8c2ecfdeb783d500":[9,6,1,0,0,65,108],
@@ -248,6 +249,5 @@ var NAVTREEINDEX12 =
 "classmeshlib_1_1BMap__MR__NodeId__MR__NodeId.html#a2a70615956d8ebd57324bedc2e4cf8e4":[9,6,0,0,0,99,5],
 "classmeshlib_1_1BMap__MR__NodeId__MR__NodeId.html#a2a70615956d8ebd57324bedc2e4cf8e4":[9,6,1,0,0,99,5],
 "classmeshlib_1_1BMap__MR__NodeId__MR__NodeId.html#a62e4147c6f3c9775c365b32714b3d7d6":[9,6,0,0,0,99,1],
-"classmeshlib_1_1BMap__MR__NodeId__MR__NodeId.html#a62e4147c6f3c9775c365b32714b3d7d6":[9,6,1,0,0,99,1],
-"classmeshlib_1_1BMap__MR__NodeId__MR__NodeId.html#a7efd1d7d276ece9dfc44d080c0ddd5b0":[9,6,0,0,0,99,2]
+"classmeshlib_1_1BMap__MR__NodeId__MR__NodeId.html#a62e4147c6f3c9775c365b32714b3d7d6":[9,6,1,0,0,99,1]
 };

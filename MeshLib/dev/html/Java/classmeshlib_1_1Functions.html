@@ -3234,6 +3234,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:aed90933382e5e13aa974156f90a38798" id="r_aed90933382e5e13aa974156f90a38798"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1SimpleVolumeMinMax.html">meshlib.SimpleVolumeMinMax</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aed90933382e5e13aa974156f90a38798">vdbVolumeToSimpleVolumeNorm</a> (<a class="el" href="classmeshlib_1_1VdbVolume.html">meshlib.VdbVolume</a> vdbVolume, <a class="el" href="classmeshlib_1_1Box3i.html">meshlib.Box3i</a> activeBox, <a class="el" href="classmeshlib_1_1Box1f.html">meshlib.Box1f</a> sourceScale, <a class="el" href="classmeshlib_1_1std__function__bool__from__float.html">meshlib.std_function_bool_from_float</a> cb)</td></tr>
 <tr class="memitem:af8b122c8ff1aab4ae28b46bdf29688e8" id="r_af8b122c8ff1aab4ae28b46bdf29688e8"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1SimpleVolumeMinMaxU16.html">meshlib.SimpleVolumeMinMaxU16</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af8b122c8ff1aab4ae28b46bdf29688e8">vdbVolumeToSimpleVolumeU16</a> (<a class="el" href="classmeshlib_1_1VdbVolume.html">meshlib.VdbVolume</a> vdbVolume, <a class="el" href="classmeshlib_1_1Box3i.html">meshlib.Box3i</a> activeBox, <a class="el" href="classmeshlib_1_1Box1f.html">meshlib.Box1f</a> sourceScale, <a class="el" href="classmeshlib_1_1std__function__bool__from__float.html">meshlib.std_function_bool_from_float</a> cb)</td></tr>
 <tr class="memitem:ae1ec605e22890ffc65e95630d6a99426" id="r_ae1ec605e22890ffc65e95630d6a99426"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae1ec605e22890ffc65e95630d6a99426">gridToMesh_const_MR_FloatGrid_ref</a> (<a class="el" href="classmeshlib_1_1FloatGrid.html">meshlib.FloatGrid</a> grid, <a class="el" href="classmeshlib_1_1GridToMeshSettings.html">meshlib.GridToMeshSettings</a> settings)</td></tr>
+<tr class="memitem:aef1d482db0a96d94d271296a4dc1ab97" id="r_aef1d482db0a96d94d271296a4dc1ab97"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1FloatGrid.html">meshlib.FloatGrid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aef1d482db0a96d94d271296a4dc1ab97">functionVolumeToSparseGrid</a> (<a class="el" href="classmeshlib_1_1FunctionVolume.html">meshlib.FunctionVolume</a> <a class="el" href="#a428ae750128dbf7663e6a6e9e9a3cf82">volume</a>, <a class="el" href="classmeshlib_1_1FunctionVolumeToSparseGridParams.html">meshlib.FunctionVolumeToSparseGridParams</a> params)</td></tr>
 <tr class="memitem:a94a67aa357136526491e14d4880bb49e" id="r_a94a67aa357136526491e14d4880bb49e"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a94a67aa357136526491e14d4880bb49e">gridToMesh_MR_FloatGrid_rvalue_ref</a> (<a class="el" href="classmeshlib_1_1FloatGrid.html">meshlib.FloatGrid</a> grid, <a class="el" href="classmeshlib_1_1GridToMeshSettings.html">meshlib.GridToMeshSettings</a> settings)</td></tr>
 <tr class="memitem:a72c82a93f21a8c3da645428b92acde8f" id="r_a72c82a93f21a8c3da645428b92acde8f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a72c82a93f21a8c3da645428b92acde8f">makeSignedByWindingNumber</a> (<a class="el" href="classmeshlib_1_1FloatGrid.html">meshlib.FloatGrid</a> grid, <a class="el" href="classmeshlib_1_1Vector3f.html">meshlib.Vector3f</a> voxelSize, <a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> refMesh, <a class="el" href="classmeshlib_1_1MakeSignedByWindingNumberSettings.html">meshlib.MakeSignedByWindingNumberSettings</a> settings)</td></tr>
 <tr class="memitem:a2e531f23451c1e0b0bc7ff294d877eed" id="r_a2e531f23451c1e0b0bc7ff294d877eed"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2e531f23451c1e0b0bc7ff294d877eed">doubleOffsetVdb</a> (<a class="el" href="classmeshlib_1_1MeshPart.html">meshlib.MeshPart</a> mp, <a class="el" href="classmeshlib_1_1DoubleOffsetSettings.html">meshlib.DoubleOffsetSettings</a> settings)</td></tr>
@@ -43620,6 +43621,37 @@ Trivial fill with smooth</div></div>
 
 </div>
 </div>
+<a id="aef1d482db0a96d94d271296a4dc1ab97" name="aef1d482db0a96d94d271296a4dc1ab97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aef1d482db0a96d94d271296a4dc1ab97">&#9670;&#160;</a></span>functionVolumeToSparseGrid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1FloatGrid.html">meshlib.FloatGrid</a> meshlib.Functions.functionVolumeToSparseGrid </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1FunctionVolume.html">meshlib.FunctionVolume</a></td>          <td class="paramname"><span class="paramname"><em>volume</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1FunctionVolumeToSparseGridParams.html">meshlib.FunctionVolumeToSparseGridParams</a></td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>computes the values of the volume in parallel, and makes a grid from them, where every block of 8x8x8 voxels with the same value is stored as one tile, which is not active if that value is equal to the background </p><dl class="section return"><dt>Returns</dt><dd>empty pointer if the operation was canceled by params.cb Generated from function <span class="tt">MR::functionVolumeToSparseGrid</span>.</dd></dl>
+<p>Calls <span class="tt">MR_functionVolumeToSparseGrid()</span>. </p>
+
+</div>
+</div>
 <a id="a52bac3f67869030502c37392ed9428bb" name="a52bac3f67869030502c37392ed9428bb"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a52bac3f67869030502c37392ed9428bb">&#9670;&#160;</a></span>functionVolumeToVdbVolume()</h2>
 
@@ -58792,7 +58824,7 @@ All new faces should be parallel to given direction It is measured in squared le
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Offsets mesh by converting it to distance field in voxels using OpenVDB library, signDetectionMode = Unsigned(from OpenVDB) | OpenVDB | HoleWindingRule, and then converts back using OpenVDB library (dual marching cubes), so result mesh is always closed Generated from function <span class="tt">MR::offsetMesh</span>.</p>
+<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if <a class="el" href="classmeshlib_1_1SignDetectionMode.html#a3490691b7f9fe65b2c01aeeaeff27dcb">SignDetectionMode.OpenVDB</a> or our implementation otherwise), signDetectionMode = Unsigned | OpenVDB | HoleWindingRule, and then converts back using OpenVDB library (dual marching cubes), so result mesh is always closed Generated from function <span class="tt">MR::offsetMesh</span>.</p>
 <p>Calls <span class="tt">MR_offsetMesh()</span>. The C++ function returns <span class="tt">expected&lt;MR::Mesh, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>

@@ -1,5 +1,7 @@
 var NAVTREEINDEX48 =
 {
+"structmeshlib_1_1DetectTunnelSettings.html#ada1c841ef16665bbd89168433efc6615":[9,5,0,0,0,267,0],
+"structmeshlib_1_1DetectTunnelSettings.html#ada1c841ef16665bbd89168433efc6615":[9,5,1,0,0,254,0],
 "structmeshlib_1_1DetectTunnelSettings.html#ae282a833e3de9f44da4d503cfe6f83ba":[9,5,0,0,0,267,13],
 "structmeshlib_1_1DetectTunnelSettings.html#ae282a833e3de9f44da4d503cfe6f83ba":[9,5,1,0,0,254,13],
 "structmeshlib_1_1DetectTunnelSettings.html#afe7278fd11283dbc8f6095a5c81e0ab4":[9,5,0,0,0,267,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX48 =
 "structmeshlib_1_1DistanceMap.html#a1c1ac6c2899e58c2a35f85afddbac420":[9,5,0,0,0,276,4],
 "structmeshlib_1_1DistanceMap.html#a1c1ac6c2899e58c2a35f85afddbac420":[9,5,1,0,0,263,4],
 "structmeshlib_1_1DistanceMap.html#a1dbb011416c5c8acf42b035aec529713":[9,5,0,0,0,276,7],
-"structmeshlib_1_1DistanceMap.html#a1dbb011416c5c8acf42b035aec529713":[9,5,1,0,0,263,7],
-"structmeshlib_1_1DistanceMap.html#a1ed8f91860faf8dbe9d71d544f2cdecd":[9,5,0,0,0,276,0],
-"structmeshlib_1_1DistanceMap.html#a1ed8f91860faf8dbe9d71d544f2cdecd":[9,5,1,0,0,263,0]
+"structmeshlib_1_1DistanceMap.html#a1dbb011416c5c8acf42b035aec529713":[9,5,1,0,0,263,7]
 };

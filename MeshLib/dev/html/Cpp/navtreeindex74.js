@@ -1,5 +1,13 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1ShrinkwrapParameters.html#a7e99b9b0dac6abe3e30c3f2f95b2c5d4":[9,0,0,9,11,1],
+"structMR_1_1Signal.html":[9,0,0,19,544],
+"structMR_1_1SignedDistanceToMeshOptions.html":[9,0,0,19,218],
+"structMR_1_1SignedDistanceToMeshResult.html":[9,0,0,1,31],
+"structMR_1_1SignedDistanceToMeshResult.html#ab2ab2feebc81103d19915755ccb48d23":[9,0,0,1,31,0],
+"structMR_1_1SignedProduct.html":[9,0,0,19,550],
+"structMR_1_1SimpleSegmentBdData.html":[9,0,0,19,546],
+"structMR_1_1SimpleSegmentData.html":[9,0,0,19,545],
 "structMR_1_1SimpleSegmentPolicy.html":[9,0,0,19,547],
 "structMR_1_1SimpleTimeRecord.html":[9,0,0,3,13],
 "structMR_1_1SimpleTimeRecord.html#a2baac0fd5930644e7eff1dcb301703ca":[9,0,0,3,13,1],
@@ -118,7 +126,7 @@ var NAVTREEINDEX74 =
 "structMR_1_1TouchpadZoomGestureEndListener.html":[9,0,0,19,873],
 "structMR_1_1TouchpadZoomGestureUpdateListener.html":[9,0,0,19,872],
 "structMR_1_1TransformControls_1_1VisualParams.html":[9,0,0,19,673],
-"structMR_1_1TransformVdbVolumeResult.html":[9,0,0,19,963],
+"structMR_1_1TransformVdbVolumeResult.html":[9,0,0,19,964],
 "structMR_1_1TransformedMesh.html":[9,0,0,19,364],
 "structMR_1_1TransparencyMode.html":[9,0,0,19,523],
 "structMR_1_1TriIntersectResult.html":[9,0,0,0,10,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#a527377df02e29b36c5f10ad87f1429f7":[9,0,1,0,1,54,2,0,0,2],
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#a527377df02e29b36c5f10ad87f1429f7":[9,0,2,0,1,35,0,0,0,2],
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#aadcd64668b09435111a72d6d930e8a76":[9,0,1,0,1,54,2,0,0,0],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#aadcd64668b09435111a72d6d930e8a76":[9,0,2,0,1,35,0,0,0,0],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#ad9e38d8846b1d30eae0a44704076f315":[9,0,1,0,1,54,2,0,0,3],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#ad9e38d8846b1d30eae0a44704076f315":[9,0,2,0,1,35,0,0,0,3],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html":[9,0,1,0,1,54,2,0,1],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html":[9,0,2,0,1,35,0,0,1],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#a419c2080df58d6e1bc2fa5d52d79c75d":[9,0,1,0,1,54,2,0,1,1],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#a419c2080df58d6e1bc2fa5d52d79c75d":[9,0,2,0,1,35,0,0,1,1],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#a4ffa9727b330021d13456e1ef6905bad":[9,0,1,0,1,54,2,0,1,2],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#a4ffa9727b330021d13456e1ef6905bad":[9,0,2,0,1,35,0,0,1,2]
+"structMR_1_1UI_1_1TestEngine_1_1Control_1_1TypedEntry.html#aadcd64668b09435111a72d6d930e8a76":[9,0,2,0,1,35,0,0,0,0]
 };

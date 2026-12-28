@@ -182,7 +182,7 @@ Quick Choice</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Input mesh  </th><th class="markdownTableHeadNone">Standard or Sharpening offset  </th><th class="markdownTableHeadNone">Smooth offset  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone">Closed, consistently oriented, without self-intersections  </td><td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone"><span class="tt">OpenVDB</span>  </td></tr>
+<td class="markdownTableBodyNone">Closed, consistently oriented, without self-intersections  </td><td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td></tr>
 <tr class="markdownTableRowEven">
 <td class="markdownTableBodyNone">Closed, with internal cavities to keep, without self-intersections  </td><td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td></tr>
 <tr class="markdownTableRowOdd">
@@ -199,7 +199,7 @@ Quick Choice</h1>
 <ul>
 <li>The default mode is <span class="tt">OpenVDB</span>. It is suitable for closed meshes only.</li>
 <li>To <b>shrink</b> a mesh with self-intersections or overlapping parts (negative offset), or to offset a mesh with large holes in any direction, <a class="el" href="#OffsetSignDetection_Shrink">heal it first</a>.</li>
-<li>If you have an NVIDIA GPU, <span class="tt">HoleWindingRule</span> <a class="el" href="#OffsetSignDetection_Cuda">with CUDA</a> is about as fast as the simpler modes.</li>
+<li>If you have an NVIDIA GPU, <span class="tt">HoleWindingRule</span> <a class="el" href="#OffsetSignDetection_Cuda">with CUDA</a> is about as fast as the simpler modes in Standard and Sharpening offsets.</li>
 </ul>
 <p>The same choice in C++: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRMesh_8h.html">MRMesh/MRMesh.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRMeshCollide_8h.html">MRMesh/MRMeshCollide.h</a>&gt;</span></div>
@@ -207,17 +207,16 @@ Quick Choice</h1>
 <div class="line"> </div>
 <div class="line"><a class="code hl_enumerationRef" href="./Cpp/group__GeneralGroup.html#ga03fba1fe0e5d6fe3c22dc41c9d57d309">MR::SignDetectionMode</a> chooseSignDetectionMode( <span class="keyword">const</span> <a class="code hl_structRef" href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a>&amp; <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a>, <a class="code hl_enumerationRef" href="./Cpp/group__GeneralGroup.html#gaaa631c02105f2a8fa6fe24c7873e8d98">MR::OffsetMode</a> mode )</div>
 <div class="line">{</div>
-<div class="line">    <span class="keywordflow">if</span> ( !<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a>.topology.isClosed() )</div>
-<div class="line">        <span class="keywordflow">return</span> MR::SignDetectionMode::HoleWindingRule; <span class="comment">// or Unsigned to get a shell around an open surface</span></div>
+<div class="line">    <span class="comment">// or Unsigned to get a shell around an open surface</span></div>
+<div class="line">    <span class="keywordflow">if</span> ( mode == MR::OffsetMode::Smooth || !<a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a>.topology.isClosed() )</div>
+<div class="line">        <span class="keywordflow">return</span> MR::SignDetectionMode::HoleWindingRule;</div>
 <div class="line"> </div>
 <div class="line">    <span class="comment">// passing nullptr stops the search at the first found collision</span></div>
 <div class="line">    <span class="keyword">const</span> <span class="keyword">auto</span> selfIntersecting = <a class="code hl_functionRef" href="./Cpp/group__AABBTreeGroup.html#ga8311349cbf854a8a56407def83e4342d">MR::findSelfCollidingTriangles</a>( <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a>, <span class="keyword">nullptr</span> );</div>
 <div class="line">    <span class="keywordflow">if</span> ( !selfIntersecting || *selfIntersecting )</div>
 <div class="line">        <span class="keywordflow">return</span> MR::SignDetectionMode::HoleWindingRule;</div>
 <div class="line"> </div>
-<div class="line">    <span class="keywordflow">return</span> mode == MR::OffsetMode::Smooth</div>
-<div class="line">        ? MR::SignDetectionMode::OpenVDB <span class="comment">// fills internal cavities, use HoleWindingRule to keep them</span></div>
-<div class="line">        : MR::SignDetectionMode::ProjectionNormal;</div>
+<div class="line">    <span class="keywordflow">return</span> MR::SignDetectionMode::ProjectionNormal;</div>
 <div class="line">}</div>
 <div class="ttc" id="aMRMeshCollide_8h_html"><div class="ttname"><a href="./Cpp/MRMeshCollide_8h.html">MRMeshCollide.h</a></div></div>
 <div class="ttc" id="aMRMesh_8h_html"><div class="ttname"><a href="./Cpp/MRMesh_8h.html">MRMesh.h</a></div></div>
@@ -227,7 +226,7 @@ Quick Choice</h1>
 <div class="ttc" id="agroup__GeneralGroup_html_gaaa631c02105f2a8fa6fe24c7873e8d98"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaaa631c02105f2a8fa6fe24c7873e8d98">MR::OffsetMode</a></div><div class="ttdeci">OffsetMode</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_gaf6739310dc9f9e21c461819ea47dc086"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a></div><div class="ttdeci">const std::shared_ptr&lt; const Mesh &gt; &amp; mesh() const</div></div>
 <div class="ttc" id="astructMR_1_1Mesh_html"><div class="ttname"><a href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a></div></div>
-</div><!-- fragment --><p> <a class="elRef" href="./Cpp/group__GeneralGroup.html#gaa920641fd86dd739a1409ad679445384">MR::rebuildMesh</a> makes the same choice by itself if <span class="tt">signMode</span> is <span class="tt">SignDetectionModeShort::Auto</span>. This check does not detect inside-out parts, or parts lying completely inside other parts.</p>
+</div><!-- fragment --><p> <a class="elRef" href="./Cpp/group__GeneralGroup.html#gaa920641fd86dd739a1409ad679445384">MR::rebuildMesh</a> makes a similar choice by itself if <span class="tt">signMode</span> is <span class="tt">SignDetectionModeShort::Auto</span>, but for Smooth offset of a closed mesh without self-intersections it selects <span class="tt">OpenVDB</span>, which fills internal cavities. This check does not detect inside-out parts, or parts lying completely inside other parts.</p>
 <h1 class="doxsection"><a class="anchor" id="OffsetSignDetection_Compare"></a>
 How the Modes Differ</h1>
 <table class="markdownTable">
@@ -282,7 +281,7 @@ OddCrossings</h2>
 <h2 class="doxsection"><a class="anchor" id="OffsetSignDetection_HoleWindingRule"></a>
 HoleWindingRule</h2>
 <p>The sign is found from the generalized winding number, which takes into account all triangles of the mesh. It changes smoothly near holes, and is not confused by self-intersections.</p><ul>
-<li>It is the most robust mode and the slowest one on CPU.</li>
+<li>It is the most robust mode. For closed meshes it is <a class="el" href="#OffsetSignDetection_Speed">about as fast</a> as the simpler modes, and for meshes with holes it is slower.</li>
 <li>The orientation must be correct in most of the mesh: with the default <span class="tt">windingNumberThreshold</span>, an inside-out part is considered outside. A positive offset then makes a shell around that part, and a zero or negative one removes it. If the whole mesh is inside-out, then with the default threshold the result of a zero or negative offset is empty.</li>
 <li>The surface that closes a hole is not moved by the offset, because there are no triangles in the hole to measure the distance to. If the holes are large, <a class="el" href="#OffsetSignDetection_Shrink">heal the mesh first</a>.</li>
 <li>Mesh regions are not supported: pass a whole mesh, not a part of it.</li>
@@ -327,23 +326,23 @@ Speed</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Mode  </th><th class="markdownTableHeadNone">Standard  </th><th class="markdownTableHeadNone">Smooth  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">Unsigned</span>  </td><td class="markdownTableBodyNone">0.24 s  </td><td class="markdownTableBodyNone">0.81 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">Unsigned</span>  </td><td class="markdownTableBodyNone">0.28 s  </td><td class="markdownTableBodyNone">0.23 s  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">OpenVDB</span>  </td><td class="markdownTableBodyNone">0.82 s  </td><td class="markdownTableBodyNone">0.86 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">OpenVDB</span>  </td><td class="markdownTableBodyNone">0.86 s  </td><td class="markdownTableBodyNone">0.83 s  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone">0.24 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone">0.28 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">OddCrossings</span>  </td><td class="markdownTableBodyNone">0.19 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">OddCrossings</span>  </td><td class="markdownTableBodyNone">0.20 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td><td class="markdownTableBodyNone">0.95 s  </td><td class="markdownTableBodyNone">1.60 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td><td class="markdownTableBodyNone">0.20 s  </td><td class="markdownTableBodyNone">0.18 s  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span> with CUDA  </td><td class="markdownTableBodyNone">0.15 s  </td><td class="markdownTableBodyNone">1.06 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span> with CUDA  </td><td class="markdownTableBodyNone">0.15 s  </td><td class="markdownTableBodyNone">1.05 s  </td></tr>
 </table>
-<p>The ratios depend on the mesh and the voxel size, so measure on your own data if the speed is important.</p>
+<p>The ratios depend on the mesh and the voxel size, so measure on your own data if the speed is important. The offsets smaller than a few voxels take more time in <span class="tt">HoleWindingRule</span> mode: with zero Smooth offset it is about as fast as <span class="tt">OpenVDB</span> for this mesh, and up to 2.5 times slower for simple meshes with few triangles.</p>
 <p>If the triangles are much larger than a voxel, subdividing the mesh first can speed up all modes except <span class="tt">OpenVDB</span>. <a class="elRef" href="./Cpp/group__GeneralGroup.html#gaa920641fd86dd739a1409ad679445384">MR::rebuildMesh</a> does it by default.</p>
 <h2 class="doxsection"><a class="anchor" id="OffsetSignDetection_Cuda"></a>
 CUDA</h2>
-<p>Only <span class="tt">HoleWindingRule</span> is accelerated. Assign an object from the <span class="tt">MRCuda</span> library to <span class="tt">fwn</span>: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</span></div>
+<p>Only <span class="tt">HoleWindingRule</span> is accelerated, and only in Standard and Sharpening offsets: Smooth offset is faster on CPU, without <span class="tt">fwn</span>. Assign an object from the <span class="tt">MRCuda</span> library to <span class="tt">fwn</span>: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCudaFastWindingNumber_8h.html">MRCuda/MRCudaFastWindingNumber.h</a>&gt;</span></div>
 <div class="line"> </div>
 <div class="line">params.signDetectionMode = MR::SignDetectionMode::HoleWindingRule;</div>

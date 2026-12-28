@@ -149,7 +149,7 @@ Static Public Attributes</h2></td></tr>
 <tr class="memitem:a9b792a105fdd1e1b2b08cae5e8826827" id="r_a9b792a105fdd1e1b2b08cae5e8826827"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="structmeshlib_1_1SignDetectionMode.html">meshlib::SignDetectionMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9b792a105fdd1e1b2b08cae5e8826827">Unsigned</a></td></tr>
 <tr class="memdesc:a9b792a105fdd1e1b2b08cae5e8826827"><td class="mdescLeft">&#160;</td><td class="mdescRight">unsigned distance, useful for bidirectional <span class="tt">Shell</span> offset  <br /></td></tr>
 <tr class="memitem:ac5a4b1d476d8b74a8442d9a80423db2d" id="r_ac5a4b1d476d8b74a8442d9a80423db2d"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="structmeshlib_1_1SignDetectionMode.html">meshlib::SignDetectionMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac5a4b1d476d8b74a8442d9a80423db2d">OpenVDB</a></td></tr>
-<tr class="memdesc:ac5a4b1d476d8b74a8442d9a80423db2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">sign detection from OpenVDB library, which is good and fast if input geometry is closed  <br /></td></tr>
+<tr class="memdesc:ac5a4b1d476d8b74a8442d9a80423db2d"><td class="mdescLeft">&#160;</td><td class="mdescRight">sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored, and internal cavities are considered inside  <br /></td></tr>
 <tr class="memitem:ab3a7e3e164b02ce5e1412d83046a1b9b" id="r_ab3a7e3e164b02ce5e1412d83046a1b9b"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="structmeshlib_1_1SignDetectionMode.html">meshlib::SignDetectionMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3a7e3e164b02ce5e1412d83046a1b9b">ProjectionNormal</a></td></tr>
 <tr class="memdesc:ab3a7e3e164b02ce5e1412d83046a1b9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">the sign is determined based on pseudonormal in closest mesh point (unsafe in case of self-intersections)  <br /></td></tr>
 <tr class="memitem:abd63dd6d0047dc5870c29bff15c82301" id="r_abd63dd6d0047dc5870c29bff15c82301"><td class="memItemLeft" align="right" valign="top">static const <a class="el" href="structmeshlib_1_1SignDetectionMode.html">meshlib::SignDetectionMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd63dd6d0047dc5870c29bff15c82301">OddCrossings</a></td></tr>
@@ -180,7 +180,7 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>computes robust winding number generalization with support of holes and self-intersections in mesh, it is the slowest sign detection mode, but it CAN be accelerated with CUDA if this mode activated e.g. in <a class="el" href="structmeshlib_1_1OffsetParameters.html#a883a78835e5828ff0fc38a4f7372737e">OffsetParameters.fwn</a> </p>
+<p>computes robust winding number generalization with support of holes and self-intersections in mesh, it is the slowest mode for finding the sign in one point, but in offsets the signs of whole blocks of voxels are found at once, which is much faster; it CAN be accelerated with CUDA if this mode activated e.g. in <a class="el" href="structmeshlib_1_1OffsetParameters.html#a883a78835e5828ff0fc38a4f7372737e">OffsetParameters.fwn</a> </p>
 
 </div>
 </div>
@@ -227,7 +227,7 @@ Static Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>sign detection from OpenVDB library, which is good and fast if input geometry is closed </p>
+<p>sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored, and internal cavities are considered inside </p>
 
 </div>
 </div>

@@ -1,5 +1,13 @@
 var NAVTREEINDEX76 =
 {
+"structMR_1_1WatershedGraph_1_1BasinInfo.html":[9,0,0,19,593],
+"structMR_1_1WatershedGraph_1_1BdInfo.html":[9,0,0,19,594],
+"structMR_1_1WatershedGraph_1_1OverflowPoint.html":[9,0,0,19,595],
+"structMR_1_1WebRequest_1_1FormData.html":[9,0,0,19,900],
+"structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html":[9,0,1,0,1,59,0],
+"structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html":[9,0,2,0,1,38,0],
+"structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a29acc2ff0fb3ba09c6eecaf68f3a5f65":[9,0,1,0,1,59,0,1],
+"structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a29acc2ff0fb3ba09c6eecaf68f3a5f65":[9,0,2,0,1,38,0,1],
 "structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a767746c507a11feeea1dcaf6e35cb2e3":[9,0,1,0,1,59,0,0],
 "structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a767746c507a11feeea1dcaf6e35cb2e3":[9,0,2,0,1,38,0,0],
 "structMR_1_1WeightedShell_1_1ParametersBase.html":[9,0,1,0,1,59,1],

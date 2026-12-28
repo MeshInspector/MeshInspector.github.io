@@ -283,7 +283,7 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>computes robust winding number generalization with support of holes and self-intersections in mesh, it is the slowest sign detection mode, but it CAN be accelerated with CUDA if this mode activated e.g. in <a class="el" href="classmeshlib_1_1OffsetParameters.html#aa68e30b2765bf1c2aef75b073202500b">OffsetParameters.fwn</a> </p>
+<p>computes robust winding number generalization with support of holes and self-intersections in mesh, it is the slowest mode for finding the sign in one point, but in offsets the signs of whole blocks of voxels are found at once, which is much faster; it CAN be accelerated with CUDA if this mode activated e.g. in <a class="el" href="classmeshlib_1_1OffsetParameters.html#aa68e30b2765bf1c2aef75b073202500b">OffsetParameters.fwn</a> </p>
 
 </div>
 </div>
@@ -329,7 +329,7 @@ Static Public Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>sign detection from OpenVDB library, which is good and fast if input geometry is closed </p>
+<p>sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored, and internal cavities are considered inside </p>
 
 </div>
 </div>

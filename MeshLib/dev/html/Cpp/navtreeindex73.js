@@ -1,5 +1,13 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PolylineProjectionResult3Arg.html":[9,0,0,1,38],
+"structMR_1_1PolylineProjectionResult3Arg.html#a2cf18e52c58f017c162f7f60ad2c514e":[9,0,0,1,38,0],
+"structMR_1_1PolylineProjectionWithOffsetResult.html":[9,0,0,1,39],
+"structMR_1_1PolylineProjectionWithOffsetResult.html#a11d0a9e4090b200e7152c1d2000db9c3":[9,0,0,1,39,1],
+"structMR_1_1PolylineProjectionWithOffsetResult.html#ac03c6975d60108034bbd6964a751d08d":[9,0,0,1,39,2],
+"structMR_1_1PolylineProjectionWithOffsetResult.html#af9b6fe85013195dcada09f829b2c552d":[9,0,0,1,39,0],
+"structMR_1_1PolylineSubdivideSettings.html":[9,0,0,14,0,0],
+"structMR_1_1PolylineSubdivideSettings.html#a41c3020ba21d66919d363b5e261b2666":[9,0,0,14,0,0,2],
 "structMR_1_1PolylineSubdivideSettings.html#a508f0caa9ead99ba37cd6a62babca39f":[9,0,0,14,0,0,0],
 "structMR_1_1PolylineSubdivideSettings.html#a6fb7e5a3cc422db6b191956e2e931bff":[9,0,0,14,0,0,3],
 "structMR_1_1PolylineSubdivideSettings.html#a90d24e3763062fee365e69daf9f74b23":[9,0,0,14,0,0,6],
@@ -37,7 +45,7 @@ var NAVTREEINDEX73 =
 "structMR_1_1PreciseVertCoord.html":[9,0,0,19,504],
 "structMR_1_1PreciseVertCoords.html":[9,0,0,19,509],
 "structMR_1_1PreciseVertCoords2.html":[9,0,0,19,505],
-"structMR_1_1ProgressInterrupter.html":[9,0,0,19,961],
+"structMR_1_1ProgressInterrupter.html":[9,0,0,19,962],
 "structMR_1_1ProjectAttributeParams.html":[9,0,0,19,515],
 "structMR_1_1ProvidesViewportWidget_1_1ViewportWidgetInterface.html":[9,0,0,19,53],
 "structMR_1_1PythonViewer_1_1UiEntry.html":[9,0,1,0,1,41,0],
@@ -241,13 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1ShortcutManager_1_1ShortcutCommand.html":[9,0,0,19,790],
 "structMR_1_1ShrinkwrapParameters.html":[9,0,0,9,11],
 "structMR_1_1ShrinkwrapParameters.html#a183a87107e261430e1f648901026b0eb":[9,0,0,9,11,0],
-"structMR_1_1ShrinkwrapParameters.html#a6494558a624f34d76f7b2c33730173b6":[9,0,0,9,11,2],
-"structMR_1_1ShrinkwrapParameters.html#a7e99b9b0dac6abe3e30c3f2f95b2c5d4":[9,0,0,9,11,1],
-"structMR_1_1Signal.html":[9,0,0,19,544],
-"structMR_1_1SignedDistanceToMeshOptions.html":[9,0,0,19,218],
-"structMR_1_1SignedDistanceToMeshResult.html":[9,0,0,1,31],
-"structMR_1_1SignedDistanceToMeshResult.html#ab2ab2feebc81103d19915755ccb48d23":[9,0,0,1,31,0],
-"structMR_1_1SignedProduct.html":[9,0,0,19,550],
-"structMR_1_1SimpleSegmentBdData.html":[9,0,0,19,546],
-"structMR_1_1SimpleSegmentData.html":[9,0,0,19,545]
+"structMR_1_1ShrinkwrapParameters.html#a6494558a624f34d76f7b2c33730173b6":[9,0,0,9,11,2]
 };
