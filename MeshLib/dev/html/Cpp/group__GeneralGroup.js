@@ -13384,6 +13384,7 @@ var group__GeneralGroup =
     [ "MR::CudaAccessor::getCudaComputePointsToDistanceVolume", "group__GeneralGroup.html#ga1339236f1387a74417bc30306a1eae6e", null ],
     [ "MR::CudaAccessor::getCudaComputeToolDistance", "group__GeneralGroup.html#gaaf379405e9817ae1be1c950e0ae3e530", null ],
     [ "MR::CudaAccessor::getCudaFastWindingNumber", "group__GeneralGroup.html#ga857af3aa2253e052627759f62cbbbe34", null ],
+    [ "MR::CudaAccessor::getCudaFastWindingNumberFactory", "group__GeneralGroup.html#gabfefae24d66c4b90a65cfcce57f72842", null ],
     [ "MR::CudaAccessor::getCudaFreeMemory", "group__GeneralGroup.html#gad260b8405fb92b7ec62599e8e1e71065", null ],
     [ "MR::CudaAccessor::getCudaMaxDriverSupportedVersion", "group__GeneralGroup.html#ga4390304e1f82f48dfbddec372ab8802a", null ],
     [ "MR::CudaAccessor::getCudaPointsProjector", "group__GeneralGroup.html#ga4451b1fc3c59b88da807d0aec38e1c18", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PolylineSubdivideSettings.html#a508f0caa9ead99ba37cd6a62babca39f":[9,0,0,14,0,0,0],
 "structMR_1_1PolylineSubdivideSettings.html#a6fb7e5a3cc422db6b191956e2e931bff":[9,0,0,14,0,0,3],
 "structMR_1_1PolylineSubdivideSettings.html#a90d24e3763062fee365e69daf9f74b23":[9,0,0,14,0,0,6],
 "structMR_1_1PolylineSubdivideSettings.html#a99ce30c33108d826ab31a84dcfb796e9":[9,0,0,14,0,0,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SignedDistanceToMeshResult.html#ab2ab2feebc81103d19915755ccb48d23":[9,0,0,1,31,0],
 "structMR_1_1SignedProduct.html":[9,0,0,19,550],
 "structMR_1_1SimpleSegmentBdData.html":[9,0,0,19,546],
-"structMR_1_1SimpleSegmentData.html":[9,0,0,19,545],
-"structMR_1_1SimpleSegmentPolicy.html":[9,0,0,19,547]
+"structMR_1_1SimpleSegmentData.html":[9,0,0,19,545]
 };
