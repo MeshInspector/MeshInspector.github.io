@@ -1,6 +1,5 @@
 var std__shared__ptr__MR__IFastWindingNumber_8h =
 [
-    [ "MR_std_shared_ptr_MR_IFastWindingNumber", "std__shared__ptr__MR__IFastWindingNumber_8h.html#a264b5271a8409b6f782f8649cf34c164", null ],
     [ "MR_std_shared_ptr_MR_IFastWindingNumber_Assign", "std__shared__ptr__MR__IFastWindingNumber_8h.html#a11e7c7a2b1c3f4fcf63896d8c55ba646", null ],
     [ "MR_std_shared_ptr_MR_IFastWindingNumber_AssignAliasing", "std__shared__ptr__MR__IFastWindingNumber_8h.html#afd5d77a9b1dee75814e8e4b946254464", null ],
     [ "MR_std_shared_ptr_MR_IFastWindingNumber_AssignFromAnother", "std__shared__ptr__MR__IFastWindingNumber_8h.html#a4b91d4a63e95435adf5943c53cd2e70a", null ],

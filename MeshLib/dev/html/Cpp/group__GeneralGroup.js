@@ -9453,7 +9453,7 @@ var group__GeneralGroup =
     [ "MR::RebuildMeshSettings", "structMR_1_1RebuildMeshSettings.html", [
       [ "closeHolesInHoleWindingNumber", "group__GeneralGroup.html#ga7e182394b11ff51cd7695df3a953505a", null ],
       [ "decimate", "group__GeneralGroup.html#ga6e10f1d5847ddc2cb5de056bf3031453", null ],
-      [ "fwn", "group__GeneralGroup.html#gaea6b7ba0f04e938fe48d66bb6f336a79", null ],
+      [ "fwnFactory", "group__GeneralGroup.html#ga0e7201bdf24d221a715b440bdc8db6eb", null ],
       [ "offsetMode", "group__GeneralGroup.html#ga0cc5cd91097f6d671c3a9ad73a09ac14", null ],
       [ "onSignDetectionModeSelected", "group__GeneralGroup.html#gaef34909f1adee996217b09204c89d4ec", null ],
       [ "outSharpEdges", "group__GeneralGroup.html#gab3fd176a4586472f781779fd1126f50c", null ],
@@ -18622,7 +18622,7 @@ var group__GeneralGroup =
     [ "MR::MakeSignedByWindingNumberSettings::fwn", "group__GeneralGroup.html#ga94b1baa91b7a7f5cc08e84e5505680c2", null ],
     [ "MR::MeshToDistanceVolumeParams::fwn", "group__GeneralGroup.html#ga740cc5d8bb375f88ea00678baa716cef", null ],
     [ "MR::OffsetParameters::fwn", "group__GeneralGroup.html#ga6599d762d28d8ca7118f3b4dba6602d2", null ],
-    [ "MR::RebuildMeshSettings::fwn", "group__GeneralGroup.html#gaea6b7ba0f04e938fe48d66bb6f336a79", null ],
+    [ "MR::RebuildMeshSettings::fwnFactory", "group__GeneralGroup.html#ga0e7201bdf24d221a715b440bdc8db6eb", null ],
     [ "MR::Color::g", "group__GeneralGroup.html#ga88b7f7b16582811c68398fcb60488717", null ],
     [ "MR::DenoiseViaNormalsSettings::gamma", "group__GeneralGroup.html#gad5c55319dff328b55475f07390acd505", null ],
     [ "MR::DenoiseWithCreasesSettings::gamma", "group__GeneralGroup.html#ga3d33a7031078f565b34961a3e568362d", null ],

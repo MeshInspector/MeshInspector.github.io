@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structmeshlib_1_1FindOutliersParams.html#a49737a3033b0bf6fafc97686dd383ec5":[9,5,0,0,0,439,4],
 "structmeshlib_1_1FindOutliersParams.html#a49737a3033b0bf6fafc97686dd383ec5":[9,5,1,0,0,426,4],
 "structmeshlib_1_1FindOutliersParams.html#a58d9368e7c279ab1aaab62383f67acbe":[9,5,0,0,0,439,7],
 "structmeshlib_1_1FindOutliersParams.html#a58d9368e7c279ab1aaab62383f67acbe":[9,5,1,0,0,426,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structmeshlib_1_1FittedSmoothSurface.html#ac81c5717ce28a30b6d07ee3a2ed41f4f":[9,5,0,0,0,446,8],
 "structmeshlib_1_1FittedSmoothSurface.html#ac81c5717ce28a30b6d07ee3a2ed41f4f":[9,5,1,0,0,433,8],
 "structmeshlib_1_1FittedSmoothSurface.html#aeebb560aa47f785059395b806e168684":[9,5,0,0,0,446,3],
-"structmeshlib_1_1FittedSmoothSurface.html#aeebb560aa47f785059395b806e168684":[9,5,1,0,0,433,3],
-"structmeshlib_1_1FixCreasesParams.html":[9,5,0,0,0,447]
+"structmeshlib_1_1FittedSmoothSurface.html#aeebb560aa47f785059395b806e168684":[9,5,1,0,0,433,3]
 };

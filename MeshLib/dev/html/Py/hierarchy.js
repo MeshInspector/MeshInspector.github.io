@@ -132,6 +132,9 @@ var hierarchy =
     [ "mrmeshpy.Const_func_ProcessOneResult_from_Vector3_float_Id_FaceTag_Vector3_float_float", "classmrmeshpy_1_1Const__func__ProcessOneResult__from__Vector3__float__Id__FaceTag__Vector3__float__float.html", [
       [ "mrmeshpy.func_ProcessOneResult_from_Vector3_float_Id_FaceTag_Vector3_float_float", "classmrmeshpy_1_1func__ProcessOneResult__from__Vector3__float__Id__FaceTag__Vector3__float__float.html", null ]
     ] ],
+    [ "mrmeshpy.Const_func_std_shared_ptr_IFastWindingNumber_from_Mesh", "classmrmeshpy_1_1Const__func__std__shared__ptr__IFastWindingNumber__from__Mesh.html", [
+      [ "mrmeshpy.func_std_shared_ptr_IFastWindingNumber_from_Mesh", "classmrmeshpy_1_1func__std__shared__ptr__IFastWindingNumber__from__Mesh.html", null ]
+    ] ],
     [ "mrmeshpy.Const_func_std_string", "classmrmeshpy_1_1Const__func__std__string.html", [
       [ "mrmeshpy.func_std_string", "classmrmeshpy_1_1func__std__string.html", null ]
     ] ],

@@ -1,0 +1,4 @@
+var interfacemeshlib_1_1std__function__std__shared__ptr__MR__IFastWindingNumber__from__const__MR__Mesh__ref_1_1Fn =
+[
+    [ "call", "interfacemeshlib_1_1std__function__std__shared__ptr__MR__IFastWindingNumber__from__const__MR__Mesh__ref_1_1Fn.html#a13db61d879ff63fe2d6e184a47c87b71", null ]
+];

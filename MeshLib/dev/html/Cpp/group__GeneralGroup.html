@@ -15944,7 +15944,7 @@ Variables</h2></td></tr>
 <tr class="memdesc:gab3fd176a4586472f781779fd1126f50c"><td class="mdescLeft">&#160;</td><td class="mdescRight">if non-null then created sharp edges (only if offsetMode = <a class="el" href="#ggaaa631c02105f2a8fa6fe24c7873e8d98a1e97e73f1e45d465e23a2ea172bc3355" title="create mesh using standard marching cubes with additional sharpening implemented in MeshLib">OffsetMode::Sharpening</a>) will be saved here  <br /></td></tr>
 <tr class="memitem:ga0fd939665ae442e058cb11d7cc52ac20" id="r_ga0fd939665ae442e058cb11d7cc52ac20"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0fd939665ae442e058cb11d7cc52ac20">MR::RebuildMeshSettings::windingNumberThreshold</a> = 0.5f</td></tr>
 <tr class="memitem:ga0181b2c8cfb6a6a1788807fd5b6a5d1c" id="r_ga0181b2c8cfb6a6a1788807fd5b6a5d1c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0181b2c8cfb6a6a1788807fd5b6a5d1c">MR::RebuildMeshSettings::windingNumberBeta</a> = 2</td></tr>
-<tr class="memitem:gaea6b7ba0f04e938fe48d66bb6f336a79" id="r_gaea6b7ba0f04e938fe48d66bb6f336a79"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="classMR_1_1IFastWindingNumber.html">IFastWindingNumber</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaea6b7ba0f04e938fe48d66bb6f336a79">MR::RebuildMeshSettings::fwn</a></td></tr>
+<tr class="memitem:ga0e7201bdf24d221a715b440bdc8db6eb" id="r_ga0e7201bdf24d221a715b440bdc8db6eb"><td class="memItemLeft" align="right" valign="top">std::function&lt; std::shared_ptr&lt; <a class="el" href="classMR_1_1IFastWindingNumber.html">IFastWindingNumber</a> &gt;(const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0e7201bdf24d221a715b440bdc8db6eb">MR::RebuildMeshSettings::fwnFactory</a></td></tr>
 <tr class="memitem:ga951726066765f74bb3cb752878c21ec2" id="r_ga951726066765f74bb3cb752878c21ec2"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga951726066765f74bb3cb752878c21ec2">MR::RebuildMeshSettings::reduceAngleNumIters</a> = 0</td></tr>
 <tr class="memitem:ga6e10f1d5847ddc2cb5de056bf3031453" id="r_ga6e10f1d5847ddc2cb5de056bf3031453"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6e10f1d5847ddc2cb5de056bf3031453">MR::RebuildMeshSettings::decimate</a> = true</td></tr>
 <tr class="memdesc:ga6e10f1d5847ddc2cb5de056bf3031453"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether to decimate resulting mesh  <br /></td></tr>
@@ -230100,7 +230100,7 @@ not recommended in most cases </dd></dl>
 </div>
 </div>
 <a id="ga1cadab99fc35f1301c687dea94206707" name="ga1cadab99fc35f1301c687dea94206707"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga1cadab99fc35f1301c687dea94206707">&#9670;&#160;</a></span>fwn <span class="overload">[1/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1cadab99fc35f1301c687dea94206707">&#9670;&#160;</a></span>fwn <span class="overload">[1/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -230116,7 +230116,7 @@ not recommended in most cases </dd></dl>
 </div>
 </div>
 <a id="ga94b1baa91b7a7f5cc08e84e5505680c2" name="ga94b1baa91b7a7f5cc08e84e5505680c2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga94b1baa91b7a7f5cc08e84e5505680c2">&#9670;&#160;</a></span>fwn <span class="overload">[2/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga94b1baa91b7a7f5cc08e84e5505680c2">&#9670;&#160;</a></span>fwn <span class="overload">[2/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -230132,7 +230132,7 @@ not recommended in most cases </dd></dl>
 </div>
 </div>
 <a id="ga740cc5d8bb375f88ea00678baa716cef" name="ga740cc5d8bb375f88ea00678baa716cef"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga740cc5d8bb375f88ea00678baa716cef">&#9670;&#160;</a></span>fwn <span class="overload">[3/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga740cc5d8bb375f88ea00678baa716cef">&#9670;&#160;</a></span>fwn <span class="overload">[3/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -230147,7 +230147,7 @@ not recommended in most cases </dd></dl>
 </div>
 </div>
 <a id="ga6599d762d28d8ca7118f3b4dba6602d2" name="ga6599d762d28d8ca7118f3b4dba6602d2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga6599d762d28d8ca7118f3b4dba6602d2">&#9670;&#160;</a></span>fwn <span class="overload">[4/5]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga6599d762d28d8ca7118f3b4dba6602d2">&#9670;&#160;</a></span>fwn <span class="overload">[4/4]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -230161,18 +230161,18 @@ not recommended in most cases </dd></dl>
 
 </div>
 </div>
-<a id="gaea6b7ba0f04e938fe48d66bb6f336a79" name="gaea6b7ba0f04e938fe48d66bb6f336a79"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaea6b7ba0f04e938fe48d66bb6f336a79">&#9670;&#160;</a></span>fwn <span class="overload">[5/5]</span></h2>
+<a id="ga0e7201bdf24d221a715b440bdc8db6eb" name="ga0e7201bdf24d221a715b440bdc8db6eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0e7201bdf24d221a715b440bdc8db6eb">&#9670;&#160;</a></span>fwnFactory</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::shared_ptr&lt;<a class="el" href="classMR_1_1IFastWindingNumber.html">IFastWindingNumber</a>&gt; MR::RebuildMeshSettings::fwn</td>
+          <td class="memname">std::function&lt;std::shared_ptr&lt;<a class="el" href="classMR_1_1IFastWindingNumber.html">IFastWindingNumber</a>&gt;( const <a class="el" href="structMR_1_1Mesh.html">Mesh</a>&amp; )&gt; MR::RebuildMeshSettings::fwnFactory</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>defines particular implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings (if required). If it is not specified, then default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a> is used in <a class="el" href="#ggaaa631c02105f2a8fa6fe24c7873e8d98ae510cdf33cd497134b47b9316314d4b4" title="create mesh using dual marching cubes from OpenVDB library (supports only Unsigned,...">OffsetMode::Smooth</a>, and in other modes the windings are computed on CPU, for whole blocks of voxels where possible </p>
+<p>makes the implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#gaedf85a579696f897a9cd4c1c719059b8">preSubdivide</a> is on; it is called only if the windings are required. If it is not specified, then default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a> is used in <a class="el" href="#ggaaa631c02105f2a8fa6fe24c7873e8d98ae510cdf33cd497134b47b9316314d4b4" title="create mesh using dual marching cubes from OpenVDB library (supports only Unsigned,...">OffsetMode::Smooth</a>, and in other modes the windings are computed on CPU, for whole blocks of voxels where possible </p>
 
 </div>
 </div>

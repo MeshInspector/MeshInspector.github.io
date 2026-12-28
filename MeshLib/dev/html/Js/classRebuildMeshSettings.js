@@ -2,11 +2,11 @@ var classRebuildMeshSettings =
 [
     [ "RebuildMeshSettings", "classRebuildMeshSettings.html#a859641f0b01a41a029a3ff4c13f73a26", null ],
     [ "RebuildMeshSettings", "classRebuildMeshSettings.html#a75a80bc2b6e5b0899817be6d8ec69930", null ],
-    [ "RebuildMeshSettings", "classRebuildMeshSettings.html#abe6ee3134f1fb8da22416f6108ff8d02", null ],
+    [ "RebuildMeshSettings", "classRebuildMeshSettings.html#a5da422d9a806a61eb6dc772ffffc8195", null ],
     [ "assignFromAnother", "classRebuildMeshSettings.html#aa77aa7da3f9fe82d72aaa50c4cce01cc", null ],
     [ "closeHolesInHoleWindingNumber", "classRebuildMeshSettings.html#a317056eadf071ee45d39e485217c7e2a", null ],
     [ "decimate", "classRebuildMeshSettings.html#a5030d5019d11f1fe8de893d6e2dbafdd", null ],
-    [ "fwn", "classRebuildMeshSettings.html#a1c87d5229d874dce2300e4bb0e6ea3e7", null ],
+    [ "fwnFactory", "classRebuildMeshSettings.html#a2d71832b28293219d12b2e6b6e6e9fc7", null ],
     [ "offsetMode", "classRebuildMeshSettings.html#ab515d47e938104affbba6a994ed3e59b", null ],
     [ "onSignDetectionModeSelected", "classRebuildMeshSettings.html#a47619319a98e2946ae3f2c927dd5c5e4", null ],
     [ "outSharpEdges", "classRebuildMeshSettings.html#ac5a34bf01696aa784a54affc652dcf4f", null ],

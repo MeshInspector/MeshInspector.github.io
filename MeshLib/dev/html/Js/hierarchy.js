@@ -1240,6 +1240,7 @@ var hierarchy =
       [ "std_function_float_from_int_int", "classstd__function__float__from__int__int.html", null ],
       [ "std_function_float_from_size_t", "classstd__function__float__from__size__t.html", null ],
       [ "std_function_float_from_size_t_size_t", "classstd__function__float__from__size__t__size__t.html", null ],
+      [ "std_function_std_shared_ptr_MR_IFastWindingNumber_from_const_MR_Mesh_ref", "classstd__function__std__shared__ptr__MR__IFastWindingNumber__from__const__MR__Mesh__ref.html", null ],
       [ "std_function_std_string", "classstd__function__std__string.html", null ],
       [ "std_function_std_variant_MR_Sphere3f_MR_Features_Primitives_ConeSegment_MR_Features_Primitives_Plane_from_const_std_variant_MR_Sphere3f_MR_Features_Primitives_ConeSegment_MR_Features_Primitives_Plane_ref", "classstd__function__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Featud86f524b56b3397da4260c34e581499a.html", null ],
       [ "std_function_std_variant_float_MR_Vector3f_from_const_MR_FeatureObject_ptr_MR_ViewportId", "classstd__function__std__variant__float__MR__Vector3f__from__const__MR__FeatureObject__ptr__MR__ViewportId.html", null ],

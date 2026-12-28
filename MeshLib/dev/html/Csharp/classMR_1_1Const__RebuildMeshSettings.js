@@ -1,7 +1,7 @@
 var classMR_1_1Const__RebuildMeshSettings =
 [
     [ "Const_RebuildMeshSettings", "classMR_1_1Const__RebuildMeshSettings.html#a92652d7cfce6e203f47b9fe202eb2b1a", null ],
-    [ "Const_RebuildMeshSettings", "classMR_1_1Const__RebuildMeshSettings.html#a26433ab5cfade7368f443c6d868dd3a6", null ],
+    [ "Const_RebuildMeshSettings", "classMR_1_1Const__RebuildMeshSettings.html#af3810f547f0e987f0c470177852f6a70", null ],
     [ "Const_RebuildMeshSettings", "classMR_1_1Const__RebuildMeshSettings.html#a0e589ed785e706cfcb186dd6669f845a", null ],
     [ "Const_RebuildMeshSettings", "classMR_1_1Const__RebuildMeshSettings.html#a1e6ee2786b4e25efac58f410062ca79c", null ],
     [ "Const_RebuildMeshSettings", "classMR_1_1Const__RebuildMeshSettings.html#a9e455586683d3eeecd45354a122d95cf", null ],
@@ -20,7 +20,7 @@ var classMR_1_1Const__RebuildMeshSettings =
     [ "__ref_storage_windingNumberThreshold", "classMR_1_1Const__RebuildMeshSettings.html#a2bcbea573a6a7b880323a1c9565f0636", null ],
     [ "closeHolesInHoleWindingNumber", "classMR_1_1Const__RebuildMeshSettings.html#a45fd26ad1cd6148d8f4c258cc96ed378", null ],
     [ "decimate", "classMR_1_1Const__RebuildMeshSettings.html#a1837481a3eea5c1439b0e5fe98b0ffa0", null ],
-    [ "fwn", "classMR_1_1Const__RebuildMeshSettings.html#a0315a43c308a8ed67e0edd35a6956c78", null ],
+    [ "fwnFactory", "classMR_1_1Const__RebuildMeshSettings.html#aa5d2bcc972729495399910fb80b1b223", null ],
     [ "offsetMode", "classMR_1_1Const__RebuildMeshSettings.html#a634ad3925b5e0cc2d294b8c6f0b2b2e5", null ],
     [ "onSignDetectionModeSelected", "classMR_1_1Const__RebuildMeshSettings.html#abef8731434cfd3cd8110251016dad581", null ],
     [ "outSharpEdges", "classMR_1_1Const__RebuildMeshSettings.html#a1fab2e639cb08d6e75a7ee66d39ab377", null ],

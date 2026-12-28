@@ -248,6 +248,6 @@ var NAVTREEINDEX3 =
 "SplineSettings_8java.html":[9,6,2,0,0,1,0,0,966],
 "Src2TgtMaps_8java.html":[9,6,2,0,0,1,0,0,967],
 "StepLoadSettings_8java.html":[9,6,2,0,0,1,0,0,17,3],
-"StitchHolesNicelySettings_8java.html":[9,6,2,0,0,1,0,0,1495],
-"StitchHolesParams_8java.html":[9,6,2,0,0,1,0,0,1496]
+"StitchHolesNicelySettings_8java.html":[9,6,2,0,0,1,0,0,1496],
+"StitchHolesParams_8java.html":[9,6,2,0,0,1,0,0,1497]
 };
