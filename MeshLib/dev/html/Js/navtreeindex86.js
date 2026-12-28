@@ -1,5 +1,6 @@
 var NAVTREEINDEX86 =
 {
+"classVector__MR__Nesting__MeshXf__MR__ObjId.html#af6f20558869e2af5211c28ee259b2ae6":[9,4,1,0,1485,8],
 "classVector__MR__Nesting__NestingResult__MR__ObjId.html":[9,4,1,0,1486],
 "classVector__MR__Nesting__NestingResult__MR__ObjId.html#a003409b818d386521583d8bed6c7551a":[9,4,1,0,1486,42],
 "classVector__MR__Nesting__NestingResult__MR__ObjId.html#a0b17efdc0e2459eeaf7e4337704c7fd3":[9,4,1,0,1486,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX86 =
 "classVector__MR__OneMeshIntersection.html#a55b0c985681477e619c01e666b05eb16":[9,4,1,0,1491,32],
 "classVector__MR__OneMeshIntersection.html#a5f006685764e98a70377572eb6316e07":[9,4,1,0,1491,30],
 "classVector__MR__OneMeshIntersection.html#a689e177ff8319029f197461aa1d62927":[9,4,1,0,1491,28],
-"classVector__MR__OneMeshIntersection.html#a6aeda6fab55e75e41c6094b81f3c9b2e":[9,4,1,0,1491,9],
-"classVector__MR__OneMeshIntersection.html#a70137c3ca6a0891bf87a1de7bac052f7":[9,4,1,0,1491,19]
+"classVector__MR__OneMeshIntersection.html#a6aeda6fab55e75e41c6094b81f3c9b2e":[9,4,1,0,1491,9]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX247 =
 {
+"structmeshlib_1_1triangulation__helpers_1_1Settings.html#a0a607ebd5c108bcee1b039ea0ded0b70":[9,5,1,0,0,20,1,28],
+"structmeshlib_1_1triangulation__helpers_1_1Settings.html#a1979a31c331defac65c33c1760aef3e3":[9,5,0,0,0,33,1,30],
+"structmeshlib_1_1triangulation__helpers_1_1Settings.html#a1979a31c331defac65c33c1760aef3e3":[9,5,1,0,0,20,1,30],
+"structmeshlib_1_1triangulation__helpers_1_1Settings.html#a2c28738b9ec9abb92192db06ce628a56":[9,5,0,0,0,33,1,13],
+"structmeshlib_1_1triangulation__helpers_1_1Settings.html#a2c28738b9ec9abb92192db06ce628a56":[9,5,1,0,0,20,1,13],
+"structmeshlib_1_1triangulation__helpers_1_1Settings.html#a363b9d8fa2a73c30f04564eff69f86e2":[9,5,0,0,0,33,1,5],
 "structmeshlib_1_1triangulation__helpers_1_1Settings.html#a363b9d8fa2a73c30f04564eff69f86e2":[9,5,1,0,0,20,1,5],
 "structmeshlib_1_1triangulation__helpers_1_1Settings.html#a3a25f223eb37cacb5ec37145ef947b82":[9,5,0,0,0,33,1,4],
 "structmeshlib_1_1triangulation__helpers_1_1Settings.html#a3a25f223eb37cacb5ec37145ef947b82":[9,5,1,0,0,20,1,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX247 =
 "structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#a3f387cddf98780ad75c6332b5f4393ef":[9,5,1,0,0,23,0,4],
 "structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#a75aeaad91650a2c1b69889e17a4583da":[9,5,0,0,0,36,0,2],
 "structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#a75aeaad91650a2c1b69889e17a4583da":[9,5,1,0,0,23,0,2],
-"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#aa5ff9a53d0482620335db6b0453eb84c":[9,5,0,0,0,36,0,5],
-"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#aa5ff9a53d0482620335db6b0453eb84c":[9,5,1,0,0,23,0,5],
-"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#abd061ee1e0ad0d30f22376102d710314":[9,5,0,0,0,36,0,3],
-"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#abd061ee1e0ad0d30f22376102d710314":[9,5,1,0,0,23,0,3],
-"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#adb5b3993bf05ffa9cb2ebe1fc020224b":[9,5,0,0,0,36,0,1],
-"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#adb5b3993bf05ffa9cb2ebe1fc020224b":[9,5,1,0,0,23,0,1],
-"structmeshlib_1_1weighted__shell_1_1ParametersBase.html":[9,5,0,0,0,36,1]
+"structmeshlib_1_1weighted__shell_1_1DistanceVolumeCreationParams.html#aa5ff9a53d0482620335db6b0453eb84c":[9,5,0,0,0,36,0,5]
 };

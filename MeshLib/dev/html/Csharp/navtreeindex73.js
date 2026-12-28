@@ -1,5 +1,7 @@
 var NAVTREEINDEX73 =
 {
+"classMR_1_1Const__PixelBitSet.html#af41e8400b2fda7905830acb4e49b10f8":[9,3,0,0,0,731,42],
+"classMR_1_1Const__PixelBitSet.html#af8a85ad419f0e5f832a357d3647edeaa":[9,3,0,0,0,731,16],
 "classMR_1_1Const__Plane3d.html":[9,3,0,0,0,732],
 "classMR_1_1Const__Plane3d.html#a09c02ca1d6c1d9120b248eb1cb65072e":[9,3,0,0,0,732,11],
 "classMR_1_1Const__Plane3d.html#a2ebe2fddfe29fc28a55803a48e205503":[9,3,0,0,0,732,17],
@@ -247,7 +249,5 @@ var NAVTREEINDEX73 =
 "classMR_1_1Const__PointCloudApproxRelaxParams.html#aa339b1644104aa180afc7900d89e9762":[9,3,0,0,0,740,21],
 "classMR_1_1Const__PointCloudApproxRelaxParams.html#aa8b726d16211464ceda3f5b43dccb71c":[9,3,0,0,0,740,5],
 "classMR_1_1Const__PointCloudApproxRelaxParams.html#ab5553f8921ca8162701c1e5ea72d253a":[9,3,0,0,0,740,22],
-"classMR_1_1Const__PointCloudApproxRelaxParams.html#ac564fcf4a28f23df42c767eb28c7c362":[9,3,0,0,0,740,10],
-"classMR_1_1Const__PointCloudApproxRelaxParams.html#acbc8e23eab9ef8314371c89ccdfef216":[9,3,0,0,0,740,1],
-"classMR_1_1Const__PointCloudApproxRelaxParams.html#ada62271de4434011fe80a36d39e03fd8":[9,3,0,0,0,740,14]
+"classMR_1_1Const__PointCloudApproxRelaxParams.html#ac564fcf4a28f23df42c767eb28c7c362":[9,3,0,0,0,740,10]
 };

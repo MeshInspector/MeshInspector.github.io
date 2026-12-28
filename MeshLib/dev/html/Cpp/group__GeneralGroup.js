@@ -9179,6 +9179,7 @@ var group__GeneralGroup =
     [ "MR::MeshToDistanceVolumeParams", "structMR_1_1MeshToDistanceVolumeParams.html", [
       [ "dist", "group__GeneralGroup.html#gaa92c916230bc895acd7eca95758104b0", null ],
       [ "fwn", "group__GeneralGroup.html#ga740cc5d8bb375f88ea00678baa716cef", null ],
+      [ "onlyIsoSurface", "group__GeneralGroup.html#gab341afd0373f0308f4afedd47b6c0b8e", null ],
       [ "vol", "group__GeneralGroup.html#ga360d1bd15bac22e4e7e287a986e68bed", null ]
     ] ],
     [ "MR::CloseToMeshVolumeParams", "structMR_1_1CloseToMeshVolumeParams.html", [
@@ -19216,6 +19217,7 @@ var group__GeneralGroup =
     [ "MR::DividePolylineParameters::onEdgeSplitCallback", "group__GeneralGroup.html#ga980edf71338a26044da6655e80f5d8bd", null ],
     [ "MR::TrimWithPlaneParams::onEdgeSplitCallback", "group__GeneralGroup.html#gaad3ace62ca2c0713d844f88dc24df14c", null ],
     [ "MR::RibbonMenuSearch::onFocusSignal", "group__GeneralGroup.html#gaebc64b96bc8c8dbcf6ef65641e9a5e4d", null ],
+    [ "MR::MeshToDistanceVolumeParams::onlyIsoSurface", "group__GeneralGroup.html#gab341afd0373f0308f4afedd47b6c0b8e", null ],
     [ "MR::ObjectMeshHolder::onlyOddFragments_", "group__GeneralGroup.html#ga40080eaaf8af23095fec3cc9cd024aba", null ],
     [ "MR::RenderDimensions::LengthParams::onlyOneAxis", "group__GeneralGroup.html#ga99d7c54bac0e735e5f2c61762ba68d00", null ],
     [ "MR::SaveSettings::onlyValidPoints", "group__GeneralGroup.html#ga88539fbafc85e15a6dbc49b2b3144a15", null ],

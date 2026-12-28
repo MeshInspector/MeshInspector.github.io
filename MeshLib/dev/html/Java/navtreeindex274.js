@@ -1,5 +1,9 @@
 var NAVTREEINDEX274 =
 {
+"interfacemeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref_1_1Fn.html":[9,6,0,0,0,1070,0],
+"interfacemeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref_1_1Fn.html":[9,6,1,0,0,1070,0],
+"interfacemeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref_1_1Fn.html#a12c4d0db5abd6b71b24b647fd80d9bc6":[9,6,0,0,0,1070,0,0],
+"interfacemeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref_1_1Fn.html#a12c4d0db5abd6b71b24b647fd80d9bc6":[9,6,1,0,0,1070,0,0],
 "interfacemeshlib_1_1std__function__void__from__MR__VertId_1_1Fn.html":[9,6,0,0,0,1071,0],
 "interfacemeshlib_1_1std__function__void__from__MR__VertId_1_1Fn.html":[9,6,1,0,0,1071,0],
 "interfacemeshlib_1_1std__function__void__from__MR__VertId_1_1Fn.html#a70b73d69cbfa62aa526c3a75daaa513e":[9,6,0,0,0,1071,0,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX274 =
 "std__function__void__from__const__MR__EdgePoint__ref_8java.html":[9,6,2,0,0,1,0,0,1051],
 "std__function__void__from__const__MR__Features__SubfeatureInfo__ref_8java.html":[9,6,2,0,0,1,0,0,1052],
 "std__function__void__from__const__MR__Vector3f__ref__MR__MeshOrPoints__ProjectionResult__ref__MR__ObjId__ref_8java.html":[9,6,2,0,0,1,0,0,1053],
-"std__function__void__from__const__std__filesystem__path__ref_8java.html":[9,6,2,0,0,1,0,0,1054],
-"std__function__void__from__const__std__variant__float__MR__Vector3f__ref__MR__FeatureObject__ptr__MR__ViewportId_8java.html":[9,6,2,0,0,1,0,0,1055],
-"std__function__void__from__int_8java.html":[9,6,2,0,0,1,0,0,1056],
-"std__istream_8java.html":[9,6,2,0,0,1,0,0,1073],
-"std__optional__MR__AffineXf3f_8java.html":[9,6,2,0,0,1,0,0,1076]
+"std__function__void__from__const__std__filesystem__path__ref_8java.html":[9,6,2,0,0,1,0,0,1054]
 };

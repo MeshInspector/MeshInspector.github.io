@@ -1,5 +1,8 @@
 var NAVTREEINDEX154 =
 {
+"classMR_1_1VertCoords2.html#abe556153763522dc7af308111f5c0053":[9,3,0,0,0,1884,20],
+"classMR_1_1VertCoords2.html#abe5b3af8656fdf6de0c4ba6e8e5e14c0":[9,3,0,0,0,1884,3],
+"classMR_1_1VertCoords2.html#acc81fc3f9c550aaa072d6f270464a42e":[9,3,0,0,0,1884,11],
 "classMR_1_1VertCoords2.html#acd69768544ee2ab7553365c9806a4476":[9,3,0,0,0,1884,0],
 "classMR_1_1VertCoords2.html#ad68998e5cd0e38b95b3dadcef8e59d32":[9,3,0,0,0,1884,23],
 "classMR_1_1VertCoords2.html#ad89f3c42e003e2ba0809adbacd620acd":[9,3,0,0,0,1884,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX154 =
 "classMR_1_1VolumeToMeshByPartsSettings.html#a6454695412cd97936453f13bac1be30d":[9,3,0,0,0,1903,4],
 "classMR_1_1VolumeToMeshByPartsSettings.html#a8f4d7d86fce662df10ada73e96beef38":[9,3,0,0,0,1903,2],
 "classMR_1_1VolumeToMeshByPartsSettings.html#a929e3c17d8d3b7483359cf9259c83631":[9,3,0,0,0,1903,0],
-"classMR_1_1VolumeToMeshByPartsSettings.html#aefa27b53c4b4d4a5708bcac55d5e838e":[9,3,0,0,0,1903,5],
-"classMR_1_1VolumeToMeshByPartsSettings.html#af2d3295f0dfb874683b0f2be2005ee2c":[9,3,0,0,0,1903,1],
-"classMR_1_1VoxelBitSet.html":[9,3,0,0,0,1904],
-"classMR_1_1VoxelBitSet.html#a03fb70ad5a6a7097025da473f579f813":[9,3,0,0,0,1904,36]
+"classMR_1_1VolumeToMeshByPartsSettings.html#aefa27b53c4b4d4a5708bcac55d5e838e":[9,3,0,0,0,1903,5]
 };

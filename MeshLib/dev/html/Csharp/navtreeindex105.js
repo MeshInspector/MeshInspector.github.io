@@ -1,5 +1,7 @@
 var NAVTREEINDEX105 =
 {
+"classMR_1_1DeloneSettings.html#a6df8d567d4bf7314b65fedde6fc8009e":[9,3,0,0,0,1168,6],
+"classMR_1_1DeloneSettings.html#adb69bac74bb385015b463084b5c3bcbd":[9,3,0,0,0,1168,8],
 "classMR_1_1DeloneSettings.html#ae4f3c99af90bd740d245f2fedee68fd5":[9,3,0,0,0,1168,7],
 "classMR_1_1DeloneSettings.html#af16cdb23fce67a0a260b39ebae85f8ca":[9,3,0,0,0,1168,2],
 "classMR_1_1DeloneSettings.html#af323484166ee92091eaf6a6fea8d735b":[9,3,0,0,0,1168,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX105 =
 "classMR_1_1DistanceMeasurementObject.html#a740b316bc7861b52a8261e9601d3d822":[9,3,0,0,0,1186,28],
 "classMR_1_1DistanceMeasurementObject.html#a747ef68f34cdcbf24a1c466645b7da3a":[9,3,0,0,0,1186,31],
 "classMR_1_1DistanceMeasurementObject.html#a75f25217afc63ecee063f1c2c089048c":[9,3,0,0,0,1186,0],
-"classMR_1_1DistanceMeasurementObject.html#a7a3066ba00add7516602960d21fc766a":[9,3,0,0,0,1186,30],
-"classMR_1_1DistanceMeasurementObject.html#a7ab32c868a5111df007c954de9db6c11":[9,3,0,0,0,1186,6],
-"classMR_1_1DistanceMeasurementObject.html#a7c67eeaa1dce37d7615f4082cedd8a7d":[9,3,0,0,0,1186,19]
+"classMR_1_1DistanceMeasurementObject.html#a7a3066ba00add7516602960d21fc766a":[9,3,0,0,0,1186,30]
 };

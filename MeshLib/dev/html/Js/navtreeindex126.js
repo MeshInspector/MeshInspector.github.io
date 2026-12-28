@@ -1,5 +1,6 @@
 var NAVTREEINDEX126 =
 {
+"classstd__vector__MR__MeshBuilder__VertDuplication.html#add6f1a520364266bb900dad3652d20f5":[9,4,1,0,1231,14],
 "classstd__vector__MR__MeshBuilder__VertDuplication.html#af0ed21dbcc03de1a696d26bc39165139":[9,4,1,0,1231,9],
 "classstd__vector__MR__MeshBuilder__VertDuplication.html#afd43921e94852dd8a2bf3c690f1c4998":[9,4,1,0,1231,3],
 "classstd__vector__MR__MeshBuilder__VertSpan__MR__Allocator__MR__MeshBuilder__VertSpan.html":[9,4,1,0,1232],
@@ -248,6 +249,5 @@ var NAVTREEINDEX126 =
 "classstd__vector__MR__Nesting__BoxNestingCorner.html#a990bf61924729bf4d3267c7f5726f15a":[9,4,1,0,1241,10],
 "classstd__vector__MR__Nesting__BoxNestingCorner.html#aa19008e685a5737f66645abecd93ca68":[9,4,1,0,1241,19],
 "classstd__vector__MR__Nesting__BoxNestingCorner.html#aaea1f570c7c5b1bb5b6c1124334392f6":[9,4,1,0,1241,15],
-"classstd__vector__MR__Nesting__BoxNestingCorner.html#ab0ec7afbcb8e80b0b901258df5343fc3":[9,4,1,0,1241,2],
-"classstd__vector__MR__Nesting__BoxNestingCorner.html#ab2c36580ce3ae1f6de7c209a1bfc7280":[9,4,1,0,1241,0]
+"classstd__vector__MR__Nesting__BoxNestingCorner.html#ab0ec7afbcb8e80b0b901258df5343fc3":[9,4,1,0,1241,2]
 };

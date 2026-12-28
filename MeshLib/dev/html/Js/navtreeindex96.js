@@ -1,5 +1,6 @@
 var NAVTREEINDEX96 =
 {
+"classVolumeSegmenter.html#a11fb9d46399494c35e999adf2621cc87":[9,4,1,0,1544,5],
 "classVolumeSegmenter.html#a14e711db162c0dc2c8f14a6f35cb275e":[9,4,1,0,1544,9],
 "classVolumeSegmenter.html#a2e80ef786d398af7fa3daf1b07aa48bc":[9,4,1,0,1544,8],
 "classVolumeSegmenter.html#a34272d09c5a8eea18d9ab128c12209ce":[9,4,1,0,1544,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX96 =
 "classVoxelsLoad_1_1DicomVolumeAsVdb.html#aecf5e39c7fd99b8e2e8adb2272d95847":[9,4,1,0,19,2,3],
 "classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,0,0,34,3],
 "classVoxelsLoad_1_1RasterFolderLoadSettings.html":[9,4,1,0,19,3],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a177612d74ab2f067838663dc286188b1":[9,4,0,0,34,3,6],
-"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a177612d74ab2f067838663dc286188b1":[9,4,1,0,19,3,6]
+"classVoxelsLoad_1_1RasterFolderLoadSettings.html#a177612d74ab2f067838663dc286188b1":[9,4,0,0,34,3,6]
 };

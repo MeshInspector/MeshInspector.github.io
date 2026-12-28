@@ -1,5 +1,11 @@
 var NAVTREEINDEX193 =
 {
+"structmeshlib_1_1self__intersections_1_1Settings.html#a9cc6ab56a042ed3f61a04611c6bcc9b0":[9,5,1,0,0,19,0,4],
+"structmeshlib_1_1self__intersections_1_1Settings.html#aa0c295014582b67043276d8b69f5b465":[9,5,0,0,0,32,0,12],
+"structmeshlib_1_1self__intersections_1_1Settings.html#aa0c295014582b67043276d8b69f5b465":[9,5,1,0,0,19,0,12],
+"structmeshlib_1_1self__intersections_1_1Settings.html#aab0bcd8b70ac1e133faa4b174d788922":[9,5,0,0,0,32,0,5],
+"structmeshlib_1_1self__intersections_1_1Settings.html#aab0bcd8b70ac1e133faa4b174d788922":[9,5,1,0,0,19,0,5],
+"structmeshlib_1_1self__intersections_1_1Settings.html#abd2cf4d5e68c0f16ab77f797785566e3":[9,5,0,0,0,32,0,10],
 "structmeshlib_1_1self__intersections_1_1Settings.html#abd2cf4d5e68c0f16ab77f797785566e3":[9,5,1,0,0,19,0,10],
 "structmeshlib_1_1self__intersections_1_1Settings.html#abf54f0977b45031a9add8aaee2513385":[9,5,0,0,0,32,0,13],
 "structmeshlib_1_1self__intersections_1_1Settings.html#abf54f0977b45031a9add8aaee2513385":[9,5,1,0,0,19,0,13],
@@ -243,11 +249,5 @@ var NAVTREEINDEX193 =
 "structmeshlib_1_1std__array__MR__WeightedVertexd__3.html#aaa263065efbf46d2c223c94052ee6a6d":[9,5,1,0,0,965,4],
 "structmeshlib_1_1std__array__MR__WeightedVertexd__3.html#ac53f7fc8ebfe81dd38eedead39b83b32":[9,5,0,0,0,978,1],
 "structmeshlib_1_1std__array__MR__WeightedVertexd__3.html#ac53f7fc8ebfe81dd38eedead39b83b32":[9,5,1,0,0,965,1],
-"structmeshlib_1_1std__array__MR__WeightedVertexd__3.html#afaa6ed24c596db46b2a38de9c3d45f47":[9,5,0,0,0,978,3],
-"structmeshlib_1_1std__array__MR__WeightedVertexd__3.html#afaa6ed24c596db46b2a38de9c3d45f47":[9,5,1,0,0,965,3],
-"structmeshlib_1_1std__array__double__4.html":[9,5,0,0,0,957],
-"structmeshlib_1_1std__array__double__4.html":[9,5,1,0,0,944],
-"structmeshlib_1_1std__array__double__4.html#a4f9e518ecea99de74942fa8445a6aeb6":[9,5,0,0,0,957,0],
-"structmeshlib_1_1std__array__double__4.html#a4f9e518ecea99de74942fa8445a6aeb6":[9,5,1,0,0,944,0],
-"structmeshlib_1_1std__array__float__33.html":[9,5,0,0,0,958]
+"structmeshlib_1_1std__array__MR__WeightedVertexd__3.html#afaa6ed24c596db46b2a38de9c3d45f47":[9,5,0,0,0,978,3]
 };

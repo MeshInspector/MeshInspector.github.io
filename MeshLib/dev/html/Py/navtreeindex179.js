@@ -1,5 +1,11 @@
 var NAVTREEINDEX179 =
 {
+"classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#a42ad3770d51768b85fdad6ae869e434f":[9,1,1,0,2,2133,9],
+"classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#a5df1a6286fe19d1fa5cab16edda2de09":[9,1,0,0,2,2133,8],
+"classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#a5df1a6286fe19d1fa5cab16edda2de09":[9,1,1,0,2,2133,8],
+"classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#a9164d2f395294087af1bc8ca2294bc27":[9,1,0,0,2,2133,13],
+"classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#a9164d2f395294087af1bc8ca2294bc27":[9,1,1,0,2,2133,13],
+"classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#a9a102ae546725c6cecd23958272e67ad":[9,1,0,0,2,2133,3],
 "classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#a9a102ae546725c6cecd23958272e67ad":[9,1,1,0,2,2133,3],
 "classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#aa9426a9fc530c1fa65dd8c7c07fd3b09":[9,1,0,0,2,2133,4],
 "classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#aa9426a9fc530c1fa65dd8c7c07fd3b09":[9,1,1,0,2,2133,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX179 =
 "classmrmeshpy_1_1StitchHolesNicelySettings.html#a55a2eea8023a7910cd1266195456b693":[9,1,1,0,2,2391,8],
 "classmrmeshpy_1_1StitchHolesNicelySettings.html#a6a70358b267caad88e9a5ef4cd5b4337":[9,1,0,0,2,2391,5],
 "classmrmeshpy_1_1StitchHolesNicelySettings.html#a6a70358b267caad88e9a5ef4cd5b4337":[9,1,1,0,2,2391,5],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html#a87a80ce3e735c4b8db2a8da09021e32f":[9,1,0,0,2,2391,6],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html#a87a80ce3e735c4b8db2a8da09021e32f":[9,1,1,0,2,2391,6],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html#a95ff609df3a78dd3f4b5f88fa9cdbabe":[9,1,0,0,2,2391,3],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html#a95ff609df3a78dd3f4b5f88fa9cdbabe":[9,1,1,0,2,2391,3],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html#a9da87c71cb85ed97b2f2814a67d9f5af":[9,1,0,0,2,2391,0],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html#a9da87c71cb85ed97b2f2814a67d9f5af":[9,1,1,0,2,2391,0],
-"classmrmeshpy_1_1StitchHolesNicelySettings.html#ac8d40f3d6b05cbc0ceaa3f6b6fc64286":[9,1,0,0,2,2391,13]
+"classmrmeshpy_1_1StitchHolesNicelySettings.html#a87a80ce3e735c4b8db2a8da09021e32f":[9,1,0,0,2,2391,6]
 };

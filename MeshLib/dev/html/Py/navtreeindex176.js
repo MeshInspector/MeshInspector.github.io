@@ -1,5 +1,11 @@
 var NAVTREEINDEX176 =
 {
+"classmrmeshpy_1_1SceneColors_1_1Type.html#a6ef19d10da409c02eea04e24f174c4fe":[9,1,1,0,2,2099,0,0],
+"classmrmeshpy_1_1SceneColors_1_1Type.html#ab2cffc82754b7ed345c3e8835500d692":[9,1,0,0,2,2099,0,1],
+"classmrmeshpy_1_1SceneColors_1_1Type.html#ab2cffc82754b7ed345c3e8835500d692":[9,1,1,0,2,2099,0,1],
+"classmrmeshpy_1_1SceneColors_1_1Type.html#ab4f9020fbaf7945d16a829fad3b1abe5":[9,1,0,0,2,2099,0,2],
+"classmrmeshpy_1_1SceneColors_1_1Type.html#ab4f9020fbaf7945d16a829fad3b1abe5":[9,1,1,0,2,2099,0,2],
+"classmrmeshpy_1_1SceneLoad.html":[9,1,0,0,2,2100],
 "classmrmeshpy_1_1SceneLoad.html":[9,1,1,0,2,2100],
 "classmrmeshpy_1_1SceneLoad_1_1ConstResult.html":[9,1,0,0,2,2100,0],
 "classmrmeshpy_1_1SceneLoad_1_1ConstResult.html":[9,1,1,0,2,2100,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX176 =
 "classmrmeshpy_1_1SelfIntersections_1_1ConstSettings.html#aca9a31d19fa60e1941aa32c3e3cdafec":[9,1,1,0,2,2109,0,2],
 "classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html":[9,1,0,0,2,2109,0,0],
 "classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html":[9,1,1,0,2,2109,0,0],
-"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a06973da1bb585632751c2bf57d11f98b":[9,1,0,0,2,2109,0,0,1],
-"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a06973da1bb585632751c2bf57d11f98b":[9,1,1,0,2,2109,0,0,1],
-"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a4a023ae13fb03f0e462673cd22fe5681":[9,1,0,0,2,2109,0,0,2],
-"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a4a023ae13fb03f0e462673cd22fe5681":[9,1,1,0,2,2109,0,0,2],
-"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#aa68f80954577aa4145940a8c0071ba96":[9,1,0,0,2,2109,0,0,0],
-"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#aa68f80954577aa4145940a8c0071ba96":[9,1,1,0,2,2109,0,0,0],
-"classmrmeshpy_1_1SelfIntersections_1_1Settings.html":[9,1,0,0,2,2109,1]
+"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a06973da1bb585632751c2bf57d11f98b":[9,1,0,0,2,2109,0,0,1]
 };

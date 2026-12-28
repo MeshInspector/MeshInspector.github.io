@@ -153,12 +153,14 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:acc64490c525efae451268bba2c1f6a03" id="r_acc64490c525efae451268bba2c1f6a03"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc64490c525efae451268bba2c1f6a03">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a65137dee986c46e138b0a32146374dcf" id="r_a65137dee986c46e138b0a32146374dcf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstSignedDistanceToMeshOptions.html">ConstSignedDistanceToMeshOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65137dee986c46e138b0a32146374dcf">dist</a> (self)</td></tr>
 <tr class="memitem:aa3aecdd4c990b6c83e574610e887f95d" id="r_aa3aecdd4c990b6c83e574610e887f95d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1IFastWindingNumber.html">IFastWindingNumber</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3aecdd4c990b6c83e574610e887f95d">fwn</a> (self)</td></tr>
+<tr class="memitem:a42edf9ef4d66f5d869ef4f23b0d30218" id="r_a42edf9ef4d66f5d869ef4f23b0d30218"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a42edf9ef4d66f5d869ef4f23b0d30218">onlyIsoSurface</a> (self)</td></tr>
 <tr class="memitem:ac07e276255aa38a23aca5bd1728971ec" id="r_ac07e276255aa38a23aca5bd1728971ec"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstDistanceVolumeParams.html">ConstDistanceVolumeParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac07e276255aa38a23aca5bd1728971ec">vol</a> (self)</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pro-static-attribs" class="groupheader"><a id="pro-static-attribs" name="pro-static-attribs"></a>
 Static Protected Attributes</h2></td></tr>
 <tr class="memitem:ac23f5ae89e2f82c102d98ae59ea1a85e" id="r_ac23f5ae89e2f82c102d98ae59ea1a85e"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac23f5ae89e2f82c102d98ae59ea1a85e">_offsetof_dist</a> = 72</td></tr>
 <tr class="memitem:ad2043df9e177afcbdb275bbaf9d7335d" id="r_ad2043df9e177afcbdb275bbaf9d7335d"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad2043df9e177afcbdb275bbaf9d7335d">_offsetof_fwn</a> = 96</td></tr>
+<tr class="memitem:ac6d4594d9c00f05437a5d3559060050c" id="r_ac6d4594d9c00f05437a5d3559060050c"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6d4594d9c00f05437a5d3559060050c">_offsetof_onlyIsoSurface</a> = 112</td></tr>
 <tr class="memitem:a24b4ae958ea241b36318dcca04560d02" id="r_a24b4ae958ea241b36318dcca04560d02"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24b4ae958ea241b36318dcca04560d02">_offsetof_vol</a> = 0</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
@@ -196,7 +198,7 @@ Overloaded function.
 
 Implicit copy constructor.
 
-3. __init__(self: meshlib.mrmeshpy.ConstMeshToDistanceVolumeParams, vol: meshlib.mrmeshpy.ConstDistanceVolumeParams, dist: meshlib.mrmeshpy.ConstSignedDistanceToMeshOptions, fwn: meshlib.mrmeshpy.IFastWindingNumber) -&gt; None
+3. __init__(self: meshlib.mrmeshpy.ConstMeshToDistanceVolumeParams, vol: meshlib.mrmeshpy.ConstDistanceVolumeParams, dist: meshlib.mrmeshpy.ConstSignedDistanceToMeshOptions, fwn: meshlib.mrmeshpy.IFastWindingNumber, onlyIsoSurface: bool) -&gt; None
 
 Implicit aggregate constructor.
 
@@ -242,6 +244,30 @@ Implicit aggregate constructor.
 if not specified, then the volume is computed on CPU, which is faster than to pass FastWindingNumber here
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1MeshToDistanceVolumeParams.html#a2fc00b2f62aa467a00919e1b8b936f59">mrmeshpy.MeshToDistanceVolumeParams</a>, and <a class="el" href="classmrmeshpy_1_1MeshToDistanceVolumeParams.html#a12d5f6b351a67d92e11812339cf3433c">mrmeshpy.MeshToDistanceVolumeParams</a>.</p>
+
+</div>
+</div>
+<a id="a42edf9ef4d66f5d869ef4f23b0d30218" name="a42edf9ef4d66f5d869ef4f23b0d30218"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a42edf9ef4d66f5d869ef4f23b0d30218">&#9670;&#160;</a></span>onlyIsoSurface()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstMeshToDistanceVolumeParams.onlyIsoSurface </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">only for SignDetectionMode::HoleWindingRule with dist.nullOutsideMinMax = false and without fwn:
+true means that the volume will be used only to find its iso-surface, with the iso-value away from both dist.minDist and dist.maxDist
+by at least the largest side of a voxel (otherwise the iso-surface will be wrong);
+then in the voxels that cannot have a neighbor on the other side of the iso-surface, the distances and the signs are not computed,
+and only an approximate value on the right side of the iso-surface is returned, which makes the computation several times faster
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1MeshToDistanceVolumeParams.html#a4335fdfcd1eaab64a692e3597688a30b">mrmeshpy.MeshToDistanceVolumeParams</a>, and <a class="el" href="classmrmeshpy_1_1MeshToDistanceVolumeParams.html#ac3d041a638c7ff08d63b2fffa1eed380">mrmeshpy.MeshToDistanceVolumeParams</a>.</p>
 
 </div>
 </div>
@@ -298,6 +324,28 @@ if not specified, then the volume is computed on CPU, which is faster than to pa
       <table class="memname">
         <tr>
           <td class="memname">typing mrmeshpy.ConstMeshToDistanceVolumeParams._offsetof_fwn = 96</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ac6d4594d9c00f05437a5d3559060050c" name="ac6d4594d9c00f05437a5d3559060050c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6d4594d9c00f05437a5d3559060050c">&#9670;&#160;</a></span>_offsetof_onlyIsoSurface</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">typing mrmeshpy.ConstMeshToDistanceVolumeParams._offsetof_onlyIsoSurface = 112</td>
         </tr>
       </table>
   </td>

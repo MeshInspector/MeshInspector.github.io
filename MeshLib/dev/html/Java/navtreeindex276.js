@@ -1,5 +1,9 @@
 var NAVTREEINDEX276 =
 {
+"std__vector__MR__Color_8java.html":[9,6,2,0,0,1,0,0,1331],
+"std__vector__MR__Color__MR__Allocator__MR__Color_8java.html":[9,6,2,0,0,1,0,0,1332],
+"std__vector__MR__CurvePoint_8java.html":[9,6,2,0,0,1,0,0,1333],
+"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8java.html":[9,6,2,0,0,1,0,0,1334],
 "std__vector__MR__DistanceMap_8java.html":[9,6,2,0,0,1,0,0,1335],
 "std__vector__MR__EdgeBitSet_8java.html":[9,6,2,0,0,1,0,0,1336],
 "std__vector__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1337],

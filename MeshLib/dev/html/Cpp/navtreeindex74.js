@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SimpleTimeRecord.html":[9,0,0,3,13],
 "structMR_1_1SimpleTimeRecord.html#a2baac0fd5930644e7eff1dcb301703ca":[9,0,0,3,13,1],
 "structMR_1_1SimpleTimeRecord.html#a5bc2244721bb50d4a1d54c4d3cedd459":[9,0,0,3,13,0],
 "structMR_1_1SimpleTimeRecord.html#a783bd5b3455191ffcbf6c59363d9e81e":[9,0,0,3,13,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#a419c2080df58d6e1bc2fa5d52d79c75d":[9,0,2,0,1,35,0,0,1,1],
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#a4ffa9727b330021d13456e1ef6905bad":[9,0,1,0,1,54,2,0,1,2],
 "structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#a4ffa9727b330021d13456e1ef6905bad":[9,0,2,0,1,35,0,0,1,2],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#affcd9764ad6ba24f2ee596553516b599":[9,0,1,0,1,54,2,0,1,0],
-"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#affcd9764ad6ba24f2ee596553516b599":[9,0,2,0,1,35,0,0,1,0]
+"structMR_1_1UI_1_1TestEngine_1_1Control_1_1Value.html#affcd9764ad6ba24f2ee596553516b599":[9,0,1,0,1,54,2,0,1,0]
 };

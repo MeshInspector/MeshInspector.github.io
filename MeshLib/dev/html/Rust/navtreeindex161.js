@@ -1,5 +1,11 @@
 var NAVTREEINDEX161 =
 {
+"structmeshlib_1_1Vector__MR__VarEdgeTri.html#a646e1726ff73971a9e862db1b7f70714":[9,5,1,0,0,1631,4],
+"structmeshlib_1_1Vector__MR__VarEdgeTri.html#a79f57b634d834e1b3a8b0fbea7a59085":[9,5,0,0,0,1644,8],
+"structmeshlib_1_1Vector__MR__VarEdgeTri.html#a79f57b634d834e1b3a8b0fbea7a59085":[9,5,1,0,0,1631,8],
+"structmeshlib_1_1Vector__MR__VarEdgeTri.html#a8bb669a5278389ec246e29937e4a2086":[9,5,0,0,0,1644,16],
+"structmeshlib_1_1Vector__MR__VarEdgeTri.html#a8bb669a5278389ec246e29937e4a2086":[9,5,1,0,0,1631,16],
+"structmeshlib_1_1Vector__MR__VarEdgeTri.html#a8c58dc7869b0ce68342d42945642d7ad":[9,5,0,0,0,1644,18],
 "structmeshlib_1_1Vector__MR__VarEdgeTri.html#a8c58dc7869b0ce68342d42945642d7ad":[9,5,1,0,0,1631,18],
 "structmeshlib_1_1Vector__MR__VarEdgeTri.html#a8e4db12194aaddf84f5fb695275390c7":[9,5,0,0,0,1644,12],
 "structmeshlib_1_1Vector__MR__VarEdgeTri.html#a8e4db12194aaddf84f5fb695275390c7":[9,5,1,0,0,1631,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX161 =
 "structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#accfa86edfe6d9599c13830be8725e4bd":[9,5,1,0,0,1634,31],
 "structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#acecf1eb220ee707275d7c00fd1eb0d51":[9,5,0,0,0,1647,15],
 "structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#acecf1eb220ee707275d7c00fd1eb0d51":[9,5,1,0,0,1634,15],
-"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#acfe748f3135e3733a2a86194426c9686":[9,5,0,0,0,1647,16],
-"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#acfe748f3135e3733a2a86194426c9686":[9,5,1,0,0,1634,16],
-"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#ad1c57486cb720caa0ee9431bf1c08bec":[9,5,0,0,0,1647,9],
-"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#ad1c57486cb720caa0ee9431bf1c08bec":[9,5,1,0,0,1634,9],
-"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#ad47b7eab9b771d17598acd8d0e428284":[9,5,0,0,0,1647,2],
-"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#ad47b7eab9b771d17598acd8d0e428284":[9,5,1,0,0,1634,2],
-"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#ad7e7e82a63c5bfdd914a031a8ab1a822":[9,5,0,0,0,1647,29]
+"structmeshlib_1_1Vector__MR__Vector3i__MR__VertId.html#acfe748f3135e3733a2a86194426c9686":[9,5,0,0,0,1647,16]
 };

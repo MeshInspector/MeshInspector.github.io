@@ -1,5 +1,9 @@
 var NAVTREEINDEX191 =
 {
+"classmeshlib_1_1fixundercuts_1_1FixParams.html#aef76aed568bac1663ef75e43ef950330":[9,6,1,0,0,5,2,11],
+"classmeshlib_1_1fixundercuts_1_1Functions.html":[9,6,0,0,0,5,3],
+"classmeshlib_1_1fixundercuts_1_1Functions.html":[9,6,1,0,0,5,3],
+"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html":[9,6,0,0,0,5,4],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html":[9,6,1,0,0,5,4],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#a0eb1a49fc8f361d84cd1e5d1e4d47300":[9,6,0,0,0,5,4,10],
 "classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html#a0eb1a49fc8f361d84cd1e5d1e4d47300":[9,6,1,0,0,5,4,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX191 =
 "classmeshlib_1_1meshbuilder_1_1VertInfo.html#ae4f6e6aecc2b6172328e2a0574ae54f2":[9,6,1,0,0,15,8,7],
 "classmeshlib_1_1meshbuilder_1_1VertInfo.html#ae8540f4d30c647fee4babbb941cd1724":[9,6,0,0,0,15,8,9],
 "classmeshlib_1_1meshbuilder_1_1VertInfo.html#ae8540f4d30c647fee4babbb941cd1724":[9,6,1,0,0,15,8,9],
-"classmeshlib_1_1meshbuilder_1_1VertInfo.html#af5c04036f9a9e99423231b5891b750ec":[9,6,0,0,0,15,8,1],
-"classmeshlib_1_1meshbuilder_1_1VertInfo.html#af5c04036f9a9e99423231b5891b750ec":[9,6,1,0,0,15,8,1],
-"classmeshlib_1_1meshbuilder_1_1VertInfo.html#af76e5b2cc9ecfc05ea7c81a6450b19c3":[9,6,0,0,0,15,8,11],
-"classmeshlib_1_1meshbuilder_1_1VertInfo.html#af76e5b2cc9ecfc05ea7c81a6450b19c3":[9,6,1,0,0,15,8,11],
-"classmeshlib_1_1meshbuilder_1_1VertSpan.html":[9,6,0,0,0,15,9]
+"classmeshlib_1_1meshbuilder_1_1VertInfo.html#af5c04036f9a9e99423231b5891b750ec":[9,6,0,0,0,15,8,1]
 };

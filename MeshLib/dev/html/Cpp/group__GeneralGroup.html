@@ -15843,6 +15843,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ga360d1bd15bac22e4e7e287a986e68bed" id="r_ga360d1bd15bac22e4e7e287a986e68bed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DistanceVolumeParams.html">DistanceVolumeParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga360d1bd15bac22e4e7e287a986e68bed">MR::MeshToDistanceVolumeParams::vol</a></td></tr>
 <tr class="memitem:gaa92c916230bc895acd7eca95758104b0" id="r_gaa92c916230bc895acd7eca95758104b0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1SignedDistanceToMeshOptions.html">SignedDistanceToMeshOptions</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa92c916230bc895acd7eca95758104b0">MR::MeshToDistanceVolumeParams::dist</a></td></tr>
 <tr class="memitem:ga740cc5d8bb375f88ea00678baa716cef" id="r_ga740cc5d8bb375f88ea00678baa716cef"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="classMR_1_1IFastWindingNumber.html">IFastWindingNumber</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga740cc5d8bb375f88ea00678baa716cef">MR::MeshToDistanceVolumeParams::fwn</a></td></tr>
+<tr class="memitem:gab341afd0373f0308f4afedd47b6c0b8e" id="r_gab341afd0373f0308f4afedd47b6c0b8e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab341afd0373f0308f4afedd47b6c0b8e">MR::MeshToDistanceVolumeParams::onlyIsoSurface</a> = false</td></tr>
 <tr class="memitem:gae50cd523db6683576e077cac3e7f6257" id="r_gae50cd523db6683576e077cac3e7f6257"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae50cd523db6683576e077cac3e7f6257">MR::CloseToMeshVolumeParams::closeDist</a> = 0</td></tr>
 <tr class="memdesc:gae50cd523db6683576e077cac3e7f6257"><td class="mdescLeft">&#160;</td><td class="mdescRight">a resulting voxel will get 1 if that voxel's center is not further than unsigned (closeDist) from the surface, and 0 otherwise  <br /></td></tr>
 <tr class="memitem:ga1ce839bd011c48c41fab0722461d05c7" id="r_ga1ce839bd011c48c41fab0722461d05c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1DistanceVolumeParams.html">DistanceVolumeParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1ce839bd011c48c41fab0722461d05c7">MR::CloseToMeshVolumeParams::vol</a></td></tr>
@@ -239867,6 +239868,21 @@ template&lt;class T&gt; </div>
 </div><div class="memdoc">
 
 <p>this signal is emitted when search bar is focused </p>
+
+</div>
+</div>
+<a id="gab341afd0373f0308f4afedd47b6c0b8e" name="gab341afd0373f0308f4afedd47b6c0b8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab341afd0373f0308f4afedd47b6c0b8e">&#9670;&#160;</a></span>onlyIsoSurface</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::MeshToDistanceVolumeParams::onlyIsoSurface = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>only for <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a> with dist.nullOutsideMinMax = false and without fwn: true means that the volume will be used only to find its iso-surface, with the iso-value away from both dist.minDist and dist.maxDist by at least the largest side of a voxel (otherwise the iso-surface will be wrong); then in the voxels that cannot have a neighbor on the other side of the iso-surface, the distances and the signs are not computed, and only an approximate value on the right side of the iso-surface is returned, which makes the computation several times faster </p>
 
 </div>
 </div>

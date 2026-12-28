@@ -1,5 +1,9 @@
 var NAVTREEINDEX190 =
 {
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#a5a195afb0e2ed50067242a17fb8802ff":[9,6,1,0,0,3,1,6,2],
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#ab6345bcacd537ce960dd02f0308ed53a":[9,6,0,0,0,3,1,6,1],
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#ab6345bcacd537ce960dd02f0308ed53a":[9,6,1,0,0,3,1,6,1],
+"classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#abad6a3c0dec575dfa6078090438aca94":[9,6,0,0,0,3,1,6,4],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__ConeSegment.html#abad6a3c0dec575dfa6078090438aca94":[9,6,1,0,0,3,1,6,4],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,6,0,0,0,3,1,7],
 "classmeshlib_1_1features_1_1traits_1_1Unary__MR__Features__Primitives__Plane.html":[9,6,1,0,0,3,1,7],
@@ -245,9 +249,5 @@ var NAVTREEINDEX190 =
 "classmeshlib_1_1fixundercuts_1_1FixParams.html#acaa0bb12abc1a58a3719d58d3a2c2d94":[9,6,1,0,0,5,2,0],
 "classmeshlib_1_1fixundercuts_1_1FixParams.html#acc33ce4e6c118d83de1d421ff9cf4ddc":[9,6,0,0,0,5,2,16],
 "classmeshlib_1_1fixundercuts_1_1FixParams.html#acc33ce4e6c118d83de1d421ff9cf4ddc":[9,6,1,0,0,5,2,16],
-"classmeshlib_1_1fixundercuts_1_1FixParams.html#aef76aed568bac1663ef75e43ef950330":[9,6,0,0,0,5,2,11],
-"classmeshlib_1_1fixundercuts_1_1FixParams.html#aef76aed568bac1663ef75e43ef950330":[9,6,1,0,0,5,2,11],
-"classmeshlib_1_1fixundercuts_1_1Functions.html":[9,6,0,0,0,5,3],
-"classmeshlib_1_1fixundercuts_1_1Functions.html":[9,6,1,0,0,5,3],
-"classmeshlib_1_1fixundercuts_1_1ImproveDirectionParameters.html":[9,6,0,0,0,5,4]
+"classmeshlib_1_1fixundercuts_1_1FixParams.html#aef76aed568bac1663ef75e43ef950330":[9,6,0,0,0,5,2,11]
 };

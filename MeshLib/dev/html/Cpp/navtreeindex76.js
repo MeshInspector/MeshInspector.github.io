@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"structMR_1_1WeightedShell_1_1DistanceVolumeCreationParams.html#a767746c507a11feeea1dcaf6e35cb2e3":[9,0,2,0,1,38,0,0],
 "structMR_1_1WeightedShell_1_1ParametersBase.html":[9,0,1,0,1,59,1],
 "structMR_1_1WeightedShell_1_1ParametersBase.html":[9,0,2,0,1,38,1],
 "structMR_1_1WeightedShell_1_1ParametersBase.html#a349cbda27e2015a526f1b28c6b47d81d":[9,0,1,0,1,59,1,0],

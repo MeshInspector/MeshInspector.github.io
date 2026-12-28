@@ -1,5 +1,9 @@
 var NAVTREEINDEX177 =
 {
+"classmeshlib_1_1VoxelBitSet.html#a2a0be4ffda07f1546b2e18fbe299ac67":[9,6,1,0,0,1708,36],
+"classmeshlib_1_1VoxelBitSet.html#a3369f36a3ff6b9b200c4668317132a0a":[9,6,0,0,0,1708,28],
+"classmeshlib_1_1VoxelBitSet.html#a3369f36a3ff6b9b200c4668317132a0a":[9,6,1,0,0,1708,28],
+"classmeshlib_1_1VoxelBitSet.html#a3a23a7965a2fa988e2ee11be1db9f507":[9,6,0,0,0,1708,44],
 "classmeshlib_1_1VoxelBitSet.html#a3a23a7965a2fa988e2ee11be1db9f507":[9,6,1,0,0,1708,44],
 "classmeshlib_1_1VoxelBitSet.html#a411f40dc6a1784e6174cd0f4913da825":[9,6,0,0,0,1708,37],
 "classmeshlib_1_1VoxelBitSet.html#a411f40dc6a1784e6174cd0f4913da825":[9,6,1,0,0,1708,37],
@@ -245,9 +249,5 @@ var NAVTREEINDEX177 =
 "classmeshlib_1_1VoxelScalars.html#a09153fbd16269f2fc42074a9955b23e9":[9,6,1,0,0,1714,0],
 "classmeshlib_1_1VoxelScalars.html#a149e7f8f24e45463cfb132cacc447b03":[9,6,0,0,0,1714,18],
 "classmeshlib_1_1VoxelScalars.html#a149e7f8f24e45463cfb132cacc447b03":[9,6,1,0,0,1714,18],
-"classmeshlib_1_1VoxelScalars.html#a1dfc28459ba3e9adfca7c067051e70fd":[9,6,0,0,0,1714,25],
-"classmeshlib_1_1VoxelScalars.html#a1dfc28459ba3e9adfca7c067051e70fd":[9,6,1,0,0,1714,25],
-"classmeshlib_1_1VoxelScalars.html#a2a646a29285eaf8dea3c968d4af20241":[9,6,0,0,0,1714,30],
-"classmeshlib_1_1VoxelScalars.html#a2a646a29285eaf8dea3c968d4af20241":[9,6,1,0,0,1714,30],
-"classmeshlib_1_1VoxelScalars.html#a3bd555a9bd3c2f236a3a5f795408b742":[9,6,0,0,0,1714,13]
+"classmeshlib_1_1VoxelScalars.html#a1dfc28459ba3e9adfca7c067051e70fd":[9,6,0,0,0,1714,25]
 };

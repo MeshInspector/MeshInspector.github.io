@@ -1,5 +1,8 @@
 var NAVTREEINDEX139 =
 {
+"classMR_1_1SliceInfoBase.html#a6d4c7fbed4f65e807ae5be0db2074311":[9,3,0,0,0,1692,0],
+"classMR_1_1SliceInfoBase.html#ac22c20d95109a16b908078f5895b917e":[9,3,0,0,0,1692,5],
+"classMR_1_1SliceInfoBase.html#ae118a1cc82fc59d928616819c655a94e":[9,3,0,0,0,1692,1],
 "classMR_1_1SliceInfoBase.html#ae9dcdaa280dc5cc300c30b9cc1298695":[9,3,0,0,0,1692,3],
 "classMR_1_1SmoothCameraMeshDepthSettings.html":[9,3,0,0,0,1693],
 "classMR_1_1SmoothCameraMeshDepthSettings.html#a3781e3e97d5a268d1d17aa0ed47383c5":[9,3,0,0,0,1693,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX139 =
 "classMR_1_1Std_1_1SharedPtr__MRCudaComputePointsToDistanceVolume.html#af4fb29320e4a5402a9a64550459a9caf":[9,3,0,0,0,1706,3,5],
 "classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html":[9,3,0,0,0,1706,4],
 "classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#a1fb80676c9a07b55ed12c7c09c08d881":[9,3,0,0,0,1706,4,3],
-"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#a266fc1d21f83a6c7ef2199d7176bb457":[9,3,0,0,0,1706,4,12],
-"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#a434b9bb73d081044f7a54fee50e0a01e":[9,3,0,0,0,1706,4,13],
-"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#a4f256b7cb1f1bc5d5c8ef87401983857":[9,3,0,0,0,1706,4,9],
-"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#a5b8cd8f82aab079560a9e40ed8572dc9":[9,3,0,0,0,1706,4,7]
+"classMR_1_1Std_1_1SharedPtr__MRCudaFastWindingNumber.html#a266fc1d21f83a6c7ef2199d7176bb457":[9,3,0,0,0,1706,4,12]
 };

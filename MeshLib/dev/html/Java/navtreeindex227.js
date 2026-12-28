@@ -1,5 +1,9 @@
 var NAVTREEINDEX227 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8ad37aa7c5f1e9dee37dd4597a727621":[9,6,1,0,0,1268,4],
+"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8f700de1d7ed1baae7b718b92edf6ea5":[9,6,0,0,0,1268,5],
+"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8f700de1d7ed1baae7b718b92edf6ea5":[9,6,1,0,0,1268,5],
+"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#abbc0cd3601dc577246aff60b304ae93e":[9,6,0,0,0,1268,1],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#abbc0cd3601dc577246aff60b304ae93e":[9,6,1,0,0,1268,1],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#abcfd6d7ea9c483b006505592c37ec323":[9,6,0,0,0,1268,10],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#abcfd6d7ea9c483b006505592c37ec323":[9,6,1,0,0,1268,10],
@@ -245,9 +249,5 @@ var NAVTREEINDEX227 =
 "classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#ab981c122cb7ed60852f8cf0e3502c563":[9,6,1,0,0,1276,9],
 "classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#ac36e29f3fc6b72611f86458e138ee4af":[9,6,0,0,0,1276,11],
 "classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#ac36e29f3fc6b72611f86458e138ee4af":[9,6,1,0,0,1276,11],
-"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#ad1547088ce2b441fea5a09ed9801f844":[9,6,0,0,0,1276,2],
-"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#ad1547088ce2b441fea5a09ed9801f844":[9,6,1,0,0,1276,2],
-"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#aefe4c9c20092e78f053369151f4239b3":[9,6,0,0,0,1276,13],
-"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#aefe4c9c20092e78f053369151f4239b3":[9,6,1,0,0,1276,13],
-"classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html":[9,6,0,0,0,1277]
+"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#ad1547088ce2b441fea5a09ed9801f844":[9,6,0,0,0,1276,2]
 };

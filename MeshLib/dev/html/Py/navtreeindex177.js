@@ -1,5 +1,11 @@
 var NAVTREEINDEX177 =
 {
+"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a06973da1bb585632751c2bf57d11f98b":[9,1,1,0,2,2109,0,0,1],
+"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a4a023ae13fb03f0e462673cd22fe5681":[9,1,0,0,2,2109,0,0,2],
+"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#a4a023ae13fb03f0e462673cd22fe5681":[9,1,1,0,2,2109,0,0,2],
+"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#aa68f80954577aa4145940a8c0071ba96":[9,1,0,0,2,2109,0,0,0],
+"classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html#aa68f80954577aa4145940a8c0071ba96":[9,1,1,0,2,2109,0,0,0],
+"classmrmeshpy_1_1SelfIntersections_1_1Settings.html":[9,1,0,0,2,2109,1],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html":[9,1,1,0,2,2109,1],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a0500ddad8ff8c78ed7afe7df474bc5eb":[9,1,0,0,2,2109,1,7],
 "classmrmeshpy_1_1SelfIntersections_1_1Settings.html#a0500ddad8ff8c78ed7afe7df474bc5eb":[9,1,1,0,2,2109,1,7],
@@ -243,11 +249,5 @@ var NAVTREEINDEX177 =
 "classmrmeshpy_1_1ShrinkwrapParameters.html#a5484ef7bb4c1c3326c6fb7a628b55e70":[9,1,1,0,2,2115,1],
 "classmrmeshpy_1_1ShrinkwrapParameters.html#a8ec0e19bb5841d5d8ad5cee20d710d4b":[9,1,0,0,2,2115,5],
 "classmrmeshpy_1_1ShrinkwrapParameters.html#a8ec0e19bb5841d5d8ad5cee20d710d4b":[9,1,1,0,2,2115,5],
-"classmrmeshpy_1_1ShrinkwrapParameters.html#a95c30af64a0fdd189d108e6b852187fe":[9,1,0,0,2,2115,2],
-"classmrmeshpy_1_1ShrinkwrapParameters.html#a95c30af64a0fdd189d108e6b852187fe":[9,1,1,0,2,2115,2],
-"classmrmeshpy_1_1ShrinkwrapParameters.html#aafbbaef272b046d49d8d66967c2bdcbc":[9,1,0,0,2,2115,7],
-"classmrmeshpy_1_1ShrinkwrapParameters.html#aafbbaef272b046d49d8d66967c2bdcbc":[9,1,1,0,2,2115,7],
-"classmrmeshpy_1_1ShrinkwrapParameters.html#ab23aef36fe273ab5bbb75772b13636a2":[9,1,0,0,2,2115,0],
-"classmrmeshpy_1_1ShrinkwrapParameters.html#ab23aef36fe273ab5bbb75772b13636a2":[9,1,1,0,2,2115,0],
-"classmrmeshpy_1_1ShrinkwrapParameters.html#ab72a8b3b10ac6f18ac47dc1ec8dc2b64":[9,1,0,0,2,2115,8]
+"classmrmeshpy_1_1ShrinkwrapParameters.html#a95c30af64a0fdd189d108e6b852187fe":[9,1,0,0,2,2115,2]
 };

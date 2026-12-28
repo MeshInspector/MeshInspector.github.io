@@ -1,5 +1,7 @@
 var NAVTREEINDEX139 =
 {
+"classmrmeshpy_1_1IntersectionPrecomputes__double.html#a77f312c312487b8202be613cfa6a953f":[9,1,1,0,2,1713,0],
+"classmrmeshpy_1_1IntersectionPrecomputes__double.html#a85338a4a9b616cc5ee22cdf67d5acd93":[9,1,0,0,2,1713,5],
 "classmrmeshpy_1_1IntersectionPrecomputes__double.html#a85338a4a9b616cc5ee22cdf67d5acd93":[9,1,1,0,2,1713,5],
 "classmrmeshpy_1_1IntersectionPrecomputes__double.html#a8845ffde5a9f8d7c4b2d094024bf1e83":[9,1,0,0,2,1713,3],
 "classmrmeshpy_1_1IntersectionPrecomputes__double.html#a8845ffde5a9f8d7c4b2d094024bf1e83":[9,1,1,0,2,1713,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX139 =
 "classmrmeshpy_1_1IteratorRange__RingIterator__NextEdgeSameOrigin.html#a917ace4b9fa8ff5ee7ea60706eae04b9":[9,1,1,0,2,1735,3],
 "classmrmeshpy_1_1IteratorRange__RingIterator__NextEdgeSameOrigin.html#addd4cf1d1584aa0bc795d7afd4e5c7ba":[9,1,0,0,2,1735,1],
 "classmrmeshpy_1_1IteratorRange__RingIterator__NextEdgeSameOrigin.html#addd4cf1d1584aa0bc795d7afd4e5c7ba":[9,1,1,0,2,1735,1],
-"classmrmeshpy_1_1IteratorRange__UndirectedEdgeIterator.html":[9,1,0,0,2,1736],
-"classmrmeshpy_1_1IteratorRange__UndirectedEdgeIterator.html":[9,1,1,0,2,1736],
-"classmrmeshpy_1_1IteratorRange__UndirectedEdgeIterator.html#a01ccae6b113a5e3e5c4550ed3b9f7a9e":[9,1,0,0,2,1736,4]
+"classmrmeshpy_1_1IteratorRange__UndirectedEdgeIterator.html":[9,1,0,0,2,1736]
 };

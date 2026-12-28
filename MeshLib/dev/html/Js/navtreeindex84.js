@@ -1,5 +1,6 @@
 var NAVTREEINDEX84 =
 {
+"classVector__MR__FittedSmoothSurface__MR__RegionId.html#a9f0e879791dd1e93649cd8b3ccb85609":[9,4,1,0,1474,23],
 "classVector__MR__FittedSmoothSurface__MR__RegionId.html#aa02ff8ab51be8a7d7c15c7b8ca471840":[9,4,1,0,1474,42],
 "classVector__MR__FittedSmoothSurface__MR__RegionId.html#aa75f22a59ab99560c3d93d02c3564c34":[9,4,1,0,1474,37],
 "classVector__MR__FittedSmoothSurface__MR__RegionId.html#aaa0f4b4115b834d04792b61af9d4f3d6":[9,4,1,0,1474,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX84 =
 "classVector__MR__Line3d.html#a0dbf2b14729bf680a020d163f8abbbb1":[9,4,1,0,1480,6],
 "classVector__MR__Line3d.html#a17a249f8eb2b298c36baa143caa923cb":[9,4,1,0,1480,27],
 "classVector__MR__Line3d.html#a1c6c5ba7624aab18d07e48cb8b0f6a3f":[9,4,1,0,1480,20],
-"classVector__MR__Line3d.html#a205c8abfbc699521c71f4ba157fa3533":[9,4,1,0,1480,28],
-"classVector__MR__Line3d.html#a29e89bad30ddf878e825ecdf74057803":[9,4,1,0,1480,32]
+"classVector__MR__Line3d.html#a205c8abfbc699521c71f4ba157fa3533":[9,4,1,0,1480,28]
 };

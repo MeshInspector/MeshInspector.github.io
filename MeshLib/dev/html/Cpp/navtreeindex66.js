@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"namespacemembers_type_s.html":[9,0,1,1,3,16],
 "namespacemembers_type_t.html":[9,0,1,1,3,17],
 "namespacemembers_type_u.html":[9,0,1,1,3,18],
 "namespacemembers_type_v.html":[9,0,1,1,3,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1Box.html#aba9d01a2283f33ef63e5d1cb49a6b84a":[9,0,0,0,2,0,25],
 "structMR_1_1Box.html#abed683751e55c40fd8fdaf88da2fb35d":[9,0,0,0,2,0,26],
 "structMR_1_1Box.html#acc1e8e06848f35838481ee10e0308cda":[9,0,0,0,2,0,35],
-"structMR_1_1Box.html#acd003ee915daffe1dccdfe6bec573abc":[9,0,0,0,2,0,23],
-"structMR_1_1Box.html#ad11edd7dcd9aece9bebc0a2c388015b5":[9,0,0,0,2,0,33]
+"structMR_1_1Box.html#acd003ee915daffe1dccdfe6bec573abc":[9,0,0,0,2,0,23]
 };

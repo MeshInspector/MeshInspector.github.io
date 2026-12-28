@@ -1,5 +1,11 @@
 var NAVTREEINDEX183 =
 {
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a200168c94b4e263f8abe1af2153ff63e":[9,5,1,0,0,1,7,14],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a2c88488b90556d69f935f75df5a6e849":[9,5,0,0,0,3,7,1],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a2c88488b90556d69f935f75df5a6e849":[9,5,1,0,0,1,7,1],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a3530e58f321c4160d82ee8bd81e3a30c":[9,5,0,0,0,3,7,8],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a3530e58f321c4160d82ee8bd81e3a30c":[9,5,1,0,0,1,7,8],
+"structmeshlib_1_1features_1_1MeasureResult__Distance.html#a530a897412cb6cfa5b5c9cbf24359a54":[9,5,0,0,0,3,7,2],
 "structmeshlib_1_1features_1_1MeasureResult__Distance.html#a530a897412cb6cfa5b5c9cbf24359a54":[9,5,1,0,0,1,7,2],
 "structmeshlib_1_1features_1_1MeasureResult__Distance.html#a5d92352191d977305c1e2ace39ddfb68":[9,5,0,0,0,3,7,5],
 "structmeshlib_1_1features_1_1MeasureResult__Distance.html#a5d92352191d977305c1e2ace39ddfb68":[9,5,1,0,0,1,7,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX183 =
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a4b88bc436066968b3fc8a504afcc81b5":[9,5,1,0,0,3,0,4],
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a5fb8a8db3c519031e8a5f5fd6fc01396":[9,5,0,0,0,5,0,8],
 "structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a5fb8a8db3c519031e8a5f5fd6fc01396":[9,5,1,0,0,3,0,8],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a621d011c7e67cc1d7029bd0997d466c6":[9,5,0,0,0,5,0,7],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a621d011c7e67cc1d7029bd0997d466c6":[9,5,1,0,0,3,0,7],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a77b3eba92ebe280c909a191c1fb61c7d":[9,5,0,0,0,5,0,0],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a77b3eba92ebe280c909a191c1fb61c7d":[9,5,1,0,0,3,0,0],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a99666426be10e84bba8c55540a75ef7e":[9,5,0,0,0,5,0,6],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a99666426be10e84bba8c55540a75ef7e":[9,5,1,0,0,3,0,6],
-"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#ac5ab3945b00ed657fade812278910c33":[9,5,0,0,0,5,0,15]
+"structmeshlib_1_1fix__undercuts_1_1DistMapImproveDirectionParameters.html#a621d011c7e67cc1d7029bd0997d466c6":[9,5,0,0,0,5,0,7]
 };

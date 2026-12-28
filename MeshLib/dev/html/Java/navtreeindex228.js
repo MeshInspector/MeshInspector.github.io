@@ -1,5 +1,9 @@
 var NAVTREEINDEX228 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#ad1547088ce2b441fea5a09ed9801f844":[9,6,1,0,0,1276,2],
+"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#aefe4c9c20092e78f053369151f4239b3":[9,6,0,0,0,1276,13],
+"classmeshlib_1_1std__shared__ptr__MR__PointCloud.html#aefe4c9c20092e78f053369151f4239b3":[9,6,1,0,0,1276,13],
+"classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html":[9,6,0,0,0,1277],
 "classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html":[9,6,1,0,0,1277],
 "classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html#a17ddda2dff7b7053b035ee2263c89d31":[9,6,0,0,0,1277,12],
 "classmeshlib_1_1std__shared__ptr__MR__PointMeasurementObject.html#a17ddda2dff7b7053b035ee2263c89d31":[9,6,1,0,0,1277,12],
@@ -245,9 +249,5 @@ var NAVTREEINDEX228 =
 "classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a21ce9bc7b6c635e1db7faa4d2f9261c2":[9,6,1,0,0,1285,0],
 "classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a2b1d3b049a34951f3c4daa3e672c4092":[9,6,0,0,0,1285,12],
 "classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a2b1d3b049a34951f3c4daa3e672c4092":[9,6,1,0,0,1285,12],
-"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a2c866ccbc1e3923d12cdba63048de27a":[9,6,0,0,0,1285,6],
-"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a2c866ccbc1e3923d12cdba63048de27a":[9,6,1,0,0,1285,6],
-"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a60ca9356de9d8e74c8ffbac5fddd80da":[9,6,0,0,0,1285,1],
-"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a60ca9356de9d8e74c8ffbac5fddd80da":[9,6,1,0,0,1285,1],
-"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a702cc66a67bd54c46a594555db862eda":[9,6,0,0,0,1285,4]
+"classmeshlib_1_1std__shared__ptr__MR__VersatileChangeMeshPointsAction.html#a2c866ccbc1e3923d12cdba63048de27a":[9,6,0,0,0,1285,6]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX89 =
 {
+"classMR_1_1Const__TriMeshPart.html#ac839e7a0b3c5af9d4d81a8e339c51d73":[9,3,0,0,0,926,5],
+"classMR_1_1Const__TriMeshPart.html#ada84eb764d42c8579dc27a691b89bbc0":[9,3,0,0,0,926,8],
 "classMR_1_1Const__TriPointd.html":[9,3,0,0,0,929],
 "classMR_1_1Const__TriPointd.html#a1e2025ac6547541baa170563bd0574ae":[9,3,0,0,0,929,3],
 "classMR_1_1Const__TriPointd.html#a1ed4c3bc08f4709dd6aebbc36ff8bdbc":[9,3,0,0,0,929,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX89 =
 "classMR_1_1Const__TwoLineSegmClosestPoints__Float.html#aabc9ad65d19beac87c5426494bbdf47a":[9,3,0,0,0,937,10],
 "classMR_1_1Const__TwoLineSegmClosestPoints__Float.html#ab9e325462a14e698b775cebd1fd0177c":[9,3,0,0,0,937,2],
 "classMR_1_1Const__TwoLineSegmClosestPoints__Float.html#af8d55b3cebbcdff1fbe49fa5273d24ba":[9,3,0,0,0,937,6],
-"classMR_1_1Const__TwoLineSegmClosestPoints__Float.html#afdbf1d86e901670e5da7dac66b515123":[9,3,0,0,0,937,5],
-"classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html":[9,3,0,0,0,938],
-"classMR_1_1Const__TypedBitSet__MRIdMRICPElemtTag.html#a011c8421acf891515d5d69140cfe61d7":[9,3,0,0,0,938,17]
+"classMR_1_1Const__TwoLineSegmClosestPoints__Float.html#afdbf1d86e901670e5da7dac66b515123":[9,3,0,0,0,937,5]
 };

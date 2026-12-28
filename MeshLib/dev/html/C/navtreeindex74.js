@@ -1,5 +1,8 @@
 var NAVTREEINDEX74 =
 {
+"MRNoDefInit_8h.html#a654545ae00b16697e077d79d398ae8fd":[9,2,2,0,0,0,0,1,233,4],
+"MRNoDefInit_8h.html#a65498c47925360d854399ba82d21789b":[9,2,2,0,0,0,0,1,233,126],
+"MRNoDefInit_8h.html#a6598674d617eb09c6fdb452fc7fb3ca7":[9,2,2,0,0,0,0,1,233,35],
 "MRNoDefInit_8h.html#a6646bfb27c18ea7e74eab2bf21de8189":[9,2,2,0,0,0,0,1,233,40],
 "MRNoDefInit_8h.html#a66fc847bc2d3a026baa61b5697106d71":[9,2,2,0,0,0,0,1,233,144],
 "MRNoDefInit_8h.html#a69f17ef92404b5bff9d2175db25dc4ec":[9,2,2,0,0,0,0,1,233,188],
@@ -246,8 +249,5 @@ var NAVTREEINDEX74 =
 "MRNormalDenoising_8h_source.html":[9,2,2,0,0,0,0,1,234],
 "MRNormalsToPoints_8h.html":[9,2,2,0,0,0,0,1,235],
 "MRNormalsToPoints_8h.html#a0534196421128baab974ea260f5c8f49":[9,2,2,0,0,0,0,1,235,18],
-"MRNormalsToPoints_8h.html#a16aa7e3ef04d824e77e686cb49c3a5eb":[9,2,2,0,0,0,0,1,235,9],
-"MRNormalsToPoints_8h.html#a17acd1d4c7c1c3f8c722c22addf106e4":[9,2,2,0,0,0,0,1,235,15],
-"MRNormalsToPoints_8h.html#a18537c6ef0a934141053885702fbc405":[9,2,2,0,0,0,0,1,235,3],
-"MRNormalsToPoints_8h.html#a20397912aabc2b302e6b550eb6eac648":[9,2,2,0,0,0,0,1,235,16]
+"MRNormalsToPoints_8h.html#a16aa7e3ef04d824e77e686cb49c3a5eb":[9,2,2,0,0,0,0,1,235,9]
 };

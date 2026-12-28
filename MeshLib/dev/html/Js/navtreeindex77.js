@@ -1,5 +1,6 @@
 var NAVTREEINDEX77 =
 {
+"classTriTriDistanceParams__float.html#ad94582080ab41b8ecaf30c6d88b6c054":[9,4,1,0,1403,7],
 "classTriTriDistanceResult__double.html":[9,4,1,0,1404],
 "classTriTriDistanceResult__double.html#a040a8774b5fe61427a7ceb418c96d77d":[9,4,1,0,1404,8],
 "classTriTriDistanceResult__double.html#a07bf2b4a35da2843430e2af7b698b5fa":[9,4,1,0,1404,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX77 =
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a6517de8b7758e98fa7ed0389eb93c157":[9,4,1,0,1409,7],
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a678951a68d665d47e44b060782d5d124":[9,4,1,0,1409,4],
 "classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a6bb2574bfdca9fd5863ce96d2f4ec2ef":[9,4,1,0,1409,58],
-"classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a6e23b0396ce2fff38afe6e3111e3d21e":[9,4,1,0,1409,35],
-"classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a70b5853b14202fa8ec29124ab0a140e8":[9,4,1,0,1409,40]
+"classTypedBitSet__MR__Id__MR__ICPElemtTag.html#a6e23b0396ce2fff38afe6e3111e3d21e":[9,4,1,0,1409,35]
 };

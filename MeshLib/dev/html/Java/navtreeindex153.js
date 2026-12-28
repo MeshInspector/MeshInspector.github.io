@@ -1,5 +1,9 @@
 var NAVTREEINDEX153 =
 {
+"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a373c194314794c97c0e8d8c40734f2ed":[9,6,1,0,0,1625,16],
+"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a3fae242c26c3613937d4ab06d0c16b04":[9,6,0,0,0,1625,15],
+"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a3fae242c26c3613937d4ab06d0c16b04":[9,6,1,0,0,1625,15],
+"classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,0,0,0,1625,12],
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a45849f1727d5b5a3aadf4ef9603ee40b":[9,6,1,0,0,1625,12],
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a506a2d9da857f9e28aa63e164b1a4162":[9,6,0,0,0,1625,19],
 "classmeshlib_1_1Vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a506a2d9da857f9e28aa63e164b1a4162":[9,6,1,0,0,1625,19],
@@ -245,9 +249,5 @@ var NAVTREEINDEX153 =
 "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a6fbf3d7e5d27c742a277e7117e89ca11":[9,6,1,0,0,1628,32],
 "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a72cd0ff4fad7fc8e54b2b6964414f323":[9,6,0,0,0,1628,27],
 "classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a72cd0ff4fad7fc8e54b2b6964414f323":[9,6,1,0,0,1628,27],
-"classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a7ae0b05412f02dd57052f0ecb71baa2c":[9,6,0,0,0,1628,20],
-"classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a7ae0b05412f02dd57052f0ecb71baa2c":[9,6,1,0,0,1628,20],
-"classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a7cfa033e6e6ba9dcf9526e60b3faf9e6":[9,6,0,0,0,1628,22],
-"classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a7cfa033e6e6ba9dcf9526e60b3faf9e6":[9,6,1,0,0,1628,22],
-"classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a83f96e58e38831580a41444c6e08f98a":[9,6,0,0,0,1628,25]
+"classmeshlib_1_1Vector__MR__EdgeId__MR__VertId.html#a7ae0b05412f02dd57052f0ecb71baa2c":[9,6,0,0,0,1628,20]
 };

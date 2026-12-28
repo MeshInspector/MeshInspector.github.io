@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1FeatureObjectProjectPointResult.html":[9,0,0,19,252],
 "structMR_1_1FeatureObjectSharedProperty.html":[9,0,0,19,251],
 "structMR_1_1Features_1_1AlignPair.html":[9,0,0,19,273],
 "structMR_1_1Features_1_1AlignParams.html":[9,0,0,19,274],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1c78e55a9990e6cbd07c33abe73a74ea":[9,0,2,0,1,7,2,1],
 "structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1e95c8b54a2ebd5b21a285d50c85255c":[9,0,1,0,1,18,2,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1DistanceResult.html#a1e95c8b54a2ebd5b21a285d50c85255c":[9,0,2,0,1,7,2,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html":[9,0,1,0,1,18,3],
-"structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html":[9,0,2,0,1,7,3]
+"structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html":[9,0,1,0,1,18,3]
 };

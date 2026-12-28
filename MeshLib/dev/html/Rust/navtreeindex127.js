@@ -1,5 +1,11 @@
 var NAVTREEINDEX127 =
 {
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a22176680192f3f3fe6c8292c51cd63c2":[9,5,1,0,0,895,2],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a2296e1e7584b6970d8008d97fb90abd3":[9,5,0,0,0,908,4],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a2296e1e7584b6970d8008d97fb90abd3":[9,5,1,0,0,895,4],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a280661219dcd330e24edaa4af84115a4":[9,5,0,0,0,908,3],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a280661219dcd330e24edaa4af84115a4":[9,5,1,0,0,895,3],
+"structmeshlib_1_1SegmentSegmentIntersectResult.html#a8a3c1199aa34d1d0862e15770ec72997":[9,5,0,0,0,908,0],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#a8a3c1199aa34d1d0862e15770ec72997":[9,5,1,0,0,895,0],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#ad410f4fa81b651dd3bf6b61c0d83f61d":[9,5,0,0,0,908,5],
 "structmeshlib_1_1SegmentSegmentIntersectResult.html#ad410f4fa81b651dd3bf6b61c0d83f61d":[9,5,1,0,0,895,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX127 =
 "structmeshlib_1_1SharpOffsetParameters.html#a896ffa117433cdb984c1e1b0e2e9dd42":[9,5,1,0,0,912,25],
 "structmeshlib_1_1SharpOffsetParameters.html#a8c602f00bc8017732d45a98eef02fd83":[9,5,0,0,0,925,50],
 "structmeshlib_1_1SharpOffsetParameters.html#a8c602f00bc8017732d45a98eef02fd83":[9,5,1,0,0,912,50],
-"structmeshlib_1_1SharpOffsetParameters.html#a96b706342c946557676b99572c1c94b6":[9,5,0,0,0,925,29],
-"structmeshlib_1_1SharpOffsetParameters.html#a96b706342c946557676b99572c1c94b6":[9,5,1,0,0,912,29],
-"structmeshlib_1_1SharpOffsetParameters.html#a9912cad229313bda898aa306fd9af080":[9,5,0,0,0,925,33],
-"structmeshlib_1_1SharpOffsetParameters.html#a9912cad229313bda898aa306fd9af080":[9,5,1,0,0,912,33],
-"structmeshlib_1_1SharpOffsetParameters.html#a9ee6f5773a48801b6bdc774f0312e068":[9,5,0,0,0,925,6],
-"structmeshlib_1_1SharpOffsetParameters.html#a9ee6f5773a48801b6bdc774f0312e068":[9,5,1,0,0,912,6],
-"structmeshlib_1_1SharpOffsetParameters.html#a9ef165d5e64dd35faccc5081f0370a47":[9,5,0,0,0,925,4]
+"structmeshlib_1_1SharpOffsetParameters.html#a96b706342c946557676b99572c1c94b6":[9,5,0,0,0,925,29]
 };

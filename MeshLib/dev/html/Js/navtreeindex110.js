@@ -1,5 +1,6 @@
 var NAVTREEINDEX110 =
 {
+"classstd__optional__MR__Torus3d.html#a4d1f99e9298db550996e40835a7e3563":[9,4,1,0,971,5],
 "classstd__optional__MR__Torus3d.html#a4f32bfbca226f402196e4ddce7142de6":[9,4,1,0,971,0],
 "classstd__optional__MR__Torus3d.html#a963a934c7395586c6cdfed4d121a4f60":[9,4,1,0,971,6],
 "classstd__optional__MR__Torus3d.html#aa60e732782fdab4ada54ffbf8b1b4ecb":[9,4,1,0,971,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX110 =
 "classstd__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#ac23412df83feabda14296fe8d14ddc2b":[9,4,1,0,1024,5],
 "classstd__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#ac754779f9b74d7ab03c6e8c805df8269":[9,4,1,0,1024,7],
 "classstd__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#ac9e537aaaa04dc04a7a69ce1e223603f":[9,4,1,0,1024,0],
-"classstd__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#aebb1f01f8a5bb490a65fc313b10b9b53":[9,4,1,0,1024,1],
-"classstd__pair__MR__UndirectedEdgeId__bool.html":[9,4,1,0,1025]
+"classstd__pair__MR__UndirectedEdgeBitSet__MR__UndirectedEdgeBitSet.html#aebb1f01f8a5bb490a65fc313b10b9b53":[9,4,1,0,1024,1]
 };

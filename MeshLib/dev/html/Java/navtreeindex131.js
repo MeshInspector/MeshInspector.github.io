@@ -1,5 +1,9 @@
 var NAVTREEINDEX131 =
 {
+"classmeshlib_1_1SphereObject.html#a700352d23e4ee774517b0dfd8067f5a0":[9,6,1,0,0,964,42],
+"classmeshlib_1_1SphereObject.html#a70b10e1825fed43be50d899b2bb12bc3":[9,6,0,0,0,964,115],
+"classmeshlib_1_1SphereObject.html#a70b10e1825fed43be50d899b2bb12bc3":[9,6,1,0,0,964,115],
+"classmeshlib_1_1SphereObject.html#a722b1b876e199b23adcf2dcec4d7ba2f":[9,6,0,0,0,964,110],
 "classmeshlib_1_1SphereObject.html#a722b1b876e199b23adcf2dcec4d7ba2f":[9,6,1,0,0,964,110],
 "classmeshlib_1_1SphereObject.html#a7481b41aa5b5ff82e36c00938c9eebe4":[9,6,0,0,0,964,104],
 "classmeshlib_1_1SphereObject.html#a7481b41aa5b5ff82e36c00938c9eebe4":[9,6,1,0,0,964,104],
@@ -245,9 +249,5 @@ var NAVTREEINDEX131 =
 "classmeshlib_1_1StitchHolesNicelySettings.html#ace5e4ec7e0c729338129d9ad00d714d1":[9,6,1,0,0,1496,0],
 "classmeshlib_1_1StitchHolesNicelySettings.html#acf7c8b738ad7f332322c4a759ec1f3c3":[9,6,0,0,0,1496,13],
 "classmeshlib_1_1StitchHolesNicelySettings.html#acf7c8b738ad7f332322c4a759ec1f3c3":[9,6,1,0,0,1496,13],
-"classmeshlib_1_1StitchHolesNicelySettings.html#ada718014733cb46a308a48df795edb68":[9,6,0,0,0,1496,1],
-"classmeshlib_1_1StitchHolesNicelySettings.html#ada718014733cb46a308a48df795edb68":[9,6,1,0,0,1496,1],
-"classmeshlib_1_1StitchHolesNicelySettings.html#af8c38cd0218e77313e7624242c173e73":[9,6,0,0,0,1496,11],
-"classmeshlib_1_1StitchHolesNicelySettings.html#af8c38cd0218e77313e7624242c173e73":[9,6,1,0,0,1496,11],
-"classmeshlib_1_1StitchHolesParams.html":[9,6,0,0,0,1497]
+"classmeshlib_1_1StitchHolesNicelySettings.html#ada718014733cb46a308a48df795edb68":[9,6,0,0,0,1496,1]
 };

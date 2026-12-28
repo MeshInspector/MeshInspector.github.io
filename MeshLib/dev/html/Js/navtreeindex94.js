@@ -1,5 +1,6 @@
 var NAVTREEINDEX94 =
 {
+"classVertColors.html#ac3350f20bb12eabac9aaf2be9b1cb57e":[9,4,1,0,1524,25],
 "classVertColors.html#ac3530f01656895800c56da1722817c94":[9,4,1,0,1524,15],
 "classVertColors.html#ad16aa8634b9c8a26d9238917dfc6557e":[9,4,1,0,1524,38],
 "classVertColors.html#ad37355e1df51a8b445730a9e2bc3f99e":[9,4,1,0,1524,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX94 =
 "classVertScalars.html#adccca52c8cb4151426103af8d6616903":[9,4,1,0,1533,2],
 "classVertScalars.html#aececf7e80eae782c609dd6dc6548cf41":[9,4,1,0,1533,43],
 "classVertScalars.html#af3d7bdcf7e1a32c396599c1fc6c9dbc9":[9,4,1,0,1533,6],
-"classVertScalars.html#afd7abfb84b60f88992cca7f92185cb73":[9,4,1,0,1533,13],
-"classVertSetBitIterator.html":[9,4,1,0,1534]
+"classVertScalars.html#afd7abfb84b60f88992cca7f92185cb73":[9,4,1,0,1533,13]
 };

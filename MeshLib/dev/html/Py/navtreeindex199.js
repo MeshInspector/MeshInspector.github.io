@@ -1,5 +1,11 @@
 var NAVTREEINDEX199 =
 {
+"classmrmeshpy_1_1Vector__GraphVertId__GraphVertId.html#af5f78807ef30fab362b9138743426c87":[9,1,1,0,2,2520,14],
+"classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html":[9,1,0,0,2,2518],
+"classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html":[9,1,1,0,2,2518],
+"classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a115b29a1f29704d7a9cfbae99debc856":[9,1,0,0,2,2518,3],
+"classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a115b29a1f29704d7a9cfbae99debc856":[9,1,1,0,2,2518,3],
+"classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a21386617f75b95276b2da876fa112d8f":[9,1,0,0,2,2518,11],
 "classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a21386617f75b95276b2da876fa112d8f":[9,1,1,0,2,2518,11],
 "classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a2177e17c446cdb4481ea269e63804031":[9,1,0,0,2,2518,24],
 "classmrmeshpy_1_1Vector__Graph__EndVertices__GraphEdgeId.html#a2177e17c446cdb4481ea269e63804031":[9,1,1,0,2,2518,24],
@@ -243,11 +249,5 @@ var NAVTREEINDEX199 =
 "classmrmeshpy_1_1Vector__Line3d.html#a7eb75144ff2411c16f81611e3ba55eef":[9,1,1,0,2,2527,24],
 "classmrmeshpy_1_1Vector__Line3d.html#a8372fcba34f303f3b611adecb3f25ea6":[9,1,0,0,2,2527,31],
 "classmrmeshpy_1_1Vector__Line3d.html#a8372fcba34f303f3b611adecb3f25ea6":[9,1,1,0,2,2527,31],
-"classmrmeshpy_1_1Vector__Line3d.html#a97477f5ac9a3cebb7e4bc40cb787a3c2":[9,1,0,0,2,2527,10],
-"classmrmeshpy_1_1Vector__Line3d.html#a97477f5ac9a3cebb7e4bc40cb787a3c2":[9,1,1,0,2,2527,10],
-"classmrmeshpy_1_1Vector__Line3d.html#aa9c24f1e11e5275cbb200a540f5bca9b":[9,1,0,0,2,2527,22],
-"classmrmeshpy_1_1Vector__Line3d.html#aa9c24f1e11e5275cbb200a540f5bca9b":[9,1,1,0,2,2527,22],
-"classmrmeshpy_1_1Vector__Line3d.html#ab1858ee28f8d96b4cbde3ea430969a3c":[9,1,0,0,2,2527,6],
-"classmrmeshpy_1_1Vector__Line3d.html#ab1858ee28f8d96b4cbde3ea430969a3c":[9,1,1,0,2,2527,6],
-"classmrmeshpy_1_1Vector__Line3d.html#ab461d434b0e539a97ff3f772cc1827a0":[9,1,0,0,2,2527,12]
+"classmrmeshpy_1_1Vector__Line3d.html#a97477f5ac9a3cebb7e4bc40cb787a3c2":[9,1,0,0,2,2527,10]
 };

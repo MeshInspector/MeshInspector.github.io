@@ -1,5 +1,9 @@
 var NAVTREEINDEX226 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#a322098e5280bae09c0e5e8d294c396a2":[9,6,1,0,0,1260,5],
+"classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#a354960b5163cd2f89d02cd956d46d405":[9,6,0,0,0,1260,7],
+"classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#a354960b5163cd2f89d02cd956d46d405":[9,6,1,0,0,1260,7],
+"classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#a784fc2621255a2b569495dd3b7fa4746":[9,6,0,0,0,1260,10],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#a784fc2621255a2b569495dd3b7fa4746":[9,6,1,0,0,1260,10],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#a8a96a90437a877ce1b8cfea3ab6e96b2":[9,6,0,0,0,1260,3],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectDistanceMap.html#a8a96a90437a877ce1b8cfea3ab6e96b2":[9,6,1,0,0,1260,3],
@@ -245,9 +249,5 @@ var NAVTREEINDEX226 =
 "classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a4bdb858d64b4c32fe6ec87dc984d4c76":[9,6,1,0,0,1268,9],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a74f00a54d66cc6cbb7e6b6dc4a15f0de":[9,6,0,0,0,1268,11],
 "classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a74f00a54d66cc6cbb7e6b6dc4a15f0de":[9,6,1,0,0,1268,11],
-"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8ad37aa7c5f1e9dee37dd4597a727621":[9,6,0,0,0,1268,4],
-"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8ad37aa7c5f1e9dee37dd4597a727621":[9,6,1,0,0,1268,4],
-"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8f700de1d7ed1baae7b718b92edf6ea5":[9,6,0,0,0,1268,5],
-"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8f700de1d7ed1baae7b718b92edf6ea5":[9,6,1,0,0,1268,5],
-"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#abbc0cd3601dc577246aff60b304ae93e":[9,6,0,0,0,1268,1]
+"classmeshlib_1_1std__shared__ptr__MR__ObjectPointsHolder.html#a8ad37aa7c5f1e9dee37dd4597a727621":[9,6,0,0,0,1268,4]
 };

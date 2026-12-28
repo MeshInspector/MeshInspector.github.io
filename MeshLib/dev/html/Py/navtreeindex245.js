@@ -1,5 +1,11 @@
 var NAVTREEINDEX245 =
 {
+"functions_w.html":[9,1,1,3,0,22],
+"functions_x.html":[9,1,1,3,0,23],
+"functions_y.html":[9,1,1,3,0,24],
+"functions_z.html":[9,1,1,3,0,25],
+"hierarchy.html":[9,1,1,2],
+"index.html":[],
 "mrcudapy_8pyi.html":[9,1,2,0,0,1,0,0,0,0],
 "mrmeshnumpy_8pyi.html":[9,1,2,0,0,1,0,0,0,1],
 "mrmeshpy_8pyi.html":[9,1,2,0,0,1,0,0,0,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX245 =
 "namespacemrmeshpy.html#a08e789fee3fcea61986341617169aa84":[9,1,0,0,2,5318],
 "namespacemrmeshpy.html#a08ebef7523ec4f5af06feb1718e86399":[9,1,0,0,2,3509],
 "namespacemrmeshpy.html#a08fcaa9d30ff601397035355a0d75a9e":[9,1,0,0,2,3230],
-"namespacemrmeshpy.html#a0904df5c5a7ad5f83648486fd306944b":[9,1,0,0,2,4241],
-"namespacemrmeshpy.html#a090abc76301dd169d5e601110d17ce7f":[9,1,0,0,2,3943],
-"namespacemrmeshpy.html#a090c10255f832cbe99165706537b0ae6":[9,1,0,0,2,3726],
-"namespacemrmeshpy.html#a09219866bc9608e3b864ce9670ed72f9":[9,1,0,0,2,3580],
-"namespacemrmeshpy.html#a094d2a23d1c40b7867de181db51b5ec4":[9,1,0,0,2,4503],
-"namespacemrmeshpy.html#a09529a8e0a2cd81b08db100120d8710b":[9,1,0,0,2,2661],
-"namespacemrmeshpy.html#a0976b345875ab8eccfee5f030d4f2989":[9,1,0,0,2,5211]
+"namespacemrmeshpy.html#a0904df5c5a7ad5f83648486fd306944b":[9,1,0,0,2,4241]
 };

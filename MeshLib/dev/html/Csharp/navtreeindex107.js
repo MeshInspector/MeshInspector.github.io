@@ -1,5 +1,7 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1EdgePathsAStarBuilder.html#aa9649a502978f100a34c2da70a794125":[9,3,0,0,0,1200,6],
+"classMR_1_1EdgePathsAStarBuilder.html#ab7564fe763b0d5ea0aab5f19d0855efc":[9,3,0,0,0,1200,10],
 "classMR_1_1EdgePathsAStarBuilder.html#abe9817a8cd11b03770747a5175bc24b1":[9,3,0,0,0,1200,4],
 "classMR_1_1EdgePathsAStarBuilder.html#ae46f64743844b61f370c69dd2adec2f1":[9,3,0,0,0,1200,2],
 "classMR_1_1EdgePathsAStarBuilder.html#af0735d447410a3dbdba9294a0128634a":[9,3,0,0,0,1200,9],
@@ -247,7 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1FaceBMap.html#ad3388fd18746672b6db42b3dbdb64f0f":[9,3,0,0,0,1221,3],
 "classMR_1_1FaceBMap.html#af1adac89e8f2ff6e9452767fde362731":[9,3,0,0,0,1221,5],
 "classMR_1_1FaceBMap.html#af658984e113ea976da2427fb0243f33e":[9,3,0,0,0,1221,4],
-"classMR_1_1FaceBMap.html#affde7c86b3163c2c13283caf790a8dc1":[9,3,0,0,0,1221,0],
-"classMR_1_1FaceBitSet.html":[9,3,0,0,0,1220],
-"classMR_1_1FaceBitSet.html#a0671e2292142c0e5f7ec6cba32b139e6":[9,3,0,0,0,1220,35]
+"classMR_1_1FaceBMap.html#affde7c86b3163c2c13283caf790a8dc1":[9,3,0,0,0,1221,0]
 };

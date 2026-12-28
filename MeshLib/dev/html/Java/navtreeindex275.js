@@ -1,5 +1,9 @@
 var NAVTREEINDEX275 =
 {
+"std__function__void__from__const__std__variant__float__MR__Vector3f__ref__MR__FeatureObject__ptr__MR__ViewportId_8java.html":[9,6,2,0,0,1,0,0,1055],
+"std__function__void__from__int_8java.html":[9,6,2,0,0,1,0,0,1056],
+"std__istream_8java.html":[9,6,2,0,0,1,0,0,1073],
+"std__optional__MR__AffineXf3f_8java.html":[9,6,2,0,0,1,0,0,1076],
 "std__optional__MR__AllLocalTriangulations_8java.html":[9,6,2,0,0,1,0,0,1077],
 "std__optional__MR__BSplineCurve_8java.html":[9,6,2,0,0,1,0,0,1079],
 "std__optional__MR__BSplineSurface_8java.html":[9,6,2,0,0,1,0,0,1080],
@@ -245,9 +249,5 @@ var NAVTREEINDEX275 =
 "std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator_64246b126df7073881b1af3140d388b5.html":[9,6,2,0,0,1,0,0,1327],
 "std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__Allocator_773cd6d4b36b94334e87a916aab42c6a.html":[9,6,2,0,0,1,0,0,1328],
 "std__vector__MR__BoxedLeaf__MR__ObjTreeTraits__MR__Allocator__MR__BoxedLeaf__MR__ObjTreeTraits_8java.html":[9,6,2,0,0,1,0,0,1329],
-"std__vector__MR__CNCMachineSettings__RotationAxisName_8java.html":[9,6,2,0,0,1,0,0,1330],
-"std__vector__MR__Color_8java.html":[9,6,2,0,0,1,0,0,1331],
-"std__vector__MR__Color__MR__Allocator__MR__Color_8java.html":[9,6,2,0,0,1,0,0,1332],
-"std__vector__MR__CurvePoint_8java.html":[9,6,2,0,0,1,0,0,1333],
-"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8java.html":[9,6,2,0,0,1,0,0,1334]
+"std__vector__MR__CNCMachineSettings__RotationAxisName_8java.html":[9,6,2,0,0,1,0,0,1330]
 };

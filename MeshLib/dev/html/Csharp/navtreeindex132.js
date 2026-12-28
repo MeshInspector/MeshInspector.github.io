@@ -1,5 +1,8 @@
 var NAVTREEINDEX132 =
 {
+"classMR_1_1PointMeasurementObject.html#a1cdc81082965bc0ce95c65fe9295d6c8":[9,3,0,0,0,1562,17],
+"classMR_1_1PointMeasurementObject.html#a1e8897c00d2bbb9e0eee94af876086b8":[9,3,0,0,0,1562,24],
+"classMR_1_1PointMeasurementObject.html#a1f42cba795f60292fc578d6f23a52326":[9,3,0,0,0,1562,40],
 "classMR_1_1PointMeasurementObject.html#a24ffda1512dd6b1e659107889f6f7a45":[9,3,0,0,0,1562,52],
 "classMR_1_1PointMeasurementObject.html#a260786763c65b64a2720f10c29446dfc":[9,3,0,0,0,1562,0],
 "classMR_1_1PointMeasurementObject.html#a2765d565756ada6529c658a1f6eb05f0":[9,3,0,0,0,1562,38],
@@ -246,8 +249,5 @@ var NAVTREEINDEX132 =
 "classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html":[9,3,0,0,0,1569,1],
 "classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#a21e2264d1e5efbc21f077ac69c90138a":[9,3,0,0,0,1569,1,7],
 "classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#a3ad577f70a6e6c7f15eac61ed74db79a":[9,3,0,0,0,1569,1,8],
-"classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#a45cb58ffd626c283465e885b94556846":[9,3,0,0,0,1569,1,2],
-"classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#a5fd2b36512a07b320fb57a735381ff61":[9,3,0,0,0,1569,1,1],
-"classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#a7e49cf8f915a696665e7d123cebc8eb6":[9,3,0,0,0,1569,1,9],
-"classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#a9f81df23643ad313165cf1122e4ab6ea":[9,3,0,0,0,1569,1,4]
+"classMR_1_1PointsLoad_1_1Const__MultiScanLoadSettings.html#a45cb58ffd626c283465e885b94556846":[9,3,0,0,0,1569,1,2]
 };

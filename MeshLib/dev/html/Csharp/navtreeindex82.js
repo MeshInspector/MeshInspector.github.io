@@ -1,5 +1,7 @@
 var NAVTREEINDEX82 =
 {
+"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#ad73763ccb2c16449ba673a484a41478e":[9,3,0,0,0,843,11],
+"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#aec9b19e356de9571691cc278eb32ba25":[9,3,0,0,0,843,5],
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#aef9ec994c41c3c8c9826691b2373e55b":[9,3,0,0,0,843,13],
 "classMR_1_1Const__SetBitIteratorT__MRTextureBitSet.html":[9,3,0,0,0,844],
 "classMR_1_1Const__SetBitIteratorT__MRTextureBitSet.html#a16fb2b5a98937230947757a78e97e17f":[9,3,0,0,0,844,4],
@@ -247,7 +249,5 @@ var NAVTREEINDEX82 =
 "classMR_1_1Const__SimpleVolume.html#a981090026499d29146bd04638eb50a03":[9,3,0,0,0,858,12],
 "classMR_1_1Const__SimpleVolume.html#ae01f26476ffd679b967d65dcafad8df8":[9,3,0,0,0,858,8],
 "classMR_1_1Const__SimpleVolume.html#aeedc151be666cace041b14a11eb3d398":[9,3,0,0,0,858,10],
-"classMR_1_1Const__SimpleVolume.html#afb3718297e304481562554db7e79b2e2":[9,3,0,0,0,858,6],
-"classMR_1_1Const__SimpleVolume.html#afc8ae0a74c259725d702f288664bd612":[9,3,0,0,0,858,7],
-"classMR_1_1Const__SimpleVolumeMinMax.html":[9,3,0,0,0,859]
+"classMR_1_1Const__SimpleVolume.html#afb3718297e304481562554db7e79b2e2":[9,3,0,0,0,858,6]
 };

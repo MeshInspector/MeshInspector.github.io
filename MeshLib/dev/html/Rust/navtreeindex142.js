@@ -1,5 +1,11 @@
 var NAVTREEINDEX142 =
 {
+"structmeshlib_1_1TriTriDistanceResult__float.html#aad6e65d9ab65f4a721e27e11fe510b18":[9,5,1,0,0,1533,7],
+"structmeshlib_1_1TriTriDistanceResult__float.html#ac45467cb279b363574d9a2fd4d3588a1":[9,5,0,0,0,1546,18],
+"structmeshlib_1_1TriTriDistanceResult__float.html#ac45467cb279b363574d9a2fd4d3588a1":[9,5,1,0,0,1533,18],
+"structmeshlib_1_1TriTriDistanceResult__float.html#ac98ff5a008687e1882267ae1fcef63e5":[9,5,0,0,0,1546,20],
+"structmeshlib_1_1TriTriDistanceResult__float.html#ac98ff5a008687e1882267ae1fcef63e5":[9,5,1,0,0,1533,20],
+"structmeshlib_1_1TriTriDistanceResult__float.html#acf9061eaa584b8f0280dbf7c6cf51952":[9,5,0,0,0,1546,19],
 "structmeshlib_1_1TriTriDistanceResult__float.html#acf9061eaa584b8f0280dbf7c6cf51952":[9,5,1,0,0,1533,19],
 "structmeshlib_1_1TriTriDistanceResult__float.html#ae5191bb7f591bd82be5268d95d9bf845":[9,5,0,0,0,1546,12],
 "structmeshlib_1_1TriTriDistanceResult__float.html#ae5191bb7f591bd82be5268d95d9bf845":[9,5,1,0,0,1533,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX142 =
 "structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a56fd48e26c0ca9b12ae26139172cc916":[9,5,1,0,0,1537,3],
 "structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a6054e571db444469144b1d22050e40b8":[9,5,0,0,0,1550,6],
 "structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a6054e571db444469144b1d22050e40b8":[9,5,1,0,0,1537,6],
-"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a82983a222758fcdbfe07140234199797":[9,5,0,0,0,1550,5],
-"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a82983a222758fcdbfe07140234199797":[9,5,1,0,0,1537,5],
-"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a83747c581397a8368c927c31e40510ce":[9,5,0,0,0,1550,9],
-"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a83747c581397a8368c927c31e40510ce":[9,5,1,0,0,1537,9],
-"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a9650d38b3761d9d842ebee14d2ca2cbc":[9,5,0,0,0,1550,2],
-"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a9650d38b3761d9d842ebee14d2ca2cbc":[9,5,1,0,0,1537,2],
-"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#ac4dce88a85b725980d543302bba9822e":[9,5,0,0,0,1550,0]
+"structmeshlib_1_1TwoLineSegmClosestPoints__double.html#a82983a222758fcdbfe07140234199797":[9,5,0,0,0,1550,5]
 };

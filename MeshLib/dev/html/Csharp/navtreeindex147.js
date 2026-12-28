@@ -1,5 +1,8 @@
 var NAVTREEINDEX147 =
 {
+"classMR_1_1Vector__MRBallPivotCandidate.html#aec2619b7be023a85950d8a1d293df93d":[9,3,0,0,0,1823,19],
+"classMR_1_1Vector__MRBallPivotCandidate.html#aeed6e2f402d8ec1ad2282aec07987170":[9,3,0,0,0,1823,26],
+"classMR_1_1Vector__MRBallPivotCandidate.html#aefb612ee0ad9f86413fc069879513433":[9,3,0,0,0,1823,17],
 "classMR_1_1Vector__MRBox3f__MRNodeId.html":[9,3,0,0,0,1824],
 "classMR_1_1Vector__MRBox3f__MRNodeId.html#a098372c51a237f83513cdf95b52623aa":[9,3,0,0,0,1824,4],
 "classMR_1_1Vector__MRBox3f__MRNodeId.html#a0f60fffb185d210159983e8a538dd196":[9,3,0,0,0,1824,3],
@@ -246,8 +249,5 @@ var NAVTREEINDEX147 =
 "classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a11600235bc6b371d45ad8afa11699566":[9,3,0,0,0,1832,25],
 "classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a13fcd5fefca8c721ef074fdd14438812":[9,3,0,0,0,1832,26],
 "classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a20c34f66a985f62fb05558004ad66bad":[9,3,0,0,0,1832,4],
-"classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a2302c768ffd5947b5c86a720414f989b":[9,3,0,0,0,1832,15],
-"classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a2405347f2bab779d4a60af72571d7832":[9,3,0,0,0,1832,7],
-"classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a329a87fbcc176667a0df062f959c0a5f":[9,3,0,0,0,1832,10],
-"classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a428a0de7b5ed05e57ab6c8d23e5769a1":[9,3,0,0,0,1832,11]
+"classMR_1_1Vector__MRFittedSmoothSurface__MRRegionId.html#a2302c768ffd5947b5c86a720414f989b":[9,3,0,0,0,1832,15]
 };
