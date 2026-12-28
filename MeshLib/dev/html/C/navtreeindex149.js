@@ -1,5 +1,8 @@
 var NAVTREEINDEX149 =
 {
+"globals_type.html":[9,2,2,1,3],
+"globals_type.html":[9,2,2,1,3,0],
+"globals_vars.html":[9,2,2,1,2],
 "include_2MRCMisc_2exports_8h.html":[9,2,2,0,0,0,0,2,85],
 "include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a":[9,2,2,0,0,0,0,2,85,0],
 "include_2MRCMisc_2exports_8h_source.html":[9,2,2,0,0,0,0,2,85],
@@ -246,8 +249,5 @@ var NAVTREEINDEX149 =
 "phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a375fdd25e5170ac5fc29955d85eb4b5c":[9,2,2,0,0,0,0,2,94,14],
 "phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a39b3b8a8a19e328d33d552fed3b92ede":[9,2,2,0,0,0,0,2,94,4],
 "phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a3ae6fbabdf81194bfb03bba396516aa3":[9,2,2,0,0,0,0,2,94,28],
-"phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a4864ea5ac54a3cae969e246a434c7ada":[9,2,2,0,0,0,0,2,94,31],
-"phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a50be400c2220b335f80606220fd609fc":[9,2,2,0,0,0,0,2,94,21],
-"phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a5144dc5a515372a4bd94dee42ab91850":[9,2,2,0,0,0,0,2,94,26],
-"phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a67247100592911d5b6185d9ef48b3171":[9,2,2,0,0,0,0,2,94,20]
+"phmap__flat__hash__map__MR__ObjId__MR__ObjId__phmap__Hash__MR__ObjId__phmap__EqualTo__MR__ObjId__MR__Allocato____d257_8h.html#a4864ea5ac54a3cae969e246a434c7ada":[9,2,2,0,0,0,0,2,94,31]
 };

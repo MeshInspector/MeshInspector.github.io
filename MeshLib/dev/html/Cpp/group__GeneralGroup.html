@@ -8128,7 +8128,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:gaa8dd11ef62ac9009f3b27a0dc5371bcc" id="r_gaa8dd11ef62ac9009f3b27a0dc5371bcc"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1SegmPoint.html">SegmPoint</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa8dd11ef62ac9009f3b27a0dc5371bcc">MR::SegmPoint&lt; T &gt;::sym</a> () const</td></tr>
 <tr class="memdesc:gaa8dd11ef62ac9009f3b27a0dc5371bcc"><td class="mdescLeft">&#160;</td><td class="mdescRight">represents the same point relative to oppositely directed segment  <br /></td></tr>
 <tr class="memitem:ga2ef8d933c08326819afd1d2681a5446c" id="r_ga2ef8d933c08326819afd1d2681a5446c"><td class="memItemLeft" align="right" valign="top">VertId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2ef8d933c08326819afd1d2681a5446c">MR::SeparationPointStorage::Block::nextVid</a> () const</td></tr>
-<tr class="memdesc:ga2ef8d933c08326819afd1d2681a5446c"><td class="mdescLeft">&#160;</td><td class="mdescRight">during filling, it is the id of next valid point;  <br /></td></tr>
+<tr class="memdesc:ga2ef8d933c08326819afd1d2681a5446c"><td class="mdescLeft">&#160;</td><td class="mdescRight">the id of the point to be added next in coords  <br /></td></tr>
 <tr class="memitem:gaf594eb93e14f18674c890789f7565b57" id="r_gaf594eb93e14f18674c890789f7565b57"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf594eb93e14f18674c890789f7565b57">MR::SeparationPointStorage::resize</a> (size_t blockCount, size_t blockSize)</td></tr>
 <tr class="memdesc:gaf594eb93e14f18674c890789f7565b57"><td class="mdescLeft">&#160;</td><td class="mdescRight">prepares storage for given number of blocks, each containing given size of voxels  <br /></td></tr>
 <tr class="memitem:gad8c6370ffaec4ad07e20b71a365327d7" id="r_gad8c6370ffaec4ad07e20b71a365327d7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1SeparationPointStorage_1_1Block.html">Block</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad8c6370ffaec4ad07e20b71a365327d7">MR::SeparationPointStorage::getBlock</a> (size_t blockIndex)</td></tr>
@@ -12184,7 +12184,7 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:gac36ddc4d2dca79641b198e99f73594fc" id="r_gac36ddc4d2dca79641b198e99f73594fc"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac36ddc4d2dca79641b198e99f73594fc">MR::MarchingCubesByParts::nextZ</a> () const</td></tr>
 <tr class="memdesc:gac36ddc4d2dca79641b198e99f73594fc"><td class="mdescLeft">&#160;</td><td class="mdescRight">the last z-layer of the previous part and the first z-layer of the next part  <br /></td></tr>
 <tr class="memitem:ga3ce510677c42e024a501000d9d3595e6" id="r_ga3ce510677c42e024a501000d9d3595e6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3ce510677c42e024a501000d9d3595e6">MR::MarchingCubesByParts::addPart</a> (const SimpleVolume &amp;part)</td></tr>
-<tr class="memdesc:ga3ce510677c42e024a501000d9d3595e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">adds one more part of volume into consideration, with first z=<a class="el" href="#gac36ddc4d2dca79641b198e99f73594fc" title="the last z-layer of the previous part and the first z-layer of the next part">nextZ()</a>  <br /></td></tr>
+<tr class="memdesc:ga3ce510677c42e024a501000d9d3595e6"><td class="mdescLeft">&#160;</td><td class="mdescRight">triangulates one more part of volume, with first z=<a class="el" href="#gac36ddc4d2dca79641b198e99f73594fc" title="the last z-layer of the previous part and the first z-layer of the next part">nextZ()</a>  <br /></td></tr>
 <tr class="memitem:gaa11ee8e92e6ef30342ffa7b3ee3af537" id="r_gaa11ee8e92e6ef30342ffa7b3ee3af537"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa11ee8e92e6ef30342ffa7b3ee3af537">MR::MarchingCubesByParts::addIsoPart</a> (const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &amp;part)</td></tr>
 <tr class="memdesc:gaa11ee8e92e6ef30342ffa7b3ee3af537"><td class="mdescLeft">&#160;</td><td class="mdescRight">same as <a class="el" href="#ga3ce510677c42e024a501000d9d3595e6">addPart</a> for a part already reduced with the same iso-value as in the parameters  <br /></td></tr>
 <tr class="memitem:ga76529b64a8e1e3a92ddf4c3d7b1d3e85" id="r_ga76529b64a8e1e3a92ddf4c3d7b1d3e85"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1TriMesh.html">TriMesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga76529b64a8e1e3a92ddf4c3d7b1d3e85">MR::MarchingCubesByParts::finalize</a> ()</td></tr>
@@ -14230,7 +14230,7 @@ Variables</h2></td></tr>
 <tr class="memitem:ga1cd8a648f7ab27b5d40ff1c7b036ba2e" id="r_ga1cd8a648f7ab27b5d40ff1c7b036ba2e"><td class="memItemLeft" align="right" valign="top">static constexpr auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1cd8a648f7ab27b5d40ff1c7b036ba2e">MR::SegmPoint&lt; T &gt;::eps</a> = 10 * std::numeric_limits&lt;T&gt;::epsilon()</td></tr>
 <tr class="memitem:ga171fe956486e01cdfdddedaedd905ca4" id="r_ga171fe956486e01cdfdddedaedd905ca4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gabe4fc717ac175a150ec372e71e5d0ba1">SeparationPointMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga171fe956486e01cdfdddedaedd905ca4">MR::SeparationPointStorage::Block::smap</a></td></tr>
 <tr class="memitem:ga58df13a2b6e26ec0a73b3883451f7c27" id="r_ga58df13a2b6e26ec0a73b3883451f7c27"><td class="memItemLeft" align="right" valign="top">std::vector&lt; Vector3f &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga58df13a2b6e26ec0a73b3883451f7c27">MR::SeparationPointStorage::Block::coords</a></td></tr>
-<tr class="memitem:gab2e39467c0dd89a73144f53515aaeedb" id="r_gab2e39467c0dd89a73144f53515aaeedb"><td class="memItemLeft" align="right" valign="top">VertId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab2e39467c0dd89a73144f53515aaeedb">MR::SeparationPointStorage::Block::shift</a></td></tr>
+<tr class="memitem:gab2e39467c0dd89a73144f53515aaeedb" id="r_gab2e39467c0dd89a73144f53515aaeedb"><td class="memItemLeft" align="right" valign="top">VertId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab2e39467c0dd89a73144f53515aaeedb">MR::SeparationPointStorage::Block::shift</a> { 0 }</td></tr>
 <tr class="memdesc:gab2e39467c0dd89a73144f53515aaeedb"><td class="mdescLeft">&#160;</td><td class="mdescRight">after <a class="el" href="#ga22db691ca0d9993edec7480d63f05f07">makeUniqueVids()</a>, it is the unique id of first point in coords  <br /></td></tr>
 <tr class="memitem:ga846d3bc158a03f5fd24580dc8b40e085" id="r_ga846d3bc158a03f5fd24580dc8b40e085"><td class="memItemLeft" align="right" valign="top">Triangulation&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga846d3bc158a03f5fd24580dc8b40e085">MR::SeparationPointStorage::Block::tris</a></td></tr>
 <tr class="memitem:ga3bb9eb5b60d6dcb38389506da2cb6a0e" id="r_ga3bb9eb5b60d6dcb38389506da2cb6a0e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; VoxelId, FaceId &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3bb9eb5b60d6dcb38389506da2cb6a0e">MR::SeparationPointStorage::Block::faceMap</a></td></tr>
@@ -33660,7 +33660,7 @@ template&lt;class MetricToPenalty&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRMarchingCubes_8h.html">MRVoxels/MRMarchingCubes.h</a>&gt;</code></p>
 
-<p>adds one more part of volume into consideration, with first z=<a class="el" href="#gac36ddc4d2dca79641b198e99f73594fc" title="the last z-layer of the previous part and the first z-layer of the next part">nextZ()</a> </p>
+<p>triangulates one more part of volume, with first z=<a class="el" href="#gac36ddc4d2dca79641b198e99f73594fc" title="the last z-layer of the previous part and the first z-layer of the next part">nextZ()</a> </p>
 
 </div>
 </div>
@@ -129150,7 +129150,7 @@ template&lt;typename RenderObjType&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRSeparationPoint_8h.html">MRMesh/MRSeparationPoint.h</a>&gt;</code></p>
-<p>shifts vertex ids in each block (after they are filled) to make them unique; returns the total number of valid points in the storage </p>
+<p>shifts vertex ids in each block (after they are filled) to make them unique; a repeated call keeps the ids given before, if new points were added only to the last filled block and the blocks after it; returns the total number of valid points in the storage </p>
 
 </div>
 </div>
@@ -137486,7 +137486,7 @@ template&lt;typename T&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRSeparationPoint_8h.html">MRMesh/MRSeparationPoint.h</a>&gt;</code></p>
 
-<p>during filling, it is the id of next valid point; </p>
+<p>the id of the point to be added next in coords </p>
 
 </div>
 </div>
@@ -247692,7 +247692,7 @@ template&lt;typename T&gt; </div>
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">VertId MR::SeparationPointStorage::Block::shift</td>
+          <td class="memname">VertId MR::SeparationPointStorage::Block::shift { 0 }</td>
         </tr>
       </table>
 </div><div class="memdoc">

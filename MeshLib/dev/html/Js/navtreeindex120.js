@@ -1,5 +1,8 @@
 var NAVTREEINDEX120 =
 {
+"classstd__variant__float__MR__Vector3f.html#aae36c0d7e1a3e1cd4ad3f61421c18cf8":[9,4,1,0,1148,6],
+"classstd__variant__float__MR__Vector3f.html#ad79f70198e861f038bfc34c558538358":[9,4,1,0,1148,2],
+"classstd__variant__float__MR__Vector3f.html#aefde0ef89fac305cc6c37bce55efb227":[9,4,1,0,1148,11],
 "classstd__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html":[9,4,1,0,1158],
 "classstd__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a0136c52185a66c7ecb91be2c3f0c6a73":[9,4,1,0,1158,2],
 "classstd__variant__std__monostate__MR__MeshTriPoint__MR__EdgePoint__MR__VertId.html#a0ba3a123db8ac76469336c6d28bbee83":[9,4,1,0,1158,13],
@@ -246,8 +249,5 @@ var NAVTREEINDEX120 =
 "classstd__vector__MR__Box3f.html#a49409a4213b122530a1d5d02218223b4":[9,4,1,0,1178,17],
 "classstd__vector__MR__Box3f.html#a49ceaed19cd9c185c94a87dcdf8183bf":[9,4,1,0,1178,19],
 "classstd__vector__MR__Box3f.html#a4e8c1ecf3ffb4a7fdfb277df0f9b6610":[9,4,1,0,1178,11],
-"classstd__vector__MR__Box3f.html#a4fc75b787c78ea925b625cf38c2fab70":[9,4,1,0,1178,21],
-"classstd__vector__MR__Box3f.html#a5b405cd681b678b087378cd47fe7e2d8":[9,4,1,0,1178,14],
-"classstd__vector__MR__Box3f.html#a63ba97dd59f6c38cbfc1b0e4d6ff35af":[9,4,1,0,1178,18],
-"classstd__vector__MR__Box3f.html#a7fc844549721ec30bb51c59afd4003a2":[9,4,1,0,1178,22]
+"classstd__vector__MR__Box3f.html#a4fc75b787c78ea925b625cf38c2fab70":[9,4,1,0,1178,21]
 };

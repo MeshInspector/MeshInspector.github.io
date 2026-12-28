@@ -1,5 +1,8 @@
 var NAVTREEINDEX68 =
 {
+"MRMeshSmoothSurfaces_8h.html#ad89ec4dcd4cfc05f34de13e559a1cb1e":[9,2,2,0,0,0,0,1,213,48],
+"MRMeshSmoothSurfaces_8h.html#ae2d762db8f9bc7b6312304dab9cc7a9b":[9,2,2,0,0,0,0,1,213,44],
+"MRMeshSmoothSurfaces_8h.html#ae93f429650ef73355b6bdba902d1a083":[9,2,2,0,0,0,0,1,213,47],
 "MRMeshSmoothSurfaces_8h.html#aee0104118f57e6a01cb0c8245ca9ea34":[9,2,2,0,0,0,0,1,213,4],
 "MRMeshSmoothSurfaces_8h.html#af10136da6fea4bdef6b73cd08211e7d3":[9,2,2,0,0,0,0,1,213,17],
 "MRMeshSmoothSurfaces_8h.html#af3cab003ced752b1d889e0ea5d39947f":[9,2,2,0,0,0,0,1,213,50],
@@ -246,8 +249,5 @@ var NAVTREEINDEX68 =
 "MRMeshToDistanceVolume_8h.html#ac2e8ce1dab09f89e0163983f832d400d":[9,2,2,0,0,0,0,4,12,22],
 "MRMeshToDistanceVolume_8h.html#ac711a3aa45ce552c9bb7fc4326051324":[9,2,2,0,0,0,0,4,12,58],
 "MRMeshToDistanceVolume_8h.html#ac7b3d2b85111044ae12f5ab26729c780":[9,2,2,0,0,0,0,4,12,50],
-"MRMeshToDistanceVolume_8h.html#ac992bea9026474db2953b1fce91a00c1":[9,2,2,0,0,0,0,4,12,5],
-"MRMeshToDistanceVolume_8h.html#acb9f6b363f8bc54088265afb2a7fe7e7":[9,2,2,0,0,0,0,4,12,46],
-"MRMeshToDistanceVolume_8h.html#acd6f0d50c4d5eb9d0b199deab0deced3":[9,2,2,0,0,0,0,4,12,3],
-"MRMeshToDistanceVolume_8h.html#ad1d9efe88e304462ac00db15f355763c":[9,2,2,0,0,0,0,4,12,14]
+"MRMeshToDistanceVolume_8h.html#ac992bea9026474db2953b1fce91a00c1":[9,2,2,0,0,0,0,4,12,5]
 };

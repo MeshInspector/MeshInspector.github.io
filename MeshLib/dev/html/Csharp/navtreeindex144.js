@@ -1,5 +1,8 @@
 var NAVTREEINDEX144 =
 {
+"classMR_1_1UndirEdgeColorMapAggregator.html#a2439a0073047ce182e834f42483985cb":[9,3,0,0,0,1782,2],
+"classMR_1_1UndirEdgeColorMapAggregator.html#a303510aa3e1d0e9943bcf5b4c436fc69":[9,3,0,0,0,1782,4],
+"classMR_1_1UndirEdgeColorMapAggregator.html#a3f36a0cab31c59c993b5c4a64a9d1637":[9,3,0,0,0,1782,8],
 "classMR_1_1UndirEdgeColorMapAggregator.html#a458e50de3e61676d6ea541dc3abb4ce6":[9,3,0,0,0,1782,13],
 "classMR_1_1UndirEdgeColorMapAggregator.html#a90c3a313a42c39684e68043d2e247d6c":[9,3,0,0,0,1782,5],
 "classMR_1_1UndirEdgeColorMapAggregator.html#a94a0070c9ce688b293ea11c9a18294b0":[9,3,0,0,0,1782,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX144 =
 "classMR_1_1UnionFind__MRVertId.html#a4ddafec6a481ccb3fda16bbba8abc454":[9,3,0,0,0,1785,14],
 "classMR_1_1UnionFind__MRVertId.html#a53da68db312b9baac91a3a0c0ac8c4f2":[9,3,0,0,0,1785,4],
 "classMR_1_1UnionFind__MRVertId.html#a56390927212c9f491f99270fa0bcbc03":[9,3,0,0,0,1785,1],
-"classMR_1_1UnionFind__MRVertId.html#a6680151fd1e9fc20504a6a474f68997e":[9,3,0,0,0,1785,2],
-"classMR_1_1UnionFind__MRVertId.html#a7836fa2a34611f5586920936281e5fe0":[9,3,0,0,0,1785,15],
-"classMR_1_1UnionFind__MRVertId.html#a91fba248b9fa3e793b74585adc289152":[9,3,0,0,0,1785,0],
-"classMR_1_1UnionFind__MRVertId.html#ac6db7f5e6ccc9f1781db39686bc18bda":[9,3,0,0,0,1785,11]
+"classMR_1_1UnionFind__MRVertId.html#a6680151fd1e9fc20504a6a474f68997e":[9,3,0,0,0,1785,2]
 };

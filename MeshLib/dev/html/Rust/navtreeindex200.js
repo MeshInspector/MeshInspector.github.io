@@ -1,5 +1,8 @@
 var NAVTREEINDEX200 =
 {
+"structmeshlib_1_1std__optional__MR__VertMap.html#af24ca8dab1765228b7bc6ceaf0f50ad6":[9,5,0,0,0,1106,0],
+"structmeshlib_1_1std__optional__MR__VertMap.html#af24ca8dab1765228b7bc6ceaf0f50ad6":[9,5,1,0,0,1093,0],
+"structmeshlib_1_1std__optional__MR__VertMap.html#afc24c7ec4db9a80ace3dede9589a1d58":[9,5,0,0,0,1106,2],
 "structmeshlib_1_1std__optional__MR__VertMap.html#afc24c7ec4db9a80ace3dede9589a1d58":[9,5,1,0,0,1093,2],
 "structmeshlib_1_1std__optional__MR__VertScalars.html":[9,5,0,0,0,1107],
 "structmeshlib_1_1std__optional__MR__VertScalars.html":[9,5,1,0,0,1094],
@@ -246,8 +249,5 @@ var NAVTREEINDEX200 =
 "structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html":[9,5,0,0,0,1153],
 "structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html":[9,5,1,0,0,1140],
 "structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html#a0abba295d9f810784b94bf5998c2a67f":[9,5,0,0,0,1153,3],
-"structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html#a0abba295d9f810784b94bf5998c2a67f":[9,5,1,0,0,1140,3],
-"structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html#a118c110fd83121c456872b936a62a08f":[9,5,0,0,0,1153,4],
-"structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html#a118c110fd83121c456872b936a62a08f":[9,5,1,0,0,1140,4],
-"structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html#a25d6876c321305c71a7d0770abe69a11":[9,5,0,0,0,1153,0]
+"structmeshlib_1_1std__pair__MR__Vector3f__MR__TriPointf.html#a0abba295d9f810784b94bf5998c2a67f":[9,5,1,0,0,1140,3]
 };

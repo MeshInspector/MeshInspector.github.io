@@ -1,5 +1,11 @@
 var NAVTREEINDEX179 =
 {
+"classmrmeshpy_1_1SmoothCameraMeshDepthSettings.html#af285de24c5d34767250bed0227091119":[9,1,1,0,2,2131,2],
+"classmrmeshpy_1_1SmoothFillingSettings.html":[9,1,0,0,2,2132],
+"classmrmeshpy_1_1SmoothFillingSettings.html":[9,1,1,0,2,2132],
+"classmrmeshpy_1_1SmoothFillingSettings.html#a0f2a376bd4005a2629a1477eefa11998":[9,1,0,0,2,2132,8],
+"classmrmeshpy_1_1SmoothFillingSettings.html#a0f2a376bd4005a2629a1477eefa11998":[9,1,1,0,2,2132,8],
+"classmrmeshpy_1_1SmoothFillingSettings.html#a6d366f986dc7de6e3426b197dcc4fd2d":[9,1,0,0,2,2132,3],
 "classmrmeshpy_1_1SmoothFillingSettings.html#a6d366f986dc7de6e3426b197dcc4fd2d":[9,1,1,0,2,2132,3],
 "classmrmeshpy_1_1SmoothFillingSettings.html#a8106d122b14b0644e5bc667587e329fb":[9,1,0,0,2,2132,6],
 "classmrmeshpy_1_1SmoothFillingSettings.html#a8106d122b14b0644e5bc667587e329fb":[9,1,1,0,2,2132,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX179 =
 "classmrmeshpy_1_1StitchHolesParams.html#a359d46a5b8d0e13d8cf2d4cbffeb5d1a":[9,1,1,0,2,2390,6],
 "classmrmeshpy_1_1StitchHolesParams.html#a637af66f468196550fb18e65363e9384":[9,1,0,0,2,2390,5],
 "classmrmeshpy_1_1StitchHolesParams.html#a637af66f468196550fb18e65363e9384":[9,1,1,0,2,2390,5],
-"classmrmeshpy_1_1StitchHolesParams.html#a80c89d23010b03273c2375a90ce6b94d":[9,1,0,0,2,2390,3],
-"classmrmeshpy_1_1StitchHolesParams.html#a80c89d23010b03273c2375a90ce6b94d":[9,1,1,0,2,2390,3],
-"classmrmeshpy_1_1StitchHolesParams.html#a8a820486685fbd0c17a2a75f27cc0303":[9,1,0,0,2,2390,2],
-"classmrmeshpy_1_1StitchHolesParams.html#a8a820486685fbd0c17a2a75f27cc0303":[9,1,1,0,2,2390,2],
-"classmrmeshpy_1_1StitchHolesParams.html#a96b1b683216d46071341ee6fcae641ba":[9,1,0,0,2,2390,4],
-"classmrmeshpy_1_1StitchHolesParams.html#a96b1b683216d46071341ee6fcae641ba":[9,1,1,0,2,2390,4],
-"classmrmeshpy_1_1StitchHolesParams.html#ab0560e26bd3e6a4666283ea1fcb955bc":[9,1,0,0,2,2390,1]
+"classmrmeshpy_1_1StitchHolesParams.html#a80c89d23010b03273c2375a90ce6b94d":[9,1,0,0,2,2390,3]
 };

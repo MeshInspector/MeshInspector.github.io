@@ -1,5 +1,8 @@
 var NAVTREEINDEX108 =
 {
+"classMR_1_1FaceBitSet.html#a071dc524f42fc8d10ac9f6052d3a04f4":[9,3,0,0,0,1220,9],
+"classMR_1_1FaceBitSet.html#a098ccc86d32db9d3e1484ad56ea8a0a7":[9,3,0,0,0,1220,17],
+"classMR_1_1FaceBitSet.html#a0abd7269092b8cac2340d0e8a4ec4ac4":[9,3,0,0,0,1220,33],
 "classMR_1_1FaceBitSet.html#a0d42f8c55c7399b1705e3140f880dad3":[9,3,0,0,0,1220,31],
 "classMR_1_1FaceBitSet.html#a1794b6bca4e956cbb9946bbc97d987d3":[9,3,0,0,0,1220,7],
 "classMR_1_1FaceBitSet.html#a1a4de293f9ffee24fcbbe86403c8b0de":[9,3,0,0,0,1220,41],
@@ -246,8 +249,5 @@ var NAVTREEINDEX108 =
 "classMR_1_1FastInSphereTesterSoS.html#a3b271637168b0fd95d33f926af752b29":[9,3,0,0,0,1235,7],
 "classMR_1_1FastInSphereTesterSoS.html#a5096ca8895ca2922b1e20cd74b2eb597":[9,3,0,0,0,1235,4],
 "classMR_1_1FastInSphereTesterSoS.html#a5fd5c367dda8121b994c9a610fefbea5":[9,3,0,0,0,1235,2],
-"classMR_1_1FastInSphereTesterSoS.html#aab38706dafdc4af3afffd805ac5dffda":[9,3,0,0,0,1235,6],
-"classMR_1_1FastInSphereTesterSoS.html#ac73d86d8f7542a4aa459251d24e999c9":[9,3,0,0,0,1235,3],
-"classMR_1_1FastInSphereTesterSoS.html#adb798f9ce171972d35b88665c32ded3d":[9,3,0,0,0,1235,1],
-"classMR_1_1FastInSphereTesterSoS.html#aef7a73351747c7528f0b7455e7153d6a":[9,3,0,0,0,1235,0]
+"classMR_1_1FastInSphereTesterSoS.html#aab38706dafdc4af3afffd805ac5dffda":[9,3,0,0,0,1235,6]
 };

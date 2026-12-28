@@ -1,5 +1,8 @@
 var NAVTREEINDEX196 =
 {
+"std__vector__std__shared__ptr__MR__HistoryAction_8h.html#a702360f39495e4816e25e76909fc55e4":[9,2,2,0,0,0,0,2,600,14],
+"std__vector__std__shared__ptr__MR__HistoryAction_8h.html#a8c132c30498426746f8697b069d2e9eb":[9,2,2,0,0,0,0,2,600,13],
+"std__vector__std__shared__ptr__MR__HistoryAction_8h.html#a8cf95910420f4bc19ec36afbf9388e55":[9,2,2,0,0,0,0,2,600,20],
 "std__vector__std__shared__ptr__MR__HistoryAction_8h.html#a8f05c644222a0de87e6d4ea2af059fb1":[9,2,2,0,0,0,0,2,600,6],
 "std__vector__std__shared__ptr__MR__HistoryAction_8h.html#a9af4e14de6c6daa21d34d2ff5d726783":[9,2,2,0,0,0,0,2,600,17],
 "std__vector__std__shared__ptr__MR__HistoryAction_8h.html#aa35263d44752e2b7e88e1a32479c5dea":[9,2,2,0,0,0,0,2,600,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX196 =
 "std__vector__std__shared__ptr__MR__ObjectPoints_8h.html#aea73a80b613861a2c2a8b7f1a9e28008":[9,2,2,0,0,0,0,2,608,13],
 "std__vector__std__shared__ptr__MR__ObjectPoints_8h.html#aea9eec7040551339e2915514d908e43e":[9,2,2,0,0,0,0,2,608,10],
 "std__vector__std__shared__ptr__MR__ObjectPoints_8h.html#af1fc1c52bf35443d78c1cb1322aa2cf6":[9,2,2,0,0,0,0,2,608,4],
-"std__vector__std__shared__ptr__MR__ObjectPoints_8h_source.html":[9,2,2,0,0,0,0,2,608],
-"std__vector__std__shared__ptr__MR__ObjectVoxels_8h.html":[9,2,2,0,0,0,0,2,610],
-"std__vector__std__shared__ptr__MR__ObjectVoxels_8h.html#a010ce875b5dd61f46a46a8cd4ea8618d":[9,2,2,0,0,0,0,2,610,4],
-"std__vector__std__shared__ptr__MR__ObjectVoxels_8h.html#a020260031b555aefd07efca08cbc76ec":[9,2,2,0,0,0,0,2,610,12]
+"std__vector__std__shared__ptr__MR__ObjectPoints_8h_source.html":[9,2,2,0,0,0,0,2,608]
 };

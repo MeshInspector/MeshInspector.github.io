@@ -1,5 +1,8 @@
 var NAVTREEINDEX81 =
 {
+"classMR_1_1Const__SceneRootObject.html#af65a3a2cc80069f36467a30573c8eb43":[9,3,0,0,0,830,36],
+"classMR_1_1Const__SceneRootObject.html#af97da69bf1c65759d6a4cad04f346576":[9,3,0,0,0,830,26],
+"classMR_1_1Const__SceneSettings.html":[9,3,0,0,0,831],
 "classMR_1_1Const__SceneSettings.html#a236aa31006a27c2ceeadf9bec24ed6f6":[9,3,0,0,0,831,3],
 "classMR_1_1Const__SceneSettings.html#a236aa31006a27c2ceeadf9bec24ed6f6a11502ad3cfb527908a8174aa52271159":[9,3,0,0,0,831,3,2],
 "classMR_1_1Const__SceneSettings.html#a236aa31006a27c2ceeadf9bec24ed6f6a6aa229db0ba7959da11cbdb84060f3d9":[9,3,0,0,0,831,3,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX81 =
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#ac2055c90a4874b2d972c698b7498dc08":[9,3,0,0,0,843,12],
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#aca092ab9be9ee0542a9f50bcfbc6f7c9":[9,3,0,0,0,843,3],
 "classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#ad73763ccb2c16449ba673a484a41478e":[9,3,0,0,0,843,11],
-"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#aec9b19e356de9571691cc278eb32ba25":[9,3,0,0,0,843,5],
-"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#aef9ec994c41c3c8c9826691b2373e55b":[9,3,0,0,0,843,13],
-"classMR_1_1Const__SetBitIteratorT__MRTextureBitSet.html":[9,3,0,0,0,844],
-"classMR_1_1Const__SetBitIteratorT__MRTextureBitSet.html#a16fb2b5a98937230947757a78e97e17f":[9,3,0,0,0,844,4]
+"classMR_1_1Const__SetBitIteratorT__MRRegionBitSet.html#aec9b19e356de9571691cc278eb32ba25":[9,3,0,0,0,843,5]
 };

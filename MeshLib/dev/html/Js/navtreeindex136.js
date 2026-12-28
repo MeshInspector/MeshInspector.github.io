@@ -1,5 +1,8 @@
 var NAVTREEINDEX136 =
 {
+"classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ad1db13d01f8676ce1052cb2673def9f7":[9,4,1,0,1321,21],
+"classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ad47d7d5d24d202689581693b6eb2d722":[9,4,1,0,1321,18],
+"classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#ad63aa770d14419c328e7b4412c6a4505":[9,4,1,0,1321,7],
 "classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#adcc6740f187353cb822b5d7a5b64d4c3":[9,4,1,0,1321,20],
 "classstd__vector__std__shared__ptr__MR__ObjectDistanceMap.html#af96ad94817f7d64d3568c653508b5749":[9,4,1,0,1321,1],
 "classstd__vector__std__shared__ptr__MR__ObjectLines.html":[9,4,1,0,1322],
@@ -246,8 +249,5 @@ var NAVTREEINDEX136 =
 "classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a66dca3a84456e566efae58ff8e5f9667":[9,4,1,0,1331,0],
 "classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a797268eea3014a513301a375478e4993":[9,4,1,0,1331,12],
 "classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a7dd7dcd31afdd83d3e6144c7e8addade":[9,4,1,0,1331,7],
-"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a84a4761f0ca67e34ddee63d07ccb34ba":[9,4,1,0,1331,4],
-"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a91fcd471891c3ab2d5987acadbd9c532":[9,4,1,0,1331,16],
-"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#aa780dc041ad2db278e0e4589694f1394":[9,4,1,0,1331,1],
-"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#aac487c5677648da74cf5d328c8562385":[9,4,1,0,1331,13]
+"classstd__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane.html#a84a4761f0ca67e34ddee63d07ccb34ba":[9,4,1,0,1331,4]
 };

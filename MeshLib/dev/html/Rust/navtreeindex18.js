@@ -1,5 +1,8 @@
 var NAVTREEINDEX18 =
 {
+"std__array__MR__VertId__3_8rs.html":[9,5,2,0,0,1,3,127],
+"std__array__MR__WeightedVertex__3_8rs.html":[9,5,2,0,0,1,3,128],
+"std__array__MR__WeightedVertexd__3_8rs.html":[9,5,2,0,0,1,3,129],
 "std__array__double__4_8rs.html":[9,5,2,0,0,1,3,108],
 "std__array__float__33_8rs.html":[9,5,2,0,0,1,3,109],
 "std__array__float__4_8rs.html":[9,5,2,0,0,1,3,110],
@@ -246,8 +249,5 @@ var NAVTREEINDEX18 =
 "std__shared__ptr__MR__FeatureObject_8rs.html":[9,5,2,0,0,1,3,373],
 "std__shared__ptr__MR__FittedBSplineSurface_8rs.html":[9,5,2,0,0,1,3,374],
 "std__shared__ptr__MR__HistoryAction_8rs.html":[9,5,2,0,0,1,3,375],
-"std__shared__ptr__MR__IComputePointsToDistanceFunctionVolume_8rs.html":[9,5,2,0,0,1,3,376],
-"std__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts_8rs.html":[9,5,2,0,0,1,3,378],
-"std__shared__ptr__MR__IComputePointsToDistanceVolumeByParts_8rs.html":[9,5,2,0,0,1,3,379],
-"std__shared__ptr__MR__IComputePointsToDistanceVolume_8rs.html":[9,5,2,0,0,1,3,377]
+"std__shared__ptr__MR__IComputePointsToDistanceFunctionVolume_8rs.html":[9,5,2,0,0,1,3,376]
 };

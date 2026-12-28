@@ -350,7 +350,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>shifts vertex ids in each block (after they are filled) to make them unique; returns the total number of valid points in the storage Generated from method <span class="tt">MR::SeparationPointStorage::makeUniqueVids</span>.</p>
+<p>shifts vertex ids in each block (after they are filled) to make them unique; a repeated call keeps the ids given before, if new points were added only to the last filled block and the blocks after it; returns the total number of valid points in the storage Generated from method <span class="tt">MR::SeparationPointStorage::makeUniqueVids</span>.</p>
 <p>Calls <span class="tt">MR_SeparationPointStorage_makeUniqueVids()</span>. </p>
 
 </div>

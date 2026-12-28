@@ -1,5 +1,8 @@
 var NAVTREEINDEX178 =
 {
+"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a0c3ab69015d99f4c745a4b4d4d6c162b":[9,2,2,0,0,0,0,2,458,22],
+"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a159924e028fb27dc0bac1c77988dc416":[9,2,2,0,0,0,0,2,458,23],
+"std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a1a5a66455f3009b01bcfb4fc5b61219e":[9,2,2,0,0,0,0,2,458,19],
 "std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a23c9c70ec9ce27696eb0473feda8504a":[9,2,2,0,0,0,0,2,458,21],
 "std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a31c1f03ed66dceb6a6e708f1e0688c16":[9,2,2,0,0,0,0,2,458,14],
 "std__vector__MR__Box3f__MR__Allocator__MR__Box3f_8h.html#a3ba80bd25d84bfbeebbb44b7e2f856d9":[9,2,2,0,0,0,0,2,458,18],
@@ -246,8 +249,5 @@ var NAVTREEINDEX178 =
 "std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#a728ef22e1a8bfa34dcf6f40330c817c2":[9,2,2,0,0,0,0,2,466,4],
 "std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#a7a2a0224c3fe04b8e8c71d8246fe02c8":[9,2,2,0,0,0,0,2,466,2],
 "std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#a821405d66bb3f7de0adbc4d4317e03ba":[9,2,2,0,0,0,0,2,466,5],
-"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#a847435864b5ed18a89f6a0d6c21ce3f3":[9,2,2,0,0,0,0,2,466,12],
-"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#aa4565fc3e58b3def0a6b2ba77f5cde47":[9,2,2,0,0,0,0,2,466,0],
-"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#aad605aae5680a3b6b9738bd6af3bbe26":[9,2,2,0,0,0,0,2,466,11],
-"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#aaf170eca42dc76cd2990f79744573083":[9,2,2,0,0,0,0,2,466,20]
+"std__vector__MR__Dipole__MR__Allocator__MR__Dipole_8h.html#a847435864b5ed18a89f6a0d6c21ce3f3":[9,2,2,0,0,0,0,2,466,12]
 };

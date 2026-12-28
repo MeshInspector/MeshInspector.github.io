@@ -1,5 +1,8 @@
 var NAVTREEINDEX31 =
 {
+"classEdgeBitSet.html#a516786b225c5d877df9778ba4b063f44":[9,4,1,0,250,4],
+"classEdgeBitSet.html#a563ccc556034e6fad5c4dd8fac9befde":[9,4,1,0,250,56],
+"classEdgeBitSet.html#a581f98cdd3f5f94f0c6c6dfb0361b43e":[9,4,1,0,250,78],
 "classEdgeBitSet.html#a5f2fbf85717dc5791e6adf4eaaa1f166":[9,4,1,0,250,50],
 "classEdgeBitSet.html#a60ff45d2d26f7922bf41ab5191474bc4":[9,4,1,0,250,2],
 "classEdgeBitSet.html#a62924965b894f4f4faef874c6b2dfefb":[9,4,1,0,250,20],
@@ -246,8 +249,5 @@ var NAVTREEINDEX31 =
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a1e160ff54f368f7e07ab47267e581e63":[9,4,1,0,260,3],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a2b7adad2a6668f64160efd642f95327c":[9,4,1,0,260,2],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a72c97368c98baa907d66bd2fff534ccd":[9,4,1,0,260,5],
-"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a7c31ecba623c185bb397aee6f090728f":[9,4,1,0,260,7],
-"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9bd2dbaa0f60f9065b9a4f96f034de3c":[9,4,1,0,260,0],
-"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9c2a5a6e97066805d8176bc7aa7269b0":[9,4,1,0,260,6],
-"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9ce0678f16d3b822bb5516aca07c0de7":[9,4,1,0,260,1]
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a7c31ecba623c185bb397aee6f090728f":[9,4,1,0,260,7]
 };

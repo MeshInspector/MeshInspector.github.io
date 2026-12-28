@@ -1,5 +1,11 @@
 var NAVTREEINDEX116 =
 {
+"classmrmeshpy_1_1ContoursDistanceMapOffset_1_1OffsetType.html#a02f37e6dc6c4728f9557c0e52bc62f4c":[9,1,1,0,2,1430,0,2],
+"classmrmeshpy_1_1ContoursDistanceMapOffset_1_1OffsetType.html#a2aa7082607b462e021f11cd2d148bee7":[9,1,0,0,2,1430,0,1],
+"classmrmeshpy_1_1ContoursDistanceMapOffset_1_1OffsetType.html#a2aa7082607b462e021f11cd2d148bee7":[9,1,1,0,2,1430,0,1],
+"classmrmeshpy_1_1ContoursDistanceMapOffset_1_1OffsetType.html#a9ad268e761be484bdfcb59b5a023f435":[9,1,0,0,2,1430,0,0],
+"classmrmeshpy_1_1ContoursDistanceMapOffset_1_1OffsetType.html#a9ad268e761be484bdfcb59b5a023f435":[9,1,1,0,2,1430,0,0],
+"classmrmeshpy_1_1ContoursDistanceMapOptions.html":[9,1,0,0,2,1431],
 "classmrmeshpy_1_1ContoursDistanceMapOptions.html":[9,1,1,0,2,1431],
 "classmrmeshpy_1_1ContoursDistanceMapOptions.html#a046be53d0ebdf587a6c57cc80830e5a0":[9,1,0,0,2,1431,12],
 "classmrmeshpy_1_1ContoursDistanceMapOptions.html#a046be53d0ebdf587a6c57cc80830e5a0":[9,1,1,0,2,1431,12],
@@ -243,11 +249,5 @@ var NAVTREEINDEX116 =
 "classmrmeshpy_1_1CutByProjectionSettings.html#adbb807633393e6e798e6171ca3466c07":[9,1,1,0,2,1445,6],
 "classmrmeshpy_1_1CutByProjectionSettings.html#afa1a97bbd849a3005633267d919bb545":[9,1,0,0,2,1445,2],
 "classmrmeshpy_1_1CutByProjectionSettings.html#afa1a97bbd849a3005633267d919bb545":[9,1,1,0,2,1445,2],
-"classmrmeshpy_1_1CutMeshParameters.html":[9,1,0,0,2,1446],
-"classmrmeshpy_1_1CutMeshParameters.html":[9,1,1,0,2,1446],
-"classmrmeshpy_1_1CutMeshParameters.html#a04613172b68beebca1e18a7851f820bc":[9,1,0,0,2,1446,8],
-"classmrmeshpy_1_1CutMeshParameters.html#a04613172b68beebca1e18a7851f820bc":[9,1,1,0,2,1446,8],
-"classmrmeshpy_1_1CutMeshParameters.html#a16e38ae1c30c1506f32430a57734b347":[9,1,0,0,2,1446,5],
-"classmrmeshpy_1_1CutMeshParameters.html#a16e38ae1c30c1506f32430a57734b347":[9,1,1,0,2,1446,5],
-"classmrmeshpy_1_1CutMeshParameters.html#a213ac22e39c3fa194f97aaefe37a4d2c":[9,1,0,0,2,1446,4]
+"classmrmeshpy_1_1CutMeshParameters.html":[9,1,0,0,2,1446]
 };

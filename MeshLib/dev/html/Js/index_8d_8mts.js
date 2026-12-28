@@ -915,6 +915,7 @@ var index_8d_8mts =
     [ "opAdd", "index_8d_8mts.html#a308ca436c4fe93abd80ab547480c9193", null ],
     [ "opAdd", "index_8d_8mts.html#a979cd8d27721fa8faa15ba2cacf83ca1", null ],
     [ "opAdd", "index_8d_8mts.html#a84e4c40989c913ec0c9449810881f226", null ],
+    [ "opAdd", "index_8d_8mts.html#a0c5269aeeb289f8556d3abece3da95a4", null ],
     [ "opAdd", "index_8d_8mts.html#ab8a77a44f2e05c47f47ec3ae72f753ce", null ],
     [ "opAddAssign", "index_8d_8mts.html#a5111227452576c7fe1749997a5ddca8c", null ],
     [ "opAddAssign", "index_8d_8mts.html#a09e90907b45bea36de9f15e3fbd0ce1c", null ],

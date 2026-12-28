@@ -1,5 +1,8 @@
 var NAVTREEINDEX19 =
 {
+"std__shared__ptr__MR__IComputePointsToDistanceVolumeByIsoParts_8rs.html":[9,5,2,0,0,1,3,378],
+"std__shared__ptr__MR__IComputePointsToDistanceVolumeByParts_8rs.html":[9,5,2,0,0,1,3,379],
+"std__shared__ptr__MR__IComputePointsToDistanceVolume_8rs.html":[9,5,2,0,0,1,3,377],
 "std__shared__ptr__MR__IFastWindingNumberByIsoParts_8rs.html":[9,5,2,0,0,1,3,381],
 "std__shared__ptr__MR__IFastWindingNumberByParts_8rs.html":[9,5,2,0,0,1,3,382],
 "std__shared__ptr__MR__IFastWindingNumber_8rs.html":[9,5,2,0,0,1,3,380],
@@ -246,8 +249,5 @@ var NAVTREEINDEX19 =
 "std__vector__std__vector__MR__ObjVertId__MR__Allocator__std__vector__MR__ObjVertId_8rs.html":[9,5,2,0,0,1,3,616],
 "std__vector__std__vector__MR__OffsetContoursOrigins_8rs.html":[9,5,2,0,0,1,3,617],
 "std__vector__std__vector__MR__PlanarTriangulation__IntersectionInfo_8rs.html":[9,5,2,0,0,1,3,618],
-"std__vector__std__vector__MR__Vector2d_8rs.html":[9,5,2,0,0,1,3,619],
-"std__vector__std__vector__MR__Vector2f_8rs.html":[9,5,2,0,0,1,3,620],
-"std__vector__std__vector__MR__Vector3d_8rs.html":[9,5,2,0,0,1,3,621],
-"std__vector__std__vector__MR__Vector3f_8rs.html":[9,5,2,0,0,1,3,622]
+"std__vector__std__vector__MR__Vector2d_8rs.html":[9,5,2,0,0,1,3,619]
 };

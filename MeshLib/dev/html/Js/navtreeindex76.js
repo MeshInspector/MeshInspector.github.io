@@ -1,5 +1,8 @@
 var NAVTREEINDEX76 =
 {
+"classTexturePerFace.html#a8f44393c5399396b5f22226cfa57cf4a":[9,4,1,0,1377,25],
+"classTexturePerFace.html#a90d96a2bab91ca63bf29698b4b1d3bc8":[9,4,1,0,1377,17],
+"classTexturePerFace.html#a9b1dd728cbd187028a5485296d3979b7":[9,4,1,0,1377,46],
 "classTexturePerFace.html#a9bfd6abcd77dce90829a97f73d0e35cf":[9,4,1,0,1377,20],
 "classTexturePerFace.html#a9cff62a617ef3741b405d67cee726a5e":[9,4,1,0,1377,45],
 "classTexturePerFace.html#a9ddce34a5f7da53a63c99df07440b858":[9,4,1,0,1377,6],
@@ -246,8 +249,5 @@ var NAVTREEINDEX76 =
 "classTriTriDistanceParams__float.html#a9299a0f42062bef4c52c1d4079e24bc9":[9,4,1,0,1402,0],
 "classTriTriDistanceParams__float.html#abc4d25159db4583d0ebc965522868840":[9,4,1,0,1402,9],
 "classTriTriDistanceParams__float.html#ad1f4af2eb936dc6d3a1204b42022a808":[9,4,1,0,1402,3],
-"classTriTriDistanceParams__float.html#ad94582080ab41b8ecaf30c6d88b6c054":[9,4,1,0,1402,7],
-"classTriTriDistanceResult__double.html":[9,4,1,0,1403],
-"classTriTriDistanceResult__double.html#a040a8774b5fe61427a7ceb418c96d77d":[9,4,1,0,1403,8],
-"classTriTriDistanceResult__double.html#a07bf2b4a35da2843430e2af7b698b5fa":[9,4,1,0,1403,3]
+"classTriTriDistanceParams__float.html#ad94582080ab41b8ecaf30c6d88b6c054":[9,4,1,0,1402,7]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX187 =
 {
+"classmrmeshpy_1_1TriTriDistanceResult__float.html#ae6a10b0ec5d8c71bfc3ada511f82c1ea":[9,1,1,0,2,2449,14],
+"classmrmeshpy_1_1TriTriDistanceResult__float.html#af9a45cd88109018c33a341814d3b310a":[9,1,0,0,2,2449,2],
+"classmrmeshpy_1_1TriTriDistanceResult__float.html#af9a45cd88109018c33a341814d3b310a":[9,1,1,0,2,2449,2],
+"classmrmeshpy_1_1TriangleSegmentIntersectResult.html":[9,1,0,0,2,2433],
+"classmrmeshpy_1_1TriangleSegmentIntersectResult.html":[9,1,1,0,2,2433],
+"classmrmeshpy_1_1TriangleSegmentIntersectResult.html#a102aa78c820aa7d176351df34d5d9abf":[9,1,0,0,2,2433,1],
 "classmrmeshpy_1_1TriangleSegmentIntersectResult.html#a102aa78c820aa7d176351df34d5d9abf":[9,1,1,0,2,2433,1],
 "classmrmeshpy_1_1TriangleSegmentIntersectResult.html#a1b7fe3ae6db4b0f58411b4c5d563cfd7":[9,1,0,0,2,2433,0],
 "classmrmeshpy_1_1TriangleSegmentIntersectResult.html#a1b7fe3ae6db4b0f58411b4c5d563cfd7":[9,1,1,0,2,2433,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX187 =
 "classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#ab6d4b2aacfe27daa958eae6b76ce1047":[9,1,1,0,2,2436,4,6],
 "classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#aba44b7d68d2317c3ee2173e96110e07a":[9,1,0,0,2,2436,4,19],
 "classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#aba44b7d68d2317c3ee2173e96110e07a":[9,1,1,0,2,2436,4,19],
-"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#ad96748c403158a391a59613c3e7ad070":[9,1,0,0,2,2436,4,3],
-"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#ad96748c403158a391a59613c3e7ad070":[9,1,1,0,2,2436,4,3],
-"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#adcf3973c4ab910a680efd6e64c92f148":[9,1,0,0,2,2436,4,22],
-"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#adcf3973c4ab910a680efd6e64c92f148":[9,1,1,0,2,2436,4,22],
-"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#ae1087e3665fd33efe46b92ea615311af":[9,1,0,0,2,2436,4,13],
-"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#ae1087e3665fd33efe46b92ea615311af":[9,1,1,0,2,2436,4,13],
-"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#ae2ac9786a925f47e0b1bece792d19cd0":[9,1,0,0,2,2436,4,1]
+"classmrmeshpy_1_1TriangulationHelpers_1_1Settings.html#ad96748c403158a391a59613c3e7ad070":[9,1,0,0,2,2436,4,3]
 };

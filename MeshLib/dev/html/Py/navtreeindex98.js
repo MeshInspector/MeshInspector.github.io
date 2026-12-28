@@ -1,5 +1,11 @@
 var NAVTREEINDEX98 =
 {
+"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float.html#afb4527fd787b410f3af674c3a6f4ad61":[9,1,1,0,2,340,4],
+"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html":[9,1,0,0,2,341],
+"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html":[9,1,1,0,2,341],
+"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a14e37c4355a5aba90d303897c0bf8551":[9,1,0,0,2,341,6],
+"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a14e37c4355a5aba90d303897c0bf8551":[9,1,1,0,2,341,6],
+"classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a1a72b2eec2459c95071b56451f75d962":[9,1,0,0,2,341,5],
 "classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a1a72b2eec2459c95071b56451f75d962":[9,1,1,0,2,341,5],
 "classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a3cdd6214ac3ba3df27a21a0a6012627e":[9,1,0,0,2,341,1],
 "classmrmeshpy_1_1Const__std__vector__AffineXf__Vector3__float__Allocator__AffineXf__Vector3__float.html#a3cdd6214ac3ba3df27a21a0a6012627e":[9,1,1,0,2,341,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX98 =
 "classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#aa876881bea1576236f9d94869110ab27":[9,1,1,0,2,352,7],
 "classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#aab2b0ef9dd7e36e6494d4377bf55d4e0":[9,1,0,0,2,352,1],
 "classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#aab2b0ef9dd7e36e6494d4377bf55d4e0":[9,1,1,0,2,352,1],
-"classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#adca4b5a979527c5afeae2b42e93726be":[9,1,0,0,2,352,9],
-"classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#adca4b5a979527c5afeae2b42e93726be":[9,1,1,0,2,352,9],
-"classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#adfb9ad54c716bd0e62eff63982a408a4":[9,1,0,0,2,352,4],
-"classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#adfb9ad54c716bd0e62eff63982a408a4":[9,1,1,0,2,352,4],
-"classmrmeshpy_1_1Const__std__vector__CurvePoint.html":[9,1,0,0,2,353],
-"classmrmeshpy_1_1Const__std__vector__CurvePoint.html":[9,1,1,0,2,353],
-"classmrmeshpy_1_1Const__std__vector__CurvePoint.html#a095f7addd0fcab0dec6a7dcfcb0b44a8":[9,1,0,0,2,353,1]
+"classmrmeshpy_1_1Const__std__vector__Color__Allocator__Color.html#adca4b5a979527c5afeae2b42e93726be":[9,1,0,0,2,352,9]
 };

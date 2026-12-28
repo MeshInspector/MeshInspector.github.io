@@ -1,5 +1,8 @@
 var NAVTREEINDEX17 =
 {
+"namespacemeshlib_1_1mesh__save.html#a5bc6c0e9c0a1c4f8039dc6262c98407f":[9,5,0,0,0,18,18],
+"namespacemeshlib_1_1mesh__save.html#a728bb7abb72376bf99d5caf01202fd5d":[9,5,0,0,0,18,37],
+"namespacemeshlib_1_1mesh__save.html#a7337bdfff8b5b71b31fa98a40335d7ce":[9,5,0,0,0,18,10],
 "namespacemeshlib_1_1mesh__save.html#a756e2ae5f8d1c578d52468c83f30c2e1":[9,5,0,0,0,18,6],
 "namespacemeshlib_1_1mesh__save.html#a772aa5ebf3c6940c750b9bfba062f179":[9,5,0,0,0,18,39],
 "namespacemeshlib_1_1mesh__save.html#a7794051bd2b97639db5f6b4ae3991af3":[9,5,0,0,0,18,29],
@@ -246,8 +249,5 @@ var NAVTREEINDEX17 =
 "std__array__MR__Vector2f__3_8rs.html":[9,5,2,0,0,1,3,123],
 "std__array__MR__Vector3d__3_8rs.html":[9,5,2,0,0,1,3,124],
 "std__array__MR__Vector3f__3_8rs.html":[9,5,2,0,0,1,3,125],
-"std__array__MR__VertId__2_8rs.html":[9,5,2,0,0,1,3,126],
-"std__array__MR__VertId__3_8rs.html":[9,5,2,0,0,1,3,127],
-"std__array__MR__WeightedVertex__3_8rs.html":[9,5,2,0,0,1,3,128],
-"std__array__MR__WeightedVertexd__3_8rs.html":[9,5,2,0,0,1,3,129]
+"std__array__MR__VertId__2_8rs.html":[9,5,2,0,0,1,3,126]
 };

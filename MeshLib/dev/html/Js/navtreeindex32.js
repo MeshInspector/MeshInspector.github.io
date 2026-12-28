@@ -1,5 +1,8 @@
 var NAVTREEINDEX32 =
 {
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9bd2dbaa0f60f9065b9a4f96f034de3c":[9,4,1,0,260,0],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9c2a5a6e97066805d8176bc7aa7269b0":[9,4,1,0,260,6],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9ce0678f16d3b822bb5516aca07c0de7":[9,4,1,0,260,1],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#affc86e7f3624e77dee6a8c25f7d3365d":[9,4,1,0,260,4],
 "classEdgePoint.html":[9,4,1,0,261],
 "classEdgePoint.html#a026f82045adf8a717b088a091263a52d":[9,4,1,0,261,20],
@@ -246,8 +249,5 @@ var NAVTREEINDEX32 =
 "classExtraFormatSettings.html#a56399a6160e4a34b2444751dea50a146":[9,4,1,0,356,0],
 "classExtraFormatSettings.html#a900534f04094416aa228fd0026f06310":[9,4,1,0,356,1],
 "classExtraFormatSettings.html#ace1ece36e5196f3475f181e96e8b765a":[9,4,1,0,356,2],
-"classFace2RegionMap.html":[9,4,1,0,357],
-"classFace2RegionMap.html#a0ce25483b94982bb52f4e72d980e0808":[9,4,1,0,357,20],
-"classFace2RegionMap.html#a104b6c07db20b25783d617ad0cbe5354":[9,4,1,0,357,10],
-"classFace2RegionMap.html#a10507e3936700b6875f39dbf4587f221":[9,4,1,0,357,31]
+"classFace2RegionMap.html":[9,4,1,0,357]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX22 =
 {
+"classBox3d.html#ae55a578c1da0c280ea747cf2a120d0b2":[9,4,1,0,101,20],
+"classBox3d.html#aea95554c1c7c674759eda873cfe7fff3":[9,4,1,0,101,15],
+"classBox3d.html#af528d96f4b9be19423774f807d95c1fd":[9,4,1,0,101,21],
 "classBox3d.html#af567e87a358d1de8b9a4bdbbaf60bf72":[9,4,1,0,101,10],
 "classBox3f.html":[9,4,1,0,102],
 "classBox3f.html#a05aa6689da275d344768b712507c7436":[9,4,1,0,102,27],
@@ -246,8 +249,5 @@ var NAVTREEINDEX22 =
 "classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ae27f26d994b3445106485f160b786aa7":[9,4,1,0,116,8],
 "classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ae8e015e7b3df8a44a252e3bc223b0fe1":[9,4,1,0,116,3],
 "classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#af328149ff1da0e3b38ce5ed7d91e69f8":[9,4,1,0,116,15],
-"classBuffer__MR__GraphVertId__MR__GraphVertId.html":[9,4,1,0,117],
-"classBuffer__MR__GraphVertId__MR__GraphVertId.html#a0585f7b2008e8f3ebd3d0c7b6e2d45fb":[9,4,1,0,117,6],
-"classBuffer__MR__GraphVertId__MR__GraphVertId.html#a1c956ac6c123f3d907d1cf4924cb5364":[9,4,1,0,117,3],
-"classBuffer__MR__GraphVertId__MR__GraphVertId.html#a21898447aafaafbc30b12253342ff5f6":[9,4,1,0,117,4]
+"classBuffer__MR__GraphVertId__MR__GraphVertId.html":[9,4,1,0,117]
 };
