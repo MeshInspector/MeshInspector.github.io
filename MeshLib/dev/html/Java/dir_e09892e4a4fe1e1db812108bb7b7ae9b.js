@@ -540,6 +540,7 @@ var dir_e09892e4a4fe1e1db812108bb7b7ae9b =
     [ "IPointsToMeshProjector.java", "IPointsToMeshProjector_8java.html", "IPointsToMeshProjector_8java" ],
     [ "IRenderObject.java", "IRenderObject_8java.html", "IRenderObject_8java" ],
     [ "IsoVolumePart.java", "IsoVolumePart_8java.html", "IsoVolumePart_8java" ],
+    [ "IsoVolumeToSparseGridParams.java", "IsoVolumeToSparseGridParams_8java.html", "IsoVolumeToSparseGridParams_8java" ],
     [ "IsVisualizeMaskEnum_MR_DimensionsVisualizePropertyType.java", "IsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType_8java.html", "IsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType_8java" ],
     [ "IsVisualizeMaskEnum_MR_FeatureVisualizePropertyType.java", "IsVisualizeMaskEnum__MR__FeatureVisualizePropertyType_8java.html", "IsVisualizeMaskEnum__MR__FeatureVisualizePropertyType_8java" ],
     [ "IsVisualizeMaskEnum_MR_LabelVisualizePropertyType.java", "IsVisualizeMaskEnum__MR__LabelVisualizePropertyType_8java.html", "IsVisualizeMaskEnum__MR__LabelVisualizePropertyType_8java" ],

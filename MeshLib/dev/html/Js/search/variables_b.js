@@ -119,7 +119,7 @@ var searchData=
   ['minareafraction_116',['minAreaFraction',['../classFindOverlappingSettings.html#ad2600c36ae12805abb878a211e841f0c',1,'FindOverlappingSettings']]],
   ['minarg_117',['minArg',['../classMinMaxArg__float__MR__VertId.html#a2344cc0f65a5e54df55e61a41b9960e4',1,'MinMaxArg_float_MR_VertId']]],
   ['minbidirdist_118',['minBidirDist',['../classDistanceFromWeightedPointsComputeParams.html#a2be57d37f536f5e8aaec766f12bf8039',1,'DistanceFromWeightedPointsComputeParams']]],
-  ['mincoord_119',['minCoord',['../classFunctionVolumeToSparseGridParams.html#a5ad02328eeb86637ae58cac386f7e10c',1,'FunctionVolumeToSparseGridParams']]],
+  ['mincoord_119',['minCoord',['../classFunctionVolumeToSparseGridParams.html#a5ad02328eeb86637ae58cac386f7e10c',1,'FunctionVolumeToSparseGridParams::minCoord'],['../classIsoVolumeToSparseGridParams.html#a9abcb304074706fc098f0289d17efe1f',1,'IsoVolumeToSparseGridParams::minCoord']]],
   ['mindist_120',['minDist',['../classContoursDistanceMapOptions.html#a0acc9078aa623e27dcfff18b9cf9775d',1,'ContoursDistanceMapOptions::minDist'],['../classDistanceToMeshOptions.html#a6d1820318dd0e087fe0bfdd7b5d33427',1,'DistanceToMeshOptions::minDist'],['../classSignedDistanceToMeshOptions.html#a15c2134a2e13f862c83beb68a5be0304',1,'SignedDistanceToMeshOptions::minDist']]],
   ['minfacesinpart_121',['minFacesInPart',['../classDecimateSettings.html#a64e16468367498643496bc6c212061bc',1,'DecimateSettings']]],
   ['minheight_122',['minHeight',['../classOutlierParams.html#a82d24bee57e9cb8f243566d60bbc77e8',1,'OutlierParams']]],

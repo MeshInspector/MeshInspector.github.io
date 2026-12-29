@@ -1640,6 +1640,7 @@ var __all_8d_8mts =
     [ "DoubleOffsetSettings", "classDoubleOffsetSettings.html", "classDoubleOffsetSettings" ],
     [ "FunctionVolumeToSparseGridParams", "classFunctionVolumeToSparseGridParams.html", "classFunctionVolumeToSparseGridParams" ],
     [ "GridToMeshSettings", "classGridToMeshSettings.html", "classGridToMeshSettings" ],
+    [ "IsoVolumeToSparseGridParams", "classIsoVolumeToSparseGridParams.html", "classIsoVolumeToSparseGridParams" ],
     [ "MakeSignedByWindingNumberSettings", "classMakeSignedByWindingNumberSettings.html", "classMakeSignedByWindingNumberSettings" ],
     [ "MeshToVolumeParams", "classMeshToVolumeParams.html", "classMeshToVolumeParams" ],
     [ "OpenVdbFloatGrid", "classOpenVdbFloatGrid.html", "classOpenVdbFloatGrid" ],

@@ -7,6 +7,7 @@ var MRVDBConversions_8h =
     [ "MR::functionVolumeToVdbVolume", "group__GeneralGroup.html#ga429c9f6983e751443e9721e975118b55", null ],
     [ "MR::gridToMesh", "group__GeneralGroup.html#ga20712a4b4032d882983c9d134ade6d78", null ],
     [ "MR::gridToMesh", "group__GeneralGroup.html#ga429e5d94fa25dc1813e13a703829c3a4", null ],
+    [ "MR::isoVolumeToSparseGrid", "group__GeneralGroup.html#ga12b29027662a85e21089b542691047dd", null ],
     [ "MR::makeSignedByWindingNumber", "group__GeneralGroup.html#ga5ff1cebb6fb035f8908029aa5fc6a672", null ],
     [ "MR::meshToDistanceField", "group__GeneralGroup.html#gad6792f245ad7c79f45f2e51da0703d8e", null ],
     [ "MR::meshToDistanceVdbVolume", "group__GeneralGroup.html#gaff89dc3bea151ef50a139c1718146419", null ],

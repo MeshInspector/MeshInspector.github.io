@@ -1486,6 +1486,7 @@ Classes</h2></td></tr>
 <tr class="memitem:MR_3A_3AGridToMeshSettings" id="r_MR_3A_3AGridToMeshSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1GridToMeshSettings.html">MR::GridToMeshSettings</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">parameters of OpenVDB Grid to <a class="el" href="structMR_1_1Mesh.html">Mesh</a> conversion using Dual Marching Cubes algorithm  <a href="structMR_1_1GridToMeshSettings.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AFunctionVolumeToSparseGridParams" id="r_MR_3A_3AFunctionVolumeToSparseGridParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1FunctionVolumeToSparseGridParams.html">MR::FunctionVolumeToSparseGridParams</a></td></tr>
+<tr class="memitem:MR_3A_3AIsoVolumeToSparseGridParams" id="r_MR_3A_3AIsoVolumeToSparseGridParams"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1IsoVolumeToSparseGridParams.html">MR::IsoVolumeToSparseGridParams</a></td></tr>
 <tr class="memitem:MR_3A_3AMakeSignedByWindingNumberSettings" id="r_MR_3A_3AMakeSignedByWindingNumberSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1MakeSignedByWindingNumberSettings.html">MR::MakeSignedByWindingNumberSettings</a></td></tr>
 <tr class="memitem:MR_3A_3ADoubleOffsetSettings" id="r_MR_3A_3ADoubleOffsetSettings"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1DoubleOffsetSettings.html">MR::DoubleOffsetSettings</a></td></tr>
 <tr class="memitem:MR_3A_3AProgressInterrupter" id="r_MR_3A_3AProgressInterrupter"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1ProgressInterrupter.html">MR::ProgressInterrupter</a></td></tr>
@@ -12472,6 +12473,7 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:ga20712a4b4032d882983c9d134ade6d78" id="r_ga20712a4b4032d882983c9d134ade6d78"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga20712a4b4032d882983c9d134ade6d78">MR::gridToMesh</a> (const <a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a> &amp;grid, const <a class="el" href="structMR_1_1GridToMeshSettings.html">GridToMeshSettings</a> &amp;settings)</td></tr>
 <tr class="memdesc:ga20712a4b4032d882983c9d134ade6d78"><td class="mdescLeft">&#160;</td><td class="mdescRight">converts OpenVDB Grid into mesh using Dual Marching Cubes algorithm  <br /></td></tr>
 <tr class="memitem:gac2d723c4410e93641cf7465be8394c30" id="r_gac2d723c4410e93641cf7465be8394c30"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac2d723c4410e93641cf7465be8394c30">MR::functionVolumeToSparseGrid</a> (const <a class="el" href="#gaf5e12b5511f0ccaffdaa09477d3a83a8">FunctionVolume</a> &amp;<a class="el" href="#ga20e9ae03dbf954625936ada6b2cbcf60">volume</a>, const <a class="el" href="structMR_1_1FunctionVolumeToSparseGridParams.html">FunctionVolumeToSparseGridParams</a> &amp;params)</td></tr>
+<tr class="memitem:ga12b29027662a85e21089b542691047dd" id="r_ga12b29027662a85e21089b542691047dd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga12b29027662a85e21089b542691047dd">MR::isoVolumeToSparseGrid</a> (const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &amp;<a class="el" href="#ga20e9ae03dbf954625936ada6b2cbcf60">volume</a>, const <a class="el" href="structMR_1_1IsoVolumeToSparseGridParams.html">IsoVolumeToSparseGridParams</a> &amp;params)</td></tr>
 <tr class="memitem:ga429e5d94fa25dc1813e13a703829c3a4" id="r_ga429e5d94fa25dc1813e13a703829c3a4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga429e5d94fa25dc1813e13a703829c3a4">MR::gridToMesh</a> (<a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a> &amp;&amp;grid, const <a class="el" href="structMR_1_1GridToMeshSettings.html">GridToMeshSettings</a> &amp;settings)</td></tr>
 <tr class="memitem:ga5ff1cebb6fb035f8908029aa5fc6a672" id="r_ga5ff1cebb6fb035f8908029aa5fc6a672"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5ff1cebb6fb035f8908029aa5fc6a672">MR::makeSignedByWindingNumber</a> (<a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a> &amp;grid, const Vector3f &amp;voxelSize, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;refMesh, const <a class="el" href="structMR_1_1MakeSignedByWindingNumberSettings.html">MakeSignedByWindingNumberSettings</a> &amp;settings)</td></tr>
 <tr class="memdesc:ga5ff1cebb6fb035f8908029aa5fc6a672"><td class="mdescLeft">&#160;</td><td class="mdescRight">set signs for unsigned distance field grid using generalized winding number computed at voxel grid point from refMesh  <br /></td></tr>
@@ -16114,6 +16116,14 @@ Variables</h2></td></tr>
 <tr class="memitem:ga3a0fcbeb7bea8ca71351a5e908e39384" id="r_ga3a0fcbeb7bea8ca71351a5e908e39384"><td class="memItemLeft" align="right" valign="top">std::function&lt; bool(const Vector3i &amp;, int)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3a0fcbeb7bea8ca71351a5e908e39384">MR::FunctionVolumeToSparseGridParams::sameInBlock</a></td></tr>
 <tr class="memitem:ga016d89c6b85518bdea70bf63832a3a48" id="r_ga016d89c6b85518bdea70bf63832a3a48"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga016d89c6b85518bdea70bf63832a3a48">MR::FunctionVolumeToSparseGridParams::cb</a></td></tr>
 <tr class="memdesc:ga016d89c6b85518bdea70bf63832a3a48"><td class="mdescLeft">&#160;</td><td class="mdescRight">to receive progress and request cancellation  <br /></td></tr>
+<tr class="memitem:ga88b35174ef94ae6511d7f629ec6343e7" id="r_ga88b35174ef94ae6511d7f629ec6343e7"><td class="memItemLeft" align="right" valign="top">Vector3i&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga88b35174ef94ae6511d7f629ec6343e7">MR::IsoVolumeToSparseGridParams::minCoord</a></td></tr>
+<tr class="memdesc:ga88b35174ef94ae6511d7f629ec6343e7"><td class="mdescLeft">&#160;</td><td class="mdescRight">location of volume's zero voxel in the grid, every coordinate must be divisible by 8  <br /></td></tr>
+<tr class="memitem:ga9b871358ff4d5d354abf6eba6946d845" id="r_ga9b871358ff4d5d354abf6eba6946d845"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9b871358ff4d5d354abf6eba6946d845">MR::IsoVolumeToSparseGridParams::scale</a> = 1</td></tr>
+<tr class="memdesc:ga9b871358ff4d5d354abf6eba6946d845"><td class="mdescLeft">&#160;</td><td class="mdescRight">the multiplier of all values near the iso-surface  <br /></td></tr>
+<tr class="memitem:ga8f3d2676f250f6ffd0bf2dd65668e0bf" id="r_ga8f3d2676f250f6ffd0bf2dd65668e0bf"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8f3d2676f250f6ffd0bf2dd65668e0bf">MR::IsoVolumeToSparseGridParams::lower</a> = -1</td></tr>
+<tr class="memitem:gacd15f6254843e422c4e127cebee89a0c" id="r_gacd15f6254843e422c4e127cebee89a0c"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gacd15f6254843e422c4e127cebee89a0c">MR::IsoVolumeToSparseGridParams::upper</a> = 1</td></tr>
+<tr class="memitem:gace0ea255b6042002ee5242f57c2e96a0" id="r_gace0ea255b6042002ee5242f57c2e96a0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gace0ea255b6042002ee5242f57c2e96a0">MR::IsoVolumeToSparseGridParams::cb</a></td></tr>
+<tr class="memdesc:gace0ea255b6042002ee5242f57c2e96a0"><td class="mdescLeft">&#160;</td><td class="mdescRight">to receive progress and request cancellation  <br /></td></tr>
 <tr class="memitem:gab01c8a645415c29410190fe405773c8a" id="r_gab01c8a645415c29410190fe405773c8a"><td class="memItemLeft" align="right" valign="top">AffineXf3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab01c8a645415c29410190fe405773c8a">MR::MakeSignedByWindingNumberSettings::meshToGridXf</a></td></tr>
 <tr class="memdesc:gab01c8a645415c29410190fe405773c8a"><td class="mdescLeft">&#160;</td><td class="mdescRight">defines the mapping from mesh reference from to grid reference frame  <br /></td></tr>
 <tr class="memitem:ga94b1baa91b7a7f5cc08e84e5505680c2" id="r_ga94b1baa91b7a7f5cc08e84e5505680c2"><td class="memItemLeft" align="right" valign="top">std::shared_ptr&lt; <a class="el" href="classMR_1_1IFastWindingNumber.html">IFastWindingNumber</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga94b1baa91b7a7f5cc08e84e5505680c2">MR::MakeSignedByWindingNumberSettings::fwn</a></td></tr>
@@ -121366,6 +121376,30 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga12b29027662a85e21089b542691047dd" name="ga12b29027662a85e21089b542691047dd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga12b29027662a85e21089b542691047dd">&#9670;&#160;</a></span>isoVolumeToSparseGrid()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classMR_1_1FloatGrid.html">FloatGrid</a> MR::isoVolumeToSparseGrid </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>volume</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1IsoVolumeToSparseGridParams.html">IsoVolumeToSparseGridParams</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>params</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRVDBConversions_8h.html">MRVoxels/MRVDBConversions.h</a>&gt;</code></p>
+<p>makes a grid from the volume reduced to the data necessary for extraction of one iso-surface, which must have no invalid voxels; every block of 8x8x8 voxels far from the iso-surface and completely inside the volume is stored as one tile, which is not active if its value is params.upper </p><dl class="section return"><dt>Returns</dt><dd>empty pointer if the operation was canceled by params.cb </dd></dl>
+
+</div>
+</div>
 <a id="gabbc63bd17f2d0855f5a565367ee12cbf" name="gabbc63bd17f2d0855f5a565367ee12cbf"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gabbc63bd17f2d0855f5a565367ee12cbf">&#9670;&#160;</a></span>isPickedPointValid()</h2>
 
@@ -220720,7 +220754,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gab7cd8db5e72fb6cad7702d8de23622fe" name="gab7cd8db5e72fb6cad7702d8de23622fe"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab7cd8db5e72fb6cad7702d8de23622fe">&#9670;&#160;</a></span>cb <span class="overload">[1/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab7cd8db5e72fb6cad7702d8de23622fe">&#9670;&#160;</a></span>cb <span class="overload">[1/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220736,7 +220770,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga710c3b728313851d1a392af1f9514232" name="ga710c3b728313851d1a392af1f9514232"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga710c3b728313851d1a392af1f9514232">&#9670;&#160;</a></span>cb <span class="overload">[2/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga710c3b728313851d1a392af1f9514232">&#9670;&#160;</a></span>cb <span class="overload">[2/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220752,7 +220786,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga920081c5dce988d2f087b470ea72803a" name="ga920081c5dce988d2f087b470ea72803a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga920081c5dce988d2f087b470ea72803a">&#9670;&#160;</a></span>cb <span class="overload">[3/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga920081c5dce988d2f087b470ea72803a">&#9670;&#160;</a></span>cb <span class="overload">[3/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220768,7 +220802,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gac272f940af3bc9c5f3f0932e466a5f8e" name="gac272f940af3bc9c5f3f0932e466a5f8e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac272f940af3bc9c5f3f0932e466a5f8e">&#9670;&#160;</a></span>cb <span class="overload">[4/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac272f940af3bc9c5f3f0932e466a5f8e">&#9670;&#160;</a></span>cb <span class="overload">[4/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220784,7 +220818,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga563ee145e303eb2d0a3cd31b71ca7344" name="ga563ee145e303eb2d0a3cd31b71ca7344"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga563ee145e303eb2d0a3cd31b71ca7344">&#9670;&#160;</a></span>cb <span class="overload">[5/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga563ee145e303eb2d0a3cd31b71ca7344">&#9670;&#160;</a></span>cb <span class="overload">[5/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220798,7 +220832,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga016d89c6b85518bdea70bf63832a3a48" name="ga016d89c6b85518bdea70bf63832a3a48"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga016d89c6b85518bdea70bf63832a3a48">&#9670;&#160;</a></span>cb <span class="overload">[6/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga016d89c6b85518bdea70bf63832a3a48">&#9670;&#160;</a></span>cb <span class="overload">[6/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220814,7 +220848,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gacda3440aa9d507ae98fc2e068e7d41fd" name="gacda3440aa9d507ae98fc2e068e7d41fd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacda3440aa9d507ae98fc2e068e7d41fd">&#9670;&#160;</a></span>cb <span class="overload">[7/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gacda3440aa9d507ae98fc2e068e7d41fd">&#9670;&#160;</a></span>cb <span class="overload">[7/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220829,8 +220863,24 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 
 </div>
 </div>
+<a id="gace0ea255b6042002ee5242f57c2e96a0" name="gace0ea255b6042002ee5242f57c2e96a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gace0ea255b6042002ee5242f57c2e96a0">&#9670;&#160;</a></span>cb <span class="overload">[8/18]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> MR::IsoVolumeToSparseGridParams::cb</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>to receive progress and request cancellation </p>
+
+</div>
+</div>
 <a id="ga56f66f6964e1a35b9ad98d4ea792c248" name="ga56f66f6964e1a35b9ad98d4ea792c248"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga56f66f6964e1a35b9ad98d4ea792c248">&#9670;&#160;</a></span>cb <span class="overload">[8/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga56f66f6964e1a35b9ad98d4ea792c248">&#9670;&#160;</a></span>cb <span class="overload">[9/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220846,7 +220896,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gadaced6444a2abeec7b4469778f8ace75" name="gadaced6444a2abeec7b4469778f8ace75"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadaced6444a2abeec7b4469778f8ace75">&#9670;&#160;</a></span>cb <span class="overload">[9/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gadaced6444a2abeec7b4469778f8ace75">&#9670;&#160;</a></span>cb <span class="overload">[10/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220862,7 +220912,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gad2911735fdf5e6da1f6bfb93f285f6a8" name="gad2911735fdf5e6da1f6bfb93f285f6a8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad2911735fdf5e6da1f6bfb93f285f6a8">&#9670;&#160;</a></span>cb <span class="overload">[10/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad2911735fdf5e6da1f6bfb93f285f6a8">&#9670;&#160;</a></span>cb <span class="overload">[11/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220878,7 +220928,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga570e9c958781bc09007f518931ca7b74" name="ga570e9c958781bc09007f518931ca7b74"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga570e9c958781bc09007f518931ca7b74">&#9670;&#160;</a></span>cb <span class="overload">[11/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga570e9c958781bc09007f518931ca7b74">&#9670;&#160;</a></span>cb <span class="overload">[12/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220894,7 +220944,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gaa90701ba9a9b2cab452c35a74ff6cc02" name="gaa90701ba9a9b2cab452c35a74ff6cc02"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gaa90701ba9a9b2cab452c35a74ff6cc02">&#9670;&#160;</a></span>cb <span class="overload">[12/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gaa90701ba9a9b2cab452c35a74ff6cc02">&#9670;&#160;</a></span>cb <span class="overload">[13/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220910,7 +220960,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga2808d219eb445397b22f5950659e0561" name="ga2808d219eb445397b22f5950659e0561"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga2808d219eb445397b22f5950659e0561">&#9670;&#160;</a></span>cb <span class="overload">[13/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga2808d219eb445397b22f5950659e0561">&#9670;&#160;</a></span>cb <span class="overload">[14/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220924,7 +220974,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gafa3d3ce9f1a239b0433ea41d932df07f" name="gafa3d3ce9f1a239b0433ea41d932df07f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gafa3d3ce9f1a239b0433ea41d932df07f">&#9670;&#160;</a></span>cb <span class="overload">[14/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gafa3d3ce9f1a239b0433ea41d932df07f">&#9670;&#160;</a></span>cb <span class="overload">[15/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220938,7 +220988,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gacb46281fb4d9a0d9f27091d5ffe5f7b3" name="gacb46281fb4d9a0d9f27091d5ffe5f7b3"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gacb46281fb4d9a0d9f27091d5ffe5f7b3">&#9670;&#160;</a></span>cb <span class="overload">[15/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gacb46281fb4d9a0d9f27091d5ffe5f7b3">&#9670;&#160;</a></span>cb <span class="overload">[16/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220954,7 +221004,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="gabb16295f5fc43829c45884d061d45e62" name="gabb16295f5fc43829c45884d061d45e62"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabb16295f5fc43829c45884d061d45e62">&#9670;&#160;</a></span>cb <span class="overload">[16/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabb16295f5fc43829c45884d061d45e62">&#9670;&#160;</a></span>cb <span class="overload">[17/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -220970,7 +221020,7 @@ template&lt;typename T, typename P = std::less&lt;T&gt;&gt; </div>
 </div>
 </div>
 <a id="ga62992c1610b7cedfa3ba9d8fe46078b1" name="ga62992c1610b7cedfa3ba9d8fe46078b1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga62992c1610b7cedfa3ba9d8fe46078b1">&#9670;&#160;</a></span>cb <span class="overload">[17/17]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga62992c1610b7cedfa3ba9d8fe46078b1">&#9670;&#160;</a></span>cb <span class="overload">[18/18]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -230470,7 +230520,7 @@ not recommended in most cases </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>defines particular implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings; if it is not specified, then <a class="el" href="#ga9451ab00d17418a216cab567f73b88ac">offsetMesh</a>, <a class="el" href="#ga42b92910a7734fa4c09a695c946266f7">mcOffsetMesh</a> and <a class="el" href="#gacda5330d3946fce8cbf441e6f2d257b8">sharpOffsetMesh</a> compute windings on CPU, for whole blocks of voxels where possible (only for a mesh region, <a class="el" href="#ga9451ab00d17418a216cab567f73b88ac">offsetMesh</a> uses default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a>) this only used if signDetectionMode == <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a>, otherwise it is ignored providing this will disable memoryEfficient (as if memoryEfficient == false) </p>
+<p>defines particular implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings; if it is not specified, then <a class="el" href="#ga9451ab00d17418a216cab567f73b88ac">offsetMesh</a>, <a class="el" href="#ga42b92910a7734fa4c09a695c946266f7">mcOffsetMesh</a> and <a class="el" href="#gacda5330d3946fce8cbf441e6f2d257b8">sharpOffsetMesh</a> compute windings on CPU, for whole blocks of voxels where possible (only for a mesh region, <a class="el" href="#ga9451ab00d17418a216cab567f73b88ac">offsetMesh</a> uses default <a class="el" href="classMR_1_1FastWindingNumber.html">FastWindingNumber</a>); in <a class="el" href="#ga9451ab00d17418a216cab567f73b88ac">offsetMesh</a>, if it implements <a class="el" href="classMR_1_1IFastWindingNumberByIsoParts.html" title="Abstract class that complements IFastWindingNumberByParts with the parts reduced to the data necessar...">IFastWindingNumberByIsoParts</a> (as the one from MRCuda), then the distances are computed by it as well, except for a mesh region; in <a class="el" href="#ga42b92910a7734fa4c09a695c946266f7">mcOffsetMesh</a> and <a class="el" href="#gacda5330d3946fce8cbf441e6f2d257b8">sharpOffsetMesh</a>, the distances are computed by any implementation this only used if signDetectionMode == <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a>, otherwise it is ignored providing this will disable memoryEfficient (as if memoryEfficient == false) </p>
 
 </div>
 </div>
@@ -230485,7 +230535,7 @@ not recommended in most cases </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes the implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#gaedf85a579696f897a9cd4c1c719059b8">preSubdivide</a> is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible, and it is faster than CUDA in <a class="el" href="#ggaaa631c02105f2a8fa6fe24c7873e8d98ae510cdf33cd497134b47b9316314d4b4" title="create mesh using dual marching cubes from OpenVDB library (supports only Unsigned,...">OffsetMode::Smooth</a> </p>
+<p>makes the implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#gaedf85a579696f897a9cd4c1c719059b8">preSubdivide</a> is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible </p>
 
 </div>
 </div>
@@ -234208,6 +234258,21 @@ template&lt;typename ObjectT = Object&gt; </div>
 
 </div>
 </div>
+<a id="ga8f3d2676f250f6ffd0bf2dd65668e0bf" name="ga8f3d2676f250f6ffd0bf2dd65668e0bf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8f3d2676f250f6ffd0bf2dd65668e0bf">&#9670;&#160;</a></span>lower</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::IsoVolumeToSparseGridParams::lower = -1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the values (not multiplied by scale) of the voxels without the iso-surface on the edges to their neighbors: lower and not lower than the iso-value; the latter is also the value outside of the volume </p>
+
+</div>
+</div>
 <a id="ga30d108e867c4df433efeac4a11b105c7" name="ga30d108e867c4df433efeac4a11b105c7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga30d108e867c4df433efeac4a11b105c7">&#9670;&#160;</a></span>lowerIso</h2>
 
@@ -236775,13 +236840,29 @@ template&lt;typename T, typename I&gt; </div>
 </div>
 </div>
 <a id="gabd771fea785262345422908af015a0c4" name="gabd771fea785262345422908af015a0c4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabd771fea785262345422908af015a0c4">&#9670;&#160;</a></span>minCoord</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabd771fea785262345422908af015a0c4">&#9670;&#160;</a></span>minCoord <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
           <td class="memname">Vector3i MR::FunctionVolumeToSparseGridParams::minCoord</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>location of volume's zero voxel in the grid, every coordinate must be divisible by 8 </p>
+
+</div>
+</div>
+<a id="ga88b35174ef94ae6511d7f629ec6343e7" name="ga88b35174ef94ae6511d7f629ec6343e7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga88b35174ef94ae6511d7f629ec6343e7">&#9670;&#160;</a></span>minCoord <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">Vector3i MR::IsoVolumeToSparseGridParams::minCoord</td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -247071,7 +247152,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga169221ca43748f7cf55bd3fb3d6f2115" name="ga169221ca43748f7cf55bd3fb3d6f2115"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga169221ca43748f7cf55bd3fb3d6f2115">&#9670;&#160;</a></span>scale</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga169221ca43748f7cf55bd3fb3d6f2115">&#9670;&#160;</a></span>scale <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -247083,6 +247164,22 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>the multiplier of all volume's values </p>
+
+</div>
+</div>
+<a id="ga9b871358ff4d5d354abf6eba6946d845" name="ga9b871358ff4d5d354abf6eba6946d845"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9b871358ff4d5d354abf6eba6946d845">&#9670;&#160;</a></span>scale <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::IsoVolumeToSparseGridParams::scale = 1</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>the multiplier of all values near the iso-surface </p>
 
 </div>
 </div>
@@ -254091,6 +254188,20 @@ template&lt;class T&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="#ga44bd35b44ad13ba0a8968ae8260539cd">UpLimitCheck</a> <a class="el" href="structMR_1_1TriTriDistanceParams.html">MR::TriTriDistanceParams</a>&lt; T &gt;::upLimitCheck = <a class="el" href="#gga44bd35b44ad13ba0a8968ae8260539cda8768a6821cd735aea4f5b0df88c1fc6a">UpLimitCheck::Greater</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="gacd15f6254843e422c4e127cebee89a0c" name="gacd15f6254843e422c4e127cebee89a0c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gacd15f6254843e422c4e127cebee89a0c">&#9670;&#160;</a></span>upper</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">float MR::IsoVolumeToSparseGridParams::upper = 1</td>
         </tr>
       </table>
 </div><div class="memdoc">

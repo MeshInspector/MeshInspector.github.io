@@ -924,6 +924,8 @@ var mrmeshpy_8pyi =
     [ "mrmeshpy.IsVisualizeMaskEnum_VisualizeMaskType", "classmrmeshpy_1_1IsVisualizeMaskEnum__VisualizeMaskType.html", "classmrmeshpy_1_1IsVisualizeMaskEnum__VisualizeMaskType" ],
     [ "mrmeshpy.ConstIsoVolumePart", "classmrmeshpy_1_1ConstIsoVolumePart.html", "classmrmeshpy_1_1ConstIsoVolumePart" ],
     [ "mrmeshpy.IsoVolumePart", "classmrmeshpy_1_1IsoVolumePart.html", "classmrmeshpy_1_1IsoVolumePart" ],
+    [ "mrmeshpy.ConstIsoVolumeToSparseGridParams", "classmrmeshpy_1_1ConstIsoVolumeToSparseGridParams.html", "classmrmeshpy_1_1ConstIsoVolumeToSparseGridParams" ],
+    [ "mrmeshpy.IsoVolumeToSparseGridParams", "classmrmeshpy_1_1IsoVolumeToSparseGridParams.html", "classmrmeshpy_1_1IsoVolumeToSparseGridParams" ],
     [ "mrmeshpy.ConstIteratorRange_ChunkIterator", "classmrmeshpy_1_1ConstIteratorRange__ChunkIterator.html", "classmrmeshpy_1_1ConstIteratorRange__ChunkIterator" ],
     [ "mrmeshpy.IteratorRange_ChunkIterator", "classmrmeshpy_1_1IteratorRange__ChunkIterator.html", "classmrmeshpy_1_1IteratorRange__ChunkIterator" ],
     [ "mrmeshpy.ConstIteratorRange_PolylineUndirectedEdgeIterator", "classmrmeshpy_1_1ConstIteratorRange__PolylineUndirectedEdgeIterator.html", "classmrmeshpy_1_1ConstIteratorRange__PolylineUndirectedEdgeIterator" ],

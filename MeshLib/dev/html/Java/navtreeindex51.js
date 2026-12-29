@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html":[9,6,1,0,0,431],
 "classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a11ed1ca072c0de45a6e850c769b2d128":[9,6,0,0,0,431,4],
 "classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a11ed1ca072c0de45a6e850c769b2d128":[9,6,1,0,0,431,4],
 "classmeshlib_1_1FewSmallest__MR__PointsProjectionResult.html#a17d49779c51c08718f70450b5aa434e5":[9,6,0,0,0,431,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "classmeshlib_1_1FindDisorientationParams__RayMode.html#a2bfe1f4a41c2637a2a66976bc1d5d204":[9,6,1,0,0,442,1],
 "classmeshlib_1_1FindDisorientationParams__RayMode.html#a2d09eaa45d97d2cf92646a4bb90a7a2a":[9,6,0,0,0,442,0],
 "classmeshlib_1_1FindDisorientationParams__RayMode.html#a2d09eaa45d97d2cf92646a4bb90a7a2a":[9,6,1,0,0,442,0],
-"classmeshlib_1_1FindDisorientationParams__RayMode.html#a9885bfac5ad2ef472fffa5e0aeadc281":[9,6,0,0,0,442,2],
-"classmeshlib_1_1FindDisorientationParams__RayMode.html#a9885bfac5ad2ef472fffa5e0aeadc281":[9,6,1,0,0,442,2]
+"classmeshlib_1_1FindDisorientationParams__RayMode.html#a9885bfac5ad2ef472fffa5e0aeadc281":[9,6,0,0,0,442,2]
 };

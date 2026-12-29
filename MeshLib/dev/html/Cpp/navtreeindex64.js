@@ -1,5 +1,11 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1Locale.html#a2b32ebd2b8467813962ef412cc56a1f3":[9,0,1,0,1,22,2],
+"namespaceMR_1_1Locale.html#a2cef959db07618747f2937731221e1dd":[9,0,1,0,1,22,16],
+"namespaceMR_1_1Locale.html#a323ddf10839ce4c1f89a4ce8a618d9dd":[9,0,1,0,1,22,29],
+"namespaceMR_1_1Locale.html#a3fde71105ef842bfaaf870498be9222d":[9,0,1,0,1,22,11],
+"namespaceMR_1_1Locale.html#a4e795222477384d08538440f4f75e119":[9,0,1,0,1,22,28],
+"namespaceMR_1_1Locale.html#a56715982039eac569ef53b82b086b1e3":[9,0,1,0,1,22,8],
 "namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827":[9,0,1,0,1,22,1],
 "namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a22071e3727d6ab368d1ab9ea4a125f7b":[9,0,1,0,1,22,1,2],
 "namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754":[9,0,1,0,1,22,1,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX64 =
 "namespaceMR_1_1SpaceMouse.html#abf82e89e6fb5b9737517cfd1d6f69e18":[9,0,1,0,1,51,8],
 "namespaceMR_1_1SpaceMouse.html#af8da66a1778b1276a2273cce6aa25df1":[9,0,1,0,1,51,10],
 "namespaceMR_1_1SpaceMouse.html#afea9877496a4f6098c6687dbbae1ac62":[9,0,1,0,1,51,6],
-"namespaceMR_1_1StyleConsts.html":[9,0,0,19,28],
-"namespaceMR_1_1StyleConsts_1_1CustomCombo.html":[9,0,0,19,31],
-"namespaceMR_1_1StyleConsts_1_1Modal.html":[9,0,0,19,29],
-"namespaceMR_1_1StyleConsts_1_1Notification.html":[9,0,0,19,32],
-"namespaceMR_1_1StyleConsts_1_1ProgressBar.html":[9,0,0,19,30],
-"namespaceMR_1_1TriangulationHelpers.html":[9,0,1,0,1,53],
-"namespaceMR_1_1TriangulationHelpers.html#a1d49af7a8eeeab7c3559be658f3f7abf":[9,0,1,0,1,53,3]
+"namespaceMR_1_1StyleConsts.html":[9,0,0,19,28]
 };

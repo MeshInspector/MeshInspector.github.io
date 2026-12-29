@@ -824,6 +824,7 @@ var hierarchy =
     ] ],
     [ "MR::NormalsToPoints::ISolver", "classMR_1_1NormalsToPoints_1_1ISolver.html", null ],
     [ "MR::IsoVolumePart", "structMR_1_1IsoVolumePart.html", null ],
+    [ "MR::IsoVolumeToSparseGridParams", "structMR_1_1IsoVolumeToSparseGridParams.html", null ],
     [ "MR::PlanarTriangulation::ISweepLineCache", "classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html", null ],
     [ "MR::ItemEnabledPerViewport", "classMR_1_1ItemEnabledPerViewport.html", null ],
     [ "MR::ConstChildren::Iterator", "classMR_1_1ConstChildren_1_1Iterator.html", null ],

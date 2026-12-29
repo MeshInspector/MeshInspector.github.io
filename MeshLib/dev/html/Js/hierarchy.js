@@ -450,6 +450,7 @@ var hierarchy =
       [ "IsVisualizeMaskEnum_MR_PointsVisualizePropertyType", "classIsVisualizeMaskEnum__MR__PointsVisualizePropertyType.html", null ],
       [ "IsVisualizeMaskEnum_MR_VisualizeMaskType", "classIsVisualizeMaskEnum__MR__VisualizeMaskType.html", null ],
       [ "IsoVolumePart", "classIsoVolumePart.html", null ],
+      [ "IsoVolumeToSparseGridParams", "classIsoVolumeToSparseGridParams.html", null ],
       [ "IteratorRange_MR_ChunkIterator", "classIteratorRange__MR__ChunkIterator.html", null ],
       [ "IteratorRange_MR_PolylineUndirectedEdgeIterator", "classIteratorRange__MR__PolylineUndirectedEdgeIterator.html", null ],
       [ "IteratorRange_MR_RingIterator_MR_NextEdgeSameLeft", "classIteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html", null ],

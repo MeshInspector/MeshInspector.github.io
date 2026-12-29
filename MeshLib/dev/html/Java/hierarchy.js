@@ -353,6 +353,7 @@ var hierarchy =
         [ "meshlib.IsVisualizeMaskEnum_MR_PointsVisualizePropertyType", "classmeshlib_1_1IsVisualizeMaskEnum__MR__PointsVisualizePropertyType.html", null ],
         [ "meshlib.IsVisualizeMaskEnum_MR_VisualizeMaskType", "classmeshlib_1_1IsVisualizeMaskEnum__MR__VisualizeMaskType.html", null ],
         [ "meshlib.IsoVolumePart", "classmeshlib_1_1IsoVolumePart.html", null ],
+        [ "meshlib.IsoVolumeToSparseGridParams", "classmeshlib_1_1IsoVolumeToSparseGridParams.html", null ],
         [ "meshlib.IteratorRange_MR_ChunkIterator", "classmeshlib_1_1IteratorRange__MR__ChunkIterator.html", null ],
         [ "meshlib.IteratorRange_MR_PolylineUndirectedEdgeIterator", "classmeshlib_1_1IteratorRange__MR__PolylineUndirectedEdgeIterator.html", null ],
         [ "meshlib.IteratorRange_MR_RingIterator_MR_NextEdgeSameLeft", "classmeshlib_1_1IteratorRange__MR__RingIterator__MR__NextEdgeSameLeft.html", null ],

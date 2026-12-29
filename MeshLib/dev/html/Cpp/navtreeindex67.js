@@ -1,5 +1,11 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1Box.html#a2d9fecc0393e456242b1409f8a6a79f9":[9,0,0,0,2,0,19],
+"structMR_1_1Box.html#a30f9aaac8de3e73144319e59e64d5add":[9,0,0,0,2,0,2],
+"structMR_1_1Box.html#a36a72e5786051efa6c3fa7512b00c6c3":[9,0,0,0,2,0,18],
+"structMR_1_1Box.html#a3f06adfa8006bd6000537a4d96e4f66e":[9,0,0,0,2,0,14],
+"structMR_1_1Box.html#a493e21ced874aa010247428e109d524d":[9,0,0,0,2,0,34],
+"structMR_1_1Box.html#a5221795da9f2f569a0ac9fd9a1a5cba4":[9,0,0,0,2,0,21],
 "structMR_1_1Box.html#a58367ea0fa34d4b4d1009044564aded9":[9,0,0,0,2,0,12],
 "structMR_1_1Box.html#a5edd7e58dce05a67482b2c179f6abc6e":[9,0,0,0,2,0,9],
 "structMR_1_1Box.html#a6fa5434776a3bb7b53014edc67295ec8":[9,0,0,0,2,0,17],
@@ -226,7 +232,7 @@ var NAVTREEINDEX67 =
 "structMR_1_1DivideMeshWithPlaneParams.html":[9,0,0,19,372],
 "structMR_1_1DividePointCloudOptionalOutput.html":[9,0,0,19,477],
 "structMR_1_1DividePolylineParameters.html":[9,0,0,19,496],
-"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,961],
+"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,962],
 "structMR_1_1DracoSaveOptions.html":[9,0,0,19,96],
 "structMR_1_1DragDropListener.html":[9,0,0,19,853],
 "structMR_1_1DragEndListener.html":[9,0,0,19,843],
@@ -243,11 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1EdgePointPair.html":[9,0,0,19,230],
 "structMR_1_1EdgePointT.html":[9,0,0,19,229],
 "structMR_1_1EdgeSegmentT.html":[9,0,0,19,231],
-"structMR_1_1EdgeTri.html":[9,0,0,1,21],
-"structMR_1_1EdgeTri.html#a45de5d714a586bda433f476169bb81ef":[9,0,0,1,21,1],
-"structMR_1_1EdgeTri.html#a75d3cbfc185bb135fa0ecacfa0eea64e":[9,0,0,1,21,3],
-"structMR_1_1EdgeTri.html#abc6f03d4ca7344789c80a99a10605739":[9,0,0,1,21,0],
-"structMR_1_1EdgeTri.html#ad73baa8260912b59b30536da0cb50318":[9,0,0,1,21,4],
-"structMR_1_1EdgeTri.html#affdb56016a7bee61b87abf125a27699f":[9,0,0,1,21,2],
-"structMR_1_1EmbeddedPython_1_1Config.html":[9,0,0,19,93]
+"structMR_1_1EdgeTri.html":[9,0,0,1,21]
 };

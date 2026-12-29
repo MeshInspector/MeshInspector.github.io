@@ -630,6 +630,7 @@ var annotated_dup =
     [ "IPointsToMeshProjector", "classIPointsToMeshProjector.html", "classIPointsToMeshProjector" ],
     [ "IRenderObject", "classIRenderObject.html", "classIRenderObject" ],
     [ "IsoVolumePart", "classIsoVolumePart.html", "classIsoVolumePart" ],
+    [ "IsoVolumeToSparseGridParams", "classIsoVolumeToSparseGridParams.html", "classIsoVolumeToSparseGridParams" ],
     [ "IsVisualizeMaskEnum_MR_DimensionsVisualizePropertyType", "classIsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType.html", "classIsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType" ],
     [ "IsVisualizeMaskEnum_MR_FeatureVisualizePropertyType", "classIsVisualizeMaskEnum__MR__FeatureVisualizePropertyType.html", "classIsVisualizeMaskEnum__MR__FeatureVisualizePropertyType" ],
     [ "IsVisualizeMaskEnum_MR_LabelVisualizePropertyType", "classIsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html", "classIsVisualizeMaskEnum__MR__LabelVisualizePropertyType" ],

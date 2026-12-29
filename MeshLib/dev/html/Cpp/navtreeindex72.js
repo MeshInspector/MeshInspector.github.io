@@ -1,5 +1,12 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1MinArg.html":[9,0,0,19,377],
+"structMR_1_1MinMaxArg.html":[9,0,0,19,379],
+"structMR_1_1ModalDialogSettings.html":[9,0,0,19,663],
+"structMR_1_1ModelBaseRenderParams.html":[9,0,0,19,331],
+"structMR_1_1ModelPointsData.html":[9,0,0,19,299],
+"structMR_1_1ModelRenderParams.html":[9,0,0,19,332],
+"structMR_1_1MouseClickListener.html":[9,0,0,19,841],
 "structMR_1_1MouseController_1_1MouseControlKey.html":[9,0,0,19,666],
 "structMR_1_1MouseDownListener.html":[9,0,0,19,837],
 "structMR_1_1MouseMoveListener.html":[9,0,0,19,839],
@@ -242,12 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1Polyline.html#adcd14ead7b771006dcdc733950976288":[9,0,0,14,1,35],
 "structMR_1_1Polyline.html#ae04ad0d4adb7dd9912ec74fd39fcbad8":[9,0,0,14,1,23],
 "structMR_1_1Polyline.html#ae20e023266eab775d1ee6a336c27d7cd":[9,0,0,14,1,26],
-"structMR_1_1Polyline.html#ae6187af336b61283c5118d9aca6f0a12":[9,0,0,14,1,20],
-"structMR_1_1Polyline.html#aeaa90b34cd74ab76a35694d438baaf65":[9,0,0,14,1,29],
-"structMR_1_1Polyline.html#aee0339a19861aa52dd86eceea3e805b8":[9,0,0,14,1,32],
-"structMR_1_1Polyline.html#af24fd643f0d6cd970d26dccd51949a93":[9,0,0,14,1,31],
-"structMR_1_1PolylineComponents_1_1LargeByLengthComponentsSettings.html":[9,0,0,19,489],
-"structMR_1_1PolylineIntersectionResult2.html":[9,0,0,1,36],
-"structMR_1_1PolylineIntersectionResult2.html#a50c61aceb6ee726418c11dd484bbd071":[9,0,0,1,36,1],
-"structMR_1_1PolylineIntersectionResult2.html#a982fc29b0df692b0fecec815554eb78b":[9,0,0,1,36,0]
+"structMR_1_1Polyline.html#ae6187af336b61283c5118d9aca6f0a12":[9,0,0,14,1,20]
 };

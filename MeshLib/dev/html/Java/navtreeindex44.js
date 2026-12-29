@@ -1,5 +1,6 @@
 var NAVTREEINDEX44 =
 {
+"classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#ac2e63a4cc40546e9913ab525949ae854":[9,6,1,0,0,303,8],
 "classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#afc8737665871fec67e2f46a3036bc3be":[9,6,0,0,0,303,1],
 "classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#afc8737665871fec67e2f46a3036bc3be":[9,6,1,0,0,303,1],
 "classmeshlib_1_1EdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#afcd3fa81ba840b3be6c6001744e6c01c":[9,6,0,0,0,303,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX44 =
 "classmeshlib_1_1EdgeSegmentd.html#ab7569ccc401c98a923031fb3aff0ba5d":[9,6,1,0,0,310,4],
 "classmeshlib_1_1EdgeSegmentd.html#aca5acfe351b505b6b24676a324455142":[9,6,0,0,0,310,2],
 "classmeshlib_1_1EdgeSegmentd.html#aca5acfe351b505b6b24676a324455142":[9,6,1,0,0,310,2],
-"classmeshlib_1_1EdgeSegmentd.html#accc8d2b634510193c31397d6c4cd8b89":[9,6,0,0,0,310,8],
-"classmeshlib_1_1EdgeSegmentd.html#accc8d2b634510193c31397d6c4cd8b89":[9,6,1,0,0,310,8]
+"classmeshlib_1_1EdgeSegmentd.html#accc8d2b634510193c31397d6c4cd8b89":[9,6,0,0,0,310,8]
 };

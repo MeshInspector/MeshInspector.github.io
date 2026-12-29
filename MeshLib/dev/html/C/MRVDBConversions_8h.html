@@ -153,6 +153,7 @@ Typedefs</h2></td></tr>
 <tr class="memitem:a5380e0c3df890d82f6c17396ab7108cd" id="r_a5380e0c3df890d82f6c17396ab7108cd"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a5380e0c3df890d82f6c17396ab7108cd">MR_MeshToVolumeParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5380e0c3df890d82f6c17396ab7108cd">MR_MeshToVolumeParams</a></td></tr>
 <tr class="memitem:a8891df202a8efc9e07dba59c3e8e71b8" id="r_a8891df202a8efc9e07dba59c3e8e71b8"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a8891df202a8efc9e07dba59c3e8e71b8">MR_GridToMeshSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8891df202a8efc9e07dba59c3e8e71b8">MR_GridToMeshSettings</a></td></tr>
 <tr class="memitem:a37a93fe6e21418e99b845dff061ca457" id="r_a37a93fe6e21418e99b845dff061ca457"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a37a93fe6e21418e99b845dff061ca457">MR_FunctionVolumeToSparseGridParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37a93fe6e21418e99b845dff061ca457">MR_FunctionVolumeToSparseGridParams</a></td></tr>
+<tr class="memitem:a0563fd3a3d3773853b025d039b9ef458" id="r_a0563fd3a3d3773853b025d039b9ef458"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a></td></tr>
 <tr class="memitem:ab509f8f9285fcbabf0029563c6e5a754" id="r_ab509f8f9285fcbabf0029563c6e5a754"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ab509f8f9285fcbabf0029563c6e5a754">MR_MakeSignedByWindingNumberSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab509f8f9285fcbabf0029563c6e5a754">MR_MakeSignedByWindingNumberSettings</a></td></tr>
 <tr class="memitem:ad8e8df3c0304301ee9d2cc35af635819" id="r_ad8e8df3c0304301ee9d2cc35af635819"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ad8e8df3c0304301ee9d2cc35af635819">MR_DoubleOffsetSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad8e8df3c0304301ee9d2cc35af635819">MR_DoubleOffsetSettings</a></td></tr>
 </table><table class="memberdecls">
@@ -267,6 +268,32 @@ Functions</h2></td></tr>
 <tr class="memdesc:ab59c2d3428faed1038869c5ee05350a8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a37a93fe6e21418e99b845dff061ca457">MR_FunctionVolumeToSparseGridParams</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
 <tr class="memitem:a8d39598936e9f15625232a1410e47c9b" id="r_a8d39598936e9f15625232a1410e47c9b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a37a93fe6e21418e99b845dff061ca457">MR_FunctionVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d39598936e9f15625232a1410e47c9b">MR_FunctionVolumeToSparseGridParams_AssignFromAnother</a> (<a class="el" href="#a37a93fe6e21418e99b845dff061ca457">MR_FunctionVolumeToSparseGridParams</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#a37a93fe6e21418e99b845dff061ca457">MR_FunctionVolumeToSparseGridParams</a> *_other)</td></tr>
 <tr class="memitem:a2c997e9561432bff6b38a35bd9a02956" id="r_a2c997e9561432bff6b38a35bd9a02956"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="expected__MR__FloatGrid__std__string_8h.html#abc899d5a6475d6b9c15b9ccd231431b3">MR_FloatGrid</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2c997e9561432bff6b38a35bd9a02956">MR_functionVolumeToSparseGrid</a> (const <a class="el" href="expected__MR__FunctionVolume__std__string_8h.html#ab294732b2988d23c13fd8799dc19a43a">MR_FunctionVolume</a> *volume, const <a class="el" href="#a37a93fe6e21418e99b845dff061ca457">MR_FunctionVolumeToSparseGridParams</a> *params)</td></tr>
+<tr class="memitem:ac35161fc8409b17b66b721a4b651347e" id="r_ac35161fc8409b17b66b721a4b651347e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac35161fc8409b17b66b721a4b651347e">MR_IsoVolumeToSparseGridParams_Get_minCoord</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:a748cb9c9e8e9e0fc4f9136c27c813f4c" id="r_a748cb9c9e8e9e0fc4f9136c27c813f4c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a748cb9c9e8e9e0fc4f9136c27c813f4c">MR_IsoVolumeToSparseGridParams_Set_minCoord</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this, <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> value)</td></tr>
+<tr class="memitem:af464d53f819f2a88ef169dd56106aeed" id="r_af464d53f819f2a88ef169dd56106aeed"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af464d53f819f2a88ef169dd56106aeed">MR_IsoVolumeToSparseGridParams_GetMutable_minCoord</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:a6f7851383827da0ff8f1a14a0b936930" id="r_a6f7851383827da0ff8f1a14a0b936930"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f7851383827da0ff8f1a14a0b936930">MR_IsoVolumeToSparseGridParams_Get_scale</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:a133f6a5e8c89711c5f0135bf079cbe03" id="r_a133f6a5e8c89711c5f0135bf079cbe03"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a133f6a5e8c89711c5f0135bf079cbe03">MR_IsoVolumeToSparseGridParams_Set_scale</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this, float value)</td></tr>
+<tr class="memitem:ae7b24f76231745b0b8097787cfb61ee6" id="r_ae7b24f76231745b0b8097787cfb61ee6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7b24f76231745b0b8097787cfb61ee6">MR_IsoVolumeToSparseGridParams_GetMutable_scale</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:a7a86645ddae0984e6297c3dfcaf6743c" id="r_a7a86645ddae0984e6297c3dfcaf6743c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7a86645ddae0984e6297c3dfcaf6743c">MR_IsoVolumeToSparseGridParams_Get_lower</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:a99eb0d3c0c1a85ac80b2aa1b031ad605" id="r_a99eb0d3c0c1a85ac80b2aa1b031ad605"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a99eb0d3c0c1a85ac80b2aa1b031ad605">MR_IsoVolumeToSparseGridParams_Set_lower</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this, float value)</td></tr>
+<tr class="memitem:a717a06f8243f8014cd3be3c73bc936a2" id="r_a717a06f8243f8014cd3be3c73bc936a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a717a06f8243f8014cd3be3c73bc936a2">MR_IsoVolumeToSparseGridParams_GetMutable_lower</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:aa41dd6b630a894f550db964a088d33fe" id="r_aa41dd6b630a894f550db964a088d33fe"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa41dd6b630a894f550db964a088d33fe">MR_IsoVolumeToSparseGridParams_Get_upper</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:a6b7f564d4c3d71e8e1e1b3190fdb368b" id="r_a6b7f564d4c3d71e8e1e1b3190fdb368b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b7f564d4c3d71e8e1e1b3190fdb368b">MR_IsoVolumeToSparseGridParams_Set_upper</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this, float value)</td></tr>
+<tr class="memitem:a6b35d46ad42f94b2dcfc53c6efad0b85" id="r_a6b35d46ad42f94b2dcfc53c6efad0b85"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6b35d46ad42f94b2dcfc53c6efad0b85">MR_IsoVolumeToSparseGridParams_GetMutable_upper</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:a69bb7cbc27c8ab06a831812412253a44" id="r_a69bb7cbc27c8ab06a831812412253a44"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a69bb7cbc27c8ab06a831812412253a44">MR_IsoVolumeToSparseGridParams_Get_cb</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:ade0a813a015a0ef3ca747ab9e95fdcf8" id="r_ade0a813a015a0ef3ca747ab9e95fdcf8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ade0a813a015a0ef3ca747ab9e95fdcf8">MR_IsoVolumeToSparseGridParams_Set_cb</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *value)</td></tr>
+<tr class="memitem:a82b945916fe7030b442a88c440d578a3" id="r_a82b945916fe7030b442a88c440d578a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82b945916fe7030b442a88c440d578a3">MR_IsoVolumeToSparseGridParams_GetMutable_cb</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memitem:afada2f7cd2b4abab38612986a03fce8e" id="r_afada2f7cd2b4abab38612986a03fce8e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afada2f7cd2b4abab38612986a03fce8e">MR_IsoVolumeToSparseGridParams_DefaultConstruct</a> (void)</td></tr>
+<tr class="memitem:aba7109099fa0c3e47d2e6fa6466e0494" id="r_aba7109099fa0c3e47d2e6fa6466e0494"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aba7109099fa0c3e47d2e6fa6466e0494">MR_IsoVolumeToSparseGridParams_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memitem:a24428b188279671a686f73eb3866ac6c" id="r_a24428b188279671a686f73eb3866ac6c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a24428b188279671a686f73eb3866ac6c">MR_IsoVolumeToSparseGridParams_ConstructFrom</a> (<a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> minCoord, float scale, float lower, float upper, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> cb_pass_by, <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *cb)</td></tr>
+<tr class="memitem:a78ec2d340382f678c6c94eb432d965d8" id="r_a78ec2d340382f678c6c94eb432d965d8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a78ec2d340382f678c6c94eb432d965d8">MR_IsoVolumeToSparseGridParams_OffsetPtr</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a52f711c727b74532e8a87b64f050fa9d" id="r_a52f711c727b74532e8a87b64f050fa9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a52f711c727b74532e8a87b64f050fa9d">MR_IsoVolumeToSparseGridParams_OffsetMutablePtr</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:afe81e96e0d2b836a3f4f99358138ec82" id="r_afe81e96e0d2b836a3f4f99358138ec82"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe81e96e0d2b836a3f4f99358138ec82">MR_IsoVolumeToSparseGridParams_ConstructFromAnother</a> (<a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_other)</td></tr>
+<tr class="memitem:a98bbe92a857e3a02e8ab2dbf757ff75b" id="r_a98bbe92a857e3a02e8ab2dbf757ff75b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98bbe92a857e3a02e8ab2dbf757ff75b">MR_IsoVolumeToSparseGridParams_Destroy</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memdesc:a98bbe92a857e3a02e8ab2dbf757ff75b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a15925a77ec555c0f716b31b6ce8b1296" id="r_a15925a77ec555c0f716b31b6ce8b1296"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a15925a77ec555c0f716b31b6ce8b1296">MR_IsoVolumeToSparseGridParams_DestroyArray</a> (const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this)</td></tr>
+<tr class="memdesc:a15925a77ec555c0f716b31b6ce8b1296"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a0100eb97045764e37804e52c431e3e28" id="r_a0100eb97045764e37804e52c431e3e28"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0100eb97045764e37804e52c431e3e28">MR_IsoVolumeToSparseGridParams_AssignFromAnother</a> (<a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *_other)</td></tr>
 <tr class="memitem:a12efa34a6bc064606d51258c8738031c" id="r_a12efa34a6bc064606d51258c8738031c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a0d97154d4aed695055160a4688c04a3d">MR_expected_MR_Mesh_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a12efa34a6bc064606d51258c8738031c">MR_gridToMesh_MR_FloatGrid_rvalue_ref</a> (<a class="el" href="expected__MR__FloatGrid__std__string_8h.html#abc899d5a6475d6b9c15b9ccd231431b3">MR_FloatGrid</a> *grid, const <a class="el" href="#a8891df202a8efc9e07dba59c3e8e71b8">MR_GridToMeshSettings</a> *settings)</td></tr>
 <tr class="memitem:ab299b894a519f2f2db814e0fab79b83b" id="r_ab299b894a519f2f2db814e0fab79b83b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab299b894a519f2f2db814e0fab79b83b">MR_MakeSignedByWindingNumberSettings_Get_meshToGridXf</a> (const <a class="el" href="#ab509f8f9285fcbabf0029563c6e5a754">MR_MakeSignedByWindingNumberSettings</a> *_this)</td></tr>
 <tr class="memitem:a238465aed875edd7b08e03511f8e9704" id="r_a238465aed875edd7b08e03511f8e9704"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a238465aed875edd7b08e03511f8e9704">MR_MakeSignedByWindingNumberSettings_Set_meshToGridXf</a> (<a class="el" href="#ab509f8f9285fcbabf0029563c6e5a754">MR_MakeSignedByWindingNumberSettings</a> *_this, <a class="el" href="structMR__AffineXf3f.html">MR_AffineXf3f</a> value)</td></tr>
@@ -375,6 +402,21 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>parameters of OpenVDB Grid to Mesh conversion using Dual Marching Cubes algorithm Generated from class <span class="tt">MR::GridToMeshSettings</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
+<a id="a0563fd3a3d3773853b025d039b9ef458" name="a0563fd3a3d3773853b025d039b9ef458"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0563fd3a3d3773853b025d039b9ef458">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from class <span class="tt">MR::IsoVolumeToSparseGridParams</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
 
 </div>
 </div>
@@ -2450,6 +2492,510 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>the size of each voxel in the grid Modifies a member variable of class <span class="tt">MR::GridToMeshSettings</span> named <span class="tt">voxelSize</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">voxelSize</span>. When this function is called, this object will drop object references it held previously in <span class="tt">voxelSize</span>. </p>
+
+</div>
+</div>
+<a id="a0100eb97045764e37804e52c431e3e28" name="a0100eb97045764e37804e52c431e3e28"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0100eb97045764e37804e52c431e3e28">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> * MR_IsoVolumeToSparseGridParams_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::IsoVolumeToSparseGridParams::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a24428b188279671a686f73eb3866ac6c" name="a24428b188279671a686f73eb3866ac6c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a24428b188279671a686f73eb3866ac6c">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_ConstructFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> * MR_IsoVolumeToSparseGridParams_ConstructFrom </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="structMR__Vector3i.html">MR_Vector3i</a></td>          <td class="paramname"><span class="paramname"><em>minCoord</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>scale</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>lower</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>upper</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>cb_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *</td>          <td class="paramname"><span class="paramname"><em>cb</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs <span class="tt">MR::IsoVolumeToSparseGridParams</span> elementwise. The reference to the parameter <span class="tt">minCoord</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">cb</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a98bbe92a857e3a02e8ab2dbf757ff75b" title="Destroys a heap-allocated instance of MR_IsoVolumeToSparseGridParams. Does nothing if the pointer is ...">MR_IsoVolumeToSparseGridParams_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="afe81e96e0d2b836a3f4f99358138ec82" name="afe81e96e0d2b836a3f4f99358138ec82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afe81e96e0d2b836a3f4f99358138ec82">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> * MR_IsoVolumeToSparseGridParams_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::IsoVolumeToSparseGridParams::IsoVolumeToSparseGridParams</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a98bbe92a857e3a02e8ab2dbf757ff75b" title="Destroys a heap-allocated instance of MR_IsoVolumeToSparseGridParams. Does nothing if the pointer is ...">MR_IsoVolumeToSparseGridParams_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="afada2f7cd2b4abab38612986a03fce8e" name="afada2f7cd2b4abab38612986a03fce8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afada2f7cd2b4abab38612986a03fce8e">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> * MR_IsoVolumeToSparseGridParams_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a98bbe92a857e3a02e8ab2dbf757ff75b" title="Destroys a heap-allocated instance of MR_IsoVolumeToSparseGridParams. Does nothing if the pointer is ...">MR_IsoVolumeToSparseGridParams_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="aba7109099fa0c3e47d2e6fa6466e0494" name="aba7109099fa0c3e47d2e6fa6466e0494"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aba7109099fa0c3e47d2e6fa6466e0494">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> * MR_IsoVolumeToSparseGridParams_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#a15925a77ec555c0f716b31b6ce8b1296" title="Destroys a heap-allocated array of MR_IsoVolumeToSparseGridParams. Does nothing if the pointer is nul...">MR_IsoVolumeToSparseGridParams_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#a52f711c727b74532e8a87b64f050fa9d">MR_IsoVolumeToSparseGridParams_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#a78ec2d340382f678c6c94eb432d965d8">MR_IsoVolumeToSparseGridParams_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="a98bbe92a857e3a02e8ab2dbf757ff75b" name="a98bbe92a857e3a02e8ab2dbf757ff75b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98bbe92a857e3a02e8ab2dbf757ff75b">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumeToSparseGridParams_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a15925a77ec555c0f716b31b6ce8b1296" name="a15925a77ec555c0f716b31b6ce8b1296"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15925a77ec555c0f716b31b6ce8b1296">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumeToSparseGridParams_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a69bb7cbc27c8ab06a831812412253a44" name="a69bb7cbc27c8ab06a831812412253a44"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a69bb7cbc27c8ab06a831812412253a44">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Get_cb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> * MR_IsoVolumeToSparseGridParams_Get_cb </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>to receive progress and request cancellation Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">cb</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a7a86645ddae0984e6297c3dfcaf6743c" name="a7a86645ddae0984e6297c3dfcaf6743c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7a86645ddae0984e6297c3dfcaf6743c">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Get_lower()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_IsoVolumeToSparseGridParams_Get_lower </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the values (not multiplied by scale) of the voxels without the iso-surface on the edges to their neighbors: lower and not lower than the iso-value; the latter is also the value outside of the volume Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">lower</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="ac35161fc8409b17b66b721a4b651347e" name="ac35161fc8409b17b66b721a4b651347e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac35161fc8409b17b66b721a4b651347e">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Get_minCoord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> * MR_IsoVolumeToSparseGridParams_Get_minCoord </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>location of volume's zero voxel in the grid, every coordinate must be divisible by 8 Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">minCoord</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a6f7851383827da0ff8f1a14a0b936930" name="a6f7851383827da0ff8f1a14a0b936930"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f7851383827da0ff8f1a14a0b936930">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Get_scale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_IsoVolumeToSparseGridParams_Get_scale </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the multiplier of all values near the iso-surface Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">scale</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aa41dd6b630a894f550db964a088d33fe" name="aa41dd6b630a894f550db964a088d33fe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa41dd6b630a894f550db964a088d33fe">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Get_upper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_IsoVolumeToSparseGridParams_Get_upper </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the values (not multiplied by scale) of the voxels without the iso-surface on the edges to their neighbors: lower and not lower than the iso-value; the latter is also the value outside of the volume Returns a pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">upper</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a82b945916fe7030b442a88c440d578a3" name="a82b945916fe7030b442a88c440d578a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82b945916fe7030b442a88c440d578a3">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_GetMutable_cb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> * MR_IsoVolumeToSparseGridParams_GetMutable_cb </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>to receive progress and request cancellation Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">cb</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a717a06f8243f8014cd3be3c73bc936a2" name="a717a06f8243f8014cd3be3c73bc936a2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a717a06f8243f8014cd3be3c73bc936a2">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_GetMutable_lower()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_IsoVolumeToSparseGridParams_GetMutable_lower </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the values (not multiplied by scale) of the voxels without the iso-surface on the edges to their neighbors: lower and not lower than the iso-value; the latter is also the value outside of the volume Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">lower</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="af464d53f819f2a88ef169dd56106aeed" name="af464d53f819f2a88ef169dd56106aeed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af464d53f819f2a88ef169dd56106aeed">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_GetMutable_minCoord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> * MR_IsoVolumeToSparseGridParams_GetMutable_minCoord </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>location of volume's zero voxel in the grid, every coordinate must be divisible by 8 Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">minCoord</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="ae7b24f76231745b0b8097787cfb61ee6" name="ae7b24f76231745b0b8097787cfb61ee6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae7b24f76231745b0b8097787cfb61ee6">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_GetMutable_scale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_IsoVolumeToSparseGridParams_GetMutable_scale </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the multiplier of all values near the iso-surface Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">scale</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a6b35d46ad42f94b2dcfc53c6efad0b85" name="a6b35d46ad42f94b2dcfc53c6efad0b85"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b35d46ad42f94b2dcfc53c6efad0b85">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_GetMutable_upper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_IsoVolumeToSparseGridParams_GetMutable_upper </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the values (not multiplied by scale) of the voxels without the iso-surface on the edges to their neighbors: lower and not lower than the iso-value; the latter is also the value outside of the volume Returns a mutable pointer to a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">upper</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a52f711c727b74532e8a87b64f050fa9d" name="a52f711c727b74532e8a87b64f050fa9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a52f711c727b74532e8a87b64f050fa9d">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> * MR_IsoVolumeToSparseGridParams_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a78ec2d340382f678c6c94eb432d965d8" name="a78ec2d340382f678c6c94eb432d965d8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a78ec2d340382f678c6c94eb432d965d8">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> * MR_IsoVolumeToSparseGridParams_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="ade0a813a015a0ef3ca747ab9e95fdcf8" name="ade0a813a015a0ef3ca747ab9e95fdcf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ade0a813a015a0ef3ca747ab9e95fdcf8">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Set_cb()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumeToSparseGridParams_Set_cb </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MR3mf_8h.html#adb03ce28cacfff1e499d75d512dc4a84">MR_std_function_bool_from_float</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>to receive progress and request cancellation Modifies a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">cb</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">cb</span>. When this function is called, this object will drop object references it held previously in <span class="tt">cb</span>. </p>
+
+</div>
+</div>
+<a id="a99eb0d3c0c1a85ac80b2aa1b031ad605" name="a99eb0d3c0c1a85ac80b2aa1b031ad605"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a99eb0d3c0c1a85ac80b2aa1b031ad605">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Set_lower()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumeToSparseGridParams_Set_lower </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the values (not multiplied by scale) of the voxels without the iso-surface on the edges to their neighbors: lower and not lower than the iso-value; the latter is also the value outside of the volume Modifies a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">lower</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">lower</span>. </p>
+
+</div>
+</div>
+<a id="a748cb9c9e8e9e0fc4f9136c27c813f4c" name="a748cb9c9e8e9e0fc4f9136c27c813f4c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a748cb9c9e8e9e0fc4f9136c27c813f4c">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Set_minCoord()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumeToSparseGridParams_Set_minCoord </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR__Vector3i.html">MR_Vector3i</a></td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>location of volume's zero voxel in the grid, every coordinate must be divisible by 8 Modifies a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">minCoord</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">minCoord</span>. When this function is called, this object will drop object references it held previously in <span class="tt">minCoord</span>. </p>
+
+</div>
+</div>
+<a id="a133f6a5e8c89711c5f0135bf079cbe03" name="a133f6a5e8c89711c5f0135bf079cbe03"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a133f6a5e8c89711c5f0135bf079cbe03">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Set_scale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumeToSparseGridParams_Set_scale </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the multiplier of all values near the iso-surface Modifies a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">scale</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">scale</span>. </p>
+
+</div>
+</div>
+<a id="a6b7f564d4c3d71e8e1e1b3190fdb368b" name="a6b7f564d4c3d71e8e1e1b3190fdb368b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6b7f564d4c3d71e8e1e1b3190fdb368b">&#9670;&#160;</a></span>MR_IsoVolumeToSparseGridParams_Set_upper()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_IsoVolumeToSparseGridParams_Set_upper </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a0563fd3a3d3773853b025d039b9ef458">MR_IsoVolumeToSparseGridParams</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the values (not multiplied by scale) of the voxels without the iso-surface on the edges to their neighbors: lower and not lower than the iso-value; the latter is also the value outside of the volume Modifies a member variable of class <span class="tt">MR::IsoVolumeToSparseGridParams</span> named <span class="tt">upper</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">upper</span>. </p>
 
 </div>
 </div>

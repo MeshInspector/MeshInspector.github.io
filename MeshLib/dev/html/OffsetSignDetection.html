@@ -199,7 +199,7 @@ Quick Choice</h1>
 <ul>
 <li>The default mode is <span class="tt">OpenVDB</span>. It is suitable for closed meshes only.</li>
 <li>To <b>shrink</b> a mesh with self-intersections or overlapping parts (negative offset), or to offset a mesh with large holes in any direction, <a class="el" href="#OffsetSignDetection_Shrink">heal it first</a>.</li>
-<li>If you have an NVIDIA GPU, <span class="tt">HoleWindingRule</span> <a class="el" href="#OffsetSignDetection_Cuda">with CUDA</a> is about as fast as the simpler modes in Standard and Sharpening offsets.</li>
+<li>If you have an NVIDIA GPU, <span class="tt">HoleWindingRule</span> <a class="el" href="#OffsetSignDetection_Cuda">with CUDA</a> is about as fast as the simpler modes.</li>
 </ul>
 <p>The same choice in C++: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRMesh_8h.html">MRMesh/MRMesh.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRMeshCollide_8h.html">MRMesh/MRMeshCollide.h</a>&gt;</span></div>
@@ -326,24 +326,24 @@ Speed</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Mode  </th><th class="markdownTableHeadNone">Standard  </th><th class="markdownTableHeadNone">Smooth  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">Unsigned</span>  </td><td class="markdownTableBodyNone">0.20 s  </td><td class="markdownTableBodyNone">0.17 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">Unsigned</span>  </td><td class="markdownTableBodyNone">0.24 s  </td><td class="markdownTableBodyNone">0.21 s  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">OpenVDB</span>  </td><td class="markdownTableBodyNone">0.42 s  </td><td class="markdownTableBodyNone">0.44 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">OpenVDB</span>  </td><td class="markdownTableBodyNone">0.50 s  </td><td class="markdownTableBodyNone">0.50 s  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone">0.19 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone">0.25 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">OddCrossings</span>  </td><td class="markdownTableBodyNone">0.14 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">OddCrossings</span>  </td><td class="markdownTableBodyNone">0.17 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td><td class="markdownTableBodyNone">0.15 s  </td><td class="markdownTableBodyNone">0.16 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td><td class="markdownTableBodyNone">0.19 s  </td><td class="markdownTableBodyNone">0.17 s  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span> with CUDA  </td><td class="markdownTableBodyNone">0.16 s  </td><td class="markdownTableBodyNone">0.90 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span> with CUDA  </td><td class="markdownTableBodyNone">0.08 s  </td><td class="markdownTableBodyNone">0.13 s  </td></tr>
 </table>
 <p>The ratios depend on the mesh and the voxel size, so measure on your own data if the speed is important. The offsets smaller than a few voxels take more time in <span class="tt">HoleWindingRule</span> mode: with zero Smooth offset it is about as fast as <span class="tt">OpenVDB</span> for this mesh, and up to 2.5 times slower for simple meshes with few triangles.</p>
 <p>If the triangles are much larger than a voxel, subdividing the mesh first can speed up the offset. <a class="elRef" href="./Cpp/group__GeneralGroup.html#gaa920641fd86dd739a1409ad679445384">MR::rebuildMesh</a> does it by default in all modes except <span class="tt">OpenVDB</span>.</p>
 <p>Many long triangles much narrower than a voxel, as in a cylinder with a thousand sectors, slow down all modes, because their bounding boxes overlap one another. <span class="tt">OpenVDB</span> is less sensitive to them than the other modes.</p>
 <h2 class="doxsection"><a class="anchor" id="OffsetSignDetection_Cuda"></a>
 CUDA</h2>
-<p>Only <span class="tt">HoleWindingRule</span> is accelerated, and only in Standard and Sharpening offsets: Smooth offset is faster on CPU, without <span class="tt">fwn</span>. Assign an object from the <span class="tt">MRCuda</span> library to <span class="tt">fwn</span>: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</span></div>
+<p>Only <span class="tt">HoleWindingRule</span> is accelerated. In Smooth offset, CUDA helps mostly with the offsets smaller than a few voxels; the larger ones can be as fast on CPU, without <span class="tt">fwn</span>. Assign an object from the <span class="tt">MRCuda</span> library to <span class="tt">fwn</span>: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCudaFastWindingNumber_8h.html">MRCuda/MRCudaFastWindingNumber.h</a>&gt;</span></div>
 <div class="line"> </div>
 <div class="line">params.signDetectionMode = MR::SignDetectionMode::HoleWindingRule;</div>

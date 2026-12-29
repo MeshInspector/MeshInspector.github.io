@@ -540,6 +540,7 @@ var namespacemeshlib =
     [ "IPointsToMeshProjector", "classmeshlib_1_1IPointsToMeshProjector.html", "classmeshlib_1_1IPointsToMeshProjector" ],
     [ "IRenderObject", "classmeshlib_1_1IRenderObject.html", "classmeshlib_1_1IRenderObject" ],
     [ "IsoVolumePart", "classmeshlib_1_1IsoVolumePart.html", "classmeshlib_1_1IsoVolumePart" ],
+    [ "IsoVolumeToSparseGridParams", "classmeshlib_1_1IsoVolumeToSparseGridParams.html", "classmeshlib_1_1IsoVolumeToSparseGridParams" ],
     [ "IsVisualizeMaskEnum_MR_DimensionsVisualizePropertyType", "classmeshlib_1_1IsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType.html", "classmeshlib_1_1IsVisualizeMaskEnum__MR__DimensionsVisualizePropertyType" ],
     [ "IsVisualizeMaskEnum_MR_FeatureVisualizePropertyType", "classmeshlib_1_1IsVisualizeMaskEnum__MR__FeatureVisualizePropertyType.html", "classmeshlib_1_1IsVisualizeMaskEnum__MR__FeatureVisualizePropertyType" ],
     [ "IsVisualizeMaskEnum_MR_LabelVisualizePropertyType", "classmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType.html", "classmeshlib_1_1IsVisualizeMaskEnum__MR__LabelVisualizePropertyType" ],

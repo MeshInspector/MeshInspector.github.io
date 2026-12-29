@@ -4,6 +4,7 @@ var MRVDBConversions_8rs =
     [ "meshlib::DoubleOffsetSettings", "structmeshlib_1_1DoubleOffsetSettings.html", "structmeshlib_1_1DoubleOffsetSettings" ],
     [ "meshlib::FunctionVolumeToSparseGridParams", "structmeshlib_1_1FunctionVolumeToSparseGridParams.html", "structmeshlib_1_1FunctionVolumeToSparseGridParams" ],
     [ "meshlib::GridToMeshSettings", "structmeshlib_1_1GridToMeshSettings.html", "structmeshlib_1_1GridToMeshSettings" ],
+    [ "meshlib::IsoVolumeToSparseGridParams", "structmeshlib_1_1IsoVolumeToSparseGridParams.html", "structmeshlib_1_1IsoVolumeToSparseGridParams" ],
     [ "meshlib::MakeSignedByWindingNumberSettings", "structmeshlib_1_1MakeSignedByWindingNumberSettings.html", "structmeshlib_1_1MakeSignedByWindingNumberSettings" ],
     [ "meshlib::MeshToVolumeParams", "structmeshlib_1_1MeshToVolumeParams.html", "structmeshlib_1_1MeshToVolumeParams" ],
     [ "meshlib::double_offset_vdb", "namespacemeshlib.html#a738ba42fdc5ec200c077bbd53b4c93cf", null ],

@@ -1,9 +1,10 @@
 var NAVTREEINDEX5 =
 {
-"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1731],
-"ZlibCompressParams_8java.html":[9,6,2,0,0,1,0,0,1732],
-"ZlibCompressStats_8java.html":[9,6,2,0,0,1,0,0,1733],
-"ZlibParams_8java.html":[9,6,2,0,0,1,0,0,1734],
+"WrapType_8java.html":[9,6,2,0,0,1,0,0,1731],
+"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1732],
+"ZlibCompressParams_8java.html":[9,6,2,0,0,1,0,0,1733],
+"ZlibCompressStats_8java.html":[9,6,2,0,0,1,0,0,1734],
+"ZlibParams_8java.html":[9,6,2,0,0,1,0,0,1735],
 "^https://demo.meshlib.io/":[1],
 "annotated.html":[9,6,1,0],
 "bool__output_8java.html":[9,6,2,0,0,1,0,0,107],
@@ -248,6 +249,5 @@ var NAVTREEINDEX5 =
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a620e42c9063535eeea160e0f9c184242":[9,6,1,0,0,43,7],
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a6ba9b0207592315a29315cfe8337d52e":[9,6,0,0,0,43,2],
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a6ba9b0207592315a29315cfe8337d52e":[9,6,1,0,0,43,2],
-"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a9c74ecbbccfb2847643e5c027d280659":[9,6,0,0,0,43,4],
-"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a9c74ecbbccfb2847643e5c027d280659":[9,6,1,0,0,43,4]
+"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a9c74ecbbccfb2847643e5c027d280659":[9,6,0,0,0,43,4]
 };

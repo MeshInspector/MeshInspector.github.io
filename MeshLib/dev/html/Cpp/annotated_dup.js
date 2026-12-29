@@ -685,6 +685,7 @@ var annotated_dup =
       [ "ISceneSelectionChange", "classMR_1_1ISceneSelectionChange.html", "classMR_1_1ISceneSelectionChange" ],
       [ "ISceneStateCheck", "classMR_1_1ISceneStateCheck.html", "classMR_1_1ISceneStateCheck" ],
       [ "IsoVolumePart", "structMR_1_1IsoVolumePart.html", "structMR_1_1IsoVolumePart" ],
+      [ "IsoVolumeToSparseGridParams", "structMR_1_1IsoVolumeToSparseGridParams.html", "structMR_1_1IsoVolumeToSparseGridParams" ],
       [ "IsVisualizeMaskEnum", "structMR_1_1IsVisualizeMaskEnum.html", null ],
       [ "IsVisualizeMaskEnum< DimensionsVisualizePropertyType >", "structMR_1_1IsVisualizeMaskEnum_3_01DimensionsVisualizePropertyType_01_4.html", null ],
       [ "IsVisualizeMaskEnum< FeatureVisualizePropertyType >", "structMR_1_1IsVisualizeMaskEnum_3_01FeatureVisualizePropertyType_01_4.html", null ],

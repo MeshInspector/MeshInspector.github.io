@@ -1,5 +1,12 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1Polyline.html#aeaa90b34cd74ab76a35694d438baaf65":[9,0,0,14,1,29],
+"structMR_1_1Polyline.html#aee0339a19861aa52dd86eceea3e805b8":[9,0,0,14,1,32],
+"structMR_1_1Polyline.html#af24fd643f0d6cd970d26dccd51949a93":[9,0,0,14,1,31],
+"structMR_1_1PolylineComponents_1_1LargeByLengthComponentsSettings.html":[9,0,0,19,489],
+"structMR_1_1PolylineIntersectionResult2.html":[9,0,0,1,36],
+"structMR_1_1PolylineIntersectionResult2.html#a50c61aceb6ee726418c11dd484bbd071":[9,0,0,1,36,1],
+"structMR_1_1PolylineIntersectionResult2.html#a982fc29b0df692b0fecec815554eb78b":[9,0,0,1,36,0],
 "structMR_1_1PolylineMaker.html":[9,0,0,19,495],
 "structMR_1_1PolylinePolylineDistanceResult.html":[9,0,0,19,492],
 "structMR_1_1PolylineProjectionResult.html":[9,0,0,1,37],
@@ -53,7 +60,7 @@ var NAVTREEINDEX73 =
 "structMR_1_1PreciseVertCoord.html":[9,0,0,19,504],
 "structMR_1_1PreciseVertCoords.html":[9,0,0,19,509],
 "structMR_1_1PreciseVertCoords2.html":[9,0,0,19,505],
-"structMR_1_1ProgressInterrupter.html":[9,0,0,19,962],
+"structMR_1_1ProgressInterrupter.html":[9,0,0,19,963],
 "structMR_1_1ProjectAttributeParams.html":[9,0,0,19,515],
 "structMR_1_1ProvidesViewportWidget_1_1ViewportWidgetInterface.html":[9,0,0,19,53],
 "structMR_1_1PythonViewer_1_1UiEntry.html":[9,0,1,0,1,41,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SearchPathSettings.html":[9,0,0,19,458],
 "structMR_1_1SegmEndColors.html":[9,0,0,19,881],
 "structMR_1_1SegmPoint.html":[9,0,0,0,28],
-"structMR_1_1SegmPoint.html":[9,0,0,19,538],
-"structMR_1_1SegmentSegmentIntersectResult.html":[9,0,0,19,506],
-"structMR_1_1SelfIntersections_1_1Settings.html":[9,0,0,19,286],
-"structMR_1_1SeparationPointStorage_1_1Block.html":[9,0,0,19,540],
-"structMR_1_1SetNew.html":[9,0,0,4,39],
-"structMR_1_1ShaderWarning.html":[9,0,0,19,628],
-"structMR_1_1SharpOffsetParameters.html":[9,0,0,19,919],
-"structMR_1_1SharpenMarchingCubesMeshSettings.html":[9,0,0,19,543]
+"structMR_1_1SegmPoint.html":[9,0,0,19,538]
 };

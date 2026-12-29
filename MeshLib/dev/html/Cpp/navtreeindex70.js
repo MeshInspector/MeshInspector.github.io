@@ -1,5 +1,11 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#acd9bfcf665d2d28338f5b05410ff74ac":[9,0,1,0,1,18,10,2,3],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#acd9bfcf665d2d28338f5b05410ff74ac":[9,0,2,0,1,7,10,2,3],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#afe94adb4124bcf030097542c1e07c91f":[9,0,1,0,1,18,10,2,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#afe94adb4124bcf030097542c1e07c91f":[9,0,2,0,1,7,10,2,1],
+"structMR_1_1ImGuiMenu_1_1LabelParams.html":[9,0,0,19,610],
+"structMR_1_1ImGuiMenu_1_1SelectionInformationStyle.html":[9,0,0,19,612],
 "structMR_1_1ImGuiMenu_1_1TagEditorState.html":[9,0,0,19,611],
 "structMR_1_1ImGuiMenu_1_1ViewportPositions.html":[9,0,0,19,609],
 "structMR_1_1Image.html":[9,0,0,17,1],
@@ -65,6 +71,7 @@ var NAVTREEINDEX70 =
 "structMR_1_1IsVisualizeMaskEnum_3_01PointsVisualizePropertyType_01_4.html":[9,0,0,19,443],
 "structMR_1_1IsVisualizeMaskEnum_3_01VisualizeMaskType_01_4.html":[9,0,0,11,2,2],
 "structMR_1_1IsoVolumePart.html":[9,0,0,19,542],
+"structMR_1_1IsoVolumeToSparseGridParams.html":[9,0,0,19,960],
 "structMR_1_1IteratorRange.html":[9,0,0,3,0,0],
 "structMR_1_1IteratorRange.html":[9,0,0,19,381],
 "structMR_1_1IteratorRange.html#a2cbe8082c7fec924d06a467c19260390":[9,0,0,3,0,0,1],
@@ -114,7 +121,7 @@ var NAVTREEINDEX70 =
 "structMR_1_1MakeBridgeResult.html#a5959fa7b09b9a888870b4492e158145f":[9,0,0,9,3,2,1],
 "structMR_1_1MakeBridgeResult.html#ada00548262d69e8a5ce7f4536d752495":[9,0,0,9,3,2,2],
 "structMR_1_1MakeDegenerateBandAroundRegionParams.html":[9,0,0,19,373],
-"structMR_1_1MakeSignedByWindingNumberSettings.html":[9,0,0,19,960],
+"structMR_1_1MakeSignedByWindingNumberSettings.html":[9,0,0,19,961],
 "structMR_1_1MapOrHashMap.html":[9,0,0,19,355],
 "structMR_1_1MarchingCubesParams.html":[9,0,0,19,910],
 "structMR_1_1MarkedContour3f.html":[9,0,0,19,356],
@@ -232,7 +239,7 @@ var NAVTREEINDEX70 =
 "structMR_1_1MenuItemInfo.html":[9,0,0,19,746],
 "structMR_1_1MenuItemShortcut.html":[9,0,0,19,745],
 "structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4],
-"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,965],
+"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,966],
 "structMR_1_1Mesh.html":[9,0,0,7,1],
 "structMR_1_1Mesh.html#a017bf9ba11329c4596f14d33cbc8a654":[9,0,0,7,1,96],
 "structMR_1_1Mesh.html#a029d8d453e90f13a14ae22b25a71db47":[9,0,0,7,1,28],
@@ -242,12 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1Mesh.html#a065ab2187cbcc73a21aa4bab438dc7fa":[9,0,0,7,1,91],
 "structMR_1_1Mesh.html#a074d71b712f4d3b75e9afe65903cba2f":[9,0,0,7,1,4],
 "structMR_1_1Mesh.html#a07d95933f6235de108fcb86097508b9f":[9,0,0,7,1,6],
-"structMR_1_1Mesh.html#a08b8517dc08f3f1509ff3a0deb390e82":[9,0,0,7,1,34],
-"structMR_1_1Mesh.html#a08e825f78e748198301ee280cbb88b9c":[9,0,0,7,1,60],
-"structMR_1_1Mesh.html#a097d63092885e790e360319635cf3b86":[9,0,0,7,1,14],
-"structMR_1_1Mesh.html#a09a97bb00b1eac52db441f32170cbcc6":[9,0,0,7,1,120],
-"structMR_1_1Mesh.html#a0e4c897582e70d319407854dae664a39":[9,0,0,7,1,25],
-"structMR_1_1Mesh.html#a100fbcee62af5a8779713b186d7e6824":[9,0,0,7,1,101],
-"structMR_1_1Mesh.html#a129593cd8a305c93e60d945df893d20a":[9,0,0,7,1,83],
-"structMR_1_1Mesh.html#a15fe46302ae352c7822987de4ab6d9e3":[9,0,0,7,1,27]
+"structMR_1_1Mesh.html#a08b8517dc08f3f1509ff3a0deb390e82":[9,0,0,7,1,34]
 };

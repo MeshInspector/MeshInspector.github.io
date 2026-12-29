@@ -1,5 +1,6 @@
 var NAVTREEINDEX52 =
 {
+"classmeshlib_1_1FindDisorientationParams__RayMode.html#a9885bfac5ad2ef472fffa5e0aeadc281":[9,6,1,0,0,442,2],
 "classmeshlib_1_1FindInnerShellSettings.html":[9,6,0,0,0,443],
 "classmeshlib_1_1FindInnerShellSettings.html":[9,6,1,0,0,443],
 "classmeshlib_1_1FindInnerShellSettings.html#a005e7592d5bddc6fbb93c1927c1029bf":[9,6,0,0,0,443,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX52 =
 "classmeshlib_1_1FittedBSplineSurface.html#a9b914a2af506e71184d9a8560482c305":[9,6,1,0,0,450,5],
 "classmeshlib_1_1FittedBSplineSurface.html#aaaaa477cedbf7f73c008f7f435ca087b":[9,6,0,0,0,450,13],
 "classmeshlib_1_1FittedBSplineSurface.html#aaaaa477cedbf7f73c008f7f435ca087b":[9,6,1,0,0,450,13],
-"classmeshlib_1_1FittedBSplineSurface.html#ab6ea0140fe17eb52f3efb9d26af96f0c":[9,6,0,0,0,450,3],
-"classmeshlib_1_1FittedBSplineSurface.html#ab6ea0140fe17eb52f3efb9d26af96f0c":[9,6,1,0,0,450,3]
+"classmeshlib_1_1FittedBSplineSurface.html#ab6ea0140fe17eb52f3efb9d26af96f0c":[9,6,0,0,0,450,3]
 };

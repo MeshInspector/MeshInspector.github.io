@@ -1250,6 +1250,9 @@ var hierarchy =
       [ "MR.Const_IsoVolumePart", "classMR_1_1Const__IsoVolumePart.html", [
         [ "MR.IsoVolumePart", "classMR_1_1IsoVolumePart.html", null ]
       ] ],
+      [ "MR.Const_IsoVolumeToSparseGridParams", "classMR_1_1Const__IsoVolumeToSparseGridParams.html", [
+        [ "MR.IsoVolumeToSparseGridParams", "classMR_1_1IsoVolumeToSparseGridParams.html", null ]
+      ] ],
       [ "MR.Const_IteratorRange_MRChunkIterator", "classMR_1_1Const__IteratorRange__MRChunkIterator.html", [
         [ "MR.IteratorRange_MRChunkIterator", "classMR_1_1IteratorRange__MRChunkIterator.html", null ]
       ] ],
@@ -4165,6 +4168,7 @@ var hierarchy =
       [ "MR.Const_IsVisualizeMaskEnum_MRPointsVisualizePropertyType", "classMR_1_1Const__IsVisualizeMaskEnum__MRPointsVisualizePropertyType.html", null ],
       [ "MR.Const_IsVisualizeMaskEnum_MRVisualizeMaskType", "classMR_1_1Const__IsVisualizeMaskEnum__MRVisualizeMaskType.html", null ],
       [ "MR.Const_IsoVolumePart", "classMR_1_1Const__IsoVolumePart.html", null ],
+      [ "MR.Const_IsoVolumeToSparseGridParams", "classMR_1_1Const__IsoVolumeToSparseGridParams.html", null ],
       [ "MR.Const_IteratorRange_MRChunkIterator", "classMR_1_1Const__IteratorRange__MRChunkIterator.html", null ],
       [ "MR.Const_IteratorRange_MRPolylineUndirectedEdgeIterator", "classMR_1_1Const__IteratorRange__MRPolylineUndirectedEdgeIterator.html", null ],
       [ "MR.Const_IteratorRange_MRRingIteratorMRNextEdgeSameLeft", "classMR_1_1Const__IteratorRange__MRRingIteratorMRNextEdgeSameLeft.html", null ],

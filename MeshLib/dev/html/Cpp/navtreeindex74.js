@@ -1,5 +1,12 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SegmentSegmentIntersectResult.html":[9,0,0,19,506],
+"structMR_1_1SelfIntersections_1_1Settings.html":[9,0,0,19,286],
+"structMR_1_1SeparationPointStorage_1_1Block.html":[9,0,0,19,540],
+"structMR_1_1SetNew.html":[9,0,0,4,39],
+"structMR_1_1ShaderWarning.html":[9,0,0,19,628],
+"structMR_1_1SharpOffsetParameters.html":[9,0,0,19,919],
+"structMR_1_1SharpenMarchingCubesMeshSettings.html":[9,0,0,19,543],
 "structMR_1_1ShellVertexInfo.html":[9,0,0,19,325],
 "structMR_1_1Shortcut.html":[9,0,0,19,787],
 "structMR_1_1ShortcutKey.html":[9,0,0,19,786],
@@ -134,7 +141,7 @@ var NAVTREEINDEX74 =
 "structMR_1_1TouchpadZoomGestureEndListener.html":[9,0,0,19,873],
 "structMR_1_1TouchpadZoomGestureUpdateListener.html":[9,0,0,19,872],
 "structMR_1_1TransformControls_1_1VisualParams.html":[9,0,0,19,673],
-"structMR_1_1TransformVdbVolumeResult.html":[9,0,0,19,964],
+"structMR_1_1TransformVdbVolumeResult.html":[9,0,0,19,965],
 "structMR_1_1TransformedMesh.html":[9,0,0,19,364],
 "structMR_1_1TransparencyMode.html":[9,0,0,19,523],
 "structMR_1_1TriIntersectResult.html":[9,0,0,0,10,0],
@@ -242,12 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1RectAllocator_1_1FindFreeRectResult.html#a97ed99b906b672210756ad692b5a3a2a":[9,0,2,0,1,35,13,0,2],
 "structMR_1_1UI_1_1SaveChangesPopupSettings.html":[9,0,0,19,815],
 "structMR_1_1UI_1_1SeparatorParams.html":[9,0,0,19,823],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,1,0,1,54,2,2],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,2,0,1,35,0,2],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a09f3fe261438edd0071ac8dd34a503a1":[9,0,1,0,1,54,2,2,2],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a09f3fe261438edd0071ac8dd34a503a1":[9,0,2,0,1,35,0,2,2],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a0d57b8498d706f00a64f072bdb8866a6":[9,0,1,0,1,54,2,2,0],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#a0d57b8498d706f00a64f072bdb8866a6":[9,0,2,0,1,35,0,2,0],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#ae0e6dd790b8725ec765ff66f969fef75":[9,0,1,0,1,54,2,2,1],
-"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html#ae0e6dd790b8725ec765ff66f969fef75":[9,0,2,0,1,35,0,2,1]
+"structMR_1_1UI_1_1TestEngine_1_1ButtonEntry.html":[9,0,1,0,1,54,2,2]
 };

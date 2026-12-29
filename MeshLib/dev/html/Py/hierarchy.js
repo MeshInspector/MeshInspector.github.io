@@ -2553,6 +2553,9 @@ var hierarchy =
     [ "mrmeshpy.ConstIsoVolumePart", "classmrmeshpy_1_1ConstIsoVolumePart.html", [
       [ "mrmeshpy.IsoVolumePart", "classmrmeshpy_1_1IsoVolumePart.html", null ]
     ] ],
+    [ "mrmeshpy.ConstIsoVolumeToSparseGridParams", "classmrmeshpy_1_1ConstIsoVolumeToSparseGridParams.html", [
+      [ "mrmeshpy.IsoVolumeToSparseGridParams", "classmrmeshpy_1_1IsoVolumeToSparseGridParams.html", null ]
+    ] ],
     [ "mrmeshpy.ConstIsVisualizeMaskEnum_DimensionsVisualizePropertyType", "classmrmeshpy_1_1ConstIsVisualizeMaskEnum__DimensionsVisualizePropertyType.html", [
       [ "mrmeshpy.IsVisualizeMaskEnum_DimensionsVisualizePropertyType", "classmrmeshpy_1_1IsVisualizeMaskEnum__DimensionsVisualizePropertyType.html", null ]
     ] ],
