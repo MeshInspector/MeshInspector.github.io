@@ -510,7 +510,11 @@ Variables</h2></td></tr>
 
 <p>Check C++ version. </p>
 <p>Not-zero _ITERATOR_DEBUG_LEVEL in Microsoft STL greatly reduces the performance of STL containers.</p>
-<p>Pre-build binaries from MeshLib distribution are prepared with _ITERATOR_DEBUG_LEVEL=0 (except MeshLibDist-IteratorDebug, which uses 2 and states so in MRMesh/config_dist.h), and if you build MeshLib by yourself then _ITERATOR_DEBUG_LEVEL=0 is also selected see 1) vcpkg/triplets/x64-windows-meshlib.cmake and 2) MeshLib/source/common.props Please note that all other modules (.exe, .dll, .lib) with MS STL calls in your application also need to define exactly the same value of _ITERATOR_DEBUG_LEVEL to be operational after linking.</p>
+<p>So MeshLib uses _ITERATOR_DEBUG_LEVEL=0 by default in both Debug and Release. The exceptions are:</p><ul>
+<li>MeshLibDist-IteratorDebug, which uses 2 and records it in MRMesh/config_dist.h;</li>
+<li>source builds with an iterator-debug vcpkg triplet, which use 2;</li>
+<li>source builds with the CMake option MESHLIB_USE_DEFAULT_MSVC_ITERATOR_DEBUG_LEVEL=ON, which use the Microsoft STL defaults: 2 in Debug and 0 in Release. Please note that all other modules (.exe, .dll, .lib) with MS STL calls in your application also need to define exactly the same value of _ITERATOR_DEBUG_LEVEL to be operational after linking.</li>
+</ul>
 <p>If you deliberately would like to work with not zero _ITERATOR_DEBUG_LEVEL, then please define additionally MR_ITERATOR_DEBUG_LEVEL with the same value to indicate that it is done intentionally (and you are ok with up to 100x slowdown), the way vcpkg/triplets/x64-windows-meshlib-iterator-debug.cmake does it for our own build. </p>
 
 </div>

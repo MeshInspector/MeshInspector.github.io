@@ -136,41 +136,41 @@ $(function(){initNavTree('MeshLibJsSetupGuide.html','',''); });
 <div class="toc"><h3>Table of Contents</h3>
 <ul>
   <li class="level1">
-    <a href="#autotoc_md141">Installing MeshLib SDK for JavaScript </a>
+    <a href="#autotoc_md142">Installing MeshLib SDK for JavaScript </a>
     <ul>
       <li class="level2">
-        <a href="#autotoc_md142">Prerequisites </a>
+        <a href="#autotoc_md143">Prerequisites </a>
         <ul>
           <li class="level3">
-            <a href="#autotoc_md143">Runtime </a>
+            <a href="#autotoc_md144">Runtime </a>
           </li>
           <li class="level3">
-            <a href="#autotoc_md144">Code Editor </a>
+            <a href="#autotoc_md145">Code Editor </a>
           </li>
         </ul>
       </li>
       <li class="level2">
-        <a href="#autotoc_md145">Choosing a Package: Single-Threaded or Multi-Threaded </a>
+        <a href="#autotoc_md146">Choosing a Package: Single-Threaded or Multi-Threaded </a>
       </li>
       <li class="level2">
-        <a href="#autotoc_md146">Installation </a>
+        <a href="#autotoc_md147">Installation </a>
         <ul>
           <li class="level3">
-            <a href="#autotoc_md147">Installation via npm </a>
+            <a href="#autotoc_md148">Installation via npm </a>
           </li>
           <li class="level3">
-            <a href="#autotoc_md148">Migrating from the 3.x Packages </a>
+            <a href="#autotoc_md149">Migrating from the 3.x Packages </a>
           </li>
           <li class="level3">
-            <a href="#autotoc_md149">Use from CDN </a>
+            <a href="#autotoc_md150">Use from CDN </a>
             <ul>
               <li class="level4">
-                <a href="#autotoc_md150">Multi-Threaded Build </a>
+                <a href="#autotoc_md151">Multi-Threaded Build </a>
               </li>
             </ul>
           </li>
           <li class="level3">
-            <a href="#autotoc_md151">Bundlers </a>
+            <a href="#autotoc_md152">Bundlers </a>
           </li>
           <li class="level3">
             <a href="#MeshLibJsPayloadSize">Payload Size </a>
@@ -181,19 +181,19 @@ $(function(){initNavTree('MeshLibJsSetupGuide.html','',''); });
         <a href="#JsMtCrossOriginIsolation">Cross-Origin Isolation for the Multi-Threaded Build in the Browser </a>
       </li>
       <li class="level2">
-        <a href="#autotoc_md152">Getting Started: Your First Example </a>
+        <a href="#autotoc_md153">Getting Started: Your First Example </a>
       </li>
       <li class="level2">
         <a href="#MeshLibJsApiMapping">How the API Maps to C++ </a>
       </li>
       <li class="level2">
-        <a href="#autotoc_md153">TypeScript </a>
+        <a href="#autotoc_md154">TypeScript </a>
       </li>
       <li class="level2">
         <a href="#JsMemoryManagement">Memory Management </a>
         <ul>
           <li class="level3">
-            <a href="#autotoc_md154">Many Objects: DisposableStack </a>
+            <a href="#autotoc_md155">Many Objects: DisposableStack </a>
           </li>
           <li class="level3">
             <a href="#JsOlderRuntimes">Older Runtimes: .delete() </a>
@@ -204,37 +204,37 @@ $(function(){initNavTree('MeshLibJsSetupGuide.html','',''); });
         </ul>
       </li>
       <li class="level2">
-        <a href="#autotoc_md155">Files in the Browser </a>
+        <a href="#autotoc_md156">Files in the Browser </a>
       </li>
       <li class="level2">
-        <a href="#autotoc_md156">Try Interactive MeshLib Examples </a>
+        <a href="#autotoc_md157">Try Interactive MeshLib Examples </a>
       </li>
       <li class="level2">
-        <a href="#autotoc_md157">Try MeshLib with JavaScript Examples </a>
+        <a href="#autotoc_md158">Try MeshLib with JavaScript Examples </a>
       </li>
     </ul>
   </li>
 </ul>
 </div>
 <div class="textblock"><p><a class="anchor" id="md_doxygen_2general__pages_2JsSetupGuide"></a></p>
-<h1 class="doxsection"><a class="anchor" id="autotoc_md141"></a>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md142"></a>
 Installing MeshLib SDK for JavaScript</h1>
 <p><a href="https://meshlib.io/">MeshLib</a> is available for JavaScript as the geometry library compiled to WebAssembly, with the <b>complete MeshLib API</b> generated from the C++ headers (the same way as the Python, C#, Rust and Java bindings) as ES modules with TypeScript declarations. It runs both in Node.js and in the browser, and is published to npm as two packages that share an identical API: <span class="tt">@meshinspector/meshlib</span> (single-threaded) and <span class="tt">@meshinspector/meshlib-mt</span> (multi-threaded). To see it running in the browser before you install anything, open <a href="https://demo.meshlib.io/">demo.meshlib.io</a>.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md142"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md143"></a>
 Prerequisites</h2>
 <p>Before installing MeshLib SDK for JavaScript, ensure you have the following:</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md143"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md144"></a>
 Runtime</h3>
 <p>MeshLib runs in Node.js or in a modern browser.</p><ul>
 <li><b>Node.js 21 or newer</b> (24 or newer for the <span class="tt">using</span> declarations the examples use).</li>
 <li>In the browser, the current versions of Chrome, Firefox, Safari and Edge. The <span class="tt">using</span> declarations need Chrome or Edge 134, Firefox 141, Safari 27.3 or newer; for older ones see <a class="el" href="#JsOlderRuntimes">Older Runtimes</a>.</li>
 </ul>
 <p><a href="https://nodejs.org/en/download">Download Node.js</a>.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md144"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md145"></a>
 Code Editor</h3>
 <p>You can use any JavaScript- or TypeScript-compatible editor, such as Visual Studio Code, WebStorm, or any IDE you prefer.</p>
 <p><a href="https://code.visualstudio.com/download">Download Visual Studio Code</a></p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md145"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md146"></a>
 Choosing a Package: Single-Threaded or Multi-Threaded</h2>
 <p>MeshLib ships in two flavors with an identical API:</p>
 <ul>
@@ -242,13 +242,13 @@ Choosing a Package: Single-Threaded or Multi-Threaded</h2>
 <li><span class="tt">@meshinspector/meshlib-mt</span>: the multi-threaded build. It uses worker threads to parallelize geometry operations for higher throughput.</li>
 </ul>
 <p>The examples below use <span class="tt">@meshinspector/meshlib</span>. To use the multi-threaded build instead, install <span class="tt">@meshinspector/meshlib-mt</span> and change the import specifier; in Node.js nothing else changes. In the browser the page must additionally be <a class="el" href="#JsMtCrossOriginIsolation">cross-origin isolated</a>.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md146"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md147"></a>
 Installation</h2>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md147"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md148"></a>
 Installation via npm</h3>
 <p>Install the package from npm and enable ES module support in your project: </p><div class="fragment"><div class="line">npm install @meshinspector/meshlib</div>
 <div class="line">npm pkg set type=module</div>
-</div><!-- fragment --><h3 class="doxsection"><a class="anchor" id="autotoc_md148"></a>
+</div><!-- fragment --><h3 class="doxsection"><a class="anchor" id="autotoc_md149"></a>
 Migrating from the 3.x Packages</h3>
 <p>The packages up to 3.1.x shipped a hand-written Embind module with a part of the API. That module is still published, as <span class="tt">@meshinspector/meshlib-light</span> and <span class="tt">@meshinspector/meshlib-light-mt</span>: to keep the old API, switch to them, replacing <span class="tt">meshlib</span> with <span class="tt">meshlib-light</span> in the package and file names (<span class="tt">meshlib-light.mjs</span>, <span class="tt">meshlib-light.wasm</span>). The generated API is different:</p><ul>
 <li>The default export (<span class="tt">import createMeshLib</span>, <span class="tt">const ml = await createMeshLib()</span>) became a namespace import and an <span class="tt"><a class="elRef" href="./Cpp/group__GeneralGroup.html#gaba382f76f34a17ef1f0536debd4b6683">init()</a></span> call: <span class="tt">import * as ml from "@meshinspector/meshlib"; await ml.init();</span>.</li>
@@ -256,7 +256,7 @@ Migrating from the 3.x Packages</h3>
 <li>The classes, functions and fields follow the C++ API one to one (see <a class="el" href="#MeshLibJsApiMapping">How the API Maps to C++</a> below), so the helpers of the old module have no direct counterparts: look up the C++ function instead.</li>
 <li>Objects are freed with <span class="tt">using</span> (recommended) or, as before, with <span class="tt">.delete()</span>, and the typed-array conversions are <span class="tt">toArray()</span>/<span class="tt">view()</span>/<span class="tt">fromArray()</span>.</li>
 </ul>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md149"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md150"></a>
 Use from CDN</h3>
 <p>In the browser you can skip npm entirely and import the module directly: </p><div class="fragment"><div class="line">// latest release</div>
 <div class="line">import * as ml from &#39;https://js.meshlib.io/meshlib/index.mjs&#39;;</div>
@@ -264,7 +264,7 @@ Use from CDN</h3>
 <div class="line">// or pin a release</div>
 <div class="line">import * as ml from &#39;https://js.meshlib.io/meshlib@v1.2.3.456/index.mjs&#39;;</div>
 </div><!-- fragment --><p>The unpinned <span class="tt">index.mjs</span> re-exports the latest pinned release, which holds the modules themselves (<span class="tt">meshlib@v1.2.3.456/MeshLibC2.wasm</span> and the like).</p>
-<h4 class="doxsection"><a class="anchor" id="autotoc_md150"></a>
+<h4 class="doxsection"><a class="anchor" id="autotoc_md151"></a>
 Multi-Threaded Build</h4>
 <p>The multi-threaded build cannot run its workers straight from the CDN, because the browser refuses to run a worker script from another origin, so pass the fetched module to <span class="tt"><a class="elRef" href="./Cpp/group__GeneralGroup.html#gaba382f76f34a17ef1f0536debd4b6683">init()</a></span> as a <span class="tt">Blob</span> and its worker pool starts from a same-origin <span class="tt">blob:</span> URL. The module must be the one of the imported release, so pin it: </p><div class="fragment"><div class="line">import * as ml from &#39;https://js.meshlib.io/meshlib-mt@v1.2.3.456/index.mjs&#39;;</div>
 <div class="line"> </div>
@@ -272,7 +272,7 @@ Multi-Threaded Build</h4>
 <div class="line">const blob = new Blob( [ await ( await fetch( url ) ).text() ], { type: &#39;text/javascript&#39; } );</div>
 <div class="line">await ml.init( { mainScriptUrlOrBlob: blob } );</div>
 </div><!-- fragment --><p>In the browser the multi-threaded build additionally requires the page to be <a class="el" href="#JsMtCrossOriginIsolation">cross-origin isolated</a>.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md151"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md152"></a>
 Bundlers</h3>
 <p>The package is a set of ES modules plus the wasm sidecar <span class="tt">MeshLibC2.wasm</span>. Vite and webpack 5 resolve the wasm from the module and emit it as an asset, so a plain <span class="tt">import</span> needs no configuration. For other bundlers, such as esbuild or Rollup, import the wasm as an asset URL and hand it to the loader via <span class="tt">locateFile</span>: </p><div class="fragment"><div class="line">import * as ml from &#39;@meshinspector/meshlib&#39;;</div>
 <div class="line">import wasmUrl from &#39;@meshinspector/meshlib/MeshLibC2.wasm&#39;;</div>
@@ -314,7 +314,7 @@ Cross-Origin Isolation for the Multi-Threaded Build in the Browser</h2>
 <div class="line">};</div>
 </div><!-- fragment --><p>Where you cannot set response headers at all — GitHub Pages and similar static hosting — the usual workaround is a <span class="tt">coi-serviceworker</span>-style shim: a service worker that re-serves the page with the two headers and reloads it once. MeshLib's own <a href="https://demo.meshlib.io/">interactive demo</a> is hosted exactly this way.</p>
 <p>So on a page that is not cross-origin isolated you have three options: send the headers, install the service-worker shim, or use the single-threaded <span class="tt">@meshinspector/meshlib</span> package, which has no such requirement.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md152"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md153"></a>
 Getting Started: Your First Example</h2>
 <p>Import the package as a namespace and call <span class="tt"><a class="elRef" href="./Cpp/group__GeneralGroup.html#gaba382f76f34a17ef1f0536debd4b6683">init()</a></span> once: it downloads and instantiates the wasm, after which the whole MeshLib API is there, the classes and functions of the <span class="tt"><a class="elRef" href="./Cpp/namespaceMR.html">MR</a></span> namespace at the top level and the nested namespaces (<span class="tt">MeshLoad</span>, <span class="tt">MeshSave</span>, <span class="tt">MeshBuilder</span>, ...) as namespace objects:</p>
 <dl class="section remark"><dt>Remarks</dt><dd>Declare MeshLib objects with <span class="tt">using</span> instead of <span class="tt">const</span>, as below: their WebAssembly memory is then freed automatically at the end of the scope, with no <span class="tt">.delete()</span> calls. <span class="tt">using</span> requires Node.js 24, Chrome or Edge 134, Firefox 141, Safari 27.3 or newer, and is a syntax error in older versions; if you support those, see <a class="el" href="#JsOlderRuntimes">Older Runtimes</a>.</dd></dl>
@@ -351,7 +351,7 @@ How the API Maps to C++</h2>
 <li><b>Mesh parts</b>: the functions taking <span class="tt">MeshPart</span> in C++ take a <span class="tt">new ml.MeshPart(mesh)</span> (optionally with a face region). The part doesn't keep the mesh alive (an object storing a reference doesn't keep its target alive): declare the mesh and the region with <span class="tt">using</span>, or <span class="tt">.delete()</span> them after the last use of the part, rather than passing temporaries like <span class="tt">new ml.MeshPart(ml.makeCube(...))</span>, which the garbage collector can free under the part.</li>
 <li><b>Enums</b> are plain numbers with named constants: <span class="tt">ml.BooleanOperation.Union</span>.</li>
 </ul>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md153"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md154"></a>
 TypeScript</h2>
 <p>The package ships type definitions for the whole API, with the doc comments of the C++ headers: </p><div class="fragment"><div class="line">import * as ml from &#39;@meshinspector/meshlib&#39;;</div>
 <div class="line"> </div>
@@ -368,7 +368,7 @@ Memory Management</h2>
 <div class="line">  // ... use mesh</div>
 <div class="line">} // mesh is freed here, even if an exception is thrown</div>
 </div><!-- fragment --><p>Values returned from the API (meshes, bit sets, settings, result objects, and so on) hold WebAssembly memory. They are released when the JavaScript garbage collector collects them, but it does so late and unpredictably, so don't rely on it for the large ones. A <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/using"><span class="tt">using</span></a> declaration frees the object as soon as its scope ends. Use <span class="tt">const</span> only for an object that must outlive the scope, such as one you return or store, and free it later with <span class="tt">.delete()</span>.</p>
-<h3 class="doxsection"><a class="anchor" id="autotoc_md154"></a>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md155"></a>
 Many Objects: DisposableStack</h3>
 <p>A <span class="tt">using</span> declaration in a loop body frees its object at the end of each iteration. When the objects created in a loop are needed after it, collect them in a <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/DisposableStack"><span class="tt">DisposableStack</span></a>, which frees everything it holds, in reverse order, at the end of its own scope: </p><div class="fragment"><div class="line">{</div>
 <div class="line">  using stack = new DisposableStack();</div>
@@ -392,13 +392,13 @@ Older Runtimes: .delete()</h3>
 <h3 class="doxsection"><a class="anchor" id="JsReferences"></a>
 References Need No Freeing</h3>
 <p>References into other objects (<span class="tt">mesh.points</span>, <span class="tt">mesh.topology</span>, <span class="tt">result.mesh</span> of a <span class="tt">BooleanResult</span>, the elements returned by <span class="tt">index()</span>) own nothing and need no freeing. They protect their owner from the garbage collector, but not from <span class="tt">using</span> or <span class="tt">.delete()</span>: don't use them after the owner is freed. To keep such a part longer, copy it: <span class="tt">new ml.Mesh(result.mesh)</span>, or <span class="tt">.copy()</span> for a small struct such as <span class="tt">Vector3f</span>.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md155"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md156"></a>
 Files in the Browser</h2>
 <p>In Node.js, <span class="tt"><a class="elRef" href="./Cpp/group__GeneralGroup.html#gaba382f76f34a17ef1f0536debd4b6683">init()</a></span> picks the build of the module with access to the real file system, so <span class="tt">MeshLoad</span>, <span class="tt">MeshSave</span> and the other file functions take paths. In the browser the module has an in-memory file system (<span class="tt">ml.ffi.M.FS</span>): write the bytes you fetched into it, then load from that path, and read the saved files back from it.</p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md156"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md157"></a>
 Try Interactive MeshLib Examples</h2>
 <p>You can check how MeshLib works in a browser environment with live interactive examples: <a href="https://demo.meshlib.io/">https://demo.meshlib.io/</a></p>
-<h2 class="doxsection"><a class="anchor" id="autotoc_md157"></a>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md158"></a>
 Try MeshLib with JavaScript Examples</h2>
 <p>After installing MeshLib, a great way to start exploring its capabilities is through the code samples. Each of the following example pages includes a JavaScript tab:</p>
 <ul>
