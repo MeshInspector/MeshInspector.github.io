@@ -1,5 +1,8 @@
 var NAVTREEINDEX139 =
 {
+"MRVisualObject_8h.html#a54b3863f535378152033c6840846cf27":[9,2,2,0,0,0,0,1,398,50],
+"MRVisualObject_8h.html#a55a994b2d2f68a86530089203486f67a":[9,2,2,0,0,0,0,1,398,112],
+"MRVisualObject_8h.html#a55c1456dfff11fe88ba1888fea0ba5e6":[9,2,2,0,0,0,0,1,398,95],
 "MRVisualObject_8h.html#a56164f5a51da97cc58e2770e32fedfe2":[9,2,2,0,0,0,0,1,398,170],
 "MRVisualObject_8h.html#a57770b83e1dd860c42c77f9fd1b3b5c8":[9,2,2,0,0,0,0,1,398,24],
 "MRVisualObject_8h.html#a577c88087ccb1fb1332f6283d3234765":[9,2,2,0,0,0,0,1,398,177],
@@ -246,8 +249,5 @@ var NAVTREEINDEX139 =
 "MRVolumeSegment_8h.html#afd79ce999d59ea96391d757346a4d467":[9,2,2,0,0,0,0,4,29,28],
 "MRVolumeSegment_8h.html#afeb5988ad114ce2167280ec6fc822672":[9,2,2,0,0,0,0,4,29,29],
 "MRVolumeSegment_8h_source.html":[9,2,2,0,0,0,0,4,29],
-"MRVoxelFilter_8h.html":[9,2,2,0,0,0,0,4,30],
-"MRVoxelFilter_8h.html#a46945559233504644a9b4f2e961ebb07":[9,2,2,0,0,0,0,4,30,1],
-"MRVoxelFilter_8h.html#a46945559233504644a9b4f2e961ebb07a87517dea6ea9f6dc1c5a69af6e6ff8a1":[9,2,2,0,0,0,0,4,30,1,1],
-"MRVoxelFilter_8h.html#a46945559233504644a9b4f2e961ebb07ae6ea9404c42c5fa75f72fdd0fa331c61":[9,2,2,0,0,0,0,4,30,1,2]
+"MRVoxelFilter_8h.html":[9,2,2,0,0,0,0,4,30]
 };

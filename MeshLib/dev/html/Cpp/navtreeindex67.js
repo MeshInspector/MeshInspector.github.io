@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1Box.html#a2cfcb26887cd979172fd1831229c8144":[9,0,0,0,2,0,13],
 "structMR_1_1Box.html#a2d9fecc0393e456242b1409f8a6a79f9":[9,0,0,0,2,0,19],
 "structMR_1_1Box.html#a30f9aaac8de3e73144319e59e64d5add":[9,0,0,0,2,0,2],
 "structMR_1_1Box.html#a36a72e5786051efa6c3fa7512b00c6c3":[9,0,0,0,2,0,18],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1EdgePathsBuilderT_1_1ReachedVert.html":[9,0,0,19,225],
 "structMR_1_1EdgePointPair.html":[9,0,0,19,230],
 "structMR_1_1EdgePointT.html":[9,0,0,19,229],
-"structMR_1_1EdgeSegmentT.html":[9,0,0,19,231],
-"structMR_1_1EdgeTri.html":[9,0,0,1,21]
+"structMR_1_1EdgeSegmentT.html":[9,0,0,19,231]
 };

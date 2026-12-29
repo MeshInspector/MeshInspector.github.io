@@ -1,5 +1,9 @@
 var NAVTREEINDEX276 =
 {
+"std__shared__ptr__MR__Cuda__FastWindingNumber_8java.html":[9,6,2,0,0,1,0,0,1238],
+"std__shared__ptr__MR__Cuda__PointsToMeshProjector_8java.html":[9,6,2,0,0,1,0,0,1239],
+"std__shared__ptr__MR__CylinderObject_8java.html":[9,6,2,0,0,1,0,0,1240],
+"std__shared__ptr__MR__DistanceMap_8java.html":[9,6,2,0,0,1,0,0,1241],
 "std__shared__ptr__MR__DistanceMeasurementObject_8java.html":[9,6,2,0,0,1,0,0,1242],
 "std__shared__ptr__MR__FastWindingNumber_8java.html":[9,6,2,0,0,1,0,0,1243],
 "std__shared__ptr__MR__FeatureObject_8java.html":[9,6,2,0,0,1,0,0,1244],
@@ -245,9 +249,5 @@ var NAVTREEINDEX276 =
 "std__vector__std__shared__ptr__MR__ObjectPointsHolder_8java.html":[9,6,2,0,0,1,0,0,1480],
 "std__vector__std__shared__ptr__MR__ObjectPoints_8java.html":[9,6,2,0,0,1,0,0,1479],
 "std__vector__std__shared__ptr__MR__ObjectVoxels_8java.html":[9,6,2,0,0,1,0,0,1481],
-"std__vector__std__shared__ptr__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1473],
-"std__vector__std__shared__ptr__MR__VisualObject_8java.html":[9,6,2,0,0,1,0,0,1482],
-"std__vector__std__shared__ptr__const__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1469],
-"std__vector__std__string_8java.html":[9,6,2,0,0,1,0,0,1483],
-"std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8java.html":[9,6,2,0,0,1,0,0,1484]
+"std__vector__std__shared__ptr__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1473]
 };

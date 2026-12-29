@@ -1,5 +1,11 @@
 var NAVTREEINDEX189 =
 {
+"classmrmeshpy_1_1TrivialMetricToPenalty.html":[9,1,1,0,2,2458],
+"classmrmeshpy_1_1TrivialMetricToPenalty.html#a433e3293da4f92419e0052848408fda1":[9,1,0,0,2,2458,0],
+"classmrmeshpy_1_1TrivialMetricToPenalty.html#a433e3293da4f92419e0052848408fda1":[9,1,0,0,2,2458,2],
+"classmrmeshpy_1_1TrivialMetricToPenalty.html#a433e3293da4f92419e0052848408fda1":[9,1,1,0,2,2458,0],
+"classmrmeshpy_1_1TrivialMetricToPenalty.html#a433e3293da4f92419e0052848408fda1":[9,1,1,0,2,2458,2],
+"classmrmeshpy_1_1TrivialMetricToPenalty.html#aa0b8c45e44781fdd085df0941bf64d32":[9,1,0,0,2,2458,1],
 "classmrmeshpy_1_1TrivialMetricToPenalty.html#aa0b8c45e44781fdd085df0941bf64d32":[9,1,1,0,2,2458,1],
 "classmrmeshpy_1_1TrivialMetricToPenalty.html#abbff3e5895552aa76a9d11137ffb5a19":[9,1,0,0,2,2458,3],
 "classmrmeshpy_1_1TrivialMetricToPenalty.html#abbff3e5895552aa76a9d11137ffb5a19":[9,1,1,0,2,2458,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX189 =
 "classmrmeshpy_1_1UndirectedEdge2RegionMap.html#ade892fabbbc0f0dfb0cb93ab41217263":[9,1,1,0,2,2466,10],
 "classmrmeshpy_1_1UndirectedEdge2RegionMap.html#ae80a0c20f09647d12020fef71c31b8e8":[9,1,0,0,2,2466,8],
 "classmrmeshpy_1_1UndirectedEdge2RegionMap.html#ae80a0c20f09647d12020fef71c31b8e8":[9,1,1,0,2,2466,8],
-"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#aed2aabcf522a70f267fe0e1cbe5d9b99":[9,1,0,0,2,2466,0],
-"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#aed2aabcf522a70f267fe0e1cbe5d9b99":[9,1,1,0,2,2466,0],
-"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#af5a6ebeb6f0e2e60dc34f05b3999d0ed":[9,1,0,0,2,2466,6],
-"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#af5a6ebeb6f0e2e60dc34f05b3999d0ed":[9,1,1,0,2,2466,6],
-"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#af6cda999bfbd500ec06599c1346d1c7b":[9,1,0,0,2,2466,34],
-"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#af6cda999bfbd500ec06599c1346d1c7b":[9,1,1,0,2,2466,34],
-"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#af93ece84c1c9e1c93e4afaef3065dea9":[9,1,0,0,2,2466,30]
+"classmrmeshpy_1_1UndirectedEdge2RegionMap.html#aed2aabcf522a70f267fe0e1cbe5d9b99":[9,1,0,0,2,2466,0]
 };

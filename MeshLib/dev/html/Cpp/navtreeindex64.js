@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1Locale.html#a1a90862fe2d6cda7d213d3683715e1cc":[9,0,1,0,1,22,18],
 "namespaceMR_1_1Locale.html#a2b32ebd2b8467813962ef412cc56a1f3":[9,0,1,0,1,22,2],
 "namespaceMR_1_1Locale.html#a2cef959db07618747f2937731221e1dd":[9,0,1,0,1,22,16],
 "namespaceMR_1_1Locale.html#a323ddf10839ce4c1f89a4ce8a618d9dd":[9,0,1,0,1,22,29],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191afdf73f89250319addc5fb627e1a7d3cd":[9,0,1,0,1,51,9,11],
 "namespaceMR_1_1SpaceMouse.html#abf82e89e6fb5b9737517cfd1d6f69e18":[9,0,1,0,1,51,8],
 "namespaceMR_1_1SpaceMouse.html#af8da66a1778b1276a2273cce6aa25df1":[9,0,1,0,1,51,10],
-"namespaceMR_1_1SpaceMouse.html#afea9877496a4f6098c6687dbbae1ac62":[9,0,1,0,1,51,6],
-"namespaceMR_1_1StyleConsts.html":[9,0,0,19,28]
+"namespaceMR_1_1SpaceMouse.html#afea9877496a4f6098c6687dbbae1ac62":[9,0,1,0,1,51,6]
 };

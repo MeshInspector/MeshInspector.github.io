@@ -168,6 +168,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5ac7e610d29b33d8c95f7c5c7fdfc346" id="r_a5ac7e610d29b33d8c95f7c5c7fdfc346"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ac7e610d29b33d8c95f7c5c7fdfc346">decimate_full_meshes</a> () const -&gt; &amp;bool</td></tr>
 <tr class="memitem:aa1cdf50e153883f66d3c702d9a52efcb" id="r_aa1cdf50e153883f66d3c702d9a52efcb"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa1cdf50e153883f66d3c702d9a52efcb">decimate_full_meshes_mut</a> () -&gt; &amp;mut bool</td></tr>
 <tr class="memitem:a2b44a1cc09503e2844695a79fc5c51d7" id="r_a2b44a1cc09503e2844695a79fc5c51d7"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b44a1cc09503e2844695a79fc5c51d7">set_decimate_full_meshes</a> (value:bool)</td></tr>
+<tr class="memitem:aad32021bea422b3bcd59be749cd5f067" id="r_aad32021bea422b3bcd59be749cd5f067"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad32021bea422b3bcd59be749cd5f067">unscale_full_meshes</a> () const -&gt; &amp;bool</td></tr>
+<tr class="memitem:ab6bdbb252f9a9a5f5a3531e6f79d7fb4" id="r_ab6bdbb252f9a9a5f5a3531e6f79d7fb4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6bdbb252f9a9a5f5a3531e6f79d7fb4">unscale_full_meshes_mut</a> () -&gt; &amp;mut bool</td></tr>
+<tr class="memitem:a5d3d4371aafaafa0a9f832bca33f5355" id="r_a5d3d4371aafaafa0a9f832bca33f5355"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5d3d4371aafaafa0a9f832bca33f5355">set_unscale_full_meshes</a> (value:bool)</td></tr>
 <tr class="memitem:a2fa32ec0eb29f9c8011bff6efeb8d04c" id="r_a2fa32ec0eb29f9c8011bff6efeb8d04c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2fa32ec0eb29f9c8011bff6efeb8d04c">image</a> () const -&gt; *const *const meshlib::ffi::MR_Image</td></tr>
 <tr class="memitem:ac1736442a7c98133ce6a1461e9478494" id="r_ac1736442a7c98133ce6a1461e9478494"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac1736442a7c98133ce6a1461e9478494">image_mut</a> () -&gt; *mut *const meshlib::ffi::MR_Image</td></tr>
 <tr class="memitem:a221f6da1713d24ab17d27410214c81e6" id="r_a221f6da1713d24ab17d27410214c81e6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a221f6da1713d24ab17d27410214c81e6">set_image</a> (value:Option&lt;&amp;<a class="el" href="structmeshlib_1_1Image.html">meshlib::Image</a> &gt;)</td></tr>
@@ -184,7 +187,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a11692a1733edcd2345d085b5e8b732e5" id="r_a11692a1733edcd2345d085b5e8b732e5"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a11692a1733edcd2345d085b5e8b732e5">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1nesting_1_1Nesting3mfParams.html">meshlib::nesting::Nesting3mfParams</a> &gt;</td></tr>
-<tr class="memitem:a39a3854c355633d7b8cd6cf29ce0e8b4" id="r_a39a3854c355633d7b8cd6cf29ce0e8b4"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a39a3854c355633d7b8cd6cf29ce0e8b4">construct_from</a> (meshes:&amp;<a class="el" href="structmeshlib_1_1Vector__MR__Nesting__MeshXf__MR__ObjId.html">meshlib::Vector_MR_Nesting_MeshXf_MR_ObjId</a>, zStep:f32, decimateMaxError:f32, fullMeshes:bool, decimateFullMeshes:bool, image:Option&lt;&amp;<a class="el" href="structmeshlib_1_1Image.html">meshlib::Image</a> &gt;, meshImages:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__Image.html">meshlib::std_vector_MR_Image</a> &gt;, meshNames:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__vector__std__string.html">meshlib::std_vector_std_string</a> &gt;, cb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1nesting_1_1Nesting3mfParams.html">meshlib::nesting::Nesting3mfParams</a> &gt;</td></tr>
+<tr class="memitem:a87ef4776e0dc12dc756ed050efc476e3" id="r_a87ef4776e0dc12dc756ed050efc476e3"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a87ef4776e0dc12dc756ed050efc476e3">construct_from</a> (meshes:&amp;<a class="el" href="structmeshlib_1_1Vector__MR__Nesting__MeshXf__MR__ObjId.html">meshlib::Vector_MR_Nesting_MeshXf_MR_ObjId</a>, zStep:f32, decimateMaxError:f32, fullMeshes:bool, decimateFullMeshes:bool, unscaleFullMeshes:bool, image:Option&lt;&amp;<a class="el" href="structmeshlib_1_1Image.html">meshlib::Image</a> &gt;, meshImages:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__Image.html">meshlib::std_vector_MR_Image</a> &gt;, meshNames:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__vector__std__string.html">meshlib::std_vector_std_string</a> &gt;, cb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1nesting_1_1Nesting3mfParams.html">meshlib::nesting::Nesting3mfParams</a> &gt;</td></tr>
 <tr class="memitem:a9062f1aeecefd26a97bd27ea1309c22e" id="r_a9062f1aeecefd26a97bd27ea1309c22e"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9062f1aeecefd26a97bd27ea1309c22e">construct_from_another</a> (_other:&amp;<a class="el" href="structmeshlib_1_1nesting_1_1Nesting3mfParams.html">meshlib::nesting::Nesting3mfParams</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1nesting_1_1Nesting3mfParams.html">meshlib::nesting::Nesting3mfParams</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
@@ -252,8 +255,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a39a3854c355633d7b8cd6cf29ce0e8b4" name="a39a3854c355633d7b8cd6cf29ce0e8b4"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a39a3854c355633d7b8cd6cf29ce0e8b4">&#9670;&#160;</a></span>construct_from()</h2>
+<a id="a87ef4776e0dc12dc756ed050efc476e3" name="a87ef4776e0dc12dc756ed050efc476e3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a87ef4776e0dc12dc756ed050efc476e3">&#9670;&#160;</a></span>construct_from()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -285,6 +288,11 @@ Static Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">decimateFullMeshes:bool</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unscaleFullMeshes:bool</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -790,6 +798,25 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="a5d3d4371aafaafa0a9f832bca33f5355" name="a5d3d4371aafaafa0a9f832bca33f5355"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5d3d4371aafaafa0a9f832bca33f5355">&#9670;&#160;</a></span>set_unscale_full_meshes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::nesting::Nesting3mfParams::set_unscale_full_meshes </td>
+          <td>(</td>
+          <td class="paramtype">value:bool</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if fullMeshes, whether the saved meshes are written without any scale of their transforms (e.g. material shrinkage compensation), each keeping the min corner of its world box; the slices stay scaled Modifies a member variable of class <span class="tt">MR::Nesting::Nesting3mfParams</span> named <span class="tt">unscaleFullMeshes</span>.</p>
+<p>Calls <span class="tt">MR_Nesting_Nesting3mfParams_Set_unscaleFullMeshes()</span>. </p>
+
+</div>
+</div>
 <a id="afff70cbc0896ed8736f7c35ee4937307" name="afff70cbc0896ed8736f7c35ee4937307"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afff70cbc0896ed8736f7c35ee4937307">&#9670;&#160;</a></span>set_z_step()</h2>
 
@@ -806,6 +833,44 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>slicing step Modifies a member variable of class <span class="tt">MR::Nesting::Nesting3mfParams</span> named <span class="tt">zStep</span>.</p>
 <p>Calls <span class="tt">MR_Nesting_Nesting3mfParams_Set_zStep()</span>. </p>
+
+</div>
+</div>
+<a id="aad32021bea422b3bcd59be749cd5f067" name="aad32021bea422b3bcd59be749cd5f067"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad32021bea422b3bcd59be749cd5f067">&#9670;&#160;</a></span>unscale_full_meshes()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::nesting::Nesting3mfParams::unscale_full_meshes </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if fullMeshes, whether the saved meshes are written without any scale of their transforms (e.g. material shrinkage compensation), each keeping the min corner of its world box; the slices stay scaled Returns a pointer to a member variable of class <span class="tt">MR::Nesting::Nesting3mfParams</span> named <span class="tt">unscaleFullMeshes</span>.</p>
+<p>Calls <span class="tt">MR_Nesting_Nesting3mfParams_Get_unscaleFullMeshes()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="ab6bdbb252f9a9a5f5a3531e6f79d7fb4" name="ab6bdbb252f9a9a5f5a3531e6f79d7fb4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6bdbb252f9a9a5f5a3531e6f79d7fb4">&#9670;&#160;</a></span>unscale_full_meshes_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::nesting::Nesting3mfParams::unscale_full_meshes_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if fullMeshes, whether the saved meshes are written without any scale of their transforms (e.g. material shrinkage compensation), each keeping the min corner of its world box; the slices stay scaled Returns a mutable pointer to a member variable of class <span class="tt">MR::Nesting::Nesting3mfParams</span> named <span class="tt">unscaleFullMeshes</span>.</p>
+<p>Calls <span class="tt">MR_Nesting_Nesting3mfParams_GetMutable_unscaleFullMeshes()</span>. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>

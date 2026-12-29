@@ -1,5 +1,8 @@
 var NAVTREEINDEX198 =
 {
+"std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8h.html#a877a814043306057d6aea1ea9f6c4698":[9,2,2,0,0,0,0,2,615,12],
+"std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8h.html#a88cb5c6f39b76267435a12a978633933":[9,2,2,0,0,0,0,2,615,9],
+"std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8h.html#a89d071f71cbefe998423bb1cce9ce10a":[9,2,2,0,0,0,0,2,615,7],
 "std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8h.html#a91996f5c7182685d238c55025c79ecdb":[9,2,2,0,0,0,0,2,615,4],
 "std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8h.html#a9a56cd58c64394b28260a1f1b1771ab4":[9,2,2,0,0,0,0,2,615,16],
 "std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8h.html#aaca876a08a1039749b388a9cdd1d0e8d":[9,2,2,0,0,0,0,2,615,25],
@@ -246,8 +249,5 @@ var NAVTREEINDEX198 =
 "std__vector__std__vector__MR__Vector2f_8h.html#af18b92a3a38f999f61fecf7fd6d47432":[9,2,2,0,0,0,0,2,623,24],
 "std__vector__std__vector__MR__Vector2f_8h.html#afbf13499c828b4b8c3ca332dbf3000f5":[9,2,2,0,0,0,0,2,623,18],
 "std__vector__std__vector__MR__Vector2f_8h_source.html":[9,2,2,0,0,0,0,2,623],
-"std__vector__std__vector__MR__Vector3d_8h.html":[9,2,2,0,0,0,0,2,624],
-"std__vector__std__vector__MR__Vector3d_8h.html#a07db9e438881827636c15254ce398b46":[9,2,2,0,0,0,0,2,624,25],
-"std__vector__std__vector__MR__Vector3d_8h.html#a0fac88c545b9a4de67253eb1deb45b24":[9,2,2,0,0,0,0,2,624,14],
-"std__vector__std__vector__MR__Vector3d_8h.html#a1b1132bbf0768ef511b3f88bf98dbfaf":[9,2,2,0,0,0,0,2,624,0]
+"std__vector__std__vector__MR__Vector3d_8h.html":[9,2,2,0,0,0,0,2,624]
 };

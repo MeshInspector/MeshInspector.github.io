@@ -1,5 +1,11 @@
 var NAVTREEINDEX216 =
 {
+"structmeshlib_1_1std__vector__MR__Box3f.html#a3cc13c935c7843772f8bf18891cb7bb9":[9,5,1,0,0,1304,0],
+"structmeshlib_1_1std__vector__MR__Box3f.html#a453d3dadebb599f05e59dbf03944cf56":[9,5,0,0,0,1317,1],
+"structmeshlib_1_1std__vector__MR__Box3f.html#a453d3dadebb599f05e59dbf03944cf56":[9,5,1,0,0,1304,1],
+"structmeshlib_1_1std__vector__MR__Box3f.html#a527fc15a2ff4dce8a1aea7fe20e3bcb3":[9,5,0,0,0,1317,4],
+"structmeshlib_1_1std__vector__MR__Box3f.html#a527fc15a2ff4dce8a1aea7fe20e3bcb3":[9,5,1,0,0,1304,4],
+"structmeshlib_1_1std__vector__MR__Box3f.html#a5d55599fb39b87d68b87f43596fcdcaf":[9,5,0,0,0,1317,14],
 "structmeshlib_1_1std__vector__MR__Box3f.html#a5d55599fb39b87d68b87f43596fcdcaf":[9,5,1,0,0,1304,14],
 "structmeshlib_1_1std__vector__MR__Box3f.html#a71399afd94147f45842c29c2562dbd8e":[9,5,0,0,0,1317,21],
 "structmeshlib_1_1std__vector__MR__Box3f.html#a71399afd94147f45842c29c2562dbd8e":[9,5,1,0,0,1304,21],
@@ -243,11 +249,5 @@ var NAVTREEINDEX216 =
 "structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#ae2b0df6fd2bf5cc326b0f4e65b1ab40a":[9,5,1,0,0,1309,1],
 "structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#aeaf254f87f7d9e2e58d364bf2fac0002":[9,5,0,0,0,1322,7],
 "structmeshlib_1_1std__vector__MR__CNCMachineSettings__RotationAxisName.html#aeaf254f87f7d9e2e58d364bf2fac0002":[9,5,1,0,0,1309,7],
-"structmeshlib_1_1std__vector__MR__Color.html":[9,5,0,0,0,1323],
-"structmeshlib_1_1std__vector__MR__Color.html":[9,5,1,0,0,1310],
-"structmeshlib_1_1std__vector__MR__Color.html#a013fd3298b16a7d7a1e9b9de8d327a96":[9,5,0,0,0,1323,17],
-"structmeshlib_1_1std__vector__MR__Color.html#a013fd3298b16a7d7a1e9b9de8d327a96":[9,5,1,0,0,1310,17],
-"structmeshlib_1_1std__vector__MR__Color.html#a1190b95998998bee3565ed7d765c7529":[9,5,0,0,0,1323,6],
-"structmeshlib_1_1std__vector__MR__Color.html#a1190b95998998bee3565ed7d765c7529":[9,5,1,0,0,1310,6],
-"structmeshlib_1_1std__vector__MR__Color.html#a20117c753eea06f75a898967aa758160":[9,5,0,0,0,1323,21]
+"structmeshlib_1_1std__vector__MR__Color.html":[9,5,0,0,0,1323]
 };

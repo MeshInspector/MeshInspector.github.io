@@ -1,5 +1,9 @@
 var NAVTREEINDEX218 =
 {
+"classmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#aba0af410f91210cc430633be455c7fd9":[9,6,1,0,0,1232,8],
+"classmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#abcf70beb738d777d95320ac617cc9e79":[9,6,0,0,0,1232,2],
+"classmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#abcf70beb738d777d95320ac617cc9e79":[9,6,1,0,0,1232,2],
+"classmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#adb6482f3bf29446d4421d6f12a50ad36":[9,6,0,0,0,1232,12],
 "classmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#adb6482f3bf29446d4421d6f12a50ad36":[9,6,1,0,0,1232,12],
 "classmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#ae10b677662d193901d4e04e05fe53d3e":[9,6,0,0,0,1232,1],
 "classmeshlib_1_1std__shared__ptr__MR__ChangVoxelSelectionAction.html#ae10b677662d193901d4e04e05fe53d3e":[9,6,1,0,0,1232,1],
@@ -245,9 +249,5 @@ var NAVTREEINDEX218 =
 "classmeshlib_1_1std__shared__ptr__MR__ChangeLinesColorMapAction.html#ad120a4ea991ebdbdd897382fce3c8c85":[9,6,1,0,0,1200,1],
 "classmeshlib_1_1std__shared__ptr__MR__ChangeLinesColorMapAction.html#ae8a0dbc728e801675ad05d5d782e9aec":[9,6,0,0,0,1200,13],
 "classmeshlib_1_1std__shared__ptr__MR__ChangeLinesColorMapAction.html#ae8a0dbc728e801675ad05d5d782e9aec":[9,6,1,0,0,1200,13],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeLinesColorMapAction.html#af8bc5fd70801340e3f58a7a490effe01":[9,6,0,0,0,1200,7],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeLinesColorMapAction.html#af8bc5fd70801340e3f58a7a490effe01":[9,6,1,0,0,1200,7],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeMeshAction.html":[9,6,0,0,0,1201],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeMeshAction.html":[9,6,1,0,0,1201],
-"classmeshlib_1_1std__shared__ptr__MR__ChangeMeshAction.html#a06913938d64526c32aecf53c383528b6":[9,6,0,0,0,1201,11]
+"classmeshlib_1_1std__shared__ptr__MR__ChangeLinesColorMapAction.html#af8bc5fd70801340e3f58a7a490effe01":[9,6,0,0,0,1200,7]
 };

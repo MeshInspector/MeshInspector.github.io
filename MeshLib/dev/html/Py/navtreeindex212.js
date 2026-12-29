@@ -1,5 +1,11 @@
 var NAVTREEINDEX212 =
 {
+"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#aec2e42b7825c53646a0c7f9477ddd9c1":[9,1,1,0,2,2552,5],
+"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af0ef5b2663c5b60027cf2112c3c1c3e9":[9,1,0,0,2,2552,25],
+"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af0ef5b2663c5b60027cf2112c3c1c3e9":[9,1,1,0,2,2552,25],
+"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af40dab31690f4d2869f9cc39cf571477":[9,1,0,0,2,2552,19],
+"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af40dab31690f4d2869f9cc39cf571477":[9,1,1,0,2,2552,19],
+"classmrmeshpy_1_1Vector__std__vector__GraphEdgeId__GraphVertId.html":[9,1,0,0,2,2553],
 "classmrmeshpy_1_1Vector__std__vector__GraphEdgeId__GraphVertId.html":[9,1,1,0,2,2553],
 "classmrmeshpy_1_1Vector__std__vector__GraphEdgeId__GraphVertId.html#a0c846012f58b70feeb79621033d989ad":[9,1,0,0,2,2553,6],
 "classmrmeshpy_1_1Vector__std__vector__GraphEdgeId__GraphVertId.html#a0c846012f58b70feeb79621033d989ad":[9,1,1,0,2,2553,6],
@@ -243,11 +249,5 @@ var NAVTREEINDEX212 =
 "classmrmeshpy_1_1Vert2RegionMap.html#a54e0eb9c30e999322bf1d2ab8a6725a4":[9,1,1,0,2,2573,1],
 "classmrmeshpy_1_1Vert2RegionMap.html#a62d2032ccf6c68eca8b581295006bc03":[9,1,0,0,2,2573,24],
 "classmrmeshpy_1_1Vert2RegionMap.html#a62d2032ccf6c68eca8b581295006bc03":[9,1,1,0,2,2573,24],
-"classmrmeshpy_1_1Vert2RegionMap.html#a65d93af0ad1fc1f9ff62503f48f027a9":[9,1,0,0,2,2573,33],
-"classmrmeshpy_1_1Vert2RegionMap.html#a65d93af0ad1fc1f9ff62503f48f027a9":[9,1,1,0,2,2573,33],
-"classmrmeshpy_1_1Vert2RegionMap.html#a6e69e9e68328f5bb2847a1f0ee2840fd":[9,1,0,0,2,2573,0],
-"classmrmeshpy_1_1Vert2RegionMap.html#a6e69e9e68328f5bb2847a1f0ee2840fd":[9,1,1,0,2,2573,0],
-"classmrmeshpy_1_1Vert2RegionMap.html#a71db605e086dc0dc0387b5e951197663":[9,1,0,0,2,2573,8],
-"classmrmeshpy_1_1Vert2RegionMap.html#a71db605e086dc0dc0387b5e951197663":[9,1,1,0,2,2573,8],
-"classmrmeshpy_1_1Vert2RegionMap.html#a7538056c6fedf8c87fd7e9c7603366a2":[9,1,0,0,2,2573,27]
+"classmrmeshpy_1_1Vert2RegionMap.html#a65d93af0ad1fc1f9ff62503f48f027a9":[9,1,0,0,2,2573,33]
 };

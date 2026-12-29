@@ -1,5 +1,8 @@
 var NAVTREEINDEX134 =
 {
+"classMR_1_1PointsToMeshProjector.html#a698956a04242d5c1041a17e1404355d6":[9,3,0,0,0,1580,3],
+"classMR_1_1PointsToMeshProjector.html#a7929091fbf4e2be6421d75c643857d45":[9,3,0,0,0,1580,5],
+"classMR_1_1PointsToMeshProjector.html#aa409bee5e32c29e2cf43f98a50b031fd":[9,3,0,0,0,1580,4],
 "classMR_1_1PointsToMeshProjector.html#ab2ca13a372a9a86bd4c96302a3fbb314":[9,3,0,0,0,1580,0],
 "classMR_1_1PointsToMeshProjector.html#ae6f30d8ed3644fccc82ecee448675a00":[9,3,0,0,0,1580,2],
 "classMR_1_1Polyline2.html":[9,3,0,0,0,1583],
@@ -246,8 +249,5 @@ var NAVTREEINDEX134 =
 "classMR_1_1PolynomialWrapper__Float.html#a7f4077a925bf924778d3e3e688760802":[9,3,0,0,0,1616,2],
 "classMR_1_1PolynomialWrapper__Float.html#a9922a61c1132e5172f347ed9942c9922":[9,3,0,0,0,1616,1],
 "classMR_1_1PolynomialWrapper__Float.html#ab0549995b83f80688a2eff23c8e98fca":[9,3,0,0,0,1616,0],
-"classMR_1_1PolynomialWrapper__Float.html#abf7f2da0bff0bf1f889959315a6aec8b":[9,3,0,0,0,1616,3],
-"classMR_1_1Polynomial__Double__0.html":[9,3,0,0,0,1601],
-"classMR_1_1Polynomial__Double__0.html#a0cb1cce3caf7204dc24e7e2e24df17a6":[9,3,0,0,0,1601,0],
-"classMR_1_1Polynomial__Double__0.html#a3a142f6cadd997536ff0c999a4e7bdd4":[9,3,0,0,0,1601,2]
+"classMR_1_1PolynomialWrapper__Float.html#abf7f2da0bff0bf1f889959315a6aec8b":[9,3,0,0,0,1616,3]
 };

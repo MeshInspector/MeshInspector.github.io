@@ -335,6 +335,7 @@ var group__GeneralGroup =
       [ "meshes", "group__GeneralGroup.html#ga9a2234e0b12e4618ece1508effa2cec6", null ],
       [ "meshImages", "group__GeneralGroup.html#ga036d39a1112ad2e6876d17be6e55e04b", null ],
       [ "meshNames", "group__GeneralGroup.html#gaa9d1ae0ea02654bfeb879241c14d7faf", null ],
+      [ "unscaleFullMeshes", "group__GeneralGroup.html#gad30aeb6b3886ca2f6d71310501969322", null ],
       [ "zStep", "group__GeneralGroup.html#gab78cb7930d69ef6f6248ec6771a773a1", null ]
     ] ],
     [ "MR::PdfParameters", "structMR_1_1PdfParameters.html", [
@@ -20073,6 +20074,7 @@ var group__GeneralGroup =
     [ "MR::UnitToStringParams::unitSuffix", "group__GeneralGroup.html#ga946e3167ad791810a532295b6ac6ef8c", null ],
     [ "MR::SurfaceManipulationWidget::unknownSign_", "group__GeneralGroup.html#gac7a2498fe16f6962cd02e3789909ab03", null ],
     [ "MR::LaunchParams::unloadPluginsAtEnd", "group__GeneralGroup.html#ga6db074c0e788a143ac4b532bafd77763", null ],
+    [ "MR::Nesting::Nesting3mfParams::unscaleFullMeshes", "group__GeneralGroup.html#gad30aeb6b3886ca2f6d71310501969322", null ],
     [ "MR::ImGuiMenu::TagEditorState::unselectedColor", "group__GeneralGroup.html#gaf8e9809b70542f1e9563256ecc1ce30a", null ],
     [ "MR::VisualObjectTag::unselectedColor", "group__GeneralGroup.html#gaea8f1b7edc9df06d7955309b333fb83c", null ],
     [ "MR::MeshToVolumeParams::Unsigned", "group__GeneralGroup.html#ga7eb94a27012d5cf106c21b228b6c8c2a", null ],

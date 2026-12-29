@@ -2,7 +2,7 @@ var classmrmeshpy_1_1Nesting_1_1Nesting3mfParams =
 [
     [ "__init__", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#a58d3d6bcd8346259462a85c2398e6e5e", null ],
     [ "__init__", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#ae12ff6f21e979ed09a756a6650e7f83e", null ],
-    [ "__init__", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#a394beb6295dc762ea127a9dfbb9d3688", null ],
+    [ "__init__", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#a0c4ba14626a5ba5e3236cd9a65cc0459", null ],
     [ "assign", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#a58234e71f054ede594fe61698fea9d77", null ],
     [ "cb", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#ab4ebc548a5d61b965590b0ca4b0519dd", null ],
     [ "cb", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#a089b7b10fc5766d8dafac9cf9754cdd5", null ],
@@ -20,6 +20,8 @@ var classmrmeshpy_1_1Nesting_1_1Nesting3mfParams =
     [ "meshImages", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#ababef8526fea2e569d8d1ebcbb836742", null ],
     [ "meshNames", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#aabf4d28d3e03799276e7dddb190ab6e9", null ],
     [ "meshNames", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#aae93e8cd5ef3c010cd3b2aa60ff20d50", null ],
+    [ "unscaleFullMeshes", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#abeadc005f6144916f1300c59dc0e7895", null ],
+    [ "unscaleFullMeshes", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#ae84433742247fd24a027da77a9fb1ad6", null ],
     [ "zStep", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#aec3d10e4c91ded5f29924baabf609893", null ],
     [ "zStep", "classmrmeshpy_1_1Nesting_1_1Nesting3mfParams.html#ada61b5fb64c17a29db0978ad587b80b2", null ]
 ];

@@ -1,5 +1,11 @@
 var NAVTREEINDEX211 =
 {
+"classmrmeshpy_1_1Vector__int__VertId.html#a54c866b0d388a7bed651f191db768308":[9,1,1,0,2,2532,22],
+"classmrmeshpy_1_1Vector__int__VertId.html#a5770355136396ea8058849f81201f56b":[9,1,0,0,2,2532,14],
+"classmrmeshpy_1_1Vector__int__VertId.html#a5770355136396ea8058849f81201f56b":[9,1,1,0,2,2532,14],
+"classmrmeshpy_1_1Vector__int__VertId.html#a5c3561ebf06fe1450da966652eabc878":[9,1,0,0,2,2532,8],
+"classmrmeshpy_1_1Vector__int__VertId.html#a5c3561ebf06fe1450da966652eabc878":[9,1,1,0,2,2532,8],
+"classmrmeshpy_1_1Vector__int__VertId.html#a609d6a1641b71d21930b1f0d486db398":[9,1,0,0,2,2532,31],
 "classmrmeshpy_1_1Vector__int__VertId.html#a609d6a1641b71d21930b1f0d486db398":[9,1,1,0,2,2532,31],
 "classmrmeshpy_1_1Vector__int__VertId.html#a6941fc7cc6c3086bda0e4ec106ccb33f":[9,1,0,0,2,2532,28],
 "classmrmeshpy_1_1Vector__int__VertId.html#a6941fc7cc6c3086bda0e4ec106ccb33f":[9,1,1,0,2,2532,28],
@@ -243,11 +249,5 @@ var NAVTREEINDEX211 =
 "classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#aaf5efe9d687b175b7b80a742a4818817":[9,1,1,0,2,2552,10],
 "classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#adeec73523df642f92c063f945c8a7f68":[9,1,0,0,2,2552,28],
 "classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#adeec73523df642f92c063f945c8a7f68":[9,1,1,0,2,2552,28],
-"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#aec2e42b7825c53646a0c7f9477ddd9c1":[9,1,0,0,2,2552,5],
-"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#aec2e42b7825c53646a0c7f9477ddd9c1":[9,1,1,0,2,2552,5],
-"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af0ef5b2663c5b60027cf2112c3c1c3e9":[9,1,0,0,2,2552,25],
-"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af0ef5b2663c5b60027cf2112c3c1c3e9":[9,1,1,0,2,2552,25],
-"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af40dab31690f4d2869f9cc39cf571477":[9,1,0,0,2,2552,19],
-"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#af40dab31690f4d2869f9cc39cf571477":[9,1,1,0,2,2552,19],
-"classmrmeshpy_1_1Vector__std__vector__GraphEdgeId__GraphVertId.html":[9,1,0,0,2,2553]
+"classmrmeshpy_1_1Vector__std__filesystem__path__TextureId.html#aec2e42b7825c53646a0c7f9477ddd9c1":[9,1,0,0,2,2552,5]
 };

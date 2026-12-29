@@ -1,5 +1,11 @@
 var NAVTREEINDEX220 =
 {
+"classmrmeshpy_1_1WindingNumberInBall.html":[9,1,1,0,2,2621],
+"classmrmeshpy_1_1WindingNumberInBall.html#a000e6a60c4bde2ac78d0f593b35a8e6e":[9,1,0,0,2,2621,1],
+"classmrmeshpy_1_1WindingNumberInBall.html#a000e6a60c4bde2ac78d0f593b35a8e6e":[9,1,1,0,2,2621,1],
+"classmrmeshpy_1_1WindingNumberInBall.html#a41516be2db7301720a9c506744a15934":[9,1,0,0,2,2621,2],
+"classmrmeshpy_1_1WindingNumberInBall.html#a41516be2db7301720a9c506744a15934":[9,1,1,0,2,2621,2],
+"classmrmeshpy_1_1WindingNumberInBall.html#a46d5d9fc74ff52997aa3ac15b4e918f8":[9,1,0,0,2,2621,4],
 "classmrmeshpy_1_1WindingNumberInBall.html#a46d5d9fc74ff52997aa3ac15b4e918f8":[9,1,1,0,2,2621,4],
 "classmrmeshpy_1_1WindingNumberInBall.html#a5bdc38da397ab4c050ad78790cacda30":[9,1,0,0,2,2621,0],
 "classmrmeshpy_1_1WindingNumberInBall.html#a5bdc38da397ab4c050ad78790cacda30":[9,1,1,0,2,2621,0],
@@ -243,11 +249,5 @@ var NAVTREEINDEX220 =
 "classmrmeshpy_1_1func__bool__from__Id__EdgeTag__Vector2__float.html#a7737ad0af857c0e218cad94c4b04c66f":[9,1,1,0,2,1576,0],
 "classmrmeshpy_1_1func__bool__from__Id__EdgeTag__Vector3__float.html":[9,1,0,0,2,1577],
 "classmrmeshpy_1_1func__bool__from__Id__EdgeTag__Vector3__float.html":[9,1,1,0,2,1577],
-"classmrmeshpy_1_1func__bool__from__Id__EdgeTag__Vector3__float.html#abcedd2a400d836e7744e5620b05da857":[9,1,0,0,2,1577,0],
-"classmrmeshpy_1_1func__bool__from__Id__EdgeTag__Vector3__float.html#abcedd2a400d836e7744e5620b05da857":[9,1,1,0,2,1577,0],
-"classmrmeshpy_1_1func__bool__from__Id__FaceTag.html":[9,1,0,0,2,1578],
-"classmrmeshpy_1_1func__bool__from__Id__FaceTag.html":[9,1,1,0,2,1578],
-"classmrmeshpy_1_1func__bool__from__Id__FaceTag.html#a716075f2dad62d5a0dbd92222196d713":[9,1,0,0,2,1578,0],
-"classmrmeshpy_1_1func__bool__from__Id__FaceTag.html#a716075f2dad62d5a0dbd92222196d713":[9,1,1,0,2,1578,0],
-"classmrmeshpy_1_1func__bool__from__Id__FaceTag__Id__FaceTag.html":[9,1,0,0,2,1579]
+"classmrmeshpy_1_1func__bool__from__Id__EdgeTag__Vector3__float.html#abcedd2a400d836e7744e5620b05da857":[9,1,0,0,2,1577,0]
 };

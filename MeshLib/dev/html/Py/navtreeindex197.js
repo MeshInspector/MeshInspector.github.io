@@ -1,5 +1,11 @@
 var NAVTREEINDEX197 =
 {
+"classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a78911dab17c2c357f521ca37358c9ea2":[9,1,1,0,2,2515,34],
+"classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a8566d6334bd58e9982f9c66d54ef5023":[9,1,0,0,2,2515,26],
+"classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a8566d6334bd58e9982f9c66d54ef5023":[9,1,1,0,2,2515,26],
+"classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a88a23a699fc006d9ffb314ba36afeda1":[9,1,0,0,2,2515,22],
+"classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a88a23a699fc006d9ffb314ba36afeda1":[9,1,1,0,2,2515,22],
+"classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a98112b02c15b697661a18c1ea01c1a06":[9,1,0,0,2,2515,2],
 "classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a98112b02c15b697661a18c1ea01c1a06":[9,1,1,0,2,2515,2],
 "classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#aa449a458f5fd68eff0ae27882b74e97b":[9,1,0,0,2,2515,3],
 "classmrmeshpy_1_1Vector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#aa449a458f5fd68eff0ae27882b74e97b":[9,1,1,0,2,2515,3],
@@ -243,11 +249,5 @@ var NAVTREEINDEX197 =
 "classmrmeshpy_1_1Vector__EdgeId__VertId.html#af5925944eefed7c680d337a7b8791e1f":[9,1,1,0,2,2520,33],
 "classmrmeshpy_1_1Vector__EdgeId__VertId.html#afddef33008c54bf31056c1248aba95e1":[9,1,0,0,2,2520,10],
 "classmrmeshpy_1_1Vector__EdgeId__VertId.html#afddef33008c54bf31056c1248aba95e1":[9,1,1,0,2,2520,10],
-"classmrmeshpy_1_1Vector__EdgeId__VertId.html#afff5f69788cc8c6d26e25069586612a7":[9,1,0,0,2,2520,3],
-"classmrmeshpy_1_1Vector__EdgeId__VertId.html#afff5f69788cc8c6d26e25069586612a7":[9,1,1,0,2,2520,3],
-"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html":[9,1,0,0,2,2521],
-"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html":[9,1,1,0,2,2521],
-"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a0d8e1435ed4c8df465b47f9adc194889":[9,1,0,0,2,2521,28],
-"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a0d8e1435ed4c8df465b47f9adc194889":[9,1,1,0,2,2521,28],
-"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a140d92c1e3ccd47c96f3487ab8e47a68":[9,1,0,0,2,2521,23]
+"classmrmeshpy_1_1Vector__EdgeId__VertId.html#afff5f69788cc8c6d26e25069586612a7":[9,1,0,0,2,2520,3]
 };

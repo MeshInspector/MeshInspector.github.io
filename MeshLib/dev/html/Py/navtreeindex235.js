@@ -1,5 +1,11 @@
 var NAVTREEINDEX235 =
 {
+"classmrmeshpy_1_1std__vector__SliceInfo.html#a10dfbb1d2a6d0a67ac3ec4d744b223b6":[9,1,1,0,2,2316,6],
+"classmrmeshpy_1_1std__vector__SliceInfo.html#a1d52ce6d2a808bb3ab3b000aef952384":[9,1,0,0,2,2316,7],
+"classmrmeshpy_1_1std__vector__SliceInfo.html#a1d52ce6d2a808bb3ab3b000aef952384":[9,1,1,0,2,2316,7],
+"classmrmeshpy_1_1std__vector__SliceInfo.html#a1e3a70d0cd55057e47c1bb1f0603ddb3":[9,1,0,0,2,2316,9],
+"classmrmeshpy_1_1std__vector__SliceInfo.html#a1e3a70d0cd55057e47c1bb1f0603ddb3":[9,1,1,0,2,2316,9],
+"classmrmeshpy_1_1std__vector__SliceInfo.html#a1f3e395c38302af84939ff37d1c16dcf":[9,1,0,0,2,2316,11],
 "classmrmeshpy_1_1std__vector__SliceInfo.html#a1f3e395c38302af84939ff37d1c16dcf":[9,1,1,0,2,2316,11],
 "classmrmeshpy_1_1std__vector__SliceInfo.html#a486650ac9709747d471eb9c68c46660c":[9,1,0,0,2,2316,2],
 "classmrmeshpy_1_1std__vector__SliceInfo.html#a486650ac9709747d471eb9c68c46660c":[9,1,1,0,2,2316,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX235 =
 "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag.html#abf2744a46175408b64fd51a69afecbc7":[9,1,1,0,2,2368,10],
 "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag.html#ad5f409330581dc6e6104423e34d713fb":[9,1,0,0,2,2368,8],
 "classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag.html#ad5f409330581dc6e6104423e34d713fb":[9,1,1,0,2,2368,8],
-"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag.html#af5608346c822012d808c15fe4e0cd648":[9,1,0,0,2,2368,2],
-"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag.html#af5608346c822012d808c15fe4e0cd648":[9,1,1,0,2,2368,2],
-"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VoxelTag.html":[9,1,0,0,2,2369],
-"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VoxelTag.html":[9,1,1,0,2,2369],
-"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VoxelTag.html#a0e1b5afe0b15679aca0c5c4aa90c652f":[9,1,0,0,2,2369,1],
-"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VoxelTag.html#a0e1b5afe0b15679aca0c5c4aa90c652f":[9,1,1,0,2,2369,1],
-"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VoxelTag.html#a11a5e0f757115a388a67e41b83efa80e":[9,1,0,0,2,2369,9]
+"classmrmeshpy_1_1std__vector__TypedBitSet__Id__VertTag.html#af5608346c822012d808c15fe4e0cd648":[9,1,0,0,2,2368,2]
 };

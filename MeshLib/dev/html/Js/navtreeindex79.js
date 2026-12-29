@@ -1,5 +1,7 @@
 var NAVTREEINDEX79 =
 {
+"classUndirectedEdgeColors.html#a09951463fdad4ecbfcc68dbf7c71562c":[9,4,1,0,1418,29],
+"classUndirectedEdgeColors.html#a100dc6441b49e198cc7f116cec6c3bf6":[9,4,1,0,1418,7],
 "classUndirectedEdgeColors.html#a11e6a9a3c31c9cf72cb0ac1b373b6fa5":[9,4,1,0,1418,15],
 "classUndirectedEdgeColors.html#a15d2315741beefbebc2586407df53d2b":[9,4,1,0,1418,11],
 "classUndirectedEdgeColors.html#a1d3e6d63b5b43da988e13eb0a8eaf1b9":[9,4,1,0,1418,31],
@@ -247,7 +249,5 @@ var NAVTREEINDEX79 =
 "classUniteManyMeshesParams.html#a01385e858fa7710fca0579bb0f690273":[9,4,1,0,1431,1],
 "classUniteManyMeshesParams.html#a0e828f608a075a82e5e46f62b8262339":[9,4,1,0,1431,6],
 "classUniteManyMeshesParams.html#a2e8fe75ea52d28a69d5054aa6927328c":[9,4,1,0,1431,10],
-"classUniteManyMeshesParams.html#a2fa0ad8231defbcf39fd8e2692ddb274":[9,4,1,0,1431,8],
-"classUniteManyMeshesParams.html#a32d764ccad1c8ceacacee35f3c7b1081":[9,4,1,0,1431,5],
-"classUniteManyMeshesParams.html#a3f8a40da0a63ab0febd263b97106241d":[9,4,1,0,1431,13]
+"classUniteManyMeshesParams.html#a2fa0ad8231defbcf39fd8e2692ddb274":[9,4,1,0,1431,8]
 };

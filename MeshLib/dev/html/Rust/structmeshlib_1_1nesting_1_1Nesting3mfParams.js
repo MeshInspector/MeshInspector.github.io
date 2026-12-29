@@ -25,7 +25,10 @@ var structmeshlib_1_1nesting_1_1Nesting3mfParams =
     [ "set_mesh_images", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#afcfc5dbbb70f2315f4401e5058ae6a72", null ],
     [ "set_mesh_names", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#ad5fc9902a8aba15f369de47093483436", null ],
     [ "set_meshes", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#a1caeb7f2b56931eaf04473f08afa33df", null ],
+    [ "set_unscale_full_meshes", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#a5d3d4371aafaafa0a9f832bca33f5355", null ],
     [ "set_z_step", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#afff70cbc0896ed8736f7c35ee4937307", null ],
+    [ "unscale_full_meshes", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#aad32021bea422b3bcd59be749cd5f067", null ],
+    [ "unscale_full_meshes_mut", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#ab6bdbb252f9a9a5f5a3531e6f79d7fb4", null ],
     [ "z_step", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#a826a8dac9066faeaf90775dce91fa182", null ],
     [ "z_step_mut", "structmeshlib_1_1nesting_1_1Nesting3mfParams.html#a10831ea334e83dedde308d54d71e4f41", null ]
 ];

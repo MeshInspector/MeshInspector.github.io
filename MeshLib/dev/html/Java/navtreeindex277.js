@@ -1,5 +1,9 @@
 var NAVTREEINDEX277 =
 {
+"std__vector__std__shared__ptr__MR__VisualObject_8java.html":[9,6,2,0,0,1,0,0,1482],
+"std__vector__std__shared__ptr__const__MR__Object_8java.html":[9,6,2,0,0,1,0,0,1469],
+"std__vector__std__string_8java.html":[9,6,2,0,0,1,0,0,1483],
+"std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives__Plane_8java.html":[9,6,2,0,0,1,0,0,1484],
 "std__vector__std__vector__MR__EdgeId_8java.html":[9,6,2,0,0,1,0,0,1485],
 "std__vector__std__vector__MR__EdgePoint_8java.html":[9,6,2,0,0,1,0,0,1486],
 "std__vector__std__vector__MR__GraphEdgeId__MR__Allocator__std__vector__MR__GraphEdgeId_8java.html":[9,6,2,0,0,1,0,0,1487],

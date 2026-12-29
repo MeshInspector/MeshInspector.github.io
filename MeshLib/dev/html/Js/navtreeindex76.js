@@ -1,5 +1,7 @@
 var NAVTREEINDEX76 =
 {
+"classTexturePerFace.html#a1970451372529bf64a9da2d9dd5e64ad":[9,4,1,0,1381,16],
+"classTexturePerFace.html#a1e846a1003bfd9c0ee555c5fa970211f":[9,4,1,0,1381,2],
 "classTexturePerFace.html#a1f586609ebdd9abeb996d32dafa6e4be":[9,4,1,0,1381,44],
 "classTexturePerFace.html#a203aa5cac0e6f2fadf84b4a153a56c54":[9,4,1,0,1381,22],
 "classTexturePerFace.html#a2435ef2dc3a426c47e017dd42595739a":[9,4,1,0,1381,15],
@@ -247,7 +249,5 @@ var NAVTREEINDEX76 =
 "classTriPointf.html#a7c83b390cb05e62c4bd03f41c50b644b":[9,4,1,0,1404,6],
 "classTriPointf.html#a96c893ca5b6bf2662ebe0f68bc5a5874":[9,4,1,0,1404,0],
 "classTriPointf.html#aa5a6c6c9db9d844e98c3d296b3fef85d":[9,4,1,0,1404,10],
-"classTriPointf.html#ac8603fe31510effbccf701eb8b416489":[9,4,1,0,1404,7],
-"classTriPointf.html#adc14f23d046293329c5e9d9aba05291b":[9,4,1,0,1404,11],
-"classTriPointf.html#aff3be11b3947760b16523115345c9176":[9,4,1,0,1404,4]
+"classTriPointf.html#ac8603fe31510effbccf701eb8b416489":[9,4,1,0,1404,7]
 };

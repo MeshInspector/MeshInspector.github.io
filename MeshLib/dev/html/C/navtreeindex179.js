@@ -1,5 +1,8 @@
 var NAVTREEINDEX179 =
 {
+"std__vector__MR__Color_8h.html#a5c00c94f5118afda82e7c0666b85eb0c":[9,2,2,0,0,0,0,2,465,4],
+"std__vector__MR__Color_8h.html#a8519930227b3b013b16c7fa2fa94acf5":[9,2,2,0,0,0,0,2,465,19],
+"std__vector__MR__Color_8h.html#a8d6a0f44e3ea8259a1e08987deb6c625":[9,2,2,0,0,0,0,2,465,0],
 "std__vector__MR__Color_8h.html#a9c32655efe4fad548c3aa8954dd73b9d":[9,2,2,0,0,0,0,2,465,12],
 "std__vector__MR__Color_8h.html#a9e4fc8ac0224a9914c330aa62977ab7d":[9,2,2,0,0,0,0,2,465,7],
 "std__vector__MR__Color_8h.html#aa911bca9a5d6476df89ab0cacaea4332":[9,2,2,0,0,0,0,2,465,26],
@@ -246,8 +249,5 @@ var NAVTREEINDEX179 =
 "std__vector__MR__EdgePointPair_8h.html#a9f76c34e8453c3cec4a07a698ba02db2":[9,2,2,0,0,0,0,2,474,11],
 "std__vector__MR__EdgePointPair_8h.html#aa5026c3432d7dbdb708c13ebe538548a":[9,2,2,0,0,0,0,2,474,26],
 "std__vector__MR__EdgePointPair_8h.html#aac9f6e038c3ccfe1e0a1bec1df20bccf":[9,2,2,0,0,0,0,2,474,23],
-"std__vector__MR__EdgePointPair_8h.html#ab0864da49ecc1c1284627f56a391c3a5":[9,2,2,0,0,0,0,2,474,10],
-"std__vector__MR__EdgePointPair_8h.html#ab13f737ef035980ccc6fe4a5c39b1db9":[9,2,2,0,0,0,0,2,474,6],
-"std__vector__MR__EdgePointPair_8h.html#ab1c42b8b21544c5e19dc886fb49dac6b":[9,2,2,0,0,0,0,2,474,15],
-"std__vector__MR__EdgePointPair_8h.html#ac06dc940a9c0e26f50e47e3de45ae51c":[9,2,2,0,0,0,0,2,474,16]
+"std__vector__MR__EdgePointPair_8h.html#ab0864da49ecc1c1284627f56a391c3a5":[9,2,2,0,0,0,0,2,474,10]
 };

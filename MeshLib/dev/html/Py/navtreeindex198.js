@@ -1,5 +1,11 @@
 var NAVTREEINDEX198 =
 {
+"classmrmeshpy_1_1Vector__EdgeId__VertId.html#afff5f69788cc8c6d26e25069586612a7":[9,1,1,0,2,2520,3],
+"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html":[9,1,0,0,2,2521],
+"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html":[9,1,1,0,2,2521],
+"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a0d8e1435ed4c8df465b47f9adc194889":[9,1,0,0,2,2521,28],
+"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a0d8e1435ed4c8df465b47f9adc194889":[9,1,1,0,2,2521,28],
+"classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a140d92c1e3ccd47c96f3487ab8e47a68":[9,1,0,0,2,2521,23],
 "classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a140d92c1e3ccd47c96f3487ab8e47a68":[9,1,1,0,2,2521,23],
 "classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a332edc956a6845fbe8ed187fd07280fd":[9,1,0,0,2,2521,4],
 "classmrmeshpy_1_1Vector__FaceBitSet__GraphVertId.html#a332edc956a6845fbe8ed187fd07280fd":[9,1,1,0,2,2521,4],
@@ -243,11 +249,5 @@ var NAVTREEINDEX198 =
 "classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a7bdebc2c2d2a18f75d03c2fcd3842794":[9,1,1,0,2,2525,23],
 "classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a7c3110b32656b20d93925200d7808596":[9,1,0,0,2,2525,30],
 "classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a7c3110b32656b20d93925200d7808596":[9,1,1,0,2,2525,30],
-"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a848f7a0b7cbbfc34ae88ff24021471c6":[9,1,0,0,2,2525,12],
-"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a848f7a0b7cbbfc34ae88ff24021471c6":[9,1,1,0,2,2525,12],
-"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a9611d52f0454f59cf2d1f9c80e6d35be":[9,1,0,0,2,2525,15],
-"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a9611d52f0454f59cf2d1f9c80e6d35be":[9,1,1,0,2,2525,15],
-"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a9e7ab92dc0249daab4efd84a58b629de":[9,1,0,0,2,2525,9],
-"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a9e7ab92dc0249daab4efd84a58b629de":[9,1,1,0,2,2525,9],
-"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#aa1ea88b84a6f3714dd43e41dc836322c":[9,1,0,0,2,2525,21]
+"classmrmeshpy_1_1Vector__GraphEdgeId__GraphEdgeId.html#a848f7a0b7cbbfc34ae88ff24021471c6":[9,1,0,0,2,2525,12]
 };

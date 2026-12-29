@@ -8,5 +8,6 @@ var structMR_1_1Nesting_1_1Nesting3mfParams =
     [ "meshes", "group__GeneralGroup.html#ga9a2234e0b12e4618ece1508effa2cec6", null ],
     [ "meshImages", "group__GeneralGroup.html#ga036d39a1112ad2e6876d17be6e55e04b", null ],
     [ "meshNames", "group__GeneralGroup.html#gaa9d1ae0ea02654bfeb879241c14d7faf", null ],
+    [ "unscaleFullMeshes", "group__GeneralGroup.html#gad30aeb6b3886ca2f6d71310501969322", null ],
     [ "zStep", "group__GeneralGroup.html#gab78cb7930d69ef6f6248ec6771a773a1", null ]
 ];

@@ -6,7 +6,7 @@ var MRNesting3mfExport_8h =
     [ "MR_Vector_MR_Nesting_MeshXf_MR_ObjId", "MRNesting3mfExport_8h.html#ad9d1a459f1892b048ab0561ba2797264", null ],
     [ "MR_Nesting_exportNesting3mf", "MRNesting3mfExport_8h.html#a18350ad95b9fcd148b75ade27bbe190a", null ],
     [ "MR_Nesting_Nesting3mfParams_AssignFromAnother", "MRNesting3mfExport_8h.html#ab5ba8e62da94b8fc6bd222084c59c3a7", null ],
-    [ "MR_Nesting_Nesting3mfParams_ConstructFrom", "MRNesting3mfExport_8h.html#adbbd7fdd1db94b8a5e6a806649c68016", null ],
+    [ "MR_Nesting_Nesting3mfParams_ConstructFrom", "MRNesting3mfExport_8h.html#af648c70728c0486ce0f7d9fd1bc9a1b3", null ],
     [ "MR_Nesting_Nesting3mfParams_ConstructFromAnother", "MRNesting3mfExport_8h.html#ac023aecec0b49eac172063097160b61d", null ],
     [ "MR_Nesting_Nesting3mfParams_DefaultConstruct", "MRNesting3mfExport_8h.html#ad76489d57b0bae3db505ab37623f5bf8", null ],
     [ "MR_Nesting_Nesting3mfParams_DefaultConstructArray", "MRNesting3mfExport_8h.html#a84b7edca3e838af70c4fada9741692d6", null ],
@@ -20,6 +20,7 @@ var MRNesting3mfExport_8h =
     [ "MR_Nesting_Nesting3mfParams_Get_meshes", "MRNesting3mfExport_8h.html#a77494dec188bae54e16a9bc40d559278", null ],
     [ "MR_Nesting_Nesting3mfParams_Get_meshImages", "MRNesting3mfExport_8h.html#a99ecf70d8afd463def6d2072e9a174c0", null ],
     [ "MR_Nesting_Nesting3mfParams_Get_meshNames", "MRNesting3mfExport_8h.html#aaec60022f7b47800e509dd1ca4c1cca2", null ],
+    [ "MR_Nesting_Nesting3mfParams_Get_unscaleFullMeshes", "MRNesting3mfExport_8h.html#a4da35ac4202718cd277a2e463c6a6471", null ],
     [ "MR_Nesting_Nesting3mfParams_Get_zStep", "MRNesting3mfExport_8h.html#add76f09e061ba76d547464cb778a272b", null ],
     [ "MR_Nesting_Nesting3mfParams_GetMutable_cb", "MRNesting3mfExport_8h.html#af6ac15def0fe577fcdd13bccfb15baa8", null ],
     [ "MR_Nesting_Nesting3mfParams_GetMutable_decimateFullMeshes", "MRNesting3mfExport_8h.html#a5bc6914aa87898fa4f04cdd5abfb03a7", null ],
@@ -29,6 +30,7 @@ var MRNesting3mfExport_8h =
     [ "MR_Nesting_Nesting3mfParams_GetMutable_meshes", "MRNesting3mfExport_8h.html#aecf1c440ca4c66aa4d2e3523770dc865", null ],
     [ "MR_Nesting_Nesting3mfParams_GetMutable_meshImages", "MRNesting3mfExport_8h.html#ad7f489c1f3122d57d8c48f8a798e711d", null ],
     [ "MR_Nesting_Nesting3mfParams_GetMutable_meshNames", "MRNesting3mfExport_8h.html#a47bb661286823e57cd9df885a899b62c", null ],
+    [ "MR_Nesting_Nesting3mfParams_GetMutable_unscaleFullMeshes", "MRNesting3mfExport_8h.html#af45d6f0fc09df8c4cd447377f21e722e", null ],
     [ "MR_Nesting_Nesting3mfParams_GetMutable_zStep", "MRNesting3mfExport_8h.html#aa787e070c814450e3883dcfa0cd98b58", null ],
     [ "MR_Nesting_Nesting3mfParams_OffsetMutablePtr", "MRNesting3mfExport_8h.html#a6278491936b6d0facc298e892a39bdc0", null ],
     [ "MR_Nesting_Nesting3mfParams_OffsetPtr", "MRNesting3mfExport_8h.html#a730479f7d393e5fd2b25f459c285b4a6", null ],
@@ -40,5 +42,6 @@ var MRNesting3mfExport_8h =
     [ "MR_Nesting_Nesting3mfParams_Set_meshes", "MRNesting3mfExport_8h.html#a669ecedca7768ca8379c9a16d0bf30d9", null ],
     [ "MR_Nesting_Nesting3mfParams_Set_meshImages", "MRNesting3mfExport_8h.html#a08a9be06de9cbdc504ced18dd3c96729", null ],
     [ "MR_Nesting_Nesting3mfParams_Set_meshNames", "MRNesting3mfExport_8h.html#accab9ffab034b8b3ae7e1a0ed6252e58", null ],
+    [ "MR_Nesting_Nesting3mfParams_Set_unscaleFullMeshes", "MRNesting3mfExport_8h.html#a3d5d5c0c91fa643fdc7c40da2e37de4d", null ],
     [ "MR_Nesting_Nesting3mfParams_Set_zStep", "MRNesting3mfExport_8h.html#a80009b1040c660c4206284d4095cd831", null ]
 ];

@@ -1,5 +1,7 @@
 var NAVTREEINDEX71 =
 {
+"classSceneSave_1_1Settings.html#a3fa7a3cbc460aeb79504028b4ecbd612":[9,4,0,0,31,0,4],
+"classSceneSave_1_1Settings.html#a3fa7a3cbc460aeb79504028b4ecbd612":[9,4,1,0,16,0,4],
 "classSceneSave_1_1Settings.html#ac1387933a4b877fba35692ee4632200f":[9,4,0,0,31,0,5],
 "classSceneSave_1_1Settings.html#ac1387933a4b877fba35692ee4632200f":[9,4,1,0,16,0,5],
 "classSceneSave_1_1Settings.html#af6b66689980e91bb950061603cccc2f4":[9,4,0,0,31,0,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX71 =
 "classSignedDistanceToMeshOptions.html":[9,4,1,0,810],
 "classSignedDistanceToMeshOptions.html#a15c2134a2e13f862c83beb68a5be0304":[9,4,1,0,810,7],
 "classSignedDistanceToMeshOptions.html#a5234fab127a7411d7f00233f54f1d7ca":[9,4,1,0,810,3],
-"classSignedDistanceToMeshOptions.html#a69e96082d61372a3c7a52e1afd26a7f4":[9,4,1,0,810,2],
-"classSignedDistanceToMeshOptions.html#a841b2dad9864adade176d764aa83685c":[9,4,1,0,810,11],
-"classSignedDistanceToMeshOptions.html#aa6de1401e61cfedcb97376503076fb5c":[9,4,1,0,810,4]
+"classSignedDistanceToMeshOptions.html#a69e96082d61372a3c7a52e1afd26a7f4":[9,4,1,0,810,2]
 };

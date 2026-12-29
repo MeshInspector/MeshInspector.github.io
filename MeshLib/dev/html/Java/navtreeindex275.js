@@ -1,5 +1,9 @@
 var NAVTREEINDEX275 =
 {
+"std__array__MR__Vector2f__3_8java.html":[9,6,2,0,0,1,0,0,985],
+"std__array__MR__Vector3d__3_8java.html":[9,6,2,0,0,1,0,0,986],
+"std__array__MR__Vector3f__3_8java.html":[9,6,2,0,0,1,0,0,987],
+"std__array__MR__VertId__2_8java.html":[9,6,2,0,0,1,0,0,988],
 "std__array__MR__VertId__3_8java.html":[9,6,2,0,0,1,0,0,989],
 "std__array__MR__WeightedVertex__3_8java.html":[9,6,2,0,0,1,0,0,990],
 "std__array__MR__WeightedVertexd__3_8java.html":[9,6,2,0,0,1,0,0,991],
@@ -245,9 +249,5 @@ var NAVTREEINDEX275 =
 "std__shared__ptr__MR__CombinedHistoryAction_8java.html":[9,6,2,0,0,1,0,0,1234],
 "std__shared__ptr__MR__ComputePointsToDistanceVolume_8java.html":[9,6,2,0,0,1,0,0,1235],
 "std__shared__ptr__MR__ConeObject_8java.html":[9,6,2,0,0,1,0,0,1236],
-"std__shared__ptr__MR__Cuda__ComputePointsToDistanceVolume_8java.html":[9,6,2,0,0,1,0,0,1237],
-"std__shared__ptr__MR__Cuda__FastWindingNumber_8java.html":[9,6,2,0,0,1,0,0,1238],
-"std__shared__ptr__MR__Cuda__PointsToMeshProjector_8java.html":[9,6,2,0,0,1,0,0,1239],
-"std__shared__ptr__MR__CylinderObject_8java.html":[9,6,2,0,0,1,0,0,1240],
-"std__shared__ptr__MR__DistanceMap_8java.html":[9,6,2,0,0,1,0,0,1241]
+"std__shared__ptr__MR__Cuda__ComputePointsToDistanceVolume_8java.html":[9,6,2,0,0,1,0,0,1237]
 };

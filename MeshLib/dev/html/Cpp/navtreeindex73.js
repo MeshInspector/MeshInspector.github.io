@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1Polyline.html#ae6187af336b61283c5118d9aca6f0a12":[9,0,0,14,1,20],
 "structMR_1_1Polyline.html#aeaa90b34cd74ab76a35694d438baaf65":[9,0,0,14,1,29],
 "structMR_1_1Polyline.html#aee0339a19861aa52dd86eceea3e805b8":[9,0,0,14,1,32],
 "structMR_1_1Polyline.html#af24fd643f0d6cd970d26dccd51949a93":[9,0,0,14,1,31],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SceneSave_1_1Settings.html#abe24eb97f130222d8ab758179249597b":[9,0,2,0,1,31,0,0],
 "structMR_1_1SearchPathSettings.html":[9,0,0,19,458],
 "structMR_1_1SegmEndColors.html":[9,0,0,19,881],
-"structMR_1_1SegmPoint.html":[9,0,0,0,28],
-"structMR_1_1SegmPoint.html":[9,0,0,19,538]
+"structMR_1_1SegmPoint.html":[9,0,0,0,28]
 };

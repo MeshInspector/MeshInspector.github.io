@@ -1,5 +1,8 @@
 var NAVTREEINDEX200 =
 {
+"structMR__Matrix2f.html#a59821d4794891109de59c46283706fb8":[9,2,1,0,25,0],
+"structMR__Matrix2i.html":[9,2,1,0,26],
+"structMR__Matrix2i.html#a39259ce96040abfad4ab8aab697d485a":[9,2,1,0,26,0],
 "structMR__Matrix2i.html#a9396b99a45aa10d2bce6214d90a85417":[9,2,1,0,26,1],
 "structMR__Matrix2i64.html":[9,2,1,0,27],
 "structMR__Matrix2i64.html#a4ca30965138a771b30dadaecc00e4850":[9,2,1,0,27,1],

@@ -1,5 +1,7 @@
 var NAVTREEINDEX70 =
 {
+"classRegularMapMesher.html#aeccf0aebcfcd668853045bdbd120c5b4":[9,4,1,0,772,2],
+"classRelaxParams.html":[9,4,1,0,773],
 "classRelaxParams.html#a0e6d83ae3b2923a4caa296ae6d52613d":[9,4,1,0,773,4],
 "classRelaxParams.html#a22f197f694976d60b0dd7c9161f1b812":[9,4,1,0,773,1],
 "classRelaxParams.html#a59ec6bf279f1b7e089dfcb645a158a4a":[9,4,1,0,773,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX70 =
 "classSceneSave_1_1Settings.html#a16eb45addd4560c549a0dc550d96b216":[9,4,0,0,31,0,0],
 "classSceneSave_1_1Settings.html#a16eb45addd4560c549a0dc550d96b216":[9,4,1,0,16,0,0],
 "classSceneSave_1_1Settings.html#a3ce7128707d3a5ad8f08bd59868c9404":[9,4,0,0,31,0,3],
-"classSceneSave_1_1Settings.html#a3ce7128707d3a5ad8f08bd59868c9404":[9,4,1,0,16,0,3],
-"classSceneSave_1_1Settings.html#a3fa7a3cbc460aeb79504028b4ecbd612":[9,4,0,0,31,0,4],
-"classSceneSave_1_1Settings.html#a3fa7a3cbc460aeb79504028b4ecbd612":[9,4,1,0,16,0,4]
+"classSceneSave_1_1Settings.html#a3ce7128707d3a5ad8f08bd59868c9404":[9,4,1,0,16,0,3]
 };

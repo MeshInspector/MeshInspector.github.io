@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1MetricToAStarPenalty.html":[9,0,0,19,227],
 "structMR_1_1MinArg.html":[9,0,0,19,377],
 "structMR_1_1MinMaxArg.html":[9,0,0,19,379],
 "structMR_1_1ModalDialogSettings.html":[9,0,0,19,663],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1Polyline.html#ad4be3d0739eaf55a7156960a61d9b1e3":[9,0,0,14,1,28],
 "structMR_1_1Polyline.html#adcd14ead7b771006dcdc733950976288":[9,0,0,14,1,35],
 "structMR_1_1Polyline.html#ae04ad0d4adb7dd9912ec74fd39fcbad8":[9,0,0,14,1,23],
-"structMR_1_1Polyline.html#ae20e023266eab775d1ee6a336c27d7cd":[9,0,0,14,1,26],
-"structMR_1_1Polyline.html#ae6187af336b61283c5118d9aca6f0a12":[9,0,0,14,1,20]
+"structMR_1_1Polyline.html#ae20e023266eab775d1ee6a336c27d7cd":[9,0,0,14,1,26]
 };

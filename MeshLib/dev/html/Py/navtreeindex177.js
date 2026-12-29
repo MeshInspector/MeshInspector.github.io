@@ -1,5 +1,11 @@
 var NAVTREEINDEX177 =
 {
+"classmrmeshpy_1_1SceneSettings_1_1ShadingMode.html#a47e48e7609f48ded003e02b2a8af87c0":[9,1,1,0,2,2110,2,1],
+"classmrmeshpy_1_1SceneSettings_1_1ShadingMode.html#abc8dbdcffcdff843162ccf9ead75efb8":[9,1,0,0,2,2110,2,2],
+"classmrmeshpy_1_1SceneSettings_1_1ShadingMode.html#abc8dbdcffcdff843162ccf9ead75efb8":[9,1,1,0,2,2110,2,2],
+"classmrmeshpy_1_1SceneSettings_1_1StringType.html":[9,1,0,0,2,2110,3],
+"classmrmeshpy_1_1SceneSettings_1_1StringType.html":[9,1,1,0,2,2110,3],
+"classmrmeshpy_1_1SceneSettings_1_1StringType.html#a0e73d74e4a4358fa6002940a4c3f581f":[9,1,0,0,2,2110,3,0],
 "classmrmeshpy_1_1SceneSettings_1_1StringType.html#a0e73d74e4a4358fa6002940a4c3f581f":[9,1,1,0,2,2110,3,0],
 "classmrmeshpy_1_1SceneSettings_1_1StringType.html#a255031bf782b81f925f84835d57eb50b":[9,1,0,0,2,2110,3,1],
 "classmrmeshpy_1_1SceneSettings_1_1StringType.html#a255031bf782b81f925f84835d57eb50b":[9,1,1,0,2,2110,3,1],
@@ -243,11 +249,5 @@ var NAVTREEINDEX177 =
 "classmrmeshpy_1_1SharpOffsetParameters.html#a7230ca50a7b80c52fd634f442da3f3ee":[9,1,1,0,2,2119,14],
 "classmrmeshpy_1_1SharpOffsetParameters.html#a7fe160ddda7ec8b8cee1a7eaec892b45":[9,1,0,0,2,2119,18],
 "classmrmeshpy_1_1SharpOffsetParameters.html#a7fe160ddda7ec8b8cee1a7eaec892b45":[9,1,1,0,2,2119,18],
-"classmrmeshpy_1_1SharpOffsetParameters.html#a88fc1dbbb167b4d3fd8495dfcec8272c":[9,1,0,0,2,2119,7],
-"classmrmeshpy_1_1SharpOffsetParameters.html#a88fc1dbbb167b4d3fd8495dfcec8272c":[9,1,1,0,2,2119,7],
-"classmrmeshpy_1_1SharpOffsetParameters.html#a8cfb150e2545d46344a1c8df31f1a5a8":[9,1,0,0,2,2119,3],
-"classmrmeshpy_1_1SharpOffsetParameters.html#a8cfb150e2545d46344a1c8df31f1a5a8":[9,1,1,0,2,2119,3],
-"classmrmeshpy_1_1SharpOffsetParameters.html#a9ef2287c3724c74ca0a36fbcf8ca5fe8":[9,1,0,0,2,2119,6],
-"classmrmeshpy_1_1SharpOffsetParameters.html#a9ef2287c3724c74ca0a36fbcf8ca5fe8":[9,1,1,0,2,2119,6],
-"classmrmeshpy_1_1SharpOffsetParameters.html#ac3b1bdf067bfa36595a3f3e4cd85b54e":[9,1,0,0,2,2119,12]
+"classmrmeshpy_1_1SharpOffsetParameters.html#a88fc1dbbb167b4d3fd8495dfcec8272c":[9,1,0,0,2,2119,7]
 };

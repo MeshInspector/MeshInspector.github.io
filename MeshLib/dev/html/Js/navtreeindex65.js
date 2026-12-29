@@ -1,5 +1,7 @@
 var NAVTREEINDEX65 =
 {
+"classPointObject.html#a75f62e44c74649ce8c2f3feb1f9b367f":[9,4,1,0,698,34],
+"classPointObject.html#a79c17b24e80c919270bb614bb7309ae7":[9,4,1,0,698,80],
 "classPointObject.html#a7a695a27d69e10bdc697408d71377440":[9,4,1,0,698,72],
 "classPointObject.html#a81330cf873a75d0669c770c5cb73f63e":[9,4,1,0,698,94],
 "classPointObject.html#a813bade30ca65c82eec1815214ece6b8":[9,4,1,0,698,29],
@@ -247,7 +249,5 @@ var NAVTREEINDEX65 =
 "classPointsSave_1_1CtmSavePointsOptions.html#a237f755aa6f94a63880f6aa106a553cd":[9,4,0,0,26,0,4],
 "classPointsSave_1_1CtmSavePointsOptions.html#a237f755aa6f94a63880f6aa106a553cd":[9,4,1,0,13,0,4],
 "classPointsSave_1_1CtmSavePointsOptions.html#a45e6acc6eb661bf5d091e200ee583bce":[9,4,0,0,26,0,0],
-"classPointsSave_1_1CtmSavePointsOptions.html#a45e6acc6eb661bf5d091e200ee583bce":[9,4,1,0,13,0,0],
-"classPointsSave_1_1CtmSavePointsOptions.html#a4b86b25946e7a0f33536b611e7978b15":[9,4,0,0,26,0,3],
-"classPointsSave_1_1CtmSavePointsOptions.html#a4b86b25946e7a0f33536b611e7978b15":[9,4,1,0,13,0,3]
+"classPointsSave_1_1CtmSavePointsOptions.html#a45e6acc6eb661bf5d091e200ee583bce":[9,4,1,0,13,0,0]
 };

@@ -1,5 +1,11 @@
 var NAVTREEINDEX175 =
 {
+"classmrmeshpy_1_1RemeshSettings.html#a6fe7e946faf8510b465efee04b64e01a":[9,1,1,0,2,2091,17],
+"classmrmeshpy_1_1RemeshSettings.html#a749943d87fd59c35bed10e6f246cc33f":[9,1,0,0,2,2091,36],
+"classmrmeshpy_1_1RemeshSettings.html#a749943d87fd59c35bed10e6f246cc33f":[9,1,1,0,2,2091,36],
+"classmrmeshpy_1_1RemeshSettings.html#a779d8462fefb3fabdeab18a8fa1f22e6":[9,1,0,0,2,2091,7],
+"classmrmeshpy_1_1RemeshSettings.html#a779d8462fefb3fabdeab18a8fa1f22e6":[9,1,1,0,2,2091,7],
+"classmrmeshpy_1_1RemeshSettings.html#a7f588f169cfab3f2d2af9be61a920c32":[9,1,0,0,2,2091,0],
 "classmrmeshpy_1_1RemeshSettings.html#a7f588f169cfab3f2d2af9be61a920c32":[9,1,1,0,2,2091,0],
 "classmrmeshpy_1_1RemeshSettings.html#a82e3e7c5c25b730faa96f9c5c5f2cf1e":[9,1,0,0,2,2091,2],
 "classmrmeshpy_1_1RemeshSettings.html#a82e3e7c5c25b730faa96f9c5c5f2cf1e":[9,1,1,0,2,2091,2],
@@ -243,11 +249,5 @@ var NAVTREEINDEX175 =
 "classmrmeshpy_1_1RigidXfRansacParams.html#ada8acb58e89c06b2351403c6974931df":[9,1,1,0,2,2100,21],
 "classmrmeshpy_1_1RigidXfRansacParams.html#ae51b6af0458e08015d2486d9c715dce4":[9,1,0,0,2,2100,11],
 "classmrmeshpy_1_1RigidXfRansacParams.html#ae51b6af0458e08015d2486d9c715dce4":[9,1,1,0,2,2100,11],
-"classmrmeshpy_1_1RigidXfRansacParams.html#ae51f1e2faa9d5e4c3b828394aceab6eb":[9,1,0,0,2,2100,7],
-"classmrmeshpy_1_1RigidXfRansacParams.html#ae51f1e2faa9d5e4c3b828394aceab6eb":[9,1,1,0,2,2100,7],
-"classmrmeshpy_1_1RigidXfRansacParams.html#ae60bd0188ae7b8c97beb3d0161542578":[9,1,0,0,2,2100,12],
-"classmrmeshpy_1_1RigidXfRansacParams.html#ae60bd0188ae7b8c97beb3d0161542578":[9,1,1,0,2,2100,12],
-"classmrmeshpy_1_1RingIterator__NextEdgeSameLeft.html":[9,1,0,0,2,2101],
-"classmrmeshpy_1_1RingIterator__NextEdgeSameLeft.html":[9,1,1,0,2,2101],
-"classmrmeshpy_1_1RingIterator__NextEdgeSameLeft.html#a2309cf67169841ce54f38dcfc40f4efb":[9,1,0,0,2,2101,3]
+"classmrmeshpy_1_1RigidXfRansacParams.html#ae51f1e2faa9d5e4c3b828394aceab6eb":[9,1,0,0,2,2100,7]
 };

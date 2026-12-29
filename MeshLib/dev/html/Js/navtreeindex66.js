@@ -1,5 +1,7 @@
 var NAVTREEINDEX66 =
 {
+"classPointsSave_1_1CtmSavePointsOptions.html#a4b86b25946e7a0f33536b611e7978b15":[9,4,0,0,26,0,3],
+"classPointsSave_1_1CtmSavePointsOptions.html#a4b86b25946e7a0f33536b611e7978b15":[9,4,1,0,13,0,3],
 "classPointsSave_1_1CtmSavePointsOptions.html#a5f50f2fcd56f976ce0c743216888f2b2":[9,4,0,0,26,0,5],
 "classPointsSave_1_1CtmSavePointsOptions.html#a5f50f2fcd56f976ce0c743216888f2b2":[9,4,1,0,13,0,5],
 "classPointsSave_1_1CtmSavePointsOptions.html#a67fb5451d8b0a71208dc6ea05a3bf368":[9,4,0,0,26,0,19],
@@ -247,7 +249,5 @@ var NAVTREEINDEX66 =
 "classPolylineProjectionWithOffsetResult3.html#a048742143edc5a3dbc5ccdeeed9f40b1":[9,4,1,0,721,0],
 "classPolylineProjectionWithOffsetResult3.html#a0aa6706bb29adebe3e21a52b7ca8dd67":[9,4,1,0,721,4],
 "classPolylineProjectionWithOffsetResult3.html#a2b8d8f456e7fdc850646ba04dc3847fe":[9,4,1,0,721,2],
-"classPolylineProjectionWithOffsetResult3.html#a7e6a014c646e1c1de473ea43d45abe14":[9,4,1,0,721,6],
-"classPolylineProjectionWithOffsetResult3.html#a8f71dfba4e8a884df93fe89305f3b143":[9,4,1,0,721,3],
-"classPolylineProjectionWithOffsetResult3.html#a9b6e8bf62536cd474ea1442d9a06573e":[9,4,1,0,721,1]
+"classPolylineProjectionWithOffsetResult3.html#a7e6a014c646e1c1de473ea43d45abe14":[9,4,1,0,721,6]
 };

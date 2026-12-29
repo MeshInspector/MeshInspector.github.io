@@ -1,5 +1,6 @@
 var NAVTREEINDEX65 =
 {
+"namespaceMR_1_1StyleConsts.html":[9,0,0,19,28],
 "namespaceMR_1_1StyleConsts_1_1CustomCombo.html":[9,0,0,19,31],
 "namespaceMR_1_1StyleConsts_1_1Modal.html":[9,0,0,19,29],
 "namespaceMR_1_1StyleConsts_1_1Notification.html":[9,0,0,19,32],
@@ -248,6 +249,5 @@ var NAVTREEINDEX65 =
 "namespacemembers_m.html":[9,0,1,1,0,13],
 "namespacemembers_n.html":[9,0,1,1,0,14],
 "namespacemembers_o.html":[9,0,1,1,0,15],
-"namespacemembers_p.html":[9,0,1,1,0,16],
-"namespacemembers_q.html":[9,0,1,1,0,17]
+"namespacemembers_p.html":[9,0,1,1,0,16]
 };
