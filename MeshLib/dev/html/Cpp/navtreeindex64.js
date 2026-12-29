@@ -1,5 +1,8 @@
 var NAVTREEINDEX64 =
 {
+"namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827aa826704174f8948c63bb4ba55fcae65c":[9,0,1,0,1,22,1,1],
+"namespaceMR_1_1Locale.html#a615def11ffcc69c01e140830e4089143":[9,0,1,0,1,22,19],
+"namespaceMR_1_1Locale.html#a6d1d8a39e848466d43b87150df314423":[9,0,1,0,1,22,30],
 "namespaceMR_1_1Locale.html#a772085918dc6bb957c5b39523c10b1be":[9,0,1,0,1,22,17],
 "namespaceMR_1_1Locale.html#a788e8871362e1c4ea23af7461f78e6a6":[9,0,1,0,1,22,3],
 "namespaceMR_1_1Locale.html#a7affefe5778dbb68b23731f72e7405c0":[9,0,1,0,1,22,10],
@@ -246,8 +249,5 @@ var NAVTREEINDEX64 =
 "namespaceMR_1_1TriangulationHelpers.html#a1d49af7a8eeeab7c3559be658f3f7abf":[9,0,1,0,1,53,3],
 "namespaceMR_1_1TriangulationHelpers.html#a411db16d5e4c2dbe23cd32a475579e0a":[9,0,1,0,1,53,7],
 "namespaceMR_1_1TriangulationHelpers.html#a7c0d563c2b38463627552396d1943390":[9,0,1,0,1,53,4],
-"namespaceMR_1_1TriangulationHelpers.html#ab287ce821d48fe623f355150ce7ccda3":[9,0,1,0,1,53,5],
-"namespaceMR_1_1UI.html":[9,0,0,19,33],
-"namespaceMR_1_1UI.html#a152d0b2c8b5f2ed42476ab4ffeccdb44":[9,0,1,0,1,54,62],
-"namespaceMR_1_1UI.html#a1b2da483d87fc6d65243ab1e365a1a89":[9,0,1,0,1,54,64]
+"namespaceMR_1_1TriangulationHelpers.html#ab287ce821d48fe623f355150ce7ccda3":[9,0,1,0,1,53,5]
 };

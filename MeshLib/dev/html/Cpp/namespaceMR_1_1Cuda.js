@@ -13,7 +13,7 @@ var namespaceMR_1_1Cuda =
     [ "computeDistanceMapHeapBytes", "namespaceMR_1_1Cuda.html#a7427a8aeb5b9fcda2cc9c666c6308d85", null ],
     [ "computeSkyViewFactor", "group__GeneralGroup.html#ga10880d388ead8180723d24f4f45708b9", null ],
     [ "copyDataFrom", "namespaceMR_1_1Cuda.html#a81bc74060b69da5645cc4e0fb491f0f0", null ],
-    [ "cudaPipeline", "namespaceMR_1_1Cuda.html#ab0b0e3af6fadf0842bbaef360071ea8e", null ],
+    [ "cudaPipeline", "namespaceMR_1_1Cuda.html#ab6e8cc759ef37a8d3aab8b8efef7aca2", null ],
     [ "distanceMapFromContours", "namespaceMR_1_1Cuda.html#adf25e7fff401104651b00423b20fa287", null ],
     [ "distanceMapFromContoursHeapBytes", "namespaceMR_1_1Cuda.html#a813d073483b28a48192f8264e62ba2bc", null ],
     [ "findProjectionOnPoints", "namespaceMR_1_1Cuda.html#a18cd3f61f3590cde11bf06fbdff1be00", null ],
@@ -26,15 +26,18 @@ var namespaceMR_1_1Cuda =
     [ "getCudaSafeMemoryLimit", "group__GeneralGroup.html#gadc5c63471a720ec12be4704c12f02fda", null ],
     [ "getDeviceInfo", "group__GeneralGroup.html#gaee4ea01ab2d986b4ad0fad9917d73fbb", null ],
     [ "isCudaAvailable", "group__GeneralGroup.html#ga3414267c01342f05f390d109293f3adc", null ],
+    [ "isPinningFaster", "group__GeneralGroup.html#ga37d199c9c96005771bd05da370b17aa8", null ],
     [ "loadMRCudaDll", "group__GeneralGroup.html#ga3521244b16e153129bd495bbfe5edb54", null ],
     [ "maxBufferSize", "group__GeneralGroup.html#ga7f8a21034c1a6bf97a01186fa41013f0", null ],
     [ "maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga435bdf9823d4b80767a083aa43a27754", null ],
     [ "maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga8b84c601ad89d13d15b58f503ae86bd0", null ],
     [ "negatePicture", "group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b", null ],
     [ "packVolumePart", "group__GeneralGroup.html#ga8564966c20de1072bf2807179f57bd5a", null ],
+    [ "pinHostMemory", "group__GeneralGroup.html#ga207e260c895f99294b4fa24dbd216da9", null ],
     [ "pointCloudHeapBytes", "namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e", null ],
     [ "pointsToDistanceVolume", "group__GeneralGroup.html#gabe10aca534022609c6f2ed78c5a09a2d", null ],
     [ "pointsToDistanceVolumeByParts", "group__GeneralGroup.html#gaabb4225212c797919d915bf14432f273", null ],
     [ "pointsToDistanceVolumeMemory", "group__GeneralGroup.html#ga6d96e2fdb5edddd2af7ce03c041c3f44", null ],
-    [ "setCudaMemoryLimit", "group__GeneralGroup.html#ga187b421101be561301801301ee9e718a", null ]
+    [ "setCudaMemoryLimit", "group__GeneralGroup.html#ga187b421101be561301801301ee9e718a", null ],
+    [ "unpinHostMemory", "group__GeneralGroup.html#ga35e0f5d144063dfd7f02a8719b2180a8", null ]
 ];

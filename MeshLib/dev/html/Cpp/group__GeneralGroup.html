@@ -3579,6 +3579,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga7f8a21034c1a6bf97a01186fa41013f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns maximum buffer size in elements that can be allocated with given memory limit.  <br /></td></tr>
 <tr class="memitem:ga435bdf9823d4b80767a083aa43a27754" id="r_ga435bdf9823d4b80767a083aa43a27754"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga435bdf9823d4b80767a083aa43a27754">MR::Cuda::maxBufferSizeAlignedByBlock</a> (size_t availableBytes, const Vector2i &amp;blockDims, size_t elementBytes)</td></tr>
 <tr class="memitem:ga8b84c601ad89d13d15b58f503ae86bd0" id="r_ga8b84c601ad89d13d15b58f503ae86bd0"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8b84c601ad89d13d15b58f503ae86bd0">MR::Cuda::maxBufferSizeAlignedByBlock</a> (size_t availableBytes, const Vector3i &amp;blockDims, size_t elementBytes)</td></tr>
+<tr class="memitem:ga37d199c9c96005771bd05da370b17aa8" id="r_ga37d199c9c96005771bd05da370b17aa8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga37d199c9c96005771bd05da370b17aa8">MR::Cuda::isPinningFaster</a> (size_t bufferBytes, size_t numParts)</td></tr>
+<tr class="memdesc:ga37d199c9c96005771bd05da370b17aa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if pinning a host buffer saves more time than it takes, when so many parts are copied to it one after another.  <br /></td></tr>
+<tr class="memitem:ga207e260c895f99294b4fa24dbd216da9" id="r_ga207e260c895f99294b4fa24dbd216da9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga207e260c895f99294b4fa24dbd216da9">MR::Cuda::pinHostMemory</a> (void *data, size_t bytes)</td></tr>
+<tr class="memitem:ga35e0f5d144063dfd7f02a8719b2180a8" id="r_ga35e0f5d144063dfd7f02a8719b2180a8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga35e0f5d144063dfd7f02a8719b2180a8">MR::Cuda::unpinHostMemory</a> (void *data)</td></tr>
 <tr class="memitem:ga74e2ab0f3ea11403146798d519261819" id="r_ga74e2ab0f3ea11403146798d519261819"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga74e2ab0f3ea11403146798d519261819">MR::Cuda::FastWindingNumber::FastWindingNumber</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh)</td></tr>
 <tr class="memdesc:ga74e2ab0f3ea11403146798d519261819"><td class="mdescLeft">&#160;</td><td class="mdescRight">constructs this from AABB tree of given mesh;  <br /></td></tr>
 <tr class="memitem:ga15f58d9207b801cb705f5a5dd92f7a49" id="r_ga15f58d9207b801cb705f5a5dd92f7a49"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga15f58d9207b801cb705f5a5dd92f7a49">MR::Cuda::FastWindingNumber::calcFromVector</a> (std::vector&lt; float &gt; &amp;res, const std::vector&lt; Vector3f &gt; &amp;points, float beta, FaceId skipFace, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;cb) override</td></tr>
@@ -121424,6 +121428,39 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga37d199c9c96005771bd05da370b17aa8" name="ga37d199c9c96005771bd05da370b17aa8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga37d199c9c96005771bd05da370b17aa8">&#9670;&#160;</a></span>isPinningFaster()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::Cuda::isPinningFaster </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>bufferBytes</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>numParts</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</code></p>
+
+<p>Returns true if pinning a host buffer saves more time than it takes, when so many parts are copied to it one after another. </p>
+
+</div>
+</div>
 <a id="ga555f6678115944f56cb6b347fcbc297a" name="ga555f6678115944f56cb6b347fcbc297a"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga555f6678115944f56cb6b347fcbc297a">&#9670;&#160;</a></span>isPositive()</h2>
 
@@ -155381,6 +155418,30 @@ template&lt;typename T&gt; </div>
 <p><code>#include &lt;<a class="el" href="MRViewport_8h.html">MRViewer/MRViewport.h</a>&gt;</code></p>
 
 <p>This overload uses const objects from the list (possibly filtered by a predicate). Sadly need a different name to avoid over resolution issues. </p>
+
+</div>
+</div>
+<a id="ga207e260c895f99294b4fa24dbd216da9" name="ga207e260c895f99294b4fa24dbd216da9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga207e260c895f99294b4fa24dbd216da9">&#9670;&#160;</a></span>pinHostMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::Cuda::pinHostMemory </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>data</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>bytes</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</code></p>
+<p>Pins host memory to copy it to and from GPU faster; if it fails, the memory can be used as is. The memory must be unpinned before it is freed; unpinning does nothing if the memory was not pinned </p>
 
 </div>
 </div>
@@ -205656,6 +205717,25 @@ template&lt;UnitEnum E, VectorOrScalar T, typename F&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="ga35e0f5d144063dfd7f02a8719b2180a8" name="ga35e0f5d144063dfd7f02a8719b2180a8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga35e0f5d144063dfd7f02a8719b2180a8">&#9670;&#160;</a></span>unpinHostMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void MR::Cuda::unpinHostMemory </td>
+          <td>(</td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>data</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</code></p>
 
 </div>
 </div>

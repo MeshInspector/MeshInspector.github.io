@@ -169,6 +169,10 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga7f8a21034c1a6bf97a01186fa41013f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns maximum buffer size in elements that can be allocated with given memory limit.  <br /></td></tr>
 <tr class="memitem:ga435bdf9823d4b80767a083aa43a27754" id="r_ga435bdf9823d4b80767a083aa43a27754"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga435bdf9823d4b80767a083aa43a27754">maxBufferSizeAlignedByBlock</a> (size_t availableBytes, const Vector2i &amp;blockDims, size_t elementBytes)</td></tr>
 <tr class="memitem:ga8b84c601ad89d13d15b58f503ae86bd0" id="r_ga8b84c601ad89d13d15b58f503ae86bd0"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga8b84c601ad89d13d15b58f503ae86bd0">maxBufferSizeAlignedByBlock</a> (size_t availableBytes, const Vector3i &amp;blockDims, size_t elementBytes)</td></tr>
+<tr class="memitem:ga37d199c9c96005771bd05da370b17aa8" id="r_ga37d199c9c96005771bd05da370b17aa8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga37d199c9c96005771bd05da370b17aa8">isPinningFaster</a> (size_t bufferBytes, size_t numParts)</td></tr>
+<tr class="memdesc:ga37d199c9c96005771bd05da370b17aa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if pinning a host buffer saves more time than it takes, when so many parts are copied to it one after another.  <br /></td></tr>
+<tr class="memitem:ga207e260c895f99294b4fa24dbd216da9" id="r_ga207e260c895f99294b4fa24dbd216da9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga207e260c895f99294b4fa24dbd216da9">pinHostMemory</a> (void *data, size_t bytes)</td></tr>
+<tr class="memitem:ga35e0f5d144063dfd7f02a8719b2180a8" id="r_ga35e0f5d144063dfd7f02a8719b2180a8"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__GeneralGroup.html#ga35e0f5d144063dfd7f02a8719b2180a8">unpinHostMemory</a> (void *data)</td></tr>
 <tr class="memitem:adf25e7fff401104651b00423b20fa287" id="r_adf25e7fff401104651b00423b20fa287"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="classMR_1_1DistanceMap.html">DistanceMap</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf25e7fff401104651b00423b20fa287">distanceMapFromContours</a> (const <a class="el" href="group__GeneralGroup.html#ga98da94791426a3dbbdeb1a6b25801df6">Polyline2</a> &amp;polyline, const <a class="el" href="structMR_1_1ContourToDistanceMapParams.html">ContourToDistanceMapParams</a> &amp;params)</td></tr>
 <tr class="memdesc:adf25e7fff401104651b00423b20fa287"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes distance of 2d contours according to <a class="el" href="structMR_1_1ContourToDistanceMapParams.html" title="Structure with parameters to generate DistanceMap by Contours.">ContourToDistanceMapParams</a> (works correctly only when withSign==false)  <br /></td></tr>
 <tr class="memitem:a813d073483b28a48192f8264e62ba2bc" id="r_a813d073483b28a48192f8264e62ba2bc"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a813d073483b28a48192f8264e62ba2bc">distanceMapFromContoursHeapBytes</a> (const <a class="el" href="group__GeneralGroup.html#ga98da94791426a3dbbdeb1a6b25801df6">Polyline2</a> &amp;polyline, const <a class="el" href="structMR_1_1ContourToDistanceMapParams.html">ContourToDistanceMapParams</a> &amp;params)</td></tr>
@@ -180,8 +184,8 @@ Functions</h2></td></tr>
 <tr class="memitem:a6106fe731ffbd58df4cb622680f388ca" id="r_a6106fe731ffbd58df4cb622680f388ca"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="classMR_1_1DistanceMap.html">DistanceMap</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6106fe731ffbd58df4cb622680f388ca">computeDistanceMap</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1MeshToDistanceMapParams.html">MeshToDistanceMapParams</a> &amp;params, <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> cb={}, std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga385347c747ccdacb9d225088205f6dab">MeshTriPoint</a> &gt; *outSamples=nullptr)</td></tr>
 <tr class="memitem:a7427a8aeb5b9fcda2cc9c666c6308d85" id="r_a7427a8aeb5b9fcda2cc9c666c6308d85"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7427a8aeb5b9fcda2cc9c666c6308d85">computeDistanceMapHeapBytes</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1MeshToDistanceMapParams.html">MeshToDistanceMapParams</a> &amp;params, bool needOutSamples=false)</td></tr>
 <tr class="memdesc:a7427a8aeb5b9fcda2cc9c666c6308d85"><td class="mdescLeft">&#160;</td><td class="mdescRight">Computes memory consumption of computeDistanceMap function.  <br /></td></tr>
-<tr class="memitem:ab0b0e3af6fadf0842bbaef360071ea8e" id="r_ab0b0e3af6fadf0842bbaef360071ea8e"><td class="memTemplParams" colspan="2">template&lt;typename BufferType, typename InputIt, typename GPUFunc, typename CPUFunc&gt; </td></tr>
-<tr class="memitem:ab0b0e3af6fadf0842bbaef360071ea8e template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab0b0e3af6fadf0842bbaef360071ea8e">cudaPipeline</a> (BufferType init, InputIt <a class="el" href="group__ViewportGroup.html#ga9ae1fa58375f92080d1a1546f2c43660">begin</a>, InputIt <a class="el" href="group__ViewportGroup.html#gab1b9c0765f511f096bad80c6f11d728d">end</a>, GPUFunc gpuFunc, CPUFunc cpuFunc)</td></tr>
+<tr class="memitem:ab6e8cc759ef37a8d3aab8b8efef7aca2" id="r_ab6e8cc759ef37a8d3aab8b8efef7aca2"><td class="memTemplParams" colspan="2">template&lt;typename BufferType, typename InputIt, typename GPUFunc, typename CPUFunc, typename... Arrays&gt; </td></tr>
+<tr class="memitem:ab6e8cc759ef37a8d3aab8b8efef7aca2 template"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab6e8cc759ef37a8d3aab8b8efef7aca2">cudaPipeline</a> (BufferType init, InputIt <a class="el" href="group__ViewportGroup.html#ga9ae1fa58375f92080d1a1546f2c43660">begin</a>, InputIt <a class="el" href="group__ViewportGroup.html#gab1b9c0765f511f096bad80c6f11d728d">end</a>, GPUFunc gpuFunc, CPUFunc cpuFunc, size_t arraySize=0, Arrays BufferType::*... arrays)</td></tr>
 <tr class="memitem:a81bc74060b69da5645cc4e0fb491f0f0" id="r_a81bc74060b69da5645cc4e0fb491f0f0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::unique_ptr&lt; PointCloudDataHolder &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81bc74060b69da5645cc4e0fb491f0f0">copyDataFrom</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;pc, bool copyNormals=false, const VertNormals *normals=nullptr)</td></tr>
 <tr class="memdesc:a81bc74060b69da5645cc4e0fb491f0f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">copy point cloud-related data to the GPU memory  <br /></td></tr>
 <tr class="memitem:a3096f10692eac524b2e418871f9ebf2e" id="r_a3096f10692eac524b2e418871f9ebf2e"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3096f10692eac524b2e418871f9ebf2e">pointCloudHeapBytes</a> (const <a class="el" href="structMR_1_1PointCloud.html">PointCloud</a> &amp;pc, bool copyNormals=false, const VertNormals *normals=nullptr)</td></tr>
@@ -293,13 +297,13 @@ Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ab0b0e3af6fadf0842bbaef360071ea8e" name="ab0b0e3af6fadf0842bbaef360071ea8e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab0b0e3af6fadf0842bbaef360071ea8e">&#9670;&#160;</a></span>cudaPipeline()</h2>
+<a id="ab6e8cc759ef37a8d3aab8b8efef7aca2" name="ab6e8cc759ef37a8d3aab8b8efef7aca2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab6e8cc759ef37a8d3aab8b8efef7aca2">&#9670;&#160;</a></span>cudaPipeline()</h2>
 
 <div class="memitem">
 <div class="memproto">
 <div class="memtemplate">
-template&lt;typename BufferType, typename InputIt, typename GPUFunc, typename CPUFunc&gt; </div>
+template&lt;typename BufferType, typename InputIt, typename GPUFunc, typename CPUFunc, typename... Arrays&gt; </div>
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::Cuda::cudaPipeline </td>
@@ -324,11 +328,21 @@ template&lt;typename BufferType, typename InputIt, typename GPUFunc, typename CP
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">CPUFunc</td>          <td class="paramname"><span class="paramname"><em>cpuFunc</em></span>&#160;)</td>
+          <td class="paramtype">CPUFunc</td>          <td class="paramname"><span class="paramname"><em>cpuFunc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>arraySize</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">Arrays BufferType::*...</td>          <td class="paramname"><span class="paramname"><em>arrays</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Process data by blocks alternately by GPU and CPU. GPUFunc is executed in a separate thread. Both GPUFunc and CPUFunc must satisfy the following signature: <a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">MR::Expected&lt;void&gt;</a> (*funcName) ( BufferType&amp; buffer, InputIt::value_type value ) </p>
+<p>Process data by blocks alternately by GPU and CPU. GPUFunc is executed in a separate thread. Both GPUFunc and CPUFunc must satisfy the following signature: <a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">MR::Expected&lt;void&gt;</a> (*funcName) ( BufferType&amp; buffer, InputIt::value_type value ) The given <code class="param">arrays</code> (vectors in BufferType) are allocated in advance with <code class="param">arraySize</code> elements in each, and pinned if it makes copying faster; so the functions must not move them away or make them larger </p>
 
 </div>
 </div>

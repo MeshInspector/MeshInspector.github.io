@@ -1,5 +1,8 @@
 var NAVTREEINDEX63 =
 {
+"group__VoxelsLoadGroup.html#gadc6c309b18d3d1c442591ea06f9cb26c":[9,0,0,2,19,1],
+"group__VoxelsSaveGroup.html":[9,0,0,2,20],
+"group__VoxelsSaveGroup.html#ga2c95017a0cb0c854829b6223518168eb":[9,0,0,2,20,1],
 "hierarchy.html":[9,0,2,2],
 "index.html":[],
 "namespaceImGui.html":[9,0,1,0,0],
@@ -103,7 +106,7 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1Cuda.html":[9,0,0,19,0],
 "namespaceMR_1_1Cuda.html#a04cf73f7f9c5731fdea9ed41bc1bc3f4":[9,0,1,0,1,2,19],
 "namespaceMR_1_1Cuda.html#a18cd3f61f3590cde11bf06fbdff1be00":[9,0,1,0,1,2,16],
-"namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e":[9,0,1,0,1,2,32],
+"namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e":[9,0,1,0,1,2,34],
 "namespaceMR_1_1Cuda.html#a518aa53914e3bb16cdf627eb08d4ac87":[9,0,1,0,1,2,20],
 "namespaceMR_1_1Cuda.html#a6106fe731ffbd58df4cb622680f388ca":[9,0,1,0,1,2,9],
 "namespaceMR_1_1Cuda.html#a7427a8aeb5b9fcda2cc9c666c6308d85":[9,0,1,0,1,2,10],
@@ -111,7 +114,7 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1Cuda.html#a7ba990a5983700c59c0c6303716ac4e4":[9,0,1,0,1,2,21],
 "namespaceMR_1_1Cuda.html#a813d073483b28a48192f8264e62ba2bc":[9,0,1,0,1,2,15],
 "namespaceMR_1_1Cuda.html#a81bc74060b69da5645cc4e0fb491f0f0":[9,0,1,0,1,2,12],
-"namespaceMR_1_1Cuda.html#ab0b0e3af6fadf0842bbaef360071ea8e":[9,0,1,0,1,2,13],
+"namespaceMR_1_1Cuda.html#ab6e8cc759ef37a8d3aab8b8efef7aca2":[9,0,1,0,1,2,13],
 "namespaceMR_1_1Cuda.html#adf25e7fff401104651b00423b20fa287":[9,0,1,0,1,2,14],
 "namespaceMR_1_1DistanceMapLoad.html":[9,0,0,19,10],
 "namespaceMR_1_1DistanceMapLoad.html#af1f62813f68011847bea88c8d3bfe7bb":[9,0,1,0,1,4,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1Locale.html#a56715982039eac569ef53b82b086b1e3":[9,0,1,0,1,22,8],
 "namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827":[9,0,1,0,1,22,1],
 "namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a22071e3727d6ab368d1ab9ea4a125f7b":[9,0,1,0,1,22,1,2],
-"namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754":[9,0,1,0,1,22,1,0],
-"namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827aa826704174f8948c63bb4ba55fcae65c":[9,0,1,0,1,22,1,1],
-"namespaceMR_1_1Locale.html#a615def11ffcc69c01e140830e4089143":[9,0,1,0,1,22,19],
-"namespaceMR_1_1Locale.html#a6d1d8a39e848466d43b87150df314423":[9,0,1,0,1,22,30]
+"namespaceMR_1_1Locale.html#a603c6312818e11696abc07ec59085827a6adf97f83acf6453d4a6a4b1070f3754":[9,0,1,0,1,22,1,0]
 };
