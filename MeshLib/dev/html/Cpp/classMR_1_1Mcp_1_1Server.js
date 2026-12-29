@@ -1,7 +1,7 @@
 var classMR_1_1Mcp_1_1Server =
 [
     [ "Params", "structMR_1_1Mcp_1_1Server_1_1Params.html", "structMR_1_1Mcp_1_1Server_1_1Params" ],
-    [ "ToolFunc", "classMR_1_1Mcp_1_1Server.html#a164bc1306aece3be615549925d7c373e", null ],
+    [ "ToolFunc", "classMR_1_1Mcp_1_1Server.html#ae5d04d481b1f8b3feae40dcb77aacebb", null ],
     [ "ToolValidator", "classMR_1_1Mcp_1_1Server.html#a2f9caba495b9ba403409681a6d39c602", null ],
     [ "Server", "classMR_1_1Mcp_1_1Server.html#a488531c0b0d0b21abfd269135e96ff8c", null ],
     [ "Server", "classMR_1_1Mcp_1_1Server.html#aead22fbc707de8f559bc6d552cc3f0cb", null ],

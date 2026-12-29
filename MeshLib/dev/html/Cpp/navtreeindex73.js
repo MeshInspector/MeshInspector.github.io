@@ -1,5 +1,10 @@
 var NAVTREEINDEX73 =
 {
+"structMR_1_1PolylineMaker.html":[9,0,0,19,495],
+"structMR_1_1PolylinePolylineDistanceResult.html":[9,0,0,19,492],
+"structMR_1_1PolylineProjectionResult.html":[9,0,0,1,37],
+"structMR_1_1PolylineProjectionResult.html#a575d694a03d4903a8b460aeba47cfe1c":[9,0,0,1,37,3],
+"structMR_1_1PolylineProjectionResult.html#a65b3a379e994fdd5dd100ddb4cb1d02c":[9,0,0,1,37,0],
 "structMR_1_1PolylineProjectionResult.html#a7a353323e51db61fabf08080cbe55598":[9,0,0,1,37,1],
 "structMR_1_1PolylineProjectionResult.html#a81f4cd1607e7835a737edcf9011740d8":[9,0,0,1,37,2],
 "structMR_1_1PolylineProjectionResult.html#a954df3a650cf8eeea5e253acae8126bd":[9,0,0,1,37,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX73 =
 "structMR_1_1SetNew.html":[9,0,0,4,39],
 "structMR_1_1ShaderWarning.html":[9,0,0,19,628],
 "structMR_1_1SharpOffsetParameters.html":[9,0,0,19,919],
-"structMR_1_1SharpenMarchingCubesMeshSettings.html":[9,0,0,19,543],
-"structMR_1_1ShellVertexInfo.html":[9,0,0,19,325],
-"structMR_1_1Shortcut.html":[9,0,0,19,787],
-"structMR_1_1ShortcutKey.html":[9,0,0,19,786],
-"structMR_1_1ShortcutManager_1_1ShortcutAction.html":[9,0,0,19,789],
-"structMR_1_1ShortcutManager_1_1ShortcutCommand.html":[9,0,0,19,790]
+"structMR_1_1SharpenMarchingCubesMeshSettings.html":[9,0,0,19,543]
 };

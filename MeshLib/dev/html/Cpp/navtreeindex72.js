@@ -1,5 +1,10 @@
 var NAVTREEINDEX72 =
 {
+"structMR_1_1MouseController_1_1MouseControlKey.html":[9,0,0,19,666],
+"structMR_1_1MouseDownListener.html":[9,0,0,19,837],
+"structMR_1_1MouseMoveListener.html":[9,0,0,19,839],
+"structMR_1_1MouseScrollListener.html":[9,0,0,19,840],
+"structMR_1_1MouseUpListener.html":[9,0,0,19,838],
 "structMR_1_1MoveMeshToVoxelMaxDerivSettings.html":[9,0,0,16,1,0],
 "structMR_1_1MoveMeshToVoxelMaxDerivSettings.html#a13090f3a2bfe03345bd7100d2c634d7f":[9,0,0,16,1,0,1],
 "structMR_1_1MoveMeshToVoxelMaxDerivSettings.html#a33ab7a3bb2d0ed46b1856e4ba276357c":[9,0,0,16,1,0,4],
@@ -244,10 +249,5 @@ var NAVTREEINDEX72 =
 "structMR_1_1PolylineComponents_1_1LargeByLengthComponentsSettings.html":[9,0,0,19,489],
 "structMR_1_1PolylineIntersectionResult2.html":[9,0,0,1,36],
 "structMR_1_1PolylineIntersectionResult2.html#a50c61aceb6ee726418c11dd484bbd071":[9,0,0,1,36,1],
-"structMR_1_1PolylineIntersectionResult2.html#a982fc29b0df692b0fecec815554eb78b":[9,0,0,1,36,0],
-"structMR_1_1PolylineMaker.html":[9,0,0,19,495],
-"structMR_1_1PolylinePolylineDistanceResult.html":[9,0,0,19,492],
-"structMR_1_1PolylineProjectionResult.html":[9,0,0,1,37],
-"structMR_1_1PolylineProjectionResult.html#a575d694a03d4903a8b460aeba47cfe1c":[9,0,0,1,37,3],
-"structMR_1_1PolylineProjectionResult.html#a65b3a379e994fdd5dd100ddb4cb1d02c":[9,0,0,1,37,0]
+"structMR_1_1PolylineIntersectionResult2.html#a982fc29b0df692b0fecec815554eb78b":[9,0,0,1,36,0]
 };

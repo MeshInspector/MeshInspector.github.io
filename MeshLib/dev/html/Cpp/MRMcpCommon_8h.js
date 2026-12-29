@@ -1,11 +1,13 @@
 var MRMcpCommon_8h =
 [
-    [ "MR::Mcp::busyError", "group__GeneralGroup.html#gae8d43b75965d778cd40ea18fb74e74be", null ],
+    [ "MR::Mcp::busyError", "group__GeneralGroup.html#ga7f0901c991ce88498f529a15e7e9a30d", null ],
+    [ "MR::Mcp::colorSchema", "group__GeneralGroup.html#ga65ca3ad0ce6314805748422fc68eb28a", null ],
     [ "MR::Mcp::idOf", "group__GeneralGroup.html#ga0c165bcc8653a7af45f1680f2ed83811", null ],
-    [ "MR::Mcp::inputResult", "group__GeneralGroup.html#gab48e217abb5c62eb94cac370f87fb32d", null ],
-    [ "MR::Mcp::parseColor", "group__GeneralGroup.html#ga3d6704f284851f8abc070b3964e8474f", null ],
+    [ "MR::Mcp::inputResult", "group__GeneralGroup.html#gadde33c9e31ed195ec656103b6279af9d", null ],
+    [ "MR::Mcp::parseColor", "group__GeneralGroup.html#ga79dd5d5942cfb72c3d7c03cae5f099ce", null ],
     [ "MR::Mcp::resolveId", "group__GeneralGroup.html#ga0280b00dcc1ca26b3e93e6321da0598a", null ],
-    [ "MR::Mcp::runOnMainThread", "group__GeneralGroup.html#ga9d5f4675fabeeb144896590b3d8b309b", null ],
-    [ "MR::Mcp::waitFramesAfterInput", "group__GeneralGroup.html#ga8c36495d12711da5bff2929013da4609", null ],
+    [ "MR::Mcp::runOnMainThread", "group__GeneralGroup.html#gab51376294c45f26b3ed1e071f39b355a", null ],
+    [ "MR::Mcp::runOnMainThread", "group__GeneralGroup.html#ga86e18228b5034b64704d83cdd1307c11", null ],
+    [ "MR::Mcp::waitFramesAfterInput", "group__GeneralGroup.html#gac6d3d60e780c1c9f7b0dd0a7e111c2bb", null ],
     [ "MR::Mcp::cMainThreadTimeout", "group__GeneralGroup.html#gad65b085b7ec03d7054d68e92f84be7ef", null ]
 ];

@@ -9390,6 +9390,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:gad8d97732825e4cad90081d68d7923d8d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Update state of command loop, only can rise.  <br /></td></tr>
 <tr class="memitem:gadceb2e7dc3e951be7d6c80eb72cb226c" id="r_gadceb2e7dc3e951be7d6c80eb72cb226c"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadceb2e7dc3e951be7d6c80eb72cb226c">MR::CommandLoop::appendCommand</a> (<a class="el" href="#ga517bdd4c876165f0896a0780d5fea918">CommandFunc</a> func, <a class="el" href="#ga2e4318196fd48b27b617c07eb35bbe39">StartPosition</a> state=<a class="el" href="#gga2e4318196fd48b27b617c07eb35bbe39a336fdcdf66db98b7bcd1fd9c7c2dbeba">StartPosition::BeforeWindowAppear</a>)</td></tr>
 <tr class="memitem:ga202b8c94e30555c39d1b5ce85573b7cd" id="r_ga202b8c94e30555c39d1b5ce85573b7cd"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga202b8c94e30555c39d1b5ce85573b7cd">MR::CommandLoop::runCommandFromGUIThread</a> (<a class="el" href="#ga517bdd4c876165f0896a0780d5fea918">CommandFunc</a> func, std::optional&lt; std::chrono::milliseconds &gt; startTimeout={})</td></tr>
+<tr class="memitem:ga3c1b91b5f259228f15edde78702d614f" id="r_ga3c1b91b5f259228f15edde78702d614f"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3c1b91b5f259228f15edde78702d614f">MR::CommandLoop::tryRunCommandFromGUIThread</a> (<a class="el" href="#ga517bdd4c876165f0896a0780d5fea918">CommandFunc</a> func, std::optional&lt; std::chrono::milliseconds &gt; startTimeout={})</td></tr>
 <tr class="memitem:ga608f3b3e1415777cf598629aa0b73681" id="r_ga608f3b3e1415777cf598629aa0b73681"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga608f3b3e1415777cf598629aa0b73681">MR::CommandLoop::processCommands</a> ()</td></tr>
 <tr class="memdesc:ga608f3b3e1415777cf598629aa0b73681"><td class="mdescLeft">&#160;</td><td class="mdescRight">Executes all commands whose start position is reached, including the ones appended meanwhile.  <br /></td></tr>
 <tr class="memitem:gabec31583bb5d143380b58dd16e6c0f70" id="r_gabec31583bb5d143380b58dd16e6c0f70"><td class="memItemLeft" align="right" valign="top">static std::chrono::steady_clock::time_point&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gabec31583bb5d143380b58dd16e6c0f70">MR::CommandLoop::lastProcessTime</a> ()</td></tr>
@@ -9668,15 +9669,21 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memitem:ga0c165bcc8653a7af45f1680f2ed83811" id="r_ga0c165bcc8653a7af45f1680f2ed83811"><td class="memItemLeft" align="right" valign="top">uint64_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0c165bcc8653a7af45f1680f2ed83811">MR::Mcp::idOf</a> (const <a class="el" href="classMR_1_1Object.html">Object</a> *obj)</td></tr>
 <tr class="memdesc:ga0c165bcc8653a7af45f1680f2ed83811"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pointer -&gt; id (as a JSON number). Matches the <span class="tt">##&lt;id&gt;</span> suffix in <a class="el" href="namespaceImGui.html">ImGui</a> labels for the same object.  <br /></td></tr>
 <tr class="memitem:ga0280b00dcc1ca26b3e93e6321da0598a" id="r_ga0280b00dcc1ca26b3e93e6321da0598a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::shared_ptr&lt; <a class="el" href="classMR_1_1Object.html">Object</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0280b00dcc1ca26b3e93e6321da0598a">MR::Mcp::resolveId</a> (uint64_t id)</td></tr>
-<tr class="memitem:ga3d6704f284851f8abc070b3964e8474f" id="r_ga3d6704f284851f8abc070b3964e8474f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Color.html">Color</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3d6704f284851f8abc070b3964e8474f">MR::Mcp::parseColor</a> (const nlohmann::json &amp;j, std::string_view field)</td></tr>
-<tr class="memdesc:ga3d6704f284851f8abc070b3964e8474f"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structMR_1_1Color.html">Color</a> from <span class="tt">[r, g, b]</span> or <span class="tt">[r, g, b, a]</span> floats in [0, 1].  <br /></td></tr>
-<tr class="memitem:gae8d43b75965d778cd40ea18fb74e74be" id="r_gae8d43b75965d778cd40ea18fb74e74be"><td class="memItemLeft" align="right" valign="top">std::runtime_error&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae8d43b75965d778cd40ea18fb74e74be">MR::Mcp::busyError</a> (std::string_view what)</td></tr>
-<tr class="memdesc:gae8d43b75965d778cd40ea18fb74e74be"><td class="mdescLeft">&#160;</td><td class="mdescRight">The error for a main thread that did not respond within <span class="tt">cMainThreadTimeout</span>  <br /></td></tr>
-<tr class="memitem:ga9d5f4675fabeeb144896590b3d8b309b" id="r_ga9d5f4675fabeeb144896590b3d8b309b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9d5f4675fabeeb144896590b3d8b309b">MR::Mcp::runOnMainThread</a> (const std::function&lt; void()&gt; &amp;func)</td></tr>
-<tr class="memdesc:ga9d5f4675fabeeb144896590b3d8b309b"><td class="mdescLeft">&#160;</td><td class="mdescRight"><span class="tt"><a class="el" href="#ga202b8c94e30555c39d1b5ce85573b7cd">CommandLoop::runCommandFromGUIThread</a></span>, but throws <span class="tt">busyError</span> if the main thread does not start <span class="tt">func</span> in time  <br /></td></tr>
-<tr class="memitem:ga8c36495d12711da5bff2929013da4609" id="r_ga8c36495d12711da5bff2929013da4609"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8c36495d12711da5bff2929013da4609">MR::Mcp::waitFramesAfterInput</a> (const std::function&lt; void()&gt; &amp;after={})</td></tr>
-<tr class="memitem:gab48e217abb5c62eb94cac370f87fb32d" id="r_gab48e217abb5c62eb94cac370f87fb32d"><td class="memItemLeft" align="right" valign="top">nlohmann::json&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab48e217abb5c62eb94cac370f87fb32d">MR::Mcp::inputResult</a> (std::string busy)</td></tr>
-<tr class="memdesc:gab48e217abb5c62eb94cac370f87fb32d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The result of a tool that sends an input: <span class="tt">{}</span>, or <span class="tt">{busy: &lt;message&gt;}</span> from <span class="tt">waitFramesAfterInput</span>  <br /></td></tr>
+<tr class="memitem:ga65ca3ad0ce6314805748422fc68eb28a" id="r_ga65ca3ad0ce6314805748422fc68eb28a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Array.html">Schema::Array</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga65ca3ad0ce6314805748422fc68eb28a">MR::Mcp::colorSchema</a> ()</td></tr>
+<tr class="memdesc:ga65ca3ad0ce6314805748422fc68eb28a"><td class="mdescLeft">&#160;</td><td class="mdescRight">The schema of a color argument for <span class="tt">parseColor</span>  <br /></td></tr>
+<tr class="memitem:ga79dd5d5942cfb72c3d7c03cae5f099ce" id="r_ga79dd5d5942cfb72c3d7c03cae5f099ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1Color.html">Color</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga79dd5d5942cfb72c3d7c03cae5f099ce">MR::Mcp::parseColor</a> (const nlohmann::json &amp;j)</td></tr>
+<tr class="memdesc:ga79dd5d5942cfb72c3d7c03cae5f099ce"><td class="mdescLeft">&#160;</td><td class="mdescRight"><a class="el" href="structMR_1_1Color.html">Color</a> from <span class="tt">[r, g, b]</span> or <span class="tt">[r, g, b, a]</span> floats in [0, 1], already checked against <span class="tt">colorSchema</span>  <br /></td></tr>
+<tr class="memitem:ga7f0901c991ce88498f529a15e7e9a30d" id="r_ga7f0901c991ce88498f529a15e7e9a30d"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7f0901c991ce88498f529a15e7e9a30d">MR::Mcp::busyError</a> (std::string_view what)</td></tr>
+<tr class="memdesc:ga7f0901c991ce88498f529a15e7e9a30d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The error message for a main thread that did not respond within <span class="tt">cMainThreadTimeout</span>  <br /></td></tr>
+<tr class="memitem:gab51376294c45f26b3ed1e071f39b355a" id="r_gab51376294c45f26b3ed1e071f39b355a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gab51376294c45f26b3ed1e071f39b355a">MR::Mcp::runOnMainThread</a> (const std::function&lt; void()&gt; &amp;func)</td></tr>
+<tr class="memdesc:gab51376294c45f26b3ed1e071f39b355a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs <span class="tt">func</span> on the main thread and waits for it; returns <span class="tt">busyError</span> if the main thread does not start <span class="tt">func</span> in time, or an error if it never will.  <br /></td></tr>
+<tr class="memitem:ga86e18228b5034b64704d83cdd1307c11" id="r_ga86e18228b5034b64704d83cdd1307c11"><td class="memTemplParams" colspan="2">template&lt;typename F&gt; <br />
+requires ( !std::is_void_v&lt;std::invoke_result_t&lt;F&amp;&gt;&gt; )</td></tr>
+<tr class="memitem:ga86e18228b5034b64704d83cdd1307c11 template"><td class="memItemLeft" align="right" valign="top">std::invoke_result_t&lt; F &amp; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga86e18228b5034b64704d83cdd1307c11">MR::Mcp::runOnMainThread</a> (F &amp;&amp;func)</td></tr>
+<tr class="memdesc:ga86e18228b5034b64704d83cdd1307c11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same for a function returning <span class="tt"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;T&gt;</span>: returns its result.  <br /></td></tr>
+<tr class="memitem:gac6d3d60e780c1c9f7b0dd0a7e111c2bb" id="r_gac6d3d60e780c1c9f7b0dd0a7e111c2bb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac6d3d60e780c1c9f7b0dd0a7e111c2bb">MR::Mcp::waitFramesAfterInput</a> (const std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;()&gt; &amp;after={})</td></tr>
+<tr class="memitem:gadde33c9e31ed195ec656103b6279af9d" id="r_gadde33c9e31ed195ec656103b6279af9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadde33c9e31ed195ec656103b6279af9d">MR::Mcp::inputResult</a> (<a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt; busy)</td></tr>
+<tr class="memdesc:gadde33c9e31ed195ec656103b6279af9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The result of a tool that sends an input: <span class="tt">{}</span>, or <span class="tt">{busy: &lt;message&gt;}</span> from <span class="tt">waitFramesAfterInput</span>  <br /></td></tr>
 <tr class="memitem:ga6c88b0b006c6613528d35abd588f7ed1" id="r_ga6c88b0b006c6613528d35abd588f7ed1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6c88b0b006c6613528d35abd588f7ed1">MR::BoundarySelectionWidget::enable</a> (bool isEnabled)</td></tr>
 <tr class="memdesc:ga6c88b0b006c6613528d35abd588f7ed1"><td class="mdescLeft">&#160;</td><td class="mdescRight">enable or disable widget  <br /></td></tr>
 <tr class="memitem:ga2b69320649d369bcb7e4b75cc751f2e1" id="r_ga2b69320649d369bcb7e4b75cc751f2e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2b69320649d369bcb7e4b75cc751f2e1">MR::BoundarySelectionWidget::create</a> (<a class="el" href="#ga99966598c20038beae6a6b9c3fdb146d">BoundarySelectionWidgetCallBack</a> onBoundarySelected, <a class="el" href="#ga2e11f1e4737493f7e61b6b3793519373">BoundarySelectionWidgetChecker</a> isObjectValidToPick)</td></tr>
@@ -42115,14 +42122,14 @@ if all even edges are consistently oriented, then the output contours will be or
 
 </div>
 </div>
-<a id="gae8d43b75965d778cd40ea18fb74e74be" name="gae8d43b75965d778cd40ea18fb74e74be"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gae8d43b75965d778cd40ea18fb74e74be">&#9670;&#160;</a></span>busyError()</h2>
+<a id="ga7f0901c991ce88498f529a15e7e9a30d" name="ga7f0901c991ce88498f529a15e7e9a30d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga7f0901c991ce88498f529a15e7e9a30d">&#9670;&#160;</a></span>busyError()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">std::runtime_error MR::Mcp::busyError </td>
+          <td class="memname">std::string MR::Mcp::busyError </td>
           <td>(</td>
           <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>what</em></span></td><td>)</td>
           <td></td>
@@ -42132,7 +42139,7 @@ if all even edges are consistently oriented, then the output contours will be or
 
 <p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
 
-<p>The error for a main thread that did not respond within <span class="tt">cMainThreadTimeout</span> </p>
+<p>The error message for a main thread that did not respond within <span class="tt">cMainThreadTimeout</span> </p>
 
 </div>
 </div>
@@ -51427,6 +51434,27 @@ template&lt;typename Tag&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMeshFwd_8h.html">MRMesh/MRMeshFwd.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga65ca3ad0ce6314805748422fc68eb28a" name="ga65ca3ad0ce6314805748422fc68eb28a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga65ca3ad0ce6314805748422fc68eb28a">&#9670;&#160;</a></span>colorSchema()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Array.html">Schema::Array</a> MR::Mcp::colorSchema </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
+
+<p>The schema of a color argument for <span class="tt">parseColor</span> </p>
 
 </div>
 </div>
@@ -115503,16 +115531,16 @@ template&lt;UnitEnum E, detail::Scalar T, typename F = std::nullptr_t&gt; </div>
 
 </div>
 </div>
-<a id="gab48e217abb5c62eb94cac370f87fb32d" name="gab48e217abb5c62eb94cac370f87fb32d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab48e217abb5c62eb94cac370f87fb32d">&#9670;&#160;</a></span>inputResult()</h2>
+<a id="gadde33c9e31ed195ec656103b6279af9d" name="gadde33c9e31ed195ec656103b6279af9d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadde33c9e31ed195ec656103b6279af9d">&#9670;&#160;</a></span>inputResult()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">nlohmann::json MR::Mcp::inputResult </td>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt; MR::Mcp::inputResult </td>
           <td>(</td>
-          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>busy</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt;</td>          <td class="paramname"><span class="paramname"><em>busy</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -154501,8 +154529,8 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="ga3d6704f284851f8abc070b3964e8474f" name="ga3d6704f284851f8abc070b3964e8474f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga3d6704f284851f8abc070b3964e8474f">&#9670;&#160;</a></span>parseColor()</h2>
+<a id="ga79dd5d5942cfb72c3d7c03cae5f099ce" name="ga79dd5d5942cfb72c3d7c03cae5f099ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga79dd5d5942cfb72c3d7c03cae5f099ce">&#9670;&#160;</a></span>parseColor()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -154510,19 +154538,15 @@ template&lt;typename T&gt; </div>
         <tr>
           <td class="memname"><a class="el" href="structMR_1_1Color.html">Color</a> MR::Mcp::parseColor </td>
           <td>(</td>
-          <td class="paramtype">const nlohmann::json &amp;</td>          <td class="paramname"><span class="paramname"><em>j</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
+          <td class="paramtype">const nlohmann::json &amp;</td>          <td class="paramname"><span class="paramname"><em>j</em></span></td><td>)</td>
           <td></td>
-          <td class="paramtype">std::string_view</td>          <td class="paramname"><span class="paramname"><em>field</em></span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
 
-<p><a class="el" href="structMR_1_1Color.html">Color</a> from <span class="tt">[r, g, b]</span> or <span class="tt">[r, g, b, a]</span> floats in [0, 1]. </p>
+<p><a class="el" href="structMR_1_1Color.html">Color</a> from <span class="tt">[r, g, b]</span> or <span class="tt">[r, g, b, a]</span> floats in [0, 1], already checked against <span class="tt">colorSchema</span> </p>
 
 </div>
 </div>
@@ -170752,7 +170776,7 @@ template&lt;typename Policy&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRCommandLoop_8h.html">MRViewer/MRCommandLoop.h</a>&gt;</code></p>
-<p>If caller thread is main - instantly run command, otherwise add command to the end of loop with <a class="el" href="#ga2e4318196fd48b27b617c07eb35bbe39" title="Specify execution in specific time of application start.">StartPosition</a> state = StartPosition::AfterSplash and blocks caller thread until command is done throws std::runtime_error if no loop can ever run the command: the queue is closed, it was never started, or removeCommands dropped the command while the caller was waiting; an exception thrown by func itself propagates to the caller as well; call it only where an exception is already the error channel - python bindings and MCP tools - and not from other C++ code, which must be exception-free: use appendCommand there if <span class="tt">startTimeout</span> is given and the main thread does not start the command within it (e.g. it is busy with a long computation), the command is dropped without being executed and <a class="el" href="structMR_1_1CommandLoop_1_1StartTimeout.html" title="thrown by runCommandFromGUIThread if the main thread did not start the command within startTimeout">StartTimeout</a> is thrown; a command that has started is always waited for </p>
+<p>If caller thread is main - instantly run command, otherwise add command to the end of loop with <a class="el" href="#ga2e4318196fd48b27b617c07eb35bbe39" title="Specify execution in specific time of application start.">StartPosition</a> state = StartPosition::AfterSplash and blocks caller thread until command is done throws std::runtime_error if no loop can ever run the command: the queue is closed, it was never started, or removeCommands dropped the command while the caller was waiting; an exception thrown by func itself propagates to the caller as well; call it only where an exception is already the error channel - python bindings - and not from other C++ code, which must be exception-free: use appendCommand or tryRunCommandFromGUIThread there if <span class="tt">startTimeout</span> is given and the main thread does not start the command within it (e.g. it is busy with a long computation), the command is dropped without being executed and <a class="el" href="structMR_1_1CommandLoop_1_1StartTimeout.html" title="thrown by runCommandFromGUIThread if the main thread did not start the command within startTimeout">StartTimeout</a> is thrown; a command that has started is always waited for </p>
 
 </div>
 </div>
@@ -170776,24 +170800,64 @@ template&lt;typename Policy&gt; </div>
 
 </div>
 </div>
-<a id="ga9d5f4675fabeeb144896590b3d8b309b" name="ga9d5f4675fabeeb144896590b3d8b309b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga9d5f4675fabeeb144896590b3d8b309b">&#9670;&#160;</a></span>runOnMainThread()</h2>
+<a id="gab51376294c45f26b3ed1e071f39b355a" name="gab51376294c45f26b3ed1e071f39b355a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gab51376294c45f26b3ed1e071f39b355a">&#9670;&#160;</a></span>runOnMainThread() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">void MR::Mcp::runOnMainThread </td>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::Mcp::runOnMainThread </td>
           <td>(</td>
           <td class="paramtype">const std::function&lt; void()&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>func</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
 
-<p><span class="tt"><a class="el" href="#ga202b8c94e30555c39d1b5ce85573b7cd">CommandLoop::runCommandFromGUIThread</a></span>, but throws <span class="tt">busyError</span> if the main thread does not start <span class="tt">func</span> in time </p>
+<p>Runs <span class="tt">func</span> on the main thread and waits for it; returns <span class="tt">busyError</span> if the main thread does not start <span class="tt">func</span> in time, or an error if it never will. </p>
+
+</div>
+</div>
+<a id="ga86e18228b5034b64704d83cdd1307c11" name="ga86e18228b5034b64704d83cdd1307c11"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga86e18228b5034b64704d83cdd1307c11">&#9670;&#160;</a></span>runOnMainThread() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;typename F&gt; <br />
+requires ( !std::is_void_v&lt;std::invoke_result_t&lt;F&amp;&gt;&gt; )</div>
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::invoke_result_t&lt; F &amp; &gt; MR::Mcp::runOnMainThread </td>
+          <td>(</td>
+          <td class="paramtype">F &amp;&amp;</td>          <td class="paramname"><span class="paramname"><em>func</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
+
+<p>Same for a function returning <span class="tt"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;T&gt;</span>: returns its result. </p>
 
 </div>
 </div>
@@ -190467,7 +190531,7 @@ template&lt;typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRCommandLoop_8h.html">MRViewer/MRCommandLoop.h</a>&gt;</code></p>
-<p>Push a handful of empty commands onto the main thread so the <a class="el" href="classMR_1_1Viewer.html" title="GLFW-based mesh viewer.">Viewer</a> advances a few frames, ensuring any <a class="el" href="namespaceMR_1_1UI.html">UI</a> state touched by a recent input (click, write, transform) is reflected before the caller's next observation. throws like runCommandFromGUIThread, so it has the same callers-only-from-python-and-MCP restriction </p>
+<p>Push a handful of empty commands onto the main thread so the <a class="el" href="classMR_1_1Viewer.html" title="GLFW-based mesh viewer.">Viewer</a> advances a few frames, ensuring any <a class="el" href="namespaceMR_1_1UI.html">UI</a> state touched by a recent input (click, write, transform) is reflected before the caller's next observation. throws like runCommandFromGUIThread, so it has the same callers-only-from-python restriction </p>
 
 </div>
 </div>
@@ -203420,6 +203484,38 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
+<a id="ga3c1b91b5f259228f15edde78702d614f" name="ga3c1b91b5f259228f15edde78702d614f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga3c1b91b5f259228f15edde78702d614f">&#9670;&#160;</a></span>tryRunCommandFromGUIThread()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; bool &gt; MR::CommandLoop::tryRunCommandFromGUIThread </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ga517bdd4c876165f0896a0780d5fea918">CommandFunc</a></td>          <td class="paramname"><span class="paramname"><em>func</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::optional&lt; std::chrono::milliseconds &gt;</td>          <td class="paramname"><span class="paramname"><em>startTimeout</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCommandLoop_8h.html">MRViewer/MRCommandLoop.h</a>&gt;</code></p>
+<p>same as runCommandFromGUIThread, but returns an error if no loop can ever run the command, and false if the command was dropped because of <span class="tt">startTimeout</span>, otherwise true; only an exception thrown by func itself propagates to the caller </p>
+
+</div>
+</div>
 <a id="gaf2e451f66768e75a4ab84408ab78c4ad" name="gaf2e451f66768e75a4ab84408ab78c4ad"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaf2e451f66768e75a4ab84408ab78c4ad">&#9670;&#160;</a></span>tubeCenter()</h2>
 
@@ -212098,8 +212194,8 @@ template&lt;typename Accessor&gt; </div>
 
 </div>
 </div>
-<a id="ga8c36495d12711da5bff2929013da4609" name="ga8c36495d12711da5bff2929013da4609"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga8c36495d12711da5bff2929013da4609">&#9670;&#160;</a></span>waitFramesAfterInput()</h2>
+<a id="gac6d3d60e780c1c9f7b0dd0a7e111c2bb" name="gac6d3d60e780c1c9f7b0dd0a7e111c2bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac6d3d60e780c1c9f7b0dd0a7e111c2bb">&#9670;&#160;</a></span>waitFramesAfterInput()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -212108,9 +212204,9 @@ template&lt;typename Accessor&gt; </div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">std::string MR::Mcp::waitFramesAfterInput </td>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt; MR::Mcp::waitFramesAfterInput </td>
           <td>(</td>
-          <td class="paramtype">const std::function&lt; void()&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>after</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span></td><td>)</td>
+          <td class="paramtype">const std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;()&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>after</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -212122,7 +212218,7 @@ template&lt;typename Accessor&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
-<p><span class="tt">skipFramesAfterInput</span>, then <span class="tt">after</span> on the main thread, limited to <span class="tt">cMainThreadTimeout</span> in total; returns a message for the agent if the main thread is still busy, likely with the action the input started (then <span class="tt">after</span> did not run); a tool whose input cannot start a long action may ignore it, the next call reports it </p>
+<p><span class="tt">skipFramesAfterInput</span>, then <span class="tt">after</span> on the main thread, limited to <span class="tt">cMainThreadTimeout</span> in total; returns the error of <span class="tt">after</span> or of a closed command loop, or a message for the agent if the main thread is still busy, likely with the action the input started (then <span class="tt">after</span> did not run); a tool whose input cannot start a long action may ignore this message, the next call reports it </p>
 
 </div>
 </div>

@@ -226,8 +226,6 @@ var NAVTREEINDEX9 =
 "classMR_1_1McpGateway_1_1MLClientTransport.html#a6c89cad315ae3de8b616f8d6fbcdecd9":[9,0,2,0,1,11,1,1],
 "classMR_1_1Mcp_1_1Server.html":[9,0,1,0,1,23,1],
 "classMR_1_1Mcp_1_1Server.html":[9,0,2,0,1,10,1],
-"classMR_1_1Mcp_1_1Server.html#a164bc1306aece3be615549925d7c373e":[9,0,1,0,1,23,1,1],
-"classMR_1_1Mcp_1_1Server.html#a164bc1306aece3be615549925d7c373e":[9,0,2,0,1,10,1,1],
 "classMR_1_1Mcp_1_1Server.html#a17c0242b9a833aef01dec598dde22eb1":[9,0,1,0,1,23,1,15],
 "classMR_1_1Mcp_1_1Server.html#a17c0242b9a833aef01dec598dde22eb1":[9,0,2,0,1,10,1,15],
 "classMR_1_1Mcp_1_1Server.html#a2f9caba495b9ba403409681a6d39c602":[9,0,1,0,1,23,1,2],
@@ -249,5 +247,7 @@ var NAVTREEINDEX9 =
 "classMR_1_1Mcp_1_1Server.html#a98e9d555abfbdb83fb91ce4357b6c084":[9,0,1,0,1,23,1,11],
 "classMR_1_1Mcp_1_1Server.html#a98e9d555abfbdb83fb91ce4357b6c084":[9,0,2,0,1,10,1,11],
 "classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,1,0,1,23,1,8],
-"classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,2,0,1,10,1,8]
+"classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,2,0,1,10,1,8],
+"classMR_1_1Mcp_1_1Server.html#ae5d04d481b1f8b3feae40dcb77aacebb":[9,0,1,0,1,23,1,1],
+"classMR_1_1Mcp_1_1Server.html#ae5d04d481b1f8b3feae40dcb77aacebb":[9,0,2,0,1,10,1,1]
 };
