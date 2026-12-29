@@ -491,6 +491,8 @@ var __all_8d_8mts =
     [ "FindDisorientationParams", "classFindDisorientationParams.html", "classFindDisorientationParams" ],
     [ "FixCreasesParams", "classFixCreasesParams.html", "classFixCreasesParams" ],
     [ "FixMeshDegeneraciesParams", "classFixMeshDegeneraciesParams.html", "classFixMeshDegeneraciesParams" ],
+    [ "TinyDegeneraciesResult", "classTinyDegeneraciesResult.html", "classTinyDegeneraciesResult" ],
+    [ "TinyDegeneraciesSettings", "classTinyDegeneraciesSettings.html", "classTinyDegeneraciesSettings" ],
     [ "NoInit", "classNoInit.html", "classNoInit" ],
     [ "Line3Mesh_double", "classLine3Mesh__double.html", "classLine3Mesh__double" ],
     [ "Line3Mesh_float", "classLine3Mesh__float.html", "classLine3Mesh__float" ],
@@ -1097,6 +1099,7 @@ var __all_8d_8mts =
     [ "std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref", "classstd__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref.html", "classstd__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref" ],
     [ "std_function_bool_from_MR_FaceId", "classstd__function__bool__from__MR__FaceId.html", "classstd__function__bool__from__MR__FaceId" ],
     [ "std_function_bool_from_MR_FaceId_MR_FaceId", "classstd__function__bool__from__MR__FaceId__MR__FaceId.html", "classstd__function__bool__from__MR__FaceId__MR__FaceId" ],
+    [ "std_function_bool_from_MR_UndirectedEdgeId", "classstd__function__bool__from__MR__UndirectedEdgeId.html", "classstd__function__bool__from__MR__UndirectedEdgeId" ],
     [ "std_function_bool_from_MR_VertId", "classstd__function__bool__from__MR__VertId.html", "classstd__function__bool__from__MR__VertId" ],
     [ "std_function_bool_from_MR_VertId_MR_VertId_MR_VertId_MR_VertId_MR_VertId", "classstd__function__bool__from__MR__VertId__MR__VertId__MR__VertId__MR__VertId__MR__VertId.html", "classstd__function__bool__from__MR__VertId__MR__VertId__MR__VertId__MR__VertId__MR__VertId" ],
     [ "std_function_bool_from_const_MR_MeshIntersectionResult_ref", "classstd__function__bool__from__const__MR__MeshIntersectionResult__ref.html", "classstd__function__bool__from__const__MR__MeshIntersectionResult__ref" ],
@@ -1144,6 +1147,7 @@ var __all_8d_8mts =
     [ "std_function_void_from_MR_ObjId_MR_MeshOrPoints_ProjectionResult", "classstd__function__void__from__MR__ObjId__MR__MeshOrPoints__ProjectionResult.html", "classstd__function__void__from__MR__ObjId__MR__MeshOrPoints__ProjectionResult" ],
     [ "std_function_void_from_MR_SceneLoad_Result", "classstd__function__void__from__MR__SceneLoad__Result.html", "classstd__function__void__from__MR__SceneLoad__Result" ],
     [ "std_function_void_from_MR_SignDetectionMode", "classstd__function__void__from__MR__SignDetectionMode.html", "classstd__function__void__from__MR__SignDetectionMode" ],
+    [ "std_function_void_from_MR_UndirectedEdgeId", "classstd__function__void__from__MR__UndirectedEdgeId.html", "classstd__function__void__from__MR__UndirectedEdgeId" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector2f_ref_float", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float.html", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector2f__ref__float" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_const_MR_Vector3f_ref_float", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float.html", "classstd__function__void__from__MR__UndirectedEdgeId__const__MR__Vector3f__ref__float" ],
     [ "std_function_void_from_MR_UndirectedEdgeId_float_ref_MR_Vector2f_ref", "classstd__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref.html", "classstd__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector2f__ref" ],
@@ -1748,6 +1752,11 @@ var __all_8d_8mts =
       [ "A", "__all_8d_8mts.html#a446e4f3f3606cac9ec75f0efa1f7a013a3b98e2dffc6cb06a89dcb0d5c60a0206", null ],
       [ "B", "__all_8d_8mts.html#a446e4f3f3606cac9ec75f0efa1f7a013a9d3d9048db16a7eee539e93e3618cbe7", null ],
       [ "C", "__all_8d_8mts.html#a446e4f3f3606cac9ec75f0efa1f7a013a739ce3f516592d245d16fd8a3893472c", null ]
+    ] ],
+    [ "CollapsePosition", "__all_8d_8mts.html#a2a121e7314cf5d2e504819439d97ce5e", [
+      [ "Optimized", "__all_8d_8mts.html#a2a121e7314cf5d2e504819439d97ce5ea57c993dd62b3ad358ae13896ceb994e3", null ],
+      [ "BetterEnd", "__all_8d_8mts.html#a2a121e7314cf5d2e504819439d97ce5ea28597d0b6e695dd0a732395bbb1f1bda", null ],
+      [ "AnyEnd", "__all_8d_8mts.html#a2a121e7314cf5d2e504819439d97ce5ea357b31371b87e8e64ad3c1ef17fea47b", null ]
     ] ],
     [ "ColoringType", "__all_8d_8mts.html#a8f0d69fe9657cb8a38592001e3132a98", [
       [ "SolidColor", "__all_8d_8mts.html#a8f0d69fe9657cb8a38592001e3132a98a419f856c47a9a85fca6327833e2d6a5c", null ],
@@ -3142,6 +3151,7 @@ var __all_8d_8mts =
     [ "eliminateDegree3Vertices", "__all_8d_8mts.html#a2711f71eacddb4b45de9c645a6ee7fcb", null ],
     [ "eliminateDoubleTris", "__all_8d_8mts.html#a1a117047e188bc2b7a999c0d467a4f4a", null ],
     [ "eliminateDoubleTrisAround", "__all_8d_8mts.html#a744289f46f180d00f410c5f09b97b774", null ],
+    [ "eliminateTinyDegeneracies", "__all_8d_8mts.html#ad1ee4743d2ffb7641a7ef273f1f6b953", null ],
     [ "eliminateTunnels_3", "__all_8d_8mts.html#a9910bb89f31d1edd6c4133db7927d6f6", null ],
     [ "eliminateTunnels_4", "__all_8d_8mts.html#a2c777b8e16576099f50e1efdd724839f", null ],
     [ "embedStructureToTerrain", "__all_8d_8mts.html#ae37393b1dfcf3949ec1afe6946224807", null ],

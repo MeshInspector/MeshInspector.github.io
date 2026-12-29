@@ -1017,6 +1017,8 @@ var namespaceMR =
     [ "TiffSaveSettings", "structMR_1_1TiffSaveSettings.html", "structMR_1_1TiffSaveSettings" ],
     [ "Timer", "classMR_1_1Timer.html", "classMR_1_1Timer" ],
     [ "TimeRecord", "structMR_1_1TimeRecord.html", "structMR_1_1TimeRecord" ],
+    [ "TinyDegeneraciesResult", "structMR_1_1TinyDegeneraciesResult.html", "structMR_1_1TinyDegeneraciesResult" ],
+    [ "TinyDegeneraciesSettings", "structMR_1_1TinyDegeneraciesSettings.html", "structMR_1_1TinyDegeneraciesSettings" ],
     [ "Toolbar", "classMR_1_1Toolbar.html", "classMR_1_1Toolbar" ],
     [ "ToolPathParams", "structMR_1_1ToolPathParams.html", "structMR_1_1ToolPathParams" ],
     [ "ToolPathResult", "structMR_1_1ToolPathResult.html", "structMR_1_1ToolPathResult" ],
@@ -1425,6 +1427,11 @@ var namespaceMR =
     [ "BypassDirection", "group__GeneralGroup.html#ga496117b22a6f09546f0037fb4b5d43aa", [
       [ "Clockwise", "group__GeneralGroup.html#gga496117b22a6f09546f0037fb4b5d43aaaba360a794737bcc8657a5b6e870d7ba8", null ],
       [ "CounterClockwise", "group__GeneralGroup.html#gga496117b22a6f09546f0037fb4b5d43aaa8f23635f9ec49db2161fc5cddf033a79", null ]
+    ] ],
+    [ "CollapsePosition", "group__DecimateGroup.html#gac3ceaa7d498b3ae9085fb5b15a81a454", [
+      [ "Optimized", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04", null ],
+      [ "BetterEnd", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6f1a40c4c72e69354f08b737a4cf44ce", null ],
+      [ "AnyEnd", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6", null ]
     ] ],
     [ "ColoringType", "group__GeneralGroup.html#ga270a25a8ef13e07e59e7070834efc33f", [
       [ "SolidColor", "group__GeneralGroup.html#gga270a25a8ef13e07e59e7070834efc33fa63af9903673bdc27b881a7444b1f9854", null ],
@@ -2447,6 +2454,7 @@ var namespaceMR =
     [ "eliminateDegree3Vertices", "group__MeshFixerGroup.html#ga0092e601fb2bbe0c8035549ad3395862", null ],
     [ "eliminateDoubleTris", "group__MeshFixerGroup.html#ga2efe74b04e0157fc5b8e2ff37cb1f757", null ],
     [ "eliminateDoubleTrisAround", "group__MeshFixerGroup.html#gae137c5e3de8e28fc5ff47caee9632c41", null ],
+    [ "eliminateTinyDegeneracies", "group__MeshFixerGroup.html#ga9b566002f3fdcb74f8a11377ea5a951b", null ],
     [ "eliminateTunnels", "group__TunnelDetectorGroup.html#ga80214bb4772aca4e0dc6687b96d56758", null ],
     [ "eliminateTunnels", "group__TunnelDetectorGroup.html#ga7149b047e2243e29ce78bff353b75189", null ],
     [ "embedStructureToTerrain", "group__GeneralGroup.html#ga69cec6f928a8d5e51752ad80d4b57a6b", null ],

@@ -17,6 +17,18 @@ var group__MeshFixerGroup =
       [ "stabilizer", "structMR_1_1FixMeshDegeneraciesParams.html#adbf34724488c4de119231db46448de01", null ],
       [ "tinyEdgeLength", "structMR_1_1FixMeshDegeneraciesParams.html#a7fb7943cde7ab98ddfd5ffe1d1f4170e", null ]
     ] ],
+    [ "MR::TinyDegeneraciesSettings", "structMR_1_1TinyDegeneraciesSettings.html", [
+      [ "maxEdgeLen", "structMR_1_1TinyDegeneraciesSettings.html#a2f2949e34646f873ea3789e20429d514", null ],
+      [ "maxNeedleHeight", "structMR_1_1TinyDegeneraciesSettings.html#a037486a34ce6763a508cf01b1badaaca", null ],
+      [ "notFlippable", "structMR_1_1TinyDegeneraciesSettings.html#a6c336a9349de04ba2755e1e409256e41", null ],
+      [ "region", "structMR_1_1TinyDegeneraciesSettings.html#a72ae84d3a410612f7f8a12db1ab9a30c", null ]
+    ] ],
+    [ "MR::TinyDegeneraciesResult", "structMR_1_1TinyDegeneraciesResult.html", [
+      [ "changed", "structMR_1_1TinyDegeneraciesResult.html#a79658cbc554a03fbc7ffa9a9c732e15c", null ],
+      [ "edgeMap", "structMR_1_1TinyDegeneraciesResult.html#ab8bee560efc5eb490d6bec6dde35768b", null ],
+      [ "faceMap", "structMR_1_1TinyDegeneraciesResult.html#a27bbd85043c5908a0f917a44aa0f731e", null ],
+      [ "vertMap", "structMR_1_1TinyDegeneraciesResult.html#a819a05d9ecd06baf60c5231356ca6d40", null ]
+    ] ],
     [ "MR::FixCreasesParams", "structMR_1_1FixCreasesParams.html", [
       [ "creaseAngle", "structMR_1_1FixCreasesParams.html#a6921929310773c0b26398debbe0ee1f7", null ],
       [ "criticalTriAspectRatio", "structMR_1_1FixCreasesParams.html#a279d3fb54a0fb0946a220b96b62e06cc", null ],
@@ -40,6 +52,7 @@ var group__MeshFixerGroup =
     [ "MR::eliminateDegree3Vertices", "group__MeshFixerGroup.html#ga0092e601fb2bbe0c8035549ad3395862", null ],
     [ "MR::eliminateDoubleTris", "group__MeshFixerGroup.html#ga2efe74b04e0157fc5b8e2ff37cb1f757", null ],
     [ "MR::eliminateDoubleTrisAround", "group__MeshFixerGroup.html#gae137c5e3de8e28fc5ff47caee9632c41", null ],
+    [ "MR::eliminateTinyDegeneracies", "group__MeshFixerGroup.html#ga9b566002f3fdcb74f8a11377ea5a951b", null ],
     [ "MR::findDegenerateFaces", "group__MeshFixerGroup.html#gafd47b9faed25bf5ffcb8a57264c890b1", null ],
     [ "MR::findDisorientedFaces", "group__MeshFixerGroup.html#ga0cfc3535cc2f563e521b206c694169cd", null ],
     [ "MR::findHoleComplicatingFaces", "group__MeshFixerGroup.html#gafd82e42a7f55fb987e177185b62155a8", null ],

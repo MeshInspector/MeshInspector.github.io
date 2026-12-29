@@ -186,9 +186,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4ddee3072e7c80da7b5e69cace0e3338" id="r_a4ddee3072e7c80da7b5e69cace0e3338"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ddee3072e7c80da7b5e69cace0e3338">angle_weighted_dist_to_plane</a> () const -&gt; &amp;bool</td></tr>
 <tr class="memitem:a16d541687503b4c75381ab1f40b49f16" id="r_a16d541687503b4c75381ab1f40b49f16"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16d541687503b4c75381ab1f40b49f16">angle_weighted_dist_to_plane_mut</a> () -&gt; &amp;mut bool</td></tr>
 <tr class="memitem:a6d4c3a9e65fd5c1edde381d64a05c98d" id="r_a6d4c3a9e65fd5c1edde381d64a05c98d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d4c3a9e65fd5c1edde381d64a05c98d">set_angle_weighted_dist_to_plane</a> (value:bool)</td></tr>
-<tr class="memitem:a423eb6bdf620ee7a4c1cc11e6b26625e" id="r_a423eb6bdf620ee7a4c1cc11e6b26625e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a423eb6bdf620ee7a4c1cc11e6b26625e">optimize_vertex_pos</a> () const -&gt; &amp;bool</td></tr>
-<tr class="memitem:aff3b41e4cb0e8ced8ce9a9573ee0fc86" id="r_aff3b41e4cb0e8ced8ce9a9573ee0fc86"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aff3b41e4cb0e8ced8ce9a9573ee0fc86">optimize_vertex_pos_mut</a> () -&gt; &amp;mut bool</td></tr>
-<tr class="memitem:aab6c3d6e0323646de829925eb39aa30c" id="r_aab6c3d6e0323646de829925eb39aa30c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab6c3d6e0323646de829925eb39aa30c">set_optimize_vertex_pos</a> (value:bool)</td></tr>
+<tr class="memitem:aa3310301dcae7741f53b15d9cae0ba49" id="r_aa3310301dcae7741f53b15d9cae0ba49"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa3310301dcae7741f53b15d9cae0ba49">collapse_position</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1CollapsePosition.html">meshlib::CollapsePosition</a></td></tr>
+<tr class="memitem:a5db2d8262d07856faf2bc9a28af6330e" id="r_a5db2d8262d07856faf2bc9a28af6330e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5db2d8262d07856faf2bc9a28af6330e">collapse_position_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1CollapsePosition.html">meshlib::CollapsePosition</a></td></tr>
+<tr class="memitem:a28bad8c7a52bd3ff7abcb1c0d14bde71" id="r_a28bad8c7a52bd3ff7abcb1c0d14bde71"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28bad8c7a52bd3ff7abcb1c0d14bde71">set_collapse_position</a> (value:meshlib::CollapsePosition)</td></tr>
 <tr class="memitem:a4ccdca9db4ea906e8ad967f67b6a2d3a" id="r_a4ccdca9db4ea906e8ad967f67b6a2d3a"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4ccdca9db4ea906e8ad967f67b6a2d3a">max_deleted_vertices</a> () const -&gt; &amp;core::ffi::c_int</td></tr>
 <tr class="memitem:a1440429189ca781dc98126f46970980b" id="r_a1440429189ca781dc98126f46970980b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1440429189ca781dc98126f46970980b">max_deleted_vertices_mut</a> () -&gt; &amp;mut core::ffi::c_int</td></tr>
 <tr class="memitem:ab3c3ec00b30fd4906f481b10aaa5538a" id="r_ab3c3ec00b30fd4906f481b10aaa5538a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab3c3ec00b30fd4906f481b10aaa5538a">set_max_deleted_vertices</a> (value:core::ffi::c_int)</td></tr>
@@ -240,12 +240,18 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a5921d3351c4f37c874666791b058bfab" id="r_a5921d3351c4f37c874666791b058bfab"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5921d3351c4f37c874666791b058bfab">on_edge_del</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__EdgeId__MR__EdgeId.html">meshlib::std_function_void_from_MR_EdgeId_MR_EdgeId</a></td></tr>
 <tr class="memitem:a35b998dcd46f1905fb08af63f1e7ea47" id="r_a35b998dcd46f1905fb08af63f1e7ea47"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35b998dcd46f1905fb08af63f1e7ea47">on_edge_del_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1std__function__void__from__MR__EdgeId__MR__EdgeId.html">meshlib::std_function_void_from_MR_EdgeId_MR_EdgeId</a></td></tr>
 <tr class="memitem:aa91e3b123236bd8c5e0d598c275cb799" id="r_aa91e3b123236bd8c5e0d598c275cb799"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa91e3b123236bd8c5e0d598c275cb799">set_on_edge_del</a> (value:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__EdgeId__MR__EdgeId.html">meshlib::std_function_void_from_MR_EdgeId_MR_EdgeId</a>)</td></tr>
+<tr class="memitem:aa385746fa5ebfc9757322a24680f9e97" id="r_aa385746fa5ebfc9757322a24680f9e97"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa385746fa5ebfc9757322a24680f9e97">can_flip</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a></td></tr>
+<tr class="memitem:abec3d43c94ed8b5801c8ac39e9600839" id="r_abec3d43c94ed8b5801c8ac39e9600839"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abec3d43c94ed8b5801c8ac39e9600839">can_flip_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a></td></tr>
+<tr class="memitem:abb0b31066e382d456e78b4156b881f1d" id="r_abb0b31066e382d456e78b4156b881f1d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb0b31066e382d456e78b4156b881f1d">set_can_flip</a> (value:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a>)</td></tr>
+<tr class="memitem:af195720664c27a584c10696665343e9b" id="r_af195720664c27a584c10696665343e9b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af195720664c27a584c10696665343e9b">pre_flip</a> () const -&gt; &amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a></td></tr>
+<tr class="memitem:aaea99af215fbf5b232fd58353fe43ded" id="r_aaea99af215fbf5b232fd58353fe43ded"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaea99af215fbf5b232fd58353fe43ded">pre_flip_mut</a> () -&gt; &amp;mut <a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a></td></tr>
+<tr class="memitem:aad2cdcbae628a1f0591e97273984e9ed" id="r_aad2cdcbae628a1f0591e97273984e9ed"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aad2cdcbae628a1f0591e97273984e9ed">set_pre_flip</a> (value:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a>)</td></tr>
 <tr class="memitem:a6a953385f7104ce060bceb698eb65f4e" id="r_a6a953385f7104ce060bceb698eb65f4e"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a953385f7104ce060bceb698eb65f4e">vert_forms</a> () const -&gt; *const *mut meshlib::ffi::MR_Vector_MR_QuadraticForm3f_MR_VertId</td></tr>
-<tr class="memdesc:a6a953385f7104ce060bceb698eb65f4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result.  <br /></td></tr>
+<tr class="memdesc:a6a953385f7104ce060bceb698eb65f4e"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="structmeshlib_1_1CollapsePosition.html#abd698dcd1cbb91adf90b58f4ff1a2962" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="structmeshlib_1_1CollapsePosition.html#ae8e2bb41b4300e40ca85e8a8121a7e73">CollapsePosition::AnyEnd</a>.  <br /></td></tr>
 <tr class="memitem:afa26b77e6eb64a03e5524deb9bfce56d" id="r_afa26b77e6eb64a03e5524deb9bfce56d"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa26b77e6eb64a03e5524deb9bfce56d">vert_forms_mut</a> () -&gt; *mut *mut meshlib::ffi::MR_Vector_MR_QuadraticForm3f_MR_VertId</td></tr>
-<tr class="memdesc:afa26b77e6eb64a03e5524deb9bfce56d"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result.  <br /></td></tr>
+<tr class="memdesc:afa26b77e6eb64a03e5524deb9bfce56d"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="structmeshlib_1_1CollapsePosition.html#abd698dcd1cbb91adf90b58f4ff1a2962" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="structmeshlib_1_1CollapsePosition.html#ae8e2bb41b4300e40ca85e8a8121a7e73">CollapsePosition::AnyEnd</a>.  <br /></td></tr>
 <tr class="memitem:a2f8834a47e90188186186b811485570d" id="r_a2f8834a47e90188186186b811485570d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f8834a47e90188186186b811485570d">set_vert_forms</a> (value:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Vector__MR__QuadraticForm3f__MR__VertId.html">meshlib::Vector_MR_QuadraticForm3f_MR_VertId</a> &gt;)</td></tr>
-<tr class="memdesc:a2f8834a47e90188186186b811485570d"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result.  <br /></td></tr>
+<tr class="memdesc:a2f8834a47e90188186186b811485570d"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="structmeshlib_1_1CollapsePosition.html#abd698dcd1cbb91adf90b58f4ff1a2962" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="structmeshlib_1_1CollapsePosition.html#ae8e2bb41b4300e40ca85e8a8121a7e73">CollapsePosition::AnyEnd</a>.  <br /></td></tr>
 <tr class="memitem:a5b07254dcd5054167142d52f12be94df" id="r_a5b07254dcd5054167142d52f12be94df"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5b07254dcd5054167142d52f12be94df">pack_mesh</a> () const -&gt; &amp;bool</td></tr>
 <tr class="memitem:a16e205debf9f42ae5bc395d6ac714eda" id="r_a16e205debf9f42ae5bc395d6ac714eda"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a16e205debf9f42ae5bc395d6ac714eda">pack_mesh_mut</a> () -&gt; &amp;mut bool</td></tr>
 <tr class="memitem:a84817299b31d39a929a8a4bd4ff59661" id="r_a84817299b31d39a929a8a4bd4ff59661"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a84817299b31d39a929a8a4bd4ff59661">set_pack_mesh</a> (value:bool)</td></tr>
@@ -271,7 +277,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a58ec7af1aaeb89e7480d7d0115d8acc8" id="r_a58ec7af1aaeb89e7480d7d0115d8acc8"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58ec7af1aaeb89e7480d7d0115d8acc8">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DecimateSettings.html">meshlib::DecimateSettings</a> &gt;</td></tr>
-<tr class="memitem:aa65089065d636a46d8111853178f92da" id="r_aa65089065d636a46d8111853178f92da"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa65089065d636a46d8111853178f92da">construct_from</a> (strategy:meshlib::DecimateStrategy, maxError:f32, maxCollapsibleEdgeLen:f32, maxEdgeLenAfterCollapse:f32, maxBdShift:f32, maxTriangleAspectRatio:f32, criticalTriAspectRatio:f32, preventNormalFlips:bool, tinyEdgeLength:f32, stabilizer:f32, angleWeightedDistToPlane:bool, optimizeVertexPos:bool, maxDeletedVertices:core::ffi::c_int, maxDeletedFaces:core::ffi::c_int, region:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a> &gt;, notFlippable:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;, collapseNearNotFlippable:bool, edgesToCollapse:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;, twinMap:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__UndirectedEdgeId__MR__UndirectedEdgeId__phae62fe71b06411b83cce332cc640c888.html">meshlib::phmap::phmap_flat_hash_map_MR_UndirectedEdgeId_MR_UndirectedEdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_UndirectedEdgeId</a> &gt;, touchNearBdEdges:bool, touchBdVerts:bool, bdVerts:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a> &gt;, regionEdges:Option&lt;&amp;<a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;, maxAngleChange:f32, preCollapse:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref.html">meshlib::std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref</a>, adjustCollapse:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref.html">meshlib::std_function_void_from_MR_UndirectedEdgeId_float_ref_MR_Vector3f_ref</a>, onEdgeDel:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__EdgeId__MR__EdgeId.html">meshlib::std_function_void_from_MR_EdgeId_MR_EdgeId</a>, vertForms:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Vector__MR__QuadraticForm3f__MR__VertId.html">meshlib::Vector_MR_QuadraticForm3f_MR_VertId</a> &gt;, packMesh:bool, progressCallback:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>, subdivideParts:core::ffi::c_int, partsMode:meshlib::DecimatePartsMode, decimateBetweenParts:bool, partFaces:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__MR__FaceBitSet.html">meshlib::std_vector_MR_FaceBitSet</a> &gt;, minFacesInPart:core::ffi::c_int) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DecimateSettings.html">meshlib::DecimateSettings</a> &gt;</td></tr>
+<tr class="memitem:aab4b765243727973b663e8cca5990c82" id="r_aab4b765243727973b663e8cca5990c82"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aab4b765243727973b663e8cca5990c82">construct_from</a> (strategy:meshlib::DecimateStrategy, maxError:f32, maxCollapsibleEdgeLen:f32, maxEdgeLenAfterCollapse:f32, maxBdShift:f32, maxTriangleAspectRatio:f32, criticalTriAspectRatio:f32, preventNormalFlips:bool, tinyEdgeLength:f32, stabilizer:f32, angleWeightedDistToPlane:bool, collapsePosition:meshlib::CollapsePosition, maxDeletedVertices:core::ffi::c_int, maxDeletedFaces:core::ffi::c_int, region:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a> &gt;, notFlippable:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;, collapseNearNotFlippable:bool, edgesToCollapse:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;, twinMap:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1phmap_1_1phmap__flat__hash__map__MR__UndirectedEdgeId__MR__UndirectedEdgeId__phae62fe71b06411b83cce332cc640c888.html">meshlib::phmap::phmap_flat_hash_map_MR_UndirectedEdgeId_MR_UndirectedEdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_UndirectedEdgeId</a> &gt;, touchNearBdEdges:bool, touchBdVerts:bool, bdVerts:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1VertBitSet.html">meshlib::VertBitSet</a> &gt;, regionEdges:Option&lt;&amp;<a class="el" href="structmeshlib_1_1UndirectedEdgeBitSet.html">meshlib::UndirectedEdgeBitSet</a> &gt;, maxAngleChange:f32, preCollapse:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref.html">meshlib::std_function_bool_from_MR_EdgeId_const_MR_Vector3f_ref</a>, adjustCollapse:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId__float__ref__MR__Vector3f__ref.html">meshlib::std_function_void_from_MR_UndirectedEdgeId_float_ref_MR_Vector3f_ref</a>, onEdgeDel:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__EdgeId__MR__EdgeId.html">meshlib::std_function_void_from_MR_EdgeId_MR_EdgeId</a>, canFlip:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a>, preFlip:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a>, vertForms:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Vector__MR__QuadraticForm3f__MR__VertId.html">meshlib::Vector_MR_QuadraticForm3f_MR_VertId</a> &gt;, packMesh:bool, progressCallback:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>, subdivideParts:core::ffi::c_int, partsMode:meshlib::DecimatePartsMode, decimateBetweenParts:bool, partFaces:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__MR__FaceBitSet.html">meshlib::std_vector_MR_FaceBitSet</a> &gt;, minFacesInPart:core::ffi::c_int) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DecimateSettings.html">meshlib::DecimateSettings</a> &gt;</td></tr>
 <tr class="memitem:a65f4c62717db4120c63839fc13464204" id="r_a65f4c62717db4120c63839fc13464204"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65f4c62717db4120c63839fc13464204">construct_from_another</a> (_other:&amp;<a class="el" href="structmeshlib_1_1DecimateSettings.html">meshlib::DecimateSettings</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1DecimateSettings.html">meshlib::DecimateSettings</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
@@ -418,6 +424,44 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="aa385746fa5ebfc9757322a24680f9e97" name="aa385746fa5ebfc9757322a24680f9e97"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa385746fa5ebfc9757322a24680f9e97">&#9670;&#160;</a></span>can_flip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DecimateSettings::can_flip </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if this function returns false, then the edge is not flipped in the current state of the mesh, but it still can be collapsed; it is called only for the edges satisfying all other conditions of flipping, and can be called many times for each edge; it can be called from many threads in parallel and must be thread-safe; if twinMap is given, then the function must return the same value for both twin edges Returns a pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">canFlip</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_Get_canFlip()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="abec3d43c94ed8b5801c8ac39e9600839" name="abec3d43c94ed8b5801c8ac39e9600839"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abec3d43c94ed8b5801c8ac39e9600839">&#9670;&#160;</a></span>can_flip_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DecimateSettings::can_flip_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if this function returns false, then the edge is not flipped in the current state of the mesh, but it still can be collapsed; it is called only for the edges satisfying all other conditions of flipping, and can be called many times for each edge; it can be called from many threads in parallel and must be thread-safe; if twinMap is given, then the function must return the same value for both twin edges Returns a mutable pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">canFlip</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_GetMutable_canFlip()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
 <a id="adbb489a73abcba7a2d5f472ddf37b638" name="adbb489a73abcba7a2d5f472ddf37b638"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#adbb489a73abcba7a2d5f472ddf37b638">&#9670;&#160;</a></span>collapse_near_not_flippable()</h2>
 
@@ -456,8 +500,46 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aa65089065d636a46d8111853178f92da" name="aa65089065d636a46d8111853178f92da"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa65089065d636a46d8111853178f92da">&#9670;&#160;</a></span>construct_from()</h2>
+<a id="aa3310301dcae7741f53b15d9cae0ba49" name="aa3310301dcae7741f53b15d9cae0ba49"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa3310301dcae7741f53b15d9cae0ba49">&#9670;&#160;</a></span>collapse_position()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DecimateSettings::collapse_position </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;<a class="el" href="structmeshlib_1_1CollapsePosition.html">meshlib::CollapsePosition</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>where the vertex remaining after an edge collapse is located Returns a pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">collapsePosition</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_Get_collapsePosition()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a5db2d8262d07856faf2bc9a28af6330e" name="a5db2d8262d07856faf2bc9a28af6330e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5db2d8262d07856faf2bc9a28af6330e">&#9670;&#160;</a></span>collapse_position_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DecimateSettings::collapse_position_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1CollapsePosition.html">meshlib::CollapsePosition</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>where the vertex remaining after an edge collapse is located Returns a mutable pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">collapsePosition</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_GetMutable_collapsePosition()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aab4b765243727973b663e8cca5990c82" name="aab4b765243727973b663e8cca5990c82"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab4b765243727973b663e8cca5990c82">&#9670;&#160;</a></span>construct_from()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -523,7 +605,7 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">optimizeVertexPos:bool</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+          <td class="paramtype">collapsePosition:meshlib::CollapsePosition</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -603,6 +685,16 @@ Static Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">canFlip:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">preFlip:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">vertForms:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Vector__MR__QuadraticForm3f__MR__VertId.html">meshlib::Vector_MR_QuadraticForm3f_MR_VertId</a> &gt;</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
@@ -648,7 +740,7 @@ Static Public Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 <p>Constructs <span class="tt">MR::DecimateSettings</span> elementwise.</p>
-<p>Calls <span class="tt">MR_DecimateSettings_ConstructFrom()</span>. The reference to the parameter <span class="tt">strategy</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">region</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">notFlippable</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">edgesToCollapse</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">twinMap</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">bdVerts</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">regionEdges</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">preCollapse</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">adjustCollapse</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">onEdgeDel</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">vertForms</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">progressCallback</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">partsMode</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">partFaces</span> might be preserved in the constructed object. </p>
+<p>Calls <span class="tt">MR_DecimateSettings_ConstructFrom()</span>. The reference to the parameter <span class="tt">strategy</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">collapsePosition</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">region</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">notFlippable</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">edgesToCollapse</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">twinMap</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">bdVerts</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">regionEdges</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">preCollapse</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">adjustCollapse</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">onEdgeDel</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">canFlip</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">preFlip</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">vertForms</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">progressCallback</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">partsMode</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">partFaces</span> might be preserved in the constructed object. </p>
 
 </div>
 </div>
@@ -1238,44 +1330,6 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a423eb6bdf620ee7a4c1cc11e6b26625e" name="a423eb6bdf620ee7a4c1cc11e6b26625e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a423eb6bdf620ee7a4c1cc11e6b26625e">&#9670;&#160;</a></span>optimize_vertex_pos()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::DecimateSettings::optimize_vertex_pos </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> const -&gt;  &amp;bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>if true then after each edge collapse the position of remaining vertex is optimized to minimize local shape change, if false then the edge is collapsed in one of its vertices, which keeps its position Returns a pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">optimizeVertexPos</span>.</p>
-<p>Calls <span class="tt">MR_DecimateSettings_Get_optimizeVertexPos()</span>. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
-<a id="aff3b41e4cb0e8ced8ce9a9573ee0fc86" name="aff3b41e4cb0e8ced8ce9a9573ee0fc86"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aff3b41e4cb0e8ced8ce9a9573ee0fc86">&#9670;&#160;</a></span>optimize_vertex_pos_mut()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::DecimateSettings::optimize_vertex_pos_mut </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td> -&gt;  &amp;mut bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>if true then after each edge collapse the position of remaining vertex is optimized to minimize local shape change, if false then the edge is collapsed in one of its vertices, which keeps its position Returns a mutable pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">optimizeVertexPos</span>.</p>
-<p>Calls <span class="tt">MR_DecimateSettings_GetMutable_optimizeVertexPos()</span>. The reference to this object might be preserved as the return value. </p>
-
-</div>
-</div>
 <a id="a5b07254dcd5054167142d52f12be94df" name="a5b07254dcd5054167142d52f12be94df"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a5b07254dcd5054167142d52f12be94df">&#9670;&#160;</a></span>pack_mesh()</h2>
 
@@ -1431,6 +1485,44 @@ Static Public Member Functions</h2></td></tr>
 <p>It receives the edge being collapsed: its destination vertex will disappear, and its origin vertex will get new position (provided as the second argument) after collapse; If the callback returns false, then the collapse is prohibited</p>
 <p>Returns a mutable pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">preCollapse</span>.</p>
 <p>Calls <span class="tt">MR_DecimateSettings_GetMutable_preCollapse()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="af195720664c27a584c10696665343e9b" name="af195720664c27a584c10696665343e9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af195720664c27a584c10696665343e9b">&#9670;&#160;</a></span>pre_flip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DecimateSettings::pre_flip </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>this function is called immediately before each flip of an edge, when its left and right triangles are not changed yet; the flip keeps the ids of the edge and of both triangles; if twinMap is given, then the function is called for both twin edges; if subdivideParts &gt; 1, then it can be called from many threads in parallel Returns a pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">preFlip</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_Get_preFlip()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aaea99af215fbf5b232fd58353fe43ded" name="aaea99af215fbf5b232fd58353fe43ded"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaea99af215fbf5b232fd58353fe43ded">&#9670;&#160;</a></span>pre_flip_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::DecimateSettings::pre_flip_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut <a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>this function is called immediately before each flip of an edge, when its left and right triangles are not changed yet; the flip keeps the ids of the edge and of both triangles; if twinMap is given, then the function is called for both twin edges; if subdivideParts &gt; 1, then it can be called from many threads in parallel Returns a mutable pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">preFlip</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_GetMutable_preFlip()</span>. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1646,6 +1738,25 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="abb0b31066e382d456e78b4156b881f1d" name="abb0b31066e382d456e78b4156b881f1d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb0b31066e382d456e78b4156b881f1d">&#9670;&#160;</a></span>set_can_flip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::DecimateSettings::set_can_flip </td>
+          <td>(</td>
+          <td class="paramtype">value:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__MR__UndirectedEdgeId.html">meshlib::std_function_bool_from_MR_UndirectedEdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if this function returns false, then the edge is not flipped in the current state of the mesh, but it still can be collapsed; it is called only for the edges satisfying all other conditions of flipping, and can be called many times for each edge; it can be called from many threads in parallel and must be thread-safe; if twinMap is given, then the function must return the same value for both twin edges Modifies a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">canFlip</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_Set_canFlip()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">canFlip</span>. </p>
+
+</div>
+</div>
 <a id="a92db87b7fb30c3ffaa676193eaad796e" name="a92db87b7fb30c3ffaa676193eaad796e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a92db87b7fb30c3ffaa676193eaad796e">&#9670;&#160;</a></span>set_collapse_near_not_flippable()</h2>
 
@@ -1662,6 +1773,25 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Whether to allow collapse of edges incident to notFlippable edges, which can move vertices of notFlippable edges unless they are fixed Modifies a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">collapseNearNotFlippable</span>.</p>
 <p>Calls <span class="tt">MR_DecimateSettings_Set_collapseNearNotFlippable()</span>. </p>
+
+</div>
+</div>
+<a id="a28bad8c7a52bd3ff7abcb1c0d14bde71" name="a28bad8c7a52bd3ff7abcb1c0d14bde71"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a28bad8c7a52bd3ff7abcb1c0d14bde71">&#9670;&#160;</a></span>set_collapse_position()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::DecimateSettings::set_collapse_position </td>
+          <td>(</td>
+          <td class="paramtype">value:meshlib::CollapsePosition</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>where the vertex remaining after an edge collapse is located Modifies a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">collapsePosition</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_Set_collapsePosition()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">collapsePosition</span>. </p>
 
 </div>
 </div>
@@ -1931,25 +2061,6 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="aab6c3d6e0323646de829925eb39aa30c" name="aab6c3d6e0323646de829925eb39aa30c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aab6c3d6e0323646de829925eb39aa30c">&#9670;&#160;</a></span>set_optimize_vertex_pos()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void meshlib::DecimateSettings::set_optimize_vertex_pos </td>
-          <td>(</td>
-          <td class="paramtype">value:bool</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>if true then after each edge collapse the position of remaining vertex is optimized to minimize local shape change, if false then the edge is collapsed in one of its vertices, which keeps its position Modifies a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">optimizeVertexPos</span>.</p>
-<p>Calls <span class="tt">MR_DecimateSettings_Set_optimizeVertexPos()</span>. </p>
-
-</div>
-</div>
 <a id="a84817299b31d39a929a8a4bd4ff59661" name="a84817299b31d39a929a8a4bd4ff59661"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a84817299b31d39a929a8a4bd4ff59661">&#9670;&#160;</a></span>set_pack_mesh()</h2>
 
@@ -2026,6 +2137,25 @@ Static Public Member Functions</h2></td></tr>
 <p>It receives the edge being collapsed: its destination vertex will disappear, and its origin vertex will get new position (provided as the second argument) after collapse; If the callback returns false, then the collapse is prohibited</p>
 <p>Modifies a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">preCollapse</span>.</p>
 <p>Calls <span class="tt">MR_DecimateSettings_Set_preCollapse()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">preCollapse</span>. </p>
+
+</div>
+</div>
+<a id="aad2cdcbae628a1f0591e97273984e9ed" name="aad2cdcbae628a1f0591e97273984e9ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aad2cdcbae628a1f0591e97273984e9ed">&#9670;&#160;</a></span>set_pre_flip()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::DecimateSettings::set_pre_flip </td>
+          <td>(</td>
+          <td class="paramtype">value:&amp;<a class="el" href="structmeshlib_1_1std__function__void__from__MR__UndirectedEdgeId.html">meshlib::std_function_void_from_MR_UndirectedEdgeId</a></td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>this function is called immediately before each flip of an edge, when its left and right triangles are not changed yet; the flip keeps the ids of the edge and of both triangles; if twinMap is given, then the function is called for both twin edges; if subdivideParts &gt; 1, then it can be called from many threads in parallel Modifies a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">preFlip</span>.</p>
+<p>Calls <span class="tt">MR_DecimateSettings_Set_preFlip()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">preFlip</span>. </p>
 
 </div>
 </div>
@@ -2253,7 +2383,7 @@ Static Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result. </p>
+<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="structmeshlib_1_1CollapsePosition.html#abd698dcd1cbb91adf90b58f4ff1a2962" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="structmeshlib_1_1CollapsePosition.html#ae8e2bb41b4300e40ca85e8a8121a7e73">CollapsePosition::AnyEnd</a>. </p>
 <p>Modifies a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">vertForms</span>.</p>
 <p>Calls <span class="tt">MR_DecimateSettings_Set_vertForms()</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">vertForms</span>. </p>
 
@@ -2540,7 +2670,7 @@ Static Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result. </p>
+<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="structmeshlib_1_1CollapsePosition.html#abd698dcd1cbb91adf90b58f4ff1a2962" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="structmeshlib_1_1CollapsePosition.html#ae8e2bb41b4300e40ca85e8a8121a7e73">CollapsePosition::AnyEnd</a>. </p>
 <p>Returns a pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">vertForms</span>.</p>
 <p>Calls <span class="tt">MR_DecimateSettings_Get_vertForms()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
 
@@ -2561,7 +2691,7 @@ Static Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result. </p>
+<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="structmeshlib_1_1CollapsePosition.html#abd698dcd1cbb91adf90b58f4ff1a2962" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="structmeshlib_1_1CollapsePosition.html#ae8e2bb41b4300e40ca85e8a8121a7e73">CollapsePosition::AnyEnd</a>. </p>
 <p>Returns a mutable pointer to a member variable of class <span class="tt">MR::DecimateSettings</span> named <span class="tt">vertForms</span>.</p>
 <p>Calls <span class="tt">MR_DecimateSettings_GetMutable_vertForms()</span>. Some types are raw C types, see the C bindings for the details. The reference to this object might be preserved as the return value. </p>
 

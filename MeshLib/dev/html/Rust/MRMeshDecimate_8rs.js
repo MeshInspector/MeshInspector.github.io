@@ -1,5 +1,6 @@
 var MRMeshDecimate_8rs =
 [
+    [ "meshlib::CollapsePosition", "structmeshlib_1_1CollapsePosition.html", null ],
     [ "meshlib::DecimatePartsMode", "structmeshlib_1_1DecimatePartsMode.html", null ],
     [ "meshlib::DecimateStrategy", "structmeshlib_1_1DecimateStrategy.html", null ],
     [ "meshlib::DecimateResult", "structmeshlib_1_1DecimateResult.html", "structmeshlib_1_1DecimateResult" ],

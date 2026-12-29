@@ -1,5 +1,14 @@
 var NAVTREEINDEX44 =
 {
+"classMatrix3__double__QR.html#a6099eedee285e582041987f1ce7a008c":[9,4,1,0,524,4],
+"classMatrix3__double__QR.html#a84d1dd80c8cc08be9b703d69c6db0ded":[9,4,1,0,524,3],
+"classMatrix3__double__QR.html#aa9ba75ffafe5876172c8d710509fae97":[9,4,1,0,524,1],
+"classMatrix3__double__QR.html#ae35c9f1c388353589a8c37f44649c90a":[9,4,1,0,524,5],
+"classMatrix3__double__QR.html#ae6408df4bb371432515f98e3ad9a1a82":[9,4,1,0,524,0],
+"classMatrix3__float__QR.html":[9,4,1,0,525],
+"classMatrix3__float__QR.html#a3419522f4d78de3aabd902bba5b4b6c8":[9,4,1,0,525,3],
+"classMatrix3__float__QR.html#a552e3fc142e436b6b65dd533fef1c07c":[9,4,1,0,525,4],
+"classMatrix3__float__QR.html#a8f35ac8d93cf6a95a3dcec4548197cc8":[9,4,1,0,525,2],
 "classMatrix3__float__QR.html#a968418fa090413d23682db622447478f":[9,4,1,0,525,0],
 "classMatrix3__float__QR.html#aae3113e644914ed0e612ad76bb31abf9":[9,4,1,0,525,5],
 "classMatrix3__float__QR.html#af1f0c60e3740ace8b4e9d85f5ce5cff2":[9,4,1,0,525,1],
@@ -240,14 +249,5 @@ var NAVTREEINDEX44 =
 "classMatrix4i.html#a6e5925f4c09b57714fcf04e2af543a12":[9,4,1,0,539,17],
 "classMatrix4i.html#a740a14513e7a5d456bb8363b6fae3335":[9,4,1,0,539,7],
 "classMatrix4i.html#a778afb0a78adda8509bb0a01041b5456":[9,4,1,0,539,23],
-"classMatrix4i.html#a88bb67d6c7f96f26b89f92dffd78c4a4":[9,4,1,0,539,22],
-"classMatrix4i.html#a8b3184392c5859dad95c1d5b85635676":[9,4,1,0,539,13],
-"classMatrix4i.html#a8caad55664271d0444180592ce5f9db6":[9,4,1,0,539,19],
-"classMatrix4i.html#a8da1da032e5231b8f463cef8a1b4fa92":[9,4,1,0,539,20],
-"classMatrix4i.html#a95c8cddb0ab2cfc6ff58d117b8fbbed9":[9,4,1,0,539,10],
-"classMatrix4i.html#ab3c1ad533f211a6a8170abc23116c98b":[9,4,1,0,539,14],
-"classMatrix4i.html#ab4dd2731a503c057cc2106895949a82d":[9,4,1,0,539,21],
-"classMatrix4i.html#aba9f80eee654b3ee616742af42f2df8f":[9,4,1,0,539,6],
-"classMatrix4i.html#addea7a971e4ceb645167a7712dcae51a":[9,4,1,0,539,15],
-"classMatrix4i.html#ae735aead4cead337bc0eeaeab7527d4d":[9,4,1,0,539,11]
+"classMatrix4i.html#a88bb67d6c7f96f26b89f92dffd78c4a4":[9,4,1,0,539,22]
 };

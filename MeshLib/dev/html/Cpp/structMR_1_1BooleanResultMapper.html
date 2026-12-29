@@ -169,7 +169,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4025520e93584d2b0b95e661d513df2b" id="r_a4025520e93584d2b0b95e661d513df2b"><td class="memItemLeft" align="right" valign="top">UndirectedEdgeBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4025520e93584d2b0b95e661d513df2b">map</a> (const UndirectedEdgeBitSet &amp;oldBS, <a class="el" href="#ad0b1836dae4789a5640522e69a889587">MapObject</a> obj) const</td></tr>
 <tr class="memdesc:a4025520e93584d2b0b95e661d513df2b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns undirected edges bitset of result mesh corresponding input one.  <br /></td></tr>
 <tr class="memitem:a49d9476b91391ce052bbd2b26db33be5" id="r_a49d9476b91391ce052bbd2b26db33be5"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a49d9476b91391ce052bbd2b26db33be5">newFaces</a> () const</td></tr>
-<tr class="memdesc:a49d9476b91391ce052bbd2b26db33be5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns only new faces that are created during boolean operation.  <br /></td></tr>
 <tr class="memitem:aaf90aec00a5988f4230c6f10a48a275f" id="r_aaf90aec00a5988f4230c6f10a48a275f"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaf90aec00a5988f4230c6f10a48a275f">filteredOldFaceBitSet</a> (const FaceBitSet &amp;oldBS, <a class="el" href="#ad0b1836dae4789a5640522e69a889587">MapObject</a> obj) const</td></tr>
 <tr class="memdesc:aaf90aec00a5988f4230c6f10a48a275f"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns updated oldBS leaving only faces that has corresponding ones in result mesh  <br /></td></tr>
 <tr class="memitem:a2afc6594c031077012caba95a2ba2672" id="r_a2afc6594c031077012caba95a2ba2672"><td class="memItemLeft" align="right" valign="top">FaceMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2afc6594c031077012caba95a2ba2672">getNew2OldFaceMap</a> (<a class="el" href="#ad0b1836dae4789a5640522e69a889587">MapObject</a> obj) const</td></tr>
@@ -453,8 +452,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Returns only new faces that are created during boolean operation. </p>
+<p>Returns only new faces that are created during boolean operation, including both faces of each edge flipped because of <a class="el" href="structMR_1_1BooleanParameters.html#a9ad428cbba0c1ea7de56f6d2949e467d">BooleanParameters::fixTinyDegeneracies</a> </p>
 
 </div>
 </div>

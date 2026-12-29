@@ -162,6 +162,11 @@ Enumerations</h2></td></tr>
 , <a class="el" href="#ggaed99d2728682c43807db96f18bb16d35a220dce5b9731e80b3b1d4a59a9bbe8d8">MR::DecimatePartsMode::AABBTree</a>
  }</td></tr>
 <tr class="memdesc:gaed99d2728682c43807db96f18bb16d35"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines how decimation finds the parts of the mesh for parallel processing (DecimateSettings::subdivideParts &gt; 1)  <a href="#gaed99d2728682c43807db96f18bb16d35">More...</a><br /></td></tr>
+<tr class="memitem:gac3ceaa7d498b3ae9085fb5b15a81a454" id="r_gac3ceaa7d498b3ae9085fb5b15a81a454"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac3ceaa7d498b3ae9085fb5b15a81a454">MR::CollapsePosition</a> { <a class="el" href="#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04">MR::CollapsePosition::Optimized</a>
+, <a class="el" href="#ggac3ceaa7d498b3ae9085fb5b15a81a454a6f1a40c4c72e69354f08b737a4cf44ce">MR::CollapsePosition::BetterEnd</a>
+, <a class="el" href="#ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6">MR::CollapsePosition::AnyEnd</a>
+ }</td></tr>
+<tr class="memdesc:gac3ceaa7d498b3ae9085fb5b15a81a454"><td class="mdescLeft">&#160;</td><td class="mdescRight">Defines where the vertex remaining after an edge collapse is located.  <a href="#gac3ceaa7d498b3ae9085fb5b15a81a454">More...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
@@ -188,6 +193,40 @@ Functions</h2></td></tr>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <p>This chapter represents documentation about mesh decimation. </p>
 <a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Enumeration Type Documentation</h2>
+<a id="gac3ceaa7d498b3ae9085fb5b15a81a454" name="gac3ceaa7d498b3ae9085fb5b15a81a454"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gac3ceaa7d498b3ae9085fb5b15a81a454">&#9670;&#160;</a></span>CollapsePosition</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#gac3ceaa7d498b3ae9085fb5b15a81a454">MR::CollapsePosition</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshDecimate_8h.html">MRMesh/MRMeshDecimate.h</a>&gt;</code></p>
+
+<p>Defines where the vertex remaining after an edge collapse is located. </p>
+<table class="fieldtable">
+<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04" name="ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04"></a>Optimized&#160;</td><td class="fielddoc"><p>in the point minimizing local shape change </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ggac3ceaa7d498b3ae9085fb5b15a81a454a6f1a40c4c72e69354f08b737a4cf44ce" name="ggac3ceaa7d498b3ae9085fb5b15a81a454a6f1a40c4c72e69354f08b737a4cf44ce"></a>BetterEnd&#160;</td><td class="fielddoc"><p>in the end of the edge with the smaller error, so the remaining vertices do not move </p>
+</td></tr>
+<tr><td class="fieldname"><a id="ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6" name="ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6"></a>AnyEnd&#160;</td><td class="fielddoc"><p>in any end of the edge, so the remaining vertices do not move as well; then quadratic forms are not computed for the whole mesh, which is much faster if only few edges are to be collapsed; it is the same as BetterEnd if the forms are necessary for another reason: strategy is not ShortestEdgeFirst, or any of adjustCollapse, vertForms, finite maxError is given </p>
+</td></tr>
+</table>
+
+</div>
+</div>
 <a id="gaed99d2728682c43807db96f18bb16d35" name="gaed99d2728682c43807db96f18bb16d35"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaed99d2728682c43807db96f18bb16d35">&#9670;&#160;</a></span>DecimatePartsMode</h2>
 

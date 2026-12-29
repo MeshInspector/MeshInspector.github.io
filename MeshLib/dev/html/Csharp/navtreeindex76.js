@@ -1,5 +1,17 @@
 var NAVTREEINDEX76 =
 {
+"classMR_1_1Const__Polyline2.html#aa5baa2987450efcbebaeab9c0bb85d21":[9,3,0,0,0,760,4],
+"classMR_1_1Const__Polyline2.html#aad104b179ee69b525c423dc9f2eb7394":[9,3,0,0,0,760,16],
+"classMR_1_1Const__Polyline2.html#ab29662e0443cb68762b87e0e066cc47d":[9,3,0,0,0,760,1],
+"classMR_1_1Const__Polyline2.html#ac202551f3e96340996ba910f6d8bd298":[9,3,0,0,0,760,32],
+"classMR_1_1Const__Polyline2.html#acce3f0e4eddc1a3c141cba591e54f27e":[9,3,0,0,0,760,7],
+"classMR_1_1Const__Polyline2.html#acf1dbc5888bee9e01248f6418ca58eb0":[9,3,0,0,0,760,31],
+"classMR_1_1Const__Polyline2.html#acff97915ea8d242a9b072e8c4a754a4b":[9,3,0,0,0,760,22],
+"classMR_1_1Const__Polyline2.html#ad6b95d0299d0fc542b6001e5429d3d28":[9,3,0,0,0,760,17],
+"classMR_1_1Const__Polyline2.html#ae642d2248b997c2e94c810aba741f346":[9,3,0,0,0,760,18],
+"classMR_1_1Const__Polyline2.html#ae9e74c614269084d31194d9d056429ec":[9,3,0,0,0,760,2],
+"classMR_1_1Const__Polyline2.html#aef328151ee1d3890f90deaea46739b8a":[9,3,0,0,0,760,9],
+"classMR_1_1Const__Polyline2.html#af8a6b4be403c4a4f21efbf22a83ae914":[9,3,0,0,0,760,6],
 "classMR_1_1Const__Polyline2.html#aff73db1834d59d57a99adff17f31bd6d":[9,3,0,0,0,760,25],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html":[9,3,0,0,0,761],
 "classMR_1_1Const__Polyline2ProjectionWithOffsetResult.html#a27728bb4e587fc710e91b7cdaa77f7d3":[9,3,0,0,0,761,6],
@@ -237,17 +249,5 @@ var NAVTREEINDEX76 =
 "classMR_1_1Const__PolylineTraits__MRVector3f.html#a099e66d30665366b07c0a9c30c7df9b6":[9,3,0,0,0,775,3],
 "classMR_1_1Const__PolylineTraits__MRVector3f.html#a60aeac942c33ccaa67ef8937fe812e03":[9,3,0,0,0,775,4],
 "classMR_1_1Const__PolylineTraits__MRVector3f.html#a9018e8bfcb955e47ef774fc397c6d49d":[9,3,0,0,0,775,1],
-"classMR_1_1Const__PolylineTraits__MRVector3f.html#a9f98fa3181268e15fe905e3b24ea993c":[9,3,0,0,0,775,0],
-"classMR_1_1Const__PolylineTraits__MRVector3f.html#ac79fc68ccfb7cd49f59efbc681c6401e":[9,3,0,0,0,775,2],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html":[9,3,0,0,0,776],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a0833d2e0db96845041f59633b1402182":[9,3,0,0,0,776,0],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a172fbd8e60cd2be61b63374e408a4a85":[9,3,0,0,0,776,3],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a2341f8374dc5874d7fcbd0b7f5872b9e":[9,3,0,0,0,776,5],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a4737d5274c71c0f70c5b30087e39916c":[9,3,0,0,0,776,8],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a4eb5ab20865163bcd4c37fe81c27b2b8":[9,3,0,0,0,776,1],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a53bcfc242247b92bb564de5eb7885c62":[9,3,0,0,0,776,9],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a6a80a86ed9c982f6fdcc91e55446a3fd":[9,3,0,0,0,776,2],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a83f1060220ce0cddde4698b32aab860a":[9,3,0,0,0,776,4],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#a8bb1eb5ba5e8228de4bde93cc047b092":[9,3,0,0,0,776,11],
-"classMR_1_1Const__PolylineUndirectedEdgeIterator.html#ab22a0953e123c85165e5d74e64c968c0":[9,3,0,0,0,776,10]
+"classMR_1_1Const__PolylineTraits__MRVector3f.html#a9f98fa3181268e15fe905e3b24ea993c":[9,3,0,0,0,775,0]
 };

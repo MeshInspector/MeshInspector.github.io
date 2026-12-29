@@ -2361,6 +2361,12 @@ var hierarchy =
       [ "MR.Const_TiffSaveSettings", "classMR_1_1Const__TiffSaveSettings.html", [
         [ "MR.TiffSaveSettings", "classMR_1_1TiffSaveSettings.html", null ]
       ] ],
+      [ "MR.Const_TinyDegeneraciesResult", "classMR_1_1Const__TinyDegeneraciesResult.html", [
+        [ "MR.TinyDegeneraciesResult", "classMR_1_1TinyDegeneraciesResult.html", null ]
+      ] ],
+      [ "MR.Const_TinyDegeneraciesSettings", "classMR_1_1Const__TinyDegeneraciesSettings.html", [
+        [ "MR.TinyDegeneraciesSettings", "classMR_1_1TinyDegeneraciesSettings.html", null ]
+      ] ],
       [ "MR.Const_ToolPathParams", "classMR_1_1Const__ToolPathParams.html", [
         [ "MR.ToolPathParams", "classMR_1_1ToolPathParams.html", null ]
       ] ],
@@ -4545,6 +4551,8 @@ var hierarchy =
       [ "MR.Const_Tgt2SrcMaps", "classMR_1_1Const__Tgt2SrcMaps.html", null ],
       [ "MR.Const_ThickenParams", "classMR_1_1Const__ThickenParams.html", null ],
       [ "MR.Const_TiffSaveSettings", "classMR_1_1Const__TiffSaveSettings.html", null ],
+      [ "MR.Const_TinyDegeneraciesResult", "classMR_1_1Const__TinyDegeneraciesResult.html", null ],
+      [ "MR.Const_TinyDegeneraciesSettings", "classMR_1_1Const__TinyDegeneraciesSettings.html", null ],
       [ "MR.Const_ToolPathParams", "classMR_1_1Const__ToolPathParams.html", null ],
       [ "MR.Const_ToolPathResult", "classMR_1_1Const__ToolPathResult.html", null ],
       [ "MR.Const_ToolPathSample", "classMR_1_1Const__ToolPathSample.html", null ],

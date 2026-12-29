@@ -1,5 +1,17 @@
 var NAVTREEINDEX83 =
 {
+"classMR_1_1Const__SimpleBinaryVolume.html#aedd4a2ea3a23da174bb6d1ca08a390c6":[9,3,0,0,0,856,9],
+"classMR_1_1Const__SimpleBinaryVolume.html#af9bd7f17b5c118ad14f878afcbada484":[9,3,0,0,0,856,10],
+"classMR_1_1Const__SimpleSegmentBdData.html":[9,3,0,0,0,857],
+"classMR_1_1Const__SimpleSegmentBdData.html#a18255e89fd6ae7f7af3119b543af14de":[9,3,0,0,0,857,6],
+"classMR_1_1Const__SimpleSegmentBdData.html#a2fb692e3ea36a1cd1071e504d9ddde3b":[9,3,0,0,0,857,4],
+"classMR_1_1Const__SimpleSegmentBdData.html#a48ba7f33e7d18c8c0ec6435948dbae57":[9,3,0,0,0,857,1],
+"classMR_1_1Const__SimpleSegmentBdData.html#a4ee87e0d0ff67a684aa97fd85463b9ba":[9,3,0,0,0,857,8],
+"classMR_1_1Const__SimpleSegmentBdData.html#a614bbca43ad1726d392e12d1341232a1":[9,3,0,0,0,857,9],
+"classMR_1_1Const__SimpleSegmentBdData.html#a6caff71fab363da0775145db9ab311e4":[9,3,0,0,0,857,2],
+"classMR_1_1Const__SimpleSegmentBdData.html#a77437f9351a1bdc549bd296738e6f3e7":[9,3,0,0,0,857,7],
+"classMR_1_1Const__SimpleSegmentBdData.html#a8eeddfe999ad500e417c816329ee0106":[9,3,0,0,0,857,5],
+"classMR_1_1Const__SimpleSegmentBdData.html#ad065ee267555c18b51575eb6a220a7f4":[9,3,0,0,0,857,0],
 "classMR_1_1Const__SimpleSegmentBdData.html#ad62670d86817e8394356584cba5f3620":[9,3,0,0,0,857,3],
 "classMR_1_1Const__SimpleSegmentData.html":[9,3,0,0,0,858],
 "classMR_1_1Const__SimpleSegmentData.html#a0209a5c9f68d0c4afc38772d1053c402":[9,3,0,0,0,858,2],
@@ -237,17 +249,5 @@ var NAVTREEINDEX83 =
 "classMR_1_1Const__SpacingSettings.html#a49235829ded05bab8f234806d2d47706":[9,3,0,0,0,871,15],
 "classMR_1_1Const__SpacingSettings.html#a4e3dcf73cb6f345f37ce0e7560f9fa48":[9,3,0,0,0,871,2],
 "classMR_1_1Const__SpacingSettings.html#a5072a8eb5a9087c3186637946dc4e075":[9,3,0,0,0,871,9],
-"classMR_1_1Const__SpacingSettings.html#a5492a6272fca0ea4680aef4b4f929206":[9,3,0,0,0,871,8],
-"classMR_1_1Const__SpacingSettings.html#a68f190c2259976b9b1923b812daab07f":[9,3,0,0,0,871,5],
-"classMR_1_1Const__SpacingSettings.html#a6e661e3366f8750a4fb0dd4143f53df8":[9,3,0,0,0,871,13],
-"classMR_1_1Const__SpacingSettings.html#a85bcb9272d17825de3375e846b556eb9":[9,3,0,0,0,871,6],
-"classMR_1_1Const__SpacingSettings.html#a9be68a79dd36cf582f20cd9262adce6e":[9,3,0,0,0,871,1],
-"classMR_1_1Const__SpacingSettings.html#ac8d1172367c42e1f630e44a3e2a27f03":[9,3,0,0,0,871,12],
-"classMR_1_1Const__SpacingSettings.html#af025763c0385cf620b476592e48fe707":[9,3,0,0,0,871,10],
-"classMR_1_1Const__Sphere2d.html":[9,3,0,0,0,872],
-"classMR_1_1Const__Sphere2d.html#a0f74473aba920d2c7238106e3a296058":[9,3,0,0,0,872,7],
-"classMR_1_1Const__Sphere2d.html#a26ab56f64ff5a462fc05fd3c538c3f2e":[9,3,0,0,0,872,12],
-"classMR_1_1Const__Sphere2d.html#a43f850cf415418ed50b4abd61908f3e9":[9,3,0,0,0,872,15],
-"classMR_1_1Const__Sphere2d.html#a4a2942176726af0b2ba85eab38831d66":[9,3,0,0,0,872,6],
-"classMR_1_1Const__Sphere2d.html#a563bb98a66d34c3f20f0dad000fa41d4":[9,3,0,0,0,872,8]
+"classMR_1_1Const__SpacingSettings.html#a5492a6272fca0ea4680aef4b4f929206":[9,3,0,0,0,871,8]
 };

@@ -913,6 +913,8 @@ var classMR =
     [ "Const_Tgt2SrcMaps", "classMR_1_1Const__Tgt2SrcMaps.html", "classMR_1_1Const__Tgt2SrcMaps" ],
     [ "Const_ThickenParams", "classMR_1_1Const__ThickenParams.html", "classMR_1_1Const__ThickenParams" ],
     [ "Const_TiffSaveSettings", "classMR_1_1Const__TiffSaveSettings.html", "classMR_1_1Const__TiffSaveSettings" ],
+    [ "Const_TinyDegeneraciesResult", "classMR_1_1Const__TinyDegeneraciesResult.html", "classMR_1_1Const__TinyDegeneraciesResult" ],
+    [ "Const_TinyDegeneraciesSettings", "classMR_1_1Const__TinyDegeneraciesSettings.html", "classMR_1_1Const__TinyDegeneraciesSettings" ],
     [ "Const_ToolPathParams", "classMR_1_1Const__ToolPathParams.html", "classMR_1_1Const__ToolPathParams" ],
     [ "Const_ToolPathResult", "classMR_1_1Const__ToolPathResult.html", "classMR_1_1Const__ToolPathResult" ],
     [ "Const_ToolPathSample", "classMR_1_1Const__ToolPathSample.html", "classMR_1_1Const__ToolPathSample" ],
@@ -1745,6 +1747,8 @@ var classMR =
     [ "ThickenParams", "classMR_1_1ThickenParams.html", "classMR_1_1ThickenParams" ],
     [ "ThreeVertIds", "structMR_1_1ThreeVertIds.html", "structMR_1_1ThreeVertIds" ],
     [ "TiffSaveSettings", "classMR_1_1TiffSaveSettings.html", "classMR_1_1TiffSaveSettings" ],
+    [ "TinyDegeneraciesResult", "classMR_1_1TinyDegeneraciesResult.html", "classMR_1_1TinyDegeneraciesResult" ],
+    [ "TinyDegeneraciesSettings", "classMR_1_1TinyDegeneraciesSettings.html", "classMR_1_1TinyDegeneraciesSettings" ],
     [ "ToolPathParams", "classMR_1_1ToolPathParams.html", "classMR_1_1ToolPathParams" ],
     [ "ToolPathResult", "classMR_1_1ToolPathResult.html", "classMR_1_1ToolPathResult" ],
     [ "ToolPathSample", "classMR_1_1ToolPathSample.html", "classMR_1_1ToolPathSample" ],
@@ -1981,6 +1985,11 @@ var classMR =
     [ "BypassDirection", "classMR.html#a4c32f3ff80d7644f35d698296c9b8ca3", [
       [ "Clockwise", "classMR.html#a4c32f3ff80d7644f35d698296c9b8ca3aba360a794737bcc8657a5b6e870d7ba8", null ],
       [ "CounterClockwise", "classMR.html#a4c32f3ff80d7644f35d698296c9b8ca3a8f23635f9ec49db2161fc5cddf033a79", null ]
+    ] ],
+    [ "CollapsePosition", "classMR.html#a1a96c679f7d2058c69516158d0294477", [
+      [ "Optimized", "classMR.html#a1a96c679f7d2058c69516158d0294477a6e539d2ea7d82ed0e31c450e64ff8c04", null ],
+      [ "BetterEnd", "classMR.html#a1a96c679f7d2058c69516158d0294477a6f1a40c4c72e69354f08b737a4cf44ce", null ],
+      [ "AnyEnd", "classMR.html#a1a96c679f7d2058c69516158d0294477a4155a8ab079ecdd5426d6e3b3fe34cc6", null ]
     ] ],
     [ "ColoringType", "classMR.html#a8f76229d82ae0b86e8eeb37ce45170d4", [
       [ "SolidColor", "classMR.html#a8f76229d82ae0b86e8eeb37ce45170d4a63af9903673bdc27b881a7444b1f9854", null ],
@@ -3123,6 +3132,7 @@ var classMR =
     [ "eliminateDegree3Vertices", "classMR.html#a59d2d98530c1b350e77c28f462f50e9d", null ],
     [ "eliminateDoubleTris", "classMR.html#ad807978a227bd5fe0ec131e67169473e", null ],
     [ "eliminateDoubleTrisAround", "classMR.html#a5f820df3bca9d4ae70609c8287619f6d", null ],
+    [ "eliminateTinyDegeneracies", "classMR.html#a8572e0a988afa4a8c0a9c138faa380bb", null ],
     [ "eliminateTunnels", "classMR.html#a38471281dabad7872a24e6e9eb6c75fc", null ],
     [ "eliminateTunnels", "classMR.html#a151b746a2372daa742c6061b05054af7", null ],
     [ "embedStructureToTerrain", "classMR.html#a3e60756545213ad61b23ebfde6ce0a5c", null ],

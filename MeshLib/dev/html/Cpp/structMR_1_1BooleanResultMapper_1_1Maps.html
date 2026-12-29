@@ -144,6 +144,8 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a854bf26bb7bda5effd4d5f1be56f0aa9" id="r_a854bf26bb7bda5effd4d5f1be56f0aa9"><td class="memItemLeft" align="right" valign="top">FaceMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a854bf26bb7bda5effd4d5f1be56f0aa9">cut2origin</a></td></tr>
 <tr class="memitem:a759f148ae9dcef7ecb6908d19f726e7c" id="r_a759f148ae9dcef7ecb6908d19f726e7c"><td class="memItemLeft" align="right" valign="top">FaceMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a759f148ae9dcef7ecb6908d19f726e7c">cut2newFaces</a></td></tr>
 <tr class="memdesc:a759f148ae9dcef7ecb6908d19f726e7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">"after cut" faces to "after stitch" faces (1-1)  <br /></td></tr>
+<tr class="memitem:a20876cb6261a050be9dffa0bf1a03ab5" id="r_a20876cb6261a050be9dffa0bf1a03ab5"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20876cb6261a050be9dffa0bf1a03ab5">flippedFaces</a></td></tr>
+<tr class="memdesc:a20876cb6261a050be9dffa0bf1a03ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">"after cut" faces changed by the flips of their edges (see <a class="el" href="structMR_1_1BooleanParameters.html#a9ad428cbba0c1ea7de56f6d2949e467d">BooleanParameters::fixTinyDegeneracies</a>), including not cut ones  <br /></td></tr>
 <tr class="memitem:a70a6c9015f66d50b0889a5cfbdc6b9a9" id="r_a70a6c9015f66d50b0889a5cfbdc6b9a9"><td class="memItemLeft" align="right" valign="top">WholeEdgeMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70a6c9015f66d50b0889a5cfbdc6b9a9">old2newEdges</a></td></tr>
 <tr class="memitem:accfdff73b6e9b6265313ff04878b8973" id="r_accfdff73b6e9b6265313ff04878b8973"><td class="memItemLeft" align="right" valign="top">VertMap&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#accfdff73b6e9b6265313ff04878b8973">old2newVerts</a></td></tr>
 </table>
@@ -175,7 +177,23 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"after cut" faces to "origin" faces this map is not 1-1, but N-1 </p>
+<p>"after cut" faces to "origin" faces this map is not 1-1, but N-1; if an edge of a needle face was flipped (see <a class="el" href="structMR_1_1BooleanParameters.html#a9ad428cbba0c1ea7de56f6d2949e467d">BooleanParameters::fixTinyDegeneracies</a>), then the needle maps to the origin of the other face of the edge </p>
+
+</div>
+</div>
+<a id="a20876cb6261a050be9dffa0bf1a03ab5" name="a20876cb6261a050be9dffa0bf1a03ab5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a20876cb6261a050be9dffa0bf1a03ab5">&#9670;&#160;</a></span>flippedFaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FaceBitSet MR::BooleanResultMapper::Maps::flippedFaces</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>"after cut" faces changed by the flips of their edges (see <a class="el" href="structMR_1_1BooleanParameters.html#a9ad428cbba0c1ea7de56f6d2949e467d">BooleanParameters::fixTinyDegeneracies</a>), including not cut ones </p>
 
 </div>
 </div>
@@ -190,7 +208,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" edges to "after stitch" edges this map is 1-1, but N-1 after the collapse of zero-length edges: two edges of a deleted triangle map to one edge </p>
+<p>"origin" edges to "after stitch" edges this map is 1-1, but N-1 after the collapse of zero-length or tiny edges: two edges of a deleted triangle map to one edge; a flipped edge maps to invalid edge </p>
 
 </div>
 </div>
@@ -205,7 +223,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>"origin" vertices to "after stitch" vertices this map is 1-1, but N-1 after the collapse of zero-length edges: a merged vertex maps to the remaining one </p>
+<p>"origin" vertices to "after stitch" vertices this map is 1-1, but N-1 after the collapse of zero-length or tiny edges: a merged vertex maps to the remaining one </p>
 
 </div>
 </div>

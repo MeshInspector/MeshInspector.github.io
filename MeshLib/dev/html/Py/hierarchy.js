@@ -30,6 +30,9 @@ var hierarchy =
     [ "mrmeshpy.Const_func_bool_from_Id_FaceTag_Id_FaceTag", "classmrmeshpy_1_1Const__func__bool__from__Id__FaceTag__Id__FaceTag.html", [
       [ "mrmeshpy.func_bool_from_Id_FaceTag_Id_FaceTag", "classmrmeshpy_1_1func__bool__from__Id__FaceTag__Id__FaceTag.html", null ]
     ] ],
+    [ "mrmeshpy.Const_func_bool_from_Id_UndirectedEdgeTag", "classmrmeshpy_1_1Const__func__bool__from__Id__UndirectedEdgeTag.html", [
+      [ "mrmeshpy.func_bool_from_Id_UndirectedEdgeTag", "classmrmeshpy_1_1func__bool__from__Id__UndirectedEdgeTag.html", null ]
+    ] ],
     [ "mrmeshpy.Const_func_bool_from_Id_VertTag", "classmrmeshpy_1_1Const__func__bool__from__Id__VertTag.html", [
       [ "mrmeshpy.func_bool_from_Id_VertTag", "classmrmeshpy_1_1func__bool__from__Id__VertTag.html", null ]
     ] ],
@@ -206,6 +209,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.Const_func_void_from_Id_ObjTag_MeshOrPoints_ProjectionResult", "classmrmeshpy_1_1Const__func__void__from__Id__ObjTag__MeshOrPoints__ProjectionResult.html", [
       [ "mrmeshpy.func_void_from_Id_ObjTag_MeshOrPoints_ProjectionResult", "classmrmeshpy_1_1func__void__from__Id__ObjTag__MeshOrPoints__ProjectionResult.html", null ]
+    ] ],
+    [ "mrmeshpy.Const_func_void_from_Id_UndirectedEdgeTag", "classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag.html", [
+      [ "mrmeshpy.func_void_from_Id_UndirectedEdgeTag", "classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag.html", null ]
     ] ],
     [ "mrmeshpy.Const_func_void_from_Id_UndirectedEdgeTag_float_Vector2_float", "classmrmeshpy_1_1Const__func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html", [
       [ "mrmeshpy.func_void_from_Id_UndirectedEdgeTag_float_Vector2_float", "classmrmeshpy_1_1func__void__from__Id__UndirectedEdgeTag__float__Vector2__float.html", null ]
@@ -3932,6 +3938,12 @@ var hierarchy =
     [ "mrmeshpy.RasterLoad.ConstTiffLoadSettings", "classmrmeshpy_1_1RasterLoad_1_1ConstTiffLoadSettings.html", [
       [ "mrmeshpy.RasterLoad.TiffLoadSettings", "classmrmeshpy_1_1RasterLoad_1_1TiffLoadSettings.html", null ]
     ] ],
+    [ "mrmeshpy.ConstTinyDegeneraciesResult", "classmrmeshpy_1_1ConstTinyDegeneraciesResult.html", [
+      [ "mrmeshpy.TinyDegeneraciesResult", "classmrmeshpy_1_1TinyDegeneraciesResult.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstTinyDegeneraciesSettings", "classmrmeshpy_1_1ConstTinyDegeneraciesSettings.html", [
+      [ "mrmeshpy.TinyDegeneraciesSettings", "classmrmeshpy_1_1TinyDegeneraciesSettings.html", null ]
+    ] ],
     [ "mrmeshpy.ConstToolPathParams", "classmrmeshpy_1_1ConstToolPathParams.html", [
       [ "mrmeshpy.ConstConstantCuspParams", "classmrmeshpy_1_1ConstConstantCuspParams.html", [
         [ "mrmeshpy.ConstantCuspParams", "classmrmeshpy_1_1ConstantCuspParams.html", null ]
@@ -4590,6 +4602,7 @@ var hierarchy =
       [ "mrmeshpy.CNCMachineSettings.RotationAxisName", "classmrmeshpy_1_1CNCMachineSettings_1_1RotationAxisName.html", null ],
       [ "mrmeshpy.ChangeObjectColorAction.Type", "classmrmeshpy_1_1ChangeObjectColorAction_1_1Type.html", null ],
       [ "mrmeshpy.ChangeSceneAction.Type", "classmrmeshpy_1_1ChangeSceneAction_1_1Type.html", null ],
+      [ "mrmeshpy.CollapsePosition", "classmrmeshpy_1_1CollapsePosition.html", null ],
       [ "mrmeshpy.ColorMapAggregator_FaceTag_AggregateMode", "classmrmeshpy_1_1ColorMapAggregator__FaceTag__AggregateMode.html", null ],
       [ "mrmeshpy.ColorMapAggregator_UndirectedEdgeTag_AggregateMode", "classmrmeshpy_1_1ColorMapAggregator__UndirectedEdgeTag__AggregateMode.html", null ],
       [ "mrmeshpy.ColorMapAggregator_VertTag_AggregateMode", "classmrmeshpy_1_1ColorMapAggregator__VertTag__AggregateMode.html", null ],

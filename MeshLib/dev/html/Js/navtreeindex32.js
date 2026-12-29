@@ -1,5 +1,14 @@
 var NAVTREEINDEX32 =
 {
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a7ff8dfa46e45576a51ed73d3149f2030":[9,4,1,0,259,0],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#a8cf60273b9d4339dead1e26ab142938b":[9,4,1,0,259,5],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#abb2ddd9204a548692eb5a7012de630f0":[9,4,1,0,259,9],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#ac54ba2f30c3632ff598f8315c0dd12d8":[9,4,1,0,259,3],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty.html#ada68b581395a240fc30dca8dff5b06da":[9,4,1,0,259,1],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html":[9,4,1,0,260],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a1e160ff54f368f7e07ab47267e581e63":[9,4,1,0,260,3],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a2b7adad2a6668f64160efd642f95327c":[9,4,1,0,260,2],
+"classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a72c97368c98baa907d66bd2fff534ccd":[9,4,1,0,260,5],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a7c31ecba623c185bb397aee6f090728f":[9,4,1,0,260,7],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9bd2dbaa0f60f9065b9a4f96f034de3c":[9,4,1,0,260,0],
 "classEdgePathsBuilderT__MR__TrivialMetricToPenalty__ReachedVert.html#a9c2a5a6e97066805d8176bc7aa7269b0":[9,4,1,0,260,6],
@@ -240,14 +249,5 @@ var NAVTREEINDEX32 =
 "classEnumNeihbourVertices.html#a119f2e1f7013f10f1e60310d929c3ff1":[9,4,1,0,274,2],
 "classEnumNeihbourVertices.html#a235677a841f699342034ea79de44a857":[9,4,1,0,274,7],
 "classEnumNeihbourVertices.html#a3bf77efa2e1d747f232617b64a9adc98":[9,4,1,0,274,3],
-"classEnumNeihbourVertices.html#a7e90237bc19b9df326f103339367a629":[9,4,1,0,274,6],
-"classEnumNeihbourVertices.html#aaa9cf09a88a0ec556ce65cd50296b06d":[9,4,1,0,274,1],
-"classEnumNeihbourVertices.html#ac58040139eca9306d237f204e15c7e99":[9,4,1,0,274,0],
-"classEnumNeihbourVertices.html#ad2c54e7b623b6a8aca27fcfc4f060b3c":[9,4,1,0,274,5],
-"classEnumNeihbourVertices.html#adbb00802a375c93614801c5cdfaebeae":[9,4,1,0,274,8],
-"classEnumNeihbourVertices.html#af783b19f900928499ff82df70f5aa1cd":[9,4,1,0,274,4],
-"classExtraFormatSettings.html":[9,4,1,0,356],
-"classExtraFormatSettings.html#a56399a6160e4a34b2444751dea50a146":[9,4,1,0,356,0],
-"classExtraFormatSettings.html#a900534f04094416aa228fd0026f06310":[9,4,1,0,356,1],
-"classExtraFormatSettings.html#ace1ece36e5196f3475f181e96e8b765a":[9,4,1,0,356,2]
+"classEnumNeihbourVertices.html#a7e90237bc19b9df326f103339367a629":[9,4,1,0,274,6]
 };

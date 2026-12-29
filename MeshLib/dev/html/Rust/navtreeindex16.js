@@ -1,5 +1,6 @@
 var NAVTREEINDEX16 =
 {
+"namespacemeshlib_1_1distance__map__load.html#a8061a1674e0830e792633c50cac22bd9":[9,5,0,0,0,1,2],
 "namespacemeshlib_1_1distance__map__load.html#ad472814534bb84305ee3feb0fd27a864":[9,5,0,0,0,1,1],
 "namespacemeshlib_1_1distance__map__load.html#ade0adf749a4ac75468dad6eb263f0518":[9,5,0,0,0,1,3],
 "namespacemeshlib_1_1distance__map__save.html":[9,5,0,0,0,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX16 =
 "namespacemeshlib_1_1mesh__save.html#a2ebf92bcc9953bd860aac8005dc85caa":[9,5,0,0,0,18,16],
 "namespacemeshlib_1_1mesh__save.html#a30d966ae2e986654f237508c6410daf8":[9,5,0,0,0,18,23],
 "namespacemeshlib_1_1mesh__save.html#a3b8edb3750799ca7b45f5569972deb40":[9,5,0,0,0,18,5],
-"namespacemeshlib_1_1mesh__save.html#a4ba236bce2a44acf1b8bfb2ea54ca799":[9,5,0,0,0,18,12],
-"namespacemeshlib_1_1mesh__save.html#a5295e1720791e34f25b661eb0f777770":[9,5,0,0,0,18,27]
+"namespacemeshlib_1_1mesh__save.html#a4ba236bce2a44acf1b8bfb2ea54ca799":[9,5,0,0,0,18,12]
 };

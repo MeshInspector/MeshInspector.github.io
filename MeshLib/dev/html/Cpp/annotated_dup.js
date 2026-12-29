@@ -1134,6 +1134,8 @@ var annotated_dup =
       [ "TiffSaveSettings", "structMR_1_1TiffSaveSettings.html", "structMR_1_1TiffSaveSettings" ],
       [ "Timer", "classMR_1_1Timer.html", "classMR_1_1Timer" ],
       [ "TimeRecord", "structMR_1_1TimeRecord.html", "structMR_1_1TimeRecord" ],
+      [ "TinyDegeneraciesResult", "structMR_1_1TinyDegeneraciesResult.html", "structMR_1_1TinyDegeneraciesResult" ],
+      [ "TinyDegeneraciesSettings", "structMR_1_1TinyDegeneraciesSettings.html", "structMR_1_1TinyDegeneraciesSettings" ],
       [ "Toolbar", "classMR_1_1Toolbar.html", "classMR_1_1Toolbar" ],
       [ "ToolPathParams", "structMR_1_1ToolPathParams.html", "structMR_1_1ToolPathParams" ],
       [ "ToolPathResult", "structMR_1_1ToolPathResult.html", "structMR_1_1ToolPathResult" ],

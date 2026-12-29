@@ -1,5 +1,16 @@
 var NAVTREEINDEX24 =
 {
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a4eefea99e95be304f79ff70300211071":[9,6,0,0,0,154,10],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a4eefea99e95be304f79ff70300211071":[9,6,1,0,0,154,10],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a648c688b441911fe19d0762833c1e5bf":[9,6,0,0,0,154,5],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a648c688b441911fe19d0762833c1e5bf":[9,6,1,0,0,154,5],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a6510ac87e02cfc5bb3724b86ec27e401":[9,6,0,0,0,154,8],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a6510ac87e02cfc5bb3724b86ec27e401":[9,6,1,0,0,154,8],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a688e0aa8b61ad478f8e500120240457b":[9,6,0,0,0,154,11],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a688e0aa8b61ad478f8e500120240457b":[9,6,1,0,0,154,11],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a798d09c025e35d050e34c27fa70a9755":[9,6,0,0,0,154,0],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a798d09c025e35d050e34c27fa70a9755":[9,6,1,0,0,154,0],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a873eaa2d1bc41ea68fb7b411213ffaa0":[9,6,0,0,0,154,3],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a873eaa2d1bc41ea68fb7b411213ffaa0":[9,6,1,0,0,154,3],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a8f2602ffe978be9b5a1c566696ed6e6d":[9,6,0,0,0,154,1],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a8f2602ffe978be9b5a1c566696ed6e6d":[9,6,1,0,0,154,1],
@@ -238,16 +249,5 @@ var NAVTREEINDEX24 =
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a718ade55fab11fbea8435b14aecbf6dd":[9,6,0,0,0,166,8],
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a718ade55fab11fbea8435b14aecbf6dd":[9,6,1,0,0,166,8],
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a71f00f0353ebf1129013e981f677c759":[9,6,0,0,0,166,1],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a71f00f0353ebf1129013e981f677c759":[9,6,1,0,0,166,1],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#acfaec0e02d9984b86f6ed8e73583f80a":[9,6,0,0,0,166,5],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#acfaec0e02d9984b86f6ed8e73583f80a":[9,6,1,0,0,166,5],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#aefb4c9130bb17e2b69086c66e7d0c696":[9,6,0,0,0,166,0],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#aefb4c9130bb17e2b69086c66e7d0c696":[9,6,1,0,0,166,0],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html":[9,6,0,0,0,167],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html":[9,6,1,0,0,167],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a0a2d9302fef3dcbea8ad6788080c7d67":[9,6,0,0,0,167,8],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a0a2d9302fef3dcbea8ad6788080c7d67":[9,6,1,0,0,167,8],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a27ae9f151f0e1fc4262bdf7866c1e3a3":[9,6,0,0,0,167,5],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a27ae9f151f0e1fc4262bdf7866c1e3a3":[9,6,1,0,0,167,5],
-"classmeshlib_1_1ChangeMeshFaceSelectionAction.html#a5bad8ae22e4d6b67fda4665ba0b5b0e7":[9,6,0,0,0,167,6]
+"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a71f00f0353ebf1129013e981f677c759":[9,6,1,0,0,166,1]
 };

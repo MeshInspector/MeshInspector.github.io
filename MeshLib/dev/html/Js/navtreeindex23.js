@@ -1,5 +1,12 @@
 var NAVTREEINDEX23 =
 {
+"classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#abc62daee8aaa61356efaefc958186ad7":[9,4,1,0,116,4],
+"classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#acc4fadcb128ff549e00e6825dba120b1":[9,4,1,0,116,2],
+"classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ad4d67141d3d2801f90ec80024f22506b":[9,4,1,0,116,11],
+"classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ae23dad7d73a5e58f8be28717d4331b67":[9,4,1,0,116,9],
+"classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ae27f26d994b3445106485f160b786aa7":[9,4,1,0,116,8],
+"classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#ae8e015e7b3df8a44a252e3bc223b0fe1":[9,4,1,0,116,3],
+"classBuffer__MR__GraphEdgeId__MR__GraphEdgeId.html#af328149ff1da0e3b38ce5ed7d91e69f8":[9,4,1,0,116,15],
 "classBuffer__MR__GraphVertId__MR__GraphVertId.html":[9,4,1,0,117],
 "classBuffer__MR__GraphVertId__MR__GraphVertId.html#a0585f7b2008e8f3ebd3d0c7b6e2d45fb":[9,4,1,0,117,6],
 "classBuffer__MR__GraphVertId__MR__GraphVertId.html#a1c956ac6c123f3d907d1cf4924cb5364":[9,4,1,0,117,3],
@@ -242,12 +249,5 @@ var NAVTREEINDEX23 =
 "classChangVoxelSelectionAction.html":[9,4,1,0,169],
 "classChangVoxelSelectionAction.html#a00a8f82f8ea8deeb0e91831280fcfb42":[9,4,1,0,169,0],
 "classChangVoxelSelectionAction.html#a0134842e20df416a2a4b26f6576484e8":[9,4,1,0,169,4],
-"classChangVoxelSelectionAction.html#a03d84a96ee427566fb6671a7a28daabe":[9,4,1,0,169,6],
-"classChangVoxelSelectionAction.html#a3c53f64f5dbe15540ca1a9594d317b21":[9,4,1,0,169,1],
-"classChangVoxelSelectionAction.html#a55efa3dfb2460b54ca63ab04a62abb25":[9,4,1,0,169,3],
-"classChangVoxelSelectionAction.html#ac6eed2f6b80973186573462a0b3e9b38":[9,4,1,0,169,5],
-"classChangVoxelSelectionAction.html#acc85762ce759f53180d3b553fe68df04":[9,4,1,0,169,2],
-"classChangeActiveBoxAction.html":[9,4,1,0,130],
-"classChangeActiveBoxAction.html#a1614b597300b10b6cf6d3bdb959760dd":[9,4,1,0,130,1],
-"classChangeActiveBoxAction.html#a4596baab48a8884c90ba992fd03c3315":[9,4,1,0,130,5]
+"classChangVoxelSelectionAction.html#a03d84a96ee427566fb6671a7a28daabe":[9,4,1,0,169,6]
 };

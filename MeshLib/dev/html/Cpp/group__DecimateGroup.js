@@ -4,7 +4,9 @@ var group__DecimateGroup =
       [ "adjustCollapse", "structMR_1_1DecimateSettings.html#a21d7c6d9122286b4edf7bd531d38b72b", null ],
       [ "angleWeightedDistToPlane", "structMR_1_1DecimateSettings.html#a2f6ca4e4f21750ae6d21f4d0c4376dca", null ],
       [ "bdVerts", "structMR_1_1DecimateSettings.html#abc44005d50714fe75f875a25f3a59f66", null ],
+      [ "canFlip", "structMR_1_1DecimateSettings.html#a2b3918fcd8708b3d82ee9862d2e3ca91", null ],
       [ "collapseNearNotFlippable", "structMR_1_1DecimateSettings.html#a1ec65ab68109bf48005d935a85a08713", null ],
+      [ "collapsePosition", "structMR_1_1DecimateSettings.html#aaea8409e19b2fbcfa332bc82d9c588d6", null ],
       [ "criticalTriAspectRatio", "structMR_1_1DecimateSettings.html#a5f0e2ae094cddee1b490103a349feda5", null ],
       [ "decimateBetweenParts", "structMR_1_1DecimateSettings.html#a75b6f5ba5cb1ddac954f9ffd4fb9b7fe", null ],
       [ "edgesToCollapse", "structMR_1_1DecimateSettings.html#adcc8d3606bda7323ca4c7b6f6866df2c", null ],
@@ -19,11 +21,11 @@ var group__DecimateGroup =
       [ "minFacesInPart", "structMR_1_1DecimateSettings.html#a7cc18ed533890cfc09a39ba3724b5f85", null ],
       [ "notFlippable", "structMR_1_1DecimateSettings.html#a0731477e770d3880ed47726b66c43479", null ],
       [ "onEdgeDel", "structMR_1_1DecimateSettings.html#afc72ed6f7c868487d053596c86220d6f", null ],
-      [ "optimizeVertexPos", "structMR_1_1DecimateSettings.html#ac4cfcdf2807788f5914a0640372d4a07", null ],
       [ "packMesh", "structMR_1_1DecimateSettings.html#a320a08e8abf402aa6a0dae956ad9be0e", null ],
       [ "partFaces", "structMR_1_1DecimateSettings.html#a7d69e19f2609b7330c6ac5d17a9ebfff", null ],
       [ "partsMode", "structMR_1_1DecimateSettings.html#a5c45e6bbbd754a83383dc12b0564c009", null ],
       [ "preCollapse", "structMR_1_1DecimateSettings.html#a5901e72dc3fd85459f38318a894afbbd", null ],
+      [ "preFlip", "structMR_1_1DecimateSettings.html#af711452c9d115b0c7ac7a4faa8fae0e1", null ],
       [ "preventNormalFlips", "structMR_1_1DecimateSettings.html#a83cf18a566f0fa10cc6421ddcc2487e6", null ],
       [ "progressCallback", "structMR_1_1DecimateSettings.html#aa54526c521844dcca8dc5aa91e3628de", null ],
       [ "region", "structMR_1_1DecimateSettings.html#a9359f9da0b131c164d942b1361bd9644", null ],
@@ -81,6 +83,11 @@ var group__DecimateGroup =
       [ "stabilizer", "group__GeneralGroup.html#ga68c78013b24475c60475093e77bbdeff", null ],
       [ "touchBdVertices", "group__GeneralGroup.html#gaf5825891f4645db66db82c3b6aa2cffe", null ],
       [ "vertForms", "group__GeneralGroup.html#ga3b25e672e4446e2af56927c0cf0237db", null ]
+    ] ],
+    [ "MR::CollapsePosition", "group__DecimateGroup.html#gac3ceaa7d498b3ae9085fb5b15a81a454", [
+      [ "MR::CollapsePosition::Optimized", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04", null ],
+      [ "MR::CollapsePosition::BetterEnd", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6f1a40c4c72e69354f08b737a4cf44ce", null ],
+      [ "MR::CollapsePosition::AnyEnd", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6", null ]
     ] ],
     [ "MR::DecimatePartsMode", "group__DecimateGroup.html#gaed99d2728682c43807db96f18bb16d35", [
       [ "MR::DecimatePartsMode::PackedMesh", "group__DecimateGroup.html#ggaed99d2728682c43807db96f18bb16d35aa9b711ba88fcba59c5510bf18d754c5b", null ],

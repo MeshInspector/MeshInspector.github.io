@@ -1,5 +1,17 @@
 var NAVTREEINDEX47 =
 {
+"classMR_1_1Const__EdgePoint.html#aff94ef6b354e565e0aab8832de7fb32c":[9,3,0,0,0,433,5],
+"classMR_1_1Const__EdgePointPair.html":[9,3,0,0,0,435],
+"classMR_1_1Const__EdgePointPair.html#a27995850eb84455b3bbbcfd726b1db30":[9,3,0,0,0,435,5],
+"classMR_1_1Const__EdgePointPair.html#a2d8e34bd320fcbf6b5f51ea4f2f49a48":[9,3,0,0,0,435,8],
+"classMR_1_1Const__EdgePointPair.html#a3e505233cada82fa5501236cf795edcc":[9,3,0,0,0,435,1],
+"classMR_1_1Const__EdgePointPair.html#a7bfe1e50a6db9263c7e372597a18f570":[9,3,0,0,0,435,6],
+"classMR_1_1Const__EdgePointPair.html#a808f59ae4161ab82f64bd228360b62e0":[9,3,0,0,0,435,2],
+"classMR_1_1Const__EdgePointPair.html#a82864ca1e20fedb22ab4f30f92f64a9d":[9,3,0,0,0,435,0],
+"classMR_1_1Const__EdgePointPair.html#a8ce12b429d480315f779d222cf8f6c53":[9,3,0,0,0,435,11],
+"classMR_1_1Const__EdgePointPair.html#a9b67d7308d4eb5108e24823afefe31a8":[9,3,0,0,0,435,9],
+"classMR_1_1Const__EdgePointPair.html#a9e8834a2f9573345a697910668f44268":[9,3,0,0,0,435,7],
+"classMR_1_1Const__EdgePointPair.html#abb8761b05a84db4756e408109b14740e":[9,3,0,0,0,435,4],
 "classMR_1_1Const__EdgePointPair.html#ac49c554963b43f4842449d3b6cf94a3c":[9,3,0,0,0,435,3],
 "classMR_1_1Const__EdgePointPair.html#afc6dada5dc74f5a82074c6aeaf66c9cd":[9,3,0,0,0,435,10],
 "classMR_1_1Const__EdgePointd.html":[9,3,0,0,0,434],
@@ -237,17 +249,5 @@ var NAVTREEINDEX47 =
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a8dd90272d3ec3777515fe794c018d8eb":[9,3,0,0,0,447,8],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a96ba6a6d22bb8be8deba073931f63f16":[9,3,0,0,0,447,4],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ad595bc0f01a1582d9f62b18764e84d14":[9,3,0,0,0,447,2],
-"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ae15007d63f46f451fbd25040357fc546":[9,3,0,0,0,447,7],
-"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#aed5ad9e6ed91110964645641c6f37f2f":[9,3,0,0,0,447,5],
-"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#afa34a236f805fcbb0aa8a8713210b162":[9,3,0,0,0,447,9],
-"classMR_1_1Const__ExtraFormatSettings.html":[9,3,0,0,0,448],
-"classMR_1_1Const__ExtraFormatSettings.html#a3a60fc41a3aa3363f27c0e510afd6346":[9,3,0,0,0,448,5],
-"classMR_1_1Const__ExtraFormatSettings.html#a3afa2cb986c3acce24878e1973c3e6af":[9,3,0,0,0,448,1],
-"classMR_1_1Const__ExtraFormatSettings.html#a8b462ecf85beff0f26100146ce3600b4":[9,3,0,0,0,448,0],
-"classMR_1_1Const__ExtraFormatSettings.html#ab8d5f63121435270128d1386a86069bf":[9,3,0,0,0,448,3],
-"classMR_1_1Const__ExtraFormatSettings.html#abf33ef8156cf2951892415118a6dd283":[9,3,0,0,0,448,4],
-"classMR_1_1Const__ExtraFormatSettings.html#acc2150f5297d98e0256aeafd01f6d950":[9,3,0,0,0,448,7],
-"classMR_1_1Const__ExtraFormatSettings.html#accf7bcbd99b63e64d978287803b6558b":[9,3,0,0,0,448,2],
-"classMR_1_1Const__ExtraFormatSettings.html#af16a8d9e9b587981a05ae374ab8936c5":[9,3,0,0,0,448,6],
-"classMR_1_1Const__Face2RegionMap.html":[9,3,0,0,0,449]
+"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ae15007d63f46f451fbd25040357fc546":[9,3,0,0,0,447,7]
 };

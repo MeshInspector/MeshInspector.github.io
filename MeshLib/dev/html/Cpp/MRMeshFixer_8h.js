@@ -8,6 +8,7 @@ var MRMeshFixer_8h =
     [ "MR::eliminateDegree3Vertices", "group__MeshFixerGroup.html#ga0092e601fb2bbe0c8035549ad3395862", null ],
     [ "MR::eliminateDoubleTris", "group__MeshFixerGroup.html#ga2efe74b04e0157fc5b8e2ff37cb1f757", null ],
     [ "MR::eliminateDoubleTrisAround", "group__MeshFixerGroup.html#gae137c5e3de8e28fc5ff47caee9632c41", null ],
+    [ "MR::eliminateTinyDegeneracies", "group__MeshFixerGroup.html#ga9b566002f3fdcb74f8a11377ea5a951b", null ],
     [ "MR::findDegenerateFaces", "group__MeshFixerGroup.html#gafd47b9faed25bf5ffcb8a57264c890b1", null ],
     [ "MR::findDisorientedFaces", "group__MeshFixerGroup.html#ga0cfc3535cc2f563e521b206c694169cd", null ],
     [ "MR::findHoleComplicatingFaces", "group__MeshFixerGroup.html#gafd82e42a7f55fb987e177185b62155a8", null ],

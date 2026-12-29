@@ -159,7 +159,8 @@ Public Attributes</h2></td></tr>
 <tr class="memdesc:ac0e97c22838e162343661fd588f7a326"><td class="mdescLeft">&#160;</td><td class="mdescRight">edges not longer than this value will be collapsed even if it results in appearance of a triangle with high aspect ratio  <br /></td></tr>
 <tr class="memitem:ab8a313e9caff73dd179f03a9c7b80baa" id="r_ab8a313e9caff73dd179f03a9c7b80baa"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab8a313e9caff73dd179f03a9c7b80baa">stabilizer</a> = 1e-6f</td></tr>
 <tr class="memitem:a2f6ca4e4f21750ae6d21f4d0c4376dca" id="r_a2f6ca4e4f21750ae6d21f4d0c4376dca"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f6ca4e4f21750ae6d21f4d0c4376dca">angleWeightedDistToPlane</a> = false</td></tr>
-<tr class="memitem:ac4cfcdf2807788f5914a0640372d4a07" id="r_ac4cfcdf2807788f5914a0640372d4a07"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4cfcdf2807788f5914a0640372d4a07">optimizeVertexPos</a> = true</td></tr>
+<tr class="memitem:aaea8409e19b2fbcfa332bc82d9c588d6" id="r_aaea8409e19b2fbcfa332bc82d9c588d6"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__DecimateGroup.html#gac3ceaa7d498b3ae9085fb5b15a81a454">CollapsePosition</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaea8409e19b2fbcfa332bc82d9c588d6">collapsePosition</a> = <a class="el" href="group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04">CollapsePosition::Optimized</a></td></tr>
+<tr class="memdesc:aaea8409e19b2fbcfa332bc82d9c588d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">where the vertex remaining after an edge collapse is located  <br /></td></tr>
 <tr class="memitem:abb741e47d580e75e37b13adcad8a362e" id="r_abb741e47d580e75e37b13adcad8a362e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abb741e47d580e75e37b13adcad8a362e">maxDeletedVertices</a> = INT_MAX</td></tr>
 <tr class="memdesc:abb741e47d580e75e37b13adcad8a362e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Limit on the number of deleted vertices.  <br /></td></tr>
 <tr class="memitem:a38bbdf3c479e6edea3b93ca7a7b52084" id="r_a38bbdf3c479e6edea3b93ca7a7b52084"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a38bbdf3c479e6edea3b93ca7a7b52084">maxDeletedFaces</a> = INT_MAX</td></tr>
@@ -182,8 +183,10 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a21d7c6d9122286b4edf7bd531d38b72b" id="r_a21d7c6d9122286b4edf7bd531d38b72b"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(UndirectedEdgeId ue, float &amp;collapseErrorSq, Vector3f &amp;collapsePos)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a21d7c6d9122286b4edf7bd531d38b72b">adjustCollapse</a></td></tr>
 <tr class="memdesc:a21d7c6d9122286b4edf7bd531d38b72b"><td class="mdescLeft">&#160;</td><td class="mdescRight">The user can provide this optional callback for adjusting error introduced by this edge collapse and the collapse position.  <br /></td></tr>
 <tr class="memitem:afc72ed6f7c868487d053596c86220d6f" id="r_afc72ed6f7c868487d053596c86220d6f"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(EdgeId del, EdgeId rem)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afc72ed6f7c868487d053596c86220d6f">onEdgeDel</a></td></tr>
+<tr class="memitem:a2b3918fcd8708b3d82ee9862d2e3ca91" id="r_a2b3918fcd8708b3d82ee9862d2e3ca91"><td class="memItemLeft" align="right" valign="top">std::function&lt; bool(UndirectedEdgeId ue)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2b3918fcd8708b3d82ee9862d2e3ca91">canFlip</a></td></tr>
+<tr class="memitem:af711452c9d115b0c7ac7a4faa8fae0e1" id="r_af711452c9d115b0c7ac7a4faa8fae0e1"><td class="memItemLeft" align="right" valign="top">std::function&lt; void(UndirectedEdgeId ue)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af711452c9d115b0c7ac7a4faa8fae0e1">preFlip</a></td></tr>
 <tr class="memitem:a8a682d43b723098485a748e97bd12111" id="r_a8a682d43b723098485a748e97bd12111"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; QuadraticForm3f, VertId &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8a682d43b723098485a748e97bd12111">vertForms</a> = nullptr</td></tr>
-<tr class="memdesc:a8a682d43b723098485a748e97bd12111"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result.  <br /></td></tr>
+<tr class="memdesc:a8a682d43b723098485a748e97bd12111"><td class="mdescLeft">&#160;</td><td class="mdescRight">If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6">CollapsePosition::AnyEnd</a>.  <br /></td></tr>
 <tr class="memitem:a320a08e8abf402aa6a0dae956ad9be0e" id="r_a320a08e8abf402aa6a0dae956ad9be0e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a320a08e8abf402aa6a0dae956ad9be0e">packMesh</a> = false</td></tr>
 <tr class="memdesc:a320a08e8abf402aa6a0dae956ad9be0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether to pack mesh at the end  <br /></td></tr>
 <tr class="memitem:aa54526c521844dcca8dc5aa91e3628de" id="r_aa54526c521844dcca8dc5aa91e3628de"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa54526c521844dcca8dc5aa91e3628de">progressCallback</a></td></tr>
@@ -247,6 +250,21 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a2b3918fcd8708b3d82ee9862d2e3ca91" name="a2b3918fcd8708b3d82ee9862d2e3ca91"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2b3918fcd8708b3d82ee9862d2e3ca91">&#9670;&#160;</a></span>canFlip</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;bool( UndirectedEdgeId ue )&gt; MR::DecimateSettings::canFlip</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if this function returns false, then the edge is not flipped in the current state of the mesh, but it still can be collapsed; it is called only for the edges satisfying all other conditions of flipping, and can be called many times for each edge; it can be called from many threads in parallel and must be thread-safe; if twinMap is given, then the function must return the same value for both twin edges </p>
+
+</div>
+</div>
 <a id="a1ec65ab68109bf48005d935a85a08713" name="a1ec65ab68109bf48005d935a85a08713"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a1ec65ab68109bf48005d935a85a08713">&#9670;&#160;</a></span>collapseNearNotFlippable</h2>
 
@@ -259,6 +277,22 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Whether to allow collapse of edges incident to notFlippable edges, which can move vertices of notFlippable edges unless they are fixed </p>
+
+</div>
+</div>
+<a id="aaea8409e19b2fbcfa332bc82d9c588d6" name="aaea8409e19b2fbcfa332bc82d9c588d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aaea8409e19b2fbcfa332bc82d9c588d6">&#9670;&#160;</a></span>collapsePosition</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group__DecimateGroup.html#gac3ceaa7d498b3ae9085fb5b15a81a454">CollapsePosition</a> MR::DecimateSettings::collapsePosition = <a class="el" href="group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04">CollapsePosition::Optimized</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>where the vertex remaining after an edge collapse is located </p>
 
 </div>
 </div>
@@ -479,21 +513,6 @@ Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ac4cfcdf2807788f5914a0640372d4a07" name="ac4cfcdf2807788f5914a0640372d4a07"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac4cfcdf2807788f5914a0640372d4a07">&#9670;&#160;</a></span>optimizeVertexPos</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool MR::DecimateSettings::optimizeVertexPos = true</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>if true then after each edge collapse the position of remaining vertex is optimized to minimize local shape change, if false then the edge is collapsed in one of its vertices, which keeps its position </p>
-
-</div>
-</div>
 <a id="a320a08e8abf402aa6a0dae956ad9be0e" name="a320a08e8abf402aa6a0dae956ad9be0e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a320a08e8abf402aa6a0dae956ad9be0e">&#9670;&#160;</a></span>packMesh</h2>
 
@@ -555,6 +574,21 @@ Public Attributes</h2></td></tr>
 
 <p>The user can provide this optional callback that is invoked immediately before edge collapse;. </p>
 <p>It receives the edge being collapsed: its destination vertex will disappear, and its origin vertex will get new position (provided as the second argument) after collapse; If the callback returns false, then the collapse is prohibited </p>
+
+</div>
+</div>
+<a id="af711452c9d115b0c7ac7a4faa8fae0e1" name="af711452c9d115b0c7ac7a4faa8fae0e1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af711452c9d115b0c7ac7a4faa8fae0e1">&#9670;&#160;</a></span>preFlip</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;void( UndirectedEdgeId ue )&gt; MR::DecimateSettings::preFlip</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>this function is called immediately before each flip of an edge, when its left and right triangles are not changed yet; the flip keeps the ids of the edge and of both triangles; if twinMap is given, then the function is called for both twin edges; if subdivideParts &gt; 1, then it can be called from many threads in parallel </p>
 
 </div>
 </div>
@@ -738,7 +772,7 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, optimizeVertexPos = false, no adjustCollapse), since they do not affect the result. </p>
+<p>If not null, then vertex quadratic forms are stored there; if on input the vector is not empty then initialization is skipped in favor of values from there; on output: quadratic form for each remaining vertex is returned there. If null, then the forms may be not computed if only zero-length edges are collapsed without moving vertices (ShortestEdgeFirst, maxCollapsibleEdgeLen = 0, not <a class="el" href="group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04" title="in the point minimizing local shape change">CollapsePosition::Optimized</a>, no adjustCollapse), since they do not affect the result; see also <a class="el" href="group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6">CollapsePosition::AnyEnd</a>. </p>
 
 </div>
 </div>

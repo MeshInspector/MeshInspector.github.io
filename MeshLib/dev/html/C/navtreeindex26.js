@@ -1,5 +1,8 @@
 var NAVTREEINDEX26 =
 {
+"MRCircleObject_8h.html#a0148b430f9a5b9ec472ac09c33d8ecde":[9,2,2,0,0,0,0,1,50,109],
+"MRCircleObject_8h.html#a0199e38108857647893ad98bcd10504d":[9,2,2,0,0,0,0,1,50,23],
+"MRCircleObject_8h.html#a01b01d7369afd08ef5e240e75b813617":[9,2,2,0,0,0,0,1,50,29],
 "MRCircleObject_8h.html#a033cb1f1f8b4bb1984c0a03c864b92ca":[9,2,2,0,0,0,0,1,50,125],
 "MRCircleObject_8h.html#a041295911677b50561fc9731b0c6c21d":[9,2,2,0,0,0,0,1,50,106],
 "MRCircleObject_8h.html#a04a1a14d8f4b6c7aa6e89993fd912fa7":[9,2,2,0,0,0,0,1,50,88],
@@ -246,8 +249,5 @@ var NAVTREEINDEX26 =
 "MRClosestWeightedPoint_8h.html#a5cde1e200c7bd9c564866ca981aae56b":[9,2,2,0,0,0,0,1,52,88],
 "MRClosestWeightedPoint_8h.html#a5d00acb134b6915686e78e2ed2042261":[9,2,2,0,0,0,0,1,52,31],
 "MRClosestWeightedPoint_8h.html#a5ecd981c8d43e4c3bdb213c32446a402":[9,2,2,0,0,0,0,1,52,97],
-"MRClosestWeightedPoint_8h.html#a5f6426928f0b62e42eba027a5a4932c2":[9,2,2,0,0,0,0,1,52,36],
-"MRClosestWeightedPoint_8h.html#a5fd92a88e3cd8b7d8623532519c74d46":[9,2,2,0,0,0,0,1,52,86],
-"MRClosestWeightedPoint_8h.html#a623266e1f2e6853b1e8d5968333aa1cf":[9,2,2,0,0,0,0,1,52,112],
-"MRClosestWeightedPoint_8h.html#a6471bd5a54a28c76a2a3c7d939f19471":[9,2,2,0,0,0,0,1,52,101]
+"MRClosestWeightedPoint_8h.html#a5f6426928f0b62e42eba027a5a4932c2":[9,2,2,0,0,0,0,1,52,36]
 };

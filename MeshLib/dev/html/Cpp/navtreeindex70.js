@@ -1,5 +1,15 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#abfeb6efd5bdf621269261c95bde32f02":[9,0,2,0,1,7,10,1,4],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#ad87040dbc57933ec415d89e0feff15be":[9,0,1,0,1,18,10,1,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#ad87040dbc57933ec415d89e0feff15be":[9,0,2,0,1,7,10,1,1],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html":[9,0,1,0,1,18,10,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html":[9,0,2,0,1,7,10,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#a1f9b56c3c57b99d7ca83ffa11d48d205":[9,0,1,0,1,18,10,2,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#a1f9b56c3c57b99d7ca83ffa11d48d205":[9,0,2,0,1,7,10,2,2],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#a98fced506eacf9ded80b6497e6caed21":[9,0,1,0,1,18,10,2,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#a98fced506eacf9ded80b6497e6caed21":[9,0,2,0,1,7,10,2,0],
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#aac1e5fc1a4852b760eada1d33248608e":[9,0,1,0,1,18,10,2,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#aac1e5fc1a4852b760eada1d33248608e":[9,0,2,0,1,7,10,2,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#acd9bfcf665d2d28338f5b05410ff74ac":[9,0,1,0,1,18,10,2,3],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Line.html#acd9bfcf665d2d28338f5b05410ff74ac":[9,0,2,0,1,7,10,2,3],
@@ -239,15 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1MenuItemCaptionSize.html":[9,0,0,19,744],
 "structMR_1_1MenuItemInfo.html":[9,0,0,19,746],
 "structMR_1_1MenuItemShortcut.html":[9,0,0,19,745],
-"structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4],
-"structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,966],
-"structMR_1_1Mesh.html":[9,0,0,7,1],
-"structMR_1_1Mesh.html#a017bf9ba11329c4596f14d33cbc8a654":[9,0,0,7,1,96],
-"structMR_1_1Mesh.html#a029d8d453e90f13a14ae22b25a71db47":[9,0,0,7,1,28],
-"structMR_1_1Mesh.html#a0362095ba2aeef52de9f42ffa78756a0":[9,0,0,7,1,99],
-"structMR_1_1Mesh.html#a03632276528ce953490a2111a5280c7c":[9,0,0,7,1,9],
-"structMR_1_1Mesh.html#a0426a1ac11c53b02a2756afa0c205105":[9,0,0,7,1,105],
-"structMR_1_1Mesh.html#a065ab2187cbcc73a21aa4bab438dc7fa":[9,0,0,7,1,91],
-"structMR_1_1Mesh.html#a074d71b712f4d3b75e9afe65903cba2f":[9,0,0,7,1,4],
-"structMR_1_1Mesh.html#a07d95933f6235de108fcb86097508b9f":[9,0,0,7,1,6]
+"structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4]
 };

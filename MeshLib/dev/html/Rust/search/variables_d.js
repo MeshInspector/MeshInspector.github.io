@@ -10,11 +10,12 @@ var searchData=
   ['onsphere_7',['OnSphere',['../structmeshlib_1_1InSphereResult.html#a750ca7ff4b83a03de91f5f1963ecd8b1',1,'meshlib::InSphereResult']]],
   ['opaque_8',['Opaque',['../structmeshlib_1_1RenderModelPassMask.html#a95cbcc5eea9e3d8e2e7e108dd7b9f8dc',1,'meshlib::RenderModelPassMask']]],
   ['openvdb_9',['OpenVDB',['../structmeshlib_1_1SignDetectionMode.html#ac5a4b1d476d8b74a8442d9a80423db2d',1,'meshlib::SignDetectionMode']]],
-  ['orthogonalaxis_10',['OrthogonalAxis',['../structmeshlib_1_1ICPMode.html#a5db8cb7b7971208d0eae1a73458a72a8',1,'meshlib::ICPMode']]],
-  ['other_11',['other',['../structmeshlib_1_1FeaturePropertyKind.html#a5f46379ce96e8f3cad117799f36c9ec8',1,'meshlib::FeaturePropertyKind']]],
-  ['outer_12',['Outer',['../structmeshlib_1_1TunnelLoopType.html#a2eef09f0e546e6f54639686a51208ceb',1,'meshlib::TunnelLoopType']]],
-  ['outside_13',['Outside',['../structmeshlib_1_1InSphereResult.html#aff0a8dc684974d4bde7aa555d84e6b77',1,'meshlib::InSphereResult::Outside'],['../structmeshlib_1_1VolumeSegmenter__SeedType.html#afe7a78c29297bc2c5b567fc37b102563',1,'meshlib::VolumeSegmenter_SeedType::Outside']]],
-  ['outsidea_14',['OutsideA',['../structmeshlib_1_1BooleanOperation.html#af5572326eff26c612dcc8a2fc4cf0100',1,'meshlib::BooleanOperation']]],
-  ['outsideb_15',['OutsideB',['../structmeshlib_1_1BooleanOperation.html#a532272ec80d3a082839527a091580a90',1,'meshlib::BooleanOperation']]],
-  ['overlay_16',['Overlay',['../structmeshlib_1_1ColorMapAggregator__MR__FaceTag__AggregateMode.html#a036816913f56689f3fe3c61846bed4cd',1,'meshlib::ColorMapAggregator_MR_FaceTag_AggregateMode::Overlay'],['../structmeshlib_1_1ColorMapAggregator__MR__UndirectedEdgeTag__AggregateMode.html#ab9e2db272778d56990732cb0dcb79e1c',1,'meshlib::ColorMapAggregator_MR_UndirectedEdgeTag_AggregateMode::Overlay'],['../structmeshlib_1_1ColorMapAggregator__MR__VertTag__AggregateMode.html#a264ab234fbc857edbe289f357efeac29',1,'meshlib::ColorMapAggregator_MR_VertTag_AggregateMode::Overlay']]]
+  ['optimized_10',['Optimized',['../structmeshlib_1_1CollapsePosition.html#abd698dcd1cbb91adf90b58f4ff1a2962',1,'meshlib::CollapsePosition']]],
+  ['orthogonalaxis_11',['OrthogonalAxis',['../structmeshlib_1_1ICPMode.html#a5db8cb7b7971208d0eae1a73458a72a8',1,'meshlib::ICPMode']]],
+  ['other_12',['other',['../structmeshlib_1_1FeaturePropertyKind.html#a5f46379ce96e8f3cad117799f36c9ec8',1,'meshlib::FeaturePropertyKind']]],
+  ['outer_13',['Outer',['../structmeshlib_1_1TunnelLoopType.html#a2eef09f0e546e6f54639686a51208ceb',1,'meshlib::TunnelLoopType']]],
+  ['outside_14',['Outside',['../structmeshlib_1_1InSphereResult.html#aff0a8dc684974d4bde7aa555d84e6b77',1,'meshlib::InSphereResult::Outside'],['../structmeshlib_1_1VolumeSegmenter__SeedType.html#afe7a78c29297bc2c5b567fc37b102563',1,'meshlib::VolumeSegmenter_SeedType::Outside']]],
+  ['outsidea_15',['OutsideA',['../structmeshlib_1_1BooleanOperation.html#af5572326eff26c612dcc8a2fc4cf0100',1,'meshlib::BooleanOperation']]],
+  ['outsideb_16',['OutsideB',['../structmeshlib_1_1BooleanOperation.html#a532272ec80d3a082839527a091580a90',1,'meshlib::BooleanOperation']]],
+  ['overlay_17',['Overlay',['../structmeshlib_1_1ColorMapAggregator__MR__FaceTag__AggregateMode.html#a036816913f56689f3fe3c61846bed4cd',1,'meshlib::ColorMapAggregator_MR_FaceTag_AggregateMode::Overlay'],['../structmeshlib_1_1ColorMapAggregator__MR__UndirectedEdgeTag__AggregateMode.html#ab9e2db272778d56990732cb0dcb79e1c',1,'meshlib::ColorMapAggregator_MR_UndirectedEdgeTag_AggregateMode::Overlay'],['../structmeshlib_1_1ColorMapAggregator__MR__VertTag__AggregateMode.html#a264ab234fbc857edbe289f357efeac29',1,'meshlib::ColorMapAggregator_MR_VertTag_AggregateMode::Overlay']]]
 ];

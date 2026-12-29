@@ -154,6 +154,7 @@ Public Attributes</h2></td></tr>
 <tr class="memitem:a4502c74eb11e7d2d08ea54e0fa153ac1" id="r_a4502c74eb11e7d2d08ea54e0fa153ac1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4502c74eb11e7d2d08ea54e0fa153ac1">forceCut</a> = false</td></tr>
 <tr class="memitem:af0184d40956de52e2980ba432ac14f76" id="r_af0184d40956de52e2980ba432ac14f76"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1CoordinateConverters.html">CoordinateConverters</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0184d40956de52e2980ba432ac14f76">converters</a> = nullptr</td></tr>
 <tr class="memitem:ac898ea2f62f0f03c39db465024cd65c5" id="r_ac898ea2f62f0f03c39db465024cd65c5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac898ea2f62f0f03c39db465024cd65c5">collapseZeroLengthEdges</a> = true</td></tr>
+<tr class="memitem:a9ad428cbba0c1ea7de56f6d2949e467d" id="r_a9ad428cbba0c1ea7de56f6d2949e467d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ad428cbba0c1ea7de56f6d2949e467d">fixTinyDegeneracies</a> = false</td></tr>
 <tr class="memitem:a3e10d01aa0e3e192325518ba6d1ea24c" id="r_a3e10d01aa0e3e192325518ba6d1ea24c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3e10d01aa0e3e192325518ba6d1ea24c">cb</a> = {}</td></tr>
 </table>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
@@ -182,7 +183,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if true, the edges of the result with both ends at the same point (e.g. cut vertices rounded to one point of the integer grid) are collapsed where it keeps the mesh manifold; this moves no point and deletes only triangles of zero area, and a vertex merged into another one is mapped to it; only the edges at the cuts are checked (all edges if forceCut is set), so zero-length edges can remain elsewhere; if false, no edges are collapsed, and the next boolean with the result can fail because of them </p>
+<p>if true, the edges of the result with both ends at the same point (e.g. cut vertices rounded to one point of the integer grid) are collapsed where it keeps the mesh manifold; this moves no point and deletes only triangles of zero area, and a vertex merged into another one is mapped to it; only the edges at the cuts are checked (all edges if forceCut is set), so zero-length edges can remain elsewhere; if both this and fixTinyDegeneracies are false, no edges are collapsed, and the next boolean with the result can fail because of them </p>
 
 </div>
 </div>
@@ -198,6 +199,21 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Optional float-to-int converters in the space of mesh <span class="tt">A</span>, see getCoordinateConverters; by default they are made for the common box of both meshes; the vertices of the result are rounded to their integer grid, so a chain of booleans with the same converters does not move the vertices already rounded by the previous booleans; returns an error if a mesh is out of the integer range of the converters </p>
+
+</div>
+</div>
+<a id="a9ad428cbba0c1ea7de56f6d2949e467d" name="a9ad428cbba0c1ea7de56f6d2949e467d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ad428cbba0c1ea7de56f6d2949e467d">&#9670;&#160;</a></span>fixTinyDegeneracies</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::BooleanParameters::fixTinyDegeneracies = false</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if true, the degeneracies at the cuts (everywhere if forceCut is set) with the size of only a few last digits of float coordinates are eliminated: all so short edges are collapsed as described above (whatever collapseZeroLengthEdges is), and the longest edges of the triangles with so small height (needles) are flipped, except for the cut edges; the remaining vertices do not move, and the surface deviates within the same limit; it is recommended for long chains of booleans, where new cuts pass almost exactly via the vertices and edges of old cuts; <a class="el" href="structMR_1_1BooleanResultMapper_1_1Maps.html#a854bf26bb7bda5effd4d5f1be56f0aa9">BooleanResultMapper::Maps::cut2origin</a> changes for the needles, and flipped edges have no counterparts in the original meshes </p>
 
 </div>
 </div>
@@ -258,7 +274,7 @@ Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Optional output cut edges of booleaned meshes; if collapseZeroLengthEdges is set, then a loop can pass one edge there and back after the collapse, and the loops with all edges deleted by the collapse are not returned </p>
+<p>Optional output cut edges of booleaned meshes; if collapseZeroLengthEdges or fixTinyDegeneracies is set, then a loop can pass one edge there and back after the collapse, and the loops with all edges deleted by the collapse are not returned </p>
 
 </div>
 </div>

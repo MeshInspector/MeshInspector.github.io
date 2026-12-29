@@ -1398,6 +1398,8 @@ var hierarchy =
     [ "MR::ThreeVertIds", "structMR_1_1ThreeVertIds.html", null ],
     [ "MR::RasterLoad::TiffLoadSettings", "structMR_1_1RasterLoad_1_1TiffLoadSettings.html", null ],
     [ "MR::Timer", "classMR_1_1Timer.html", null ],
+    [ "MR::TinyDegeneraciesResult", "structMR_1_1TinyDegeneraciesResult.html", null ],
+    [ "MR::TinyDegeneraciesSettings", "structMR_1_1TinyDegeneraciesSettings.html", null ],
     [ "MR::RenderDimensions::Tolerance", "structMR_1_1RenderDimensions_1_1Tolerance.html", null ],
     [ "MR::Toolbar", "classMR_1_1Toolbar.html", null ],
     [ "MR::ToolPathParams", "structMR_1_1ToolPathParams.html", [

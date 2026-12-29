@@ -1,5 +1,10 @@
 var MRMeshDecimate_8h =
 [
+    [ "MR::CollapsePosition", "group__DecimateGroup.html#gac3ceaa7d498b3ae9085fb5b15a81a454", [
+      [ "MR::CollapsePosition::Optimized", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6e539d2ea7d82ed0e31c450e64ff8c04", null ],
+      [ "MR::CollapsePosition::BetterEnd", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a6f1a40c4c72e69354f08b737a4cf44ce", null ],
+      [ "MR::CollapsePosition::AnyEnd", "group__DecimateGroup.html#ggac3ceaa7d498b3ae9085fb5b15a81a454a4155a8ab079ecdd5426d6e3b3fe34cc6", null ]
+    ] ],
     [ "MR::DecimatePartsMode", "group__DecimateGroup.html#gaed99d2728682c43807db96f18bb16d35", [
       [ "MR::DecimatePartsMode::PackedMesh", "group__DecimateGroup.html#ggaed99d2728682c43807db96f18bb16d35aa9b711ba88fcba59c5510bf18d754c5b", null ],
       [ "MR::DecimatePartsMode::AABBTree", "group__DecimateGroup.html#ggaed99d2728682c43807db96f18bb16d35a220dce5b9731e80b3b1d4a59a9bbe8d8", null ]

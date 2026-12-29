@@ -1,5 +1,14 @@
 var NAVTREEINDEX52 =
 {
+"classNesting_1_1TetrisDensifyParams.html#a70434886e362b49f4e95f286278bebf2":[9,4,0,0,19,10,2],
+"classNesting_1_1TetrisDensifyParams.html#a70434886e362b49f4e95f286278bebf2":[9,4,1,0,7,10,2],
+"classNesting_1_1TetrisDensifyParams.html#a7c422cf73cbc6edfd1ee51389be68523":[9,4,0,0,19,10,0],
+"classNesting_1_1TetrisDensifyParams.html#a7c422cf73cbc6edfd1ee51389be68523":[9,4,1,0,7,10,0],
+"classNesting_1_1TetrisDensifyParams.html#a8a52c50e08de1001cd96da500d58960c":[9,4,0,0,19,10,1],
+"classNesting_1_1TetrisDensifyParams.html#a8a52c50e08de1001cd96da500d58960c":[9,4,1,0,7,10,1],
+"classNesting_1_1TetrisDensifyParams.html#ac25f1abdd9f7291bfd88fc928d56fa37":[9,4,0,0,19,10,4],
+"classNesting_1_1TetrisDensifyParams.html#ac25f1abdd9f7291bfd88fc928d56fa37":[9,4,1,0,7,10,4],
+"classNesting_1_1TetrisDensifyParams.html#af0608981754fb173137443a22c0139f7":[9,4,0,0,19,10,3],
 "classNesting_1_1TetrisDensifyParams.html#af0608981754fb173137443a22c0139f7":[9,4,1,0,7,10,3],
 "classNewEdgesMap.html":[9,4,1,0,603],
 "classNewEdgesMap.html#a193c54d79fcffdaef0d808aa7d37bf1e":[9,4,1,0,603,4],
@@ -240,14 +249,5 @@ var NAVTREEINDEX52 =
 "classNodeBitSet.html#a7fe6992381da1271d3e7f4c170760f69":[9,4,1,0,606,27],
 "classNodeBitSet.html#a81086f394b7ca18f2d84e52973a0bde9":[9,4,1,0,606,26],
 "classNodeBitSet.html#a83a7eeb769f63998153d256771e887c6":[9,4,1,0,606,28],
-"classNodeBitSet.html#a849f00528217f8fa1d05850a2c6600c9":[9,4,1,0,606,20],
-"classNodeBitSet.html#a8afb10fc576e788e0e7c232e215b6a1c":[9,4,1,0,606,11],
-"classNodeBitSet.html#a8c9336ed40889fc62c238cf0a6581ffe":[9,4,1,0,606,68],
-"classNodeBitSet.html#a8f3ca15a9c52682443a84085907099f5":[9,4,1,0,606,43],
-"classNodeBitSet.html#a947fcf22cfe78362633ba149b6740a69":[9,4,1,0,606,69],
-"classNodeBitSet.html#a94991c32667bd509725432e56f0c3abe":[9,4,1,0,606,71],
-"classNodeBitSet.html#a9642a2435b035fd7ab6b566ff88c0815":[9,4,1,0,606,39],
-"classNodeBitSet.html#a9851e8d41035136b3bc53f6b419fd8bb":[9,4,1,0,606,31],
-"classNodeBitSet.html#a9b36783f9f285f604ac472a1a1a75324":[9,4,1,0,606,50],
-"classNodeBitSet.html#a9fe3cd6af2eee68d15a205c9e2329c0b":[9,4,1,0,606,10]
+"classNodeBitSet.html#a849f00528217f8fa1d05850a2c6600c9":[9,4,1,0,606,20]
 };

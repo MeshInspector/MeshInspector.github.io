@@ -152,6 +152,8 @@ Typedefs</h2></td></tr>
 <tr class="memitem:a1682e01fece3508ee71854ce279dac6c" id="r_a1682e01fece3508ee71854ce279dac6c"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a1682e01fece3508ee71854ce279dac6c">MR_std_vector_std_pair_MR_VertId_MR_VertId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1682e01fece3508ee71854ce279dac6c">MR_std_vector_std_pair_MR_VertId_MR_VertId</a></td></tr>
 <tr class="memitem:a8df9e9efb3dd3c259d1a86c3f3a25d75" id="r_a8df9e9efb3dd3c259d1a86c3f3a25d75"><td class="memItemLeft" align="right" valign="top">typedef enum <a class="el" href="#abaac765394edece086502a2d9836acea">MR_FixMeshDegeneraciesParams_Mode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8df9e9efb3dd3c259d1a86c3f3a25d75">MR_FixMeshDegeneraciesParams_Mode</a></td></tr>
 <tr class="memitem:afe9246c90eb396b143e97e632c16430f" id="r_afe9246c90eb396b143e97e632c16430f"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#afe9246c90eb396b143e97e632c16430f">MR_FixMeshDegeneraciesParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe9246c90eb396b143e97e632c16430f">MR_FixMeshDegeneraciesParams</a></td></tr>
+<tr class="memitem:ac6edd071621199669e205a2238cb9034" id="r_ac6edd071621199669e205a2238cb9034"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a></td></tr>
+<tr class="memitem:a6ad97b2a83336b7e664c5cb0b4e85bf8" id="r_a6ad97b2a83336b7e664c5cb0b4e85bf8"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a></td></tr>
 <tr class="memitem:a20e4792db8d6b25ffd07778de35cd703" id="r_a20e4792db8d6b25ffd07778de35cd703"><td class="memItemLeft" align="right" valign="top">typedef struct <a class="el" href="#a20e4792db8d6b25ffd07778de35cd703">MR_FixCreasesParams</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20e4792db8d6b25ffd07778de35cd703">MR_FixCreasesParams</a></td></tr>
 <tr class="memitem:ae2948643a9b4a21a180f95b23bfefd57" id="r_ae2948643a9b4a21a180f95b23bfefd57"><td class="memItemLeft" align="right" valign="top">typedef enum <a class="el" href="#acde45ba5062238bd079f1e1b22732227">MR_FindDisorientationParams_RayMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae2948643a9b4a21a180f95b23bfefd57">MR_FindDisorientationParams_RayMode</a></td></tr>
 <tr class="memdesc:ae2948643a9b4a21a180f95b23bfefd57"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mode of detecting disoriented face.  <br /></td></tr>
@@ -224,6 +226,51 @@ Functions</h2></td></tr>
 <tr class="memitem:a6f9fc3e38ab53593985af7a1c41eec36" id="r_a6f9fc3e38ab53593985af7a1c41eec36"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#afe9246c90eb396b143e97e632c16430f">MR_FixMeshDegeneraciesParams</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f9fc3e38ab53593985af7a1c41eec36">MR_FixMeshDegeneraciesParams_AssignFromAnother</a> (<a class="el" href="#afe9246c90eb396b143e97e632c16430f">MR_FixMeshDegeneraciesParams</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#afe9246c90eb396b143e97e632c16430f">MR_FixMeshDegeneraciesParams</a> *_other)</td></tr>
 <tr class="memitem:a47e489904520d211193647c552f184e7" id="r_a47e489904520d211193647c552f184e7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47e489904520d211193647c552f184e7">MR_fixMeshDegeneracies</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="#afe9246c90eb396b143e97e632c16430f">MR_FixMeshDegeneraciesParams</a> *params)</td></tr>
 <tr class="memitem:aa2482773730ad47c6026dc651e98ca21" id="r_aa2482773730ad47c6026dc651e98ca21"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRCtm_8h.html#a077b8debfae88f9cf2267ad2db95c006">MR_expected_void_std_string</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa2482773730ad47c6026dc651e98ca21">MR_fixMeshDataDegeneracies</a> (<a class="el" href="MRChangeMeshDataAction_8h.html#a6ee8e1ef0afd5da11563b6ecbb94f63e">MR_ObjectMeshData</a> *data, const <a class="el" href="#afe9246c90eb396b143e97e632c16430f">MR_FixMeshDegeneraciesParams</a> *params)</td></tr>
+<tr class="memitem:a9d576603f62b78094b01ca6b0288fe40" id="r_a9d576603f62b78094b01ca6b0288fe40"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9d576603f62b78094b01ca6b0288fe40">MR_TinyDegeneraciesSettings_Get_maxEdgeLen</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:a41ad7121493420c93fdfe8a3b5303b27" id="r_a41ad7121493420c93fdfe8a3b5303b27"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41ad7121493420c93fdfe8a3b5303b27">MR_TinyDegeneraciesSettings_Set_maxEdgeLen</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this, float value)</td></tr>
+<tr class="memitem:af23ed2f5baef9b646f5a9cee3069f141" id="r_af23ed2f5baef9b646f5a9cee3069f141"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af23ed2f5baef9b646f5a9cee3069f141">MR_TinyDegeneraciesSettings_GetMutable_maxEdgeLen</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:a250d8281567fca3ff947e0c8ae5f02d9" id="r_a250d8281567fca3ff947e0c8ae5f02d9"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a250d8281567fca3ff947e0c8ae5f02d9">MR_TinyDegeneraciesSettings_Get_maxNeedleHeight</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:a37f2e0fc73a85eacd4656132a63bd5c1" id="r_a37f2e0fc73a85eacd4656132a63bd5c1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a37f2e0fc73a85eacd4656132a63bd5c1">MR_TinyDegeneraciesSettings_Set_maxNeedleHeight</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this, float value)</td></tr>
+<tr class="memitem:a98a243812412fcadeac22dac8f968ef8" id="r_a98a243812412fcadeac22dac8f968ef8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98a243812412fcadeac22dac8f968ef8">MR_TinyDegeneraciesSettings_GetMutable_maxNeedleHeight</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:a1eb6c0fca7e860b624579599c3486a35" id="r_a1eb6c0fca7e860b624579599c3486a35"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *const *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1eb6c0fca7e860b624579599c3486a35">MR_TinyDegeneraciesSettings_Get_region</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:aa12d49810ad9ecaaacbd42857d7a55ce" id="r_aa12d49810ad9ecaaacbd42857d7a55ce"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa12d49810ad9ecaaacbd42857d7a55ce">MR_TinyDegeneraciesSettings_Set_region</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this, const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *value)</td></tr>
+<tr class="memitem:a6ace1333d391ebe5b83c5f6e3f8f8939" id="r_a6ace1333d391ebe5b83c5f6e3f8f8939"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> **&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6ace1333d391ebe5b83c5f6e3f8f8939">MR_TinyDegeneraciesSettings_GetMutable_region</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:a713d3331c741a3490755dfb09d6faf35" id="r_a713d3331c741a3490755dfb09d6faf35"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *const *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a713d3331c741a3490755dfb09d6faf35">MR_TinyDegeneraciesSettings_Get_notFlippable</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:a82db353738f9850bd0ee14271c8d232c" id="r_a82db353738f9850bd0ee14271c8d232c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a82db353738f9850bd0ee14271c8d232c">MR_TinyDegeneraciesSettings_Set_notFlippable</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this, <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *value)</td></tr>
+<tr class="memitem:a1f2c1b9e2033bdd2abc0312590d6452b" id="r_a1f2c1b9e2033bdd2abc0312590d6452b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> **&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f2c1b9e2033bdd2abc0312590d6452b">MR_TinyDegeneraciesSettings_GetMutable_notFlippable</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memitem:abd0f2304807a9221f3e361f6e021f676" id="r_abd0f2304807a9221f3e361f6e021f676"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abd0f2304807a9221f3e361f6e021f676">MR_TinyDegeneraciesSettings_DefaultConstruct</a> (void)</td></tr>
+<tr class="memitem:a954e62962cdddef2177d57111edb8ceb" id="r_a954e62962cdddef2177d57111edb8ceb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a954e62962cdddef2177d57111edb8ceb">MR_TinyDegeneraciesSettings_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memitem:a8dacf3ae5307ca15a7feda8215cf467e" id="r_a8dacf3ae5307ca15a7feda8215cf467e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8dacf3ae5307ca15a7feda8215cf467e">MR_TinyDegeneraciesSettings_ConstructFrom</a> (float maxEdgeLen, float maxNeedleHeight, const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *region, <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *notFlippable)</td></tr>
+<tr class="memitem:aee442d604c11c6587521cd24ec314613" id="r_aee442d604c11c6587521cd24ec314613"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aee442d604c11c6587521cd24ec314613">MR_TinyDegeneraciesSettings_OffsetPtr</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:acc8d5dd0c473a6c09af5409a5b8fc040" id="r_acc8d5dd0c473a6c09af5409a5b8fc040"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc8d5dd0c473a6c09af5409a5b8fc040">MR_TinyDegeneraciesSettings_OffsetMutablePtr</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:ae3591b6e9efa48d02f8924109bfa1b81" id="r_ae3591b6e9efa48d02f8924109bfa1b81"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae3591b6e9efa48d02f8924109bfa1b81">MR_TinyDegeneraciesSettings_ConstructFromAnother</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_other)</td></tr>
+<tr class="memitem:a5dd701b86b4e6594b3ed449265b02689" id="r_a5dd701b86b4e6594b3ed449265b02689"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5dd701b86b4e6594b3ed449265b02689">MR_TinyDegeneraciesSettings_Destroy</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memdesc:a5dd701b86b4e6594b3ed449265b02689"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a7ee880677cc57f8868dc90a3526152b8" id="r_a7ee880677cc57f8868dc90a3526152b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ee880677cc57f8868dc90a3526152b8">MR_TinyDegeneraciesSettings_DestroyArray</a> (const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this)</td></tr>
+<tr class="memdesc:a7ee880677cc57f8868dc90a3526152b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a2341ac27783504eecbbc7b9a13546553" id="r_a2341ac27783504eecbbc7b9a13546553"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2341ac27783504eecbbc7b9a13546553">MR_TinyDegeneraciesSettings_AssignFromAnother</a> (<a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_this, const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *_other)</td></tr>
+<tr class="memitem:a0b2b104ceda529c1653eb7f88051e81d" id="r_a0b2b104ceda529c1653eb7f88051e81d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0b2b104ceda529c1653eb7f88051e81d">MR_TinyDegeneraciesResult_Get_vertMap</a> (const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memitem:a9fa53b4af9d191ed1b41f941b7a53047" id="r_a9fa53b4af9d191ed1b41f941b7a53047"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9fa53b4af9d191ed1b41f941b7a53047">MR_TinyDegeneraciesResult_Set_vertMap</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> *value)</td></tr>
+<tr class="memitem:a71ac9ba836e57f84374742dd91c7c367" id="r_a71ac9ba836e57f84374742dd91c7c367"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a71ac9ba836e57f84374742dd91c7c367">MR_TinyDegeneraciesResult_GetMutable_vertMap</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memitem:a8acf572086c6d19571b67b9a56b854a0" id="r_a8acf572086c6d19571b67b9a56b854a0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8acf572086c6d19571b67b9a56b854a0">MR_TinyDegeneraciesResult_Get_edgeMap</a> (const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memitem:abdc5d5f3f7997cd62928e2d2eed2b445" id="r_abdc5d5f3f7997cd62928e2d2eed2b445"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abdc5d5f3f7997cd62928e2d2eed2b445">MR_TinyDegeneraciesResult_Set_edgeMap</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> *value)</td></tr>
+<tr class="memitem:a60958f8bc72ed94737d610f746aec6a3" id="r_a60958f8bc72ed94737d610f746aec6a3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a60958f8bc72ed94737d610f746aec6a3">MR_TinyDegeneraciesResult_GetMutable_edgeMap</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memitem:a861d2d533fffe101cd403386fa3ad22d" id="r_a861d2d533fffe101cd403386fa3ad22d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a861d2d533fffe101cd403386fa3ad22d">MR_TinyDegeneraciesResult_Get_faceMap</a> (const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memitem:abafaebd5e234361285fe389fb1a9267c" id="r_abafaebd5e234361285fe389fb1a9267c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abafaebd5e234361285fe389fb1a9267c">MR_TinyDegeneraciesResult_Set_faceMap</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> value_pass_by, <a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> *value)</td></tr>
+<tr class="memitem:aa23ef18578857023ebcf6e1c75eea600" id="r_aa23ef18578857023ebcf6e1c75eea600"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa23ef18578857023ebcf6e1c75eea600">MR_TinyDegeneraciesResult_GetMutable_faceMap</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memitem:a7719ab879b133f828f2f4a93a42f5cfd" id="r_a7719ab879b133f828f2f4a93a42f5cfd"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7719ab879b133f828f2f4a93a42f5cfd">MR_TinyDegeneraciesResult_DefaultConstruct</a> (void)</td></tr>
+<tr class="memitem:a181bac44a2909408c7d18d3b78cd5e56" id="r_a181bac44a2909408c7d18d3b78cd5e56"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a181bac44a2909408c7d18d3b78cd5e56">MR_TinyDegeneraciesResult_DefaultConstructArray</a> (size_t num_elems)</td></tr>
+<tr class="memitem:ac7f09431374fd01bca3ea4237e233e47" id="r_ac7f09431374fd01bca3ea4237e233e47"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7f09431374fd01bca3ea4237e233e47">MR_TinyDegeneraciesResult_ConstructFrom</a> (<a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> vertMap_pass_by, <a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> *vertMap, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> edgeMap_pass_by, <a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> *edgeMap, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> faceMap_pass_by, <a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> *faceMap)</td></tr>
+<tr class="memitem:af17506065fc62f2f1dafcc63c3955217" id="r_af17506065fc62f2f1dafcc63c3955217"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af17506065fc62f2f1dafcc63c3955217">MR_TinyDegeneraciesResult_OffsetPtr</a> (const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a3de31ae37b476af74657a714a5e5f142" id="r_a3de31ae37b476af74657a714a5e5f142"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3de31ae37b476af74657a714a5e5f142">MR_TinyDegeneraciesResult_OffsetMutablePtr</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *ptr, ptrdiff_t i)</td></tr>
+<tr class="memitem:a419b7f9a0108725fa59092d4d11861aa" id="r_a419b7f9a0108725fa59092d4d11861aa"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a419b7f9a0108725fa59092d4d11861aa">MR_TinyDegeneraciesResult_ConstructFromAnother</a> (<a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_other)</td></tr>
+<tr class="memitem:ab16c93c5f2d58f0ad01089617d21f0c7" id="r_ab16c93c5f2d58f0ad01089617d21f0c7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab16c93c5f2d58f0ad01089617d21f0c7">MR_TinyDegeneraciesResult_Destroy</a> (const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memdesc:ab16c93c5f2d58f0ad01089617d21f0c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:ab843d45fc8748b27f9772e408bb99deb" id="r_ab843d45fc8748b27f9772e408bb99deb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab843d45fc8748b27f9772e408bb99deb">MR_TinyDegeneraciesResult_DestroyArray</a> (const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memdesc:ab843d45fc8748b27f9772e408bb99deb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a></span>. Does nothing if the pointer is null.  <br /></td></tr>
+<tr class="memitem:a6a093c8f22882c79e034a0f886ef510b" id="r_a6a093c8f22882c79e034a0f886ef510b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6a093c8f22882c79e034a0f886ef510b">MR_TinyDegeneraciesResult_AssignFromAnother</a> (<a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this, <a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a> _other_pass_by, <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_other)</td></tr>
+<tr class="memitem:ae66c80778655fe488fa6cfe14d45ad5f" id="r_ae66c80778655fe488fa6cfe14d45ad5f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae66c80778655fe488fa6cfe14d45ad5f">MR_TinyDegeneraciesResult_changed</a> (const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *_this)</td></tr>
+<tr class="memitem:adf853456cdd3fa469d017151a7ce1064" id="r_adf853456cdd3fa469d017151a7ce1064"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf853456cdd3fa469d017151a7ce1064">MR_eliminateTinyDegeneracies</a> (<a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *mesh, const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *settings)</td></tr>
 <tr class="memitem:a36755d6695af97208938b826ca36d37c" id="r_a36755d6695af97208938b826ca36d37c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a36755d6695af97208938b826ca36d37c">MR_findInnerVertsOfDegree</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, int n, const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *region)</td></tr>
 <tr class="memitem:a4fdeaba5eb9aecce9fc1e3884dbc789e" id="r_a4fdeaba5eb9aecce9fc1e3884dbc789e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4fdeaba5eb9aecce9fc1e3884dbc789e">MR_isEdgeBetweenDoubleTris</a> (const <a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> e)</td></tr>
 <tr class="memitem:a2adcde6aa73c4d306d84a05a1a0f3c5b" id="r_a2adcde6aa73c4d306d84a05a1a0f3c5b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2adcde6aa73c4d306d84a05a1a0f3c5b">MR_eliminateDoubleTris</a> (<a class="el" href="MRCameraPointsTriangulation_8h.html#ad396cf7d4433c5ba7924776f5b379c9b">MR_MeshTopology</a> *topology, <a class="el" href="structMR__EdgeId.html">MR_EdgeId</a> e, <a class="el" href="MRAABBTree_8h.html#aba7bc6ac732c34fd4721c543fa3445ea">MR_FaceBitSet</a> *region, const bool *eliminatePillows)</td></tr>
@@ -395,6 +442,36 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Generated from C++ container <span class="tt">std::vector&lt;std::pair&lt;MR::VertId, MR::VertId&gt;&gt;</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
+<a id="a6ad97b2a83336b7e664c5cb0b4e85bf8" name="a6ad97b2a83336b7e664c5cb0b4e85bf8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the changes made by eliminateTinyDegeneracies; the ids of not deleted elements do not change; the maps do not mention deleted triangles, and the vertices deleted together with their whole tiny component, which can be checked in the topology Generated from class <span class="tt">MR::TinyDegeneraciesResult</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
+
+</div>
+</div>
+<a id="ac6edd071621199669e205a2238cb9034" name="ac6edd071621199669e205a2238cb9034"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac6edd071621199669e205a2238cb9034">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef struct <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>parameters of eliminateTinyDegeneracies Generated from class <span class="tt">MR::TinyDegeneraciesSettings</span>. Supported <span class="tt"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></span> modes: <span class="tt">MR_PassBy_DefaultConstruct</span>, <span class="tt">MR_PassBy_Copy</span>, <span class="tt">MR_PassBy_Move</span> (and <span class="tt">MR_PassBy_DefaultArgument</span> and <span class="tt">MR_PassBy_NoObject</span> if supported by the callee). </p>
 
 </div>
 </div>
@@ -629,6 +706,28 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>eliminates all double triangles around given vertex preserving vertex valid; if region is provided then eliminated triangles are excluded from it Generated from function <span class="tt">MR::eliminateDoubleTrisAround</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. Parameter <span class="tt">region</span> defaults to a null pointer in C++. </p>
+
+</div>
+</div>
+<a id="adf853456cdd3fa469d017151a7ce1064" name="adf853456cdd3fa469d017151a7ce1064"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#adf853456cdd3fa469d017151a7ce1064">&#9670;&#160;</a></span>MR_eliminateTinyDegeneracies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_eliminateTinyDegeneracies </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="MRCtm_8h.html#a31b172f68efca6438544d56eb86d6f40">MR_Mesh</a> *</td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>settings</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>eliminates the degeneracies appearing when several vertices are (almost) in one point and are rounded: collapses too short edges and flips the longest edges of needle triangles, which otherwise can be folded onto each other; the remaining vertices do not move; both limits must be tiny compared with the size of ordinary triangles, e.g. a few last digits of float coordinates. Unlike fixMeshDegeneracies, it does not touch the edges between good triangles, and it is known where each changed element comes from Generated from function <span class="tt">MR::eliminateTinyDegeneracies</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">settings</span> is a single object. Parameter <span class="tt">settings</span> has a default argument: <span class="tt">{}</span>, pass a null pointer to use it. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab16c93c5f2d58f0ad01089617d21f0c7" title="Destroys a heap-allocated instance of MR_TinyDegeneraciesResult. Does nothing if the pointer is null.">MR_TinyDegeneraciesResult_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>
@@ -1644,7 +1743,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Fixes degenerate faces and short edges in mesh (changes topology) Generated from function <span class="tt">MR::fixMeshDegeneracies</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">params</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+<p>Fixes degenerate faces and short edges in mesh (changes topology); it can also flip the edges between good triangles and does not tell where the changed elements come from, see eliminateTinyDegeneracies for the opposite Generated from function <span class="tt">MR::fixMeshDegeneracies</span>. Parameter <span class="tt">mesh</span> can not be null. It is a single object. Parameter <span class="tt">params</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__void__std__string_8h.html#a9638e07d2c5281b4bf574c618ab6f2e9" title="Destroys a heap-allocated instance of MR_expected_void_std_string. Does nothing if the pointer is nul...">MR_expected_void_std_string_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>
@@ -2598,6 +2697,844 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>if given vertex is present on the boundary of some hole several times then returns an edge of this hole (without left); returns invalid edge otherwise (not a boundary vertex, or it is present only once on the boundary of each hole it pertains to) Generated from function <span class="tt">MR::isVertexRepeatedOnHoleBd</span>. Parameter <span class="tt">topology</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="a6a093c8f22882c79e034a0f886ef510b" name="a6a093c8f22882c79e034a0f886ef510b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6a093c8f22882c79e034a0f886ef510b">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_TinyDegeneraciesResult_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TinyDegeneraciesResult::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="ae66c80778655fe488fa6cfe14d45ad5f" name="ae66c80778655fe488fa6cfe14d45ad5f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae66c80778655fe488fa6cfe14d45ad5f">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_changed()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> bool MR_TinyDegeneraciesResult_changed </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>true if the mesh was changed Generated from method <span class="tt">MR::TinyDegeneraciesResult::changed</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="ac7f09431374fd01bca3ea4237e233e47" name="ac7f09431374fd01bca3ea4237e233e47"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac7f09431374fd01bca3ea4237e233e47">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_ConstructFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_TinyDegeneraciesResult_ConstructFrom </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>vertMap_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> *</td>          <td class="paramname"><span class="paramname"><em>vertMap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>edgeMap_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>edgeMap</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>faceMap_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> *</td>          <td class="paramname"><span class="paramname"><em>faceMap</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs <span class="tt">MR::TinyDegeneraciesResult</span> elementwise. The reference to the parameter <span class="tt">vertMap</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">edgeMap</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">faceMap</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab16c93c5f2d58f0ad01089617d21f0c7" title="Destroys a heap-allocated instance of MR_TinyDegeneraciesResult. Does nothing if the pointer is null.">MR_TinyDegeneraciesResult_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a419b7f9a0108725fa59092d4d11861aa" name="a419b7f9a0108725fa59092d4d11861aa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a419b7f9a0108725fa59092d4d11861aa">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_TinyDegeneraciesResult_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>_other_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::TinyDegeneraciesResult::TinyDegeneraciesResult</span>. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab16c93c5f2d58f0ad01089617d21f0c7" title="Destroys a heap-allocated instance of MR_TinyDegeneraciesResult. Does nothing if the pointer is null.">MR_TinyDegeneraciesResult_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a7719ab879b133f828f2f4a93a42f5cfd" name="a7719ab879b133f828f2f4a93a42f5cfd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7719ab879b133f828f2f4a93a42f5cfd">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_TinyDegeneraciesResult_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#ab16c93c5f2d58f0ad01089617d21f0c7" title="Destroys a heap-allocated instance of MR_TinyDegeneraciesResult. Does nothing if the pointer is null.">MR_TinyDegeneraciesResult_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a181bac44a2909408c7d18d3b78cd5e56" name="a181bac44a2909408c7d18d3b78cd5e56"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a181bac44a2909408c7d18d3b78cd5e56">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_TinyDegeneraciesResult_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#ab843d45fc8748b27f9772e408bb99deb" title="Destroys a heap-allocated array of MR_TinyDegeneraciesResult. Does nothing if the pointer is null.">MR_TinyDegeneraciesResult_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#a3de31ae37b476af74657a714a5e5f142">MR_TinyDegeneraciesResult_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#af17506065fc62f2f1dafcc63c3955217">MR_TinyDegeneraciesResult_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="ab16c93c5f2d58f0ad01089617d21f0c7" name="ab16c93c5f2d58f0ad01089617d21f0c7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab16c93c5f2d58f0ad01089617d21f0c7">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesResult_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="ab843d45fc8748b27f9772e408bb99deb" name="ab843d45fc8748b27f9772e408bb99deb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab843d45fc8748b27f9772e408bb99deb">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesResult_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a8acf572086c6d19571b67b9a56b854a0" name="a8acf572086c6d19571b67b9a56b854a0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8acf572086c6d19571b67b9a56b854a0">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_Get_edgeMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> * MR_TinyDegeneraciesResult_Get_edgeMap </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>deleted or flipped edge -&gt; the edge in its place, or invalid edge if there is none; see mapEdge Returns a pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">edgeMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a861d2d533fffe101cd403386fa3ad22d" name="a861d2d533fffe101cd403386fa3ad22d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a861d2d533fffe101cd403386fa3ad22d">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_Get_faceMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> * MR_TinyDegeneraciesResult_Get_faceMap </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a triangle changed by a flip -&gt; the original triangle, which it is a part of now (within maxNeedleHeight), possibly itself; both triangles of each flipped edge are here; the key can be deleted by a later collapse Returns a pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">faceMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a0b2b104ceda529c1653eb7f88051e81d" name="a0b2b104ceda529c1653eb7f88051e81d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0b2b104ceda529c1653eb7f88051e81d">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_Get_vertMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> * MR_TinyDegeneraciesResult_Get_vertMap </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>deleted vertex -&gt; the vertex, in which it was merged; the latter can be deleted only together with its whole component Returns a pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">vertMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a60958f8bc72ed94737d610f746aec6a3" name="a60958f8bc72ed94737d610f746aec6a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a60958f8bc72ed94737d610f746aec6a3">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_GetMutable_edgeMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> * MR_TinyDegeneraciesResult_GetMutable_edgeMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>deleted or flipped edge -&gt; the edge in its place, or invalid edge if there is none; see mapEdge Returns a mutable pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">edgeMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="aa23ef18578857023ebcf6e1c75eea600" name="aa23ef18578857023ebcf6e1c75eea600"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa23ef18578857023ebcf6e1c75eea600">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_GetMutable_faceMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> * MR_TinyDegeneraciesResult_GetMutable_faceMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a triangle changed by a flip -&gt; the original triangle, which it is a part of now (within maxNeedleHeight), possibly itself; both triangles of each flipped edge are here; the key can be deleted by a later collapse Returns a mutable pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">faceMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a71ac9ba836e57f84374742dd91c7c367" name="a71ac9ba836e57f84374742dd91c7c367"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71ac9ba836e57f84374742dd91c7c367">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_GetMutable_vertMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> * MR_TinyDegeneraciesResult_GetMutable_vertMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>deleted vertex -&gt; the vertex, in which it was merged; the latter can be deleted only together with its whole component Returns a mutable pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">vertMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a3de31ae37b476af74657a714a5e5f142" name="a3de31ae37b476af74657a714a5e5f142"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3de31ae37b476af74657a714a5e5f142">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_TinyDegeneraciesResult_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="af17506065fc62f2f1dafcc63c3955217" name="af17506065fc62f2f1dafcc63c3955217"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af17506065fc62f2f1dafcc63c3955217">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> * MR_TinyDegeneraciesResult_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="abdc5d5f3f7997cd62928e2d2eed2b445" name="abdc5d5f3f7997cd62928e2d2eed2b445"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abdc5d5f3f7997cd62928e2d2eed2b445">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_Set_edgeMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesResult_Set_edgeMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRMapEdge_8h.html#a99d648066dce45710d3844fa6768ab88">MR_phmap_flat_hash_map_MR_UndirectedEdgeId_MR_EdgeId_phmap_Hash_MR_UndirectedEdgeId_phmap_EqualTo_MR_UndirectedEdgeId_MR_Allocator_std_pair_const_MR_UndirectedEdgeId_MR_EdgeId</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>deleted or flipped edge -&gt; the edge in its place, or invalid edge if there is none; see mapEdge Modifies a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">edgeMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">edgeMap</span>. When this function is called, this object will drop object references it held previously in <span class="tt">edgeMap</span>. </p>
+
+</div>
+</div>
+<a id="abafaebd5e234361285fe389fb1a9267c" name="abafaebd5e234361285fe389fb1a9267c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abafaebd5e234361285fe389fb1a9267c">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_Set_faceMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesResult_Set_faceMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTree_8h.html#ab1926229439b25a1ba80d9b53229d2ac">MR_phmap_flat_hash_map_MR_FaceId_MR_FaceId_phmap_Hash_MR_FaceId_phmap_EqualTo_MR_FaceId_MR_Allocator_std_pair_const_MR_FaceId_MR_FaceId</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>a triangle changed by a flip -&gt; the original triangle, which it is a part of now (within maxNeedleHeight), possibly itself; both triangles of each flipped edge are here; the key can be deleted by a later collapse Modifies a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">faceMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">faceMap</span>. When this function is called, this object will drop object references it held previously in <span class="tt">faceMap</span>. </p>
+
+</div>
+</div>
+<a id="a9fa53b4af9d191ed1b41f941b7a53047" name="a9fa53b4af9d191ed1b41f941b7a53047"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9fa53b4af9d191ed1b41f941b7a53047">&#9670;&#160;</a></span>MR_TinyDegeneraciesResult_Set_vertMap()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesResult_Set_vertMap </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#a6ad97b2a83336b7e664c5cb0b4e85bf8">MR_TinyDegeneraciesResult</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="common_8h.html#ac983b89bddb9b22c9b416f31399f0095">MR_PassBy</a></td>          <td class="paramname"><span class="paramname"><em>value_pass_by</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRBitSet_8h.html#ac4e0af01b273a344d518a3f387e5c80a">MR_phmap_flat_hash_map_MR_VertId_MR_VertId_phmap_Hash_MR_VertId_phmap_EqualTo_MR_VertId_MR_Allocator_std_pair_const_MR_VertId_MR_VertId</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>deleted vertex -&gt; the vertex, in which it was merged; the latter can be deleted only together with its whole component Modifies a member variable of class <span class="tt">MR::TinyDegeneraciesResult</span> named <span class="tt">vertMap</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">vertMap</span>. When this function is called, this object will drop object references it held previously in <span class="tt">vertMap</span>. </p>
+
+</div>
+</div>
+<a id="a2341ac27783504eecbbc7b9a13546553" name="a2341ac27783504eecbbc7b9a13546553"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2341ac27783504eecbbc7b9a13546553">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_AssignFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> * MR_TinyDegeneraciesSettings_AssignFromAnother </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from method <span class="tt">MR::TinyDegeneraciesSettings::operator=</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in this object. The returned pointer will never be null. It is non-owning, do NOT destroy it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="a8dacf3ae5307ca15a7feda8215cf467e" name="a8dacf3ae5307ca15a7feda8215cf467e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8dacf3ae5307ca15a7feda8215cf467e">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_ConstructFrom()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> * MR_TinyDegeneraciesSettings_ConstructFrom </td>
+          <td>(</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxEdgeLen</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>maxNeedleHeight</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>region</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>notFlippable</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs <span class="tt">MR::TinyDegeneraciesSettings</span> elementwise. The reference to the parameter <span class="tt">region</span> might be preserved in the constructed object. The reference to the parameter <span class="tt">notFlippable</span> might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a5dd701b86b4e6594b3ed449265b02689" title="Destroys a heap-allocated instance of MR_TinyDegeneraciesSettings. Does nothing if the pointer is nul...">MR_TinyDegeneraciesSettings_Destroy()</a></span> to free it when you're done using it. When this function is called, this object will drop any object references it held previously. </p>
+
+</div>
+</div>
+<a id="ae3591b6e9efa48d02f8924109bfa1b81" name="ae3591b6e9efa48d02f8924109bfa1b81"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3591b6e9efa48d02f8924109bfa1b81">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_ConstructFromAnother()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> * MR_TinyDegeneraciesSettings_ConstructFromAnother </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_other</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Generated from constructor <span class="tt">MR::TinyDegeneraciesSettings::TinyDegeneraciesSettings</span>. Parameter <span class="tt">_other</span> can not be null. It is a single object. The reference to things referred to by the parameter <span class="tt">_other</span> (if any) might be preserved in the constructed object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a5dd701b86b4e6594b3ed449265b02689" title="Destroys a heap-allocated instance of MR_TinyDegeneraciesSettings. Does nothing if the pointer is nul...">MR_TinyDegeneraciesSettings_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="abd0f2304807a9221f3e361f6e021f676" name="abd0f2304807a9221f3e361f6e021f676"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abd0f2304807a9221f3e361f6e021f676">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_DefaultConstruct()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> * MR_TinyDegeneraciesSettings_DefaultConstruct </td>
+          <td>(</td>
+          <td class="paramtype">void</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an empty (default-constructed) instance. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="#a5dd701b86b4e6594b3ed449265b02689" title="Destroys a heap-allocated instance of MR_TinyDegeneraciesSettings. Does nothing if the pointer is nul...">MR_TinyDegeneraciesSettings_Destroy()</a></span> to free it when you're done using it. </p>
+
+</div>
+</div>
+<a id="a954e62962cdddef2177d57111edb8ceb" name="a954e62962cdddef2177d57111edb8ceb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a954e62962cdddef2177d57111edb8ceb">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_DefaultConstructArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> * MR_TinyDegeneraciesSettings_DefaultConstructArray </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>num_elems</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Constructs an array of empty (default-constructed) instances, of the specified size. Will never return null. The array must be destroyed using <span class="tt"><a class="el" href="#a7ee880677cc57f8868dc90a3526152b8" title="Destroys a heap-allocated array of MR_TinyDegeneraciesSettings. Does nothing if the pointer is null.">MR_TinyDegeneraciesSettings_DestroyArray()</a></span>. Use <span class="tt"><a class="el" href="#acc8d5dd0c473a6c09af5409a5b8fc040">MR_TinyDegeneraciesSettings_OffsetMutablePtr()</a></span> and <span class="tt"><a class="el" href="#aee442d604c11c6587521cd24ec314613">MR_TinyDegeneraciesSettings_OffsetPtr()</a></span> to access the array elements. </p>
+
+</div>
+</div>
+<a id="a5dd701b86b4e6594b3ed449265b02689" name="a5dd701b86b4e6594b3ed449265b02689"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5dd701b86b4e6594b3ed449265b02689">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Destroy()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesSettings_Destroy </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated instance of <span class="tt"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a7ee880677cc57f8868dc90a3526152b8" name="a7ee880677cc57f8868dc90a3526152b8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7ee880677cc57f8868dc90a3526152b8">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_DestroyArray()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesSettings_DestroyArray </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Destroys a heap-allocated array of <span class="tt"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a></span>. Does nothing if the pointer is null. </p>
+
+</div>
+</div>
+<a id="a9d576603f62b78094b01ca6b0288fe40" name="a9d576603f62b78094b01ca6b0288fe40"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d576603f62b78094b01ca6b0288fe40">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Get_maxEdgeLen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_TinyDegeneraciesSettings_Get_maxEdgeLen </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the edges not longer than this value are collapsed in one of their ends where it keeps the mesh manifold; a closed tetrahedron is deleted if all its edges are not longer than this value; zero means that only the edges with both ends at the same point are collapsed, a negative value prohibits collapses Returns a pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">maxEdgeLen</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a250d8281567fca3ff947e0c8ae5f02d9" name="a250d8281567fca3ff947e0c8ae5f02d9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a250d8281567fca3ff947e0c8ae5f02d9">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Get_maxNeedleHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const float * MR_TinyDegeneraciesSettings_Get_maxNeedleHeight </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if a triangle has the height on its longest edge not larger than this value (a needle), then this edge is flipped, except for the flips making the mesh worse; the surface deviates within the same limit; a negative value prohibits flips; rarely a needle remains if it appears only after other changes, since its longest edge is not considered then Returns a pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">maxNeedleHeight</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a713d3331c741a3490755dfb09d6faf35" name="a713d3331c741a3490755dfb09d6faf35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a713d3331c741a3490755dfb09d6faf35">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Get_notFlippable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *const  * MR_TinyDegeneraciesSettings_Get_notFlippable </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if given, then these edges are never flipped, but they can be collapsed or replaced during collapse of nearby edges, so it is updated during the operation Returns a pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">notFlippable</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a1eb6c0fca7e860b624579599c3486a35" name="a1eb6c0fca7e860b624579599c3486a35"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1eb6c0fca7e860b624579599c3486a35">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Get_region()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *const  * MR_TinyDegeneraciesSettings_Get_region </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if given (all vertices must be valid), then only the edges and the triangles having a vertex in the region are considered, which is much faster if the region is small Returns a pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">region</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="af23ed2f5baef9b646f5a9cee3069f141" name="af23ed2f5baef9b646f5a9cee3069f141"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af23ed2f5baef9b646f5a9cee3069f141">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_GetMutable_maxEdgeLen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_TinyDegeneraciesSettings_GetMutable_maxEdgeLen </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the edges not longer than this value are collapsed in one of their ends where it keeps the mesh manifold; a closed tetrahedron is deleted if all its edges are not longer than this value; zero means that only the edges with both ends at the same point are collapsed, a negative value prohibits collapses Returns a mutable pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">maxEdgeLen</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a98a243812412fcadeac22dac8f968ef8" name="a98a243812412fcadeac22dac8f968ef8"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a98a243812412fcadeac22dac8f968ef8">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_GetMutable_maxNeedleHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> float * MR_TinyDegeneraciesSettings_GetMutable_maxNeedleHeight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if a triangle has the height on its longest edge not larger than this value (a needle), then this edge is flipped, except for the flips making the mesh worse; the surface deviates within the same limit; a negative value prohibits flips; rarely a needle remains if it appears only after other changes, since its longest edge is not considered then Returns a mutable pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">maxNeedleHeight</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a1f2c1b9e2033bdd2abc0312590d6452b" name="a1f2c1b9e2033bdd2abc0312590d6452b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1f2c1b9e2033bdd2abc0312590d6452b">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_GetMutable_notFlippable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> ** MR_TinyDegeneraciesSettings_GetMutable_notFlippable </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if given, then these edges are never flipped, but they can be collapsed or replaced during collapse of nearby edges, so it is updated during the operation Returns a mutable pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">notFlippable</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a6ace1333d391ebe5b83c5f6e3f8f8939" name="a6ace1333d391ebe5b83c5f6e3f8f8939"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6ace1333d391ebe5b83c5f6e3f8f8939">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_GetMutable_region()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> ** MR_TinyDegeneraciesSettings_GetMutable_region </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if given (all vertices must be valid), then only the edges and the triangles having a vertex in the region are considered, which is much faster if the region is small Returns a mutable pointer to a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">region</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="acc8d5dd0c473a6c09af5409a5b8fc040" name="acc8d5dd0c473a6c09af5409a5b8fc040"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#acc8d5dd0c473a6c09af5409a5b8fc040">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_OffsetMutablePtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> * MR_TinyDegeneraciesSettings_OffsetMutablePtr </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="aee442d604c11c6587521cd24ec314613" name="aee442d604c11c6587521cd24ec314613"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee442d604c11c6587521cd24ec314613">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_OffsetPtr()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> * MR_TinyDegeneraciesSettings_OffsetPtr </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>ptr</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">ptrdiff_t</td>          <td class="paramname"><span class="paramname"><em>i</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Offsets a pointer to an array element by <span class="tt">i</span> positions (not bytes). Use only if you're certain that the pointer points to an array element. The reference to the parameter <span class="tt">ptr</span> might be preserved in the return value. </p>
+
+</div>
+</div>
+<a id="a41ad7121493420c93fdfe8a3b5303b27" name="a41ad7121493420c93fdfe8a3b5303b27"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a41ad7121493420c93fdfe8a3b5303b27">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Set_maxEdgeLen()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesSettings_Set_maxEdgeLen </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>the edges not longer than this value are collapsed in one of their ends where it keeps the mesh manifold; a closed tetrahedron is deleted if all its edges are not longer than this value; zero means that only the edges with both ends at the same point are collapsed, a negative value prohibits collapses Modifies a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">maxEdgeLen</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">maxEdgeLen</span>. </p>
+
+</div>
+</div>
+<a id="a37f2e0fc73a85eacd4656132a63bd5c1" name="a37f2e0fc73a85eacd4656132a63bd5c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a37f2e0fc73a85eacd4656132a63bd5c1">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Set_maxNeedleHeight()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesSettings_Set_maxNeedleHeight </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if a triangle has the height on its longest edge not larger than this value (a needle), then this edge is flipped, except for the flips making the mesh worse; the surface deviates within the same limit; a negative value prohibits flips; rarely a needle remains if it appears only after other changes, since its longest edge is not considered then Modifies a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">maxNeedleHeight</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">maxNeedleHeight</span>. </p>
+
+</div>
+</div>
+<a id="a82db353738f9850bd0ee14271c8d232c" name="a82db353738f9850bd0ee14271c8d232c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a82db353738f9850bd0ee14271c8d232c">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Set_notFlippable()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesSettings_Set_notFlippable </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="MRAABBTreeBase_8h.html#ac7f59a6736b29701d7e619412b6e2890">MR_UndirectedEdgeBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if given, then these edges are never flipped, but they can be collapsed or replaced during collapse of nearby edges, so it is updated during the operation Modifies a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">notFlippable</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">notFlippable</span>. When this function is called, this object will drop object references it held previously in <span class="tt">notFlippable</span>. </p>
+
+</div>
+</div>
+<a id="aa12d49810ad9ecaaacbd42857d7a55ce" name="aa12d49810ad9ecaaacbd42857d7a55ce"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa12d49810ad9ecaaacbd42857d7a55ce">&#9670;&#160;</a></span>MR_TinyDegeneraciesSettings_Set_region()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="include_2MRCMisc_2exports_8h.html#a83dd8809128f2fbd49b5c39d59179d4a">MRC_API</a> void MR_TinyDegeneraciesSettings_Set_region </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="#ac6edd071621199669e205a2238cb9034">MR_TinyDegeneraciesSettings</a> *</td>          <td class="paramname"><span class="paramname"><em>_this</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="MRAABBTree_8h.html#a3df50e76b078a1626dd994e1df803764">MR_VertBitSet</a> *</td>          <td class="paramname"><span class="paramname"><em>value</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if given (all vertices must be valid), then only the edges and the triangles having a vertex in the region are considered, which is much faster if the region is small Modifies a member variable of class <span class="tt">MR::TinyDegeneraciesSettings</span> named <span class="tt">region</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">region</span>. When this function is called, this object will drop object references it held previously in <span class="tt">region</span>. </p>
 
 </div>
 </div>

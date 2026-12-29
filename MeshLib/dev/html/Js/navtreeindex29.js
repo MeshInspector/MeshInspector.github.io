@@ -1,5 +1,14 @@
 var NAVTREEINDEX29 =
 {
+"classDeloneFlipsCache.html#a5a5199a9e377f9e974a65ad941c7b9d7":[9,4,1,0,224,8],
+"classDeloneFlipsCache.html#aa6d8f67f5983cbb5ca018c40ca554a0b":[9,4,1,0,224,6],
+"classDeloneFlipsCache.html#ac32c69f7dd3e19fa918e46867535abd3":[9,4,1,0,224,0],
+"classDeloneSettings.html":[9,4,1,0,225],
+"classDeloneSettings.html#a08a3299d330851a65e7dc2837038351b":[9,4,1,0,225,7],
+"classDeloneSettings.html#a0fd25525c5c177e50c695d25da858fb5":[9,4,1,0,225,4],
+"classDeloneSettings.html#a107a410ba2621ea24122dfaaf1fa54c4":[9,4,1,0,225,2],
+"classDeloneSettings.html#a329230928f6aa8daa3668a93f0a143a7":[9,4,1,0,225,3],
+"classDeloneSettings.html#a3b9bd2e686dc325b937c847c15a550b7":[9,4,1,0,225,6],
 "classDeloneSettings.html#a46c9a0475fe581e6ec16fb7ad4a09d7d":[9,4,1,0,225,10],
 "classDeloneSettings.html#a93fccb49c2e4c9d210207dd7d203350d":[9,4,1,0,225,8],
 "classDeloneSettings.html#aa01ed0778d9fc667ff20aaec3754b16e":[9,4,1,0,225,5],
@@ -240,14 +249,5 @@ var NAVTREEINDEX29 =
 "classDistanceMapToWorld.html#a9a44772b942e845f322f7040ac90b467":[9,4,1,0,240,4],
 "classDistanceMapToWorld.html#aa110e3a3be5b339894102b3929a2abac":[9,4,1,0,240,1],
 "classDistanceMapToWorld.html#aab8739940d807827586aa02948c07a85":[9,4,1,0,240,8],
-"classDistanceMapToWorld.html#ab05243856d059ae430699b598ec396f8":[9,4,1,0,240,9],
-"classDistanceMapToWorld.html#ab8c34187e7f6a5dddc57704045fe0b91":[9,4,1,0,240,11],
-"classDistanceMapToWorld.html#ac7385d02a65b89b34be3e0e29e46e056":[9,4,1,0,240,2],
-"classDistanceMapToWorld.html#af5ba34831bcfee4db57b6886917b4d54":[9,4,1,0,240,12],
-"classDistanceMapToWorld.html#af71493c150cf391f4f361154a6128429":[9,4,1,0,240,5],
-"classDistanceMapToWorld.html#afcfcb8f7d32a50a6283d115063244a2e":[9,4,1,0,240,3],
-"classDistanceMeasurementObject.html":[9,4,1,0,241],
-"classDistanceMeasurementObject.html#a00b351c7bed61e0a89d7ef201ee42f89":[9,4,1,0,241,12],
-"classDistanceMeasurementObject.html#a02cd3114cf729941cbaf98ce6e624c81":[9,4,1,0,241,122],
-"classDistanceMeasurementObject.html#a04b9d7c077a3cc7a0241478a083da941":[9,4,1,0,241,101]
+"classDistanceMapToWorld.html#ab05243856d059ae430699b598ec396f8":[9,4,1,0,240,9]
 };

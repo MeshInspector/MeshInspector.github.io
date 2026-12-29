@@ -154,6 +154,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a6f8840e7ad4ad0b8d095b792be7dcbdc" id="r_a6f8840e7ad4ad0b8d095b792be7dcbdc"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f8840e7ad4ad0b8d095b792be7dcbdc">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:af9e806ea5550ebfbdd4bf5ee807d47a2" id="r_af9e806ea5550ebfbdd4bf5ee807d47a2"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstFaceMap.html">ConstFaceMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af9e806ea5550ebfbdd4bf5ee807d47a2">cut2newFaces</a> (self)</td></tr>
 <tr class="memitem:adcff22c2ca8552206042f56c42a83658" id="r_adcff22c2ca8552206042f56c42a83658"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstFaceMap.html">ConstFaceMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adcff22c2ca8552206042f56c42a83658">cut2origin</a> (self)</td></tr>
+<tr class="memitem:a517667162990b314544226c76246a207" id="r_a517667162990b314544226c76246a207"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstFaceBitSet.html">ConstFaceBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a517667162990b314544226c76246a207">flippedFaces</a> (self)</td></tr>
 <tr class="memitem:a106618445d425e55bed7eca75ef761d1" id="r_a106618445d425e55bed7eca75ef761d1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstWholeEdgeMap.html">ConstWholeEdgeMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a106618445d425e55bed7eca75ef761d1">old2newEdges</a> (self)</td></tr>
 <tr class="memitem:a91121af9b33092622e82cf182e2938d1" id="r_a91121af9b33092622e82cf182e2938d1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1ConstVertMap.html">ConstVertMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91121af9b33092622e82cf182e2938d1">old2newVerts</a> (self)</td></tr>
 </table><table class="memberdecls">
@@ -161,8 +162,9 @@ Public Member Functions</h2></td></tr>
 Static Protected Attributes</h2></td></tr>
 <tr class="memitem:ac55de2d774ae1b0341a0c36153f78a29" id="r_ac55de2d774ae1b0341a0c36153f78a29"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac55de2d774ae1b0341a0c36153f78a29">_offsetof_cut2newFaces</a> = 24</td></tr>
 <tr class="memitem:a65b18cf7cdccc152cd51175828616b5e" id="r_a65b18cf7cdccc152cd51175828616b5e"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a65b18cf7cdccc152cd51175828616b5e">_offsetof_cut2origin</a> = 0</td></tr>
-<tr class="memitem:a0c49a923861445feb28b052ab8b1ff28" id="r_a0c49a923861445feb28b052ab8b1ff28"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c49a923861445feb28b052ab8b1ff28">_offsetof_old2newEdges</a> = 48</td></tr>
-<tr class="memitem:acc752566aa9fb88997a360f2c6c5ef95" id="r_acc752566aa9fb88997a360f2c6c5ef95"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc752566aa9fb88997a360f2c6c5ef95">_offsetof_old2newVerts</a> = 72</td></tr>
+<tr class="memitem:a4521b2a38288ede8912a67bee5e2def4" id="r_a4521b2a38288ede8912a67bee5e2def4"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4521b2a38288ede8912a67bee5e2def4">_offsetof_flippedFaces</a> = 48</td></tr>
+<tr class="memitem:a0c49a923861445feb28b052ab8b1ff28" id="r_a0c49a923861445feb28b052ab8b1ff28"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0c49a923861445feb28b052ab8b1ff28">_offsetof_old2newEdges</a> = 80</td></tr>
+<tr class="memitem:acc752566aa9fb88997a360f2c6c5ef95" id="r_acc752566aa9fb88997a360f2c6c5ef95"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acc752566aa9fb88997a360f2c6c5ef95">_offsetof_old2newVerts</a> = 104</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">Generated from:  MR::BooleanResultMapper::Maps
@@ -199,7 +201,7 @@ Overloaded function.
 
 Implicit copy constructor.
 
-3. __init__(self: meshlib.mrmeshpy.BooleanResultMapper.ConstMaps, cut2origin: meshlib.mrmeshpy.ConstFaceMap, cut2newFaces: meshlib.mrmeshpy.ConstFaceMap, old2newEdges: meshlib.mrmeshpy.ConstWholeEdgeMap, old2newVerts: meshlib.mrmeshpy.ConstVertMap) -&gt; None
+3. __init__(self: meshlib.mrmeshpy.BooleanResultMapper.ConstMaps, cut2origin: meshlib.mrmeshpy.ConstFaceMap, cut2newFaces: meshlib.mrmeshpy.ConstFaceMap, flippedFaces: meshlib.mrmeshpy.ConstFaceBitSet, old2newEdges: meshlib.mrmeshpy.ConstWholeEdgeMap, old2newVerts: meshlib.mrmeshpy.ConstVertMap) -&gt; None
 
 Implicit aggregate constructor.
 
@@ -243,9 +245,30 @@ Implicit aggregate constructor.
       </table>
 </div><div class="memdoc">
 <pre class="fragment">"after cut" faces to "origin" faces
-this map is not 1-1, but N-1
+this map is not 1-1, but N-1;
+if an edge of a needle face was flipped (see BooleanParameters::fixTinyDegeneracies), then the needle maps to the origin of the other face of the edge
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#a8d368a64881c237e9fcad5827a5cb1f2">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#a625acd8aa4494d496afcf7fc59c05995">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#a31da612904ea2a8fc9333e0597e42b47">mrmeshpy.ConstBooleanResultMapper.Maps</a>, and <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#a9751abf1275855b8c2caa5a3b2b11701">mrmeshpy.ConstBooleanResultMapper.Maps</a>.</p>
+
+</div>
+</div>
+<a id="a517667162990b314544226c76246a207" name="a517667162990b314544226c76246a207"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a517667162990b314544226c76246a207">&#9670;&#160;</a></span>flippedFaces()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> <a class="el" href="classmrmeshpy_1_1ConstFaceBitSet.html">ConstFaceBitSet</a> mrmeshpy.BooleanResultMapper.ConstMaps.flippedFaces </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">"after cut" faces changed by the flips of their edges (see BooleanParameters::fixTinyDegeneracies), including not cut ones
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#ab1a2c0344342abbc3f37c94a52fea341">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#a23da0bb53c3387af4ecffd830ddde0e8">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#a33b3bdccd1a4be35f3a63d0215b75113">mrmeshpy.ConstBooleanResultMapper.Maps</a>, and <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#af3dd54dd6ddfba288c046c4734865144">mrmeshpy.ConstBooleanResultMapper.Maps</a>.</p>
 
 </div>
 </div>
@@ -264,7 +287,8 @@ this map is not 1-1, but N-1
       </table>
 </div><div class="memdoc">
 <pre class="fragment">"origin" edges to "after stitch" edges
-this map is 1-1, but N-1 after the collapse of zero-length edges: two edges of a deleted triangle map to one edge
+this map is 1-1, but N-1 after the collapse of zero-length or tiny edges: two edges of a deleted triangle map to one edge;
+a flipped edge maps to invalid edge
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#a6a863a2e5d3058bc90cfd38ddd6aa39f">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#a5b89f45d01a6594acc36981d2c62d92d">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#af0ea811b325ef84a1c5a632cc1635ceb">mrmeshpy.ConstBooleanResultMapper.Maps</a>, and <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#a37b7a034a77c1b07857c46743e6a3fea">mrmeshpy.ConstBooleanResultMapper.Maps</a>.</p>
 
@@ -285,7 +309,7 @@ this map is 1-1, but N-1 after the collapse of zero-length edges: two edges of a
       </table>
 </div><div class="memdoc">
 <pre class="fragment">"origin" vertices to "after stitch" vertices
-this map is 1-1, but N-1 after the collapse of zero-length edges: a merged vertex maps to the remaining one
+this map is 1-1, but N-1 after the collapse of zero-length or tiny edges: a merged vertex maps to the remaining one
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#a0219733c7304eb3229e6262e57917bb5">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1BooleanResultMapper_1_1Maps.html#a280982bb32a022b3b068a16218eb5c5d">mrmeshpy.BooleanResultMapper.Maps</a>, <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#ae777e1046849bfbab6a5dadfcfb08031">mrmeshpy.ConstBooleanResultMapper.Maps</a>, and <a class="el" href="classmrmeshpy_1_1ConstBooleanResultMapper_1_1Maps.html#aa2a353470cc4644d6c249f8420b8c3da">mrmeshpy.ConstBooleanResultMapper.Maps</a>.</p>
 
@@ -336,6 +360,28 @@ this map is 1-1, but N-1 after the collapse of zero-length edges: a merged verte
 
 </div>
 </div>
+<a id="a4521b2a38288ede8912a67bee5e2def4" name="a4521b2a38288ede8912a67bee5e2def4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4521b2a38288ede8912a67bee5e2def4">&#9670;&#160;</a></span>_offsetof_flippedFaces</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">typing mrmeshpy.BooleanResultMapper.ConstMaps._offsetof_flippedFaces = 48</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="a0c49a923861445feb28b052ab8b1ff28" name="a0c49a923861445feb28b052ab8b1ff28"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a0c49a923861445feb28b052ab8b1ff28">&#9670;&#160;</a></span>_offsetof_old2newEdges</h2>
 
@@ -346,7 +392,7 @@ this map is 1-1, but N-1 after the collapse of zero-length edges: a merged verte
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typing mrmeshpy.BooleanResultMapper.ConstMaps._offsetof_old2newEdges = 48</td>
+          <td class="memname">typing mrmeshpy.BooleanResultMapper.ConstMaps._offsetof_old2newEdges = 80</td>
         </tr>
       </table>
   </td>
@@ -368,7 +414,7 @@ this map is 1-1, but N-1 after the collapse of zero-length edges: a merged verte
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">typing mrmeshpy.BooleanResultMapper.ConstMaps._offsetof_old2newVerts = 72</td>
+          <td class="memname">typing mrmeshpy.BooleanResultMapper.ConstMaps._offsetof_old2newVerts = 104</td>
         </tr>
       </table>
   </td>

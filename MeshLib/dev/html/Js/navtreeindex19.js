@@ -1,5 +1,10 @@
 var NAVTREEINDEX19 =
 {
+"classBMap__MR__FaceId__size__t.html#aa76bd7f449439d5a0f0e42e0237d7638":[9,4,1,0,73,1],
+"classBMap__MR__FaceId__size__t.html#ac93a808713ed788da75a2f6daa42bc5a":[9,4,1,0,73,3],
+"classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html":[9,4,1,0,74],
+"classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a4565b03eb0392367781e58e554e77eb4":[9,4,1,0,74,4],
+"classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a75f092df424735b679cf19e0f0cd3fd1":[9,4,1,0,74,5],
 "classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a7843c852c698ec07b6fe3a39c625e710":[9,4,1,0,74,0],
 "classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#a8760074dd8a9ee063c817ce5e7098680":[9,4,1,0,74,3],
 "classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html#aab441f2ede62d63300dac31e38489955":[9,4,1,0,74,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX19 =
 "classBasinVolumeCalculator.html#a30c5b22c509871b31837a3cd825c97ab":[9,4,1,0,66,1],
 "classBasinVolumeCalculator.html#a78245490e105f3702ad36b380c177c90":[9,4,1,0,66,4],
 "classBasinVolumeCalculator.html#a7a696676f1e619fc20f6c9bf7176536f":[9,4,1,0,66,0],
-"classBasinVolumeCalculator.html#aa8e308c6b23a11ccfde510e3911e145a":[9,4,1,0,66,3],
-"classBasinVolumeCalculator.html#acca4348327be71d0b38579f46da5cf8d":[9,4,1,0,66,2],
-"classBendContoursAlongCurveParams.html":[9,4,1,0,67],
-"classBendContoursAlongCurveParams.html#a0ec3dfc28595857694a6c46b026dcddd":[9,4,1,0,67,7],
-"classBendContoursAlongCurveParams.html#a3049717f57257f86e885cadecb264e46":[9,4,1,0,67,4],
-"classBendContoursAlongCurveParams.html#a3520920c56f179729c93ff74a83f0ce6":[9,4,1,0,67,6]
+"classBasinVolumeCalculator.html#aa8e308c6b23a11ccfde510e3911e145a":[9,4,1,0,66,3]
 };

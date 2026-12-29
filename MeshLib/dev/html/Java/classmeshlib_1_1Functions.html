@@ -2494,6 +2494,7 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a4a325b1f2ce30ef3b8414c5d5ceefe8d" id="r_a4a325b1f2ce30ef3b8414c5d5ceefe8d"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4a325b1f2ce30ef3b8414c5d5ceefe8d">deleteFacesWithLongEdges</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, float maxEdgeLength)</td></tr>
 <tr class="memitem:a9348403013e4aa2879cbff36c7954db9" id="r_a9348403013e4aa2879cbff36c7954db9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9348403013e4aa2879cbff36c7954db9">fixMeshDegeneracies</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1FixMeshDegeneraciesParams.html">meshlib.FixMeshDegeneraciesParams</a> params)</td></tr>
 <tr class="memitem:a1e01302510cdf2acc0c384b5b267fcf9" id="r_a1e01302510cdf2acc0c384b5b267fcf9"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1e01302510cdf2acc0c384b5b267fcf9">fixMeshDataDegeneracies</a> (<a class="el" href="classmeshlib_1_1ObjectMeshData.html">meshlib.ObjectMeshData</a> data, <a class="el" href="classmeshlib_1_1FixMeshDegeneraciesParams.html">meshlib.FixMeshDegeneraciesParams</a> params)</td></tr>
+<tr class="memitem:a10b2519837c76aa877418991e6abbefe" id="r_a10b2519837c76aa877418991e6abbefe"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1TinyDegeneraciesResult.html">meshlib.TinyDegeneraciesResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a10b2519837c76aa877418991e6abbefe">eliminateTinyDegeneracies</a> (<a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a> mesh, <a class="el" href="classmeshlib_1_1TinyDegeneraciesSettings.html">meshlib.TinyDegeneraciesSettings</a> settings)</td></tr>
 <tr class="memitem:ab4cae7e8ef654ed678b26c13b4dc55e8" id="r_ab4cae7e8ef654ed678b26c13b4dc55e8"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1VertBitSet.html">meshlib.VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ab4cae7e8ef654ed678b26c13b4dc55e8">findInnerVertsOfDegree</a> (<a class="el" href="classmeshlib_1_1MeshTopology.html">meshlib.MeshTopology</a> topology, int n, <a class="el" href="classmeshlib_1_1VertBitSet.html">meshlib.VertBitSet</a> region)</td></tr>
 <tr class="memitem:a9671b82cd9208f7502cef6342dba9414" id="r_a9671b82cd9208f7502cef6342dba9414"><td class="memItemLeft" align="right" valign="top">static boolean&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9671b82cd9208f7502cef6342dba9414">isEdgeBetweenDoubleTris</a> (<a class="el" href="classmeshlib_1_1MeshTopology.html">meshlib.MeshTopology</a> topology, <a class="el" href="classmeshlib_1_1EdgeId.html">meshlib.EdgeId</a> e)</td></tr>
 <tr class="memitem:ae59c42949a94e36b531bb254d9a3dad9" id="r_ae59c42949a94e36b531bb254d9a3dad9"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classmeshlib_1_1EdgeId.html">meshlib.EdgeId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae59c42949a94e36b531bb254d9a3dad9">eliminateDoubleTris</a> (<a class="el" href="classmeshlib_1_1MeshTopology.html">meshlib.MeshTopology</a> topology, <a class="el" href="classmeshlib_1_1EdgeId.html">meshlib.EdgeId</a> e, <a class="el" href="classmeshlib_1_1FaceBitSet.html">meshlib.FaceBitSet</a> region, java.lang.Boolean eliminatePillows)</td></tr>
@@ -25841,6 +25842,37 @@ After</div></div>
 
 </div>
 </div>
+<a id="a10b2519837c76aa877418991e6abbefe" name="a10b2519837c76aa877418991e6abbefe"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a10b2519837c76aa877418991e6abbefe">&#9670;&#160;</a></span>eliminateTinyDegeneracies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="classmeshlib_1_1TinyDegeneraciesResult.html">meshlib.TinyDegeneraciesResult</a> meshlib.Functions.eliminateTinyDegeneracies </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1Mesh.html">meshlib.Mesh</a></td>          <td class="paramname"><span class="paramname"><em>mesh</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="classmeshlib_1_1TinyDegeneraciesSettings.html">meshlib.TinyDegeneraciesSettings</a></td>          <td class="paramname"><span class="paramname"><em>settings</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>eliminates the degeneracies appearing when several vertices are (almost) in one point and are rounded: collapses too short edges and flips the longest edges of needle triangles, which otherwise can be folded onto each other; the remaining vertices do not move; both limits must be tiny compared with the size of ordinary triangles, e.g. a few last digits of float coordinates. Unlike <a class="el" href="#a9348403013e4aa2879cbff36c7954db9">fixMeshDegeneracies</a>, it does not touch the edges between good triangles, and it is known where each changed element comes from Generated from function <span class="tt">MR::eliminateTinyDegeneracies</span>.</p>
+<p>Calls <span class="tt">MR_eliminateTinyDegeneracies()</span>. </p>
+
+</div>
+</div>
 <a id="a65301e293fbfa5955df7d45cccac9ba5" name="a65301e293fbfa5955df7d45cccac9ba5"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a65301e293fbfa5955df7d45cccac9ba5">&#9670;&#160;</a></span>eliminateTunnels() <span class="overload">[1/2]</span></h2>
 
@@ -43304,7 +43336,7 @@ Trivial fill with smooth</div></div>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>Fixes degenerate faces and short edges in mesh (changes topology) Generated from function <span class="tt">MR::fixMeshDegeneracies</span>.</p>
+<p>Fixes degenerate faces and short edges in mesh (changes topology); it can also flip the edges between good triangles and does not tell where the changed elements come from, see <a class="el" href="#a10b2519837c76aa877418991e6abbefe">eliminateTinyDegeneracies</a> for the opposite Generated from function <span class="tt">MR::fixMeshDegeneracies</span>.</p>
 <p>Calls <span class="tt">MR_fixMeshDegeneracies()</span>. The C++ function returns <span class="tt">expected&lt;void, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classmeshlib_1_1UnexpectedResultException.html">UnexpectedResultException</a></span>. </p>
 
 </div>
@@ -56857,8 +56889,8 @@ All new faces should be parallel to given direction It is measured in squared le
 <div class="line">    meshParams.texturePerFace = &amp;texturePerFace;</div>
 <div class="line">subs.onEdgeSplit = <a class="code hl_function" href="#aa382a636f7160ba96b64a8f8c637e570">meshOnEdgeSplitAttribute</a>( *obj_-&gt;varMesh(), meshParams );</div>
 <div class="line"><a class="code hl_function" href="#af5dddfa988210f3dc5340ef6cf87dad8">subdivideMesh</a>( *obj_-&gt;varMesh(), subs );</div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_aa382a636f7160ba96b64a8f8c637e570"><div class="ttname"><a href="#aa382a636f7160ba96b64a8f8c637e570">meshlib.Functions.meshOnEdgeSplitAttribute</a></div><div class="ttdeci">static meshlib.std_function_void_from_MR_EdgeId_MR_EdgeId meshOnEdgeSplitAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:60659</div></div>
-<div class="ttc" id="aclassmeshlib_1_1Functions_html_af5dddfa988210f3dc5340ef6cf87dad8"><div class="ttname"><a href="#af5dddfa988210f3dc5340ef6cf87dad8">meshlib.Functions.subdivideMesh</a></div><div class="ttdeci">static int subdivideMesh(meshlib.Mesh mesh, meshlib.SubdivideSettings settings)</div><div class="ttdef"><b>Definition</b> Functions.java:60544</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_aa382a636f7160ba96b64a8f8c637e570"><div class="ttname"><a href="#aa382a636f7160ba96b64a8f8c637e570">meshlib.Functions.meshOnEdgeSplitAttribute</a></div><div class="ttdeci">static meshlib.std_function_void_from_MR_EdgeId_MR_EdgeId meshOnEdgeSplitAttribute(meshlib.Mesh mesh, meshlib.MeshAttributesToUpdate params)</div><div class="ttdef"><b>Definition</b> Functions.java:60689</div></div>
+<div class="ttc" id="aclassmeshlib_1_1Functions_html_af5dddfa988210f3dc5340ef6cf87dad8"><div class="ttname"><a href="#af5dddfa988210f3dc5340ef6cf87dad8">meshlib.Functions.subdivideMesh</a></div><div class="ttdeci">static int subdivideMesh(meshlib.Mesh mesh, meshlib.SubdivideSettings settings)</div><div class="ttdef"><b>Definition</b> Functions.java:60574</div></div>
 <div class="ttc" id="aclassmeshlib_1_1MeshAttributesToUpdate_html"><div class="ttname"><a href="classmeshlib_1_1MeshAttributesToUpdate.html">meshlib.MeshAttributesToUpdate</a></div><div class="ttdef"><b>Definition</b> MeshAttributesToUpdate.java:11</div></div>
 </div><!-- fragment --><p>Generated from function <span class="tt">MR::meshOnEdgeSplitAttribute</span>.</p>
 <p>Calls <span class="tt">MR_meshOnEdgeSplitAttribute()</span>. </p>

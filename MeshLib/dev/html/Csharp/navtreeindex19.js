@@ -1,5 +1,11 @@
 var NAVTREEINDEX19 =
 {
+"classMR_1_1Buffer__MRFaceId__MRFaceId.html#a7d99f17b7f4a19a63c964be78814f6f0":[9,3,0,0,0,152,1],
+"classMR_1_1Buffer__MRFaceId__MRFaceId.html#ac5439f0cf695b19dd761e7ff0f408072":[9,3,0,0,0,152,2],
+"classMR_1_1Buffer__MRFaceId__MRFaceId.html#acf842d1fb48814055cd700fb02da4e18":[9,3,0,0,0,152,0],
+"classMR_1_1Buffer__MRFaceId__MRFaceId.html#af7231a5d7ee6f515d31a93fa16077d57":[9,3,0,0,0,152,5],
+"classMR_1_1Buffer__MRGraphEdgeId__MRGraphEdgeId.html":[9,3,0,0,0,153],
+"classMR_1_1Buffer__MRGraphEdgeId__MRGraphEdgeId.html#a1391383c9c816ac016f5b6fed6a785c4":[9,3,0,0,0,153,6],
 "classMR_1_1Buffer__MRGraphEdgeId__MRGraphEdgeId.html#a198c1afd10e66641567e61174e38a044":[9,3,0,0,0,153,3],
 "classMR_1_1Buffer__MRGraphEdgeId__MRGraphEdgeId.html#a2bf5fe778074e5c4398e9e5b8f98884d":[9,3,0,0,0,153,2],
 "classMR_1_1Buffer__MRGraphEdgeId__MRGraphEdgeId.html#a2c1f851c03597c636247652ce7e891a2":[9,3,0,0,0,153,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX19 =
 "classMR_1_1ChangeMeshCreasesAction.html#a5fa018f1f7a0f760f13db53a286a78b5":[9,3,0,0,0,176,0],
 "classMR_1_1ChangeMeshCreasesAction.html#aad0cf6bf0bc97bab8616546a359d4daa":[9,3,0,0,0,176,2],
 "classMR_1_1ChangeMeshCreasesAction.html#addfe36295803f0c416f54ab64636e1b7":[9,3,0,0,0,176,7],
-"classMR_1_1ChangeMeshDataAction.html":[9,3,0,0,0,177],
-"classMR_1_1ChangeMeshDataAction.html#a0dba73219d89b37f3696b13783edfa90":[9,3,0,0,0,177,7],
-"classMR_1_1ChangeMeshDataAction.html#a660f93b323bf38d2a50096ddef2602c5":[9,3,0,0,0,177,5],
-"classMR_1_1ChangeMeshDataAction.html#a8e81a27b0800e1b61e45e48a861ba9ba":[9,3,0,0,0,177,0],
-"classMR_1_1ChangeMeshDataAction.html#a8f6314230daf9a77295fc8da48b13df4":[9,3,0,0,0,177,3],
-"classMR_1_1ChangeMeshDataAction.html#ad524015f916a2afa8dba37f54d4a0e1b":[9,3,0,0,0,177,2],
-"classMR_1_1ChangeMeshDataAction.html#ade315b669376cb9a6ba80e20878b978b":[9,3,0,0,0,177,1]
+"classMR_1_1ChangeMeshDataAction.html":[9,3,0,0,0,177]
 };
