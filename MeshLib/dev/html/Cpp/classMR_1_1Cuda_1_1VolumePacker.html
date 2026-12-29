@@ -141,13 +141,13 @@ $(function(){initNavTree('classMR_1_1Cuda_1_1VolumePacker.html','','classMR_1_1C
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:ac8aeb80f58a73d3bc665c70c6df6752e" id="r_ac8aeb80f58a73d3bc665c70c6df6752e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8aeb80f58a73d3bc665c70c6df6752e">pack</a> (<a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &amp;res, const DynamicArrayF &amp;<a class="el" href="group__GeneralGroup.html#ga20e9ae03dbf954625936ada6b2cbcf60">volume</a>, const Vector3i &amp;dims, const Vector3f &amp;voxelSize, float iso)</td></tr>
+<tr class="memitem:ae5054b53820712a53c31e7c5359fb97a" id="r_ae5054b53820712a53c31e7c5359fb97a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5054b53820712a53c31e7c5359fb97a">pack</a> (<a class="el" href="structMR_1_1IsoVolumePart.html">IsoVolumePart</a> &amp;res, const DynamicArrayF &amp;<a class="el" href="group__GeneralGroup.html#ga20e9ae03dbf954625936ada6b2cbcf60">volume</a>, const Vector3i &amp;dims, const Vector3f &amp;voxelSize, float iso, const VoxelBlockState *blockStates=nullptr, int zBegin=0)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><p>reduces the parts of a volume on GPU to the data necessary for Marching Cubes, and copies only that data to the host; needs 1/16 of the volume's GPU memory and 6 MB more; <a class="el" href="group__GeneralGroup.html#gadc5c63471a720ec12be4704c12f02fda" title="Returns maximum safe amount of free GPU memory that will be used for dynamic-sized buffers.">getCudaSafeMemoryLimit()</a> leaves enough for that </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ac8aeb80f58a73d3bc665c70c6df6752e" name="ac8aeb80f58a73d3bc665c70c6df6752e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac8aeb80f58a73d3bc665c70c6df6752e">&#9670;&#160;</a></span>pack()</h2>
+<a id="ae5054b53820712a53c31e7c5359fb97a" name="ae5054b53820712a53c31e7c5359fb97a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae5054b53820712a53c31e7c5359fb97a">&#9670;&#160;</a></span>pack()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -175,10 +175,26 @@ Public Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>&#160;)</td>
+          <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>iso</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const VoxelBlockState *</td>          <td class="paramname"><span class="paramname"><em>blockStates</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>zBegin</em></span><span class="paramdefsep"> = </span><span class="paramdefval">0</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">blockStates</td><td>optional, for speed: the states of the blocks containing the layers [zBegin, zBegin + dims.z) of the grid, in the order of GridPart; all voxels of Skip blocks must be NaN </td></tr>
+  </table>
+  </dd>
+</dl>
 
 </div>
 </div>
