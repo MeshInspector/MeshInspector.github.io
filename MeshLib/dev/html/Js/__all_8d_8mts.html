@@ -49607,7 +49607,7 @@ All new faces should be parallel to given direction It is measured in squared le
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if SignDetectionMode::OpenVDB or our implementation otherwise) and back using standard Marching Cubes, as opposed to Dual Marching Cubes in offsetMesh(...) Generated from function <span class="tt">MR::mcOffsetMesh</span>.</p>
+<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if SignDetectionMode::OpenVDB, or our implementation otherwise; for the offsets larger than 2 voxels, OpenVDB typically finds only the signs, and the distances are computed by our implementation) and back using standard Marching Cubes, as opposed to Dual Marching Cubes in offsetMesh(...) Generated from function <span class="tt">MR::mcOffsetMesh</span>.</p>
 <p>Calls <span class="tt">MR_mcOffsetMesh()</span>. The C++ function returns <span class="tt">expected&lt;MR::Mesh, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">params</span> defaults to <span class="tt">{}</span>. <span class="tt">outputs</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>
@@ -51501,7 +51501,7 @@ All new faces should be parallel to given direction It is measured in squared le
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if SignDetectionMode::OpenVDB or our implementation otherwise), signDetectionMode = Unsigned | OpenVDB | HoleWindingRule, and then converts back using OpenVDB library (dual marching cubes), so result mesh is always closed Generated from function <span class="tt">MR::offsetMesh</span>.</p>
+<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if SignDetectionMode::OpenVDB, or our implementation otherwise; for the offsets larger than 2 voxels, OpenVDB typically finds only the signs, and the distances are computed by our implementation), signDetectionMode = Unsigned | OpenVDB | HoleWindingRule, and then converts back using OpenVDB library (dual marching cubes), so result mesh is always closed Generated from function <span class="tt">MR::offsetMesh</span>.</p>
 <p>Calls <span class="tt">MR_offsetMesh()</span>. The C++ function returns <span class="tt">expected&lt;MR::Mesh, std::string&gt;</span>: the value is returned and an error is thrown as <span class="tt"><a class="el" href="classUnexpectedResultException.html">UnexpectedResultException</a></span>. <span class="tt">params</span> defaults to <span class="tt">{}</span>. </p>
 
 </div>

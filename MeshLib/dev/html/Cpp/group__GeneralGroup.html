@@ -130953,7 +130953,7 @@ template&lt;typename T, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MROffset_8h.html">MRVoxels/MROffset.h</a>&gt;</code></p>
-<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a011b949ced7ed48dafe7b08ae740dae9" title="sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored,...">SignDetectionMode::OpenVDB</a> or our implementation otherwise) and back using standard Marching Cubes, as opposed to Dual Marching Cubes in offsetMesh(...) </p>
+<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a011b949ced7ed48dafe7b08ae740dae9" title="sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored,...">SignDetectionMode::OpenVDB</a>, or our implementation otherwise; for the offsets larger than 2 voxels, OpenVDB typically finds only the signs, and the distances are computed by our implementation) and back using standard Marching Cubes, as opposed to Dual Marching Cubes in offsetMesh(...) </p>
 
 </div>
 </div>
@@ -141525,7 +141525,7 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MROffset_8h.html">MRVoxels/MROffset.h</a>&gt;</code></p>
-<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a011b949ced7ed48dafe7b08ae740dae9" title="sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored,...">SignDetectionMode::OpenVDB</a> or our implementation otherwise), signDetectionMode = <a class="el" href="namespaceMR_1_1Unsigned.html" title="Additional support for unsigned types.">Unsigned</a> | OpenVDB | HoleWindingRule, and then converts back using OpenVDB library (dual marching cubes), so result mesh is always closed </p>
+<p>Offsets mesh by converting it to distance field in voxels (using OpenVDB library if <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a011b949ced7ed48dafe7b08ae740dae9" title="sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored,...">SignDetectionMode::OpenVDB</a>, or our implementation otherwise; for the offsets larger than 2 voxels, OpenVDB typically finds only the signs, and the distances are computed by our implementation), signDetectionMode = <a class="el" href="namespaceMR_1_1Unsigned.html" title="Additional support for unsigned types.">Unsigned</a> | OpenVDB | HoleWindingRule, and then converts back using OpenVDB library (dual marching cubes), so result mesh is always closed </p>
 
 </div>
 </div>
@@ -235982,7 +235982,7 @@ template&lt;typename V&gt; </div>
 </div><div class="memdoc">
 <p>use FunctionVolume for voxel grid representation:</p><ul>
 <li>memory consumption for voxel storage is approx. (dims.z / (2 * thread_count)) lesser</li>
-<li>computations are about 15% slower (because some z-layers are computed twice) this setting is ignored (as if memoryEfficient == false) if a) signDetectionMode = <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a011b949ced7ed48dafe7b08ae740dae9" title="sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored,...">SignDetectionMode::OpenVDB</a>, or b) <a class="el" href="#ga6599d762d28d8ca7118f3b4dba6602d2">fwn</a> is provided (CUDA computations require full memory storage) used only by <a class="el" href="#ga42b92910a7734fa4c09a695c946266f7">mcOffsetMesh</a> and <a class="el" href="#gacda5330d3946fce8cbf441e6f2d257b8">sharpOffsetMesh</a> methods </li>
+<li>computations are about 15% slower (because some z-layers are computed twice) this setting is ignored if a) signDetectionMode = <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a011b949ced7ed48dafe7b08ae740dae9" title="sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored,...">SignDetectionMode::OpenVDB</a> (FunctionVolume is typically used for the offsets larger than 2 voxels, and never for the others), or b) <a class="el" href="#ga6599d762d28d8ca7118f3b4dba6602d2">fwn</a> is provided, then as if memoryEfficient == false (CUDA computations require full memory storage) used only by <a class="el" href="#ga42b92910a7734fa4c09a695c946266f7">mcOffsetMesh</a> and <a class="el" href="#gacda5330d3946fce8cbf441e6f2d257b8">sharpOffsetMesh</a> methods </li>
 </ul>
 
 </div>
@@ -240210,7 +240210,7 @@ template&lt;class T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>only for <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a> (without fwn) and <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309aa1a914735b205424ba6c40b85528d78a" title="unsigned distance, useful for bidirectional Shell offset">SignDetectionMode::Unsigned</a>, both with dist.nullOutsideMinMax = false: true means that the volume will be used only to find its iso-surface, with the iso-value away from both dist.minDist and dist.maxDist by at least the largest side of a voxel (otherwise the iso-surface will be wrong); then in the voxels that cannot have a neighbor on the other side of the iso-surface, the distances and the signs are not computed, and only an approximate value on the right side of the iso-surface is returned, which makes the computation several times faster </p>
+<p>only for <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a> (without fwn), <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309aa1a914735b205424ba6c40b85528d78a" title="unsigned distance, useful for bidirectional Shell offset">SignDetectionMode::Unsigned</a>, and (in meshToDistanceFunctionVolume) <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a011b949ced7ed48dafe7b08ae740dae9" title="sign detection from OpenVDB library, only for closed input geometry; triangle orientation is ignored,...">SignDetectionMode::OpenVDB</a>, all with dist.nullOutsideMinMax = false: true means that the volume will be used only to find its iso-surface, with the iso-value away from both dist.minDist and dist.maxDist by at least the largest side of a voxel (otherwise the iso-surface will be wrong); then in the voxels that cannot have a neighbor on the other side of the iso-surface, the distances and the signs are not computed, and only an approximate value on the right side of the iso-surface is returned, which makes the computation several times faster </p>
 
 </div>
 </div>

@@ -283,9 +283,9 @@ providing this will disable memoryEfficient (as if memoryEfficient == false)
 <pre class="fragment">use FunctionVolume for voxel grid representation:
  - memory consumption for voxel storage is approx. (dims.z / (2 * thread_count)) lesser
  - computations are about 15% slower (because some z-layers are computed twice)
-this setting is ignored (as if memoryEfficient == false) if
- a) signDetectionMode = SignDetectionMode::OpenVDB, or
- b) \\ref fwn is provided (CUDA computations require full memory storage)
+this setting is ignored if
+ a) signDetectionMode = SignDetectionMode::OpenVDB (FunctionVolume is typically used for the offsets larger than 2 voxels, and never for the others), or
+ b) \\ref fwn is provided, then as if memoryEfficient == false (CUDA computations require full memory storage)
 used only by \\ref mcOffsetMesh and \\ref sharpOffsetMesh methods
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1OffsetParameters.html#ab4b0e7ca6fb4a29a8b9d9f0266089ef1">mrmeshpy.OffsetParameters</a>, and <a class="el" href="classmrmeshpy_1_1OffsetParameters.html#addcc9a6725040251b6a778c649a9043e">mrmeshpy.OffsetParameters</a>.</p>

@@ -302,7 +302,7 @@ HoleWindingRule</h2>
 <h1 class="doxsection"><a class="anchor" id="OffsetSignDetection_Shrink"></a>
 Healing Before Offset: Self-Intersections and Large Holes</h1>
 <p>The modes above decide where the inside is, but the distance is still measured to the triangles of the input mesh:</p><ul>
-<li>In every mode except <span class="tt">OpenVDB</span> it is measured to <b>all</b> triangles, including those hidden inside the solid. With <span class="tt">HoleWindingRule</span> they do not affect a positive offset, but with a negative one the result is cut around them. <span class="tt">OpenVDB</span> ignores most of the hidden triangles, but still loses some volume near the lines where the parts cross; the smaller the voxels, the smaller the loss.</li>
+<li>It is measured to <b>all</b> triangles, including those hidden inside the solid. With <span class="tt">HoleWindingRule</span> and <span class="tt">OpenVDB</span> they do not affect a positive offset, but with <span class="tt">HoleWindingRule</span> and a negative offset the result is cut around them. In negative offsets, <span class="tt">OpenVDB</span> ignores most of the hidden triangles, but still loses some volume near the lines where the parts cross; the smaller the voxels, the smaller the loss.</li>
 <li>There are no triangles in a hole, so the surface that closes it stays in place both for positive and for negative offsets. For example, if a cube without the top face is offset by <span class="tt">HoleWindingRule</span>, the middle of the new top stays at the height of the hole.</li>
 </ul>
 <p>In both cases, remove the hidden triangles and close the holes by a zero offset first, and then offset the result: </p><div class="fragment"><div class="line"><a class="code hl_structRef" href="./Cpp/structMR_1_1GeneralOffsetParameters.html">MR::GeneralOffsetParameters</a> params;</div>
@@ -326,20 +326,21 @@ Speed</h1>
 <tr class="markdownTableHead">
 <th class="markdownTableHeadNone">Mode  </th><th class="markdownTableHeadNone">Standard  </th><th class="markdownTableHeadNone">Smooth  </th></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">Unsigned</span>  </td><td class="markdownTableBodyNone">0.28 s  </td><td class="markdownTableBodyNone">0.23 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">Unsigned</span>  </td><td class="markdownTableBodyNone">0.20 s  </td><td class="markdownTableBodyNone">0.17 s  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">OpenVDB</span>  </td><td class="markdownTableBodyNone">0.86 s  </td><td class="markdownTableBodyNone">0.83 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">OpenVDB</span>  </td><td class="markdownTableBodyNone">0.42 s  </td><td class="markdownTableBodyNone">0.44 s  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone">0.28 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">ProjectionNormal</span>  </td><td class="markdownTableBodyNone">0.19 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">OddCrossings</span>  </td><td class="markdownTableBodyNone">0.20 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">OddCrossings</span>  </td><td class="markdownTableBodyNone">0.14 s  </td><td class="markdownTableBodyNone">not supported  </td></tr>
 <tr class="markdownTableRowOdd">
-<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td><td class="markdownTableBodyNone">0.20 s  </td><td class="markdownTableBodyNone">0.18 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span>  </td><td class="markdownTableBodyNone">0.15 s  </td><td class="markdownTableBodyNone">0.16 s  </td></tr>
 <tr class="markdownTableRowEven">
-<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span> with CUDA  </td><td class="markdownTableBodyNone">0.15 s  </td><td class="markdownTableBodyNone">1.05 s  </td></tr>
+<td class="markdownTableBodyNone"><span class="tt">HoleWindingRule</span> with CUDA  </td><td class="markdownTableBodyNone">0.16 s  </td><td class="markdownTableBodyNone">0.90 s  </td></tr>
 </table>
 <p>The ratios depend on the mesh and the voxel size, so measure on your own data if the speed is important. The offsets smaller than a few voxels take more time in <span class="tt">HoleWindingRule</span> mode: with zero Smooth offset it is about as fast as <span class="tt">OpenVDB</span> for this mesh, and up to 2.5 times slower for simple meshes with few triangles.</p>
-<p>If the triangles are much larger than a voxel, subdividing the mesh first can speed up all modes except <span class="tt">OpenVDB</span>. <a class="elRef" href="./Cpp/group__GeneralGroup.html#gaa920641fd86dd739a1409ad679445384">MR::rebuildMesh</a> does it by default.</p>
+<p>If the triangles are much larger than a voxel, subdividing the mesh first can speed up the offset. <a class="elRef" href="./Cpp/group__GeneralGroup.html#gaa920641fd86dd739a1409ad679445384">MR::rebuildMesh</a> does it by default in all modes except <span class="tt">OpenVDB</span>.</p>
+<p>Many long triangles much narrower than a voxel, as in a cylinder with a thousand sectors, slow down all modes, because their bounding boxes overlap one another. <span class="tt">OpenVDB</span> is less sensitive to them than the other modes.</p>
 <h2 class="doxsection"><a class="anchor" id="OffsetSignDetection_Cuda"></a>
 CUDA</h2>
 <p>Only <span class="tt">HoleWindingRule</span> is accelerated, and only in Standard and Sharpening offsets: Smooth offset is faster on CPU, without <span class="tt">fwn</span>. Assign an object from the <span class="tt">MRCuda</span> library to <span class="tt">fwn</span>: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</span></div>
