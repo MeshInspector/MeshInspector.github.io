@@ -248,6 +248,6 @@ var NAVTREEINDEX53 =
 "classMR_1_1Const__IComputePointsToDistanceVolumeByParts.html#aeb4455365e65b3b224e077056fc7ed49":[9,3,0,0,0,514,6],
 "classMR_1_1Const__IComputeToolDistance.html":[9,3,0,0,0,515],
 "classMR_1_1Const__IComputeToolDistance.html#a909498343a645ba1248403d000ab5f21":[9,3,0,0,0,515,1],
-"classMR_1_1Const__IComputeToolDistance.html#ad99fae3925f5373e82350646f3865158":[9,3,0,0,0,515,2],
-"classMR_1_1Const__IComputeToolDistance.html#adbc0fe12c831b7f5d326d0a42821b073":[9,3,0,0,0,515,0]
+"classMR_1_1Const__IComputeToolDistance.html#ac216bf9aa599ef684d432edf50f5e1bb":[9,3,0,0,0,515,0],
+"classMR_1_1Const__IComputeToolDistance.html#ad99fae3925f5373e82350646f3865158":[9,3,0,0,0,515,2]
 };

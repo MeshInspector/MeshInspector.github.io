@@ -152,15 +152,15 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstIComputeToolDistance.html','','c
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a4700648b3e48c49ddf1b7414b1ebe583" id="r_a4700648b3e48c49ddf1b7414b1ebe583"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4700648b3e48c49ddf1b7414b1ebe583">computeToolDistance</a> (self, <a class="el" href="classmrmeshpy_1_1VoxelScalars.html">VoxelScalars</a> output, <a class="el" href="classmrmeshpy_1_1ConstVector3i.html">ConstVector3i</a> dims, float voxelSize, <a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a> origin, float padding)</td></tr>
+<tr class="memitem:a88f9844263819921d0fc1a1714d45b8e" id="r_a88f9844263819921d0fc1a1714d45b8e"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a88f9844263819921d0fc1a1714d45b8e">computeToolDistance</a> (self, <a class="el" href="classmrmeshpy_1_1VoxelScalars.html">VoxelScalars</a> output, <a class="el" href="classmrmeshpy_1_1ConstVector3i.html">ConstVector3i</a> dims, int zBegin, float voxelSize, <a class="el" href="classmrmeshpy_1_1ConstVector3f.html">ConstVector3f</a> origin, float padding)</td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <div class="textblock"><pre class="fragment">Generated from:  MR::IComputeToolDistance
 
 Interface for custom tool distance computation implementations
 </pre> </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="a4700648b3e48c49ddf1b7414b1ebe583" name="a4700648b3e48c49ddf1b7414b1ebe583"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4700648b3e48c49ddf1b7414b1ebe583">&#9670;&#160;</a></span>computeToolDistance()</h2>
+<a id="a88f9844263819921d0fc1a1714d45b8e" name="a88f9844263819921d0fc1a1714d45b8e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a88f9844263819921d0fc1a1714d45b8e">&#9670;&#160;</a></span>computeToolDistance()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -183,6 +183,11 @@ Interface for custom tool distance computation implementations
         <tr>
           <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>zBegin</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
           <td class="paramtype">float</td>          <td class="paramname"><span class="paramname"><em>voxelSize</em></span>, </td>
         </tr>
         <tr>
@@ -197,7 +202,8 @@ Interface for custom tool distance computation implementations
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">Compute tool distance
+<pre class="fragment">Compute tool distance in dims.z layers of the voxel grid starting from layer zBegin
+\\param origin the origin of the whole grid; the distance in a voxel must not depend on the part containing it
 </pre> 
 </div>
 </div>

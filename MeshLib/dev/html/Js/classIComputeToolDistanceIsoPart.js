@@ -1,6 +1,6 @@
 var classIComputeToolDistanceIsoPart =
 [
-    [ "computeToolDistance", "classIComputeToolDistanceIsoPart.html#a08b0c881ae6887f04b77ad566978d0f1", null ],
-    [ "computeToolDistanceIsoPart", "classIComputeToolDistanceIsoPart.html#a31691136f71eaef35e1b50cc61d94fb0", null ],
+    [ "computeToolDistance", "classIComputeToolDistanceIsoPart.html#ad5136a22f502788e4b3062fdebed876d", null ],
+    [ "computeToolDistanceIsoPart", "classIComputeToolDistanceIsoPart.html#aa685d3cefe20e804afa40ba304d274c0", null ],
     [ "upcastToIComputeToolDistance", "classIComputeToolDistanceIsoPart.html#a4c5c61fa9ba91963ae24bcbd1d1ffd37", null ]
 ];

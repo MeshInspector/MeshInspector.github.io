@@ -151,7 +151,7 @@ $(function(){initNavTree('structmeshlib_1_1IComputeToolDistance.html','','struct
 Public Member Functions</h2></td></tr>
 <tr class="memitem:adf9f869eaaadf1134f275d0f2c79c5f8" id="r_adf9f869eaaadf1134f275d0f2c79c5f8"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adf9f869eaaadf1134f275d0f2c79c5f8">prepare_mr_end_mill_tool</a> (dims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a>, toolpath:&amp;<a class="el" href="structmeshlib_1_1Polyline3.html">meshlib::Polyline3</a>, toolSpec:&amp;<a class="el" href="structmeshlib_1_1EndMillTool.html">meshlib::EndMillTool</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Vector3i__std__string.html">meshlib::expected_MR_Vector3i_std_string</a> &gt;</td></tr>
 <tr class="memitem:a6d4c42bf8a019696961091bdc4ef31a4" id="r_a6d4c42bf8a019696961091bdc4ef31a4"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6d4c42bf8a019696961091bdc4ef31a4">prepare_mr_polyline2</a> (dims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a>, toolpath:&amp;<a class="el" href="structmeshlib_1_1Polyline3.html">meshlib::Polyline3</a>, toolProfile:&amp;<a class="el" href="structmeshlib_1_1Polyline2.html">meshlib::Polyline2</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__Vector3i__std__string.html">meshlib::expected_MR_Vector3i_std_string</a> &gt;</td></tr>
-<tr class="memitem:ad726750efc1267cfb8295d55ba86a36c" id="r_ad726750efc1267cfb8295d55ba86a36c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad726750efc1267cfb8295d55ba86a36c">compute_tool_distance</a> (output:&amp;mut <a class="el" href="structmeshlib_1_1VoxelScalars.html">meshlib::VoxelScalars</a>, dims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a>, voxelSize:f32, origin:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a>, padding:f32) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
+<tr class="memitem:ac01f650bc2113c9b0a7752167778267c" id="r_ac01f650bc2113c9b0a7752167778267c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac01f650bc2113c9b0a7752167778267c">compute_tool_distance</a> (output:&amp;mut <a class="el" href="structmeshlib_1_1VoxelScalars.html">meshlib::VoxelScalars</a>, dims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a>, zBegin:core::ffi::c_int, voxelSize:f32, origin:&amp;<a class="el" href="structmeshlib_1_1Vector3f.html">meshlib::Vector3f</a>, padding:f32) const -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__void__std__string.html">meshlib::expected_void_std_string</a> &gt;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-inherited" class="groupheader"><a id="inherited" name="inherited"></a>
 Additional Inherited Members</h2></td></tr>
@@ -162,8 +162,8 @@ Additional Inherited Members</h2></td></tr>
 <div class="textblock"><p>Interface for custom tool distance computation implementations Generated from class <span class="tt">MR::IComputeToolDistance</span>. Derived classes: Direct: (non-virtual) <span class="tt">MR::IComputeToolDistanceIsoPart</span> Indirect: (non-virtual) <span class="tt">MR::Cuda::ComputeToolDistance</span></p>
 <p>Generated from class <span class="tt">MR::IComputeToolDistance</span>. Heap-allocated instances are held in <span class="tt"><a class="el" href="structmeshlib_1_1Owned.html">Owned</a>&lt;<a class="el" href="structmeshlib_1_1IComputeToolDistance.html">IComputeToolDistance</a>&gt;</span>. </p>
 </div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
-<a id="ad726750efc1267cfb8295d55ba86a36c" name="ad726750efc1267cfb8295d55ba86a36c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad726750efc1267cfb8295d55ba86a36c">&#9670;&#160;</a></span>compute_tool_distance()</h2>
+<a id="ac01f650bc2113c9b0a7752167778267c" name="ac01f650bc2113c9b0a7752167778267c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac01f650bc2113c9b0a7752167778267c">&#9670;&#160;</a></span>compute_tool_distance()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -177,6 +177,11 @@ Additional Inherited Members</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">dims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a></td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">zBegin:core::ffi::c_int</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -195,7 +200,12 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Compute tool distance Generated from method <span class="tt">MR::IComputeToolDistance::computeToolDistance</span>.</p>
+<p>Compute tool distance in dims.z layers of the voxel grid starting from layer zBegin </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">origin</td><td>the origin of the whole grid; the distance in a voxel must not depend on the part containing it Generated from method <span class="tt">MR::IComputeToolDistance::computeToolDistance</span>.</td></tr>
+  </table>
+  </dd>
+</dl>
 <p>Calls <span class="tt">MR_IComputeToolDistance_computeToolDistance()</span>. </p>
 
 </div>
