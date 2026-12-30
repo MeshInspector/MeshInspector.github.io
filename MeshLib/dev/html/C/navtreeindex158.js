@@ -1,6 +1,5 @@
 var NAVTREEINDEX158 =
 {
-"std__function__void__from__MR__EdgeId__MR__EdgeId_8h_source.html":[9,2,2,0,0,0,0,2,200],
 "std__function__void__from__MR__EdgeId__MR__EdgeId__float_8h.html":[9,2,2,0,0,0,0,2,201],
 "std__function__void__from__MR__EdgeId__MR__EdgeId__float_8h.html#a025848c5004b398c5509e31ebc3a8503":[9,2,2,0,0,0,0,2,201,10],
 "std__function__void__from__MR__EdgeId__MR__EdgeId__float_8h.html#a02e83b87c7c120ea067dac05f67fbddf":[9,2,2,0,0,0,0,2,201,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX158 =
 "std__function__void__from__MR__VertId_8h.html#a319c54ff0a0253b93d0073359826908c":[9,2,2,0,0,0,0,2,215,14],
 "std__function__void__from__MR__VertId_8h.html#a3b08f56a0ce9bdf03ced2e9ce7d3e1cd":[9,2,2,0,0,0,0,2,215,2],
 "std__function__void__from__MR__VertId_8h.html#a3c64982afd4e89caeb4f202addfa2d20":[9,2,2,0,0,0,0,2,215,0],
-"std__function__void__from__MR__VertId_8h.html#a4686c05ca63d7b6b2ba202263975b137":[9,2,2,0,0,0,0,2,215,9]
+"std__function__void__from__MR__VertId_8h.html#a4686c05ca63d7b6b2ba202263975b137":[9,2,2,0,0,0,0,2,215,9],
+"std__function__void__from__MR__VertId_8h.html#a4bab8a150021288576ef3ded5f2381e9":[9,2,2,0,0,0,0,2,215,5]
 };

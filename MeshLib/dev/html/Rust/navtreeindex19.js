@@ -1,6 +1,5 @@
 var NAVTREEINDEX19 =
 {
-"std__shared__ptr__MR__DistanceMap_8rs.html":[9,5,2,0,0,1,3,374],
 "std__shared__ptr__MR__DistanceMeasurementObject_8rs.html":[9,5,2,0,0,1,3,375],
 "std__shared__ptr__MR__FastWindingNumber_8rs.html":[9,5,2,0,0,1,3,376],
 "std__shared__ptr__MR__FeatureObject_8rs.html":[9,5,2,0,0,1,3,377],
@@ -249,5 +248,6 @@ var NAVTREEINDEX19 =
 "std__vector__std__shared__ptr__MR__VisualObject_8rs.html":[9,5,2,0,0,1,3,614],
 "std__vector__std__shared__ptr__const__MR__Object_8rs.html":[9,5,2,0,0,1,3,601],
 "std__vector__std__string_8rs.html":[9,5,2,0,0,1,3,615],
-"std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8rs.html":[9,5,2,0,0,1,3,616]
+"std__vector__std__variant__MR__Sphere3f__MR__Features__Primitives__ConeSegment__MR__Features__Primitives____cdd2_8rs.html":[9,5,2,0,0,1,3,616],
+"std__vector__std__vector__MR__EdgeId_8rs.html":[9,5,2,0,0,1,3,617]
 };

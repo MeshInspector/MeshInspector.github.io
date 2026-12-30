@@ -1,6 +1,5 @@
 var NAVTREEINDEX136 =
 {
-"classMR_1_1Quaterniond.html#a7cde1a4c3807a343d179832d05dfc60c":[9,3,0,0,0,1632,10],
 "classMR_1_1Quaterniond.html#a836ed72e35726cdde38eedde5a13391d":[9,3,0,0,0,1632,3],
 "classMR_1_1Quaterniond.html#abaeb60dcd9b929258b50cf6fead25a9b":[9,3,0,0,0,1632,2],
 "classMR_1_1Quaterniond.html#acc033fb2ed26a854da5884fd58b420d3":[9,3,0,0,0,1632,8],
@@ -249,5 +248,6 @@ var NAVTREEINDEX136 =
 "classMR_1_1RegularMapMesher.html#a3068f95ebadfc88cbed90676b8ca1f13":[9,3,0,0,0,1647,6],
 "classMR_1_1RegularMapMesher.html#a6b9b1a239520752175ea710c5f3585b3":[9,3,0,0,0,1647,3],
 "classMR_1_1RegularMapMesher.html#a81f29537e2f2c967ee20c2a44783b038":[9,3,0,0,0,1647,7],
-"classMR_1_1RegularMapMesher.html#a912a44af7d29290ff78d4b9dda1167f1":[9,3,0,0,0,1647,4]
+"classMR_1_1RegularMapMesher.html#a912a44af7d29290ff78d4b9dda1167f1":[9,3,0,0,0,1647,4],
+"classMR_1_1RegularMapMesher.html#ab620c4934731dccd4bdee16ff007aca0":[9,3,0,0,0,1647,0]
 };

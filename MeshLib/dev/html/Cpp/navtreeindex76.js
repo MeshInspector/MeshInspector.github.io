@@ -1,6 +1,5 @@
 var NAVTREEINDEX76 =
 {
-"structMR_1_1VolumeToMeshByPartsSettings.html":[9,0,0,19,967],
 "structMR_1_1VoxelCrossing.html":[9,0,0,19,541],
 "structMR_1_1VoxelLocation.html":[9,0,0,16,0,0],
 "structMR_1_1VoxelMetricParameters.html":[9,0,0,16,3,0],

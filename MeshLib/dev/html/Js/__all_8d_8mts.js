@@ -4101,7 +4101,6 @@ var __all_8d_8mts =
     [ "interpolateScalarsSmoothly_4", "__all_8d_8mts.html#a0555ce772c2915eef17dfd5ac0f32d1b", null ],
     [ "intersection", "__all_8d_8mts.html#afee9c075924d48c8b5c38fd714c69efb", null ],
     [ "intLog2", "__all_8d_8mts.html#ade6b5016e9bc0e4d50b440a81ae4b44d", null ],
-    [ "isBase64", "__all_8d_8mts.html#adc55ce583943501fe98df217972b23fc", null ],
     [ "TriangulationHelpers::isBoundaryPoint", "namespaceTriangulationHelpers.html#ae94632a358b81927ad129616070c7f31", null ],
     [ "isClosed_MR_Vector_MR_VarEdgeTri", "__all_8d_8mts.html#a90a1dec47f37d8a4fc416f8c1855f66e", null ],
     [ "isClosed_std_vector_MR_Vector3f", "__all_8d_8mts.html#adf7eed2e3ffc9aa80bf8c0c0d015d7d1", null ],

@@ -1,6 +1,5 @@
 var NAVTREEINDEX90 =
 {
-"classMR_1_1Const__TriangulationParameters.html#a7ada7eadbac41513fd96d4a30c2330de":[9,3,0,0,0,926,7],
 "classMR_1_1Const__TriangulationParameters.html#aaf377ec37f0f9e232158156ae7f82757":[9,3,0,0,0,926,10],
 "classMR_1_1Const__TriangulationParameters.html#ab71eb092e17c74fe48b3929306c4e053":[9,3,0,0,0,926,11],
 "classMR_1_1Const__TriangulationParameters.html#ac037ed6e20a1a236a96e0978a95ad9c2":[9,3,0,0,0,926,14],
@@ -249,5 +248,6 @@ var NAVTREEINDEX90 =
 "classMR_1_1Const__UndirectedEdgeBitSet.html#aed0d5bd75dd0ea88f041f77d3b2a8f2c":[9,3,0,0,0,946,9],
 "classMR_1_1Const__UndirectedEdgeBitSet.html#aed320c2ab2373830f74e3f3feff3d9a2":[9,3,0,0,0,946,3],
 "classMR_1_1Const__UndirectedEdgeBitSet.html#aef9d184bd2f2eccbf6eb5763a8fa49a1":[9,3,0,0,0,946,39],
-"classMR_1_1Const__UndirectedEdgeBitSet.html#af33d96a78f2710b97c02cf8508e3d783":[9,3,0,0,0,946,8]
+"classMR_1_1Const__UndirectedEdgeBitSet.html#af33d96a78f2710b97c02cf8508e3d783":[9,3,0,0,0,946,8],
+"classMR_1_1Const__UndirectedEdgeBitSet.html#af6f6f2fa9a412bbf2a52f2bb71fe21e6":[9,3,0,0,0,946,28]
 };

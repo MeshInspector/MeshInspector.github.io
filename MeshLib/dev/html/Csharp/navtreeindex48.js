@@ -1,6 +1,5 @@
 var NAVTREEINDEX48 =
 {
-"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ae15007d63f46f451fbd25040357fc546":[9,3,0,0,0,447,7],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#aed5ad9e6ed91110964645641c6f37f2f":[9,3,0,0,0,447,5],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#afa34a236f805fcbb0aa8a8713210b162":[9,3,0,0,0,447,9],
 "classMR_1_1Const__ExtraFormatSettings.html":[9,3,0,0,0,448],
@@ -249,5 +248,6 @@ var NAVTREEINDEX48 =
 "classMR_1_1Const__FaceNormals.html#adbca668a372d4d397cd993fcf40968d2":[9,3,0,0,0,458,15],
 "classMR_1_1Const__FaceNormals.html#ae224fa73237a99ab9f1664d90db9516a":[9,3,0,0,0,458,11],
 "classMR_1_1Const__FaceNormals.html#af6f39d861400ffd91ec675c46214b8aa":[9,3,0,0,0,458,20],
-"classMR_1_1Const__FaceNormals.html#af7175a304a2d220d15b37a01e3839092":[9,3,0,0,0,458,22]
+"classMR_1_1Const__FaceNormals.html#af7175a304a2d220d15b37a01e3839092":[9,3,0,0,0,458,22],
+"classMR_1_1Const__FaceNormals.html#afaa26bcc61a73b39223e03f6cd61d1cc":[9,3,0,0,0,458,16]
 };

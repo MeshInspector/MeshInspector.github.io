@@ -1,6 +1,5 @@
 var NAVTREEINDEX20 =
 {
-"classBasinVolumeCalculator.html#aa8e308c6b23a11ccfde510e3911e145a":[9,4,1,0,66,3],
 "classBasinVolumeCalculator.html#acca4348327be71d0b38579f46da5cf8d":[9,4,1,0,66,2],
 "classBendContoursAlongCurveParams.html":[9,4,1,0,67],
 "classBendContoursAlongCurveParams.html#a0ec3dfc28595857694a6c46b026dcddd":[9,4,1,0,67,7],
@@ -249,5 +248,6 @@ var NAVTREEINDEX20 =
 "classBox1d.html#aef666c2c4c3ed0197b9e75ccf2bc02d0":[9,4,1,0,93,26],
 "classBox1d.html#af3f4a136c1a3f2e03c7396d7b01d9e80":[9,4,1,0,93,13],
 "classBox1d.html#af9059170f29662584588fb62263ebc76":[9,4,1,0,93,0],
-"classBox1f.html":[9,4,1,0,94]
+"classBox1f.html":[9,4,1,0,94],
+"classBox1f.html#a021fbfe926fd4c83377740fddaf8e1fd":[9,4,1,0,94,0]
 };

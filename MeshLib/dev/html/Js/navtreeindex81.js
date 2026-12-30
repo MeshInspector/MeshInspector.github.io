@@ -1,6 +1,5 @@
 var NAVTREEINDEX81 =
 {
-"classVector3i64.html#a945bb3fc6fc9b3e584258a57dc0a8531":[9,4,1,0,1453,6],
 "classVector3i64.html#ab73c080835636913e9b9cef4370b1394":[9,4,1,0,1453,1],
 "classVector3i64.html#ab8493c79c07dab9034fe3479e4d5a335":[9,4,1,0,1453,11],
 "classVector3i64.html#ad3fc7a93441ca2a16aeb78cbad9ef41c":[9,4,1,0,1453,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX81 =
 "classVector__MR__AABBTreeWideLeafTri.html#a6a79126d5f07966b835dc4b820035317":[9,4,1,0,1469,22],
 "classVector__MR__AABBTreeWideLeafTri.html#a6cc8e926194afba91b1bc31909cecaa9":[9,4,1,0,1469,9],
 "classVector__MR__AABBTreeWideLeafTri.html#a6e11f7ff15b7ea5e92f9dfb7c07aa402":[9,4,1,0,1469,35],
-"classVector__MR__AABBTreeWideLeafTri.html#a6f44e004419513cbd4b8dfccb69d9b09":[9,4,1,0,1469,36]
+"classVector__MR__AABBTreeWideLeafTri.html#a6f44e004419513cbd4b8dfccb69d9b09":[9,4,1,0,1469,36],
+"classVector__MR__AABBTreeWideLeafTri.html#a8e3cc71deb032799b9b36249c6e1910a":[9,4,1,0,1469,32]
 };

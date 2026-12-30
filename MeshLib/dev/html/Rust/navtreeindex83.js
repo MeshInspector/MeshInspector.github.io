@@ -1,6 +1,5 @@
 var NAVTREEINDEX83 =
 {
-"structmeshlib_1_1MeshOrPoints.html#a3a7340a1c5398d307774119517ad10f2":[9,5,0,0,0,631,6],
 "structmeshlib_1_1MeshOrPoints.html#a3a7340a1c5398d307774119517ad10f2":[9,5,1,0,0,618,6],
 "structmeshlib_1_1MeshOrPoints.html#a5a75d092ab0d13b9321c4dcde7d1f8c2":[9,5,0,0,0,631,12],
 "structmeshlib_1_1MeshOrPoints.html#a5a75d092ab0d13b9321c4dcde7d1f8c2":[9,5,1,0,0,618,12],
@@ -249,5 +248,6 @@ var NAVTREEINDEX83 =
 "structmeshlib_1_1MeshPointAndDistance.html#a6ac153da89bec96fc14934d1bc778c9c":[9,5,0,0,0,639,16],
 "structmeshlib_1_1MeshPointAndDistance.html#a6ac153da89bec96fc14934d1bc778c9c":[9,5,1,0,0,626,16],
 "structmeshlib_1_1MeshPointAndDistance.html#a82378cd21a19d302685d90d29d7d6275":[9,5,0,0,0,639,5],
-"structmeshlib_1_1MeshPointAndDistance.html#a82378cd21a19d302685d90d29d7d6275":[9,5,1,0,0,626,5]
+"structmeshlib_1_1MeshPointAndDistance.html#a82378cd21a19d302685d90d29d7d6275":[9,5,1,0,0,626,5],
+"structmeshlib_1_1MeshPointAndDistance.html#a82d7517563128e817ad02e0415ab1c4f":[9,5,0,0,0,639,10]
 };

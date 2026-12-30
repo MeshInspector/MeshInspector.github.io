@@ -1,6 +1,5 @@
 var NAVTREEINDEX51 =
 {
-"classMultiwayAligningTransform.html#a12f43ae981331cac714a7f8d2e240491":[9,4,1,0,596,3],
 "classMultiwayAligningTransform.html#a1f106ae161ed3ad8c86f0ad94c3f9e9a":[9,4,1,0,596,13],
 "classMultiwayAligningTransform.html#a27d782b666c95774f9e470083debf7bf":[9,4,1,0,596,7],
 "classMultiwayAligningTransform.html#a357b00d80d33048d8c3ed648719a0150":[9,4,1,0,596,6],
@@ -249,5 +248,6 @@ var NAVTREEINDEX51 =
 "classNesting_1_1TetrisDensifyOptions.html#aefa22e33a00cea1a41c2d9781c6b299d":[9,4,1,0,7,9,9],
 "classNesting_1_1TetrisDensifyParams.html":[9,4,0,0,19,10],
 "classNesting_1_1TetrisDensifyParams.html":[9,4,1,0,7,10],
-"classNesting_1_1TetrisDensifyParams.html#a2e636f51fb18b4ccdea723dad909904a":[9,4,0,0,19,10,5]
+"classNesting_1_1TetrisDensifyParams.html#a2e636f51fb18b4ccdea723dad909904a":[9,4,0,0,19,10,5],
+"classNesting_1_1TetrisDensifyParams.html#a2e636f51fb18b4ccdea723dad909904a":[9,4,1,0,7,10,5]
 };

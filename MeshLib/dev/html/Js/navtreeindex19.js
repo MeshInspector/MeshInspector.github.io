@@ -1,6 +1,5 @@
 var NAVTREEINDEX19 =
 {
-"classBMap__MR__FaceId__size__t.html#aa41f28c77e4de6235e3969542a05054f":[9,4,1,0,73,5],
 "classBMap__MR__FaceId__size__t.html#aa76bd7f449439d5a0f0e42e0237d7638":[9,4,1,0,73,1],
 "classBMap__MR__FaceId__size__t.html#ac93a808713ed788da75a2f6daa42bc5a":[9,4,1,0,73,3],
 "classBMap__MR__GraphEdgeId__MR__GraphEdgeId.html":[9,4,1,0,74],
@@ -249,5 +248,6 @@ var NAVTREEINDEX19 =
 "classBasinVolumeCalculator.html":[9,4,1,0,66],
 "classBasinVolumeCalculator.html#a30c5b22c509871b31837a3cd825c97ab":[9,4,1,0,66,1],
 "classBasinVolumeCalculator.html#a78245490e105f3702ad36b380c177c90":[9,4,1,0,66,4],
-"classBasinVolumeCalculator.html#a7a696676f1e619fc20f6c9bf7176536f":[9,4,1,0,66,0]
+"classBasinVolumeCalculator.html#a7a696676f1e619fc20f6c9bf7176536f":[9,4,1,0,66,0],
+"classBasinVolumeCalculator.html#aa8e308c6b23a11ccfde510e3911e145a":[9,4,1,0,66,3]
 };

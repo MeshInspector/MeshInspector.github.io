@@ -140,10 +140,8 @@ $(function(){initNavTree('group__Base64Group.html','',''); });
 Functions</h2></td></tr>
 <tr class="memitem:ga1c8b05a93792e0147c7b9a738af958be" id="r_ga1c8b05a93792e0147c7b9a738af958be"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1c8b05a93792e0147c7b9a738af958be">MR::encode64</a> (const std::uint8_t *data, size_t <a class="el" href="group__GeneralGroup.html#ga306ff1f62992b3eb33c446913b64188a">size</a>)</td></tr>
 <tr class="memdesc:ga1c8b05a93792e0147c7b9a738af958be"><td class="mdescLeft">&#160;</td><td class="mdescRight">encodes binary data into textual Base64 format  <br /></td></tr>
-<tr class="memitem:gad4ab76a125634afc4e95dba735467b7c" id="r_gad4ab76a125634afc4e95dba735467b7c"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad4ab76a125634afc4e95dba735467b7c">MR::isBase64</a> (const std::string &amp;val)</td></tr>
-<tr class="memdesc:gad4ab76a125634afc4e95dba735467b7c"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the string is valid Base64 with or without padding and has no other characters, e.g. line breaks  <br /></td></tr>
 <tr class="memitem:gafaafdc8ec7862a4f44bf4f68e525d9db" id="r_gafaafdc8ec7862a4f44bf4f68e525d9db"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::uint8_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafaafdc8ec7862a4f44bf4f68e525d9db">MR::decode64</a> (const std::string &amp;val)</td></tr>
-<tr class="memdesc:gafaafdc8ec7862a4f44bf4f68e525d9db"><td class="mdescLeft">&#160;</td><td class="mdescRight">decodes Base64 format into binary data; the string must satisfy <a class="el" href="#gad4ab76a125634afc4e95dba735467b7c">isBase64</a>, otherwise the function throws or returns wrong data  <br /></td></tr>
+<tr class="memdesc:gafaafdc8ec7862a4f44bf4f68e525d9db"><td class="mdescLeft">&#160;</td><td class="mdescRight">decodes Base64 format into binary data  <br /></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
@@ -164,7 +162,7 @@ Functions</h2></td></tr>
 
 <p><code>#include &lt;<a class="el" href="MRBase64_8h.html">MRMesh/MRBase64.h</a>&gt;</code></p>
 
-<p>decodes Base64 format into binary data; the string must satisfy <a class="el" href="#gad4ab76a125634afc4e95dba735467b7c">isBase64</a>, otherwise the function throws or returns wrong data </p>
+<p>decodes Base64 format into binary data </p>
 
 </div>
 </div>
@@ -190,27 +188,6 @@ Functions</h2></td></tr>
 <p><code>#include &lt;<a class="el" href="MRBase64_8h.html">MRMesh/MRBase64.h</a>&gt;</code></p>
 
 <p>encodes binary data into textual Base64 format </p>
-
-</div>
-</div>
-<a id="gad4ab76a125634afc4e95dba735467b7c" name="gad4ab76a125634afc4e95dba735467b7c"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad4ab76a125634afc4e95dba735467b7c">&#9670;&#160;</a></span>isBase64()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">bool MR::isBase64 </td>
-          <td>(</td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRBase64_8h.html">MRMesh/MRBase64.h</a>&gt;</code></p>
-
-<p>returns true if the string is valid Base64 with or without padding and has no other characters, e.g. line breaks </p>
 
 </div>
 </div>

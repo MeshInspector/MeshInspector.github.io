@@ -1,6 +1,5 @@
 var NAVTREEINDEX47 =
 {
-"classMR_1_1Const__EdgePoint.html#afe4970337cfd365ff5fbe579362baacc":[9,3,0,0,0,433,8],
 "classMR_1_1Const__EdgePoint.html#aff94ef6b354e565e0aab8832de7fb32c":[9,3,0,0,0,433,5],
 "classMR_1_1Const__EdgePointPair.html":[9,3,0,0,0,435],
 "classMR_1_1Const__EdgePointPair.html#a27995850eb84455b3bbbcfd726b1db30":[9,3,0,0,0,435,5],
@@ -249,5 +248,6 @@ var NAVTREEINDEX47 =
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a88d402df09c56ff60b70a8d4c1a50593":[9,3,0,0,0,447,3],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a8dd90272d3ec3777515fe794c018d8eb":[9,3,0,0,0,447,8],
 "classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#a96ba6a6d22bb8be8deba073931f63f16":[9,3,0,0,0,447,4],
-"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ad595bc0f01a1582d9f62b18764e84d14":[9,3,0,0,0,447,2]
+"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ad595bc0f01a1582d9f62b18764e84d14":[9,3,0,0,0,447,2],
+"classMR_1_1Const__Expected__MRCudaDeviceInfo__StdString.html#ae15007d63f46f451fbd25040357fc546":[9,3,0,0,0,447,7]
 };

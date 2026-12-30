@@ -9277,10 +9277,8 @@ Static Public Member Functions</h2></td></tr>
 <tr class="memdesc:a8efa314ba0c16af9d53b942a9d66a6a4"><td class="mdescLeft">&#160;</td><td class="mdescRight">the angle of the point (x, y) in [-pi, pi], as std::atan2 including signed zeros; for two float or two double arguments it has no branches, so clang and GCC vectorize it in loops, with max error 0.51 ulp for float and below 0.7 ulp for double results above 2^-1018 (up to 2.1 ulp below it); these two paths support infinities only for float and NaNs not at all: a NaN in either argument can give a finite result, e.g. float <a class="el" href="#aa725b3dc1685b09910f6d65433ec8064" title="angle in radians between two vectors Generated from function MR.angle&lt;float&gt;.">angle()</a> of vectors with dot product inf - inf is pi on x86 (negative NaN); other argument types and MSVC arm64 builds call std::atan2 Generated from function <span class="tt"><a class="el" href="#a2cc0c62d86f9715760cbfb151514971f" title="the angle of the point (x, y) in [-pi, pi], as std.atan2 including signed zeros; for two float or two...">MR.atan2</a>&amp;lt;int, int&amp;gt;</span>.  <br /></td></tr>
 <tr class="memitem:acdf53934f4f0878c4c6500737af25aae" id="r_acdf53934f4f0878c4c6500737af25aae"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.String&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acdf53934f4f0878c4c6500737af25aae">encode64</a> (byte? data, nuint size)</td></tr>
 <tr class="memdesc:acdf53934f4f0878c4c6500737af25aae"><td class="mdescLeft">&#160;</td><td class="mdescRight">encodes binary data into textual Base64 format Generated from function <span class="tt"><a class="el" href="#acdf53934f4f0878c4c6500737af25aae" title="encodes binary data into textual Base64 format Generated from function MR.encode64.">MR.encode64</a></span>.  <br /></td></tr>
-<tr class="memitem:aa604f61f8dd52b390126563114845c25" id="r_aa604f61f8dd52b390126563114845c25"><td class="memItemLeft" align="right" valign="top">static unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa604f61f8dd52b390126563114845c25">isBase64</a> (string val)</td></tr>
-<tr class="memdesc:aa604f61f8dd52b390126563114845c25"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the string is valid Base64 with or without padding and has no other characters, e.g. line breaks Generated from function <span class="tt"><a class="el" href="#aa604f61f8dd52b390126563114845c25" title="returns true if the string is valid Base64 with or without padding and has no other characters,...">MR.isBase64</a></span>.  <br /></td></tr>
 <tr class="memitem:ac37088ef3b1cf713abdc57959919e573" id="r_ac37088ef3b1cf713abdc57959919e573"><td class="memItemLeft" align="right" valign="top">static unsafe MR.Std.Vector_UnsignedChar&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac37088ef3b1cf713abdc57959919e573">decode64</a> (string val)</td></tr>
-<tr class="memdesc:ac37088ef3b1cf713abdc57959919e573"><td class="mdescLeft">&#160;</td><td class="mdescRight">decodes Base64 format into binary data; the string must satisfy <a class="el" href="#aa604f61f8dd52b390126563114845c25">isBase64</a>, otherwise the function throws or returns wrong data Generated from function <span class="tt"><a class="el" href="#ac37088ef3b1cf713abdc57959919e573" title="decodes Base64 format into binary data; the string must satisfy isBase64, otherwise the function thro...">MR.decode64</a></span>.  <br /></td></tr>
+<tr class="memdesc:ac37088ef3b1cf713abdc57959919e573"><td class="mdescLeft">&#160;</td><td class="mdescRight">decodes Base64 format into binary data Generated from function <span class="tt"><a class="el" href="#ac37088ef3b1cf713abdc57959919e573" title="decodes Base64 format into binary data Generated from function MR.decode64.">MR.decode64</a></span>.  <br /></td></tr>
 <tr class="memitem:a011b438ec30026164cea6def62f94de2" id="r_a011b438ec30026164cea6def62f94de2"><td class="memItemLeft" align="right" valign="top">static unsafe double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a011b438ec30026164cea6def62f94de2">computeBasinVolume</a> (<a class="el" href="classMR_1_1Const__Mesh.html">MR.Const_Mesh</a> mesh, <a class="el" href="classMR_1_1Const__FaceBitSet.html">MR.Const_FaceBitSet</a> faces, float level)</td></tr>
 <tr class="memdesc:a011b438ec30026164cea6def62f94de2"><td class="mdescLeft">&#160;</td><td class="mdescRight">computes the volume of given mesh basin below given water level;  <br /></td></tr>
 <tr class="memitem:ae9a4705c16a2fe50137f2b58b2a09ff7" id="r_ae9a4705c16a2fe50137f2b58b2a09ff7"><td class="memItemLeft" align="right" valign="top">static unsafe void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae9a4705c16a2fe50137f2b58b2a09ff7">accumulatePoints</a> (<a class="el" href="classMR_1_1PointAccumulator.html">MR.PointAccumulator</a> accum, MR.Std.Const_Vector_MRVector3f points, <a class="el" href="structMR_1_1AffineXf3f.html">MR.AffineXf3f</a>? xf=null)</td></tr>
@@ -32972,7 +32970,7 @@ the contours are split where they cross (see <a class="el" href="classMR_1_1Cons
 </table>
 </div><div class="memdoc">
 
-<p>decodes Base64 format into binary data; the string must satisfy <a class="el" href="#aa604f61f8dd52b390126563114845c25">isBase64</a>, otherwise the function throws or returns wrong data Generated from function <span class="tt"><a class="el" href="#ac37088ef3b1cf713abdc57959919e573" title="decodes Base64 format into binary data; the string must satisfy isBase64, otherwise the function thro...">MR.decode64</a></span>. </p>
+<p>decodes Base64 format into binary data Generated from function <span class="tt"><a class="el" href="#ac37088ef3b1cf713abdc57959919e573" title="decodes Base64 format into binary data Generated from function MR.decode64.">MR.decode64</a></span>. </p>
 
 </div>
 </div>
@@ -62664,33 +62662,6 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 
 <p>integer binary logarithm: 0 -&gt; 0 1 -&gt; 1 [2,4) -&gt; 2 [4,8) -&gt; 3 ... Generated from function <span class="tt"><a class="el" href="#af56b42ffdbd35c6375425f81128cc625" title="integer binary logarithm: 0 -&gt; 0 1 -&gt; 1 [2,4) -&gt; 2 [4,8) -&gt; 3 ... Generated from function MR....">MR.intLog2</a></span>. </p>
-
-</div>
-</div>
-<a id="aa604f61f8dd52b390126563114845c25" name="aa604f61f8dd52b390126563114845c25"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aa604f61f8dd52b390126563114845c25">&#9670;&#160;</a></span>isBase64()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">unsafe bool MR.isBase64 </td>
-          <td>(</td>
-          <td class="paramtype">string</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel inline">inline</span><span class="mlabel static">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>returns true if the string is valid Base64 with or without padding and has no other characters, e.g. line breaks Generated from function <span class="tt"><a class="el" href="#aa604f61f8dd52b390126563114845c25" title="returns true if the string is valid Base64 with or without padding and has no other characters,...">MR.isBase64</a></span>. </p>
 
 </div>
 </div>

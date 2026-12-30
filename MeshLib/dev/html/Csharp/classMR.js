@@ -3857,7 +3857,6 @@ var classMR =
     [ "interpolateScalarsSmoothly", "classMR.html#a57335931d34961cb245a81d3b85eebac", null ],
     [ "intersection", "classMR.html#a15226665c3c4f5712216c9efbbd54c53", null ],
     [ "intLog2", "classMR.html#af56b42ffdbd35c6375425f81128cc625", null ],
-    [ "isBase64", "classMR.html#aa604f61f8dd52b390126563114845c25", null ],
     [ "isClosed", "classMR.html#a51e91501840103028853ff43cabb1f56", null ],
     [ "isClosed", "classMR.html#a652296f3d4742fa5373b47f6e53f140c", null ],
     [ "isConnectedPath", "classMR.html#ac94f00abf93c96f76f9de35f50a7bec2", null ],

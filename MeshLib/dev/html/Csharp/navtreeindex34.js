@@ -1,6 +1,5 @@
 var NAVTREEINDEX34 =
 {
-"classMR_1_1Const__BMap__MRVoxelId__MRVoxelId.html#a0b3e4afac7da3f02d3f12103de5dc6d7":[9,3,0,0,0,283,5],
 "classMR_1_1Const__BMap__MRVoxelId__MRVoxelId.html#a37ebd1b468b46b2db299103be9c67799":[9,3,0,0,0,283,1],
 "classMR_1_1Const__BMap__MRVoxelId__MRVoxelId.html#a44189c02bd2a77dd3e338902450443be":[9,3,0,0,0,283,2],
 "classMR_1_1Const__BMap__MRVoxelId__MRVoxelId.html#a5ed5dfbaf7ee1895d4f18aecdee27a04":[9,3,0,0,0,283,6],
@@ -249,5 +248,6 @@ var NAVTREEINDEX34 =
 "classMR_1_1Const__BasinVolumeCalculator.html#a8861e560bb9af2e90cf668ef6c993e3d":[9,3,0,0,0,266,1],
 "classMR_1_1Const__BasinVolumeCalculator.html#acfc0a4a77c44fcb7d1db1e000d34a02d":[9,3,0,0,0,266,4],
 "classMR_1_1Const__BendContoursAlongCurveParams.html":[9,3,0,0,0,267],
-"classMR_1_1Const__BendContoursAlongCurveParams.html#a05413e88f1fc53477067a8e95ec40a24":[9,3,0,0,0,267,10]
+"classMR_1_1Const__BendContoursAlongCurveParams.html#a05413e88f1fc53477067a8e95ec40a24":[9,3,0,0,0,267,10],
+"classMR_1_1Const__BendContoursAlongCurveParams.html#a06b5a578e3ed8e202d455d8f9f61059c":[9,3,0,0,0,267,15]
 };

@@ -1,6 +1,5 @@
 var NAVTREEINDEX105 =
 {
-"MRSolarRadiation_8h.html#a4fc100c0bf7ede6c34c388a18c3554b0":[9,2,2,0,0,0,0,1,349,3],
 "MRSolarRadiation_8h.html#a5d79f68f6ada312adfc6eeb1c777709d":[9,2,2,0,0,0,0,1,349,15],
 "MRSolarRadiation_8h.html#a64d8a4e88ee782e736635b57b5b7f93d":[9,2,2,0,0,0,0,1,349,9],
 "MRSolarRadiation_8h.html#a6a14607383b420ecd03c78e454f2695d":[9,2,2,0,0,0,0,1,349,18],
@@ -249,5 +248,6 @@ var NAVTREEINDEX105 =
 "MRSphere_8h.html#a782916f8477d479d6034d1c0aa962154":[9,2,2,0,0,0,0,1,351,11],
 "MRSphere_8h.html#a78a55afed48f7780f0fc6994e0fe2da6":[9,2,2,0,0,0,0,1,351,66],
 "MRSphere_8h.html#a7917863d172f5d3ecce94bebe339be48":[9,2,2,0,0,0,0,1,351,53],
-"MRSphere_8h.html#a84c1389a57cb05ba4dec647a19d579b0":[9,2,2,0,0,0,0,1,351,62]
+"MRSphere_8h.html#a84c1389a57cb05ba4dec647a19d579b0":[9,2,2,0,0,0,0,1,351,62],
+"MRSphere_8h.html#a886cd3f3bea7f452b16813f55a286fda":[9,2,2,0,0,0,0,1,351,33]
 };

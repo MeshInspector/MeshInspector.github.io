@@ -1,6 +1,5 @@
 var NAVTREEINDEX52 =
 {
-"classNesting_1_1TetrisDensifyParams.html#a2e636f51fb18b4ccdea723dad909904a":[9,4,1,0,7,10,5],
 "classNesting_1_1TetrisDensifyParams.html#a70434886e362b49f4e95f286278bebf2":[9,4,0,0,19,10,2],
 "classNesting_1_1TetrisDensifyParams.html#a70434886e362b49f4e95f286278bebf2":[9,4,1,0,7,10,2],
 "classNesting_1_1TetrisDensifyParams.html#a7c422cf73cbc6edfd1ee51389be68523":[9,4,0,0,19,10,0],
@@ -249,5 +248,6 @@ var NAVTREEINDEX52 =
 "classNodeBitSet.html#a7d0e06ad71e649f5fc439a71e7450bb3":[9,4,1,0,606,15],
 "classNodeBitSet.html#a7fe6992381da1271d3e7f4c170760f69":[9,4,1,0,606,27],
 "classNodeBitSet.html#a81086f394b7ca18f2d84e52973a0bde9":[9,4,1,0,606,26],
-"classNodeBitSet.html#a83a7eeb769f63998153d256771e887c6":[9,4,1,0,606,28]
+"classNodeBitSet.html#a83a7eeb769f63998153d256771e887c6":[9,4,1,0,606,28],
+"classNodeBitSet.html#a849f00528217f8fa1d05850a2c6600c9":[9,4,1,0,606,20]
 };

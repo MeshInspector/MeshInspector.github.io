@@ -1,6 +1,5 @@
 var NAVTREEINDEX36 =
 {
-"classMR_1_1Const__BooleanResultPoints.html#a5280d2e1229a50649bdcf197cdc76a91":[9,3,0,0,0,289,1],
 "classMR_1_1Const__BooleanResultPoints.html#a68a949210ec7871b19bff15281348ed8":[9,3,0,0,0,289,2],
 "classMR_1_1Const__BooleanResultPoints.html#a86667bf2cc3b260bf6ac2a044a5749f6":[9,3,0,0,0,289,0],
 "classMR_1_1Const__BooleanResultPoints.html#ac30e7846597e05df5638606e79ab4cf2":[9,3,0,0,0,289,6],
@@ -249,5 +248,6 @@ var NAVTREEINDEX36 =
 "classMR_1_1Const__Buffer__MRRegionId__MRRegionId.html#a5f406455471a63955c1b20c59ac3ead2":[9,3,0,0,0,307,10],
 "classMR_1_1Const__Buffer__MRRegionId__MRRegionId.html#a602b485470b1670e3fbb6473342446c4":[9,3,0,0,0,307,13],
 "classMR_1_1Const__Buffer__MRRegionId__MRRegionId.html#a7272c85f37df8d5d90211f8829d9d70e":[9,3,0,0,0,307,5],
-"classMR_1_1Const__Buffer__MRRegionId__MRRegionId.html#a7aadda6a0d8d9837fed060dfb811fe7a":[9,3,0,0,0,307,6]
+"classMR_1_1Const__Buffer__MRRegionId__MRRegionId.html#a7aadda6a0d8d9837fed060dfb811fe7a":[9,3,0,0,0,307,6],
+"classMR_1_1Const__Buffer__MRRegionId__MRRegionId.html#aa877158eb6b7cf25e50982e3dd535af2":[9,3,0,0,0,307,11]
 };

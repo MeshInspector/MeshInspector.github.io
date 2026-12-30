@@ -1,6 +1,5 @@
 var NAVTREEINDEX63 =
 {
-"structmeshlib_1_1FunctionVolumeToSparseGridParams.html":[9,5,0,0,0,459],
 "structmeshlib_1_1FunctionVolumeToSparseGridParams.html":[9,5,1,0,0,446],
 "structmeshlib_1_1FunctionVolumeToSparseGridParams.html#a0ec246650fa6854dce2b2d82935a34b5":[9,5,0,0,0,459,5],
 "structmeshlib_1_1FunctionVolumeToSparseGridParams.html#a0ec246650fa6854dce2b2d82935a34b5":[9,5,1,0,0,446,5],
@@ -249,5 +248,6 @@ var NAVTREEINDEX63 =
 "structmeshlib_1_1GeneralOffsetParameters.html#aac21dbb5dc445b341aa69250db01e268":[9,5,0,0,0,467,16],
 "structmeshlib_1_1GeneralOffsetParameters.html#aac21dbb5dc445b341aa69250db01e268":[9,5,1,0,0,454,16],
 "structmeshlib_1_1GeneralOffsetParameters.html#ab8141e9cedd4ee8606ffa74aca4f6c5a":[9,5,0,0,0,467,25],
-"structmeshlib_1_1GeneralOffsetParameters.html#ab8141e9cedd4ee8606ffa74aca4f6c5a":[9,5,1,0,0,454,25]
+"structmeshlib_1_1GeneralOffsetParameters.html#ab8141e9cedd4ee8606ffa74aca4f6c5a":[9,5,1,0,0,454,25],
+"structmeshlib_1_1GeneralOffsetParameters.html#abef0d998dd0fe74b8527ee5fb55d218f":[9,5,0,0,0,467,46]
 };

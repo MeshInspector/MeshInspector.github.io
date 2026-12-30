@@ -1,6 +1,5 @@
 var NAVTREEINDEX102 =
 {
-"classMR_1_1Const__VoxelTraits__MRFloatGrid.html#ab04d54b11081d0cbfbfed31efc81b50a":[9,3,0,0,0,1066,2],
 "classMR_1_1Const__VoxelTraits__MRVoxelBitSet.html":[9,3,0,0,0,1067],
 "classMR_1_1Const__VoxelTraits__MRVoxelBitSet.html#a2c6839b709d031eddd07e7281da05b32":[9,3,0,0,0,1067,1],
 "classMR_1_1Const__VoxelTraits__MRVoxelBitSet.html#a3e5579ed2e9d7d043a1aed2f5650d672":[9,3,0,0,0,1067,3],
@@ -249,5 +248,6 @@ var NAVTREEINDEX102 =
 "classMR_1_1Const__ZlibCompressStats.html#a3edd4f5927a4b1c43b871fefdd19e74e":[9,3,0,0,0,1076,4],
 "classMR_1_1Const__ZlibCompressStats.html#a690f3858ac28624bbac6943cb8d3604c":[9,3,0,0,0,1076,2],
 "classMR_1_1Const__ZlibCompressStats.html#aa0dd35a17c094257f8a3aa6af4af37bb":[9,3,0,0,0,1076,8],
-"classMR_1_1Const__ZlibCompressStats.html#aa5229b6f30a38de134efcec25ca3dc61":[9,3,0,0,0,1076,0]
+"classMR_1_1Const__ZlibCompressStats.html#aa5229b6f30a38de134efcec25ca3dc61":[9,3,0,0,0,1076,0],
+"classMR_1_1Const__ZlibCompressStats.html#acf2e2562bd3124717f68cb64d8557bc7":[9,3,0,0,0,1076,3]
 };

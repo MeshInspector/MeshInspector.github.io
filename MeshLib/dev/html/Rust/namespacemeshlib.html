@@ -2025,7 +2025,6 @@ Functions</h2></td></tr>
 <tr class="memitem:a8d7e9bea9cbadb7a10fd6178df1ca7b5" id="r_a8d7e9bea9cbadb7a10fd6178df1ca7b5"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8d7e9bea9cbadb7a10fd6178df1ca7b5">atan2_double_int</a> (y:f64, x:core::ffi::c_int) -&gt; f64</td></tr>
 <tr class="memitem:abc34a16bf7dd45888df7e914dcee3515" id="r_abc34a16bf7dd45888df7e914dcee3515"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abc34a16bf7dd45888df7e914dcee3515">atan2_int_int</a> (y:core::ffi::c_int, x:core::ffi::c_int) -&gt; f64</td></tr>
 <tr class="memitem:aced598e4b768435a4312fd3fe34f1c79" id="r_aced598e4b768435a4312fd3fe34f1c79"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aced598e4b768435a4312fd3fe34f1c79">encode64</a> (data:Option&lt;&amp;core::ffi::c_uchar &gt;, size:usize) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__string.html">meshlib::std_string</a> &gt;</td></tr>
-<tr class="memitem:af0a9685287fc7329c19d6e3a0bf576e7" id="r_af0a9685287fc7329c19d6e3a0bf576e7"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af0a9685287fc7329c19d6e3a0bf576e7">is_base64</a> (val:&amp;str) -&gt; bool</td></tr>
 <tr class="memitem:a404dbcb5769c11cb078d742fd4f58fef" id="r_a404dbcb5769c11cb078d742fd4f58fef"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a404dbcb5769c11cb078d742fd4f58fef">decode64</a> (val:&amp;str) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1std__vector__unsigned__char.html">meshlib::std_vector_unsigned_char</a> &gt;</td></tr>
 <tr class="memitem:aec442c22ca73284099efc0e1f85f1a6f" id="r_aec442c22ca73284099efc0e1f85f1a6f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aec442c22ca73284099efc0e1f85f1a6f">compute_basin_volume</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, faces:&amp;<a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a>, level:f32) -&gt; f64</td></tr>
 <tr class="memitem:a7ef1ee0a8e1f2069a0e6fd61a722ca5a" id="r_a7ef1ee0a8e1f2069a0e6fd61a722ca5a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7ef1ee0a8e1f2069a0e6fd61a722ca5a">accumulate_points_std_vector_mr_vector3f</a> (accum:&amp;mut <a class="el" href="structmeshlib_1_1PointAccumulator.html">meshlib::PointAccumulator</a>, points:&amp;<a class="el" href="structmeshlib_1_1std__vector__MR__Vector3f.html">meshlib::std_vector_MR_Vector3f</a>, xf:Option&lt;&amp;<a class="el" href="structmeshlib_1_1AffineXf3f.html">meshlib::AffineXf3f</a> &gt;)</td></tr>
@@ -18180,7 +18179,7 @@ After</div></div>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>decodes Base64 format into binary data; the string must satisfy isBase64, otherwise the function throws or returns wrong data Generated from function <span class="tt">MR::decode64</span>.</p>
+<p>decodes Base64 format into binary data Generated from function <span class="tt">MR::decode64</span>.</p>
 <p>Calls <span class="tt">MR_decode64()</span>. </p>
 
 </div>
@@ -41055,25 +41054,6 @@ All new faces should be parallel to given direction It is measured in squared le
 </div><div class="memdoc">
 <p>finds an intersection between a segm1 and a segm2 </p><dl class="section return"><dt>Returns</dt><dd>nullopt if they don't intersect (even if they match) Generated from function <span class="tt">MR::intersection</span>.</dd></dl>
 <p>Calls <span class="tt">MR_intersection()</span>. </p>
-
-</div>
-</div>
-<a id="af0a9685287fc7329c19d6e3a0bf576e7" name="af0a9685287fc7329c19d6e3a0bf576e7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#af0a9685287fc7329c19d6e3a0bf576e7">&#9670;&#160;</a></span>is_base64()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">auto meshlib::is_base64 </td>
-          <td>(</td>
-          <td class="paramtype">val:&amp;</td>          <td class="paramname"><span class="paramname"><em>str</em></span></td><td>)</td>
-          <td> -&gt;  bool</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<p>returns true if the string is valid Base64 with or without padding and has no other characters, e.g. line breaks Generated from function <span class="tt">MR::isBase64</span>.</p>
-<p>Calls <span class="tt">MR_isBase64()</span>. </p>
 
 </div>
 </div>

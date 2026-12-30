@@ -1,6 +1,5 @@
 var NAVTREEINDEX66 =
 {
-"MRMeshMetrics_8h.html#a34e8e448e50bdff6125aafa6259af546":[9,2,2,0,0,0,0,1,201,34],
 "MRMeshMetrics_8h.html#a350d07bf9ccf26b4dc11535c2fc3eef2":[9,2,2,0,0,0,0,1,201,37],
 "MRMeshMetrics_8h.html#a3a979abf093be13d558b0b52a9da4782":[9,2,2,0,0,0,0,1,201,35],
 "MRMeshMetrics_8h.html#a4056afa79de9414e524f4e5d55ab53a2":[9,2,2,0,0,0,0,1,201,28],
@@ -249,5 +248,6 @@ var NAVTREEINDEX66 =
 "MRMeshProject_8h.html#a509ecbd3a79c610281cd3aac78f3e734":[9,2,2,0,0,0,0,1,208,24],
 "MRMeshProject_8h.html#a55336e9efe8eae761b1863c3ae6130b7":[9,2,2,0,0,0,0,1,208,45],
 "MRMeshProject_8h.html#a56f9d161189db4313d3ef358341a90cf":[9,2,2,0,0,0,0,1,208,10],
-"MRMeshProject_8h.html#a57de8d8e23e1bd0bf230640ec1341fbe":[9,2,2,0,0,0,0,1,208,44]
+"MRMeshProject_8h.html#a57de8d8e23e1bd0bf230640ec1341fbe":[9,2,2,0,0,0,0,1,208,44],
+"MRMeshProject_8h.html#a5f1232f5f337dfaec93646e41c1bc4f1":[9,2,2,0,0,0,0,1,208,22]
 };
