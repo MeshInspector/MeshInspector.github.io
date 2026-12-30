@@ -1,5 +1,7 @@
 var NAVTREEINDEX63 =
 {
+"group__VoxelPathGroup.html#ga26f2d73245508897220a463898d518ae":[9,0,0,16,3,6],
+"group__VoxelPathGroup.html#ga4412ea17fd4bcca4ad23e987f61c20ab":[9,0,0,16,3,3],
 "group__VoxelPathGroup.html#ga71893ed176bf05baf89d6e5a3e42c3f8":[9,0,0,16,3,5],
 "group__VoxelPathGroup.html#ga803e99bc9c6b6b6afa785b1395881cce":[9,0,0,16,3,1],
 "group__VoxelPathGroup.html#ga85e60c553cc81b298c4bfeac4a623b79":[9,0,0,16,3,2],
@@ -121,7 +123,7 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1Cuda.html":[9,0,0,19,0],
 "namespaceMR_1_1Cuda.html#a04cf73f7f9c5731fdea9ed41bc1bc3f4":[9,0,1,0,1,2,19],
 "namespaceMR_1_1Cuda.html#a18cd3f61f3590cde11bf06fbdff1be00":[9,0,1,0,1,2,16],
-"namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e":[9,0,1,0,1,2,34],
+"namespaceMR_1_1Cuda.html#a3096f10692eac524b2e418871f9ebf2e":[9,0,1,0,1,2,36],
 "namespaceMR_1_1Cuda.html#a518aa53914e3bb16cdf627eb08d4ac87":[9,0,1,0,1,2,20],
 "namespaceMR_1_1Cuda.html#a6106fe731ffbd58df4cb622680f388ca":[9,0,1,0,1,2,9],
 "namespaceMR_1_1Cuda.html#a7427a8aeb5b9fcda2cc9c666c6308d85":[9,0,1,0,1,2,10],
@@ -247,7 +249,5 @@ var NAVTREEINDEX63 =
 "namespaceMR_1_1LinesLoad.html":[9,0,1,0,1,20],
 "namespaceMR_1_1LinesLoad.html#a6c5aaedb0fddecc05327761329a8d9f1":[9,0,1,0,1,20,14],
 "namespaceMR_1_1LinesLoad.html#a7dcf879b73b8a97e9f65c04228e953e6":[9,0,1,0,1,20,13],
-"namespaceMR_1_1LinesLoad.html#a8ba03f82b986b90262ac83290496a441":[9,0,1,0,1,20,2],
-"namespaceMR_1_1LinesLoad.html#a90da90447771026ea69eb4b7e8a2c5af":[9,0,1,0,1,20,1],
-"namespaceMR_1_1LinesLoad.html#adb7942f7aeca823b9ae28d698f599573":[9,0,1,0,1,20,15]
+"namespaceMR_1_1LinesLoad.html#a8ba03f82b986b90262ac83290496a441":[9,0,1,0,1,20,2]
 };

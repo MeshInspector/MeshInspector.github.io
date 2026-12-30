@@ -31,6 +31,8 @@ var namespaceMR_1_1Cuda =
     [ "maxBufferSize", "group__GeneralGroup.html#ga7f8a21034c1a6bf97a01186fa41013f0", null ],
     [ "maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga435bdf9823d4b80767a083aa43a27754", null ],
     [ "maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga8b84c601ad89d13d15b58f503ae86bd0", null ],
+    [ "maxVolumePartSize", "group__GeneralGroup.html#ga20298462e9396955d1eb190ba764d7fd", null ],
+    [ "minVolumePartMemory", "group__GeneralGroup.html#gafdd419bbea10f1765a7e9fae9b3d83e4", null ],
     [ "negatePicture", "group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b", null ],
     [ "packVolumePart", "group__GeneralGroup.html#ga8564966c20de1072bf2807179f57bd5a", null ],
     [ "pinHostMemory", "group__GeneralGroup.html#ga207e260c895f99294b4fa24dbd216da9", null ],

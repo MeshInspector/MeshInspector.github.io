@@ -1,5 +1,7 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1BooleanResultPoints.html#abc2f5304a2f9d4dc1963601907fb744f":[9,0,2,0,1,92,0],
+"structMR_1_1BoundarySelectionWidget_1_1BoundarySelectionWidgetParams.html":[9,0,0,19,660],
 "structMR_1_1Box.html":[9,0,0,0,2,0],
 "structMR_1_1Box.html#a047eb0e28cab517e74255789df872504":[9,0,0,0,2,0,31],
 "structMR_1_1Box.html#a0b1e0b6b95e8b735eda8de2bb06fd987":[9,0,0,0,2,0,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1DracoSaveOptions.html":[9,0,0,19,96],
 "structMR_1_1DragDropListener.html":[9,0,0,19,853],
 "structMR_1_1DragEndListener.html":[9,0,0,19,843],
-"structMR_1_1DragEntranceListener.html":[9,0,0,19,854],
-"structMR_1_1DragListener.html":[9,0,0,19,844],
-"structMR_1_1DragOverListener.html":[9,0,0,19,855]
+"structMR_1_1DragEntranceListener.html":[9,0,0,19,854]
 };

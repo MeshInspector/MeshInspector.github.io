@@ -3580,6 +3580,9 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga7f8a21034c1a6bf97a01186fa41013f0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns maximum buffer size in elements that can be allocated with given memory limit.  <br /></td></tr>
 <tr class="memitem:ga435bdf9823d4b80767a083aa43a27754" id="r_ga435bdf9823d4b80767a083aa43a27754"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga435bdf9823d4b80767a083aa43a27754">MR::Cuda::maxBufferSizeAlignedByBlock</a> (size_t availableBytes, const Vector2i &amp;blockDims, size_t elementBytes)</td></tr>
 <tr class="memitem:ga8b84c601ad89d13d15b58f503ae86bd0" id="r_ga8b84c601ad89d13d15b58f503ae86bd0"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8b84c601ad89d13d15b58f503ae86bd0">MR::Cuda::maxBufferSizeAlignedByBlock</a> (size_t availableBytes, const Vector3i &amp;blockDims, size_t elementBytes)</td></tr>
+<tr class="memitem:ga20298462e9396955d1eb190ba764d7fd" id="r_ga20298462e9396955d1eb190ba764d7fd"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga20298462e9396955d1eb190ba764d7fd">MR::Cuda::maxVolumePartSize</a> (const Vector3i &amp;dims)</td></tr>
+<tr class="memitem:gafdd419bbea10f1765a7e9fae9b3d83e4" id="r_gafdd419bbea10f1765a7e9fae9b3d83e4"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafdd419bbea10f1765a7e9fae9b3d83e4">MR::Cuda::minVolumePartMemory</a> (const Vector3i &amp;dims)</td></tr>
+<tr class="memdesc:gafdd419bbea10f1765a7e9fae9b3d83e4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns GPU memory in bytes for a part of 10 layers, or for the whole volume if it has fewer.  <br /></td></tr>
 <tr class="memitem:ga37d199c9c96005771bd05da370b17aa8" id="r_ga37d199c9c96005771bd05da370b17aa8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga37d199c9c96005771bd05da370b17aa8">MR::Cuda::isPinningFaster</a> (size_t bufferBytes, size_t numParts)</td></tr>
 <tr class="memdesc:ga37d199c9c96005771bd05da370b17aa8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns true if pinning a host buffer saves more time than it takes, when so many parts are copied to it one after another.  <br /></td></tr>
 <tr class="memitem:ga207e260c895f99294b4fa24dbd216da9" id="r_ga207e260c895f99294b4fa24dbd216da9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga207e260c895f99294b4fa24dbd216da9">MR::Cuda::pinHostMemory</a> (void *data, size_t bytes)</td></tr>
@@ -130954,6 +130957,34 @@ template&lt;typename T, typename I&gt; </div>
 
 </div>
 </div>
+<a id="ga20298462e9396955d1eb190ba764d7fd" name="ga20298462e9396955d1eb190ba764d7fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga20298462e9396955d1eb190ba764d7fd">&#9670;&#160;</a></span>maxVolumePartSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t MR::Cuda::maxVolumePartSize </td>
+          <td>(</td>
+          <td class="paramtype">const Vector3i &amp;</td>          <td class="paramname"><span class="paramname"><em>dims</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</code></p>
+<p>Returns how many voxels of a volume of floats to compute at once: whole layers that fit in <a class="el" href="#gadc5c63471a720ec12be4704c12f02fda" title="Returns maximum safe amount of free GPU memory that will be used for dynamic-sized buffers.">getCudaSafeMemoryLimit()</a> together with the states of voxel blocks, but at most 4 GiB of floats or 10 layers, whichever is larger; 0 if not even one layer fits </p>
+
+</div>
+</div>
 <a id="ga42b92910a7734fa4c09a695c946266f7" name="ga42b92910a7734fa4c09a695c946266f7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ga42b92910a7734fa4c09a695c946266f7">&#9670;&#160;</a></span>mcOffsetMesh()</h2>
 
@@ -133626,6 +133657,35 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRVector3_8h.html">MRMesh/MRVector3.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="gafdd419bbea10f1765a7e9fae9b3d83e4" name="gafdd419bbea10f1765a7e9fae9b3d83e4"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafdd419bbea10f1765a7e9fae9b3d83e4">&#9670;&#160;</a></span>minVolumePartMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">size_t MR::Cuda::minVolumePartMemory </td>
+          <td>(</td>
+          <td class="paramtype">const Vector3i &amp;</td>          <td class="paramname"><span class="paramname"><em>dims</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRCudaBasic_8h.html">MRCuda/MRCudaBasic.h</a>&gt;</code></p>
+
+<p>Returns GPU memory in bytes for a part of 10 layers, or for the whole volume if it has fewer. </p>
 
 </div>
 </div>

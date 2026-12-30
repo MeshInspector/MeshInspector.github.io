@@ -1,5 +1,7 @@
 var NAVTREEINDEX59 =
 {
+"group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a50114286d87f93089d7d222120a2aff5":[9,0,0,19,1606,42],
+"group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a5174d1309f275ba6f275db3af9eb3e18":[9,0,0,19,1606,57],
 "group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a51fc4ac9f7e95aa0e47690b6636f13dd":[9,0,0,19,1606,38],
 "group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a525b14df5462bcd36ab6046c11b74b39":[9,0,0,19,1606,28],
 "group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a5704717e193de9710967a1f65c75d2c7":[9,0,0,19,1606,46],
@@ -227,9 +229,9 @@ var NAVTREEINDEX59 =
 "group__MathGroup.html#ga1d477d2bd0d97e5a7ee1a9b3e62d06cc":[9,0,0,0,64],
 "group__MathGroup.html#ga1d477d2bd0d97e5a7ee1a9b3e62d06cc":[9,0,0,19,4227],
 "group__MathGroup.html#ga20b5ff1415d774bc26055b5734f9b306":[9,0,0,0,86],
-"group__MathGroup.html#ga20b5ff1415d774bc26055b5734f9b306":[9,0,0,19,7520],
+"group__MathGroup.html#ga20b5ff1415d774bc26055b5734f9b306":[9,0,0,19,7522],
 "group__MathGroup.html#ga24ef393e1380f77979d9cfa6f7e0e88e":[9,0,0,0,78],
-"group__MathGroup.html#ga24ef393e1380f77979d9cfa6f7e0e88e":[9,0,0,19,5899],
+"group__MathGroup.html#ga24ef393e1380f77979d9cfa6f7e0e88e":[9,0,0,19,5901],
 "group__MathGroup.html#ga2723ebec7d989320e407d70f0e8c00d4":[9,0,0,0,57],
 "group__MathGroup.html#ga2723ebec7d989320e407d70f0e8c00d4":[9,0,0,19,3485],
 "group__MathGroup.html#ga2d24c71a0a5b44f05d4d524f6de713e7":[9,0,0,0,32],
@@ -247,7 +249,5 @@ var NAVTREEINDEX59 =
 "group__MathGroup.html#ga4374661114398aca454e07dc09a7036c":[9,0,0,0,58],
 "group__MathGroup.html#ga4374661114398aca454e07dc09a7036c":[9,0,0,19,3486],
 "group__MathGroup.html#ga4407955477825bbff775800e3841da28":[9,0,0,0,79],
-"group__MathGroup.html#ga4407955477825bbff775800e3841da28":[9,0,0,19,6604],
-"group__MathGroup.html#ga49129aa06221938faa98e6295f0d790b":[9,0,0,0,56],
-"group__MathGroup.html#ga49129aa06221938faa98e6295f0d790b":[9,0,0,19,3484]
+"group__MathGroup.html#ga4407955477825bbff775800e3841da28":[9,0,0,19,6606]
 };
