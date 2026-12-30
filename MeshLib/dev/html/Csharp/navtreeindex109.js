@@ -1,5 +1,7 @@
 var NAVTREEINDEX109 =
 {
+"classMR_1_1FaceNormals.html#af82348bd66b80232d702a8e747f51b8f":[9,3,0,0,0,1233,12],
+"classMR_1_1FaceNormals.html#af8fe1a75c9595b778175032d1c64f6a6":[9,3,0,0,0,1233,28],
 "classMR_1_1FaceNormals.html#afe2da44fbe142635a8bef5a383a01561":[9,3,0,0,0,1233,16],
 "classMR_1_1FaceNormals.html#aff33ee6dd5cc98797edcf672d504e14a":[9,3,0,0,0,1233,26],
 "classMR_1_1FaceScalars.html":[9,3,0,0,0,1234],
@@ -247,7 +249,5 @@ var NAVTREEINDEX109 =
 "classMR_1_1Features_1_1Const__MeasureResult.html#a42a1e22d9546ada9489c1e75df183d7d":[9,3,0,0,0,1244,4,17],
 "classMR_1_1Features_1_1Const__MeasureResult.html#a68f0f564a167a8f327bd9004098d6bb8":[9,3,0,0,0,1244,4,7],
 "classMR_1_1Features_1_1Const__MeasureResult.html#a7b7522a7b4eea2a56bf2f3feb116c21c":[9,3,0,0,0,1244,4,15],
-"classMR_1_1Features_1_1Const__MeasureResult.html#aa47f85fd18d4105bbfc3a6bd3e4322e4":[9,3,0,0,0,1244,4,11],
-"classMR_1_1Features_1_1Const__MeasureResult.html#aa717440f1fd231c8e4dc442e09cdc1c6":[9,3,0,0,0,1244,4,13],
-"classMR_1_1Features_1_1Const__MeasureResult.html#ad2cac969d0d14adabbae6d088dafe4c2":[9,3,0,0,0,1244,4,9]
+"classMR_1_1Features_1_1Const__MeasureResult.html#aa47f85fd18d4105bbfc3a6bd3e4322e4":[9,3,0,0,0,1244,4,11]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX104 =
 {
+"classMR_1_1Cuda_1_1Const__PointsProjector.html#ac1abec6fcfd8a08a693c2102326ca36f":[9,3,0,0,0,1156,6,8],
+"classMR_1_1Cuda_1_1Const__PointsProjector.html#acbf4b7287e50b6493b15475dafea6fba":[9,3,0,0,0,1156,6,1],
 "classMR_1_1Cuda_1_1Const__PointsProjector.html#aef7afd0014618ac03eee242e4379147f":[9,3,0,0,0,1156,6,9],
 "classMR_1_1Cuda_1_1Const__PointsToMeshProjector.html":[9,3,0,0,0,1156,7],
 "classMR_1_1Cuda_1_1Const__PointsToMeshProjector.html#a0c5d2e92cddc3957fd34799932d82002":[9,3,0,0,0,1156,7,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX104 =
 "classMR_1_1DecimatePolylineSettings__MRVector3f.html#a79e1f3d2dd3863765eadab3a38d9e283":[9,3,0,0,0,1168,7],
 "classMR_1_1DecimatePolylineSettings__MRVector3f.html#a988ce2d52dd53256f8ac93c5a97606ae":[9,3,0,0,0,1168,3],
 "classMR_1_1DecimatePolylineSettings__MRVector3f.html#a993f19a57aa6b29df7877e2806f3fd80":[9,3,0,0,0,1168,2],
-"classMR_1_1DecimatePolylineSettings__MRVector3f.html#a9d684452ddae6fbb84ae69bc88f6c1e8":[9,3,0,0,0,1168,10],
-"classMR_1_1DecimatePolylineSettings__MRVector3f.html#ac44507341f59380a30751ab03013228a":[9,3,0,0,0,1168,0],
-"classMR_1_1DecimatePolylineSettings__MRVector3f.html#aca019eb5fe4577d2a152f2bf12c4d0ee":[9,3,0,0,0,1168,1]
+"classMR_1_1DecimatePolylineSettings__MRVector3f.html#a9d684452ddae6fbb84ae69bc88f6c1e8":[9,3,0,0,0,1168,10]
 };

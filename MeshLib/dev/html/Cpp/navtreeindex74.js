@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SceneLoad_1_1Settings.html#aeefaeaf2dac0299fbdece77fe19bd751":[9,0,1,0,1,48,1,1],
 "structMR_1_1SceneLoad_1_1Settings.html#aeefaeaf2dac0299fbdece77fe19bd751":[9,0,2,0,1,30,1,1],
 "structMR_1_1SceneLoad_1_1Settings.html#af5b8ca73e0491595900574e2c8ab17d8":[9,0,1,0,1,48,1,3],
 "structMR_1_1SceneLoad_1_1Settings.html#af5b8ca73e0491595900574e2c8ab17d8":[9,0,2,0,1,30,1,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1UI_1_1CachedTextSize.html":[9,0,0,19,822],
 "structMR_1_1UI_1_1CheckboxOrModifierState.html":[9,0,0,19,819],
 "structMR_1_1UI_1_1ComboParams.html":[9,0,0,19,821],
-"structMR_1_1UI_1_1CustomConfigModalSettings.html":[9,0,0,19,824],
-"structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html":[9,0,1,0,1,54,12,0]
+"structMR_1_1UI_1_1CustomConfigModalSettings.html":[9,0,0,19,824]
 };

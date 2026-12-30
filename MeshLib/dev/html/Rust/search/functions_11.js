@@ -423,7 +423,7 @@ var searchData=
   ['set_5ffirst_5fnei_420',['set_first_nei',['../structmeshlib_1_1FanRecord.html#ac49b9aa10b367228dd7d26e5e184d3a1',1,'meshlib::FanRecord::set_first_nei()'],['../structmeshlib_1_1FanRecordWithCenter.html#ab5dc064710838a2abe32013b68919904',1,'meshlib::FanRecordWithCenter::set_first_nei()']]],
   ['set_5ffirst_5fvertex_421',['set_first_vertex',['../structmeshlib_1_1mesh__builder_1_1VertSpan.html#ad684603507063d45b8ea6e999f90b232',1,'meshlib::mesh_builder::VertSpan']]],
   ['set_5ffix_5fdegenerations_422',['set_fix_degenerations',['../structmeshlib_1_1UniteManyMeshesParams.html#a28f9de669a8a97af41a8950944fe76c5',1,'meshlib::UniteManyMeshesParams']]],
-  ['set_5ffix_5ftiny_5fdegeneracies_423',['set_fix_tiny_degeneracies',['../structmeshlib_1_1BooleanParameters.html#a16bda5a3d224b1949a6a3ceb62956dbb',1,'meshlib::BooleanParameters']]],
+  ['set_5ffix_5ftiny_5fdegeneracies_423',['set_fix_tiny_degeneracies',['../structmeshlib_1_1BooleanParameters.html#a16bda5a3d224b1949a6a3ceb62956dbb',1,'meshlib::BooleanParameters::set_fix_tiny_degeneracies()'],['../structmeshlib_1_1UniteManyMeshesParams.html#a7fd0e9a69fb202b48a304a6d43f5c8cf',1,'meshlib::UniteManyMeshesParams::set_fix_tiny_degeneracies()']]],
   ['set_5ffixed_424',['set_fixed',['../structmeshlib_1_1features_1_1AlignPair.html#a33647eeb237445a880ce2b76bbfdb52a',1,'meshlib::features::AlignPair']]],
   ['set_5ffixed_5frotation_5faxis_425',['set_fixed_rotation_axis',['../structmeshlib_1_1ICPProperties.html#a96b69490b8f37ec789b593494c4be876',1,'meshlib::ICPProperties']]],
   ['set_5fflagged_5ftri_426',['set_flagged_tri',['../structmeshlib_1_1VarEdgeTri.html#a403fe64e27630201fda609cc61dcaf01',1,'meshlib::VarEdgeTri']]],

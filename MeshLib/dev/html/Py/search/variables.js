@@ -1483,7 +1483,7 @@ var searchData=
   ['_5foffsetof_5ffixdegenerations_278',['_offsetof_fixDegenerations',['../classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a8c58fc339a551772674a3f26d7bfd8d8',1,'mrmeshpy::ConstUniteManyMeshesParams']]],
   ['_5foffsetof_5ffixed_279',['_offsetof_fixed',['../classmrmeshpy_1_1Features_1_1ConstAlignPair.html#a834c786c7800920e95e3e78a6c863466',1,'mrmeshpy::Features::ConstAlignPair']]],
   ['_5foffsetof_5ffixedrotationaxis_280',['_offsetof_fixedRotationAxis',['../classmrmeshpy_1_1ConstICPProperties.html#a8a901bf140bec1225adfc23d6f643d13',1,'mrmeshpy::ConstICPProperties']]],
-  ['_5foffsetof_5ffixtinydegeneracies_281',['_offsetof_fixTinyDegeneracies',['../classmrmeshpy_1_1ConstBooleanParameters.html#a3520e233f1d8191042545858625efa4a',1,'mrmeshpy::ConstBooleanParameters']]],
+  ['_5foffsetof_5ffixtinydegeneracies_281',['_offsetof_fixTinyDegeneracies',['../classmrmeshpy_1_1ConstBooleanParameters.html#a3520e233f1d8191042545858625efa4a',1,'mrmeshpy.ConstBooleanParameters._offsetof_fixTinyDegeneracies'],['../classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a738d81cadb79e897f9dc333139ea350c',1,'mrmeshpy.ConstUniteManyMeshesParams._offsetof_fixTinyDegeneracies']]],
   ['_5foffsetof_5fflaggedtri_282',['_offsetof_flaggedTri',['../classmrmeshpy_1_1ConstVarEdgeTri.html#a15fe1b5f0630db2be1f2130d264119ce',1,'mrmeshpy::ConstVarEdgeTri']]],
   ['_5foffsetof_5fflattool_283',['_offsetof_flatTool',['../classmrmeshpy_1_1ConstToolPathParams.html#a73113e20543f5ca54fadb33a6367aed9',1,'mrmeshpy::ConstToolPathParams']]],
   ['_5foffsetof_5fflip_284',['_offsetof_flip',['../classmrmeshpy_1_1Features_1_1ConstAlignParams.html#a5233d8e19730aa5a9508be2aaa1a0f62',1,'mrmeshpy::Features::ConstAlignParams']]],

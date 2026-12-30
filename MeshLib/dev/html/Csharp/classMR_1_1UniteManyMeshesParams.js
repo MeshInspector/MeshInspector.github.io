@@ -1,12 +1,13 @@
 var classMR_1_1UniteManyMeshesParams =
 [
     [ "UniteManyMeshesParams", "classMR_1_1UniteManyMeshesParams.html#afa81deffca82f58a806d5086eb3d60f8", null ],
-    [ "UniteManyMeshesParams", "classMR_1_1UniteManyMeshesParams.html#af5e96f349931cc2a338e1d23201f3770", null ],
+    [ "UniteManyMeshesParams", "classMR_1_1UniteManyMeshesParams.html#a9cf7f60638dcf1a264f7f186f7313c4f", null ],
     [ "UniteManyMeshesParams", "classMR_1_1UniteManyMeshesParams.html#aa12e1ae1c6766e3f88a784b07c049492", null ],
     [ "UniteManyMeshesParams", "classMR_1_1UniteManyMeshesParams.html#ae00a3f9f613a35c9b53418babe9a5143", null ],
     [ "UniteManyMeshesParams", "classMR_1_1UniteManyMeshesParams.html#a4541155fa6132f2952efff306bb3f84f", null ],
     [ "assign", "classMR_1_1UniteManyMeshesParams.html#abbb81aab4b16d07b9becb1072530e145", null ],
     [ "fixDegenerations", "classMR_1_1UniteManyMeshesParams.html#af536d5a538ee8d6e0ad91c38723e40ac", null ],
+    [ "fixTinyDegeneracies", "classMR_1_1UniteManyMeshesParams.html#a69ce4ef77d5a9a60961962dab17569de", null ],
     [ "forceCut", "classMR_1_1UniteManyMeshesParams.html#ab85360fc04e5214a35a95f729e284611", null ],
     [ "maxAllowedError", "classMR_1_1UniteManyMeshesParams.html#a8a91c6fcf487572f2193c3c107618ec6", null ],
     [ "mergeOnFail", "classMR_1_1UniteManyMeshesParams.html#ae93092130f5b30c67d6c629d540f154c", null ],

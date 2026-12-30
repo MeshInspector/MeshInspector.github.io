@@ -152,6 +152,7 @@ $(function(){initNavTree('classmrmeshpy_1_1ConstUniteManyMeshesParams.html','','
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a7396cb59c9ff3334c4768a07ac64ed28" id="r_a7396cb59c9ff3334c4768a07ac64ed28"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7396cb59c9ff3334c4768a07ac64ed28">__init__</a> (self, *args, **kwargs)</td></tr>
 <tr class="memitem:a184c09a7c4acc3ca64e34f3a6bfba492" id="r_a184c09a7c4acc3ca64e34f3a6bfba492"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a184c09a7c4acc3ca64e34f3a6bfba492">fixDegenerations</a> (self)</td></tr>
+<tr class="memitem:a107f4a6beee4ed91f7c26c6c5cb67398" id="r_a107f4a6beee4ed91f7c26c6c5cb67398"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a107f4a6beee4ed91f7c26c6c5cb67398">fixTinyDegeneracies</a> (self)</td></tr>
 <tr class="memitem:a9be13b92559f1fc4f1a81b3bf9f3df59" id="r_a9be13b92559f1fc4f1a81b3bf9f3df59"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9be13b92559f1fc4f1a81b3bf9f3df59">forceCut</a> (self)</td></tr>
 <tr class="memitem:a58df15052f12d847f466ea047f8fbb6a" id="r_a58df15052f12d847f466ea047f8fbb6a"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a58df15052f12d847f466ea047f8fbb6a">maxAllowedError</a> (self)</td></tr>
 <tr class="memitem:a1f8f88334f75aac3e165d241178fa5c0" id="r_a1f8f88334f75aac3e165d241178fa5c0"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f8f88334f75aac3e165d241178fa5c0">mergeOnFail</a> (self)</td></tr>
@@ -165,6 +166,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pro-static-attribs" class="groupheader"><a id="pro-static-attribs" name="pro-static-attribs"></a>
 Static Protected Attributes</h2></td></tr>
 <tr class="memitem:a8c58fc339a551772674a3f26d7bfd8d8" id="r_a8c58fc339a551772674a3f26d7bfd8d8"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8c58fc339a551772674a3f26d7bfd8d8">_offsetof_fixDegenerations</a> = 1</td></tr>
+<tr class="memitem:a738d81cadb79e897f9dc333139ea350c" id="r_a738d81cadb79e897f9dc333139ea350c"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a738d81cadb79e897f9dc333139ea350c">_offsetof_fixTinyDegeneracies</a> = 2</td></tr>
 <tr class="memitem:abf27b63b5b4867b824eeb9f71625066c" id="r_abf27b63b5b4867b824eeb9f71625066c"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abf27b63b5b4867b824eeb9f71625066c">_offsetof_forceCut</a> = 37</td></tr>
 <tr class="memitem:a6eed1fe930196426679b1d40080b9e0b" id="r_a6eed1fe930196426679b1d40080b9e0b"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6eed1fe930196426679b1d40080b9e0b">_offsetof_maxAllowedError</a> = 4</td></tr>
 <tr class="memitem:af52565d3f043a2777ce8e2e403c381c1" id="r_af52565d3f043a2777ce8e2e403c381c1"><td class="memItemLeft" align="right" valign="top">typing&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af52565d3f043a2777ce8e2e403c381c1">_offsetof_mergeOnFail</a> = 36</td></tr>
@@ -212,7 +214,7 @@ Overloaded function.
 
 Implicit copy constructor.
 
-3. __init__(self: meshlib.mrmeshpy.ConstUniteManyMeshesParams, useRandomShifts: bool, fixDegenerations: bool, maxAllowedError: float, randomShiftsSeed: int, newFaces: meshlib.mrmeshpy.FaceBitSet, new2oldFaces: meshlib.mrmeshpy.Vector_ObjFaceId_FaceId, nestedComponentsMode: meshlib.mrmeshpy.NestedComponenetsMode, mergeOnFail: bool, forceCut: bool, progressCb: meshlib.mrmeshpy.Const_func_bool_from_float) -&gt; None
+3. __init__(self: meshlib.mrmeshpy.ConstUniteManyMeshesParams, useRandomShifts: bool, fixDegenerations: bool, fixTinyDegeneracies: bool, maxAllowedError: float, randomShiftsSeed: int, newFaces: meshlib.mrmeshpy.FaceBitSet, new2oldFaces: meshlib.mrmeshpy.Vector_ObjFaceId_FaceId, nestedComponentsMode: meshlib.mrmeshpy.NestedComponenetsMode, mergeOnFail: bool, forceCut: bool, progressCb: meshlib.mrmeshpy.Const_func_bool_from_float) -&gt; None
 
 Implicit aggregate constructor.
 
@@ -240,6 +242,27 @@ useful on meshes with many coincident surfaces
 (useRandomShifts used for same issue)
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1UniteManyMeshesParams.html#a79549c3ed005154678ddb4f5fb641021">mrmeshpy.UniteManyMeshesParams</a>, and <a class="el" href="classmrmeshpy_1_1UniteManyMeshesParams.html#a4c003f09bb8ae1b7d1c25b6b67cc49e0">mrmeshpy.UniteManyMeshesParams</a>.</p>
+
+</div>
+</div>
+<a id="a107f4a6beee4ed91f7c26c6c5cb67398" name="a107f4a6beee4ed91f7c26c6c5cb67398"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a107f4a6beee4ed91f7c26c6c5cb67398">&#9670;&#160;</a></span>fixTinyDegeneracies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.ConstUniteManyMeshesParams.fixTinyDegeneracies </td>
+          <td>(</td>
+          <td class="paramtype"></td>          <td class="paramname"><span class="paramname"><em>self</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">Eliminate the degeneracies with the size of only a few last digits of float coordinates after each boolean step,
+see BooleanParameters::fixTinyDegeneracies; it does not depend on maxAllowedError and moves no remaining vertices
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1UniteManyMeshesParams.html#aad722807635cf9c8ffce2a36bc3cbd1e">mrmeshpy.UniteManyMeshesParams</a>, and <a class="el" href="classmrmeshpy_1_1UniteManyMeshesParams.html#a9e6f49ca01de42c59e5b35c4e6d1c333">mrmeshpy.UniteManyMeshesParams</a>.</p>
 
 </div>
 </div>
@@ -441,6 +464,28 @@ in uniteComponents, objId is the index of the component and fId is the face of t
       <table class="memname">
         <tr>
           <td class="memname">typing mrmeshpy.ConstUniteManyMeshesParams._offsetof_fixDegenerations = 1</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a738d81cadb79e897f9dc333139ea350c" name="a738d81cadb79e897f9dc333139ea350c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a738d81cadb79e897f9dc333139ea350c">&#9670;&#160;</a></span>_offsetof_fixTinyDegeneracies</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">typing mrmeshpy.ConstUniteManyMeshesParams._offsetof_fixTinyDegeneracies = 2</td>
         </tr>
       </table>
   </td>

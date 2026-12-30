@@ -1,5 +1,7 @@
 var NAVTREEINDEX139 =
 {
+"classMR_1_1SignedDistanceToMeshResult.html#ad3ef4b2068272ad11b76f453b09f16cc":[9,3,0,0,0,1687,6],
+"classMR_1_1SignedDistanceToMeshResult.html#ad425f787526c529dde7e4dfcc0292f79":[9,3,0,0,0,1687,4],
 "classMR_1_1SimpleBinaryVolume.html":[9,3,0,0,0,1688],
 "classMR_1_1SimpleBinaryVolume.html#a05f27d76f4fad9fe8f27ad36c787cb90":[9,3,0,0,0,1688,0],
 "classMR_1_1SimpleBinaryVolume.html#a56ce00c275e24b0194eaaee42e9bd579":[9,3,0,0,0,1688,6],
@@ -247,7 +249,5 @@ var NAVTREEINDEX139 =
 "classMR_1_1SphereObject.html#abc8b2e101210754f9d7f350e668faa24":[9,3,0,0,0,1708,25],
 "classMR_1_1SphereObject.html#ac6b71e91559edefbf868f9b93c99c8ac":[9,3,0,0,0,1708,8],
 "classMR_1_1SphereObject.html#ac6e2d73a6e2ef1cafe4296cf92f2f0dc":[9,3,0,0,0,1708,6],
-"classMR_1_1SphereObject.html#aca43977a696ac640171456d6a64187c9":[9,3,0,0,0,1708,42],
-"classMR_1_1SphereObject.html#acf7ff5e24159208bbe7aaf3354b568fa":[9,3,0,0,0,1708,46],
-"classMR_1_1SphereObject.html#ad55c0b77fea064092788b295876837c7":[9,3,0,0,0,1708,49]
+"classMR_1_1SphereObject.html#aca43977a696ac640171456d6a64187c9":[9,3,0,0,0,1708,42]
 };

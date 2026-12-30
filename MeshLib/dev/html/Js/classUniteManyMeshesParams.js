@@ -2,9 +2,10 @@ var classUniteManyMeshesParams =
 [
     [ "UniteManyMeshesParams", "classUniteManyMeshesParams.html#abd329c78f66f6def1cc0f3f295927f2a", null ],
     [ "UniteManyMeshesParams", "classUniteManyMeshesParams.html#a01385e858fa7710fca0579bb0f690273", null ],
-    [ "UniteManyMeshesParams", "classUniteManyMeshesParams.html#a544b49ee271eabfc17b4b2c0d59b64eb", null ],
+    [ "UniteManyMeshesParams", "classUniteManyMeshesParams.html#a4e50e4dbf8076243fa16d416498b5604", null ],
     [ "assignFromAnother", "classUniteManyMeshesParams.html#a71a15fa4f12f20b915058a1579365032", null ],
     [ "fixDegenerations", "classUniteManyMeshesParams.html#a59a904769f088cfd2d620ed7df2b1eb7", null ],
+    [ "fixTinyDegeneracies", "classUniteManyMeshesParams.html#ae77ca1242e7924e0ec0edd44580d5282", null ],
     [ "forceCut", "classUniteManyMeshesParams.html#a32d764ccad1c8ceacacee35f3c7b1081", null ],
     [ "maxAllowedError", "classUniteManyMeshesParams.html#a0e828f608a075a82e5e46f62b8262339", null ],
     [ "mergeOnFail", "classUniteManyMeshesParams.html#a47547b7b1df122341bbbb6db457ac954", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1BooleanResultPoints.html#a758818e3193d5a31f2ce34e7fef01456":[9,0,2,0,1,92,1],
 "structMR_1_1BooleanResultPoints.html#abc2f5304a2f9d4dc1963601907fb744f":[9,0,1,0,1,113,0],
 "structMR_1_1BooleanResultPoints.html#abc2f5304a2f9d4dc1963601907fb744f":[9,0,2,0,1,92,0],
 "structMR_1_1BoundarySelectionWidget_1_1BoundarySelectionWidgetParams.html":[9,0,0,19,660],
@@ -248,6 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1DividePolylineParameters.html":[9,0,0,19,496],
 "structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,962],
 "structMR_1_1DracoSaveOptions.html":[9,0,0,19,96],
-"structMR_1_1DragDropListener.html":[9,0,0,19,853],
-"structMR_1_1DragEndListener.html":[9,0,0,19,843]
+"structMR_1_1DragDropListener.html":[9,0,0,19,853]
 };

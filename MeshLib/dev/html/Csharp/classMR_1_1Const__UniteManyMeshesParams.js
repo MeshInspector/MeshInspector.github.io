@@ -1,7 +1,7 @@
 var classMR_1_1Const__UniteManyMeshesParams =
 [
     [ "Const_UniteManyMeshesParams", "classMR_1_1Const__UniteManyMeshesParams.html#aeb04f4a9ec91884a25843d695207f939", null ],
-    [ "Const_UniteManyMeshesParams", "classMR_1_1Const__UniteManyMeshesParams.html#aa96a426c647afe4851865e50b7784a08", null ],
+    [ "Const_UniteManyMeshesParams", "classMR_1_1Const__UniteManyMeshesParams.html#a54fca6040c36d3ecfd62307984ffbcfc", null ],
     [ "Const_UniteManyMeshesParams", "classMR_1_1Const__UniteManyMeshesParams.html#a46f685622e92b418a8de1ebc992b2674", null ],
     [ "Const_UniteManyMeshesParams", "classMR_1_1Const__UniteManyMeshesParams.html#a4c4e7eca5a20f0726a086c67cb62960c", null ],
     [ "Const_UniteManyMeshesParams", "classMR_1_1Const__UniteManyMeshesParams.html#a5e79e9ffdc2717cae983cf79342de836", null ],
@@ -10,6 +10,7 @@ var classMR_1_1Const__UniteManyMeshesParams =
     [ "__ptr_storage_new2oldFaces", "classMR_1_1Const__UniteManyMeshesParams.html#ad4bc8abd25dfa4b6375a7698627da8c4", null ],
     [ "__ptr_storage_newFaces", "classMR_1_1Const__UniteManyMeshesParams.html#a07f463e3bd498825e7e085c3e509adfd", null ],
     [ "__ref_storage_fixDegenerations", "classMR_1_1Const__UniteManyMeshesParams.html#a5dd009648f7cbde220f04ce7e23de783", null ],
+    [ "__ref_storage_fixTinyDegeneracies", "classMR_1_1Const__UniteManyMeshesParams.html#a50311cb7e12e693f9f333638f7fdd889", null ],
     [ "__ref_storage_forceCut", "classMR_1_1Const__UniteManyMeshesParams.html#a8a079d436ca9f77ba324b9262fba86e2", null ],
     [ "__ref_storage_maxAllowedError", "classMR_1_1Const__UniteManyMeshesParams.html#aa2e372dffb9529923b9378c29629c098", null ],
     [ "__ref_storage_mergeOnFail", "classMR_1_1Const__UniteManyMeshesParams.html#acfd4123361bae51e2abfdd2225d5925a", null ],
@@ -17,6 +18,7 @@ var classMR_1_1Const__UniteManyMeshesParams =
     [ "__ref_storage_randomShiftsSeed", "classMR_1_1Const__UniteManyMeshesParams.html#af19aadcbec5afa48c8afecdc6d224e85", null ],
     [ "__ref_storage_useRandomShifts", "classMR_1_1Const__UniteManyMeshesParams.html#a0c1e4788c3022f3457214b3460262a13", null ],
     [ "fixDegenerations", "classMR_1_1Const__UniteManyMeshesParams.html#a73860d8c5a1e8734c2aae4cf4509b328", null ],
+    [ "fixTinyDegeneracies", "classMR_1_1Const__UniteManyMeshesParams.html#a0a45f0955096e365b814aa7f615f8aeb", null ],
     [ "forceCut", "classMR_1_1Const__UniteManyMeshesParams.html#a56d4c03220357c593bd5ff3d5a4bbbf1", null ],
     [ "maxAllowedError", "classMR_1_1Const__UniteManyMeshesParams.html#a3393d58ab8011082aae3f30bc5d45e30", null ],
     [ "mergeOnFail", "classMR_1_1Const__UniteManyMeshesParams.html#ac220ec9205e963f9e0c1e28249c27258", null ],

@@ -1,5 +1,9 @@
 var NAVTREEINDEX273 =
 {
+"expected__MR__FloatGrid__std__string_8java.html":[9,6,2,0,0,1,0,0,331],
+"expected__MR__FunctionVolume__std__string_8java.html":[9,6,2,0,0,1,0,0,332],
+"expected__MR__GlobalRegistrationResult__std__string_8java.html":[9,6,2,0,0,1,0,0,333],
+"expected__MR__HoleFillPlan__std__string_8java.html":[9,6,2,0,0,1,0,0,334],
 "expected__MR__Image__std__string_8java.html":[9,6,2,0,0,1,0,0,335],
 "expected__MR__IsoVolumePart__std__string_8java.html":[9,6,2,0,0,1,0,0,336],
 "expected__MR__LoadedObjectT__MR__ObjectMesh__std__string_8java.html":[9,6,2,0,0,1,0,0,338],
@@ -245,9 +249,5 @@ var NAVTREEINDEX273 =
 "interfacemeshlib_1_1std__function__bool__from__MR__EdgeId_1_1Fn.html#a80a3e97d96805ac060b0b04b9ec256c5":[9,6,1,0,0,1003,0,0],
 "interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector2f__ref_1_1Fn.html":[9,6,0,0,0,1004,0],
 "interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector2f__ref_1_1Fn.html":[9,6,1,0,0,1004,0],
-"interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector2f__ref_1_1Fn.html#af2df91fccbdff6b8bcfbc92fbdbc2756":[9,6,0,0,0,1004,0,0],
-"interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector2f__ref_1_1Fn.html#af2df91fccbdff6b8bcfbc92fbdbc2756":[9,6,1,0,0,1004,0,0],
-"interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref_1_1Fn.html":[9,6,0,0,0,1005,0],
-"interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref_1_1Fn.html":[9,6,1,0,0,1005,0],
-"interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector3f__ref_1_1Fn.html#a81d16db7eef63d041f3cf4111de74fa1":[9,6,0,0,0,1005,0,0]
+"interfacemeshlib_1_1std__function__bool__from__MR__EdgeId__const__MR__Vector2f__ref_1_1Fn.html#af2df91fccbdff6b8bcfbc92fbdbc2756":[9,6,0,0,0,1004,0,0]
 };

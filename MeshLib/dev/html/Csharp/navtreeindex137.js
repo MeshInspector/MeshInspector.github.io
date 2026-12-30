@@ -1,5 +1,7 @@
 var NAVTREEINDEX137 =
 {
+"classMR_1_1RegularMapMesher.html#abdb092f1ec19fca5e860a2f42181ba7f":[9,3,0,0,0,1647,8],
+"classMR_1_1RegularMapMesher.html#ac5d4f2f720bd58de6174b98fc233a5aa":[9,3,0,0,0,1647,5],
 "classMR_1_1RegularMapMesher.html#adb23c6068fce1fd48aa72d3f572758f8":[9,3,0,0,0,1647,1],
 "classMR_1_1RegularMapMesher.html#ade81f5e74f7af98ac60e83b11ef6da38":[9,3,0,0,0,1647,2],
 "classMR_1_1RelaxParams.html":[9,3,0,0,0,1648],
@@ -247,7 +249,5 @@ var NAVTREEINDEX137 =
 "classMR_1_1SearchPathSettings.html#a8105174dd5ccb5ac8f73ad7044d563ae":[9,3,0,0,0,1665,3],
 "classMR_1_1SearchPathSettings.html#a913a5b8c0919cf2f8841a4b360bb7aa7":[9,3,0,0,0,1665,0],
 "classMR_1_1SearchPathSettings.html#adda00ebd151e8f583bf850022059f4fe":[9,3,0,0,0,1665,6],
-"classMR_1_1SearchPathSettings.html#aef0b88a99e08a957d731115d80de1944":[9,3,0,0,0,1665,4],
-"classMR_1_1SegmPointd.html":[9,3,0,0,0,1667],
-"classMR_1_1SegmPointd.html#a0868b07ca7630846a450ed17fb40c65a":[9,3,0,0,0,1667,5]
+"classMR_1_1SearchPathSettings.html#aef0b88a99e08a957d731115d80de1944":[9,3,0,0,0,1665,4]
 };

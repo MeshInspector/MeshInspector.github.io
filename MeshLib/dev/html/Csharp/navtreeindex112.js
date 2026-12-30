@@ -1,5 +1,7 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1FindOutliersParams.html":[9,3,0,0,0,1254],
+"classMR_1_1FindOutliersParams.html#a0a63ee3aba2a9eb01995a74cf11f7879":[9,3,0,0,0,1254,6],
 "classMR_1_1FindOutliersParams.html#a26da76238da983db6540f7eb1bdc678f":[9,3,0,0,0,1254,1],
 "classMR_1_1FindOutliersParams.html#a84eaed57a6b327e3e13f4f89151271cb":[9,3,0,0,0,1254,4],
 "classMR_1_1FindOutliersParams.html#a8e9974176d7f400b34e863ba309cf1b4":[9,3,0,0,0,1254,0],
@@ -247,7 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1FlowAggregator.html#a2ae07f646031807d5bd4243d5d73afa0":[9,3,0,0,0,1267,1],
 "classMR_1_1FlowAggregator.html#a41a72ee7e1643869d6a1fec765310250":[9,3,0,0,0,1267,2],
 "classMR_1_1FlowAggregator.html#adfae61e01263aed18ad1d37cd41a7063":[9,3,0,0,0,1267,0],
-"classMR_1_1FlowAggregator.html#af317ee9b72138c83abfade38f8b93b10":[9,3,0,0,0,1267,3],
-"classMR_1_1FlowOrigin.html":[9,3,0,0,0,1268],
-"classMR_1_1FlowOrigin.html#a15fa5600549d1f24c4149b379cae905e":[9,3,0,0,0,1268,5]
+"classMR_1_1FlowAggregator.html#af317ee9b72138c83abfade38f8b93b10":[9,3,0,0,0,1267,3]
 };

@@ -1,5 +1,9 @@
 var NAVTREEINDEX260 =
 {
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a231e941446c953a91a3c5b615a6cd232":[9,6,0,0,0,1456,3],
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a231e941446c953a91a3c5b615a6cd232":[9,6,1,0,0,1456,3],
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a256eadd696ccee5fcd9001545081ced5":[9,6,0,0,0,1456,10],
+"classmeshlib_1_1std__vector__MR__WeightedVertex.html#a256eadd696ccee5fcd9001545081ced5":[9,6,1,0,0,1456,10],
 "classmeshlib_1_1std__vector__MR__WeightedVertex.html#a3a08418fce965f3df04b4c2ae75d6b67":[9,6,0,0,0,1456,18],
 "classmeshlib_1_1std__vector__MR__WeightedVertex.html#a3a08418fce965f3df04b4c2ae75d6b67":[9,6,1,0,0,1456,18],
 "classmeshlib_1_1std__vector__MR__WeightedVertex.html#a3f2d9d0f7fa67d1248adec369b06cc92":[9,6,0,0,0,1456,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX260 =
 "classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html":[9,6,0,0,0,1317],
 "classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html":[9,6,1,0,0,1317],
 "classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a05e1ea0786c0c2799d162f0dd54ec9aa":[9,6,0,0,0,1317,7],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a05e1ea0786c0c2799d162f0dd54ec9aa":[9,6,1,0,0,1317,7],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a1327d7ba3c9bef5bc229e5fc1b33c370":[9,6,0,0,0,1317,14],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a1327d7ba3c9bef5bc229e5fc1b33c370":[9,6,1,0,0,1317,14],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a1aafdaa83420814b115f8f38c9b6b8e6":[9,6,0,0,0,1317,6],
-"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a1aafdaa83420814b115f8f38c9b6b8e6":[9,6,1,0,0,1317,6]
+"classmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#a05e1ea0786c0c2799d162f0dd54ec9aa":[9,6,1,0,0,1317,7]
 };

@@ -1,6 +1,7 @@
 var structMR_1_1UniteManyMeshesParams =
 [
     [ "fixDegenerations", "group__GeneralGroup.html#ga28505f79efacbde9b70d5d98148c26e4", null ],
+    [ "fixTinyDegeneracies", "group__GeneralGroup.html#ga9e8d33d227fe9528c48445ef7844593d", null ],
     [ "forceCut", "group__GeneralGroup.html#gac647b8fce386278e1b3407f1b5f314e5", null ],
     [ "maxAllowedError", "group__GeneralGroup.html#ga87d0c6c71297df5ccba6efb599d35f57", null ],
     [ "mergeOnFail", "group__GeneralGroup.html#ga37fc9fd84323ac5579854222ba3453c8", null ],

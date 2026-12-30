@@ -2,6 +2,7 @@ var classmrmeshpy_1_1ConstUniteManyMeshesParams =
 [
     [ "__init__", "classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a7396cb59c9ff3334c4768a07ac64ed28", null ],
     [ "fixDegenerations", "classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a184c09a7c4acc3ca64e34f3a6bfba492", null ],
+    [ "fixTinyDegeneracies", "classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a107f4a6beee4ed91f7c26c6c5cb67398", null ],
     [ "forceCut", "classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a9be13b92559f1fc4f1a81b3bf9f3df59", null ],
     [ "maxAllowedError", "classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a58df15052f12d847f466ea047f8fbb6a", null ],
     [ "mergeOnFail", "classmrmeshpy_1_1ConstUniteManyMeshesParams.html#a1f8f88334f75aac3e165d241178fa5c0", null ],

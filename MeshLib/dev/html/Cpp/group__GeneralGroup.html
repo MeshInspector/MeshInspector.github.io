@@ -14408,6 +14408,7 @@ Variables</h2></td></tr>
 <tr class="memitem:gad905aa665d2879e62cb41d03eb580eab" id="r_gad905aa665d2879e62cb41d03eb580eab"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gad905aa665d2879e62cb41d03eb580eab">MR::UniteManyMeshesParams::useRandomShifts</a> { false }</td></tr>
 <tr class="memdesc:gad905aa665d2879e62cb41d03eb580eab"><td class="mdescLeft">&#160;</td><td class="mdescRight">Apply random shift to each mesh, to prevent degenerations on coincident surfaces.  <br /></td></tr>
 <tr class="memitem:ga28505f79efacbde9b70d5d98148c26e4" id="r_ga28505f79efacbde9b70d5d98148c26e4"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga28505f79efacbde9b70d5d98148c26e4">MR::UniteManyMeshesParams::fixDegenerations</a> { false }</td></tr>
+<tr class="memitem:ga9e8d33d227fe9528c48445ef7844593d" id="r_ga9e8d33d227fe9528c48445ef7844593d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9e8d33d227fe9528c48445ef7844593d">MR::UniteManyMeshesParams::fixTinyDegeneracies</a> { true }</td></tr>
 <tr class="memitem:ga87d0c6c71297df5ccba6efb599d35f57" id="r_ga87d0c6c71297df5ccba6efb599d35f57"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga87d0c6c71297df5ccba6efb599d35f57">MR::UniteManyMeshesParams::maxAllowedError</a> { 1e-5f }</td></tr>
 <tr class="memitem:ga3a9dfe0c8c99c3913373200d1cb1ddfc" id="r_ga3a9dfe0c8c99c3913373200d1cb1ddfc"><td class="memItemLeft" align="right" valign="top">unsigned int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3a9dfe0c8c99c3913373200d1cb1ddfc">MR::UniteManyMeshesParams::randomShiftsSeed</a> { 0 }</td></tr>
 <tr class="memdesc:ga3a9dfe0c8c99c3913373200d1cb1ddfc"><td class="mdescLeft">&#160;</td><td class="mdescRight">Seed that is used for random shifts.  <br /></td></tr>
@@ -229716,6 +229717,21 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p>Additional parameter for <a class="el" href="#gga2f8db848fea33b9619ade1fc1ac08677a9dc639d68610e7c72efff69db6d60b18" title="rigid body transformation with rotation except argument axis (5 degrees of freedom)">ICPMode::OrthogonalAxis</a> and <a class="el" href="#gga2f8db848fea33b9619ade1fc1ac08677aeaff0b601f0c9235c1d2d08500449fae" title="rigid body transformation with rotation around given axis only (4 degrees of freedom)">ICPMode::FixedAxis</a> transformation groups. </p>
+
+</div>
+</div>
+<a id="ga9e8d33d227fe9528c48445ef7844593d" name="ga9e8d33d227fe9528c48445ef7844593d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga9e8d33d227fe9528c48445ef7844593d">&#9670;&#160;</a></span>fixTinyDegeneracies</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::UniteManyMeshesParams::fixTinyDegeneracies { true }</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Eliminate the degeneracies with the size of only a few last digits of float coordinates after each boolean step, see <a class="el" href="structMR_1_1BooleanParameters.html#a9ad428cbba0c1ea7de56f6d2949e467d">BooleanParameters::fixTinyDegeneracies</a>; it does not depend on maxAllowedError and moves no remaining vertices </p>
 
 </div>
 </div>

@@ -35,7 +35,7 @@ var searchData=
   ['fixdegenerations_32',['fixDegenerations',['../classUniteManyMeshesParams.html#a59a904769f088cfd2d620ed7df2b1eb7',1,'UniteManyMeshesParams']]],
   ['fixed_33',['fixed',['../classFeatures_1_1AlignPair.html#a586a611271e730baa70cfcf230415825',1,'Features::AlignPair']]],
   ['fixedrotationaxis_34',['fixedRotationAxis',['../classICPProperties.html#a04a5c71034cfed8337889fb3397c03d3',1,'ICPProperties']]],
-  ['fixtinydegeneracies_35',['fixTinyDegeneracies',['../classBooleanParameters.html#a19c0ddb1ec6f6376c1adff28f0c33f23',1,'BooleanParameters']]],
+  ['fixtinydegeneracies_35',['fixTinyDegeneracies',['../classBooleanParameters.html#a19c0ddb1ec6f6376c1adff28f0c33f23',1,'BooleanParameters::fixTinyDegeneracies'],['../classUniteManyMeshesParams.html#ae77ca1242e7924e0ec0edd44580d5282',1,'UniteManyMeshesParams::fixTinyDegeneracies']]],
   ['flaggedtri_36',['flaggedTri',['../classVarEdgeTri.html#a3e5eff6aa255043c0a5b382c2dacd8a2',1,'VarEdgeTri']]],
   ['flattool_37',['flatTool',['../classConstantCuspParams.html#af6ce291f355b7fda52a6c9dd75958fe9',1,'ConstantCuspParams::flatTool'],['../classToolPathParams.html#aa78b1c301fd152dd2e2664b9c02fdd6c',1,'ToolPathParams::flatTool']]],
   ['flip_38',['flip',['../classFeatures_1_1AlignParams.html#abbf740f338f54abc1876df4560d6b4a8',1,'Features::AlignParams']]],

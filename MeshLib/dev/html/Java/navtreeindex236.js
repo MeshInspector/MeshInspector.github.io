@@ -1,5 +1,9 @@
 var NAVTREEINDEX236 =
 {
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f4196d7f198761e9b2d375d8b837149e0.html#af3c96ae53219a9ccda9fdc2e8a941aca":[9,6,0,0,0,1333,22],
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f4196d7f198761e9b2d375d8b837149e0.html#af3c96ae53219a9ccda9fdc2e8a941aca":[9,6,1,0,0,1333,22],
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f4196d7f198761e9b2d375d8b837149e0.html#af78d85b3bad3629a345ee8ce0a5a3f47":[9,6,0,0,0,1333,16],
+"classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f4196d7f198761e9b2d375d8b837149e0.html#af78d85b3bad3629a345ee8ce0a5a3f47":[9,6,1,0,0,1333,16],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html":[9,6,0,0,0,1334],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html":[9,6,1,0,0,1334],
 "classmeshlib_1_1std__vector__MR__BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3fad5ee72485df617cbe68428c6338d804.html#a0444b75a0bf337d469f42bb520570417":[9,6,0,0,0,1334,19],
@@ -245,9 +249,5 @@ var NAVTREEINDEX236 =
 "classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#ac984d55188a5515a5a97bb4577f4f9a4":[9,6,0,0,0,1338,5],
 "classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#ac984d55188a5515a5a97bb4577f4f9a4":[9,6,1,0,0,1338,5],
 "classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#acf7bf692db61d9ca5e316e1a25ba9b90":[9,6,0,0,0,1338,1],
-"classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#acf7bf692db61d9ca5e316e1a25ba9b90":[9,6,1,0,0,1338,1],
-"classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#ada62baf3bc754f7e91be0575d82b0461":[9,6,0,0,0,1338,21],
-"classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#ada62baf3bc754f7e91be0575d82b0461":[9,6,1,0,0,1338,21],
-"classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#af35ed5f07932d180a7b9c54e5f296eb4":[9,6,0,0,0,1338,16],
-"classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#af35ed5f07932d180a7b9c54e5f296eb4":[9,6,1,0,0,1338,16]
+"classmeshlib_1_1std__vector__MR__Color__MR__Allocator__MR__Color.html#acf7bf692db61d9ca5e316e1a25ba9b90":[9,6,1,0,0,1338,1]
 };

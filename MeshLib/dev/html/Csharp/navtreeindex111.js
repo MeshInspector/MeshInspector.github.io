@@ -1,5 +1,7 @@
 var NAVTREEINDEX111 =
 {
+"classMR_1_1Features_1_1Traits_1_1Const__Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesConeSegment.html#ac129155bb1aca3f1d4c5a2f72f0c1e30":[9,3,0,0,0,1244,9,8,1],
+"classMR_1_1Features_1_1Traits_1_1Const__Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesConeSegment.html#af6a64756446a470814bc6245a8d4ad89":[9,3,0,0,0,1244,9,8,3],
 "classMR_1_1Features_1_1Traits_1_1Const__Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesPlane.html":[9,3,0,0,0,1244,9,9],
 "classMR_1_1Features_1_1Traits_1_1Const__Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesPlane.html#a17798037592d9c5d77702b7c3014524a":[9,3,0,0,0,1244,9,9,3],
 "classMR_1_1Features_1_1Traits_1_1Const__Binary__MRFeaturesPrimitivesPlane__MRFeaturesPrimitivesPlane.html#a21e10db2a0c0e0a67dae4b03763a7dfa":[9,3,0,0,0,1244,9,9,5],
@@ -247,7 +249,5 @@ var NAVTREEINDEX111 =
 "classMR_1_1FindInnerShellSettings.html#a91aa049ee710841d7404984e2a55a72d":[9,3,0,0,0,1253,8],
 "classMR_1_1FindInnerShellSettings.html#aa254671229619255334480365985d604":[9,3,0,0,0,1253,5],
 "classMR_1_1FindInnerShellSettings.html#aafb04edc1a56f609d663c5fbac54dfce":[9,3,0,0,0,1253,0],
-"classMR_1_1FindInnerShellSettings.html#abe4a0691ca6a9530ffad0b6fe1ebc761":[9,3,0,0,0,1253,7],
-"classMR_1_1FindOutliersParams.html":[9,3,0,0,0,1254],
-"classMR_1_1FindOutliersParams.html#a0a63ee3aba2a9eb01995a74cf11f7879":[9,3,0,0,0,1254,6]
+"classMR_1_1FindInnerShellSettings.html#abe4a0691ca6a9530ffad0b6fe1ebc761":[9,3,0,0,0,1253,7]
 };

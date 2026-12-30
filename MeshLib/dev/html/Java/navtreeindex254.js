@@ -1,5 +1,9 @@
 var NAVTREEINDEX254 =
 {
+"classmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a1dbf93e90bb9aa875f51f172b999d954":[9,6,0,0,0,1426,1],
+"classmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a1dbf93e90bb9aa875f51f172b999d954":[9,6,1,0,0,1426,1],
+"classmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a2ee3d9fb272419b36eb0df8e3f865169":[9,6,0,0,0,1426,22],
+"classmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a2ee3d9fb272419b36eb0df8e3f865169":[9,6,1,0,0,1426,22],
 "classmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a32fe7ecc5181e7d53d53be490b6539b9":[9,6,0,0,0,1426,5],
 "classmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a32fe7ecc5181e7d53d53be490b6539b9":[9,6,1,0,0,1426,5],
 "classmeshlib_1_1std__vector__MR__UndirectedEdgeBitSet.html#a3f800b97aef2e350d05d8eed9283be7f":[9,6,0,0,0,1426,0],
@@ -245,9 +249,5 @@ var NAVTREEINDEX254 =
 "classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a0de41773f3c276b57572843464c2dd48":[9,6,0,0,0,1431,16],
 "classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a0de41773f3c276b57572843464c2dd48":[9,6,1,0,0,1431,16],
 "classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a1573dfd4b8eaaec69bbea14bf52a9288":[9,6,0,0,0,1431,17],
-"classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a1573dfd4b8eaaec69bbea14bf52a9288":[9,6,1,0,0,1431,17],
-"classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a18b1409a5e574632c79cb6e6fd1bae8f":[9,6,0,0,0,1431,11],
-"classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a18b1409a5e574632c79cb6e6fd1bae8f":[9,6,1,0,0,1431,11],
-"classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a2ec68ac65bb27e349b6111d1ff917a0a":[9,6,0,0,0,1431,5],
-"classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a2ec68ac65bb27e349b6111d1ff917a0a":[9,6,1,0,0,1431,5]
+"classmeshlib_1_1std__vector__MR__VarEdgeTri__MR__Allocator__MR__VarEdgeTri.html#a1573dfd4b8eaaec69bbea14bf52a9288":[9,6,1,0,0,1431,17]
 };

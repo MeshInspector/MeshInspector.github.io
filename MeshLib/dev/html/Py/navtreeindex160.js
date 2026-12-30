@@ -1,5 +1,7 @@
 var NAVTREEINDEX160 =
 {
+"classmrmeshpy_1_1ObjTreeTraits.html#ae569332ee7912ac191191f9c0ce5880f":[9,1,1,0,2,1937,1],
+"classmrmeshpy_1_1ObjVertId.html":[9,1,0,0,2,1938],
 "classmrmeshpy_1_1ObjVertId.html":[9,1,1,0,2,1938],
 "classmrmeshpy_1_1ObjVertId.html#a01e6e41f7cc180bae74aa0af4bd0ce1b":[9,1,0,0,2,1938,3],
 "classmrmeshpy_1_1ObjVertId.html#a01e6e41f7cc180bae74aa0af4bd0ce1b":[9,1,1,0,2,1938,3],
@@ -247,7 +249,5 @@ var NAVTREEINDEX160 =
 "classmrmeshpy_1_1ObjectLines.html#a3dcb3d9509339db6de959ef4369c1f4c":[9,1,1,0,2,1915,2],
 "classmrmeshpy_1_1ObjectLines.html#a798331c127c5198f2ff81ba21a088610":[9,1,0,0,2,1915,1],
 "classmrmeshpy_1_1ObjectLines.html#a798331c127c5198f2ff81ba21a088610":[9,1,1,0,2,1915,1],
-"classmrmeshpy_1_1ObjectLines.html#ac11b330f581bbbca249538ea3c7a9625":[9,1,0,0,2,1915,3],
-"classmrmeshpy_1_1ObjectLines.html#ac11b330f581bbbca249538ea3c7a9625":[9,1,1,0,2,1915,3],
-"classmrmeshpy_1_1ObjectLinesHolder.html":[9,1,0,0,2,1916]
+"classmrmeshpy_1_1ObjectLines.html#ac11b330f581bbbca249538ea3c7a9625":[9,1,0,0,2,1915,3]
 };

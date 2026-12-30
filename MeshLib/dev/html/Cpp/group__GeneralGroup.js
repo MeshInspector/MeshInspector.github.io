@@ -5327,6 +5327,7 @@ var group__GeneralGroup =
     ] ],
     [ "MR::UniteManyMeshesParams", "structMR_1_1UniteManyMeshesParams.html", [
       [ "fixDegenerations", "group__GeneralGroup.html#ga28505f79efacbde9b70d5d98148c26e4", null ],
+      [ "fixTinyDegeneracies", "group__GeneralGroup.html#ga9e8d33d227fe9528c48445ef7844593d", null ],
       [ "forceCut", "group__GeneralGroup.html#gac647b8fce386278e1b3407f1b5f314e5", null ],
       [ "maxAllowedError", "group__GeneralGroup.html#ga87d0c6c71297df5ccba6efb599d35f57", null ],
       [ "mergeOnFail", "group__GeneralGroup.html#ga37fc9fd84323ac5579854222ba3453c8", null ],
@@ -18600,6 +18601,7 @@ var group__GeneralGroup =
     [ "MR::UniteManyMeshesParams::fixDegenerations", "group__GeneralGroup.html#ga28505f79efacbde9b70d5d98148c26e4", null ],
     [ "MR::Features::AlignPair::fixed", "group__GeneralGroup.html#gaf52393b26b9b3a6a4c8426851ba70739", null ],
     [ "MR::ICPProperties::fixedRotationAxis", "group__GeneralGroup.html#ga1fe34b378f38697c828575c8204e7b57", null ],
+    [ "MR::UniteManyMeshesParams::fixTinyDegeneracies", "group__GeneralGroup.html#ga9e8d33d227fe9528c48445ef7844593d", null ],
     [ "MR::UI::ButtonCustomizationParams::flags", "group__GeneralGroup.html#ga4f1e3048ba6230a8535ee31a43944921", null ],
     [ "MR::ObjectMeshHolder::flatShading_", "group__GeneralGroup.html#ga24fe3e12e40596c73eb4986aa7e32b75", null ],
     [ "MR::ToolPathParams::flatTool", "group__GeneralGroup.html#gadacfd8b713ae1664619abcff9d04fead", null ],

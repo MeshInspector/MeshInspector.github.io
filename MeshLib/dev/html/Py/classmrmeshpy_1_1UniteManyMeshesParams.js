@@ -2,10 +2,12 @@ var classmrmeshpy_1_1UniteManyMeshesParams =
 [
     [ "__init__", "classmrmeshpy_1_1UniteManyMeshesParams.html#a6b75470354ab2c84f4fd8ad042102fc4", null ],
     [ "__init__", "classmrmeshpy_1_1UniteManyMeshesParams.html#aa2facae667f11eed1f18e638979c43f4", null ],
-    [ "__init__", "classmrmeshpy_1_1UniteManyMeshesParams.html#ad050511d4cf4742b1fdd8cf0fdf99884", null ],
+    [ "__init__", "classmrmeshpy_1_1UniteManyMeshesParams.html#aa0b78b2d29997510649f2e916cce88f2", null ],
     [ "assign", "classmrmeshpy_1_1UniteManyMeshesParams.html#ac654c888b83ba42a100a220cee1a8693", null ],
     [ "fixDegenerations", "classmrmeshpy_1_1UniteManyMeshesParams.html#a79549c3ed005154678ddb4f5fb641021", null ],
     [ "fixDegenerations", "classmrmeshpy_1_1UniteManyMeshesParams.html#a4c003f09bb8ae1b7d1c25b6b67cc49e0", null ],
+    [ "fixTinyDegeneracies", "classmrmeshpy_1_1UniteManyMeshesParams.html#aad722807635cf9c8ffce2a36bc3cbd1e", null ],
+    [ "fixTinyDegeneracies", "classmrmeshpy_1_1UniteManyMeshesParams.html#a9e6f49ca01de42c59e5b35c4e6d1c333", null ],
     [ "forceCut", "classmrmeshpy_1_1UniteManyMeshesParams.html#a79935178bf60d88edc14922c0be39bc8", null ],
     [ "forceCut", "classmrmeshpy_1_1UniteManyMeshesParams.html#ad91345e9442b4ac82a64c0d1e3ad23ee", null ],
     [ "maxAllowedError", "classmrmeshpy_1_1UniteManyMeshesParams.html#a867eb68bbfd79c37bd2c7a335b01dcf3", null ],

@@ -1,5 +1,11 @@
 var NAVTREEINDEX176 =
 {
+"structmeshlib_1_1WindingNumberInBall.html#abbabea17201edffc7387c99b779edfe5":[9,5,0,0,0,1722,6],
+"structmeshlib_1_1WindingNumberInBall.html#abbabea17201edffc7387c99b779edfe5":[9,5,1,0,0,1709,6],
+"structmeshlib_1_1WindingNumberInBall.html#abe5da56dcc739e15d03f7cbf65833a3c":[9,5,0,0,0,1722,9],
+"structmeshlib_1_1WindingNumberInBall.html#abe5da56dcc739e15d03f7cbf65833a3c":[9,5,1,0,0,1709,9],
+"structmeshlib_1_1WindingNumberInBall.html#ac722a59cb8bfae66564a688d7c77c5b4":[9,5,0,0,0,1722,0],
+"structmeshlib_1_1WindingNumberInBall.html#ac722a59cb8bfae66564a688d7c77c5b4":[9,5,1,0,0,1709,0],
 "structmeshlib_1_1WindingNumberInBall.html#ae36ec4c0933f5c1a393496084749e220":[9,5,0,0,0,1722,5],
 "structmeshlib_1_1WindingNumberInBall.html#ae36ec4c0933f5c1a393496084749e220":[9,5,1,0,0,1709,5],
 "structmeshlib_1_1WindingNumberInBall.html#afb2568d465f05ff55fecbc3087d88b21":[9,5,0,0,0,1722,8],
@@ -243,11 +249,5 @@ var NAVTREEINDEX176 =
 "structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a87af67c58dad2c2d4dcc230b4293a8b3":[9,5,0,0,0,318,6],
 "structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a87af67c58dad2c2d4dcc230b4293a8b3":[9,5,1,0,0,305,6],
 "structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a96f4ebe451f2dc68088fce32a8a99fd5":[9,5,0,0,0,318,3],
-"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a96f4ebe451f2dc68088fce32a8a99fd5":[9,5,1,0,0,305,3],
-"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a9b0d6654637d24815deea88f4be15acb":[9,5,0,0,0,318,2],
-"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a9b0d6654637d24815deea88f4be15acb":[9,5,1,0,0,305,2],
-"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#af2eab69eafeb78bf27df51cdb3c455fd":[9,5,0,0,0,318,0],
-"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#af2eab69eafeb78bf27df51cdb3c455fd":[9,5,1,0,0,305,0],
-"structmeshlib_1_1expected__MR__BooleanResultPoints__std__string.html":[9,5,0,0,0,319],
-"structmeshlib_1_1expected__MR__BooleanResultPoints__std__string.html":[9,5,1,0,0,306]
+"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a96f4ebe451f2dc68088fce32a8a99fd5":[9,5,1,0,0,305,3]
 };

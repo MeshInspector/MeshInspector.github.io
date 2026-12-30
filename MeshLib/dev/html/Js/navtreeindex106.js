@@ -1,5 +1,6 @@
 var NAVTREEINDEX106 =
 {
+"classstd__array__MR__PreciseVertCoords2__4.html#afe6258cb859e4282c637ec327ac98ecc":[9,4,1,0,845,7],
 "classstd__array__MR__PreciseVertCoords2__6.html":[9,4,1,0,846],
 "classstd__array__MR__PreciseVertCoords2__6.html#a19f6458bd26d3f7e555af7cbf5d6b828":[9,4,1,0,846,3],
 "classstd__array__MR__PreciseVertCoords2__6.html#a2233ae85d6bea17d5c7b9ffabd906b01":[9,4,1,0,846,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX106 =
 "classstd__function__MR__Vector3f__from__const__MR__Vector3f__ref.html#a3947dd6526c4e2ea9b0d2f609151ef9b":[9,4,1,0,910,0],
 "classstd__function__MR__Vector3f__from__const__MR__Vector3f__ref.html#a647650831e2d7ce38cf3e39336547417":[9,4,1,0,910,5],
 "classstd__function__MR__Vector3f__from__const__MR__Vector3f__ref.html#abc68cc54fc678001dd4bd5bed229a916":[9,4,1,0,910,1],
-"classstd__function__MR__Vector3f__from__const__MR__Vector3f__ref.html#abdd3ade05273bbe9bf50acfd54414cd3":[9,4,1,0,910,2],
-"classstd__function__MR__Vector3f__from__const__MR__Vector3f__ref.html#ae046ad91fa6534615589d73e40d1c925":[9,4,1,0,910,6]
+"classstd__function__MR__Vector3f__from__const__MR__Vector3f__ref.html#abdd3ade05273bbe9bf50acfd54414cd3":[9,4,1,0,910,2]
 };

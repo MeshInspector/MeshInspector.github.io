@@ -159,6 +159,9 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a56fe48178c331e65fb685057e8b62e75" id="r_a56fe48178c331e65fb685057e8b62e75"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a56fe48178c331e65fb685057e8b62e75">fix_degenerations</a> () const -&gt; &amp;bool</td></tr>
 <tr class="memitem:a68840f5c19061d5497908fca67ed2cd9" id="r_a68840f5c19061d5497908fca67ed2cd9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a68840f5c19061d5497908fca67ed2cd9">fix_degenerations_mut</a> () -&gt; &amp;mut bool</td></tr>
 <tr class="memitem:a28f9de669a8a97af41a8950944fe76c5" id="r_a28f9de669a8a97af41a8950944fe76c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28f9de669a8a97af41a8950944fe76c5">set_fix_degenerations</a> (value:bool)</td></tr>
+<tr class="memitem:a443eadde6332e4f71bfee5b0108dfb5c" id="r_a443eadde6332e4f71bfee5b0108dfb5c"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a443eadde6332e4f71bfee5b0108dfb5c">fix_tiny_degeneracies</a> () const -&gt; &amp;bool</td></tr>
+<tr class="memitem:a95b0f55f2c5b95dede269484a01786e6" id="r_a95b0f55f2c5b95dede269484a01786e6"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a95b0f55f2c5b95dede269484a01786e6">fix_tiny_degeneracies_mut</a> () -&gt; &amp;mut bool</td></tr>
+<tr class="memitem:a7fd0e9a69fb202b48a304a6d43f5c8cf" id="r_a7fd0e9a69fb202b48a304a6d43f5c8cf"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7fd0e9a69fb202b48a304a6d43f5c8cf">set_fix_tiny_degeneracies</a> (value:bool)</td></tr>
 <tr class="memitem:a57e1e71cdcd58565555cb4aeb340f128" id="r_a57e1e71cdcd58565555cb4aeb340f128"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57e1e71cdcd58565555cb4aeb340f128">max_allowed_error</a> () const -&gt; &amp;f32</td></tr>
 <tr class="memitem:a91d6c5af209eb8ed5e40eec5e8173d50" id="r_a91d6c5af209eb8ed5e40eec5e8173d50"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a91d6c5af209eb8ed5e40eec5e8173d50">max_allowed_error_mut</a> () -&gt; &amp;mut f32</td></tr>
 <tr class="memitem:a226e59937dbca1e76c2043b4af907f29" id="r_a226e59937dbca1e76c2043b4af907f29"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a226e59937dbca1e76c2043b4af907f29">set_max_allowed_error</a> (value:f32)</td></tr>
@@ -187,7 +190,7 @@ Public Member Functions</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-static-methods" class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
 <tr class="memitem:a8ea4a63a07461c45466faa41048ec3ce" id="r_a8ea4a63a07461c45466faa41048ec3ce"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8ea4a63a07461c45466faa41048ec3ce">new</a> () -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1UniteManyMeshesParams.html">meshlib::UniteManyMeshesParams</a> &gt;</td></tr>
-<tr class="memitem:ac40799e601aa4ec6c856839c89104975" id="r_ac40799e601aa4ec6c856839c89104975"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac40799e601aa4ec6c856839c89104975">construct_from</a> (useRandomShifts:bool, fixDegenerations:bool, maxAllowedError:f32, randomShiftsSeed:core::ffi::c_uint, newFaces:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a> &gt;, new2oldFaces:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Vector__MR__ObjFaceId__MR__FaceId.html">meshlib::Vector_MR_ObjFaceId_MR_FaceId</a> &gt;, nestedComponentsMode:meshlib::NestedComponenetsMode, mergeOnFail:bool, forceCut:bool, progressCb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1UniteManyMeshesParams.html">meshlib::UniteManyMeshesParams</a> &gt;</td></tr>
+<tr class="memitem:a7cf1e8369ca5954471475a09cdb0f953" id="r_a7cf1e8369ca5954471475a09cdb0f953"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7cf1e8369ca5954471475a09cdb0f953">construct_from</a> (useRandomShifts:bool, fixDegenerations:bool, fixTinyDegeneracies:bool, maxAllowedError:f32, randomShiftsSeed:core::ffi::c_uint, newFaces:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1FaceBitSet.html">meshlib::FaceBitSet</a> &gt;, new2oldFaces:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1Vector__MR__ObjFaceId__MR__FaceId.html">meshlib::Vector_MR_ObjFaceId_MR_FaceId</a> &gt;, nestedComponentsMode:meshlib::NestedComponenetsMode, mergeOnFail:bool, forceCut:bool, progressCb:&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1UniteManyMeshesParams.html">meshlib::UniteManyMeshesParams</a> &gt;</td></tr>
 <tr class="memitem:adfa62349a7ac11487767cb2e3c719ffa" id="r_adfa62349a7ac11487767cb2e3c719ffa"><td class="memItemLeft" align="right" valign="top">static auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#adfa62349a7ac11487767cb2e3c719ffa">construct_from_another</a> (_other:&amp;<a class="el" href="structmeshlib_1_1UniteManyMeshesParams.html">meshlib::UniteManyMeshesParams</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1UniteManyMeshesParams.html">meshlib::UniteManyMeshesParams</a> &gt;</td></tr>
 <tr class="inherit_header pub_static_methods_structmeshlib_1_1CppClass"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pub_static_methods_structmeshlib_1_1CppClass')"><span class="dynarrow"><span class="arrowhead closed"></span></span>Static Public Member Functions inherited from <a class="el" href="structmeshlib_1_1CppClass.html">meshlib::CppClass</a></td></tr>
 <tr class="memitem:a11dc1e7c254dc595480cb0454755385e inherit pub_static_methods_structmeshlib_1_1CppClass" id="r_a11dc1e7c254dc595480cb0454755385e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structmeshlib_1_1CppClass.html#a11dc1e7c254dc595480cb0454755385e">destroy</a> (ptr:*mut Self)</td></tr>
@@ -217,8 +220,8 @@ Static Public Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ac40799e601aa4ec6c856839c89104975" name="ac40799e601aa4ec6c856839c89104975"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac40799e601aa4ec6c856839c89104975">&#9670;&#160;</a></span>construct_from()</h2>
+<a id="a7cf1e8369ca5954471475a09cdb0f953" name="a7cf1e8369ca5954471475a09cdb0f953"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7cf1e8369ca5954471475a09cdb0f953">&#9670;&#160;</a></span>construct_from()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -235,6 +238,11 @@ Static Public Member Functions</h2></td></tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">fixDegenerations:bool</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">fixTinyDegeneracies:bool</td>          <td class="paramname"><span class="paramname"><em></em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -350,6 +358,44 @@ Static Public Member Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>Try fix degenerations after each boolean step, to prevent boolean failure due to high amount of degenerated faces useful on meshes with many coincident surfaces (useRandomShifts used for same issue) Returns a mutable pointer to a member variable of class <span class="tt">MR::UniteManyMeshesParams</span> named <span class="tt">fixDegenerations</span>.</p>
 <p>Calls <span class="tt">MR_UniteManyMeshesParams_GetMutable_fixDegenerations()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a443eadde6332e4f71bfee5b0108dfb5c" name="a443eadde6332e4f71bfee5b0108dfb5c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a443eadde6332e4f71bfee5b0108dfb5c">&#9670;&#160;</a></span>fix_tiny_degeneracies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::UniteManyMeshesParams::fix_tiny_degeneracies </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> const -&gt;  &amp;bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Eliminate the degeneracies with the size of only a few last digits of float coordinates after each boolean step, see BooleanParameters::fixTinyDegeneracies; it does not depend on maxAllowedError and moves no remaining vertices Returns a pointer to a member variable of class <span class="tt">MR::UniteManyMeshesParams</span> named <span class="tt">fixTinyDegeneracies</span>.</p>
+<p>Calls <span class="tt">MR_UniteManyMeshesParams_Get_fixTinyDegeneracies()</span>. The reference to this object might be preserved as the return value. </p>
+
+</div>
+</div>
+<a id="a95b0f55f2c5b95dede269484a01786e6" name="a95b0f55f2c5b95dede269484a01786e6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a95b0f55f2c5b95dede269484a01786e6">&#9670;&#160;</a></span>fix_tiny_degeneracies_mut()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::UniteManyMeshesParams::fix_tiny_degeneracies_mut </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  &amp;mut bool</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Eliminate the degeneracies with the size of only a few last digits of float coordinates after each boolean step, see BooleanParameters::fixTinyDegeneracies; it does not depend on maxAllowedError and moves no remaining vertices Returns a mutable pointer to a member variable of class <span class="tt">MR::UniteManyMeshesParams</span> named <span class="tt">fixTinyDegeneracies</span>.</p>
+<p>Calls <span class="tt">MR_UniteManyMeshesParams_GetMutable_fixTinyDegeneracies()</span>. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -704,6 +750,25 @@ not recommended in most cases Returns a mutable pointer to a member variable of 
 </div><div class="memdoc">
 <p>Try fix degenerations after each boolean step, to prevent boolean failure due to high amount of degenerated faces useful on meshes with many coincident surfaces (useRandomShifts used for same issue) Modifies a member variable of class <span class="tt">MR::UniteManyMeshesParams</span> named <span class="tt">fixDegenerations</span>.</p>
 <p>Calls <span class="tt">MR_UniteManyMeshesParams_Set_fixDegenerations()</span>. </p>
+
+</div>
+</div>
+<a id="a7fd0e9a69fb202b48a304a6d43f5c8cf" name="a7fd0e9a69fb202b48a304a6d43f5c8cf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7fd0e9a69fb202b48a304a6d43f5c8cf">&#9670;&#160;</a></span>set_fix_tiny_degeneracies()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void meshlib::UniteManyMeshesParams::set_fix_tiny_degeneracies </td>
+          <td>(</td>
+          <td class="paramtype">value:bool</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Eliminate the degeneracies with the size of only a few last digits of float coordinates after each boolean step, see BooleanParameters::fixTinyDegeneracies; it does not depend on maxAllowedError and moves no remaining vertices Modifies a member variable of class <span class="tt">MR::UniteManyMeshesParams</span> named <span class="tt">fixTinyDegeneracies</span>.</p>
+<p>Calls <span class="tt">MR_UniteManyMeshesParams_Set_fixTinyDegeneracies()</span>. </p>
 
 </div>
 </div>

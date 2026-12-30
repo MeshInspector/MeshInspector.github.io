@@ -1,5 +1,7 @@
 var NAVTREEINDEX106 =
 {
+"classMR_1_1DistanceMapLoad.html#a4332ee3da23fc2a0131acb34496d9b4a":[9,3,0,0,0,1185,0],
+"classMR_1_1DistanceMapLoad.html#ab8f7534506e4b5989d5ae1a76738abba":[9,3,0,0,0,1185,2],
 "classMR_1_1DistanceMapLoad.html#aead3d31ae57eff03c26fbd715a4f3e15":[9,3,0,0,0,1185,1],
 "classMR_1_1DistanceMapLoadSettings.html":[9,3,0,0,0,1186],
 "classMR_1_1DistanceMapLoadSettings.html#a02dda1fdf844fadaea0ea737a3ea97b0":[9,3,0,0,0,1186,2],
@@ -247,7 +249,5 @@ var NAVTREEINDEX106 =
 "classMR_1_1EdgeBitSet.html#ae14c61d8f26cb6bea2c08bd16358d5c0":[9,3,0,0,0,1198,2],
 "classMR_1_1EdgeBitSet.html#ae1663104842fc393fe0b0db9b338b77c":[9,3,0,0,0,1198,11],
 "classMR_1_1EdgeBitSet.html#ae4a8ee5118e1277d0f0586ed414d32fc":[9,3,0,0,0,1198,33],
-"classMR_1_1EdgeBitSet.html#ae6e86fc3193bb5daf6e73ffac23cfe60":[9,3,0,0,0,1198,19],
-"classMR_1_1EdgeBitSet.html#af3b59eaeb2bc5ed2f617cb966d98e7e7":[9,3,0,0,0,1198,21],
-"classMR_1_1EdgeColors.html":[9,3,0,0,0,1200]
+"classMR_1_1EdgeBitSet.html#ae6e86fc3193bb5daf6e73ffac23cfe60":[9,3,0,0,0,1198,19]
 };

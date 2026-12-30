@@ -1,5 +1,6 @@
 var NAVTREEINDEX111 =
 {
+"classstd__pair__MR__DistanceMap__MR__DistanceMap.html#ab6f20038f5cab52e8d742572e96cb311":[9,4,1,0,1021,4],
 "classstd__pair__MR__DistanceMap__MR__DistanceMap.html#aecfa4068d1473cb0e7842b7462792cfb":[9,4,1,0,1021,3],
 "classstd__pair__MR__DistanceMap__MR__DistanceMap.html#af167a7ee6efde58b7df1f7a9f7d02901":[9,4,1,0,1021,5],
 "classstd__pair__MR__EdgeId__MR__EdgeId.html":[9,4,1,0,1022],
@@ -248,6 +249,5 @@ var NAVTREEINDEX111 =
 "classstd__pair__const__MR__UndirectedEdgeId__int.html#ae0b088d7ebc295487ccd910d5985efa0":[9,4,1,0,1006,5],
 "classstd__pair__const__MR__VertId__MR__FlowAggregator__Flows.html":[9,4,1,0,1010],
 "classstd__pair__const__MR__VertId__MR__FlowAggregator__Flows.html#a124f1cfb6241eea2460e90037d802c9e":[9,4,1,0,1010,1],
-"classstd__pair__const__MR__VertId__MR__FlowAggregator__Flows.html#a4cb10aaa4b0be9b137800260736d2a40":[9,4,1,0,1010,2],
-"classstd__pair__const__MR__VertId__MR__FlowAggregator__Flows.html#ac1fc798c07bc429921bccc88976c3fac":[9,4,1,0,1010,5]
+"classstd__pair__const__MR__VertId__MR__FlowAggregator__Flows.html#a4cb10aaa4b0be9b137800260736d2a40":[9,4,1,0,1010,2]
 };

@@ -1,5 +1,7 @@
 var NAVTREEINDEX163 =
 {
+"classmrmeshpy_1_1OffsetContoursParams_1_1EndType.html#a8de5747f4d67c2913e52efae5b0ed2e8":[9,1,1,0,2,1941,1,0],
+"classmrmeshpy_1_1OffsetContoursParams_1_1Type.html":[9,1,0,0,2,1941,2],
 "classmrmeshpy_1_1OffsetContoursParams_1_1Type.html":[9,1,1,0,2,1941,2],
 "classmrmeshpy_1_1OffsetContoursParams_1_1Type.html#a15471d15540ad4cabc332a12b67b4b02":[9,1,0,0,2,1941,2,1],
 "classmrmeshpy_1_1OffsetContoursParams_1_1Type.html#a15471d15540ad4cabc332a12b67b4b02":[9,1,1,0,2,1941,2,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX163 =
 "classmrmeshpy_1_1OutlierTypeMask.html#a4b664d7364d13e7d170ec56a4c4190b4":[9,1,1,0,2,1956,5],
 "classmrmeshpy_1_1OutlierTypeMask.html#ac19a40a00daf3f6f84044f1202d25844":[9,1,0,0,2,1956,3],
 "classmrmeshpy_1_1OutlierTypeMask.html#ac19a40a00daf3f6f84044f1202d25844":[9,1,1,0,2,1956,3],
-"classmrmeshpy_1_1OutlierTypeMask.html#ac55f1f8a92c688defb1e83f042c1af1d":[9,1,0,0,2,1956,6],
-"classmrmeshpy_1_1OutlierTypeMask.html#ac55f1f8a92c688defb1e83f042c1af1d":[9,1,1,0,2,1956,6],
-"classmrmeshpy_1_1OutlierTypeMask.html#ae225ba2efeb48703a71c12564c6924d7":[9,1,0,0,2,1956,0]
+"classmrmeshpy_1_1OutlierTypeMask.html#ac55f1f8a92c688defb1e83f042c1af1d":[9,1,0,0,2,1956,6]
 };

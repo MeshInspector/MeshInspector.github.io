@@ -1,5 +1,7 @@
 var NAVTREEINDEX77 =
 {
+"classmrmeshpy_1_1ConstVector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a42438166f4ebb03095866f21bdd8a027":[9,1,1,0,2,1336,15],
+"classmrmeshpy_1_1ConstVector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a4628146b0eff133c27a891e339d05e3a":[9,1,0,0,2,1336,14],
 "classmrmeshpy_1_1ConstVector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a4628146b0eff133c27a891e339d05e3a":[9,1,1,0,2,1336,14],
 "classmrmeshpy_1_1ConstVector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a4ca7f45859285ec41d20233e6871e48b":[9,1,0,0,2,1336,1],
 "classmrmeshpy_1_1ConstVector__BoxedLeaf__AABBTreeTraits__UndirectedEdgeTag__Box3f.html#a4ca7f45859285ec41d20233e6871e48b":[9,1,1,0,2,1336,1],
@@ -247,7 +249,5 @@ var NAVTREEINDEX77 =
 "classmrmeshpy_1_1ConstVector__FittedSmoothSurface__RegionId.html#af4e4476cf1381deafc346487a4a6c98d":[9,1,1,0,2,1344,2],
 "classmrmeshpy_1_1ConstVector__GraphEdgeId__GraphEdgeId.html":[9,1,0,0,2,1346],
 "classmrmeshpy_1_1ConstVector__GraphEdgeId__GraphEdgeId.html":[9,1,1,0,2,1346],
-"classmrmeshpy_1_1ConstVector__GraphEdgeId__GraphEdgeId.html#a0ba01a62a44f616016c14dba37c8bb56":[9,1,0,0,2,1346,3],
-"classmrmeshpy_1_1ConstVector__GraphEdgeId__GraphEdgeId.html#a0ba01a62a44f616016c14dba37c8bb56":[9,1,1,0,2,1346,3],
-"classmrmeshpy_1_1ConstVector__GraphEdgeId__GraphEdgeId.html#a28b5e378e361c318d5d6134d93962c62":[9,1,0,0,2,1346,11]
+"classmrmeshpy_1_1ConstVector__GraphEdgeId__GraphEdgeId.html#a0ba01a62a44f616016c14dba37c8bb56":[9,1,0,0,2,1346,3]
 };

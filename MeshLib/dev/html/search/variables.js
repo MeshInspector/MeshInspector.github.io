@@ -261,7 +261,7 @@ var searchData=
   ['fixdegenerations_51',['fixDegenerations',['.././Cpp/group__GeneralGroup.html#ga28505f79efacbde9b70d5d98148c26e4',1,'MR::UniteManyMeshesParams']]],
   ['fixed_52',['fixed',['.././Cpp/group__GeneralGroup.html#gaf52393b26b9b3a6a4c8426851ba70739',1,'MR::Features::AlignPair']]],
   ['fixedrotationaxis_53',['fixedRotationAxis',['.././Cpp/group__GeneralGroup.html#ga1fe34b378f38697c828575c8204e7b57',1,'MR::ICPProperties']]],
-  ['fixtinydegeneracies_54',['fixTinyDegeneracies',['.././Cpp/structMR_1_1BooleanParameters.html#a9ad428cbba0c1ea7de56f6d2949e467d',1,'MR::BooleanParameters']]],
+  ['fixtinydegeneracies_54',['fixTinyDegeneracies',['.././Cpp/structMR_1_1BooleanParameters.html#a9ad428cbba0c1ea7de56f6d2949e467d',1,'MR::BooleanParameters::fixTinyDegeneracies'],['.././Cpp/group__GeneralGroup.html#ga9e8d33d227fe9528c48445ef7844593d',1,'MR::UniteManyMeshesParams::fixTinyDegeneracies']]],
   ['flaggedtri_55',['flaggedTri',['.././Cpp/structMR_1_1VarEdgeTri.html#a9ff04d23bee5568116250292fe986af6',1,'MR::VarEdgeTri']]],
   ['flags_56',['flags',['.././Cpp/structImGui_1_1SavedWindowPosParams.html#ae153555ca0fe067806fd161a5eafe2f6',1,'ImGui::SavedWindowPosParams::flags'],['.././Cpp/structImGui_1_1CustomStatePluginWindowParameters.html#a5754729068dbf7969cf941f3c84abfe4',1,'ImGui::CustomStatePluginWindowParameters::flags'],['.././Cpp/structMR_1_1ImGuiMeasurementIndicators_1_1LineBodyParams.html#a64963bd2f3582a91eab34d7a28323d5f',1,'MR::ImGuiMeasurementIndicators::LineBodyParams::flags'],['.././Cpp/group__GeneralGroup.html#ga4f1e3048ba6230a8535ee31a43944921',1,'MR::UI::ButtonCustomizationParams::flags']]],
   ['flatshading_5f_57',['flatShading_',['.././Cpp/group__GeneralGroup.html#ga24fe3e12e40596c73eb4986aa7e32b75',1,'MR::ObjectMeshHolder']]],
