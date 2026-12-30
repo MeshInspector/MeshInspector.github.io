@@ -1,5 +1,6 @@
 var NAVTREEINDEX162 =
 {
+"std__optional__MR__VertCoords_8h.html#aa791c1677f74949c88ebb4d363bc83dd":[9,2,2,0,0,0,0,2,259,5],
 "std__optional__MR__VertCoords_8h.html#ae269c21c219909bd1d7290539cd0adf4":[9,2,2,0,0,0,0,2,259,1],
 "std__optional__MR__VertCoords_8h.html#aff99aec306eb489de58349be87793b16":[9,2,2,0,0,0,0,2,259,0],
 "std__optional__MR__VertCoords_8h_source.html":[9,2,2,0,0,0,0,2,259],
@@ -248,6 +249,5 @@ var NAVTREEINDEX162 =
 "std__pair__MR__Polyline2__MR__AffineXf3f_8h.html":[9,2,2,0,0,0,0,2,302],
 "std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#a06f0c3fa5abd2b8306e68a5ea2b0e15c":[9,2,2,0,0,0,0,2,302,0],
 "std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#a1cf29484a05392101c096f8db4e012e6":[9,2,2,0,0,0,0,2,302,8],
-"std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#a1d2d09360e2c637f4ac597734b2558cf":[9,2,2,0,0,0,0,2,302,3],
-"std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#a25da70d336c94a0dc22822f6b41c9c81":[9,2,2,0,0,0,0,2,302,6]
+"std__pair__MR__Polyline2__MR__AffineXf3f_8h.html#a1d2d09360e2c637f4ac597734b2558cf":[9,2,2,0,0,0,0,2,302,3]
 };

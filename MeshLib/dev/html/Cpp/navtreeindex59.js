@@ -1,5 +1,6 @@
 var NAVTREEINDEX59 =
 {
+"group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a20f8001e129053fad17ae238b505e776":[9,0,0,19,1606,54],
 "group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a2403adc78e8c55b12b417c627bb19162":[9,0,0,19,1606,56],
 "group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a2d838f579eb9b302faa00ef4fbc90172":[9,0,0,19,1606,4],
 "group__GeneralGroup.html#ggaeb576da7973c6ccabb036634b3d878b0a2db2d120c28ce02f3ae09cb46ab142be":[9,0,0,19,1606,43],
@@ -248,6 +249,5 @@ var NAVTREEINDEX59 =
 "group__MathGroup.html#ga2fbcc5b76ec7e12da86bc99895ac6fc9":[9,0,0,0,92],
 "group__MathGroup.html#ga343b0de4b65432a92901c76af4024b57":[9,0,0,0,77],
 "group__MathGroup.html#ga35774c3acf567cf255ac45fb5506d4d3":[9,0,0,0,68],
-"group__MathGroup.html#ga35774c3acf567cf255ac45fb5506d4d3":[9,0,0,19,4746],
-"group__MathGroup.html#ga39e5dd8c133fbb356e478051d5923e8b":[9,0,0,0,45]
+"group__MathGroup.html#ga35774c3acf567cf255ac45fb5506d4d3":[9,0,0,19,4746]
 };

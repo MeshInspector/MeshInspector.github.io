@@ -1,5 +1,6 @@
 var NAVTREEINDEX186 =
 {
+"std__vector__MR__Nesting__BoxNestingCorner_8h.html#aa47b80b2a2f850bdb6308e705b6bb437":[9,2,2,0,0,0,0,2,523,5],
 "std__vector__MR__Nesting__BoxNestingCorner_8h.html#aa51764121fd262c29fedd4ceee937f64":[9,2,2,0,0,0,0,2,523,23],
 "std__vector__MR__Nesting__BoxNestingCorner_8h.html#aac5f4a2c3940edb973e8fc6b53919d49":[9,2,2,0,0,0,0,2,523,21],
 "std__vector__MR__Nesting__BoxNestingCorner_8h.html#aad3be60731ac53718542cc4e39709733":[9,2,2,0,0,0,0,2,523,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX186 =
 "std__vector__MR__OffsetContoursOrigins_8h.html#a9d694337a2f363009fd61aa3421c7ce1":[9,2,2,0,0,0,0,2,531,11],
 "std__vector__MR__OffsetContoursOrigins_8h.html#aa7557193bda5931ee36530104fe6da83":[9,2,2,0,0,0,0,2,531,3],
 "std__vector__MR__OffsetContoursOrigins_8h.html#ab6d606e6e944eb9a50bd7928ca99056a":[9,2,2,0,0,0,0,2,531,23],
-"std__vector__MR__OffsetContoursOrigins_8h.html#abe5163b835e2a48193cd6b510b61a2c1":[9,2,2,0,0,0,0,2,531,7],
-"std__vector__MR__OffsetContoursOrigins_8h.html#ad84900022c155dae644c953b34538a4d":[9,2,2,0,0,0,0,2,531,8]
+"std__vector__MR__OffsetContoursOrigins_8h.html#abe5163b835e2a48193cd6b510b61a2c1":[9,2,2,0,0,0,0,2,531,7]
 };

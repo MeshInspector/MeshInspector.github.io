@@ -1,5 +1,6 @@
 var NAVTREEINDEX180 =
 {
+"structmeshlib_1_1expected__MR__Vector2f__std__string.html#a5c96e8e340abea6e7333217689d28e62":[9,5,1,0,0,347,1],
 "structmeshlib_1_1expected__MR__Vector2f__std__string.html#a627d120c3176e1e941403ff21fb5cb74":[9,5,0,0,0,360,0],
 "structmeshlib_1_1expected__MR__Vector2f__std__string.html#a627d120c3176e1e941403ff21fb5cb74":[9,5,1,0,0,347,0],
 "structmeshlib_1_1expected__MR__Vector2f__std__string.html#a98519cb51b22a083523bb6cf6f93a35e":[9,5,0,0,0,360,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX180 =
 "structmeshlib_1_1expected__MR__VoxelsLoad__RawParameters__std__string.html":[9,5,1,0,0,361],
 "structmeshlib_1_1expected__MR__VoxelsLoad__RawParameters__std__string.html#a17a03a4a84440285827ab42dad786b7a":[9,5,0,0,0,374,1],
 "structmeshlib_1_1expected__MR__VoxelsLoad__RawParameters__std__string.html#a17a03a4a84440285827ab42dad786b7a":[9,5,1,0,0,361,1],
-"structmeshlib_1_1expected__MR__VoxelsLoad__RawParameters__std__string.html#a1e92f927817671c1e7b876b9a7151dff":[9,5,0,0,0,374,2],
-"structmeshlib_1_1expected__MR__VoxelsLoad__RawParameters__std__string.html#a1e92f927817671c1e7b876b9a7151dff":[9,5,1,0,0,361,2]
+"structmeshlib_1_1expected__MR__VoxelsLoad__RawParameters__std__string.html#a1e92f927817671c1e7b876b9a7151dff":[9,5,0,0,0,374,2]
 };

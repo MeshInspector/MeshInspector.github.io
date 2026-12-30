@@ -1,5 +1,6 @@
 var NAVTREEINDEX20 =
 {
+"std__vector__std__vector__MR__EdgeId_8rs.html":[9,5,2,0,0,1,3,617],
 "std__vector__std__vector__MR__EdgePoint_8rs.html":[9,5,2,0,0,1,3,618],
 "std__vector__std__vector__MR__GraphEdgeId__MR__Allocator__std__vector__MR__GraphEdgeId_8rs.html":[9,5,2,0,0,1,3,619],
 "std__vector__std__vector__MR__ObjVertId__MR__Allocator__std__vector__MR__ObjVertId_8rs.html":[9,5,2,0,0,1,3,620],
@@ -248,6 +249,5 @@ var NAVTREEINDEX20 =
 "structmeshlib_1_1AABBTreePoints.html#ae9a9b657f40437cae0723e6574c08f42":[9,5,0,0,0,46,2],
 "structmeshlib_1_1AABBTreePoints.html#ae9a9b657f40437cae0723e6574c08f42":[9,5,1,0,0,33,2],
 "structmeshlib_1_1AABBTreePoints__Point.html":[9,5,0,0,0,47],
-"structmeshlib_1_1AABBTreePoints__Point.html":[9,5,1,0,0,34],
-"structmeshlib_1_1AABBTreePoints__Point.html#a2905653f991d2e3917a50ac6b4f815ce":[9,5,0,0,0,47,5]
+"structmeshlib_1_1AABBTreePoints__Point.html":[9,5,1,0,0,34]
 };

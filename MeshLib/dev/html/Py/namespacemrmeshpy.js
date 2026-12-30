@@ -4020,6 +4020,7 @@ var namespacemrmeshpy =
     [ "interpolateScalarsSmoothly", "namespacemrmeshpy.html#a923b6f41a42f53713527e3c0de878333", null ],
     [ "intersection", "namespacemrmeshpy.html#a560e4e897f1ba975dc0aab9a219be231", null ],
     [ "intLog2", "namespacemrmeshpy.html#a607f7f6599751fa947cdd45b09d34f08", null ],
+    [ "isBase64", "namespacemrmeshpy.html#a759d632f9c8f9200094be984483a8011", null ],
     [ "isClosed", "namespacemrmeshpy.html#a0791132eb02b2eb8bbb9beb04548d3b7", null ],
     [ "isClosed", "namespacemrmeshpy.html#a002f7b05d4f55c09b583d65abaa51ded", null ],
     [ "isConnectedPath", "namespacemrmeshpy.html#a57b3ce9bdfeca2779702e9c0738461bb", null ],

@@ -1,5 +1,6 @@
 var NAVTREEINDEX77 =
 {
+"classTriMeshPart.html#a7319fbcfd95c646c6f8f5137b13b344a":[9,4,1,0,1404,5],
 "classTriMeshPart.html#a87dc8c973c60d81efc8d330c0481a901":[9,4,1,0,1404,0],
 "classTriMeshPart.html#ab1d7414d16777dcf541576fa4f3d46c5":[9,4,1,0,1404,4],
 "classTriMeshPart.html#af0f501764d27e01fe72109b6f70dfbd9":[9,4,1,0,1404,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX77 =
 "classTrivialMetricToPenalty.html#a901923760e28ac2b72ff1177ed714485":[9,4,1,0,1413,2],
 "classTwoLineSegmClosestPoints__double.html":[9,4,1,0,1414],
 "classTwoLineSegmClosestPoints__double.html#a1e718d52102fb27320489aedf2471395":[9,4,1,0,1414,5],
-"classTwoLineSegmClosestPoints__double.html#a23c164c68ab145868779099d3e4c7bde":[9,4,1,0,1414,4],
-"classTwoLineSegmClosestPoints__double.html#a368647011fe06c10cdb2ee6b5cf352e0":[9,4,1,0,1414,3]
+"classTwoLineSegmClosestPoints__double.html#a23c164c68ab145868779099d3e4c7bde":[9,4,1,0,1414,4]
 };

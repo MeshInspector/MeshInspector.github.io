@@ -1,5 +1,6 @@
 var NAVTREEINDEX97 =
 {
+"classVoxelTraits__MR__VoxelBitSet.html#a86b3a2a6a2a99c0586f60ca5f4a6d03f":[9,4,1,0,1562,0],
 "classVoxelTraits__MR__VoxelBitSet.html#aad11b01d99ea0e5f364f6565d6a22c65":[9,4,1,0,1562,2],
 "classVoxelTraits__MR__VoxelBitSet.html#ac75e76a30befb208738bc6e8ea7fb4fa":[9,4,1,0,1562,1],
 "classVoxelsLoad_1_1DicomStatus.html":[9,4,0,0,34,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX97 =
 "classWeightedShell_1_1ParametersRegions.html#a93c276eaff6819d491238fc3f923e897":[9,4,1,0,21,3,8],
 "classWeightedShell_1_1ParametersRegions.html#a9778c0054261f568973279fff62f6b97":[9,4,0,0,36,3,1],
 "classWeightedShell_1_1ParametersRegions.html#a9778c0054261f568973279fff62f6b97":[9,4,1,0,21,3,1],
-"classWeightedShell_1_1ParametersRegions.html#abb01aa2b0c61e9db6344cdb31c16d375":[9,4,0,0,36,3,6],
-"classWeightedShell_1_1ParametersRegions.html#abb01aa2b0c61e9db6344cdb31c16d375":[9,4,1,0,21,3,6]
+"classWeightedShell_1_1ParametersRegions.html#abb01aa2b0c61e9db6344cdb31c16d375":[9,4,0,0,36,3,6]
 };

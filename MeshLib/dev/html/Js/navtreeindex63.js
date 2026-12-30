@@ -1,5 +1,6 @@
 var NAVTREEINDEX63 =
 {
+"classPlanarTriangulation_1_1OutlineParameters.html#ade63ce64ca60155c7ee403c5ce74bc11":[9,4,1,0,11,4,3],
 "classPlanarTriangulation_1_1TriangulationParameters.html":[9,4,0,0,23,5],
 "classPlanarTriangulation_1_1TriangulationParameters.html":[9,4,1,0,11,5],
 "classPlanarTriangulation_1_1TriangulationParameters.html#a478d17aa6bb763a702cd74cf5c6072ae":[9,4,0,0,23,5,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX63 =
 "classPointAndDistance.html#a89a63bd2c594bc6ef2206513b5935939":[9,4,1,0,692,2],
 "classPointAndDistance.html#a9683e9b75cf92f3bd648e6a00e8b2867":[9,4,1,0,692,3],
 "classPointAndDistance.html#ac7966e0ebf7f3b31dd766bb8d8004d09":[9,4,1,0,692,5],
-"classPointAndDistance.html#ac9e784a81e4a73a842dcc79f9ed6fa4a":[9,4,1,0,692,0],
-"classPointAndDistance.html#ae9036541513944bc2e46babb51818711":[9,4,1,0,692,4]
+"classPointAndDistance.html#ac9e784a81e4a73a842dcc79f9ed6fa4a":[9,4,1,0,692,0]
 };

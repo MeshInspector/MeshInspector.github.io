@@ -1,5 +1,6 @@
 var NAVTREEINDEX204 =
 {
+"structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#ad3f456fbae53be5b606d3f97212362c7":[9,5,1,0,0,1172,4],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#adf356d169e911339a4c6a5cd3c674f1b":[9,5,0,0,0,1185,6],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#adf356d169e911339a4c6a5cd3c674f1b":[9,5,1,0,0,1172,6],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeActiveBoxAction.html#aeeee2d239f01cee438a67d0caabe87f2":[9,5,0,0,0,1185,7],
@@ -248,6 +249,5 @@ var NAVTREEINDEX204 =
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#acd9e194c2080baefd478f0d791e26acc":[9,5,1,0,0,1183,3],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#ad2f95807c2eb69fdd8d0e6eb1ab5e362":[9,5,0,0,0,1196,7],
 "structmeshlib_1_1std__shared__ptr__MR__ChangeMeshEdgeSelectionAction.html#ad2f95807c2eb69fdd8d0e6eb1ab5e362":[9,5,1,0,0,1183,7],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html":[9,5,0,0,0,1197],
-"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html":[9,5,1,0,0,1184]
+"structmeshlib_1_1std__shared__ptr__MR__ChangeMeshFaceSelectionAction.html":[9,5,0,0,0,1197]
 };

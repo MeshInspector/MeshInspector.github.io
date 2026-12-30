@@ -4166,6 +4166,7 @@ Functions</h2></td></tr>
 <tr class="memitem:ad46c324127a60231524c53b252e8998d" id="r_ad46c324127a60231524c53b252e8998d"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad46c324127a60231524c53b252e8998d">interpolateScalarsSmoothly</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstVertCoords.html">ConstVertCoords</a> points, <a class="el" href="classmrmeshpy_1_1VertScalars.html">VertScalars</a> field, <a class="el" href="classmrmeshpy_1_1ConstInterpolateScalarsParams.html">ConstInterpolateScalarsParams</a> params)</td></tr>
 <tr class="memitem:a923b6f41a42f53713527e3c0de878333" id="r_a923b6f41a42f53713527e3c0de878333"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a923b6f41a42f53713527e3c0de878333">interpolateScalarsSmoothly</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1VertScalars.html">VertScalars</a> field, <a class="el" href="classmrmeshpy_1_1ConstInterpolateScalarsParams.html">ConstInterpolateScalarsParams</a> params)</td></tr>
 <tr class="memitem:a560e4e897f1ba975dc0aab9a219be231" id="r_a560e4e897f1ba975dc0aab9a219be231"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classmrmeshpy_1_1Vector2f.html">Vector2f</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a560e4e897f1ba975dc0aab9a219be231">intersection</a> (<a class="el" href="classmrmeshpy_1_1ConstLineSegm2f.html">ConstLineSegm2f</a> segm1, <a class="el" href="classmrmeshpy_1_1ConstLineSegm2f.html">ConstLineSegm2f</a> segm2)</td></tr>
+<tr class="memitem:a759d632f9c8f9200094be984483a8011" id="r_a759d632f9c8f9200094be984483a8011"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a759d632f9c8f9200094be984483a8011">isBase64</a> (str val)</td></tr>
 <tr class="memitem:a002f7b05d4f55c09b583d65abaa51ded" id="r_a002f7b05d4f55c09b583d65abaa51ded"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a002f7b05d4f55c09b583d65abaa51ded">isClosed</a> (<a class="el" href="classmrmeshpy_1_1ConstVector__VarEdgeTri.html">ConstVector_VarEdgeTri</a> contour)</td></tr>
 <tr class="memitem:a0791132eb02b2eb8bbb9beb04548d3b7" id="r_a0791132eb02b2eb8bbb9beb04548d3b7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0791132eb02b2eb8bbb9beb04548d3b7">isClosed</a> (<a class="el" href="classmrmeshpy_1_1Const__std__vector__Vector3__float.html">Const_std_vector_Vector3_float</a> c)</td></tr>
 <tr class="memitem:a57b3ce9bdfeca2779702e9c0738461bb" id="r_a57b3ce9bdfeca2779702e9c0738461bb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a57b3ce9bdfeca2779702e9c0738461bb">isConnectedPath</a> (<a class="el" href="classmrmeshpy_1_1ConstMeshTopology.html">ConstMeshTopology</a> topology, <a class="el" href="classmrmeshpy_1_1ConstMeshTriPoint.html">ConstMeshTriPoint</a> start, <a class="el" href="classmrmeshpy_1_1Const__std__vector__EdgePointT__float.html">Const_std_vector_EdgePointT_float</a> path, <a class="el" href="classmrmeshpy_1_1ConstMeshTriPoint.html">ConstMeshTriPoint</a> <a class="el" href="#a78c9f6d0544de7eda87011186485f1b2">end</a>)</td></tr>
@@ -18327,7 +18328,7 @@ the attributes without values for some mesh elements are padded with default val
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">decodes Base64 format into binary data
+<pre class="fragment">decodes Base64 format into binary data; the string must satisfy \\ref isBase64, otherwise the function throws or returns wrong data
 </pre> 
 </div>
 </div>
@@ -39671,6 +39672,24 @@ with non-negative edge weights and zero stabilizers, the computed values never l
 [2,4) -&gt; 2
 [4,8) -&gt; 3
 ...
+</pre> 
+</div>
+</div>
+<a id="a759d632f9c8f9200094be984483a8011" name="a759d632f9c8f9200094be984483a8011"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a759d632f9c8f9200094be984483a8011">&#9670;&#160;</a></span>isBase64()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> bool mrmeshpy.isBase64 </td>
+          <td>(</td>
+          <td class="paramtype">str</td>          <td class="paramname"><span class="paramname"><em>val</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">returns true if the string is valid Base64 with or without padding and has no other characters, e.g. line breaks
 </pre> 
 </div>
 </div>

@@ -1,5 +1,6 @@
 var NAVTREEINDEX22 =
 {
+"classMR_1_1ComputeSweptVolumeParameters.html#af462e8a34fcf823ed8ef929a57449490":[9,3,0,0,0,223,3],
 "classMR_1_1Cone3ApproximationParams.html":[9,3,0,0,0,224],
 "classMR_1_1Cone3ApproximationParams.html#a0375d1faf2a7a79c6147b437beb3ce5d":[9,3,0,0,0,224,1],
 "classMR_1_1Cone3ApproximationParams.html#a08fb1aba947b3c16af42b407a34e3809":[9,3,0,0,0,224,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX22 =
 "classMR_1_1ConstBox__Box1f.html#a6263169d82078aa4485cade9bdd2ed70":[9,3,0,0,0,1084,35],
 "classMR_1_1ConstBox__Box1f.html#a81970a775aaf9ec1114a34e76f0a035d":[9,3,0,0,0,1084,7],
 "classMR_1_1ConstBox__Box1f.html#a89ae86ea895f45e04c61ce339dd4fcec":[9,3,0,0,0,1084,4],
-"classMR_1_1ConstBox__Box1f.html#a9ac5d9fc446f3091347ecc455853e216":[9,3,0,0,0,1084,31],
-"classMR_1_1ConstBox__Box1f.html#aaf97271b447108c6730cd12c24a53afb":[9,3,0,0,0,1084,24]
+"classMR_1_1ConstBox__Box1f.html#a9ac5d9fc446f3091347ecc455853e216":[9,3,0,0,0,1084,31]
 };

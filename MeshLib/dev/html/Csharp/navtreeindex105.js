@@ -1,5 +1,6 @@
 var NAVTREEINDEX105 =
 {
+"classMR_1_1DecimatePolylineSettings__MRVector3f.html#a9d684452ddae6fbb84ae69bc88f6c1e8":[9,3,0,0,0,1168,10],
 "classMR_1_1DecimatePolylineSettings__MRVector3f.html#ac44507341f59380a30751ab03013228a":[9,3,0,0,0,1168,0],
 "classMR_1_1DecimatePolylineSettings__MRVector3f.html#aca019eb5fe4577d2a152f2bf12c4d0ee":[9,3,0,0,0,1168,1],
 "classMR_1_1DecimatePolylineSettings__MRVector3f.html#ae75dc95a81c1876c6380f047786bd50c":[9,3,0,0,0,1168,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX105 =
 "classMR_1_1DistanceMap.html#af8b63e1355a396b9d9b39f7f722363a5":[9,3,0,0,0,1184,6],
 "classMR_1_1DistanceMap.html#afd6a696c89f5871907b3f23d73f55550":[9,3,0,0,0,1184,11],
 "classMR_1_1DistanceMap.html#aff230a1af41af47022edb93a7b2764f2":[9,3,0,0,0,1184,18],
-"classMR_1_1DistanceMapLoad.html":[9,3,0,0,0,1185],
-"classMR_1_1DistanceMapLoad.html#a14f9d19844f30c80e3d9e795f15edce1":[9,3,0,0,0,1185,3]
+"classMR_1_1DistanceMapLoad.html":[9,3,0,0,0,1185]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX47 =
 {
+"classMeshBuilder_1_1VertSpan.html":[9,4,0,0,15,8],
 "classMeshBuilder_1_1VertSpan.html":[9,4,1,0,3,8],
 "classMeshBuilder_1_1VertSpan.html#a12b58b3bbb37a22299427cb902ac0b58":[9,4,0,0,15,8,3],
 "classMeshBuilder_1_1VertSpan.html#a12b58b3bbb37a22299427cb902ac0b58":[9,4,1,0,3,8,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX47 =
 "classMeshMeshSignedDistanceResult.html#a6a853a5d2a4548f14123fd2a6b76a50a":[9,4,1,0,555,1],
 "classMeshMeshSignedDistanceResult.html#a85a7e5b6647de91407661f6e0fb957ff":[9,4,1,0,555,4],
 "classMeshMeshSignedDistanceResult.html#ad497c8a84b8289e269f4874a436c560a":[9,4,1,0,555,7],
-"classMeshNormals.html":[9,4,1,0,556],
-"classMeshNormals.html#a0391b6fb17e9a6127069d1f8b0b285e7":[9,4,1,0,556,1]
+"classMeshNormals.html":[9,4,1,0,556]
 };

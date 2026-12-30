@@ -1,5 +1,6 @@
 var NAVTREEINDEX53 =
 {
+"classMR_1_1Const__Graph_1_1EndVertices.html":[9,3,0,0,0,502,1],
 "classMR_1_1Const__Graph_1_1EndVertices.html#a219b2f9599e52a90d98a91b2a9a9f595":[9,3,0,0,0,502,1,1],
 "classMR_1_1Const__Graph_1_1EndVertices.html#a4600fdd38aa24eb91669029f95660d38":[9,3,0,0,0,502,1,4],
 "classMR_1_1Const__Graph_1_1EndVertices.html#a58ba08c2304fb074af78d131995ecbd5":[9,3,0,0,0,502,1,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX53 =
 "classMR_1_1Const__IComputePointsToDistanceVolumeByParts.html#aeb4455365e65b3b224e077056fc7ed49":[9,3,0,0,0,514,6],
 "classMR_1_1Const__IComputeToolDistance.html":[9,3,0,0,0,515],
 "classMR_1_1Const__IComputeToolDistance.html#a909498343a645ba1248403d000ab5f21":[9,3,0,0,0,515,1],
-"classMR_1_1Const__IComputeToolDistance.html#ac216bf9aa599ef684d432edf50f5e1bb":[9,3,0,0,0,515,0],
-"classMR_1_1Const__IComputeToolDistance.html#ad99fae3925f5373e82350646f3865158":[9,3,0,0,0,515,2]
+"classMR_1_1Const__IComputeToolDistance.html#ac216bf9aa599ef684d432edf50f5e1bb":[9,3,0,0,0,515,0]
 };

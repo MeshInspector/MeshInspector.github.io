@@ -62,6 +62,7 @@ var NAVTREEINDEX8 =
 "MRBall_8h.html#afdcd52e07144cbe8add05a0aa8498abe":[9,2,2,0,0,0,0,1,18,39],
 "MRBall_8h_source.html":[9,2,2,0,0,0,0,1,18],
 "MRBase64_8h.html":[9,2,2,0,0,0,0,1,19],
+"MRBase64_8h.html#a1afe8469755aef2ea0b227d6272b2d95":[9,2,2,0,0,0,0,1,19,3],
 "MRBase64_8h.html#a7f6e3e5252ba136468a252fb7a041661":[9,2,2,0,0,0,0,1,19,0],
 "MRBase64_8h.html#a96ff1f8330c091da3d3971a2c0765bae":[9,2,2,0,0,0,0,1,19,2],
 "MRBase64_8h.html#ace292240209fb282dd0cf6e44d1041fb":[9,2,2,0,0,0,0,1,19,1],
@@ -248,6 +249,5 @@ var NAVTREEINDEX8 =
 "MRBestFitPolynomial_8h.html#a9c223dd85469cd2fadf0fed556a4053b":[9,2,2,0,0,0,0,1,23,169],
 "MRBestFitPolynomial_8h.html#a9c8e72b8947107fa792bb8b4e62894d8":[9,2,2,0,0,0,0,1,23,189],
 "MRBestFitPolynomial_8h.html#a9c9ee32c7a806c5e21c7a1b041057518":[9,2,2,0,0,0,0,1,23,92],
-"MRBestFitPolynomial_8h.html#a9fecda5798effc49a3b830be93562065":[9,2,2,0,0,0,0,1,23,62],
-"MRBestFitPolynomial_8h.html#aa019985de3f78a7708108dab5a5b5267":[9,2,2,0,0,0,0,1,23,52]
+"MRBestFitPolynomial_8h.html#a9fecda5798effc49a3b830be93562065":[9,2,2,0,0,0,0,1,23,62]
 };
