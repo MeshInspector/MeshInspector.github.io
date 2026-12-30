@@ -1,5 +1,6 @@
 var NAVTREEINDEX132 =
 {
+"classstd__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a3852915ed98977c1fd9f72e578e4c35f":[9,4,1,0,1293,10],
 "classstd__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a3a238b47a1a1d6f62d585f11fcf0068c":[9,4,1,0,1293,6],
 "classstd__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a491ccf6cfc809e2112ccc38084648caf":[9,4,1,0,1293,11],
 "classstd__vector__MR__Vector3i__MR__Allocator__MR__Vector3i.html#a5747268bea83f0aa7e6b8a17c4639498":[9,4,1,0,1293,26],
@@ -248,6 +249,5 @@ var NAVTREEINDEX132 =
 "classstd__vector__MR__VoxelCrossing__MR__Allocator__MR__VoxelCrossing.html#a3db1da39394f5ec7fd28bc57010b9c2e":[9,4,1,0,1303,14],
 "classstd__vector__MR__VoxelCrossing__MR__Allocator__MR__VoxelCrossing.html#a3e8ecbfa5ec20be1be81572a68f5cc23":[9,4,1,0,1303,6],
 "classstd__vector__MR__VoxelCrossing__MR__Allocator__MR__VoxelCrossing.html#a60e10d8de569a9b56dc1106306359bba":[9,4,1,0,1303,9],
-"classstd__vector__MR__VoxelCrossing__MR__Allocator__MR__VoxelCrossing.html#a6d89b578968e73b8c8ff8ae41b7c26c0":[9,4,1,0,1303,11],
-"classstd__vector__MR__VoxelCrossing__MR__Allocator__MR__VoxelCrossing.html#a92ec0e4adda0ac5c21192f21757cf691":[9,4,1,0,1303,13]
+"classstd__vector__MR__VoxelCrossing__MR__Allocator__MR__VoxelCrossing.html#a6d89b578968e73b8c8ff8ae41b7c26c0":[9,4,1,0,1303,11]
 };

@@ -1,5 +1,14 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1BooleanResultMapper_1_1Maps.html#a70a6c9015f66d50b0889a5cfbdc6b9a9":[9,0,0,8,0,0,3],
+"structMR_1_1BooleanResultMapper_1_1Maps.html#a759f148ae9dcef7ecb6908d19f726e7c":[9,0,0,8,0,0,0],
+"structMR_1_1BooleanResultMapper_1_1Maps.html#a854bf26bb7bda5effd4d5f1be56f0aa9":[9,0,0,8,0,0,1],
+"structMR_1_1BooleanResultMapper_1_1Maps.html#accfdff73b6e9b6265313ff04878b8973":[9,0,0,8,0,0,4],
+"structMR_1_1BooleanResultPoints.html":[9,0,1,0,1,113],
+"structMR_1_1BooleanResultPoints.html":[9,0,2,0,1,92],
+"structMR_1_1BooleanResultPoints.html#a73c3b72527fa64512c86e99d2c0ce6c4":[9,0,1,0,1,113,2],
+"structMR_1_1BooleanResultPoints.html#a73c3b72527fa64512c86e99d2c0ce6c4":[9,0,2,0,1,92,2],
+"structMR_1_1BooleanResultPoints.html#a758818e3193d5a31f2ce34e7fef01456":[9,0,1,0,1,113,1],
 "structMR_1_1BooleanResultPoints.html#a758818e3193d5a31f2ce34e7fef01456":[9,0,2,0,1,92,1],
 "structMR_1_1BooleanResultPoints.html#abc2f5304a2f9d4dc1963601907fb744f":[9,0,1,0,1,113,0],
 "structMR_1_1BooleanResultPoints.html#abc2f5304a2f9d4dc1963601907fb744f":[9,0,2,0,1,92,0],
@@ -240,14 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1DistanceMapToWorld.html#a74d96fa90a47e012874bf6708e586545":[9,0,0,5,5,4],
 "structMR_1_1DistanceMapToWorld.html#a866ac1e7f146d2a868527a502d376c74":[9,0,0,5,5,7],
 "structMR_1_1DistanceMapToWorld.html#a92e916455b2d6b276605af3bca683742":[9,0,0,5,5,5],
-"structMR_1_1DistanceMapToWorld.html#aafedbe9db4bcbe9cf1a98dd2daa8da7f":[9,0,0,5,5,1],
-"structMR_1_1DistanceMapToWorld.html#ac20206aa1ac29437ea53266ea70723dc":[9,0,0,5,5,10],
-"structMR_1_1DistanceToMeshOptions.html":[9,0,0,19,217],
-"structMR_1_1DistanceVolumeParams.html":[9,0,0,19,905],
-"structMR_1_1DivideMeshWithPlaneParams.html":[9,0,0,19,372],
-"structMR_1_1DividePointCloudOptionalOutput.html":[9,0,0,19,477],
-"structMR_1_1DividePolylineParameters.html":[9,0,0,19,496],
-"structMR_1_1DoubleOffsetSettings.html":[9,0,0,19,962],
-"structMR_1_1DracoSaveOptions.html":[9,0,0,19,96],
-"structMR_1_1DragDropListener.html":[9,0,0,19,853]
+"structMR_1_1DistanceMapToWorld.html#aafedbe9db4bcbe9cf1a98dd2daa8da7f":[9,0,0,5,5,1]
 };

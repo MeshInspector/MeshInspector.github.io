@@ -1,5 +1,6 @@
 var NAVTREEINDEX79 =
 {
+"classUndirectedEdgeBitSet.html#aada04502090270dc7a3e9db713754b7c":[9,4,1,0,1420,59],
 "classUndirectedEdgeBitSet.html#ab10b56af556f0519e4ddfa89cc8b781c":[9,4,1,0,1420,41],
 "classUndirectedEdgeBitSet.html#ab79f9bf49fbe67e4c0569aad95902ccb":[9,4,1,0,1420,79],
 "classUndirectedEdgeBitSet.html#abda727792dc533e575a89a66630d620f":[9,4,1,0,1420,14],
@@ -248,6 +249,5 @@ var NAVTREEINDEX79 =
 "classUnionFind__MR__VertId.html#a70e44f881e0f11d3f221f5df7af812ed":[9,4,1,0,1433,7],
 "classUnionFind__MR__VertId.html#a8cce2a3f7c9b04e824017b46a7b0cdd1":[9,4,1,0,1433,11],
 "classUnionFind__MR__VertId.html#a8fd45e33bc4f9b58e8df69722030ad7d":[9,4,1,0,1433,6],
-"classUnionFind__MR__VertId.html#a97b47628bb001c7eb762235cd77376b0":[9,4,1,0,1433,8],
-"classUnionFind__MR__VertId.html#aa6a4bffeaee1ddb1b2a50dc3bbe5da8f":[9,4,1,0,1433,1]
+"classUnionFind__MR__VertId.html#a97b47628bb001c7eb762235cd77376b0":[9,4,1,0,1433,8]
 };

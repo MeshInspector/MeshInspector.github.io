@@ -1,5 +1,6 @@
 var NAVTREEINDEX95 =
 {
+"classVertRenumber.html#a5efb522b5497c43bfaf7911f80bd564a":[9,4,1,0,1539,2],
 "classVertRenumber.html#a644a60501e3cea0fded89666d93ef1d1":[9,4,1,0,1539,0],
 "classVertRenumber.html#a8129b373e9f9a154b51392d93596b3e4":[9,4,1,0,1539,5],
 "classVertRenumber.html#a83eebd157c2070f9c8cd9917c6f16ea1":[9,4,1,0,1539,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX95 =
 "classVisualObject.html#ac4ff581956df40275735cb04cb3c4609":[9,4,1,0,1548,56],
 "classVisualObject.html#acb944ebe8de0880fcf057292619d4846":[9,4,1,0,1548,54],
 "classVisualObject.html#ad0e88e509913df4dc83495e197840e14":[9,4,1,0,1548,77],
-"classVisualObject.html#ad234fda95fe5e00962706fd5e64f0412":[9,4,1,0,1548,37],
-"classVisualObject.html#ad66b076bc4a99be6e11ffadcf2d9d0b6":[9,4,1,0,1548,28]
+"classVisualObject.html#ad234fda95fe5e00962706fd5e64f0412":[9,4,1,0,1548,37]
 };

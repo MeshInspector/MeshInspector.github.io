@@ -1,5 +1,6 @@
 var NAVTREEINDEX28 =
 {
+"structmeshlib_1_1Ball2f.html#a11f19068f626e7548e899388ceef13bd":[9,5,0,0,0,76,4],
 "structmeshlib_1_1Ball2f.html#a11f19068f626e7548e899388ceef13bd":[9,5,1,0,0,63,4],
 "structmeshlib_1_1Ball2f.html#a2ea92bdf41060b33d3f121ee601babcb":[9,5,0,0,0,76,6],
 "structmeshlib_1_1Ball2f.html#a2ea92bdf41060b33d3f121ee601babcb":[9,5,1,0,0,63,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX28 =
 "structmeshlib_1_1BendContoursAlongCurveParams.html#ac791be8d1a45afa47e45113506e590cf":[9,5,0,0,0,89,0],
 "structmeshlib_1_1BendContoursAlongCurveParams.html#ac791be8d1a45afa47e45113506e590cf":[9,5,1,0,0,76,0],
 "structmeshlib_1_1BendContoursAlongCurveParams.html#ae5ea9f7ab79e2c486c49607269ad9632":[9,5,0,0,0,89,10],
-"structmeshlib_1_1BendContoursAlongCurveParams.html#ae5ea9f7ab79e2c486c49607269ad9632":[9,5,1,0,0,76,10],
-"structmeshlib_1_1BendContoursAlongCurveParams.html#afd250c949c4a38c09d9f3f94968045e8":[9,5,0,0,0,89,11]
+"structmeshlib_1_1BendContoursAlongCurveParams.html#ae5ea9f7ab79e2c486c49607269ad9632":[9,5,1,0,0,76,10]
 };

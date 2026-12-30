@@ -1,5 +1,14 @@
 var NAVTREEINDEX76 =
 {
+"structMR_1_1VolumeToMeshByPartsSettings.html":[9,0,0,19,967],
+"structMR_1_1VoxelCrossing.html":[9,0,0,19,541],
+"structMR_1_1VoxelLocation.html":[9,0,0,16,0,0],
+"structMR_1_1VoxelMetricParameters.html":[9,0,0,16,3,0],
+"structMR_1_1VoxelMetricParameters.html#a3ae620491a9dd4eff4445eb022a73b7e":[9,0,0,16,3,0,0],
+"structMR_1_1VoxelMetricParameters.html#a4a39f4473b82dc98d9b380e6c081a438":[9,0,0,16,3,0,2],
+"structMR_1_1VoxelMetricParameters.html#a5fae9a4b03e837ee2d487ce8e8dae34e":[9,0,0,16,3,0,1],
+"structMR_1_1VoxelMetricParameters.html#ab2680e847f9d7f989c60b09700889278":[9,0,0,16,3,0,4],
+"structMR_1_1VoxelMetricParameters.html#ae851669e25fee95a2b98a79736a529cf":[9,0,0,16,3,0,3],
 "structMR_1_1VoxelTraits.html":[9,0,0,19,968],
 "structMR_1_1VoxelTraits_3_01FloatGrid_01_4.html":[9,0,0,19,972],
 "structMR_1_1VoxelTraits_3_01Vector_3_01T_00_01VoxelId_01_4_01_4.html":[9,0,0,19,969],

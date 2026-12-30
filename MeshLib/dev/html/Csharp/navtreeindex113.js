@@ -1,5 +1,6 @@
 var NAVTREEINDEX113 =
 {
+"classMR_1_1FlowAggregator.html#af317ee9b72138c83abfade38f8b93b10":[9,3,0,0,0,1267,3],
 "classMR_1_1FlowOrigin.html":[9,3,0,0,0,1268],
 "classMR_1_1FlowOrigin.html#a15fa5600549d1f24c4149b379cae905e":[9,3,0,0,0,1268,5],
 "classMR_1_1FlowOrigin.html#a3692c42d79ae9584e8cd093ab67d2a03":[9,3,0,0,0,1268,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX113 =
 "classMR_1_1GraphVertBitSet.html#adeacc264f90f93b392640ba4f9e27e70":[9,3,0,0,0,1285,25],
 "classMR_1_1GraphVertBitSet.html#ae90e1379ecf592287b61c267763a8200":[9,3,0,0,0,1285,39],
 "classMR_1_1GraphVertBitSet.html#aea47cb80961bdee39897918f0afab5a0":[9,3,0,0,0,1285,15],
-"classMR_1_1GraphVertBitSet.html#af7069d44bc69184a621cc360f07a287c":[9,3,0,0,0,1285,14],
-"classMR_1_1GraphVertBitSet.html#affadb9a3d494efce4b8a39e23147db81":[9,3,0,0,0,1285,9]
+"classMR_1_1GraphVertBitSet.html#af7069d44bc69184a621cc360f07a287c":[9,3,0,0,0,1285,14]
 };

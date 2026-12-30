@@ -3046,6 +3046,7 @@ var namespaceMR =
     [ "intersection", "group__IntersectionGroup.html#ga0de20b6f8f6b0d5d0ac0b878f9a3d8f3", null ],
     [ "intLog2", "group__GeneralGroup.html#ga097e1d5f272059dda5a7aa233cf20a58", null ],
     [ "invTransformed", "group__GeneralGroup.html#gab78bbcb21e57f07de12885121b3e2177", null ],
+    [ "isBase64", "group__Base64Group.html#gad4ab76a125634afc4e95dba735467b7c", null ],
     [ "isClosed", "group__GeneralGroup.html#ga5f51d4370aebd823bf1ff7e534b0b426", null ],
     [ "isClosed", "group__GeneralGroup.html#gacd259cc34db34b6aee3060c1baf8822d", null ],
     [ "isConnectedPath", "group__SurfacePathSubgroup.html#ga247c6724333aeb5383dc5cd8c2344494", null ],

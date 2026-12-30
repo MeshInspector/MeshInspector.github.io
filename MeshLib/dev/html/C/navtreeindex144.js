@@ -1,5 +1,6 @@
 var NAVTREEINDEX144 =
 {
+"expected__MR__Cuda__DeviceInfo__std__string_8h.html#a07297aef4ed3bcb6b3402f7bfbb6e06d":[9,2,2,0,0,1,0,0,0,7],
 "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a0c5741669ec9a98bcebc7840d013e4fd":[9,2,2,0,0,1,0,0,0,3],
 "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a43a98738096d1151919fd0cc091c5f83":[9,2,2,0,0,1,0,0,0,6],
 "expected__MR__Cuda__DeviceInfo__std__string_8h.html#a5c545507a4e2b31cad9d583e3e71c025":[9,2,2,0,0,1,0,0,0,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX144 =
 "expected__MR__LoadedObjects__std__string_8h.html":[9,2,2,0,0,0,0,2,17],
 "expected__MR__LoadedObjects__std__string_8h.html#a0024fba456fd4912bfd2ca67a8bf2019":[9,2,2,0,0,0,0,2,17,8],
 "expected__MR__LoadedObjects__std__string_8h.html#a04dcc40613eae7f6c7ccb5c98b74fa9a":[9,2,2,0,0,0,0,2,17,2],
-"expected__MR__LoadedObjects__std__string_8h.html#a0e6241edd327348f48335f0f70655e2a":[9,2,2,0,0,0,0,2,17,11],
-"expected__MR__LoadedObjects__std__string_8h.html#a232bf9fef77ba28c63f73a3b8733c7fa":[9,2,2,0,0,0,0,2,17,12]
+"expected__MR__LoadedObjects__std__string_8h.html#a0e6241edd327348f48335f0f70655e2a":[9,2,2,0,0,0,0,2,17,11]
 };

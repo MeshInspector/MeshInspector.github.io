@@ -1,5 +1,9 @@
 var NAVTREEINDEX11 =
 {
+"classMR_1_1PlaneAccumulator.html#ad21706d15535338144b96f1ec664146c":[9,0,1,0,1,604,2],
+"classMR_1_1PlaneAccumulator.html#ad21706d15535338144b96f1ec664146c":[9,0,2,0,1,583,2],
+"classMR_1_1PlaneAccumulator.html#adffaaa076fb1e9216cb89f89f2ee3af6":[9,0,1,0,1,604,1],
+"classMR_1_1PlaneAccumulator.html#adffaaa076fb1e9216cb89f89f2ee3af6":[9,0,2,0,1,583,1],
 "classMR_1_1PlaneObject.html":[9,0,0,11,0,4],
 "classMR_1_1PlaneObject.html":[9,0,0,19,475],
 "classMR_1_1PlaneWidget.html":[9,0,0,19,685],
@@ -245,9 +249,5 @@ var NAVTREEINDEX11 =
 "classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart.html":[9,0,1,0,1,46,0,1],
 "classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart.html":[9,0,2,0,1,28,0,1],
 "classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectLines_01_4.html":[9,0,1,0,1,46,0,2],
-"classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectLines_01_4.html":[9,0,2,0,1,28,0,2],
-"classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectLines_01_4.html#a48dad745c5bdddfbcba217404855ef25":[9,0,1,0,1,46,0,2,0],
-"classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectLines_01_4.html#a48dad745c5bdddfbcba217404855ef25":[9,0,2,0,1,28,0,2,0],
-"classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectLines_01_4.html#a9e22538e171b9585e1f1b983e11c34c9":[9,0,1,0,1,46,0,2,1],
-"classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectLines_01_4.html#a9e22538e171b9585e1f1b983e11c34c9":[9,0,2,0,1,28,0,2,1]
+"classMR_1_1RenderFeatures_1_1detail_1_1WrappedModelSubobjectPart_3_01IsPrimary_00_01ObjectLines_01_4.html":[9,0,2,0,1,28,0,2]
 };

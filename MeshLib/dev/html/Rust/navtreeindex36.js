@@ -1,5 +1,6 @@
 var NAVTREEINDEX36 =
 {
+"structmeshlib_1_1ChangeColoringType.html#a378f426e2a17438f81b9134b3a010e40":[9,5,0,0,0,155,3],
 "structmeshlib_1_1ChangeColoringType.html#a378f426e2a17438f81b9134b3a010e40":[9,5,1,0,0,142,3],
 "structmeshlib_1_1ChangeColoringType.html#a5ecb05c279024d46f1d937dc93b6d333":[9,5,0,0,0,155,0],
 "structmeshlib_1_1ChangeColoringType.html#a5ecb05c279024d46f1d937dc93b6d333":[9,5,1,0,0,142,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX36 =
 "structmeshlib_1_1ChangeObjectSelectedAction.html#aba7d4e15572c2124c7e1fecdcf696659":[9,5,0,0,0,175,2],
 "structmeshlib_1_1ChangeObjectSelectedAction.html#aba7d4e15572c2124c7e1fecdcf696659":[9,5,1,0,0,162,2],
 "structmeshlib_1_1ChangeObjectSelectedAction.html#acb2bf5af4724d9fe30f459d2575b7a06":[9,5,0,0,0,175,1],
-"structmeshlib_1_1ChangeObjectSelectedAction.html#acb2bf5af4724d9fe30f459d2575b7a06":[9,5,1,0,0,162,1],
-"structmeshlib_1_1ChangeObjectSelectedAction.html#acdcb9a4bb95be22b67f54a2aafecf4c2":[9,5,0,0,0,175,0]
+"structmeshlib_1_1ChangeObjectSelectedAction.html#acb2bf5af4724d9fe30f459d2575b7a06":[9,5,1,0,0,162,1]
 };

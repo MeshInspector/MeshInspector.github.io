@@ -151,6 +151,7 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
 Public Types</h2></td></tr>
 <tr class="memitem:ae5d04d481b1f8b3feae40dcb77aacebb" id="r_ae5d04d481b1f8b3feae40dcb77aacebb"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae5d04d481b1f8b3feae40dcb77aacebb">ToolFunc</a> = std::function&lt;<a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;nlohmann::json&gt;( const nlohmann::json&amp; args )&gt;</td></tr>
+<tr class="memitem:afb907b22dfb1923f3b73bf188c884d20" id="r_afb907b22dfb1923f3b73bf188c884d20"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb907b22dfb1923f3b73bf188c884d20">WaitingToolFunc</a> = std::function&lt;<a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;void&gt;( const nlohmann::json&amp; args, <a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a> onDone )&gt;</td></tr>
 <tr class="memitem:a2f9caba495b9ba403409681a6d39c602" id="r_a2f9caba495b9ba403409681a6d39c602"><td class="memItemLeft" align="right" valign="top">using&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2f9caba495b9ba403409681a6d39c602">ToolValidator</a> = std::function&lt;<a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;void&gt;( const std::string&amp; toolId )&gt;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
@@ -160,6 +161,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a97c87264e812150b0bb03d270422056e" id="r_a97c87264e812150b0bb03d270422056e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1Mcp_1_1Server.html">Server</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a97c87264e812150b0bb03d270422056e">operator=</a> (<a class="el" href="classMR_1_1Mcp_1_1Server.html">Server</a> &amp;&amp;)</td></tr>
 <tr class="memitem:a340a97f050e665ee2bdf06ee2e282d31" id="r_a340a97f050e665ee2bdf06ee2e282d31"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a340a97f050e665ee2bdf06ee2e282d31">~Server</a> ()</td></tr>
 <tr class="memitem:aefb4de6d92502b6c1e9aa0f9e9f33056" id="r_aefb4de6d92502b6c1e9aa0f9e9f33056"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefb4de6d92502b6c1e9aa0f9e9f33056">addTool</a> (std::string id, std::string name, std::string desc, <a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Base.html">Schema::Base</a> inputSchema, <a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Base.html">Schema::Base</a> outputSchema, <a class="el" href="#ae5d04d481b1f8b3feae40dcb77aacebb">ToolFunc</a> func, <a class="el" href="namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63">ToolEffect</a> effect=<a class="el" href="namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a29b392ee940c9a16296dd368e99122e2">ToolEffect::Destructive</a>)</td></tr>
+<tr class="memitem:a9ab76bf574afc1b5a56a2e775658ba58" id="r_a9ab76bf574afc1b5a56a2e775658ba58"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9ab76bf574afc1b5a56a2e775658ba58">addTool</a> (std::string id, std::string name, std::string desc, <a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Base.html">Schema::Base</a> inputSchema, <a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Base.html">Schema::Base</a> outputSchema, <a class="el" href="#afb907b22dfb1923f3b73bf188c884d20">WaitingToolFunc</a> func, <a class="el" href="namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63">ToolEffect</a> effect=<a class="el" href="namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a29b392ee940c9a16296dd368e99122e2">ToolEffect::Destructive</a>)</td></tr>
 <tr class="memitem:abde03fb02bbd321d709eb464753bcdf4" id="r_abde03fb02bbd321d709eb464753bcdf4"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1Mcp_1_1Server_1_1Params.html">Params</a> &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#abde03fb02bbd321d709eb464753bcdf4">getParams</a> () const</td></tr>
 <tr class="memitem:a8cf559fed87e72cdf80cb757ca826435" id="r_a8cf559fed87e72cdf80cb757ca826435"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8cf559fed87e72cdf80cb757ca826435">setParams</a> (<a class="el" href="structMR_1_1Mcp_1_1Server_1_1Params.html">Params</a> params)</td></tr>
 <tr class="memdesc:a8cf559fed87e72cdf80cb757ca826435"><td class="mdescLeft">&#160;</td><td class="mdescRight">This restarts the server if necessary.  <br /></td></tr>
@@ -200,6 +202,21 @@ Public Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Optional predicate consulted before every tool dispatch, given the tool's id. Return {} to allow; return <span class="tt">unexpected("reason")</span> to block — the reason surfaces to the MCP client as the tool-call error. Evaluated per call, so changes (e.g. user sign-in) take effect immediately. </p>
+
+</div>
+</div>
+<a id="afb907b22dfb1923f3b73bf188c884d20" name="afb907b22dfb1923f3b73bf188c884d20"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb907b22dfb1923f3b73bf188c884d20">&#9670;&#160;</a></span>WaitingToolFunc</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#afb907b22dfb1923f3b73bf188c884d20">MR::Mcp::Server::WaitingToolFunc</a> = std::function&lt;<a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;void&gt;( const nlohmann::json&amp; args, <a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a> onDone )&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>A tool that has to wait, e.g. until the <a class="el" href="namespaceMR_1_1UI.html">UI</a> processes an input. Either calls <span class="tt">onDone</span> exactly once before it returns, or returns an error without calling it. </p>
 
 </div>
 </div>
@@ -257,7 +274,7 @@ Public Member Functions</h2></td></tr>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Member Function Documentation</h2>
 <a id="aefb4de6d92502b6c1e9aa0f9e9f33056" name="aefb4de6d92502b6c1e9aa0f9e9f33056"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aefb4de6d92502b6c1e9aa0f9e9f33056">&#9670;&#160;</a></span>addTool()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#aefb4de6d92502b6c1e9aa0f9e9f33056">&#9670;&#160;</a></span>addTool() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -310,6 +327,52 @@ Public Member Functions</h2></td></tr>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="a9ab76bf574afc1b5a56a2e775658ba58" name="a9ab76bf574afc1b5a56a2e775658ba58"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9ab76bf574afc1b5a56a2e775658ba58">&#9670;&#160;</a></span>addTool() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool MR::Mcp::Server::addTool </td>
+          <td>(</td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>id</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>name</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::string</td>          <td class="paramname"><span class="paramname"><em>desc</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Base.html">Schema::Base</a></td>          <td class="paramname"><span class="paramname"><em>inputSchema</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="structMR_1_1Mcp_1_1Schema_1_1Base.html">Schema::Base</a></td>          <td class="paramname"><span class="paramname"><em>outputSchema</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#afb907b22dfb1923f3b73bf188c884d20">WaitingToolFunc</a></td>          <td class="paramname"><span class="paramname"><em>func</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63">ToolEffect</a></td>          <td class="paramname"><span class="paramname"><em>effect</em></span><span class="paramdefsep"> = </span><span class="paramdefval"><a class="el" href="namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a29b392ee940c9a16296dd368e99122e2">ToolEffect::Destructive</a></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
 
 </div>
 </div>

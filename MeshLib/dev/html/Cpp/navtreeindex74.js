@@ -1,5 +1,14 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1SceneLoad_1_1Result.html#aa7891207519da19a19494389126e28db":[9,0,2,0,1,30,0,4],
+"structMR_1_1SceneLoad_1_1Result.html#aae5ebe12ef215f5866a7b1e6e8d59818":[9,0,1,0,1,48,0,3],
+"structMR_1_1SceneLoad_1_1Result.html#aae5ebe12ef215f5866a7b1e6e8d59818":[9,0,2,0,1,30,0,3],
+"structMR_1_1SceneLoad_1_1Settings.html":[9,0,1,0,1,48,1],
+"structMR_1_1SceneLoad_1_1Settings.html":[9,0,2,0,1,30,1],
+"structMR_1_1SceneLoad_1_1Settings.html#a01397df55967ecaab97eaba28056aaf9":[9,0,1,0,1,48,1,0],
+"structMR_1_1SceneLoad_1_1Settings.html#a01397df55967ecaab97eaba28056aaf9":[9,0,2,0,1,30,1,0],
+"structMR_1_1SceneLoad_1_1Settings.html#ac5c932854de305eb8458df1d84eee28a":[9,0,1,0,1,48,1,2],
+"structMR_1_1SceneLoad_1_1Settings.html#ac5c932854de305eb8458df1d84eee28a":[9,0,2,0,1,30,1,2],
 "structMR_1_1SceneLoad_1_1Settings.html#aeefaeaf2dac0299fbdece77fe19bd751":[9,0,1,0,1,48,1,1],
 "structMR_1_1SceneLoad_1_1Settings.html#aeefaeaf2dac0299fbdece77fe19bd751":[9,0,2,0,1,30,1,1],
 "structMR_1_1SceneLoad_1_1Settings.html#af5b8ca73e0491595900574e2c8ab17d8":[9,0,1,0,1,48,1,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1TriangulationParameters.html#aebe6d2d03a26dccb4842f001e3506202":[9,0,0,13,1,2],
 "structMR_1_1TriangulationParameters.html#af9e046f71d9cf4b908279bd24f0a1707":[9,0,0,13,1,4],
 "structMR_1_1TrimOptionalOutput.html":[9,0,0,19,406],
-"structMR_1_1TrimWithPlaneParams.html":[9,0,0,19,405],
-"structMR_1_1TrivialMetricToPenalty.html":[9,0,0,19,226],
-"structMR_1_1TwoLineSegmClosestPoints.html":[9,0,0,19,570],
-"structMR_1_1TypedFlatTree.html":[9,0,0,19,765],
-"structMR_1_1UI_1_1ButtonCustomizationParams.html":[9,0,0,19,816],
-"structMR_1_1UI_1_1ButtonIconCustomizationParams.html":[9,0,0,19,817],
-"structMR_1_1UI_1_1CachedTextSize.html":[9,0,0,19,822],
-"structMR_1_1UI_1_1CheckboxOrModifierState.html":[9,0,0,19,819],
-"structMR_1_1UI_1_1ComboParams.html":[9,0,0,19,821],
-"structMR_1_1UI_1_1CustomConfigModalSettings.html":[9,0,0,19,824]
+"structMR_1_1TrimWithPlaneParams.html":[9,0,0,19,405]
 };

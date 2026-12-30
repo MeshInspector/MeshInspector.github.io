@@ -1,5 +1,6 @@
 var NAVTREEINDEX176 =
 {
+"structmeshlib_1_1WindingNumberInBall.html#aa2ce8ea33c4f97a8c83c4102610fc003":[9,5,1,0,0,1709,7],
 "structmeshlib_1_1WindingNumberInBall.html#abbabea17201edffc7387c99b779edfe5":[9,5,0,0,0,1722,6],
 "structmeshlib_1_1WindingNumberInBall.html#abbabea17201edffc7387c99b779edfe5":[9,5,1,0,0,1709,6],
 "structmeshlib_1_1WindingNumberInBall.html#abe5da56dcc739e15d03f7cbf65833a3c":[9,5,0,0,0,1722,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX176 =
 "structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a6a7400b7417bdcf8705f0c9169e3d3bd":[9,5,1,0,0,305,7],
 "structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a87af67c58dad2c2d4dcc230b4293a8b3":[9,5,0,0,0,318,6],
 "structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a87af67c58dad2c2d4dcc230b4293a8b3":[9,5,1,0,0,305,6],
-"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a96f4ebe451f2dc68088fce32a8a99fd5":[9,5,0,0,0,318,3],
-"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a96f4ebe451f2dc68088fce32a8a99fd5":[9,5,1,0,0,305,3]
+"structmeshlib_1_1expected__MR__AffineXf3f__std__string.html#a96f4ebe451f2dc68088fce32a8a99fd5":[9,5,0,0,0,318,3]
 };

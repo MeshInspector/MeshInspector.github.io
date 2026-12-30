@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"structmeshlib_1_1GeneralOffsetParameters.html#abef0d998dd0fe74b8527ee5fb55d218f":[9,5,0,0,0,467,46],
 "structmeshlib_1_1GeneralOffsetParameters.html#abef0d998dd0fe74b8527ee5fb55d218f":[9,5,1,0,0,454,46],
 "structmeshlib_1_1GeneralOffsetParameters.html#ac12572878319d0e6c645c39154dc6539":[9,5,0,0,0,467,0],
 "structmeshlib_1_1GeneralOffsetParameters.html#ac12572878319d0e6c645c39154dc6539":[9,5,1,0,0,454,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "structmeshlib_1_1GraphEdgeBitSet.html#aceb93e01120aedf9d2a2338186cf186f":[9,5,0,0,0,474,39],
 "structmeshlib_1_1GraphEdgeBitSet.html#aceb93e01120aedf9d2a2338186cf186f":[9,5,1,0,0,461,39],
 "structmeshlib_1_1GraphEdgeBitSet.html#ad0ec6c8958f3e7f497e5650b13d6dc17":[9,5,0,0,0,474,55],
-"structmeshlib_1_1GraphEdgeBitSet.html#ad0ec6c8958f3e7f497e5650b13d6dc17":[9,5,1,0,0,461,55],
-"structmeshlib_1_1GraphEdgeBitSet.html#ad8341909692a769962e220140d0194f2":[9,5,0,0,0,474,45]
+"structmeshlib_1_1GraphEdgeBitSet.html#ad0ec6c8958f3e7f497e5650b13d6dc17":[9,5,1,0,0,461,55]
 };

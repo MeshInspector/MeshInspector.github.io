@@ -9,6 +9,7 @@ var MRMcp_8h =
     [ "MR::Mcp::Schema::Object", "structMR_1_1Mcp_1_1Schema_1_1Object.html", "structMR_1_1Mcp_1_1Schema_1_1Object" ],
     [ "MR::Mcp::Server", "classMR_1_1Mcp_1_1Server.html", "classMR_1_1Mcp_1_1Server" ],
     [ "MR::Mcp::Server::Params", "structMR_1_1Mcp_1_1Server_1_1Params.html", "structMR_1_1Mcp_1_1Server_1_1Params" ],
+    [ "MR::Mcp::OnToolDone", "namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3", null ],
     [ "MR::Mcp::ToolEffect", "namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63", [
       [ "MR::Mcp::ToolEffect::ReadOnly", "namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a131fb182a881796e7606ed6da27f1197", null ],
       [ "MR::Mcp::ToolEffect::NonDestructive", "namespaceMR_1_1Mcp.html#ab532b060ee22182740dc64f83b6a9a63a75567cc2fd21dbe4dba849b04fc48e52", null ],

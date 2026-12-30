@@ -1,5 +1,14 @@
 var NAVTREEINDEX75 =
 {
+"structMR_1_1TrivialMetricToPenalty.html":[9,0,0,19,226],
+"structMR_1_1TwoLineSegmClosestPoints.html":[9,0,0,19,570],
+"structMR_1_1TypedFlatTree.html":[9,0,0,19,765],
+"structMR_1_1UI_1_1ButtonCustomizationParams.html":[9,0,0,19,816],
+"structMR_1_1UI_1_1ButtonIconCustomizationParams.html":[9,0,0,19,817],
+"structMR_1_1UI_1_1CachedTextSize.html":[9,0,0,19,822],
+"structMR_1_1UI_1_1CheckboxOrModifierState.html":[9,0,0,19,819],
+"structMR_1_1UI_1_1ComboParams.html":[9,0,0,19,821],
+"structMR_1_1UI_1_1CustomConfigModalSettings.html":[9,0,0,19,824],
 "structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html":[9,0,1,0,1,54,12,0],
 "structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html":[9,0,2,0,1,35,10,0],
 "structMR_1_1UI_1_1NonOverlappingLabelTask_1_1Params.html#a1c7efed40362c244fe3448ccb9b4f5b8":[9,0,1,0,1,54,12,0,1],
@@ -155,7 +164,7 @@ var NAVTREEINDEX75 =
 "structMR_1_1Vector2.html":[9,0,0,0,12,0],
 "structMR_1_1Vector2.html#a030ced735e97176e4977b93e9f92bcfd":[9,0,0,0,12,0,24],
 "structMR_1_1Vector2.html#a032f22a51118a92560ace51190d8eb0d":[9,0,0,0,12,0,42],
-"structMR_1_1Vector2.html#a032f22a51118a92560ace51190d8eb0d":[9,0,1,0,1,3116],
+"structMR_1_1Vector2.html#a032f22a51118a92560ace51190d8eb0d":[9,0,1,0,1,3117],
 "structMR_1_1Vector2.html#a04bd8b12649cc77863672d0a6d31e51c":[9,0,0,0,12,0,43],
 "structMR_1_1Vector2.html#a0537b0cb50cc7b0605e0fc95ffaf6b0b":[9,0,0,0,12,0,4],
 "structMR_1_1Vector2.html#a0704f4e80fa32a97a3c269ddbf09728d":[9,0,0,0,12,0,22],
@@ -193,7 +202,7 @@ var NAVTREEINDEX75 =
 "structMR_1_1Vector2.html#aa7e0a1754fac4de39eb88fc3f1e2db46":[9,0,1,0,1,1737],
 "structMR_1_1Vector2.html#aad35960bf4d5a0eefd7945e6e6bf768c":[9,0,0,0,12,0,1],
 "structMR_1_1Vector2.html#aaf1c84a8ba1493b479c774db9477d5e6":[9,0,0,0,12,0,26],
-"structMR_1_1Vector2.html#aaf1c84a8ba1493b479c774db9477d5e6":[9,0,1,0,1,2675],
+"structMR_1_1Vector2.html#aaf1c84a8ba1493b479c774db9477d5e6":[9,0,1,0,1,2676],
 "structMR_1_1Vector2.html#aaf2a2fdd2ea258a5a0ce7d885042aa6a":[9,0,0,0,12,0,30],
 "structMR_1_1Vector2.html#ab4e40155ff2cca5786fd9aa586efb49c":[9,0,0,0,12,0,12],
 "structMR_1_1Vector2.html#ab5e3fce397a1b385c1dc504acf936aea":[9,0,0,0,12,0,17],
@@ -240,14 +249,5 @@ var NAVTREEINDEX75 =
 "structMR_1_1VolumeSegmentationParameters.html#aa059718068f7c4b81e33e2a1a3e7460c":[9,0,0,16,2,0,2],
 "structMR_1_1VolumeSegmentationParameters.html#ab07494ac7f1627ecc2dfce39e9502118":[9,0,0,16,2,0,1],
 "structMR_1_1VolumeSegmentationParameters.html#af000ea80a099a9de6d4f4f4475580b6c":[9,0,0,16,2,0,0],
-"structMR_1_1VolumeToMeshByPartsSettings.html":[9,0,0,16,5],
-"structMR_1_1VolumeToMeshByPartsSettings.html":[9,0,0,19,967],
-"structMR_1_1VoxelCrossing.html":[9,0,0,19,541],
-"structMR_1_1VoxelLocation.html":[9,0,0,16,0,0],
-"structMR_1_1VoxelMetricParameters.html":[9,0,0,16,3,0],
-"structMR_1_1VoxelMetricParameters.html#a3ae620491a9dd4eff4445eb022a73b7e":[9,0,0,16,3,0,0],
-"structMR_1_1VoxelMetricParameters.html#a4a39f4473b82dc98d9b380e6c081a438":[9,0,0,16,3,0,2],
-"structMR_1_1VoxelMetricParameters.html#a5fae9a4b03e837ee2d487ce8e8dae34e":[9,0,0,16,3,0,1],
-"structMR_1_1VoxelMetricParameters.html#ab2680e847f9d7f989c60b09700889278":[9,0,0,16,3,0,4],
-"structMR_1_1VoxelMetricParameters.html#ae851669e25fee95a2b98a79736a529cf":[9,0,0,16,3,0,3]
+"structMR_1_1VolumeToMeshByPartsSettings.html":[9,0,0,16,5]
 };

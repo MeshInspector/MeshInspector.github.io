@@ -1,5 +1,6 @@
 var NAVTREEINDEX48 =
 {
+"structmeshlib_1_1DetectTunnelSettings.html#a22dcf5f1ba5e233cf20041679f872023":[9,5,0,0,0,268,4],
 "structmeshlib_1_1DetectTunnelSettings.html#a22dcf5f1ba5e233cf20041679f872023":[9,5,1,0,0,255,4],
 "structmeshlib_1_1DetectTunnelSettings.html#a36ed3dd99961c8f95d05967a2a3ea181":[9,5,0,0,0,268,2],
 "structmeshlib_1_1DetectTunnelSettings.html#a36ed3dd99961c8f95d05967a2a3ea181":[9,5,1,0,0,255,2],
@@ -248,6 +249,5 @@ var NAVTREEINDEX48 =
 "structmeshlib_1_1DistanceFromWeightedPointsParams.html#a72eb431c6e2aa65a294175bbd75cf3fe":[9,5,0,0,0,276,11],
 "structmeshlib_1_1DistanceFromWeightedPointsParams.html#a72eb431c6e2aa65a294175bbd75cf3fe":[9,5,1,0,0,263,11],
 "structmeshlib_1_1DistanceFromWeightedPointsParams.html#a7b1a9258a8a73a65351d43c7050ea109":[9,5,0,0,0,276,1],
-"structmeshlib_1_1DistanceFromWeightedPointsParams.html#a7b1a9258a8a73a65351d43c7050ea109":[9,5,1,0,0,263,1],
-"structmeshlib_1_1DistanceFromWeightedPointsParams.html#a995cba58fcbc058194815e3b240d67b7":[9,5,0,0,0,276,10]
+"structmeshlib_1_1DistanceFromWeightedPointsParams.html#a7b1a9258a8a73a65351d43c7050ea109":[9,5,1,0,0,263,1]
 };

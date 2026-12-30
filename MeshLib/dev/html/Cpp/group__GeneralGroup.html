@@ -9685,9 +9685,11 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 requires ( !std::is_void_v&lt;std::invoke_result_t&lt;F&amp;&gt;&gt; )</td></tr>
 <tr class="memitem:ga86e18228b5034b64704d83cdd1307c11 template"><td class="memItemLeft" align="right" valign="top">std::invoke_result_t&lt; F &amp; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga86e18228b5034b64704d83cdd1307c11">MR::Mcp::runOnMainThread</a> (F &amp;&amp;func)</td></tr>
 <tr class="memdesc:ga86e18228b5034b64704d83cdd1307c11"><td class="mdescLeft">&#160;</td><td class="mdescRight">Same for a function returning <span class="tt"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt;T&gt;</span>: returns its result.  <br /></td></tr>
-<tr class="memitem:gac6d3d60e780c1c9f7b0dd0a7e111c2bb" id="r_gac6d3d60e780c1c9f7b0dd0a7e111c2bb"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gac6d3d60e780c1c9f7b0dd0a7e111c2bb">MR::Mcp::waitFramesAfterInput</a> (const std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;()&gt; &amp;after={})</td></tr>
-<tr class="memitem:gadde33c9e31ed195ec656103b6279af9d" id="r_gadde33c9e31ed195ec656103b6279af9d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadde33c9e31ed195ec656103b6279af9d">MR::Mcp::inputResult</a> (<a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt; busy)</td></tr>
-<tr class="memdesc:gadde33c9e31ed195ec656103b6279af9d"><td class="mdescLeft">&#160;</td><td class="mdescRight">The result of a tool that sends an input: <span class="tt">{}</span>, or <span class="tt">{busy: &lt;message&gt;}</span> from <span class="tt">waitFramesAfterInput</span>  <br /></td></tr>
+<tr class="memitem:ga454a2caf720e1031065ead8425294990" id="r_ga454a2caf720e1031065ead8425294990"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga454a2caf720e1031065ead8425294990">MR::Mcp::callAfterInput</a> (<a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a> onDone, std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt;()&gt; getResult={})</td></tr>
+<tr class="memdesc:ga454a2caf720e1031065ead8425294990"><td class="mdescLeft">&#160;</td><td class="mdescRight">The functions below end a tool that has to wait. They block until <span class="tt">onDone</span> is called.  <br /></td></tr>
+<tr class="memitem:ga17ae5f7a141e8a3d8110cd43f0e7d19f" id="r_ga17ae5f7a141e8a3d8110cd43f0e7d19f"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga17ae5f7a141e8a3d8110cd43f0e7d19f">MR::Mcp::finishAfterFrames</a> (nlohmann::json res, <a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a> onDone)</td></tr>
+<tr class="memdesc:ga17ae5f7a141e8a3d8110cd43f0e7d19f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Passes <span class="tt">res</span> to <span class="tt">onDone</span> once the <a class="el" href="namespaceMR_1_1UI.html">UI</a> has processed the changes; for a tool that cannot start a long action: if the main thread is busy, the next call reports it.  <br /></td></tr>
+<tr class="memitem:ga4818e752f58cade984b35caa6dab1caf" id="r_ga4818e752f58cade984b35caa6dab1caf"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga4818e752f58cade984b35caa6dab1caf">MR::Mcp::finishByCallback</a> (const std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;(std::function&lt; void()&gt; done)&gt; &amp;start, <a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a> onDone, std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt;()&gt; getResult={})</td></tr>
 <tr class="memitem:ga6c88b0b006c6613528d35abd588f7ed1" id="r_ga6c88b0b006c6613528d35abd588f7ed1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6c88b0b006c6613528d35abd588f7ed1">MR::BoundarySelectionWidget::enable</a> (bool isEnabled)</td></tr>
 <tr class="memdesc:ga6c88b0b006c6613528d35abd588f7ed1"><td class="mdescLeft">&#160;</td><td class="mdescRight">enable or disable widget  <br /></td></tr>
 <tr class="memitem:ga2b69320649d369bcb7e4b75cc751f2e1" id="r_ga2b69320649d369bcb7e4b75cc751f2e1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga2b69320649d369bcb7e4b75cc751f2e1">MR::BoundarySelectionWidget::create</a> (<a class="el" href="#ga99966598c20038beae6a6b9c3fdb146d">BoundarySelectionWidgetCallBack</a> onBoundarySelected, <a class="el" href="#ga2e11f1e4737493f7e61b6b3793519373">BoundarySelectionWidgetChecker</a> isObjectValidToPick)</td></tr>
@@ -11968,7 +11970,7 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memitem:gae239dbd60a1a4f0300faca5f780517da" id="r_gae239dbd60a1a4f0300faca5f780517da"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gae239dbd60a1a4f0300faca5f780517da">MR::Viewport::showGlobalBasis</a> (bool on)</td></tr>
 <tr class="memitem:ga32f520027876c213e77b698e6db8d75d" id="r_ga32f520027876c213e77b698e6db8d75d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga32f520027876c213e77b698e6db8d75d">MR::Viewport::rotationCenterMode</a> (<a class="el" href="#ga021c10bdda5a71cfdc88b0e7142e780b">Parameters::RotationCenterMode</a> mode)</td></tr>
 <tr class="memitem:ga9c2da3521710c4de2851bf46f246ec0f" id="r_ga9c2da3521710c4de2851bf46f246ec0f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9c2da3521710c4de2851bf46f246ec0f">MR::Viewport::setParameters</a> (const <a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Viewport::Parameters</a> &amp;params)</td></tr>
-<tr class="memitem:ga5dfb00c5481d5b79830eea149d5d1e16" id="r_ga5dfb00c5481d5b79830eea149d5d1e16"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5dfb00c5481d5b79830eea149d5d1e16">MR::Viewport::animateCamera</a> (const <a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Parameters</a> &amp;target, float <a class="el" href="#ggaf380c745631672883c31b1875697b2e5a783e8e29e6a8c3e22baa58a19420eb4f">seconds</a>, const Box3f &amp;sceneBox={})</td></tr>
+<tr class="memitem:ga137c589ef7ab8889df0f7e42ae4dc860" id="r_ga137c589ef7ab8889df0f7e42ae4dc860"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga137c589ef7ab8889df0f7e42ae4dc860">MR::Viewport::animateCamera</a> (const <a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Parameters</a> &amp;target, float <a class="el" href="#ggaf380c745631672883c31b1875697b2e5a783e8e29e6a8c3e22baa58a19420eb4f">seconds</a>, const Box3f &amp;sceneBox={}, std::function&lt; void()&gt; onEnd={})</td></tr>
 <tr class="memitem:ga5c649f47d0470f668fe4b26808e66f4d" id="r_ga5c649f47d0470f668fe4b26808e66f4d"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Parameters</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5c649f47d0470f668fe4b26808e66f4d">MR::Viewport::getCameraAnimationTarget</a> () const</td></tr>
 <tr class="memitem:ga87e8a818a341d6d5062639dc69494359" id="r_ga87e8a818a341d6d5062639dc69494359"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga87e8a818a341d6d5062639dc69494359">MR::Viewport::cameraLookAlong</a> (const Vector3f &amp;dir, const Vector3f &amp;up)</td></tr>
 <tr class="memitem:gada1ff2adbf65466eae3e774e09e360fd" id="r_gada1ff2adbf65466eae3e774e09e360fd"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gada1ff2adbf65466eae3e774e09e360fd">MR::Viewport::cameraRotateAround</a> (const Line3f &amp;axis, float <a class="el" href="#gga24a027691feb30cad77ca6a162d05c58a899186f7879ef9f1cf011b415f548c03">angle</a>)</td></tr>
@@ -15771,6 +15773,8 @@ Variables</h2></td></tr>
 <tr class="memitem:ga654f0f339225a8fe4c3f390d517ce897" id="r_ga654f0f339225a8fe4c3f390d517ce897"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga654f0f339225a8fe4c3f390d517ce897">MR::Viewport::CameraAnimation::seconds</a> = 0</td></tr>
 <tr class="memdesc:ga654f0f339225a8fe4c3f390d517ce897"><td class="mdescLeft">&#160;</td><td class="mdescRight">when the last step set the camera  <br /></td></tr>
 <tr class="memitem:ga60353d37fcfaefee8c8e710ee4713ffd" id="r_ga60353d37fcfaefee8c8e710ee4713ffd"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga60353d37fcfaefee8c8e710ee4713ffd">MR::Viewport::CameraAnimation::startSpeed</a> = 0</td></tr>
+<tr class="memitem:ga8d845b7e7348f5f306ed1e4bcfe51948" id="r_ga8d845b7e7348f5f306ed1e4bcfe51948"><td class="memItemLeft" align="right" valign="top">std::function&lt; void()&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8d845b7e7348f5f306ed1e4bcfe51948">MR::Viewport::CameraAnimation::onEnd</a></td></tr>
+<tr class="memdesc:ga8d845b7e7348f5f306ed1e4bcfe51948"><td class="mdescLeft">&#160;</td><td class="mdescRight">speed at the start in units of this animation: 0 for a smooth start, &gt; 0 to continue a rotation  <br /></td></tr>
 <tr class="memitem:ga192c07449fb32e2b964cc6becc915dd4" id="r_ga192c07449fb32e2b964cc6becc915dd4"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classMR_1_1ViewportId.html">ViewportId</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga192c07449fb32e2b964cc6becc915dd4">MR::CornerControllerObject::PickedIds::vId</a></td></tr>
 <tr class="memitem:ga907f52db81d2492d6da4f0359603a87f" id="r_ga907f52db81d2492d6da4f0359603a87f"><td class="memItemLeft" align="right" valign="top">RegionId&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga907f52db81d2492d6da4f0359603a87f">MR::CornerControllerObject::PickedIds::rId</a></td></tr>
 <tr class="memitem:gaf8be4f6f84e2199df5ed9bc57686ccb8" id="r_gaf8be4f6f84e2199df5ed9bc57686ccb8"><td class="memItemLeft" align="right" valign="top">std::span&lt; <a class="el" href="classMR_1_1VisualObject.html">VisualObject</a> *const  &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaf8be4f6f84e2199df5ed9bc57686ccb8">MR::ViewportGL::PickParameters::renderVector</a></td></tr>
@@ -36116,8 +36120,8 @@ template&lt;typename T&gt; </div>
 
 </div>
 </div>
-<a id="ga5dfb00c5481d5b79830eea149d5d1e16" name="ga5dfb00c5481d5b79830eea149d5d1e16"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga5dfb00c5481d5b79830eea149d5d1e16">&#9670;&#160;</a></span>animateCamera()</h2>
+<a id="ga137c589ef7ab8889df0f7e42ae4dc860" name="ga137c589ef7ab8889df0f7e42ae4dc860"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga137c589ef7ab8889df0f7e42ae4dc860">&#9670;&#160;</a></span>animateCamera()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -36135,13 +36139,18 @@ template&lt;typename T&gt; </div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const Box3f &amp;</td>          <td class="paramname"><span class="paramname"><em>sceneBox</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+          <td class="paramtype">const Box3f &amp;</td>          <td class="paramname"><span class="paramname"><em>sceneBox</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; void()&gt;</td>          <td class="paramname"><span class="paramname"><em>onEnd</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRViewport_8h.html">MRViewer/MRViewport.h</a>&gt;</code></p>
-<p>smoothly changes the camera from the current parameters to the target ones during given time: rotation, translation, zoom and view angle are interpolated, other parameters are set at once; it starts and stops smoothly; a call during an animation keeps the current rotation speed toward the new target (so a turn back starts from rest); any other change of these camera parameters during the animation stops it; seconds &lt;= 0 sets all target parameters at once; the rotation pivot moves at once to the center of the target view (-target.cameraTranslation) or to target.staticRotationPivot, as the fit functions set it, unless a rotation is in progress; sceneBox - if valid (e.g. from calcPreciseFit...<a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Parameters</a>), it becomes the scene box at once (see getSceneBox), as after the fit, so with the parameters and the box of a calc...<a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Parameters</a> function this applies that fit smoothly </p>
+<p>smoothly changes the camera from the current parameters to the target ones during given time: rotation, translation, zoom and view angle are interpolated, other parameters are set at once; it starts and stops smoothly; a call during an animation keeps the current rotation speed toward the new target (so a turn back starts from rest); any other change of these camera parameters during the animation stops it; seconds &lt;= 0 sets all target parameters at once; the rotation pivot moves at once to the center of the target view (-target.cameraTranslation) or to target.staticRotationPivot, as the fit functions set it, unless a rotation is in progress; sceneBox - if valid (e.g. from calcPreciseFit...<a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Parameters</a>), it becomes the scene box at once (see getSceneBox), as after the fit, so with the parameters and the box of a calc...<a class="el" href="structMR_1_1Viewport_1_1Parameters.html">Parameters</a> function this applies that fit smoothly onEnd - if given, called once in the main thread when the animation has finished or was stopped, also by the next call of this function or by <span class="tt">shut</span>, or before this function returns if there is nothing to animate; a copy of the viewport does not call it </p>
 
 </div>
 </div>
@@ -44629,6 +44638,32 @@ template&lt;typename GridT&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRFastWindingNumber_8h.html">MRMesh/MRFastWindingNumber.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="ga454a2caf720e1031065ead8425294990" name="ga454a2caf720e1031065ead8425294990"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga454a2caf720e1031065ead8425294990">&#9670;&#160;</a></span>callAfterInput()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::Mcp::callAfterInput </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a></td>          <td class="paramname"><span class="paramname"><em>onDone</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt;()&gt;</td>          <td class="paramname"><span class="paramname"><em>getResult</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
+
+<p>The functions below end a tool that has to wait. They block until <span class="tt">onDone</span> is called. </p>
+<p>Once the <a class="el" href="namespaceMR_1_1UI.html">UI</a> has processed the input, passes to <span class="tt">onDone</span> what <span class="tt">getResult</span> returns on the main thread (<span class="tt">{}</span> without <span class="tt">getResult</span>), or <span class="tt">{busy: &lt;message for the agent&gt;}</span> if the main thread is busy longer than <span class="tt">cMainThreadTimeout</span>, likely with the action the input started. Always calls <span class="tt">onDone</span>, also with an error, and returns no error </p>
 
 </div>
 </div>
@@ -81948,6 +81983,31 @@ template&lt;typename I&gt; </div>
 
 </div>
 </div>
+<a id="ga17ae5f7a141e8a3d8110cd43f0e7d19f" name="ga17ae5f7a141e8a3d8110cd43f0e7d19f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga17ae5f7a141e8a3d8110cd43f0e7d19f">&#9670;&#160;</a></span>finishAfterFrames()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::Mcp::finishAfterFrames </td>
+          <td>(</td>
+          <td class="paramtype">nlohmann::json</td>          <td class="paramname"><span class="paramname"><em>res</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a></td>          <td class="paramname"><span class="paramname"><em>onDone</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
+
+<p>Passes <span class="tt">res</span> to <span class="tt">onDone</span> once the <a class="el" href="namespaceMR_1_1UI.html">UI</a> has processed the changes; for a tool that cannot start a long action: if the main thread is busy, the next call reports it. </p>
+
+</div>
+</div>
 <a id="gadfffa8dc5a661a4fb5936ad8b3858b77" name="gadfffa8dc5a661a4fb5936ad8b3858b77"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gadfffa8dc5a661a4fb5936ad8b3858b77">&#9670;&#160;</a></span>finishBackwardPass() <span class="overload">[1/2]</span></h2>
 
@@ -82015,6 +82075,35 @@ template&lt;typename I&gt; </div>
 <p>After the backward pass is performed, the parameters should be passed back into this function. </p>
 
 <p>Reimplemented in <a class="el" href="#gadfffa8dc5a661a4fb5936ad8b3858b77">MR::ImGuiMenu::UiRenderManagerImpl</a>.</p>
+
+</div>
+</div>
+<a id="ga4818e752f58cade984b35caa6dab1caf" name="ga4818e752f58cade984b35caa6dab1caf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga4818e752f58cade984b35caa6dab1caf">&#9670;&#160;</a></span>finishByCallback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt; MR::Mcp::finishByCallback </td>
+          <td>(</td>
+          <td class="paramtype">const std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;(std::function&lt; void()&gt; done)&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>start</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="namespaceMR_1_1Mcp.html#a2d6335b521c5230e951b009f8b58b6e3">OnToolDone</a></td>          <td class="paramname"><span class="paramname"><em>onDone</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt;()&gt;</td>          <td class="paramname"><span class="paramname"><em>getResult</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
+<p>Calls <span class="tt">start</span> on the main thread, which returns an error or makes sure that <span class="tt">done</span> is called there once, now or later; passes to <span class="tt">onDone</span> what <span class="tt">getResult</span> returns after that (<span class="tt">{}</span> without <span class="tt">getResult</span>), called on the thread of the tool, not on the main thread as in <span class="tt">callAfterInput</span> </p>
 
 </div>
 </div>
@@ -115560,27 +115649,6 @@ template&lt;UnitEnum E, detail::Scalar T, typename F = std::nullptr_t&gt; </div>
 
 <p><code>#include &lt;<a class="el" href="MRUIStyle_8h.html">MRViewer/MRUIStyle.h</a>&gt;</code></p>
 <p>An <span class="tt"><a class="el" href="#ga20c859724d4c3797dfd73f020904c2d4" title="Like drag(), but clicking it immediately activates text input, so it&#39;s not actually draggable.">input()</a></span> for two numbers that can be toggled between symmetric and asymmetric mode. Notice the <span class="tt">wrapFunc</span> parameter. If specified, it is a <span class="tt">(const char* subLabel, T&amp; value, auto&amp;&amp; f) -&gt; bool</span> lambda that must do <span class="tt">return f();</span>. That is called for each of the two plus/minus parts of the widget, and lets you e.g. set a custom style for those. </p>
-
-</div>
-</div>
-<a id="gadde33c9e31ed195ec656103b6279af9d" name="gadde33c9e31ed195ec656103b6279af9d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gadde33c9e31ed195ec656103b6279af9d">&#9670;&#160;</a></span>inputResult()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; nlohmann::json &gt; MR::Mcp::inputResult </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt;</td>          <td class="paramname"><span class="paramname"><em>busy</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
-
-<p>The result of a tool that sends an input: <span class="tt">{}</span>, or <span class="tt">{busy: &lt;message&gt;}</span> from <span class="tt">waitFramesAfterInput</span> </p>
 
 </div>
 </div>
@@ -212307,34 +212375,6 @@ template&lt;typename Accessor&gt; </div>
 
 </div>
 </div>
-<a id="gac6d3d60e780c1c9f7b0dd0a7e111c2bb" name="gac6d3d60e780c1c9f7b0dd0a7e111c2bb"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac6d3d60e780c1c9f7b0dd0a7e111c2bb">&#9670;&#160;</a></span>waitFramesAfterInput()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; std::string &gt; MR::Mcp::waitFramesAfterInput </td>
-          <td>(</td>
-          <td class="paramtype">const std::function&lt; <a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; void &gt;()&gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>after</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p><code>#include &lt;<a class="el" href="MRMcpCommon_8h.html">MRViewer/MRMcpCommon.h</a>&gt;</code></p>
-<p><span class="tt">skipFramesAfterInput</span>, then <span class="tt">after</span> on the main thread, limited to <span class="tt">cMainThreadTimeout</span> in total; returns the error of <span class="tt">after</span> or of a closed command loop, or a message for the agent if the main thread is still busy, likely with the action the input started (then <span class="tt">after</span> did not run); a tool whose input cannot start a long action may ignore this message, the next call reports it </p>
-
-</div>
-</div>
 <a id="gaa867f28921e766c820f9339b364d7b6e" name="gaa867f28921e766c820f9339b364d7b6e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#gaa867f28921e766c820f9339b364d7b6e">&#9670;&#160;</a></span>waitRemainingAsync()</h2>
 
@@ -240354,6 +240394,22 @@ template&lt;class T&gt; </div>
 </div><div class="memdoc">
 
 <p>is invoked each time when an edge is split. Receives edge ID before split, edge ID after split, and weight of the origin vertex </p>
+
+</div>
+</div>
+<a id="ga8d845b7e7348f5f306ed1e4bcfe51948" name="ga8d845b7e7348f5f306ed1e4bcfe51948"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga8d845b7e7348f5f306ed1e4bcfe51948">&#9670;&#160;</a></span>onEnd</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::function&lt;void()&gt; MR::Viewport::CameraAnimation::onEnd</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>speed at the start in units of this animation: 0 for a smooth start, &gt; 0 to continue a rotation </p>
 
 </div>
 </div>

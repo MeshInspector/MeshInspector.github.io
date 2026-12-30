@@ -1,5 +1,6 @@
 var NAVTREEINDEX61 =
 {
+"structmeshlib_1_1FindInnerShellSettings.html#a80dccaf72f0209ef381c8b3232655e80":[9,5,0,0,0,439,7],
 "structmeshlib_1_1FindInnerShellSettings.html#a80dccaf72f0209ef381c8b3232655e80":[9,5,1,0,0,426,7],
 "structmeshlib_1_1FindInnerShellSettings.html#a9526c6171c5532a0688158ded0ed1f86":[9,5,0,0,0,439,5],
 "structmeshlib_1_1FindInnerShellSettings.html#a9526c6171c5532a0688158ded0ed1f86":[9,5,1,0,0,426,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX61 =
 "structmeshlib_1_1FittedBSplineSurface.html#a96997c33733b2f41a60fb16c03ccbe47":[9,5,0,0,0,446,12],
 "structmeshlib_1_1FittedBSplineSurface.html#a96997c33733b2f41a60fb16c03ccbe47":[9,5,1,0,0,433,12],
 "structmeshlib_1_1FittedBSplineSurface.html#a9704a20385c69206fbb8175f0f36310e":[9,5,0,0,0,446,11],
-"structmeshlib_1_1FittedBSplineSurface.html#a9704a20385c69206fbb8175f0f36310e":[9,5,1,0,0,433,11],
-"structmeshlib_1_1FittedBSplineSurface.html#aaea68ce6f63e1184e252c3699dba73d9":[9,5,0,0,0,446,5]
+"structmeshlib_1_1FittedBSplineSurface.html#a9704a20385c69206fbb8175f0f36310e":[9,5,1,0,0,433,11]
 };
