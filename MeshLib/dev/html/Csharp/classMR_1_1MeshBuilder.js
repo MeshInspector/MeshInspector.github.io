@@ -23,7 +23,7 @@ var classMR_1_1MeshBuilder =
     [ "addTriangles", "classMR_1_1MeshBuilder.html#aaa70f53f87dcec921d5b389ca968ee83", null ],
     [ "addTriangles", "classMR_1_1MeshBuilder.html#a8f56c81fc69887e45243cc752e0707e3", null ],
     [ "computeTrianglesRepetitions", "classMR_1_1MeshBuilder.html#a667f81572077e63009eff3b94e4d63e2", null ],
-    [ "duplicateNonManifoldVertices", "classMR_1_1MeshBuilder.html#aa94daf622a7644d6361f51d127b59190", null ],
+    [ "duplicateNonManifoldVertices", "classMR_1_1MeshBuilder.html#ad14e7879caeec21d4ad209784949be6b", null ],
     [ "fromDisjointMeshPieces", "classMR_1_1MeshBuilder.html#a0b2857c50acb2e90de92900defe8c293", null ],
     [ "fromFaceSoup", "classMR_1_1MeshBuilder.html#acae10f96304b48c36262b867a94db051", null ],
     [ "fromPointTriples", "classMR_1_1MeshBuilder.html#a5a49960d15a3559eee7a68d18543449b", null ],

@@ -245,7 +245,9 @@ Implicit aggregate constructor.
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">if true - try to duplicates non-manifold vertices instead of removing faces
+<pre class="fragment">if true - try to duplicate non-manifold vertices instead of removing faces;
+any vertex of a triangle changed by uniting can be duplicated, even outside of `region`, and its duplicate can replace it in other triangles too;
+the duplicates are given in `optionalDuplications`, but not in `optionalVertOldToNew`
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1MeshBuilder_1_1UniteCloseParams.html#a32143c4de7201f1eebaebd45ed6bcf88">mrmeshpy.MeshBuilder.UniteCloseParams</a>, and <a class="el" href="classmrmeshpy_1_1MeshBuilder_1_1UniteCloseParams.html#a585045b3b726f6a2c3c72623ebc90bb3">mrmeshpy.MeshBuilder.UniteCloseParams</a>.</p>
 

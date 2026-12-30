@@ -12719,7 +12719,7 @@ var group__GeneralGroup =
     [ "MR::OpenFilesMenuItem::dropItems", "group__GeneralGroup.html#gaa5af37cd7a8647dd40cdcf4fb5f57fee", null ],
     [ "MR::RibbonMenuItem::dropItems", "group__GeneralGroup.html#ga1141be44babb4a13201487188c332668", null ],
     [ "MR::MouseController::dropOldEventsOnNew", "group__GeneralGroup.html#gabb21421c9f8c663d90c93fc87982a797", null ],
-    [ "MR::MeshBuilder::duplicateNonManifoldVertices", "group__GeneralGroup.html#ga7454d25501e5125b48c8dc0d68bdfa2b", null ],
+    [ "MR::MeshBuilder::duplicateNonManifoldVertices", "group__GeneralGroup.html#gadd6fe24b83f4a0cede62af9f92f180ca", null ],
     [ "MR::MeshBuilder::VertInfo::duplicationNeeded", "group__GeneralGroup.html#ga6a592e5b145ea640891d98757ddd6246", null ],
     [ "MR::BasicClickableRectUiRenderTask::earlyBackwardPass", "group__GeneralGroup.html#gae05bf19b46876470cef45cd15178099f", null ],
     [ "MR::BasicUiRenderTask::earlyBackwardPass", "group__GeneralGroup.html#ga269508abb07dd29213d99aada7db6d5e", null ],

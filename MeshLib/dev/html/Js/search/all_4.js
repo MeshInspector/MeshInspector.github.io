@@ -307,7 +307,7 @@ var searchData=
   ['duplicatemultiholevertices_5f1_304',['duplicateMultiHoleVertices_1',['../__all_8d_8mts.html#acafad047edff8d8dfb2be9a819ca87d9',1,'_all.d.mts']]],
   ['duplicatemultiholevertices_5f3_305',['duplicateMultiHoleVertices_3',['../__all_8d_8mts.html#a2f704c73b23a93ba100d5ec0084ae5dd',1,'_all.d.mts']]],
   ['duplicatenonmanifold_306',['duplicateNonManifold',['../classMeshBuilder_1_1UniteCloseParams.html#add8c5e5188ae23fb8167d69dc7da9178',1,'MeshBuilder::UniteCloseParams']]],
-  ['duplicatenonmanifoldvertices_307',['duplicateNonManifoldVertices',['../namespaceMeshBuilder.html#aa824930cc80c12985d3b5dfe4a43e47f',1,'MeshBuilder']]],
+  ['duplicatenonmanifoldvertices_307',['duplicateNonManifoldVertices',['../namespaceMeshBuilder.html#aa1c16c2da952aff7ebfba5308d74e434',1,'MeshBuilder']]],
   ['duplicationneeded_308',['duplicationNeeded',['../classMeshBuilder_1_1VertInfo.html#a0a33e5136fac8b6059c541079c9fecb0',1,'MeshBuilder::VertInfo']]],
   ['dupvert_309',['dupVert',['../classMeshBuilder_1_1VertDuplication.html#a2ae1bb52e1b294952d7379ebbd9c059a',1,'MeshBuilder::VertDuplication']]],
   ['dynamicdowncastfromaddvisualproperties_5fmr_5ffeatureobject_5fmr_5fdimensionsvisualizepropertytype_5fdiameter_310',['dynamicDowncastFromAddVisualProperties_MR_FeatureObject_MR_DimensionsVisualizePropertyType_diameter',['../classCircleObject.html#a65fe994a5e6e87921996df96aca2bf26',1,'CircleObject::dynamicDowncastFromAddVisualProperties_MR_FeatureObject_MR_DimensionsVisualizePropertyType_diameter()'],['../classSphereObject.html#a26e43eaa39804d1704ecf324ea721698',1,'SphereObject::dynamicDowncastFromAddVisualProperties_MR_FeatureObject_MR_DimensionsVisualizePropertyType_diameter()']]],

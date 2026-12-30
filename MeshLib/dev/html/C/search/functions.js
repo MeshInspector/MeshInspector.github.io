@@ -15411,7 +15411,7 @@ var searchData=
   ['mr_5fmeshbuilder_5fbuildsettings_5fset_5fshiftfaceid_15406',['MR_MeshBuilder_BuildSettings_Set_shiftFaceId',['../MRMeshBuilderTypes_8h.html#acefed392af3face81614d3d0e3954808',1,'MRMeshBuilderTypes.h']]],
   ['mr_5fmeshbuilder_5fbuildsettings_5fset_5fskippedfacecount_15407',['MR_MeshBuilder_BuildSettings_Set_skippedFaceCount',['../MRMeshBuilderTypes_8h.html#a72de0d87d625146abf288356f9b7f6d3',1,'MRMeshBuilderTypes.h']]],
   ['mr_5fmeshbuilder_5fcomputetrianglesrepetitions_15408',['MR_MeshBuilder_computeTrianglesRepetitions',['../MRMeshBuilder_8h.html#a170afe64c1fcc6cfc61b06374f5e9c7a',1,'MRMeshBuilder.h']]],
-  ['mr_5fmeshbuilder_5fduplicatenonmanifoldvertices_15409',['MR_MeshBuilder_duplicateNonManifoldVertices',['../MRVertDuplication_8h.html#a28a4012464f43b9a432ee2e70edf5833',1,'MRVertDuplication.h']]],
+  ['mr_5fmeshbuilder_5fduplicatenonmanifoldvertices_15409',['MR_MeshBuilder_duplicateNonManifoldVertices',['../MRVertDuplication_8h.html#aab926c0083e3ddd2918e585adc013f87',1,'MRVertDuplication.h']]],
   ['mr_5fmeshbuilder_5fequalvector3f_5fassignfromanother_15410',['MR_MeshBuilder_equalVector3f_AssignFromAnother',['../MRIdentifyVertices_8h.html#adca0052cd68b84c009372b031ca02ede',1,'MRIdentifyVertices.h']]],
   ['mr_5fmeshbuilder_5fequalvector3f_5fcall_15411',['MR_MeshBuilder_equalVector3f_call',['../MRIdentifyVertices_8h.html#a81acc9cbc2e412128eac97676f7c106c',1,'MRIdentifyVertices.h']]],
   ['mr_5fmeshbuilder_5fequalvector3f_5fconstructfromanother_15412',['MR_MeshBuilder_equalVector3f_ConstructFromAnother',['../MRIdentifyVertices_8h.html#ad7890472dfaba96ab16a800b2eb61566',1,'MRIdentifyVertices.h']]],

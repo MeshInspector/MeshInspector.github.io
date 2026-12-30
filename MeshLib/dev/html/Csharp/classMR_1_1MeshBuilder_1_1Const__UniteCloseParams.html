@@ -192,7 +192,7 @@ Properties</h2></td></tr>
 <tr class="memitem:a3d975491e344b5ed987e47b943eb2ab5" id="r_a3d975491e344b5ed987e47b943eb2ab5"><td class="memItemLeft" align="right" valign="top">unsafe MR.? <a class="el" href="classMR_1_1VertBitSet.html">VertBitSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3d975491e344b5ed987e47b943eb2ab5">region</a><code> [get]</code></td></tr>
 <tr class="memdesc:a3d975491e344b5ed987e47b943eb2ab5"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true, only vertices from this region can be affected  <br /></td></tr>
 <tr class="memitem:a4f2372ab6743d16486bd9f360cc47bfe" id="r_a4f2372ab6743d16486bd9f360cc47bfe"><td class="memItemLeft" align="right" valign="top">unsafe bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4f2372ab6743d16486bd9f360cc47bfe">duplicateNonManifold</a><code> [get]</code></td></tr>
-<tr class="memdesc:a4f2372ab6743d16486bd9f360cc47bfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true - try to duplicates non-manifold vertices instead of removing faces  <br /></td></tr>
+<tr class="memdesc:a4f2372ab6743d16486bd9f360cc47bfe"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true - try to duplicate non-manifold vertices instead of removing faces; any vertex of a triangle changed by uniting can be duplicated, even outside of <span class="tt">region</span>, and its duplicate can replace it in other triangles too; the duplicates are given in <span class="tt">optionalDuplications</span>, but not in <span class="tt">optionalVertOldToNew</span>  <br /></td></tr>
 <tr class="memitem:acfa7771cc05e9f47f1aa578370634ecf" id="r_acfa7771cc05e9f47f1aa578370634ecf"><td class="memItemLeft" align="right" valign="top">unsafe MR.? <a class="el" href="classMR_1_1VertMap.html">VertMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#acfa7771cc05e9f47f1aa578370634ecf">optionalVertOldToNew</a><code> [get]</code></td></tr>
 <tr class="memdesc:acfa7771cc05e9f47f1aa578370634ecf"><td class="mdescLeft">&#160;</td><td class="mdescRight">is the mapping of vertices: before -&gt; after  <br /></td></tr>
 <tr class="memitem:a7f1b5a52b5b53e06772edbe76d3359db" id="r_a7f1b5a52b5b53e06772edbe76d3359db"><td class="memItemLeft" align="right" valign="top">unsafe MR.Std.? Vector_MRMeshBuilderVertDuplication&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7f1b5a52b5b53e06772edbe76d3359db">optionalDuplications</a><code> [get]</code></td></tr>
@@ -562,7 +562,7 @@ Properties</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>if true - try to duplicates non-manifold vertices instead of removing faces </p>
+<p>if true - try to duplicate non-manifold vertices instead of removing faces; any vertex of a triangle changed by uniting can be duplicated, even outside of <span class="tt">region</span>, and its duplicate can replace it in other triangles too; the duplicates are given in <span class="tt">optionalDuplications</span>, but not in <span class="tt">optionalVertOldToNew</span> </p>
 
 </div>
 </div>

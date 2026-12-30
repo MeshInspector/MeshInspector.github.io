@@ -13,7 +13,7 @@ var namespacemeshlib_1_1mesh__builder =
     [ "add_triangles_mr_triangulation", "namespacemeshlib_1_1mesh__builder.html#a25ff70ba2ac6cc84532b6d5a40c67af2", null ],
     [ "add_triangles_std_vector_mr_vert_id", "namespacemeshlib_1_1mesh__builder.html#a0c303b966f7fb9cefc6a8380aa30eded", null ],
     [ "compute_triangles_repetitions", "namespacemeshlib_1_1mesh__builder.html#adfd83b0928b4943cea170f7ec905f839", null ],
-    [ "duplicate_non_manifold_vertices", "namespacemeshlib_1_1mesh__builder.html#ac86ef6c3131a6f6d2071246ebced5fa8", null ],
+    [ "duplicate_non_manifold_vertices", "namespacemeshlib_1_1mesh__builder.html#a5e8602262fbb96a6e8523417aba9f89c", null ],
     [ "from_disjoint_mesh_pieces", "namespacemeshlib_1_1mesh__builder.html#a828c7062f6ed5dc0c2bbec4c8a8c1b19", null ],
     [ "from_face_soup", "namespacemeshlib_1_1mesh__builder.html#a839d6b9bc7ef33830c82b6d2058ce970", null ],
     [ "from_point_triples", "namespacemeshlib_1_1mesh__builder.html#a4785b260dc50e9991e6459970869e2b5", null ],

@@ -15,7 +15,7 @@ var namespaceMeshBuilder =
     [ "addTriangles_MR_Triangulation", "namespaceMeshBuilder.html#acca29184864d15278d38169882ce0952", null ],
     [ "addTriangles_std_vector_MR_VertId", "namespaceMeshBuilder.html#ab7ddf07d216124bac1a1e3c5fb703d8a", null ],
     [ "computeTrianglesRepetitions", "namespaceMeshBuilder.html#af9ee25319341a047c3ccea59a324d078", null ],
-    [ "duplicateNonManifoldVertices", "namespaceMeshBuilder.html#aa824930cc80c12985d3b5dfe4a43e47f", null ],
+    [ "duplicateNonManifoldVertices", "namespaceMeshBuilder.html#aa1c16c2da952aff7ebfba5308d74e434", null ],
     [ "fromDisjointMeshPieces", "namespaceMeshBuilder.html#afed9bbdfe829113d5fe9d18dccfe0c0d", null ],
     [ "fromFaceSoup", "namespaceMeshBuilder.html#a5e8ddba81bd350201bcf544f64f01fcd", null ],
     [ "fromPointTriples", "namespaceMeshBuilder.html#a642933bcd908a095ce54cd956ee45a9a", null ],

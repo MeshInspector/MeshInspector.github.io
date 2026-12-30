@@ -8854,7 +8854,7 @@ requires MeasureSupported&lt;A, B&gt;</td></tr>
 <tr class="memdesc:gac535b1f7665cf87c787eea93553218a9"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns the amount of memory this object occupies on heap  <br /></td></tr>
 <tr class="memitem:gadaed72a1514211e904b2e7675ee5915e" id="r_gadaed72a1514211e904b2e7675ee5915e"><td class="memTemplParams" colspan="2">template&lt;typename V&gt; </td></tr>
 <tr class="memitem:gadaed72a1514211e904b2e7675ee5915e template"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadaed72a1514211e904b2e7675ee5915e">MR::MeshBuilder::copyAttributesToDuplicates</a> (V &amp;attributes, const std::vector&lt; <a class="el" href="structMR_1_1MeshBuilder_1_1VertDuplication.html">VertDuplication</a> &gt; &amp;dups, size_t numSrcVerts, size_t numVerts)</td></tr>
-<tr class="memitem:ga7454d25501e5125b48c8dc0d68bdfa2b" id="r_ga7454d25501e5125b48c8dc0d68bdfa2b"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7454d25501e5125b48c8dc0d68bdfa2b">MR::MeshBuilder::duplicateNonManifoldVertices</a> (Triangulation &amp;t, FaceBitSet *region=nullptr, std::vector&lt; <a class="el" href="structMR_1_1MeshBuilder_1_1VertDuplication.html">VertDuplication</a> &gt; *dups=nullptr, VertId lastValidVert={}, const <a class="el" href="#gaae1698e7265ea3826cd2442fae545416">BetterDupContinuation</a> &amp;betterCont={})</td></tr>
+<tr class="memitem:gadd6fe24b83f4a0cede62af9f92f180ca" id="r_gadd6fe24b83f4a0cede62af9f92f180ca"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadd6fe24b83f4a0cede62af9f92f180ca">MR::MeshBuilder::duplicateNonManifoldVertices</a> (Triangulation &amp;t, FaceBitSet *region=nullptr, std::vector&lt; <a class="el" href="structMR_1_1MeshBuilder_1_1VertDuplication.html">VertDuplication</a> &gt; *dups=nullptr, VertId lastValidVert={}, const <a class="el" href="#gaae1698e7265ea3826cd2442fae545416">BetterDupContinuation</a> &amp;betterCont={}, const VertBitSet *vertRegion=nullptr)</td></tr>
 <tr class="memitem:gafae08a4be9ac946e9b5c0799888a10c1" id="r_gafae08a4be9ac946e9b5c0799888a10c1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafae08a4be9ac946e9b5c0799888a10c1">MR::MeshBuilder::VertInfo::hasRepeatedVerts</a> () const</td></tr>
 <tr class="memdesc:gafae08a4be9ac946e9b5c0799888a10c1"><td class="mdescLeft">&#160;</td><td class="mdescRight">true if some neighbor vertex is present in more than one triangle-pair around the vertex  <br /></td></tr>
 <tr class="memitem:ga8b4d7b7c90bd528d699f8c513ae57f6b" id="r_ga8b4d7b7c90bd528d699f8c513ae57f6b"><td class="memItemLeft" align="right" valign="top">std::uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8b4d7b7c90bd528d699f8c513ae57f6b">MR::MeshBuilder::VertInfo::numRepeatedVerts</a> () const</td></tr>
@@ -13442,7 +13442,6 @@ Variables</h2></td></tr>
 <tr class="memitem:ga3fe2bba25d7c567c9b75a5a856990f20" id="r_ga3fe2bba25d7c567c9b75a5a856990f20"><td class="memItemLeft" align="right" valign="top">VertBitSet *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga3fe2bba25d7c567c9b75a5a856990f20">MR::MeshBuilder::UniteCloseParams::region</a> = nullptr</td></tr>
 <tr class="memdesc:ga3fe2bba25d7c567c9b75a5a856990f20"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true, only vertices from this region can be affected  <br /></td></tr>
 <tr class="memitem:ga6e04cfb485e0a54e7aaf0c75c8ad0eec" id="r_ga6e04cfb485e0a54e7aaf0c75c8ad0eec"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga6e04cfb485e0a54e7aaf0c75c8ad0eec">MR::MeshBuilder::UniteCloseParams::duplicateNonManifold</a> = false</td></tr>
-<tr class="memdesc:ga6e04cfb485e0a54e7aaf0c75c8ad0eec"><td class="mdescLeft">&#160;</td><td class="mdescRight">if true - try to duplicates non-manifold vertices instead of removing faces  <br /></td></tr>
 <tr class="memitem:ga5379829943a90af63f2b4db61f7ff57d" id="r_ga5379829943a90af63f2b4db61f7ff57d"><td class="memItemLeft" align="right" valign="top">VertMap *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5379829943a90af63f2b4db61f7ff57d">MR::MeshBuilder::UniteCloseParams::optionalVertOldToNew</a> = nullptr</td></tr>
 <tr class="memdesc:ga5379829943a90af63f2b4db61f7ff57d"><td class="mdescLeft">&#160;</td><td class="mdescRight">is the mapping of vertices: before -&gt; after  <br /></td></tr>
 <tr class="memitem:ga110cc42934b904692094323354588513" id="r_ga110cc42934b904692094323354588513"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="structMR_1_1MeshBuilder_1_1VertDuplication.html">MeshBuilder::VertDuplication</a> &gt; *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga110cc42934b904692094323354588513">MR::MeshBuilder::UniteCloseParams::optionalDuplications</a> = nullptr</td></tr>
@@ -69684,8 +69683,8 @@ template&lt;UnitEnum E, detail::Scalar T, detail::ValidDragSpeedForTargetType&lt
 
 </div>
 </div>
-<a id="ga7454d25501e5125b48c8dc0d68bdfa2b" name="ga7454d25501e5125b48c8dc0d68bdfa2b"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga7454d25501e5125b48c8dc0d68bdfa2b">&#9670;&#160;</a></span>duplicateNonManifoldVertices()</h2>
+<a id="gadd6fe24b83f4a0cede62af9f92f180ca" name="gadd6fe24b83f4a0cede62af9f92f180ca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadd6fe24b83f4a0cede62af9f92f180ca">&#9670;&#160;</a></span>duplicateNonManifoldVertices()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -69713,13 +69712,18 @@ template&lt;UnitEnum E, detail::Scalar T, detail::ValidDragSpeedForTargetType&lt
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const <a class="el" href="#gaae1698e7265ea3826cd2442fae545416">BetterDupContinuation</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>betterCont</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+          <td class="paramtype">const <a class="el" href="#gaae1698e7265ea3826cd2442fae545416">BetterDupContinuation</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>betterCont</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const VertBitSet *</td>          <td class="paramname"><span class="paramname"><em>vertRegion</em></span><span class="paramdefsep"> = </span><span class="paramdefval">nullptr</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRVertDuplication_8h.html">MRMesh/MRVertDuplication.h</a>&gt;</code></p>
-<p>resolve non-manifold vertices by creating duplicate vertices in the triangulation (which is modified) <span class="tt">lastValidVert</span> is needed if <span class="tt">region</span> or <span class="tt">t</span> does not contain full mesh, then first duplicated vertex will have <span class="tt">lastValidVert+1</span> index <span class="tt">dups</span> (if given) contents will be ignored and overridden; it receives the duplications in creation order with consecutive dupVert ids starting from <span class="tt">lastValidVert+1</span> <span class="tt">betterCont</span> (if given) selects the best triangle among several possible path continuations return number of duplicated vertices </p>
+<p>resolve non-manifold vertices by creating duplicate vertices in the triangulation (which is modified) <span class="tt">lastValidVert</span> is needed if <span class="tt">region</span> or <span class="tt">t</span> does not contain full mesh, then first duplicated vertex will have <span class="tt">lastValidVert+1</span> index <span class="tt">dups</span> (if given) contents will be ignored and overridden; it receives the duplications in creation order with consecutive dupVert ids starting from <span class="tt">lastValidVert+1</span> <span class="tt">betterCont</span> (if given) selects the best triangle among several possible path continuations <span class="tt">vertRegion</span> (if given) limits the vertices to duplicate; it is needed if <span class="tt">region</span> has only a part of the triangles of some vertices, which can look non-manifold then return number of duplicated vertices </p>
 
 </div>
 </div>
@@ -227290,8 +227294,7 @@ template&lt;class T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>if true - try to duplicates non-manifold vertices instead of removing faces </p>
+<p>if true - try to duplicate non-manifold vertices instead of removing faces; any vertex of a triangle changed by uniting can be duplicated, even outside of <span class="tt">region</span>, and its duplicate can replace it in other triangles too; the duplicates are given in <span class="tt">optionalDuplications</span>, but not in <span class="tt">optionalVertOldToNew</span> </p>
 
 </div>
 </div>

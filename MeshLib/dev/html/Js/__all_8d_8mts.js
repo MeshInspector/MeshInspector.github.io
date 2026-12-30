@@ -3120,7 +3120,7 @@ var __all_8d_8mts =
     [ "doubleOffsetVdb", "__all_8d_8mts.html#a315f41dd6def00c4a43ed7f951ca9a5d", null ],
     [ "duplicateMultiHoleVertices_1", "__all_8d_8mts.html#acafad047edff8d8dfb2be9a819ca87d9", null ],
     [ "duplicateMultiHoleVertices_3", "__all_8d_8mts.html#a2f704c73b23a93ba100d5ec0084ae5dd", null ],
-    [ "MeshBuilder::duplicateNonManifoldVertices", "namespaceMeshBuilder.html#aa824930cc80c12985d3b5dfe4a43e47f", null ],
+    [ "MeshBuilder::duplicateNonManifoldVertices", "namespaceMeshBuilder.html#aa1c16c2da952aff7ebfba5308d74e434", null ],
     [ "edgeAbsCurvMetric_3", "__all_8d_8mts.html#a713e4e83ca9d601ef2c5ab2df2297aff", null ],
     [ "edgeAbsCurvMetric_4", "__all_8d_8mts.html#a38964e8cb90cd09eee1c3c1d957cfd85", null ],
     [ "edgeCenter", "__all_8d_8mts.html#a2e19a73e8a25383d6509262c69bfdaf2", null ],

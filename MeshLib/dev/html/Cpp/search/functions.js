@@ -4789,7 +4789,7 @@ var searchData=
   ['dropoldeventsonnew_248',['dropOldEventsOnNew',['../group__GeneralGroup.html#gabb21421c9f8c663d90c93fc87982a797',1,'MR::MouseController']]],
   ['dumptoolsasjson_249',['dumpToolsAsJson',['../classMR_1_1Mcp_1_1Server.html#a4015c459986ddc1e694783ef85222047',1,'MR::Mcp::Server']]],
   ['duplicatemultiholevertices_250',['duplicateMultiHoleVertices',['../group__MeshFixerGroup.html#ga9f1f866643e15bf1b9d9131f2d6dad0e',1,'MR::duplicateMultiHoleVertices(Mesh &amp;mesh)'],['../group__MeshFixerGroup.html#ga900c1c80bfa1ca726e5afe5ccab5b31d',1,'MR::duplicateMultiHoleVertices(Mesh &amp;mesh, int maxHoles, std::vector&lt; MeshBuilder::VertDuplication &gt; *dups=nullptr)']]],
-  ['duplicatenonmanifoldvertices_251',['duplicateNonManifoldVertices',['../group__GeneralGroup.html#ga7454d25501e5125b48c8dc0d68bdfa2b',1,'MR::MeshBuilder']]],
+  ['duplicatenonmanifoldvertices_251',['duplicateNonManifoldVertices',['../group__GeneralGroup.html#gadd6fe24b83f4a0cede62af9f92f180ca',1,'MR::MeshBuilder']]],
   ['duplicationneeded_252',['duplicationNeeded',['../group__GeneralGroup.html#ga6a592e5b145ea640891d98757ddd6246',1,'MR::MeshBuilder::VertInfo']]],
   ['yellow_0',['yellow',['../group__GeneralGroup.html#ga7a15e2053da20914d242d21eb1486f30',1,'MR::Color']]],
   ['earlybackwardpass_0',['earlyBackwardPass',['../group__GeneralGroup.html#ga269508abb07dd29213d99aada7db6d5e',1,'MR::BasicUiRenderTask::earlyBackwardPass()'],['../group__GeneralGroup.html#gae05bf19b46876470cef45cd15178099f',1,'MR::BasicClickableRectUiRenderTask::earlyBackwardPass()'],['../classMR_1_1UI_1_1NonOverlappingLabelTask.html#ae4ebeb23c02238c20af603e5a85e5e68',1,'MR::UI::NonOverlappingLabelTask::earlyBackwardPass()']]],

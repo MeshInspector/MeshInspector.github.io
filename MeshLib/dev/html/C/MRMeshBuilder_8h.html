@@ -1142,7 +1142,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if true - try to duplicates non-manifold vertices instead of removing faces Returns a pointer to a member variable of class <span class="tt">MR::MeshBuilder::UniteCloseParams</span> named <span class="tt">duplicateNonManifold</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>if true - try to duplicate non-manifold vertices instead of removing faces; any vertex of a triangle changed by uniting can be duplicated, even outside of <span class="tt">region</span>, and its duplicate can replace it in other triangles too; the duplicates are given in <span class="tt">optionalDuplications</span>, but not in <span class="tt">optionalVertOldToNew</span> Returns a pointer to a member variable of class <span class="tt">MR::MeshBuilder::UniteCloseParams</span> named <span class="tt">duplicateNonManifold</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1250,7 +1250,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if true - try to duplicates non-manifold vertices instead of removing faces Returns a mutable pointer to a member variable of class <span class="tt">MR::MeshBuilder::UniteCloseParams</span> named <span class="tt">duplicateNonManifold</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>if true - try to duplicate non-manifold vertices instead of removing faces; any vertex of a triangle changed by uniting can be duplicated, even outside of <span class="tt">region</span>, and its duplicate can replace it in other triangles too; the duplicates are given in <span class="tt">optionalDuplications</span>, but not in <span class="tt">optionalVertOldToNew</span> Returns a mutable pointer to a member variable of class <span class="tt">MR::MeshBuilder::UniteCloseParams</span> named <span class="tt">duplicateNonManifold</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1410,7 +1410,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>if true - try to duplicates non-manifold vertices instead of removing faces Modifies a member variable of class <span class="tt">MR::MeshBuilder::UniteCloseParams</span> named <span class="tt">duplicateNonManifold</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">duplicateNonManifold</span>. </p>
+<p>if true - try to duplicate non-manifold vertices instead of removing faces; any vertex of a triangle changed by uniting can be duplicated, even outside of <span class="tt">region</span>, and its duplicate can replace it in other triangles too; the duplicates are given in <span class="tt">optionalDuplications</span>, but not in <span class="tt">optionalVertOldToNew</span> Modifies a member variable of class <span class="tt">MR::MeshBuilder::UniteCloseParams</span> named <span class="tt">duplicateNonManifold</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. When this function is called, this object will drop object references it held previously in <span class="tt">duplicateNonManifold</span>. </p>
 
 </div>
 </div>

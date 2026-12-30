@@ -381,7 +381,9 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">if true - try to duplicates non-manifold vertices instead of removing faces
+<pre class="fragment">if true - try to duplicate non-manifold vertices instead of removing faces;
+any vertex of a triangle changed by uniting can be duplicated, even outside of `region`, and its duplicate can replace it in other triangles too;
+the duplicates are given in `optionalDuplications`, but not in `optionalVertOldToNew`
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1MeshBuilder_1_1ConstUniteCloseParams.html#aec539e6002c5084e92f67db480fd99c3">mrmeshpy.MeshBuilder.ConstUniteCloseParams</a>.</p>
 
@@ -405,7 +407,9 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">if true - try to duplicates non-manifold vertices instead of removing faces
+<pre class="fragment">if true - try to duplicate non-manifold vertices instead of removing faces;
+any vertex of a triangle changed by uniting can be duplicated, even outside of `region`, and its duplicate can replace it in other triangles too;
+the duplicates are given in `optionalDuplications`, but not in `optionalVertOldToNew`
 </pre> 
 <p>Reimplemented from <a class="el" href="classmrmeshpy_1_1MeshBuilder_1_1ConstUniteCloseParams.html#aec539e6002c5084e92f67db480fd99c3">mrmeshpy.MeshBuilder.ConstUniteCloseParams</a>.</p>
 
