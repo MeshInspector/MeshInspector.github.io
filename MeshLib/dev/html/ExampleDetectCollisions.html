@@ -144,7 +144,7 @@ $(function(){initNavTree('ExampleDetectCollisions.html','',''); });
 <div class="line"><span class="preprocessor">#include &quot;<a class="codeRef" href="./Cpp/MRMeshCollide_8h.html">MRMesh/MRMeshCollide.h</a>&quot;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>()</div>
+<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>()</div>
 <div class="line">{</div>
 <div class="line">    <span class="keyword">auto</span> meshA = <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#ga29f3d30ae626be1279cda802a881e045">MR::makeUVSphere</a>(); <span class="comment">// make mesh A</span></div>
 <div class="line">    <span class="keyword">auto</span> meshB = <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#ga29f3d30ae626be1279cda802a881e045">MR::makeUVSphere</a>(); <span class="comment">// make mesh B</span></div>
@@ -163,7 +163,6 @@ $(function(){initNavTree('ExampleDetectCollisions.html','',''); });
 <div class="line">    std::cout &lt;&lt; isColliding &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>;</div>
 <div class="line">    <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
-<div class="ttc" id="aLaplacianDeformation_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> LaplacianDeformation.cpp:4</div></div>
 <div class="ttc" id="aMRAffineXf_8h_html"><div class="ttname"><a href="./Cpp/MRAffineXf_8h.html">MRAffineXf.h</a></div></div>
 <div class="ttc" id="aMRMakeSphereMesh_8h_html"><div class="ttname"><a href="./Cpp/MRMakeSphereMesh_8h.html">MRMakeSphereMesh.h</a></div></div>
 <div class="ttc" id="aMRMatrix3_8h_html"><div class="ttname"><a href="./Cpp/MRMatrix3_8h.html">MRMatrix3.h</a></div></div>
@@ -172,6 +171,7 @@ $(function(){initNavTree('ExampleDetectCollisions.html','',''); });
 <div class="ttc" id="agroup__AABBTreeGroup_html_ga6e40cae7759017db4116172d739d174d"><div class="ttname"><a href="./Cpp/group__AABBTreeGroup.html#ga6e40cae7759017db4116172d739d174d">MR::findCollidingTriangles</a></div><div class="ttdeci">std::vector&lt; FaceFace &gt; findCollidingTriangles(const MeshPart &amp;a, const MeshPart &amp;b, const AffineXf3f *rigidB2A=nullptr, bool firstIntersectionOnly=false)</div></div>
 <div class="ttc" id="agroup__AABBTreeGroup_html_ga8defd1b47b126123f3cf99c68e771ea0"><div class="ttname"><a href="./Cpp/group__AABBTreeGroup.html#ga8defd1b47b126123f3cf99c68e771ea0">MR::findCollidingTriangleBitsets</a></div><div class="ttdeci">std::pair&lt; FaceBitSet, FaceBitSet &gt; findCollidingTriangleBitsets(const MeshPart &amp;a, const MeshPart &amp;b, const AffineXf3f *rigidB2A=nullptr)</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga29f3d30ae626be1279cda802a881e045"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#ga29f3d30ae626be1279cda802a881e045">MR::makeUVSphere</a></div><div class="ttdeci">Mesh makeUVSphere(float radius=1.0, int horisontalResolution=16, int verticalResolution=16)</div></div>
+<div class="ttc" id="amain_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> main.cpp:12</div></div>
 </div><!-- fragment --></li>
 <li><b class="tab-title">Python</b> <div class="fragment"><div class="line"><span class="keyword">from</span> meshlib <span class="keyword">import</span> mrmeshpy <span class="keyword">as</span> mm</div>
 <div class="line"> </div>
@@ -207,7 +207,7 @@ $(function(){initNavTree('ExampleDetectCollisions.html','',''); });
 <div class="line"><span class="preprocessor">#include &lt;stdlib.h&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;string.h&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">void</span> )</div>
+<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">void</span> )</div>
 <div class="line">{</div>
 <div class="line">    <span class="keywordtype">int</span> rc = EXIT_FAILURE;</div>
 <div class="line"> </div>
@@ -352,7 +352,7 @@ $(function(){initNavTree('ExampleDetectCollisions.html','',''); });
 <div class="line"><span class="comment">// The class isn&#39;t public because of the `.dox.java` file name, the launcher doesn&#39;t mind.</span></div>
 <div class="line"><span class="keyword">class </span>Collision</div>
 <div class="line">{</div>
-<div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>(String[] args)</div>
+<div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>(String[] args)</div>
 <div class="line">    {</div>
 <div class="line">        Mesh meshA = Functions.makeUVSphere(<span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>); <span class="comment">// make mesh A</span></div>
 <div class="line">        Mesh meshB = Functions.makeUVSphere(<span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>); <span class="comment">// make mesh B</span></div>

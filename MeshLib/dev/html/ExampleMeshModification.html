@@ -142,7 +142,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRMeshSubdivide_8h.html">MRMesh/MRMeshSubdivide.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRTorus_8h.html">MRMesh/MRTorus.h</a>&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>()</div>
+<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>()</div>
 <div class="line">{</div>
 <div class="line">    <a class="code hl_structRef" href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a> <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaed4ec2f46ef1b340aeb07c400c55357d">MR::makeTorus</a>();</div>
 <div class="line"> </div>
@@ -160,7 +160,6 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line"> </div>
 <div class="line">    <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
-<div class="ttc" id="aLaplacianDeformation_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> LaplacianDeformation.cpp:4</div></div>
 <div class="ttc" id="aMRAffineXf3_8h_html"><div class="ttname"><a href="./Cpp/MRAffineXf3_8h.html">MRAffineXf3.h</a></div></div>
 <div class="ttc" id="aMRMeshRelax_8h_html"><div class="ttname"><a href="./Cpp/MRMeshRelax_8h.html">MRMeshRelax.h</a></div></div>
 <div class="ttc" id="aMRMeshSubdivide_8h_html"><div class="ttname"><a href="./Cpp/MRMeshSubdivide_8h.html">MRMeshSubdivide.h</a></div></div>
@@ -170,6 +169,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="ttc" id="agroup__GeneralGroup_html_gaf6739310dc9f9e21c461819ea47dc086"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a></div><div class="ttdeci">const std::shared_ptr&lt; const Mesh &gt; &amp; mesh() const</div></div>
 <div class="ttc" id="agroup__MeshRelaxGroup_html_gae33b27e64fe5ab346333589e6564abee"><div class="ttname"><a href="./Cpp/group__MeshRelaxGroup.html#gae33b27e64fe5ab346333589e6564abee">MR::relax</a></div><div class="ttdeci">bool relax(Mesh &amp;mesh, const MeshRelaxParams &amp;params={}, const ProgressCallback &amp;cb={})</div></div>
 <div class="ttc" id="agroup__MeshSubdivideGroup_html_gad5fa6e7eb325d6fac5aae27909ce7d8d"><div class="ttname"><a href="./Cpp/group__MeshSubdivideGroup.html#gad5fa6e7eb325d6fac5aae27909ce7d8d">MR::subdivideMesh</a></div><div class="ttdeci">int subdivideMesh(Mesh &amp;mesh, const SubdivideSettings &amp;settings={})</div></div>
+<div class="ttc" id="amain_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> main.cpp:12</div></div>
 <div class="ttc" id="astructMR_1_1Mesh_html"><div class="ttname"><a href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a></div></div>
 <div class="ttc" id="astructMR_1_1SubdivideSettings_html"><div class="ttname"><a href="./Cpp/structMR_1_1SubdivideSettings.html">MR::SubdivideSettings</a></div></div>
 </div><!-- fragment --></li>
@@ -203,7 +203,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line"><span class="preprocessor">#include &lt;math.h&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;stdlib.h&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">void</span> )</div>
+<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">void</span> )</div>
 <div class="line">{</div>
 <div class="line">    MR_Mesh* <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = MR_makeTorus( NULL, NULL, NULL, NULL, NULL, NULL );</div>
 <div class="line"> </div>
@@ -307,7 +307,7 @@ $(function(){initNavTree('ExampleMeshModification.html','',''); });
 <div class="line"><span class="comment">// The class isn&#39;t public because of the `.dox.java` file name, the launcher doesn&#39;t mind.</span></div>
 <div class="line"><span class="keyword">class </span>MeshModification</div>
 <div class="line">{</div>
-<div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>(String[] args)</div>
+<div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>(String[] args)</div>
 <div class="line">    {</div>
 <div class="line">        Mesh <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = Functions.makeTorus(<span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>, <span class="keyword">null</span>);</div>
 <div class="line"> </div>

@@ -148,7 +148,7 @@ $(function(){initNavTree('ExampleBooleanBenchmark.html','',''); });
 <div class="line"><span class="preprocessor">#include &lt;iomanip&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>* argv[] )</div>
+<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>* argv[] )</div>
 <div class="line">{</div>
 <div class="line">    <span class="comment">// the number of Booleans can be given in the command line</span></div>
 <div class="line">    <span class="keyword">const</span> <span class="keywordtype">int</span> numBooleans = argc &gt; 1 ? std::atoi( argv[1] ) : 2000;</div>
@@ -187,7 +187,6 @@ $(function(){initNavTree('ExampleBooleanBenchmark.html','',''); });
 <div class="line">              &lt;&lt; std::setprecision( 1 ) &lt;&lt; numBooleans / <a class="code hl_variableRef" href="./Cpp/group__GeneralGroup.html#ga654f0f339225a8fe4c3f390d517ce897">seconds</a> &lt;&lt; <span class="stringliteral">&quot; Booleans/s&quot;</span> &lt;&lt; std::endl;</div>
 <div class="line">    <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
-<div class="ttc" id="aLaplacianDeformation_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> LaplacianDeformation.cpp:4</div></div>
 <div class="ttc" id="aMRAffineXf3_8h_html"><div class="ttname"><a href="./Cpp/MRAffineXf3_8h.html">MRAffineXf3.h</a></div></div>
 <div class="ttc" id="aMRConstants_8h_html"><div class="ttname"><a href="./Cpp/MRConstants_8h.html">MRConstants.h</a></div></div>
 <div class="ttc" id="aMRMakeSphereMesh_8h_html"><div class="ttname"><a href="./Cpp/MRMakeSphereMesh_8h.html">MRMakeSphereMesh.h</a></div></div>
@@ -198,6 +197,7 @@ $(function(){initNavTree('ExampleBooleanBenchmark.html','',''); });
 <div class="ttc" id="agroup__GeneralGroup_html_ga1c2da48497693f219de4c05f49173277"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#ga1c2da48497693f219de4c05f49173277">MR::makeSphere</a></div><div class="ttdeci">Mesh makeSphere(const SphereParams &amp;params)</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga4728051228e7a8b6910c567e9a075840"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#ga4728051228e7a8b6910c567e9a075840">start</a></div><div class="ttdeci">EdgeId start(VertId v)</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga654f0f339225a8fe4c3f390d517ce897"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#ga654f0f339225a8fe4c3f390d517ce897">MR::Viewport::CameraAnimation::seconds</a></div><div class="ttdeci">float seconds</div></div>
+<div class="ttc" id="amain_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> main.cpp:12</div></div>
 <div class="ttc" id="astructMR_1_1Mesh_html"><div class="ttname"><a href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a></div></div>
 </div><!-- fragment --></li>
 <li><b class="tab-title">Python</b> <div class="fragment"><div class="line"><span class="keyword">import</span> math</div>
@@ -273,7 +273,7 @@ $(function(){initNavTree('ExampleBooleanBenchmark.html','',''); });
 <div class="line">    <span class="keywordflow">return</span> ts.tv_sec + ts.tv_nsec * 1e-9;</div>
 <div class="line">}</div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>* argv[] )</div>
+<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>( <span class="keywordtype">int</span> argc, <span class="keywordtype">char</span>* argv[] )</div>
 <div class="line">{</div>
 <div class="line">    <span class="keywordtype">int</span> rc = EXIT_FAILURE;</div>
 <div class="line"> </div>
@@ -441,7 +441,7 @@ $(function(){initNavTree('ExampleBooleanBenchmark.html','',''); });
 <div class="line">            <span class="keywordflow">throw</span> <span class="keyword">new</span> RuntimeException(<span class="stringliteral">&quot;Failed to perform boolean: &quot;</span> + result.errorString());</div>
 <div class="line">    }</div>
 <div class="line"> </div>
-<div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>(String[] args)</div>
+<div class="line">    <span class="keyword">public</span> <span class="keyword">static</span> <span class="keywordtype">void</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>(String[] args)</div>
 <div class="line">    {</div>
 <div class="line">        <span class="comment">// The number of Booleans can be given in the command line.</span></div>
 <div class="line">        <span class="keywordtype">int</span> numBooleans = args.length &gt; 0 ? Integer.parseInt(args[0]) : 2000;</div>

@@ -667,13 +667,13 @@ Verify your setup</h2>
 <div class="line">/Library/Frameworks/MeshLib.framework/Versions/Current/bin/meshconv --help   # macOS: not on PATH</div>
 </div><!-- fragment --> <div class="fragment"><div class="line">install\app\Release\meshconv.exe --help</div>
 </div><!-- fragment --><p> A broken installation fails loudly here, e.g. <span class="tt">error while loading shared libraries: libMRIOExtras.so</span> with exit <span class="tt">127</span>.</p>
-<p><b>2. Build and run a program against MeshLib.</b> The strongest check: it verifies the headers, the libraries and linking, which running a prebuilt binary does not. Take the complete <span class="tt">CMakeLists.txt</span> from <a class="el" href="MeshLibCmakeSetupGuide.html">the CMake Setup Guide</a> and use this as <span class="tt">main.cpp</span>: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCube_8h.html">MRMesh/MRCube.h</a>&gt;</span></div>
+<p><b>2. Build and run a program against MeshLib.</b> The strongest check: it verifies the headers, the libraries and linking, which running a prebuilt binary does not. Take the complete <span class="tt">CMakeLists.txt</span> from <a class="el" href="MeshLibCmakeSetupGuide.html">the CMake Setup Guide</a> and use this as <span class="tt"><a class="el" href="main_8cpp.html">main.cpp</a></span>: </p><div class="fragment"><div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRCube_8h.html">MRMesh/MRCube.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRMesh_8h.html">MRMesh/MRMesh.h</a>&gt;</span></div>
 <div class="line"><span class="preprocessor">#include &lt;<a class="codeRef" href="./Cpp/MRMeshSave_8h.html">MRMesh/MRMeshSave.h</a>&gt;</span></div>
 <div class="line"> </div>
 <div class="line"><span class="preprocessor">#include &lt;iostream&gt;</span></div>
 <div class="line"> </div>
-<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>()</div>
+<div class="line"><span class="keywordtype">int</span> <a class="code hl_function" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a>()</div>
 <div class="line">{</div>
 <div class="line">    <span class="comment">// create a mesh in memory: verifies that headers and libraries match</span></div>
 <div class="line">    <span class="keyword">const</span> <a class="code hl_structRef" href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a> <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a> = <a class="code hl_functionRef" href="./Cpp/group__GeneralGroup.html#ga993574f450d55ec20cce4d53bcf16766">MR::makeCube</a>();</div>
@@ -698,13 +698,13 @@ Verify your setup</h2>
 <div class="line">    std::cout &lt;&lt; <span class="stringliteral">&quot;MeshLib setup OK&quot;</span> &lt;&lt; std::endl;</div>
 <div class="line">    <span class="keywordflow">return</span> 0;</div>
 <div class="line">}</div>
-<div class="ttc" id="aLaplacianDeformation_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="LaplacianDeformation_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> LaplacianDeformation.cpp:4</div></div>
 <div class="ttc" id="aMRCube_8h_html"><div class="ttname"><a href="./Cpp/MRCube_8h.html">MRCube.h</a></div></div>
 <div class="ttc" id="aMRMeshSave_8h_html"><div class="ttname"><a href="./Cpp/MRMeshSave_8h.html">MRMeshSave.h</a></div></div>
 <div class="ttc" id="aMRMesh_8h_html"><div class="ttname"><a href="./Cpp/MRMesh_8h.html">MRMesh.h</a></div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_ga993574f450d55ec20cce4d53bcf16766"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#ga993574f450d55ec20cce4d53bcf16766">MR::makeCube</a></div><div class="ttdeci">Mesh makeCube(const Vector3f &amp;size=Vector3f::diagonal(1.0f), const Vector3f &amp;base=Vector3f::diagonal(-0.5f))</div></div>
 <div class="ttc" id="agroup__GeneralGroup_html_gaf6739310dc9f9e21c461819ea47dc086"><div class="ttname"><a href="./Cpp/group__GeneralGroup.html#gaf6739310dc9f9e21c461819ea47dc086">mesh</a></div><div class="ttdeci">const std::shared_ptr&lt; const Mesh &gt; &amp; mesh() const</div></div>
 <div class="ttc" id="agroup__MeshSaveGroup_html_ga4f968ed54c31feadebfa02f4171cfa95"><div class="ttname"><a href="./Cpp/group__MeshSaveGroup.html#ga4f968ed54c31feadebfa02f4171cfa95">MR::MeshSave::toBinaryStl</a></div><div class="ttdeci">Expected&lt; void &gt; toBinaryStl(const Mesh &amp;mesh, const std::filesystem::path &amp;file, const SaveSettings &amp;settings={})</div></div>
+<div class="ttc" id="amain_8cpp_html_ae66f6b31b5ad750f1fe042a706a4e3d4"><div class="ttname"><a href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a></div><div class="ttdeci">int main()</div><div class="ttdef"><b>Definition</b> main.cpp:12</div></div>
 <div class="ttc" id="astructMR_1_1Mesh_html"><div class="ttname"><a href="./Cpp/structMR_1_1Mesh.html">MR::Mesh</a></div></div>
 </div><!-- fragment --><p> It prints <span class="tt">verts=8 faces=12</span>, writes a 684-byte <span class="tt">cube.stl</span> next to the executable, and returns non-zero on any mismatch or save error. MeshLib CI compiles it on every supported platform as <span class="tt"><a class="el" href="VerifySetup_8dox_8cpp.html">examples/cpp-examples/VerifySetup.dox.cpp</a></span>.</p>
 <p><b>3. Open <span class="tt">MeshViewer</span></b> — the interactive check, and the only one that <b>requires a graphical session</b>. Without one it logs <span class="tt">X11: The DISPLAY environment variable is missing</span> and <span class="tt">glfwInit failed</span>. Its exit status is not a dependable success signal (<span class="tt">1</span> on the Ubuntu package, reported as <span class="tt">0</span> on other builds), so never gate an automated check on it — use check 1 or 2 for that.</p>
