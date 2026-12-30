@@ -2744,6 +2744,7 @@ var namespaceMR =
     [ "findVertexUV", "group__GeneralGroup.html#gac11e11e244aac02b0b69506b6657c706", null ],
     [ "findVertexUVs", "group__GeneralGroup.html#ga5428c2a5d40a3d0e09c57ea16c47701b", null ],
     [ "findVertsInViewportArea", "group__GeneralGroup.html#ga453de97692bb136908d836a84916e966", null ],
+    [ "findWindingBoundary", "group__BooleanGroup.html#ga19c703bca12ad5f275182c58917073ed", null ],
     [ "findZcompensatedPositions", "group__GeneralGroup.html#gad3160267e2d1fe91584968a7cf1387ff", null ],
     [ "findZcompensationShifts", "group__GeneralGroup.html#gab60b2b674f93f1b88bde77124b374cea", null ],
     [ "fitBSplineSurface", "group__GeneralGroup.html#ga0ed088bcfb606781ba9bbf0138fad1e5", null ],

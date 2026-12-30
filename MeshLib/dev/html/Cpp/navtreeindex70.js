@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a30668d188aa89e39c19a9360ebcb62f1":[9,0,1,0,1,18,10,1,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#a30668d188aa89e39c19a9360ebcb62f1":[9,0,2,0,1,7,10,1,2],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#abfeb6efd5bdf621269261c95bde32f02":[9,0,1,0,1,18,10,1,4],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1Elem.html#abfeb6efd5bdf621269261c95bde32f02":[9,0,2,0,1,7,10,1,4],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "structMR_1_1Mcp_1_1Server_1_1Params.html#a8ffc749a3e333b5f1eb3a02f21c78c30":[9,0,2,0,1,10,1,0,5],
 "structMR_1_1Mcp_1_1Server_1_1Params.html#acaf116a4e061c5d70d4b14aa4790a368":[9,0,1,0,1,23,1,0,4],
 "structMR_1_1Mcp_1_1Server_1_1Params.html#acaf116a4e061c5d70d4b14aa4790a368":[9,0,2,0,1,10,1,0,4],
-"structMR_1_1MenuItemCaptionSize.html":[9,0,0,19,744],
-"structMR_1_1MenuItemInfo.html":[9,0,0,19,746]
+"structMR_1_1MenuItemCaptionSize.html":[9,0,0,19,744]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structMR_1_1MenuItemInfo.html":[9,0,0,19,746],
 "structMR_1_1MenuItemShortcut.html":[9,0,0,19,745],
 "structMR_1_1MergeVolumePartSettings.html":[9,0,0,16,4],
 "structMR_1_1MergeVolumePartSettings.html":[9,0,0,19,966],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structMR_1_1MeshToDistanceMapParams.html#aac1ab78936263c419b3c72a94c08ea99":[9,0,0,5,3,15],
 "structMR_1_1MeshToDistanceMapParams.html#aca3b29afef50e241d1f0cb88665f5f9b":[9,0,0,5,3,3],
 "structMR_1_1MeshToDistanceMapParams.html#acbd0c885022ae4d52662d581094cee10":[9,0,0,5,3,18],
-"structMR_1_1MeshToDistanceMapParams.html#ace32ee073907bc00f51a76ba214f6d3c":[9,0,0,5,3,17],
-"structMR_1_1MeshToDistanceMapParams.html#acea3bbf8d8d0c8750d496ed6934725de":[9,0,0,5,3,0]
+"structMR_1_1MeshToDistanceMapParams.html#ace32ee073907bc00f51a76ba214f6d3c":[9,0,0,5,3,17]
 };

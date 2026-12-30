@@ -176,6 +176,7 @@ Enumerations</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
 <tr class="memitem:ga1c924334076a710ae361fbdab680d498" id="r_ga1c924334076a710ae361fbdab680d498"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1c924334076a710ae361fbdab680d498">MR::doBooleanOperation</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;&amp;meshACut, <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;&amp;meshBCut, std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &gt; &amp;&amp;cutEdgesA, std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &gt; &amp;&amp;cutEdgesB, <a class="el" href="#ga9e84a8cc429efdf5cc108ca1c6aaccbd">BooleanOperation</a> operation, const AffineXf3f *rigidB2A=nullptr, <a class="el" href="structMR_1_1BooleanResultMapper.html">BooleanResultMapper</a> *mapper=nullptr, bool mergeAllNonIntersectingComponents=false, const <a class="el" href="structMR_1_1BooleanInternalParameters.html">BooleanInternalParameters</a> &amp;intParams={})</td></tr>
+<tr class="memitem:ga19c703bca12ad5f275182c58917073ed" id="r_ga19c703bca12ad5f275182c58917073ed"><td class="memItemLeft" align="right" valign="top">FaceBitSet&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga19c703bca12ad5f275182c58917073ed">MR::findWindingBoundary</a> (const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;src, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;cut, const std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &gt; &amp;paths, const FaceMap &amp;new2Old, const <a class="el" href="structMR_1_1CoordinateConverters.html">CoordinateConverters</a> &amp;converters)</td></tr>
 <tr class="memitem:ga84b6da724860c1e5ac72574b7635c22c" id="r_ga84b6da724860c1e5ac72574b7635c22c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structMR_1_1CutMeshResult.html">CutMeshResult</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga84b6da724860c1e5ac72574b7635c22c">MR::cutMesh</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1OneMeshContours.html">OneMeshContours</a> &amp;contours, const <a class="el" href="structMR_1_1CutMeshParameters.html">CutMeshParameters</a> &amp;params={})</td></tr>
 <tr class="memdesc:ga84b6da724860c1e5ac72574b7635c22c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cuts mesh by given contours.  <br /></td></tr>
 <tr class="memitem:ga45763dcfb85a706096c0ac879ae352cc" id="r_ga45763dcfb85a706096c0ac879ae352cc"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga45763dcfb85a706096c0ac879ae352cc">MR::reserveForCut</a> (<a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;mesh, const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;sizeOf, const <a class="el" href="structMR_1_1OneMeshContours.html">OneMeshContours</a> &amp;contours)</td></tr>
@@ -655,6 +656,55 @@ so if you cannot guarantee contours without intersections better make copy of me
 <p><code>#include &lt;<a class="el" href="MRMeshBoolean_8h.html">MRMesh/MRMeshBoolean.h</a>&gt;</code></p>
 
 <p>returns intersection contours of given meshes; can return none for crossing meshes if one of them has a face that is not a triangle </p>
+
+</div>
+</div>
+<a id="ga19c703bca12ad5f275182c58917073ed" name="ga19c703bca12ad5f275182c58917073ed"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga19c703bca12ad5f275182c58917073ed">&#9670;&#160;</a></span>findWindingBoundary()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">FaceBitSet MR::findWindingBoundary </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>src</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>cut</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::vector&lt; <a class="el" href="group__GeneralGroup.html#ga9f6c1e614e45e332d4cecfc5e77bc07e">EdgePath</a> &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>paths</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const FaceMap &amp;</td>          <td class="paramname"><span class="paramname"><em>new2Old</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="structMR_1_1CoordinateConverters.html">CoordinateConverters</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>converters</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRBooleanOperation_8h.html">MRMesh/MRBooleanOperation.h</a>&gt;</code></p>
+<p>returns the faces of a closed mesh, cut along its self-intersections, that bound the union of its solids: with winding number 0 in front of them and 1 behind; surfaces that touch or coincide are told apart by the exact predicates, as in the cut </p><dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">src</td><td>the mesh before the cut, without multiple edges and vertices of degree 2 </td></tr>
+    <tr><td class="paramname">cut</td><td>the mesh after <a class="el" href="#ga84b6da724860c1e5ac72574b7635c22c">cutMesh</a>, which has filled all cut faces </td></tr>
+    <tr><td class="paramname">paths</td><td><a class="el" href="group__GeneralGroup.html#ga5fd92baa79aac5e503e3310ab91fb400">CutMeshResult::resultCut</a> of this cut: the contours of all crossings on both sheets, the open ones prolonged to the vertices where they end </td></tr>
+    <tr><td class="paramname">new2Old</td><td><a class="el" href="group__GeneralGroup.html#ga75222f670fe00aaef7a945b8ccbb3ea9">CutMeshParameters::new2OldMap</a> of this cut </td></tr>
+    <tr><td class="paramname">converters</td><td>used to find the self-intersections </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section note"><dt>Note</dt><dd>: actually this function is meant to be internal </dd></dl>
 
 </div>
 </div>

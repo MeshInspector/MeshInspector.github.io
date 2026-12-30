@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"structMR_1_1VoxelTraits_3_01FloatGrid_01_4.html":[9,0,0,19,972],
 "structMR_1_1VoxelTraits_3_01Vector_3_01T_00_01VoxelId_01_4_01_4.html":[9,0,0,19,969],
 "structMR_1_1VoxelTraits_3_01VoxelBitSet_01_4.html":[9,0,0,19,970],
 "structMR_1_1VoxelTraits_3_01VoxelValueGetter_3_01T_01_4_01_4.html":[9,0,0,19,971],
