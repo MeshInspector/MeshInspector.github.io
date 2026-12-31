@@ -273,6 +273,7 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga8fb534af9cf7d272a2addab053665534"><td class="mdescLeft">&#160;</td><td class="mdescRight">finds all pairs of colliding triangles from one mesh or a region  <br /></td></tr>
 <tr class="memitem:gaa34db2c0df1550c7f166893dbf581953" id="r_gaa34db2c0df1550c7f166893dbf581953"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; FaceBitSet &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa34db2c0df1550c7f166893dbf581953">MR::findSelfCollidingTrianglesBS</a> (const MeshPart &amp;mp, <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> cb={}, const Face2RegionMap *regionMap=nullptr, bool touchIsIntersection=false)</td></tr>
 <tr class="memdesc:gaa34db2c0df1550c7f166893dbf581953"><td class="mdescLeft">&#160;</td><td class="mdescRight">the same <a class="el" href="#ga8311349cbf854a8a56407def83e4342d">findSelfCollidingTriangles</a> but returns the union of all self-intersecting faces  <br /></td></tr>
+<tr class="memitem:gadc3789d046377a7a097f824352aa5319" id="r_gadc3789d046377a7a097f824352aa5319"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; bool &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gadc3789d046377a7a097f824352aa5319">MR::hasSelfCollisionsOrTouches</a> (const MeshPart &amp;mp, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
 <tr class="memitem:ga7892dab0d0fdaed07c3c16c0b4ccc6e9" id="r_ga7892dab0d0fdaed07c3c16c0b4ccc6e9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7892dab0d0fdaed07c3c16c0b4ccc6e9">MR::isInside</a> (const MeshPart &amp;a, const MeshPart &amp;b, const AffineXf3f *rigidB2A=nullptr)</td></tr>
 <tr class="memdesc:ga7892dab0d0fdaed07c3c16c0b4ccc6e9"><td class="mdescLeft">&#160;</td><td class="mdescRight">checks that arbitrary mesh part A is inside of closed mesh part B  <br /></td></tr>
 <tr class="memitem:ga20e0c10db7c46b127cf4b5446101f894" id="r_ga20e0c10db7c46b127cf4b5446101f894"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga20e0c10db7c46b127cf4b5446101f894">MR::isNonIntersectingInside</a> (const MeshPart &amp;a, const MeshPart &amp;b, const AffineXf3f *rigidB2A=nullptr)</td></tr>
@@ -4029,6 +4030,38 @@ template&lt;typename T&gt; </div>
   </table>
   </dd>
 </dl>
+
+</div>
+</div>
+<a id="gadc3789d046377a7a097f824352aa5319" name="gadc3789d046377a7a097f824352aa5319"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadc3789d046377a7a097f824352aa5319">&#9670;&#160;</a></span>hasSelfCollisionsOrTouches()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="group__GeneralGroup.html#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; bool &gt; MR::hasSelfCollisionsOrTouches </td>
+          <td>(</td>
+          <td class="paramtype">const MeshPart &amp;</td>          <td class="paramname"><span class="paramname"><em>mp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>progress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MRMeshCollide_8h.html">MRMesh/MRMeshCollide.h</a>&gt;</code></p>
+<p>returns whether some triangles of the mesh or of the region cross or touch each other (as <a class="el" href="#ga8311349cbf854a8a56407def83e4342d">findSelfCollidingTriangles</a> with touchIsIntersection = true), but does not count the contacts of a degenerate triangle (aspect ratio at least 1e5) with its neighbors and between these neighbors, because they lie on one another if the triangle has zero area; the neighbors folded onto each other with opposite orientations are still counted. The degenerate triangles outside the region are not considered, so the contacts of their neighbors in the region are counted </p>
 
 </div>
 </div>

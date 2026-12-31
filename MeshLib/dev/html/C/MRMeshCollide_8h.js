@@ -10,6 +10,7 @@ var MRMeshCollide_8h =
     [ "MR_findSelfCollidingTriangles", "MRMeshCollide_8h.html#af3f6122d3bc7a385fd7b55f0aadf9238", null ],
     [ "MR_findSelfCollidingTriangles_outPairs", "MRMeshCollide_8h.html#a2466c290fa52af8998e0f724fcd1a4b5", null ],
     [ "MR_findSelfCollidingTrianglesBS", "MRMeshCollide_8h.html#a1bd4cde4068f4ce4618340a485a2c489", null ],
+    [ "MR_hasSelfCollisionsOrTouches", "MRMeshCollide_8h.html#a7050dcde9c26b99490af8014ec65212a", null ],
     [ "MR_isInside_MR_MeshPart", "MRMeshCollide_8h.html#a9766f52c9e9744a6666ce071a457546c", null ],
     [ "MR_isNonIntersectingInside_3", "MRMeshCollide_8h.html#a2c1aab7670608e4f81e3be519d7f0c4f", null ],
     [ "MR_isNonIntersectingInside_4", "MRMeshCollide_8h.html#aaf362c364519ae7b7d3f396c11f1c244", null ],

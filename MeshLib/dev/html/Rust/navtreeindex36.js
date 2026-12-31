@@ -1,5 +1,14 @@
 var NAVTREEINDEX36 =
 {
+"structmeshlib_1_1ChangeActiveBoxAction.html#a9ed4107ed0706c1a0a245c2a007570a8":[9,5,0,0,0,154,1],
+"structmeshlib_1_1ChangeActiveBoxAction.html#a9ed4107ed0706c1a0a245c2a007570a8":[9,5,1,0,0,141,1],
+"structmeshlib_1_1ChangeActiveBoxAction.html#ab15cbe22cce02b12a5f6ad7ccda7851f":[9,5,0,0,0,154,4],
+"structmeshlib_1_1ChangeActiveBoxAction.html#ab15cbe22cce02b12a5f6ad7ccda7851f":[9,5,1,0,0,141,4],
+"structmeshlib_1_1ChangeActiveBoxAction.html#ae53f70dc2333e16b4413c6f8b9f55a21":[9,5,0,0,0,154,0],
+"structmeshlib_1_1ChangeActiveBoxAction.html#ae53f70dc2333e16b4413c6f8b9f55a21":[9,5,1,0,0,141,0],
+"structmeshlib_1_1ChangeActiveBoxAction.html#ae7f130d0c071957a2bbfea1b2440fdcc":[9,5,0,0,0,154,2],
+"structmeshlib_1_1ChangeActiveBoxAction.html#ae7f130d0c071957a2bbfea1b2440fdcc":[9,5,1,0,0,141,2],
+"structmeshlib_1_1ChangeColoringType.html":[9,5,0,0,0,155],
 "structmeshlib_1_1ChangeColoringType.html":[9,5,1,0,0,142],
 "structmeshlib_1_1ChangeColoringType.html#a378f426e2a17438f81b9134b3a010e40":[9,5,0,0,0,155,3],
 "structmeshlib_1_1ChangeColoringType.html#a378f426e2a17438f81b9134b3a010e40":[9,5,1,0,0,142,3],
@@ -240,14 +249,5 @@ var NAVTREEINDEX36 =
 "structmeshlib_1_1ChangeObjectColorAction.html#a7cd5e0e743dbe098e5cbdc125ef5a78d":[9,5,0,0,0,173,0],
 "structmeshlib_1_1ChangeObjectColorAction.html#a7cd5e0e743dbe098e5cbdc125ef5a78d":[9,5,1,0,0,160,0],
 "structmeshlib_1_1ChangeObjectColorAction.html#a9ac82af12559bf7ff4642a455ab68b5c":[9,5,0,0,0,173,2],
-"structmeshlib_1_1ChangeObjectColorAction.html#a9ac82af12559bf7ff4642a455ab68b5c":[9,5,1,0,0,160,2],
-"structmeshlib_1_1ChangeObjectColorAction__Type.html":[9,5,0,0,0,174],
-"structmeshlib_1_1ChangeObjectColorAction__Type.html":[9,5,1,0,0,161],
-"structmeshlib_1_1ChangeObjectSelectedAction.html":[9,5,0,0,0,175],
-"structmeshlib_1_1ChangeObjectSelectedAction.html":[9,5,1,0,0,162],
-"structmeshlib_1_1ChangeObjectSelectedAction.html#a978ec1558788604f4f744ce8b4e4c9f2":[9,5,0,0,0,175,3],
-"structmeshlib_1_1ChangeObjectSelectedAction.html#a978ec1558788604f4f744ce8b4e4c9f2":[9,5,1,0,0,162,3],
-"structmeshlib_1_1ChangeObjectSelectedAction.html#aba7d4e15572c2124c7e1fecdcf696659":[9,5,0,0,0,175,2],
-"structmeshlib_1_1ChangeObjectSelectedAction.html#aba7d4e15572c2124c7e1fecdcf696659":[9,5,1,0,0,162,2],
-"structmeshlib_1_1ChangeObjectSelectedAction.html#acb2bf5af4724d9fe30f459d2575b7a06":[9,5,0,0,0,175,1]
+"structmeshlib_1_1ChangeObjectColorAction.html#a9ac82af12559bf7ff4642a455ab68b5c":[9,5,1,0,0,160,2]
 };

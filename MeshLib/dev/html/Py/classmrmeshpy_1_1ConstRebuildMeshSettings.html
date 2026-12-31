@@ -282,7 +282,8 @@ Implicit aggregate constructor.
       </table>
 </div><div class="memdoc">
 <pre class="fragment">makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels,
-which is the subdivided copy of the input mesh if \\ref preSubdivide is on; it is called only if the windings are required.
+which is the subdivided copy of the input mesh if \\ref preSubdivide is on, and the copy of the region if a region is given;
+it is called only if the windings are required.
 If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible
 </pre> 
 <p>Reimplemented in <a class="el" href="classmrmeshpy_1_1RebuildMeshSettings.html#ab5ad82d523bcc2d7eea35acf77508d3c">mrmeshpy.RebuildMeshSettings</a>, and <a class="el" href="classmrmeshpy_1_1RebuildMeshSettings.html#a2d96aba9aef1834432b6a4f8d9c82ee2">mrmeshpy.RebuildMeshSettings</a>.</p>
@@ -427,6 +428,9 @@ if decimation is on, this mode is performed before and after decimation and furt
         </tr>
       </table>
 </div><div class="memdoc">
+<pre class="fragment">in Auto mode, inside-out components of a closed mesh are flipped first
+</pre> 
+<p>Reimplemented in <a class="el" href="classmrmeshpy_1_1RebuildMeshSettings.html#a5d7af6c31b8cd284a511fe50e4d38ce4">mrmeshpy.RebuildMeshSettings</a>, and <a class="el" href="classmrmeshpy_1_1RebuildMeshSettings.html#a98fb695143fcdb75e35e3062c63ee40e">mrmeshpy.RebuildMeshSettings</a>.</p>
 
 </div>
 </div>

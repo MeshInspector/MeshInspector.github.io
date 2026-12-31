@@ -1,13 +1,17 @@
 var NAVTREEINDEX5 =
 {
-"WholeEdgeMap_8java.html":[9,6,2,0,0,1,0,0,1734],
+"WatershedGraph__OverflowPoint_8java.html":[9,6,2,0,0,1,0,0,1736],
+"WeightedVertex_8java.html":[9,6,2,0,0,1,0,0,1737],
+"WeightedVertexd_8java.html":[9,6,2,0,0,1,0,0,1738],
+"WholeEdgeBMap_8java.html":[9,6,2,0,0,1,0,0,1739],
+"WholeEdgeMap_8java.html":[9,6,2,0,0,1,0,0,1740],
 "WindingMode_8java.html":[9,6,2,0,0,1,0,0,23,7],
-"WindingNumberInBall_8java.html":[9,6,2,0,0,1,0,0,1735],
-"WrapType_8java.html":[9,6,2,0,0,1,0,0,1736],
-"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1737],
-"ZlibCompressParams_8java.html":[9,6,2,0,0,1,0,0,1738],
-"ZlibCompressStats_8java.html":[9,6,2,0,0,1,0,0,1739],
-"ZlibParams_8java.html":[9,6,2,0,0,1,0,0,1740],
+"WindingNumberInBall_8java.html":[9,6,2,0,0,1,0,0,1741],
+"WrapType_8java.html":[9,6,2,0,0,1,0,0,1742],
+"ZCompensateParams_8java.html":[9,6,2,0,0,1,0,0,1743],
+"ZlibCompressParams_8java.html":[9,6,2,0,0,1,0,0,1744],
+"ZlibCompressStats_8java.html":[9,6,2,0,0,1,0,0,1745],
+"ZlibParams_8java.html":[9,6,2,0,0,1,0,0,1746],
 "^https://demo.meshlib.io/":[1],
 "annotated.html":[9,6,1,0],
 "bool__output_8java.html":[9,6,2,0,0,1,0,0,107],
@@ -245,9 +249,5 @@ var NAVTREEINDEX5 =
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a2c1a2d5817bb1380b42c1ca8c45a563d":[9,6,0,0,0,43,3],
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a2c1a2d5817bb1380b42c1ca8c45a563d":[9,6,1,0,0,43,3],
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a50ef2352bf8a207626cd7f068bcab3d6":[9,6,0,0,0,43,0],
-"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a50ef2352bf8a207626cd7f068bcab3d6":[9,6,1,0,0,43,0],
-"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a5b4c8101e5ea096fbe1f4f3bac2eff8f":[9,6,0,0,0,43,9],
-"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a5b4c8101e5ea096fbe1f4f3bac2eff8f":[9,6,1,0,0,43,9],
-"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a620e42c9063535eeea160e0f9c184242":[9,6,0,0,0,43,7],
-"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a620e42c9063535eeea160e0f9c184242":[9,6,1,0,0,43,7]
+"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a50ef2352bf8a207626cd7f068bcab3d6":[9,6,1,0,0,43,0]
 };

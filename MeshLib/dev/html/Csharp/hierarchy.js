@@ -628,6 +628,9 @@ var hierarchy =
       [ "MR.Const_CloseToMeshVolumeParams", "classMR_1_1Const__CloseToMeshVolumeParams.html", [
         [ "MR.CloseToMeshVolumeParams", "classMR_1_1CloseToMeshVolumeParams.html", null ]
       ] ],
+      [ "MR.Const_ClosedPartInfo", "classMR_1_1Const__ClosedPartInfo.html", [
+        [ "MR.ClosedPartInfo", "classMR_1_1ClosedPartInfo.html", null ]
+      ] ],
       [ "MR.Const_CloudPartMapping", "classMR_1_1Const__CloudPartMapping.html", [
         [ "MR.CloudPartMapping", "classMR_1_1CloudPartMapping.html", null ]
       ] ],
@@ -639,6 +642,9 @@ var hierarchy =
       ] ],
       [ "MR.Const_CompensateRadiusParams", "classMR_1_1Const__CompensateRadiusParams.html", [
         [ "MR.CompensateRadiusParams", "classMR_1_1CompensateRadiusParams.html", null ]
+      ] ],
+      [ "MR.Const_ComponentPlacement", "classMR_1_1Const__ComponentPlacement.html", [
+        [ "MR.ComponentPlacement", "classMR_1_1ComponentPlacement.html", null ]
       ] ],
       [ "MR.Const_CompressZipSettings", "classMR_1_1Const__CompressZipSettings.html", [
         [ "MR.CompressZipSettings", "classMR_1_1CompressZipSettings.html", null ]
@@ -1741,6 +1747,9 @@ var hierarchy =
       ] ],
       [ "MR.Const_OffsetParameters", "classMR_1_1Const__OffsetParameters.html", [
         [ "MR.OffsetParameters", "classMR_1_1OffsetParameters.html", null ]
+      ] ],
+      [ "MR.Const_OffsetSignMode", "classMR_1_1Const__OffsetSignMode.html", [
+        [ "MR.OffsetSignMode", "classMR_1_1OffsetSignMode.html", null ]
       ] ],
       [ "MR.Const_OneMeshContour", "classMR_1_1Const__OneMeshContour.html", [
         [ "MR.OneMeshContour", "classMR_1_1OneMeshContour.html", null ]
@@ -3966,10 +3975,12 @@ var hierarchy =
       [ "MR.Const_ChunkIterator", "classMR_1_1Const__ChunkIterator.html", null ],
       [ "MR.Const_CircleObject", "classMR_1_1Const__CircleObject.html", null ],
       [ "MR.Const_CloseToMeshVolumeParams", "classMR_1_1Const__CloseToMeshVolumeParams.html", null ],
+      [ "MR.Const_ClosedPartInfo", "classMR_1_1Const__ClosedPartInfo.html", null ],
       [ "MR.Const_CloudPartMapping", "classMR_1_1Const__CloudPartMapping.html", null ],
       [ "MR.Const_CmpOld", "classMR_1_1Const__CmpOld.html", null ],
       [ "MR.Const_CombinedHistoryAction", "classMR_1_1Const__CombinedHistoryAction.html", null ],
       [ "MR.Const_CompensateRadiusParams", "classMR_1_1Const__CompensateRadiusParams.html", null ],
+      [ "MR.Const_ComponentPlacement", "classMR_1_1Const__ComponentPlacement.html", null ],
       [ "MR.Const_CompressZipSettings", "classMR_1_1Const__CompressZipSettings.html", null ],
       [ "MR.Const_ComputePointsToDistanceVolume", "classMR_1_1Const__ComputePointsToDistanceVolume.html", null ],
       [ "MR.Const_ComputeSteepestDescentPathSettings", "classMR_1_1Const__ComputeSteepestDescentPathSettings.html", null ],
@@ -4338,6 +4349,7 @@ var hierarchy =
       [ "MR.Const_OffsetContoursParams", "classMR_1_1Const__OffsetContoursParams.html", null ],
       [ "MR.Const_OffsetContoursRestoreZParams", "classMR_1_1Const__OffsetContoursRestoreZParams.html", null ],
       [ "MR.Const_OffsetParameters", "classMR_1_1Const__OffsetParameters.html", null ],
+      [ "MR.Const_OffsetSignMode", "classMR_1_1Const__OffsetSignMode.html", null ],
       [ "MR.Const_OneMeshContour", "classMR_1_1Const__OneMeshContour.html", null ],
       [ "MR.Const_OneMeshContours", "classMR_1_1Const__OneMeshContours.html", null ],
       [ "MR.Const_OneMeshIntersection", "classMR_1_1Const__OneMeshIntersection.html", null ],

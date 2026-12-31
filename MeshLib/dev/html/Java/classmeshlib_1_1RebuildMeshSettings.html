@@ -418,7 +418,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes the implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#a283ab31aa969224af296829e20e198fd">preSubdivide</a> is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. The reference to this object might be preserved as the return value.</p>
+<p>makes the implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#a283ab31aa969224af296829e20e198fd">preSubdivide</a> is on, and the copy of the region if a region is given; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_RebuildMeshSettings_Get_fwnFactory()</span>. </p>
 
 </div>
@@ -589,7 +589,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes the implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#a283ab31aa969224af296829e20e198fd">preSubdivide</a> is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">fwnFactory</span>.</p>
+<p>makes the implementation of <a class="el" href="classmeshlib_1_1IFastWindingNumber.html">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#a283ab31aa969224af296829e20e198fd">preSubdivide</a> is on, and the copy of the region if a region is given; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">fwnFactory</span>.</p>
 <p>Calls <span class="tt">MR_RebuildMeshSettings_Set_fwnFactory()</span>. </p>
 
 </div>
@@ -722,7 +722,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">signMode</span>.</p>
+<p>in Auto mode, inside-out components of a closed mesh are flipped first Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">signMode</span>.</p>
 <p>Calls <span class="tt">MR_RebuildMeshSettings_Set_signMode()</span>. </p>
 
 </div>
@@ -817,7 +817,7 @@ Additional Inherited Members</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. The reference to this object might be preserved as the return value.</p>
+<p>in Auto mode, inside-out components of a closed mesh are flipped first Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. The reference to this object might be preserved as the return value.</p>
 <p>Calls <span class="tt">MR_RebuildMeshSettings_Get_signMode()</span>. </p>
 
 </div>

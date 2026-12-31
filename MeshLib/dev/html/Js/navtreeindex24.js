@@ -1,5 +1,13 @@
 var NAVTREEINDEX24 =
 {
+"classCameraPointsTriangulationSettings.html#aa716ea8a511c688d49c0803de775b6f6":[9,4,1,0,129,2],
+"classCameraPointsTriangulationSettings.html#abaca19b367d6f9cf0df5f70f7b3894a4":[9,4,1,0,129,0],
+"classCameraPointsTriangulationSettings.html#ae28cb4eee58a3d77e5cdbb03e9ba5ecb":[9,4,1,0,129,1],
+"classCameraPointsTriangulationSettings.html#af447c776d7fb3e438c470d21c97d694d":[9,4,1,0,129,5],
+"classCameraPointsTriangulationSettings.html#af49f1555916a884b20ca161eb7df1dc5":[9,4,1,0,129,3],
+"classChangVoxelSelectionAction.html":[9,4,1,0,169],
+"classChangVoxelSelectionAction.html#a00a8f82f8ea8deeb0e91831280fcfb42":[9,4,1,0,169,0],
+"classChangVoxelSelectionAction.html#a0134842e20df416a2a4b26f6576484e8":[9,4,1,0,169,4],
 "classChangVoxelSelectionAction.html#a03d84a96ee427566fb6671a7a28daabe":[9,4,1,0,169,6],
 "classChangVoxelSelectionAction.html#a3c53f64f5dbe15540ca1a9594d317b21":[9,4,1,0,169,1],
 "classChangVoxelSelectionAction.html#a55efa3dfb2460b54ca63ab04a62abb25":[9,4,1,0,169,3],
@@ -241,13 +249,5 @@ var NAVTREEINDEX24 =
 "classChangePolylineAction.html":[9,4,1,0,159],
 "classChangePolylineAction.html#a101bdd9a312a497cdbb6924a45bed42c":[9,4,1,0,159,4],
 "classChangePolylineAction.html#a10f0a29cf05ed87ab42910980c126015":[9,4,1,0,159,0],
-"classChangePolylineAction.html#a39f41bb4944862f047610490630d21fe":[9,4,1,0,159,3],
-"classChangePolylineAction.html#a79c36d8107094c33096aa6b787a754fc":[9,4,1,0,159,5],
-"classChangePolylineAction.html#a9a89583e1dd3d62dd3cb603f71c85a4c":[9,4,1,0,159,1],
-"classChangePolylineAction.html#aa677a93c5b6a59f6ed4749c36481a5aa":[9,4,1,0,159,2],
-"classChangePolylineAction.html#afb73518322eb99f64966a24756ec42e7":[9,4,1,0,159,6],
-"classChangePolylinePointsAction.html":[9,4,1,0,160],
-"classChangePolylinePointsAction.html#a138095cc3e4f048e3e30569c43047db3":[9,4,1,0,160,0],
-"classChangePolylinePointsAction.html#a16be399c8fd3da8841945e69b74f7bb5":[9,4,1,0,160,5],
-"classChangePolylinePointsAction.html#a20aa1a0501ecae32c75b0ea0c30234a7":[9,4,1,0,160,3]
+"classChangePolylineAction.html#a39f41bb4944862f047610490630d21fe":[9,4,1,0,159,3]
 };

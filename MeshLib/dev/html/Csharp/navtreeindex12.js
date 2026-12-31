@@ -1,5 +1,15 @@
 var NAVTREEINDEX12 =
 {
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html":[9,3,0,0,0,1],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a01f586e5f8c4bbceeb048bf21032277c":[9,3,0,0,0,1,3],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a0b99bab511a61c77740cda5a7b4482b4":[9,3,0,0,0,1,1],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a28b0ea0d8c58537886939d1a7b68a6ec":[9,3,0,0,0,1,5],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a569518d25025e5bd04ad9e81109d4982":[9,3,0,0,0,1,4],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a7a61a9da758d3b575717a1182a26fca3":[9,3,0,0,0,1,2],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox2f.html#a8481d6132c72464136aacfbd3fac3a91":[9,3,0,0,0,1,0],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox3f.html":[9,3,0,0,0,2],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox3f.html#a13ee03b0df1f5e186a1f738ec2de9fb2":[9,3,0,0,0,2,2],
+"classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox3f.html#a5dbc1bca1206926bcad582ca02635337":[9,3,0,0,0,2,0],
 "classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox3f.html#a5f02f0e25f2cc529d9d48a5c86ee12cb":[9,3,0,0,0,2,3],
 "classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox3f.html#a7ad688fa4d8557ba57625b3a9a6a8a2c":[9,3,0,0,0,2,1],
 "classMR_1_1AABBTreeBase__MRAABBTreeTraitsMRUndirectedEdgeTagMRBox3f.html#acd213793c45dd3db51c0878f54ac1610":[9,3,0,0,0,2,5],
@@ -239,15 +249,5 @@ var NAVTREEINDEX12 =
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a3a705027be970f81e3336befee7b8a00":[9,3,0,0,0,17,50],
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a3cd0cef8396b246efcf3a37e511a916c":[9,3,0,0,0,17,36],
 "classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a4a9f9c08deb19e518dd904f15683895a":[9,3,0,0,0,17,4],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a4c080b432d6e2d03e927c13456028988":[9,3,0,0,0,17,22],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a5c07d5d4a1a4572f1ef7a954a09f6a66":[9,3,0,0,0,17,0],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a5d02cc7edf9a4dfa71114d137d3a82b6":[9,3,0,0,0,17,2],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a61b85c6eeb781a1026d11d9862cebee6":[9,3,0,0,0,17,34],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a632a6130f5ceb69341a9abd8f49dd87c":[9,3,0,0,0,17,59],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a65bba35937a62fbde4072d1215dd3b46":[9,3,0,0,0,17,11],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a671a7744b02352d0aaef60fd006d6059":[9,3,0,0,0,17,25],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a6ea6b1c84ef0373fc33824b26c47d29b":[9,3,0,0,0,17,17],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a7120620720248d9ffa07802b9d08a0fa":[9,3,0,0,0,17,8],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a772ffd5550fdf6e45cc2fbd91dbddf73":[9,3,0,0,0,17,37],
-"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a79d25e2d425368b0423f3a4ac34743af":[9,3,0,0,0,17,57]
+"classMR_1_1AddVisualProperties__MRFeatureObject__MRDimensionsVisualizePropertyTypeDiameter__MRDi592570f3c0a618c19f452bec28ec9e2f.html#a4c080b432d6e2d03e927c13456028988":[9,3,0,0,0,17,22]
 };

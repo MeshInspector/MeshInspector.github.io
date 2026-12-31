@@ -1,5 +1,15 @@
 var NAVTREEINDEX15 =
 {
+"classMR_1_1BooleanParameters.html#abf3789d887f8bff27ed3d65be8b2f7d6":[9,3,0,0,0,61,0],
+"classMR_1_1BooleanParameters.html#ac7c4b36c2c783b33d8371cd0e9417b60":[9,3,0,0,0,61,16],
+"classMR_1_1BooleanParameters.html#ad185bb6b7f0249ff010ea466a6b96000":[9,3,0,0,0,61,1],
+"classMR_1_1BooleanParameters.html#ad5e497e4879c97fd381f589e89690655":[9,3,0,0,0,61,5],
+"classMR_1_1BooleanParameters.html#ad9cbad0b57e02b14bfdc1531250d8366":[9,3,0,0,0,61,6],
+"classMR_1_1BooleanParameters.html#ae2205ffc85fa428c127fc66756977e1d":[9,3,0,0,0,61,12],
+"classMR_1_1BooleanParameters.html#ae3c71d6e982bac5dd3a83bfbb9676285":[9,3,0,0,0,61,8],
+"classMR_1_1BooleanParameters.html#af9ca358bf056ce13fd4a92eb0ee8c7f4":[9,3,0,0,0,61,9],
+"classMR_1_1BooleanPreCutResult.html":[9,3,0,0,0,62],
+"classMR_1_1BooleanPreCutResult.html#a0af7858421859bc775676734e60cadff":[9,3,0,0,0,62,7],
 "classMR_1_1BooleanPreCutResult.html#a0b9fd744e68b2789611ea1027040110b":[9,3,0,0,0,62,10],
 "classMR_1_1BooleanPreCutResult.html#a347ec655c5fe4cc2ee051cdf2d26e515":[9,3,0,0,0,62,0],
 "classMR_1_1BooleanPreCutResult.html#a4490ff189b4743beb764eb7c670314c0":[9,3,0,0,0,62,8],
@@ -239,15 +249,5 @@ var NAVTREEINDEX15 =
 "classMR_1_1Box__Color.html#a2e8a497ad43bd80f20932ad3afaef0ef":[9,3,0,0,0,94,13],
 "classMR_1_1Box__Color.html#a358492971afaf90c631e985f22ff1529":[9,3,0,0,0,94,1],
 "classMR_1_1Box__Color.html#a36d241449191d12ea9f9ca1c0e279475":[9,3,0,0,0,94,11],
-"classMR_1_1Box__Color.html#a3a50803c7abf4109b8e0713a80451d45":[9,3,0,0,0,94,15],
-"classMR_1_1Box__Color.html#a42b18daf7de64820c877e14511c9a8bd":[9,3,0,0,0,94,3],
-"classMR_1_1Box__Color.html#a6ba52e603167a9dfe9b2a7259d0dc6e7":[9,3,0,0,0,94,14],
-"classMR_1_1Box__Color.html#a6e11fe71f39e5110de898a3da15ea490":[9,3,0,0,0,94,0],
-"classMR_1_1Box__Color.html#a7e8d40591102c18b933ad87dba971b0b":[9,3,0,0,0,94,8],
-"classMR_1_1Box__Color.html#a80c1cbad5e77e02d0bfc1485a7639f55":[9,3,0,0,0,94,19],
-"classMR_1_1Box__Color.html#a9c047fbbaf942f9131159dc2335f4e41":[9,3,0,0,0,94,9],
-"classMR_1_1Box__Color.html#aa729ec8dd7ddd0c3bb7f183463241c54":[9,3,0,0,0,94,6],
-"classMR_1_1Box__Color.html#aab650255dd17c239a85d36abccbd6a2e":[9,3,0,0,0,94,5],
-"classMR_1_1Box__Color.html#ab717345344712b0138934af70d2003d2":[9,3,0,0,0,94,7],
-"classMR_1_1Box__Color.html#abb1482714528c17ca6796a00c226b63f":[9,3,0,0,0,94,2]
+"classMR_1_1Box__Color.html#a3a50803c7abf4109b8e0713a80451d45":[9,3,0,0,0,94,15]
 };

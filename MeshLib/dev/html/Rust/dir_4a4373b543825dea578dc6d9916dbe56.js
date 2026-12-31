@@ -52,6 +52,7 @@ var dir_4a4373b543825dea578dc6d9916dbe56 =
     [ "MRChangeXfAction.rs", "MRChangeXfAction_8rs.html", "MRChangeXfAction_8rs" ],
     [ "MRChunkIterator.rs", "MRChunkIterator_8rs.html", "MRChunkIterator_8rs" ],
     [ "MRCircleObject.rs", "MRCircleObject_8rs.html", "MRCircleObject_8rs" ],
+    [ "MRClosedMeshAnalysis.rs", "MRClosedMeshAnalysis_8rs.html", "MRClosedMeshAnalysis_8rs" ],
     [ "MRClosestPointInTriangle.rs", "MRClosestPointInTriangle_8rs.html", "MRClosestPointInTriangle_8rs" ],
     [ "MRClosestWeightedPoint.rs", "MRClosestWeightedPoint_8rs.html", "MRClosestWeightedPoint_8rs" ],
     [ "MRCloseVertices.rs", "MRCloseVertices_8rs.html", "MRCloseVertices_8rs" ],

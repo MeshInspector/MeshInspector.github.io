@@ -1,5 +1,14 @@
 var NAVTREEINDEX30 =
 {
+"structmeshlib_1_1BooleanInternalParameters.html#aca226bc2de7ae41ee96578d2d07a9c56":[9,5,0,0,0,107,6],
+"structmeshlib_1_1BooleanInternalParameters.html#aca226bc2de7ae41ee96578d2d07a9c56":[9,5,1,0,0,94,6],
+"structmeshlib_1_1BooleanInternalParameters.html#acb728aca9236f4dfbd7e1639df40d9ff":[9,5,0,0,0,107,13],
+"structmeshlib_1_1BooleanInternalParameters.html#acb728aca9236f4dfbd7e1639df40d9ff":[9,5,1,0,0,94,13],
+"structmeshlib_1_1BooleanInternalParameters.html#ae15efdb89e76216e67efd42198db1846":[9,5,0,0,0,107,3],
+"structmeshlib_1_1BooleanInternalParameters.html#ae15efdb89e76216e67efd42198db1846":[9,5,1,0,0,94,3],
+"structmeshlib_1_1BooleanInternalParameters.html#aed51c68713d2ff4612c18e72e6f03e7e":[9,5,0,0,0,107,8],
+"structmeshlib_1_1BooleanInternalParameters.html#aed51c68713d2ff4612c18e72e6f03e7e":[9,5,1,0,0,94,8],
+"structmeshlib_1_1BooleanOperation.html":[9,5,0,0,0,108],
 "structmeshlib_1_1BooleanOperation.html":[9,5,1,0,0,95],
 "structmeshlib_1_1BooleanParameters.html":[9,5,0,0,0,109],
 "structmeshlib_1_1BooleanParameters.html":[9,5,1,0,0,96],
@@ -240,14 +249,5 @@ var NAVTREEINDEX30 =
 "structmeshlib_1_1BooleanResultPoints.html#a8027c5a1abf86fe2fb0833e6935a57bd":[9,5,0,0,0,115,9],
 "structmeshlib_1_1BooleanResultPoints.html#a8027c5a1abf86fe2fb0833e6935a57bd":[9,5,1,0,0,102,9],
 "structmeshlib_1_1BooleanResultPoints.html#ab08f30a3cc8407bc1f093d557b7f4ad0":[9,5,0,0,0,115,7],
-"structmeshlib_1_1BooleanResultPoints.html#ab08f30a3cc8407bc1f093d557b7f4ad0":[9,5,1,0,0,102,7],
-"structmeshlib_1_1BooleanResultPoints.html#aea57a52d6c95bab94fa6739c0393c33d":[9,5,0,0,0,115,5],
-"structmeshlib_1_1BooleanResultPoints.html#aea57a52d6c95bab94fa6739c0393c33d":[9,5,1,0,0,102,5],
-"structmeshlib_1_1Box1d.html":[9,5,0,0,0,116],
-"structmeshlib_1_1Box1d.html":[9,5,1,0,0,103],
-"structmeshlib_1_1Box1d.html#a0081e5a9d654e1d95ab7bb16949f2f8d":[9,5,0,0,0,116,15],
-"structmeshlib_1_1Box1d.html#a0081e5a9d654e1d95ab7bb16949f2f8d":[9,5,1,0,0,103,15],
-"structmeshlib_1_1Box1d.html#a085eef9c87dd72a8ab1745498694d82a":[9,5,0,0,0,116,14],
-"structmeshlib_1_1Box1d.html#a085eef9c87dd72a8ab1745498694d82a":[9,5,1,0,0,103,14],
-"structmeshlib_1_1Box1d.html#a11dd70be3b9b3b368d97e5334350078b":[9,5,0,0,0,116,8]
+"structmeshlib_1_1BooleanResultPoints.html#ab08f30a3cc8407bc1f093d557b7f4ad0":[9,5,1,0,0,102,7]
 };

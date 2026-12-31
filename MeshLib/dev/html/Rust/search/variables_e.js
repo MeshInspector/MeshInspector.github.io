@@ -21,7 +21,8 @@ var searchData=
   ['position_18',['position',['../structmeshlib_1_1FeaturePropertyKind.html#a00d6f9e78297495e878be011bab25d2c',1,'meshlib::FeaturePropertyKind']]],
   ['positive_19',['Positive',['../structmeshlib_1_1planar__triangulation_1_1WindingMode.html#ac3f376921e52e23486fa239a6a377748',1,'meshlib::planar_triangulation::WindingMode::Positive'],['../structmeshlib_1_1Side.html#a69ae8bc0547be2c215bac0b8828be08f',1,'meshlib::Side::Positive'],['../structmeshlib_1_1mesh__components_1_1VolumeSelection.html#ad0915ee809a3a3878f53d8449919ae90',1,'meshlib::mesh_components::VolumeSelection::Positive'],['../structmeshlib_1_1FindDisorientationParams__RayMode.html#a55117d676548c3338efbeaf8902b1b2a',1,'meshlib::FindDisorientationParams_RayMode::Positive']]],
   ['positivewinding_20',['PositiveWinding',['../structmeshlib_1_1InsideMeshRule.html#a1202a90d18fa00b83a00163957759299',1,'meshlib::InsideMeshRule']]],
-  ['primitivescolormap_21',['PrimitivesColorMap',['../structmeshlib_1_1ColoringType.html#a51905c5a2820cad898e3e53a3600ded5',1,'meshlib::ColoringType']]],
-  ['projectionnormal_22',['ProjectionNormal',['../structmeshlib_1_1SignDetectionMode.html#ab3a7e3e164b02ce5e1412d83046a1b9b',1,'meshlib::SignDetectionMode::ProjectionNormal'],['../structmeshlib_1_1SignDetectionModeShort.html#acbc6fe2c3e46bc993cfb7c8ec0dda993',1,'meshlib::SignDetectionModeShort::ProjectionNormal']]],
-  ['pythonmodules_23',['PythonModules',['../structmeshlib_1_1SystemPath__Directory.html#af97de59ae493895356f267708dd23110',1,'meshlib::SystemPath_Directory']]]
+  ['possible_21',['Possible',['../structmeshlib_1_1SelfCollisions.html#ae9302a5807fc9ba7c413bbaa85c5ac23',1,'meshlib::SelfCollisions']]],
+  ['primitivescolormap_22',['PrimitivesColorMap',['../structmeshlib_1_1ColoringType.html#a51905c5a2820cad898e3e53a3600ded5',1,'meshlib::ColoringType']]],
+  ['projectionnormal_23',['ProjectionNormal',['../structmeshlib_1_1SignDetectionMode.html#ab3a7e3e164b02ce5e1412d83046a1b9b',1,'meshlib::SignDetectionMode::ProjectionNormal'],['../structmeshlib_1_1SignDetectionModeShort.html#acbc6fe2c3e46bc993cfb7c8ec0dda993',1,'meshlib::SignDetectionModeShort::ProjectionNormal']]],
+  ['pythonmodules_24',['PythonModules',['../structmeshlib_1_1SystemPath__Directory.html#af97de59ae493895356f267708dd23110',1,'meshlib::SystemPath_Directory']]]
 ];

@@ -46,7 +46,7 @@ var searchData=
   ['nulloutsideminmax_43',['nullOutsideMinMax',['../classDistanceToMeshOptions.html#afb7fa0850b3a37c3678384019af1e6b8',1,'DistanceToMeshOptions::nullOutsideMinMax'],['../classSignedDistanceToMeshOptions.html#ad1a1e94157a4696be31273571cd9397b',1,'SignedDistanceToMeshOptions::nullOutsideMinMax']]],
   ['num_44',['num',['../classNumSum.html#aa22b63256cbeb1dad8ef7b3c12064072',1,'NumSum']]],
   ['numbdedges_45',['numBdEdges',['../classMeshPartBoundaryMetrics.html#a898bdb9fef918c05b2f17be735bc53ed',1,'MeshPartBoundaryMetrics::numBdEdges'],['../classMeshPartTopologyMetrics.html#a67a618f212d5667d0fc36e5e85213931',1,'MeshPartTopologyMetrics::numBdEdges']]],
-  ['numcomponents_46',['numComponents',['../classMeshPartTopologyMetrics.html#ad6c1f0a764f7533aacfee500203e873c',1,'MeshPartTopologyMetrics']]],
+  ['numcomponents_46',['numComponents',['../classClosedPartInfo.html#a44c9eadd40de78e2dd2be37d4ed04340',1,'ClosedPartInfo::numComponents'],['../classMeshPartTopologyMetrics.html#ad6c1f0a764f7533aacfee500203e873c',1,'MeshPartTopologyMetrics::numComponents']]],
   ['numfaces_47',['numFaces',['../classMeshPartTopologyMetrics.html#a96f03aa85c99c379a1be64b10a564c36',1,'MeshPartTopologyMetrics']]],
   ['numhandles_48',['numHandles',['../classMeshPartTopologyMetrics.html#aad645d060a13046a85175dd7570e966b',1,'MeshPartTopologyMetrics']]],
   ['numholes_49',['numHoles',['../classMeshPartBoundaryMetrics.html#a0c1d66816286c9fe2aef019cb7c34f53',1,'MeshPartBoundaryMetrics::numHoles'],['../classMeshPartTopologyMetrics.html#adc69e4775fc07712eefff2f34b143202',1,'MeshPartTopologyMetrics::numHoles']]],

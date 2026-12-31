@@ -4,8 +4,9 @@ var searchData=
   ['height_1',['height',['../classCone3d.html#a18ec64686c66d2e26af01d549cbcad5d',1,'Cone3d::height'],['../classCone3f.html#a8c3003d73c423c237984bd68cdd93eef',1,'Cone3f::height']]],
   ['hemispheresearchphiresolution_2',['hemisphereSearchPhiResolution',['../classCone3ApproximationParams.html#a572fb57560602b1f47295fd2497b48d6',1,'Cone3ApproximationParams']]],
   ['hemispheresearchthetaresolution_3',['hemisphereSearchThetaResolution',['../classCone3ApproximationParams.html#aaa570a08b547e35654edc6f75a7bd845',1,'Cone3ApproximationParams']]],
-  ['highres_4',['highRes',['../classFillingSurface_1_1CellularSurface_1_1Params.html#a13da73b98c1dccbad5579d31a2c84d9c',1,'FillingSurface::CellularSurface::Params']]],
-  ['hintdirection_5',['hintDirection',['../classFixUndercuts_1_1DistMapImproveDirectionParameters.html#ab84dff24f2367a21f3ab497c8e3cb770',1,'FixUndercuts::DistMapImproveDirectionParameters::hintDirection'],['../classFixUndercuts_1_1ImproveDirectionParameters.html#a484013c5dbbec9d1804009b2a3f916f8',1,'FixUndercuts::ImproveDirectionParameters::hintDirection']]],
-  ['hollow_6',['hollow',['../classFeatures_1_1Primitives_1_1ConeSegment.html#a07d8e5d8af26db56c887aeda8ae12660',1,'Features::Primitives::ConeSegment']]],
-  ['hops_7',['hops',['../classFindOverhangsSettings.html#ae75330ed0c5c67af6dcb48e22aaaca43',1,'FindOverhangsSettings']]]
+  ['hidden_4',['hidden',['../classComponentPlacement.html#affd29cf5d6b6c46f1ba761c5e321d8a4',1,'ComponentPlacement']]],
+  ['highres_5',['highRes',['../classFillingSurface_1_1CellularSurface_1_1Params.html#a13da73b98c1dccbad5579d31a2c84d9c',1,'FillingSurface::CellularSurface::Params']]],
+  ['hintdirection_6',['hintDirection',['../classFixUndercuts_1_1DistMapImproveDirectionParameters.html#ab84dff24f2367a21f3ab497c8e3cb770',1,'FixUndercuts::DistMapImproveDirectionParameters::hintDirection'],['../classFixUndercuts_1_1ImproveDirectionParameters.html#a484013c5dbbec9d1804009b2a3f916f8',1,'FixUndercuts::ImproveDirectionParameters::hintDirection']]],
+  ['hollow_7',['hollow',['../classFeatures_1_1Primitives_1_1ConeSegment.html#a07d8e5d8af26db56c887aeda8ae12660',1,'Features::Primitives::ConeSegment']]],
+  ['hops_8',['hops',['../classFindOverhangsSettings.html#ae75330ed0c5c67af6dcb48e22aaaca43',1,'FindOverhangsSettings']]]
 ];

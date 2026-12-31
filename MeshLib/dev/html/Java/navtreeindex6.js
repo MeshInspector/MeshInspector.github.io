@@ -1,5 +1,9 @@
 var NAVTREEINDEX6 =
 {
+"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a5b4c8101e5ea096fbe1f4f3bac2eff8f":[9,6,0,0,0,43,9],
+"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a5b4c8101e5ea096fbe1f4f3bac2eff8f":[9,6,1,0,0,43,9],
+"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a620e42c9063535eeea160e0f9c184242":[9,6,0,0,0,43,7],
+"classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a620e42c9063535eeea160e0f9c184242":[9,6,1,0,0,43,7],
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a6ba9b0207592315a29315cfe8337d52e":[9,6,0,0,0,43,2],
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a6ba9b0207592315a29315cfe8337d52e":[9,6,1,0,0,43,2],
 "classmeshlib_1_1AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a9c74ecbbccfb2847643e5c027d280659":[9,6,0,0,0,43,4],
@@ -245,9 +249,5 @@ var NAVTREEINDEX6 =
 "classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#ac37bca86da97d21b6648eaba97a81c67":[9,6,0,0,0,50,1],
 "classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#ac37bca86da97d21b6648eaba97a81c67":[9,6,1,0,0,50,1],
 "classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#ad8b5edc5345b2fe1fe6de3d81cf3d62c":[9,6,0,0,0,50,0],
-"classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#ad8b5edc5345b2fe1fe6de3d81cf3d62c":[9,6,1,0,0,50,0],
-"classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html":[9,6,0,0,0,51],
-"classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html":[9,6,1,0,0,51],
-"classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a66a9eb7635bcdb5c5954ae36dcca2c4b":[9,6,0,0,0,51,0],
-"classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html#a66a9eb7635bcdb5c5954ae36dcca2c4b":[9,6,1,0,0,51,0]
+"classmeshlib_1_1AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#ad8b5edc5345b2fe1fe6de3d81cf3d62c":[9,6,1,0,0,50,0]
 };

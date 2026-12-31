@@ -1,5 +1,6 @@
 var group__MeshAlgorithmGroup =
 [
+    [ "Closed Mesh Analysis", "group__ClosedMeshAnalysisGroup.html", "group__ClosedMeshAnalysisGroup" ],
     [ "Mesh Delete", "group__MeshDeleteGroup.html", "group__MeshDeleteGroup" ],
     [ "Mesh Delone", "group__MeshDeloneGroup.html", "group__MeshDeloneGroup" ],
     [ "Mesh Eigen", "group__MeshEigenGroup.html", "group__MeshEigenGroup" ],

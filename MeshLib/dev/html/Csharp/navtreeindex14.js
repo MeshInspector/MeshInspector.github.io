@@ -1,5 +1,15 @@
 var NAVTREEINDEX14 =
 {
+"classMR_1_1BSplineCurve.html#a69b7986fb09f6b8c2d50dd70e4f3fa06":[9,3,0,0,0,146,7],
+"classMR_1_1BSplineCurve.html#a9b96afdf287799a1b0a4158f465ae39c":[9,3,0,0,0,146,3],
+"classMR_1_1BSplineCurve.html#a9ff3695b6baa082050f6aa94c81b6926":[9,3,0,0,0,146,6],
+"classMR_1_1BSplineCurve.html#ae51aca9451d4ed47ee967db45829ca6f":[9,3,0,0,0,146,0],
+"classMR_1_1BSplineCurve.html#ae773dae9673ea12ff9871b3cc336d766":[9,3,0,0,0,146,2],
+"classMR_1_1BSplineCurve.html#af621b4dd94a53f7d1a81761784f7644f":[9,3,0,0,0,146,8],
+"classMR_1_1BSplineSurface.html":[9,3,0,0,0,147],
+"classMR_1_1BSplineSurface.html#a04b38a9011a7a8039d989fd3a40ab6a7":[9,3,0,0,0,147,9],
+"classMR_1_1BSplineSurface.html#a36dd61438aa71d323bf35477b45eb4ba":[9,3,0,0,0,147,2],
+"classMR_1_1BSplineSurface.html#a41f1e80490ee6741c476922ecbf7907a":[9,3,0,0,0,147,0],
 "classMR_1_1BSplineSurface.html#a4f36d5f0c293a1bccfca75d99a64e7ec":[9,3,0,0,0,147,7],
 "classMR_1_1BSplineSurface.html#a518c41669a50cc50646ccd012d4aaca2":[9,3,0,0,0,147,10],
 "classMR_1_1BSplineSurface.html#a6a9afc74e2151b07020c8e43cff6196b":[9,3,0,0,0,147,4],
@@ -239,15 +249,5 @@ var NAVTREEINDEX14 =
 "classMR_1_1BooleanParameters.html#a607c522b1dca425875024d2562aaa023":[9,3,0,0,0,61,2],
 "classMR_1_1BooleanParameters.html#a9c09afb04ad4ecadf789793e46833f08":[9,3,0,0,0,61,7],
 "classMR_1_1BooleanParameters.html#a9fa1fed12527b89559e229a002453d78":[9,3,0,0,0,61,15],
-"classMR_1_1BooleanParameters.html#aa575bb722008b6b8734d6f5dff719a32":[9,3,0,0,0,61,3],
-"classMR_1_1BooleanParameters.html#abf3789d887f8bff27ed3d65be8b2f7d6":[9,3,0,0,0,61,0],
-"classMR_1_1BooleanParameters.html#ac7c4b36c2c783b33d8371cd0e9417b60":[9,3,0,0,0,61,16],
-"classMR_1_1BooleanParameters.html#ad185bb6b7f0249ff010ea466a6b96000":[9,3,0,0,0,61,1],
-"classMR_1_1BooleanParameters.html#ad5e497e4879c97fd381f589e89690655":[9,3,0,0,0,61,5],
-"classMR_1_1BooleanParameters.html#ad9cbad0b57e02b14bfdc1531250d8366":[9,3,0,0,0,61,6],
-"classMR_1_1BooleanParameters.html#ae2205ffc85fa428c127fc66756977e1d":[9,3,0,0,0,61,12],
-"classMR_1_1BooleanParameters.html#ae3c71d6e982bac5dd3a83bfbb9676285":[9,3,0,0,0,61,8],
-"classMR_1_1BooleanParameters.html#af9ca358bf056ce13fd4a92eb0ee8c7f4":[9,3,0,0,0,61,9],
-"classMR_1_1BooleanPreCutResult.html":[9,3,0,0,0,62],
-"classMR_1_1BooleanPreCutResult.html#a0af7858421859bc775676734e60cadff":[9,3,0,0,0,62,7]
+"classMR_1_1BooleanParameters.html#aa575bb722008b6b8734d6f5dff719a32":[9,3,0,0,0,61,3]
 };

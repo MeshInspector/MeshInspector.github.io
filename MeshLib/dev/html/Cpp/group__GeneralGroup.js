@@ -9331,6 +9331,10 @@ var group__GeneralGroup =
       [ "Mode", "group__GeneralGroup.html#gabc2615fd96d188bbdb1407d0cc0e5c84", null ],
       [ "mode", "group__GeneralGroup.html#ga32b4506f0ab7b7a76f0e3b1ce34a94d1", null ]
     ] ],
+    [ "MR::OffsetSignMode", "structMR_1_1OffsetSignMode.html", [
+      [ "mesh", "group__GeneralGroup.html#ga0d96845f4548c7da4806f4c081bcfbaf", null ],
+      [ "mode", "group__GeneralGroup.html#ga1992a5535034e06fdb8e5d220b1a461b", null ]
+    ] ],
     [ "MR::RangeProcessor< TreeT, Transformer >", "classMR_1_1RangeProcessor.html", [
       [ "InterruptFunc", "group__GeneralGroup.html#gaa315166f6f42d40bb94f5fc8380fca08", null ],
       [ "InTreeAccessor", "group__GeneralGroup.html#ga582a15e9341e8c6590b44125765256eb", null ],
@@ -16318,6 +16322,7 @@ var group__GeneralGroup =
     [ "MR::ObjectMeshHolder::selectFaces", "group__GeneralGroup.html#gac8b7c9b6157b208fcd93c13a0ee52af4", null ],
     [ "MR::BoundarySelectionWidget::selectHole", "group__GeneralGroup.html#ga3735324d5e75a8c1b1cee13f2868a466", null ],
     [ "MR::SelectObjectByClick::SelectObjectByClick", "group__GeneralGroup.html#gaf233d2ee48f41e6835cdf6896f6c9676", null ],
+    [ "MR::selectOffsetSignMode", "group__GeneralGroup.html#gafcabfbec6641dbfe17badc349861f748", null ],
     [ "MR::ObjectPointsHolder::selectPoints", "group__GeneralGroup.html#gab4590c20e3453fd49b62915f266c4c79", null ],
     [ "MR::ObjectVoxels::selectVoxels", "group__GeneralGroup.html#ga4333c77a23030251df09a35b3432fdd6", null ],
     [ "MR::CudaAccessor::selfIntersectionsMemory", "group__GeneralGroup.html#ga1ef2d3f6b02b98c6e246b17431752127", null ],
@@ -19004,6 +19009,7 @@ var group__GeneralGroup =
     [ "MR::NarrowNeckSegmentPolicy::mesh", "group__GeneralGroup.html#gabe46259e5d12049617a46a17dbb8b0bd", null ],
     [ "MR::Nesting::MeshXf::mesh", "group__GeneralGroup.html#gac5cd01cdb303cbff8a43671466703190", null ],
     [ "MR::ObjectMeshData::mesh", "group__GeneralGroup.html#gab37aa2308b1d163cba441684f134762a", null ],
+    [ "MR::OffsetSignMode::mesh", "group__GeneralGroup.html#ga0d96845f4548c7da4806f4c081bcfbaf", null ],
     [ "MR::SimpleSegmentPolicy::mesh", "group__GeneralGroup.html#ga396e73f9efef20242656653e294d1f0d", null ],
     [ "MR::TransformedMesh::mesh", "group__GeneralGroup.html#ga335c5766297cd37d2bc6d54e7f0867da", null ],
     [ "MR::RenderMeshObject::meshArrayObjId_", "group__GeneralGroup.html#ga3c74e85a422c5f8e54c993f9fcf43116", null ],
@@ -19071,6 +19077,7 @@ var group__GeneralGroup =
     [ "MR::ImGuiMenu::modalMessageType_", "group__GeneralGroup.html#gafea5ae3d33013ab15abbe5747b71e139", null ],
     [ "MR::FitDataParams::mode", "group__GeneralGroup.html#ga423ab9ff17d938fcf943e0989297eba6", null ],
     [ "MR::GeneralOffsetParameters::mode", "group__GeneralGroup.html#ga32b4506f0ab7b7a76f0e3b1ce34a94d1", null ],
+    [ "MR::OffsetSignMode::mode", "group__GeneralGroup.html#ga1992a5535034e06fdb8e5d220b1a461b", null ],
     [ "MR::ModelBaseRenderParams::modelMatrix", "group__GeneralGroup.html#ga28337d3d5f8f9cc1db7812bca629ce40", null ],
     [ "MR::ToolPathResult::modifiedMesh", "group__GeneralGroup.html#gae495a5fc24540b7eaf1210872ac5fb3e", null ],
     [ "MR::ToolPathResult::modifiedRegion", "group__GeneralGroup.html#ga98b818ec1b422fbe35f5efd57ff37a44", null ],

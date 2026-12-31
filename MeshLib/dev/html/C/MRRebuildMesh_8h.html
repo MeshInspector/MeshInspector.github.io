@@ -796,7 +796,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>fixes all types of issues in input mesh (degenerations, holes, self-intersections, etc.) by first converting mesh in voxel representation, and then backward Generated from function <span class="tt">MR::rebuildMesh</span>. Parameter <span class="tt">mp</span> can not be null. It is a single object. Parameter <span class="tt">settings</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__Mesh__std__string_8h.html#adf45ed943c3005d85a9baaa15feb26f1" title="Destroys a heap-allocated instance of MR_expected_MR_Mesh_std_string. Does nothing if the pointer is ...">MR_expected_MR_Mesh_std_string_Destroy()</a></span> to free it when you're done using it. </p>
+<p>fixes all types of issues in input mesh (degenerations, holes, self-intersections, etc.) by first converting mesh in voxel representation, and then backward; if a region is given, then the winding numbers are computed only from its triangles; deleted faces in it are ignored Generated from function <span class="tt">MR::rebuildMesh</span>. Parameter <span class="tt">mp</span> can not be null. It is a single object. Parameter <span class="tt">settings</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="expected__MR__Mesh__std__string_8h.html#adf45ed943c3005d85a9baaa15feb26f1" title="Destroys a heap-allocated instance of MR_expected_MR_Mesh_std_string. Does nothing if the pointer is ...">MR_expected_MR_Mesh_std_string_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>
@@ -1070,7 +1070,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if preSubdivide is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if preSubdivide is on, and the copy of the region if a region is given; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1196,7 +1196,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>in Auto mode, inside-out components of a closed mesh are flipped first Returns a pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1322,7 +1322,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if preSubdivide is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Returns a mutable pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if preSubdivide is on, and the copy of the region if a region is given; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Returns a mutable pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1448,7 +1448,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Returns a mutable pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
+<p>in Auto mode, inside-out components of a closed mesh are flipped first Returns a mutable pointer to a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The returned pointer will never be null. It is non-owning, do NOT destroy it. The reference to this object might be preserved as the return value. </p>
 
 </div>
 </div>
@@ -1635,7 +1635,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if preSubdivide is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">fwnFactory</span>. When this function is called, this object will drop object references it held previously in <span class="tt">fwnFactory</span>. </p>
+<p>makes the implementation of IFastWindingNumber interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if preSubdivide is on, and the copy of the region if a region is given; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">fwnFactory</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">fwnFactory</span>. When this function is called, this object will drop object references it held previously in <span class="tt">fwnFactory</span>. </p>
 
 </div>
 </div>
@@ -1799,7 +1799,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">signMode</span>. When this function is called, this object will drop object references it held previously in <span class="tt">signMode</span>. </p>
+<p>in Auto mode, inside-out components of a closed mesh are flipped first Modifies a member variable of class <span class="tt">MR::RebuildMeshSettings</span> named <span class="tt">signMode</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. The reference to the parameter <span class="tt">value</span> might be preserved in this object in element <span class="tt">signMode</span>. When this function is called, this object will drop object references it held previously in <span class="tt">signMode</span>. </p>
 
 </div>
 </div>

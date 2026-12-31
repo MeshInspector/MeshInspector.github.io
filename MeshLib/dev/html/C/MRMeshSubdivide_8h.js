@@ -6,6 +6,7 @@ var MRMeshSubdivide_8h =
     [ "MR_makeSubdividedObjectMeshData", "MRMeshSubdivide_8h.html#a845731bb02a1c8cd68589622d8b6ecd4", null ],
     [ "MR_subdivideMesh_MR_Mesh", "MRMeshSubdivide_8h.html#a9848b1959d8c3696ed7f4e4daff50c69", null ],
     [ "MR_subdivideMesh_MR_ObjectMeshData", "MRMeshSubdivide_8h.html#ab7247e4d4004ac58bc0047b4c35ac041", null ],
+    [ "MR_subdividePackMesh", "MRMeshSubdivide_8h.html#a0af8824dbe0112fcc94839d582ea352c", null ],
     [ "MR_SubdivideSettings_AssignFromAnother", "MRMeshSubdivide_8h.html#a8314e5fabc9281feb55e57e71de8dd0c", null ],
     [ "MR_SubdivideSettings_ConstructFrom", "MRMeshSubdivide_8h.html#affd06140bf1da89547134292428b647f", null ],
     [ "MR_SubdivideSettings_ConstructFromAnother", "MRMeshSubdivide_8h.html#a8911145e55d57f9446b4bb88a7ea78c5", null ],

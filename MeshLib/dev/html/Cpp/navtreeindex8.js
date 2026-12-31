@@ -1,5 +1,9 @@
 var NAVTREEINDEX8 =
 {
+"classMR_1_1ChangeMeshTopologyAction.html#a9e95b80c6d433e60bc2565a05cffddff":[9,0,0,4,8,2],
+"classMR_1_1ChangeMeshTopologyAction.html#aa8d94a8b87ac3a73dc720cb294e1553e":[9,0,0,4,8,1],
+"classMR_1_1ChangeMeshTopologyAction.html#ac1782bd01a600b949c2bd731b603918b":[9,0,0,4,8,4],
+"classMR_1_1ChangeMeshTopologyAction.html#ad25a52e6310d3b3cd781cf068eeea9bd":[9,0,0,4,8,0],
 "classMR_1_1ChangeMeshUVCoordsAction.html":[9,0,0,4,5],
 "classMR_1_1ChangeMeshUVCoordsAction.html#a798958009119de0cd81f8b3136c963fe":[9,0,0,4,5,2],
 "classMR_1_1ChangeMeshUVCoordsAction.html#a8251a4c060d3538d58564c3429c9afda":[9,0,0,4,5,3],
@@ -119,7 +123,7 @@ var NAVTREEINDEX8 =
 "classMR_1_1CombinedHistoryAction.html":[9,0,0,4,36],
 "classMR_1_1CombinedHistoryAction.html":[9,0,0,19,191],
 "classMR_1_1CommandLoop.html":[9,0,0,19,626],
-"classMR_1_1ComputePointsToDistanceVolume.html":[9,0,0,19,933],
+"classMR_1_1ComputePointsToDistanceVolume.html":[9,0,0,19,934],
 "classMR_1_1Cone3.html":[9,0,0,19,192],
 "classMR_1_1Cone3Approximation.html":[9,0,0,19,194],
 "classMR_1_1ConeObject.html":[9,0,0,11,0,1],
@@ -204,7 +208,7 @@ var NAVTREEINDEX8 =
 "classMR_1_1CylinderObject.html":[9,0,0,19,208],
 "classMR_1_1DefaultSplashWindow.html":[9,0,0,19,793],
 "classMR_1_1DemoPlugin.html":[9,0,0,19,630],
-"classMR_1_1DentalId.html":[9,0,0,19,945],
+"classMR_1_1DentalId.html":[9,0,0,19,946],
 "classMR_1_1DepthPeelingGL.html":[9,0,0,19,631],
 "classMR_1_1DirectionWidget.html":[9,0,0,19,632],
 "classMR_1_1DirectionWidget_1_1ChangeDirAction.html":[9,0,0,19,633],
@@ -245,9 +249,5 @@ var NAVTREEINDEX8 =
 "classMR_1_1DistanceMap.html#aca418c4f85a3b131c071517fcffa76ea":[9,0,0,5,0,36],
 "classMR_1_1DistanceMap.html#aca7a791c2fd035c8d1326ebddfc246e4":[9,0,0,5,0,24],
 "classMR_1_1DistanceMap.html#ad04abd56f4a88d8fa44895b91caf24b1":[9,0,0,5,0,38],
-"classMR_1_1DistanceMap.html#ad191dca7a21458f1d769eb18f2b56941":[9,0,0,5,0,9],
-"classMR_1_1DistanceMap.html#ad545333df93de71bc97c5c910e441fe5":[9,0,0,5,0,7],
-"classMR_1_1DistanceMap.html#ada546c6fd45aaa21b16fcc69ab662ae4":[9,0,0,5,0,25],
-"classMR_1_1DistanceMap.html#adef1ce6cd4dc8341894f5ef7e22cd2a7":[9,0,0,5,0,27],
-"classMR_1_1DistanceMap.html#ae66f156ec88b8f5ba4c17f1653dfc852":[9,0,0,5,0,37]
+"classMR_1_1DistanceMap.html#ad191dca7a21458f1d769eb18f2b56941":[9,0,0,5,0,9]
 };

@@ -431,6 +431,7 @@ var group__AABBTreeGroup =
     [ "MR::getNumNodes", "group__AABBTreeGroup.html#ga3c1bb6417aaa769fa4156f2edac91749", null ],
     [ "MR::getVectorConverters", "group__AABBTreeGroup.html#ga057f5379e01790297fec3ffe2573986e", null ],
     [ "MR::getVectorConverters", "group__AABBTreeGroup.html#ga55c0d6a31ffafbd8b8283f2a5aa70fb2", null ],
+    [ "MR::hasSelfCollisionsOrTouches", "group__AABBTreeGroup.html#gadc3789d046377a7a097f824352aa5319", null ],
     [ "MR::isInside", "group__AABBTreeGroup.html#ga7892dab0d0fdaed07c3c16c0b4ccc6e9", null ],
     [ "MR::isInside", "group__AABBTreeGroup.html#gaf5614c6f47e495a7aa4513078b1b2ecb", null ],
     [ "MR::isNonIntersectingInside", "group__AABBTreeGroup.html#gac22748b9e5c563d95321d66315116084", null ],

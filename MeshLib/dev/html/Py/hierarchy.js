@@ -420,6 +420,9 @@ var hierarchy =
     [ "mrmeshpy.Const_std_optional_LengthUnit", "classmrmeshpy_1_1Const__std__optional__LengthUnit.html", [
       [ "mrmeshpy.std_optional_LengthUnit", "classmrmeshpy_1_1std__optional__LengthUnit.html", null ]
     ] ],
+    [ "mrmeshpy.Const_std_optional_Mesh", "classmrmeshpy_1_1Const__std__optional__Mesh.html", [
+      [ "mrmeshpy.std_optional_Mesh", "classmrmeshpy_1_1std__optional__Mesh.html", null ]
+    ] ],
     [ "mrmeshpy.Const_std_optional_ObjectComparableWithReference_ComparisonTolerance", "classmrmeshpy_1_1Const__std__optional__ObjectComparableWithReference__ComparisonTolerance.html", [
       [ "mrmeshpy.std_optional_ObjectComparableWithReference_ComparisonTolerance", "classmrmeshpy_1_1std__optional__ObjectComparableWithReference__ComparisonTolerance.html", null ]
     ] ],
@@ -1594,6 +1597,9 @@ var hierarchy =
     [ "mrmeshpy.ConstChunkIterator", "classmrmeshpy_1_1ConstChunkIterator.html", [
       [ "mrmeshpy.ChunkIterator", "classmrmeshpy_1_1ChunkIterator.html", null ]
     ] ],
+    [ "mrmeshpy.ConstClosedPartInfo", "classmrmeshpy_1_1ConstClosedPartInfo.html", [
+      [ "mrmeshpy.ClosedPartInfo", "classmrmeshpy_1_1ClosedPartInfo.html", null ]
+    ] ],
     [ "mrmeshpy.ConstCloseToMeshVolumeParams", "classmrmeshpy_1_1ConstCloseToMeshVolumeParams.html", [
       [ "mrmeshpy.CloseToMeshVolumeParams", "classmrmeshpy_1_1CloseToMeshVolumeParams.html", null ]
     ] ],
@@ -1640,6 +1646,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstCompensateRadiusParams", "classmrmeshpy_1_1ConstCompensateRadiusParams.html", [
       [ "mrmeshpy.CompensateRadiusParams", "classmrmeshpy_1_1CompensateRadiusParams.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstComponentPlacement", "classmrmeshpy_1_1ConstComponentPlacement.html", [
+      [ "mrmeshpy.ComponentPlacement", "classmrmeshpy_1_1ComponentPlacement.html", null ]
     ] ],
     [ "mrmeshpy.MeshComponents.ConstComponentsFaces", "classmrmeshpy_1_1MeshComponents_1_1ConstComponentsFaces.html", [
       [ "mrmeshpy.MeshComponents.ComponentsFaces", "classmrmeshpy_1_1MeshComponents_1_1ComponentsFaces.html", null ]
@@ -3218,6 +3227,9 @@ var hierarchy =
     [ "mrmeshpy.ConstOffsetContoursRestoreZParams", "classmrmeshpy_1_1ConstOffsetContoursRestoreZParams.html", [
       [ "mrmeshpy.OffsetContoursRestoreZParams", "classmrmeshpy_1_1OffsetContoursRestoreZParams.html", null ]
     ] ],
+    [ "mrmeshpy.ConstOffsetSignMode", "classmrmeshpy_1_1ConstOffsetSignMode.html", [
+      [ "mrmeshpy.OffsetSignMode", "classmrmeshpy_1_1OffsetSignMode.html", null ]
+    ] ],
     [ "mrmeshpy.ConstOneMeshContour", "classmrmeshpy_1_1ConstOneMeshContour.html", [
       [ "mrmeshpy.OneMeshContour", "classmrmeshpy_1_1OneMeshContour.html", null ]
     ] ],
@@ -4745,6 +4757,7 @@ var hierarchy =
       [ "mrmeshpy.SceneSettings.FloatType", "classmrmeshpy_1_1SceneSettings_1_1FloatType.html", null ],
       [ "mrmeshpy.SceneSettings.ShadingMode", "classmrmeshpy_1_1SceneSettings_1_1ShadingMode.html", null ],
       [ "mrmeshpy.SceneSettings.StringType", "classmrmeshpy_1_1SceneSettings_1_1StringType.html", null ],
+      [ "mrmeshpy.SelfCollisions", "classmrmeshpy_1_1SelfCollisions.html", null ],
       [ "mrmeshpy.SelfIntersections.ConstSettings.Method", "classmrmeshpy_1_1SelfIntersections_1_1ConstSettings_1_1Method.html", null ],
       [ "mrmeshpy.SelfIntersections.Settings.Method", "classmrmeshpy_1_1SelfIntersections_1_1Settings_1_1Method.html", null ],
       [ "mrmeshpy.Side", "classmrmeshpy_1_1Side.html", null ],

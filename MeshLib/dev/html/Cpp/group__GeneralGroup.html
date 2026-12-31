@@ -1426,6 +1426,7 @@ Classes</h2></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional outputs of mcOffsetMesh(...) describing the volume, from which the mesh was extracted  <a href="structMR_1_1McOffsetMeshOutputs.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AGeneralOffsetParameters" id="r_MR_3A_3AGeneralOffsetParameters"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1GeneralOffsetParameters.html">MR::GeneralOffsetParameters</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">allows the user to select in the parameters which offset algorithm to call  <a href="structMR_1_1GeneralOffsetParameters.html#details">More...</a><br /></td></tr>
+<tr class="memitem:MR_3A_3AOffsetSignMode" id="r_MR_3A_3AOffsetSignMode"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structMR_1_1OffsetSignMode.html">MR::OffsetSignMode</a></td></tr>
 <tr class="memitem:MR_3A_3ARangeProcessor_3C_20TreeT_2C_20Transformer_20_3E" id="r_MR_3A_3ARangeProcessor_3C_20TreeT_2C_20Transformer_20_3E"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1RangeProcessor.html">MR::RangeProcessor&lt; TreeT, Transformer &gt;</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Class to use in tbb::parallel_reduce for openvdb::tree transformation.  <a href="classMR_1_1RangeProcessor.html#details">More...</a><br /></td></tr>
 <tr class="memitem:MR_3A_3AShiftTransformer_3C_20TreeT_20_3E" id="r_MR_3A_3AShiftTransformer_3C_20TreeT_20_3E"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classMR_1_1ShiftTransformer.html">MR::ShiftTransformer&lt; TreeT &gt;</a></td></tr>
@@ -12337,6 +12338,7 @@ requires ( <a class="el" href="structMR_1_1VectorTraits.html">VectorTraits</a>&l
 <tr class="memdesc:gab71fd6f93b613c7d69006787b13e5f3b"><td class="mdescLeft">&#160;</td><td class="mdescRight">mapping between original mesh and thicken result  <br /></td></tr>
 <tr class="memitem:ga82129a33777afd02ab3b45b1062ef797" id="r_ga82129a33777afd02ab3b45b1062ef797"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga82129a33777afd02ab3b45b1062ef797">MR::offsetOneDirection</a> (const MeshPart &amp;mp, float offset, const <a class="el" href="structMR_1_1GeneralOffsetParameters.html">GeneralOffsetParameters</a> &amp;params={})</td></tr>
 <tr class="memitem:ga50300aa7300f1e51f093d8351731d7f3" id="r_ga50300aa7300f1e51f093d8351731d7f3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga50300aa7300f1e51f093d8351731d7f3">MR::offsetPolyline</a> (const Polyline3 &amp;polyline, float offset, const <a class="el" href="structMR_1_1OffsetParameters.html">OffsetParameters</a> &amp;params={})</td></tr>
+<tr class="memitem:gafcabfbec6641dbfe17badc349861f748" id="r_gafcabfbec6641dbfe17badc349861f748"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1OffsetSignMode.html">OffsetSignMode</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gafcabfbec6641dbfe17badc349861f748">MR::selectOffsetSignMode</a> (const MeshPart &amp;mp, <a class="el" href="#gaaa631c02105f2a8fa6fe24c7873e8d98">OffsetMode</a> offsetMode, const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;progress={})</td></tr>
 <tr class="memitem:gaed071231ed6be0d204432f731c462517" id="r_gaed071231ed6be0d204432f731c462517"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaed071231ed6be0d204432f731c462517">MR::RangeProcessor&lt; TreeT, Transformer &gt;::RangeProcessor</a> (const openvdb::math::CoordBBox &amp;b, const TreeT &amp;inT, TreeT &amp;outT, const Transformer &amp;xform)</td></tr>
 <tr class="memitem:gaadae15698177152b2848d22ede76670b" id="r_gaadae15698177152b2848d22ede76670b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaadae15698177152b2848d22ede76670b">MR::RangeProcessor&lt; TreeT, Transformer &gt;::RangeProcessor</a> (const openvdb::math::CoordBBox &amp;b, const TreeT &amp;inTree, const Transformer &amp;xform)</td></tr>
 <tr class="memitem:gaa1b6af30870ebe7291f172482a42b7b5" id="r_gaa1b6af30870ebe7291f172482a42b7b5"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaa1b6af30870ebe7291f172482a42b7b5">MR::RangeProcessor&lt; TreeT, Transformer &gt;::~RangeProcessor</a> ()</td></tr>
@@ -15925,6 +15927,8 @@ Variables</h2></td></tr>
 <tr class="memdesc:gaf0b4ab1e2680b4d5227ff3eccf461929"><td class="mdescLeft">&#160;</td><td class="mdescRight">optional output dimensions of the volume  <br /></td></tr>
 <tr class="memitem:ga99be55423277b76383706585a2edc2dd" id="r_ga99be55423277b76383706585a2edc2dd"><td class="memItemLeft" align="right" valign="top">AffineXf3f *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga99be55423277b76383706585a2edc2dd">MR::McOffsetMeshOutputs::gridToMeshXf</a> = nullptr</td></tr>
 <tr class="memitem:ga32b4506f0ab7b7a76f0e3b1ce34a94d1" id="r_ga32b4506f0ab7b7a76f0e3b1ce34a94d1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaaa631c02105f2a8fa6fe24c7873e8d98">Mode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga32b4506f0ab7b7a76f0e3b1ce34a94d1">MR::GeneralOffsetParameters::mode</a> = Mode::Standard</td></tr>
+<tr class="memitem:ga1992a5535034e06fdb8e5d220b1a461b" id="r_ga1992a5535034e06fdb8e5d220b1a461b"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga03fba1fe0e5d6fe3c22dc41c9d57d309">SignDetectionMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga1992a5535034e06fdb8e5d220b1a461b">MR::OffsetSignMode::mode</a> = <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a></td></tr>
+<tr class="memitem:ga0d96845f4548c7da4806f4c081bcfbaf" id="r_ga0d96845f4548c7da4806f4c081bcfbaf"><td class="memItemLeft" align="right" valign="top">std::optional&lt; <a class="el" href="structMR_1_1Mesh.html">Mesh</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0d96845f4548c7da4806f4c081bcfbaf">MR::OffsetSignMode::mesh</a></td></tr>
 <tr class="memitem:ga264a04656289a9abfa5a0ce6ff0a9b96" id="r_ga264a04656289a9abfa5a0ce6ff0a9b96"><td class="memItemLeft" align="right" valign="top">Proc&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga264a04656289a9abfa5a0ce6ff0a9b96">MR::RangeProcessorSingle&lt; TreeT, Proc &gt;::mProc</a></td></tr>
 <tr class="memitem:ga5dde8b6f1f684eac4b8bf2c2bc72386e" id="r_ga5dde8b6f1f684eac4b8bf2c2bc72386e"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga5dde8b6f1f684eac4b8bf2c2bc72386e">MR::RangeSize::leaf</a> = 0</td></tr>
 <tr class="memitem:ga8d9671c602785383a783dc97504805ec" id="r_ga8d9671c602785383a783dc97504805ec"><td class="memItemLeft" align="right" valign="top">size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga8d9671c602785383a783dc97504805ec">MR::RangeSize::tile</a> = 0</td></tr>
@@ -15962,6 +15966,7 @@ Variables</h2></td></tr>
 <tr class="memitem:gaedf85a579696f897a9cd4c1c719059b8" id="r_gaedf85a579696f897a9cd4c1c719059b8"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#gaedf85a579696f897a9cd4c1c719059b8">MR::RebuildMeshSettings::preSubdivide</a> = true</td></tr>
 <tr class="memitem:ga277cd0e4fca4f06fd90dd9977ec8a418" id="r_ga277cd0e4fca4f06fd90dd9977ec8a418"><td class="memItemLeft" align="right" valign="top">float&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga277cd0e4fca4f06fd90dd9977ec8a418">MR::RebuildMeshSettings::voxelSize</a> = 0</td></tr>
 <tr class="memitem:ga0a73a19f4845bdec3e2e59c9d1dfd4b8" id="r_ga0a73a19f4845bdec3e2e59c9d1dfd4b8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#ga07048ed78d40b323183d7f5479f821d0">SignDetectionModeShort</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0a73a19f4845bdec3e2e59c9d1dfd4b8">MR::RebuildMeshSettings::signMode</a> = <a class="el" href="#gga07048ed78d40b323183d7f5479f821d0a06b9281e396db002010bde1de57262eb">SignDetectionModeShort::Auto</a></td></tr>
+<tr class="memdesc:ga0a73a19f4845bdec3e2e59c9d1dfd4b8"><td class="mdescLeft">&#160;</td><td class="mdescRight">in Auto mode, inside-out components of a closed mesh are flipped first  <br /></td></tr>
 <tr class="memitem:ga7e182394b11ff51cd7695df3a953505a" id="r_ga7e182394b11ff51cd7695df3a953505a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga7e182394b11ff51cd7695df3a953505a">MR::RebuildMeshSettings::closeHolesInHoleWindingNumber</a> = true</td></tr>
 <tr class="memdesc:ga7e182394b11ff51cd7695df3a953505a"><td class="mdescLeft">&#160;</td><td class="mdescRight">whether to construct closed mesh in signMode = <a class="el" href="#gga07048ed78d40b323183d7f5479f821d0a748273fc30eaf6ab0c262df0bfb86f68" title="detects sign from the winding number generalization with support for holes and self-intersections in ...">SignDetectionModeShort::HoleWindingNumber</a>  <br /></td></tr>
 <tr class="memitem:ga0cc5cd91097f6d671c3a9ad73a09ac14" id="r_ga0cc5cd91097f6d671c3a9ad73a09ac14"><td class="memItemLeft" align="right" valign="top"><a class="el" href="#gaaa631c02105f2a8fa6fe24c7873e8d98">OffsetMode</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga0cc5cd91097f6d671c3a9ad73a09ac14">MR::RebuildMeshSettings::offsetMode</a> = <a class="el" href="#ggaaa631c02105f2a8fa6fe24c7873e8d98aeb6d8ae6f20283755b339c0dc273988b">OffsetMode::Standard</a></td></tr>
@@ -164202,7 +164207,7 @@ template&lt;typename T, typename I&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRRebuildMesh_8h.html">MRVoxels/MRRebuildMesh.h</a>&gt;</code></p>
-<p>fixes all types of issues in input mesh (degenerations, holes, self-intersections, etc.) by first converting mesh in voxel representation, and then backward </p>
+<p>fixes all types of issues in input mesh (degenerations, holes, self-intersections, etc.) by first converting mesh in voxel representation, and then backward; if a region is given, then the winding numbers are computed only from its triangles; deleted faces in it are ignored </p>
 
 </div>
 </div>
@@ -173847,6 +173852,43 @@ template&lt;typename T&gt; </div>
 </div><div class="memdoc">
 
 <p><code>#include &lt;<a class="el" href="MRSelectObjectByClick_8h.html">MRCommonPlugins/Selectors/MRSelectObjectByClick.h</a>&gt;</code></p>
+
+</div>
+</div>
+<a id="gafcabfbec6641dbfe17badc349861f748" name="gafcabfbec6641dbfe17badc349861f748"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gafcabfbec6641dbfe17badc349861f748">&#9670;&#160;</a></span>selectOffsetSignMode()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga6d7483b6adbc485e9c9b52eb09cb7735">Expected</a>&lt; <a class="el" href="structMR_1_1OffsetSignMode.html">OffsetSignMode</a> &gt; MR::selectOffsetSignMode </td>
+          <td>(</td>
+          <td class="paramtype">const MeshPart &amp;</td>          <td class="paramname"><span class="paramname"><em>mp</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype"><a class="el" href="#gaaa631c02105f2a8fa6fe24c7873e8d98">OffsetMode</a></td>          <td class="paramname"><span class="paramname"><em>offsetMode</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="group__BasicStructuresGroup.html#ga51ff94746a41880cd06d3272b5bcf710">ProgressCallback</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>progress</em></span><span class="paramdefsep"> = </span><span class="paramdefval">{}</span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel nodiscard">nodiscard</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p><code>#include &lt;<a class="el" href="MROffsetSignMode_8h.html">MRVoxels/MROffsetSignMode.h</a>&gt;</code></p>
+<p>selects the sign detection mode giving correct result of zero or positive (outward) offset of given mesh or region: overlapping, touching and nested solids are united, cavities are kept, and inside-out components of a closed mesh are corrected. It returns OpenVDB (in Smooth offset) or ProjectionNormal (in the others) if they are safe, otherwise HoleWindingRule, e.g. for the meshes with holes. An open region of a closed mesh is checked only for self-intersections, and in Smooth offset it is processed as a mesh with holes. Deleted faces in the region are ignored. In Smooth offset, a cavity between touching solids is filled if no component has negative volume after the inside-out ones are corrected. The surface closing a hole is not moved by the offset, so if the holes are large, make zero offset first to heal the mesh. Do the same before a negative offset of a mesh with overlapping, touching or nested solids </p>
 
 </div>
 </div>
@@ -230696,7 +230738,7 @@ not recommended in most cases </dd></dl>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes the implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#gaedf85a579696f897a9cd4c1c719059b8">preSubdivide</a> is on; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible </p>
+<p>makes the implementation of <a class="el" href="classMR_1_1IFastWindingNumber.html" title="Abstract class for fast approximate computation of generalized winding number for a mesh (using its A...">IFastWindingNumber</a> interface that will compute windings for the mesh actually converted in voxels, which is the subdivided copy of the input mesh if <a class="el" href="#gaedf85a579696f897a9cd4c1c719059b8">preSubdivide</a> is on, and the copy of the region if a region is given; it is called only if the windings are required. If it is not specified, then the windings are computed on CPU, for whole blocks of voxels where possible </p>
 
 </div>
 </div>
@@ -236276,7 +236318,7 @@ template&lt;typename V&gt; </div>
 </div>
 </div>
 <a id="gad1bf8f740e649b73d3a93bd0eba5e609" name="gad1bf8f740e649b73d3a93bd0eba5e609"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gad1bf8f740e649b73d3a93bd0eba5e609">&#9670;&#160;</a></span>mesh <span class="overload">[1/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gad1bf8f740e649b73d3a93bd0eba5e609">&#9670;&#160;</a></span>mesh <span class="overload">[1/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236292,7 +236334,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gabe46259e5d12049617a46a17dbb8b0bd" name="gabe46259e5d12049617a46a17dbb8b0bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gabe46259e5d12049617a46a17dbb8b0bd">&#9670;&#160;</a></span>mesh <span class="overload">[2/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gabe46259e5d12049617a46a17dbb8b0bd">&#9670;&#160;</a></span>mesh <span class="overload">[2/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236306,7 +236348,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gac5cd01cdb303cbff8a43671466703190" name="gac5cd01cdb303cbff8a43671466703190"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gac5cd01cdb303cbff8a43671466703190">&#9670;&#160;</a></span>mesh <span class="overload">[3/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gac5cd01cdb303cbff8a43671466703190">&#9670;&#160;</a></span>mesh <span class="overload">[3/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236322,7 +236364,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="gab37aa2308b1d163cba441684f134762a" name="gab37aa2308b1d163cba441684f134762a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#gab37aa2308b1d163cba441684f134762a">&#9670;&#160;</a></span>mesh <span class="overload">[4/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#gab37aa2308b1d163cba441684f134762a">&#9670;&#160;</a></span>mesh <span class="overload">[4/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236335,8 +236377,23 @@ template&lt;typename RegionTag&gt; </div>
 
 </div>
 </div>
+<a id="ga0d96845f4548c7da4806f4c081bcfbaf" name="ga0d96845f4548c7da4806f4c081bcfbaf"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga0d96845f4548c7da4806f4c081bcfbaf">&#9670;&#160;</a></span>mesh <span class="overload">[5/7]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::optional&lt;<a class="el" href="structMR_1_1Mesh.html">Mesh</a>&gt; MR::OffsetSignMode::mesh</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>if set, then this whole mesh must be offset instead of the input: it is the copy of the input with inside-out components flipped and/or the copy of the input region without deleted faces </p>
+
+</div>
+</div>
 <a id="ga396e73f9efef20242656653e294d1f0d" name="ga396e73f9efef20242656653e294d1f0d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga396e73f9efef20242656653e294d1f0d">&#9670;&#160;</a></span>mesh <span class="overload">[5/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga396e73f9efef20242656653e294d1f0d">&#9670;&#160;</a></span>mesh <span class="overload">[6/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -236350,7 +236407,7 @@ template&lt;typename RegionTag&gt; </div>
 </div>
 </div>
 <a id="ga335c5766297cd37d2bc6d54e7f0867da" name="ga335c5766297cd37d2bc6d54e7f0867da"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga335c5766297cd37d2bc6d54e7f0867da">&#9670;&#160;</a></span>mesh <span class="overload">[6/6]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga335c5766297cd37d2bc6d54e7f0867da">&#9670;&#160;</a></span>mesh <span class="overload">[7/7]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -237396,7 +237453,7 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga423ab9ff17d938fcf943e0989297eba6" name="ga423ab9ff17d938fcf943e0989297eba6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga423ab9ff17d938fcf943e0989297eba6">&#9670;&#160;</a></span>mode <span class="overload">[1/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga423ab9ff17d938fcf943e0989297eba6">&#9670;&#160;</a></span>mode <span class="overload">[1/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -237410,13 +237467,27 @@ template&lt;typename T&gt; </div>
 </div>
 </div>
 <a id="ga32b4506f0ab7b7a76f0e3b1ce34a94d1" name="ga32b4506f0ab7b7a76f0e3b1ce34a94d1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga32b4506f0ab7b7a76f0e3b1ce34a94d1">&#9670;&#160;</a></span>mode <span class="overload">[2/2]</span></h2>
+<h2 class="memtitle"><span class="permalink"><a href="#ga32b4506f0ab7b7a76f0e3b1ce34a94d1">&#9670;&#160;</a></span>mode <span class="overload">[2/3]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
           <td class="memname"><a class="el" href="#gaaa631c02105f2a8fa6fe24c7873e8d98">Mode</a> MR::GeneralOffsetParameters::mode = Mode::Standard</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="ga1992a5535034e06fdb8e5d220b1a461b" name="ga1992a5535034e06fdb8e5d220b1a461b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga1992a5535034e06fdb8e5d220b1a461b">&#9670;&#160;</a></span>mode <span class="overload">[3/3]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#ga03fba1fe0e5d6fe3c22dc41c9d57d309">SignDetectionMode</a> MR::OffsetSignMode::mode = <a class="el" href="#gga03fba1fe0e5d6fe3c22dc41c9d57d309a3065abc09e5d4edae66468fee91282e4">SignDetectionMode::HoleWindingRule</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
@@ -248956,6 +249027,8 @@ template&lt;typename T&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>in Auto mode, inside-out components of a closed mesh are flipped first </p>
 
 </div>
 </div>

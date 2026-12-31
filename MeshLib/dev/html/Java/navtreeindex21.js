@@ -1,5 +1,9 @@
 var NAVTREEINDEX21 =
 {
+"classmeshlib_1_1BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#acf3aebfdb8e47ffadc67510ecd7220a4":[9,6,0,0,0,130,4],
+"classmeshlib_1_1BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#acf3aebfdb8e47ffadc67510ecd7220a4":[9,6,1,0,0,130,4],
+"classmeshlib_1_1BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#af14c7e27c6ba3a2eb749c48ebd20b1b9":[9,6,0,0,0,130,6],
+"classmeshlib_1_1BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#af14c7e27c6ba3a2eb749c48ebd20b1b9":[9,6,1,0,0,130,6],
 "classmeshlib_1_1BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#af9afd2dd29c7b8a0edf68153d96babe6":[9,6,0,0,0,130,5],
 "classmeshlib_1_1BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f.html#af9afd2dd29c7b8a0edf68153d96babe6":[9,6,1,0,0,130,5],
 "classmeshlib_1_1BoxedLeaf__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f.html":[9,6,0,0,0,131],
@@ -245,9 +249,5 @@ var NAVTREEINDEX21 =
 "classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a4e0c250816dbfb70fdac1c67b0973136":[9,6,0,0,0,141,3],
 "classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a4e0c250816dbfb70fdac1c67b0973136":[9,6,1,0,0,141,3],
 "classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a65f221279bc2fdde8fc586e6caa82300":[9,6,0,0,0,141,1],
-"classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a65f221279bc2fdde8fc586e6caa82300":[9,6,1,0,0,141,1],
-"classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a66c3e6a3d3d215f5feee392f14950ae5":[9,6,0,0,0,141,2],
-"classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a66c3e6a3d3d215f5feee392f14950ae5":[9,6,1,0,0,141,2],
-"classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a6ee318e73401bc1f11da09c198085131":[9,6,0,0,0,141,4],
-"classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a6ee318e73401bc1f11da09c198085131":[9,6,1,0,0,141,4]
+"classmeshlib_1_1Buffer__MR__GraphVertId__MR__GraphVertId.html#a65f221279bc2fdde8fc586e6caa82300":[9,6,1,0,0,141,1]
 };

@@ -27,7 +27,8 @@ var searchData=
   ['position_24',['position',['../classmeshlib_1_1FeaturePropertyKind.html#a2b959b5f90264e0208433c0be2bb8ffa',1,'meshlib::FeaturePropertyKind']]],
   ['positive_25',['Positive',['../classmeshlib_1_1FindDisorientationParams__RayMode.html#a05d2d0c779d8523c8a58cf29afa370af',1,'meshlib.FindDisorientationParams_RayMode.Positive'],['../classmeshlib_1_1meshcomponents_1_1VolumeSelection.html#a5bc39c6235303946670e56b3e9d09171',1,'meshlib.meshcomponents.VolumeSelection.Positive'],['../classmeshlib_1_1planartriangulation_1_1WindingMode.html#a4ba2a2ab7998ff8870828a053b8d3967',1,'meshlib.planartriangulation.WindingMode.Positive'],['../classmeshlib_1_1Side.html#ae980addbe28be38490b2f0cee614cb8c',1,'meshlib.Side.Positive']]],
   ['positivewinding_26',['PositiveWinding',['../classmeshlib_1_1InsideMeshRule.html#a6521e19cebdb6c79642d913ee2b4bdaf',1,'meshlib::InsideMeshRule']]],
-  ['primitivescolormap_27',['PrimitivesColorMap',['../classmeshlib_1_1ColoringType.html#adb9eac750938764fcb4c95ed3cc50fb5',1,'meshlib::ColoringType']]],
-  ['projectionnormal_28',['ProjectionNormal',['../classmeshlib_1_1SignDetectionMode.html#a62940e7e35e47e1f5ceb206d1d91fc3b',1,'meshlib.SignDetectionMode.ProjectionNormal'],['../classmeshlib_1_1SignDetectionModeShort.html#a5473e034bf769dda7ff6b97174f07e1a',1,'meshlib.SignDetectionModeShort.ProjectionNormal']]],
-  ['pythonmodules_29',['PythonModules',['../classmeshlib_1_1SystemPath__Directory.html#a17ffef87785a13a18809ed355356c6db',1,'meshlib::SystemPath_Directory']]]
+  ['possible_27',['Possible',['../classmeshlib_1_1SelfCollisions.html#aecb23fa34654603fd5017bb7f2517f92',1,'meshlib::SelfCollisions']]],
+  ['primitivescolormap_28',['PrimitivesColorMap',['../classmeshlib_1_1ColoringType.html#adb9eac750938764fcb4c95ed3cc50fb5',1,'meshlib::ColoringType']]],
+  ['projectionnormal_29',['ProjectionNormal',['../classmeshlib_1_1SignDetectionMode.html#a62940e7e35e47e1f5ceb206d1d91fc3b',1,'meshlib.SignDetectionMode.ProjectionNormal'],['../classmeshlib_1_1SignDetectionModeShort.html#a5473e034bf769dda7ff6b97174f07e1a',1,'meshlib.SignDetectionModeShort.ProjectionNormal']]],
+  ['pythonmodules_30',['PythonModules',['../classmeshlib_1_1SystemPath__Directory.html#a17ffef87785a13a18809ed355356c6db',1,'meshlib::SystemPath_Directory']]]
 ];

@@ -17,6 +17,7 @@ var dir_c15aa31819ba78d9ac39be71b155d439 =
     [ "MRMoveMeshToVoxelMaxDeriv.rs", "MRMoveMeshToVoxelMaxDeriv_8rs.html", "MRMoveMeshToVoxelMaxDeriv_8rs" ],
     [ "MRObjectVoxels.rs", "MRObjectVoxels_8rs.html", "MRObjectVoxels_8rs" ],
     [ "MROffset.rs", "MROffset_8rs.html", "MROffset_8rs" ],
+    [ "MROffsetSignMode.rs", "MROffsetSignMode_8rs.html", "MROffsetSignMode_8rs" ],
     [ "MRPartialOffset.rs", "MRPartialOffset_8rs.html", "MRPartialOffset_8rs" ],
     [ "MRPointsToDistanceVolume.rs", "MRPointsToDistanceVolume_8rs.html", "MRPointsToDistanceVolume_8rs" ],
     [ "MRPointsToMeshFusion.rs", "MRPointsToMeshFusion_8rs.html", "MRPointsToMeshFusion_8rs" ],

@@ -20,6 +20,8 @@ var classmrmeshpy_1_1RebuildMeshSettings =
     [ "progress", "classmrmeshpy_1_1RebuildMeshSettings.html#a27fbae68441aa0c6846b909525755955", null ],
     [ "reduceAngleNumIters", "classmrmeshpy_1_1RebuildMeshSettings.html#a680ea577211eed356e818f0cd2f06dba", null ],
     [ "reduceAngleNumIters", "classmrmeshpy_1_1RebuildMeshSettings.html#aa52011491e003bbfa5b8968aecfb1e92", null ],
+    [ "signMode", "classmrmeshpy_1_1RebuildMeshSettings.html#a5d7af6c31b8cd284a511fe50e4d38ce4", null ],
+    [ "signMode", "classmrmeshpy_1_1RebuildMeshSettings.html#a98fb695143fcdb75e35e3062c63ee40e", null ],
     [ "tinyEdgeLength", "classmrmeshpy_1_1RebuildMeshSettings.html#a30b5eee0aaf333fbce4bb2234bbcf0a3", null ],
     [ "tinyEdgeLength", "classmrmeshpy_1_1RebuildMeshSettings.html#a9dec9e84fdd4340564607eaca6c79e31", null ],
     [ "voxelSize", "classmrmeshpy_1_1RebuildMeshSettings.html#a7c3e2fccd4f1cbff0ce859de461ea4ac", null ],

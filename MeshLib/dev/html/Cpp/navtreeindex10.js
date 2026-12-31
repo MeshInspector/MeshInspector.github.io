@@ -1,5 +1,9 @@
 var NAVTREEINDEX10 =
 {
+"classMR_1_1Mcp_1_1Server.html#a9ab76bf574afc1b5a56a2e775658ba58":[9,0,1,0,1,23,1,8],
+"classMR_1_1Mcp_1_1Server.html#a9ab76bf574afc1b5a56a2e775658ba58":[9,0,2,0,1,10,1,8],
+"classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,1,0,1,23,1,10],
+"classMR_1_1Mcp_1_1Server.html#abde03fb02bbd321d709eb464753bcdf4":[9,0,2,0,1,10,1,10],
 "classMR_1_1Mcp_1_1Server.html#ae5d04d481b1f8b3feae40dcb77aacebb":[9,0,1,0,1,23,1,1],
 "classMR_1_1Mcp_1_1Server.html#ae5d04d481b1f8b3feae40dcb77aacebb":[9,0,2,0,1,10,1,1],
 "classMR_1_1Mcp_1_1Server.html#aead22fbc707de8f559bc6d552cc3f0cb":[9,0,1,0,1,23,1,5],
@@ -12,7 +16,7 @@ var NAVTREEINDEX10 =
 "classMR_1_1Mcp_1_1Server.html#afb907b22dfb1923f3b73bf188c884d20":[9,0,2,0,1,10,1,3],
 "classMR_1_1MeasurementObject.html":[9,0,0,19,362],
 "classMR_1_1MeshBuilder_1_1VertexIdentifier.html":[9,0,0,19,321],
-"classMR_1_1MeshDiff.html":[9,0,0,9,8],
+"classMR_1_1MeshDiff.html":[9,0,0,9,9],
 "classMR_1_1MeshDiff.html":[9,0,0,19,371],
 "classMR_1_1MeshModifier.html":[9,0,0,19,662],
 "classMR_1_1MeshOnVoxelsT.html":[9,0,0,16,1,1],
@@ -43,7 +47,7 @@ var NAVTREEINDEX10 =
 "classMR_1_1MeshSegmenter.html":[9,0,0,19,395],
 "classMR_1_1MeshTopology.html":[9,0,0,7,2],
 "classMR_1_1MeshTopology.html":[9,0,0,19,402],
-"classMR_1_1MeshTopologyDiff.html":[9,0,0,9,10],
+"classMR_1_1MeshTopologyDiff.html":[9,0,0,9,11],
 "classMR_1_1MeshTopologyDiff.html":[9,0,0,19,403],
 "classMR_1_1ModalDialog.html":[9,0,0,19,664],
 "classMR_1_1MouseController.html":[9,0,0,19,665],
@@ -65,7 +69,7 @@ var NAVTREEINDEX10 =
 "classMR_1_1MultiwayAligningTransform.html#af0e61313e6d6ed7885bc216dbafbb659":[9,0,0,0,8,0,5],
 "classMR_1_1MultiwayICP.html":[9,0,0,19,414],
 "classMR_1_1Nesting_1_1IBoxNestingPriority.html":[9,0,0,19,144],
-"classMR_1_1Nesting_1_1SequentialNester.html":[9,0,0,19,941],
+"classMR_1_1Nesting_1_1SequentialNester.html":[9,0,0,19,942],
 "classMR_1_1NextEdgeSameLeft.html":[9,0,0,19,531],
 "classMR_1_1NextEdgeSameOrigin.html":[9,0,0,19,530],
 "classMR_1_1NoInitId.html":[9,0,0,19,316],
@@ -244,10 +248,6 @@ var NAVTREEINDEX10 =
 "classMR_1_1Pdf.html":[9,0,0,19,100],
 "classMR_1_1PickPointManager.html":[9,0,0,19,681],
 "classMR_1_1PlanarTriangulation_1_1ISweepLineCache.html":[9,0,0,19,115],
-"classMR_1_1PlaneAccumulator.html":[9,0,1,0,1,604],
-"classMR_1_1PlaneAccumulator.html":[9,0,2,0,1,583],
-"classMR_1_1PlaneAccumulator.html#a2b607f4cffd555b7c0cdaa488439a986":[9,0,1,0,1,604,0],
-"classMR_1_1PlaneAccumulator.html#a2b607f4cffd555b7c0cdaa488439a986":[9,0,2,0,1,583,0],
-"classMR_1_1PlaneAccumulator.html#ab243bb9c789a839af26cf2ed0972f49e":[9,0,1,0,1,604,3],
-"classMR_1_1PlaneAccumulator.html#ab243bb9c789a839af26cf2ed0972f49e":[9,0,2,0,1,583,3]
+"classMR_1_1PlaneAccumulator.html":[9,0,1,0,1,607],
+"classMR_1_1PlaneAccumulator.html":[9,0,2,0,1,586]
 };

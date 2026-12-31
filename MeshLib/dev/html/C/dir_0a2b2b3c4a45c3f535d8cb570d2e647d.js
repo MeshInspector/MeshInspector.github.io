@@ -16,6 +16,7 @@ var dir_0a2b2b3c4a45c3f535d8cb570d2e647d =
     [ "MRMoveMeshToVoxelMaxDeriv.h", "MRMoveMeshToVoxelMaxDeriv_8h.html", "MRMoveMeshToVoxelMaxDeriv_8h" ],
     [ "MRObjectVoxels.h", "MRObjectVoxels_8h.html", "MRObjectVoxels_8h" ],
     [ "MROffset.h", "MROffset_8h.html", "MROffset_8h" ],
+    [ "MROffsetSignMode.h", "MROffsetSignMode_8h.html", "MROffsetSignMode_8h" ],
     [ "MRPartialOffset.h", "MRPartialOffset_8h.html", "MRPartialOffset_8h" ],
     [ "MRPointsToDistanceVolume.h", "MRPointsToDistanceVolume_8h.html", "MRPointsToDistanceVolume_8h" ],
     [ "MRPointsToMeshFusion.h", "MRPointsToMeshFusion_8h.html", "MRPointsToMeshFusion_8h" ],

@@ -1,5 +1,9 @@
 var NAVTREEINDEX24 =
 {
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a1b53258234b983beb078ae67f068f869":[9,6,0,0,0,154,4],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a1b53258234b983beb078ae67f068f869":[9,6,1,0,0,154,4],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a4062c61eea1d1fffb032014a18f5e635":[9,6,0,0,0,154,9],
+"classmeshlib_1_1CameraPointsTriangulationSettings.html#a4062c61eea1d1fffb032014a18f5e635":[9,6,1,0,0,154,9],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a4eefea99e95be304f79ff70300211071":[9,6,0,0,0,154,10],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a4eefea99e95be304f79ff70300211071":[9,6,1,0,0,154,10],
 "classmeshlib_1_1CameraPointsTriangulationSettings.html#a648c688b441911fe19d0762833c1e5bf":[9,6,0,0,0,154,5],
@@ -245,9 +249,5 @@ var NAVTREEINDEX24 =
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a4a219a9b8f75ab54bb9d36c302656be6":[9,6,0,0,0,166,7],
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a4a219a9b8f75ab54bb9d36c302656be6":[9,6,1,0,0,166,7],
 "classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a50b250ab916fbd96bdddcac5f515dec3":[9,6,0,0,0,166,4],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a50b250ab916fbd96bdddcac5f515dec3":[9,6,1,0,0,166,4],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a718ade55fab11fbea8435b14aecbf6dd":[9,6,0,0,0,166,8],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a718ade55fab11fbea8435b14aecbf6dd":[9,6,1,0,0,166,8],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a71f00f0353ebf1129013e981f677c759":[9,6,0,0,0,166,1],
-"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a71f00f0353ebf1129013e981f677c759":[9,6,1,0,0,166,1]
+"classmeshlib_1_1ChangeMeshEdgeSelectionAction.html#a50b250ab916fbd96bdddcac5f515dec3":[9,6,1,0,0,166,4]
 };

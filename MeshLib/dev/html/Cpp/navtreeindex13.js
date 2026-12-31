@@ -1,5 +1,9 @@
 var NAVTREEINDEX13 =
 {
+"classMR_1_1TypedBitSet.html#a0f5101ff8af97777e9bac69ed357f6aa":[9,0,0,3,4,25],
+"classMR_1_1TypedBitSet.html#a1149b2c32a22288cf8377b471b828dfc":[9,0,0,3,4,65],
+"classMR_1_1TypedBitSet.html#a1247ee89971a386cb10997fb10817e32":[9,0,0,3,4,53],
+"classMR_1_1TypedBitSet.html#a160d8a64dbfb6bd0daf545ff7dc45d14":[9,0,0,3,4,1],
 "classMR_1_1TypedBitSet.html#a1bf55d1e5884853bb8ddff311e4d2cdb":[9,0,0,3,4,22],
 "classMR_1_1TypedBitSet.html#a1d7e593eab694db06e7ee6cebbbf5ddd":[9,0,0,3,4,56],
 "classMR_1_1TypedBitSet.html#a1e7bde75493bee03d4d0858b1511edb7":[9,0,0,3,4,12],
@@ -136,7 +140,7 @@ var NAVTREEINDEX13 =
 "classMR_1_1Vector.html":[9,0,0,3,19],
 "classMR_1_1Vector.html":[9,0,0,19,382],
 "classMR_1_1VersatileChangeMeshPointsAction.html":[9,0,0,19,587],
-"classMR_1_1VertCoordsDiff.html":[9,0,0,9,12],
+"classMR_1_1VertCoordsDiff.html":[9,0,0,9,13],
 "classMR_1_1VertCoordsDiff.html":[9,0,0,19,588],
 "classMR_1_1VertRenumber.html":[9,0,0,19,533],
 "classMR_1_1Viewer.html":[9,0,0,19,832],
@@ -245,9 +249,5 @@ var NAVTREEINDEX13 =
 "classMR_1_1VisualObject.html#a59c2d4684d78ce2b766917491d4423c6":[9,0,0,11,2,5,40],
 "classMR_1_1VisualObject.html#a60eba5ae5638c7f26c6fb7995b234222":[9,0,0,11,2,5,33],
 "classMR_1_1VisualObject.html#a611894e7f98e2633137d75833e361781":[9,0,0,11,2,5,85],
-"classMR_1_1VisualObject.html#a63e449ef55a202b2a236381ea648c197":[9,0,0,11,2,5,38],
-"classMR_1_1VisualObject.html#a6452b6118f39a4d050c573f6ec1668ba":[9,0,0,11,2,5,64],
-"classMR_1_1VisualObject.html#a64b9343aa9d5bb3c96e4a4f25fec077e":[9,0,0,11,2,5,10],
-"classMR_1_1VisualObject.html#a696363ee390aa359dc5738c2cdf603ca":[9,0,0,11,2,5,66],
-"classMR_1_1VisualObject.html#a6b7f9fbf5c1ff6ad337c466292694f50":[9,0,0,11,2,5,56]
+"classMR_1_1VisualObject.html#a63e449ef55a202b2a236381ea648c197":[9,0,0,11,2,5,38]
 };
