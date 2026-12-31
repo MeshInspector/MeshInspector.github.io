@@ -974,7 +974,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes a volume evaluated on demand; it is valid as long as cloud and params are alive Generated from method <span class="tt">MR::IComputePointsToDistanceFunctionVolume::computeFunctionVolume</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">cloud</span> can not be null. It is a single object. Parameter <span class="tt">params</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRVoxelsVolume_8h.html#a148acc6ef9eec38ed406af2b65314405" title="Destroys a heap-allocated instance of MR_FunctionVolume. Does nothing if the pointer is null.">MR_FunctionVolume_Destroy()</a></span> to free it when you're done using it. </p>
+<p>makes a volume evaluated on demand; it is valid as long as cloud and params are alive and unchanged Generated from method <span class="tt">MR::IComputePointsToDistanceFunctionVolume::computeFunctionVolume</span>. Parameter <span class="tt">_this</span> can not be null. It is a single object. Parameter <span class="tt">cloud</span> can not be null. It is a single object. Parameter <span class="tt">params</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRVoxelsVolume_8h.html#a148acc6ef9eec38ed406af2b65314405" title="Destroys a heap-allocated instance of MR_FunctionVolume. Does nothing if the pointer is null.">MR_FunctionVolume_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>
@@ -2188,7 +2188,7 @@ Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>makes FunctionVolume representing signed distances to points with normals Generated from function <span class="tt">MR::pointsToDistanceFunctionVolume</span>. Parameter <span class="tt">cloud</span> can not be null. It is a single object. Parameter <span class="tt">params</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRVoxelsVolume_8h.html#a148acc6ef9eec38ed406af2b65314405" title="Destroys a heap-allocated instance of MR_FunctionVolume. Does nothing if the pointer is null.">MR_FunctionVolume_Destroy()</a></span> to free it when you're done using it. </p>
+<p>makes FunctionVolume representing signed distances to points with normals; cloud and *params.ptNormals (if given) must stay alive and unchanged while the volume is used; params.cb is ignored: the preparation before return reports no progress and cannot be canceled Generated from function <span class="tt">MR::pointsToDistanceFunctionVolume</span>. Parameter <span class="tt">cloud</span> can not be null. It is a single object. Parameter <span class="tt">params</span> can not be null. It is a single object. Never returns null. Returns an instance allocated on the heap! Must call <span class="tt"><a class="el" href="MRVoxelsVolume_8h.html#a148acc6ef9eec38ed406af2b65314405" title="Destroys a heap-allocated instance of MR_FunctionVolume. Does nothing if the pointer is null.">MR_FunctionVolume_Destroy()</a></span> to free it when you're done using it. </p>
 
 </div>
 </div>

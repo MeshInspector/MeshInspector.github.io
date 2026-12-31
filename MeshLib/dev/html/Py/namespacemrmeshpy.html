@@ -47560,7 +47560,9 @@ returns std::monostate if the pick does not address an existing element of the o
         </tr>
       </table>
 </div><div class="memdoc">
-<pre class="fragment">makes FunctionVolume representing signed distances to points with normals
+<pre class="fragment">makes FunctionVolume representing signed distances to points with normals;
+cloud and *params.ptNormals (if given) must stay alive and unchanged while the volume is used;
+params.cb is ignored: the preparation before return reports no progress and cannot be canceled
 </pre> 
 </div>
 </div>
