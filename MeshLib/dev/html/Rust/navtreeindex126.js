@@ -1,5 +1,6 @@
 var NAVTREEINDEX126 =
 {
+"structmeshlib_1_1RigidXfRansacParams.html#aabfaa7155892a838421b3155f7d4e5d0":[9,5,0,0,0,896,6],
 "structmeshlib_1_1RigidXfRansacParams.html#aabfaa7155892a838421b3155f7d4e5d0":[9,5,1,0,0,883,6],
 "structmeshlib_1_1RigidXfRansacParams.html#aae92bba008d0bb4a092dc5488f3decc4":[9,5,0,0,0,896,9],
 "structmeshlib_1_1RigidXfRansacParams.html#aae92bba008d0bb4a092dc5488f3decc4":[9,5,1,0,0,883,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX126 =
 "structmeshlib_1_1SceneRootObject.html#ab2e731ac461df789c0dd3ce4ba148fd1":[9,5,0,0,0,904,29],
 "structmeshlib_1_1SceneRootObject.html#ab2e731ac461df789c0dd3ce4ba148fd1":[9,5,1,0,0,891,29],
 "structmeshlib_1_1SceneRootObject.html#ab488e1eb8c9785cda491dfc64398de2f":[9,5,0,0,0,904,13],
-"structmeshlib_1_1SceneRootObject.html#ab488e1eb8c9785cda491dfc64398de2f":[9,5,1,0,0,891,13],
-"structmeshlib_1_1SceneRootObject.html#ab7d1fdef28bf8963d0e55e35cd9c91d0":[9,5,0,0,0,904,25]
+"structmeshlib_1_1SceneRootObject.html#ab488e1eb8c9785cda491dfc64398de2f":[9,5,1,0,0,891,13]
 };

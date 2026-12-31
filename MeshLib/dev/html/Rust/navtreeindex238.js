@@ -1,5 +1,6 @@
 var NAVTREEINDEX238 =
 {
+"structmeshlib_1_1std__vector__MR__WeightedVertex.html#a6ccbe6fdcb6ac53800d1302f11c6c04c":[9,5,0,0,0,1445,7],
 "structmeshlib_1_1std__vector__MR__WeightedVertex.html#a6ccbe6fdcb6ac53800d1302f11c6c04c":[9,5,1,0,0,1432,7],
 "structmeshlib_1_1std__vector__MR__WeightedVertex.html#a7783696a55f691dc3e2e24027fac8291":[9,5,0,0,0,1445,16],
 "structmeshlib_1_1std__vector__MR__WeightedVertex.html#a7783696a55f691dc3e2e24027fac8291":[9,5,1,0,0,1432,16],
@@ -248,6 +249,5 @@ var NAVTREEINDEX238 =
 "structmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aecd4e314ffb81bf884f163901ae794a5":[9,5,0,0,0,1306,1],
 "structmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aecd4e314ffb81bf884f163901ae794a5":[9,5,1,0,0,1293,1],
 "structmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aef37674d8481fbee2724f32d08dde83d":[9,5,0,0,0,1306,10],
-"structmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aef37674d8481fbee2724f32d08dde83d":[9,5,1,0,0,1293,10],
-"structmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#af0786151946c3b6ae89c7f768ed78831":[9,5,0,0,0,1306,18]
+"structmeshlib_1_1std__vector__expected__MR__VoxelsLoad__DicomVolumeAsVdb__std__string.html#aef37674d8481fbee2724f32d08dde83d":[9,5,1,0,0,1293,10]
 };

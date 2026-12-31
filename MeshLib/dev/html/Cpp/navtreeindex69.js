@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#af28ad6b8298cef4072334ebf16da174e":[9,0,2,0,1,6,1,7],
 "structMR_1_1ImGuiMath_1_1CompareAll.html":[9,0,1,0,1,17,2],
 "structMR_1_1ImGuiMath_1_1CompareAll.html":[9,0,2,0,1,6,2],
 "structMR_1_1ImGuiMath_1_1CompareAny.html":[9,0,1,0,1,17,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html":[9,0,2,0,1,7,10,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#a4e2480a0595f86ed76d23eaf54937085":[9,0,1,0,1,18,10,0,0],
 "structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#a4e2480a0595f86ed76d23eaf54937085":[9,0,2,0,1,7,10,0,0],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#abef55d08e12e74ed849345c2dc54cf34":[9,0,1,0,1,18,10,0,1],
-"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#abef55d08e12e74ed849345c2dc54cf34":[9,0,2,0,1,7,10,0,1]
+"structMR_1_1ImGuiMeasurementIndicators_1_1Text_1_1DrawResult.html#abef55d08e12e74ed849345c2dc54cf34":[9,0,1,0,1,18,10,0,1]
 };

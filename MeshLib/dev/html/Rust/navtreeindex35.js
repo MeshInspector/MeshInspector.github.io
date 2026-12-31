@@ -1,5 +1,6 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a5c1d626f895054505f4cd8018a1252e7":[9,5,1,0,0,133,1],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a75d4795dfcc81622062e3958b273e376":[9,5,0,0,0,146,0],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a75d4795dfcc81622062e3958b273e376":[9,5,1,0,0,133,0],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a7ee64b1416fbfa77064ec627463a488f":[9,5,0,0,0,146,10],
@@ -248,6 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangeActiveBoxAction.html#ae53f70dc2333e16b4413c6f8b9f55a21":[9,5,1,0,0,141,0],
 "structmeshlib_1_1ChangeActiveBoxAction.html#ae7f130d0c071957a2bbfea1b2440fdcc":[9,5,0,0,0,154,2],
 "structmeshlib_1_1ChangeActiveBoxAction.html#ae7f130d0c071957a2bbfea1b2440fdcc":[9,5,1,0,0,141,2],
-"structmeshlib_1_1ChangeColoringType.html":[9,5,0,0,0,155],
-"structmeshlib_1_1ChangeColoringType.html":[9,5,1,0,0,142]
+"structmeshlib_1_1ChangeColoringType.html":[9,5,0,0,0,155]
 };

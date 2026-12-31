@@ -26,5 +26,6 @@ var namespacemeshlib_1_1cuda =
     [ "pack_volume_part", "namespacemeshlib_1_1cuda.html#abf833959fec87c64a40bf508c45ddc44", null ],
     [ "points_to_distance_volume", "namespacemeshlib_1_1cuda.html#a58a7e4086d7c101590eda23027c9d74a", null ],
     [ "points_to_distance_volume_by_parts", "namespacemeshlib_1_1cuda.html#a182afe02f3a1b1d7b06f649cc2618fd5", null ],
-    [ "points_to_distance_volume_memory", "namespacemeshlib_1_1cuda.html#a38c6a8245f210df106bab9fcdcf4e5db", null ]
+    [ "points_to_distance_volume_memory", "namespacemeshlib_1_1cuda.html#a38c6a8245f210df106bab9fcdcf4e5db", null ],
+    [ "set_volume_part_memory", "namespacemeshlib_1_1cuda.html#a778c576f6ba02250fc906516cb8693a9", null ]
 ];

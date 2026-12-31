@@ -1,5 +1,6 @@
 var NAVTREEINDEX51 =
 {
+"structmeshlib_1_1DistanceVolumeParams.html#a9357393d132341f6c6df4dd784e3c063":[9,5,1,0,0,271,5],
 "structmeshlib_1_1DistanceVolumeParams.html#a99817964853974b5665bf1f046c60b78":[9,5,0,0,0,284,0],
 "structmeshlib_1_1DistanceVolumeParams.html#a99817964853974b5665bf1f046c60b78":[9,5,1,0,0,271,0],
 "structmeshlib_1_1DistanceVolumeParams.html#a9e1077c31f9adcc12e3d7c0a796813a8":[9,5,0,0,0,284,11],
@@ -248,6 +249,5 @@ var NAVTREEINDEX51 =
 "structmeshlib_1_1DracoSaveOptions.html#ab03ec6d0306ff854f92a7cc8c9240cbc":[9,5,1,0,0,276,46],
 "structmeshlib_1_1DracoSaveOptions.html#ab413fa989e6ba47e8f97bd7f46ea31cc":[9,5,0,0,0,289,0],
 "structmeshlib_1_1DracoSaveOptions.html#ab413fa989e6ba47e8f97bd7f46ea31cc":[9,5,1,0,0,276,0],
-"structmeshlib_1_1DracoSaveOptions.html#ab9a623619440c37921c568f8e33f9245":[9,5,0,0,0,289,9],
-"structmeshlib_1_1DracoSaveOptions.html#ab9a623619440c37921c568f8e33f9245":[9,5,1,0,0,276,9]
+"structmeshlib_1_1DracoSaveOptions.html#ab9a623619440c37921c568f8e33f9245":[9,5,0,0,0,289,9]
 };

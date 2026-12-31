@@ -8,9 +8,10 @@ var MRCudaBasic_8h =
     [ "MR::Cuda::maxBufferSize", "group__GeneralGroup.html#ga7f8a21034c1a6bf97a01186fa41013f0", null ],
     [ "MR::Cuda::maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga435bdf9823d4b80767a083aa43a27754", null ],
     [ "MR::Cuda::maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga8b84c601ad89d13d15b58f503ae86bd0", null ],
-    [ "MR::Cuda::maxVolumePartSize", "group__GeneralGroup.html#ga20298462e9396955d1eb190ba764d7fd", null ],
+    [ "MR::Cuda::maxVolumePartSize", "group__GeneralGroup.html#gace49d63ceaa77aa8fe34b96db2ba7dfa", null ],
     [ "MR::Cuda::minVolumePartMemory", "group__GeneralGroup.html#gafdd419bbea10f1765a7e9fae9b3d83e4", null ],
     [ "MR::Cuda::pinHostMemory", "group__GeneralGroup.html#ga207e260c895f99294b4fa24dbd216da9", null ],
     [ "MR::Cuda::setCudaMemoryLimit", "group__GeneralGroup.html#ga187b421101be561301801301ee9e718a", null ],
+    [ "MR::Cuda::setVolumePartMemory", "group__GeneralGroup.html#ga86c36ea2a4fff2972a52b1d6ecc4cdde", null ],
     [ "MR::Cuda::unpinHostMemory", "group__GeneralGroup.html#ga35e0f5d144063dfd7f02a8719b2180a8", null ]
 ];

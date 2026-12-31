@@ -1,5 +1,6 @@
 var NAVTREEINDEX198 =
 {
+"std__vector__std__shared__ptr__MR__Object_8h.html#af9fc5e457c068a5cfb8975f6e9ea09c4":[9,2,2,0,0,0,0,2,606,15],
 "std__vector__std__shared__ptr__MR__Object_8h_source.html":[9,2,2,0,0,0,0,2,606],
 "std__vector__std__shared__ptr__MR__VisualObject_8h.html":[9,2,2,0,0,0,0,2,615],
 "std__vector__std__shared__ptr__MR__VisualObject_8h.html#a0e760d509a4dc645c2979fb27cfae65e":[9,2,2,0,0,0,0,2,615,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX198 =
 "std__vector__std__vector__MR__OffsetContoursOrigins_8h.html#a7e6752900447b6a496d0cb183c98b394":[9,2,2,0,0,0,0,2,622,19],
 "std__vector__std__vector__MR__OffsetContoursOrigins_8h.html#a803994f194ceb0103168467acef16f4c":[9,2,2,0,0,0,0,2,622,8],
 "std__vector__std__vector__MR__OffsetContoursOrigins_8h.html#a8bd036092385b8bc460e1d1819093e4e":[9,2,2,0,0,0,0,2,622,18],
-"std__vector__std__vector__MR__OffsetContoursOrigins_8h.html#a9344675d671c021c3adcf9248b46982f":[9,2,2,0,0,0,0,2,622,12],
-"std__vector__std__vector__MR__OffsetContoursOrigins_8h.html#aa3a9e670f836843fa2daa910f00b2028":[9,2,2,0,0,0,0,2,622,16]
+"std__vector__std__vector__MR__OffsetContoursOrigins_8h.html#a9344675d671c021c3adcf9248b46982f":[9,2,2,0,0,0,0,2,622,12]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"namespacemembers_func_q.html":[9,0,1,1,1,16],
 "namespacemembers_func_r.html":[9,0,1,1,1,17],
 "namespacemembers_func_s.html":[9,0,1,1,1,18],
 "namespacemembers_func_t.html":[9,0,1,1,1,19],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1BooleanResultMapper.html#ad0b1836dae4789a5640522e69a889587a9d5ed678fe57bcca610140957afab571":[9,0,0,8,0,1,1],
 "structMR_1_1BooleanResultMapper.html#ad0b1836dae4789a5640522e69a889587ae93f994f01c537c4e2f7d8528c3eb5e9":[9,0,0,8,0,1,2],
 "structMR_1_1BooleanResultMapper.html#af6e316b7b21f94033491018406e4e3a6":[9,0,0,8,0,7],
-"structMR_1_1BooleanResultMapper_1_1Maps.html":[9,0,0,8,0,0],
-"structMR_1_1BooleanResultMapper_1_1Maps.html#a20876cb6261a050be9dffa0bf1a03ab5":[9,0,0,8,0,0,2]
+"structMR_1_1BooleanResultMapper_1_1Maps.html":[9,0,0,8,0,0]
 };

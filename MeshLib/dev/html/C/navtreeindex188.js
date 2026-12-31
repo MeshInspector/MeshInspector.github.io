@@ -1,5 +1,6 @@
 var NAVTREEINDEX188 =
 {
+"std__vector__MR__PointCloud_8h.html#a2235fa7df083cdac7d01536ae0cff4bf":[9,2,2,0,0,0,0,2,540,14],
 "std__vector__MR__PointCloud_8h.html#a414b5a3b5a917ac2891c1eec63429832":[9,2,2,0,0,0,0,2,540,10],
 "std__vector__MR__PointCloud_8h.html#a47addc1458ded3d6173bd1260eaf2b4e":[9,2,2,0,0,0,0,2,540,16],
 "std__vector__MR__PointCloud_8h.html#a561f8b8145697b9563f263233ef98c87":[9,2,2,0,0,0,0,2,540,9],
@@ -248,6 +249,5 @@ var NAVTREEINDEX188 =
 "std__vector__MR__RigidXf3d_8h.html#aa2c8cc316256737441821479b0eb827e":[9,2,2,0,0,0,0,2,548,24],
 "std__vector__MR__RigidXf3d_8h.html#aa691ff2bdbc305a932c72cef0e360a7b":[9,2,2,0,0,0,0,2,548,3],
 "std__vector__MR__RigidXf3d_8h.html#ab0ac4749d2b2636486ef3f2e14bab9fa":[9,2,2,0,0,0,0,2,548,23],
-"std__vector__MR__RigidXf3d_8h.html#ab3a497d848b55c5c6e7a1f2ceb5e64c9":[9,2,2,0,0,0,0,2,548,10],
-"std__vector__MR__RigidXf3d_8h.html#abe316b1a06adb5f23a31f0e3db088d34":[9,2,2,0,0,0,0,2,548,21]
+"std__vector__MR__RigidXf3d_8h.html#ab3a497d848b55c5c6e7a1f2ceb5e64c9":[9,2,2,0,0,0,0,2,548,10]
 };

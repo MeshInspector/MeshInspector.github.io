@@ -1,5 +1,6 @@
 var NAVTREEINDEX34 =
 {
+"MRDistanceMapParams_8h.html#acea990dde1b583c81b44448447e228e3":[9,2,2,0,0,0,0,1,82,15],
 "MRDistanceMapParams_8h.html#aceda7df419fbc3d54aa0f0b099b91710":[9,2,2,0,0,0,0,1,82,31],
 "MRDistanceMapParams_8h.html#ad11f5ef8b12dd9e8df6296aecf1099e4":[9,2,2,0,0,0,0,1,82,113],
 "MRDistanceMapParams_8h.html#ad3effd0ac35f850b2084abe6ba4698e7":[9,2,2,0,0,0,0,1,82,53],
@@ -248,6 +249,5 @@ var NAVTREEINDEX34 =
 "MRDistanceMeasurementObject_8h.html#a6c5ce565f7be79752f5e8fe5ccb9c0f3":[9,2,2,0,0,0,0,1,84,66],
 "MRDistanceMeasurementObject_8h.html#a6d93d5a736d1b28f3f3380b014ad0ba1":[9,2,2,0,0,0,0,1,84,147],
 "MRDistanceMeasurementObject_8h.html#a6f302951284af89e2c2dda1666dd176b":[9,2,2,0,0,0,0,1,84,87],
-"MRDistanceMeasurementObject_8h.html#a710440ffc1847f8c4779a1a1843fa191":[9,2,2,0,0,0,0,1,84,175],
-"MRDistanceMeasurementObject_8h.html#a71547a2d76118573d99c0eafdf3d21d5":[9,2,2,0,0,0,0,1,84,109]
+"MRDistanceMeasurementObject_8h.html#a710440ffc1847f8c4779a1a1843fa191":[9,2,2,0,0,0,0,1,84,175]
 };

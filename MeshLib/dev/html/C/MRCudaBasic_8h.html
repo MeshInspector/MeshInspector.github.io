@@ -181,6 +181,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a7202c0444608408e670446e2471bc672" id="r_a7202c0444608408e670446e2471bc672"><td class="memItemLeft" align="right" valign="top"><a class="el" href="uda_2include_2MRCCuda_2exports_8h.html#abe9d4e862ad348843b68b3e4f46cdab8">MRC_CUDA_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7202c0444608408e670446e2471bc672">MR_Cuda_maxBufferSize</a> (size_t availableBytes, size_t elementCount, size_t elementBytes)</td></tr>
 <tr class="memitem:a140a740d947494db6045bce82e63606a" id="r_a140a740d947494db6045bce82e63606a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="uda_2include_2MRCCuda_2exports_8h.html#abe9d4e862ad348843b68b3e4f46cdab8">MRC_CUDA_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a140a740d947494db6045bce82e63606a">MR_Cuda_maxBufferSizeAlignedByBlock_MR_Vector2i</a> (size_t availableBytes, const <a class="el" href="structMR__Vector2i.html">MR_Vector2i</a> *blockDims, size_t elementBytes)</td></tr>
 <tr class="memitem:aaa3ffe8fb29f71b052e82a96233f639e" id="r_aaa3ffe8fb29f71b052e82a96233f639e"><td class="memItemLeft" align="right" valign="top"><a class="el" href="uda_2include_2MRCCuda_2exports_8h.html#abe9d4e862ad348843b68b3e4f46cdab8">MRC_CUDA_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aaa3ffe8fb29f71b052e82a96233f639e">MR_Cuda_maxBufferSizeAlignedByBlock_MR_Vector3i</a> (size_t availableBytes, const <a class="el" href="structMR__Vector3i.html">MR_Vector3i</a> *blockDims, size_t elementBytes)</td></tr>
+<tr class="memitem:ac4f9c98a833cef93fcdb0ba55a5a4436" id="r_ac4f9c98a833cef93fcdb0ba55a5a4436"><td class="memItemLeft" align="right" valign="top"><a class="el" href="uda_2include_2MRCCuda_2exports_8h.html#abe9d4e862ad348843b68b3e4f46cdab8">MRC_CUDA_API</a> size_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac4f9c98a833cef93fcdb0ba55a5a4436">MR_Cuda_setVolumePartMemory</a> (size_t bytes)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="af7445e961969f72174124848ba2a04ec" name="af7445e961969f72174124848ba2a04ec"></a>
@@ -932,6 +933,24 @@ Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 <p>Generated from function <span class="tt">MR::Cuda::maxBufferSizeAlignedByBlock</span>. Parameter <span class="tt">blockDims</span> can not be null. It is a single object. </p>
+
+</div>
+</div>
+<a id="ac4f9c98a833cef93fcdb0ba55a5a4436" name="ac4f9c98a833cef93fcdb0ba55a5a4436"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac4f9c98a833cef93fcdb0ba55a5a4436">&#9670;&#160;</a></span>MR_Cuda_setVolumePartMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="uda_2include_2MRCCuda_2exports_8h.html#abe9d4e862ad348843b68b3e4f46cdab8">MRC_CUDA_API</a> size_t MR_Cuda_setVolumePartMemory </td>
+          <td>(</td>
+          <td class="paramtype">size_t</td>          <td class="paramname"><span class="paramname"><em>bytes</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Sets how many bytes of voxels (floats) to compute at once in offset, swept volume, winding numbers in a grid, and fusion of point clouds; a part has at least 10 layers of voxels and twice as many layers as are common for neighbor parts, and it is smaller than requested if there is not enough free GPU memory. By default (0) the size of a part is selected automatically by the size of the volume. The resulting meshes slightly depend on it. Returns the previous value Generated from function <span class="tt">MR::Cuda::setVolumePartMemory</span>. </p>
 
 </div>
 </div>

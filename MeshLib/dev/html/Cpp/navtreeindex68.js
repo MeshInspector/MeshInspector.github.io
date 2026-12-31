@@ -1,5 +1,6 @@
 var NAVTREEINDEX68 =
 {
+"structMR_1_1DistanceMapToWorld.html#aafedbe9db4bcbe9cf1a98dd2daa8da7f":[9,0,0,5,5,1],
 "structMR_1_1DistanceMapToWorld.html#ac20206aa1ac29437ea53266ea70723dc":[9,0,0,5,5,10],
 "structMR_1_1DistanceToMeshOptions.html":[9,0,0,19,217],
 "structMR_1_1DistanceVolumeParams.html":[9,0,0,19,905],
@@ -248,6 +249,5 @@ var NAVTREEINDEX68 =
 "structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#abdaba674868a5f1afc3921361820ff63":[9,0,2,0,1,6,1,0],
 "structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#af282557458c361ee95a27a57469d4fc2":[9,0,1,0,1,17,1,5],
 "structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#af282557458c361ee95a27a57469d4fc2":[9,0,2,0,1,6,1,5],
-"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#af28ad6b8298cef4072334ebf16da174e":[9,0,1,0,1,17,1,7],
-"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#af28ad6b8298cef4072334ebf16da174e":[9,0,2,0,1,6,1,7]
+"structMR_1_1ImGuiMath_1_1BasicVectorCompareHelper.html#af28ad6b8298cef4072334ebf16da174e":[9,0,1,0,1,17,1,7]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX87 =
 {
+"structmeshlib_1_1MinMaxArg__float__MR__VertId.html#a1284dad135816f5553758068976ec6ca":[9,5,1,0,0,645,7],
 "structmeshlib_1_1MinMaxArg__float__MR__VertId.html#a264220671d0b4e125eca254a052e2384":[9,5,0,0,0,658,6],
 "structmeshlib_1_1MinMaxArg__float__MR__VertId.html#a264220671d0b4e125eca254a052e2384":[9,5,1,0,0,645,6],
 "structmeshlib_1_1MinMaxArg__float__MR__VertId.html#a2f0e192b6e9d7052daf4217aec72044a":[9,5,0,0,0,658,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX87 =
 "structmeshlib_1_1MovementBuildBodyParams.html#ae8da2502eebb15cbd9a946538387a266":[9,5,1,0,0,649,11],
 "structmeshlib_1_1MovementBuildBodyParams.html#af69fe84ce255998f1a0faf8139606307":[9,5,0,0,0,662,14],
 "structmeshlib_1_1MovementBuildBodyParams.html#af69fe84ce255998f1a0faf8139606307":[9,5,1,0,0,649,14],
-"structmeshlib_1_1MovementSpeedUnit.html":[9,5,0,0,0,663],
-"structmeshlib_1_1MovementSpeedUnit.html":[9,5,1,0,0,650]
+"structmeshlib_1_1MovementSpeedUnit.html":[9,5,0,0,0,663]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX88 =
 {
+"structmeshlib_1_1MovementSpeedUnit.html":[9,5,1,0,0,650],
 "structmeshlib_1_1MultiMeshIntersectionResult.html":[9,5,0,0,0,666],
 "structmeshlib_1_1MultiMeshIntersectionResult.html":[9,5,1,0,0,653],
 "structmeshlib_1_1MultiMeshIntersectionResult.html#a01591babe5c1240b90ee8e3199631765":[9,5,0,0,0,666,13],
@@ -248,6 +249,5 @@ var NAVTREEINDEX88 =
 "structmeshlib_1_1NewEdgesMap.html#a59e8b76e57525b4f7c5b20d1c1f3fb80":[9,5,1,0,0,665,3],
 "structmeshlib_1_1NewEdgesMap.html#a6f88df1c1c64656133544446a99faa73":[9,5,0,0,0,678,4],
 "structmeshlib_1_1NewEdgesMap.html#a6f88df1c1c64656133544446a99faa73":[9,5,1,0,0,665,4],
-"structmeshlib_1_1NewEdgesMap.html#aaae0c11f33d0da889bffb7a99f8c1dc8":[9,5,0,0,0,678,5],
-"structmeshlib_1_1NewEdgesMap.html#aaae0c11f33d0da889bffb7a99f8c1dc8":[9,5,1,0,0,665,5]
+"structmeshlib_1_1NewEdgesMap.html#aaae0c11f33d0da889bffb7a99f8c1dc8":[9,5,0,0,0,678,5]
 };

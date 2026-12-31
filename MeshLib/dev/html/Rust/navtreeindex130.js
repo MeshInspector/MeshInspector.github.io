@@ -1,5 +1,6 @@
 var NAVTREEINDEX130 =
 {
+"structmeshlib_1_1SimpleVolumeMinMax.html#a79be75ec45edec23539b378e0e3d0a12":[9,5,0,0,0,941,30],
 "structmeshlib_1_1SimpleVolumeMinMax.html#a79be75ec45edec23539b378e0e3d0a12":[9,5,1,0,0,928,30],
 "structmeshlib_1_1SimpleVolumeMinMax.html#a7bbfd3e1d3873050195fa6edc730fa39":[9,5,0,0,0,941,22],
 "structmeshlib_1_1SimpleVolumeMinMax.html#a7bbfd3e1d3873050195fa6edc730fa39":[9,5,1,0,0,928,22],
@@ -248,6 +249,5 @@ var NAVTREEINDEX130 =
 "structmeshlib_1_1SomeLocalTriangulations.html#a3dc3aa038b51d002959c120567e59bf6":[9,5,0,0,0,949,8],
 "structmeshlib_1_1SomeLocalTriangulations.html#a3dc3aa038b51d002959c120567e59bf6":[9,5,1,0,0,936,8],
 "structmeshlib_1_1SomeLocalTriangulations.html#a3e70b786ecb32b2bd400dddce5810983":[9,5,0,0,0,949,5],
-"structmeshlib_1_1SomeLocalTriangulations.html#a3e70b786ecb32b2bd400dddce5810983":[9,5,1,0,0,936,5],
-"structmeshlib_1_1SomeLocalTriangulations.html#a420f2a62c75acae3adb215cc6e22cf03":[9,5,0,0,0,949,7]
+"structmeshlib_1_1SomeLocalTriangulations.html#a3e70b786ecb32b2bd400dddce5810983":[9,5,1,0,0,936,5]
 };

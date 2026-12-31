@@ -1,5 +1,6 @@
 var NAVTREEINDEX175 =
 {
+"structmeshlib_1_1WatershedGraph.html#ab532411e45dbca9b7dc032f1f9b91daa":[9,5,0,0,0,1714,11],
 "structmeshlib_1_1WatershedGraph.html#ab532411e45dbca9b7dc032f1f9b91daa":[9,5,1,0,0,1701,11],
 "structmeshlib_1_1WatershedGraph.html#ab964f6c7cc35a3983ca7857bb8a0e857":[9,5,0,0,0,1714,3],
 "structmeshlib_1_1WatershedGraph.html#ab964f6c7cc35a3983ca7857bb8a0e857":[9,5,1,0,0,1701,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX175 =
 "structmeshlib_1_1WindingNumberInBall.html#a5103afbd3b8e0c7e46d2112ec1bdc8c0":[9,5,0,0,0,1722,3],
 "structmeshlib_1_1WindingNumberInBall.html#a5103afbd3b8e0c7e46d2112ec1bdc8c0":[9,5,1,0,0,1709,3],
 "structmeshlib_1_1WindingNumberInBall.html#a63d644fba11de66f52e33f5533257b91":[9,5,0,0,0,1722,2],
-"structmeshlib_1_1WindingNumberInBall.html#a63d644fba11de66f52e33f5533257b91":[9,5,1,0,0,1709,2],
-"structmeshlib_1_1WindingNumberInBall.html#aa2ce8ea33c4f97a8c83c4102610fc003":[9,5,0,0,0,1722,7]
+"structmeshlib_1_1WindingNumberInBall.html#a63d644fba11de66f52e33f5533257b91":[9,5,1,0,0,1709,2]
 };

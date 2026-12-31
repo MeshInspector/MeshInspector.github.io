@@ -178,6 +178,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a504a58ff3cf6357808a599d4d909c275" id="r_a504a58ff3cf6357808a599d4d909c275"><td class="memItemLeft" align="right" valign="top">meshlib.mrmeshpy.SimpleVolumeMinMax&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a504a58ff3cf6357808a599d4d909c275">pointsToDistanceVolume</a> (meshlib.mrmeshpy.ConstPointCloud cloud, meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams params)</td></tr>
 <tr class="memitem:aefe80d61b4f277a51cd4b7f204f53647" id="r_aefe80d61b4f277a51cd4b7f204f53647"><td class="memItemLeft" align="right" valign="top">None&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aefe80d61b4f277a51cd4b7f204f53647">pointsToDistanceVolumeByParts</a> (meshlib.mrmeshpy.ConstPointCloud cloud, meshlib.mrmeshpy.ConstPointsToDistanceVolumeParams params, meshlib.mrmeshpy.Const_func_tl_expected_void_std_string_from_VoxelsVolumeMinMax_Vector_float_Id_VoxelTag_int addPart, int layerOverlap)</td></tr>
 <tr class="memitem:a59dc6623cffda457e85ce2163244d472" id="r_a59dc6623cffda457e85ce2163244d472"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a59dc6623cffda457e85ce2163244d472">pointsToDistanceVolumeMemory</a> (meshlib.mrmeshpy.ConstPointCloud cloud, meshlib.mrmeshpy.ConstVector3i dims, meshlib.mrmeshpy.ConstVertCoords ptNormals)</td></tr>
+<tr class="memitem:a3f499ed0434d286107d2dcfcd78aa740" id="r_a3f499ed0434d286107d2dcfcd78aa740"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3f499ed0434d286107d2dcfcd78aa740">setVolumePartMemory</a> (int bytes)</td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Function Documentation</h2>
 <a id="af2925b00f6ed6341177aef2a35b50068" name="af2925b00f6ed6341177aef2a35b50068"></a>
@@ -738,6 +739,27 @@ populate the volume by parts to the given callback
       </table>
 </div><div class="memdoc">
 <pre class="fragment">returns the minimal amount of free GPU memory required to build a distance volume with given dimensions
+</pre> 
+</div>
+</div>
+<a id="a3f499ed0434d286107d2dcfcd78aa740" name="a3f499ed0434d286107d2dcfcd78aa740"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3f499ed0434d286107d2dcfcd78aa740">&#9670;&#160;</a></span>setVolumePartMemory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"> int mrcudapy.setVolumePartMemory </td>
+          <td>(</td>
+          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>bytes</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<pre class="fragment">Sets how many bytes of voxels (floats) to compute at once in offset, swept volume, winding numbers in a grid, and fusion of point clouds;
+a part has at least 10 layers of voxels and twice as many layers as are common for neighbor parts, and it is smaller than requested if there is not enough free GPU memory.
+By default (0) the size of a part is selected automatically by the size of the volume. The resulting meshes slightly depend on it.
+Returns the previous value
 </pre> 
 </div>
 </div>

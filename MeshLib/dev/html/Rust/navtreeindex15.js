@@ -239,6 +239,7 @@ var NAVTREEINDEX15 =
 "namespacemeshlib_1_1cuda.html#a672c4b3b4ee7bf329ca6efe7b723ded7":[9,5,0,0,0,0,18],
 "namespacemeshlib_1_1cuda.html#a71a2cfc622b80cdda38dc860c196929b":[9,5,0,0,0,0,11],
 "namespacemeshlib_1_1cuda.html#a7591d40cf90100df7b252f74422cf64b":[9,5,0,0,0,0,6],
+"namespacemeshlib_1_1cuda.html#a778c576f6ba02250fc906516cb8693a9":[9,5,0,0,0,0,27],
 "namespacemeshlib_1_1cuda.html#a7b43963be23f4baeb88a08e0d201ba78":[9,5,0,0,0,0,15],
 "namespacemeshlib_1_1cuda.html#a86892bd445efe0b1c5b4ace3361254f7":[9,5,0,0,0,0,8],
 "namespacemeshlib_1_1cuda.html#a8a2bbe6f799a08607c0a33f6e084bd63":[9,5,0,0,0,0,17],
@@ -248,6 +249,5 @@ var NAVTREEINDEX15 =
 "namespacemeshlib_1_1cuda.html#ab98568afed035935d7776b55176e5b21":[9,5,0,0,0,0,14],
 "namespacemeshlib_1_1cuda.html#aba100d22cf3f7f024e56069615fc3fe4":[9,5,0,0,0,0,12],
 "namespacemeshlib_1_1cuda.html#abf833959fec87c64a40bf508c45ddc44":[9,5,0,0,0,0,23],
-"namespacemeshlib_1_1cuda.html#ae4b08df54fab770d7b4bccdbf476a391":[9,5,0,0,0,0,21],
-"namespacemeshlib_1_1distance__map__load.html":[9,5,0,0,0,1]
+"namespacemeshlib_1_1cuda.html#ae4b08df54fab770d7b4bccdbf476a391":[9,5,0,0,0,0,21]
 };

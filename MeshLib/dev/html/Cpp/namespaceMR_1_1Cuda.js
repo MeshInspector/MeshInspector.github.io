@@ -31,7 +31,7 @@ var namespaceMR_1_1Cuda =
     [ "maxBufferSize", "group__GeneralGroup.html#ga7f8a21034c1a6bf97a01186fa41013f0", null ],
     [ "maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga435bdf9823d4b80767a083aa43a27754", null ],
     [ "maxBufferSizeAlignedByBlock", "group__GeneralGroup.html#ga8b84c601ad89d13d15b58f503ae86bd0", null ],
-    [ "maxVolumePartSize", "group__GeneralGroup.html#ga20298462e9396955d1eb190ba764d7fd", null ],
+    [ "maxVolumePartSize", "group__GeneralGroup.html#gace49d63ceaa77aa8fe34b96db2ba7dfa", null ],
     [ "minVolumePartMemory", "group__GeneralGroup.html#gafdd419bbea10f1765a7e9fae9b3d83e4", null ],
     [ "negatePicture", "group__GeneralGroup.html#gab75a2fa0b6f29f4ee9e392018909a67b", null ],
     [ "packVolumePart", "group__GeneralGroup.html#ga8564966c20de1072bf2807179f57bd5a", null ],
@@ -41,5 +41,6 @@ var namespaceMR_1_1Cuda =
     [ "pointsToDistanceVolumeByParts", "group__GeneralGroup.html#gaabb4225212c797919d915bf14432f273", null ],
     [ "pointsToDistanceVolumeMemory", "group__GeneralGroup.html#ga6d96e2fdb5edddd2af7ce03c041c3f44", null ],
     [ "setCudaMemoryLimit", "group__GeneralGroup.html#ga187b421101be561301801301ee9e718a", null ],
+    [ "setVolumePartMemory", "group__GeneralGroup.html#ga86c36ea2a4fff2972a52b1d6ecc4cdde", null ],
     [ "unpinHostMemory", "group__GeneralGroup.html#ga35e0f5d144063dfd7f02a8719b2180a8", null ]
 ];

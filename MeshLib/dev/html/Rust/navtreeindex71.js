@@ -1,5 +1,6 @@
 var NAVTREEINDEX71 =
 {
+"structmeshlib_1_1Laplacian.html#a4adeb3b3d7777bb0e005b8c36cca48b0":[9,5,1,0,0,535,1],
 "structmeshlib_1_1Laplacian.html#a4b425d0cd9d405adf0f903341bda1e28":[9,5,0,0,0,548,2],
 "structmeshlib_1_1Laplacian.html#a4b425d0cd9d405adf0f903341bda1e28":[9,5,1,0,0,535,2],
 "structmeshlib_1_1Laplacian.html#a51c3bf0c0aa676ed843edb56631fb79c":[9,5,0,0,0,548,5],
@@ -248,6 +249,5 @@ var NAVTREEINDEX71 =
 "structmeshlib_1_1LineInterpolationParams.html#a273df8541994c63fba5b7e56ef3f1156":[9,5,1,0,0,544,2],
 "structmeshlib_1_1LineInterpolationParams.html#a586d58ee006fc648bec5518b994ed002":[9,5,0,0,0,557,5],
 "structmeshlib_1_1LineInterpolationParams.html#a586d58ee006fc648bec5518b994ed002":[9,5,1,0,0,544,5],
-"structmeshlib_1_1LineInterpolationParams.html#a8075a46a5f681224e1f0b782b1724d6b":[9,5,0,0,0,557,6],
-"structmeshlib_1_1LineInterpolationParams.html#a8075a46a5f681224e1f0b782b1724d6b":[9,5,1,0,0,544,6]
+"structmeshlib_1_1LineInterpolationParams.html#a8075a46a5f681224e1f0b782b1724d6b":[9,5,0,0,0,557,6]
 };

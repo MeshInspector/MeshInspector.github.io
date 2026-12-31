@@ -32,5 +32,6 @@ var classMR_1_1Cuda =
     [ "packVolumePart", "classMR_1_1Cuda.html#aa1825a0892e68423450d6c78717110a7", null ],
     [ "pointsToDistanceVolume", "classMR_1_1Cuda.html#ada48bf1cb30a1dd5423bcb0d29c6b1d2", null ],
     [ "pointsToDistanceVolumeByParts", "classMR_1_1Cuda.html#ac41726497d51f9764c2d9c2c2e9db105", null ],
-    [ "pointsToDistanceVolumeMemory", "classMR_1_1Cuda.html#a8b991d06691ed494c32465f1dcecd565", null ]
+    [ "pointsToDistanceVolumeMemory", "classMR_1_1Cuda.html#a8b991d06691ed494c32465f1dcecd565", null ],
+    [ "setVolumePartMemory", "classMR_1_1Cuda.html#a084b9ae11044fb846e1a7d3bffc16a75", null ]
 ];

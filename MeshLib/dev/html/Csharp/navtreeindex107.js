@@ -1,5 +1,6 @@
 var NAVTREEINDEX107 =
 {
+"classMR_1_1EdgeBitSet.html#ae4a8ee5118e1277d0f0586ed414d32fc":[9,3,0,0,0,1198,33],
 "classMR_1_1EdgeBitSet.html#ae6e86fc3193bb5daf6e73ffac23cfe60":[9,3,0,0,0,1198,19],
 "classMR_1_1EdgeBitSet.html#af3b59eaeb2bc5ed2f617cb966d98e7e7":[9,3,0,0,0,1198,21],
 "classMR_1_1EdgeColors.html":[9,3,0,0,0,1200],
@@ -248,6 +249,5 @@ var NAVTREEINDEX107 =
 "classMR_1_1EndMillCutter.html#a22dcb599a092b8e581628d6319418ad2":[9,3,0,0,0,1217,0],
 "classMR_1_1EndMillCutter.html#a2ae7df5f8c116d7d27c6be74d2fc8ee7":[9,3,0,0,0,1217,3],
 "classMR_1_1EndMillCutter.html#a38930705af7bd082649093fcbb879993":[9,3,0,0,0,1217,5],
-"classMR_1_1EndMillCutter.html#a6206e156a5ae23e146a92dd7dab405d8":[9,3,0,0,0,1217,1],
-"classMR_1_1EndMillCutter.html#ad250715df37020cc93635a37eb8ce8c9":[9,3,0,0,0,1217,4]
+"classMR_1_1EndMillCutter.html#a6206e156a5ae23e146a92dd7dab405d8":[9,3,0,0,0,1217,1]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX139 =
 {
+"structmeshlib_1_1TextureBitSet.html#a19a8f2231f82acc354ffd56c69a900f2":[9,5,0,0,0,1521,18],
 "structmeshlib_1_1TextureBitSet.html#a19a8f2231f82acc354ffd56c69a900f2":[9,5,1,0,0,1508,18],
 "structmeshlib_1_1TextureBitSet.html#a1abb4b1dd1146d8a4e0a2cbd77cea418":[9,5,0,0,0,1521,39],
 "structmeshlib_1_1TextureBitSet.html#a1abb4b1dd1146d8a4e0a2cbd77cea418":[9,5,1,0,0,1508,39],
@@ -248,6 +249,5 @@ var NAVTREEINDEX139 =
 "structmeshlib_1_1ThickenParams.html#aaef25815874da5a4f268f82a2494de5a":[9,5,0,0,0,1525,6],
 "structmeshlib_1_1ThickenParams.html#aaef25815874da5a4f268f82a2494de5a":[9,5,1,0,0,1512,6],
 "structmeshlib_1_1ThickenParams.html#ad1d5e8e81c198c91dbc9b7a6a8b3208d":[9,5,0,0,0,1525,9],
-"structmeshlib_1_1ThickenParams.html#ad1d5e8e81c198c91dbc9b7a6a8b3208d":[9,5,1,0,0,1512,9],
-"structmeshlib_1_1ThickenParams.html#ad96b8aa27f49ac3174be32d807cab209":[9,5,0,0,0,1525,8]
+"structmeshlib_1_1ThickenParams.html#ad1d5e8e81c198c91dbc9b7a6a8b3208d":[9,5,1,0,0,1512,9]
 };

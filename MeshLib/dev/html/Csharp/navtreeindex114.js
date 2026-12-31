@@ -1,5 +1,6 @@
 var NAVTREEINDEX114 =
 {
+"classMR_1_1GraphVertBitSet.html#af7069d44bc69184a621cc360f07a287c":[9,3,0,0,0,1285,14],
 "classMR_1_1GraphVertBitSet.html#affadb9a3d494efce4b8a39e23147db81":[9,3,0,0,0,1285,9],
 "classMR_1_1GridSettings.html":[9,3,0,0,0,1287],
 "classMR_1_1GridSettings.html#a09629deb2da7ea8ff2a9d5024ac5d174":[9,3,0,0,0,1287,0],
@@ -248,6 +249,5 @@ var NAVTREEINDEX114 =
 "classMR_1_1ImproveSamplingSettings.html#a1a447894c0c444baa26b9e469bb70550":[9,3,0,0,0,1315,0],
 "classMR_1_1ImproveSamplingSettings.html#a2596e29d7dd1b7eb0af9565216771996":[9,3,0,0,0,1315,11],
 "classMR_1_1ImproveSamplingSettings.html#a3047aca01c89a4d701be7a0c9e5c36c0":[9,3,0,0,0,1315,2],
-"classMR_1_1ImproveSamplingSettings.html#a363f8ca3168b9428d3f214bcfe0d4ffb":[9,3,0,0,0,1315,6],
-"classMR_1_1ImproveSamplingSettings.html#a5cf3fec9c2f19a4743e8d71719738bf6":[9,3,0,0,0,1315,4]
+"classMR_1_1ImproveSamplingSettings.html#a363f8ca3168b9428d3f214bcfe0d4ffb":[9,3,0,0,0,1315,6]
 };

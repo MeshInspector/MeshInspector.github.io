@@ -34,5 +34,6 @@ var MRCudaBasic_8h =
     [ "MR_Cuda_isCudaAvailable", "MRCudaBasic_8h.html#ae160d973f7139b718662631806fc7426", null ],
     [ "MR_Cuda_maxBufferSize", "MRCudaBasic_8h.html#a7202c0444608408e670446e2471bc672", null ],
     [ "MR_Cuda_maxBufferSizeAlignedByBlock_MR_Vector2i", "MRCudaBasic_8h.html#a140a740d947494db6045bce82e63606a", null ],
-    [ "MR_Cuda_maxBufferSizeAlignedByBlock_MR_Vector3i", "MRCudaBasic_8h.html#aaa3ffe8fb29f71b052e82a96233f639e", null ]
+    [ "MR_Cuda_maxBufferSizeAlignedByBlock_MR_Vector3i", "MRCudaBasic_8h.html#aaa3ffe8fb29f71b052e82a96233f639e", null ],
+    [ "MR_Cuda_setVolumePartMemory", "MRCudaBasic_8h.html#ac4f9c98a833cef93fcdb0ba55a5a4436", null ]
 ];

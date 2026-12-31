@@ -1,5 +1,6 @@
 var NAVTREEINDEX18 =
 {
+"std__array__MR__Vector2f__3_8rs.html":[9,5,2,0,0,1,3,123],
 "std__array__MR__Vector3d__3_8rs.html":[9,5,2,0,0,1,3,124],
 "std__array__MR__Vector3f__3_8rs.html":[9,5,2,0,0,1,3,125],
 "std__array__MR__VertId__2_8rs.html":[9,5,2,0,0,1,3,126],
@@ -248,6 +249,5 @@ var NAVTREEINDEX18 =
 "std__shared__ptr__MR__ConeObject_8rs.html":[9,5,2,0,0,1,3,372],
 "std__shared__ptr__MR__Cuda__ComputePointsToDistanceVolume_8rs.html":[9,5,2,0,0,1,0,12],
 "std__shared__ptr__MR__Cuda__FastWindingNumber_8rs.html":[9,5,2,0,0,1,0,13],
-"std__shared__ptr__MR__Cuda__PointsToMeshProjector_8rs.html":[9,5,2,0,0,1,0,14],
-"std__shared__ptr__MR__CylinderObject_8rs.html":[9,5,2,0,0,1,3,373]
+"std__shared__ptr__MR__Cuda__PointsToMeshProjector_8rs.html":[9,5,2,0,0,1,0,14]
 };

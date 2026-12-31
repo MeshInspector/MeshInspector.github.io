@@ -155,6 +155,7 @@ Functions</h2></td></tr>
 <tr class="memitem:a9f84228b149fea480e6202df9a42fc5f" id="r_a9f84228b149fea480e6202df9a42fc5f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9f84228b149fea480e6202df9a42fc5f">max_buffer_size</a> (availableBytes:usize, elementCount:usize, elementBytes:usize) -&gt; usize</td></tr>
 <tr class="memitem:a013e68db621075b796960b5e8c8e879f" id="r_a013e68db621075b796960b5e8c8e879f"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a013e68db621075b796960b5e8c8e879f">max_buffer_size_aligned_by_block_mr_vector2i</a> (availableBytes:usize, blockDims:&amp;<a class="el" href="structmeshlib_1_1Vector2i.html">meshlib::Vector2i</a>, elementBytes:usize) -&gt; usize</td></tr>
 <tr class="memitem:ae4b08df54fab770d7b4bccdbf476a391" id="r_ae4b08df54fab770d7b4bccdbf476a391"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae4b08df54fab770d7b4bccdbf476a391">max_buffer_size_aligned_by_block_mr_vector3i</a> (availableBytes:usize, blockDims:&amp;<a class="el" href="structmeshlib_1_1Vector3i.html">meshlib::Vector3i</a>, elementBytes:usize) -&gt; usize</td></tr>
+<tr class="memitem:a778c576f6ba02250fc906516cb8693a9" id="r_a778c576f6ba02250fc906516cb8693a9"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a778c576f6ba02250fc906516cb8693a9">set_volume_part_memory</a> (bytes:usize) -&gt; usize</td></tr>
 <tr class="memitem:a424688be504e126b07655bf4abc910d3" id="r_a424688be504e126b07655bf4abc910d3"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a424688be504e126b07655bf4abc910d3">distance_map_from_contours</a> (polyline:&amp;<a class="el" href="structmeshlib_1_1Polyline2.html">meshlib::Polyline2</a>, params:&amp;<a class="el" href="structmeshlib_1_1ContourToDistanceMapParams.html">meshlib::ContourToDistanceMapParams</a>) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__DistanceMap__std__string.html">meshlib::expected_MR_DistanceMap_std_string</a> &gt;</td></tr>
 <tr class="memitem:a1676f0f5d70510a3556ed4314996ac57" id="r_a1676f0f5d70510a3556ed4314996ac57"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1676f0f5d70510a3556ed4314996ac57">distance_map_from_contours_heap_bytes</a> (polyline:&amp;<a class="el" href="structmeshlib_1_1Polyline2.html">meshlib::Polyline2</a>, params:&amp;<a class="el" href="structmeshlib_1_1ContourToDistanceMapParams.html">meshlib::ContourToDistanceMapParams</a>) -&gt; usize</td></tr>
 <tr class="memitem:a7591d40cf90100df7b252f74422cf64b" id="r_a7591d40cf90100df7b252f74422cf64b"><td class="memItemLeft" align="right" valign="top">auto&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7591d40cf90100df7b252f74422cf64b">compute_distance_map</a> (mesh:&amp;<a class="el" href="structmeshlib_1_1Mesh.html">meshlib::Mesh</a>, params:&amp;<a class="el" href="structmeshlib_1_1MeshToDistanceMapParams.html">meshlib::MeshToDistanceMapParams</a>, cb:Option&lt;&amp;<a class="el" href="structmeshlib_1_1std__function__bool__from__float.html">meshlib::std_function_bool_from_float</a> &gt;, outSamples:Option&lt;&amp;mut <a class="el" href="structmeshlib_1_1std__vector__MR__MeshTriPoint.html">meshlib::std_vector_MR_MeshTriPoint</a> &gt;) -&gt; <a class="el" href="structmeshlib_1_1Owned.html">meshlib::Owned</a>&lt; <a class="el" href="structmeshlib_1_1expected__MR__DistanceMap__std__string.html">meshlib::expected_MR_DistanceMap_std_string</a> &gt;</td></tr>
@@ -750,6 +751,25 @@ Functions</h2></td></tr>
 </div><div class="memdoc">
 <p>returns the minimal amount of free GPU memory required to build a distance volume with given dimensions Generated from function <span class="tt">MR::Cuda::pointsToDistanceVolumeMemory</span>.</p>
 <p>Calls <span class="tt">MR_Cuda_pointsToDistanceVolumeMemory()</span>. </p>
+
+</div>
+</div>
+<a id="a778c576f6ba02250fc906516cb8693a9" name="a778c576f6ba02250fc906516cb8693a9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a778c576f6ba02250fc906516cb8693a9">&#9670;&#160;</a></span>set_volume_part_memory()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">auto meshlib::cuda::set_volume_part_memory </td>
+          <td>(</td>
+          <td class="paramtype">bytes:usize</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td> -&gt;  usize</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+<p>Sets how many bytes of voxels (floats) to compute at once in offset, swept volume, winding numbers in a grid, and fusion of point clouds; a part has at least 10 layers of voxels and twice as many layers as are common for neighbor parts, and it is smaller than requested if there is not enough free GPU memory. By default (0) the size of a part is selected automatically by the size of the volume. The resulting meshes slightly depend on it. Returns the previous value Generated from function <span class="tt">MR::Cuda::setVolumePartMemory</span>.</p>
+<p>Calls <span class="tt">MR_Cuda_setVolumePartMemory()</span>. </p>
 
 </div>
 </div>

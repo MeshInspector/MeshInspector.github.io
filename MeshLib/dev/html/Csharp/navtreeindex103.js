@@ -144,6 +144,7 @@ var NAVTREEINDEX103 =
 "classMR_1_1Cuda.html#a04b08f3d11b26042141dd3cd5033f6ee":[9,3,0,0,0,1156,23],
 "classMR_1_1Cuda.html#a059de8e3e07f05655f2ed47933bb4826":[9,3,0,0,0,1156,25],
 "classMR_1_1Cuda.html#a07a7240cdbac3fd2437a2d72b15e4020":[9,3,0,0,0,1156,18],
+"classMR_1_1Cuda.html#a084b9ae11044fb846e1a7d3bffc16a75":[9,3,0,0,0,1156,33],
 "classMR_1_1Cuda.html#a0ea88f5709a51086f7724af94d64e56c":[9,3,0,0,0,1156,14],
 "classMR_1_1Cuda.html#a28af47bcf240e73dba6089da5350cef0":[9,3,0,0,0,1156,20],
 "classMR_1_1Cuda.html#a2ee724ac36d26a6c83bdcd469a4b1a22":[9,3,0,0,0,1156,27],
@@ -248,6 +249,5 @@ var NAVTREEINDEX103 =
 "classMR_1_1Cuda_1_1Const__PointsProjector.html#a5d40a2dbefdb0cddb2a9b2c15943b67b":[9,3,0,0,0,1156,6,5],
 "classMR_1_1Cuda_1_1Const__PointsProjector.html#a5fd1dca44ddf29010552a2262c3541a3":[9,3,0,0,0,1156,6,2],
 "classMR_1_1Cuda_1_1Const__PointsProjector.html#a65f1f452b774126bc2db3fc7202f56c8":[9,3,0,0,0,1156,6,0],
-"classMR_1_1Cuda_1_1Const__PointsProjector.html#a77fcbb4414ad6a3f1511e9a27462ab5f":[9,3,0,0,0,1156,6,4],
-"classMR_1_1Cuda_1_1Const__PointsProjector.html#a942a9e0d1a0030c1af2f7cb51552a929":[9,3,0,0,0,1156,6,6]
+"classMR_1_1Cuda_1_1Const__PointsProjector.html#a77fcbb4414ad6a3f1511e9a27462ab5f":[9,3,0,0,0,1156,6,4]
 };

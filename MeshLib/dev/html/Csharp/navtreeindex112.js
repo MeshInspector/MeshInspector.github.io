@@ -1,5 +1,6 @@
 var NAVTREEINDEX112 =
 {
+"classMR_1_1FindInnerShellSettings.html#aafb04edc1a56f609d663c5fbac54dfce":[9,3,0,0,0,1253,0],
 "classMR_1_1FindInnerShellSettings.html#abe4a0691ca6a9530ffad0b6fe1ebc761":[9,3,0,0,0,1253,7],
 "classMR_1_1FindOutliersParams.html":[9,3,0,0,0,1254],
 "classMR_1_1FindOutliersParams.html#a0a63ee3aba2a9eb01995a74cf11f7879":[9,3,0,0,0,1254,6],
@@ -248,6 +249,5 @@ var NAVTREEINDEX112 =
 "classMR_1_1FloatGridComponents.html#a2a0d0c4115add5e4e9f937976adc05a1":[9,3,0,0,0,1266,0],
 "classMR_1_1FlowAggregator.html":[9,3,0,0,0,1267],
 "classMR_1_1FlowAggregator.html#a2ae07f646031807d5bd4243d5d73afa0":[9,3,0,0,0,1267,1],
-"classMR_1_1FlowAggregator.html#a41a72ee7e1643869d6a1fec765310250":[9,3,0,0,0,1267,2],
-"classMR_1_1FlowAggregator.html#adfae61e01263aed18ad1d37cd41a7063":[9,3,0,0,0,1267,0]
+"classMR_1_1FlowAggregator.html#a41a72ee7e1643869d6a1fec765310250":[9,3,0,0,0,1267,2]
 };
