@@ -1,5 +1,8 @@
 var NAVTREEINDEX74 =
 {
+"structMR_1_1RibbonConfig.html":[9,0,0,19,730],
+"structMR_1_1RibbonMenuSearch_1_1Parameters.html":[9,0,0,19,736],
+"structMR_1_1RibbonMenuUIConfig.html":[9,0,0,19,737],
 "structMR_1_1RibbonMenu_1_1DialogItemPtr.html":[9,0,0,19,733],
 "structMR_1_1RibbonMenu_1_1DrawGroupConfig.html":[9,0,0,19,732],
 "structMR_1_1RibbonNotification.html":[9,0,0,19,739],
@@ -246,8 +249,5 @@ var NAVTREEINDEX74 =
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a45558230d0bcbdc7e5d3da4e7f7b3ab7":[9,0,2,0,1,34,1,6],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a49d74151d155a2c96be9eb811e05757d":[9,0,1,0,1,53,1,2],
 "structMR_1_1TriangulationHelpers_1_1Settings.html#a49d74151d155a2c96be9eb811e05757d":[9,0,2,0,1,34,1,2],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#a6f5bf92c6fb3063c2d70ea917ba4a458":[9,0,1,0,1,53,1,1],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#a6f5bf92c6fb3063c2d70ea917ba4a458":[9,0,2,0,1,34,1,1],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#a86643849d573e87b6dd3e459323b97a3":[9,0,1,0,1,53,1,10],
-"structMR_1_1TriangulationHelpers_1_1Settings.html#a86643849d573e87b6dd3e459323b97a3":[9,0,2,0,1,34,1,10]
+"structMR_1_1TriangulationHelpers_1_1Settings.html#a6f5bf92c6fb3063c2d70ea917ba4a458":[9,0,1,0,1,53,1,1]
 };

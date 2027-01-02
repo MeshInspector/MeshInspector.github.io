@@ -1,5 +1,11 @@
 var NAVTREEINDEX44 =
 {
+"classMR_1_1Const__DeloneFlipsCache.html#abe6e447bbaf2dba84f4c0f91488d9e47":[9,3,0,0,0,404,4],
+"classMR_1_1Const__DeloneSettings.html":[9,3,0,0,0,405],
+"classMR_1_1Const__DeloneSettings.html#a08599f04cabd8265005d20f7b38822dd":[9,3,0,0,0,405,5],
+"classMR_1_1Const__DeloneSettings.html#a34c7d8ea1740d3aa29505ced049b0937":[9,3,0,0,0,405,16],
+"classMR_1_1Const__DeloneSettings.html#a4736fe84eea5f11259315f66f471bbbf":[9,3,0,0,0,405,13],
+"classMR_1_1Const__DeloneSettings.html#a5613e2e85dfc38a7fd4cc433a4e4d362":[9,3,0,0,0,405,17],
 "classMR_1_1Const__DeloneSettings.html#a58366aaf825fe4b3b9dd2b70f1f0a412":[9,3,0,0,0,405,8],
 "classMR_1_1Const__DeloneSettings.html#a5b4dd78bedc07d3d51d94842b8f97675":[9,3,0,0,0,405,3],
 "classMR_1_1Const__DeloneSettings.html#a653aa2ab88804ce720c847a7f8904929":[9,3,0,0,0,405,10],
@@ -243,11 +249,5 @@ var NAVTREEINDEX44 =
 "classMR_1_1Const__DistanceMap.html#aa4fb26e2dc94f6000c22d15fb036d619":[9,3,0,0,0,417,34],
 "classMR_1_1Const__DistanceMap.html#aa9232afcbcb100e7122e15b04bd09b1b":[9,3,0,0,0,417,33],
 "classMR_1_1Const__DistanceMap.html#aa939c5c9b3870753e03031126acd6de1":[9,3,0,0,0,417,37],
-"classMR_1_1Const__DistanceMap.html#aab9f6b2ad1cc2c42cabdcb5dfd0c6574":[9,3,0,0,0,417,10],
-"classMR_1_1Const__DistanceMap.html#ab3d8b1f4b6322c57fe383fb075ba5a7d":[9,3,0,0,0,417,8],
-"classMR_1_1Const__DistanceMap.html#abfc0ab92fb0d428d4e9e97c90e4714db":[9,3,0,0,0,417,27],
-"classMR_1_1Const__DistanceMap.html#ac5c28d400cd91b65b5bedd591edf7a9e":[9,3,0,0,0,417,22],
-"classMR_1_1Const__DistanceMap.html#ac600fb0ae58f35f51277108e51eab95c":[9,3,0,0,0,417,7],
-"classMR_1_1Const__DistanceMap.html#ac6435171a461bd7f28cfb55c4ba75435":[9,3,0,0,0,417,6],
-"classMR_1_1Const__DistanceMap.html#ac78b8da0e798f490e918225ce88ae385":[9,3,0,0,0,417,28]
+"classMR_1_1Const__DistanceMap.html#aab9f6b2ad1cc2c42cabdcb5dfd0c6574":[9,3,0,0,0,417,10]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX67 =
 {
+"structMR_1_1BooleanResult.html#ac98caba27fe5a9fdbaa3e4aafff41f2a":[9,0,0,8,6,2],
+"structMR_1_1BooleanResult.html#ad2591d2b1ef80f9dc169034f419d83e4":[9,0,0,8,6,4],
+"structMR_1_1BooleanResultMapper.html":[9,0,0,8,0],
 "structMR_1_1BooleanResultMapper.html#a00bac3eecd35b44f05f28f7cb1f3c0d9":[9,0,0,8,0,2],
 "structMR_1_1BooleanResultMapper.html#a2afc6594c031077012caba95a2ba2672":[9,0,0,8,0,5],
 "structMR_1_1BooleanResultMapper.html#a3a2abc280314da83919063aff2e0490f":[9,0,0,8,0,11],
@@ -246,8 +249,5 @@ var NAVTREEINDEX67 =
 "structMR_1_1DirectoryIterator.html":[9,0,0,19,212],
 "structMR_1_1DirectoryRecursive.html":[9,0,0,19,215],
 "structMR_1_1DirectoryRecursiveIterator.html":[9,0,0,19,214],
-"structMR_1_1Dirty.html":[9,0,0,11,2,4],
-"structMR_1_1Dirty.html#a193091023ad909fc52546edecd127232":[9,0,0,11,2,4,0],
-"structMR_1_1Dirty.html#a365faf5e38062ddadd121c9f543bf71d":[9,0,0,11,2,4,8],
-"structMR_1_1Dirty.html#a3b3cf2d1593909573673d3d7a1d0d17c":[9,0,0,11,2,4,7]
+"structMR_1_1Dirty.html":[9,0,0,11,2,4]
 };

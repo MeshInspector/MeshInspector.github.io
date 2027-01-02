@@ -1,5 +1,9 @@
 var NAVTREEINDEX17 =
 {
+"namespacemeshlib_1_1mesh__load.html#af62aa9be71996b429fc5b3b25d1ea09e":[9,5,0,0,0,17,17],
+"namespacemeshlib_1_1mesh__load.html#af63690c1b42ea6610cb2a28f315144f0":[9,5,0,0,0,17,15],
+"namespacemeshlib_1_1mesh__save.html":[9,5,0,0,0,18],
+"namespacemeshlib_1_1mesh__save.html#a10b73ff1c631bac763794302f7cd304a":[9,5,0,0,0,18,41],
 "namespacemeshlib_1_1mesh__save.html#a188971d0e99ac10bb866e4c589054181":[9,5,0,0,0,18,36],
 "namespacemeshlib_1_1mesh__save.html#a1bae315fca3d8c0b45c13fc33bc1b968":[9,5,0,0,0,18,20],
 "namespacemeshlib_1_1mesh__save.html#a1ed0ac23e8e0cda48a1c94bf1b89e048":[9,5,0,0,0,18,38],
@@ -245,9 +249,5 @@ var NAVTREEINDEX17 =
 "phmap__flat__hash__map__MR__VertId__float__phmap__Hash__MR__VertId__phmap__EqualTo__MR__VertId__MR__Allocato____53b9_8rs.html":[9,5,2,0,0,1,3,102],
 "phmap__flat__hash__map__MR__VoxelId__MR__VoxelId__phmap__Hash__MR__VoxelId__phmap__EqualTo__MR__VoxelId__MR______2d6b_8rs.html":[9,5,2,0,0,1,3,106],
 "phmap__flat__hash__map__int__MR__Box3i__phmap__Hash__int32__t__phmap__EqualTo__int__MR__Allocator__std__pair______2781_8rs.html":[9,5,2,0,0,1,3,88],
-"phmap__flat__hash__map__size__t__size__t__phmap__Hash__size__t__phmap__EqualTo__size__t__MR__Allocator__std__pa____e63f_8rs.html":[9,5,2,0,0,1,3,107],
-"phmap__flat__hash__map__size__t__std__array__MR__VertId__3__phmap__Hash__size__t__phmap__EqualTo__size__t__MR__A____3131_8rs.html":[9,5,2,0,0,1,3,108],
-"phmap__flat__hash__map__std__filesystem__path__std__string__phmap__Hash__std__filesystem__path__phmap__Equa____f620_8rs.html":[9,5,2,0,0,1,3,109],
-"std__array__MR__AffineXf3d__4_8rs.html":[9,5,2,0,0,1,3,114],
-"std__array__MR__AffineXf3f__4_8rs.html":[9,5,2,0,0,1,3,115]
+"phmap__flat__hash__map__size__t__size__t__phmap__Hash__size__t__phmap__EqualTo__size__t__MR__Allocator__std__pa____e63f_8rs.html":[9,5,2,0,0,1,3,107]
 };

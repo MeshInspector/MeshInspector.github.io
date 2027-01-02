@@ -1,5 +1,11 @@
 var NAVTREEINDEX66 =
 {
+"classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPlane.html#abc1a5a9ea571c097b327eef92ef62b63":[9,3,0,0,0,708,5],
+"classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPoint.html":[9,3,0,0,0,709],
+"classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPoint.html#a2238d828d2a8309cbba1f822dd599afd":[9,3,0,0,0,709,4],
+"classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPoint.html#a30ded09a90aed8bfcaf28a729613747c":[9,3,0,0,0,709,5],
+"classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPoint.html#a3a5f624ceae456d01ca7dc74294acd55":[9,3,0,0,0,709,3],
+"classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPoint.html#a6244245eee269d8b3efd5e7795eab1ed":[9,3,0,0,0,709,0],
 "classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPoint.html#a9efae3982ec41e6eaf1fd653e928d135":[9,3,0,0,0,709,2],
 "classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindPoint.html#aa21f991d22d718932e481388db90c346":[9,3,0,0,0,709,1],
 "classMR_1_1Const__ObjKindTraits__MRFeaturesObjectKindSphere.html":[9,3,0,0,0,710],
@@ -243,11 +249,5 @@ var NAVTREEINDEX66 =
 "classMR_1_1Const__ObjectDistanceMap.html#a7edc6be0515fcaff2289895ad99697bf":[9,3,0,0,0,690,44],
 "classMR_1_1Const__ObjectDistanceMap.html#a8095d9695e2662a57275105bbea983dc":[9,3,0,0,0,690,38],
 "classMR_1_1Const__ObjectDistanceMap.html#a87db11fb4855cb24a148a10ade34dfec":[9,3,0,0,0,690,69],
-"classMR_1_1Const__ObjectDistanceMap.html#a895bd51709f108f567d3bb35498b13ff":[9,3,0,0,0,690,35],
-"classMR_1_1Const__ObjectDistanceMap.html#a8a75341b85c0257105e4f5b92cce538e":[9,3,0,0,0,690,17],
-"classMR_1_1Const__ObjectDistanceMap.html#a8b675c9f9524d3c81870787f2fe31fc2":[9,3,0,0,0,690,91],
-"classMR_1_1Const__ObjectDistanceMap.html#a8eb3aedd4642bd7bda1a468917c50c72":[9,3,0,0,0,690,62],
-"classMR_1_1Const__ObjectDistanceMap.html#a9ac7407cc16991c8446ca1f73328c69f":[9,3,0,0,0,690,19],
-"classMR_1_1Const__ObjectDistanceMap.html#a9b7c38b67537c5ce32a8b166286b9211":[9,3,0,0,0,690,104],
-"classMR_1_1Const__ObjectDistanceMap.html#aa0b07b2086f47958d0e0d82730def14e":[9,3,0,0,0,690,42]
+"classMR_1_1Const__ObjectDistanceMap.html#a895bd51709f108f567d3bb35498b13ff":[9,3,0,0,0,690,35]
 };

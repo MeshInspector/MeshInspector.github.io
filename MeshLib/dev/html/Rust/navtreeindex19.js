@@ -1,5 +1,9 @@
 var NAVTREEINDEX19 =
 {
+"std__shared__ptr__MR__ChangeSceneAction_8rs.html":[9,5,2,0,0,1,3,364],
+"std__shared__ptr__MR__ChangeSceneObjectsOrder_8rs.html":[9,5,2,0,0,1,3,365],
+"std__shared__ptr__MR__ChangeSurfaceAction_8rs.html":[9,5,2,0,0,1,3,366],
+"std__shared__ptr__MR__ChangeTextureAction_8rs.html":[9,5,2,0,0,1,3,367],
 "std__shared__ptr__MR__ChangeVisualizePropertyAction_8rs.html":[9,5,2,0,0,1,3,368],
 "std__shared__ptr__MR__ChangeXfAction_8rs.html":[9,5,2,0,0,1,3,369],
 "std__shared__ptr__MR__CircleObject_8rs.html":[9,5,2,0,0,1,3,371],
@@ -87,7 +91,7 @@ var NAVTREEINDEX19 =
 "std__vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box2f__MR__Allocator__MR__A____e9c0_8rs.html":[9,5,2,0,0,1,3,453],
 "std__vector__MR__AABBTreeNode__MR__AABBTreeTraits__MR__UndirectedEdgeTag__MR__Box3f__MR__Allocator__MR__A____406d_8rs.html":[9,5,2,0,0,1,3,454],
 "std__vector__MR__AABBTreeNode__MR__ObjTreeTraits__MR__Allocator__MR__AABBTreeNode__MR__ObjTreeTraits_8rs.html":[9,5,2,0,0,1,3,455],
-"std__vector__MR__AABBTreePoints__Point_8rs.html":[9,5,2,0,0,1,3,456],
+"std__vector__MR__AABBTreePoints__Point__MR__Allocator__MR__AABBTreePoints__Point_8rs.html":[9,5,2,0,0,1,3,456],
 "std__vector__MR__AABBTreeWideLeafTri__MR__Allocator__MR__AABBTreeWideLeafTri_8rs.html":[9,5,2,0,0,1,3,457],
 "std__vector__MR__AffineXf3f_8rs.html":[9,5,2,0,0,1,3,458],
 "std__vector__MR__AffineXf3f__MR__Allocator__MR__AffineXf3f_8rs.html":[9,5,2,0,0,1,3,459],
@@ -245,9 +249,5 @@ var NAVTREEINDEX19 =
 "std__vector__std__pair__size__t__size__t_8rs.html":[9,5,2,0,0,1,3,601],
 "std__vector__std__pair__std__string__float_8rs.html":[9,5,2,0,0,1,3,602],
 "std__vector__std__shared__ptr__MR__BasicUiRenderTask_8rs.html":[9,5,2,0,0,1,3,604],
-"std__vector__std__shared__ptr__MR__HistoryAction_8rs.html":[9,5,2,0,0,1,3,605],
-"std__vector__std__shared__ptr__MR__Mesh_8rs.html":[9,5,2,0,0,1,3,606],
-"std__vector__std__shared__ptr__MR__ObjectDistanceMap_8rs.html":[9,5,2,0,0,1,3,608],
-"std__vector__std__shared__ptr__MR__ObjectLinesHolder_8rs.html":[9,5,2,0,0,1,3,610],
-"std__vector__std__shared__ptr__MR__ObjectLines_8rs.html":[9,5,2,0,0,1,3,609]
+"std__vector__std__shared__ptr__MR__HistoryAction_8rs.html":[9,5,2,0,0,1,3,605]
 };

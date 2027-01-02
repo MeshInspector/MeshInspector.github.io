@@ -155,7 +155,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a98a385c3c53bcf5f96066c0b886bac8b" id="r_a98a385c3c53bcf5f96066c0b886bac8b"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a98a385c3c53bcf5f96066c0b886bac8b">AABBTreePoints</a> (<a class="el" href="classMesh.html">Mesh</a> mesh)</td></tr>
 <tr class="memitem:ae7ba5011f098d1d0d2b0b3fa69bf6fd0" id="r_ae7ba5011f098d1d0d2b0b3fa69bf6fd0"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7ba5011f098d1d0d2b0b3fa69bf6fd0">AABBTreePoints</a> (<a class="el" href="classVertCoords.html">VertCoords</a> points, <a class="el" href="classVertBitSet.html">VertBitSet</a> validPoints)</td></tr>
 <tr class="memitem:a3fc9c09a71b0b52bf1efefd84750f243" id="r_a3fc9c09a71b0b52bf1efefd84750f243"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classAABBTreePoints.html">AABBTreePoints</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3fc9c09a71b0b52bf1efefd84750f243">assignFromAnother</a> (<a class="el" href="classAABBTreePoints.html">AABBTreePoints</a> _other)</td></tr>
-<tr class="memitem:ae7c36b0c0a2e11510bdaa45247a60b8d" id="r_ae7c36b0c0a2e11510bdaa45247a60b8d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__vector__MR__AABBTreePoints__Point.html">std_vector_MR_AABBTreePoints_Point</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae7c36b0c0a2e11510bdaa45247a60b8d">orderedPoints</a> ()</td></tr>
+<tr class="memitem:ad26c1262fd2eabd0956226e586345bb1" id="r_ad26c1262fd2eabd0956226e586345bb1"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classVector__MR__AABBTreePoints__Point.html">Vector_MR_AABBTreePoints_Point</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad26c1262fd2eabd0956226e586345bb1">orderedPoints</a> ()</td></tr>
 <tr class="memitem:a5ebe2144c20c7667d3112118e744581d" id="r_a5ebe2144c20c7667d3112118e744581d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="index_8d_8mts.html#abedb128c7b02a09945d87d2349274a60">boolean</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a5ebe2144c20c7667d3112118e744581d">empty</a> ()</td></tr>
 <tr class="memitem:a81240b92fe4d3ecbf0436ffe6985dc3d" id="r_a81240b92fe4d3ecbf0436ffe6985dc3d"><td class="memItemLeft" align="right" valign="top">number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a81240b92fe4d3ecbf0436ffe6985dc3d">numLeaves</a> ()</td></tr>
 <tr class="memitem:ac74226a24c4ed22becab894650c52035" id="r_ac74226a24c4ed22becab894650c52035"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classstd__pair__int__int.html">std_pair_int_int</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac74226a24c4ed22becab894650c52035">leafPointRange</a> (number leaf)</td></tr>
@@ -179,7 +179,7 @@ Static Public Attributes</h2></td></tr>
 <tr class="memitem:a371e9fc947fd1c29cabf4eb97ff0530d" id="r_a371e9fc947fd1c29cabf4eb97ff0530d"><td class="memItemLeft" align="right" valign="top">static number&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a371e9fc947fd1c29cabf4eb97ff0530d">MaxDepth</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>bounding volume hierarchy of a point cloud with up to 4 children per node in SIMD layout: every internal node keeps the boxes of its children; the points of leaf l are <a class="el" href="#ae7c36b0c0a2e11510bdaa45247a60b8d">orderedPoints()</a> [MaxNumPointsInLeaf * l, MaxNumPointsInLeaf * ( l + 1 ) ), all leaves are full except the last one Generated from class <span class="tt">MR::AABBTreePoints</span>.</p>
+<div class="textblock"><p>bounding volume hierarchy of a point cloud with up to 4 children per node in SIMD layout: every internal node keeps the boxes of its children; the points of leaf l are <a class="el" href="#ad26c1262fd2eabd0956226e586345bb1">orderedPoints()</a> [MaxNumPointsInLeaf * l, MaxNumPointsInLeaf * ( l + 1 ) ), all leaves are full except the last one Generated from class <span class="tt">MR::AABBTreePoints</span>.</p>
 <p>Instances created here own their C++ objects, see <span class="tt"><a class="el" href="classCppObject.html">CppObject</a></span>. <span class="tt">new X(ffi.RAW, pointer, owned, owner)</span> wraps an existing object. </p>
 </div><a name="doc-constructors" id="doc-constructors"></a><h2 id="header-doc-constructors" class="groupheader">Constructor &amp; Destructor Documentation</h2>
 <a id="a3ce0eb09013c75297c2d42d0ca96c9f5" name="a3ce0eb09013c75297c2d42d0ca96c9f5"></a>
@@ -391,7 +391,7 @@ Static Public Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>returns [first,last) indices of the points of given leaf in <a class="el" href="#ae7c36b0c0a2e11510bdaa45247a60b8d">orderedPoints()</a> Generated from method <span class="tt">MR::AABBTreePoints::leafPointRange</span>.</p>
+<p>returns [first,last) indices of the points of given leaf in <a class="el" href="#ad26c1262fd2eabd0956226e586345bb1">orderedPoints()</a> Generated from method <span class="tt">MR::AABBTreePoints::leafPointRange</span>.</p>
 <p>Calls <span class="tt">MR_AABBTreePoints_leafPointRange()</span>. </p>
 
 </div>
@@ -415,14 +415,14 @@ Static Public Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="ae7c36b0c0a2e11510bdaa45247a60b8d" name="ae7c36b0c0a2e11510bdaa45247a60b8d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae7c36b0c0a2e11510bdaa45247a60b8d">&#9670;&#160;</a></span>orderedPoints()</h2>
+<a id="ad26c1262fd2eabd0956226e586345bb1" name="ad26c1262fd2eabd0956226e586345bb1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad26c1262fd2eabd0956226e586345bb1">&#9670;&#160;</a></span>orderedPoints()</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="classstd__vector__MR__AABBTreePoints__Point.html">std_vector_MR_AABBTreePoints_Point</a> AABBTreePoints::orderedPoints </td>
+          <td class="memname"><a class="el" href="classVector__MR__AABBTreePoints__Point.html">Vector_MR_AABBTreePoints_Point</a> AABBTreePoints::orderedPoints </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td></td>

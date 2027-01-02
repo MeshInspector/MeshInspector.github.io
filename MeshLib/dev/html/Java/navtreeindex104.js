@@ -1,5 +1,8 @@
 var NAVTREEINDEX104 =
 {
+"classmeshlib_1_1OffsetContoursRestoreZParams.html#afb6f88e27b6b874a2c964f8d43de550c":[9,6,1,0,0,761,4],
+"classmeshlib_1_1OffsetMode.html":[9,6,0,0,0,762],
+"classmeshlib_1_1OffsetMode.html":[9,6,1,0,0,762],
 "classmeshlib_1_1OffsetMode.html#a03292eecc193c095ddc19d2929099ba6":[9,6,0,0,0,762,4],
 "classmeshlib_1_1OffsetMode.html#a03292eecc193c095ddc19d2929099ba6":[9,6,1,0,0,762,4],
 "classmeshlib_1_1OffsetMode.html#a52bb209cff1bd40a730fe6c44354e1fa":[9,6,0,0,0,762,1],
@@ -246,8 +249,5 @@ var NAVTREEINDEX104 =
 "classmeshlib_1_1OutAttributesFillingSettings.html#aaf3e47dd3aaaaae1bcfa7d0d3b3ae6bf":[9,6,1,0,0,772,7],
 "classmeshlib_1_1OutAttributesFillingSettings.html#ac98b1e52f26070bba793d9dcb5129652":[9,6,0,0,0,772,8],
 "classmeshlib_1_1OutAttributesFillingSettings.html#ac98b1e52f26070bba793d9dcb5129652":[9,6,1,0,0,772,8],
-"classmeshlib_1_1OutAttributesFillingSettings.html#af3fac3563952e5d9192ec92643a99a1e":[9,6,0,0,0,772,5],
-"classmeshlib_1_1OutAttributesFillingSettings.html#af3fac3563952e5d9192ec92643a99a1e":[9,6,1,0,0,772,5],
-"classmeshlib_1_1OutAttributesFillingSettings.html#af7239b67d069430492e16738cd83f2a1":[9,6,0,0,0,772,6],
-"classmeshlib_1_1OutAttributesFillingSettings.html#af7239b67d069430492e16738cd83f2a1":[9,6,1,0,0,772,6]
+"classmeshlib_1_1OutAttributesFillingSettings.html#af3fac3563952e5d9192ec92643a99a1e":[9,6,0,0,0,772,5]
 };

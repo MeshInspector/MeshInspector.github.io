@@ -1,5 +1,8 @@
 var NAVTREEINDEX37 =
 {
+"classmeshlib_1_1DecimateSettings.html#adf6110287bc7450dd3f172c42a3c557a":[9,6,1,0,0,264,78],
+"classmeshlib_1_1DecimateSettings.html#ae49f29d59a2c086c6b25943cf10e5ba8":[9,6,0,0,0,264,47],
+"classmeshlib_1_1DecimateSettings.html#ae49f29d59a2c086c6b25943cf10e5ba8":[9,6,1,0,0,264,47],
 "classmeshlib_1_1DecimateSettings.html#aea5e08d3280877e732a8c4e7f650883b":[9,6,0,0,0,264,3],
 "classmeshlib_1_1DecimateSettings.html#aea5e08d3280877e732a8c4e7f650883b":[9,6,1,0,0,264,3],
 "classmeshlib_1_1DecimateSettings.html#aec12f815a5b80c76c54c42eb3f277856":[9,6,0,0,0,264,16],
@@ -246,8 +249,5 @@ var NAVTREEINDEX37 =
 "classmeshlib_1_1DetectTunnelSettings.html#a090ec4ec04627d4b0951e0d1712bb9df":[9,6,1,0,0,273,12],
 "classmeshlib_1_1DetectTunnelSettings.html#a12a8c83a784c9c2069c37b4796b7b37a":[9,6,0,0,0,273,10],
 "classmeshlib_1_1DetectTunnelSettings.html#a12a8c83a784c9c2069c37b4796b7b37a":[9,6,1,0,0,273,10],
-"classmeshlib_1_1DetectTunnelSettings.html#a1328f4d31fd9d8c2d14d4dd00f55681b":[9,6,0,0,0,273,16],
-"classmeshlib_1_1DetectTunnelSettings.html#a1328f4d31fd9d8c2d14d4dd00f55681b":[9,6,1,0,0,273,16],
-"classmeshlib_1_1DetectTunnelSettings.html#a156bad74c4ebaee7a4160c8b2295f596":[9,6,0,0,0,273,8],
-"classmeshlib_1_1DetectTunnelSettings.html#a156bad74c4ebaee7a4160c8b2295f596":[9,6,1,0,0,273,8]
+"classmeshlib_1_1DetectTunnelSettings.html#a1328f4d31fd9d8c2d14d4dd00f55681b":[9,6,0,0,0,273,16]
 };

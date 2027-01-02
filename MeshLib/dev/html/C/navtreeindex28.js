@@ -1,5 +1,6 @@
 var NAVTREEINDEX28 =
 {
+"MRColorMapAggregator_8h.html#ae8c73784a1e4d3a36b98dee8a7502d4c":[9,2,2,0,0,0,0,1,58,31],
 "MRColorMapAggregator_8h.html#ae90dcfc39d725acd9878ea08e306242d":[9,2,2,0,0,0,0,1,58,80],
 "MRColorMapAggregator_8h.html#ae9423f2dfc476144344b8280c4adb5a7":[9,2,2,0,0,0,0,1,58,97],
 "MRColorMapAggregator_8h.html#aeb0ccdc23ce360b58d383995da35ed15":[9,2,2,0,0,0,0,1,58,46],
@@ -248,6 +249,5 @@ var NAVTREEINDEX28 =
 "MRConeObject_8h.html#a5a391c3257046320bc94b2ed94a951b1":[9,2,2,0,0,0,0,1,62,56],
 "MRConeObject_8h.html#a5b764d32636a83876854fd3b4e39e044":[9,2,2,0,0,0,0,1,62,178],
 "MRConeObject_8h.html#a5cebcfebf1e469054e28c306374e5705":[9,2,2,0,0,0,0,1,62,170],
-"MRConeObject_8h.html#a5ed30886524d3818cd92c1d531f84b06":[9,2,2,0,0,0,0,1,62,61],
-"MRConeObject_8h.html#a5f540a2248497fb8351a6b32422a32ac":[9,2,2,0,0,0,0,1,62,137]
+"MRConeObject_8h.html#a5ed30886524d3818cd92c1d531f84b06":[9,2,2,0,0,0,0,1,62,61]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX41 =
 {
+"classInSphereTester__float.html":[9,4,1,0,457],
+"classInSphereTester__float.html#a19740e00df7871ff55c0d83c581cbdba":[9,4,1,0,457,4],
+"classInSphereTester__float.html#a2371b0c89220513b69a29b5aa7c2031b":[9,4,1,0,457,0],
+"classInSphereTester__float.html#a7ee48b8f8c1baa8bdc8b8d8f0f5407c1":[9,4,1,0,457,2],
+"classInSphereTester__float.html#a8227a9e7cd5f02066cdacd4713cb3cca":[9,4,1,0,457,1],
 "classInSphereTester__float.html#abb30e6355760b1c7e2ea8b1b6bc39af1":[9,4,1,0,457,3],
 "classInSphereTester__float.html#ac6458623257258cd1466fa92d05b37a5":[9,4,1,0,457,5],
 "classInSphereTester__int.html":[9,4,1,0,458],
@@ -244,10 +249,5 @@ var NAVTREEINDEX41 =
 "classLine3Mesh__float.html#a6e31aa135d931d73fe0165734c70975c":[9,4,1,0,495,0],
 "classLine3Mesh__float.html#a744e16d86fae449d6a6976bcdaecd5eb":[9,4,1,0,495,7],
 "classLine3Mesh__float.html#a8813dbe28f40606d1d78682eb0d211c1":[9,4,1,0,495,1],
-"classLine3Mesh__float.html#ab7faec6bbe8450eab76d3aa30ef8887d":[9,4,1,0,495,6],
-"classLine3Mesh__float.html#ae4a4b4d0a9f83abde42c86fae13fb1dc":[9,4,1,0,495,3],
-"classLine3Mesh__float.html#aeca2f4abbf087f6bb2aababe5d800442":[9,4,1,0,495,2],
-"classLine3d.html":[9,4,1,0,492],
-"classLine3d.html#a05c344d74d84caf62fe0d45ca7f34f6c":[9,4,1,0,492,1],
-"classLine3d.html#a1f58df1531898eb24023422a0ebd4b46":[9,4,1,0,492,10]
+"classLine3Mesh__float.html#ab7faec6bbe8450eab76d3aa30ef8887d":[9,4,1,0,495,6]
 };

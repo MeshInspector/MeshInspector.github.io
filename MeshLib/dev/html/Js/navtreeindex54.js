@@ -1,5 +1,10 @@
 var NAVTREEINDEX54 =
 {
+"classObjKindTraits__MR__FeaturesObjectKind__Plane.html#a369d5fefac7792c137a20a19de858d0f":[9,4,1,0,660,0],
+"classObjKindTraits__MR__FeaturesObjectKind__Plane.html#a58c6b719d7575f00ae89ad15b578306e":[9,4,1,0,660,1],
+"classObjKindTraits__MR__FeaturesObjectKind__Plane.html#a67d86e15206ad0336e0184ed661b92c2":[9,4,1,0,660,2],
+"classObjKindTraits__MR__FeaturesObjectKind__Point.html":[9,4,1,0,661],
+"classObjKindTraits__MR__FeaturesObjectKind__Point.html#a5018f7bd743bb43a202f70634a7c6e67":[9,4,1,0,661,2],
 "classObjKindTraits__MR__FeaturesObjectKind__Point.html#a6198c4f184de52cd5095eaa1470d49d2":[9,4,1,0,661,1],
 "classObjKindTraits__MR__FeaturesObjectKind__Point.html#abc3bd4f601ec98f367dd3b71a883064f":[9,4,1,0,661,0],
 "classObjKindTraits__MR__FeaturesObjectKind__Sphere.html":[9,4,1,0,662],
@@ -244,10 +249,5 @@ var NAVTREEINDEX54 =
 "classObjectDistanceMap.html#a4fa76d4796dc6467fd53fc4df64b8e7a":[9,4,1,0,639,68],
 "classObjectDistanceMap.html#a4fb9912e820a3c477d3d990e2aa279c2":[9,4,1,0,639,155],
 "classObjectDistanceMap.html#a50acc57068efbc20f986fa5b96cc5216":[9,4,1,0,639,194],
-"classObjectDistanceMap.html#a51b5c9d7411afbfa010ca67daa465360":[9,4,1,0,639,140],
-"classObjectDistanceMap.html#a534cb554a581a3822dfcc3d21eb1238f":[9,4,1,0,639,106],
-"classObjectDistanceMap.html#a5419ce3c90cf1e02826454ab24b055d8":[9,4,1,0,639,34],
-"classObjectDistanceMap.html#a55119be2b92d0ea08ccc58a21858709e":[9,4,1,0,639,43],
-"classObjectDistanceMap.html#a56ad894bc530de9be75388b3d25e2f9f":[9,4,1,0,639,154],
-"classObjectDistanceMap.html#a5825bb73dc3960a2a3c47141a139e418":[9,4,1,0,639,142]
+"classObjectDistanceMap.html#a51b5c9d7411afbfa010ca67daa465360":[9,4,1,0,639,140]
 };

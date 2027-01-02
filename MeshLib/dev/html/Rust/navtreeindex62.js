@@ -1,5 +1,9 @@
 var NAVTREEINDEX62 =
 {
+"structmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#aefefd324cc740ddd2687b119e02a7ae0":[9,5,0,0,0,448,2],
+"structmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#aefefd324cc740ddd2687b119e02a7ae0":[9,5,1,0,0,435,2],
+"structmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#af975b624de9409994adcc3bb889f24b8":[9,5,0,0,0,448,8],
+"structmeshlib_1_1FitBSplineSurfaceToMeshSettings.html#af975b624de9409994adcc3bb889f24b8":[9,5,1,0,0,435,8],
 "structmeshlib_1_1FitSmoothSurfacesSettings.html":[9,5,0,0,0,449],
 "structmeshlib_1_1FitSmoothSurfacesSettings.html":[9,5,1,0,0,436],
 "structmeshlib_1_1FitSmoothSurfacesSettings.html#a07395137e01623bab27e566b43d2d6a6":[9,5,0,0,0,449,9],
@@ -245,9 +249,5 @@ var NAVTREEINDEX62 =
 "structmeshlib_1_1FlowOrigin.html#a75e7cfa0e43cbe7785e4b86cc7de87cf":[9,5,0,0,0,459,5],
 "structmeshlib_1_1FlowOrigin.html#a75e7cfa0e43cbe7785e4b86cc7de87cf":[9,5,1,0,0,446,5],
 "structmeshlib_1_1FlowOrigin.html#af3c08821cd046a5a88c0beb37f155b86":[9,5,0,0,0,459,6],
-"structmeshlib_1_1FlowOrigin.html#af3c08821cd046a5a88c0beb37f155b86":[9,5,1,0,0,446,6],
-"structmeshlib_1_1FlowOrigin.html#af89dd73aba9fabceae43e461f52371e4":[9,5,0,0,0,459,0],
-"structmeshlib_1_1FlowOrigin.html#af89dd73aba9fabceae43e461f52371e4":[9,5,1,0,0,446,0],
-"structmeshlib_1_1FreeFormBestFit.html":[9,5,0,0,0,460],
-"structmeshlib_1_1FreeFormBestFit.html":[9,5,1,0,0,447]
+"structmeshlib_1_1FlowOrigin.html#af3c08821cd046a5a88c0beb37f155b86":[9,5,1,0,0,446,6]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX33 =
 {
+"classEmbeddedStructureParameters.html#abc5e2f490aecaa476d712f9296fd656b":[9,4,1,0,272,10],
+"classEmbeddedStructureParameters.html#af61309ceae57bca38b55b00fc739e7f9":[9,4,1,0,272,3],
+"classEndMillCutter.html":[9,4,1,0,273],
+"classEndMillCutter.html#a087222bee0981eac3de297159d191651":[9,4,1,0,273,6],
+"classEndMillCutter.html#a182b09bee14e86446c5977c87ca37f02":[9,4,1,0,273,4],
 "classEndMillCutter.html#a22040ce1984ad494dec889b0c4b1d5f8":[9,4,1,0,273,3],
 "classEndMillCutter.html#a6e623866efa0da2644e3aea7597ec66f":[9,4,1,0,273,2],
 "classEndMillCutter.html#a8394df1b51953e0bc43dfa13f0365a4b":[9,4,1,0,273,0],
@@ -244,10 +249,5 @@ var NAVTREEINDEX33 =
 "classFaceDistancesSettings.html":[9,4,1,0,366],
 "classFaceDistancesSettings.html#a056ce0d000a4515168befb406ad0bff8":[9,4,1,0,366,4],
 "classFaceDistancesSettings.html#a0b21dcc508f97d7166f25355bb5164a3":[9,4,1,0,366,3],
-"classFaceDistancesSettings.html#a21cd56cc855f5c00d21c287cedd34f56":[9,4,1,0,366,2],
-"classFaceDistancesSettings.html#a2bc55641952ade1608d8d4fbb1206df5":[9,4,1,0,366,5],
-"classFaceDistancesSettings.html#a6befc459ef523747938c414d1126f531":[9,4,1,0,366,1],
-"classFaceDistancesSettings.html#ad04f504fb68961fc358ebc7183e6cf9e":[9,4,1,0,366,0],
-"classFaceDistancesSettings.html#af8942e416c35afa78cc27a3ec3ff7448":[9,4,1,0,366,6],
-"classFaceFace.html":[9,4,1,0,367]
+"classFaceDistancesSettings.html#a21cd56cc855f5c00d21c287cedd34f56":[9,4,1,0,366,2]
 };

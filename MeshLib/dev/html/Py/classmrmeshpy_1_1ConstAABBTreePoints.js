@@ -9,6 +9,6 @@ var classmrmeshpy_1_1ConstAABBTreePoints =
     [ "heapBytes", "classmrmeshpy_1_1ConstAABBTreePoints.html#a1d81a55b6b1e2233620bd58558000e9a", null ],
     [ "leafPointRange", "classmrmeshpy_1_1ConstAABBTreePoints.html#af542b403997f3d9135ca03258519e48e", null ],
     [ "numLeaves", "classmrmeshpy_1_1ConstAABBTreePoints.html#ab4cc8c54c927f8bba8d345712b601442", null ],
-    [ "orderedPoints", "classmrmeshpy_1_1ConstAABBTreePoints.html#a3355354c40d460337d36dba07c77d00e", null ],
+    [ "orderedPoints", "classmrmeshpy_1_1ConstAABBTreePoints.html#a8f029116cb44d6c566d4b4bd00c9e6f3", null ],
     [ "rootRef", "classmrmeshpy_1_1ConstAABBTreePoints.html#adaad90591c0b66b4195f09164f424712", null ]
 ];

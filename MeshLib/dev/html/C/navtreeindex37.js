@@ -1,5 +1,6 @@
 var NAVTREEINDEX37 =
 {
+"MREdgePathsBuilder_8h.html#a55b3175e29f41e18d76c99c788a1a0c8":[9,2,2,0,0,0,0,1,91,57],
 "MREdgePathsBuilder_8h.html#a55b7ef1173812d1ccd6991186ce110f6":[9,2,2,0,0,0,0,1,91,107],
 "MREdgePathsBuilder_8h.html#a58132978528fb4031b5cac0a9a92ae3f":[9,2,2,0,0,0,0,1,91,101],
 "MREdgePathsBuilder_8h.html#a582a4f2280c9788ad5725532cbf30fc3":[9,2,2,0,0,0,0,1,91,55],
@@ -248,6 +249,5 @@ var NAVTREEINDEX37 =
 "MREdgePoint_8h.html#a960e63f7231bb165cd96dee7143beac2":[9,2,2,0,0,0,0,1,92,19],
 "MREdgePoint_8h.html#a966639d273ded1d7c95931c342b320aa":[9,2,2,0,0,0,0,1,92,114],
 "MREdgePoint_8h.html#a96d9e5b3569e8497a3e44875336e6fd7":[9,2,2,0,0,0,0,1,92,45],
-"MREdgePoint_8h.html#a99eeab5b746f00589fa4203f081caf3b":[9,2,2,0,0,0,0,1,92,102],
-"MREdgePoint_8h.html#a9f74e214d755a4fdcb5b549ddb28ca06":[9,2,2,0,0,0,0,1,92,71]
+"MREdgePoint_8h.html#a99eeab5b746f00589fa4203f081caf3b":[9,2,2,0,0,0,0,1,92,102]
 };

@@ -1,5 +1,8 @@
 var NAVTREEINDEX61 =
 {
+"classmeshlib_1_1ImproveSamplingSettings.html#afdbc0dc75af1cdf3649cee9e51fc31a1":[9,6,1,0,0,520,3],
+"classmeshlib_1_1InSphere.html":[9,6,0,0,0,523],
+"classmeshlib_1_1InSphere.html":[9,6,1,0,0,523],
 "classmeshlib_1_1InSphere.html#a30fe8a8bf17decc2863d927e4c8f29a3":[9,6,0,0,0,523,4],
 "classmeshlib_1_1InSphere.html#a30fe8a8bf17decc2863d927e4c8f29a3":[9,6,1,0,0,523,4],
 "classmeshlib_1_1InSphere.html#a3dcf003886fffbf103d40a070c75da09":[9,6,0,0,0,523,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX61 =
 "classmeshlib_1_1IntersectionPrecomputes2__double.html#a68fb34d951698febff62fe53f82a26d0":[9,6,1,0,0,532,4],
 "classmeshlib_1_1IntersectionPrecomputes2__double.html#aae0276d8bad2116c234ced5be1058256":[9,6,0,0,0,532,2],
 "classmeshlib_1_1IntersectionPrecomputes2__double.html#aae0276d8bad2116c234ced5be1058256":[9,6,1,0,0,532,2],
-"classmeshlib_1_1IntersectionPrecomputes2__double.html#ac11de110006634807f911f7112029c34":[9,6,0,0,0,532,10],
-"classmeshlib_1_1IntersectionPrecomputes2__double.html#ac11de110006634807f911f7112029c34":[9,6,1,0,0,532,10],
-"classmeshlib_1_1IntersectionPrecomputes2__double.html#ac19d516eca6e584246025eddb80fcc5d":[9,6,0,0,0,532,12],
-"classmeshlib_1_1IntersectionPrecomputes2__double.html#ac19d516eca6e584246025eddb80fcc5d":[9,6,1,0,0,532,12]
+"classmeshlib_1_1IntersectionPrecomputes2__double.html#ac11de110006634807f911f7112029c34":[9,6,0,0,0,532,10]
 };

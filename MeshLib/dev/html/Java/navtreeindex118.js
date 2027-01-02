@@ -1,5 +1,8 @@
 var NAVTREEINDEX118 =
 {
+"classmeshlib_1_1Polynomial__float__0.html#aa69fb5339d49ca2bf8b9edcb180ab730":[9,6,1,0,0,856,2],
+"classmeshlib_1_1Polynomial__float__1.html":[9,6,0,0,0,857],
+"classmeshlib_1_1Polynomial__float__1.html":[9,6,1,0,0,857],
 "classmeshlib_1_1Polynomial__float__1.html#a0f23eefeca260488a09107424f8237c3":[9,6,0,0,0,857,2],
 "classmeshlib_1_1Polynomial__float__1.html#a0f23eefeca260488a09107424f8237c3":[9,6,1,0,0,857,2],
 "classmeshlib_1_1Polynomial__float__1.html#a1261e819e8c968773871a36ad384cab2":[9,6,0,0,0,857,0],
@@ -246,8 +249,5 @@ var NAVTREEINDEX118 =
 "classmeshlib_1_1PreciseVertCoords.html#a38da94a5102cc05f542e3e1f85c513ec":[9,6,1,0,0,872,1],
 "classmeshlib_1_1PreciseVertCoords.html#a3e719cf2445d8a36e8c9ea07044ba9c8":[9,6,0,0,0,872,6],
 "classmeshlib_1_1PreciseVertCoords.html#a3e719cf2445d8a36e8c9ea07044ba9c8":[9,6,1,0,0,872,6],
-"classmeshlib_1_1PreciseVertCoords.html#a410ef711eb40b242d8dae59035ddee1a":[9,6,0,0,0,872,2],
-"classmeshlib_1_1PreciseVertCoords.html#a410ef711eb40b242d8dae59035ddee1a":[9,6,1,0,0,872,2],
-"classmeshlib_1_1PreciseVertCoords.html#a97385d139e526d6fce4cd54e66dcac47":[9,6,0,0,0,872,0],
-"classmeshlib_1_1PreciseVertCoords.html#a97385d139e526d6fce4cd54e66dcac47":[9,6,1,0,0,872,0]
+"classmeshlib_1_1PreciseVertCoords.html#a410ef711eb40b242d8dae59035ddee1a":[9,6,0,0,0,872,2]
 };

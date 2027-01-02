@@ -227,16 +227,16 @@ var NAVTREEINDEX =
 "namespaceMR_1_1ImGuiMeasurementIndicators.html#a71248914dc84117569c4980bc4906a4a",
 "namespaceMR_1_1SpaceMouse.html#a3c810ff3ab34add56c02318fc27e9191a0d2387373cd1f88af245ff8a45265edc",
 "namespacemembers_func_a.html",
-"structMR_1_1BooleanResultMapper.html#a00bac3eecd35b44f05f28f7cb1f3c0d9",
-"structMR_1_1Dirty.html#a4b00ee48141fd2ae03df7ace8df5ac78",
-"structMR_1_1IPointPairs.html",
-"structMR_1_1ImGuiMeasurementIndicators_1_1TextParams.html#af838c4e58173e3c9d3464ff2aa9941f6",
-"structMR_1_1Mcp_1_1Schema_1_1Number.html#a45136972f310c0f3d455ad7a147b44c0",
-"structMR_1_1MeshSave_1_1MeshSaver.html#a42c3b3942648bbdf04a63ea09d084621",
-"structMR_1_1PointsProjectionResult.html#abddad1179450e39ff25d8aa08cfd0aac",
-"structMR_1_1RibbonMenu_1_1DialogItemPtr.html",
-"structMR_1_1TriangulationHelpers_1_1Settings.html#a97127b609f58b4ac11085781558f55f6",
-"structMR_1_1VectorTraits_3_01Vector4_3_01T_01_4_01_4.html"
+"structMR_1_1BooleanResult.html#ac98caba27fe5a9fdbaa3e4aafff41f2a",
+"structMR_1_1Dirty.html#a193091023ad909fc52546edecd127232",
+"structMR_1_1IOFilter.html#a8806427d8212780dc5b20506b24b1223",
+"structMR_1_1ImGuiMeasurementIndicators_1_1TextParams.html#a970d4a8634d4cca0de8e512e0ba92fb4",
+"structMR_1_1Mcp_1_1Schema_1_1Bool.html#a61f76b4db5d73139516c6d838a4c7ec7",
+"structMR_1_1MeshSave_1_1CtmSaveOptions.html",
+"structMR_1_1PointsLoad_1_1PointsLoader.html#a799a24a6bd721d10d31a02b8b1e918f7",
+"structMR_1_1RibbonConfig.html",
+"structMR_1_1TriangulationHelpers_1_1Settings.html#a6f5bf92c6fb3063c2d70ea917ba4a458",
+"structMR_1_1VectorTraits_3_01ImVec4_01_4.html"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronization';

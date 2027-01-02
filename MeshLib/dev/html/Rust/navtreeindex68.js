@@ -1,5 +1,9 @@
 var NAVTREEINDEX68 =
 {
+"structmeshlib_1_1IComputeToolDistanceIsoPart.html#a87d896eacd7835209d84b19b444adcec":[9,5,0,0,0,496,2],
+"structmeshlib_1_1IComputeToolDistanceIsoPart.html#a87d896eacd7835209d84b19b444adcec":[9,5,1,0,0,483,2],
+"structmeshlib_1_1IComputeToolDistanceIsoPart.html#aa7ee4a43805b09d31ae8f0d64541308c":[9,5,0,0,0,496,0],
+"structmeshlib_1_1IComputeToolDistanceIsoPart.html#aa7ee4a43805b09d31ae8f0d64541308c":[9,5,1,0,0,483,0],
 "structmeshlib_1_1IComputeToolDistanceIsoPart.html#af819fd179146646406890796ce851427":[9,5,0,0,0,496,3],
 "structmeshlib_1_1IComputeToolDistanceIsoPart.html#af819fd179146646406890796ce851427":[9,5,1,0,0,483,3],
 "structmeshlib_1_1IFastWindingNumber.html":[9,5,0,0,0,507],
@@ -245,9 +249,5 @@ var NAVTREEINDEX68 =
 "structmeshlib_1_1ImproveSamplingSettings.html#af108624007e0e1d6a7684fe5c8f5d777":[9,5,0,0,0,513,7],
 "structmeshlib_1_1ImproveSamplingSettings.html#af108624007e0e1d6a7684fe5c8f5d777":[9,5,1,0,0,500,7],
 "structmeshlib_1_1ImproveSamplingSettings.html#afc67a73fb84cbc4d3103c57e402302c0":[9,5,0,0,0,513,14],
-"structmeshlib_1_1ImproveSamplingSettings.html#afc67a73fb84cbc4d3103c57e402302c0":[9,5,1,0,0,500,14],
-"structmeshlib_1_1InSphere.html":[9,5,0,0,0,516],
-"structmeshlib_1_1InSphere.html":[9,5,1,0,0,503],
-"structmeshlib_1_1InSphere.html#a0f6649e47eabd288a7c82efef7c6f775":[9,5,0,0,0,516,2],
-"structmeshlib_1_1InSphere.html#a0f6649e47eabd288a7c82efef7c6f775":[9,5,1,0,0,503,2]
+"structmeshlib_1_1ImproveSamplingSettings.html#afc67a73fb84cbc4d3103c57e402302c0":[9,5,1,0,0,500,14]
 };

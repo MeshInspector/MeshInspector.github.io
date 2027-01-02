@@ -1,5 +1,8 @@
 var NAVTREEINDEX60 =
 {
+"classmeshlib_1_1IFastWindingNumberByIsoParts.html#acc3d5985a1e132f741de8a98251ac6e8":[9,6,1,0,0,515,4],
+"classmeshlib_1_1IFastWindingNumberByParts.html":[9,6,0,0,0,516],
+"classmeshlib_1_1IFastWindingNumberByParts.html":[9,6,1,0,0,516],
 "classmeshlib_1_1IFastWindingNumberByParts.html#ab68b70be1b23df56b75629340ffcf694":[9,6,0,0,0,516,1],
 "classmeshlib_1_1IFastWindingNumberByParts.html#ab68b70be1b23df56b75629340ffcf694":[9,6,1,0,0,516,1],
 "classmeshlib_1_1IFastWindingNumberByParts.html#aefadb82c294b47791436de4a985770c7":[9,6,0,0,0,516,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX60 =
 "classmeshlib_1_1ImproveSamplingSettings.html#acde794e45dcd1589a4c32afb38988793":[9,6,1,0,0,520,1],
 "classmeshlib_1_1ImproveSamplingSettings.html#ad620dcd5c0cb424cebb75c14e49f2053":[9,6,0,0,0,520,16],
 "classmeshlib_1_1ImproveSamplingSettings.html#ad620dcd5c0cb424cebb75c14e49f2053":[9,6,1,0,0,520,16],
-"classmeshlib_1_1ImproveSamplingSettings.html#afdbc0dc75af1cdf3649cee9e51fc31a1":[9,6,0,0,0,520,3],
-"classmeshlib_1_1ImproveSamplingSettings.html#afdbc0dc75af1cdf3649cee9e51fc31a1":[9,6,1,0,0,520,3],
-"classmeshlib_1_1InSphere.html":[9,6,0,0,0,523],
-"classmeshlib_1_1InSphere.html":[9,6,1,0,0,523]
+"classmeshlib_1_1ImproveSamplingSettings.html#afdbc0dc75af1cdf3649cee9e51fc31a1":[9,6,0,0,0,520,3]
 };

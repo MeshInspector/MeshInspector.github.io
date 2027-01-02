@@ -1,5 +1,6 @@
 var NAVTREEINDEX54 =
 {
+"MRLocalTriangulations_8h.html#a10d9c9af270741656089d53abc140cef":[9,2,2,0,0,0,0,1,162,22],
 "MRLocalTriangulations_8h.html#a126fce78215b931a6efaa5b03a463d3e":[9,2,2,0,0,0,0,1,162,57],
 "MRLocalTriangulations_8h.html#a15204a33e2843156ff3b61b4f4853532":[9,2,2,0,0,0,0,1,162,42],
 "MRLocalTriangulations_8h.html#a1619147846a77731352f07789f9ef020":[9,2,2,0,0,0,0,1,162,52],
@@ -248,6 +249,5 @@ var NAVTREEINDEX54 =
 "MRMapOrHashMap_8h.html#af36f0aacdb55bddf2f40f2f056096db6":[9,2,2,0,0,0,0,1,167,2],
 "MRMapOrHashMap_8h.html#af92fa6d62f06d7ecc4a077718a08743d":[9,2,2,0,0,0,0,1,167,54],
 "MRMapOrHashMap_8h.html#afc398d40444cfaf1facaa2b38af2c3a7":[9,2,2,0,0,0,0,1,167,43],
-"MRMapOrHashMap_8h_source.html":[9,2,2,0,0,0,0,1,167],
-"MRMarchingCubes_8h.html":[9,2,2,0,0,0,0,4,11]
+"MRMapOrHashMap_8h_source.html":[9,2,2,0,0,0,0,1,167]
 };

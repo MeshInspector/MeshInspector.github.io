@@ -1,5 +1,10 @@
 var NAVTREEINDEX72 =
 {
+"classSharpOffsetParameters.html#ad0840d10926429d8f1746896be87d6f5":[9,4,1,0,812,14],
+"classSharpOffsetParameters.html#ad4d5a7873e70ed3c42d7efcc23b945ab":[9,4,1,0,812,20],
+"classSharpOffsetParameters.html#ae3ed7acd6ffdba01d7bb78b485fa76d8":[9,4,1,0,812,6],
+"classSharpOffsetParameters.html#ae45a0f846bd5701dbf14214ccb4602b5":[9,4,1,0,812,8],
+"classSharpOffsetParameters.html#afa468c45bdd8822a2ad89865122c7924":[9,4,1,0,812,4],
 "classSharpOffsetParameters.html#aff57586532e78ba3c7cf3e2b8fd33b87":[9,4,1,0,812,7],
 "classSharpenMarchingCubesMeshSettings.html":[9,4,1,0,811],
 "classSharpenMarchingCubesMeshSettings.html#a062c634d4476b35594a003c573406d4c":[9,4,1,0,811,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX72 =
 "classSphere2f.html":[9,4,1,0,834],
 "classSphere2f.html#a23c54cdce9b3a5a2031c575c1216726b":[9,4,1,0,834,7],
 "classSphere2f.html#a3071c2e9a5b87fd4bb9a6e42b37a6724":[9,4,1,0,834,3],
-"classSphere2f.html#a53d88ba78dc77464fc64ca4c99042a74":[9,4,1,0,834,4],
-"classSphere2f.html#a674bd436f93d3cb657cd2f5ac3c3092c":[9,4,1,0,834,8],
-"classSphere2f.html#a6d4a0fcbf034e420e7f6fccb40c60eca":[9,4,1,0,834,5],
-"classSphere2f.html#a73119ecb0ed1be52b237a9b7ecc03b11":[9,4,1,0,834,0],
-"classSphere2f.html#a7ddb434cfa7ad2bb43e5078f21dbb3ee":[9,4,1,0,834,1],
-"classSphere2f.html#a9444145d72f3b2310736418697983601":[9,4,1,0,834,6]
+"classSphere2f.html#a53d88ba78dc77464fc64ca4c99042a74":[9,4,1,0,834,4]
 };

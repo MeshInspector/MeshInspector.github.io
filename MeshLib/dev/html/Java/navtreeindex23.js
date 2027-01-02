@@ -1,5 +1,8 @@
 var NAVTREEINDEX23 =
 {
+"classmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ac4fe18f007b42e78703c4d91b3168983":[9,6,1,0,0,147,8],
+"classmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ac8d9e91059cc1976e0a6d3afb8c3bb12":[9,6,0,0,0,147,5],
+"classmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ac8d9e91059cc1976e0a6d3afb8c3bb12":[9,6,1,0,0,147,5],
 "classmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ad92a372926110e3deb4b82dc9d28b4a3":[9,6,0,0,0,147,6],
 "classmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#ad92a372926110e3deb4b82dc9d28b4a3":[9,6,1,0,0,147,6],
 "classmeshlib_1_1Buffer__MR__UndirectedEdgeId.html":[9,6,0,0,0,148],
@@ -246,8 +249,5 @@ var NAVTREEINDEX23 =
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#a5343c3981f74bb347cd6629396e72643":[9,6,1,0,0,206,3],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#af013032800b7e96cb3e62c0e223a8205":[9,6,0,0,0,206,1],
 "classmeshlib_1_1CNCMachineSettings__RotationAxisName.html#af013032800b7e96cb3e62c0e223a8205":[9,6,1,0,0,206,1],
-"classmeshlib_1_1CameraPointsTriangulationSettings.html":[9,6,0,0,0,154],
-"classmeshlib_1_1CameraPointsTriangulationSettings.html":[9,6,1,0,0,154],
-"classmeshlib_1_1CameraPointsTriangulationSettings.html#a0c33eb90beb7130f0f913f896c8bafbc":[9,6,0,0,0,154,2],
-"classmeshlib_1_1CameraPointsTriangulationSettings.html#a0c33eb90beb7130f0f913f896c8bafbc":[9,6,1,0,0,154,2]
+"classmeshlib_1_1CameraPointsTriangulationSettings.html":[9,6,0,0,0,154]
 };

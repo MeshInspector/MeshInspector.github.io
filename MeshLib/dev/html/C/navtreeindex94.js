@@ -1,5 +1,6 @@
 var NAVTREEINDEX94 =
 {
+"MRPointsToDistanceVolume_8h.html#a91fa264c6a33a72770f53651af2b3737":[9,2,2,0,0,0,0,4,18,117],
 "MRPointsToDistanceVolume_8h.html#a925c20e01e5ed50f4fed02f6d8c84ba9":[9,2,2,0,0,0,0,4,18,48],
 "MRPointsToDistanceVolume_8h.html#a962d76048a21c2179026df22435d12df":[9,2,2,0,0,0,0,4,18,20],
 "MRPointsToDistanceVolume_8h.html#a967540bfe32121d21979ead68da0a04f":[9,2,2,0,0,0,0,4,18,96],
@@ -248,6 +249,5 @@ var NAVTREEINDEX94 =
 "MRPolylineDecimate_8h.html#a24f4f0fc535b8877d044dd0a3f0a95af":[9,2,2,0,0,0,0,1,298,72],
 "MRPolylineDecimate_8h.html#a25dde4488561984da39e296deb944307":[9,2,2,0,0,0,0,1,298,0],
 "MRPolylineDecimate_8h.html#a2b4c2c028d357d83a729aa18baf5426c":[9,2,2,0,0,0,0,1,298,67],
-"MRPolylineDecimate_8h.html#a2c04c2a721dc366dc31da32141a3e301":[9,2,2,0,0,0,0,1,298,87],
-"MRPolylineDecimate_8h.html#a301913036b2d28baa379674528546b56":[9,2,2,0,0,0,0,1,298,102]
+"MRPolylineDecimate_8h.html#a2c04c2a721dc366dc31da32141a3e301":[9,2,2,0,0,0,0,1,298,87]
 };

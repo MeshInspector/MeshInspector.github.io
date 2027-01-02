@@ -1,5 +1,10 @@
 var NAVTREEINDEX28 =
 {
+"classCutMeshParameters.html#a2be4f433db4c1fa68b139aa43b29f257":[9,4,1,0,216,8],
+"classCutMeshParameters.html#a587b7f24fcad6661facbbc429746e2f7":[9,4,1,0,216,0],
+"classCutMeshParameters.html#a725f55b5914c5f0b7c40f5337a8c47ae":[9,4,1,0,216,1],
+"classCutMeshParameters.html#a7a6b45f94b966796f1f8e04136db0b4d":[9,4,1,0,216,2],
+"classCutMeshParameters.html#aa18544fd4c6ba59a69cf7b6675e15e88":[9,4,1,0,216,5],
 "classCutMeshParameters.html#ae4fca1b794fa32429935495d8dbf5bf7":[9,4,1,0,216,3],
 "classCutMeshParameters.html#ae6e6c01a94a963ebdb1d74ad93c2158b":[9,4,1,0,216,4],
 "classCutMeshResult.html":[9,4,1,0,217],
@@ -244,10 +249,5 @@ var NAVTREEINDEX28 =
 "classDecimateSettings.html#a54e4bbcfc1060f4400079f23ab29df07":[9,4,1,0,225,5],
 "classDecimateSettings.html#a64e16468367498643496bc6c212061bc":[9,4,1,0,225,21],
 "classDecimateSettings.html#a6decdf0d7367792dc444353119dbfdf3":[9,4,1,0,225,31],
-"classDecimateSettings.html#a710aea634ed1f2bd7d8a9d22a152685c":[9,4,1,0,225,22],
-"classDecimateSettings.html#a7bee45653c7bd61d25f6394d36528e5e":[9,4,1,0,225,1],
-"classDecimateSettings.html#a85a78f36dc514a744463a4fdfa1d51ad":[9,4,1,0,225,6],
-"classDecimateSettings.html#a86599ac7d7ab2dddd562ef059e296d5f":[9,4,1,0,225,18],
-"classDecimateSettings.html#a893c8a02aca883fdc3c1b27d3745866c":[9,4,1,0,225,40],
-"classDecimateSettings.html#a8de6ec658c0e9853b4d53e281a52a16b":[9,4,1,0,225,17]
+"classDecimateSettings.html#a710aea634ed1f2bd7d8a9d22a152685c":[9,4,1,0,225,22]
 };

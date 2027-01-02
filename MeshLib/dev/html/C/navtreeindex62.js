@@ -1,5 +1,6 @@
 var NAVTREEINDEX62 =
 {
+"MRMeshDecimate_8h.html#a93c51ccd4bddd3267207caece4a64d59":[9,2,2,0,0,0,0,1,184,149],
 "MRMeshDecimate_8h.html#a93fe97548687438e09aa287ec24a642d":[9,2,2,0,0,0,0,1,184,143],
 "MRMeshDecimate_8h.html#a96cebc61e53df2421586304a86a2947d":[9,2,2,0,0,0,0,1,184,189],
 "MRMeshDecimate_8h.html#a983ab3599e0a272369faf8f70c973a17":[9,2,2,0,0,0,0,1,184,41],
@@ -248,6 +249,5 @@ var NAVTREEINDEX62 =
 "MRMeshDivideWithPlane_8h.html#a624548a723ffd2458401b4fca1f9ffbd":[9,2,2,0,0,0,0,1,190,24],
 "MRMeshDivideWithPlane_8h.html#a6e6242d664829a5019ec598039c5093c":[9,2,2,0,0,0,0,1,190,17],
 "MRMeshDivideWithPlane_8h.html#a70d5be38c3a4267720b7d05eda2eeec6":[9,2,2,0,0,0,0,1,190,5],
-"MRMeshDivideWithPlane_8h.html#a7750ede9ab8d13a4c65323423a14fcea":[9,2,2,0,0,0,0,1,190,4],
-"MRMeshDivideWithPlane_8h.html#a79b840a144254d7e627477ae96c3210f":[9,2,2,0,0,0,0,1,190,3]
+"MRMeshDivideWithPlane_8h.html#a7750ede9ab8d13a4c65323423a14fcea":[9,2,2,0,0,0,0,1,190,4]
 };

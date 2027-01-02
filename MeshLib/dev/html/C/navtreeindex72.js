@@ -1,5 +1,6 @@
 var NAVTREEINDEX72 =
 {
+"MRMoveMeshToVoxelMaxDeriv_8h.html#a48cd10ed9fd67ae55ae706d5c7d0a70f":[9,2,2,0,0,0,0,4,13,2],
 "MRMoveMeshToVoxelMaxDeriv_8h.html#a49d1be899adb4d2c41478fdcbb3450da":[9,2,2,0,0,0,0,4,13,120],
 "MRMoveMeshToVoxelMaxDeriv_8h.html#a4bbc5eba0eba49954fb97f57cce5cafb":[9,2,2,0,0,0,0,4,13,65],
 "MRMoveMeshToVoxelMaxDeriv_8h.html#a4c34f6455a2be6bc9830b910b3fa0542":[9,2,2,0,0,0,0,4,13,127],
@@ -248,6 +249,5 @@ var NAVTREEINDEX72 =
 "MRMultiwayICP_8h.html#a23cc1ef91e345b2ec5124bf352034249":[9,2,2,0,0,0,0,1,229,24],
 "MRMultiwayICP_8h.html#a26e4aafadaaee2b1209ff6f0f6d7133f":[9,2,2,0,0,0,0,1,229,17],
 "MRMultiwayICP_8h.html#a27e6670d1f1605e610f5b168c8a23a37":[9,2,2,0,0,0,0,1,229,84],
-"MRMultiwayICP_8h.html#a2a4dee912eea50920f856bf8e8d08184":[9,2,2,0,0,0,0,1,229,103],
-"MRMultiwayICP_8h.html#a2a812d0c471f2a3e0b7f7526cfe1150e":[9,2,2,0,0,0,0,1,229,96]
+"MRMultiwayICP_8h.html#a2a4dee912eea50920f856bf8e8d08184":[9,2,2,0,0,0,0,1,229,103]
 };

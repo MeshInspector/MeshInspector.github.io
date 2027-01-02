@@ -1,5 +1,6 @@
 var NAVTREEINDEX99 =
 {
+"MRQuadraticForm_8h.html#a454ce1c7402a40766f94319842034c78":[9,2,2,0,0,0,0,1,316,15],
 "MRQuadraticForm_8h.html#a4a2d440a0c9b0a10ea2152ada45de1ec":[9,2,2,0,0,0,0,1,316,88],
 "MRQuadraticForm_8h.html#a4af5eab35830f3b609b5a2d1db0b9eec":[9,2,2,0,0,0,0,1,316,45],
 "MRQuadraticForm_8h.html#a4d38f455a0976e5375ed134a47443e56":[9,2,2,0,0,0,0,1,316,81],
@@ -248,6 +249,5 @@ var NAVTREEINDEX99 =
 "MRRadiusMeasurementObject_8h.html#a46e33c6e74aa3524728b2ddfa05aec62":[9,2,2,0,0,0,0,1,319,125],
 "MRRadiusMeasurementObject_8h.html#a47b81bc765bd2598acddee06d8681f3e":[9,2,2,0,0,0,0,1,319,23],
 "MRRadiusMeasurementObject_8h.html#a4920e8210ed56bfde317d00faa7da4e7":[9,2,2,0,0,0,0,1,319,97],
-"MRRadiusMeasurementObject_8h.html#a49e3f02db8c68f4fe7e6fc2cfcc4ef53":[9,2,2,0,0,0,0,1,319,107],
-"MRRadiusMeasurementObject_8h.html#a4a1c90a39864146210d7ebd53208909e":[9,2,2,0,0,0,0,1,319,13]
+"MRRadiusMeasurementObject_8h.html#a49e3f02db8c68f4fe7e6fc2cfcc4ef53":[9,2,2,0,0,0,0,1,319,107]
 };

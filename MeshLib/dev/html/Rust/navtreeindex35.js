@@ -1,5 +1,9 @@
 var NAVTREEINDEX35 =
 {
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html":[9,5,0,0,0,146],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html":[9,5,1,0,0,133],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a018f5c4af0c9a91cd6687d493a3a98e8":[9,5,0,0,0,146,12],
+"structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a018f5c4af0c9a91cd6687d493a3a98e8":[9,5,1,0,0,133,12],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3735932cd4a43d1d5821f20c08123746":[9,5,0,0,0,146,7],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3735932cd4a43d1d5821f20c08123746":[9,5,1,0,0,133,7],
 "structmeshlib_1_1Buffer__MR__TextureId__MR__TextureId.html#a3eebd1acedcf1d4c408a4161bc459d69":[9,5,0,0,0,146,6],
@@ -245,9 +249,5 @@ var NAVTREEINDEX35 =
 "structmeshlib_1_1ChangVoxelSelectionAction.html#ae5399fba63d9916991e53eb85e2c9a60":[9,5,0,0,0,195,3],
 "structmeshlib_1_1ChangVoxelSelectionAction.html#ae5399fba63d9916991e53eb85e2c9a60":[9,5,1,0,0,182,3],
 "structmeshlib_1_1ChangVoxelSelectionAction.html#afa020483c1b6b68cbb0e86855024e4a7":[9,5,0,0,0,195,5],
-"structmeshlib_1_1ChangVoxelSelectionAction.html#afa020483c1b6b68cbb0e86855024e4a7":[9,5,1,0,0,182,5],
-"structmeshlib_1_1ChangeActiveBoxAction.html":[9,5,0,0,0,154],
-"structmeshlib_1_1ChangeActiveBoxAction.html":[9,5,1,0,0,141],
-"structmeshlib_1_1ChangeActiveBoxAction.html#a1bd34e7fde5a619dc4b730db9efa36bd":[9,5,0,0,0,154,3],
-"structmeshlib_1_1ChangeActiveBoxAction.html#a1bd34e7fde5a619dc4b730db9efa36bd":[9,5,1,0,0,141,3]
+"structmeshlib_1_1ChangVoxelSelectionAction.html#afa020483c1b6b68cbb0e86855024e4a7":[9,5,1,0,0,182,5]
 };

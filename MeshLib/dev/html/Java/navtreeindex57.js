@@ -1,5 +1,8 @@
 var NAVTREEINDEX57 =
 {
+"classmeshlib_1_1GraphEdgeId.html#ae4919ddf1f02ad8c08da8ca21998c9cd":[9,6,1,0,0,486,11],
+"classmeshlib_1_1GraphVertBitSet.html":[9,6,0,0,0,487],
+"classmeshlib_1_1GraphVertBitSet.html":[9,6,1,0,0,487],
 "classmeshlib_1_1GraphVertBitSet.html#a0439d8c10b17444fbeda90b4f67ca199":[9,6,0,0,0,487,46],
 "classmeshlib_1_1GraphVertBitSet.html#a0439d8c10b17444fbeda90b4f67ca199":[9,6,1,0,0,487,46],
 "classmeshlib_1_1GraphVertBitSet.html#a04e7eb404fdaabc372d2c46f54342ad7":[9,6,0,0,0,487,70],
@@ -246,8 +249,5 @@ var NAVTREEINDEX57 =
 "classmeshlib_1_1GridSettings__EdgeType.html#afe85dd7b3c6528b0a5be84060415214c":[9,6,1,0,0,490,1],
 "classmeshlib_1_1GridSettings__TriType.html":[9,6,0,0,0,491],
 "classmeshlib_1_1GridSettings__TriType.html":[9,6,1,0,0,491],
-"classmeshlib_1_1GridSettings__TriType.html#a41bb81d25d6e95705e10711ae4a92ed6":[9,6,0,0,0,491,4],
-"classmeshlib_1_1GridSettings__TriType.html#a41bb81d25d6e95705e10711ae4a92ed6":[9,6,1,0,0,491,4],
-"classmeshlib_1_1GridSettings__TriType.html#a55522e91b9111f250a7b8ff96b2e107c":[9,6,0,0,0,491,1],
-"classmeshlib_1_1GridSettings__TriType.html#a55522e91b9111f250a7b8ff96b2e107c":[9,6,1,0,0,491,1]
+"classmeshlib_1_1GridSettings__TriType.html#a41bb81d25d6e95705e10711ae4a92ed6":[9,6,0,0,0,491,4]
 };

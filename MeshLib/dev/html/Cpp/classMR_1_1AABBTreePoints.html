@@ -153,7 +153,7 @@ Public Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-pub-methods" class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a41964dab96066d649af6862a0978c4e2" id="r_a41964dab96066d649af6862a0978c4e2"><td class="memItemLeft" align="right" valign="top">const std::vector&lt; <a class="el" href="structMR_1_1AABBTreePoints_1_1Point.html">Point</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a41964dab96066d649af6862a0978c4e2">orderedPoints</a> () const</td></tr>
+<tr class="memitem:aadbf5f4f36abad953d7f13204400ff37" id="r_aadbf5f4f36abad953d7f13204400ff37"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1AABBTreePoints_1_1Point.html">Point</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aadbf5f4f36abad953d7f13204400ff37">orderedPoints</a> () const</td></tr>
 <tr class="memitem:af577740b39ee217ddf55d839716d1d54" id="r_af577740b39ee217ddf55d839716d1d54"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af577740b39ee217ddf55d839716d1d54">empty</a> () const</td></tr>
 <tr class="memdesc:af577740b39ee217ddf55d839716d1d54"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns true if the tree has no points  <br /></td></tr>
 <tr class="memitem:a28a4d08720511965f02737e2ec12006c" id="r_a28a4d08720511965f02737e2ec12006c"><td class="memItemLeft" align="right" valign="top">const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="#afd9a2f934a67f4e2ee53b37caf10b0d1">SimdNode</a> &gt; &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a28a4d08720511965f02737e2ec12006c">simdNodes</a> () const</td></tr>
@@ -161,7 +161,7 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a4096bebd44e3d588f51c3f3f8269f7f8" id="r_a4096bebd44e3d588f51c3f3f8269f7f8"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a4096bebd44e3d588f51c3f3f8269f7f8">numLeaves</a> () const</td></tr>
 <tr class="memdesc:a4096bebd44e3d588f51c3f3f8269f7f8"><td class="mdescLeft">&#160;</td><td class="mdescRight">the number of leaves  <br /></td></tr>
 <tr class="memitem:a508f543d3013720199a1332bee0611dc" id="r_a508f543d3013720199a1332bee0611dc"><td class="memItemLeft" align="right" valign="top">std::pair&lt; int, int &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a508f543d3013720199a1332bee0611dc">leafPointRange</a> (int leaf) const</td></tr>
-<tr class="memdesc:a508f543d3013720199a1332bee0611dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns [first,last) indices of the points of given leaf in <a class="el" href="#a41964dab96066d649af6862a0978c4e2">orderedPoints()</a>  <br /></td></tr>
+<tr class="memdesc:a508f543d3013720199a1332bee0611dc"><td class="mdescLeft">&#160;</td><td class="mdescRight">returns [first,last) indices of the points of given leaf in <a class="el" href="#aadbf5f4f36abad953d7f13204400ff37">orderedPoints()</a>  <br /></td></tr>
 <tr class="memitem:afdc0afe75f5b7da19ad7e40a43b83e51" id="r_afdc0afe75f5b7da19ad7e40a43b83e51"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afdc0afe75f5b7da19ad7e40a43b83e51">rootRef</a> () const</td></tr>
 <tr class="memdesc:afdc0afe75f5b7da19ad7e40a43b83e51"><td class="mdescLeft">&#160;</td><td class="mdescRight">the reference to the root as in <a class="el" href="structMR_1_1AABBTreeSimdNode.html#a607a824daeff05b1b4e0a8b96779707e" title="i-th child: the index in simdNodes() if &gt; 0, otherwise ~(the index of the leaf); 0 in unused slots (t...">SimdNode::child</a>: 0, or ~0 if the tree has one leaf only  <br /></td></tr>
 <tr class="memitem:a9326f1fdd5cacabcf51e5eb51f56e53e" id="r_a9326f1fdd5cacabcf51e5eb51f56e53e"><td class="memItemLeft" align="right" valign="top">Box3f&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a9326f1fdd5cacabcf51e5eb51f56e53e">getBoundingBox</a> () const</td></tr>
@@ -195,7 +195,7 @@ Friends</h2></td></tr>
 <tr class="memitem:a35c04a1429847484ecc187e053a7a5d3" id="r_a35c04a1429847484ecc187e053a7a5d3"><td class="memItemLeft" align="right" valign="top">class&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a35c04a1429847484ecc187e053a7a5d3">SharedThreadSafeOwner&lt; AABBTreePoints &gt;</a></td></tr>
 </table>
 <a name="details" id="details"></a><h2 id="header-details" class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>bounding volume hierarchy of a point cloud with up to 4 children per node in SIMD layout: every internal node keeps the boxes of its children; the points of leaf l are <a class="el" href="#a41964dab96066d649af6862a0978c4e2">orderedPoints()</a> [MaxNumPointsInLeaf * l, MaxNumPointsInLeaf * ( l + 1 ) ), all leaves are full except the last one </p>
+<div class="textblock"><p>bounding volume hierarchy of a point cloud with up to 4 children per node in SIMD layout: every internal node keeps the boxes of its children; the points of leaf l are <a class="el" href="#aadbf5f4f36abad953d7f13204400ff37">orderedPoints()</a> [MaxNumPointsInLeaf * l, MaxNumPointsInLeaf * ( l + 1 ) ), all leaves are full except the last one </p>
 </div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Member Typedef Documentation</h2>
 <a id="afd9a2f934a67f4e2ee53b37caf10b0d1" name="afd9a2f934a67f4e2ee53b37caf10b0d1"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#afd9a2f934a67f4e2ee53b37caf10b0d1">&#9670;&#160;</a></span>SimdNode</h2>
@@ -469,7 +469,7 @@ Friends</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p>returns [first,last) indices of the points of given leaf in <a class="el" href="#a41964dab96066d649af6862a0978c4e2">orderedPoints()</a> </p>
+<p>returns [first,last) indices of the points of given leaf in <a class="el" href="#aadbf5f4f36abad953d7f13204400ff37">orderedPoints()</a> </p>
 
 </div>
 </div>
@@ -525,8 +525,8 @@ Friends</h2></td></tr>
 
 </div>
 </div>
-<a id="a41964dab96066d649af6862a0978c4e2" name="a41964dab96066d649af6862a0978c4e2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a41964dab96066d649af6862a0978c4e2">&#9670;&#160;</a></span>orderedPoints()</h2>
+<a id="aadbf5f4f36abad953d7f13204400ff37" name="aadbf5f4f36abad953d7f13204400ff37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aadbf5f4f36abad953d7f13204400ff37">&#9670;&#160;</a></span>orderedPoints()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -535,7 +535,7 @@ Friends</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">const std::vector&lt; <a class="el" href="structMR_1_1AABBTreePoints_1_1Point.html">Point</a> &gt; &amp; MR::AABBTreePoints::orderedPoints </td>
+          <td class="memname">const <a class="el" href="classMR_1_1Vector.html">Vector</a>&lt; <a class="el" href="structMR_1_1AABBTreePoints_1_1Point.html">Point</a> &gt; &amp; MR::AABBTreePoints::orderedPoints </td>
           <td>(</td>
           <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
           <td> const</td>

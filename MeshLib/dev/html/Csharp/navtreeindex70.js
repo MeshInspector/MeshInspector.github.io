@@ -1,5 +1,11 @@
 var NAVTREEINDEX70 =
 {
+"classMR_1_1Const__ObjectPointsHolder.html#a013fa3e22136f57da44b5ccab802c4b2":[9,3,0,0,0,701,29],
+"classMR_1_1Const__ObjectPointsHolder.html#a04b01c2eaa8e99c3f7fad2c39d963308":[9,3,0,0,0,701,85],
+"classMR_1_1Const__ObjectPointsHolder.html#a074f11293f8ec113e5a4e3d3c991c6a1":[9,3,0,0,0,701,71],
+"classMR_1_1Const__ObjectPointsHolder.html#a07ba1ad78c26d5aa2f7c251d6e239044":[9,3,0,0,0,701,45],
+"classMR_1_1Const__ObjectPointsHolder.html#a0c2d18a3e75057db2e14bb023dede723":[9,3,0,0,0,701,54],
+"classMR_1_1Const__ObjectPointsHolder.html#a0dd61ed33fd1e9078c0e56fd4363951f":[9,3,0,0,0,701,67],
 "classMR_1_1Const__ObjectPointsHolder.html#a0feddb8dfc0bd9da56f505713380543a":[9,3,0,0,0,701,23],
 "classMR_1_1Const__ObjectPointsHolder.html#a20ef6d6ce743f51784a6a4952571dee7":[9,3,0,0,0,701,12],
 "classMR_1_1Const__ObjectPointsHolder.html#a211b2f6d11ad95165527807b8656c889":[9,3,0,0,0,701,87],
@@ -243,11 +249,5 @@ var NAVTREEINDEX70 =
 "classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a4a0394919f5225c9528c2bdb1fccbe7da6adf97f83acf6453d4a6a4b1070f3754":[9,3,0,0,0,703,0,2,0],
 "classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a4a0394919f5225c9528c2bdb1fccbe7da95d1531d160fa0a7112f86c30a174300":[9,3,0,0,0,703,0,2,1],
 "classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a4e3875e5e9225ab264c508ae96bc38b1":[9,3,0,0,0,703,0,29],
-"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a56752069a4a9cd0c84b76be814c28f97":[9,3,0,0,0,703,0,18],
-"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a57c9443e059c3aa654dcfe26d2f280e2":[9,3,0,0,0,703,0,17],
-"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a58dc3d1aaeac888609bde84a503dbddb":[9,3,0,0,0,703,0,0],
-"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a58dc3d1aaeac888609bde84a503dbddba204920d9c25d6e032d9d19319ae675dd":[9,3,0,0,0,703,0,0,1],
-"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a58dc3d1aaeac888609bde84a503dbddbacb17869fe51048b5a5c4c6106551a255":[9,3,0,0,0,703,0,0,0],
-"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a58dc3d1aaeac888609bde84a503dbddbaf785e2bbf1c0b5b8e23622aa1d72d3ae":[9,3,0,0,0,703,0,0,2],
-"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a662b18b48661c73bf5dc53c1f2399c02":[9,3,0,0,0,703,0,12]
+"classMR_1_1Const__ObjectVoxels_1_1Const__VolumeRenderingParams.html#a56752069a4a9cd0c84b76be814c28f97":[9,3,0,0,0,703,0,18]
 };

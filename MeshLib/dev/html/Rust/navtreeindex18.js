@@ -1,5 +1,9 @@
 var NAVTREEINDEX18 =
 {
+"phmap__flat__hash__map__size__t__std__array__MR__VertId__3__phmap__Hash__size__t__phmap__EqualTo__size__t__MR__A____3131_8rs.html":[9,5,2,0,0,1,3,108],
+"phmap__flat__hash__map__std__filesystem__path__std__string__phmap__Hash__std__filesystem__path__phmap__Equa____f620_8rs.html":[9,5,2,0,0,1,3,109],
+"std__array__MR__AffineXf3d__4_8rs.html":[9,5,2,0,0,1,3,114],
+"std__array__MR__AffineXf3f__4_8rs.html":[9,5,2,0,0,1,3,115],
 "std__array__MR__BooleanResultMapper__Maps__2_8rs.html":[9,5,2,0,0,1,3,116],
 "std__array__MR__Color__30_8rs.html":[9,5,2,0,0,1,3,117],
 "std__array__MR__PreciseVertCoords2__3_8rs.html":[9,5,2,0,0,1,3,118],
@@ -245,9 +249,5 @@ var NAVTREEINDEX18 =
 "std__shared__ptr__MR__ChangePolylineAction_8rs.html":[9,5,2,0,0,1,3,360],
 "std__shared__ptr__MR__ChangePolylinePointsAction_8rs.html":[9,5,2,0,0,1,3,361],
 "std__shared__ptr__MR__ChangePolylineTopologyAction_8rs.html":[9,5,2,0,0,1,3,362],
-"std__shared__ptr__MR__ChangeScaleAction_8rs.html":[9,5,2,0,0,1,3,363],
-"std__shared__ptr__MR__ChangeSceneAction_8rs.html":[9,5,2,0,0,1,3,364],
-"std__shared__ptr__MR__ChangeSceneObjectsOrder_8rs.html":[9,5,2,0,0,1,3,365],
-"std__shared__ptr__MR__ChangeSurfaceAction_8rs.html":[9,5,2,0,0,1,3,366],
-"std__shared__ptr__MR__ChangeTextureAction_8rs.html":[9,5,2,0,0,1,3,367]
+"std__shared__ptr__MR__ChangeScaleAction_8rs.html":[9,5,2,0,0,1,3,363]
 };

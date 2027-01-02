@@ -12,7 +12,7 @@ var classAABBTreePoints =
     [ "heapBytes", "classAABBTreePoints.html#a32425f2b6177176ea9db54afff3e255f", null ],
     [ "leafPointRange", "classAABBTreePoints.html#ac74226a24c4ed22becab894650c52035", null ],
     [ "numLeaves", "classAABBTreePoints.html#a81240b92fe4d3ecbf0436ffe6985dc3d", null ],
-    [ "orderedPoints", "classAABBTreePoints.html#ae7c36b0c0a2e11510bdaa45247a60b8d", null ],
+    [ "orderedPoints", "classAABBTreePoints.html#ad26c1262fd2eabd0956226e586345bb1", null ],
     [ "refit", "classAABBTreePoints.html#adabc178d467db579c8b6b5c13a573340", null ],
     [ "rootRef", "classAABBTreePoints.html#a67d6d66d0d5ff503eaa7d0843210d34f", null ]
 ];

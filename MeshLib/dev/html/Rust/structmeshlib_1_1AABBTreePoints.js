@@ -8,7 +8,7 @@ var structmeshlib_1_1AABBTreePoints =
     [ "heap_bytes", "structmeshlib_1_1AABBTreePoints.html#a67cb0ac9ed4ff0426e34aec544953f67", null ],
     [ "leaf_point_range", "structmeshlib_1_1AABBTreePoints.html#ad4e4fe95c00441856c5131ddd79dd21c", null ],
     [ "num_leaves", "structmeshlib_1_1AABBTreePoints.html#a26066dadca1fcbfdd2b98f5660c2536f", null ],
-    [ "ordered_points", "structmeshlib_1_1AABBTreePoints.html#a67952fb266da53b19ebc02864dd54f86", null ],
+    [ "ordered_points", "structmeshlib_1_1AABBTreePoints.html#ac235a95206fa2a1d91d3857a8417973a", null ],
     [ "refit", "structmeshlib_1_1AABBTreePoints.html#acb801b14a62172055dfb56639893d4ae", null ],
     [ "root_ref", "structmeshlib_1_1AABBTreePoints.html#a34ff5c72b5565f7c7e023896cbf94619", null ]
 ];

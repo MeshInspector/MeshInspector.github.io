@@ -1,5 +1,10 @@
 var NAVTREEINDEX61 =
 {
+"classObjectVoxels.html#a7e22379eb84e6657054c6942d8ee3c24":[9,4,1,0,652,93],
+"classObjectVoxels.html#a7e240e383d5dc7e41c7c8e55d0743775":[9,4,1,0,652,217],
+"classObjectVoxels.html#a7ebc1c152325fa752ec3eddbfe62e149":[9,4,1,0,652,42],
+"classObjectVoxels.html#a7eefe5a177f313c0919225cb16e70459":[9,4,1,0,652,7],
+"classObjectVoxels.html#a7ef4cfda5be6bb19970333b1afe0b0cc":[9,4,1,0,652,195],
 "classObjectVoxels.html#a7f4c60bea06320492888816611cddd6a":[9,4,1,0,652,61],
 "classObjectVoxels.html#a7ff43735b396c99d4a184c3b2394d9e7":[9,4,1,0,652,163],
 "classObjectVoxels.html#a80239fe5b7b0c718d10c7b6cda22c63c":[9,4,1,0,652,58],
@@ -244,10 +249,5 @@ var NAVTREEINDEX61 =
 "classOutAttributesFillingSettings.html#a7579c1d097120a9302944f2304fcc878":[9,4,1,0,677,3],
 "classOutAttributesFillingSettings.html#a8bc803e5c230cbd35c2b5bbe97352a47":[9,4,1,0,677,5],
 "classOutAttributesFillingSettings.html#afbb5bd4b1f700e8d1d5db3c9a5fd9c8a":[9,4,1,0,677,6],
-"classOutlierParams.html":[9,4,1,0,678],
-"classOutlierParams.html#a624232c9bc1053d46e05ac0dbab658a1":[9,4,1,0,678,3],
-"classOutlierParams.html#a6472f4ace081bdce7cf1242d861717a4":[9,4,1,0,678,5],
-"classOutlierParams.html#a7e39ddda3385c3597cd822867d6c1a2d":[9,4,1,0,678,4],
-"classOutlierParams.html#a82d24bee57e9cb8f243566d60bbc77e8":[9,4,1,0,678,7],
-"classOutlierParams.html#a91bc8feafa21cf7a80257fc68921e6cb":[9,4,1,0,678,2]
+"classOutlierParams.html":[9,4,1,0,678]
 };

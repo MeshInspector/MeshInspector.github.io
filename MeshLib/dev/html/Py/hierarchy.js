@@ -498,8 +498,8 @@ var hierarchy =
     [ "mrmeshpy.Const_std_vector_AABBTreeNode_ObjTreeTraits_Allocator_AABBTreeNode_ObjTreeTraits", "classmrmeshpy_1_1Const__std__vector__AABBTreeNode__ObjTreeTraits__Allocator__AABBTreeNode__ObjTreeTraits.html", [
       [ "mrmeshpy.std_vector_AABBTreeNode_ObjTreeTraits_Allocator_AABBTreeNode_ObjTreeTraits", "classmrmeshpy_1_1std__vector__AABBTreeNode__ObjTreeTraits__Allocator__AABBTreeNode__ObjTreeTraits.html", null ]
     ] ],
-    [ "mrmeshpy.Const_std_vector_AABBTreePoints_Point", "classmrmeshpy_1_1Const__std__vector__AABBTreePoints__Point.html", [
-      [ "mrmeshpy.std_vector_AABBTreePoints_Point", "classmrmeshpy_1_1std__vector__AABBTreePoints__Point.html", null ]
+    [ "mrmeshpy.Const_std_vector_AABBTreePoints_Point_Allocator_AABBTreePoints_Point", "classmrmeshpy_1_1Const__std__vector__AABBTreePoints__Point__Allocator__AABBTreePoints__Point.html", [
+      [ "mrmeshpy.std_vector_AABBTreePoints_Point_Allocator_AABBTreePoints_Point", "classmrmeshpy_1_1std__vector__AABBTreePoints__Point__Allocator__AABBTreePoints__Point.html", null ]
     ] ],
     [ "mrmeshpy.Const_std_vector_AABBTreeWideLeafTri_Allocator_AABBTreeWideLeafTri", "classmrmeshpy_1_1Const__std__vector__AABBTreeWideLeafTri__Allocator__AABBTreeWideLeafTri.html", [
       [ "mrmeshpy.std_vector_AABBTreeWideLeafTri_Allocator_AABBTreeWideLeafTri", "classmrmeshpy_1_1std__vector__AABBTreeWideLeafTri__Allocator__AABBTreeWideLeafTri.html", null ]
@@ -4196,6 +4196,9 @@ var hierarchy =
     ] ],
     [ "mrmeshpy.ConstVector_AABBTreeNode_ObjTreeTraits_NodeId", "classmrmeshpy_1_1ConstVector__AABBTreeNode__ObjTreeTraits__NodeId.html", [
       [ "mrmeshpy.Vector_AABBTreeNode_ObjTreeTraits_NodeId", "classmrmeshpy_1_1Vector__AABBTreeNode__ObjTreeTraits__NodeId.html", null ]
+    ] ],
+    [ "mrmeshpy.ConstVector_AABBTreePoints_Point", "classmrmeshpy_1_1ConstVector__AABBTreePoints__Point.html", [
+      [ "mrmeshpy.Vector_AABBTreePoints_Point", "classmrmeshpy_1_1Vector__AABBTreePoints__Point.html", null ]
     ] ],
     [ "mrmeshpy.ConstVector_AABBTreeWideLeafTri", "classmrmeshpy_1_1ConstVector__AABBTreeWideLeafTri.html", [
       [ "mrmeshpy.Vector_AABBTreeWideLeafTri", "classmrmeshpy_1_1Vector__AABBTreeWideLeafTri.html", null ]

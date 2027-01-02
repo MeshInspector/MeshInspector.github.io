@@ -1,5 +1,10 @@
 var NAVTREEINDEX73 =
 {
+"classSphere2f.html#a674bd436f93d3cb657cd2f5ac3c3092c":[9,4,1,0,834,8],
+"classSphere2f.html#a6d4a0fcbf034e420e7f6fccb40c60eca":[9,4,1,0,834,5],
+"classSphere2f.html#a73119ecb0ed1be52b237a9b7ecc03b11":[9,4,1,0,834,0],
+"classSphere2f.html#a7ddb434cfa7ad2bb43e5078f21dbb3ee":[9,4,1,0,834,1],
+"classSphere2f.html#a9444145d72f3b2310736418697983601":[9,4,1,0,834,6],
 "classSphere2f.html#ad07615a0d76473006e1b4a09b9dfc87e":[9,4,1,0,834,2],
 "classSphere3d.html":[9,4,1,0,835],
 "classSphere3d.html#a233373f50a597d1da6c2b447a830f869":[9,4,1,0,835,3],
@@ -244,10 +249,5 @@ var NAVTREEINDEX73 =
 "classSurfaceDistanceBuilder.html":[9,4,1,0,1361],
 "classSurfaceDistanceBuilder.html#a226d504b03599ec93ca9856888da0cf4":[9,4,1,0,1361,9],
 "classSurfaceDistanceBuilder.html#a22e0e8fda8d26d16acf22ac3aa41bd11":[9,4,1,0,1361,10],
-"classSurfaceDistanceBuilder.html#a44ca1a567725c5bb7318221ef5623002":[9,4,1,0,1361,8],
-"classSurfaceDistanceBuilder.html#a56b3ee1ca8b7a73a3059d573a569c0a4":[9,4,1,0,1361,4],
-"classSurfaceDistanceBuilder.html#a5948ef251db0777939952b177e4ba65b":[9,4,1,0,1361,6],
-"classSurfaceDistanceBuilder.html#a7a0238f72cb6fea5e94f8cf0cbafb54f":[9,4,1,0,1361,12],
-"classSurfaceDistanceBuilder.html#a9b1aeb90b0dc257c84b00ab8c34335f4":[9,4,1,0,1361,11],
-"classSurfaceDistanceBuilder.html#abd203050385835510d20c3d48f78c2d6":[9,4,1,0,1361,1]
+"classSurfaceDistanceBuilder.html#a44ca1a567725c5bb7318221ef5623002":[9,4,1,0,1361,8]
 };

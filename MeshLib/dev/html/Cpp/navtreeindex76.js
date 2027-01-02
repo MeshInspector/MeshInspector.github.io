@@ -1,5 +1,8 @@
 var NAVTREEINDEX76 =
 {
+"structMR_1_1VectorTraits_3_01ImVec4_01_4.html":[9,0,0,19,830],
+"structMR_1_1VectorTraits_3_01Vector2_3_01T_01_4_01_4.html":[9,0,0,19,584],
+"structMR_1_1VectorTraits_3_01Vector3_3_01T_01_4_01_4.html":[9,0,0,19,585],
 "structMR_1_1VectorTraits_3_01Vector4_3_01T_01_4_01_4.html":[9,0,0,19,586],
 "structMR_1_1VertDistance.html":[9,0,0,15,2,0],
 "structMR_1_1VertDistance.html#a502a3dfc5ba1380d9b2a1e7e9eb26938":[9,0,0,15,2,0,2],

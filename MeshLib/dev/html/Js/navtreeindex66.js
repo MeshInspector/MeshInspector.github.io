@@ -1,5 +1,10 @@
 var NAVTREEINDEX66 =
 {
+"classPointsLoad_1_1MultiScanLoadSettings.html#af1aad716ff1b2b5557991999cae054a3":[9,4,0,0,25,1,0],
+"classPointsLoad_1_1MultiScanLoadSettings.html#af1aad716ff1b2b5557991999cae054a3":[9,4,1,0,12,1,0],
+"classPointsLoad_1_1NamedCloud.html":[9,4,0,0,25,2],
+"classPointsLoad_1_1NamedCloud.html":[9,4,1,0,12,2],
+"classPointsLoad_1_1NamedCloud.html#a2d6f8c635a9144c1eb79821e5a712075":[9,4,0,0,25,2,3],
 "classPointsLoad_1_1NamedCloud.html#a2d6f8c635a9144c1eb79821e5a712075":[9,4,1,0,12,2,3],
 "classPointsLoad_1_1NamedCloud.html#a3dfc4e372556067e82d888cf9ab852c4":[9,4,0,0,25,2,1],
 "classPointsLoad_1_1NamedCloud.html#a3dfc4e372556067e82d888cf9ab852c4":[9,4,1,0,12,2,1],
@@ -244,10 +249,5 @@ var NAVTREEINDEX66 =
 "classPolylineMaker.html#a0a8a8440b30eb971cd2ae7e34902085e":[9,4,1,0,721,4],
 "classPolylineMaker.html#a2b84a41c29298504d75cd57f3fb5c2ba":[9,4,1,0,721,1],
 "classPolylineMaker.html#a59a4562e3e67d4538e251a691f7d3ccd":[9,4,1,0,721,3],
-"classPolylineMaker.html#a637ffe0bfea853a79b15194740a5671e":[9,4,1,0,721,5],
-"classPolylineMaker.html#a6e72960db9a10ff78ef9de8a73fe1dba":[9,4,1,0,721,6],
-"classPolylineMaker.html#a9bdc17b2a07d8e01b29e737b41664611":[9,4,1,0,721,2],
-"classPolylineMaker.html#af52139ce456ad4eb218c1713a9e6bc48":[9,4,1,0,721,0],
-"classPolylinePolylineDistanceResult.html":[9,4,1,0,722],
-"classPolylinePolylineDistanceResult.html#a030113c348eb7ee0d292af9c158a52b6":[9,4,1,0,722,2]
+"classPolylineMaker.html#a637ffe0bfea853a79b15194740a5671e":[9,4,1,0,721,5]
 };

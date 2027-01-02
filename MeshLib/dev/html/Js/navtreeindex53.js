@@ -1,5 +1,10 @@
 var NAVTREEINDEX53 =
 {
+"classNodeBitSet.html#a388bc548e49e06f1aba1726b171e4aaf":[9,4,1,0,610,85],
+"classNodeBitSet.html#a3f6a946fddc2f0ca085e230cbbd6499d":[9,4,1,0,610,80],
+"classNodeBitSet.html#a43472b8867636f11ed1298b7a4799d9a":[9,4,1,0,610,53],
+"classNodeBitSet.html#a43b04ee78ab2f8b46281641a6773db64":[9,4,1,0,610,76],
+"classNodeBitSet.html#a44c397d4a4a441288fadd055e030dca8":[9,4,1,0,610,37],
 "classNodeBitSet.html#a44f834d06f6949f9f7afeb04f9ba15c5":[9,4,1,0,610,66],
 "classNodeBitSet.html#a469c89bbb3f19557fc90021d6ab8f4db":[9,4,1,0,610,9],
 "classNodeBitSet.html#a4a26ef2dc81db7b5055fffadff6526f7":[9,4,1,0,610,5],
@@ -244,10 +249,5 @@ var NAVTREEINDEX53 =
 "classObjKindTraits__MR__FeaturesObjectKind__Line.html#a057a41334f8ef086a77dfbd4df198367":[9,4,1,0,659,0],
 "classObjKindTraits__MR__FeaturesObjectKind__Line.html#aae7574828461c56a75a6fef0dbce18ff":[9,4,1,0,659,1],
 "classObjKindTraits__MR__FeaturesObjectKind__Line.html#ad5681f595977e257ab51f213b08e8e79":[9,4,1,0,659,2],
-"classObjKindTraits__MR__FeaturesObjectKind__Plane.html":[9,4,1,0,660],
-"classObjKindTraits__MR__FeaturesObjectKind__Plane.html#a369d5fefac7792c137a20a19de858d0f":[9,4,1,0,660,0],
-"classObjKindTraits__MR__FeaturesObjectKind__Plane.html#a58c6b719d7575f00ae89ad15b578306e":[9,4,1,0,660,1],
-"classObjKindTraits__MR__FeaturesObjectKind__Plane.html#a67d86e15206ad0336e0184ed661b92c2":[9,4,1,0,660,2],
-"classObjKindTraits__MR__FeaturesObjectKind__Point.html":[9,4,1,0,661],
-"classObjKindTraits__MR__FeaturesObjectKind__Point.html#a5018f7bd743bb43a202f70634a7c6e67":[9,4,1,0,661,2]
+"classObjKindTraits__MR__FeaturesObjectKind__Plane.html":[9,4,1,0,660]
 };

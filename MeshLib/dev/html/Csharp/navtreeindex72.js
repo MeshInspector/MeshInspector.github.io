@@ -1,5 +1,11 @@
 var NAVTREEINDEX72 =
 {
+"classMR_1_1Const__OutliersDetector.html#ae2d163a81980dc941e344103549e4ae7":[9,3,0,0,0,726,6],
+"classMR_1_1Const__OutputFlows.html":[9,3,0,0,0,727],
+"classMR_1_1Const__OutputFlows.html#a0f1695230a2d72e320583fad173671e5":[9,3,0,0,0,727,11],
+"classMR_1_1Const__OutputFlows.html#a6079388b8876697df6e03ee32af69cd9":[9,3,0,0,0,727,0],
+"classMR_1_1Const__OutputFlows.html#a7498c11513a1aaf2dc6c5bfa12fb6b2f":[9,3,0,0,0,727,2],
+"classMR_1_1Const__OutputFlows.html#a7d189b824a013e1645cd46984cf2d2e7":[9,3,0,0,0,727,8],
 "classMR_1_1Const__OutputFlows.html#a7d4c3024c3f0477e42414f80021b7422":[9,3,0,0,0,727,6],
 "classMR_1_1Const__OutputFlows.html#a91592224d6fa6cbd8e2763342bb39d2a":[9,3,0,0,0,727,9],
 "classMR_1_1Const__OutputFlows.html#a91c605f305d06106b753229001078a88":[9,3,0,0,0,727,5],
@@ -243,11 +249,5 @@ var NAVTREEINDEX72 =
 "classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#a6221eed1ebd6178861d31f85439d3540":[9,3,0,0,0,736,6,1],
 "classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#a6638107aadb5a36f1a5922c498d57bb6":[9,3,0,0,0,736,6,6],
 "classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#a96f5a5c86b0bd89f03338db0ec110e2c":[9,3,0,0,0,736,6,10],
-"classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#aa5ca043094866d7f5188f6da3a979c1a":[9,3,0,0,0,736,6,4],
-"classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#aa8e3c859ed5b8c212b07e19e9621fb7f":[9,3,0,0,0,736,6,13],
-"classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#ad2ea84154527d9aab84f71d371861648":[9,3,0,0,0,736,6,2],
-"classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#ada3cd337e15da4d22bdd85e168b08cdf":[9,3,0,0,0,736,6,3],
-"classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#af5b32a41d8ca9d3e568d85ab89274385":[9,3,0,0,0,736,6,0],
-"classMR_1_1Const__Pdf_1_1Const__TextParams.html":[9,3,0,0,0,736,7],
-"classMR_1_1Const__Pdf_1_1Const__TextParams.html#a0566390b509cd66c1411c8ee366bf2b7":[9,3,0,0,0,736,7,1]
+"classMR_1_1Const__Pdf_1_1Const__TextCellParams.html#aa5ca043094866d7f5188f6da3a979c1a":[9,3,0,0,0,736,6,4]
 };

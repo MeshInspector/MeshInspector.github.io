@@ -1,5 +1,11 @@
 var NAVTREEINDEX79 =
 {
+"classMR_1_1Const__Quaternionf.html#a851554426a977f88d60f00fcedd0ef28":[9,3,0,0,0,812,27],
+"classMR_1_1Const__Quaternionf.html#a89177d0742b27062940b622aef6cf553":[9,3,0,0,0,812,13],
+"classMR_1_1Const__Quaternionf.html#a99474ae49951e501c0aecba986ead6dd":[9,3,0,0,0,812,10],
+"classMR_1_1Const__Quaternionf.html#a9b9b965301a23102754a6325eb371aeb":[9,3,0,0,0,812,22],
+"classMR_1_1Const__Quaternionf.html#a9e46e2b0128d88673e04889c83537c9b":[9,3,0,0,0,812,9],
+"classMR_1_1Const__Quaternionf.html#aa161cde902b2823477a5fad8e5d6cf33":[9,3,0,0,0,812,8],
 "classMR_1_1Const__Quaternionf.html#aa2e08bdb5f53c6922df1321a17e26fb3":[9,3,0,0,0,812,33],
 "classMR_1_1Const__Quaternionf.html#aa81639be49b39b40211c935600334828":[9,3,0,0,0,812,25],
 "classMR_1_1Const__Quaternionf.html#abbb129a9c0f11eb4916ce28065d7a47a":[9,3,0,0,0,812,19],
@@ -243,11 +249,5 @@ var NAVTREEINDEX79 =
 "classMR_1_1Const__RegionBitSet.html#a17c6b8a4b9845efcd0f46d277970293c":[9,3,0,0,0,822,55],
 "classMR_1_1Const__RegionBitSet.html#a1cf283bdcb2ebf0075b68b0a4279a52f":[9,3,0,0,0,822,49],
 "classMR_1_1Const__RegionBitSet.html#a25447bfaf1479bd919987989d8a60bf9":[9,3,0,0,0,822,43],
-"classMR_1_1Const__RegionBitSet.html#a269d7cc8e2643674c0ff1f735fc03559":[9,3,0,0,0,822,7],
-"classMR_1_1Const__RegionBitSet.html#a27fe701a9dd0ddbb95a1e73f3a03703e":[9,3,0,0,0,822,21],
-"classMR_1_1Const__RegionBitSet.html#a2bebafd389fb989f1802bf71f832bdb8":[9,3,0,0,0,822,17],
-"classMR_1_1Const__RegionBitSet.html#a3299eac68af153bbe86fb06b04885a8d":[9,3,0,0,0,822,36],
-"classMR_1_1Const__RegionBitSet.html#a32b765f5c95573306137ca92fa857e1b":[9,3,0,0,0,822,3],
-"classMR_1_1Const__RegionBitSet.html#a34c87c93b255fec759d3d9524995c982":[9,3,0,0,0,822,33],
-"classMR_1_1Const__RegionBitSet.html#a496fe6fc95738c28cb909ab9346ac280":[9,3,0,0,0,822,27]
+"classMR_1_1Const__RegionBitSet.html#a269d7cc8e2643674c0ff1f735fc03559":[9,3,0,0,0,822,7]
 };

@@ -15,7 +15,7 @@ var classMR_1_1AABBTreePoints =
     [ "leafPointRange", "classMR_1_1AABBTreePoints.html#a508f543d3013720199a1332bee0611dc", null ],
     [ "numLeaves", "classMR_1_1AABBTreePoints.html#a4096bebd44e3d588f51c3f3f8269f7f8", null ],
     [ "operator=", "classMR_1_1AABBTreePoints.html#a0f0edac8d95fa30b01aeb66950911da9", null ],
-    [ "orderedPoints", "classMR_1_1AABBTreePoints.html#a41964dab96066d649af6862a0978c4e2", null ],
+    [ "orderedPoints", "classMR_1_1AABBTreePoints.html#aadbf5f4f36abad953d7f13204400ff37", null ],
     [ "refit", "classMR_1_1AABBTreePoints.html#a2c793bd3c62f465fbdf1e4d9494943e8", null ],
     [ "rootRef", "classMR_1_1AABBTreePoints.html#afdc0afe75f5b7da19ad7e40a43b83e51", null ],
     [ "simdNodes", "classMR_1_1AABBTreePoints.html#a28a4d08720511965f02737e2ec12006c", null ],

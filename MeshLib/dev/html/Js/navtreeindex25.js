@@ -1,5 +1,10 @@
 var NAVTREEINDEX25 =
 {
+"classChangePointPointSelectionAction.html#adcbe4d90b7a419395fc3c695fa8dc3cf":[9,4,1,0,158,5],
+"classChangePolylineAction.html":[9,4,1,0,159],
+"classChangePolylineAction.html#a101bdd9a312a497cdbb6924a45bed42c":[9,4,1,0,159,4],
+"classChangePolylineAction.html#a10f0a29cf05ed87ab42910980c126015":[9,4,1,0,159,0],
+"classChangePolylineAction.html#a39f41bb4944862f047610490630d21fe":[9,4,1,0,159,3],
 "classChangePolylineAction.html#a79c36d8107094c33096aa6b787a754fc":[9,4,1,0,159,5],
 "classChangePolylineAction.html#a9a89583e1dd3d62dd3cb603f71c85a4c":[9,4,1,0,159,1],
 "classChangePolylineAction.html#aa677a93c5b6a59f6ed4749c36481a5aa":[9,4,1,0,159,2],
@@ -244,10 +249,5 @@ var NAVTREEINDEX25 =
 "classCloseToMeshVolumeParams.html#abf0c89d3dc8f8a0b4cb8dd14d7830ddf":[9,4,1,0,175,1],
 "classCloseToMeshVolumeParams.html#aee4b661777cf2e4f8e87a55bdf8d7199":[9,4,1,0,175,0],
 "classClosedPartInfo.html":[9,4,1,0,174],
-"classClosedPartInfo.html#a44c9eadd40de78e2dd2be37d4ed04340":[9,4,1,0,174,5],
-"classClosedPartInfo.html#a52cd5c2c91fbb6617d7b3e9c3b1ed764":[9,4,1,0,174,1],
-"classClosedPartInfo.html#a76ca64cb944c94a446eadc17eb4e4ef0":[9,4,1,0,174,4],
-"classClosedPartInfo.html#a952e5efa78974549dd62d816bdd62132":[9,4,1,0,174,2],
-"classClosedPartInfo.html#ac37f69bbb396763dc2ec762810135aff":[9,4,1,0,174,3],
-"classClosedPartInfo.html#ac60693813c618e615265fb0fe6d092ba":[9,4,1,0,174,0]
+"classClosedPartInfo.html#a44c9eadd40de78e2dd2be37d4ed04340":[9,4,1,0,174,5]
 };

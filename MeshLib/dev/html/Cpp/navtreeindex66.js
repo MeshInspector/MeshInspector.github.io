@@ -133,8 +133,11 @@ var NAVTREEINDEX66 =
 "structMR_1_1AABBTreeNode.html#aa27862e8db20e0df70b99484c093d43d":[9,0,0,1,6,3],
 "structMR_1_1AABBTreeNode.html#af92cbed18c9ddfbf28d0e86385fc6e01":[9,0,0,1,6,0],
 "structMR_1_1AABBTreePoints_1_1Point.html":[9,0,0,1,9,0],
-"structMR_1_1AABBTreePoints_1_1Point.html#a14a9b34e597a6b504acd6c3ee97e12be":[9,0,0,1,9,0,0],
-"structMR_1_1AABBTreePoints_1_1Point.html#a75824d74d5ccd55a0440bf75f7d19077":[9,0,0,1,9,0,1],
+"structMR_1_1AABBTreePoints_1_1Point.html#a14a9b34e597a6b504acd6c3ee97e12be":[9,0,0,1,9,0,3],
+"structMR_1_1AABBTreePoints_1_1Point.html#a2701168baa5b7d9ab0ac968ff084015c":[9,0,0,1,9,0,2],
+"structMR_1_1AABBTreePoints_1_1Point.html#a4044a58f7477d2170ba89be8b5d15e08":[9,0,0,1,9,0,0],
+"structMR_1_1AABBTreePoints_1_1Point.html#a75824d74d5ccd55a0440bf75f7d19077":[9,0,0,1,9,0,4],
+"structMR_1_1AABBTreePoints_1_1Point.html#a846c5fb0dd74cc5a5c550de0550ab83f":[9,0,0,1,9,0,1],
 "structMR_1_1AABBTreeSimdBoxes.html":[9,0,0,1,14],
 "structMR_1_1AABBTreeSimdBoxes.html#a0aed33867313c5d4db760486e1ef3c98":[9,0,0,1,14,4],
 "structMR_1_1AABBTreeSimdBoxes.html#a26bd72a119239fc07e419db0864d639b":[9,0,0,1,14,2],
@@ -246,8 +249,5 @@ var NAVTREEINDEX66 =
 "structMR_1_1BooleanResult.html#a9e97978ae79fbc9acc8c2bdb8ef40c12":[9,0,0,8,6,8],
 "structMR_1_1BooleanResult.html#aa632af00548f4dfb2a5e70d9518e874f":[9,0,0,8,6,3],
 "structMR_1_1BooleanResult.html#ab6a130e652e944be8b2d65e3ea1c273a":[9,0,0,8,6,0],
-"structMR_1_1BooleanResult.html#ac0af7e2df53a77da2787428be4cc77d8":[9,0,0,8,6,1],
-"structMR_1_1BooleanResult.html#ac98caba27fe5a9fdbaa3e4aafff41f2a":[9,0,0,8,6,2],
-"structMR_1_1BooleanResult.html#ad2591d2b1ef80f9dc169034f419d83e4":[9,0,0,8,6,4],
-"structMR_1_1BooleanResultMapper.html":[9,0,0,8,0]
+"structMR_1_1BooleanResult.html#ac0af7e2df53a77da2787428be4cc77d8":[9,0,0,8,6,1]
 };

@@ -1,5 +1,10 @@
 var NAVTREEINDEX52 =
 {
+"classNesting_1_1SequentialNester.html#a765aa860c407aabd76761138ca0b9bdf":[9,4,1,0,7,8,3],
+"classNesting_1_1SequentialNester.html#a9899ae2c76e5ff6e51434bc0a1d98e92":[9,4,0,0,19,8,1],
+"classNesting_1_1SequentialNester.html#a9899ae2c76e5ff6e51434bc0a1d98e92":[9,4,1,0,7,8,1],
+"classNesting_1_1SequentialNester.html#af9af435576c49303a22e63322b77c8a7":[9,4,0,0,19,8,4],
+"classNesting_1_1SequentialNester.html#af9af435576c49303a22e63322b77c8a7":[9,4,1,0,7,8,4],
 "classNesting_1_1TetrisDensifyOptions.html":[9,4,0,0,19,9],
 "classNesting_1_1TetrisDensifyOptions.html":[9,4,1,0,7,9],
 "classNesting_1_1TetrisDensifyOptions.html#a03e7180fd0362238351f4a88e6b38d51":[9,4,0,0,19,9,5],
@@ -244,10 +249,5 @@ var NAVTREEINDEX52 =
 "classNodeBitSet.html#a25c1c2ead1fe6fe2def5611c41ceb116":[9,4,1,0,610,60],
 "classNodeBitSet.html#a2eb9753ea4be5a8032f0548145d02049":[9,4,1,0,610,24],
 "classNodeBitSet.html#a3274178a2bd4763b126b340948fb50a6":[9,4,1,0,610,61],
-"classNodeBitSet.html#a3852b091bc07ef0bac926071319f095c":[9,4,1,0,610,18],
-"classNodeBitSet.html#a388bc548e49e06f1aba1726b171e4aaf":[9,4,1,0,610,85],
-"classNodeBitSet.html#a3f6a946fddc2f0ca085e230cbbd6499d":[9,4,1,0,610,80],
-"classNodeBitSet.html#a43472b8867636f11ed1298b7a4799d9a":[9,4,1,0,610,53],
-"classNodeBitSet.html#a43b04ee78ab2f8b46281641a6773db64":[9,4,1,0,610,76],
-"classNodeBitSet.html#a44c397d4a4a441288fadd055e030dca8":[9,4,1,0,610,37]
+"classNodeBitSet.html#a3852b091bc07ef0bac926071319f095c":[9,4,1,0,610,18]
 };

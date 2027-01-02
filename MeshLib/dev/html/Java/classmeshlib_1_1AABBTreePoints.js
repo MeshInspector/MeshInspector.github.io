@@ -13,7 +13,7 @@ var classmeshlib_1_1AABBTreePoints =
     [ "heapBytes", "classmeshlib_1_1AABBTreePoints.html#a0a9715b264f824ea88d62843dc468109", null ],
     [ "leafPointRange", "classmeshlib_1_1AABBTreePoints.html#a16b1b0886b2ed8894f0c3aae678bf5ae", null ],
     [ "numLeaves", "classmeshlib_1_1AABBTreePoints.html#a79b3b871add88828735fd2a95221e8b4", null ],
-    [ "orderedPoints", "classmeshlib_1_1AABBTreePoints.html#a323f9281865b67c61cc6d71e4b7a0c45", null ],
+    [ "orderedPoints", "classmeshlib_1_1AABBTreePoints.html#a3d393d4522a4f917fbffb9310444c0e7", null ],
     [ "refit", "classmeshlib_1_1AABBTreePoints.html#a542945bc9742e1d2f7324ae90206f100", null ],
     [ "rootRef", "classmeshlib_1_1AABBTreePoints.html#af3dbc93553f54268889af6e4ce5175f3", null ]
 ];
